@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "MarketWatch",
-   "t": 1795688542.731635,
-   "title": "The tech rout should bottom soon, with a 25% rally for the S&P 500 to follow, says Deutsche Bank",
-   "ts": 1795687860.0,
-   "url": "https://www.marketwatch.com/story/the-tech-rout-should-bottom-soon-with-a-25-rally-for-the-s-p-500-to-follow-says-deutsche-bank-c9070bf6?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Reuters",
    "t": 1795692856.045884,
@@ -432,7 +423,6 @@
   "3b1e24e1f86f": 1795774961.002471,
   "4c2f2d9f8f47": 1795693278.539214,
   "4e27c9c2b0d9": 1795794944.852832,
-  "585e9c624876": 1795688542.731635,
   "5ca12c7e7fe9": 1795796269.117019,
   "6ab377a699c1": 1795704162.491939,
   "72323e5f83ce": 1795792781.145807,
@@ -654,23 +644,6 @@
     "raises",
     "share",
     "spacex"
-   ]
-  },
-  "585e9c624876": {
-   "t": 1795688542.731635,
-   "tk": null,
-   "w": [
-    "25",
-    "500",
-    "bank",
-    "bottom",
-    "deutsche",
-    "follow",
-    "rally",
-    "rout",
-    "should",
-    "soon",
-    "tech"
    ]
   },
   "5ca12c7e7fe9": {
