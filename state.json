@@ -412,6 +412,15 @@
    "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
    "ts": 1796025661.0,
    "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "CNBC",
+   "t": 1796037193.085917,
+   "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+   "ts": 1796036792.0,
+   "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
   }
  ],
  "journal": [],
@@ -455,6 +464,7 @@
   "be819c72e030": 1795692856.045884,
   "c0594d5079a0": 1795791502.782525,
   "d5d440c85c40": 1795704162.491939,
+  "ddd4f1e32524": 1796037193.085917,
   "e033734149fa": 1795775845.20089,
   "f362e7e98ff2": 1795803588.881834,
   "ff2dc318514e": 1795801852.293024
@@ -970,6 +980,23 @@
     "scaramucci",
     "sec",
     "someone"
+   ]
+  },
+  "ddd4f1e32524": {
+   "t": 1796037193.085917,
+   "tk": null,
+   "w": [
+    "7",
+    "9",
+    "bank",
+    "central",
+    "economy",
+    "expands",
+    "hike",
+    "india",
+    "making",
+    "rate",
+    "room"
    ]
   },
   "e033734149fa": {
