@@ -439,6 +439,15 @@
    "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
    "ts": 1796054473.0,
    "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796057928.383144,
+   "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+   "ts": 1796057421.0,
+   "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
   }
  ],
  "journal": [],
@@ -463,6 +472,7 @@
   "391b6ce3bdff": 1795716998.926877,
   "3b1e24e1f86f": 1795774961.002471,
   "3d72bf31140c": 1796049177.729424,
+  "456acdc7e6d5": 1796057928.383144,
   "4e27c9c2b0d9": 1795794944.852832,
   "572264bc748a": 1796046719.486218,
   "5ca12c7e7fe9": 1795796269.117019,
@@ -474,6 +484,7 @@
   "95e08786534d": 1796053886.537733,
   "97df1ab71d87": 1795774961.002471,
   "98ded7bd952a": 1795777027.853369,
+  "9aad050bc6b9": 1796057928.383144,
   "9b07211e2651": 1795794124.417084,
   "9b8a60e2d9fb": 1795775362.96182,
   "9e02e94b9506": 1796046719.486218,
@@ -735,6 +746,21 @@
     "parliament"
    ]
   },
+  "456acdc7e6d5": {
+   "t": 1796057928.383144,
+   "tk": null,
+   "w": [
+    "breaking",
+    "considering",
+    "energy",
+    "iraq",
+    "leaving",
+    "minister",
+    "not",
+    "opec",
+    "saudi"
+   ]
+  },
   "572264bc748a": {
    "t": 1796046719.486218,
    "tk": null,
@@ -864,6 +890,23 @@
     "selling",
     "warns",
     "wave"
+   ]
+  },
+  "9aad050bc6b9": {
+   "t": 1796057928.383144,
+   "tk": "SPCX",
+   "w": [
+    "2030",
+    "6",
+    "bank",
+    "deficit",
+    "deutsche",
+    "lab",
+    "launch",
+    "rocket",
+    "soars",
+    "spacex",
+    "warns"
    ]
   },
   "9b07211e2651": {
