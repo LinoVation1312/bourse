@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1795716049.059164,
-   "title": "Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher",
-   "ts": 1795715852.0,
-   "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "CNBC",
@@ -460,7 +451,6 @@
   "0560b280425c": 1795759462.096937,
   "0a80f6e1629d": 1796050025.627839,
   "0bda7d743e44": 1796036358.381336,
-  "0ff1b5333469": 1795716049.059164,
   "1ba403dd9e87": 1796048069.113061,
   "1c21b7dd70a1": 1795767075.905971,
   "201997d5db99": 1796055124.444176,
@@ -490,7 +480,6 @@
   "9e02e94b9506": 1796046719.486218,
   "9e075bd0827c": 1795806569.074232,
   "a1b2aeb6ddc4": 1795759462.096937,
-  "ae36c717e4c1": 1795716049.059164,
   "b43b2b172439": 1795770943.06516,
   "ba2e5a499060": 1795781958.488637,
   "bfa01082e84f": 1796050794.644513,
@@ -550,26 +539,6 @@
     "spreadsheet",
     "unveils",
     "word"
-   ]
-  },
-  "0ff1b5333469": {
-   "t": 1795716049.059164,
-   "tk": null,
-   "w": [
-    "data",
-    "demands",
-    "error",
-    "gdp",
-    "gets",
-    "higher",
-    "massive",
-    "probe",
-    "quarter",
-    "record",
-    "revision",
-    "setting",
-    "third",
-    "trump"
    ]
   },
   "1ba403dd9e87": {
@@ -985,20 +954,6 @@
     "reuters",
     "sanctions",
     "two"
-   ]
-  },
-  "ae36c717e4c1": {
-   "t": 1795716049.059164,
-   "tk": "NVDA",
-   "w": [
-    "3",
-    "91",
-    "downgrade",
-    "fall",
-    "nvidia",
-    "puts",
-    "rating",
-    "watch"
    ]
   },
   "b43b2b172439": {
