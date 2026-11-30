@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "CNBC",
-   "t": 1795682672.680086,
-   "title": "Global stocks rally as investors shrug off U.S. tariffs and AI jitters",
-   "ts": 1795682546.0,
-   "url": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "MarketWatch",
    "t": 1795688542.731635,
@@ -428,7 +419,6 @@
   "day|2026-11-30|PAEEM.PA|+": 1
  },
  "news_seen": {
-  "015933604855": 1795682672.680086,
   "01c8b5a7da77": 1795683491.529673,
   "0560b280425c": 1795759462.096937,
   "0ff1b5333469": 1795716049.059164,
@@ -473,19 +463,6 @@
   "ff2dc318514e": 1795801852.293024
  },
  "news_sigs": {
-  "015933604855": {
-   "t": 1795682672.680086,
-   "tk": null,
-   "w": [
-    "global",
-    "investors",
-    "jitters",
-    "off",
-    "rally",
-    "shrug",
-    "tariffs"
-   ]
-  },
   "01c8b5a7da77": {
    "t": 1795683491.529673,
    "tk": "NVDA",
