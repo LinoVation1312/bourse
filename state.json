@@ -412,6 +412,15 @@
    "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
    "ts": 1796036792.0,
    "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "SeekingAlpha",
+   "t": 1796046719.486218,
+   "title": "Magellan Copper and Gold to buy 50% stake in Royal Copper",
+   "ts": 1796044360.0,
+   "url": "https://seekingalpha.com/news/4677254-magellan-copper-and-gold-to-buy-50-stake-in-royal-copper?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -431,6 +440,7 @@
   "391b6ce3bdff": 1795716998.926877,
   "3b1e24e1f86f": 1795774961.002471,
   "4e27c9c2b0d9": 1795794944.852832,
+  "572264bc748a": 1796046719.486218,
   "5ca12c7e7fe9": 1795796269.117019,
   "6ab377a699c1": 1795704162.491939,
   "6beb941f27d8": 1796046288.885374,
@@ -444,6 +454,7 @@
   "98ded7bd952a": 1795777027.853369,
   "9b07211e2651": 1795794124.417084,
   "9b8a60e2d9fb": 1795775362.96182,
+  "9e02e94b9506": 1796046719.486218,
   "9e075bd0827c": 1795806569.074232,
   "a1b2aeb6ddc4": 1795759462.096937,
   "a75d94b4198b": 1795704162.491939,
@@ -639,6 +650,19 @@
     "setback"
    ]
   },
+  "572264bc748a": {
+   "t": 1796046719.486218,
+   "tk": null,
+   "w": [
+    "50",
+    "buy",
+    "copper",
+    "gold",
+    "magellan",
+    "royal",
+    "stake"
+   ]
+  },
   "5ca12c7e7fe9": {
    "t": 1795796269.117019,
    "tk": "NVDA",
@@ -815,6 +839,18 @@
     "revenue",
     "should",
     "you"
+   ]
+  },
+  "9e02e94b9506": {
+   "t": 1796046719.486218,
+   "tk": "SPCX",
+   "w": [
+    "merger",
+    "spacex",
+    "speeding",
+    "tesla",
+    "toward",
+    "upgraded"
    ]
   },
   "9e075bd0827c": {
