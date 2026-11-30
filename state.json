@@ -421,11 +421,21 @@
    "title": "Magellan Copper and Gold to buy 50% stake in Royal Copper",
    "ts": 1796044360.0,
    "url": "https://seekingalpha.com/news/4677254-magellan-copper-and-gold-to-buy-50-stake-in-royal-copper?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BCE",
+   "t": 1796049177.729424,
+   "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+   "ts": 1796049000.0,
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
   }
  ],
  "journal": [],
  "levels": {
-  "day|2026-11-30|PAEEM.PA|+": 1
+  "day|2026-11-30|PAEEM.PA|+": 1,
+  "day|2026-11-30|QNC|+": 1
  },
  "news_seen": {
   "0560b280425c": 1795759462.096937,
@@ -440,6 +450,7 @@
   "32bf5fe26a89": 1795789717.820145,
   "391b6ce3bdff": 1795716998.926877,
   "3b1e24e1f86f": 1795774961.002471,
+  "3d72bf31140c": 1796049177.729424,
   "4e27c9c2b0d9": 1795794944.852832,
   "572264bc748a": 1796046719.486218,
   "5ca12c7e7fe9": 1795796269.117019,
@@ -667,6 +678,21 @@
     "rheinmetall",
     "rises",
     "setback"
+   ]
+  },
+  "3d72bf31140c": {
+   "t": 1796049177.729424,
+   "tk": null,
+   "w": [
+    "affairs",
+    "christine",
+    "committee",
+    "economic",
+    "european",
+    "hearing",
+    "lagarde",
+    "monetary",
+    "parliament"
    ]
   },
   "572264bc748a": {
