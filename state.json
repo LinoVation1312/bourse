@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "BCE",
-   "t": 1795770943.06516,
-   "title": "ECB Consumer Expectations Survey results – October 2026",
-   "ts": 1795770000.0,
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "CNBC",
    "t": 1795774961.002471,
@@ -505,7 +496,6 @@
   "9b8a60e2d9fb": 1795775362.96182,
   "9e02e94b9506": 1796046719.486218,
   "9e075bd0827c": 1795806569.074232,
-  "b43b2b172439": 1795770943.06516,
   "ba2e5a499060": 1795781958.488637,
   "bfa01082e84f": 1796050794.644513,
   "c0594d5079a0": 1795791502.782525,
@@ -998,19 +988,6 @@
     "rally",
     "reuters",
     "weekly"
-   ]
-  },
-  "b43b2b172439": {
-   "t": 1795770943.06516,
-   "tk": null,
-   "w": [
-    "2026",
-    "consumer",
-    "ecb",
-    "expectations",
-    "october",
-    "results",
-    "survey"
    ]
   },
   "ba2e5a499060": {
