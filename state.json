@@ -448,11 +448,21 @@
    "title": "Bond traders are betting on more Fed rate hikes beyond December",
    "ts": 1796068980.0,
    "url": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1796108846.289293,
+   "title": "COMMENTARY: Asia seaborne crude oil imports hit record high, but fuel remains tight - Reuters",
+   "ts": 1796104272.0,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLUZCNVpVdW9yVXlHUDZ6cUdfNXhtQS05TEVreVRHNFM2NlR0WEVSM3FKZ2hROWtVelVwcnhwU1RxRUw5WF9lZG9VV0dqcVRUci1FQUNpeG05U1pOU3FYaVpHTG1sM1EzOFpoVlRuSWxqRlRxXzhlc0ZzVjB4Y3NDZllwVU1TMVQ0RnFKVm1LNXZxRGd6cndQV1ZLU3NmZUctc1E4aTBRR0l2cWlGb2h4SWU5dWIwcnRPRll3QzZVLS1HeFdCUGRydGJCUDNmNUQt?oc=5"
   }
  ],
  "journal": [],
  "levels": {},
  "news_seen": {
+  "008faf928ad2": 1796108846.289293,
   "0a80f6e1629d": 1796050025.627839,
   "0bda7d743e44": 1796036358.381336,
   "1ba403dd9e87": 1796048069.113061,
@@ -497,6 +507,26 @@
   "ff2dc318514e": 1795801852.293024
  },
  "news_sigs": {
+  "008faf928ad2": {
+   "t": 1796108846.289293,
+   "tk": null,
+   "w": [
+    "asia",
+    "but",
+    "commentary",
+    "crude",
+    "fuel",
+    "high",
+    "hit",
+    "imports",
+    "oil",
+    "record",
+    "remains",
+    "reuters",
+    "seaborne",
+    "tight"
+   ]
+  },
   "0a80f6e1629d": {
    "t": 1796050025.627839,
    "tk": "SPCX",
