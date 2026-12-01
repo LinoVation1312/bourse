@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "MarketWatch",
-   "t": 1795775845.20089,
-   "title": "The AI stock crash is mostly over, JPMorgan says — but a worse phase could be coming in 2027",
-   "ts": 1795775520.0,
-   "url": "https://www.marketwatch.com/story/the-ai-stock-crash-is-mostly-over-jpmorgan-says-but-a-worse-phase-could-be-coming-in-2027-fa769fbd?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "MarketWatch",
    "t": 1795777027.853369,
@@ -509,7 +500,6 @@
   "da7f7cb9c556": 1796046288.885374,
   "ddcd419d98ac": 1796120603.070921,
   "ddd4f1e32524": 1796037193.085917,
-  "e033734149fa": 1795775845.20089,
   "e95534154eca": 1796120603.070921,
   "f362e7e98ff2": 1795803588.881834,
   "ff2dc318514e": 1795801852.293024
@@ -1046,21 +1036,6 @@
     "making",
     "rate",
     "room"
-   ]
-  },
-  "e033734149fa": {
-   "t": 1795775845.20089,
-   "tk": null,
-   "w": [
-    "2027",
-    "but",
-    "coming",
-    "could",
-    "crash",
-    "jpmorgan",
-    "mostly",
-    "phase",
-    "worse"
    ]
   },
   "e95534154eca": {
