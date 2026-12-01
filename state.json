@@ -421,6 +421,15 @@
    "title": "This veteran investor issued warnings ahead of the 1987 crash and the dot-com bust. He sees a 50% Nasdaq plunge ahead.",
    "ts": 1796132820.0,
    "url": "https://www.marketwatch.com/story/this-veteran-investor-issued-warnings-ahead-of-the-1987-crash-and-the-dot-com-bust-he-sees-a-50-nasdaq-plunge-ahead-2cbbc43e?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "MarketWatch",
+   "t": 1796139023.040239,
+   "title": "Cerebras’s stock soars toward best day ever following Nvidia partnership",
+   "ts": 1796138640.0,
+   "url": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories"
   }
  ],
  "journal": [],
@@ -451,7 +460,6 @@
   "5ca12c7e7fe9": 1795796269.117019,
   "667e2d1cc6b1": 1796069446.689097,
   "6beb941f27d8": 1796046288.885374,
-  "72323e5f83ce": 1795792781.145807,
   "81a813a0a27c": 1796113876.597956,
   "86bf0e623108": 1796136152.259677,
   "871deddd0fb6": 1795804658.276145,
@@ -472,6 +480,7 @@
   "e95534154eca": 1796120603.070921,
   "f362e7e98ff2": 1795803588.881834,
   "f6bdd897fb47": 1796136152.259677,
+  "ff006c583100": 1796139023.040239,
   "ff2dc318514e": 1795801852.293024
  },
  "news_sigs": {
@@ -812,23 +821,6 @@
     "upgrades"
    ]
   },
-  "72323e5f83ce": {
-   "t": 1795792781.145807,
-   "tk": "NVDA",
-   "w": [
-    "3",
-    "6",
-    "back",
-    "bounce",
-    "micron",
-    "nvidia",
-    "snap",
-    "spacex",
-    "surge",
-    "trillion",
-    "washout"
-   ]
-  },
   "81a813a0a27c": {
    "t": 1796113876.597956,
    "tk": null,
@@ -1090,12 +1082,27 @@
     "soars",
     "spacex"
    ]
+  },
+  "ff006c583100": {
+   "t": 1796139023.040239,
+   "tk": null,
+   "w": [
+    "best",
+    "cerebras",
+    "day",
+    "ever",
+    "following",
+    "nvidia",
+    "partnership",
+    "soars",
+    "toward"
+   ]
   }
  },
  "offset": 125508286,
  "positions": {},
  "sent": {
-  "flash|CSIQ": "2026-11-30T18:50:46+00:00",
+  "flash|CSIQ": "2026-12-01T15:30:23+00:00",
   "flash|GC=F": "2026-11-25T17:29:51+00:00",
   "flash|META": "2026-11-25T17:15:53+00:00",
   "flash|NVDA": "2026-11-23T15:35:34+00:00",
