@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 9,
-   "src": "MarketWatch",
-   "t": 1795781958.488637,
-   "title": "Nvidia’s stock has tumbled 27% over one chaotic month. The next big test lies in the week ahead",
-   "ts": 1795780860.0,
-   "url": "https://www.marketwatch.com/story/nvidias-stock-has-tumbled-27-over-one-chaotic-month-the-next-big-test-lies-in-the-week-ahead-06449777?mod=mw_rss_topstories"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "SeekingAlpha",
@@ -469,6 +460,7 @@
   "456acdc7e6d5": 1796057928.383144,
   "4629aae086d6": 1796119662.40127,
   "4e27c9c2b0d9": 1795794944.852832,
+  "53cda8db7b84": 1796127915.418511,
   "572264bc748a": 1796046719.486218,
   "5ca12c7e7fe9": 1795796269.117019,
   "667e2d1cc6b1": 1796069446.689097,
@@ -484,7 +476,6 @@
   "9b07211e2651": 1795794124.417084,
   "9e02e94b9506": 1796046719.486218,
   "9e075bd0827c": 1795806569.074232,
-  "ba2e5a499060": 1795781958.488637,
   "bfa01082e84f": 1796050794.644513,
   "c0594d5079a0": 1795791502.782525,
   "da7f7cb9c556": 1796046288.885374,
@@ -737,6 +728,19 @@
     "war"
    ]
   },
+  "53cda8db7b84": {
+   "t": 1796127915.418511,
+   "tk": "NVDA",
+   "w": [
+    "22",
+    "cerebras",
+    "deal",
+    "inference",
+    "multiyear",
+    "nvidia",
+    "soars"
+   ]
+  },
   "572264bc748a": {
    "t": 1796046719.486218,
    "tk": null,
@@ -924,25 +928,6 @@
     "rally",
     "reuters",
     "weekly"
-   ]
-  },
-  "ba2e5a499060": {
-   "t": 1795781958.488637,
-   "tk": null,
-   "w": [
-    "27",
-    "ahead",
-    "big",
-    "chaotic",
-    "has",
-    "lies",
-    "month",
-    "next",
-    "nvidia",
-    "one",
-    "test",
-    "tumbled",
-    "week"
    ]
   },
   "bfa01082e84f": {
