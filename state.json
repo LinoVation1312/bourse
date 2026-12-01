@@ -430,11 +430,20 @@
    "title": "Cerebras’s stock soars toward best day ever following Nvidia partnership",
    "ts": 1796138640.0,
    "url": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Reuters",
+   "t": 1796140376.631633,
+   "title": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier - Reuters",
+   "ts": 1796132895.0,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaMTB4WS1uNVdNeFVBREc4Q0h0QW4xRGhXOGVvN2tKbjY5Ull4dmZaQnJ5SWlBcElERVc1NDBsMGRiQnFHUUk3aXptazJUdnhsa20yYnFQLVRIOElWYVJBUGFiR2hTNlhvTDVSQ0E5UF8tRFZvaVVWcVBfMlJxN0FHbmJjS3JZN2ZnRzdNU1VzZGJJdWFmSk9PREpaa1B0U0dSa3h6WVc4VUVyOTBR?oc=5"
   }
  ],
  "journal": [],
  "levels": {
-  "day|2026-12-01|CSIQ|+": 1,
+  "day|2026-12-01|CSIQ|+": 2,
   "day|2026-12-01|QNC|+": 1
  },
  "news_seen": {
@@ -472,6 +481,7 @@
   "b7138a5921ee": 1796136152.259677,
   "bfa01082e84f": 1796050794.644513,
   "c03b2d1b24a5": 1796129101.95155,
+  "d1b3f1e21218": 1796140376.631633,
   "da7f7cb9c556": 1796046288.885374,
   "ddcd419d98ac": 1796120603.070921,
   "ddd4f1e32524": 1796037193.085917,
@@ -960,6 +970,26 @@
     "premarket",
     "rise",
     "rubrik"
+   ]
+  },
+  "d1b3f1e21218": {
+   "t": 1796140376.631633,
+   "tk": null,
+   "w": [
+    "13",
+    "alibaba",
+    "billion",
+    "deals",
+    "exclusive",
+    "inspur",
+    "linked",
+    "megaspeed",
+    "nvidia",
+    "records",
+    "reuters",
+    "reveal",
+    "supplier",
+    "unit"
    ]
   },
   "da7f7cb9c556": {
