@@ -457,6 +457,15 @@
    "title": "South Korea exports more than double in November as chip shipments surge 265%",
    "ts": 1796113652.0,
    "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1796119662.40127,
+   "title": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says - Reuters",
+   "ts": 1796116340.0,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDVTWEpXWU04ZzBIb1B5YmNhZUY4YUxBaU52N1Y4VVB0Rm8xb1R3TG81SjRLM3JoNXVXX2JiSzAzWmpEcE5sSm1Wdko0cFdibTVpdEU5LTFjM1Rvbk5jZ3lfZTlYeF9zWG4tR1hfOFAtQ0FLd09JNHlvb29TTlVEREZVa1YyTE5rS2JSaGRTMHNmaDBONEExcVlMWEJQTGxheGlrXzVqT0FyWnZQbExjX3A1UldrdWROX3Vvb1FHcXcxUDMxTm9UMDFvaw?oc=5"
   }
  ],
  "journal": [],
@@ -477,6 +486,7 @@
   "3b1e24e1f86f": 1795774961.002471,
   "3d72bf31140c": 1796049177.729424,
   "456acdc7e6d5": 1796057928.383144,
+  "4629aae086d6": 1796119662.40127,
   "4e27c9c2b0d9": 1795794944.852832,
   "572264bc748a": 1796046719.486218,
   "5ca12c7e7fe9": 1795796269.117019,
@@ -746,6 +756,22 @@
     "not",
     "opec",
     "saudi"
+   ]
+  },
+  "4629aae086d6": {
+   "t": 1796119662.40127,
+   "tk": null,
+   "w": [
+    "committed",
+    "crimes",
+    "forcible",
+    "investigation",
+    "israel",
+    "lebanon",
+    "murder",
+    "reuters",
+    "transfer",
+    "war"
    ]
   },
   "572264bc748a": {
