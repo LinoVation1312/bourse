@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1795774961.002471,
-   "title": "SpaceX shares jump 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-   "ts": 1795774839.0,
-   "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1795774961.002471,
-   "title": "Defense giant Rheinmetall embraces ‘new normal’ of caution after military contract setback; stock rises",
-   "ts": 1795774269.0,
-   "url": "https://www.cnbc.com/2026/11/27/rheinmetall-stock-cmd-guidance-sales.html"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "MarketWatch",
    "t": 1795775845.20089,
@@ -466,6 +448,24 @@
    "title": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says - Reuters",
    "ts": 1796116340.0,
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDVTWEpXWU04ZzBIb1B5YmNhZUY4YUxBaU52N1Y4VVB0Rm8xb1R3TG81SjRLM3JoNXVXX2JiSzAzWmpEcE5sSm1Wdko0cFdibTVpdEU5LTFjM1Rvbk5jZ3lfZTlYeF9zWG4tR1hfOFAtQ0FLd09JNHlvb29TTlVEREZVa1YyTE5rS2JSaGRTMHNmaDBONEExcVlMWEJQTGxheGlrXzVqT0FyWnZQbExjX3A1UldrdWROX3Vvb1FHcXcxUDMxTm9UMDFvaw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796120603.070921,
+   "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+   "ts": 1796120472.0,
+   "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796120603.070921,
+   "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+   "ts": 1796119201.0,
+   "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
   }
  ],
  "journal": [],
@@ -483,7 +483,6 @@
   "32bf5fe26a89": 1795789717.820145,
   "333d021e0729": 1796068654.985044,
   "360a948883a5": 1796068234.417262,
-  "3b1e24e1f86f": 1795774961.002471,
   "3d72bf31140c": 1796049177.729424,
   "456acdc7e6d5": 1796057928.383144,
   "4629aae086d6": 1796119662.40127,
@@ -499,7 +498,6 @@
   "8d36b9bf7b76": 1796021759.981537,
   "95aefb28c140": 1796074135.439471,
   "95e08786534d": 1796053886.537733,
-  "97df1ab71d87": 1795774961.002471,
   "98ded7bd952a": 1795777027.853369,
   "9aad050bc6b9": 1796057928.383144,
   "9b07211e2651": 1795794124.417084,
@@ -510,8 +508,10 @@
   "bfa01082e84f": 1796050794.644513,
   "c0594d5079a0": 1795791502.782525,
   "da7f7cb9c556": 1796046288.885374,
+  "ddcd419d98ac": 1796120603.070921,
   "ddd4f1e32524": 1796037193.085917,
   "e033734149fa": 1795775845.20089,
+  "e95534154eca": 1796120603.070921,
   "f362e7e98ff2": 1795803588.881834,
   "ff2dc318514e": 1795801852.293024
  },
@@ -712,22 +712,6 @@
     "would"
    ]
   },
-  "3b1e24e1f86f": {
-   "t": 1795774961.002471,
-   "tk": null,
-   "w": [
-    "caution",
-    "contract",
-    "defense",
-    "embraces",
-    "giant",
-    "military",
-    "normal",
-    "rheinmetall",
-    "rises",
-    "setback"
-   ]
-  },
   "3d72bf31140c": {
    "t": 1796049177.729424,
    "tk": null,
@@ -900,24 +884,6 @@
     "simplify"
    ]
   },
-  "97df1ab71d87": {
-   "t": 1795774961.002471,
-   "tk": null,
-   "w": [
-    "4",
-    "account",
-    "donations",
-    "expand",
-    "jump",
-    "musk",
-    "rally",
-    "share",
-    "spacex",
-    "tech",
-    "trump",
-    "will"
-   ]
-  },
   "98ded7bd952a": {
    "t": 1795777027.853369,
    "tk": null,
@@ -1067,6 +1033,22 @@
     "you"
    ]
   },
+  "ddcd419d98ac": {
+   "t": 1796120603.070921,
+   "tk": null,
+   "w": [
+    "develops",
+    "gpu",
+    "launch",
+    "next",
+    "nvidia",
+    "space",
+    "spacex",
+    "system",
+    "will",
+    "year"
+   ]
+  },
   "ddd4f1e32524": {
    "t": 1796037193.085917,
    "tk": null,
@@ -1097,6 +1079,24 @@
     "mostly",
     "phase",
     "worse"
+   ]
+  },
+  "e95534154eca": {
+   "t": 1796120603.070921,
+   "tk": null,
+   "w": [
+    "but",
+    "eases",
+    "euro",
+    "high",
+    "hike",
+    "inflation",
+    "looms",
+    "rate",
+    "still",
+    "three",
+    "year",
+    "zone"
    ]
   }
  },
