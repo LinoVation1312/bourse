@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "SeekingAlpha",
-   "t": 1795787495.662433,
-   "title": "OceanaGold secures Ausgold shareholder approval for acquisition",
-   "ts": 1795783898.0,
-   "url": "https://seekingalpha.com/news/4677009-oceanagold-secures-ausgold-shareholder-approval-for-acquisition?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "info",
    "score": 8,
    "src": "BCE",
@@ -439,6 +430,15 @@
    "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
    "ts": 1796119201.0,
    "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "MarketWatch",
+   "t": 1796133267.687229,
+   "title": "This veteran investor issued warnings ahead of the 1987 crash and the dot-com bust. He sees a 50% Nasdaq plunge ahead.",
+   "ts": 1796132820.0,
+   "url": "https://www.marketwatch.com/story/this-veteran-investor-issued-warnings-ahead-of-the-1987-crash-and-the-dot-com-bust-he-sees-a-50-nasdaq-plunge-ahead-2cbbc43e?mod=mw_rss_topstories"
   }
  ],
  "journal": [],
@@ -448,6 +448,7 @@
   "0a80f6e1629d": 1796050025.627839,
   "0bda7d743e44": 1796036358.381336,
   "1ba403dd9e87": 1796048069.113061,
+  "1bbeb607647e": 1796133267.687229,
   "201997d5db99": 1796055124.444176,
   "265af4702bf7": 1796020351.515603,
   "2f15890604f5": 1795788826.613523,
@@ -467,7 +468,6 @@
   "667e2d1cc6b1": 1796069446.689097,
   "6beb941f27d8": 1796046288.885374,
   "72323e5f83ce": 1795792781.145807,
-  "7faab78e7f9b": 1795787495.662433,
   "81a813a0a27c": 1796113876.597956,
   "871deddd0fb6": 1795804658.276145,
   "8d36b9bf7b76": 1796021759.981537,
@@ -555,6 +555,26 @@
     "spacex",
     "talks",
     "tesla"
+   ]
+  },
+  "1bbeb607647e": {
+   "t": 1796133267.687229,
+   "tk": null,
+   "w": [
+    "1987",
+    "50",
+    "ahead",
+    "bust",
+    "com",
+    "crash",
+    "dot",
+    "investor",
+    "issued",
+    "nasdaq",
+    "plunge",
+    "sees",
+    "veteran",
+    "warnings"
    ]
   },
   "201997d5db99": {
@@ -836,18 +856,6 @@
     "surge",
     "trillion",
     "washout"
-   ]
-  },
-  "7faab78e7f9b": {
-   "t": 1795787495.662433,
-   "tk": null,
-   "w": [
-    "acquisition",
-    "approval",
-    "ausgold",
-    "oceanagold",
-    "secures",
-    "shareholder"
    ]
   },
   "81a813a0a27c": {
