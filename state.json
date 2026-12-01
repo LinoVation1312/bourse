@@ -448,6 +448,15 @@
    "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
    "ts": 1796155222.0,
    "url": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Réserve fédérale",
+   "t": 1796158871.419483,
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "ts": 1796158800.0,
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
   }
  ],
  "journal": [],
@@ -467,6 +476,7 @@
   "2489151ca935": 1796136152.259677,
   "265af4702bf7": 1796020351.515603,
   "27943afc302b": 1796136624.755449,
+  "316909bdf692": 1796158871.419483,
   "333d021e0729": 1796068654.985044,
   "360a948883a5": 1796068234.417262,
   "36bbab7b9745": 1796151615.325622,
@@ -686,6 +696,32 @@
     "upgraded",
     "wall",
     "zillow"
+   ]
+  },
+  "316909bdf692": {
+   "t": 1796158871.419483,
+   "tk": null,
+   "w": [
+    "allow",
+    "banks",
+    "board",
+    "credit",
+    "federal",
+    "fednow",
+    "finalizes",
+    "funds",
+    "infrastructure",
+    "instant",
+    "intermediaries",
+    "payments",
+    "reserve",
+    "rule",
+    "service",
+    "through",
+    "transfer",
+    "unions",
+    "use",
+    "will"
    ]
   },
   "333d021e0729": {
