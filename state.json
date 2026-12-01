@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "MarketWatch",
-   "t": 1795777027.853369,
-   "title": "Stocks are poised for a Friday jump — right into a $100 billion wave of automated selling, Goldman Sachs warns",
-   "ts": 1795776840.0,
-   "url": "https://www.marketwatch.com/story/stocks-are-poised-for-a-friday-jump-right-into-a-100-billion-wave-of-automated-selling-goldman-sachs-warns-aba6440f?mod=mw_rss_topstories"
-  },
-  {
    "kind": "neg",
    "score": 9,
    "src": "MarketWatch",
@@ -489,7 +480,6 @@
   "8d36b9bf7b76": 1796021759.981537,
   "95aefb28c140": 1796074135.439471,
   "95e08786534d": 1796053886.537733,
-  "98ded7bd952a": 1795777027.853369,
   "9aad050bc6b9": 1796057928.383144,
   "9b07211e2651": 1795794124.417084,
   "9e02e94b9506": 1796046719.486218,
@@ -871,24 +861,6 @@
     "meta",
     "probe",
     "simplify"
-   ]
-  },
-  "98ded7bd952a": {
-   "t": 1795777027.853369,
-   "tk": null,
-   "w": [
-    "100",
-    "automated",
-    "billion",
-    "friday",
-    "goldman",
-    "jump",
-    "poised",
-    "right",
-    "sachs",
-    "selling",
-    "warns",
-    "wave"
    ]
   },
   "9aad050bc6b9": {
