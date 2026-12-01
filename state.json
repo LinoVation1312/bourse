@@ -457,6 +457,15 @@
    "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "ts": 1796158800.0,
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1796159887.197416,
+   "title": "Okta sinks 10% as Q3 earnings beat but guidance comes in light",
+   "ts": 1796159371.0,
+   "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html"
   }
  ],
  "journal": [],
@@ -476,6 +485,7 @@
   "2489151ca935": 1796136152.259677,
   "265af4702bf7": 1796020351.515603,
   "27943afc302b": 1796136624.755449,
+  "2b3bbddea7e2": 1796159887.197416,
   "316909bdf692": 1796158871.419483,
   "333d021e0729": 1796068654.985044,
   "360a948883a5": 1796068234.417262,
@@ -696,6 +706,21 @@
     "upgraded",
     "wall",
     "zillow"
+   ]
+  },
+  "2b3bbddea7e2": {
+   "t": 1796159887.197416,
+   "tk": null,
+   "w": [
+    "10",
+    "beat",
+    "but",
+    "comes",
+    "earnings",
+    "guidance",
+    "light",
+    "okta",
+    "sinks"
    ]
   },
   "316909bdf692": {
