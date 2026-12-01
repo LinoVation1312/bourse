@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "MarketWatch",
-   "t": 1795794944.852832,
-   "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-   "ts": 1795794720.0,
-   "url": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Reuters",
    "t": 1795806569.074232,
@@ -456,13 +447,11 @@
   "2489151ca935": 1796136152.259677,
   "265af4702bf7": 1796020351.515603,
   "27943afc302b": 1796136624.755449,
-  "31896ec0a743": 1795794944.852832,
   "333d021e0729": 1796068654.985044,
   "360a948883a5": 1796068234.417262,
   "3d72bf31140c": 1796049177.729424,
   "456acdc7e6d5": 1796057928.383144,
   "4629aae086d6": 1796119662.40127,
-  "4e27c9c2b0d9": 1795794944.852832,
   "518a17f0e2b5": 1796131139.320177,
   "53cda8db7b84": 1796127915.418511,
   "572264bc748a": 1796046719.486218,
@@ -642,22 +631,6 @@
     "upgraded",
     "wall",
     "zillow"
-   ]
-  },
-  "31896ec0a743": {
-   "t": 1795794944.852832,
-   "tk": null,
-   "w": [
-    "during",
-    "highlighted",
-    "huang",
-    "most",
-    "nvidia",
-    "return",
-    "soared",
-    "these",
-    "week",
-    "wild"
    ]
   },
   "333d021e0729": {
@@ -1122,7 +1095,7 @@
   "flash|NVDA": "2026-11-23T15:35:34+00:00",
   "flash|PAEEM.PA": "2026-11-24T16:21:55+00:00",
   "flash|QBTS": "2026-11-27T15:42:04+00:00",
-  "flash|QNC": "2026-11-30T17:42:48+00:00",
+  "flash|QNC": "2026-12-01T15:59:56+00:00",
   "flash|WPEA.PA": "2026-11-23T14:34:37+00:00",
   "idea|CSIQ|capitulation|2026-11-23": "2026-11-23T21:34:40+00:00",
   "idea|CSIQ|capitulation|2026-11-24": "2026-11-24T21:24:17+00:00",
