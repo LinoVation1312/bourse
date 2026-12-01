@@ -439,6 +439,15 @@
    "title": "Meta is testing whether AI agents can sell hardware",
    "ts": 1796146942.0,
    "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+  },
+  {
+   "kind": "pos",
+   "score": 8,
+   "src": "CNBC",
+   "t": 1796150398.86045,
+   "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
+   "ts": 1796149406.0,
+   "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html"
   }
  ],
  "journal": [],
@@ -468,7 +477,6 @@
   "6beb941f27d8": 1796046288.885374,
   "81a813a0a27c": 1796113876.597956,
   "86bf0e623108": 1796136152.259677,
-  "871deddd0fb6": 1795804658.276145,
   "8b9b56d7aa23": 1796142900.809675,
   "8d36b9bf7b76": 1796021759.981537,
   "95aefb28c140": 1796074135.439471,
@@ -477,6 +485,7 @@
   "9e02e94b9506": 1796046719.486218,
   "9e075bd0827c": 1795806569.074232,
   "aaead1ed20c0": 1796147534.149574,
+  "b11f558a3fa7": 1796150398.86045,
   "b7138a5921ee": 1796136152.259677,
   "bfa01082e84f": 1796050794.644513,
   "c03b2d1b24a5": 1796129101.95155,
@@ -917,6 +926,18 @@
     "sell",
     "testing",
     "whether"
+   ]
+  },
+  "b11f558a3fa7": {
+   "t": 1796150398.86045,
+   "tk": null,
+   "w": [
+    "19",
+    "cerebras",
+    "inference",
+    "nvidia",
+    "partnership",
+    "soars"
    ]
   },
   "b7138a5921ee": {
