@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1795806569.074232,
-   "title": "Britain's FTSE 100 posts biggest weekly gain in eight months as miners, banks rally - Reuters",
-   "ts": 1795799774.0,
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFRCSGhuNWlueUFObDgwZDBGenpUODhVdkhrQWtra2lxOWdNVldJZXNLVnRQNldMVTdaTmtRNUNjM3hndjJRYmtUNXE5c2p1TmMyaVVZY1M1a2dSX1Bfbm00ck8zamF0SkVUc0p2ZkM0Z0pfVVIyU0VzeU5vYklZRkxDUnBxZ3cwbktSQmROQVVacnlWekpNY3hLS2IyampaZEJPMFJ0X2dIQQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "CNBC",
    "t": 1796020351.515603,
@@ -484,7 +475,6 @@
   "95e08786534d": 1796053886.537733,
   "9aad050bc6b9": 1796057928.383144,
   "9e02e94b9506": 1796046719.486218,
-  "9e075bd0827c": 1795806569.074232,
   "aaead1ed20c0": 1796147534.149574,
   "b11f558a3fa7": 1796150398.86045,
   "b7138a5921ee": 1796136152.259677,
@@ -912,25 +902,6 @@
     "tesla",
     "toward",
     "upgraded"
-   ]
-  },
-  "9e075bd0827c": {
-   "t": 1795806569.074232,
-   "tk": null,
-   "w": [
-    "100",
-    "banks",
-    "biggest",
-    "britain",
-    "eight",
-    "ftse",
-    "gain",
-    "miners",
-    "months",
-    "posts",
-    "rally",
-    "reuters",
-    "weekly"
    ]
   },
   "aaead1ed20c0": {
