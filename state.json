@@ -439,6 +439,15 @@
    "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
    "ts": 1796149406.0,
    "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796157238.12609,
+   "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
+   "ts": 1796155222.0,
+   "url": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html"
   }
  ],
  "journal": [],
@@ -477,6 +486,7 @@
   "95e08786534d": 1796053886.537733,
   "9aad050bc6b9": 1796057928.383144,
   "9e02e94b9506": 1796046719.486218,
+  "a104a3736902": 1796157238.12609,
   "aaead1ed20c0": 1796147534.149574,
   "b11f558a3fa7": 1796150398.86045,
   "b7138a5921ee": 1796136152.259677,
@@ -938,6 +948,25 @@
     "tesla",
     "toward",
     "upgraded"
+   ]
+  },
+  "a104a3736902": {
+   "t": 1796157238.12609,
+   "tk": null,
+   "w": [
+    "but",
+    "crash",
+    "crypto",
+    "flavor",
+    "grown",
+    "have",
+    "may",
+    "remains",
+    "shows",
+    "token",
+    "trump",
+    "west",
+    "wild"
    ]
   },
   "aaead1ed20c0": {
