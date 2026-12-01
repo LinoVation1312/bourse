@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1795789717.820145,
-   "title": "EU leaders fail to break $1.7 trillion budget deadlock as political pressure mounts",
-   "ts": 1795788775.0,
-   "url": "https://www.cnbc.com/2026/11/27/eu-budget-2028-2034-deadlock.html"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "MarketWatch",
    "t": 1795794944.852832,
@@ -443,7 +434,6 @@
   "201997d5db99": 1796055124.444176,
   "265af4702bf7": 1796020351.515603,
   "31896ec0a743": 1795794944.852832,
-  "32bf5fe26a89": 1795789717.820145,
   "333d021e0729": 1796068654.985044,
   "360a948883a5": 1796068234.417262,
   "3d72bf31140c": 1796049177.729424,
@@ -611,23 +601,6 @@
     "these",
     "week",
     "wild"
-   ]
-  },
-  "32bf5fe26a89": {
-   "t": 1795789717.820145,
-   "tk": null,
-   "w": [
-    "1",
-    "7",
-    "break",
-    "budget",
-    "deadlock",
-    "fail",
-    "leaders",
-    "mounts",
-    "political",
-    "pressure",
-    "trillion"
    ]
   },
   "333d021e0729": {
