@@ -430,6 +430,15 @@
    "title": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier - Reuters",
    "ts": 1796132895.0,
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaMTB4WS1uNVdNeFVBREc4Q0h0QW4xRGhXOGVvN2tKbjY5Ull4dmZaQnJ5SWlBcElERVc1NDBsMGRiQnFHUUk3aXptazJUdnhsa20yYnFQLVRIOElWYVJBUGFiR2hTNlhvTDVSQ0E5UF8tRFZvaVVWcVBfMlJxN0FHbmJjS3JZN2ZnRzdNU1VzZGJJdWFmSk9PREpaa1B0U0dSa3h6WVc4VUVyOTBR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796147534.149574,
+   "title": "Meta is testing whether AI agents can sell hardware",
+   "ts": 1796146942.0,
+   "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
   }
  ],
  "journal": [],
@@ -467,6 +476,7 @@
   "9aad050bc6b9": 1796057928.383144,
   "9e02e94b9506": 1796046719.486218,
   "9e075bd0827c": 1795806569.074232,
+  "aaead1ed20c0": 1796147534.149574,
   "b7138a5921ee": 1796136152.259677,
   "bfa01082e84f": 1796050794.644513,
   "c03b2d1b24a5": 1796129101.95155,
@@ -478,8 +488,7 @@
   "e95534154eca": 1796120603.070921,
   "f362e7e98ff2": 1795803588.881834,
   "f6bdd897fb47": 1796136152.259677,
-  "ff006c583100": 1796139023.040239,
-  "ff2dc318514e": 1795801852.293024
+  "ff006c583100": 1796139023.040239
  },
  "news_sigs": {
   "008faf928ad2": {
@@ -896,6 +905,19 @@
     "rally",
     "reuters",
     "weekly"
+   ]
+  },
+  "aaead1ed20c0": {
+   "t": 1796147534.149574,
+   "tk": null,
+   "w": [
+    "agents",
+    "can",
+    "hardware",
+    "meta",
+    "sell",
+    "testing",
+    "whether"
    ]
   },
   "b7138a5921ee": {
