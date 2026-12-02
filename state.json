@@ -493,12 +493,22 @@
    "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
    "ts": 1796208560.0,
    "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "CNBC",
+   "t": 1796214361.806069,
+   "title": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
+   "ts": 1796212801.0,
+   "url": "https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html"
   }
  ],
  "journal": [],
  "levels": {},
  "news_seen": {
   "008faf928ad2": 1796108846.289293,
+  "00d47879ee89": 1796214361.806069,
   "09009a1f684d": 1796156365.765032,
   "0a80f6e1629d": 1796050025.627839,
   "0b952ba43ede": 1796203191.617931,
@@ -529,6 +539,7 @@
   "81a813a0a27c": 1796113876.597956,
   "84b114bba2af": 1796199352.283119,
   "86bf0e623108": 1796136152.259677,
+  "8b85307caf53": 1796214361.806069,
   "8b9b56d7aa23": 1796142900.809675,
   "8d36b9bf7b76": 1796021759.981537,
   "95aefb28c140": 1796074135.439471,
@@ -539,6 +550,7 @@
   "aaead1ed20c0": 1796147534.149574,
   "b11f558a3fa7": 1796150398.86045,
   "b7138a5921ee": 1796136152.259677,
+  "ba4e50eb8702": 1796214361.806069,
   "bfa01082e84f": 1796050794.644513,
   "c03b2d1b24a5": 1796129101.95155,
   "d1b3f1e21218": 1796140376.631633,
@@ -572,6 +584,21 @@
     "reuters",
     "seaborne",
     "tight"
+   ]
+  },
+  "00d47879ee89": {
+   "t": 1796214361.806069,
+   "tk": "NVDA",
+   "w": [
+    "chip",
+    "exports",
+    "gop",
+    "howard",
+    "lutnick",
+    "nvidia",
+    "senator",
+    "subpoena",
+    "vote"
    ]
   },
   "09009a1f684d": {
@@ -1059,6 +1086,22 @@
     "windfall"
    ]
   },
+  "8b85307caf53": {
+   "t": 1796214361.806069,
+   "tk": "NVDA",
+   "w": [
+    "chip",
+    "doj",
+    "export",
+    "fall",
+    "investigation",
+    "lawmakers",
+    "nvidia",
+    "prepare",
+    "subpoenas",
+    "wider"
+   ]
+  },
   "8b9b56d7aa23": {
    "t": 1796142900.809675,
    "tk": "SPCX",
@@ -1174,6 +1217,22 @@
     "program",
     "revenue",
     "spending"
+   ]
+  },
+  "ba4e50eb8702": {
+   "t": 1796214361.806069,
+   "tk": null,
+   "w": [
+    "13",
+    "back",
+    "briefly",
+    "demand",
+    "even",
+    "fall",
+    "mortgage",
+    "plunges",
+    "rates",
+    "refinance"
    ]
   },
   "bfa01082e84f": {
