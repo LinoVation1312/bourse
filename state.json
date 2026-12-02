@@ -511,6 +511,15 @@
    "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
    "ts": 1796221658.0,
    "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1796233256.528674,
+   "title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
+   "ts": 1796233177.0,
+   "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html"
   }
  ],
  "journal": [],
@@ -551,6 +560,7 @@
   "667e2d1cc6b1": 1796069446.689097,
   "6a46e59a328c": 1796158411.041853,
   "6beb941f27d8": 1796046288.885374,
+  "758eef21dcda": 1796233256.528674,
   "81a813a0a27c": 1796113876.597956,
   "84b114bba2af": 1796199352.283119,
   "86bf0e623108": 1796136152.259677,
@@ -1115,6 +1125,19 @@
     "spacex",
     "tesla",
     "upgrades"
+   ]
+  },
+  "758eef21dcda": {
+   "t": 1796233256.528674,
+   "tk": null,
+   "w": [
+    "15",
+    "drops",
+    "guidance",
+    "macy",
+    "street",
+    "underwhelms",
+    "wall"
    ]
   },
   "81a813a0a27c": {
