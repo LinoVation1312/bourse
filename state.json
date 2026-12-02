@@ -475,6 +475,15 @@
    "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
    "ts": 1796200800.0,
    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BCE",
+   "t": 1796203191.617931,
+   "title": "ECB publishes new digital euro progress report",
+   "ts": 1796202000.0,
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
   }
  ],
  "journal": [],
@@ -483,6 +492,7 @@
   "008faf928ad2": 1796108846.289293,
   "09009a1f684d": 1796156365.765032,
   "0a80f6e1629d": 1796050025.627839,
+  "0b952ba43ede": 1796203191.617931,
   "0bda7d743e44": 1796036358.381336,
   "11bd397315f4": 1796154009.551573,
   "1720b275fedf": 1796201454.232722,
@@ -583,6 +593,17 @@
     "target",
     "tesla",
     "upgrades"
+   ]
+  },
+  "0b952ba43ede": {
+   "t": 1796203191.617931,
+   "tk": null,
+   "w": [
+    "digital",
+    "ecb",
+    "euro",
+    "progress",
+    "publishes"
    ]
   },
   "0bda7d743e44": {
