@@ -538,6 +538,15 @@
    "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
    "ts": 1796237876.0,
    "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1796243003.290475,
+   "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+   "ts": 1796242898.0,
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
   }
  ],
  "journal": [],
@@ -573,6 +582,7 @@
   "3d72bf31140c": 1796049177.729424,
   "456acdc7e6d5": 1796057928.383144,
   "4629aae086d6": 1796119662.40127,
+  "50bfe17d66f9": 1796243003.290475,
   "518a17f0e2b5": 1796131139.320177,
   "5388ef1674d1": 1796229509.927257,
   "53cda8db7b84": 1796127915.418511,
@@ -1056,6 +1066,23 @@
     "reuters",
     "transfer",
     "war"
+   ]
+  },
+  "50bfe17d66f9": {
+   "t": 1796243003.290475,
+   "tk": null,
+   "w": [
+    "blanche",
+    "chip",
+    "counsel",
+    "general",
+    "illegal",
+    "investigation",
+    "not",
+    "nvidia",
+    "sales",
+    "testifies",
+    "under"
    ]
   },
   "518a17f0e2b5": {
