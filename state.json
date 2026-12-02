@@ -502,6 +502,15 @@
    "title": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
    "ts": 1796212801.0,
    "url": "https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1796222159.930678,
+   "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+   "ts": 1796221658.0,
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
   }
  ],
  "journal": [],
@@ -554,6 +563,7 @@
   "bfa01082e84f": 1796050794.644513,
   "c03b2d1b24a5": 1796129101.95155,
   "d1b3f1e21218": 1796140376.631633,
+  "d4de7a839df3": 1796222159.930678,
   "d7ce96a18f46": 1796156365.765032,
   "da7f7cb9c556": 1796046288.885374,
   "ddcd419d98ac": 1796120603.070921,
@@ -1280,6 +1290,24 @@
     "reveal",
     "supplier",
     "unit"
+   ]
+  },
+  "d4de7a839df3": {
+   "t": 1796222159.930678,
+   "tk": null,
+   "w": [
+    "capitol",
+    "counsel",
+    "grilling",
+    "hill",
+    "huang",
+    "lawmakers",
+    "nvidia",
+    "probe",
+    "scandal",
+    "sits",
+    "spy",
+    "teter"
    ]
   },
   "d7ce96a18f46": {
