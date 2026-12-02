@@ -529,11 +529,21 @@
    "title": "Northern Star reportedly unmoved by new Gold Fields takeover proposal",
    "ts": 1796229760.0,
    "url": "https://seekingalpha.com/news/4678770-northern-star-reportedly-unmoved-by-new-gold-fields-takeover-proposal?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796238935.192141,
+   "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+   "ts": 1796237876.0,
+   "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html"
   }
  ],
  "journal": [],
  "levels": {
-  "day|2026-12-02|CSIQ|+": 1
+  "day|2026-12-02|CSIQ|+": 1,
+  "day|2026-12-02|QNC|+": 1
  },
  "news_seen": {
   "008faf928ad2": 1796108846.289293,
@@ -572,6 +582,7 @@
   "6a46e59a328c": 1796158411.041853,
   "6beb941f27d8": 1796046288.885374,
   "758eef21dcda": 1796233256.528674,
+  "7ca54bf08f56": 1796238935.192141,
   "81a813a0a27c": 1796113876.597956,
   "84b114bba2af": 1796199352.283119,
   "86bf0e623108": 1796136152.259677,
@@ -1177,6 +1188,24 @@
     "wall"
    ]
   },
+  "7ca54bf08f56": {
+   "t": 1796238935.192141,
+   "tk": null,
+   "w": [
+    "accounting",
+    "changed",
+    "chip",
+    "hide",
+    "nvidia",
+    "practices",
+    "question",
+    "sales",
+    "suspect",
+    "warren",
+    "whether",
+    "wyden"
+   ]
+  },
   "81a813a0a27c": {
    "t": 1796113876.597956,
    "tk": null,
@@ -1657,7 +1686,7 @@
   "flash|NVDA": "2026-11-23T15:35:34+00:00",
   "flash|PAEEM.PA": "2026-11-24T16:21:55+00:00",
   "flash|QBTS": "2026-11-27T15:42:04+00:00",
-  "flash|QNC": "2026-12-02T16:25:08+00:00",
+  "flash|QNC": "2026-12-02T19:15:35+00:00",
   "flash|WPEA.PA": "2026-11-23T14:34:37+00:00",
   "idea|CSIQ|capitulation|2026-11-23": "2026-11-23T21:34:40+00:00",
   "idea|CSIQ|capitulation|2026-11-24": "2026-11-24T21:24:17+00:00",
