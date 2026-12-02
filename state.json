@@ -520,6 +520,15 @@
    "title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
    "ts": 1796233177.0,
    "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "SeekingAlpha",
+   "t": 1796234928.170699,
+   "title": "Northern Star reportedly unmoved by new Gold Fields takeover proposal",
+   "ts": 1796229760.0,
+   "url": "https://seekingalpha.com/news/4678770-northern-star-reportedly-unmoved-by-new-gold-fields-takeover-proposal?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -548,6 +557,7 @@
   "333d021e0729": 1796068654.985044,
   "360a948883a5": 1796068234.417262,
   "36bbab7b9745": 1796151615.325622,
+  "3ab025b331e9": 1796234928.170699,
   "3abc7edc2d07": 1796222905.936646,
   "3d72bf31140c": 1796049177.729424,
   "456acdc7e6d5": 1796057928.383144,
@@ -577,6 +587,7 @@
   "b205d5ff6fc6": 1796228708.887094,
   "b7138a5921ee": 1796136152.259677,
   "ba4e50eb8702": 1796214361.806069,
+  "ba903793ddae": 1796234928.170699,
   "bfa01082e84f": 1796050794.644513,
   "c03b2d1b24a5": 1796129101.95155,
   "d1b3f1e21218": 1796140376.631633,
@@ -939,6 +950,19 @@
     "fuel",
     "spacex",
     "surges"
+   ]
+  },
+  "3ab025b331e9": {
+   "t": 1796234928.170699,
+   "tk": null,
+   "w": [
+    "fields",
+    "gold",
+    "northern",
+    "proposal",
+    "star",
+    "takeover",
+    "unmoved"
    ]
   },
   "3abc7edc2d07": {
@@ -1360,6 +1384,17 @@
     "plunges",
     "rates",
     "refinance"
+   ]
+  },
+  "ba903793ddae": {
+   "t": 1796234928.170699,
+   "tk": "NVDA",
+   "w": [
+    "chip",
+    "doj",
+    "investigation",
+    "nvidia",
+    "subpoenaed"
    ]
   },
   "bfa01082e84f": {
