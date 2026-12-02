@@ -484,6 +484,15 @@
    "title": "ECB publishes new digital euro progress report",
    "ts": 1796202000.0,
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796208949.591759,
+   "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+   "ts": 1796208560.0,
+   "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html"
   }
  ],
  "journal": [],
@@ -541,7 +550,8 @@
   "e95534154eca": 1796120603.070921,
   "ed4de058d473": 1796161358.833567,
   "f6bdd897fb47": 1796136152.259677,
-  "ff006c583100": 1796139023.040239
+  "ff006c583100": 1796139023.040239,
+  "fff03c0b2f3c": 1796208949.591759
  },
  "news_sigs": {
   "008faf928ad2": {
@@ -1348,6 +1358,23 @@
     "partnership",
     "soars",
     "toward"
+   ]
+  },
+  "fff03c0b2f3c": {
+   "t": 1796208949.591759,
+   "tk": null,
+   "w": [
+    "across",
+    "borders",
+    "europe",
+    "metastasizing",
+    "neighbors",
+    "rubio",
+    "russia",
+    "tighten",
+    "ukraine",
+    "war",
+    "warns"
    ]
   }
  },
