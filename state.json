@@ -565,6 +565,15 @@
    "title": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
    "ts": 1796297808.0,
    "url": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796302010.55537,
+   "title": "What will happen to Warren Buffett’s $158 billion fortune?",
+   "ts": 1796301671.0,
+   "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html"
   }
  ],
  "journal": [],
@@ -639,6 +648,7 @@
   "d1b3f1e21218": 1796140376.631633,
   "d4de7a839df3": 1796222159.930678,
   "d7ce96a18f46": 1796156365.765032,
+  "d7f96123f57d": 1796302010.55537,
   "da7f7cb9c556": 1796046288.885374,
   "ddcd419d98ac": 1796120603.070921,
   "ddd4f1e32524": 1796037193.085917,
@@ -1700,6 +1710,20 @@
     "outage",
     "surge",
     "users"
+   ]
+  },
+  "d7f96123f57d": {
+   "t": 1796302010.55537,
+   "tk": null,
+   "w": [
+    "158",
+    "billion",
+    "buffett",
+    "fortune",
+    "happen",
+    "warren",
+    "what",
+    "will"
    ]
   },
   "da7f7cb9c556": {
