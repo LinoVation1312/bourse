@@ -547,6 +547,15 @@
    "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
    "ts": 1796242898.0,
    "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
+  },
+  {
+   "kind": "neg",
+   "score": 9,
+   "src": "CNBC",
+   "t": 1796293930.940912,
+   "title": "Bitcoin plunges 10% as quantum security worries grow",
+   "ts": 1796293436.0,
+   "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
   }
  ],
  "journal": [],
@@ -571,6 +580,7 @@
   "2b3bbddea7e2": 1796159887.197416,
   "316909bdf692": 1796158871.419483,
   "333d021e0729": 1796068654.985044,
+  "3548e690b4ca": 1796293930.940912,
   "360a948883a5": 1796068234.417262,
   "366e870ffa59": 1796236111.055374,
   "36bbab7b9745": 1796151615.325622,
@@ -939,6 +949,19 @@
     "tariffs",
     "trump",
     "weighs"
+   ]
+  },
+  "3548e690b4ca": {
+   "t": 1796293930.940912,
+   "tk": null,
+   "w": [
+    "10",
+    "bitcoin",
+    "grow",
+    "plunges",
+    "quantum",
+    "security",
+    "worries"
    ]
   },
   "360a948883a5": {
