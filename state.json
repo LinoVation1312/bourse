@@ -610,6 +610,24 @@
    "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
    "ts": 1796314048.0,
    "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "CNBC",
+   "t": 1796315869.126163,
+   "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+   "ts": 1796315497.0,
+   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1796315869.126163,
+   "title": "Bitcoin drops 8% as quantum security worries grow",
+   "ts": 1796315458.0,
+   "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
   }
  ],
  "journal": [],
@@ -633,9 +651,11 @@
   "1ba403dd9e87": 1796048069.113061,
   "1bbeb607647e": 1796133267.687229,
   "1d2a5fee0bb3": 1796298212.180287,
+  "1f43492399bd": 1796315869.126163,
   "201997d5db99": 1796055124.444176,
   "2489151ca935": 1796136152.259677,
   "265af4702bf7": 1796020351.515603,
+  "26d775973eae": 1796315869.126163,
   "27943afc302b": 1796136624.755449,
   "2b3bbddea7e2": 1796159887.197416,
   "2c6867b6c137": 1796294676.964413,
@@ -692,6 +712,7 @@
   "ba903793ddae": 1796234928.170699,
   "bfa01082e84f": 1796050794.644513,
   "c03b2d1b24a5": 1796129101.95155,
+  "c51cd0bf8310": 1796315869.126163,
   "d1b3f1e21218": 1796140376.631633,
   "d4de7a839df3": 1796222159.930678,
   "d7ce96a18f46": 1796156365.765032,
@@ -964,6 +985,19 @@
     "inflation",
     "japan",
     "monthly"
+   ]
+  },
+  "26d775973eae": {
+   "t": 1796315869.126163,
+   "tk": null,
+   "w": [
+    "8",
+    "bitcoin",
+    "drops",
+    "grow",
+    "quantum",
+    "security",
+    "worries"
    ]
   },
   "27943afc302b": {
@@ -1822,6 +1856,21 @@
     "premarket",
     "rise",
     "rubrik"
+   ]
+  },
+  "c51cd0bf8310": {
+   "t": 1796315869.126163,
+   "tk": null,
+   "w": [
+    "aiming",
+    "announce",
+    "christmas",
+    "cnbc",
+    "merger",
+    "sources",
+    "spacex",
+    "tell",
+    "tesla"
    ]
   },
   "d1b3f1e21218": {
