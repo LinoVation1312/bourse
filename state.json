@@ -574,6 +574,15 @@
    "title": "What will happen to Warren Buffett’s $158 billion fortune?",
    "ts": 1796301671.0,
    "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "BusinessWire",
+   "t": 1796302840.84055,
+   "title": "Core &amp; Main to Acquire Harrington Process Solutions, Expanding its Total Addressable Market by 50% and Enhancing its Water Infrastructure and Specialty Flow Control Capabilities",
+   "ts": 1796301000.0,
+   "url": "http://www.businesswire.com/news/home/20261202834839/en/Core-Main-to-Acquire-Harrington-Process-Solutions-Expanding-its-Total-Addressable-Market-by-50-and-Enhancing-its-Water-Infrastructure-and-Specialty-Flow-Control-Capabilities/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
   }
  ],
  "journal": [],
@@ -605,6 +614,7 @@
   "36206beff8ef": 1796298212.180287,
   "366e870ffa59": 1796236111.055374,
   "36bbab7b9745": 1796151615.325622,
+  "36e7f467f7cd": 1796302840.84055,
   "3ab025b331e9": 1796234928.170699,
   "3abc7edc2d07": 1796222905.936646,
   "3bcf823c895b": 1796297510.601872,
@@ -1063,6 +1073,31 @@
     "fuel",
     "spacex",
     "surges"
+   ]
+  },
+  "36e7f467f7cd": {
+   "t": 1796302840.84055,
+   "tk": null,
+   "w": [
+    "50",
+    "acquire",
+    "addressable",
+    "amp",
+    "capabilities",
+    "control",
+    "core",
+    "enhancing",
+    "expanding",
+    "flow",
+    "harrington",
+    "infrastructure",
+    "main",
+    "market",
+    "process",
+    "solutions",
+    "specialty",
+    "total",
+    "water"
    ]
   },
   "3ab025b331e9": {
