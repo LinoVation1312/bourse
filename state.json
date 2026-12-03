@@ -556,6 +556,15 @@
    "title": "Bitcoin plunges 10% as quantum security worries grow",
    "ts": 1796293436.0,
    "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796298212.180287,
+   "title": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
+   "ts": 1796297808.0,
+   "url": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html"
   }
  ],
  "journal": [],
@@ -573,6 +582,7 @@
   "1b23ddb17f3f": 1796222905.936646,
   "1ba403dd9e87": 1796048069.113061,
   "1bbeb607647e": 1796133267.687229,
+  "1d2a5fee0bb3": 1796298212.180287,
   "201997d5db99": 1796055124.444176,
   "2489151ca935": 1796136152.259677,
   "265af4702bf7": 1796020351.515603,
@@ -583,6 +593,7 @@
   "333d021e0729": 1796068654.985044,
   "3548e690b4ca": 1796293930.940912,
   "360a948883a5": 1796068234.417262,
+  "36206beff8ef": 1796298212.180287,
   "366e870ffa59": 1796236111.055374,
   "36bbab7b9745": 1796151615.325622,
   "3ab025b331e9": 1796234928.170699,
@@ -834,6 +845,20 @@
     "warnings"
    ]
   },
+  "1d2a5fee0bb3": {
+   "t": 1796298212.180287,
+   "tk": "SPCX",
+   "w": [
+    "centers",
+    "data",
+    "local",
+    "meetings",
+    "mentions",
+    "rise",
+    "spacex",
+    "surge"
+   ]
+  },
   "201997d5db99": {
    "t": 1796055124.444176,
    "tk": null,
@@ -981,6 +1006,23 @@
     "spacex",
     "tesla",
     "would"
+   ]
+  },
+  "36206beff8ef": {
+   "t": 1796298212.180287,
+   "tk": null,
+   "w": [
+    "cheaper",
+    "defense",
+    "demand",
+    "lockheed",
+    "long",
+    "martin",
+    "missile",
+    "range",
+    "strike",
+    "surges",
+    "unveils"
    ]
   },
   "366e870ffa59": {
