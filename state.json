@@ -628,6 +628,15 @@
    "title": "Bitcoin drops 8% as quantum security worries grow",
    "ts": 1796315458.0,
    "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1796316547.189662,
+   "title": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
+   "ts": 1796316000.0,
+   "url": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories"
   }
  ],
  "journal": [],
@@ -688,6 +697,7 @@
   "6beb941f27d8": 1796046288.885374,
   "7237f8ece933": 1796296676.204809,
   "758eef21dcda": 1796233256.528674,
+  "7a57f8ecb09f": 1796316547.189662,
   "7a92782afd68": 1796309395.909939,
   "7ca54bf08f56": 1796238935.192141,
   "81a813a0a27c": 1796113876.597956,
@@ -1506,6 +1516,20 @@
     "street",
     "underwhelms",
     "wall"
+   ]
+  },
+  "7a57f8ecb09f": {
+   "t": 1796316547.189662,
+   "tk": null,
+   "w": [
+    "10",
+    "big",
+    "bitcoin",
+    "encryption",
+    "sent",
+    "tech",
+    "warning",
+    "why"
    ]
   },
   "7a92782afd68": {
