@@ -601,6 +601,15 @@
    "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
    "ts": 1796306401.0,
    "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796314930.772859,
+   "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+   "ts": 1796314048.0,
+   "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"
   }
  ],
  "journal": [],
@@ -674,6 +683,7 @@
   "9e02e94b9506": 1796046719.486218,
   "a104a3736902": 1796157238.12609,
   "a8df615dc8ba": 1796295214.835053,
+  "a90759af5bdc": 1796314930.772859,
   "aaead1ed20c0": 1796147534.149574,
   "b11f558a3fa7": 1796150398.86045,
   "b205d5ff6fc6": 1796228708.887094,
@@ -1684,6 +1694,25 @@
     "tesla",
     "towards",
     "week"
+   ]
+  },
+  "a90759af5bdc": {
+   "t": 1796314930.772859,
+   "tk": null,
+   "w": [
+    "below",
+    "bitcoin",
+    "company",
+    "far",
+    "levels",
+    "michael",
+    "plummets",
+    "purchase",
+    "saylor",
+    "scare",
+    "security",
+    "sends",
+    "strategy"
    ]
   },
   "aaead1ed20c0": {
