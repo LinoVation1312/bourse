@@ -655,6 +655,15 @@
    "title": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
    "ts": 1796331802.0,
    "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "CNBC",
+   "t": 1796334392.498488,
+   "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+   "ts": 1796333834.0,
+   "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
   }
  ],
  "journal": [],
@@ -751,6 +760,7 @@
   "c03b2d1b24a5": 1796129101.95155,
   "c51cd0bf8310": 1796315869.126163,
   "d1b3f1e21218": 1796140376.631633,
+  "d27af91e33a7": 1796334392.498488,
   "d4de7a839df3": 1796222159.930678,
   "d7ce96a18f46": 1796156365.765032,
   "d7f96123f57d": 1796302010.55537,
@@ -2061,6 +2071,22 @@
     "reveal",
     "supplier",
     "unit"
+   ]
+  },
+  "d27af91e33a7": {
+   "t": 1796334392.498488,
+   "tk": null,
+   "w": [
+    "agreement",
+    "chair",
+    "company",
+    "denholm",
+    "hasn",
+    "merger",
+    "reached",
+    "robyn",
+    "spacex",
+    "tesla"
    ]
   },
   "d4de7a839df3": {
