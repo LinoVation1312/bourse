@@ -646,6 +646,15 @@
    "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
    "ts": 1796319360.0,
    "url": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1796333955.101511,
+   "title": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
+   "ts": 1796331802.0,
+   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
   }
  ],
  "journal": [],
@@ -720,6 +729,7 @@
   "8b85307caf53": 1796214361.806069,
   "8b9b56d7aa23": 1796142900.809675,
   "8d36b9bf7b76": 1796021759.981537,
+  "92c27ba806a5": 1796333955.101511,
   "95aefb28c140": 1796074135.439471,
   "95e08786534d": 1796053886.537733,
   "9620e97e1059": 1796332543.031395,
@@ -1759,6 +1769,22 @@
     "transformational"
    ]
   },
+  "92c27ba806a5": {
+   "t": 1796333955.101511,
+   "tk": null,
+   "w": [
+    "ceo",
+    "hearing",
+    "huang",
+    "interrogation",
+    "jensen",
+    "nvidia",
+    "probe",
+    "ramping",
+    "shows",
+    "takeaways"
+   ]
+  },
   "95e08786534d": {
    "t": 1796053886.537733,
    "tk": "META",
@@ -2278,7 +2304,6 @@
   "flash|QBTS": "2026-12-03T15:45:24+00:00",
   "flash|QNC": "2026-12-03T18:37:16+00:00",
   "idea|AAPL|pullback|2026-12-03": "2026-12-03T21:27:44+00:00",
-  "idea|CSIQ|capitulation|2026-11-23": "2026-11-23T21:34:40+00:00",
   "idea|CSIQ|capitulation|2026-11-24": "2026-11-24T21:24:17+00:00",
   "idea|SAN.PA|breakout|2026-11-24": "2026-11-24T21:24:17+00:00",
   "idea|SAN.PA|breakout|2026-11-25": "2026-11-25T21:21:03+00:00"
