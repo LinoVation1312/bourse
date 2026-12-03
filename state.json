@@ -592,6 +592,15 @@
    "title": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
    "ts": 1796305980.0,
    "url": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1796307800.091296,
+   "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+   "ts": 1796306401.0,
+   "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html"
   }
  ],
  "journal": [],
@@ -632,6 +641,7 @@
   "3d72bf31140c": 1796049177.729424,
   "456acdc7e6d5": 1796057928.383144,
   "4629aae086d6": 1796119662.40127,
+  "4c4b2409686f": 1796307800.091296,
   "50bfe17d66f9": 1796243003.290475,
   "518a17f0e2b5": 1796131139.320177,
   "5388ef1674d1": 1796229509.927257,
@@ -656,6 +666,7 @@
   "95aefb28c140": 1796074135.439471,
   "95e08786534d": 1796053886.537733,
   "9aad050bc6b9": 1796057928.383144,
+  "9b2805670594": 1796307800.091296,
   "9e02e94b9506": 1796046719.486218,
   "a104a3736902": 1796157238.12609,
   "a8df615dc8ba": 1796295214.835053,
@@ -1208,6 +1219,26 @@
     "war"
    ]
   },
+  "4c4b2409686f": {
+   "t": 1796307800.091296,
+   "tk": "NVDA",
+   "w": [
+    "around",
+    "better",
+    "ceo",
+    "discount",
+    "doj",
+    "huang",
+    "jensen",
+    "keeps",
+    "nvidia",
+    "place",
+    "promises",
+    "second",
+    "subpoena",
+    "time"
+   ]
+  },
   "50bfe17d66f9": {
    "t": 1796243003.290475,
    "tk": null,
@@ -1564,6 +1595,24 @@
     "soars",
     "spacex",
     "warns"
+   ]
+  },
+  "9b2805670594": {
+   "t": 1796307800.091296,
+   "tk": null,
+   "w": [
+    "000",
+    "60",
+    "america",
+    "buyout",
+    "closely",
+    "corporate",
+    "deadline",
+    "microsoft",
+    "near",
+    "offer",
+    "watching",
+    "worker"
    ]
   },
   "9e02e94b9506": {
