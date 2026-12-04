@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "BCE",
-   "t": 1796049177.729424,
-   "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-   "ts": 1796049000.0,
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "CNBC",
    "t": 1796055124.444176,
@@ -773,7 +764,6 @@
   "3ab025b331e9": 1796234928.170699,
   "3abc7edc2d07": 1796222905.936646,
   "3bcf823c895b": 1796297510.601872,
-  "3d72bf31140c": 1796049177.729424,
   "42bd99b7112f": 1796329800.103333,
   "43853ce9a8ca": 1796376750.039695,
   "456acdc7e6d5": 1796057928.383144,
@@ -1408,21 +1398,6 @@
     "revenue",
     "snowflake",
     "surges"
-   ]
-  },
-  "3d72bf31140c": {
-   "t": 1796049177.729424,
-   "tk": null,
-   "w": [
-    "affairs",
-    "christine",
-    "committee",
-    "economic",
-    "european",
-    "hearing",
-    "lagarde",
-    "monetary",
-    "parliament"
    ]
   },
   "42bd99b7112f": {
