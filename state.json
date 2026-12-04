@@ -664,15 +664,28 @@
    "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
    "ts": 1796333834.0,
    "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796365334.058194,
+   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+   "ts": 1796364217.0,
+   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796365334.058194,
+   "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+   "ts": 1796363443.0,
+   "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html"
   }
  ],
  "journal": [],
- "levels": {
-  "day|2026-12-03|CSIQ|-": 4,
-  "day|2026-12-03|GC=F|+": 1,
-  "day|2026-12-03|QBTS|+": 1,
-  "day|2026-12-03|QNC|+": 3
- },
+ "levels": {},
  "news_seen": {
   "008faf928ad2": 1796108846.289293,
   "00d47879ee89": 1796214361.806069,
@@ -729,6 +742,7 @@
   "6e83554f1013": 1796329800.103333,
   "7237f8ece933": 1796296676.204809,
   "758eef21dcda": 1796233256.528674,
+  "777d218ab7e8": 1796365334.058194,
   "7a57f8ecb09f": 1796316547.189662,
   "7a92782afd68": 1796309395.909939,
   "7ca54bf08f56": 1796238935.192141,
@@ -756,6 +770,7 @@
   "b7138a5921ee": 1796136152.259677,
   "ba4e50eb8702": 1796214361.806069,
   "ba903793ddae": 1796234928.170699,
+  "bd8c2e3b6ab1": 1796365334.058194,
   "bfa01082e84f": 1796050794.644513,
   "c03b2d1b24a5": 1796129101.95155,
   "c51cd0bf8310": 1796315869.126163,
@@ -1639,6 +1654,20 @@
     "wall"
    ]
   },
+  "777d218ab7e8": {
+   "t": 1796365334.058194,
+   "tk": null,
+   "w": [
+    "200",
+    "billion",
+    "discovers",
+    "earth",
+    "indonesia",
+    "prabowo",
+    "rare",
+    "reserves"
+   ]
+  },
   "7a57f8ecb09f": {
    "t": 1796316547.189662,
    "tk": null,
@@ -2009,6 +2038,25 @@
     "investigation",
     "nvidia",
     "subpoenaed"
+   ]
+  },
+  "bd8c2e3b6ab1": {
+   "t": 1796365334.058194,
+   "tk": null,
+   "w": [
+    "50",
+    "bank",
+    "basis",
+    "central",
+    "expected",
+    "hikes",
+    "india",
+    "inflation",
+    "points",
+    "rates",
+    "rise",
+    "risks",
+    "sharper"
    ]
   },
   "bfa01082e84f": {
