@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "MarketWatch",
-   "t": 1796068234.417262,
-   "title": "A SpaceX-Tesla merger would finally give Musk the control he seeks",
-   "ts": 1796068020.0,
-   "url": "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "CNBC",
    "t": 1796068654.985044,
@@ -770,7 +761,6 @@
   "333d021e0729": 1796068654.985044,
   "3548e690b4ca": 1796293930.940912,
   "356a74a91aae": 1796319922.74656,
-  "360a948883a5": 1796068234.417262,
   "36206beff8ef": 1796298212.180287,
   "366e870ffa59": 1796236111.055374,
   "36bbab7b9745": 1796151615.325622,
@@ -1321,21 +1311,6 @@
     "shape",
     "sonders",
     "why"
-   ]
-  },
-  "360a948883a5": {
-   "t": 1796068234.417262,
-   "tk": null,
-   "w": [
-    "control",
-    "finally",
-    "give",
-    "merger",
-    "musk",
-    "seeks",
-    "spacex",
-    "tesla",
-    "would"
    ]
   },
   "36206beff8ef": {
