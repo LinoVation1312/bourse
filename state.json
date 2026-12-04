@@ -700,6 +700,15 @@
    "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
    "ts": 1796412532.0,
    "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1796415588.212109,
+   "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+   "ts": 1796415462.0,
+   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
   }
  ],
  "journal": [],
@@ -780,6 +789,7 @@
   "86bf0e623108": 1796136152.259677,
   "8b85307caf53": 1796214361.806069,
   "8b9b56d7aa23": 1796142900.809675,
+  "9078cad7c22d": 1796415588.212109,
   "92c27ba806a5": 1796333955.101511,
   "950e3cd168e0": 1796415095.740397,
   "95aefb28c140": 1796074135.439471,
@@ -1905,6 +1915,22 @@
     "transformational"
    ]
   },
+  "9078cad7c22d": {
+   "t": 1796415588.212109,
+   "tk": null,
+   "w": [
+    "100",
+    "adds",
+    "ahead",
+    "arizona",
+    "billion",
+    "buildout",
+    "chipmaking",
+    "speech",
+    "trump",
+    "tsmc"
+   ]
+  },
   "92c27ba806a5": {
    "t": 1796333955.101511,
    "tk": null,
@@ -2525,7 +2551,7 @@
   "flash|GC=F": "2026-12-04T13:53:37+00:00",
   "flash|META": "2026-11-25T17:15:53+00:00",
   "flash|QBTS": "2026-12-04T20:11:35+00:00",
-  "flash|QNC": "2026-12-03T18:37:16+00:00",
+  "flash|QNC": "2026-12-04T20:19:48+00:00",
   "idea|AAPL|pullback|2026-12-03": "2026-12-03T21:27:44+00:00",
   "idea|CSIQ|capitulation|2026-11-24": "2026-11-24T21:24:17+00:00",
   "idea|SAN.PA|breakout|2026-11-24": "2026-11-24T21:24:17+00:00",
