@@ -691,6 +691,15 @@
    "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
    "ts": 1796376726.0,
    "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796385536.800361,
+   "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+   "ts": 1796385179.0,
+   "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html"
   }
  ],
  "journal": [],
@@ -720,6 +729,7 @@
   "27943afc302b": 1796136624.755449,
   "2b3bbddea7e2": 1796159887.197416,
   "2c6867b6c137": 1796294676.964413,
+  "2d848d6090c7": 1796385536.800361,
   "316909bdf692": 1796158871.419483,
   "333d021e0729": 1796068654.985044,
   "3548e690b4ca": 1796293930.940912,
@@ -749,6 +759,7 @@
   "5aecc5891b9f": 1796199352.283119,
   "5c917fe7133b": 1796284826.984513,
   "667e2d1cc6b1": 1796069446.689097,
+  "6881f9dbf5ab": 1796385536.800361,
   "6a46e59a328c": 1796158411.041853,
   "6beb941f27d8": 1796046288.885374,
   "6e83554f1013": 1796329800.103333,
@@ -1623,6 +1634,21 @@
     "more",
     "rate",
     "traders"
+   ]
+  },
+  "6881f9dbf5ab": {
+   "t": 1796385536.800361,
+   "tk": null,
+   "w": [
+    "200",
+    "bitcoin",
+    "loan",
+    "media",
+    "million",
+    "off",
+    "sell",
+    "tests",
+    "trump"
    ]
   },
   "6a46e59a328c": {
