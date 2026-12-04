@@ -718,10 +718,20 @@
    "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
    "ts": 1796392647.0,
    "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1796397190.242133,
+   "title": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia - Reuters",
+   "ts": 1796395207.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5"
   }
  ],
  "journal": [],
  "levels": {
+  "day|2026-12-04|CSIQ|-": 1,
   "day|2026-12-04|NVDA|-": 1
  },
  "news_seen": {
@@ -816,7 +826,6 @@
   "ba4e50eb8702": 1796214361.806069,
   "ba903793ddae": 1796234928.170699,
   "bd8c2e3b6ab1": 1796365334.058194,
-  "bfa01082e84f": 1796050794.644513,
   "c03b2d1b24a5": 1796129101.95155,
   "c51cd0bf8310": 1796315869.126163,
   "d1b3f1e21218": 1796140376.631633,
@@ -834,6 +843,7 @@
   "e95534154eca": 1796120603.070921,
   "ed4de058d473": 1796161358.833567,
   "f07e1615a06e": 1796384330.68389,
+  "f0b5abadc291": 1796397190.242133,
   "f689c49b83ed": 1796304825.157039,
   "f6a8d996b757": 1796300762.611577,
   "f6bdd897fb47": 1796136152.259677,
@@ -2227,18 +2237,6 @@
     "sharper"
    ]
   },
-  "bfa01082e84f": {
-   "t": 1796050794.644513,
-   "tk": "SPCX",
-   "w": [
-    "arete",
-    "downgrades",
-    "spacex",
-    "threat",
-    "verizon",
-    "wireless"
-   ]
-  },
   "c03b2d1b24a5": {
    "t": 1796129101.95155,
    "tk": "NVDA",
@@ -2483,6 +2481,21 @@
     "street",
     "tumble",
     "wall"
+   ]
+  },
+  "f0b5abadc291": {
+   "t": 1796397190.242133,
+   "tk": null,
+   "w": [
+    "allies",
+    "disrupt",
+    "fuel",
+    "reuters",
+    "russia",
+    "sanctions",
+    "shipments",
+    "ukraine",
+    "weigh"
    ]
   },
   "f689c49b83ed": {
