@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "MarketWatch",
-   "t": 1796069446.689097,
-   "title": "Bond traders are betting on more Fed rate hikes beyond December",
-   "ts": 1796068980.0,
-   "url": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Reuters",
    "t": 1796108846.289293,
    "title": "COMMENTARY: Asia seaborne crude oil imports hit record high, but fuel remains tight - Reuters",
@@ -774,7 +765,6 @@
   "5aecc5891b9f": 1796199352.283119,
   "5c917fe7133b": 1796284826.984513,
   "611340b38fca": 1796410666.844992,
-  "667e2d1cc6b1": 1796069446.689097,
   "6881f9dbf5ab": 1796385536.800361,
   "6a46e59a328c": 1796158411.041853,
   "6e83554f1013": 1796329800.103333,
@@ -791,6 +781,7 @@
   "8b85307caf53": 1796214361.806069,
   "8b9b56d7aa23": 1796142900.809675,
   "92c27ba806a5": 1796333955.101511,
+  "950e3cd168e0": 1796415095.740397,
   "95aefb28c140": 1796074135.439471,
   "9620e97e1059": 1796332543.031395,
   "9b2805670594": 1796307800.091296,
@@ -1659,21 +1650,6 @@
     "trade"
    ]
   },
-  "667e2d1cc6b1": {
-   "t": 1796069446.689097,
-   "tk": null,
-   "w": [
-    "betting",
-    "beyond",
-    "bond",
-    "december",
-    "fed",
-    "hikes",
-    "more",
-    "rate",
-    "traders"
-   ]
-  },
   "6881f9dbf5ab": {
    "t": 1796385536.800361,
    "tk": null,
@@ -1943,6 +1919,23 @@
     "ramping",
     "shows",
     "takeaways"
+   ]
+  },
+  "950e3cd168e0": {
+   "t": 1796415095.740397,
+   "tk": "SPCX",
+   "w": [
+    "50",
+    "could",
+    "dilute",
+    "elon",
+    "kedrosky",
+    "merger",
+    "musk",
+    "paul",
+    "shareholders",
+    "spacex",
+    "tesla"
    ]
   },
   "9b2805670594": {
@@ -2531,7 +2524,7 @@
   "flash|CSIQ": "2026-12-04T17:40:56+00:00",
   "flash|GC=F": "2026-12-04T13:53:37+00:00",
   "flash|META": "2026-11-25T17:15:53+00:00",
-  "flash|QBTS": "2026-12-03T15:45:24+00:00",
+  "flash|QBTS": "2026-12-04T20:11:35+00:00",
   "flash|QNC": "2026-12-03T18:37:16+00:00",
   "idea|AAPL|pullback|2026-12-03": "2026-12-03T21:27:44+00:00",
   "idea|CSIQ|capitulation|2026-11-24": "2026-11-24T21:24:17+00:00",
