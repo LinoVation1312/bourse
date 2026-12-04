@@ -700,6 +700,15 @@
    "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
    "ts": 1796385179.0,
    "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1796387538.597511,
+   "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+   "ts": 1796387280.0,
+   "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories"
   }
  ],
  "journal": [],
@@ -711,6 +720,7 @@
   "0401cc0165e7": 1796372390.679696,
   "09009a1f684d": 1796156365.765032,
   "0a80f6e1629d": 1796050025.627839,
+  "0b2ce16d16eb": 1796387538.597511,
   "0b705d303914": 1796373524.909237,
   "0b952ba43ede": 1796203191.617931,
   "0d01ed1dc5a5": 1796319922.74656,
@@ -910,6 +920,21 @@
     "target",
     "tesla",
     "upgrades"
+   ]
+  },
+  "0b2ce16d16eb": {
+   "t": 1796387538.597511,
+   "tk": null,
+   "w": [
+    "about",
+    "emerge",
+    "fall",
+    "finances",
+    "nvidia",
+    "openai",
+    "oracle",
+    "other",
+    "questions"
    ]
   },
   "0b705d303914": {
