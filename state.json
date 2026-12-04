@@ -673,6 +673,15 @@
    "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
    "ts": 1796363443.0,
    "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Reuters",
+   "t": 1796371470.105369,
+   "title": "Gold drops over 2% as resilient dollar drags prices ahead of US payrolls - Reuters",
+   "ts": 1796367090.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5"
   }
  ],
  "journal": [],
@@ -687,6 +696,7 @@
   "0bda7d743e44": 1796036358.381336,
   "0d01ed1dc5a5": 1796319922.74656,
   "11bd397315f4": 1796154009.551573,
+  "14ff71fab499": 1796371470.105369,
   "1720b275fedf": 1796201454.232722,
   "1b23ddb17f3f": 1796222905.936646,
   "1ba403dd9e87": 1796048069.113061,
@@ -736,6 +746,7 @@
   "7a57f8ecb09f": 1796316547.189662,
   "7a92782afd68": 1796309395.909939,
   "7ca54bf08f56": 1796238935.192141,
+  "7f80351aef9f": 1796371470.105369,
   "81a813a0a27c": 1796113876.597956,
   "84b114bba2af": 1796199352.283119,
   "86bf0e623108": 1796136152.259677,
@@ -907,6 +918,23 @@
     "spacex",
     "today",
     "unveils"
+   ]
+  },
+  "14ff71fab499": {
+   "t": 1796371470.105369,
+   "tk": "NVDA",
+   "w": [
+    "amd",
+    "avgo",
+    "crwv",
+    "internal",
+    "nvda",
+    "openai",
+    "orcl",
+    "plunge",
+    "sales",
+    "target",
+    "trails"
    ]
   },
   "1720b275fedf": {
@@ -1691,6 +1719,22 @@
     "warren",
     "whether",
     "wyden"
+   ]
+  },
+  "7f80351aef9f": {
+   "t": 1796371470.105369,
+   "tk": null,
+   "w": [
+    "2",
+    "ahead",
+    "dollar",
+    "drags",
+    "drops",
+    "gold",
+    "payrolls",
+    "prices",
+    "resilient",
+    "reuters"
    ]
   },
   "81a813a0a27c": {
