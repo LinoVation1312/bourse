@@ -718,6 +718,15 @@
    "title": "Government shutdown threat could derail holiday travel",
    "ts": 1796409452.0,
    "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "CNBC",
+   "t": 1796413058.689864,
+   "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+   "ts": 1796412532.0,
+   "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html"
   }
  ],
  "journal": [],
@@ -772,6 +781,7 @@
   "42bd99b7112f": 1796329800.103333,
   "42d08750613b": 1796395555.199158,
   "43853ce9a8ca": 1796376750.039695,
+  "441c767625e3": 1796413058.689864,
   "4629aae086d6": 1796119662.40127,
   "4c4b2409686f": 1796307800.091296,
   "4f77062babd3": 1796383851.776903,
@@ -1506,6 +1516,20 @@
     "revenue",
     "weakness",
     "wsj"
+   ]
+  },
+  "441c767625e3": {
+   "t": 1796413058.689864,
+   "tk": null,
+   "w": [
+    "20",
+    "action",
+    "carl",
+    "creditors",
+    "icahn",
+    "nearly",
+    "seeking",
+    "tumbles"
    ]
   },
   "4629aae086d6": {
