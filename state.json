@@ -718,6 +718,15 @@
    "title": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
    "ts": 1796388480.0,
    "url": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796391215.744067,
+   "title": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
+   "ts": 1796391059.0,
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
   }
  ],
  "journal": [],
@@ -827,6 +836,7 @@
   "dd316d954b7e": 1796388148.775588,
   "ddcd419d98ac": 1796120603.070921,
   "df416ef4033d": 1796228708.887094,
+  "e606a63dddd8": 1796391215.744067,
   "e82807063595": 1796136624.755449,
   "e95534154eca": 1796120603.070921,
   "ed4de058d473": 1796161358.833567,
@@ -2426,6 +2436,21 @@
     "sandisk",
     "sinks",
     "willful"
+   ]
+  },
+  "e606a63dddd8": {
+   "t": 1796391215.744067,
+   "tk": null,
+   "w": [
+    "000",
+    "4",
+    "6",
+    "fell",
+    "november",
+    "payrolls",
+    "rate",
+    "unemployment",
+    "unexpectedly"
    ]
   },
   "e82807063595": {
