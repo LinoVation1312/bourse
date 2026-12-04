@@ -718,6 +718,15 @@
    "title": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
    "ts": 1796391059.0,
    "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1796394258.161748,
+   "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+   "ts": 1796392647.0,
+   "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
   }
  ],
  "journal": [],
@@ -734,10 +743,10 @@
   "0b952ba43ede": 1796203191.617931,
   "0d01ed1dc5a5": 1796319922.74656,
   "11bd397315f4": 1796154009.551573,
+  "13444e23c03f": 1796394258.161748,
   "14ff71fab499": 1796371470.105369,
   "1720b275fedf": 1796201454.232722,
   "1b23ddb17f3f": 1796222905.936646,
-  "1ba403dd9e87": 1796048069.113061,
   "1bbeb607647e": 1796133267.687229,
   "1d2a5fee0bb3": 1796298212.180287,
   "1f43492399bd": 1796315869.126163,
@@ -993,6 +1002,25 @@
     "unveils"
    ]
   },
+  "13444e23c03f": {
+   "t": 1796394258.161748,
+   "tk": null,
+   "w": [
+    "buffers",
+    "could",
+    "economy",
+    "global",
+    "growth",
+    "hamper",
+    "oecd",
+    "off",
+    "sell",
+    "thin",
+    "warns",
+    "wearing",
+    "world"
+   ]
+  },
   "14ff71fab499": {
    "t": 1796371470.105369,
    "tk": "NVDA",
@@ -1038,24 +1066,6 @@
     "nvidia",
     "put",
     "will"
-   ]
-  },
-  "1ba403dd9e87": {
-   "t": 1796048069.113061,
-   "tk": "SPCX",
-   "w": [
-    "1",
-    "2",
-    "concerns",
-    "dilution",
-    "fall",
-    "merger",
-    "raise",
-    "reported",
-    "shareholder",
-    "spacex",
-    "talks",
-    "tesla"
    ]
   },
   "1bbeb607647e": {
