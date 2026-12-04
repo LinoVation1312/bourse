@@ -700,6 +700,15 @@
    "title": "Clock ticking, US senators see path to deal to avoid government shutdown - Reuters",
    "ts": 1796370879.0,
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWExGZl85Z1hvRFZPUDlfbVk3NFJ5UXRJLXhvdWZlQ2R5V0tJdkVFaWNTVVg3Tml5Z29BaTZsclJZZU9RalZTZUtadFowdmowWjVSTEZNYUlaYTNPRGpfcHhhSnZFZnJKZVhydHdVeVNrcUlDcWlfQVBGSXFSbW1JcnVJZWxudWNLREh4a2VnV3AtUUZBVHNsNVRlMWNaa0E4a2l1RlhMQTBLX2hIRHAydDdCUzdTMkdMT3c?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796376750.039695,
+   "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+   "ts": 1796376726.0,
+   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
   }
  ],
  "journal": [],
@@ -744,6 +753,7 @@
   "3bcf823c895b": 1796297510.601872,
   "3d72bf31140c": 1796049177.729424,
   "42bd99b7112f": 1796329800.103333,
+  "43853ce9a8ca": 1796376750.039695,
   "456acdc7e6d5": 1796057928.383144,
   "4629aae086d6": 1796119662.40127,
   "4c4b2409686f": 1796307800.091296,
@@ -1409,6 +1419,20 @@
     "senate",
     "tells",
     "update"
+   ]
+  },
+  "43853ce9a8ca": {
+   "t": 1796376750.039695,
+   "tk": null,
+   "w": [
+    "fourth",
+    "neocloud",
+    "openai",
+    "plunge",
+    "quarter",
+    "revenue",
+    "weakness",
+    "wsj"
    ]
   },
   "456acdc7e6d5": {
