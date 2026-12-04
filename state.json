@@ -709,12 +709,22 @@
    "title": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia - Reuters",
    "ts": 1796395207.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796409879.235982,
+   "title": "Government shutdown threat could derail holiday travel",
+   "ts": 1796409452.0,
+   "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html"
   }
  ],
  "journal": [],
  "levels": {
   "day|2026-12-04|CSIQ|-": 2,
-  "day|2026-12-04|NVDA|-": 1
+  "day|2026-12-04|NVDA|-": 1,
+  "day|2026-12-04|QNC|-": 1
  },
  "news_seen": {
   "008faf928ad2": 1796108846.289293,
@@ -739,6 +749,7 @@
   "1f4e764a8b22": 1796392042.760773,
   "22e5f8055438": 1796322014.499383,
   "2489151ca935": 1796136152.259677,
+  "24d4c243a317": 1796409879.235982,
   "26d775973eae": 1796315869.126163,
   "27943afc302b": 1796136624.755449,
   "2b3bbddea7e2": 1796159887.197416,
@@ -1147,6 +1158,19 @@
     "too",
     "wave",
     "week"
+   ]
+  },
+  "24d4c243a317": {
+   "t": 1796409879.235982,
+   "tk": null,
+   "w": [
+    "could",
+    "derail",
+    "government",
+    "holiday",
+    "shutdown",
+    "threat",
+    "travel"
    ]
   },
   "26d775973eae": {
