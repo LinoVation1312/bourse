@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796036358.381336,
-   "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-   "ts": 1796025661.0,
-   "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "CNBC",
    "t": 1796037193.085917,
@@ -722,7 +713,6 @@
   "0a80f6e1629d": 1796050025.627839,
   "0b705d303914": 1796373524.909237,
   "0b952ba43ede": 1796203191.617931,
-  "0bda7d743e44": 1796036358.381336,
   "0d01ed1dc5a5": 1796319922.74656,
   "11bd397315f4": 1796154009.551573,
   "14ff71fab499": 1796371470.105369,
@@ -944,21 +934,6 @@
     "euro",
     "progress",
     "publishes"
-   ]
-  },
-  "0bda7d743e44": {
-   "t": 1796036358.381336,
-   "tk": null,
-   "w": [
-    "amazon",
-    "apps",
-    "challenge",
-    "microsoft",
-    "powered",
-    "processor",
-    "spreadsheet",
-    "unveils",
-    "word"
    ]
   },
   "11bd397315f4": {
