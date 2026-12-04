@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "CNBC",
-   "t": 1796068654.985044,
-   "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
-   "ts": 1796068289.0,
-   "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "MarketWatch",
    "t": 1796069446.689097,
    "title": "Bond traders are betting on more Fed rate hikes beyond December",
@@ -758,7 +749,6 @@
   "2d06723e9e53": 1796408890.42501,
   "2d848d6090c7": 1796385536.800361,
   "316909bdf692": 1796158871.419483,
-  "333d021e0729": 1796068654.985044,
   "3548e690b4ca": 1796293930.940912,
   "356a74a91aae": 1796319922.74656,
   "36206beff8ef": 1796298212.180287,
@@ -1261,24 +1251,6 @@
     "unions",
     "use",
     "will"
-   ]
-  },
-  "333d021e0729": {
-   "t": 1796068654.985044,
-   "tk": null,
-   "w": [
-    "against",
-    "beat",
-    "day",
-    "duties",
-    "firm",
-    "law",
-    "liberation",
-    "proposed",
-    "suit",
-    "tariffs",
-    "trump",
-    "weighs"
    ]
   },
   "3548e690b4ca": {
