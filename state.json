@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Invezz",
-   "t": 1796659216.066875,
-   "title": "Is Tesla stock still worth owning as SpaceX merger talks collapse?",
-   "ts": 1796657370.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWW9QT3BYeG1SNWR4RHI4R1NRR1dJOVE4UUFCNFZKVmJ1OV9RY2pNeTdfOTExbVg5QTFDM0NsemtyNkNxbWtFS0szQTNIVGlhZWw2ajBvSnJvaUZBbm00TS1CSG5lUGZRd3FCOEJvMlFKdVpJeU9MdlplTmJwRmUtazYxbjdvNkN5bFBvUTZ1Q2UxT2lZMmo1aU5VaWVkTGdZVGFZ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1796659216.066875,
@@ -979,6 +970,15 @@
    "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
    "ts": 1796672789.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjB4NjVCSXFTQ3pTd0VQajVSN0dBVERLZm1WTDZXRHQ1UHpGXzZIVWdSek13NFJ6OUw3ek03RU84dkFYWVhXX094S2xDakh5Z0RVNE84NV9hTFBSb1ZlOHNSTUxKb2tJVGVETzMtYzJhb0ZJOUdjTEtFZEhQek0wQnVldTBoYlFWSklnSGRVZUc5MzBiMWxjNHBB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Benzinga",
+   "t": 1796674999.796524,
+   "title": "Cerebras Stock Plummets After Nvidia Filing Delay, NHN Cloud Security Breach",
+   "ts": 1796674369.0,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQWdGT0hZTFZIVWZmOFl2RG5sS0l1c04zTnFVc0MtTF9OSTNrdzhnVkFraW9LanVMWkVzWHFhU214WnJOZE45eHo1dE4zbkMwY2VuQWxqTHNIZGVZN1JwS0hDcDhNZ2l0N0IxSDlIVE0tcXdKekJCZ00yX1RJMWw5V0lNNjlET0Vqd3VsTE9waERrV3lwNnQ2b1ZoMTB3TlZteHNaSGxyaVJiU2tsd3VLTURndDQxN21qbDVsVjVvUU9hMnhaVjNia3I2M2hSQ1J6c2c?oc=5"
   }
  ],
  "journal": [],
@@ -1029,6 +1029,7 @@
   "08ec4ff102ed": 1796646784.714331,
   "0946d996c6d1": 1796672364.720946,
   "09c989dcad34": 1796668718.078496,
+  "0b131f7cfae5": 1796674999.796524,
   "0b2ce16d16eb": 1796387538.597511,
   "0b314264b9ec": 1796656659.057105,
   "0b705d303914": 1796373524.909237,
@@ -1513,6 +1514,21 @@
     "tesla",
     "their",
     "what"
+   ]
+  },
+  "0b131f7cfae5": {
+   "t": 1796674999.796524,
+   "tk": null,
+   "w": [
+    "breach",
+    "cerebras",
+    "cloud",
+    "delay",
+    "filing",
+    "nhn",
+    "nvidia",
+    "plummets",
+    "security"
    ]
   },
   "0b2ce16d16eb": {
@@ -5173,7 +5189,7 @@
  "offset": 125508288,
  "positions": {},
  "sent": {
-  "flash|CSIQ": "2026-12-07T15:33:24+00:00",
+  "flash|CSIQ": "2026-12-07T20:23:19+00:00",
   "flash|GC=F": "2026-12-04T13:53:37+00:00",
   "flash|QBTS": "2026-12-04T20:11:35+00:00",
   "flash|QNC": "2026-12-07T20:04:57+00:00",
