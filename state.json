@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "JournalArta",
-   "t": 1796663981.822258,
-   "title": "TeraWulf Stock Slides 5.9% on Nvidia Shock and Debt Plan",
-   "ts": 1796660631.0,
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQTgtc0FlZHo4by1VOENqR05fUkUxbnE0MFc5QzF5d1RoZXdOeG94a0JXN1BtSHAxMFd6TlZVTzRYal9tNldhUTNyV293OE5NTzZhanNtUVR0WWR5eUZBTjl5T29pUmdwTDFaYnNGNzd1OWFTdi1YaXc0NlRGV2ROWjEtQTJ1ZWNhaS1Z?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "BFM Bourse",
-   "t": 1796663981.822258,
-   "title": "Cac 40 : Alors que Wall Street digère l'échec de la fusion entre SpaceX et Tesla, le CAC 40 cale",
-   "ts": 1796662339.0,
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWVpzeVd1Y2ZhZTZpZEh6LV9QU1hLbTZzd2tROS1UWGV0aHI1VkVSTEstbU1oMUFBeWF5d3hLM3RxZ0hlMXVxNmxETV9RYWFQRkVsUnhoOERYN3FoRGN2dEN4c20weVNLNXRyN0NjOHNseld5TVpCcTdUU0xZWGFkbzJWdGx5YmxfNTlxZ0xQWFc0R0RtTS1GVi1URzJKeFFwODRRRUVQdXc3OTFHd0lPcEJPeElrb1dkQW1NbnBtbUFZYzVlbFl3eGVheUhEUnpVRFBtY1ZyRGxyYURic0NmaHAwZDJwcUdiNFljM21aakpZdzdoMTU0?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Reuters",
@@ -979,6 +961,24 @@
    "title": "\"The Downturn Continues\": Nasdaq Falls 1.5% Under Pressure from Nvidia and Tesla",
    "ts": 1796679008.0,
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPem5qZkhTTWpwV2RtUVRTcnNqV3FzMjVmRGFsTmFYa0RKQ3NYQVlzeWhtVnBSeloyQnVtMFM5bm9wdWpISmtidGJvWlVCZDV6ZFZndGRTdTl5VDU4RlZtMFo3Snp4UjlHU0VzTzRteVczUjdscXJqVDJnOWt4OUt2Vkh6bV9sN2Z5aUx4VUFfNS1KdFhsXzVscEJPVGNLTXZsZlU5RW5aNWN2YWZ3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "The Motley Fool",
+   "t": 1796680658.249049,
+   "title": "Stock Market Today, Dec. 7: Tesla and SpaceX Call Off Historic Merger, Sending Tesla Stock Tumbling 10%",
+   "ts": 1796680380.0,
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTWtNajVGeGFEcndYMEtxVDYzUzdDYjZ1b1ZMUElnU1h1T2RtQWpoTkxkaVZpcFBfbkkxNmFvMERVdGIyYzhnS0wxclBOempBSUpFbzVHR3NwT3BhOFNqbUhEMFBMNW5iRG52SUgteGlEa2ROaWstNHhycUZQNUo4RXBubVhFall3dHFMOEVIOHZpU1c4YUxRdEtUOFZaaFhMUjBHbkpTTndJaW1Tcm0tSFJRajNxT3hvU29WOXhVU2xZMHlUOW1xQ0Y4bnliaHZTOUtHOXJCUkQ4WlFmdjExYTRGbFF4eWhpQlZUbklXOGY?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Economist",
+   "t": 1796680658.249049,
+   "title": "Stock markets are tuning out Trump on tariffs",
+   "ts": 1796680199.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFEtdWcxekdjaWVDU0h6bTRMWHplaGZPcnhINU5aNl94MEdfaVJKbkhYX01FVmtXRGlrOHY1ekxhb25uRHd3cDFpYktRZENiaEIxZWtYZHBPM3lzSXBLblk4dTNVMURIZUpkVm9TeXdIeng1R29GQm9FcVZ3em4xRXJSS2FFX2lGZmlBazJYTi1MR2VXVVdxamhlVkVWRlVJcDJ5Y2dnVQ?oc=5"
   }
  ],
  "journal": [],
@@ -1034,6 +1034,7 @@
   "0b2ce16d16eb": 1796387538.597511,
   "0b314264b9ec": 1796656659.057105,
   "0b705d303914": 1796373524.909237,
+  "0cf15293acad": 1796680658.249049,
   "0fce1d6b31b9": 1796648173.51946,
   "0ff6242b5671": 1796653663.834423,
   "10214d5b3f99": 1796648173.51946,
@@ -1180,6 +1181,7 @@
   "87a44f28d7fd": 1796678120.247187,
   "8957bc5a4df8": 1796653093.179028,
   "89767578df4b": 1796654152.6436,
+  "8a2ac68f4fed": 1796680658.249049,
   "8a93edd8d7df": 1796675872.838015,
   "8af4ad1faeeb": 1796635844.26538,
   "8b3f611d92fd": 1796643963.728823,
@@ -1312,7 +1314,8 @@
   "f82ab06eb3ca": 1796390754.881877,
   "fa44738c7023": 1796648173.51946,
   "fb8666560e4b": 1796657604.103877,
-  "fc324dc605e8": 1796645944.303541
+  "fc324dc605e8": 1796645944.303541,
+  "fd3dc604d5f4": 1796680658.249049
  },
  "news_sigs": {
   "014f638e161c": {
@@ -3652,6 +3655,17 @@
     "quarterly"
    ]
   },
+  "8a2ac68f4fed": {
+   "t": 1796680658.249049,
+   "tk": null,
+   "w": [
+    "markets",
+    "out",
+    "tariffs",
+    "trump",
+    "tuning"
+   ]
+  },
   "8a93edd8d7df": {
    "t": 1796675872.838015,
    "tk": null,
@@ -5625,6 +5639,25 @@
     "out",
     "should",
     "worry"
+   ]
+  },
+  "fd3dc604d5f4": {
+   "t": 1796680658.249049,
+   "tk": null,
+   "w": [
+    "10",
+    "7",
+    "call",
+    "dec",
+    "historic",
+    "market",
+    "merger",
+    "off",
+    "sending",
+    "spacex",
+    "tesla",
+    "today",
+    "tumbling"
    ]
   }
  },
