@@ -520,6 +520,24 @@
    "title": "‘Unfounded rumors’: Binance CEO dismisses imminent quantum risk as bitcoin rebounds",
    "ts": 1796634033.0,
    "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796637508.64892,
+   "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
+   "ts": 1796637269.0,
+   "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796637508.64892,
+   "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
+   "ts": 1796637251.0,
+   "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html"
   }
  ],
  "journal": [],
@@ -574,9 +592,11 @@
   "a4ee40772d21": 1796322014.499383,
   "a8df615dc8ba": 1796295214.835053,
   "a90759af5bdc": 1796314930.772859,
+  "af325c43e258": 1796637508.64892,
   "b4f2bd363e6d": 1796372390.679696,
   "bd8c2e3b6ab1": 1796365334.058194,
   "c51cd0bf8310": 1796315869.126163,
+  "cf3b8e1066cd": 1796637508.64892,
   "d27af91e33a7": 1796334392.498488,
   "d4352b68be61": 1796395555.199158,
   "d7f96123f57d": 1796302010.55537,
@@ -1286,6 +1306,21 @@
     "strategy"
    ]
   },
+  "af325c43e258": {
+   "t": 1796637508.64892,
+   "tk": null,
+   "w": [
+    "binance",
+    "bitcoin",
+    "bottom",
+    "ceo",
+    "dismisses",
+    "imminent",
+    "near",
+    "quantum",
+    "risk"
+   ]
+  },
   "b4f2bd363e6d": {
    "t": 1796372390.679696,
    "tk": "NVDA",
@@ -1335,6 +1370,22 @@
     "spacex",
     "tell",
     "tesla"
+   ]
+  },
+  "cf3b8e1066cd": {
+   "t": 1796637508.64892,
+   "tk": null,
+   "w": [
+    "119",
+    "ahead",
+    "auctions",
+    "billion",
+    "decision",
+    "fed",
+    "hold",
+    "steady",
+    "treasury",
+    "yields"
    ]
   },
   "d27af91e33a7": {
