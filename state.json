@@ -261,51 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "CNBC",
-   "t": 1796413058.689864,
-   "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
-   "ts": 1796412532.0,
-   "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1796415588.212109,
-   "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-   "ts": 1796415462.0,
-   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796635158.772391,
-   "title": "‘Unfounded rumors’: Binance CEO dismisses imminent quantum risk as bitcoin rebounds",
-   "ts": 1796634033.0,
-   "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796637508.64892,
-   "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
-   "ts": 1796637269.0,
-   "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796637508.64892,
-   "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
-   "ts": 1796637251.0,
-   "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "CNBC",
@@ -979,6 +934,51 @@
    "title": "Tesla et SpaceX mettent fin à leurs discussions de fusion : tour d'horizon du vaste empire commercial de Musk",
    "ts": 1796654091.0,
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMEFsdWgwY2dTTWpjeXdrejZ0SkxWczRpdTdDTG0td1NEUUtKRnlhQ3Zya0RsYkFZZm04eWZPZEpXQTJRN1ZqQm1SRmRBckFPVmpWTzNGV1NselNMMUdUTWJ1ZTlCaER3VDhtbWRoRnBXZGR1NUdwc3QxQnlBbUt1UnpBREZndE5NWnQ1UDAwYU14WUVyb3VMSmVnVHFjTFl0cU1BUnlQVEpVcFlDU0FBNG9XRlMyX3dWVE1acnVEemo5cmE0UHhRdEpqTUpjQ0l2OWUtRjBWTUJ3YXZRRHl0aUVlTk1PTEo3ZUhfV2MwVUNmenNzZVlQUGk4czZQM0FJN0xzWGlZY0NLUlBaXzI3N0wzUdIBmAJBVV95cUxQazdSZkVoYUhPWjlPUGhid3M1WjdLQmNZQmRsWjU1UFRaZjBYWTRoS2RvM28yYUtaRHhHY0NacjVGbUxLZExVRzg0SlJrNVVfbGFfZURIb2lKTUotM0F1d1hoajFVR0tCc0lFUnU0bW40VlZpN0Qxb21IQ0Q2MG1xWVY2Yl9DdW5EVHlJdnpJeVFMcWRvaDBtMmROQTRVU2xpWl8waGtVczN0aGhnYVNOc2FTNXM5U0lmREg0Y2VvODNXd19oUkxQT3FhaWY1cXlaT3lQVF9rTmQzYzNFVFU5S3BSellrekxhMXZnRXJYYkZ1c1ZHYkhsSlF0V3h6SHV2SGxHZjZzbWhUR2xPU0NHYUptclYxRG0y?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1796655410.824602,
+   "title": "Nasdaq drops more than 1%; U.S. stocks struggle as Tesla-SpaceX merger talks end",
+   "ts": 1796655368.0,
+   "url": "https://seekingalpha.com/news/4679979-sp500-nasdaq-composite-dow-jones-wall-street?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "WSJ",
+   "t": 1796655410.824602,
+   "title": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End — Live Updates",
+   "ts": 1796654400.0,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSlZvQnkta2NVaUs4NWg2cGRfUVFmS2ZteXI5bUxfTTJVLVFfeURlcmZENWJDaDRXbUtqMGxPMmR1V3BaRUs5OHhldHdoN2plT2VRWDJ5VjBpREoxSjhjSFlwUkRIV0RCQ1U4MFl4R2VMeVkza2llbzhuQnAwdU5ETnF6dXJGT0U?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796655410.824602,
+   "title": "Nvidia stock sinks on SEC filing delay, DOJ investigation, and more",
+   "ts": 1796655134.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjlsOHV0VHVPZ2hldVZMRzREZWM4RzlXNUNWcUlrN1Y3MVgyWGpFUXMzai04V1pueElsbkgxZUV6TE1YM25CaWxuYUotMTVYTGRaMnJ3bGdVYUJ2VXh2SE5lYkxrWkJVa2xWTXpBdVZic0hDaHV3VTdSUFZrSUR2cExZb2ZKTVZzc2RHNHJVbkhHOHdON2IycjBybzRneS0zaEQ1aGQyVUk4TmVrbU9TbTlB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796655410.824602,
+   "title": "Sherritt secures C$50M in interim funding to survive Cuba sanctions",
+   "ts": 1796655191.0,
+   "url": "https://seekingalpha.com/news/4679980-sherritt-secures-c-50m-in-interim-funding-to-survive-cuba-sanctions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BusinessWire",
+   "t": 1796655410.824602,
+   "title": "RWT Capital Acquires Canadian Sustainability Consultancy Delphi, Expanding Its Service Offerings and National Footprint",
+   "ts": 1796652000.0,
+   "url": "http://www.businesswire.com/news/home/20261207939664/en/RWT-Capital-Acquires-Canadian-Sustainability-Consultancy-Delphi-Expanding-Its-Service-Offerings-and-National-Footprint/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
   }
  ],
  "journal": [],
@@ -1017,6 +1017,7 @@
   "02c539e1ad58": 1796647355.073146,
   "03e67c9fb74f": 1796649506.970334,
   "0401cc0165e7": 1796372390.679696,
+  "086aaaa43339": 1796655410.824602,
   "08ec4ff102ed": 1796646784.714331,
   "0b2ce16d16eb": 1796387538.597511,
   "0b705d303914": 1796373524.909237,
@@ -1057,6 +1058,7 @@
   "3be9af0ea8a2": 1796650585.101759,
   "3f76412950ec": 1796646784.714331,
   "3fa86e64473a": 1796645944.303541,
+  "416e2bcb715d": 1796655410.824602,
   "42bd99b7112f": 1796329800.103333,
   "42d08750613b": 1796395555.199158,
   "43853ce9a8ca": 1796376750.039695,
@@ -1068,6 +1070,7 @@
   "52e0c8515d09": 1796647355.073146,
   "551fcd50bad2": 1796647786.265067,
   "579e1a157426": 1796648173.51946,
+  "5bee5e59d7f3": 1796655410.824602,
   "5c15237cf917": 1796655014.825287,
   "5c724cb53313": 1796655014.825287,
   "60ad485554b9": 1796646784.714331,
@@ -1098,6 +1101,7 @@
   "89767578df4b": 1796654152.6436,
   "8af4ad1faeeb": 1796635844.26538,
   "8b3f611d92fd": 1796643963.728823,
+  "8b77c35ff141": 1796655410.824602,
   "8f6b535b2727": 1796645944.303541,
   "90247f4d08f8": 1796655014.825287,
   "9078cad7c22d": 1796415588.212109,
@@ -1129,6 +1133,7 @@
   "c4b162ae844a": 1796653663.834423,
   "c51cd0bf8310": 1796315869.126163,
   "c5a2e38d908d": 1796648173.51946,
+  "c9cd91fafb8f": 1796655410.824602,
   "cd03a560be8f": 1796650977.472358,
   "cf3b8e1066cd": 1796637508.64892,
   "d0036c334f44": 1796645944.303541,
@@ -1256,6 +1261,22 @@
     "euro",
     "opportunity",
     "vuj"
+   ]
+  },
+  "086aaaa43339": {
+   "t": 1796655410.824602,
+   "tk": null,
+   "w": [
+    "end",
+    "live",
+    "market",
+    "merger",
+    "slide",
+    "spacex",
+    "talks",
+    "tesla",
+    "today",
+    "updates"
    ]
   },
   "0b2ce16d16eb": {
@@ -1752,6 +1773,22 @@
     "tesla"
    ]
   },
+  "416e2bcb715d": {
+   "t": 1796655410.824602,
+   "tk": null,
+   "w": [
+    "1",
+    "drops",
+    "end",
+    "merger",
+    "more",
+    "nasdaq",
+    "spacex",
+    "struggle",
+    "talks",
+    "tesla"
+   ]
+  },
   "42bd99b7112f": {
    "t": 1796329800.103333,
    "tk": "NVDA",
@@ -1931,6 +1968,20 @@
     "spacex",
     "tesla",
     "valorisation"
+   ]
+  },
+  "5bee5e59d7f3": {
+   "t": 1796655410.824602,
+   "tk": null,
+   "w": [
+    "delay",
+    "doj",
+    "filing",
+    "investigation",
+    "more",
+    "nvidia",
+    "sec",
+    "sinks"
    ]
   },
   "5c15237cf917": {
@@ -2292,6 +2343,24 @@
     "investigation",
     "megaspeed",
     "nvidia"
+   ]
+  },
+  "8b77c35ff141": {
+   "t": 1796655410.824602,
+   "tk": null,
+   "w": [
+    "acquires",
+    "canadian",
+    "capital",
+    "consultancy",
+    "delphi",
+    "expanding",
+    "footprint",
+    "national",
+    "offerings",
+    "rwt",
+    "service",
+    "sustainability"
    ]
   },
   "8f6b535b2727": {
@@ -2759,6 +2828,20 @@
     "reality",
     "tesla",
     "trading"
+   ]
+  },
+  "c9cd91fafb8f": {
+   "t": 1796655410.824602,
+   "tk": null,
+   "w": [
+    "50m",
+    "cuba",
+    "funding",
+    "interim",
+    "sanctions",
+    "secures",
+    "sherritt",
+    "survive"
    ]
   },
   "cd03a560be8f": {
