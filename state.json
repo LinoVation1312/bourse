@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Financial Times",
-   "t": 1796654152.6436,
-   "title": "Nvidia shares fall 7% after delay to quarterly report",
-   "ts": 1796653921.0,
-   "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "The New York Times",
-   "t": 1796654152.6436,
-   "title": "Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming",
-   "ts": 1796652151.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQakgwdk9KSFpacG5MNjdWRFFXcm1YU1ZzcUZ1a2FyUEZzeGtNYWpwc2JHZXl3NVJlQzAyclhJdmVlSWJGWTZvSU13NS1xTEFIMDY2SWxiSmRqMHhPLVBRYXVSS0ZwaWNseHlPbmtzTFlvck9IMndhWnpXTzlOMWFENkZKYXY5R3JOTWVxeHpNNTZpb0tWbkt4VUs5OHU?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Peradaban.id",
-   "t": 1796654152.6436,
-   "title": "Markets Weigh Nvidia Decline Bitcoin Rebound and Fed Decision",
-   "ts": 1796650914.0,
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QcXF1b29lSk50WmVzTDBSOVFRRXQ3ZWo0NXFaeFVCcm1uRjgwREU4X1JzcG1ncllTYTJmM1Z1Q0NfS1ZVT0hSd2stMWw2ZkxodlQtUHNFOC1pUENCVm95cmRydmVURVNOdkdr?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 8,
    "src": "Seeking Alpha",
@@ -979,6 +952,33 @@
    "title": "Claude Parent Anthropic Survives Post-IPO Crash. Now What?",
    "ts": 1796664480.0,
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTlBLTHhWa1VUNDRxdjRGSkdIVUZKN1N1UlU1NzhTdUdrQl9pQ2lPaVhRcjBmU0trLWhVWFlPTkRyOVRJMEJsNklNQXo4Nnc2RE1fTHRVcGI1Nk01cHlaTEVfb1FZcl92ZjB0V1k1T1NsalM1R0xDaUFuUmlhWjNBSjZoem5TUGNiOHpFNFQzaGVaVWl5UVVoOVB6eVcyYXpiZ0pGTVBxR25BNjU4SDlvUXRaZ0VDcmR5Y3V0Rk42NHloOXJMN0czaVpoNW9MSGts?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 12,
+   "src": "Benzinga",
+   "t": 1796665680.950265,
+   "title": "Tesla Tumbles 10.7% as SpaceX Merger Talks End, Nvidia Slides Again: Stock Market Today",
+   "ts": 1796664870.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHFMemZ3bDBOamU1UGxHU0NDY0R6SG9zWk1qOEZFUEhtaHducmRYLUR5aHBHb05FSzZOMk5vc1p0SDl1c0IzaTcxV3k1RklsdW1vZFlkaGlBU1pvYUdHNXlHc1NvaGZ4b0RlS0pYQmk5aEkyTVBlUzRBODZyaFlaUGxXeGtRR3YzdXhZemR0OFdZemZjMnk2cGhxYzBjT2RydzF4aTNfejF0Q3pjS0RXX2ZiNFQtTE0?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "Hindustan Times",
+   "t": 1796665680.950265,
+   "title": "Chip stocks slide as Nvidia, AMD and Micron fall amid AI sell-off and analyst downgrades | Hindustan Times",
+   "ts": 1796663616.0,
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV2RZUW1YQlRJWjdXSFM4a1ZDR0ZKQjFGZG1LM3VHVG54cFZBMmkyYXQ2YzhYX05pMkhLNW93OEN0ajFteFhpZzlsbjdVUFNTemU2MDM0S3FsanI1OThiSmJjMTkxcGtGSTBWOURsTzRsTmxpY0xKMzY2V0lwaTN3VUM3OHRWZVRRanRLZUF2cDZaQ3ZGNmlBTWV6VmZXX2lfMjhpRWVrcU9IUmtKeTFmRVJkVnZaMEJtMHBRTTUwR29jTmJLNUNwTk80d1FKYzJ4Uk9keDZ1YWpEU2RPNlBTeUhkM1lGWkFkYzhIMTJfUdIB9AFBVV95cUxQeU4ySENZbm5VaTd3M3lSU2xuVzBMNlQtbVJMMTl3cVFGa1VlWTcxSTExazlPLTBaS3hLdEMtVm5abldMeUVvTmhwZktka21LY2pBb0ZGMklSSlVmMkFEU3pCeHNBdEtydEhoekdpX2xxcFdiVVpvVThDdDh1ZldOWktxX25wb3dlVUpORW5MM0NRdFU2VWVGaUY1WU54Z1BNdjAwdlFFZ2p3MFZIa0NDUGJTMEh4YlpSOWhQalRCVXJBajNZdHBnXzVEejZSWkRDNXRYcGNjUDFfRHlCVV9uWExVbno0ZHdpRG51U0V3eEZlclBF?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Around Prague",
+   "t": 1796665680.950265,
+   "title": "Why Is Lucid Stock Down Today? Shares Fall 10.7% to $2.46 as Tesla Deal Doubts Hit EV Stocks",
+   "ts": 1796662380.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRXBPSlVnaV9pZmhDV2ZkOWR2WFBNMTN0bkdXUEpNbDd4aFZoc0JzUGFfNkpiWkxfZ1R1YnpfR1lRakFxUDJZcjI4eTRQeGJxd1FkLUl6cmFnaGZpOV9BdkIwTHZVQTYwcElkeS1rN0hqS25FamRWcUhNMldMdENDa0JqMnhBRUZxaHlxb3RwTjlETUpsdGM2dkhCakVyb3l4dE9WbUVYYWNFaWhHTmZhR21TbWY?oc=5"
   }
  ],
  "journal": [],
@@ -1025,12 +1025,12 @@
   "0b2ce16d16eb": 1796387538.597511,
   "0b314264b9ec": 1796656659.057105,
   "0b705d303914": 1796373524.909237,
-  "0d01ed1dc5a5": 1796319922.74656,
   "0fce1d6b31b9": 1796648173.51946,
   "0ff6242b5671": 1796653663.834423,
   "10214d5b3f99": 1796648173.51946,
   "10efba0253f2": 1796653663.834423,
   "13444e23c03f": 1796394258.161748,
+  "1450bddeff51": 1796665680.950265,
   "14ff71fab499": 1796371470.105369,
   "15ae7c4aa90b": 1796664421.902112,
   "15af552881ca": 1796660693.996089,
@@ -1060,7 +1060,6 @@
   "325fe007082e": 1796656100.00918,
   "3318c156f99d": 1796653663.834423,
   "34743a4ccc1c": 1796651762.328976,
-  "356a74a91aae": 1796319922.74656,
   "362ba78a6e1f": 1796645944.303541,
   "368408bba2d2": 1796654152.6436,
   "36cec5547775": 1796663981.822258,
@@ -1100,7 +1099,9 @@
   "611340b38fca": 1796410666.844992,
   "64b0386ea577": 1796660693.996089,
   "6881f9dbf5ab": 1796385536.800361,
+  "6888647b25df": 1796665680.950265,
   "69fd2fb1857f": 1796654581.480654,
+  "6ad2fa55e146": 1796665680.950265,
   "6bfe382b40db": 1796647355.073146,
   "6d78d89606c6": 1796656659.057105,
   "6e61f2a27fc9": 1796660103.058895,
@@ -1158,6 +1159,7 @@
   "a23a18418eb6": 1796647786.265067,
   "a2788bdf59d4": 1796645944.303541,
   "a4ee40772d21": 1796322014.499383,
+  "a71c942bc2f6": 1796665680.950265,
   "a79afba6d55f": 1796656100.00918,
   "a7b614e08f10": 1796664914.963506,
   "a8d32fd766e6": 1796655014.825287,
@@ -1187,6 +1189,7 @@
   "c39f05032d2e": 1796658029.342352,
   "c3fdcd3091e3": 1796657604.103877,
   "c4b162ae844a": 1796653663.834423,
+  "c4caff6ec6f5": 1796665680.950265,
   "c57f487c0fbe": 1796660103.058895,
   "c5a2e38d908d": 1796648173.51946,
   "c752532a840b": 1796656100.00918,
@@ -1505,6 +1508,24 @@
     "warns",
     "wearing",
     "world"
+   ]
+  },
+  "1450bddeff51": {
+   "t": 1796665680.950265,
+   "tk": null,
+   "w": [
+    "amd",
+    "analyst",
+    "chip",
+    "downgrades",
+    "fall",
+    "hindustan",
+    "micron",
+    "nvidia",
+    "off",
+    "sell",
+    "slide",
+    "times"
    ]
   },
   "14ff71fab499": {
@@ -1922,25 +1943,6 @@
     "day",
     "million",
     "wood"
-   ]
-  },
-  "356a74a91aae": {
-   "t": 1796319922.74656,
-   "tk": null,
-   "w": [
-    "2027",
-    "ann",
-    "could",
-    "fed",
-    "hikes",
-    "liz",
-    "pace",
-    "rate",
-    "returns",
-    "schwab",
-    "shape",
-    "sonders",
-    "why"
    ]
   },
   "362ba78a6e1f": {
@@ -2518,6 +2520,24 @@
     "shipments",
     "taiwan",
     "tumble"
+   ]
+  },
+  "6ad2fa55e146": {
+   "t": 1796665680.950265,
+   "tk": null,
+   "w": [
+    "10",
+    "2",
+    "46",
+    "7",
+    "deal",
+    "doubts",
+    "fall",
+    "hit",
+    "lucid",
+    "tesla",
+    "today",
+    "why"
    ]
   },
   "6d78d89606c6": {
@@ -3248,6 +3268,25 @@
     "meta",
     "orders",
     "soars"
+   ]
+  },
+  "a71c942bc2f6": {
+   "t": 1796665680.950265,
+   "tk": null,
+   "w": [
+    "10",
+    "7",
+    "again",
+    "end",
+    "market",
+    "merger",
+    "nvidia",
+    "slides",
+    "spacex",
+    "talks",
+    "tesla",
+    "today",
+    "tumbles"
    ]
   },
   "a79afba6d55f": {
