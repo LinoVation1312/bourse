@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "CNBC",
-   "t": 1796315869.126163,
-   "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-   "ts": 1796315497.0,
-   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1796315869.126163,
-   "title": "Bitcoin drops 8% as quantum security worries grow",
-   "ts": 1796315458.0,
-   "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "MarketWatch",
-   "t": 1796316547.189662,
-   "title": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
-   "ts": 1796316000.0,
-   "url": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "MarketWatch",
    "t": 1796319922.74656,
@@ -979,6 +952,33 @@
    "title": "Broadcom Reports Into an AI Chip Selloff. What Investors Should Watch",
    "ts": 1796651220.0,
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRWtTWC1nbXF3Rzk3UkRCY2p3RHVudmRybDNqSmhmZi1jWVdBV04zN2w4WW1XUVBwTXgtQW1za3hTSjF5ZmQ3ZU1vOEQwZ2hKaGowRWlhQUoyUk15c09FOWwxNW5qTVJrWFJVWFJUTElmYzlqSzRwemxIUXVjSnRBQVh5VVRhMzg3UU92eWc5WTBMaXFSLWtOTklQT3VwWE44RTM5S2Y1OE1zLXlISTdZUXVR?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 11,
+   "src": "Investor's Business Daily",
+   "t": 1796652373.798609,
+   "title": "Samsung Nears $15 Billion Acquisition Of Modexus; Stock Soars 50%",
+   "ts": 1796651760.0,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbG90NlNfeUFfaTM2ZVkzMDJrQzY5NUhVamJDa3NNWkdSQXdlREpxbnFrVnFtOUZPRC1SRWdaa1Vqa3h1R0R4UDF2YlJNM0pUOXkyR01Xc1FXUko0ZVNYaHZJS2pYMGdmWEZCdDgyR3ZjeFNvbl9WR284R2VibEE4SFBQWnJUUG1FODBj?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Motley Fool",
+   "t": 1796652373.798609,
+   "title": "C3.ai Stock Crashes After Pulling Its Guidance, and Its Problems Don't End There",
+   "ts": 1796651942.0,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORkRjTVFmUkpVTzBHUWdnX3ZwaFZpcV9jVlhhQXZ4OXg3VjhiZWJrWkFHUDVDWGN3SUs3cU91ODlTbS1uMTNLeVpzTzktSloxLWhoWElfY05sX19sOENjbVNEQjJLZ3dfMVFoeVF2bDB1NDhKMGRqVVQtcHowU0NyOEtsZ1VlWmthR21fUUZ4SzFtOThIRHlEZk9DWmpxU2lLMVozX2lfeHI1VnU3WHh4bUNKY0VRNDR6Mm5wYUhXQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "24/7 Wall St.",
+   "t": 1796652373.798609,
+   "title": "Jim Cramer Says Sell Nvidia Stock and Calls AMD \"Such a Buy Here\"",
+   "ts": 1796649180.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeUZDYnFnMGg3dmtERXlXb2o2NUFiOU9yVVRRWXYxSDNuTGIzbDVrc1Y1V01Hbkt4X1I0aDk5NW5ZQWEtdWhMZk1YTDVaMTc2d1dWSlNpNDNZaW5CZDNWcnJxSFd2eFZRdGpHempDWkxERWZoTm50Nk02UUtucVg0OU13ZGRlX3oxMENaSkFZeVJJNXhFcHVuVVRzZmlBWkpxeEZCNElwcEVtQ2s?oc=5"
   }
  ],
  "journal": [],
@@ -1025,6 +1025,7 @@
   "16bc886a4666": 1796646784.714331,
   "179e8be3864b": 1796651384.930555,
   "17b2d1369678": 1796645944.303541,
+  "17d374cbe408": 1796652373.798609,
   "1ba360fe188c": 1796645944.303541,
   "1cca223be37e": 1796651384.930555,
   "1f43492399bd": 1796315869.126163,
@@ -1044,6 +1045,7 @@
   "356a74a91aae": 1796319922.74656,
   "362ba78a6e1f": 1796645944.303541,
   "371c045fce99": 1796648798.097291,
+  "389246296ec8": 1796652373.798609,
   "3be9af0ea8a2": 1796650585.101759,
   "3f76412950ec": 1796646784.714331,
   "3fa86e64473a": 1796645944.303541,
@@ -1102,6 +1104,7 @@
   "bd8c2e3b6ab1": 1796365334.058194,
   "bf0f74ebdbc3": 1796645944.303541,
   "c1263033f1b6": 1796648173.51946,
+  "c36336a0560c": 1796652373.798609,
   "c51cd0bf8310": 1796315869.126163,
   "c5a2e38d908d": 1796648173.51946,
   "cd03a560be8f": 1796650977.472358,
@@ -1109,6 +1112,7 @@
   "d0036c334f44": 1796645944.303541,
   "d0ea79d31bc4": 1796650977.472358,
   "d10b3d5ad684": 1796650077.532835,
+  "d24d38fe1e05": 1796652373.798609,
   "d27af91e33a7": 1796334392.498488,
   "d384e8a84aa0": 1796647786.265067,
   "d3bac5018532": 1796647786.265067,
@@ -1374,6 +1378,19 @@
     "tesla"
    ]
   },
+  "17d374cbe408": {
+   "t": 1796652373.798609,
+   "tk": null,
+   "w": [
+    "crashes",
+    "don",
+    "end",
+    "guidance",
+    "problems",
+    "pulling",
+    "there"
+   ]
+  },
   "1ba360fe188c": {
    "t": 1796645944.303541,
    "tk": null,
@@ -1596,6 +1613,20 @@
     "fed",
     "interest",
     "rates"
+   ]
+  },
+  "389246296ec8": {
+   "t": 1796652373.798609,
+   "tk": null,
+   "w": [
+    "15",
+    "50",
+    "acquisition",
+    "billion",
+    "modexus",
+    "nears",
+    "samsung",
+    "soars"
    ]
   },
   "3be9af0ea8a2": {
@@ -2449,6 +2480,18 @@
     "two"
    ]
   },
+  "c36336a0560c": {
+   "t": 1796652373.798609,
+   "tk": "NVDA",
+   "w": [
+    "deadline",
+    "filing",
+    "investigation",
+    "misses",
+    "nvidia",
+    "widens"
+   ]
+  },
   "c51cd0bf8310": {
    "t": 1796315869.126163,
    "tk": null,
@@ -2546,6 +2589,21 @@
     "rating",
     "saudi",
     "stake"
+   ]
+  },
+  "d24d38fe1e05": {
+   "t": 1796652373.798609,
+   "tk": null,
+   "w": [
+    "amd",
+    "buy",
+    "calls",
+    "cramer",
+    "here",
+    "jim",
+    "nvidia",
+    "sell",
+    "such"
    ]
   },
   "d27af91e33a7": {
