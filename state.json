@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "CNBC",
-   "t": 1796650585.101759,
-   "title": "Nasdaq futures fall 1% after Tesla-SpaceX merger called off, Nvidia pressured again: Live updates",
-   "ts": 1796649748.0,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,11 +970,20 @@
    "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
    "ts": 1796660580.0,
    "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Motley Fool",
+   "t": 1796662369.518848,
+   "title": "Berkshire Hathaway Is Sitting on Over $350 Billion in Cash. What That Could Mean for the Stock Market in 2027",
+   "ts": 1796661902.0,
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeDl3Z3Rhd1AtTWRYWVpCNV9iYXF5VVdVSXhZTDRSLVNKTWFlYkNDMHNGZzJPWFd1ZnJISTMzZi1FZDVZVkFXeU5xanFtYTRVQVpPc0VvRGxJSFVVYi1Nc2hNekpoWF9zc1dZeEo1SHBfOGhxUm11U2J2azNDRmhxNkZZejRWMGxCT1ZnNzRaTWc3N3RTWWpMcTZDRGVqeXU5RkhhZGU4dUM4RDBSeW9uVDdHRldHRmFjMnNXRVh2VUhQMmNlYUhoS2VfeFlPbFVtOFprUzhCNTlob0pnQ0lLaXNGSDI?oc=5"
   }
  ],
  "journal": [],
  "levels": {
-  "day|2026-12-07|CSIQ|-": 1,
+  "day|2026-12-07|CSIQ|-": 2,
   "day|2026-12-07|NVDA|-": 1
  },
  "modes": {
@@ -1075,6 +1075,7 @@
   "445f25a575fc": 1796661132.249158,
   "46c0ea7ea47c": 1796656659.057105,
   "47e2c70aa395": 1796650585.101759,
+  "4b7ab8a54d62": 1796662369.518848,
   "4c9409c751da": 1796656100.00918,
   "4d4c6ebf5192": 1796658453.307448,
   "4d89a6f7f6ea": 1796660103.058895,
@@ -1105,7 +1106,6 @@
   "76b153374e26": 1796661952.387664,
   "777d218ab7e8": 1796365334.058194,
   "7a43a5af7b1f": 1796648798.097291,
-  "7a57f8ecb09f": 1796316547.189662,
   "7a953e7a5900": 1796647355.073146,
   "7dc93e68ae0d": 1796646784.714331,
   "7df174577faf": 1796645944.303541,
@@ -2136,6 +2136,23 @@
     "today"
    ]
   },
+  "4b7ab8a54d62": {
+   "t": 1796662369.518848,
+   "tk": null,
+   "w": [
+    "2027",
+    "350",
+    "berkshire",
+    "billion",
+    "cash",
+    "could",
+    "hathaway",
+    "market",
+    "mean",
+    "sitting",
+    "what"
+   ]
+  },
   "4c9409c751da": {
    "t": 1796656100.00918,
    "tk": null,
@@ -2523,20 +2540,6 @@
     "spacex",
     "talks",
     "tesla"
-   ]
-  },
-  "7a57f8ecb09f": {
-   "t": 1796316547.189662,
-   "tk": null,
-   "w": [
-    "10",
-    "big",
-    "bitcoin",
-    "encryption",
-    "sent",
-    "tech",
-    "warning",
-    "why"
    ]
   },
   "7a953e7a5900": {
