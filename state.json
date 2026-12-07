@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "Investor's Business Daily",
-   "t": 1796665307.768919,
-   "title": "Claude Parent Anthropic Survives Post-IPO Crash. Now What?",
-   "ts": 1796664480.0,
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTlBLTHhWa1VUNDRxdjRGSkdIVUZKN1N1UlU1NzhTdUdrQl9pQ2lPaVhRcjBmU0trLWhVWFlPTkRyOVRJMEJsNklNQXo4Nnc2RE1fTHRVcGI1Nk01cHlaTEVfb1FZcl92ZjB0V1k1T1NsalM1R0xDaUFuUmlhWjNBSjZoem5TUGNiOHpFNFQzaGVaVWl5UVVoOVB6eVcyYXpiZ0pGTVBxR25BNjU4SDlvUXRaZ0VDcmR5Y3V0Rk42NHloOXJMN0czaVpoNW9MSGts?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 12,
-   "src": "Benzinga",
-   "t": 1796665680.950265,
-   "title": "Tesla Tumbles 10.7% as SpaceX Merger Talks End, Nvidia Slides Again: Stock Market Today",
-   "ts": 1796664870.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHFMemZ3bDBOamU1UGxHU0NDY0R6SG9zWk1qOEZFUEhtaHducmRYLUR5aHBHb05FSzZOMk5vc1p0SDl1c0IzaTcxV3k1RklsdW1vZFlkaGlBU1pvYUdHNXlHc1NvaGZ4b0RlS0pYQmk5aEkyTVBlUzRBODZyaFlaUGxXeGtRR3YzdXhZemR0OFdZemZjMnk2cGhxYzBjT2RydzF4aTNfejF0Q3pjS0RXX2ZiNFQtTE0?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 7,
    "src": "Hindustan Times",
@@ -979,6 +961,24 @@
    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
    "ts": 1796678615.0,
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVXN5eXFfbHdBUVZoR1Q3dDF2SkVkMFhSRjFiMm9lR2hYbEJWNU5LSndwcnZUWHRtbHhOc2tKbWc1RlJRMEwwVzRPRlBnWExYX3RTMWYzc3JldVBkOFIxMTBWVWM3N2dOTEVJMW1jdXlXSkNsMXo3a1FzREMzSjlMQ2NLMWZTWDNxSFJpSy1DaThiM2p1dThQZzhicUhxSU1tQ3h0MmxqWHZIMkEtUjg0?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "Stocks Down Under",
+   "t": 1796682298.6117,
+   "title": "Why Are Memory Chip Stocks Falling? Sandisk Plunges 11% and Micron Slides 7% as Boom Fears Grow",
+   "ts": 1796681864.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakFGTzRtUlg4T2VINm1NeDNFdFI2M1lQal82RHVRSTJwbjZnYVM3MmFfSENnekk0SVB3cENERVpiWjhWX2lLbTA0NW54TGt2bUprTTg0a2xnS2JCRWdwRTNDS0pkSk9ac2h5ZFVqNjJnQkpka2pwMElOcWZRS3RRYw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "The Motley Fool",
+   "t": 1796682298.6117,
+   "title": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
+   "ts": 1796681533.0,
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNQklFRjgtbF9NTmRRVldhWnNoOGFwRXpISGVNM1pLWXlORUJ0azJ4TjBRZVFZZHB3VUNVeE8xTkNWa09YdmJMRzdnaFViZXhubTNOSzZrSXktd0trR2U1RHdWS3l2QTM0eWlScnVrUE00NW1ZTUVVTDd1cklrbUVaRjE5dHdnOUxlZHljUTFRd1BpcDVKNFVjZWV6d3ZrSTR6WmluR1B5MWJMNjhuMGI1VzNLUVZ1ZFptSExpY3dkWEFKZjlaVFlBWmxtWFM1ZXg4d1VtQWdpQ2c5eXlPV0hwWnZWY3JsWXhrWVBNa21aVHZTanEtTXVTaEJOaGZONmFhQTh4TlI3bmpub0lKQmR4eA?oc=5"
   }
  ],
  "journal": [],
@@ -1157,6 +1157,7 @@
   "70bec30c4f3c": 1796649506.970334,
   "76b153374e26": 1796661952.387664,
   "774d258930c4": 1796665307.768919,
+  "777bc5c05cd5": 1796682298.6117,
   "777d218ab7e8": 1796365334.058194,
   "785a2182b2d1": 1796662757.862639,
   "7a43a5af7b1f": 1796648798.097291,
@@ -1231,6 +1232,7 @@
   "af325c43e258": 1796637508.64892,
   "b2f1099f61ab": 1796657604.103877,
   "b4f2bd363e6d": 1796372390.679696,
+  "b789f76ccfd3": 1796682298.6117,
   "b7979cf07b3f": 1796663981.822258,
   "b88c4de4492e": 1796659216.066875,
   "b9074d3f0bbe": 1796645944.303541,
@@ -3337,6 +3339,27 @@
     "wood"
    ]
   },
+  "777bc5c05cd5": {
+   "t": 1796682298.6117,
+   "tk": null,
+   "w": [
+    "7",
+    "anthropic",
+    "ceo",
+    "controversy",
+    "dec",
+    "market",
+    "nasdaq",
+    "nvidia",
+    "rattle",
+    "slowdown",
+    "street",
+    "today",
+    "tumbles",
+    "wall",
+    "warning"
+   ]
+  },
   "777d218ab7e8": {
    "t": 1796365334.058194,
    "tk": null,
@@ -4414,6 +4437,25 @@
     "shockwaves",
     "through",
     "tumbles"
+   ]
+  },
+  "b789f76ccfd3": {
+   "t": 1796682298.6117,
+   "tk": null,
+   "w": [
+    "11",
+    "7",
+    "boom",
+    "chip",
+    "falling",
+    "fears",
+    "grow",
+    "memory",
+    "micron",
+    "plunges",
+    "sandisk",
+    "slides",
+    "why"
    ]
   },
   "b7979cf07b3f": {
