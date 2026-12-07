@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "Yahoo Finance",
-   "t": 1796653663.834423,
-   "title": "Tesla Shares Fall 8% as Merger Discussions With SpaceX End Without Agreement",
-   "ts": 1796651309.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ0FTcy11OGZ5NkZLdGtsNVBUOHpROWhGeDFnWUpLSEltTjBremh1Qi1iMVJCQTlJWHFNVFFua0xLYS0xelJaOVdrLXE1NnBKQmJtUUtEWFVVOVVUNjlTU2JzUTdUeXlUb2RnbzZfNHk2WDFyRExfX1lNOGFZU3pFa1A0MFlaaU5qMzlPMnIwRk85aTh1SWc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "www.marketscreener.com",
-   "t": 1796653663.834423,
-   "title": "Gold retreats from two-week high; Fed rate decision in focus",
-   "ts": 1796653419.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdVNUeGJrSzhtcUs4bXNlVmQyWTVqQUNrd0RWTTY0VENEaHNEaEdTajNaVTQ0VlpETUQ4SG00bXc4YU1lSm9Jb3hoenpMRzZVT2pWc0NSa1Q2ZmNaemZpaVBkWDNuc3d0UVUxcmI0TGhtdWtZQkVaN1Q2RW85eEtIX3N1Q2t5MGwyQ1U1OW9YTkNyMUM0cXZyNm5MRVZzQ0dNV0VSQjJpNTRUWVhIMHBkZVlR?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1796653663.834423,
@@ -979,6 +961,24 @@
    "title": "Verizon to acquire fiber-optic ‌broadband operator Fidium in $6.5 billion deal",
    "ts": 1796660810.0,
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc2dqNUhHdUdpREJyXy1xWnpaVUp6dEEwQ0ZwOTY2aTJMa2JmVkVpZXo0WndNMGZUWVhPc2F3aFBrcVpuaXNNSlJGWXJIV0ZwTFdhTDZoMVIyeFR0TzhNQmNySm1WX2h4QUFESllzMEU3OWZmYXBSbXd2U2pEekMycW9oRXAtU08zTnVRRElLY0pLdWhQN3g4bXYzd0VvQkJvNkpfV1JlTTZDUnAwNHV1eg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Invezz",
+   "t": 1796664421.902112,
+   "title": "Is there any further upside left in Modexus stock after today's 36% rally?",
+   "ts": 1796664293.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdEJhV1NiRElRWktVdWpVM00xSDNJQnk3ZDMwcDFRUEhYQnBzNWFheUNCWk80R1AwUWE3b1ByX3dJM2FBZXhuQWxHdVJoZWdLNzVWbVpDbVRvQndxNlp4eTh0V3htM0ptd19ydDlNcWx0a1lsUmFjV1dUNDlmLWJPVnNwcnhmSUJma2hMR1h2ZS1WRlBaNFBMQzVsWV8ycmQ2b1lyMDZpd2dZb3c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Invezz",
+   "t": 1796664421.902112,
+   "title": "Why are Intel and AMD stocks falling more than 5% on Monday?",
+   "ts": 1796664058.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU29JemIwTFZOOEk1bklVUWZsWkxObkx2YmprVUs4Znc5YUUzdmhtbmNwdDhQNmJiMFl4LWduWl9XNUE5YU5WZ2NMaDM0RVloeTRrYnVuQ3owQ1BndTdDeUhqYkhGTEtZSUJ2NE9rSFZiTFV3OWptUlRzY2Uxb1FTTk1yVVRRUlQ4Z0JMY1NsbXplVXJlTkM0cHNlYjlyaGdqTmFPak5fdzU2ZVk?oc=5"
   }
  ],
  "journal": [],
@@ -1032,6 +1032,7 @@
   "10efba0253f2": 1796653663.834423,
   "13444e23c03f": 1796394258.161748,
   "14ff71fab499": 1796371470.105369,
+  "15ae7c4aa90b": 1796664421.902112,
   "15af552881ca": 1796660693.996089,
   "16bc886a4666": 1796646784.714331,
   "179e8be3864b": 1796651384.930555,
@@ -1223,6 +1224,7 @@
   "efaf601abfbc": 1796663981.822258,
   "f07e1615a06e": 1796384330.68389,
   "f0b5abadc291": 1796397190.242133,
+  "f18242cdb7fe": 1796664421.902112,
   "f20cc26f4a17": 1796658832.49517,
   "f28ab2b24326": 1796646784.714331,
   "f5e2aa9c9eba": 1796660103.058895,
@@ -1516,6 +1518,21 @@
     "sales",
     "target",
     "trails"
+   ]
+  },
+  "15ae7c4aa90b": {
+   "t": 1796664421.902112,
+   "tk": null,
+   "w": [
+    "36",
+    "any",
+    "further",
+    "left",
+    "modexus",
+    "rally",
+    "there",
+    "today",
+    "upside"
    ]
   },
   "15af552881ca": {
@@ -4246,6 +4263,19 @@
     "shipments",
     "ukraine",
     "weigh"
+   ]
+  },
+  "f18242cdb7fe": {
+   "t": 1796664421.902112,
+   "tk": null,
+   "w": [
+    "5",
+    "amd",
+    "falling",
+    "intel",
+    "monday",
+    "more",
+    "why"
    ]
   },
   "f5e2aa9c9eba": {
