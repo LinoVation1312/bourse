@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1796650077.532835,
-   "title": "Moody’s to acquire minority stake in Saudi Arabia’s first licensed domestic credit rating agency",
-   "ts": 1796649835.0,
-   "url": "https://seekingalpha.com/news/4679930-moodys-to-acquire-minority-stake-in-saudi-arabias-first-licensed-domestic-credit-rating-agency?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "TipRanks",
-   "t": 1796650077.532835,
-   "title": "Nasdaq Futures Slump as Tesla Stock Falls After Calling Off SpaceX Merger Talks; Nvidia Continues to Decline",
-   "ts": 1796649745.0,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYjRkYnk4dnEwTkJicUtNbEFRbWFKSWtfZGNZeUFXX05FT24wZTBkb1RpNkoxVzF0UWdUM1YwOC13X3RMX1FESDNQdkhOdkFYVVhiVWU3SXprMC1tTTl3LXlaLVVmTkdtN2dWTV9HQ3RjdXVEZDJZaDZlNFo0eUtYa0o5MWpENWRlNTJ0MVZMc1JCZnZ2VTZtNVJxR29SWURaS1locXJhdDZjZldfNm04Um9mYjdqbG1sLXAyelB2MVhRbWNOeDV3M1dUdGppZlp6Z3Q0?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "TipRanks",
-   "t": 1796650077.532835,
-   "title": "Strategy Stock (MSTR) Plunges over 9% as Michael Saylor Rejects Freeze on Satoshi’s 1.1 Million Bitcoin",
-   "ts": 1796647826.0,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcE9iQVo0bjlvMms1OEwyclUwdUNsMjYxMG5kMkpfd1pxbDM3ZGFsZUJ3cFpRaXU3eDY2SVZCQXo0YnBwaEMwTFpFbDBMcjZ3QzcxNzZ1TjRsdVJwdjN5VUE3N3ppN2RRVFZNX2U4enRPeVB1SkkyQ3lHaVVod3BZczBkS2JkbUhWM3BSUWhMZmdqbEFHU1F4N3d5TUdfNjBFZnJVeExqaUhVNmlCWUNDM1ZleWRfOWVVbG9iLWFB?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "TipRanks",
@@ -979,6 +952,33 @@
    "title": "CoreWeave CFO Nitin Agrawal Says ‘We’ve Spent Years Developing and Proving This Model.’ The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is Falling 5%",
    "ts": 1796659103.0,
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXpWeHJmVXVOMld4MVFGemVtbldVZ0NBRTU5cXVPTzlEc1lRZXVVVUZJeTB1OTVGTUpRMXdvTGRVRExaYlFvOHpYcGZhY2hDbEtrQVctUG9jd2ZkSkJuc2JueExKck9XYmgtWHBoNmR1VmYwUTFFVVRzN3RvUGNLZzIzd2Q2Q0hVeVNRbG8zRDZHWndMb1Z0YldjN21Udw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Barron's",
+   "t": 1796661132.249158,
+   "title": "Even Elon Musk Can’t Beat the Stock Market: Inside the Collapsed Tesla-SpaceX Merger",
+   "ts": 1796660760.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeGR2T3N1NTlFRlVVRmZFcW1uWUtnZWFXcVlCM2k0aEFqWjY1Uy1tZTZsNmJHVHV6S0NNX0tWX2VnQlhIb1V2SjZ2TDFwbEdOcUtWUUZHbGwxbUdvRXYxMXpSYktHZWZYanhqMmRCS2otX240UDFfOEE2c1BWTklqRkVHMklDTWhDVGRNcTNUR3RwdmJ3SUxJUzc3alVydl9M?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1796661132.249158,
+   "title": "Bitcoin ETF IBIT slides below IPO close as crypto selloff weighs on fund",
+   "ts": 1796660568.0,
+   "url": "https://seekingalpha.com/news/4680048-bitcoin-etf-ibit-slides-below-ipo-close-as-crypto-selloff-weighs-on-fund?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796661132.249158,
+   "title": "Strive Buys $34.6M in Bitcoin Despite AI Fears and Market Sell-Off",
+   "ts": 1796659680.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOWpKcnc4NU1KME9YSEo2TjJSRV9lWE90RVcyVFNGOElrNXFOSDl4Z24tX3lIZUF2NGc5ZGVHN2RoWVpyOFpKa2FLZ0Y2Z0dNUDAwOVVCUzdmb0RqNFBoUm0ycTc3Mkt3VlZ4U1JBUjh2TVpTQ2lWWklqRHp1XzcybHJPd1lVWC1PUFlrNVZmcUpmT3g2?oc=5"
   }
  ],
  "journal": [],
@@ -1074,6 +1074,7 @@
   "42d08750613b": 1796395555.199158,
   "43853ce9a8ca": 1796376750.039695,
   "441c767625e3": 1796413058.689864,
+  "445f25a575fc": 1796661132.249158,
   "46c0ea7ea47c": 1796656659.057105,
   "47e2c70aa395": 1796650585.101759,
   "4c9409c751da": 1796656100.00918,
@@ -1114,6 +1115,7 @@
   "7fb4aa83002c": 1796655014.825287,
   "80145b2595d4": 1796654581.480654,
   "809a74b02f38": 1796653663.834423,
+  "82898931f788": 1796661132.249158,
   "830978647fb8": 1796655014.825287,
   "8467ab4df339": 1796650077.532835,
   "84a323761480": 1796659216.066875,
@@ -1159,6 +1161,7 @@
   "b88c4de4492e": 1796659216.066875,
   "b9074d3f0bbe": 1796645944.303541,
   "b9191a1edaf8": 1796650077.532835,
+  "b9fcb677eeb9": 1796661132.249158,
   "bb12a55218f3": 1796654152.6436,
   "bb59db8cbdf8": 1796656100.00918,
   "bd8c2e3b6ab1": 1796365334.058194,
@@ -2095,6 +2098,23 @@
     "tumbles"
    ]
   },
+  "445f25a575fc": {
+   "t": 1796661132.249158,
+   "tk": null,
+   "w": [
+    "beat",
+    "can",
+    "collapsed",
+    "elon",
+    "even",
+    "inside",
+    "market",
+    "merger",
+    "musk",
+    "spacex",
+    "tesla"
+   ]
+  },
   "46c0ea7ea47c": {
    "t": 1796656659.057105,
    "tk": null,
@@ -2640,6 +2660,23 @@
     "retreats",
     "two",
     "week"
+   ]
+  },
+  "82898931f788": {
+   "t": 1796661132.249158,
+   "tk": null,
+   "w": [
+    "below",
+    "bitcoin",
+    "close",
+    "crypto",
+    "etf",
+    "fund",
+    "ibit",
+    "ipo",
+    "selloff",
+    "slides",
+    "weighs"
    ]
   },
   "830978647fb8": {
@@ -3286,6 +3323,21 @@
     "satoshi",
     "saylor",
     "strategy"
+   ]
+  },
+  "b9fcb677eeb9": {
+   "t": 1796661132.249158,
+   "tk": null,
+   "w": [
+    "34",
+    "bitcoin",
+    "buys",
+    "despite",
+    "fears",
+    "market",
+    "off",
+    "sell",
+    "strive"
    ]
   },
   "bb12a55218f3": {
