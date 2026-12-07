@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "NBC News",
-   "t": 1796657154.917595,
-   "title": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
-   "ts": 1796656602.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUstOHQtRXdLZDdMOVRvS3NpRVN5aWYzQ05wd0FjZEdzeTlFSkRDREIxQU0tTlpBWnpQLXFhb3RKMG5FSVZOa3dyMS1HQzZBZTNaMUlfTndUcWlaUEtnZTExdW8wREFPN3o2V3NLQ3o1Y2Z0Z3RldUpPalNxMTMzdy1wRUJfSWc0Y2ZUQjVMUDQ3VmpiUVc0Tjd5TlpFcEYyd0J4bTFMbw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "The Motley Fool",
    "t": 1796657154.917595,
@@ -979,6 +970,15 @@
    "title": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed",
    "ts": 1796668874.0,
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVjFySzJzVllYOWVGQjRrSzlKaEl5MnYxZEJHUU9xcmJMSXpRMktTWmh5N1V2SWJ2ZkYwcmNiWTBnM2d5SFozWEt1X2ZWNG9TQU1kSmJBdnRyV0xPdDdhRXRwcnVuMDR2UE5mRWxjRzI2VC10LVhHVzJ1X2FZMDZvUHF1ZzlNOVNRcl9uOS1OaERhS2NnRXVPbEVyaXNBZzF1OE9jN1JXeGRpU1VKbzJNQmdDRVVMYUJhOUE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "GuruFocus",
+   "t": 1796672926.759236,
+   "title": "Columbia Sportswear (COLM) Stock Is Down 5.1% Today Amid Broad Market Selloff",
+   "ts": 1796672539.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUlZPQVBBMV9KU0FCeGpKdUh5N0Y4OTB1UDN6NmNMVGdJYkQ1cUV3czVuY2ZGSklmN2N4aVVUV0w2NjMxSmxxbTlMODlHcEZOMlBKSnZJTzB6cWp5QVRCM21ySGEzZWZ2WGRKSUNDVWlST0FRZDNDTEIzUkhyT3VXZ3lmSU92bV9ocEk0d1JJdnQtbHNnenRUQ2x6dUc2OFJ5S3B1c29FaFNNanl1UVVkMHV3?oc=5"
   }
  ],
  "journal": [],
@@ -1219,6 +1219,7 @@
   "c752532a840b": 1796656100.00918,
   "c99049632763": 1796662757.862639,
   "c9cd91fafb8f": 1796655410.824602,
+  "cb26a602cc78": 1796672926.759236,
   "cd03a560be8f": 1796650977.472358,
   "ce6b210d83fd": 1796656659.057105,
   "cf3b8e1066cd": 1796637508.64892,
@@ -4203,6 +4204,21 @@
     "secures",
     "sherritt",
     "survive"
+   ]
+  },
+  "cb26a602cc78": {
+   "t": 1796672926.759236,
+   "tk": null,
+   "w": [
+    "1",
+    "5",
+    "broad",
+    "colm",
+    "columbia",
+    "market",
+    "selloff",
+    "sportswear",
+    "today"
    ]
   },
   "cd03a560be8f": {
