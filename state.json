@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 9,
-   "src": "Yahoo Finance",
-   "t": 1796660103.058895,
-   "title": "Tesla Sinks 10% as SpaceX Merger Talks Collapse Over Valuation",
-   "ts": 1796658001.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYmRsT2MzS2hDbjRMYUdqLXJRTG1sbDRvZDlvWjh4LW5DMDlJYmRoTjFOdnIxR3RxYVBLNWcxaUlaaDdYY1loQkMydVVUVlV6eUN1NTV0Qk1oMklHTmZVcmxweTh2Y1hMWHUyNGZnaWtVZ2stOXJVdVZtYkdGZXB2ZldfUWNrTzFHQlNmMVBKazMxRG90Sm9DUA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "The Motley Fool",
-   "t": 1796660103.058895,
-   "title": "Crypto Market Today, Dec. 6: Crypto Rallies as OpenAI and Anthropic Calm Security Fears",
-   "ts": 1796658902.0,
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa0toOVpHVjJWUkJxbmQ2d3V5N1QtczZzV3psR1JrM0hTMzF3bzlfTU9YSU1HNGtLVEVGT2RvcWQ2SnhFaS1uS3FPX3pEOE5pTGg1LUtRWHZPZXpOUG85Si1NempZd0Nrd1NzNnRDdml4U0RIbHk5eXpxdHVGVzJWSDdHNUwzUnYtNXJpQmxWQl9HNHF3NkduZ3NPenQ1Wmk3WWJuUVpMR0Z1UzNCbEoxV1hyZ04xb1ZOQTJkR01YVFVMZkpRZmR5aVdWa1RYa1c5QVNBMV9uaHNCbUJJQmc?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796660103.058895,
-   "title": "Nvidia Stock Drops in Premarket as FBI Reportedly Launches Criminal Probe Into Alice Huang",
-   "ts": 1796658366.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlppblMyQ09UMW9Fbm1kOEJDY0lZT2VwVU81d2Z6Qk5SdXlmSDdYSnU0MjVoSVYweUZIMUJTR2FpQnRQZ0tQY0JlVHd0ODU1RVlUMWJoU1RMMTJYM2RYSkJKUjRLcldsVE5ZM3JxTF9HUmx2VWhfZVFwYTBnbEdPaWpTUkNrTUZFczQ4c3VaTzM3RkVfQk5FejF1MURxdw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "24/7 Wall St.",
    "t": 1796660103.058895,
@@ -979,6 +952,33 @@
    "title": "JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks",
    "ts": 1796675116.0,
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOWNQeXFwMXB4VVBzVzdVTXRXN3dnSnNWMGVRVW4zY0dCcHUzanpqbmxYb0xPTVNPcFZTaGFiSlF4dVdKQ0ZBMEJ4Z1hnSE82U2pnU1c1cm4zeDFXN1BiQnNuNUI5QUpkM2hfWXF0WlZQSjlPMjVDZGRTT1RseHcwcGoyOTVCTy1TeW0yQXh5Tl9xWWlFQ0pfaEdFLVI1N0NOZy15TWd5Z1h2SjM3QXhBX1JXcTdjc1VqdU03Z2RhZS04OHptMFNmbHB1M1I1N0NT?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "CNBC",
+   "t": 1796676635.769883,
+   "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+   "ts": 1796676139.0,
+   "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "BFM",
+   "t": 1796676635.769883,
+   "title": "Plafonnement de l'abattement de 10% et réindexation des pensions sur l'inflation: ce que va proposer le gouvernement pour les retraités dans la copie finale de son budget",
+   "ts": 1796676586.0,
+   "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/plafonnement-de-l-abattement-de-10-et-reindexation-des-pensions-sur-l-inflation-ce-que-va-proposer-le-gouvernement-pour-les-retraites-dans-la-copie-finale-de-son-budget_AD-202612070873.html"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Yahoo",
+   "t": 1796676635.769883,
+   "title": "Child actor from 'The Ring' is leading investigation into Nvidia CEO Jensen Huang",
+   "ts": 1796666926.0,
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQT3NCVzlFUUR2d21WMV9WTmk2OUxNVUcwb2RhdzVlZmN6emNEQzIwT2RIYnhkYVZsRDRiUW94QU1YOG55MzdZWFpiZ2pVd1l1U0xjSGFidlBpRXdZaEp4WlZMOG53d2NGQUJTdXdDalJ1REpUX1ZZOE9VQ3lUdC1yX0lpOHhQTFpsNWpwZXJULXMzaVFEbHhrU1ItanB4c1k4eE1URVQtZ2NSWjlXRC00RWVzYWZBckdwNndTdThoS3J3SkpHSVJRWWt0YkRZX1pVRDY1S0RrY3lOaDJpb2RMWTZ3?oc=5"
   }
  ],
  "journal": [],
@@ -1029,6 +1029,7 @@
   "08ec4ff102ed": 1796646784.714331,
   "0946d996c6d1": 1796672364.720946,
   "09c989dcad34": 1796668718.078496,
+  "09de173417fe": 1796676635.769883,
   "0b131f7cfae5": 1796674999.796524,
   "0b2ce16d16eb": 1796387538.597511,
   "0b314264b9ec": 1796656659.057105,
@@ -1183,6 +1184,7 @@
   "95a9f0e937f7": 1796657154.917595,
   "9620e97e1059": 1796332543.031395,
   "966490349c29": 1796660103.058895,
+  "98e65f57b48e": 1796676635.769883,
   "99abb4dc3443": 1796663531.917247,
   "99c6175d71c0": 1796657604.103877,
   "99fd094a39dd": 1796646784.714331,
@@ -1227,6 +1229,7 @@
   "c356a62d9b41": 1796663531.917247,
   "c36336a0560c": 1796652373.798609,
   "c39f05032d2e": 1796658029.342352,
+  "c3e98a5dc748": 1796676635.769883,
   "c3fdcd3091e3": 1796657604.103877,
   "c4b162ae844a": 1796653663.834423,
   "c4caff6ec6f5": 1796665680.950265,
@@ -1516,6 +1519,27 @@
     "tesla",
     "their",
     "what"
+   ]
+  },
+  "09de173417fe": {
+   "t": 1796676635.769883,
+   "tk": null,
+   "w": [
+    "10",
+    "abattement",
+    "budget",
+    "copie",
+    "dans",
+    "finale",
+    "gouvernement",
+    "inflation",
+    "pensions",
+    "plafonnement",
+    "proposer",
+    "que",
+    "retraités",
+    "réindexation",
+    "son"
    ]
   },
   "0b131f7cfae5": {
@@ -3655,6 +3679,21 @@
     "signal"
    ]
   },
+  "98e65f57b48e": {
+   "t": 1796676635.769883,
+   "tk": null,
+   "w": [
+    "actor",
+    "ceo",
+    "child",
+    "huang",
+    "investigation",
+    "jensen",
+    "leading",
+    "nvidia",
+    "ring"
+   ]
+  },
   "99c6175d71c0": {
    "t": 1796657604.103877,
    "tk": null,
@@ -4319,6 +4358,24 @@
     "trump",
     "wants",
     "warsh"
+   ]
+  },
+  "c3e98a5dc748": {
+   "t": 1796676635.769883,
+   "tk": null,
+   "w": [
+    "comes",
+    "easy",
+    "fed",
+    "harder",
+    "increase",
+    "interest",
+    "looming",
+    "next",
+    "part",
+    "rate",
+    "what",
+    "will"
    ]
   },
   "c3fdcd3091e3": {
