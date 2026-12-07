@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796648173.51946,
-   "title": "The Fed is set to raise rates this week. Its next move is less clear.",
-   "ts": 1796644800.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQnR6ZE9LOVAxN1FpWThBSURWdm14Nnh3eVVIV1Q3dENqcHR1Um11RFZDbDZQQS1fa0oxRGIzbUNwUzhNZVIyd3N6VElrUmlmT0ROVnphR0dHLTRraFFlZHNIcFRhWWJaN3FId3pCMmo0ajY1cUE2V2lTNnpiUC1jRjZsallZbVBSd0NudlRZUnY0QUZVZ2Vfc0VqM1duNWx0X2ZzOWdnMi1EVnRCTS1RcWMtbmFrWllLR0hic2ZhOWVlUQ?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 8,
-   "src": "Seeking Alpha",
-   "t": 1796648798.097291,
-   "title": "Stock futures lower as Tesla drops 8% after ending SpaceX acquisition talks",
-   "ts": 1796648753.0,
-   "url": "https://seekingalpha.com/news/4679875-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "LancasterOnline",
-   "t": 1796649506.970334,
-   "title": "Early markets are mixed, Tesla and SpaceX call of merger talks",
-   "ts": 1796647976.0,
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOak4waERfdUtTN1JyR1VnRVdTbThubWNBVUxYVWR4dkJLbnFSalhpejRKUm1CRGNwTjRWeU9ua0poZlA1WXhBMm1yY1RIZHpNSExEc1lrbFNoakhEdC1rLWk0dnlGdWV6WjZrV2R5YWNNYnFqaGVxUWxOaDljY2RIM25EVFJ0YnpyM0FiM1BvZ01QNzBzVkdHdVJ5S2Y0b1hyYUEzamVfRDBKOHRyM3VkMjg5T2c3NDhCd01oWVRpMVVMeU9JWmlXWkszVnF0ZFUyUmtKMjlITGtoWnJfM3RQMUQwNUM5RURTdk03TE9zeWVzbWs?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Financial Times",
-   "t": 1796649506.970334,
-   "title": "Amazon backs founder Jeff Bezos’s Blue Origin at $140bn valuation",
-   "ts": 1796639404.0,
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTVlaME45OEhHSVNoWGRhNF9BU3Y4NndvSHpSNWxja0N0THNSU1pqMW9JR280SE5fRlhuX19nbm4tYWtuVG5GVWJZWE1Ed2JCU2xVQ0x4dGEzME5XZWJLNFgxNE9NR1MtM2UyUm56V3lGZFN5S1NKaW9WVl9ubm9nMkxGWFk?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 6,
    "src": "Seeking Alpha",
@@ -979,6 +943,42 @@
    "title": "Oracle options signal 13% move ahead of Dec. 14 earnings",
    "ts": 1796657629.0,
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZnl4MnYydWdBRU04RVlaeDN0VFVGTG41UFNBMW0wSzM4YmlPa0ZzNjU1N3ZCenU3dzBVUnNXWFIzR1E2M0hnWUdOMHNfemtVMWM5YkJCb3RLZW1pV2h5aThfaEZGWXVMUmVwMTJmcW5BZzBMYXZmSzZMeDdQVU9FeTJSQkpJZ18tWVAwVTNzS0xQc1RIRkNXWkNkek82cjBwNzljcWNicWNvYWJWMXh4RGxnb2U3eXc?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 12,
+   "src": "Around Prague",
+   "t": 1796660693.996089,
+   "title": "Why Is Tesla Stock Down Today? Shares Plunge 11% After SpaceX Merger Talks Collapse Over Valuation",
+   "ts": 1796660043.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb0g5anZtcHZDaHJKUmdHd0k5and5SUlhUlNkQVJkTld0bUhDNVMtTTVfN05GR2VNcGRjVG1ULUlHWVRSM3V6d0ZTM2VuMVhEcGp0NDYtVF9fM05UakdLQ3ZuZXVTWmJPSjRkbWE0NGg5ZzZZSDZacXhwQ01EX2N0UVlCblJseEI4RGtIQjY4Sm9rb2pqRjdjTkEtRllybFJUNGllcUNLQW5ieDA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796660693.996089,
+   "title": "Fox’s Gasparino Mocks Trump Administration as Nvidia Stock Tanks Another 8% at the Opening Bell",
+   "ts": 1796657690.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeFpHNjV2b3lRTU95WkJkTUdEWW8ydmZxUzVSNDRrZzRiUkRNYnNub09LUklFd2cxcEFyRFliTG8taF9NazBOcUJkRE92eEhnZkZpQ3hQU21oeXJsYWZ5SW1yTnVUT2d6VDR2U1hneFhBQnhDU0Nsb3l3TjVZOW0tWDhhY1hzeVZwSXBvMFM3YklLMjE0WUFORnktaWZELURoU0I1Y3lETDM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Stock Titan",
+   "t": 1796660693.996089,
+   "title": "A Hike at Wednesday’s Fed Rate Decision Would Be the Second After a Reported Payroll Loss Since 1994",
+   "ts": 1796660165.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYlJRSlpuZEs2d3NHYU1CZGxYRFNWT2dJdFR4Y2tJc0RnSEN3VDhCVE4wSVZpblZGdGY5Y0lwd0RKMjFoa3pxLWFfQUZISVhmbnVLLVA3dHhMMkpvTjNxTWo5Sm1mdWpnM0x0ZXNpQjFGTmwwUXpPZU1uUjVEd1RJNw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796660693.996089,
+   "title": "CoreWeave CFO Nitin Agrawal Says ‘We’ve Spent Years Developing and Proving This Model.’ The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is Falling 5%",
+   "ts": 1796659103.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXpWeHJmVXVOMld4MVFGemVtbldVZ0NBRTU5cXVPTzlEc1lRZXVVVUZJeTB1OTVGTUpRMXdvTGRVRExaYlFvOHpYcGZhY2hDbEtrQVctUG9jd2ZkSkJuc2JueExKck9XYmgtWHBoNmR1VmYwUTFFVVRzN3RvUGNLZzIzd2Q2Q0hVeVNRbG8zRDZHWndMb1Z0YldjN21Udw?oc=5"
   }
  ],
  "journal": [],
@@ -1031,6 +1031,7 @@
   "10efba0253f2": 1796653663.834423,
   "13444e23c03f": 1796394258.161748,
   "14ff71fab499": 1796371470.105369,
+  "15af552881ca": 1796660693.996089,
   "16bc886a4666": 1796646784.714331,
   "179e8be3864b": 1796651384.930555,
   "17b2d1369678": 1796645944.303541,
@@ -1092,6 +1093,7 @@
   "60ad485554b9": 1796646784.714331,
   "61016730f4c1": 1796650585.101759,
   "611340b38fca": 1796410666.844992,
+  "64b0386ea577": 1796660693.996089,
   "6881f9dbf5ab": 1796385536.800361,
   "69fd2fb1857f": 1796654581.480654,
   "6bfe382b40db": 1796647355.073146,
@@ -1099,6 +1101,7 @@
   "6e61f2a27fc9": 1796660103.058895,
   "6e83554f1013": 1796329800.103333,
   "6ed324214bc5": 1796655014.825287,
+  "6fcb63f44f55": 1796660693.996089,
   "70bec30c4f3c": 1796649506.970334,
   "777d218ab7e8": 1796365334.058194,
   "7a43a5af7b1f": 1796648798.097291,
@@ -1144,8 +1147,8 @@
   "a4ee40772d21": 1796322014.499383,
   "a79afba6d55f": 1796656100.00918,
   "a8d32fd766e6": 1796655014.825287,
-  "a90759af5bdc": 1796314930.772859,
   "ab5646b19412": 1796658832.49517,
+  "ab5eea6d7b0c": 1796660693.996089,
   "ad4386e7648a": 1796647355.073146,
   "adb01b6f23f2": 1796650077.532835,
   "ae7c3e06fbdc": 1796657604.103877,
@@ -1191,6 +1194,7 @@
   "dd316d954b7e": 1796388148.775588,
   "ddb84b0068b8": 1796646784.714331,
   "de2842e9f4e5": 1796651384.930555,
+  "deadfbcc33f4": 1796660693.996089,
   "e1c2b4e12520": 1796659216.066875,
   "e296d22488b5": 1796651762.328976,
   "e39e7f50d20b": 1796635158.772391,
@@ -1479,6 +1483,28 @@
     "sales",
     "target",
     "trails"
+   ]
+  },
+  "15af552881ca": {
+   "t": 1796660693.996089,
+   "tk": null,
+   "w": [
+    "3",
+    "5",
+    "agrawal",
+    "billion",
+    "cfo",
+    "coreweave",
+    "developing",
+    "falling",
+    "model",
+    "nebius",
+    "nitin",
+    "offering",
+    "proving",
+    "share",
+    "spent",
+    "years"
    ]
   },
   "16bc886a4666": {
@@ -2335,6 +2361,22 @@
     "updates"
    ]
   },
+  "64b0386ea577": {
+   "t": 1796660693.996089,
+   "tk": null,
+   "w": [
+    "11",
+    "collapse",
+    "merger",
+    "plunge",
+    "spacex",
+    "talks",
+    "tesla",
+    "today",
+    "valuation",
+    "why"
+   ]
+  },
   "6881f9dbf5ab": {
    "t": 1796385536.800361,
    "tk": null,
@@ -2414,6 +2456,23 @@
     "tesla",
     "tumbles",
     "turmoil"
+   ]
+  },
+  "6fcb63f44f55": {
+   "t": 1796660693.996089,
+   "tk": null,
+   "w": [
+    "8",
+    "administration",
+    "another",
+    "bell",
+    "fox",
+    "gasparino",
+    "mocks",
+    "nvidia",
+    "opening",
+    "tanks",
+    "trump"
    ]
   },
   "70bec30c4f3c": {
@@ -3049,25 +3108,6 @@
     "updates"
    ]
   },
-  "a90759af5bdc": {
-   "t": 1796314930.772859,
-   "tk": null,
-   "w": [
-    "below",
-    "bitcoin",
-    "company",
-    "far",
-    "levels",
-    "michael",
-    "plummets",
-    "purchase",
-    "saylor",
-    "scare",
-    "security",
-    "sends",
-    "strategy"
-   ]
-  },
   "ab5646b19412": {
    "t": 1796658832.49517,
    "tk": null,
@@ -3085,6 +3125,25 @@
     "tesla",
     "testing",
     "tsla"
+   ]
+  },
+  "ab5eea6d7b0c": {
+   "t": 1796660693.996089,
+   "tk": "NVDA",
+   "w": [
+    "4",
+    "6",
+    "bernstein",
+    "chip",
+    "downgrade",
+    "drags",
+    "falls",
+    "intel",
+    "memory",
+    "micron",
+    "normalization",
+    "nvidia",
+    "sees"
    ]
   },
   "ad4386e7648a": {
@@ -3755,6 +3814,24 @@
     "résiste",
     "spacex",
     "tesla"
+   ]
+  },
+  "deadfbcc33f4": {
+   "t": 1796660693.996089,
+   "tk": null,
+   "w": [
+    "1994",
+    "decision",
+    "fed",
+    "hike",
+    "loss",
+    "payroll",
+    "rate",
+    "reported",
+    "second",
+    "since",
+    "wednesday",
+    "would"
    ]
   },
   "e1c2b4e12520": {
