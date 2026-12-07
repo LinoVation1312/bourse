@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 8,
-   "src": "Seeking Alpha",
-   "t": 1796655014.825287,
-   "title": "Wall Street falls as Tesla drops 8% after ending SpaceX acquisition talks (SPX:)",
-   "ts": 1796654010.0,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZVRFWlkxOGpfdDhLTTJYaWg4S05LSC04dncta2hxWXVGWHQzUS16ODVHYnJWMUpuR2l6cjBJNTFTYWtCdW5uZHNwRHNQQk5LUFFJdHNRQ3FmMmRtNzlSUTBobFZRT3BvOVpsWkd5ek9aMEVKUXl6WTMwbmVhTS1uM21XNVBUOUd0?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "MarketWatch",
-   "t": 1796655014.825287,
-   "title": "Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX",
-   "ts": 1796654220.0,
-   "url": "https://www.marketwatch.com/story/blue-origin-pulls-in-over-10-billion-from-nvidia-openai-and-others-in-bid-to-challenge-spacex-dcf6285b?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "LancasterOnline",
-   "t": 1796655014.825287,
-   "title": "Market turmoil hits tech again as Nasdaq slides 1.3% and Tesla tumbles 12%",
-   "ts": 1796654192.0,
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNQ1ZfNDFzdFJ1YVROZWlUc0w4YXhaMjdxVUk4a1E2N3BTbGI2SzlCTHVRREZLa1Fzbjk5bUlLMGZVQWtrSUdKeUJEd29LTXpSRmN4blB0bmhVY0hPZWpIQWEtV1ZBM2laNXBjU3RHZGpmZ0JuRmxWYkpCS1dLNEtheUV1dE9rQVJxR0w2NVNsYXQ1OGZhZmlEb0xJbDJsUE9RaHU2X0pKQkx2QjNKMzJKTXF6RWw3Q29CWGRMNVFhSk5kSWJhUXFpRzJTUk96aC12V240WUQ1UEc4WDJCNXd4d2tCQjdlRWhsVWFQcHItdVdta0F5d3RoemxtcXBFb21WLVE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "CNBC",
-   "t": 1796655014.825287,
-   "title": "Nasdaq falls 1% as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
-   "ts": 1796652756.0,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Invezz",
@@ -979,6 +943,42 @@
    "title": "Why Is Lucid Stock Down Today? Shares Fall 10.7% to $2.46 as Tesla Deal Doubts Hit EV Stocks",
    "ts": 1796662380.0,
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRXBPSlVnaV9pZmhDV2ZkOWR2WFBNMTN0bkdXUEpNbDd4aFZoc0JzUGFfNkpiWkxfZ1R1YnpfR1lRakFxUDJZcjI4eTRQeGJxd1FkLUl6cmFnaGZpOV9BdkIwTHZVQTYwcElkeS1rN0hqS25FamRWcUhNMldMdENDa0JqMnhBRUZxaHlxb3RwTjlETUpsdGM2dkhCakVyb3l4dE9WbUVYYWNFaWhHTmZhR21TbWY?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "TipRanks",
+   "t": 1796666539.383959,
+   "title": "Cathie Wood Swaps $3.4 Million of Tesla into SpaceX Stock (SPCX) Days Before Merger Collapse",
+   "ts": 1796665310.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdTRpbHdiSndxd2pnejlRemdvb2hnNjRtX3NYMERveXVOaWJTb0ZlbzctWUhjVDFyZW5VWGpYVE81bjBBTGsxX1RpZURFVEdoWXhycjY1YTFLZWQ3Z2hCeUljd3Rhc1ZWWlU0R2hMSV9QYWpKelkydHNqNEE4aTE3RTlNM0FadUM5aUZPbmJGN2xXV2JtY0JlcnVod3JlU3NJei1QalRLd1Z0RlRFeXoxSTZ5ZkM?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Bloomberg",
+   "t": 1796666539.383959,
+   "title": "Lilly Plans Up to $30 Billion Buyback as Obesity Drug Sales Soar",
+   "ts": 1796665779.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/eli-lilly-to-buy-back-30-billion-in-stock-after-glp-1-windfall"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796666539.383959,
+   "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+   "ts": 1796666400.0,
+   "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Simply Wall St",
+   "t": 1796666539.383959,
+   "title": "HSBC (LSE:HSBA) Stock Could Be Cheap Even After A 303% Rise",
+   "ts": 1796663568.0,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQckhrSS1VdUo5bzZmNFRWOU1vcXgtQVhKeHQ1WDZlQ01kUXpfQU5mVEJNOF9Id0toOHQtQjJRcW95MHlxQ1hqdGhiSFNsRWUxSm9kQ2xqR2RER2F4amRSUXhPalJqZlBmX1d6UExkRmptMk9NNDRreUZTTEVNeGwwaEhQSVhEbEVyLWFvYktvdmVZRDg0MnhOV2F5NlhVMWVTV3NlLU1LMy1MNXhEcjQ1Nk44RDJTbjRjczlKYjZUQlpqTmU5TTVxRmg0ZlPSAcwBQVVfeXFMUHJIa0ktVXVKOW82ZjRUVjlNb3F4LUFYSnh0NVg2ZUNNZFF6X0FOZlRCTThfSHdLaDh0LUIyUXFveTB5cUNYanRoYkhTbEVlMUpvZENsakdkREdheGpkUlF4T2pSamZQZl9XelBMZEZqbTJPTTQ0a3lGU0xFTXhsMGhIUElYRGxFci1hb2JLb3ZlWUQ4NDJ4TldheTZYVTFlU1dzZS1NSzMtTDV4RHI0NTZOOEQyU240Y3M5SmI2VEJaak5lOU01cUZoNGZT?oc=5"
   }
  ],
  "journal": [],
@@ -1014,6 +1014,7 @@
   "014f638e161c": 1796648173.51946,
   "01a40db52d64": 1796395555.199158,
   "01d88fcca6d8": 1796395555.199158,
+  "028746783037": 1796666539.383959,
   "02c539e1ad58": 1796647355.073146,
   "03e67c9fb74f": 1796649506.970334,
   "0401cc0165e7": 1796372390.679696,
@@ -1083,6 +1084,7 @@
   "4c9409c751da": 1796656100.00918,
   "4d4c6ebf5192": 1796658453.307448,
   "4d89a6f7f6ea": 1796660103.058895,
+  "4d979d480735": 1796666539.383959,
   "4dd8abf84e3d": 1796656100.00918,
   "4e4d6665f694": 1796650585.101759,
   "4f715f113328": 1796657154.917595,
@@ -1091,9 +1093,11 @@
   "52e0c8515d09": 1796647355.073146,
   "551fcd50bad2": 1796647786.265067,
   "579e1a157426": 1796648173.51946,
+  "59e3f99377ca": 1796666539.383959,
   "5bee5e59d7f3": 1796655410.824602,
   "5c15237cf917": 1796655014.825287,
   "5c724cb53313": 1796655014.825287,
+  "5fe09da8f6ae": 1796666539.383959,
   "60ad485554b9": 1796646784.714331,
   "61016730f4c1": 1796650585.101759,
   "611340b38fca": 1796410666.844992,
@@ -1104,6 +1108,7 @@
   "6ad2fa55e146": 1796665680.950265,
   "6bfe382b40db": 1796647355.073146,
   "6d78d89606c6": 1796656659.057105,
+  "6def69db2701": 1796666539.383959,
   "6e61f2a27fc9": 1796660103.058895,
   "6e83554f1013": 1796329800.103333,
   "6ed324214bc5": 1796655014.825287,
@@ -2294,6 +2299,20 @@
     "wednesday"
    ]
   },
+  "4d979d480735": {
+   "t": 1796666539.383959,
+   "tk": null,
+   "w": [
+    "303",
+    "cheap",
+    "could",
+    "even",
+    "hsba",
+    "hsbc",
+    "lse",
+    "rise"
+   ]
+  },
   "4dd8abf84e3d": {
    "t": 1796656100.00918,
    "tk": null,
@@ -2412,6 +2431,25 @@
     "valorisation"
    ]
   },
+  "59e3f99377ca": {
+   "t": 1796666539.383959,
+   "tk": null,
+   "w": [
+    "3",
+    "4",
+    "before",
+    "cathie",
+    "collapse",
+    "days",
+    "merger",
+    "million",
+    "spacex",
+    "spcx",
+    "swaps",
+    "tesla",
+    "wood"
+   ]
+  },
   "5bee5e59d7f3": {
    "t": 1796655410.824602,
    "tk": null,
@@ -2443,6 +2481,22 @@
     "tesla",
     "tour",
     "vaste"
+   ]
+  },
+  "5fe09da8f6ae": {
+   "t": 1796666539.383959,
+   "tk": null,
+   "w": [
+    "amd",
+    "analysts",
+    "another",
+    "but",
+    "china",
+    "not",
+    "nvidia",
+    "say",
+    "scrutiny",
+    "under"
    ]
   },
   "60ad485554b9": {
@@ -2551,6 +2605,21 @@
     "financial",
     "merger",
     "slumps"
+   ]
+  },
+  "6def69db2701": {
+   "t": 1796666539.383959,
+   "tk": null,
+   "w": [
+    "30",
+    "billion",
+    "buyback",
+    "drug",
+    "lilly",
+    "obesity",
+    "plans",
+    "sales",
+    "soar"
    ]
   },
   "6e83554f1013": {
