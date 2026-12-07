@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796653663.834423,
-   "title": "SpaceX IPO Lockup Ends Dec. 8, Freeing Nearly 800 Million Shares",
-   "ts": 1796650117.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX2VFYTZWQlRaS3VTZDF1QWd4ZkczR2p1ZHN4ZGZaMDM1Rll5LWJsSTVUalRkWXM5NDlYMnNZQjAxdmFGQkdsV0p5VlRqVktaQmduVmF4bmtmdElnbWpULUpkVk5MbDdua2JSM2I1b25Tc2hkaWJZOUlBempxMGh3bFNOWGFULUM4X1VYal9mU1E3NGdzdGc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "24/7 Wall St.",
    "t": 1796653663.834423,
@@ -979,6 +970,15 @@
    "title": "Why are Intel and AMD stocks falling more than 5% on Monday?",
    "ts": 1796664058.0,
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU29JemIwTFZOOEk1bklVUWZsWkxObkx2YmprVUs4Znc5YUUzdmhtbmNwdDhQNmJiMFl4LWduWl9XNUE5YU5WZ2NMaDM0RVloeTRrYnVuQ3owQ1BndTdDeUhqYkhGTEtZSUJ2NE9rSFZiTFV3OWptUlRzY2Uxb1FTTk1yVVRRUlQ4Z0JMY1NsbXplVXJlTkM0cHNlYjlyaGdqTmFPak5fdzU2ZVk?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 12,
+   "src": "The Motley Fool",
+   "t": 1796664914.963506,
+   "title": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout",
+   "ts": 1796664259.0,
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSnk2X0hPempkWVFGcWtha3pTX0l1X2xTcTlDQWlMVG9zU2o1ZmRfcGtWYmEwZ25MblhXUlNhXzBDeVRSYkpVZTEwejBYejg5cm5kZ2NOREJaazM5R2FrMHJ2RzJtSWN6dU5IaGdRcXlpY0NTRFZYd2tzT2tKcE9CX0RqTlBET3FTRlNvNzM3dF9MaXZCVjBlYTF0amV6dlVuam1BRVBBV0owSVZoSXVmYnJkd0tkQXhhWVJpaGMxenZYMDdaVWFvR0Q1bjVEN2RnVnNNUTJfZkdFUWtKR1J5S0g0RkJuTDluQlpZcnZuVGl1Rk9yMkF2aTdqU0xRVnYwZTlR?oc=5"
   }
  ],
  "journal": [],
@@ -1156,6 +1156,7 @@
   "a2788bdf59d4": 1796645944.303541,
   "a4ee40772d21": 1796322014.499383,
   "a79afba6d55f": 1796656100.00918,
+  "a7b614e08f10": 1796664914.963506,
   "a8d32fd766e6": 1796655014.825287,
   "ab5646b19412": 1796658832.49517,
   "ab5eea6d7b0c": 1796660693.996089,
@@ -3216,6 +3217,27 @@
     "street",
     "tesla",
     "wall"
+   ]
+  },
+  "a7b614e08f10": {
+   "t": 1796664914.963506,
+   "tk": null,
+   "w": [
+    "10",
+    "7",
+    "dec",
+    "deepen",
+    "fallout",
+    "market",
+    "merger",
+    "nasdaq",
+    "nvidia",
+    "plunges",
+    "slides",
+    "spacex",
+    "tesla",
+    "today",
+    "troubles"
    ]
   },
   "a8d32fd766e6": {
