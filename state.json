@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796302010.55537,
-   "title": "What will happen to Warren Buffett’s $158 billion fortune?",
-   "ts": 1796301671.0,
-   "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "BusinessWire",
@@ -745,6 +736,51 @@
    "title": "Lisnard Sustains Surge in Polling, Traders Fear More Nvidia Turmoil",
    "ts": 1796644822.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-07/the-opening-trade-12-07-2026-video"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Barron's",
+   "t": 1796647786.265067,
+   "title": "Tesla, SpaceX Merger Off, AI Stocks Fall, Nvidia | December 7 Barron’s Daily",
+   "ts": 1796647500.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWk9GNjZNODUzdWkydWlwVGFfZ3FseVAtTEw1TDZxeHU5T1FWQ3BBM0VZejZVX0NPbUV0S1p5M2s1ZXpXS21rOGRPQm1renRXOVl5RUNTRVZqemJXcFFDaUQ5d1dJRUJ0MUNucmVIazhkR1BlVkg2TG95X013cEFBbw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1796647786.265067,
+   "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+   "ts": 1796638523.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796647786.265067,
+   "title": "Nasdaq futures fall as Tesla shares dive, Nvidia retreats: Live updates",
+   "ts": 1796645473.0,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796647786.265067,
+   "title": "Tesla Ends Talks to Combine With SpaceX, Unable to Agree Terms (TSLA)",
+   "ts": 1796644522.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlhBMHh5ZXN4aTI5SEZMVTNLTnUtSENJSkVURHJPQmZoaTUySFdoT3BkMjRIWGFaNi1jMDhvNFJMOWk0dWNqdEMwN29UOVQtRmo5b1JOUlRpWWd2UEY4ZndPSFdxcXZ3UDkxd3dYdmFpQ0RQVU04NjFsZE5wcE8yeE9YUFhhcEgxdTF1NDFvMVVuNVd4RDVBN25wX2lMenRodnB4eC1uWUVSWjlQaWJSNF9R?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796647786.265067,
+   "title": "Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends",
+   "ts": 1796641546.0,
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaGFkSWdqVS12SFFDTlUyQWkwbk9yOW1XSGNoVGQxVzdSVUJybFNEa2dLTWtwSkllWmJYTUR2TzhHTTZrU0FWeThHUy0zMHBlM3NiNEFBTEc3MkRkQTJVT1liel9rajRmMTZqb2t3cGc5R0FJUDFrTC1BSHYzTzJzeUdYWEVISEdoX01DdWZwV0JGRlNydEtBbDhLVnFJZWR5RlVYcXlSeEZMWjBZT2tCR0I5MFl5dF83M0hXcDRmQlVoZXpHWElBTVlkOG1KSWlGeHpaVE1SMG9GZw?oc=5"
   }
  ],
  "journal": [],
@@ -809,6 +845,7 @@
   "4c4b2409686f": 1796307800.091296,
   "4f77062babd3": 1796383851.776903,
   "52e0c8515d09": 1796647355.073146,
+  "551fcd50bad2": 1796647786.265067,
   "5586dccad7ee": 1796306132.694018,
   "60ad485554b9": 1796646784.714331,
   "611340b38fca": 1796410666.844992,
@@ -834,6 +871,7 @@
   "9b7336d9f8c3": 1796325975.632754,
   "9bb9658be702": 1796646784.714331,
   "a034f6813a95": 1796388577.957389,
+  "a23a18418eb6": 1796647786.265067,
   "a2788bdf59d4": 1796645944.303541,
   "a4ee40772d21": 1796322014.499383,
   "a90759af5bdc": 1796314930.772859,
@@ -847,9 +885,11 @@
   "cf3b8e1066cd": 1796637508.64892,
   "d0036c334f44": 1796645944.303541,
   "d27af91e33a7": 1796334392.498488,
+  "d384e8a84aa0": 1796647786.265067,
+  "d3bac5018532": 1796647786.265067,
   "d4352b68be61": 1796395555.199158,
   "d590eabcbec0": 1796645944.303541,
-  "d7f96123f57d": 1796302010.55537,
+  "d75bf95fa369": 1796647786.265067,
   "d9529eafa7d8": 1796392417.23934,
   "dd316d954b7e": 1796388148.775588,
   "ddb84b0068b8": 1796646784.714331,
@@ -1377,6 +1417,21 @@
     "rates"
    ]
   },
+  "551fcd50bad2": {
+   "t": 1796647786.265067,
+   "tk": null,
+   "w": [
+    "dive",
+    "fall",
+    "futures",
+    "live",
+    "nasdaq",
+    "nvidia",
+    "retreats",
+    "tesla",
+    "updates"
+   ]
+  },
   "5586dccad7ee": {
    "t": 1796306132.694018,
    "tk": null,
@@ -1701,6 +1756,22 @@
     "what"
    ]
   },
+  "a23a18418eb6": {
+   "t": 1796647786.265067,
+   "tk": null,
+   "w": [
+    "7",
+    "barron",
+    "daily",
+    "december",
+    "fall",
+    "merger",
+    "nvidia",
+    "off",
+    "spacex",
+    "tesla"
+   ]
+  },
   "a2788bdf59d4": {
    "t": 1796645944.303541,
    "tk": null,
@@ -1916,6 +1987,39 @@
     "tesla"
    ]
   },
+  "d384e8a84aa0": {
+   "t": 1796647786.265067,
+   "tk": null,
+   "w": [
+    "3",
+    "bank",
+    "before",
+    "bitcoin",
+    "crash",
+    "deutsche",
+    "ends",
+    "off",
+    "sell",
+    "these",
+    "things",
+    "watch"
+   ]
+  },
+  "d3bac5018532": {
+   "t": 1796647786.265067,
+   "tk": null,
+   "w": [
+    "agree",
+    "combine",
+    "ends",
+    "spacex",
+    "talks",
+    "terms",
+    "tesla",
+    "tsla",
+    "unable"
+   ]
+  },
   "d4352b68be61": {
    "t": 1796395555.199158,
    "tk": "SPCX",
@@ -1942,18 +2046,18 @@
     "tesla"
    ]
   },
-  "d7f96123f57d": {
-   "t": 1796302010.55537,
+  "d75bf95fa369": {
+   "t": 1796647786.265067,
    "tk": null,
    "w": [
-    "158",
-    "billion",
-    "buffett",
-    "fortune",
-    "happen",
-    "warren",
-    "what",
-    "will"
+    "appetite",
+    "assess",
+    "declines",
+    "fed",
+    "gold",
+    "hikes",
+    "rate",
+    "traders"
    ]
   },
   "dd316d954b7e": {
