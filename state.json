@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Wisevoter",
-   "t": 1796659216.066875,
-   "title": "Oklo Stock Falls 4% With Nuclear Stocks",
-   "ts": 1796655900.0,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmJVelVhS0F4VE5ma19RRDh0b01hbVdKcUg5OVBXNzB3RjQ4Q0RDSmxmT1RreUh5cUNPS3Uzd3JabnpMYTdCdVlPVmc0TkpGd2V6d1ZNV2cxbW10ZjIycXVFY0JVYlBqY2txS2Vxc2JFel9Pc2ZPdlZqSnF3eGZZcXZVZGVXazZI?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 9,
    "src": "Yahoo Finance",
    "t": 1796660103.058895,
@@ -979,6 +970,15 @@
    "title": "Dollar eases before likely Fed rate hike this week - Reuters",
    "ts": 1796673563.0,
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796676252.497275,
+   "title": "JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks",
+   "ts": 1796675116.0,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOWNQeXFwMXB4VVBzVzdVTXRXN3dnSnNWMGVRVW4zY0dCcHUzanpqbmxYb0xPTVNPcFZTaGFiSlF4dVdKQ0ZBMEJ4Z1hnSE82U2pnU1c1cm4zeDFXN1BiQnNuNUI5QUpkM2hfWXF0WlZQSjlPMjVDZGRTT1RseHcwcGoyOTVCTy1TeW0yQXh5Tl9xWWlFQ0pfaEdFLVI1N0NOZy15TWd5Z1h2SjM3QXhBX1JXcTdjc1VqdU03Z2RhZS04OHptMFNmbHB1M1I1N0NT?oc=5"
   }
  ],
  "journal": [],
@@ -1123,6 +1123,7 @@
   "5fe09da8f6ae": 1796666539.383959,
   "60334881a23d": 1796672364.720946,
   "60ad485554b9": 1796646784.714331,
+  "60adc033ee0d": 1796676252.497275,
   "61016730f4c1": 1796650585.101759,
   "611340b38fca": 1796410666.844992,
   "64b0386ea577": 1796660693.996089,
@@ -2879,6 +2880,19 @@
     "nvidia",
     "plunges",
     "weaknesses"
+   ]
+  },
+  "60adc033ee0d": {
+   "t": 1796676252.497275,
+   "tk": null,
+   "w": [
+    "despite",
+    "intact",
+    "jpmorgan",
+    "off",
+    "remains",
+    "sell",
+    "supercycle"
    ]
   },
   "61016730f4c1": {
