@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 10,
-   "src": "Benzinga",
-   "t": 1796665307.768919,
-   "title": "Stock Market Today: Tesla Tumbles 10.7%, SpaceX Talks Collapse - Tesla (NASDAQ:TSLA)",
-   "ts": 1796664870.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHFMemZ3bDBOamU1UGxHU0NDY0R6SG9zWk1qOEZFUEhtaHducmRYLUR5aHBHb05FSzZOMk5vc1p0SDl1c0IzaTcxV3k1RklsdW1vZFlkaGlBU1pvYUdHNXlHc1NvaGZ4b0RlS0pYQmk5aEkyTVBlUzRBODZyaFlaUGxXeGtRR3YzdXhZemR0OFdZemZjMnk2cGhxYzBjT2RydzF4aTNfejF0Q3pjS0RXX2ZiNFQtTE0?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 9,
-   "src": "Yahoo Finance",
-   "t": 1796665307.768919,
-   "title": "Tesla and SpaceX Called Off Merger Talks. The Two Stocks Make Up 22% of Cathie Wood’s ARKK",
-   "ts": 1796663036.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVDdDakN5UEp2UjlaVXRXQTJkd0hfa0dBbDBkTnNuUEhfSUJIUEdUenpDbm9WdTBZb281U1VqU0RmV2JuQVV5YmxhaEpEenh6dy1TQi1DUDVsLTl0SzQxMWFNOGpoc3ZheW9DdXdRTUthQkV5MWJHejAyclBiUjVpNXVjdUpuVEQyQnIybE5aUjIweEhiWmtzclhyZw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Investor's Business Daily",
@@ -979,6 +961,24 @@
    "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
    "ts": 1796680802.0,
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYm5sNjFwY2VPUWRkSWZxTkM1eEFTUVVsdmNvSHd2eWlPUktQR1ZTWkQyZHdsVDYyUlVtVzk2T0M1eExlbFF4SER0UVY4VFRlNnNxQ3NRODVvdzJtWXhtUmQyOVVIMXc5OUp2YlU0S1hkaWFSTEdHVFhLZnlDMWxtVTR6VzFrTlpmak9HTFZyUXdMSXBZZVZRR3BMY0VIUDZxcHVZQ1RkQkNlcDdvUGtsMUNFckhwNGZ2TXVMLWFPT2hZMk5tQ01WMnhvU3NWd0tQV1V0UGZsUGdVWUpiWFJvX1JrSzRwRGVXaUZhcg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "The Motley Fool",
+   "t": 1796681834.702655,
+   "title": "Tesla Lost $170 Billion in Value as SpaceX Deal Collapsed, and Analysts Cut Price Targets by Up to 21%. Should You Sell?",
+   "ts": 1796681307.0,
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVHBfWm92ekstdkFDbEVpRGgwak0tdEZNbUtweFdDRkRPbVh2bEw1NjFzc001SU1URnB4SmZZV3Q1V2lZNVFMUGtzVzlOQ1JvclA1VmxzcnlUVWpsUXpVNWh0bkRyUk90dHlmejVNWGhaci1IcTUwYjJ6OWx3Z1gycEd5X1oyWFhyc0pFcjJQaWtxX2FBR0VRNkFvUGJiMnB6UzJQejhRTVo5T3JQWU5aLUJIZl9ZQ3VOMWVib0R1YkZsTHdiMTJRVlFXTjBtQUUwQjYyV2hGbXNVSGhUNEhNdXdKdlZPcjBoNXZUTmF1Tk8zLU0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TechCrunch",
+   "t": 1796681834.702655,
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "ts": 1796678615.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVXN5eXFfbHdBUVZoR1Q3dDF2SkVkMFhSRjFiMm9lR2hYbEJWNU5LSndwcnZUWHRtbHhOc2tKbWc1RlJRMEwwVzRPRlBnWExYX3RTMWYzc3JldVBkOFIxMTBWVWM3N2dOTEVJMW1jdXlXSkNsMXo3a1FzREMzSjlMQ2NLMWZTWDNxSFJpSy1DaThiM2p1dThQZzhicUhxSU1tQ3h0MmxqWHZIMkEtUjg0?oc=5"
   }
  ],
  "journal": [],
@@ -1042,6 +1042,7 @@
   "113f83ca0183": 1796681375.283734,
   "13444e23c03f": 1796394258.161748,
   "13d0662a3f03": 1796674507.38533,
+  "13f03d5a6f00": 1796681834.702655,
   "1450bddeff51": 1796665680.950265,
   "14ff71fab499": 1796371470.105369,
   "15ae7c4aa90b": 1796664421.902112,
@@ -1315,6 +1316,7 @@
   "f7dbfece18ba": 1796679003.109472,
   "f82ab06eb3ca": 1796390754.881877,
   "f96dcca885b8": 1796681375.283734,
+  "fa4005c00e04": 1796681834.702655,
   "fa44738c7023": 1796648173.51946,
   "fb8666560e4b": 1796657604.103877,
   "fc324dc605e8": 1796645944.303541,
@@ -1717,6 +1719,21 @@
     "nvda",
     "nvidia",
     "return"
+   ]
+  },
+  "13f03d5a6f00": {
+   "t": 1796681834.702655,
+   "tk": null,
+   "w": [
+    "beijing",
+    "catch",
+    "chinese",
+    "deal",
+    "helped",
+    "labs",
+    "nvidia",
+    "regulators",
+    "secret"
    ]
   },
   "1450bddeff51": {
@@ -5623,6 +5640,28 @@
     "rises",
     "today",
     "tumbles"
+   ]
+  },
+  "fa4005c00e04": {
+   "t": 1796681834.702655,
+   "tk": null,
+   "w": [
+    "170",
+    "21",
+    "analysts",
+    "billion",
+    "collapsed",
+    "cut",
+    "deal",
+    "lost",
+    "price",
+    "sell",
+    "should",
+    "spacex",
+    "targets",
+    "tesla",
+    "value",
+    "you"
    ]
   },
   "fa44738c7023": {
