@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Invezz",
-   "t": 1796651762.328976,
-   "title": "Intel stock crashes 60% from its 2026 peak: will falling PC demand push it lower?",
-   "ts": 1796651646.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSFFsTmVnVUVxX0tRU1JfaF80Y1NSTTVqMkh1Rjk3emp1Ui1jYlRHX0FVcENrTUs0ZTRMblBreGhRWEFJRnpZOUdrZGFWekhubVBKdlRHdVAtYnhpZlJURVRIcGIteGZHdzNMUlc1VmR2ZkQ1cVlYeVFzcF9OdWlyTUE2UWl0bmJfd1djTjE3aVh3NlNLUF9ub0tCRzdhSTY0Ukx4dEMxZTRGR1gwVnlhWlFkUW5IWEllczJkTUJiZGZ5Zw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "MarketWatch",
-   "t": 1796651762.328976,
-   "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
-   "ts": 1796651340.0,
-   "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "SeekingAlpha",
-   "t": 1796651762.328976,
-   "title": "Koç Holding to acquire 75% of Güntner Group in €1.685B data center cooling deal",
-   "ts": 1796643193.0,
-   "url": "https://seekingalpha.com/news/4679882-koc-holding-to-acquire-75-of-guntner-group-in-1685b-data-center-cooling-deal?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "24/7 Wall St.",
-   "t": 1796651762.328976,
-   "title": "Cathie Wood Bought $35 Million of Crypto Stocks the Day Before Bitcoin Crashed",
-   "ts": 1796651580.0,
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTWxNRjZ2dHNXNTExN04tNlFSX0R1aTUwaWNMTk9qWmh1eTBPVFJzdXJCQnNCM0ltTXUwVWFiRElLTFJpSmdkdktNcU5NZlZEN2lGU1hXeXJlbll4N3pNemh1S3B5YkU2NEdJbTRHdTgxbVJ1SF9kX25XYXJ3clZMaXNTai1QclVIQUZDTFNZRS1uRHUtdTk4Z1JwdHVtV0lBRHIzdTlDSGxBNTRJT2hKSlVrb2pCNHBHUnJTcGJSeGVpbXhwZ0I1MV80VW50Z0h0SmlXQzBBeEY2VEkwSWxZQzVZY1FhWHZjX01uVw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "24/7 Wall St.",
    "t": 1796651762.328976,
@@ -979,6 +943,42 @@
    "title": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week",
    "ts": 1796660539.0,
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91d2ZMZ0tPNGNtR0tXZ3NkNldjZ2tNaWhLNWZqa014YjFjYjllRU9mRFJKZGlhaGhBak5QbExlSzJTM085TUxITHhWS0tMWXd6QzJOa3YtUTF2akdyd3FfdTctT2xVa2NxUVpVNWZMLWhUSURlRlh4bGFGNkk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 10,
+   "src": "Beinsure",
+   "t": 1796663531.917247,
+   "title": "Goldman Sachs forecasts 2.8% global GDP growth in 2027, driven by $1.8 tn in AI investment",
+   "ts": 1796661115.0,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOERLUzJLUUc1RXBCUVNtVnRmTTRwRndWWms5NkpxU0NuenplWWdfTW5BQjFGUzA3b19ISG5pQ3ZyZ1RZMFo2bm9SVEJkRjhSNTlnb0l4UEFjc2lDVjJNQWdUNHJ2TFFGX1pMTlRtRG10SDdQTzZJNkE4UGk1U18tMGczWXVkMFE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "bsinews.id",
+   "t": 1796663531.917247,
+   "title": "US Stocks Slide as Tesla Ends SpaceX Merger Talks",
+   "ts": 1796660599.0,
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wLTQ3TUswSzlSWkU4Nm9fYW84eVhuSkV2UE14NnFzMV9HdkE4NWRaREZXNko4cEdIcEFrQkt2OWpxS2thb1BvazVDSWZfSGtxR0hKZWp2UzR6VWQxblkzYw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "AP News",
+   "t": 1796663531.917247,
+   "title": "Tesla and SpaceX call off merger talks after failing to agree to terms",
+   "ts": 1796659080.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "WSJ",
+   "t": 1796663531.917247,
+   "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+   "ts": 1796661158.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlRXZmJaeUVwWXZycGktVGQ4OWMtaTlUTVFINkJ5ZWliUjhrV1lsREFPOVpOWnM2TDJGdW8za1JSZGVrNmdidWxndEt2VVE1enpHTExpVEhMYkJYMDRhRVdaMTRPNzJkYjNiUmFkWWw2QS1rTXItMV9qMjVLZXh0ajllTGVSQl95Y2RnY3lqWXRjQXhTb3ZQMFpTWG1zSlRLNlZMQW13?oc=5"
   }
  ],
  "journal": [],
@@ -1037,9 +1037,11 @@
   "179e8be3864b": 1796651384.930555,
   "17b2d1369678": 1796645944.303541,
   "17d374cbe408": 1796652373.798609,
+  "1b1d799c979d": 1796663531.917247,
   "1ba360fe188c": 1796645944.303541,
   "1cca223be37e": 1796651384.930555,
   "1f4e764a8b22": 1796392042.760773,
+  "22afcab94bac": 1796663531.917247,
   "22bd173d69a5": 1796648173.51946,
   "22c00790e668": 1796651762.328976,
   "22e5f8055438": 1796322014.499383,
@@ -1140,6 +1142,7 @@
   "95a9f0e937f7": 1796657154.917595,
   "9620e97e1059": 1796332543.031395,
   "966490349c29": 1796660103.058895,
+  "99abb4dc3443": 1796663531.917247,
   "99c6175d71c0": 1796657604.103877,
   "99fd094a39dd": 1796646784.714331,
   "9b1b6bef400f": 1796651762.328976,
@@ -1171,6 +1174,7 @@
   "c1263033f1b6": 1796648173.51946,
   "c1d24023d6af": 1796656659.057105,
   "c21a2ccdf902": 1796658029.342352,
+  "c356a62d9b41": 1796663531.917247,
   "c36336a0560c": 1796652373.798609,
   "c39f05032d2e": 1796658029.342352,
   "c3fdcd3091e3": 1796657604.103877,
@@ -1201,6 +1205,7 @@
   "ddb84b0068b8": 1796646784.714331,
   "de2842e9f4e5": 1796651384.930555,
   "deadfbcc33f4": 1796660693.996089,
+  "e154d7c07865": 1796663531.917247,
   "e1c2b4e12520": 1796659216.066875,
   "e296d22488b5": 1796651762.328976,
   "e39e7f50d20b": 1796635158.772391,
@@ -1588,6 +1593,18 @@
     "there"
    ]
   },
+  "1b1d799c979d": {
+   "t": 1796663531.917247,
+   "tk": null,
+   "w": [
+    "controversy",
+    "nvidia",
+    "openai",
+    "revenue",
+    "slide",
+    "weigh"
+   ]
+  },
   "1ba360fe188c": {
    "t": 1796645944.303541,
    "tk": null,
@@ -1596,6 +1613,18 @@
     "merger",
     "officially",
     "slides",
+    "spacex",
+    "talks",
+    "tesla"
+   ]
+  },
+  "22afcab94bac": {
+   "t": 1796663531.917247,
+   "tk": null,
+   "w": [
+    "ends",
+    "merger",
+    "slide",
     "spacex",
     "talks",
     "tesla"
@@ -3478,6 +3507,24 @@
     "valuation"
    ]
   },
+  "c356a62d9b41": {
+   "t": 1796663531.917247,
+   "tk": null,
+   "w": [
+    "1",
+    "2",
+    "2027",
+    "8",
+    "driven",
+    "forecasts",
+    "gdp",
+    "global",
+    "goldman",
+    "growth",
+    "investment",
+    "sachs"
+   ]
+  },
   "c36336a0560c": {
    "t": 1796652373.798609,
    "tk": "NVDA",
@@ -3937,6 +3984,21 @@
     "would"
    ]
   },
+  "e154d7c07865": {
+   "t": 1796663531.917247,
+   "tk": null,
+   "w": [
+    "agree",
+    "call",
+    "failing",
+    "merger",
+    "off",
+    "spacex",
+    "talks",
+    "terms",
+    "tesla"
+   ]
+  },
   "e1c2b4e12520": {
    "t": 1796659216.066875,
    "tk": null,
@@ -4200,7 +4262,7 @@
   "flash|CSIQ": "2026-12-07T15:33:24+00:00",
   "flash|GC=F": "2026-12-04T13:53:37+00:00",
   "flash|QBTS": "2026-12-04T20:11:35+00:00",
-  "flash|QNC": "2026-12-04T20:19:48+00:00",
+  "flash|QNC": "2026-12-07T17:12:11+00:00",
   "idea|AAPL|pullback|2026-12-03": "2026-12-03T21:27:44+00:00",
   "idea|AAPL|pullback|2026-12-04": "2026-12-04T21:22:39+00:00"
  },
