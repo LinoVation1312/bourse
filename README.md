@@ -15,11 +15,23 @@ Tous les récapitulatifs ont **la même structure, dans le même ordre**, en un 
 - Le briefing « matin » de 8h existe toujours mais est désactivé : `"briefings": {"matin": ["07:40", "10:00"]}` pour le réactiver. Les autres fenêtres : `"ouverture": ["15:40", "18:30"]`, `"soir": ["22:20", "23:50"]`.
 
 ## Flash : toutes les grosses infos, le plus vite possible
-- Le bot surveille en continu des flux publics (Yahoo Finance, CNBC, MarketWatch, Réserve fédérale, BCE, + Finnhub si `FINNHUB_KEY`) et envoie **immédiatement** tout ce qui compte pour le marché : banques centrales, taux, inflation, droits de douane, guerre, pétrole, faillites, krach / envolée, fusions de plusieurs milliards, grands noms…
+- Le bot surveille en continu **18 flux publics gratuits, sans clé, interrogés en parallèle** : Google News (dépêches Reuters, Bloomberg, AP, AFP… en anglais et en français, souvent la source la plus rapide), Yahoo Finance, CNBC (US et monde), MarketWatch, Bloomberg, WSJ (marchés et monde), Financial Times, Seeking Alpha, BBC, Les Echos, BFM, Réserve fédérale, BCE (+ Finnhub si `FINNHUB_KEY`, clé gratuite). Un flux en panne ou bloqué est simplement ignoré. et envoie **immédiatement** tout ce qui compte pour le marché : banques centrales, taux, inflation, droits de douane, guerre, pétrole, faillites, krach / envolée, fusions de plusieurs milliards, grands noms…
 - **Pas de filtre sur tes valeurs** : chaque titre reçoit un score d'importance (mots-clés, montants, % de mouvement, grands noms). Tes valeurs et positions *ajoutent* des points (💼 = une de tes positions), elles ne servent jamais à exclure. Les titres du genre « 5 actions à acheter » sont écartés.
 - Une même histoire n'est envoyée qu'une fois, même sous plusieurs titres ou sources. 5 infos au plus par message, le reste est résumé en une ligne.
 - Les grosses infos envoyées en flash reviennent aussi dans « 📰 Actus à retenir » des synthèses (sous l'étiquette « Marché »), une seule fois.
-- Fenêtre : 7h-23h30 (Paris), jours ouvrés. Réglages : `"flash": {"seuil": 4, "fenetre": ["07:00", "23:30"], "max_par_message": 5, "week_end": false, "actif": true}` (seuil plus bas = plus d'infos ; plus haut = seulement les plus grosses). Ajouter une source : `"flux": [{"nom": "...", "url": "...", "bonus": 0}]`.
+- Fenêtre : 7h-23h30 (Paris), jours ouvrés. Réglages : `"flash": {"seuil": 4, "fenetre": ["07:00", "23:30"], "max_par_message": 5, "week_end": false, "actif": true}` (seuil plus bas = plus d'infos ; plus haut = seulement les plus grosses). Ajouter une source : `"flux_en_plus": [{"nom": "...", "url": "...", "bonus": 0}]` (`"flux"` remplace toute la liste).
+- Chaque info indique sa source d'origine (« Reuters », « Bloomberg »…) et son âge si elle n'est plus toute fraîche (« il y a 40 min »).
+- Vitesse : en boucle permanente (`python run.py daemon`), les flux sont relus **toutes les 30 s** (`"intervalle_s": 30`) avec des requêtes conditionnelles (un flux inchangé répond instantanément, sans rien retélécharger).
+
+## 🔥 Les modes du moment (lundi, mercredi, vendredi ≈ 8h30, et `/modes` à tout moment)
+Un récap des **thèmes qui montent** (quantique, IA, nucléaire, spatial, défense, crypto…), de leurs **leaders** et de **pourquoi ils montent** :
+- 16 thèmes suivis, chacun un panier d'actions (ex. Quantique : IonQ, Rigetti, D-Wave, Quantum Computing Inc, Arqit). Pour chaque thème : variation médiane sur 5 j, 1 mois et 3 mois, nombre de valeurs en hausse, afflux de volume. Les thèmes « 🔥 en feu » / « 📈 haussiers » sont détaillés, du plus fort au moins fort ; 🆕 = absent du récap précédent.
+- **Pourquoi** : les actus des 7 derniers jours (recherche Google News sur le thème + actus Yahoo des leaders) sont classées par moteur : contrats, soutien public, résultats, analystes, partenariats, avancée technologique, rachats, levées de fonds (dilution), spéculation… avec les 3 titres les plus parlants (traduits, avec lien).
+- ⚠️ si la mode est très spéculative (déjà +40 % en 1 mois, volatilité > 80 %/an, levées de fonds dans l'actu).
+- Aussi : les thèmes qui **refroidissent** (prises de bénéfices), ceux **à la traîne**, et un **radar** des plus fortes hausses US de la veille hors thèmes suivis, pour repérer une nouvelle mode.
+- Réglages : `"modes": {"actif": true, "jours": ["lundi", "mercredi", "vendredi"], "fenetre": ["08:30", "15:00"], "top": 4}`. Ajouter un thème : `"themes_en_plus": [{"nom": "Batteries", "emoji": "🔋", "requete": "battery stocks", "mots": ["battery"], "valeurs": {"QS": "QuantumScape", "EOSE": "Eos Energy"}}]` (`"themes"` remplace toute la liste).
+
+
 
 ## Réactivité
 - **Sur GitHub Actions** : cron toutes les 5 min (le minimum de GitHub, avec 5 à 20 min de retard possible). Pour du vrai quasi-temps réel, lance plutôt **`python run.py daemon`** sur un Raspberry Pi, un petit VPS ou un vieux PC : flash chaque minute, alertes de cours toutes les 5 min, commandes Telegram en quelques secondes (long polling). Variables d'environnement : `TG_TOKEN`, `TG_CHAT`, `FINNHUB_KEY` ; l'état est gardé dans `state.json` (pense à `git pull` avant de relancer). Ne lance pas le daemon et le cron GitHub en même temps.
@@ -58,7 +70,7 @@ Tout le texte envoyé est en français. Les titres d'actualité (souvent en angl
 - Limite : les jours fériés ne sont pas gérés, donc si le vendredi est férié le bilan de semaine saute.
 
 ## Commandes
-`/synthese` · `/tendances` · `/idees` (`/idees tout`) · `/avis nvidia` · `/achat nvidia [prix] [quantité] [tendance|pullback|breakout|capitulation|long]` · `/stop nvidia 138,5` · `/vente nvidia [prix]` · `/statut` · `/bilan` · `/aide`
+`/synthese` · `/modes` · `/tendances` · `/idees` (`/idees tout`) · `/avis nvidia` · `/achat nvidia [prix] [quantité] [tendance|pullback|breakout|capitulation|long]` · `/stop nvidia 138,5` · `/vente nvidia [prix]` · `/statut` · `/bilan` · `/aide`
 
 ## Tendance de fond
 États : 🟢 haussière (au-dessus des moyennes 50 et 200 j) · 🟡 repli dans la tendance · 🔴 baissière (sous la moyenne 200 j) · ⚪ trop récente pour juger (moins de 200 séances, ex. SpaceX).
@@ -68,7 +80,7 @@ Un changement n'est signalé que s'il est confirmé par 2 clôtures. C'est un fi
 1. Dépôt GitHub **privé** avec tous ces fichiers. GitHub n'exécute le bot que si `bot.yml` est dans `.github/workflows/` (dossier caché, souvent ignoré par le glisser-déposer). Le dossier visible **`workflows/`** contient la même copie : envoie-le avec le reste, puis dans GitHub ouvre `workflows/bot.yml` → ✏️ → dans le nom du fichier, remplace `workflows/bot.yml` par `.github/workflows/bot.yml` → *Commit*. (Si `.github/workflows/bot.yml` existe déjà dans ton dépôt, rien à faire.)
 2. Secrets : `TG_TOKEN`, `TG_CHAT` (et `FINNHUB_KEY` en option). Settings → Actions → General → *Read and write permissions*.
 3. Onglet Actions → *bot* → *Run workflow* : d'abord **test**, puis **backtest** (quelques minutes), puis **matin**.
-4. Ensuite tout est automatique (modes disponibles : `test`, `ouverture`, `soir`, `watch`, `commands`, `backtest`). En cas de souci, regarde les logs de l'exécution dans l'onglet Actions.
+4. Ensuite tout est automatique (modes disponibles : `test`, `ouverture`, `soir`, `modes`, `watch`, `commands`, `backtest`). En cas de souci, regarde les logs de l'exécution dans l'onglet Actions.
 
 ## Backtests (mode `backtest`)
 - **Swing** : chaque setup est « validé » seulement s'il bat une entrée sans signal, après frais, de façon régulière. Le dernier backtest n'en a validé aucun : le bot masque donc les idées non validées (`/idees tout` pour les voir, ou `"montrer_non_valides": true` dans `config.json`).

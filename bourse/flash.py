@@ -1,13 +1,15 @@
 """Flash : toutes les grosses infos de marché, sans filtre sur tes valeurs.
 
-Sources : flux RSS publics (Yahoo Finance, CNBC, MarketWatch, Réserve fédérale, BCE) + Finnhub (général, fusions) si
-FINNHUB_KEY. Chaque titre reçoit un score d'importance (mots-clés macro / géopolitique / crise / fusions, montants en
+Sources (gratuites, sans clé, toutes interrogées en parallèle) : Google News (dépêches Reuters / Bloomberg / AP / AFP,
+en anglais et en français), Yahoo Finance, CNBC, MarketWatch, Bloomberg, WSJ, Financial Times, Seeking Alpha, BBC,
+Les Echos, BFM, Réserve fédérale, BCE ; + Finnhub (général, fusions) si FINNHUB_KEY. Chaque titre reçoit un score d'importance (mots-clés macro / géopolitique / crise / fusions, montants en
 milliards, gros mouvements en %, grands noms) ; au-dessus du seuil (4 par défaut) il part immédiatement. Tes valeurs et
 tes positions *ajoutent* des points, elles ne servent jamais de filtre. Les titres de type « 5 actions à acheter » sont
 pénalisés. Une même histoire n'est envoyée qu'une fois, quelle que soit la source.
 
-Réglages (config.json) : "flash": {"seuil": 4, "fenetre": ["07:00", "23:30"], "intervalle_s": 60, "max_par_message": 5,
-"heures": 3, "week_end": false, "actif": true, "flux": [{"nom": "...", "url": "...", "bonus": 0}]}
+Réglages (config.json) : "flash": {"seuil": 4, "fenetre": ["07:00", "23:30"], "intervalle_s": 30, "max_par_message": 5,
+"heures": 3, "week_end": false, "actif": true, "flux_en_plus": [{"nom": "...", "url": "...", "bonus": 0}]}
+("flux" remplace la liste par défaut, "flux_en_plus" s'y ajoute.)
 """
 import re
 import time
@@ -21,15 +23,43 @@ import requests
 from . import news as N, translate
 from .fmt import b, esc
 
+def gnews(query, lang="en", when="1h"):
+    """Flux RSS Google News d'une recherche (gratuit, sans clé). Agrège Reuters, Bloomberg, AP, AFP, Les Echos… en
+    quelques minutes : c'est souvent la source la plus rapide pour une dépêche d'agence."""
+    from urllib.parse import quote_plus
+    loc = {"en": "hl=en-US&gl=US&ceid=US:en", "fr": "hl=fr&gl=FR&ceid=FR:fr"}[lang]
+    q = f"{query} when:{when}" if when else query
+    return f"https://news.google.com/rss/search?q={quote_plus(q)}&{loc}"
+
+
+# Sources gratuites, sans clé, interrogées toutes en parallèle à chaque passage. Une source en panne ou bloquée est
+# simplement ignorée (un message dans les logs). Les doublons entre sources sont éliminés (même histoire = 1 envoi).
 FEEDS = [
+    # agrégateurs (dépêches d'agences, très rapides)
+    {"nom": "Google News", "url": "https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRGx6TVdZU0FtVnVHZ0pWVXlnQVAB?hl=en-US&gl=US&ceid=US:en", "bonus": 0},
+    {"nom": "Google News", "url": gnews("stock market OR stocks OR Fed OR tariffs OR oil OR earnings"), "bonus": 0},
+    {"nom": "Google News FR", "url": gnews("bourse OR marchés OR CAC 40 OR BCE", "fr"), "bonus": 0},
+    # marchés US / monde
     {"nom": "Yahoo Finance", "url": "https://finance.yahoo.com/news/rssindex", "bonus": 0},
     {"nom": "CNBC", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html", "bonus": 0},
+    {"nom": "CNBC Monde", "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html", "bonus": 0},
     {"nom": "MarketWatch", "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories", "bonus": 0},
+    {"nom": "MarketWatch", "url": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse", "bonus": 0},
+    {"nom": "Bloomberg", "url": "https://feeds.bloomberg.com/markets/news.rss", "bonus": 0},
+    {"nom": "WSJ", "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml", "bonus": 0},
+    {"nom": "WSJ Monde", "url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml", "bonus": 0},
+    {"nom": "Financial Times", "url": "https://www.ft.com/markets?format=rss", "bonus": 0},
+    {"nom": "Seeking Alpha", "url": "https://seekingalpha.com/market_currents.xml", "bonus": 0},
+    {"nom": "BBC", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "bonus": 0},
+    # France / Europe
+    {"nom": "Les Echos", "url": "https://www.lesechos.fr/rss/rss_finance-marches.xml", "bonus": 0},
+    {"nom": "BFM", "url": "https://www.bfmtv.com/rss/economie/", "bonus": 0},
+    # banques centrales
     {"nom": "Réserve fédérale", "url": "https://www.federalreserve.gov/feeds/press_all.xml", "bonus": 1},
     {"nom": "BCE", "url": "https://www.ecb.europa.eu/rss/press.html", "bonus": 1},
 ]
 UA = {"User-Agent": "Mozilla/5.0 (compatible; bourse-bot)"}
-DEFAULTS = {"seuil": 4, "fenetre": ["07:00", "23:30"], "intervalle_s": 60, "max_par_message": 5, "heures": 3,
+DEFAULTS = {"seuil": 4, "fenetre": ["07:00", "23:30"], "intervalle_s": 30, "max_par_message": 5, "heures": 3,
             "week_end": False, "actif": True}
 
 # (motif, points) : chaque groupe compte une fois ; total des mots-clés plafonné à 8.
@@ -53,11 +83,14 @@ KEYWORDS = [
     (r"investigation|antitrust|lawsuit|\bsues\b|subpoena|indict|fraud|\bprobe\b|recall", 2),
     (r"\bfda\b|approval|approves", 1),
     (r"bitcoin|crypto|ether(?:eum)?\b|stablecoin", 1),
+    (r"election|white house|kremlin|xi jinping|beijing|european commission|g7\b|g20\b|summit", 1),
     (r"\bbreaking\b|just in|urgent", 2),
 ]
 BIG_NAMES = ("apple", "microsoft", "nvidia", "amazon", "alphabet", "google", "meta", "tesla", "berkshire", "jpmorgan",
              "goldman", "tsmc", "openai", "anthropic", "spacex", "samsung", "lvmh", "totalenergies", "airbus", "asml",
-             "intel", "amd", "boeing", "exxon", "saudi aramco", "alibaba", "tencent", "binance", "coinbase")
+             "intel", "amd", "boeing", "exxon", "saudi aramco", "alibaba", "tencent", "binance", "coinbase", "broadcom",
+             "palantir", "netflix", "eli lilly", "novo nordisk", "toyota", "sony", "nestle", "shell", "bp", "hsbc",
+             "blackrock", "softbank", "arm", "micron", "oracle", "salesforce", "walmart", "costco", "byd", "xiaomi")
 NOISE = (r"stocks? to (?:buy|watch|sell)|should you (?:buy|sell)|best (?:stocks?|etfs?)|here'?s why|motley fool|zacks|"
          r"top \d+ |\d+ (?:stocks|etfs)|price target|analyst picks?|what to know|things to know|horoscope|"
          r"announces? (?:approval|termination|enforcement)|written agreement|\bapplication\b")
@@ -103,26 +136,45 @@ def parse_feed(content, nom, bonus=0, now=None):
             continue
         url = (link.text or link.get("href") or "").strip() if link is not None else ""
         ts = _parse_date(date.text) if date is not None and date.text else None
-        out.append({"title": re.sub(r"\s+", " ", title.text).strip(), "src": nom, "url": url,
+        text, src = re.sub(r"\s+", " ", title.text).strip(), nom
+        orig = g("source")                     # Google News : « Titre - Reuters » + <source>Reuters</source>
+        if orig is not None and (orig.text or "").strip():
+            src = orig.text.strip()
+            if text.endswith(" - " + src):
+                text = text[: -len(src) - 3].strip()
+        out.append({"title": text, "src": src, "url": url,
                     "ts": ts if ts else (now.timestamp() if now else time.time()), "bonus": bonus})
     return out
 
 
-def fetch_feed(feed, now):
+_validators = {}          # url -> (ETag, Last-Modified) : en boucle permanente, un flux inchangé répond 304 (vide, instantané)
+
+
+def fetch_feed(feed, now, timeout=6):
+    headers = dict(UA)
+    etag, lm = _validators.get(feed["url"], (None, None))
+    if etag:
+        headers["If-None-Match"] = etag
+    if lm:
+        headers["If-Modified-Since"] = lm
     try:
-        r = requests.get(feed["url"], headers=UA, timeout=8)
+        r = requests.get(feed["url"], headers=headers, timeout=timeout)
+        if r.status_code == 304:
+            return []
         r.raise_for_status()
+        if r.headers.get("ETag") or r.headers.get("Last-Modified"):
+            _validators[feed["url"]] = (r.headers.get("ETag"), r.headers.get("Last-Modified"))
         return parse_feed(r.content, feed["nom"], feed.get("bonus", 0), now)
     except (requests.RequestException, ValueError) as e:
         print(f"Flux {feed['nom']} indisponible ({type(e).__name__})")
         return []
 
 
-def fetch_finnhub(key, now):
+def fetch_finnhub(key, now, cats=("general", "merger")):
     out = []
-    for cat in ("general", "merger"):
+    for cat in cats:
         try:
-            r = requests.get("https://finnhub.io/api/v1/news", params={"category": cat, "token": key}, timeout=8).json()
+            r = requests.get("https://finnhub.io/api/v1/news", params={"category": cat, "token": key}, timeout=6).json()
             out += [{"title": x["headline"], "src": x.get("source", "Finnhub"), "url": x.get("url", ""),
                      "ts": float(x.get("datetime", 0)), "bonus": 0} for x in r if isinstance(x, dict) and x.get("headline")]
         except (requests.RequestException, ValueError, TypeError):
@@ -131,12 +183,13 @@ def fetch_finnhub(key, now):
 
 
 def collect(ctx):
-    """Tous les flux en parallèle (≈ 2-5 s au total ; un flux en panne n'empêche pas les autres)."""
-    feeds = conf(ctx).get("flux") or FEEDS
+    """Tous les flux en parallèle (≈ 2-6 s au total : le plus lent fixe la durée ; un flux en panne n'empêche pas les autres)."""
+    c = conf(ctx)
+    feeds = (c.get("flux") or FEEDS) + c.get("flux_en_plus", [])
     jobs = [lambda f=f: fetch_feed(f, ctx.now) for f in feeds]
     if ctx.finnhub:
-        jobs.append(lambda: fetch_finnhub(ctx.finnhub, ctx.now))
-    with ThreadPoolExecutor(max_workers=len(jobs)) as ex:
+        jobs += [lambda k=k: fetch_finnhub(ctx.finnhub, ctx.now, (k,)) for k in ("general", "merger")]
+    with ThreadPoolExecutor(max_workers=min(24, len(jobs))) as ex:
         return [it for part in ex.map(lambda j: j(), jobs) for it in part]
 
 
@@ -214,7 +267,17 @@ def pick(ctx, items, hours=None, thr=None, mark=True):
     return out
 
 
-def lines(picks, cap):
+def age(it, now):
+    """« il y a 40 min » si l'info n'est plus toute fraîche (au-delà de 20 min), sinon ''."""
+    if not now or not it.get("ts"):
+        return ""
+    m = int((now.timestamp() - it["ts"]) // 60)
+    if m < 20:
+        return ""
+    return f" · il y a {m} min" if m < 90 else f" · il y a {m // 60} h"
+
+
+def lines(picks, cap, now=None):
     shown = picks[:cap]
     translate.fr_many(it["title"] for it in shown)
     out = []
@@ -222,7 +285,7 @@ def lines(picks, cap):
         ico = "⚠️" if it["kind"] == "neg" else "📰"
         tag = "💼 " if it.get("touch") == "held" else ""
         link = f' <a href="{esc(it["url"])}">lien</a>' if it.get("url") else ""
-        out.append(f"{ico} {tag}{esc(translate.fr(it['title'])[:170])} ({esc(it['src'])}){link}")
+        out.append(f"{ico} {tag}{esc(translate.fr(it['title'])[:170])} ({esc(it['src'])}{age(it, now)}){link}")
     if len(picks) > cap:
         out.append(f"<i>+ {len(picks) - cap} autre(s) info(s) importante(s) : /synthese</i>")
     return out
@@ -234,7 +297,7 @@ def block(ctx):
     if not c["actif"]:
         return None
     picks = pick(ctx, collect(ctx))
-    return (b("⚡ Flash marché") + "\n" + "\n".join(lines(picks, c["max_par_message"]))) if picks else None
+    return (b("⚡ Flash marché") + "\n" + "\n".join(lines(picks, c["max_par_message"], ctx.now))) if picks else None
 
 
 def recent(ctx, hours):

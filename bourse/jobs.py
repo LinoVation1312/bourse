@@ -3,7 +3,7 @@ import datetime as dt
 from zoneinfo import ZoneInfo
 from dataclasses import dataclass, field
 
-from . import agenda, analysis as A, data, flash as F, markets, news as N, positions as P, render as R, state as ST, synthese, trend as T
+from . import agenda, analysis as A, data, flash as F, markets, modes as M, news as N, positions as P, render as R, state as ST, synthese, trend as T
 from .config import scan_entries, watch_entries, entry_for
 from .fmt import b, esc, fr_date, pct, price
 
@@ -250,6 +250,17 @@ def flash(ctx):
     fl = F.block(ctx)
     if fl:
         ctx.tg.send(f"{fl}\n\n<i>{ctx.now.astimezone(PARIS).strftime('%H:%M')} · /synthese : l'aperçu global</i>")
+
+
+# ------------------------------------------------------------------ modes
+def modes(ctx):
+    """Récap des modes (lundi, mercredi, vendredi) : thèmes qui montent, leurs leaders et pourquoi."""
+    text = M.compose(ctx)
+    if text is None:
+        warn_data(ctx, "Pas assez de cours pour le récap des modes")
+        return                                    # slot non marqué : nouvel essai au prochain passage
+    ctx.tg.send(text)
+    ctx.state["slots"]["modes"] = str(ctx.now.date())
 
 
 # ------------------------------------------------------------------ test
