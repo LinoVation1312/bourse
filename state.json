@@ -511,6 +511,15 @@
    "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
    "ts": 1796415462.0,
    "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796635158.772391,
+   "title": "‘Unfounded rumors’: Binance CEO dismisses imminent quantum risk as bitcoin rebounds",
+   "ts": 1796634033.0,
+   "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html"
   }
  ],
  "journal": [],
@@ -572,6 +581,7 @@
   "d7f96123f57d": 1796302010.55537,
   "d9529eafa7d8": 1796392417.23934,
   "dd316d954b7e": 1796388148.775588,
+  "e39e7f50d20b": 1796635158.772391,
   "e606a63dddd8": 1796391215.744067,
   "f07e1615a06e": 1796384330.68389,
   "f0b5abadc291": 1796397190.242133,
@@ -1384,6 +1394,22 @@
     "probe",
     "threatened",
     "what"
+   ]
+  },
+  "e39e7f50d20b": {
+   "t": 1796635158.772391,
+   "tk": null,
+   "w": [
+    "binance",
+    "bitcoin",
+    "ceo",
+    "dismisses",
+    "imminent",
+    "quantum",
+    "rebounds",
+    "risk",
+    "rumors",
+    "unfounded"
    ]
   },
   "e606a63dddd8": {
