@@ -5,7 +5,7 @@ import datetime as dt
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DEFAULT = {"offset": 0, "positions": {}, "journal": [], "sent": {}, "levels": {},
-           "news_seen": {}, "news_sigs": {}, "flash_log": [], "earn": {}, "slots": {}}
+           "news_seen": {}, "news_sigs": {}, "flash_log": [], "earn": {}, "slots": {}, "modes": {}}
 
 
 def load(path=None):

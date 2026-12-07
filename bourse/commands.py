@@ -1,4 +1,4 @@
-"""Commandes Telegram : /idees /avis /achat /stop /vente /statut /bilan /aide."""
+"""Commandes Telegram : /modes /idees /avis /achat /stop /vente /statut /bilan /aide."""
 import datetime as dt
 
 from . import analysis as A, data, positions as P, render as R, setups as S, trend as T
@@ -35,6 +35,7 @@ def currency_mismatch(px, ref, tol=0.08):
 def help_text():
     return ("<b>Commandes</b>\n"
             "/synthese : l'aperçu global à l'instant (marché, gros changements, actus, tendances)\n"
+            "/modes : les thèmes qui montent en ce moment (quantique, IA, nucléaire…), leurs leaders et pourquoi\n"
             "/tendances : la tendance de fond (2-3 mois et plus) de toutes tes valeurs\n"
             "/idees : les setups swing validés par le backtest (/idees tout : tous, même non validés)\n"
             "/avis nvidia : analyse d'une valeur (tendance, setups, historique)\n"
@@ -57,7 +58,8 @@ def handle(ctx, text):
     fn = {"/idees": idees, "/idées": idees, "/avis": avis, "/achat": achat, "/stop": stop, "/vente": vente,
           "/statut": statut, "/positions": statut, "/bilan": bilan, "/tendances": tendances,
           "/tendance": tendances, "/synthese": synthese, "/synthèse": synthese,
-          "/apercu": synthese, "/aperçu": synthese}.get(cmd)
+          "/apercu": synthese, "/aperçu": synthese,
+          "/modes": modes, "/mode": modes, "/themes": modes, "/thèmes": modes}.get(cmd)
     if cmd in ("/start", "/aide", "/help") or fn is None:
         ctx.tg.send(help_text())
         return
@@ -81,6 +83,14 @@ def synthese(ctx, args):
     text = S_.compose(ctx, "instant")
     if text:
         ctx.tg.send(text)
+
+
+def modes(ctx, args):
+    """Récap des modes à l'instant (ne change pas la date du prochain récap automatique)."""
+    from . import modes as M
+    ctx.tg.send("⏳ J'analyse les thèmes et leurs actus (≈ 30 s)…")
+    text = M.compose(ctx, remember=False)
+    ctx.tg.send(text or "Pas assez de cours disponibles pour l'instant, réessaie dans quelques minutes.")
 
 
 def idees(ctx, args):

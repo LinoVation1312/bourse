@@ -3,7 +3,7 @@
 
   python run.py gate            décide du mode (stdlib seulement) ; écrit mode=... dans $GITHUB_OUTPUT
   python run.py auto            choisit ouverture / watch / soir / skip selon l'heure de Paris
-  python run.py ouverture|matin|watch|soir|flash|commands|test|backtest
+  python run.py ouverture|matin|watch|soir|modes|flash|commands|test|backtest
   python run.py daemon          boucle permanente (Raspberry Pi, VPS…) : flash chaque minute, commandes en quelques secondes
   (commands : ne traite que les messages Telegram, sans rien analyser ; lancé par le webhook, voir README)
   Option --dry : rien n'est envoyé, les messages s'affichent dans le terminal (pas besoin de token Telegram)
@@ -107,6 +107,8 @@ def main(mode, dry, poll=0):
                 jobs.soir(ctx)
             elif mode == "watch":
                 jobs.watch(ctx)
+            elif mode == "modes":
+                jobs.modes(ctx)
             elif mode == "test":
                 jobs.test(ctx)
             else:
@@ -122,10 +124,10 @@ def main(mode, dry, poll=0):
             ST.save(state)
 
 
-def next_mode(mode, last, now_s, every_flash=60, every_watch=300):
+def next_mode(mode, last, now_s, every_flash=30, every_watch=300):
     """Mode du prochain tour de la boucle permanente : un briefing dû passe avant tout ; sinon watch / flash à leur
     rythme ; sinon on écoute seulement Telegram (long polling : réponse aux commandes en quelques secondes)."""
-    if mode in ("ouverture", "soir", "matin"):
+    if mode in ("ouverture", "soir", "matin", "modes"):
         return mode
     if mode == "watch" and now_s - last.get("watch", 0) >= every_watch:
         return "watch"
@@ -155,7 +157,7 @@ def daemon(dry=False):
         except Exception:
             traceback.print_exc()
             time.sleep(5)
-        if chosen in ("ouverture", "soir", "matin"):
+        if chosen in ("ouverture", "soir", "matin", "modes"):
             time.sleep(45)                    # si les données manquent, on réessaie dans 45 s au lieu de marteler Yahoo
 
 

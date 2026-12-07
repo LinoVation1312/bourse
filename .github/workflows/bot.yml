@@ -3,7 +3,7 @@ name: bot
 on:
   schedule:
     # Toutes les 5 min (le minimum de GitHub), jours ouvrés (heures UTC). Le bot décide lui-même quoi faire selon l'heure de Paris :
-    # briefing d'ouverture (≈ 15h45), alertes en séance, débriefing de clôture (≈ 22h25), flash des grosses infos de marché.
+    # récap des modes (lun/mer/ven ≈ 8h30), briefing d'ouverture (≈ 15h45), alertes en séance, débriefing de clôture (≈ 22h25), flash des grosses infos de marché.
     # Dépôt public = minutes GitHub Actions gratuites. Le cron de GitHub peut avoir du retard (5 à 20 min) :
     # pour des horaires exacts, déclenche le workflow depuis cron-job.org (voir README).
     - cron: "*/5 5-22 * * 1-5"
@@ -15,7 +15,7 @@ on:
         description: "Mode à lancer"
         type: choice
         default: auto
-        options: [auto, test, ouverture, matin, soir, watch, flash, commands, backtest]
+        options: [auto, test, ouverture, matin, soir, modes, watch, flash, commands, backtest]
 
 permissions:
   contents: write

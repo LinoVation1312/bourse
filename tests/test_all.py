@@ -147,7 +147,7 @@ class TestSchedule(unittest.TestCase):
         self.assertEqual(decide(self.utc(2026, 7, 8, 13, 45), {}), "ouverture")   # 15h45 Paris (UTC+2)
         self.assertEqual(decide(self.utc(2026, 12, 9, 14, 45), {}), "ouverture")  # 15h45 Paris (UTC+1)
         self.assertEqual(decide(self.utc(2026, 7, 8, 13, 25), {}), "watch")       # 15h25 : Wall Street pas encore ouvert
-        self.assertEqual(decide(self.utc(2026, 7, 8, 10, 0), {}), "watch")        # 12h
+        self.assertEqual(decide(self.utc(2026, 7, 8, 10, 0), {"modes": "2026-07-08"}), "watch")   # 12h (récap des modes déjà parti)
         self.assertEqual(decide(self.utc(2026, 7, 8, 5, 45), {}), "flash")        # 7h45 : plus de briefing matinal, mais les grosses infos
         self.assertEqual(decide(self.utc(2026, 7, 8, 20, 10), {}), "flash")       # 22h10 : trop tôt pour le bilan (barre US pas prête)
         self.assertEqual(decide(self.utc(2026, 7, 8, 3, 0), {}), "skip")          # 5h : nuit
@@ -166,7 +166,7 @@ class TestSchedule(unittest.TestCase):
     def test_matin_can_be_reenabled_and_windows_configured(self):
         cfg = {"briefings": {"matin": ["07:40", "10:00"]}}
         self.assertEqual(decide(self.utc(2026, 10, 12, 6, 0), {}, cfg=cfg), "matin")                    # 8h Paris
-        self.assertEqual(decide(self.utc(2026, 10, 12, 7, 30), {"matin": "2026-10-12"}, cfg=cfg), "watch")   # 9h30, déjà envoyé
+        self.assertEqual(decide(self.utc(2026, 10, 12, 7, 30), {"matin": "2026-10-12", "modes": "2026-10-12"}, cfg=cfg), "watch")   # 9h30, déjà envoyé
         cfg = {"briefings": {"ouverture": ["16:00", "18:00"]}}
         self.assertEqual(decide(self.utc(2026, 10, 12, 13, 50), {}, cfg=cfg), "watch")                  # 15h50 < 16h
         self.assertEqual(decide(self.utc(2026, 10, 12, 14, 5), {}, cfg=cfg), "ouverture")
