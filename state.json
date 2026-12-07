@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "MarketWatch",
-   "t": 1796319922.74656,
-   "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-   "ts": 1796319360.0,
-   "url": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "CNBC",
@@ -979,6 +970,15 @@
    "title": "Jim Cramer Says Sell Nvidia Stock and Calls AMD \"Such a Buy Here\"",
    "ts": 1796649180.0,
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeUZDYnFnMGg3dmtERXlXb2o2NUFiOU9yVVRRWXYxSDNuTGIzbDVrc1Y1V01Hbkt4X1I0aDk5NW5ZQWEtdWhMZk1YTDVaMTc2d1dWSlNpNDNZaW5CZDNWcnJxSFd2eFZRdGpHempDWkxERWZoTm50Nk02UUtucVg0OU13ZGRlX3oxMENaSkFZeVJJNXhFcHVuVVRzZmlBWkpxeEZCNElwcEVtQ2s?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Schaeffer's Investment Research",
+   "t": 1796653093.179028,
+   "title": "Nasdaq Futures Slide on Nvidia, Tesla Headlines",
+   "ts": 1796652907.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSWVadXlhSng3V19SbmdXWEVpM2lZV2ZkaFM2ck83NTlobUFfY2RxTTJaYlBsLXd3TTJ0dF9OZ1kzQWJsZWlMaGxUOG9GVWpHZGh5Wi1zRTJ6Mlg2aF9OQ3lfLWt0b2RmeHZoQkpNZGhXeUw2ODBxMlFPMlpDSTJ3MjBoUEZNQUlCZmZFb2pCbFpIRnllSkxGUGVLOVZvcXhUblQ1bE9mV2JRcW8?oc=5"
   }
  ],
  "journal": [],
@@ -1034,6 +1034,7 @@
   "22c00790e668": 1796651762.328976,
   "22e5f8055438": 1796322014.499383,
   "230ec873b272": 1796639850.741203,
+  "2461f1a21b5c": 1796653093.179028,
   "24d4c243a317": 1796409879.235982,
   "26c94f407b83": 1796646784.714331,
   "26d775973eae": 1796315869.126163,
@@ -1077,6 +1078,7 @@
   "7df174577faf": 1796645944.303541,
   "7f80351aef9f": 1796371470.105369,
   "8467ab4df339": 1796650077.532835,
+  "8957bc5a4df8": 1796653093.179028,
   "8af4ad1faeeb": 1796635844.26538,
   "8b3f611d92fd": 1796643963.728823,
   "8f6b535b2727": 1796645944.303541,
@@ -1468,6 +1470,18 @@
     "roughly",
     "round",
     "valued"
+   ]
+  },
+  "2461f1a21b5c": {
+   "t": 1796653093.179028,
+   "tk": null,
+   "w": [
+    "futures",
+    "headlines",
+    "nasdaq",
+    "nvidia",
+    "slide",
+    "tesla"
    ]
   },
   "24d4c243a317": {
