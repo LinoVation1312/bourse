@@ -261,204 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1796108846.289293,
-   "title": "COMMENTARY: Asia seaborne crude oil imports hit record high, but fuel remains tight - Reuters",
-   "ts": 1796104272.0,
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLUZCNVpVdW9yVXlHUDZ6cUdfNXhtQS05TEVreVRHNFM2NlR0WEVSM3FKZ2hROWtVelVwcnhwU1RxRUw5WF9lZG9VV0dqcVRUci1FQUNpeG05U1pOU3FYaVpHTG1sM1EzOFpoVlRuSWxqRlRxXzhlc0ZzVjB4Y3NDZllwVU1TMVQ0RnFKVm1LNXZxRGd6cndQV1ZLU3NmZUctc1E4aTBRR0l2cWlGb2h4SWU5dWIwcnRPRll3QzZVLS1HeFdCUGRydGJCUDNmNUQt?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1796113876.597956,
-   "title": "South Korea exports more than double in November as chip shipments surge 265%",
-   "ts": 1796113652.0,
-   "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1796119662.40127,
-   "title": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says - Reuters",
-   "ts": 1796116340.0,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDVTWEpXWU04ZzBIb1B5YmNhZUY4YUxBaU52N1Y4VVB0Rm8xb1R3TG81SjRLM3JoNXVXX2JiSzAzWmpEcE5sSm1Wdko0cFdibTVpdEU5LTFjM1Rvbk5jZ3lfZTlYeF9zWG4tR1hfOFAtQ0FLd09JNHlvb29TTlVEREZVa1YyTE5rS2JSaGRTMHNmaDBONEExcVlMWEJQTGxheGlrXzVqT0FyWnZQbExjX3A1UldrdWROX3Vvb1FHcXcxUDMxTm9UMDFvaw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796120603.070921,
-   "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
-   "ts": 1796120472.0,
-   "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796120603.070921,
-   "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
-   "ts": 1796119201.0,
-   "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "MarketWatch",
-   "t": 1796133267.687229,
-   "title": "This veteran investor issued warnings ahead of the 1987 crash and the dot-com bust. He sees a 50% Nasdaq plunge ahead.",
-   "ts": 1796132820.0,
-   "url": "https://www.marketwatch.com/story/this-veteran-investor-issued-warnings-ahead-of-the-1987-crash-and-the-dot-com-bust-he-sees-a-50-nasdaq-plunge-ahead-2cbbc43e?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "MarketWatch",
-   "t": 1796139023.040239,
-   "title": "Cerebras’s stock soars toward best day ever following Nvidia partnership",
-   "ts": 1796138640.0,
-   "url": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Reuters",
-   "t": 1796140376.631633,
-   "title": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier - Reuters",
-   "ts": 1796132895.0,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaMTB4WS1uNVdNeFVBREc4Q0h0QW4xRGhXOGVvN2tKbjY5Ull4dmZaQnJ5SWlBcElERVc1NDBsMGRiQnFHUUk3aXptazJUdnhsa20yYnFQLVRIOElWYVJBUGFiR2hTNlhvTDVSQ0E5UF8tRFZvaVVWcVBfMlJxN0FHbmJjS3JZN2ZnRzdNU1VzZGJJdWFmSk9PREpaa1B0U0dSa3h6WVc4VUVyOTBR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796147534.149574,
-   "title": "Meta is testing whether AI agents can sell hardware",
-   "ts": 1796146942.0,
-   "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
-  },
-  {
-   "kind": "pos",
-   "score": 8,
-   "src": "CNBC",
-   "t": 1796150398.86045,
-   "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
-   "ts": 1796149406.0,
-   "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796157238.12609,
-   "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
-   "ts": 1796155222.0,
-   "url": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Réserve fédérale",
-   "t": 1796158871.419483,
-   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-   "ts": 1796158800.0,
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1796159887.197416,
-   "title": "Okta sinks 10% as Q3 earnings beat but guidance comes in light",
-   "ts": 1796159371.0,
-   "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "BCE",
-   "t": 1796201454.232722,
-   "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-   "ts": 1796200800.0,
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "BCE",
-   "t": 1796203191.617931,
-   "title": "ECB publishes new digital euro progress report",
-   "ts": 1796202000.0,
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796208949.591759,
-   "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-   "ts": 1796208560.0,
-   "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "CNBC",
-   "t": 1796214361.806069,
-   "title": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
-   "ts": 1796212801.0,
-   "url": "https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1796222159.930678,
-   "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-   "ts": 1796221658.0,
-   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1796233256.528674,
-   "title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
-   "ts": 1796233177.0,
-   "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "SeekingAlpha",
-   "t": 1796234928.170699,
-   "title": "Northern Star reportedly unmoved by new Gold Fields takeover proposal",
-   "ts": 1796229760.0,
-   "url": "https://seekingalpha.com/news/4678770-northern-star-reportedly-unmoved-by-new-gold-fields-takeover-proposal?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796238935.192141,
-   "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
-   "ts": 1796237876.0,
-   "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1796243003.290475,
-   "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
-   "ts": 1796242898.0,
-   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
-  },
-  {
    "kind": "neg",
    "score": 9,
    "src": "CNBC",
@@ -712,84 +514,47 @@
   }
  ],
  "journal": [],
- "levels": {
-  "day|2026-12-04|CSIQ|-": 2,
-  "day|2026-12-04|GC=F|+": 1,
-  "day|2026-12-04|NVDA|-": 1,
-  "day|2026-12-04|QBTS|-": 1,
-  "day|2026-12-04|QNC|-": 1
- },
+ "levels": {},
  "news_seen": {
-  "008faf928ad2": 1796108846.289293,
-  "00d47879ee89": 1796214361.806069,
   "01a40db52d64": 1796395555.199158,
   "01d88fcca6d8": 1796395555.199158,
-  "02bce7918eb0": 1796222905.936646,
   "0401cc0165e7": 1796372390.679696,
-  "09009a1f684d": 1796156365.765032,
   "0b2ce16d16eb": 1796387538.597511,
   "0b705d303914": 1796373524.909237,
-  "0b952ba43ede": 1796203191.617931,
   "0d01ed1dc5a5": 1796319922.74656,
-  "11bd397315f4": 1796154009.551573,
   "13444e23c03f": 1796394258.161748,
   "14ff71fab499": 1796371470.105369,
-  "1720b275fedf": 1796201454.232722,
-  "1b23ddb17f3f": 1796222905.936646,
-  "1bbeb607647e": 1796133267.687229,
   "1d2a5fee0bb3": 1796298212.180287,
   "1f43492399bd": 1796315869.126163,
   "1f4e764a8b22": 1796392042.760773,
   "22e5f8055438": 1796322014.499383,
-  "2489151ca935": 1796136152.259677,
   "24d4c243a317": 1796409879.235982,
   "26d775973eae": 1796315869.126163,
-  "27943afc302b": 1796136624.755449,
-  "2b3bbddea7e2": 1796159887.197416,
   "2c6867b6c137": 1796294676.964413,
   "2d06723e9e53": 1796408890.42501,
   "2d848d6090c7": 1796385536.800361,
-  "316909bdf692": 1796158871.419483,
   "3548e690b4ca": 1796293930.940912,
   "356a74a91aae": 1796319922.74656,
   "36206beff8ef": 1796298212.180287,
-  "366e870ffa59": 1796236111.055374,
-  "36bbab7b9745": 1796151615.325622,
   "36e7f467f7cd": 1796302840.84055,
-  "3ab025b331e9": 1796234928.170699,
-  "3abc7edc2d07": 1796222905.936646,
   "3bcf823c895b": 1796297510.601872,
   "42bd99b7112f": 1796329800.103333,
   "42d08750613b": 1796395555.199158,
   "43853ce9a8ca": 1796376750.039695,
   "441c767625e3": 1796413058.689864,
-  "4629aae086d6": 1796119662.40127,
   "4c4b2409686f": 1796307800.091296,
   "4f77062babd3": 1796383851.776903,
-  "50bfe17d66f9": 1796243003.290475,
-  "518a17f0e2b5": 1796131139.320177,
-  "5388ef1674d1": 1796229509.927257,
-  "53cda8db7b84": 1796127915.418511,
   "5586dccad7ee": 1796306132.694018,
   "578a2c87ad18": 1796286263.68464,
-  "5aecc5891b9f": 1796199352.283119,
   "5c917fe7133b": 1796284826.984513,
   "611340b38fca": 1796410666.844992,
   "6881f9dbf5ab": 1796385536.800361,
-  "6a46e59a328c": 1796158411.041853,
   "6e83554f1013": 1796329800.103333,
   "7237f8ece933": 1796296676.204809,
-  "758eef21dcda": 1796233256.528674,
   "777d218ab7e8": 1796365334.058194,
   "7a57f8ecb09f": 1796316547.189662,
   "7a92782afd68": 1796309395.909939,
-  "7ca54bf08f56": 1796238935.192141,
   "7f80351aef9f": 1796371470.105369,
-  "81a813a0a27c": 1796113876.597956,
-  "84b114bba2af": 1796199352.283119,
-  "86bf0e623108": 1796136152.259677,
-  "8b85307caf53": 1796214361.806069,
-  "8b9b56d7aa23": 1796142900.809675,
   "9078cad7c22d": 1796415588.212109,
   "92c27ba806a5": 1796333955.101511,
   "950e3cd168e0": 1796415095.740397,
@@ -797,80 +562,26 @@
   "9b2805670594": 1796307800.091296,
   "9b7336d9f8c3": 1796325975.632754,
   "a034f6813a95": 1796388577.957389,
-  "a104a3736902": 1796157238.12609,
   "a4ee40772d21": 1796322014.499383,
   "a8df615dc8ba": 1796295214.835053,
   "a90759af5bdc": 1796314930.772859,
-  "aaead1ed20c0": 1796147534.149574,
-  "b11f558a3fa7": 1796150398.86045,
-  "b205d5ff6fc6": 1796228708.887094,
   "b4f2bd363e6d": 1796372390.679696,
-  "b7138a5921ee": 1796136152.259677,
-  "ba4e50eb8702": 1796214361.806069,
-  "ba903793ddae": 1796234928.170699,
   "bd8c2e3b6ab1": 1796365334.058194,
-  "c03b2d1b24a5": 1796129101.95155,
   "c51cd0bf8310": 1796315869.126163,
-  "d1b3f1e21218": 1796140376.631633,
   "d27af91e33a7": 1796334392.498488,
   "d4352b68be61": 1796395555.199158,
-  "d4de7a839df3": 1796222159.930678,
-  "d7ce96a18f46": 1796156365.765032,
   "d7f96123f57d": 1796302010.55537,
   "d9529eafa7d8": 1796392417.23934,
   "dd316d954b7e": 1796388148.775588,
-  "ddcd419d98ac": 1796120603.070921,
-  "df416ef4033d": 1796228708.887094,
   "e606a63dddd8": 1796391215.744067,
-  "e82807063595": 1796136624.755449,
-  "e95534154eca": 1796120603.070921,
-  "ed4de058d473": 1796161358.833567,
   "f07e1615a06e": 1796384330.68389,
   "f0b5abadc291": 1796397190.242133,
   "f689c49b83ed": 1796304825.157039,
   "f6a8d996b757": 1796300762.611577,
-  "f6bdd897fb47": 1796136152.259677,
   "f82ab06eb3ca": 1796390754.881877,
-  "fa47f95b87bd": 1796309395.909939,
-  "ff006c583100": 1796139023.040239,
-  "fff03c0b2f3c": 1796208949.591759
+  "fa47f95b87bd": 1796309395.909939
  },
  "news_sigs": {
-  "008faf928ad2": {
-   "t": 1796108846.289293,
-   "tk": null,
-   "w": [
-    "asia",
-    "but",
-    "commentary",
-    "crude",
-    "fuel",
-    "high",
-    "hit",
-    "imports",
-    "oil",
-    "record",
-    "remains",
-    "reuters",
-    "seaborne",
-    "tight"
-   ]
-  },
-  "00d47879ee89": {
-   "t": 1796214361.806069,
-   "tk": "NVDA",
-   "w": [
-    "chip",
-    "exports",
-    "gop",
-    "howard",
-    "lutnick",
-    "nvidia",
-    "senator",
-    "subpoena",
-    "vote"
-   ]
-  },
   "01a40db52d64": {
    "t": 1796395555.199158,
    "tk": "SPCX",
@@ -913,22 +624,6 @@
     "warns"
    ]
   },
-  "02bce7918eb0": {
-   "t": 1796222905.936646,
-   "tk": "META",
-   "w": [
-    "750",
-    "changed",
-    "here",
-    "just",
-    "meta",
-    "raised",
-    "scotiabank",
-    "target",
-    "upgraded",
-    "what"
-   ]
-  },
   "0401cc0165e7": {
    "t": 1796372390.679696,
    "tk": null,
@@ -939,21 +634,6 @@
     "euro",
     "opportunity",
     "vuj"
-   ]
-  },
-  "09009a1f684d": {
-   "t": 1796156365.765032,
-   "tk": "META",
-   "w": [
-    "05",
-    "2",
-    "750",
-    "gain",
-    "lifts",
-    "meta",
-    "scotiabank",
-    "target",
-    "upgrade"
    ]
   },
   "0b2ce16d16eb": {
@@ -985,35 +665,6 @@
     "senators",
     "shutdown",
     "ticking"
-   ]
-  },
-  "0b952ba43ede": {
-   "t": 1796203191.617931,
-   "tk": null,
-   "w": [
-    "digital",
-    "ecb",
-    "euro",
-    "progress",
-    "publishes"
-   ]
-  },
-  "11bd397315f4": {
-   "t": 1796154009.551573,
-   "tk": "SPCX",
-   "w": [
-    "amazon",
-    "coverage",
-    "dow",
-    "live",
-    "market",
-    "model",
-    "move",
-    "open",
-    "soars",
-    "spacex",
-    "today",
-    "unveils"
    ]
   },
   "13444e23c03f": {
@@ -1052,56 +703,6 @@
     "trails"
    ]
   },
-  "1720b275fedf": {
-   "t": 1796201454.232722,
-   "tk": null,
-   "w": [
-    "christine",
-    "europe",
-    "financial",
-    "future",
-    "lagarde",
-    "literacy",
-    "matters",
-    "why"
-   ]
-  },
-  "1b23ddb17f3f": {
-   "t": 1796222905.936646,
-   "tk": "NVDA",
-   "w": [
-    "250",
-    "billion",
-    "buyback",
-    "competes",
-    "manufacturing",
-    "memory",
-    "micron",
-    "nvidia",
-    "put",
-    "will"
-   ]
-  },
-  "1bbeb607647e": {
-   "t": 1796133267.687229,
-   "tk": null,
-   "w": [
-    "1987",
-    "50",
-    "ahead",
-    "bust",
-    "com",
-    "crash",
-    "dot",
-    "investor",
-    "issued",
-    "nasdaq",
-    "plunge",
-    "sees",
-    "veteran",
-    "warnings"
-   ]
-  },
   "1d2a5fee0bb3": {
    "t": 1796298212.180287,
    "tk": "SPCX",
@@ -1137,22 +738,6 @@
     "wall"
    ]
   },
-  "2489151ca935": {
-   "t": 1796136152.259677,
-   "tk": "QBTS",
-   "w": [
-    "13",
-    "ionq",
-    "quantum",
-    "rebound",
-    "rigetti",
-    "selloff",
-    "soars",
-    "too",
-    "wave",
-    "week"
-   ]
-  },
   "24d4c243a317": {
    "t": 1796409879.235982,
    "tk": null,
@@ -1179,36 +764,6 @@
     "worries"
    ]
   },
-  "27943afc302b": {
-   "t": 1796136624.755449,
-   "tk": "META",
-   "w": [
-    "analyst",
-    "calls",
-    "downgraded",
-    "meta",
-    "street",
-    "top",
-    "upgraded",
-    "wall",
-    "zillow"
-   ]
-  },
-  "2b3bbddea7e2": {
-   "t": 1796159887.197416,
-   "tk": null,
-   "w": [
-    "10",
-    "beat",
-    "but",
-    "comes",
-    "earnings",
-    "guidance",
-    "light",
-    "okta",
-    "sinks"
-   ]
-  },
   "2d06723e9e53": {
    "t": 1796408890.42501,
    "tk": "NVDA",
@@ -1226,32 +781,6 @@
     "off",
     "plunges",
     "sell"
-   ]
-  },
-  "316909bdf692": {
-   "t": 1796158871.419483,
-   "tk": null,
-   "w": [
-    "allow",
-    "banks",
-    "board",
-    "credit",
-    "federal",
-    "fednow",
-    "finalizes",
-    "funds",
-    "infrastructure",
-    "instant",
-    "intermediaries",
-    "payments",
-    "reserve",
-    "rule",
-    "service",
-    "through",
-    "transfer",
-    "unions",
-    "use",
-    "will"
    ]
   },
   "3548e690b4ca": {
@@ -1303,35 +832,6 @@
     "unveils"
    ]
   },
-  "366e870ffa59": {
-   "t": 1796236111.055374,
-   "tk": "NVDA",
-   "w": [
-    "cerebras",
-    "nvidia",
-    "partner",
-    "rival",
-    "soars",
-    "turns"
-   ]
-  },
-  "36bbab7b9745": {
-   "t": 1796151615.325622,
-   "tk": "SPCX",
-   "w": [
-    "16",
-    "3",
-    "4",
-    "bloom",
-    "cell",
-    "deal",
-    "energy",
-    "eyes",
-    "fuel",
-    "spacex",
-    "surges"
-   ]
-  },
   "36e7f467f7cd": {
    "t": 1796302840.84055,
    "tk": null,
@@ -1355,42 +855,6 @@
     "specialty",
     "total",
     "water"
-   ]
-  },
-  "3ab025b331e9": {
-   "t": 1796234928.170699,
-   "tk": null,
-   "w": [
-    "fields",
-    "gold",
-    "northern",
-    "proposal",
-    "star",
-    "takeover",
-    "unmoved"
-   ]
-  },
-  "3abc7edc2d07": {
-   "t": 1796222905.936646,
-   "tk": "NVDA",
-   "w": [
-    "calls",
-    "him",
-    "howard",
-    "john",
-    "kennedy",
-    "lutnick",
-    "nvidia",
-    "potentially",
-    "refusal",
-    "scott",
-    "subpoena",
-    "telling",
-    "testify",
-    "tim",
-    "troubling",
-    "vote",
-    "will"
    ]
   },
   "3bcf823c895b": {
@@ -1480,22 +944,6 @@
     "tumbles"
    ]
   },
-  "4629aae086d6": {
-   "t": 1796119662.40127,
-   "tk": null,
-   "w": [
-    "committed",
-    "crimes",
-    "forcible",
-    "investigation",
-    "israel",
-    "lebanon",
-    "murder",
-    "reuters",
-    "transfer",
-    "war"
-   ]
-  },
   "4c4b2409686f": {
    "t": 1796307800.091296,
    "tk": "NVDA",
@@ -1533,64 +981,6 @@
     "rise",
     "techs",
     "tumble"
-   ]
-  },
-  "50bfe17d66f9": {
-   "t": 1796243003.290475,
-   "tk": null,
-   "w": [
-    "blanche",
-    "chip",
-    "counsel",
-    "general",
-    "illegal",
-    "investigation",
-    "not",
-    "nvidia",
-    "sales",
-    "testifies",
-    "under"
-   ]
-  },
-  "518a17f0e2b5": {
-   "t": 1796131139.320177,
-   "tk": "NVDA",
-   "w": [
-    "20",
-    "cerebras",
-    "news",
-    "nvidia",
-    "soars",
-    "team"
-   ]
-  },
-  "5388ef1674d1": {
-   "t": 1796229509.927257,
-   "tk": "NVDA",
-   "w": [
-    "admits",
-    "coverage",
-    "falls",
-    "huang",
-    "live",
-    "market",
-    "nasdaq",
-    "nvidia",
-    "soars",
-    "today"
-   ]
-  },
-  "53cda8db7b84": {
-   "t": 1796127915.418511,
-   "tk": "NVDA",
-   "w": [
-    "22",
-    "cerebras",
-    "deal",
-    "inference",
-    "multiyear",
-    "nvidia",
-    "soars"
    ]
   },
   "5586dccad7ee": {
@@ -1632,19 +1022,6 @@
     "troops"
    ]
   },
-  "5aecc5891b9f": {
-   "t": 1796199352.283119,
-   "tk": "NVDA",
-   "w": [
-    "doj",
-    "flag",
-    "investigation",
-    "lawmakers",
-    "nvidia",
-    "robust",
-    "subpoenaed"
-   ]
-  },
   "5c917fe7133b": {
    "t": 1796284826.984513,
    "tk": "NVDA",
@@ -1673,22 +1050,6 @@
     "sell",
     "tests",
     "trump"
-   ]
-  },
-  "6a46e59a328c": {
-   "t": 1796158411.041853,
-   "tk": "QBTS",
-   "w": [
-    "11",
-    "9",
-    "extend",
-    "quantum",
-    "rally",
-    "rebound",
-    "rigetti",
-    "soars",
-    "tech",
-    "wave"
    ]
   },
   "6e83554f1013": {
@@ -1730,19 +1091,6 @@
     "plunges",
     "salesforce",
     "senate"
-   ]
-  },
-  "758eef21dcda": {
-   "t": 1796233256.528674,
-   "tk": null,
-   "w": [
-    "15",
-    "drops",
-    "guidance",
-    "macy",
-    "street",
-    "underwhelms",
-    "wall"
    ]
   },
   "777d218ab7e8": {
@@ -1793,24 +1141,6 @@
     "wood"
    ]
   },
-  "7ca54bf08f56": {
-   "t": 1796238935.192141,
-   "tk": null,
-   "w": [
-    "accounting",
-    "changed",
-    "chip",
-    "hide",
-    "nvidia",
-    "practices",
-    "question",
-    "sales",
-    "suspect",
-    "warren",
-    "whether",
-    "wyden"
-   ]
-  },
   "7f80351aef9f": {
    "t": 1796371470.105369,
    "tk": null,
@@ -1825,94 +1155,6 @@
     "prices",
     "resilient",
     "reuters"
-   ]
-  },
-  "81a813a0a27c": {
-   "t": 1796113876.597956,
-   "tk": null,
-   "w": [
-    "265",
-    "chip",
-    "double",
-    "exports",
-    "korea",
-    "more",
-    "november",
-    "shipments",
-    "south",
-    "surge"
-   ]
-  },
-  "84b114bba2af": {
-   "t": 1796199352.283119,
-   "tk": "NVDA",
-   "w": [
-    "amd",
-    "china",
-    "chip",
-    "doj",
-    "move",
-    "nvda",
-    "nvidia",
-    "overnight",
-    "probes",
-    "retail",
-    "slide",
-    "smci",
-    "smuggling",
-    "subpoena",
-    "weighs"
-   ]
-  },
-  "86bf0e623108": {
-   "t": 1796136152.259677,
-   "tk": "SPCX",
-   "w": [
-    "black",
-    "dilution",
-    "expect",
-    "gary",
-    "get",
-    "investors",
-    "massive",
-    "may",
-    "merger",
-    "not",
-    "spacex",
-    "tesla",
-    "they",
-    "warns",
-    "windfall"
-   ]
-  },
-  "8b85307caf53": {
-   "t": 1796214361.806069,
-   "tk": "NVDA",
-   "w": [
-    "chip",
-    "doj",
-    "export",
-    "fall",
-    "investigation",
-    "lawmakers",
-    "nvidia",
-    "prepare",
-    "subpoenas",
-    "wider"
-   ]
-  },
-  "8b9b56d7aa23": {
-   "t": 1796142900.809675,
-   "tk": "SPCX",
-   "w": [
-    "bloom",
-    "energy",
-    "growth",
-    "points",
-    "potential",
-    "spacex",
-    "surges",
-    "transformational"
    ]
   },
   "9078cad7c22d": {
@@ -1999,25 +1241,6 @@
     "what"
    ]
   },
-  "a104a3736902": {
-   "t": 1796157238.12609,
-   "tk": null,
-   "w": [
-    "but",
-    "crash",
-    "crypto",
-    "flavor",
-    "grown",
-    "have",
-    "may",
-    "remains",
-    "shows",
-    "token",
-    "trump",
-    "west",
-    "wild"
-   ]
-  },
   "a4ee40772d21": {
    "t": 1796322014.499383,
    "tk": "META",
@@ -2071,46 +1294,6 @@
     "strategy"
    ]
   },
-  "aaead1ed20c0": {
-   "t": 1796147534.149574,
-   "tk": null,
-   "w": [
-    "agents",
-    "can",
-    "hardware",
-    "meta",
-    "sell",
-    "testing",
-    "whether"
-   ]
-  },
-  "b11f558a3fa7": {
-   "t": 1796150398.86045,
-   "tk": null,
-   "w": [
-    "19",
-    "cerebras",
-    "inference",
-    "nvidia",
-    "partnership",
-    "soars"
-   ]
-  },
-  "b205d5ff6fc6": {
-   "t": 1796228708.887094,
-   "tk": "NVDA",
-   "w": [
-    "5",
-    "china",
-    "chip",
-    "headlines",
-    "intel",
-    "nvidia",
-    "probe",
-    "retreat",
-    "sinks"
-   ]
-  },
   "b4f2bd363e6d": {
    "t": 1796372390.679696,
    "tk": "NVDA",
@@ -2126,48 +1309,6 @@
     "shockwaves",
     "through",
     "tumbles"
-   ]
-  },
-  "b7138a5921ee": {
-   "t": 1796136152.259677,
-   "tk": "NVDA",
-   "w": [
-    "buyback",
-    "drives",
-    "expanding",
-    "growth",
-    "nvda",
-    "nvidia",
-    "program",
-    "revenue",
-    "spending"
-   ]
-  },
-  "ba4e50eb8702": {
-   "t": 1796214361.806069,
-   "tk": null,
-   "w": [
-    "13",
-    "back",
-    "briefly",
-    "demand",
-    "even",
-    "fall",
-    "mortgage",
-    "plunges",
-    "rates",
-    "refinance"
-   ]
-  },
-  "ba903793ddae": {
-   "t": 1796234928.170699,
-   "tk": "NVDA",
-   "w": [
-    "chip",
-    "doj",
-    "investigation",
-    "nvidia",
-    "subpoenaed"
    ]
   },
   "bd8c2e3b6ab1": {
@@ -2189,21 +1330,6 @@
     "sharper"
    ]
   },
-  "c03b2d1b24a5": {
-   "t": 1796129101.95155,
-   "tk": "NVDA",
-   "w": [
-    "20",
-    "amd",
-    "broadcom",
-    "movers",
-    "nvidia",
-    "plunges",
-    "premarket",
-    "rise",
-    "rubrik"
-   ]
-  },
   "c51cd0bf8310": {
    "t": 1796315869.126163,
    "tk": null,
@@ -2217,26 +1343,6 @@
     "spacex",
     "tell",
     "tesla"
-   ]
-  },
-  "d1b3f1e21218": {
-   "t": 1796140376.631633,
-   "tk": null,
-   "w": [
-    "13",
-    "alibaba",
-    "billion",
-    "deals",
-    "exclusive",
-    "inspur",
-    "linked",
-    "megaspeed",
-    "nvidia",
-    "records",
-    "reuters",
-    "reveal",
-    "supplier",
-    "unit"
    ]
   },
   "d27af91e33a7": {
@@ -2270,41 +1376,6 @@
     "warning"
    ]
   },
-  "d4de7a839df3": {
-   "t": 1796222159.930678,
-   "tk": null,
-   "w": [
-    "capitol",
-    "counsel",
-    "grilling",
-    "hill",
-    "huang",
-    "lawmakers",
-    "nvidia",
-    "probe",
-    "scandal",
-    "sits",
-    "spy",
-    "teter"
-   ]
-  },
-  "d7ce96a18f46": {
-   "t": 1796156365.765032,
-   "tk": "MSFT",
-   "w": [
-    "5",
-    "cloud",
-    "copilot",
-    "daily",
-    "fold",
-    "hits",
-    "metric",
-    "microsoft",
-    "outage",
-    "surge",
-    "users"
-   ]
-  },
   "d7f96123f57d": {
    "t": 1796302010.55537,
    "tk": null,
@@ -2334,40 +1405,6 @@
     "what"
    ]
   },
-  "ddcd419d98ac": {
-   "t": 1796120603.070921,
-   "tk": null,
-   "w": [
-    "develops",
-    "gpu",
-    "launch",
-    "next",
-    "nvidia",
-    "space",
-    "spacex",
-    "system",
-    "will",
-    "year"
-   ]
-  },
-  "df416ef4033d": {
-   "t": 1796228708.887094,
-   "tk": "NVDA",
-   "w": [
-    "8",
-    "accuse",
-    "blindness",
-    "china",
-    "hits",
-    "huang",
-    "lawmakers",
-    "nvidia",
-    "probe",
-    "sandisk",
-    "sinks",
-    "willful"
-   ]
-  },
   "e606a63dddd8": {
    "t": 1796391215.744067,
    "tk": null,
@@ -2381,44 +1418,6 @@
     "rate",
     "unemployment",
     "unexpectedly"
-   ]
-  },
-  "e82807063595": {
-   "t": 1796136624.755449,
-   "tk": "SPCX",
-   "w": [
-    "10gw",
-    "13",
-    "3gw",
-    "4",
-    "8",
-    "bloom",
-    "center",
-    "data",
-    "energy",
-    "eyes",
-    "musk",
-    "plan",
-    "soars",
-    "spacex"
-   ]
-  },
-  "e95534154eca": {
-   "t": 1796120603.070921,
-   "tk": null,
-   "w": [
-    "but",
-    "eases",
-    "euro",
-    "high",
-    "hike",
-    "inflation",
-    "looms",
-    "rate",
-    "still",
-    "three",
-    "year",
-    "zone"
    ]
   },
   "f07e1615a06e": {
@@ -2463,20 +1462,6 @@
     "weigh"
    ]
   },
-  "f6bdd897fb47": {
-   "t": 1796136152.259677,
-   "tk": "SPCX",
-   "w": [
-    "big",
-    "bloom",
-    "could",
-    "customer",
-    "energy",
-    "next",
-    "soars",
-    "spacex"
-   ]
-  },
   "f82ab06eb3ca": {
    "t": 1796390754.881877,
    "tk": "NVDA",
@@ -2510,38 +1495,6 @@
     "soars",
     "solid"
    ]
-  },
-  "ff006c583100": {
-   "t": 1796139023.040239,
-   "tk": null,
-   "w": [
-    "best",
-    "cerebras",
-    "day",
-    "ever",
-    "following",
-    "nvidia",
-    "partnership",
-    "soars",
-    "toward"
-   ]
-  },
-  "fff03c0b2f3c": {
-   "t": 1796208949.591759,
-   "tk": null,
-   "w": [
-    "across",
-    "borders",
-    "europe",
-    "metastasizing",
-    "neighbors",
-    "rubio",
-    "russia",
-    "tighten",
-    "ukraine",
-    "war",
-    "warns"
-   ]
   }
  },
  "offset": 125508286,
@@ -2549,12 +1502,10 @@
  "sent": {
   "flash|CSIQ": "2026-12-04T17:40:56+00:00",
   "flash|GC=F": "2026-12-04T13:53:37+00:00",
-  "flash|META": "2026-11-25T17:15:53+00:00",
   "flash|QBTS": "2026-12-04T20:11:35+00:00",
   "flash|QNC": "2026-12-04T20:19:48+00:00",
   "idea|AAPL|pullback|2026-12-03": "2026-12-03T21:27:44+00:00",
-  "idea|AAPL|pullback|2026-12-04": "2026-12-04T21:22:39+00:00",
-  "idea|SAN.PA|breakout|2026-11-25": "2026-11-25T21:21:03+00:00"
+  "idea|AAPL|pullback|2026-12-04": "2026-12-04T21:22:39+00:00"
  },
  "slots": {
   "matin": "2026-11-24",
