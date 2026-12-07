@@ -261,60 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1796333955.101511,
-   "title": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
-   "ts": 1796331802.0,
-   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "CNBC",
-   "t": 1796334392.498488,
-   "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-   "ts": 1796333834.0,
-   "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796365334.058194,
-   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-   "ts": 1796364217.0,
-   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796365334.058194,
-   "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
-   "ts": 1796363443.0,
-   "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Reuters",
-   "t": 1796371470.105369,
-   "title": "Gold drops over 2% as resilient dollar drags prices ahead of US payrolls - Reuters",
-   "ts": 1796367090.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "BCE",
-   "t": 1796372390.679696,
-   "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-   "ts": 1796372100.0,
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Reuters",
@@ -979,6 +925,60 @@
    "title": "Nasdaq Futures Slide on Nvidia, Tesla Headlines",
    "ts": 1796652907.0,
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSWVadXlhSng3V19SbmdXWEVpM2lZV2ZkaFM2ck83NTlobUFfY2RxTTJaYlBsLXd3TTJ0dF9OZ1kzQWJsZWlMaGxUOG9GVWpHZGh5Wi1zRTJ6Mlg2aF9OQ3lfLWt0b2RmeHZoQkpNZGhXeUw2ODBxMlFPMlpDSTJ3MjBoUEZNQUlCZmZFb2pCbFpIRnllSkxGUGVLOVZvcXhUblQ1bE9mV2JRcW8?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Yahoo Finance",
+   "t": 1796653663.834423,
+   "title": "Tesla Shares Fall 8% as Merger Discussions With SpaceX End Without Agreement",
+   "ts": 1796651309.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ0FTcy11OGZ5NkZLdGtsNVBUOHpROWhGeDFnWUpLSEltTjBremh1Qi1iMVJCQTlJWHFNVFFua0xLYS0xelJaOVdrLXE1NnBKQmJtUUtEWFVVOVVUNjlTU2JzUTdUeXlUb2RnbzZfNHk2WDFyRExfX1lNOGFZU3pFa1A0MFlaaU5qMzlPMnIwRk85aTh1SWc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "www.marketscreener.com",
+   "t": 1796653663.834423,
+   "title": "Gold retreats from two-week high; Fed rate decision in focus",
+   "ts": 1796653419.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdVNUeGJrSzhtcUs4bXNlVmQyWTVqQUNrd0RWTTY0VENEaHNEaEdTajNaVTQ0VlpETUQ4SG00bXc4YU1lSm9Jb3hoenpMRzZVT2pWc0NSa1Q2ZmNaemZpaVBkWDNuc3d0UVUxcmI0TGhtdWtZQkVaN1Q2RW85eEtIX3N1Q2t5MGwyQ1U1OW9YTkNyMUM0cXZyNm5MRVZzQ0dNV0VSQjJpNTRUWVhIMHBkZVlR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796653663.834423,
+   "title": "SpaceX IPO Lockup Ends Dec. 8, Freeing Nearly 800 Million Shares",
+   "ts": 1796650117.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX2VFYTZWQlRaS3VTZDF1QWd4ZkczR2p1ZHN4ZGZaMDM1Rll5LWJsSTVUalRkWXM5NDlYMnNZQjAxdmFGQkdsV0p5VlRqVktaQmduVmF4bmtmdElnbWpULUpkVk5MbDdua2JSM2I1b25Tc2hkaWJZOUlBempxMGh3bFNOWGFULUM4X1VYal9mU1E3NGdzdGc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "24/7 Wall St.",
+   "t": 1796653663.834423,
+   "title": "Arm Stock Is Down 64% From Its High. Is It Time to Buy the Dip?",
+   "ts": 1796652780.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMTdDVUpEaGRkMHR0OXhQUkVGajExbE10ckJqLTM3V1gwLThBaDZFTjRNUDhzQnNSZEc4blcxSHRNTUVXV0pfTng3Ti1qMmJkZzdkS1JXS0M4a2ZKTEpXeVpVckxoTUpyYjFaN3MxZVZBdU9qTWNRWUttYUVUM21ONVdCMk1yYjFkemlXVHpka09yUFVLSXhDTjlwOEZyZ3M3U0NuX0xhTQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "cwibc.co.id",
+   "t": 1796653663.834423,
+   "title": "Nvidia Shares Fall as Bitcoin Rebounds Above 48000 Dollars",
+   "ts": 1796650626.0,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PVUtzeGZtaTZmZnVXRkhZeEM5QlRIaFIxaW5SMzhwUzRpN0xkVVg4b0xLVjFLVUgwVjZhTTVoMUtqaUowVWJCb2RubUVhZ1l0SGJUeGRYdXB3VmVFT1AtR3U1M2dhdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Barron's",
+   "t": 1796653663.834423,
+   "title": "Tesla, SpaceX, Nvidia, Sandisk, Palo Alto, IonQ, and More Stocks That Explain Today’s Market",
+   "ts": 1796646840.0,
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iSVpXRlltS0V4b21DRUt3LUFPakZlMldWYkRTV3dROWJiR2JWRHJMZENNVlhJdnZQajhmVFpRZWhDVVlUMFFTWEtoZWJKVHZ1RFJGYXRkdXhfVmJFYTlINWdkZ1E?oc=5"
   }
  ],
  "journal": [],
@@ -1019,7 +1019,9 @@
   "0b705d303914": 1796373524.909237,
   "0d01ed1dc5a5": 1796319922.74656,
   "0fce1d6b31b9": 1796648173.51946,
+  "0ff6242b5671": 1796653663.834423,
   "10214d5b3f99": 1796648173.51946,
+  "10efba0253f2": 1796653663.834423,
   "13444e23c03f": 1796394258.161748,
   "14ff71fab499": 1796371470.105369,
   "16bc886a4666": 1796646784.714331,
@@ -1042,6 +1044,7 @@
   "2c83d002baf2": 1796631628.699914,
   "2d06723e9e53": 1796408890.42501,
   "2d848d6090c7": 1796385536.800361,
+  "3318c156f99d": 1796653663.834423,
   "34743a4ccc1c": 1796651762.328976,
   "356a74a91aae": 1796319922.74656,
   "362ba78a6e1f": 1796645944.303541,
@@ -1055,7 +1058,6 @@
   "43853ce9a8ca": 1796376750.039695,
   "441c767625e3": 1796413058.689864,
   "47e2c70aa395": 1796650585.101759,
-  "4c4b2409686f": 1796307800.091296,
   "4e4d6665f694": 1796650585.101759,
   "4f77062babd3": 1796383851.776903,
   "4fedcf032278": 1796651762.328976,
@@ -1076,8 +1078,11 @@
   "7a953e7a5900": 1796647355.073146,
   "7dc93e68ae0d": 1796646784.714331,
   "7df174577faf": 1796645944.303541,
+  "7f6bbc8987fb": 1796653663.834423,
   "7f80351aef9f": 1796371470.105369,
+  "809a74b02f38": 1796653663.834423,
   "8467ab4df339": 1796650077.532835,
+  "858a2ad696a9": 1796653663.834423,
   "8957bc5a4df8": 1796653093.179028,
   "8af4ad1faeeb": 1796635844.26538,
   "8b3f611d92fd": 1796643963.728823,
@@ -1088,7 +1093,6 @@
   "9620e97e1059": 1796332543.031395,
   "99fd094a39dd": 1796646784.714331,
   "9b1b6bef400f": 1796651762.328976,
-  "9b2805670594": 1796307800.091296,
   "9b7336d9f8c3": 1796325975.632754,
   "9bb9658be702": 1796646784.714331,
   "a034f6813a95": 1796388577.957389,
@@ -1107,6 +1111,7 @@
   "bf0f74ebdbc3": 1796645944.303541,
   "c1263033f1b6": 1796648173.51946,
   "c36336a0560c": 1796652373.798609,
+  "c4b162ae844a": 1796653663.834423,
   "c51cd0bf8310": 1796315869.126163,
   "c5a2e38d908d": 1796648173.51946,
   "cd03a560be8f": 1796650977.472358,
@@ -1281,6 +1286,19 @@
     "spacex",
     "tesla",
     "tumbles"
+   ]
+  },
+  "0ff6242b5671": {
+   "t": 1796653663.834423,
+   "tk": null,
+   "w": [
+    "48000",
+    "above",
+    "bitcoin",
+    "dollars",
+    "fall",
+    "nvidia",
+    "rebounds"
    ]
   },
   "10214d5b3f99": {
@@ -1582,6 +1600,22 @@
     "sell"
    ]
   },
+  "3318c156f99d": {
+   "t": 1796653663.834423,
+   "tk": null,
+   "w": [
+    "8",
+    "800",
+    "dec",
+    "ends",
+    "freeing",
+    "ipo",
+    "lockup",
+    "million",
+    "nearly",
+    "spacex"
+   ]
+  },
   "34743a4ccc1c": {
    "t": 1796651762.328976,
    "tk": null,
@@ -1782,26 +1816,6 @@
     "talks",
     "tesla",
     "today"
-   ]
-  },
-  "4c4b2409686f": {
-   "t": 1796307800.091296,
-   "tk": "NVDA",
-   "w": [
-    "around",
-    "better",
-    "ceo",
-    "discount",
-    "doj",
-    "huang",
-    "jensen",
-    "keeps",
-    "nvidia",
-    "place",
-    "promises",
-    "second",
-    "subpoena",
-    "time"
    ]
   },
   "4f77062babd3": {
@@ -2081,6 +2095,23 @@
     "tesla"
    ]
   },
+  "7f6bbc8987fb": {
+   "t": 1796653663.834423,
+   "tk": null,
+   "w": [
+    "alto",
+    "explain",
+    "ionq",
+    "market",
+    "more",
+    "nvidia",
+    "palo",
+    "sandisk",
+    "spacex",
+    "tesla",
+    "today"
+   ]
+  },
   "7f80351aef9f": {
    "t": 1796371470.105369,
    "tk": null,
@@ -2095,6 +2126,33 @@
     "prices",
     "resilient",
     "reuters"
+   ]
+  },
+  "809a74b02f38": {
+   "t": 1796653663.834423,
+   "tk": null,
+   "w": [
+    "decision",
+    "fed",
+    "focus",
+    "gold",
+    "high",
+    "rate",
+    "retreats",
+    "two",
+    "week"
+   ]
+  },
+  "858a2ad696a9": {
+   "t": 1796653663.834423,
+   "tk": null,
+   "w": [
+    "64",
+    "arm",
+    "buy",
+    "dip",
+    "high",
+    "time"
    ]
   },
   "8b3f611d92fd": {
@@ -2207,24 +2265,6 @@
     "should",
     "watch",
     "what"
-   ]
-  },
-  "9b2805670594": {
-   "t": 1796307800.091296,
-   "tk": null,
-   "w": [
-    "000",
-    "60",
-    "america",
-    "buyout",
-    "closely",
-    "corporate",
-    "deadline",
-    "microsoft",
-    "near",
-    "offer",
-    "watching",
-    "worker"
    ]
   },
   "9bb9658be702": {
@@ -2504,6 +2544,21 @@
     "misses",
     "nvidia",
     "widens"
+   ]
+  },
+  "c4b162ae844a": {
+   "t": 1796653663.834423,
+   "tk": null,
+   "w": [
+    "8",
+    "agreement",
+    "discussions",
+    "end",
+    "fall",
+    "merger",
+    "spacex",
+    "tesla",
+    "without"
    ]
   },
   "c51cd0bf8310": {
