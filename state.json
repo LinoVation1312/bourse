@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "BusinessWire",
-   "t": 1796302840.84055,
-   "title": "Core &amp; Main to Acquire Harrington Process Solutions, Expanding its Total Addressable Market by 50% and Enhancing its Water Infrastructure and Specialty Flow Control Capabilities",
-   "ts": 1796301000.0,
-   "url": "http://www.businesswire.com/news/home/20261202834839/en/Core-Main-to-Acquire-Harrington-Process-Solutions-Expanding-its-Total-Addressable-Market-by-50-and-Enhancing-its-Water-Infrastructure-and-Specialty-Flow-Control-Capabilities/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
-  },
-  {
    "kind": "info",
    "score": 7,
    "src": "MarketWatch",
@@ -862,6 +853,15 @@
    "title": "The Fed is set to raise rates this week. Its next move is less clear.",
    "ts": 1796644800.0,
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQnR6ZE9LOVAxN1FpWThBSURWdm14Nnh3eVVIV1Q3dENqcHR1Um11RFZDbDZQQS1fa0oxRGIzbUNwUzhNZVIyd3N6VElrUmlmT0ROVnphR0dHLTRraFFlZHNIcFRhWWJaN3FId3pCMmo0ajY1cUE2V2lTNnpiUC1jRjZsallZbVBSd0NudlRZUnY0QUZVZ2Vfc0VqM1duNWx0X2ZzOWdnMi1EVnRCTS1RcWMtbmFrWllLR0hic2ZhOWVlUQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 8,
+   "src": "Seeking Alpha",
+   "t": 1796648798.097291,
+   "title": "Stock futures lower as Tesla drops 8% after ending SpaceX acquisition talks",
+   "ts": 1796648753.0,
+   "url": "https://seekingalpha.com/news/4679875-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -920,7 +920,7 @@
   "2d848d6090c7": 1796385536.800361,
   "356a74a91aae": 1796319922.74656,
   "362ba78a6e1f": 1796645944.303541,
-  "36e7f467f7cd": 1796302840.84055,
+  "371c045fce99": 1796648798.097291,
   "3f76412950ec": 1796646784.714331,
   "3fa86e64473a": 1796645944.303541,
   "42bd99b7112f": 1796329800.103333,
@@ -939,6 +939,7 @@
   "6bfe382b40db": 1796647355.073146,
   "6e83554f1013": 1796329800.103333,
   "777d218ab7e8": 1796365334.058194,
+  "7a43a5af7b1f": 1796648798.097291,
   "7a57f8ecb09f": 1796316547.189662,
   "7a92782afd68": 1796309395.909939,
   "7a953e7a5900": 1796647355.073146,
@@ -1377,31 +1378,6 @@
     "rates"
    ]
   },
-  "36e7f467f7cd": {
-   "t": 1796302840.84055,
-   "tk": null,
-   "w": [
-    "50",
-    "acquire",
-    "addressable",
-    "amp",
-    "capabilities",
-    "control",
-    "core",
-    "enhancing",
-    "expanding",
-    "flow",
-    "harrington",
-    "infrastructure",
-    "main",
-    "market",
-    "process",
-    "solutions",
-    "specialty",
-    "total",
-    "water"
-   ]
-  },
   "3f76412950ec": {
    "t": 1796646784.714331,
    "tk": null,
@@ -1674,6 +1650,21 @@
     "prabowo",
     "rare",
     "reserves"
+   ]
+  },
+  "7a43a5af7b1f": {
+   "t": 1796648798.097291,
+   "tk": null,
+   "w": [
+    "8",
+    "acquisition",
+    "drops",
+    "ending",
+    "futures",
+    "lower",
+    "spacex",
+    "talks",
+    "tesla"
    ]
   },
   "7a57f8ecb09f": {
