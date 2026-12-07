@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1796647786.265067,
-   "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
-   "ts": 1796638523.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "CNBC",
    "t": 1796647786.265067,
@@ -979,6 +970,15 @@
    "title": "Trump Wants Fed's Warsh to Deliver 'Giant' Rate Cut",
    "ts": 1796657582.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-07/trump-wants-warsh-to-deliver-giant-rate-cut-video"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796658453.307448,
+   "title": "International Paper drops 7% as DS Smith spin-off is completed",
+   "ts": 1796658053.0,
+   "url": "https://seekingalpha.com/news/4679983-international-paper-drops-7-as-ds-smith-spin-off-is-completed?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1073,6 +1073,7 @@
   "46c0ea7ea47c": 1796656659.057105,
   "47e2c70aa395": 1796650585.101759,
   "4c9409c751da": 1796656100.00918,
+  "4d4c6ebf5192": 1796658453.307448,
   "4dd8abf84e3d": 1796656100.00918,
   "4e4d6665f694": 1796650585.101759,
   "4f715f113328": 1796657154.917595,
@@ -2065,6 +2066,20 @@
     "their",
     "value",
     "wiping"
+   ]
+  },
+  "4d4c6ebf5192": {
+   "t": 1796658453.307448,
+   "tk": null,
+   "w": [
+    "7",
+    "completed",
+    "drops",
+    "international",
+    "off",
+    "paper",
+    "smith",
+    "spin"
    ]
   },
   "4dd8abf84e3d": {
