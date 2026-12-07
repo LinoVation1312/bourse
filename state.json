@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Financial Times",
-   "t": 1796647355.073146,
-   "title": "Nvidia shares fall 5% in pre-market trading after delay to quarterly report",
-   "ts": 1796647176.0,
-   "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Bloomberg",
-   "t": 1796647355.073146,
-   "title": "Lisnard Sustains Surge in Polling, Traders Fear More Nvidia Turmoil",
-   "ts": 1796644822.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-07/the-opening-trade-12-07-2026-video"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Barron's",
-   "t": 1796647786.265067,
-   "title": "Tesla, SpaceX Merger Off, AI Stocks Fall, Nvidia | December 7 Barron’s Daily",
-   "ts": 1796647500.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWk9GNjZNODUzdWkydWlwVGFfZ3FseVAtTEw1TDZxeHU5T1FWQ3BBM0VZejZVX0NPbUV0S1p5M2s1ZXpXS21rOGRPQm1renRXOVl5RUNTRVZqemJXcFFDaUQ5d1dJRUJ0MUNucmVIazhkR1BlVkg2TG95X013cEFBbw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Bloomberg",
    "t": 1796647786.265067,
@@ -979,6 +952,33 @@
    "title": "Arm Stock Could Have Another Big Year After 5 Straight Quarters of 20%+ Growth",
    "ts": 1796655852.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdDE3WUstR09jWUVsMWNGbmhMN0RWU2FVekI4QXYxbG4zdE41UTlhdThjLW8zN2xCbHVPZXFHRWlGeGs2QnExaWdFSVRXS3czRFRjOEpIUUpqaG9Dc2Z4UjBvaW9lWk5aeVduM20tNkNDZU5DTTdReVdwajBhOERrS3lQOE9scjRFczB6WXkwUnVUX3lwaDl3?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1796658029.342352,
+   "title": "Ace Green Holdings tumbles 25% near 52-week low",
+   "ts": 1796657539.0,
+   "url": "https://seekingalpha.com/news/4680008-ace-green-holdings-tumbles-25-percent-near-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Reuters",
+   "t": 1796658029.342352,
+   "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock - Reuters",
+   "ts": 1796655740.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796658029.342352,
+   "title": "Trump Wants Fed's Warsh to Deliver 'Giant' Rate Cut",
+   "ts": 1796657582.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-07/trump-wants-warsh-to-deliver-giant-rate-cut-video"
   }
  ],
  "journal": [],
@@ -1043,6 +1043,7 @@
   "22c00790e668": 1796651762.328976,
   "22e5f8055438": 1796322014.499383,
   "230ec873b272": 1796639850.741203,
+  "2326353fa7e2": 1796658029.342352,
   "2461f1a21b5c": 1796653093.179028,
   "24d4c243a317": 1796409879.235982,
   "26c94f407b83": 1796646784.714331,
@@ -1150,7 +1151,9 @@
   "bf0f74ebdbc3": 1796645944.303541,
   "c1263033f1b6": 1796648173.51946,
   "c1d24023d6af": 1796656659.057105,
+  "c21a2ccdf902": 1796658029.342352,
   "c36336a0560c": 1796652373.798609,
+  "c39f05032d2e": 1796658029.342352,
   "c3fdcd3091e3": 1796657604.103877,
   "c4b162ae844a": 1796653663.834423,
   "c51cd0bf8310": 1796315869.126163,
@@ -1599,6 +1602,21 @@
     "roughly",
     "round",
     "valued"
+   ]
+  },
+  "2326353fa7e2": {
+   "t": 1796658029.342352,
+   "tk": null,
+   "w": [
+    "25",
+    "52",
+    "ace",
+    "green",
+    "holdings",
+    "low",
+    "near",
+    "tumbles",
+    "week"
    ]
   },
   "2461f1a21b5c": {
@@ -3151,6 +3169,22 @@
     "trading"
    ]
   },
+  "c21a2ccdf902": {
+   "t": 1796658029.342352,
+   "tk": null,
+   "w": [
+    "deadlock",
+    "end",
+    "mega",
+    "merger",
+    "reuters",
+    "spacex",
+    "suddenly",
+    "talks",
+    "tesla",
+    "valuation"
+   ]
+  },
   "c36336a0560c": {
    "t": 1796652373.798609,
    "tk": "NVDA",
@@ -3161,6 +3195,20 @@
     "misses",
     "nvidia",
     "widens"
+   ]
+  },
+  "c39f05032d2e": {
+   "t": 1796658029.342352,
+   "tk": null,
+   "w": [
+    "cut",
+    "deliver",
+    "fed",
+    "giant",
+    "rate",
+    "trump",
+    "wants",
+    "warsh"
    ]
   },
   "c3fdcd3091e3": {
