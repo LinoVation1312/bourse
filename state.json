@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "TipRanks",
-   "t": 1796650077.532835,
-   "title": "Why Nvidia, Micron and Sandisk Stocks Are Falling Monday — and What Wall Street Sees Next",
-   "ts": 1796647502.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUjYtWEJ0ME91MFdSeDlKdFk3SkNLa0c5ZFpnQi0tX3hyaU02YTRYMXBKeWFvcFMzTkxnOG9pcmZzSVRROS16ZVNELW1GYlBMRGpUbnAxZUM5SVBnc3FnRnRkbnlfY1NKOWwtLVU5THdYUWFGUVNuSjhjc2x3d1hzTGkyN2l6X2VmX0RKcHFlSmRGMm9ocUl1RUhDTUtfblJ2NGFBbTFDYi1MOTYyeURLOVRzNHBUc0E?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "CNBC",
    "t": 1796650585.101759,
@@ -979,6 +970,15 @@
    "title": "Strive Buys $34.6M in Bitcoin Despite AI Fears and Market Sell-Off",
    "ts": 1796659680.0,
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOWpKcnc4NU1KME9YSEo2TjJSRV9lWE90RVcyVFNGOElrNXFOSDl4Z24tX3lIZUF2NGc5ZGVHN2RoWVpyOFpKa2FLZ0Y2Z0dNUDAwOVVCUzdmb0RqNFBoUm0ycTc3Mkt3VlZ4U1JBUjh2TVpTQ2lWWklqRHp1XzcybHJPd1lVWC1PUFlrNVZmcUpmT3g2?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "CNBC",
+   "t": 1796661531.36118,
+   "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+   "ts": 1796660580.0,
+   "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
   }
  ],
  "journal": [],
@@ -1038,7 +1038,6 @@
   "17d374cbe408": 1796652373.798609,
   "1ba360fe188c": 1796645944.303541,
   "1cca223be37e": 1796651384.930555,
-  "1f43492399bd": 1796315869.126163,
   "1f4e764a8b22": 1796392042.760773,
   "22bd173d69a5": 1796648173.51946,
   "22c00790e668": 1796651762.328976,
@@ -1048,7 +1047,6 @@
   "2461f1a21b5c": 1796653093.179028,
   "24d4c243a317": 1796409879.235982,
   "26c94f407b83": 1796646784.714331,
-  "26d775973eae": 1796315869.126163,
   "2991c0e57f02": 1796657604.103877,
   "2acbe5adfd34": 1796657604.103877,
   "2c3b022afd40": 1796651762.328976,
@@ -1173,7 +1171,6 @@
   "c39f05032d2e": 1796658029.342352,
   "c3fdcd3091e3": 1796657604.103877,
   "c4b162ae844a": 1796653663.834423,
-  "c51cd0bf8310": 1796315869.126163,
   "c57f487c0fbe": 1796660103.058895,
   "c5a2e38d908d": 1796648173.51946,
   "c752532a840b": 1796656100.00918,
@@ -1203,6 +1200,7 @@
   "e39e7f50d20b": 1796635158.772391,
   "e5883e9692b5": 1796656659.057105,
   "e606a63dddd8": 1796391215.744067,
+  "e6e3c96575ef": 1796661531.36118,
   "ec86fb98cdf6": 1796645944.303541,
   "eeda8acd9349": 1796650077.532835,
   "ef39af6ae6e3": 1796648173.51946,
@@ -1701,19 +1699,6 @@
     "spacex",
     "tesla",
     "valorisation"
-   ]
-  },
-  "26d775973eae": {
-   "t": 1796315869.126163,
-   "tk": null,
-   "w": [
-    "8",
-    "bitcoin",
-    "drops",
-    "grow",
-    "quantum",
-    "security",
-    "worries"
    ]
   },
   "2991c0e57f02": {
@@ -3512,21 +3497,6 @@
     "without"
    ]
   },
-  "c51cd0bf8310": {
-   "t": 1796315869.126163,
-   "tk": null,
-   "w": [
-    "aiming",
-    "announce",
-    "christmas",
-    "cnbc",
-    "merger",
-    "sources",
-    "spacex",
-    "tell",
-    "tesla"
-   ]
-  },
   "c57f487c0fbe": {
    "t": 1796660103.058895,
    "tk": "META",
@@ -3950,6 +3920,23 @@
     "rate",
     "unemployment",
     "unexpectedly"
+   ]
+  },
+  "e6e3c96575ef": {
+   "t": 1796661531.36118,
+   "tk": null,
+   "w": [
+    "9",
+    "borrowers",
+    "dec",
+    "fed",
+    "here",
+    "interest",
+    "likely",
+    "means",
+    "raise",
+    "rates",
+    "what"
    ]
   },
   "ec86fb98cdf6": {
