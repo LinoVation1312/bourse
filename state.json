@@ -943,6 +943,24 @@
    "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Mixed After Trump Calls for a ‘Giant’ Fed Rate Cut — MOD",
    "ts": 1796650740.0,
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZjVmdmg2UFhBelVxVUhUVWNtZnFHT1FiN2ktbVFpVXUxbHk4SVpwc2RVcmlUVTJIcDAtYlVVVnpRalhuTmVXSXpzRUxKNDk0dklfT3kzUVplWklOSmZGQ0ladE1UTGJLY1k5TW8tQ3B1VVlfV2g5b1RiUjYtaC1iWXlXeDVRcTFjM3VRSEU3QnE5a3g5SlppV3RpVEtQTWxLZ3VGSEZyTzNvdlMtUmxMVkhpclFGVnI0VG4zeTM3NE5xeGk0SFB1eTdjX0w0NTN5ZjN2V2dXNVRuT0lTVHFMWUtYenlaYXlUb2M3TkJfSWZtbjRSV0F0Sw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796651384.930555,
+   "title": "23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion",
+   "ts": 1796648088.0,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdXQteDlicU4xNW9qWlFHeWhUN3cxb2lnMHZZY1l2ejN5QkJUQ3hIU2hicGtKTlN6TDZqZlowTnlPZV8tX1dWVGVIRGhsdDh6dDF6ZjlzbGp2TERYdTdCY1dLTmVUek9UaUg3VS1oT0hjQ3pTT3padUY5dnpOd3lKZTRzNXVlVTh6RGpJNEt5TlJ2aXNlS1hFMHc0M1VDX2x4WFNVRHZHdjBweTBINHctYWN6SnkxaXhXWWY3T2RvTmJWbzZjOTF4X192dnRkcGs?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Les Echos",
+   "t": 1796651384.930555,
+   "title": "Le Cac 40 résiste au recul de Nvidia et de Tesla, qui frappé par l'abandon du projet de fusion avec SpaceX",
+   "ts": 1796650848.0,
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZmxmVEI0UHYxN0Z5QlFxNVNqWElXOXVOUE40XzBpNi1FS09JaG8wYzRkY0tDZFNkQ1d2QWpHQXdyUFB0bF9QVFBCZFJ6UnZSZDRRZnJOLUVfUmduUVF3aEFERFhGUnpab3ZuWFVQZnRkUURabkhqUDRpaE4yVHFsYlI5UllRaGw1UGdyN1FPaG0tQ003T19ISFRZbDJwMW1faGlSUTNOMVlvdDVST200ZWdMbmFQSHJwMTJObUtfVmpETUxxRm0tWGUtT25JT0pnUk9UaWV0OXZ5Q2FtMHpzOEZvOF9sRHpaWm8tMUNZWF9YdjlQNE1Pd2FiMzhjX0xxTGp4RVBR?oc=5"
   }
  ],
  "journal": [],
@@ -987,8 +1005,10 @@
   "13444e23c03f": 1796394258.161748,
   "14ff71fab499": 1796371470.105369,
   "16bc886a4666": 1796646784.714331,
+  "179e8be3864b": 1796651384.930555,
   "17b2d1369678": 1796645944.303541,
   "1ba360fe188c": 1796645944.303541,
+  "1cca223be37e": 1796651384.930555,
   "1f43492399bd": 1796315869.126163,
   "1f4e764a8b22": 1796392042.760773,
   "22bd173d69a5": 1796648173.51946,
@@ -1076,6 +1096,7 @@
   "d9529eafa7d8": 1796392417.23934,
   "dd316d954b7e": 1796388148.775588,
   "ddb84b0068b8": 1796646784.714331,
+  "de2842e9f4e5": 1796651384.930555,
   "e39e7f50d20b": 1796635158.772391,
   "e606a63dddd8": 1796391215.744067,
   "ec86fb98cdf6": 1796645944.303541,
@@ -1296,6 +1317,25 @@
     "jumps",
     "premarket",
     "rally"
+   ]
+  },
+  "179e8be3864b": {
+   "t": 1796651384.930555,
+   "tk": null,
+   "w": [
+    "23",
+    "5",
+    "80",
+    "back",
+    "billion",
+    "first",
+    "nearly",
+    "night",
+    "nvidia",
+    "overnight",
+    "traders",
+    "trading",
+    "won"
    ]
   },
   "17b2d1369678": {
@@ -2536,6 +2576,25 @@
     "rally",
     "snowflake",
     "year"
+   ]
+  },
+  "de2842e9f4e5": {
+   "t": 1796651384.930555,
+   "tk": null,
+   "w": [
+    "40",
+    "abandon",
+    "avec",
+    "cac",
+    "frappé",
+    "fusion",
+    "nvidia",
+    "projet",
+    "qui",
+    "recul",
+    "résiste",
+    "spacex",
+    "tesla"
    ]
   },
   "e39e7f50d20b": {
