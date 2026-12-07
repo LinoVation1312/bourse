@@ -862,6 +862,24 @@
    "title": "Stock futures lower as Tesla drops 8% after ending SpaceX acquisition talks",
    "ts": 1796648753.0,
    "url": "https://seekingalpha.com/news/4679875-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "LancasterOnline",
+   "t": 1796649506.970334,
+   "title": "Early markets are mixed, Tesla and SpaceX call of merger talks",
+   "ts": 1796647976.0,
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOak4waERfdUtTN1JyR1VnRVdTbThubWNBVUxYVWR4dkJLbnFSalhpejRKUm1CRGNwTjRWeU9ua0poZlA1WXhBMm1yY1RIZHpNSExEc1lrbFNoakhEdC1rLWk0dnlGdWV6WjZrV2R5YWNNYnFqaGVxUWxOaDljY2RIM25EVFJ0YnpyM0FiM1BvZ01QNzBzVkdHdVJ5S2Y0b1hyYUEzamVfRDBKOHRyM3VkMjg5T2c3NDhCd01oWVRpMVVMeU9JWmlXWkszVnF0ZFUyUmtKMjlITGtoWnJfM3RQMUQwNUM5RURTdk03TE9zeWVzbWs?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Financial Times",
+   "t": 1796649506.970334,
+   "title": "Amazon backs founder Jeff Bezos’s Blue Origin at $140bn valuation",
+   "ts": 1796639404.0,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTVlaME45OEhHSVNoWGRhNF9BU3Y4NndvSHpSNWxja0N0THNSU1pqMW9JR280SE5fRlhuX19nbm4tYWtuVG5GVWJZWE1Ed2JCU2xVQ0x4dGEzME5XZWJLNFgxNE9NR1MtM2UyUm56V3lGZFN5S1NKaW9WVl9ubm9nMkxGWFk?oc=5"
   }
  ],
  "journal": [],
@@ -895,6 +913,7 @@
   "01a40db52d64": 1796395555.199158,
   "01d88fcca6d8": 1796395555.199158,
   "02c539e1ad58": 1796647355.073146,
+  "03e67c9fb74f": 1796649506.970334,
   "0401cc0165e7": 1796372390.679696,
   "08ec4ff102ed": 1796646784.714331,
   "0b2ce16d16eb": 1796387538.597511,
@@ -938,6 +957,7 @@
   "6881f9dbf5ab": 1796385536.800361,
   "6bfe382b40db": 1796647355.073146,
   "6e83554f1013": 1796329800.103333,
+  "70bec30c4f3c": 1796649506.970334,
   "777d218ab7e8": 1796365334.058194,
   "7a43a5af7b1f": 1796648798.097291,
   "7a57f8ecb09f": 1796316547.189662,
@@ -1064,6 +1084,20 @@
     "blockbuster",
     "end",
     "merger",
+    "spacex",
+    "talks",
+    "tesla"
+   ]
+  },
+  "03e67c9fb74f": {
+   "t": 1796649506.970334,
+   "tk": null,
+   "w": [
+    "call",
+    "early",
+    "markets",
+    "merger",
+    "mixed",
     "spacex",
     "talks",
     "tesla"
@@ -1636,6 +1670,21 @@
     "strategy",
     "very",
     "wave"
+   ]
+  },
+  "70bec30c4f3c": {
+   "t": 1796649506.970334,
+   "tk": null,
+   "w": [
+    "140bn",
+    "amazon",
+    "backs",
+    "bezos",
+    "blue",
+    "founder",
+    "jeff",
+    "origin",
+    "valuation"
    ]
   },
   "777d218ab7e8": {
