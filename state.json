@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796655410.824602,
-   "title": "Nvidia stock sinks on SEC filing delay, DOJ investigation, and more",
-   "ts": 1796655134.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjlsOHV0VHVPZ2hldVZMRzREZWM4RzlXNUNWcUlrN1Y3MVgyWGpFUXMzai04V1pueElsbkgxZUV6TE1YM25CaWxuYUotMTVYTGRaMnJ3bGdVYUJ2VXh2SE5lYkxrWkJVa2xWTXpBdVZic0hDaHV3VTdSUFZrSUR2cExZb2ZKTVZzc2RHNHJVbkhHOHdON2IycjBybzRneS0zaEQ1aGQyVUk4TmVrbU9TbTlB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796655410.824602,
-   "title": "Sherritt secures C$50M in interim funding to survive Cuba sanctions",
-   "ts": 1796655191.0,
-   "url": "https://seekingalpha.com/news/4679980-sherritt-secures-c-50m-in-interim-funding-to-survive-cuba-sanctions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "BusinessWire",
@@ -979,6 +961,24 @@
    "title": "Tesla, SpaceX, Nvidia, Oracle, CoreWeave, Coinbase, and More Stocks That Explain Today’s Market",
    "ts": 1796666460.0,
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iSVpXRlltS0V4b21DRUt3LUFPakZlMldWYkRTV3dROWJiR2JWRHJMZENNVlhJdnZQajhmVFpRZWhDVVlUMFFTWEtoZWJKVHZ1RFJGYXRkdXhfVmJFYTlINWdkZ1E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796669130.237196,
+   "title": "Nvidia made 'secret agreement' with Beijing back in 2020: report",
+   "ts": 1796668795.0,
+   "url": "https://seekingalpha.com/news/4680075-nvidia-made-secret-agreement-with-beijing-back-in-2020-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796669130.237196,
+   "title": "Could This Little-Known Stock Become a $100 Billion Company by 2030?",
+   "ts": 1796668438.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdGVFVzg0NGk2Y245R0lsckdxZGxteW4tS3lVRmdGdmpBdVlscUtOSHdWVHdSVC1NU1lLZVRxTG0tc0U0MTVheGxiRmJHamNIZEdqVnJoYlFRRG9PNzI4ckVMU0gwRGYzbFFRM0NEZUpLS0FPSHoxWUVZYzNpMlFHNHZJWVllRlJJVnZtVzRVS0VpUjM5MWRyRWpmT3I?oc=5"
   }
  ],
  "journal": [],
@@ -1096,6 +1096,7 @@
   "551fcd50bad2": 1796647786.265067,
   "579e1a157426": 1796648173.51946,
   "59e3f99377ca": 1796666539.383959,
+  "5a9e4309194d": 1796669130.237196,
   "5bee5e59d7f3": 1796655410.824602,
   "5c15237cf917": 1796655014.825287,
   "5c724cb53313": 1796655014.825287,
@@ -1133,6 +1134,7 @@
   "7fb4aa83002c": 1796655014.825287,
   "80145b2595d4": 1796654581.480654,
   "809a74b02f38": 1796653663.834423,
+  "8129ed660b43": 1796669130.237196,
   "82898931f788": 1796661132.249158,
   "830978647fb8": 1796655014.825287,
   "8467ab4df339": 1796650077.532835,
@@ -2469,6 +2471,20 @@
     "wood"
    ]
   },
+  "5a9e4309194d": {
+   "t": 1796669130.237196,
+   "tk": null,
+   "w": [
+    "100",
+    "2030",
+    "become",
+    "billion",
+    "company",
+    "could",
+    "known",
+    "little"
+   ]
+  },
   "5bee5e59d7f3": {
    "t": 1796655410.824602,
    "tk": null,
@@ -2936,6 +2952,19 @@
     "retreats",
     "two",
     "week"
+   ]
+  },
+  "8129ed660b43": {
+   "t": 1796669130.237196,
+   "tk": null,
+   "w": [
+    "2020",
+    "agreement",
+    "back",
+    "beijing",
+    "made",
+    "nvidia",
+    "secret"
    ]
   },
   "82898931f788": {
