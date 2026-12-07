@@ -262,60 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796656659.057105,
-   "title": "Bloom Energy drops 10% as five-day rally cools in morning trading",
-   "ts": 1796656275.0,
-   "url": "https://seekingalpha.com/news/4680014-bloom-energy-drops-10-percent-as-five-day-rally-cools-in-morning-trading?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796656659.057105,
-   "title": "Tevogen drops 12% as recent rally cools",
-   "ts": 1796656247.0,
-   "url": "https://seekingalpha.com/news/4680011-tevogen-drops-12-percent-as-recent-rally-cools?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Around Prague",
-   "t": 1796656659.057105,
-   "title": "Stock Market Today: Nasdaq Falls 1.2%, S&P 500 Slips 0.7% as Nvidia and Tesla Drag Ahead of Fed Decision",
-   "ts": 1796656400.0,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQblhCN29KMFVxRW1MdUlJNEwwR3QzLWhIWC0yeVhMamdNY1FsZnF3QmdaSHhuV2l3TFJrRkU3eVN2U1NMMk05RXA3TU1JSjBvd0pUQmlpaHNlWDJTamV4ODlqeDM1Z0NZMlYybEh2OVdlUDB5LUFvU0IzbVRSWnhVRXNUTTR0b0VsRXZ4dHBacDJNYmRoYmpleE9QdDBza0g1X2RrZUpYQWJIeXFEcmdGaTVIMA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796656659.057105,
-   "title": "International Paper retreats 9% as DS Smith spin-off completes",
-   "ts": 1796656273.0,
-   "url": "https://seekingalpha.com/news/4680013-international-paper-retreats-9-percent-as-ds-smith-spin-off-completes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796656659.057105,
-   "title": "Suze Orman Expects a Quarter-Point Fed Rate Hike but Still Sees Stocks Rising in 2027",
-   "ts": 1796654837.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcE42ejhKTGU2UmhvNGkwUDduVXNzTFlsTkk4UnVKZUl5RmplZVlDZFZDNWw1a0RDYVpCTmw5cmkyNWV6LXN5LXVITmhKeUhLdV82dUwwbjdQR2tBRHQ0UEJrYUtsWnZkWjhUS1RNNWVTeUVuUUxvQnNDazc0YXJGcEIzNGVaMmVrb1o5eXhWSm5pUFdBajZxbTcwNUQxZw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 12,
-   "src": "Beinsure",
-   "t": 1796657154.917595,
-   "title": "Tesla stock price forecast: TSLA plunges 12% as SpaceX merger talks end",
-   "ts": 1796656612.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbkJNWUdYWFQzd0NkVTFTaTQwUXREZ29mVHV2dFBMcGRKQmtjUWVuaTFtaEhsa2hacm9tM3RVWTQwWEhiSFc4anZsLUEwVkw2WTNsUG8yLURfT3NYak02SlA3WDY0c012S1RJWFpNeXZFUlU3UDJrMHdxdXdMdFZCSDFnWVhxaDV1MGJaQkFiaDZnM21ZWGZQNw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "NBC News",
    "t": 1796657154.917595,
@@ -979,6 +925,60 @@
    "title": "Toyota (TSE:7203) Stock Still Appears Cheap After Its 102% Five Year Run",
    "ts": 1796667151.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNTEzazVXOEJIQ2tPcTN4cDN3eTRNLXFaREg2RkpJcFNQWi1ZYkFyanNHekQwdXkyZE53OTc2X2c0MmNJbGxpUXk3TEVTcnkwa3NjNTF4Zll0eEFhQU45VWpsN3RhV2NtaHFQZnBwUVB0Smd0ZzRLTkc4MC1WTTZFaU51VE1ybWVkZTIwTVg5NlZkYzNtTXBZ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "MarketWatch",
+   "t": 1796672364.720946,
+   "title": "Stock Market Today: Dow off nearly 300 points, S&P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech — live updates",
+   "ts": 1796668560.0,
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObDhsLVJTTzliZzVfM1FOZXAxUkNfQlJ0RHl6T0xzNkJiaE5laTBqNjBKRTNLS1oxS1YzNUs5YWgtd1hJTFB3MndBdE9PT2dCWlVBTmZXMHA1UU1YSGl5TnN4YzRBeTR4YUd3WUZULXNqa1pwb2F6eEh6X0J4Q2tuc01HZ083UTIxaU9zRV81VlB3ZXZwa0haT28zYm0tVW9wYS1oTUM1bDJNTGNfUEpYVlVKNzFyOU5Xb20tSWNka0dVOGtrUDdnYUNMamNHS29XRjRLaw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1796672364.720946,
+   "title": "Wall Street indexes drop more than 1% as Tesla-SpaceX merger talks end",
+   "ts": 1796672134.0,
+   "url": "https://seekingalpha.com/news/4679979-sp500-nasdaq-composite-dow-jones-wall-street?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Investor's Business Daily",
+   "t": 1796672364.720946,
+   "title": "This Tesla Spread Trade Pays Off If EV Stock Keeps Sliding After Collapsed SpaceX Merger Talks",
+   "ts": 1796671380.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbXJlSklRM3pXakVjYS1GSlEwbmRPTVFHcFhWdHZsTFVpdFVhcUlDTnlFRFptZ1Z5MW8yQ3AydXBuY3NuQTItLWU3MUdXVnE2NnZ6bW9nbnlWczVIcUp1RFk4NkE1WXp6YUpBV25BdzgyTGhqZ0p0QkdWM2RmOTc2b2w1ejgybC1nYXB1WDhWZmVyWWF0cEtMQkcxRnJ6bk9MT2F0UkRJSTdVTjBZU2pVWVIwUU9HMFpldjN1cWt1Wms4T1hz?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796672364.720946,
+   "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+   "ts": 1796672311.0,
+   "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bourse Direct",
+   "t": 1796672364.720946,
+   "title": "SpaceX et Tesla renoncent à leur union, le constructeur automobile chute en Bourse",
+   "ts": 1796670300.0,
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQYWo1MDFrS1dzV1lnNmVCMUlhTVB4enBrX0NhQWlVRnpHczR2V05SeE82c2t6WFhCSHF0YUxoc0tOSjVmVmpzdUZjRVhQZTlpMndmMEE2QTBlR3RqV25DeGZ0cTJpeDFvR1RpQ1pkemJQNkN1SkJ1aGpzcGVxZ3FoTS1QdXVGV3dDNC1PVmhoU3NoaUpnR2dsT241R0t1RmVlR2FYZ2Q4cF9admc1R0Zhd3htdlF3UXd1TkV0bi1BdlFycXg5TWYwbURFV0pnY29hakhxM1VoVi01SXFSdk85T0o4QXMyNWl2d1FhVE95aEtzQ19VQXMwRTdIQWtnMVRwRWkyMVJDUGQxOUhjX2xjWQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "marketscreener.com",
+   "t": 1796672364.720946,
+   "title": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed",
+   "ts": 1796668874.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVjFySzJzVllYOWVGQjRrSzlKaEl5MnYxZEJHUU9xcmJMSXpRMktTWmh5N1V2SWJ2ZkYwcmNiWTBnM2d5SFozWEt1X2ZWNG9TQU1kSmJBdnRyV0xPdDdhRXRwcnVuMDR2UE5mRWxjRzI2VC10LVhHVzJ1X2FZMDZvUHF1ZzlNOVNRcl9uOS1OaERhS2NnRXVPbEVyaXNBZzF1OE9jN1JXeGRpU1VKbzJNQmdDRVVMYUJhOUE?oc=5"
   }
  ],
  "journal": [],
@@ -1024,6 +1024,7 @@
   "086aaaa43339": 1796655410.824602,
   "086d2a6d7d2f": 1796656659.057105,
   "08ec4ff102ed": 1796646784.714331,
+  "0946d996c6d1": 1796672364.720946,
   "09c989dcad34": 1796668718.078496,
   "0b2ce16d16eb": 1796387538.597511,
   "0b314264b9ec": 1796656659.057105,
@@ -1058,6 +1059,7 @@
   "2991c0e57f02": 1796657604.103877,
   "2acbe5adfd34": 1796657604.103877,
   "2b02216f4f81": 1796670730.526723,
+  "2c1aa416fd95": 1796672364.720946,
   "2c3b022afd40": 1796651762.328976,
   "2c83d002baf2": 1796631628.699914,
   "2d06723e9e53": 1796408890.42501,
@@ -1065,6 +1067,7 @@
   "325fe007082e": 1796656100.00918,
   "3318c156f99d": 1796653663.834423,
   "34743a4ccc1c": 1796651762.328976,
+  "36156ffd5300": 1796672364.720946,
   "362ba78a6e1f": 1796645944.303541,
   "368408bba2d2": 1796654152.6436,
   "36cec5547775": 1796663981.822258,
@@ -1084,6 +1087,7 @@
   "445f25a575fc": 1796661132.249158,
   "46c0ea7ea47c": 1796656659.057105,
   "47e2c70aa395": 1796650585.101759,
+  "4aa414fed89a": 1796672364.720946,
   "4b7ab8a54d62": 1796662369.518848,
   "4c9409c751da": 1796656100.00918,
   "4d4c6ebf5192": 1796658453.307448,
@@ -1107,6 +1111,7 @@
   "5c724cb53313": 1796655014.825287,
   "5de952462e17": 1796668188.908475,
   "5fe09da8f6ae": 1796666539.383959,
+  "60334881a23d": 1796672364.720946,
   "60ad485554b9": 1796646784.714331,
   "61016730f4c1": 1796650585.101759,
   "611340b38fca": 1796410666.844992,
@@ -1168,7 +1173,6 @@
   "99c6175d71c0": 1796657604.103877,
   "99fd094a39dd": 1796646784.714331,
   "9b1b6bef400f": 1796651762.328976,
-  "9b7336d9f8c3": 1796325975.632754,
   "9bb9658be702": 1796646784.714331,
   "9c624a4c30ed": 1796665307.768919,
   "a034f6813a95": 1796388577.957389,
@@ -1249,6 +1253,7 @@
   "e606a63dddd8": 1796391215.744067,
   "e6e3c96575ef": 1796661531.36118,
   "ec86fb98cdf6": 1796645944.303541,
+  "ecc86b7a4706": 1796672364.720946,
   "eeda8acd9349": 1796650077.532835,
   "ef39af6ae6e3": 1796648173.51946,
   "efaf601abfbc": 1796663981.822258,
@@ -1427,6 +1432,21 @@
     "sees",
     "still",
     "suze"
+   ]
+  },
+  "0946d996c6d1": {
+   "t": 1796672364.720946,
+   "tk": null,
+   "w": [
+    "automobile",
+    "bourse",
+    "chute",
+    "constructeur",
+    "leur",
+    "renoncent",
+    "spacex",
+    "tesla",
+    "union"
    ]
   },
   "09c989dcad34": {
@@ -1905,6 +1925,20 @@
     "year"
    ]
   },
+  "2c1aa416fd95": {
+   "t": 1796672364.720946,
+   "tk": null,
+   "w": [
+    "ahead",
+    "dollar",
+    "drop",
+    "ease",
+    "fed",
+    "nvidia",
+    "tesla",
+    "yields"
+   ]
+  },
   "2c3b022afd40": {
    "t": 1796651762.328976,
    "tk": null,
@@ -2012,6 +2046,22 @@
     "day",
     "million",
     "wood"
+   ]
+  },
+  "36156ffd5300": {
+   "t": 1796672364.720946,
+   "tk": null,
+   "w": [
+    "congress",
+    "controls",
+    "export",
+    "hearing",
+    "huang",
+    "jensen",
+    "should",
+    "shows",
+    "strengthen",
+    "vance"
    ]
   },
   "362ba78a6e1f": {
@@ -2297,6 +2347,29 @@
     "talks",
     "tesla",
     "today"
+   ]
+  },
+  "4aa414fed89a": {
+   "t": 1796672364.720946,
+   "tk": null,
+   "w": [
+    "300",
+    "500",
+    "dow",
+    "hurt",
+    "live",
+    "lower",
+    "market",
+    "nasdaq",
+    "nearly",
+    "nvidia",
+    "off",
+    "points",
+    "selloff",
+    "tech",
+    "tesla",
+    "today",
+    "updates"
    ]
   },
   "4b7ab8a54d62": {
@@ -2647,6 +2720,23 @@
     "say",
     "scrutiny",
     "under"
+   ]
+  },
+  "60334881a23d": {
+   "t": 1796672364.720946,
+   "tk": null,
+   "w": [
+    "collapsed",
+    "keeps",
+    "merger",
+    "off",
+    "pays",
+    "sliding",
+    "spacex",
+    "spread",
+    "talks",
+    "tesla",
+    "trade"
    ]
   },
   "60ad485554b9": {
@@ -4621,6 +4711,23 @@
     "metals",
     "military",
     "options"
+   ]
+  },
+  "ecc86b7a4706": {
+   "t": 1796672364.720946,
+   "tk": null,
+   "w": [
+    "1",
+    "drop",
+    "end",
+    "indexes",
+    "merger",
+    "more",
+    "spacex",
+    "street",
+    "talks",
+    "tesla",
+    "wall"
    ]
   },
   "eeda8acd9349": {
