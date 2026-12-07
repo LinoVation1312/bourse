@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "24/7 Wall St.",
-   "t": 1796660103.058895,
-   "title": "Micron Can Start Buying Back Up to $35 Billion of Stock on Wednesday",
-   "ts": 1796659620.0,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMU0yZndHczRQT0xWcFM3b2lLQmlKMC1hMVNVRUVCeDZJSm5xVEo0aUNqanA5Y0MycTNEWjlXQW0zWW5LbjhOeVYzVEtfYVdxTWpvNDhEaVR3QXFzeGU0Tm5ldG16MkktOVI3d19UUnhCbU1VOFdlb3VIU0pzLW5kYVBsNm4tRmlpdXA5V0E2aC1rSE1Hc3FqdEotSXJha29qWklveTZVb2dwYmlvTmNWRw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Investing.com",
-   "t": 1796660103.058895,
-   "title": "Oracle options signal 13% move ahead of Dec. 14 earnings",
-   "ts": 1796657629.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZnl4MnYydWdBRU04RVlaeDN0VFVGTG41UFNBMW0wSzM4YmlPa0ZzNjU1N3ZCenU3dzBVUnNXWFIzR1E2M0hnWUdOMHNfemtVMWM5YkJCb3RLZW1pV2h5aThfaEZGWXVMUmVwMTJmcW5BZzBMYXZmSzZMeDdQVU9FeTJSQkpJZ18tWVAwVTNzS0xQc1RIRkNXWkNkek82cjBwNzljcWNicWNvYWJWMXh4RGxnb2U3eXc?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 12,
    "src": "Around Prague",
@@ -979,6 +961,24 @@
    "title": "Child actor from 'The Ring' is leading investigation into Nvidia CEO Jensen Huang",
    "ts": 1796666926.0,
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQT3NCVzlFUUR2d21WMV9WTmk2OUxNVUcwb2RhdzVlZmN6emNEQzIwT2RIYnhkYVZsRDRiUW94QU1YOG55MzdZWFpiZ2pVd1l1U0xjSGFidlBpRXdZaEp4WlZMOG53d2NGQUJTdXdDalJ1REpUX1ZZOE9VQ3lUdC1yX0lpOHhQTFpsNWpwZXJULXMzaVFEbHhrU1ItanB4c1k4eE1URVQtZ2NSWjlXRC00RWVzYWZBckdwNndTdThoS3J3SkpHSVJRWWt0YkRZX1pVRDY1S0RrY3lOaDJpb2RMWTZ3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Coinpaper",
+   "t": 1796677006.603281,
+   "title": "Stock Market Today: S&P 500, Nasdaq Fall as Tesla, Nvidia Sink",
+   "ts": 1796676739.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQmZqd3Z4dThGUDQtYmFaT3U1WkQxOVM5WnVmOTBNeTg5UHJlTXRXTmZhclFCMjUzby1mRjFrajk2RTU4RjNib29JQ08zQjhNdC1HZEVoUUd0dW42VTBkcDBqZFJacXBkZVJ4Q3J6b09UeVpjM01FRF9fazhzQ0NhdDAtTGVkV282U04ycXl2NDdLUkhNX3c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "WSJ",
+   "t": 1796677006.603281,
+   "title": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears",
+   "ts": 1796673552.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWNObzZJMTluRTBqM0hueUNScWRfaWxxY2VTeWhvWFNGcTJ6NEZEN25Qc2Vvd0x1S012QXBwM3liaENEWnd0VEhKal9NUGxjWlUwTHVuQUVtZWlRQ0E4OVB0Rk8wS2VFcFY1dUczOW9sMXNEY25oZHZLZXIySDNZV05jZUtzOE54eFpIWU16cmVaTl9fQ19ENWdCSENuUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1182,6 +1182,7 @@
   "92c27ba806a5": 1796333955.101511,
   "950e3cd168e0": 1796415095.740397,
   "95a9f0e937f7": 1796657154.917595,
+  "96202610864f": 1796677006.603281,
   "9620e97e1059": 1796332543.031395,
   "966490349c29": 1796660103.058895,
   "98e65f57b48e": 1796676635.769883,
@@ -1260,6 +1261,7 @@
   "d93d9f756132": 1796670730.526723,
   "d9529eafa7d8": 1796392417.23934,
   "dd316d954b7e": 1796388148.775588,
+  "dd90452bc594": 1796677006.603281,
   "ddb84b0068b8": 1796646784.714331,
   "de2842e9f4e5": 1796651384.930555,
   "deadfbcc33f4": 1796660693.996089,
@@ -3664,6 +3666,20 @@
     "what"
    ]
   },
+  "96202610864f": {
+   "t": 1796677006.603281,
+   "tk": null,
+   "w": [
+    "asian",
+    "crash",
+    "crypto",
+    "fears",
+    "lower",
+    "markets",
+    "revives",
+    "turn"
+   ]
+  },
   "966490349c29": {
    "t": 1796660103.058895,
    "tk": null,
@@ -4818,6 +4834,20 @@
     "probe",
     "threatened",
     "what"
+   ]
+  },
+  "dd90452bc594": {
+   "t": 1796677006.603281,
+   "tk": null,
+   "w": [
+    "500",
+    "fall",
+    "market",
+    "nasdaq",
+    "nvidia",
+    "sink",
+    "tesla",
+    "today"
    ]
   },
   "ddb84b0068b8": {
