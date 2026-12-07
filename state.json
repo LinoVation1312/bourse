@@ -262,51 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Boursier.com",
-   "t": 1796662757.862639,
-   "title": "Le CAC 40 plie sous la pression de Nvidia et Tesla à Wall Street",
-   "ts": 1796662721.0,
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcXIxMVJ6ZWkxaHFETlNCdkRzR0xzSlFFbEt5bjVnTEFqNmRqYjhxaXQ3WWdxTnF3WlM5bGJ3OUJpZnVTdVhmN2NlRWgxNHFnRUJkelVQQWlTLUZTaFJ3US1WQXhYN2JDN3FRUnFWU0NrcUdLR2Nra3FGX1VTMjE4Q0U1Qm5rQjhUTXdfcGgyVEhyMmR0RG1mWVlJRURRZnhBMUMxWjRiVzNiZ3plSU1YRG03TTBXUFNWWW1RYnNUeU0wbVE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "24/7 Wall St.",
-   "t": 1796662757.862639,
-   "title": "IBM Is Up 8% Over the Past Week, and Bank of America Just Raised Its Target to $300 on a Post-Quantum Encryption Push. Can the Stock Get There by 2027?",
-   "ts": 1796662500.0,
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOVjR0Tll2bE5ETUtUUUpBQml2NTVNVmxERnJtQUV5VTFUcDNGd3VxOFBqc3YtVW9XQmxXTF9yNTk5S0xjQjgzQUh3d2ZxV3phVmRPNzlXOTh1Y2xHWHp5dERnN2FTeUVUOFdiSEtTai1qelNoRjI1QlRROEpWSzIxRHc5cXRxdkJwbWtoYVlBMGRHWW4xUWlaVFo1UmR2VHdiZnRoWU9xcHRFMVRNZ2xub0o3enpwSU5hSTlFWTVwVE9YUzdMTFFtdVoySmxkYmhFSkVxM3RyRUdCYUFXX2N2RVNaUkFTWm1PRjZpcEo4c2VKVkZSUjRqaWlpbmNvZ2I3QlIyekRQM2VLcnNmbS00NURVWGtIbEl4N1E?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CBS News",
-   "t": 1796662757.862639,
-   "title": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week",
-   "ts": 1796660539.0,
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91d2ZMZ0tPNGNtR0tXZ3NkNldjZ2tNaWhLNWZqa014YjFjYjllRU9mRFJKZGlhaGhBak5QbExlSzJTM085TUxITHhWS0tMWXd6QzJOa3YtUTF2akdyd3FfdTctT2xVa2NxUVpVNWZMLWhUSURlRlh4bGFGNkk?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 10,
-   "src": "Beinsure",
-   "t": 1796663531.917247,
-   "title": "Goldman Sachs forecasts 2.8% global GDP growth in 2027, driven by $1.8 tn in AI investment",
-   "ts": 1796661115.0,
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOERLUzJLUUc1RXBCUVNtVnRmTTRwRndWWms5NkpxU0NuenplWWdfTW5BQjFGUzA3b19ISG5pQ3ZyZ1RZMFo2bm9SVEJkRjhSNTlnb0l4UEFjc2lDVjJNQWdUNHJ2TFFGX1pMTlRtRG10SDdQTzZJNkE4UGk1U18tMGczWXVkMFE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "bsinews.id",
-   "t": 1796663531.917247,
-   "title": "US Stocks Slide as Tesla Ends SpaceX Merger Talks",
-   "ts": 1796660599.0,
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wLTQ3TUswSzlSWkU4Nm9fYW84eVhuSkV2UE14NnFzMV9HdkE4NWRaREZXNko4cEdIcEFrQkt2OWpxS2thb1BvazVDSWZfSGtxR0hKZWp2UzR6VWQxblkzYw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "AP News",
    "t": 1796663531.917247,
@@ -979,6 +934,51 @@
    "title": "Nvidia, Tesla Drag the Nasdaq Down 360 Points: Stock Market Today",
    "ts": 1796677836.0,
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTlJYM3BVTVFYTEhOWm05Q2MxOEFLY0RpdGZ3TkRUU1JzT0l0bUxIZkFfcUd5Rzh6MkxlSGl5STBxM3FmZUplX3IwaFZjTkI2SEZ2WEtrcWNXQ25IQUxsUnJrOXQwX0pqQnVlNmdybmtrNmxuNDRjWjZwaHJXRzhJSU9DRlMwbGJVc0FzX3RhRTN1QWdlVDhzemJIZnR3TmpaMG5vMkN0dHowZw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 7,
+   "src": "The Motley Fool",
+   "t": 1796679475.62074,
+   "title": "Eli Lilly Just Beat Its Own Blockbuster Drug, Raised Its Dividend 15%, and Announced a $30 Billion Buyback. Is the Stock a Buy?",
+   "ts": 1796678956.0,
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcWk0SHgxaDdBdXBDQ1Qzd1RBOFNRSkxKdHpfRjdSbkljb2U3dWZaLUxScWNudl9PVWN0NjNFaTRWcHNnRFJiVk02Y2paa2ZJQWY1a0M5NUdnY29kVmF4R0R3TFpnbzVOTEN3dWRPZUg4ckhPcUVDMU5YQjhxNy1wSEY2U0FqWExFOFhudzZ6NzhNVk9xbHlDU001aU9rbzFXUEdnUkxlNlpsTlBVdk43RW9HUlYycU5HaTNmS2VhbUFuQXp5cjQzWWVJZjBBdnBFc2NTLWxkZG5GdGI2UjN3dWZnZEpEMnpZdmtkalo1Qy1VMHBfb0NBOWhwTQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "MarketWatch",
+   "t": 1796679475.62074,
+   "title": "Stock Market Today: Dow closes down by more than 300 points, S&P 500 and Nasdaq fall as selloff in Nvidia, Tesla shares pressure tech sector",
+   "ts": 1796677440.0,
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObDhsLVJTTzliZzVfM1FOZXAxUkNfQlJ0RHl6T0xzNkJiaE5laTBqNjBKRTNLS1oxS1YzNUs5YWgtd1hJTFB3MndBdE9PT2dCWlVBTmZXMHA1UU1YSGl5TnN4YzRBeTR4YUd3WUZULXNqa1pwb2F6eEh6X0J4Q2tuc01HZ083UTIxaU9zRV81VlB3ZXZwa0haT28zYm0tVW9wYS1oTUM1bDJNTGNfUEpYVlVKNzFyOU5Xb20tSWNka0dVOGtrUDdnYUNMamNHS29XRjRLaw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investor's Business Daily",
+   "t": 1796679475.62074,
+   "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+   "ts": 1796679060.0,
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLUhjR21JcWJVYmR1SW9hQy1EaTdDelROVWxGcTh1WnBzUDJNdmJyc2pEY2Y2eTJiMDQxUDQ3WUZ3TTBDMEdZdXlYbncxeGphV2liQ1lhd1pud2VMNm1qVzhrdXlpZjMtbWF3MHhKYUtDejRhN3RLSVR1YlhfR1RpcE55WmNMR2hndlZRbG1NbWE4Z3RsREtzaFBORl9wLXBLbTc1TzcxQ0NFcy1QYk5JWmh5Mmd0QWlIWnlxTkdoUVNVQXEwRUVsaWo3WWJha2QwcGo5MzNYcGFia09P?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796679475.62074,
+   "title": "Nvidia, Microsoft and OpenAI partner to enhance AI agents: report",
+   "ts": 1796679041.0,
+   "url": "https://seekingalpha.com/news/4680126-nvidia-microsoft-and-openai-partner-to-enhance-ai-agents-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796679475.62074,
+   "title": "Northern Star Rejects Sweetened Takeover Bid From Gold Fields",
+   "ts": 1796679032.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields"
   }
  ],
  "journal": [],
@@ -1086,6 +1086,7 @@
   "36acd20aa159": 1796673897.737435,
   "36cec5547775": 1796663981.822258,
   "371c045fce99": 1796648798.097291,
+  "37a66412c2ae": 1796679475.62074,
   "381704f6b505": 1796660103.058895,
   "386b736d8c96": 1796658832.49517,
   "389246296ec8": 1796652373.798609,
@@ -1121,6 +1122,7 @@
   "5a9e4309194d": 1796669130.237196,
   "5b9b42df5635": 1796679003.109472,
   "5bee5e59d7f3": 1796655410.824602,
+  "5bf4a6173bfb": 1796679475.62074,
   "5c15237cf917": 1796655014.825287,
   "5c724cb53313": 1796655014.825287,
   "5de952462e17": 1796668188.908475,
@@ -1131,6 +1133,7 @@
   "60adc033ee0d": 1796676252.497275,
   "61016730f4c1": 1796650585.101759,
   "611340b38fca": 1796410666.844992,
+  "61a2abcd2fe8": 1796679475.62074,
   "64b0386ea577": 1796660693.996089,
   "671a99f2ec43": 1796674507.38533,
   "67bcfb69dbd0": 1796673897.737435,
@@ -1165,6 +1168,7 @@
   "809a74b02f38": 1796653663.834423,
   "80d2032e72c5": 1796673897.737435,
   "8129ed660b43": 1796669130.237196,
+  "81ae011cd2cc": 1796679475.62074,
   "82898931f788": 1796661132.249158,
   "830978647fb8": 1796655014.825287,
   "8467ab4df339": 1796650077.532835,
@@ -1204,6 +1208,7 @@
   "9d450422c70c": 1796677622.321531,
   "a034f6813a95": 1796388577.957389,
   "a1a1acc7bba3": 1796670730.526723,
+  "a21290834c18": 1796679475.62074,
   "a23a18418eb6": 1796647786.265067,
   "a2788bdf59d4": 1796645944.303541,
   "a71c942bc2f6": 1796665680.950265,
@@ -1240,6 +1245,7 @@
   "c39f05032d2e": 1796658029.342352,
   "c3e98a5dc748": 1796676635.769883,
   "c3fdcd3091e3": 1796657604.103877,
+  "c461a87982d3": 1796679475.62074,
   "c4b162ae844a": 1796653663.834423,
   "c4caff6ec6f5": 1796665680.950265,
   "c57f487c0fbe": 1796660103.058895,
@@ -2334,6 +2340,26 @@
     "why"
    ]
   },
+  "37a66412c2ae": {
+   "t": 1796679475.62074,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "bearish",
+    "big",
+    "crowdstrike",
+    "dow",
+    "futures",
+    "jones",
+    "lead",
+    "losers",
+    "nasdaq",
+    "nears",
+    "nvidia",
+    "signal",
+    "tesla"
+   ]
+  },
   "381704f6b505": {
    "t": 1796660103.058895,
    "tk": null,
@@ -3006,6 +3032,28 @@
     "updates"
    ]
   },
+  "61a2abcd2fe8": {
+   "t": 1796679475.62074,
+   "tk": null,
+   "w": [
+    "300",
+    "500",
+    "closes",
+    "dow",
+    "fall",
+    "market",
+    "more",
+    "nasdaq",
+    "nvidia",
+    "points",
+    "pressure",
+    "sector",
+    "selloff",
+    "tech",
+    "tesla",
+    "today"
+   ]
+  },
   "64b0386ea577": {
    "t": 1796660693.996089,
    "tk": null,
@@ -3447,6 +3495,20 @@
     "made",
     "nvidia",
     "secret"
+   ]
+  },
+  "81ae011cd2cc": {
+   "t": 1796679475.62074,
+   "tk": null,
+   "w": [
+    "bid",
+    "fields",
+    "gold",
+    "northern",
+    "rejects",
+    "star",
+    "sweetened",
+    "takeover"
    ]
   },
   "82898931f788": {
@@ -3995,6 +4057,27 @@
     "tech",
     "tesla",
     "weigh"
+   ]
+  },
+  "a21290834c18": {
+   "t": 1796679475.62074,
+   "tk": null,
+   "w": [
+    "15",
+    "30",
+    "announced",
+    "beat",
+    "billion",
+    "blockbuster",
+    "buy",
+    "buyback",
+    "dividend",
+    "drug",
+    "eli",
+    "just",
+    "lilly",
+    "own",
+    "raised"
    ]
   },
   "a23a18418eb6": {
@@ -4552,6 +4635,18 @@
     "quarters",
     "straight",
     "year"
+   ]
+  },
+  "c461a87982d3": {
+   "t": 1796679475.62074,
+   "tk": null,
+   "w": [
+    "agents",
+    "enhance",
+    "microsoft",
+    "nvidia",
+    "openai",
+    "partner"
    ]
   },
   "c4b162ae844a": {
