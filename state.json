@@ -261,60 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "MarketWatch",
-   "t": 1796387538.597511,
-   "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
-   "ts": 1796387280.0,
-   "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "MarketWatch",
-   "t": 1796388577.957389,
-   "title": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
-   "ts": 1796388480.0,
-   "url": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796391215.744067,
-   "title": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
-   "ts": 1796391059.0,
-   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1796394258.161748,
-   "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-   "ts": 1796392647.0,
-   "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1796397190.242133,
-   "title": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia - Reuters",
-   "ts": 1796395207.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796409879.235982,
-   "title": "Government shutdown threat could derail holiday travel",
-   "ts": 1796409452.0,
-   "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "CNBC",
@@ -979,10 +925,65 @@
    "title": "Markets Weigh Nvidia Decline Bitcoin Rebound and Fed Decision",
    "ts": 1796650914.0,
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QcXF1b29lSk50WmVzTDBSOVFRRXQ3ZWo0NXFaeFVCcm1uRjgwREU4X1JzcG1ncllTYTJmM1Z1Q0NfS1ZVT0hSd2stMWw2ZkxodlQtUHNFOC1pUENCVm95cmRydmVURVNOdkdr?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 8,
+   "src": "Seeking Alpha",
+   "t": 1796655014.825287,
+   "title": "Wall Street falls as Tesla drops 8% after ending SpaceX acquisition talks (SPX:)",
+   "ts": 1796654010.0,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZVRFWlkxOGpfdDhLTTJYaWg4S05LSC04dncta2hxWXVGWHQzUS16ODVHYnJWMUpuR2l6cjBJNTFTYWtCdW5uZHNwRHNQQk5LUFFJdHNRQ3FmMmRtNzlSUTBobFZRT3BvOVpsWkd5ek9aMEVKUXl6WTMwbmVhTS1uM21XNVBUOUd0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "MarketWatch",
+   "t": 1796655014.825287,
+   "title": "Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX",
+   "ts": 1796654220.0,
+   "url": "https://www.marketwatch.com/story/blue-origin-pulls-in-over-10-billion-from-nvidia-openai-and-others-in-bid-to-challenge-spacex-dcf6285b?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "LancasterOnline",
+   "t": 1796655014.825287,
+   "title": "Market turmoil hits tech again as Nasdaq slides 1.3% and Tesla tumbles 12%",
+   "ts": 1796654192.0,
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNQ1ZfNDFzdFJ1YVROZWlUc0w4YXhaMjdxVUk4a1E2N3BTbGI2SzlCTHVRREZLa1Fzbjk5bUlLMGZVQWtrSUdKeUJEd29LTXpSRmN4blB0bmhVY0hPZWpIQWEtV1ZBM2laNXBjU3RHZGpmZ0JuRmxWYkpCS1dLNEtheUV1dE9rQVJxR0w2NVNsYXQ1OGZhZmlEb0xJbDJsUE9RaHU2X0pKQkx2QjNKMzJKTXF6RWw3Q29CWGRMNVFhSk5kSWJhUXFpRzJTUk96aC12V240WUQ1UEc4WDJCNXd4d2tCQjdlRWhsVWFQcHItdVdta0F5d3RoemxtcXBFb21WLVE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "CNBC",
+   "t": 1796655014.825287,
+   "title": "Nasdaq falls 1% as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
+   "ts": 1796652756.0,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Invezz",
+   "t": 1796655014.825287,
+   "title": "Nasdaq falls 1.5% as Tesla and Nvidia extend losses ahead of Fed decision",
+   "ts": 1796654780.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdmw5eEdsMDFlTFNCX0VwbTBCODRDQ2FlSk1LLXR4bWFRZFE5cVF2NmZXRkJad0E4Sm1EQ01XWU12TnRKRlRidTF4aXlfRWp6bE51Yi11bXNEdzlrNDl2YUpKWWx2Yzk0UldENmI0cFJGUmpONjBHQnRTZlZNTXhyajhBR3h2ZDVzSTRjbTcxSUxZdVNmTG1Wbzd3MWFsVGMyRnY3UmlIaFVRUm9X?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Boursorama",
+   "t": 1796655014.825287,
+   "title": "Tesla et SpaceX mettent fin à leurs discussions de fusion : tour d'horizon du vaste empire commercial de Musk",
+   "ts": 1796654091.0,
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMEFsdWgwY2dTTWpjeXdrejZ0SkxWczRpdTdDTG0td1NEUUtKRnlhQ3Zya0RsYkFZZm04eWZPZEpXQTJRN1ZqQm1SRmRBckFPVmpWTzNGV1NselNMMUdUTWJ1ZTlCaER3VDhtbWRoRnBXZGR1NUdwc3QxQnlBbUt1UnpBREZndE5NWnQ1UDAwYU14WUVyb3VMSmVnVHFjTFl0cU1BUnlQVEpVcFlDU0FBNG9XRlMyX3dWVE1acnVEemo5cmE0UHhRdEpqTUpjQ0l2OWUtRjBWTUJ3YXZRRHl0aUVlTk1PTEo3ZUhfV2MwVUNmenNzZVlQUGk4czZQM0FJN0xzWGlZY0NLUlBaXzI3N0wzUdIBmAJBVV95cUxQazdSZkVoYUhPWjlPUGhid3M1WjdLQmNZQmRsWjU1UFRaZjBYWTRoS2RvM28yYUtaRHhHY0NacjVGbUxLZExVRzg0SlJrNVVfbGFfZURIb2lKTUotM0F1d1hoajFVR0tCc0lFUnU0bW40VlZpN0Qxb21IQ0Q2MG1xWVY2Yl9DdW5EVHlJdnpJeVFMcWRvaDBtMmROQTRVU2xpWl8waGtVczN0aGhnYVNOc2FTNXM5U0lmREg0Y2VvODNXd19oUkxQT3FhaWY1cXlaT3lQVF9rTmQzYzNFVFU5S3BSellrekxhMXZnRXJYYkZ1c1ZHYkhsSlF0V3h6SHV2SGxHZjZzbWhUR2xPU0NHYUptclYxRG0y?oc=5"
   }
  ],
  "journal": [],
  "levels": {
+  "day|2026-12-07|CSIQ|-": 1,
   "day|2026-12-07|NVDA|-": 1
  },
  "modes": {
@@ -1067,6 +1068,8 @@
   "52e0c8515d09": 1796647355.073146,
   "551fcd50bad2": 1796647786.265067,
   "579e1a157426": 1796648173.51946,
+  "5c15237cf917": 1796655014.825287,
+  "5c724cb53313": 1796655014.825287,
   "60ad485554b9": 1796646784.714331,
   "61016730f4c1": 1796650585.101759,
   "611340b38fca": 1796410666.844992,
@@ -1074,25 +1077,29 @@
   "69fd2fb1857f": 1796654581.480654,
   "6bfe382b40db": 1796647355.073146,
   "6e83554f1013": 1796329800.103333,
+  "6ed324214bc5": 1796655014.825287,
   "70bec30c4f3c": 1796649506.970334,
   "777d218ab7e8": 1796365334.058194,
   "7a43a5af7b1f": 1796648798.097291,
   "7a57f8ecb09f": 1796316547.189662,
-  "7a92782afd68": 1796309395.909939,
   "7a953e7a5900": 1796647355.073146,
   "7dc93e68ae0d": 1796646784.714331,
   "7df174577faf": 1796645944.303541,
   "7f6bbc8987fb": 1796653663.834423,
   "7f80351aef9f": 1796371470.105369,
+  "7fb4aa83002c": 1796655014.825287,
   "80145b2595d4": 1796654581.480654,
   "809a74b02f38": 1796653663.834423,
+  "830978647fb8": 1796655014.825287,
   "8467ab4df339": 1796650077.532835,
+  "8512da69f9c1": 1796655014.825287,
   "858a2ad696a9": 1796653663.834423,
   "8957bc5a4df8": 1796653093.179028,
   "89767578df4b": 1796654152.6436,
   "8af4ad1faeeb": 1796635844.26538,
   "8b3f611d92fd": 1796643963.728823,
   "8f6b535b2727": 1796645944.303541,
+  "90247f4d08f8": 1796655014.825287,
   "9078cad7c22d": 1796415588.212109,
   "92c27ba806a5": 1796333955.101511,
   "950e3cd168e0": 1796415095.740397,
@@ -1105,6 +1112,7 @@
   "a23a18418eb6": 1796647786.265067,
   "a2788bdf59d4": 1796645944.303541,
   "a4ee40772d21": 1796322014.499383,
+  "a8d32fd766e6": 1796655014.825287,
   "a90759af5bdc": 1796314930.772859,
   "ad4386e7648a": 1796647355.073146,
   "adb01b6f23f2": 1796650077.532835,
@@ -1150,7 +1158,6 @@
   "f79e4bd3d8e4": 1796645944.303541,
   "f82ab06eb3ca": 1796390754.881877,
   "fa44738c7023": 1796648173.51946,
-  "fa47f95b87bd": 1796309395.909939,
   "fc324dc605e8": 1796645944.303541
  },
  "news_sigs": {
@@ -1926,6 +1933,25 @@
     "valorisation"
    ]
   },
+  "5c15237cf917": {
+   "t": 1796655014.825287,
+   "tk": null,
+   "w": [
+    "commercial",
+    "discussions",
+    "empire",
+    "fin",
+    "fusion",
+    "horizon",
+    "leurs",
+    "mettent",
+    "musk",
+    "spacex",
+    "tesla",
+    "tour",
+    "vaste"
+   ]
+  },
   "60ad485554b9": {
    "t": 1796646784.714331,
    "tk": "NVDA",
@@ -2009,6 +2035,24 @@
     "wave"
    ]
   },
+  "6ed324214bc5": {
+   "t": 1796655014.825287,
+   "tk": null,
+   "w": [
+    "1",
+    "12",
+    "3",
+    "again",
+    "hits",
+    "market",
+    "nasdaq",
+    "slides",
+    "tech",
+    "tesla",
+    "tumbles",
+    "turmoil"
+   ]
+  },
   "70bec30c4f3c": {
    "t": 1796649506.970334,
    "tk": null,
@@ -2065,26 +2109,6 @@
     "tech",
     "warning",
     "why"
-   ]
-  },
-  "7a92782afd68": {
-   "t": 1796309395.909939,
-   "tk": "NVDA",
-   "w": [
-    "also",
-    "ark",
-    "cathie",
-    "chip",
-    "crowdstrike",
-    "draws",
-    "dumps",
-    "nvidia",
-    "palantir",
-    "probe",
-    "smuggling",
-    "subpoenas",
-    "trims",
-    "wood"
    ]
   },
   "7a953e7a5900": {
@@ -2196,6 +2220,40 @@
     "week"
    ]
   },
+  "830978647fb8": {
+   "t": 1796655014.825287,
+   "tk": null,
+   "w": [
+    "1",
+    "5",
+    "ahead",
+    "decision",
+    "extend",
+    "falls",
+    "fed",
+    "losses",
+    "nasdaq",
+    "nvidia",
+    "tesla"
+   ]
+  },
+  "8512da69f9c1": {
+   "t": 1796655014.825287,
+   "tk": null,
+   "w": [
+    "8",
+    "acquisition",
+    "drops",
+    "ending",
+    "falls",
+    "spacex",
+    "spx",
+    "street",
+    "talks",
+    "tesla",
+    "wall"
+   ]
+  },
   "858a2ad696a9": {
    "t": 1796653663.834423,
    "tk": null,
@@ -2252,6 +2310,23 @@
     "what",
     "will",
     "worth"
+   ]
+  },
+  "90247f4d08f8": {
+   "t": 1796655014.825287,
+   "tk": null,
+   "w": [
+    "10",
+    "bid",
+    "billion",
+    "blue",
+    "challenge",
+    "nvidia",
+    "openai",
+    "origin",
+    "others",
+    "pulls",
+    "spacex"
    ]
   },
   "9078cad7c22d": {
@@ -2415,6 +2490,25 @@
     "meta",
     "orders",
     "soars"
+   ]
+  },
+  "a8d32fd766e6": {
+   "t": 1796655014.825287,
+   "tk": null,
+   "w": [
+    "1",
+    "again",
+    "falls",
+    "live",
+    "merger",
+    "nasdaq",
+    "nvidia",
+    "pressured",
+    "scrap",
+    "spacex",
+    "talks",
+    "tesla",
+    "updates"
    ]
   },
   "a90759af5bdc": {
@@ -3064,19 +3158,6 @@
     "rates",
     "set",
     "week"
-   ]
-  },
-  "fa47f95b87bd": {
-   "t": 1796309395.909939,
-   "tk": "MSFT",
-   "w": [
-    "deal",
-    "expanded",
-    "microsoft",
-    "revenue",
-    "snowflake",
-    "soars",
-    "solid"
    ]
   },
   "fc324dc605e8": {
