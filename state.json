@@ -262,51 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "GuruFocus",
-   "t": 1796646784.714331,
-   "title": "Akamai (AKAM) Stock Jumps 8.6% Premarket: Cybersecurity Stocks Rally",
-   "ts": 1796646288.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT2FhdWR6cElvUWlDRFM5Z3JzdFlnLWlYQTNsemJKNlYyYzJkV1hyY1YxaGJXUWdQMTFLc21jSDRnQ2RIVUdkZDFRejh4bVE0SUljQVRBUTZCb0dab0VPN0NQbUN3anVqVy1iTm9TNTBxa0pvUlJsRXNVSlNBSF9mT29nODRjcVlJMTlMOGhUbGQ2RWFRNy1tbjVfVGpFaWNVVVJLeQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Les Echos",
-   "t": 1796646784.714331,
-   "title": "Tesla et SpaceX mettent fin aux négociations de fusion après une impasse sur la valorisation",
-   "ts": 1796645806.0,
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNzRoSlFFRG1WQUsxbEFzcDEzVm5FMHZoTHk1eVRmNHJ5enl2eldEUEMxemdObmd4amhYeTl0WDFnSXF5bWMxcXd6UmtxbHdBT1hCekY1cDdrY2FtWHlLMWg1WEFvQ3hoNFl0U2hkNVhIMl9tSmpzN3dsSlVzTVc1N1h3aEZhMkhRbmFfdW43aFp4NktkR0JLRk1uT25OU2VBaHBHeXZCZWMtbkFVWGZZZGdqR19RSEhIOXZ5MGNFdEtlUHgzaWs4WHJoaUJNTURwdTNqcmhuTlVETThWM0NtLWdpQzN1ZE9pN2FZZ19ucUd0elZUTXh3Sg?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "Free Press Journal",
-   "t": 1796646784.714331,
-   "title": "Japans WHI Holdings Cancels IPO After Cyberattack, Scraps Planned $2.38 Billion Valuation",
-   "ts": 1796643240.0,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDRXNDJMQk9DYnBHcXhoamx5NGVZa1BJejJHQ1dtYWh3bC1NOVRFckt0cHZWenNyOEtidXJuUFZGamw2UkVSZ2dPNFRENVZmMi15Z3NBZ0FHeXVxS0s1aFctR20yNkxkRVBqWkVBZE1JUWk2UmxERUNLLVJnaGNfQmVqUHMta2pKM3Y4eVY2RXh1MXFHUkxVTW1yQUpyS1dtWGdSS1NfTVFNX2lwRVpvNzh1YXFoQzREVndnVmRYNkpfdmkzc0M0RFo4WdIBywFBVV95cUxQNDRXNDJMQk9DYnBHcXhoamx5NGVZa1BJejJHQ1dtYWh3bC1NOVRFckt0cHZWenNyOEtidXJuUFZGamw2UkVSZ2dPNFRENVZmMi15Z3NBZ0FHeXVxS0s1aFctR20yNkxkRVBqWkVBZE1JUWk2UmxERUNLLVJnaGNfQmVqUHMta2pKM3Y4eVY2RXh1MXFHUkxVTW1yQUpyS1dtWGdSS1NfTVFNX2lwRVpvNzh1YXFoQzREVndnVmRYNkpfdmkzc0M0RFo4WQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "MarketWatch",
-   "t": 1796647355.073146,
-   "title": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
-   "ts": 1796646660.0,
-   "url": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Financial Times",
-   "t": 1796647355.073146,
-   "title": "Tesla and SpaceX end talks over blockbuster merger",
-   "ts": 1796644402.0,
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwaExYMS1XNlU0WWFxY0l4OS1XQjk2eGQyOWVBakNPZGRzRHBFbTRRaU9nRjlTdTRsWDM3cFNCcTRMdjRWUU9jOTQzSURhQjlBRFFfTm81SVh2eFlxbjJ3T1NoYmxRR3lqSWtKVXItNG4?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Financial Times",
    "t": 1796647355.073146,
@@ -979,6 +934,51 @@
    "title": "A 65-Year-Old Who Bought 1,000 NVIDIA Shares at $47 Just Watched It Sink 8% in What Dan Ives Calls a ‘Category Five Storm.’ Here’s What’s Left of His $92,000 Gain",
    "ts": 1796655333.0,
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2g2b2ZUaWM4SVpKaHhPOVVoSXZZQlRNNWtoN3RHWWJ4R1BLdjZ3c0lRZmZVVzlsekFRSm4wdWh3WTNCSWhYaHhTQi1Bc2RQejNRRHFJdzJWZ3Ffc1hUQURkOW5NYkwyTmo1Z09GdnZMTFJfVEdTTUM3Y09WeFhfY2hsdEZSWkhDUC1IcQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 10,
+   "src": "Crypto Briefing",
+   "t": 1796657604.103877,
+   "title": "Nvidia stock drops 11% at the open, wiping out more than $387 billion",
+   "ts": 1796654663.0,
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvSUozdGFVaWt1dmRaYTkwR09rTVRuWWpCaTBhTW1GRUZjTk5nNTNIei1aejZaZnpWckxHRVN1Tmc4eWdweGlvWjcxQWVKcWRwRzRoLWtzdTJsbzlKSUsteW9EcnpNMFVlUkpfNFNpOHJvcENxMU9yOQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "Seeking Alpha",
+   "t": 1796657604.103877,
+   "title": "Tesla loses 12% as SpaceX merger talks end over terms",
+   "ts": 1796657360.0,
+   "url": "https://seekingalpha.com/news/4679995-tesla-loses-12-percent-as-spacex-merger-talks-end-over-terms?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796657604.103877,
+   "title": "Tesla’s Valuation May Have Derailed SpaceX Merger Talks, Says Ex-Tesla President — Sees High Odds Of Deal Being Revisited In Six Months",
+   "ts": 1796656444.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdUxaMUhKOEFLdGozYUJybGo2eEE2bXRubE4zcHNoWERZQkxxSGZsaUZHYk9oLWdxaEg0MjdzdEFRaVhpTzRIWC0xRHMzdzlCRTVlZkVrVFlmZmxLX3YyNmNvbWpqTTRBbng2b1F5a2diaC1iMDlLeHlKUkpHWkhGR2VlS3hRUlZIcmVlZlNfTGtfbjFUU21WelZXNDIzX3l0NHc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796657604.103877,
+   "title": "Solaris Energy Infrastructure retreats 7% as recent gains cool",
+   "ts": 1796657437.0,
+   "url": "https://seekingalpha.com/news/4679992-solaris-energy-infrastructure-retreats-7-percent-as-recent-gains-cool?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796657604.103877,
+   "title": "Arm Stock Could Have Another Big Year After 5 Straight Quarters of 20%+ Growth",
+   "ts": 1796655852.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdDE3WUstR09jWUVsMWNGbmhMN0RWU2FVekI4QXYxbG4zdE41UTlhdThjLW8zN2xCbHVPZXFHRWlGeGs2QnExaWdFSVRXS3czRFRjOEpIUUpqaG9Dc2Z4UjBvaW9lWk5aeVduM20tNkNDZU5DTTdReVdwajBhOERrS3lQOE9scjRFczB6WXkwUnVUX3lwaDl3?oc=5"
   }
  ],
  "journal": [],
@@ -1047,6 +1047,8 @@
   "24d4c243a317": 1796409879.235982,
   "26c94f407b83": 1796646784.714331,
   "26d775973eae": 1796315869.126163,
+  "2991c0e57f02": 1796657604.103877,
+  "2acbe5adfd34": 1796657604.103877,
   "2c3b022afd40": 1796651762.328976,
   "2c83d002baf2": 1796631628.699914,
   "2d06723e9e53": 1796408890.42501,
@@ -1121,6 +1123,7 @@
   "950e3cd168e0": 1796415095.740397,
   "95a9f0e937f7": 1796657154.917595,
   "9620e97e1059": 1796332543.031395,
+  "99c6175d71c0": 1796657604.103877,
   "99fd094a39dd": 1796646784.714331,
   "9b1b6bef400f": 1796651762.328976,
   "9b7336d9f8c3": 1796325975.632754,
@@ -1134,8 +1137,10 @@
   "a90759af5bdc": 1796314930.772859,
   "ad4386e7648a": 1796647355.073146,
   "adb01b6f23f2": 1796650077.532835,
+  "ae7c3e06fbdc": 1796657604.103877,
   "aeef7a249167": 1796648173.51946,
   "af325c43e258": 1796637508.64892,
+  "b2f1099f61ab": 1796657604.103877,
   "b4f2bd363e6d": 1796372390.679696,
   "b9074d3f0bbe": 1796645944.303541,
   "b9191a1edaf8": 1796650077.532835,
@@ -1146,6 +1151,7 @@
   "c1263033f1b6": 1796648173.51946,
   "c1d24023d6af": 1796656659.057105,
   "c36336a0560c": 1796652373.798609,
+  "c3fdcd3091e3": 1796657604.103877,
   "c4b162ae844a": 1796653663.834423,
   "c51cd0bf8310": 1796315869.126163,
   "c5a2e38d908d": 1796648173.51946,
@@ -1183,6 +1189,7 @@
   "f79e4bd3d8e4": 1796645944.303541,
   "f82ab06eb3ca": 1796390754.881877,
   "fa44738c7023": 1796648173.51946,
+  "fb8666560e4b": 1796657604.103877,
   "fc324dc605e8": 1796645944.303541
  },
  "news_sigs": {
@@ -1645,6 +1652,43 @@
     "quantum",
     "security",
     "worries"
+   ]
+  },
+  "2991c0e57f02": {
+   "t": 1796657604.103877,
+   "tk": "NVDA",
+   "w": [
+    "doj",
+    "extends",
+    "key",
+    "levels",
+    "nvidia",
+    "probe",
+    "selloff",
+    "watch"
+   ]
+  },
+  "2acbe5adfd34": {
+   "t": 1796657604.103877,
+   "tk": null,
+   "w": [
+    "being",
+    "deal",
+    "derailed",
+    "have",
+    "high",
+    "may",
+    "merger",
+    "months",
+    "odds",
+    "president",
+    "revisited",
+    "sees",
+    "six",
+    "spacex",
+    "talks",
+    "tesla",
+    "valuation"
    ]
   },
   "2c3b022afd40": {
@@ -2693,6 +2737,20 @@
     "what"
    ]
   },
+  "99c6175d71c0": {
+   "t": 1796657604.103877,
+   "tk": null,
+   "w": [
+    "7",
+    "cool",
+    "energy",
+    "gains",
+    "infrastructure",
+    "recent",
+    "retreats",
+    "solaris"
+   ]
+  },
   "99fd094a39dd": {
    "t": 1796646784.714331,
    "tk": null,
@@ -2930,6 +2988,20 @@
     "risk"
    ]
   },
+  "b2f1099f61ab": {
+   "t": 1796657604.103877,
+   "tk": null,
+   "w": [
+    "12",
+    "end",
+    "loses",
+    "merger",
+    "spacex",
+    "talks",
+    "terms",
+    "tesla"
+   ]
+  },
   "b4f2bd363e6d": {
    "t": 1796372390.679696,
    "tk": "NVDA",
@@ -3089,6 +3161,23 @@
     "misses",
     "nvidia",
     "widens"
+   ]
+  },
+  "c3fdcd3091e3": {
+   "t": 1796657604.103877,
+   "tk": null,
+   "w": [
+    "20",
+    "5",
+    "another",
+    "arm",
+    "big",
+    "could",
+    "growth",
+    "have",
+    "quarters",
+    "straight",
+    "year"
    ]
   },
   "c4b162ae844a": {
@@ -3624,6 +3713,21 @@
     "week"
    ]
   },
+  "fb8666560e4b": {
+   "t": 1796657604.103877,
+   "tk": null,
+   "w": [
+    "11",
+    "387",
+    "billion",
+    "drops",
+    "more",
+    "nvidia",
+    "open",
+    "out",
+    "wiping"
+   ]
+  },
   "fc324dc605e8": {
    "t": 1796645944.303541,
    "tk": null,
@@ -3645,7 +3749,7 @@
  "offset": 125508288,
  "positions": {},
  "sent": {
-  "flash|CSIQ": "2026-12-04T17:40:56+00:00",
+  "flash|CSIQ": "2026-12-07T15:33:24+00:00",
   "flash|GC=F": "2026-12-04T13:53:37+00:00",
   "flash|QBTS": "2026-12-04T20:11:35+00:00",
   "flash|QNC": "2026-12-04T20:19:48+00:00",
