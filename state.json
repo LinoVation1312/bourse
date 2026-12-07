@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796659216.066875,
-   "title": "Summit Therapeutics retreats 9% as recent rally cools",
-   "ts": 1796658984.0,
-   "url": "https://seekingalpha.com/news/4680034-summit-therapeutics-retreats-9-percent-as-recent-rally-cools?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Trefis",
-   "t": 1796659216.066875,
-   "title": "How Low Could Coinbase Stock Go In A Sell-Off?",
-   "ts": 1796657353.0,
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORnhHQ09ybFBvdF9ZRDIzMUw1VGhzei1vV3d0bEcwaUE4ZUVSTHVXNlBjWGltUm1GOHhVM0l6eFFFbzhVd2ExbWxrZ2cyYWFRcmZzS202d08tNmQzdGR5cXctNnQzQ3FaaHNGZUxIOXp1Ykt0ejVNdk44OGsxNjdaNVBMaUlYanJfRWNBZ3NwMVl2MTRzUTctRk5rM2d4Q1hSdldnOGtTRHp2UQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Wisevoter",
    "t": 1796659216.066875,
@@ -979,6 +961,24 @@
    "title": "Cerebras Stock Plummets After Nvidia Filing Delay, NHN Cloud Security Breach",
    "ts": 1796674369.0,
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQWdGT0hZTFZIVWZmOFl2RG5sS0l1c04zTnFVc0MtTF9OSTNrdzhnVkFraW9LanVMWkVzWHFhU214WnJOZE45eHo1dE4zbkMwY2VuQWxqTHNIZGVZN1JwS0hDcDhNZ2l0N0IxSDlIVE0tcXdKekJCZ00yX1RJMWw5V0lNNjlET0Vqd3VsTE9waERrV3lwNnQ2b1ZoMTB3TlZteHNaSGxyaVJiU2tsd3VLTURndDQxN21qbDVsVjVvUU9hMnhaVjNia3I2M2hSQ1J6c2c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Motley Fool",
+   "t": 1796675872.838015,
+   "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy?",
+   "ts": 1796675582.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc29mSnp3bXZEdXdOaEw0dm5fYU91ZlYxWXlHT2ctNnc3cmhMRUsxYWdZbU10ZUN3aVE2ZU93VEgzUDQ0dWtYek5NZU96TXV2MFhpNFQ4dzMyMkpxWk16c18zNTVTTEFMT3BMbmtWeENRMlQyU3RydkxvZkdoV29QTFR2NXExNlFDbzFXT01jMUg3TnJOVXlYQ2dRdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1796675872.838015,
+   "title": "Dollar eases before likely Fed rate hike this week - Reuters",
+   "ts": 1796673563.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5"
   }
  ],
  "journal": [],
@@ -1076,6 +1076,7 @@
   "325fe007082e": 1796656100.00918,
   "3318c156f99d": 1796653663.834423,
   "34743a4ccc1c": 1796651762.328976,
+  "35cee9848caf": 1796675872.838015,
   "36156ffd5300": 1796672364.720946,
   "362ba78a6e1f": 1796645944.303541,
   "368408bba2d2": 1796654152.6436,
@@ -1090,7 +1091,6 @@
   "3f76412950ec": 1796646784.714331,
   "3fa86e64473a": 1796645944.303541,
   "416e2bcb715d": 1796655410.824602,
-  "42bd99b7112f": 1796329800.103333,
   "42d08750613b": 1796395555.199158,
   "43853ce9a8ca": 1796376750.039695,
   "441c767625e3": 1796413058.689864,
@@ -1136,7 +1136,6 @@
   "6d78d89606c6": 1796656659.057105,
   "6def69db2701": 1796666539.383959,
   "6e61f2a27fc9": 1796660103.058895,
-  "6e83554f1013": 1796329800.103333,
   "6ed324214bc5": 1796655014.825287,
   "6fcb63f44f55": 1796660693.996089,
   "6fdd92011350": 1796662757.862639,
@@ -1167,6 +1166,7 @@
   "86b7fbd5e427": 1796657154.917595,
   "8957bc5a4df8": 1796653093.179028,
   "89767578df4b": 1796654152.6436,
+  "8a93edd8d7df": 1796675872.838015,
   "8af4ad1faeeb": 1796635844.26538,
   "8b3f611d92fd": 1796643963.728823,
   "8b77c35ff141": 1796655410.824602,
@@ -1252,6 +1252,7 @@
   "d4352b68be61": 1796395555.199158,
   "d590eabcbec0": 1796645944.303541,
   "d75bf95fa369": 1796647786.265067,
+  "d8ba5ea52f14": 1796675872.838015,
   "d93d9f756132": 1796670730.526723,
   "d9529eafa7d8": 1796392417.23934,
   "dd316d954b7e": 1796388148.775588,
@@ -2172,6 +2173,20 @@
     "wood"
    ]
   },
+  "35cee9848caf": {
+   "t": 1796675872.838015,
+   "tk": "SPCX",
+   "w": [
+    "deal",
+    "downgraded",
+    "losing",
+    "net",
+    "now",
+    "safety",
+    "spacex",
+    "tesla"
+   ]
+  },
   "36156ffd5300": {
    "t": 1796672364.720946,
    "tk": null,
@@ -2357,28 +2372,6 @@
     "struggle",
     "talks",
     "tesla"
-   ]
-  },
-  "42bd99b7112f": {
-   "t": 1796329800.103333,
-   "tk": "NVDA",
-   "w": [
-    "affair",
-    "alice",
-    "ceo",
-    "committee",
-    "continued",
-    "designation",
-    "despite",
-    "huang",
-    "jensen",
-    "megaspeed",
-    "nvidia",
-    "probe",
-    "sell",
-    "senate",
-    "tells",
-    "update"
    ]
   },
   "42d08750613b": {
@@ -3036,28 +3029,6 @@
     "soar"
    ]
   },
-  "6e83554f1013": {
-   "t": 1796329800.103333,
-   "tk": "QBTS",
-   "w": [
-    "13",
-    "15",
-    "17",
-    "calls",
-    "elon",
-    "encryption",
-    "important",
-    "jumps",
-    "musk",
-    "plunges",
-    "push",
-    "rallies",
-    "rigetti",
-    "strategy",
-    "very",
-    "wave"
-   ]
-  },
   "6ed324214bc5": {
    "t": 1796655014.825287,
    "tk": null,
@@ -3444,6 +3415,18 @@
     "fall",
     "nvidia",
     "quarterly"
+   ]
+  },
+  "8a93edd8d7df": {
+   "t": 1796675872.838015,
+   "tk": null,
+   "w": [
+    "48",
+    "buy",
+    "intel",
+    "late",
+    "too",
+    "year"
    ]
   },
   "8b3f611d92fd": {
@@ -4719,6 +4702,21 @@
     "hikes",
     "rate",
     "traders"
+   ]
+  },
+  "d8ba5ea52f14": {
+   "t": 1796675872.838015,
+   "tk": null,
+   "w": [
+    "before",
+    "dollar",
+    "eases",
+    "fed",
+    "hike",
+    "likely",
+    "rate",
+    "reuters",
+    "week"
    ]
   },
   "d93d9f756132": {
