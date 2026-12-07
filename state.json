@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "24/7 Wall St.",
-   "t": 1796653663.834423,
-   "title": "Arm Stock Is Down 64% From Its High. Is It Time to Buy the Dip?",
-   "ts": 1796652780.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMTdDVUpEaGRkMHR0OXhQUkVGajExbE10ckJqLTM3V1gwLThBaDZFTjRNUDhzQnNSZEc4blcxSHRNTUVXV0pfTng3Ti1qMmJkZzdkS1JXS0M4a2ZKTEpXeVpVckxoTUpyYjFaN3MxZVZBdU9qTWNRWUttYUVUM21ONVdCMk1yYjFkemlXVHpka09yUFVLSXhDTjlwOEZyZ3M3U0NuX0xhTQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "cwibc.co.id",
-   "t": 1796653663.834423,
-   "title": "Nvidia Shares Fall as Bitcoin Rebounds Above 48000 Dollars",
-   "ts": 1796650626.0,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PVUtzeGZtaTZmZnVXRkhZeEM5QlRIaFIxaW5SMzhwUzRpN0xkVVg4b0xLVjFLVUgwVjZhTTVoMUtqaUowVWJCb2RubUVhZ1l0SGJUeGRYdXB3VmVFT1AtR3U1M2dhdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Barron's",
-   "t": 1796653663.834423,
-   "title": "Tesla, SpaceX, Nvidia, Sandisk, Palo Alto, IonQ, and More Stocks That Explain Today’s Market",
-   "ts": 1796646840.0,
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iSVpXRlltS0V4b21DRUt3LUFPakZlMldWYkRTV3dROWJiR2JWRHJMZENNVlhJdnZQajhmVFpRZWhDVVlUMFFTWEtoZWJKVHZ1RFJGYXRkdXhfVmJFYTlINWdkZ1E?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Financial Times",
    "t": 1796654152.6436,
@@ -979,6 +952,33 @@
    "title": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout",
    "ts": 1796664259.0,
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSnk2X0hPempkWVFGcWtha3pTX0l1X2xTcTlDQWlMVG9zU2o1ZmRfcGtWYmEwZ25MblhXUlNhXzBDeVRSYkpVZTEwejBYejg5cm5kZ2NOREJaazM5R2FrMHJ2RzJtSWN6dU5IaGdRcXlpY0NTRFZYd2tzT2tKcE9CX0RqTlBET3FTRlNvNzM3dF9MaXZCVjBlYTF0amV6dlVuam1BRVBBV0owSVZoSXVmYnJkd0tkQXhhWVJpaGMxenZYMDdaVWFvR0Q1bjVEN2RnVnNNUTJfZkdFUWtKR1J5S0g0RkJuTDluQlpZcnZuVGl1Rk9yMkF2aTdqU0xRVnYwZTlR?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 10,
+   "src": "Benzinga",
+   "t": 1796665307.768919,
+   "title": "Stock Market Today: Tesla Tumbles 10.7%, SpaceX Talks Collapse - Tesla (NASDAQ:TSLA)",
+   "ts": 1796664870.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHFMemZ3bDBOamU1UGxHU0NDY0R6SG9zWk1qOEZFUEhtaHducmRYLUR5aHBHb05FSzZOMk5vc1p0SDl1c0IzaTcxV3k1RklsdW1vZFlkaGlBU1pvYUdHNXlHc1NvaGZ4b0RlS0pYQmk5aEkyTVBlUzRBODZyaFlaUGxXeGtRR3YzdXhZemR0OFdZemZjMnk2cGhxYzBjT2RydzF4aTNfejF0Q3pjS0RXX2ZiNFQtTE0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "Yahoo Finance",
+   "t": 1796665307.768919,
+   "title": "Tesla and SpaceX Called Off Merger Talks. The Two Stocks Make Up 22% of Cathie Wood’s ARKK",
+   "ts": 1796663036.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVDdDakN5UEp2UjlaVXRXQTJkd0hfa0dBbDBkTnNuUEhfSUJIUEdUenpDbm9WdTBZb281U1VqU0RmV2JuQVV5YmxhaEpEenh6dy1TQi1DUDVsLTl0SzQxMWFNOGpoc3ZheW9DdXdRTUthQkV5MWJHejAyclBiUjVpNXVjdUpuVEQyQnIybE5aUjIweEhiWmtzclhyZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Investor's Business Daily",
+   "t": 1796665307.768919,
+   "title": "Claude Parent Anthropic Survives Post-IPO Crash. Now What?",
+   "ts": 1796664480.0,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTlBLTHhWa1VUNDRxdjRGSkdIVUZKN1N1UlU1NzhTdUdrQl9pQ2lPaVhRcjBmU0trLWhVWFlPTkRyOVRJMEJsNklNQXo4Nnc2RE1fTHRVcGI1Nk01cHlaTEVfb1FZcl92ZjB0V1k1T1NsalM1R0xDaUFuUmlhWjNBSjZoem5TUGNiOHpFNFQzaGVaVWl5UVVoOVB6eVcyYXpiZ0pGTVBxR25BNjU4SDlvUXRaZ0VDcmR5Y3V0Rk42NHloOXJMN0czaVpoNW9MSGts?oc=5"
   }
  ],
  "journal": [],
@@ -1110,12 +1110,14 @@
   "6fdd92011350": 1796662757.862639,
   "70bec30c4f3c": 1796649506.970334,
   "76b153374e26": 1796661952.387664,
+  "774d258930c4": 1796665307.768919,
   "777d218ab7e8": 1796365334.058194,
   "785a2182b2d1": 1796662757.862639,
   "7a43a5af7b1f": 1796648798.097291,
   "7a953e7a5900": 1796647355.073146,
   "7dc93e68ae0d": 1796646784.714331,
   "7df174577faf": 1796645944.303541,
+  "7eb14aae4329": 1796665307.768919,
   "7f6bbc8987fb": 1796653663.834423,
   "7f80351aef9f": 1796371470.105369,
   "7fb4aa83002c": 1796655014.825287,
@@ -1151,6 +1153,7 @@
   "9b1b6bef400f": 1796651762.328976,
   "9b7336d9f8c3": 1796325975.632754,
   "9bb9658be702": 1796646784.714331,
+  "9c624a4c30ed": 1796665307.768919,
   "a034f6813a95": 1796388577.957389,
   "a23a18418eb6": 1796647786.265067,
   "a2788bdf59d4": 1796645944.303541,
@@ -2602,6 +2605,24 @@
     "valuation"
    ]
   },
+  "774d258930c4": {
+   "t": 1796665307.768919,
+   "tk": null,
+   "w": [
+    "22",
+    "arkk",
+    "called",
+    "cathie",
+    "make",
+    "merger",
+    "off",
+    "spacex",
+    "talks",
+    "tesla",
+    "two",
+    "wood"
+   ]
+  },
   "777d218ab7e8": {
    "t": 1796365334.058194,
    "tk": null,
@@ -2687,6 +2708,23 @@
     "spacex",
     "talks",
     "tesla"
+   ]
+  },
+  "7eb14aae4329": {
+   "t": 1796665307.768919,
+   "tk": null,
+   "w": [
+    "10",
+    "7",
+    "collapse",
+    "market",
+    "nasdaq",
+    "spacex",
+    "talks",
+    "tesla",
+    "today",
+    "tsla",
+    "tumbles"
    ]
   },
   "7f6bbc8987fb": {
@@ -3126,6 +3164,21 @@
     "stanley",
     "surge",
     "unlocks"
+   ]
+  },
+  "9c624a4c30ed": {
+   "t": 1796665307.768919,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "claude",
+    "crash",
+    "ipo",
+    "now",
+    "parent",
+    "post",
+    "survives",
+    "what"
    ]
   },
   "a034f6813a95": {
