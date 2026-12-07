@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Boursorama",
-   "t": 1796655014.825287,
-   "title": "Tesla et SpaceX mettent fin à leurs discussions de fusion : tour d'horizon du vaste empire commercial de Musk",
-   "ts": 1796654091.0,
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMEFsdWgwY2dTTWpjeXdrejZ0SkxWczRpdTdDTG0td1NEUUtKRnlhQ3Zya0RsYkFZZm04eWZPZEpXQTJRN1ZqQm1SRmRBckFPVmpWTzNGV1NselNMMUdUTWJ1ZTlCaER3VDhtbWRoRnBXZGR1NUdwc3QxQnlBbUt1UnpBREZndE5NWnQ1UDAwYU14WUVyb3VMSmVnVHFjTFl0cU1BUnlQVEpVcFlDU0FBNG9XRlMyX3dWVE1acnVEemo5cmE0UHhRdEpqTUpjQ0l2OWUtRjBWTUJ3YXZRRHl0aUVlTk1PTEo3ZUhfV2MwVUNmenNzZVlQUGk4czZQM0FJN0xzWGlZY0NLUlBaXzI3N0wzUdIBmAJBVV95cUxQazdSZkVoYUhPWjlPUGhid3M1WjdLQmNZQmRsWjU1UFRaZjBYWTRoS2RvM28yYUtaRHhHY0NacjVGbUxLZExVRzg0SlJrNVVfbGFfZURIb2lKTUotM0F1d1hoajFVR0tCc0lFUnU0bW40VlZpN0Qxb21IQ0Q2MG1xWVY2Yl9DdW5EVHlJdnpJeVFMcWRvaDBtMmROQTRVU2xpWl8waGtVczN0aGhnYVNOc2FTNXM5U0lmREg0Y2VvODNXd19oUkxQT3FhaWY1cXlaT3lQVF9rTmQzYzNFVFU5S3BSellrekxhMXZnRXJYYkZ1c1ZHYkhsSlF0V3h6SHV2SGxHZjZzbWhUR2xPU0NHYUptclYxRG0y?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1796655410.824602,
-   "title": "Nasdaq drops more than 1%; U.S. stocks struggle as Tesla-SpaceX merger talks end",
-   "ts": 1796655368.0,
-   "url": "https://seekingalpha.com/news/4679979-sp500-nasdaq-composite-dow-jones-wall-street?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "WSJ",
-   "t": 1796655410.824602,
-   "title": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End — Live Updates",
-   "ts": 1796654400.0,
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSlZvQnkta2NVaUs4NWg2cGRfUVFmS2ZteXI5bUxfTTJVLVFfeURlcmZENWJDaDRXbUtqMGxPMmR1V3BaRUs5OHhldHdoN2plT2VRWDJ5VjBpREoxSjhjSFlwUkRIV0RCQ1U4MFl4R2VMeVkza2llbzhuQnAwdU5ETnF6dXJGT0U?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,12 +952,40 @@
    "title": "The World’s Largest Commercial Nuclear Clean Room Just Got 40% Bigger. Here’s Who Owns It.",
    "ts": 1796667302.0,
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLUh0SG5FTnFHODMwQlh1RWpncUtVeFAyS1VaVHNJM1RhckVLd2R3WXdpSjdfOHY4cGRVY1lkMVhzcVhjMEZ2TzRON0ZkNXUtZmFhUUFNOHhoV3BrQVhMc3dhMk5YV3BWdGpWdENIZ2tDTmtHdVZockFWa0psNU80X3JsWWpLTEM5UFJjZElwU0dHVUQ0Vm1BTWNOdVNMVEZ1Y2F0dXZKOFNIY0hwM2EtYklCQmNHZXhkTENNcjJZYzV1WXFXVl9r?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 12,
+   "src": "Yahoo Finance",
+   "t": 1796668718.078496,
+   "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+   "ts": 1796667363.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWnM1WmFlWjdWV2lMTEU5Vk5HNVJnVnowSUNuM2dnTjhQUnZLb1IySThwbHp2dE1OcVhJSHdYd2dSNURKUV8yX3BlU0t4dk4zQ3FPcmNRQmFMS3Zac1hncFZPT2ZiZl9lR0FfMElhdmxlWE1IOXFhUmlrc240ZWlnU0hpWjBSNWtpd28xZm91QUhyUDJhdFFZSVQzYmpJVTg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "CNBC",
+   "t": 1796668718.078496,
+   "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
+   "ts": 1796668279.0,
+   "url": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Barron's",
+   "t": 1796668718.078496,
+   "title": "Tesla, SpaceX, Nvidia, Oracle, CoreWeave, Coinbase, and More Stocks That Explain Today’s Market",
+   "ts": 1796666460.0,
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iSVpXRlltS0V4b21DRUt3LUFPakZlMldWYkRTV3dROWJiR2JWRHJMZENNVlhJdnZQajhmVFpRZWhDVVlUMFFTWEtoZWJKVHZ1RFJGYXRkdXhfVmJFYTlINWdkZ1E?oc=5"
   }
  ],
  "journal": [],
  "levels": {
   "day|2026-12-07|CSIQ|-": 2,
-  "day|2026-12-07|NVDA|-": 1
+  "day|2026-12-07|NVDA|-": 1,
+  "day|2026-12-07|QNC|+": 1
  },
  "modes": {
   "date": "2026-12-07",
@@ -1023,6 +1024,7 @@
   "086aaaa43339": 1796655410.824602,
   "086d2a6d7d2f": 1796656659.057105,
   "08ec4ff102ed": 1796646784.714331,
+  "09c989dcad34": 1796668718.078496,
   "0b2ce16d16eb": 1796387538.597511,
   "0b314264b9ec": 1796656659.057105,
   "0b705d303914": 1796373524.909237,
@@ -1048,6 +1050,7 @@
   "22c00790e668": 1796651762.328976,
   "230ec873b272": 1796639850.741203,
   "2326353fa7e2": 1796658029.342352,
+  "24058a70952e": 1796668718.078496,
   "2461f1a21b5c": 1796653093.179028,
   "24d4c243a317": 1796409879.235982,
   "26c94f407b83": 1796646784.714331,
@@ -1114,6 +1117,7 @@
   "6ed324214bc5": 1796655014.825287,
   "6fcb63f44f55": 1796660693.996089,
   "6fdd92011350": 1796662757.862639,
+  "6fe28b15dc2b": 1796668718.078496,
   "70bec30c4f3c": 1796649506.970334,
   "76b153374e26": 1796661952.387664,
   "774d258930c4": 1796665307.768919,
@@ -1410,6 +1414,25 @@
     "sees",
     "still",
     "suze"
+   ]
+  },
+  "09c989dcad34": {
+   "t": 1796668718.078496,
+   "tk": null,
+   "w": [
+    "1",
+    "4",
+    "billion",
+    "bitcoin",
+    "crashes",
+    "end",
+    "happens",
+    "merger",
+    "spacex",
+    "talks",
+    "tesla",
+    "their",
+    "what"
    ]
   },
   "0b2ce16d16eb": {
@@ -1742,6 +1765,22 @@
     "near",
     "tumbles",
     "week"
+   ]
+  },
+  "24058a70952e": {
+   "t": 1796668718.078496,
+   "tk": null,
+   "w": [
+    "coinbase",
+    "coreweave",
+    "explain",
+    "market",
+    "more",
+    "nvidia",
+    "oracle",
+    "spacex",
+    "tesla",
+    "today"
    ]
   },
   "2461f1a21b5c": {
@@ -2676,6 +2715,24 @@
     "opening",
     "tanks",
     "trump"
+   ]
+  },
+  "6fe28b15dc2b": {
+   "t": 1796668718.078496,
+   "tk": null,
+   "w": [
+    "caught",
+    "deal",
+    "fail",
+    "holding",
+    "kalshi",
+    "merger",
+    "spacex",
+    "talks",
+    "tesla",
+    "tickets",
+    "traders",
+    "worthless"
    ]
   },
   "70bec30c4f3c": {
