@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "MarketWatch",
-   "t": 1796306132.694018,
-   "title": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
-   "ts": 1796305980.0,
-   "url": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1796307800.091296,
-   "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
-   "ts": 1796306401.0,
-   "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796314930.772859,
-   "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
-   "ts": 1796314048.0,
-   "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "CNBC",
    "t": 1796315869.126163,
@@ -961,6 +934,51 @@
    "title": "Le Cac 40 résiste au recul de Nvidia et de Tesla, qui frappé par l'abandon du projet de fusion avec SpaceX",
    "ts": 1796650848.0,
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZmxmVEI0UHYxN0Z5QlFxNVNqWElXOXVOUE40XzBpNi1FS09JaG8wYzRkY0tDZFNkQ1d2QWpHQXdyUFB0bF9QVFBCZFJ6UnZSZDRRZnJOLUVfUmduUVF3aEFERFhGUnpab3ZuWFVQZnRkUURabkhqUDRpaE4yVHFsYlI5UllRaGw1UGdyN1FPaG0tQ003T19ISFRZbDJwMW1faGlSUTNOMVlvdDVST200ZWdMbmFQSHJwMTJObUtfVmpETUxxRm0tWGUtT25JT0pnUk9UaWV0OXZ5Q2FtMHpzOEZvOF9sRHpaWm8tMUNZWF9YdjlQNE1Pd2FiMzhjX0xxTGp4RVBR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Invezz",
+   "t": 1796651762.328976,
+   "title": "Intel stock crashes 60% from its 2026 peak: will falling PC demand push it lower?",
+   "ts": 1796651646.0,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSFFsTmVnVUVxX0tRU1JfaF80Y1NSTTVqMkh1Rjk3emp1Ui1jYlRHX0FVcENrTUs0ZTRMblBreGhRWEFJRnpZOUdrZGFWekhubVBKdlRHdVAtYnhpZlJURVRIcGIteGZHdzNMUlc1VmR2ZkQ1cVlYeVFzcF9OdWlyTUE2UWl0bmJfd1djTjE3aVh3NlNLUF9ub0tCRzdhSTY0Ukx4dEMxZTRGR1gwVnlhWlFkUW5IWEllczJkTUJiZGZ5Zw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "MarketWatch",
+   "t": 1796651762.328976,
+   "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+   "ts": 1796651340.0,
+   "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "SeekingAlpha",
+   "t": 1796651762.328976,
+   "title": "Koç Holding to acquire 75% of Güntner Group in €1.685B data center cooling deal",
+   "ts": 1796643193.0,
+   "url": "https://seekingalpha.com/news/4679882-koc-holding-to-acquire-75-of-guntner-group-in-1685b-data-center-cooling-deal?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "24/7 Wall St.",
+   "t": 1796651762.328976,
+   "title": "Cathie Wood Bought $35 Million of Crypto Stocks the Day Before Bitcoin Crashed",
+   "ts": 1796651580.0,
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTWxNRjZ2dHNXNTExN04tNlFSX0R1aTUwaWNMTk9qWmh1eTBPVFJzdXJCQnNCM0ltTXUwVWFiRElLTFJpSmdkdktNcU5NZlZEN2lGU1hXeXJlbll4N3pNemh1S3B5YkU2NEdJbTRHdTgxbVJ1SF9kX25XYXJ3clZMaXNTai1QclVIQUZDTFNZRS1uRHUtdTk4Z1JwdHVtV0lBRHIzdTlDSGxBNTRJT2hKSlVrb2pCNHBHUnJTcGJSeGVpbXhwZ0I1MV80VW50Z0h0SmlXQzBBeEY2VEkwSWxZQzVZY1FhWHZjX01uVw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "24/7 Wall St.",
+   "t": 1796651762.328976,
+   "title": "Broadcom Reports Into an AI Chip Selloff. What Investors Should Watch",
+   "ts": 1796651220.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRWtTWC1nbXF3Rzk3UkRCY2p3RHVudmRybDNqSmhmZi1jWVdBV04zN2w4WW1XUVBwTXgtQW1za3hTSjF5ZmQ3ZU1vOEQwZ2hKaGowRWlhQUoyUk15c09FOWwxNW5qTVJrWFJVWFJUTElmYzlqSzRwemxIUXVjSnRBQVh5VVRhMzg3UU92eWc5WTBMaXFSLWtOTklQT3VwWE44RTM5S2Y1OE1zLXlISTdZUXVR?oc=5"
   }
  ],
  "journal": [],
@@ -1012,14 +1030,17 @@
   "1f43492399bd": 1796315869.126163,
   "1f4e764a8b22": 1796392042.760773,
   "22bd173d69a5": 1796648173.51946,
+  "22c00790e668": 1796651762.328976,
   "22e5f8055438": 1796322014.499383,
   "230ec873b272": 1796639850.741203,
   "24d4c243a317": 1796409879.235982,
   "26c94f407b83": 1796646784.714331,
   "26d775973eae": 1796315869.126163,
+  "2c3b022afd40": 1796651762.328976,
   "2c83d002baf2": 1796631628.699914,
   "2d06723e9e53": 1796408890.42501,
   "2d848d6090c7": 1796385536.800361,
+  "34743a4ccc1c": 1796651762.328976,
   "356a74a91aae": 1796319922.74656,
   "362ba78a6e1f": 1796645944.303541,
   "371c045fce99": 1796648798.097291,
@@ -1034,9 +1055,9 @@
   "4c4b2409686f": 1796307800.091296,
   "4e4d6665f694": 1796650585.101759,
   "4f77062babd3": 1796383851.776903,
+  "4fedcf032278": 1796651762.328976,
   "52e0c8515d09": 1796647355.073146,
   "551fcd50bad2": 1796647786.265067,
-  "5586dccad7ee": 1796306132.694018,
   "579e1a157426": 1796648173.51946,
   "60ad485554b9": 1796646784.714331,
   "61016730f4c1": 1796650585.101759,
@@ -1062,6 +1083,7 @@
   "950e3cd168e0": 1796415095.740397,
   "9620e97e1059": 1796332543.031395,
   "99fd094a39dd": 1796646784.714331,
+  "9b1b6bef400f": 1796651762.328976,
   "9b2805670594": 1796307800.091296,
   "9b7336d9f8c3": 1796325975.632754,
   "9bb9658be702": 1796646784.714331,
@@ -1097,6 +1119,7 @@
   "dd316d954b7e": 1796388148.775588,
   "ddb84b0068b8": 1796646784.714331,
   "de2842e9f4e5": 1796651384.930555,
+  "e296d22488b5": 1796651762.328976,
   "e39e7f50d20b": 1796635158.772391,
   "e606a63dddd8": 1796391215.744067,
   "ec86fb98cdf6": 1796645944.303541,
@@ -1375,6 +1398,22 @@
     "tesla"
    ]
   },
+  "22c00790e668": {
+   "t": 1796651762.328976,
+   "tk": null,
+   "w": [
+    "2026",
+    "60",
+    "crashes",
+    "demand",
+    "falling",
+    "intel",
+    "lower",
+    "peak",
+    "push",
+    "will"
+   ]
+  },
   "22e5f8055438": {
    "t": 1796322014.499383,
    "tk": "NVDA",
@@ -1455,6 +1494,24 @@
     "worries"
    ]
   },
+  "2c3b022afd40": {
+   "t": 1796651762.328976,
+   "tk": null,
+   "w": [
+    "1",
+    "685b",
+    "75",
+    "acquire",
+    "center",
+    "cooling",
+    "data",
+    "deal",
+    "group",
+    "güntner",
+    "holding",
+    "koç"
+   ]
+  },
   "2c83d002baf2": {
    "t": 1796631628.699914,
    "tk": "NVDA",
@@ -1492,6 +1549,22 @@
     "off",
     "plunges",
     "sell"
+   ]
+  },
+  "34743a4ccc1c": {
+   "t": 1796651762.328976,
+   "tk": null,
+   "w": [
+    "35",
+    "before",
+    "bitcoin",
+    "bought",
+    "cathie",
+    "crashed",
+    "crypto",
+    "day",
+    "million",
+    "wood"
    ]
   },
   "356a74a91aae": {
@@ -1705,6 +1778,25 @@
     "tumble"
    ]
   },
+  "4fedcf032278": {
+   "t": 1796651762.328976,
+   "tk": null,
+   "w": [
+    "analyst",
+    "but",
+    "called",
+    "lining",
+    "merger",
+    "off",
+    "one",
+    "sees",
+    "silver",
+    "slides",
+    "spacex",
+    "talks",
+    "tesla"
+   ]
+  },
   "52e0c8515d09": {
    "t": 1796647355.073146,
    "tk": null,
@@ -1735,22 +1827,6 @@
     "retreats",
     "tesla",
     "updates"
-   ]
-  },
-  "5586dccad7ee": {
-   "t": 1796306132.694018,
-   "tk": null,
-   "w": [
-    "could",
-    "curveball",
-    "fed",
-    "interest",
-    "jobs",
-    "november",
-    "raise",
-    "rates",
-    "ready",
-    "throw"
    ]
   },
   "579e1a157426": {
@@ -2073,6 +2149,19 @@
     "premarket",
     "sentinelone",
     "through"
+   ]
+  },
+  "9b1b6bef400f": {
+   "t": 1796651762.328976,
+   "tk": null,
+   "w": [
+    "broadcom",
+    "chip",
+    "investors",
+    "selloff",
+    "should",
+    "watch",
+    "what"
    ]
   },
   "9b2805670594": {
