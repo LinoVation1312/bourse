@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "The Motley Fool",
-   "t": 1796657154.917595,
-   "title": "Warren Buffett’s $157 Billion Berkshire Hathaway Stake Is Headed to Charity. Here’s What It Means for Shareholders.",
-   "ts": 1796656261.0,
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYmFFV1FRUUVLRU5KNEp2TkZTaHRQaVR3eFhRcnY4UldWc1hrMUlkblV1bUNwYnZPaGFVZU9EWGFsaG02R3hqQnp4RTF2XzJpaFlJekxnM3hNRkF2X3lWU01IUWpsWl9RSWZRdG1HXzVUbmV1NWxSS0l5bXVLR3JvLWZyWThHYWZOVmc3VXRKbVF3dDFFeVRsRGpld3dJdHdzRmN2NEpZdzJsamlaQ01fYUVKZnRnZnd1MVFUekg3dnVLeXlncS1SX2dYZTJQSGRwd181QlBOdW1CYVp0OHFRcmxuN2kzSTVKaDIwbHFVMA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "Yahoo Finance",
    "t": 1796657154.917595,
    "title": "A 65-Year-Old Who Bought 1,000 NVIDIA Shares at $47 Just Watched It Sink 8% in What Dan Ives Calls a ‘Category Five Storm.’ Here’s What’s Left of His $92,000 Gain",
@@ -979,6 +970,15 @@
    "title": "Columbia Sportswear (COLM) Stock Is Down 5.1% Today Amid Broad Market Selloff",
    "ts": 1796672539.0,
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUlZPQVBBMV9KU0FCeGpKdUh5N0Y4OTB1UDN6NmNMVGdJYkQ1cUV3czVuY2ZGSklmN2N4aVVUV0w2NjMxSmxxbTlMODlHcEZOMlBKSnZJTzB6cWp5QVRCM21ySGEzZWZ2WGRKSUNDVWlST0FRZDNDTEIzUkhyT3VXZ3lmSU92bV9ocEk0d1JJdnQtbHNnenRUQ2x6dUc2OFJ5S3B1c29FaFNNanl1UVVkMHV3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796673353.073991,
+   "title": "Nasdaq Drops as Tesla and Nvidia Rout Deepens Tech Selloff",
+   "ts": 1796670410.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZTdsUVpETnUtWXh5cF9xcEF0NGRpUXUxYjZVT2xKbGFPRzVzYlVtOENxanFuT19zX051VnNST2JwQjYzei1EOEVXaDB6OW1SNnZ1NFZPSkVrVGNWTDFQSXViRGczeGt4cVFZTmFHRXVvSHNxLVZicUdzYU4wV2MtM1M4YTI5VmVINDdLYWdqZ1dnLTVuYS1rbEJYbw?oc=5"
   }
  ],
  "journal": [],
@@ -1064,6 +1064,7 @@
   "2c83d002baf2": 1796631628.699914,
   "2d06723e9e53": 1796408890.42501,
   "2d848d6090c7": 1796385536.800361,
+  "2dbc83517dda": 1796673353.073991,
   "325fe007082e": 1796656100.00918,
   "3318c156f99d": 1796653663.834423,
   "34743a4ccc1c": 1796651762.328976,
@@ -1995,6 +1996,20 @@
     "off",
     "plunges",
     "sell"
+   ]
+  },
+  "2dbc83517dda": {
+   "t": 1796673353.073991,
+   "tk": null,
+   "w": [
+    "deepens",
+    "drops",
+    "nasdaq",
+    "nvidia",
+    "rout",
+    "selloff",
+    "tech",
+    "tesla"
    ]
   },
   "325fe007082e": {
