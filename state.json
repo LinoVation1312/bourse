@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Reuters",
-   "t": 1796373524.909237,
-   "title": "Clock ticking, US senators see path to deal to avoid government shutdown - Reuters",
-   "ts": 1796370879.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWExGZl85Z1hvRFZPUDlfbVk3NFJ5UXRJLXhvdWZlQ2R5V0tJdkVFaWNTVVg3Tml5Z29BaTZsclJZZU9RalZTZUtadFowdmowWjVSTEZNYUlaYTNPRGpfcHhhSnZFZnJKZVhydHdVeVNrcUlDcWlfQVBGSXFSbW1JcnVJZWxudWNLREh4a2VnV3AtUUZBVHNsNVRlMWNaa0E4a2l1RlhMQTBLX2hIRHAydDdCUzdTMkdMT3c?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796376750.039695,
-   "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-   "ts": 1796376726.0,
-   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796385536.800361,
-   "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
-   "ts": 1796385179.0,
-   "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "MarketWatch",
    "t": 1796387538.597511,
    "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
@@ -979,10 +952,39 @@
    "title": "Tesla, SpaceX, Nvidia, Sandisk, Palo Alto, IonQ, and More Stocks That Explain Today’s Market",
    "ts": 1796646840.0,
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iSVpXRlltS0V4b21DRUt3LUFPakZlMldWYkRTV3dROWJiR2JWRHJMZENNVlhJdnZQajhmVFpRZWhDVVlUMFFTWEtoZWJKVHZ1RFJGYXRkdXhfVmJFYTlINWdkZ1E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Financial Times",
+   "t": 1796654152.6436,
+   "title": "Nvidia shares fall 7% after delay to quarterly report",
+   "ts": 1796653921.0,
+   "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The New York Times",
+   "t": 1796654152.6436,
+   "title": "Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming",
+   "ts": 1796652151.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQakgwdk9KSFpacG5MNjdWRFFXcm1YU1ZzcUZ1a2FyUEZzeGtNYWpwc2JHZXl3NVJlQzAyclhJdmVlSWJGWTZvSU13NS1xTEFIMDY2SWxiSmRqMHhPLVBRYXVSS0ZwaWNseHlPbmtzTFlvck9IMndhWnpXTzlOMWFENkZKYXY5R3JOTWVxeHpNNTZpb0tWbkt4VUs5OHU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Peradaban.id",
+   "t": 1796654152.6436,
+   "title": "Markets Weigh Nvidia Decline Bitcoin Rebound and Fed Decision",
+   "ts": 1796650914.0,
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QcXF1b29lSk50WmVzTDBSOVFRRXQ3ZWo0NXFaeFVCcm1uRjgwREU4X1JzcG1ncllTYTJmM1Z1Q0NfS1ZVT0hSd2stMWw2ZkxodlQtUHNFOC1pUENCVm95cmRydmVURVNOdkdr?oc=5"
   }
  ],
  "journal": [],
- "levels": {},
+ "levels": {
+  "day|2026-12-07|NVDA|-": 1
+ },
  "modes": {
   "date": "2026-12-07",
   "scores": {
@@ -1048,6 +1050,7 @@
   "34743a4ccc1c": 1796651762.328976,
   "356a74a91aae": 1796319922.74656,
   "362ba78a6e1f": 1796645944.303541,
+  "368408bba2d2": 1796654152.6436,
   "371c045fce99": 1796648798.097291,
   "389246296ec8": 1796652373.798609,
   "3be9af0ea8a2": 1796650585.101759,
@@ -1084,6 +1087,7 @@
   "8467ab4df339": 1796650077.532835,
   "858a2ad696a9": 1796653663.834423,
   "8957bc5a4df8": 1796653093.179028,
+  "89767578df4b": 1796654152.6436,
   "8af4ad1faeeb": 1796635844.26538,
   "8b3f611d92fd": 1796643963.728823,
   "8f6b535b2727": 1796645944.303541,
@@ -1107,6 +1111,7 @@
   "b4f2bd363e6d": 1796372390.679696,
   "b9074d3f0bbe": 1796645944.303541,
   "b9191a1edaf8": 1796650077.532835,
+  "bb12a55218f3": 1796654152.6436,
   "bd8c2e3b6ab1": 1796365334.058194,
   "bf0f74ebdbc3": 1796645944.303541,
   "c1263033f1b6": 1796648173.51946,
@@ -1663,6 +1668,20 @@
     "rates"
    ]
   },
+  "368408bba2d2": {
+   "t": 1796654152.6436,
+   "tk": null,
+   "w": [
+    "bitcoin",
+    "decision",
+    "decline",
+    "fed",
+    "markets",
+    "nvidia",
+    "rebound",
+    "weigh"
+   ]
+  },
   "389246296ec8": {
    "t": 1796652373.798609,
    "tk": null,
@@ -2155,6 +2174,17 @@
     "time"
    ]
   },
+  "89767578df4b": {
+   "t": 1796654152.6436,
+   "tk": null,
+   "w": [
+    "7",
+    "delay",
+    "fall",
+    "nvidia",
+    "quarterly"
+   ]
+  },
   "8b3f611d92fd": {
    "t": 1796643963.728823,
    "tk": "NVDA",
@@ -2484,6 +2514,22 @@
     "satoshi",
     "saylor",
     "strategy"
+   ]
+  },
+  "bb12a55218f3": {
+   "t": 1796654152.6436,
+   "tk": null,
+   "w": [
+    "apple",
+    "billions",
+    "fight",
+    "global",
+    "heir",
+    "jobs",
+    "laurene",
+    "powell",
+    "spend",
+    "warming"
    ]
   },
   "bd8c2e3b6ab1": {
