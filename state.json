@@ -533,6 +533,30 @@
  ],
  "journal": [],
  "levels": {},
+ "modes": {
+  "date": "2026-12-07",
+  "scores": {
+   "Banques": -2.0,
+   "Crypto": -22.0,
+   "Cybersécurité": 48.1,
+   "Défense & drones": 7.1,
+   "IA & semi-conducteurs": -6.9,
+   "Logiciels IA": -17.3,
+   "Nucléaire & uranium": -11.2,
+   "Obésité & biotech": 5.6,
+   "Or & métaux précieux": 8.8,
+   "Quantique": 11.6,
+   "Robotique & conduite autonome": 0.2,
+   "Solaire & hydrogène": -16.1,
+   "Spatial": -7.0,
+   "Tech chinoise": -11.9,
+   "Terres rares & lithium": -10.5,
+   "Électricité des data centers": 0.8
+  },
+  "top": [
+   "Cybersécurité"
+  ]
+ },
  "news_seen": {
   "01a40db52d64": 1796395555.199158,
   "01d88fcca6d8": 1796395555.199158,
@@ -1486,7 +1510,7 @@
    ]
   }
  },
- "offset": 125508286,
+ "offset": 125508287,
  "positions": {},
  "sent": {
   "flash|CSIQ": "2026-12-04T17:40:56+00:00",
@@ -1498,6 +1522,7 @@
  },
  "slots": {
   "matin": "2026-11-24",
+  "modes": "2026-12-07",
   "ouverture": "2026-12-04",
   "soir": "2026-12-04"
  },
