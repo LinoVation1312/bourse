@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Kotak Neo",
-   "t": 1796729933.291108,
-   "title": "Defence Stocks Are Up Today: Shares of Bharat Forge, BEML and Data Patterns Rally Up to 12.5% After ₹15,000 Crore AMCA Project Win",
-   "ts": 1796726851.0,
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vNGZrT3B5X1JYYi1OcnI2NWJwaWMzNy1Zc3FZdHZrZUlKOTBrUFJRbU1QWjVheUFmLS1nTmp1VkRwb2I5OXo1WWd4QnVtOURKaGxGNTJlXzB3V0RLOTYxaDd3ZlVTVFNKeV9jbko0UEtxRngwQlMxZA?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Meta stock gains for second consecutive session: what is driving the surge?",
    "ts": 1796744463.0,
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRzl0VkJRMm1JYkliUTBPdlFtbDB1b1FMbkh2Q2kycThZejlZNm1OTXFRUC05R2loU2pnVVFCOExvcXJDQnhLODJZYzJoRHNGX3hlNVV6YUhQSUI1Z1FEMkV5LVhURzlOVTBmX3RNN1ZObUZhNE9JN280b2dKV0xUdnV1QVBTMjdWelY5UkxGTGwwcl9XR1UzNU5DS2FmMmVhM3ZsSzlXY2Y1VmJDaXg4OG1B?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Fox News",
+   "t": 1796745501.660713,
+   "title": "Nvidia, OpenAI, Microsoft team up on making it easier for AI agents to work together",
+   "ts": 1796738893.0,
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80ZVRXcERwRDU0MFB2bEhfcVVUZ0hYbHVneWkyUGNrRTI4bkFKbGxQRHlqY2VsOGZDQUJHbi1qOEJya09LLTBZYnBqT0xic05mSVBIU3ZhTk51X2xFT1RQVFctLWpoVTJWSEw2R2hkdWtrV2oxMmlVUl9TQXRVdw?oc=5"
   }
  ],
  "journal": [],
@@ -1033,6 +1033,7 @@
   "099ce6306b67": 1796715506.177774,
   "09c989dcad34": 1796668718.078496,
   "09de173417fe": 1796676635.769883,
+  "0a1ed7c2b185": 1796745501.660713,
   "0b131f7cfae5": 1796674999.796524,
   "0b314264b9ec": 1796656659.057105,
   "0ca126dc559d": 1796733117.050259,
@@ -1148,6 +1149,7 @@
   "45dcd9192e36": 1796726274.097538,
   "46c0ea7ea47c": 1796656659.057105,
   "47e2c70aa395": 1796650585.101759,
+  "47fac42bf223": 1796745501.660713,
   "48bd483cd8a3": 1796725754.908898,
   "4aa414fed89a": 1796672364.720946,
   "4b304980131a": 1796742352.142989,
@@ -1816,6 +1818,21 @@
     "retraités",
     "réindexation",
     "son"
+   ]
+  },
+  "0a1ed7c2b185": {
+   "t": 1796745501.660713,
+   "tk": null,
+   "w": [
+    "agents",
+    "easier",
+    "making",
+    "microsoft",
+    "nvidia",
+    "openai",
+    "team",
+    "together",
+    "work"
    ]
   },
   "0b131f7cfae5": {
