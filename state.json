@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796743923.863047,
-   "title": "United Natural Foods Shares Rise as First-Quarter Adjusted Earnings Increase 44.6% and Full-Year Guidance Is Maintained",
-   "ts": 1796741286.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON242Q3JhbjRMWEtBbXpMcGNFUGcxM2wyNjdrWVFfUVZSNUdKbF9ZNHJET09qcjIzZkswX2tQNU4xY2VETnBlZl9JRFNEWGt3TkNEZFVxRjRXams2UnZzeWQ5VzJ3N20wazdSRHVPRTJXT09La2ZBYkxDZEZscVZOanUzbEdNRVR2Vm56YWpzM0VYaC1ZNGFaczBmalI4UQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1796743923.863047,
@@ -979,6 +970,15 @@
    "title": "Man United shares surge on stock market following report of Saudi takeover worth up to £7.7bn",
    "ts": 1796757990.0,
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcGFpejRWalJCc0NyMjEwODZ4LXhZcm12aHlyMkl5dHVKS0ZJaHllVFFfNmpmemotYVN6d1Z0d3d2UmpULXBvc05vM3RzOXNLa1d4U19mWlhiZllKTlNLWFE2bmxPOFBxOFB5X2NZNFR5Q1ZncmhRNUZ1NnBYZ2tlWmlSMVlLTmVtLWczUVRrdHlaa1dyQ2syb0xNY0VtMWtwQzAwM1JB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Benzinga",
+   "t": 1796762340.16096,
+   "title": "Broadcom Could Swing By $159 Billion After Earnings",
+   "ts": 1796761927.0,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWHQtT0dORVJ6WUdOamdqX1JSZWhLUDdJVUI0cnVoMzBNUXk0Z2FEUmJXZVNlcUgtQTVsbFJLdUZtM1FqbU9qR0dDSlZ6djVWOW15ZTFXZTZpM0tSQkMzX0NRaV9UaVJxN25PZGpPVVZVN0prb3JGbjN5Z05xSU03SzJPejF2VTZnUzRrS1pad1dZXzZ6N2xjRm92SUlLQUN6QTBNc3UwMEpUUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1170,6 +1170,7 @@
   "4658aa8c06c1": 1796761040.819488,
   "4689a995f7a5": 1796754582.231749,
   "46c0ea7ea47c": 1796656659.057105,
+  "46cc914ba8de": 1796762340.16096,
   "47e2c70aa395": 1796650585.101759,
   "47fac42bf223": 1796745501.660713,
   "48bd483cd8a3": 1796725754.908898,
@@ -3964,6 +3965,18 @@
     "rally",
     "robotics",
     "xtend"
+   ]
+  },
+  "46cc914ba8de": {
+   "t": 1796762340.16096,
+   "tk": null,
+   "w": [
+    "159",
+    "billion",
+    "broadcom",
+    "could",
+    "earnings",
+    "swing"
    ]
   },
   "47e2c70aa395": {
