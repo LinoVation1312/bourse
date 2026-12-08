@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796743923.863047,
-   "title": "Cogent Biosciences shares fall about 33% after FDA demands extra safety controls on bezuclastinib",
-   "ts": 1796742600.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPalNqS0VNLWp3REJCdmJscmN5ek1RZ0pOdDNzQVVjdmc4UzFTcnA1SVhqZTQ1a2RPaXc5ZC1SVXJ1T09XczJVRi01LUtueGphMjhVX09tZlVaVkRRMXoyNHpqSTRFbTd1N2N4Y2Eyc1hKLUF5R0F1b21vbG5HazQxYVVjdjlSelFLLVZSQkgwYkNubmtySjhmNzJB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Reuters",
    "t": 1796743923.863047,
    "title": "US sanctions shipping network it says transported oil for Iran - Reuters",
@@ -979,6 +970,15 @@
    "title": "Broadcom Could Swing By $159 Billion After Earnings",
    "ts": 1796761927.0,
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWHQtT0dORVJ6WUdOamdqX1JSZWhLUDdJVUI0cnVoMzBNUXk0Z2FEUmJXZVNlcUgtQTVsbFJLdUZtM1FqbU9qR0dDSlZ6djVWOW15ZTFXZTZpM0tSQkMzX0NRaV9UaVJxN25PZGpPVVZVN0prb3JGbjN5Z05xSU03SzJPejF2VTZnUzRrS1pad1dZXzZ6N2xjRm92SUlLQUN6QTBNc3UwMEpUUQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Dailyhunt",
+   "t": 1796763550.507847,
+   "title": "US markets take a breather on Tuesday, open in green; Nvidia, Alphabet, Microsoft surge up to 3%",
+   "ts": 1796760931.0,
+   "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPdDRoNVY4Z0RuWXVPMXktVWNiSVhZb2lCNkd0U0VObDdYUnVPTUlweXpPUFJveWhMZTdXbm1obTluZE5mY1B4UjgwOUJBckVPbzRSVXpLdzhnMHNvMG96VnlES1lhc3VBN1M0ODBmbW43TVZIaW0wRHFlakliRURYekI5VjFIelVzNWhJR2loRDhjSTVDc1RucTRoWnVfdWJVU3VQV25tNjBsNm1Zbm9KNzZNcmR4VDFvZXBmRVU2QXFKYVlER0dxOXBFV2hqUXY3aVFLVkVnWWpFOGVhTFFGeEYyeFZ3ZlFrNldqOGhnR0szOHVNdFFtU1VWUGRsLUpnQXdHRXBja2tzTUJWUGtDTnB1M09zWV9lMWgtRzA3U2lxUlRUQ0NfV0RkV1FZX3RMWFFuRVhnclh6ak9EMk02WXhBQVhubXJoLXgwQzRzMkRTNHBtelFEVFpzbzFkV3UyTUE?oc=5"
   }
  ],
  "journal": [],
@@ -1180,6 +1180,7 @@
   "4b7ab8a54d62": 1796662369.518848,
   "4c68bd2e2c82": 1796746479.97207,
   "4c9409c751da": 1796656100.00918,
+  "4ce21acbe04c": 1796763550.507847,
   "4cfe163cf5ea": 1796742352.142989,
   "4d4c6ebf5192": 1796658453.307448,
   "4d4e6a6d97be": 1796721363.301655,
@@ -4108,6 +4109,23 @@
     "their",
     "value",
     "wiping"
+   ]
+  },
+  "4ce21acbe04c": {
+   "t": 1796763550.507847,
+   "tk": null,
+   "w": [
+    "3",
+    "alphabet",
+    "breather",
+    "green",
+    "markets",
+    "microsoft",
+    "nvidia",
+    "open",
+    "surge",
+    "take",
+    "tuesday"
    ]
   },
   "4cfe163cf5ea": {
