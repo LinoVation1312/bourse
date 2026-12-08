@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 9,
-   "src": "The Motley Fool",
-   "t": 1796744738.165497,
-   "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks",
-   "ts": 1796744102.0,
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQblg5MXAxYVo3NVBDaFJvLUNZdjdLQVRyamlUbFl5S3YxUkJRODJHd25YMXVLVldsUmxtZllpZlBYMHJFVG1JZU1vdkdTRFVWcVRxcWxzZnJKVS1kVlJTNktjQVplenBidkpSWkRqR1BBay1GOEh5Y012ZFdRa3JxbkhuUnUxQ1ZKTS1FeW9ZbHRkV3haN3E5Sk1ZZEtEUm5xMDR2SVE0LWdIWnI4dWd1WjIwSkRYY1M5MGhyd2hBYWM3U3NGLU53NWhiZnk2RFAwY3l0RVVwaW9hUW8zZmFyRGswdEJLMnhCaTNRa0VjblBaSUNYbS04?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796744738.165497,
-   "title": "Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot plot in focus",
-   "ts": 1796744111.0,
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWmprM3FmUUFqdGJ4ZXZLUjlucl90N0NvNzR4SXV0UEhudU9ILVVUNTRYa3lQbVk1ZXpuS0hESGxvYW9GelhOeGhXcEdWS1R0bzhvUm9Bdkx3T0VUXzV6dWV0THdyOXdveUQ5UUozRmM4M3l5MEpyVXNCbGpLMUtxd3oyalp6MWxvMy0wUEkzcU8zbDFsR1hJalhfTkxSZlFnMHZRMDREcXVNY1B6d1hKd0ctYkl4bThKVDUtSVl1UU9zdF9vSzg2LVBCblllakRPNkZISE55alhxblhSa3pNRWUtRXJna2pzTUVhWnVrQXNjQXZGUU80?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Invezz",
-   "t": 1796744738.165497,
-   "title": "Meta stock gains for second consecutive session: what is driving the surge?",
-   "ts": 1796744463.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRzl0VkJRMm1JYkliUTBPdlFtbDB1b1FMbkh2Q2kycThZejlZNm1OTXFRUC05R2loU2pnVVFCOExvcXJDQnhLODJZYzJoRHNGX3hlNVV6YUhQSUI1Z1FEMkV5LVhURzlOVTBmX3RNN1ZObUZhNE9JN280b2dKV0xUdnV1QVBTMjdWelY5UkxGTGwwcl9XR1UzNU5DS2FmMmVhM3ZsSzlXY2Y1VmJDaXg4OG1B?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Fox News",
-   "t": 1796745501.660713,
-   "title": "Nvidia, OpenAI, Microsoft team up on making it easier for AI agents to work together",
-   "ts": 1796738893.0,
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80ZVRXcERwRDU0MFB2bEhfcVVUZ0hYbHVneWkyUGNrRTI4bkFKbGxQRHlqY2VsOGZDQUJHbi1qOEJya09LLTBZYnBqT0xic05mSVBIU3ZhTk51X2xFT1RQVFctLWpoVTJWSEw2R2hkdWtrV2oxMmlVUl9TQXRVdw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1796746479.97207,
@@ -979,6 +943,42 @@
    "title": "AI security fears fuel cybersecurity stock rally, with ETF up nearly 85% in 2026",
    "ts": 1796761616.0,
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOc3pjeVQwQzctd2hWamFQeVNEaVd6MmMtN1hQWVh0Vmwtb2xzYUYzU2FzZ0NUWUJ5cWVieFNfa0lYR0k0d3BFRWszTXpkYVE0bU8zbHlaZjlrWld6alpXaG9XQ3M3Wm9xSWtXdXBCUjdTUWJiU3VJekxnc2xBMGtZMklxa3RLRldvaXRtWF9JMGNYVmVNenFkR0tpUlBZTTVmNHBmTUpmOC1SS2dmWGk3SVlwWVRseW5VSmNvLU9FdWk1TTktMXhrR3ZhQTYyeEZPaV9uQ0hrczBNYmJZWGp4b3V2WThBZ2lxOVR5d2tPRHJVSndiWENUOURmNGV3R03SAYQCQVVfeXFMTUp0QWtjR25UblFoZjdPejI4bHY1NGtyOEllbEdueVI2ZmpuTVdQNnZVVFFlOTBudVMyY21WU0ZSYkF5QnV6OTdKcXk2clNoajFxckxrLWQzdjh0b2thcEtqNWtSVVhnMV95OGZLS2Rqam92cnF4TEF0WGFEaFo2T3Y0akU5RklhOGdPNjVoMjhTTE9iS3B1bkd2LVhBcHBZekdPMkF3NGFzNk1WTm16R0Y3WEpDcThjOElkd19EQjRaRmRkNkpSQ05FWGd3amVxZ2tUVEoyaGx4X0ZMYW9zVmlyQVFQTHdXcnh5V1VsZnhlakdFMXdhMHBCaGZ3c21feENLRzQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Eurasia Business News",
+   "t": 1796764717.624732,
+   "title": "Stock Market Today, December 8, 2026: U.S. Stocks Edge Higher Before the Fed as Tesla’s Slide Deepens, Oil price at $82",
+   "ts": 1796764682.0,
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT29MVDcxcnQ1QWFDQWRCUkZpajJjVTFiSFlEeU5HZ0luNGJEN2ktMWZ3ZmlDRC1VUEc4c2cycS1LenhsUVBHM19jLVBaT1dzQ19JMXdxRmdXRUJGTEZTMEE1d0FBam1kVlMxLWxpXzc3dVRpaGRscTNyS3B4b3ZicnA3akNqMjI1amRtcklVbUlxUUVob0I5Tnh5cFVCNGJlM0FFNGc1SXh4S1pvTUtIbVRhNUljR3gwQm9FOU9mbDJMV3NYTWpSQk1tX1BpVE9HY3VFbzlDVVNubEpUSVZURXhEek5UWEMxVWxubg?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796764717.624732,
+   "title": "Owens Corning Soars 10% as Activist Ancora Urges Strategic Review, Citing “Heavily Discounted Shares”",
+   "ts": 1796763336.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc1d6UFJ6UW1sVGxuX2ZuRUlTOGtHNnk2Wjc3aGhmc2V0S0gzUUEtUW5DSHkyWTNGeXRnT2lQNHJpdmhYUUVaby1uTEhQeWtSOHlKeGRBWlJjcmo4UTA2TWFQNHFsSWxLb2d4bzVvUXZ2YkZkeXZPYkdVUzY3VGRBNmtTaWx4bFkxZ29IMmtVY1dxQzJRdVMyRWJDemI?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796764717.624732,
+   "title": "Leonardo DRS picked as turbine generator source for US Navy's nuclear shipbuilding program",
+   "ts": 1796764617.0,
+   "url": "https://seekingalpha.com/news/4680503-leonardo-drs-picked-as-turbine-generator-source-for-us-navys-nuclear-shipbuilding-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Kiplinger",
+   "t": 1796764717.624732,
+   "title": "Stocks Rise as Fed Prepares for Rate Hike: Stock Market Today",
+   "ts": 1796764276.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX1duZ3hWTjhQcFljZFRBVkJLYXFSaFBlbUJIQVZZWGh5OThPZHVmWmM0MWpBTjJpMXhTUHhxeDVnMnY0YVhLYzYtMm50RkQtckhzckhPUC1wX1NfMF9JamFMTE5CNXpnbkhFcUpFS3NtbjI2R2Ixb0lsVlVlNWc4ZjVPTmRDVDhPVUtWMzVWX1h5cTRwMnRXZjNPRG1mS1Vpa1pYd1dR?oc=5"
   }
  ],
  "journal": [],
@@ -1153,8 +1153,10 @@
   "3895ebbd157e": 1796728663.911021,
   "3a9c36972b07": 1796734899.863439,
   "3be9af0ea8a2": 1796650585.101759,
+  "3cd1e7aa2694": 1796764717.624732,
   "3d0e0551872c": 1796718374.069512,
   "3e6bf640d9c0": 1796659216.066875,
+  "3e72fef85182": 1796764717.624732,
   "3f76412950ec": 1796646784.714331,
   "3fa86e64473a": 1796645944.303541,
   "40071de0a0de": 1796755850.657637,
@@ -1174,6 +1176,7 @@
   "46cc914ba8de": 1796762340.16096,
   "47e2c70aa395": 1796650585.101759,
   "47fac42bf223": 1796745501.660713,
+  "482af98deba8": 1796764717.624732,
   "48bd483cd8a3": 1796725754.908898,
   "48d6ff747ded": 1796750371.105336,
   "4aa414fed89a": 1796672364.720946,
@@ -1233,6 +1236,7 @@
   "63e726e33aec": 1796721363.301655,
   "643c8b9898f3": 1796731115.201836,
   "64b0386ea577": 1796660693.996089,
+  "64f2dee421ce": 1796764717.624732,
   "655f3b16455c": 1796750801.693092,
   "671a99f2ec43": 1796674507.38533,
   "67bcfb69dbd0": 1796673897.737435,
@@ -3724,6 +3728,19 @@
     "nvidia"
    ]
   },
+  "3cd1e7aa2694": {
+   "t": 1796764717.624732,
+   "tk": null,
+   "w": [
+    "fed",
+    "hike",
+    "market",
+    "prepares",
+    "rate",
+    "rise",
+    "today"
+   ]
+  },
   "3e6bf640d9c0": {
    "t": 1796659216.066875,
    "tk": null,
@@ -3732,6 +3749,22 @@
     "falls",
     "nuclear",
     "oklo"
+   ]
+  },
+  "3e72fef85182": {
+   "t": 1796764717.624732,
+   "tk": null,
+   "w": [
+    "drs",
+    "generator",
+    "leonardo",
+    "navy",
+    "nuclear",
+    "picked",
+    "program",
+    "shipbuilding",
+    "source",
+    "turbine"
    ]
   },
   "3f76412950ec": {
@@ -4020,6 +4053,24 @@
     "talks",
     "tesla",
     "today"
+   ]
+  },
+  "482af98deba8": {
+   "t": 1796764717.624732,
+   "tk": null,
+   "w": [
+    "10",
+    "activist",
+    "ancora",
+    "citing",
+    "corning",
+    "discounted",
+    "heavily",
+    "owens",
+    "review",
+    "soars",
+    "strategic",
+    "urges"
    ]
   },
   "48bd483cd8a3": {
@@ -4864,6 +4915,27 @@
     "today",
     "valuation",
     "why"
+   ]
+  },
+  "64f2dee421ce": {
+   "t": 1796764717.624732,
+   "tk": null,
+   "w": [
+    "2026",
+    "8",
+    "82",
+    "before",
+    "december",
+    "deepens",
+    "edge",
+    "fed",
+    "higher",
+    "market",
+    "oil",
+    "price",
+    "slide",
+    "tesla",
+    "today"
    ]
   },
   "655f3b16455c": {
