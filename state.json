@@ -262,51 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1796677622.321531,
-   "title": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation - Reuters",
-   "ts": 1796667767.0,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS1ZYdmxINS1vMkg4TV9IaUxKeW81RUc0N0lDM3FHeWs5bGl6RFUyTGpXOXhzcjA4NnpIM3JEdFZxVjNmRnFaWlZLZ2c5ZDE3NGwzUWdiYlhpUzNFTDBXOFdhLWFBQkxiMkR6MGw0RmdDYXdMb0UtZlVnMWRUYmgzNjJfa09ZUl9MSGM3WlZXYnNUaTFCOTZKam5FSUlUUF9xTmlfekllU1MzbE9lYUw3NERkZkwzNVFRX1FXZ3N3UQ?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "CNBC",
-   "t": 1796678120.247187,
-   "title": "Dow tumbles 300 points, Nasdaq loses 1% as Nvidia and Tesla sell off: Live updates",
-   "ts": 1796677740.0,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "TipRanks",
-   "t": 1796678120.247187,
-   "title": "Stocks Close Deep in the Red as SpaceX and Tesla Call Off Merger and Nvidia Shares Fall",
-   "ts": 1796677422.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNW9SM0lURnNOWkpFSFF1WHpMaHVwelNjY2lVaGROaktCOXloRlo2czRFbVZ0MGw0amY3Qm5HTmxZZTB5R21pdDlJeXBOcE9sUFZLUWVkUjFEanVkLVdVTTVMNUhPUEYyVTIxTXF4emdTY3NsS1l3UGNEaU5LOEU3b1ZYRENOX29QaFpZTDJSMEZfRUk0TWd4R2k0SjA0WE0tX2puQ2N3TTh1NVdqMDkzSmlHUWNQWHpv?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "GuruFocus",
-   "t": 1796678120.247187,
-   "title": "Repay (RPAY) Stock Is Down 9.9% Today on Investor Day, Market Selloff",
-   "ts": 1796677728.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRjkwUThGSjNVSkVyMy1PVmo5dzFfN0RfYTU0NE5ZLW9FYWtVSmEycXBqR2dxREM2YVhaQlVWekhlOUd3THdla01sQXRJaTB6dk1INWVvS3BGZldaRWRqdENxbVF4LUVHNVlYQkVJN0s4WEpoVW91Q3BRWDN4ZjctY0FqNDNEamNuRXlzb3N6MGJBUjZvaVViV3QtanJsb2tJX29RQTFR?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 10,
-   "src": "LancasterOnline",
-   "t": 1796679003.109472,
-   "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
-   "ts": 1796678220.0,
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMDdyamdaVFVhcW1xVHVnRzhFa1VpMDk5OGFBak9aYlFoamIyd0RiSmc0bDRPVG5tS1FHSVZBTUhWX1QyZWRWVnk0VzFMM3RzVlNaMFhuOHAtbWFWSS1vbnJZcmdvSUl4VHAzdDl6RDVRRFBOUWsxQkllM0tEOTUzX2VibjlJRFhqTkg4bjZIR3NFbFdBcndsR2ZyMU9TMzRnbWxGZFh1VWNvT3JNV2ZnOUhDeEQydHJhMmtENHBXRGxDdDVkeVNUM0c2TW5BaF84NjFzQnFwVW05YW9lUVBCQnpPdlR6ZE16R0UxbjJMeFJOR2o1TFVpMTcxdHh3UQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Stocks Down Under",
    "t": 1796679003.109472,
@@ -979,6 +934,51 @@
    "title": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
    "ts": 1796725202.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRmwwVm5iZ25wQzZuYnNkX1Y2cHJZREJGaUl5QmNTc2g2U1FCRU5hMUpESUxRS1ZYY2RNdFFBNXZVTFctREFQdEthNEYyTU1YY1BwOThpWExKbFA0d0tfbmZ4MmRIaS1ZYlN5YVpSRVJ6WWVpLVhfek5TR0M4QlVkVllTd2UxV3pOUDYzT2lhTVhuZDVveS04?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 8,
+   "src": "Thailand Business News",
+   "t": 1796726274.097538,
+   "title": "Nvidia Shares Tumble Following Earnings Delay and Investigation Report",
+   "ts": 1796725361.0,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdTAzV0FhanJrRGhDbFpjTndaYlZYSkZOUjNOYlB4UTFWZTBrSE5VVWVKdDJldVYxSE51aFBmekpLV0FpMlRaekhZVHZlbUtwUnBmeEVLNDFIQlhBRk1jOXlLVFd0RUo5d1VWTEotQTc1dW1CYVhNQlNfTWhYamVhb0VSd3pKeHFEbVJtTi1LSkhxUjYtSHZZNHczQUFOMUxSRHVZVjluTFUxQVJPZVZmQWlJeFN1dHJmRGRhQlFR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Eurasia Business News",
+   "t": 1796726274.097538,
+   "title": "Stock Market Today, December 8, 2026: Futures Rise Before the Fed Meeting After Two Tech Sell-Offs",
+   "ts": 1796725809.0,
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUTR6c3EtVjcxd0FIQWZNYXlDaDV5V2lBWU44ekRtMHgwNFpXWDR0cjdjWEZwQ0l6VDVpQXdNdWV6bWpVZ0JSSldPQm14elpaTWhrZllzbVJNczUwTDNPRGkxdkhXVmFtY19GVzgyQUt6SVhPTU1OSUhaclFWX1BRYVFRdTVaNW1RNXcyd3JxbVR3Vkgxcy1VVDJUU2tCU0hSQk52dlo3ckh0VU1RMTB5VDJyTWlZZ09ORG9FSzNhRVp1RUxUYmlweElsLUZmZkY2VkpYbGpB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Crypto Briefing",
+   "t": 1796726274.097538,
+   "title": "Meta reports record Q3 revenue of $64.6 billion amid rising capital costs",
+   "ts": 1796724691.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yMDNxNU8teUF1Znc1OVJKQ1hHb0FzU0Q2S0JjajNOQWYtbEJ3WFNOVmZ6NGFhSVJiSWpjd2pXT3NhYnhUNElhMnVQOEd3T2E0RHlmdlVVOHRjU3ZWSkM1ZFhYb1VsSEw1ZlJCTVdqOHY5V0dWVFE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "StoneX",
+   "t": 1796726274.097538,
+   "title": "S&P, Nasdaq Rallies Stall as Markets Ready for the Fed",
+   "ts": 1796723059.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVU9KQ0VlbURKZHFwdlFPbXBGaXNHV0Y0MnVZZlFhOXVPTlBBMVE2RVNoTXFVeVJmTm16NnJTRWRyZC1nTGxsVnVxSUEybTdWbVU5M3RhRExQTGhiUUVDOTZaWThLREVzbFhPNWdZWWt4dU5oanBPdmNsdHRGNm5EZGx3dUNzQUw1ZWJ5dlJCNlFoYjY3UUcxM25QYjc3bWVqaFRRazFR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796726274.097538,
+   "title": "Nuclear Diamond Batteries reports FY results",
+   "ts": 1796726056.0,
+   "url": "https://seekingalpha.com/news/4680247-nuclear-diamond-batteries-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1034,6 +1034,7 @@
   "0cf15293acad": 1796680658.249049,
   "0fce1d6b31b9": 1796648173.51946,
   "0ff6242b5671": 1796653663.834423,
+  "101b84950cb2": 1796726274.097538,
   "10214d5b3f99": 1796648173.51946,
   "10bfa9c176bd": 1796723568.603625,
   "10efba0253f2": 1796653663.834423,
@@ -1114,6 +1115,7 @@
   "441c767625e3": 1796413058.689864,
   "4458e7db3c99": 1796710729.260359,
   "445f25a575fc": 1796661132.249158,
+  "45dcd9192e36": 1796726274.097538,
   "46c0ea7ea47c": 1796656659.057105,
   "47e2c70aa395": 1796650585.101759,
   "48bd483cd8a3": 1796725754.908898,
@@ -1164,6 +1166,7 @@
   "68005703e179": 1796678120.247187,
   "6881f9dbf5ab": 1796385536.800361,
   "6888647b25df": 1796665680.950265,
+  "68bdc5b0190d": 1796726274.097538,
   "69fd2fb1857f": 1796654581.480654,
   "6ad2fa55e146": 1796665680.950265,
   "6b2203686fef": 1796679003.109472,
@@ -1184,6 +1187,7 @@
   "785a2182b2d1": 1796662757.862639,
   "7a43a5af7b1f": 1796648798.097291,
   "7a953e7a5900": 1796647355.073146,
+  "7d940e2e6608": 1796726274.097538,
   "7dc93e68ae0d": 1796646784.714331,
   "7de4f174aa4f": 1796679885.499225,
   "7df174577faf": 1796645944.303541,
@@ -1243,6 +1247,7 @@
   "9d450422c70c": 1796677622.321531,
   "9e05231ec743": 1796717669.908483,
   "9e29021536fd": 1796680280.273402,
+  "9ff0edcc5cb3": 1796726274.097538,
   "a034f6813a95": 1796388577.957389,
   "a0acd1f334f2": 1796717669.908483,
   "a1a1acc7bba3": 1796670730.526723,
@@ -1741,6 +1746,26 @@
     "fall",
     "nvidia",
     "rebounds"
+   ]
+  },
+  "101b84950cb2": {
+   "t": 1796726274.097538,
+   "tk": null,
+   "w": [
+    "2026",
+    "8",
+    "before",
+    "december",
+    "fed",
+    "futures",
+    "market",
+    "meeting",
+    "offs",
+    "rise",
+    "sell",
+    "tech",
+    "today",
+    "two"
    ]
   },
   "10214d5b3f99": {
@@ -2902,6 +2927,16 @@
     "tesla"
    ]
   },
+  "45dcd9192e36": {
+   "t": 1796726274.097538,
+   "tk": null,
+   "w": [
+    "batteries",
+    "diamond",
+    "nuclear",
+    "results"
+   ]
+  },
   "46c0ea7ea47c": {
    "t": 1796656659.057105,
    "tk": null,
@@ -3628,6 +3663,18 @@
     "trump"
    ]
   },
+  "68bdc5b0190d": {
+   "t": 1796726274.097538,
+   "tk": null,
+   "w": [
+    "fed",
+    "markets",
+    "nasdaq",
+    "rallies",
+    "ready",
+    "stall"
+   ]
+  },
   "69fd2fb1857f": {
    "t": 1796654581.480654,
    "tk": "NVDA",
@@ -3885,6 +3932,18 @@
     "sustains",
     "traders",
     "turmoil"
+   ]
+  },
+  "7d940e2e6608": {
+   "t": 1796726274.097538,
+   "tk": null,
+   "w": [
+    "delay",
+    "earnings",
+    "following",
+    "investigation",
+    "nvidia",
+    "tumble"
    ]
   },
   "7dc93e68ae0d": {
@@ -4737,6 +4796,21 @@
     "rate",
     "selloff",
     "tesla"
+   ]
+  },
+  "9ff0edcc5cb3": {
+   "t": 1796726274.097538,
+   "tk": null,
+   "w": [
+    "6",
+    "64",
+    "billion",
+    "capital",
+    "costs",
+    "meta",
+    "record",
+    "revenue",
+    "rising"
    ]
   },
   "a034f6813a95": {
