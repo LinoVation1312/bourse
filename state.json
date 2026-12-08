@@ -262,96 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Eurasia Business News",
-   "t": 1796726274.097538,
-   "title": "Stock Market Today, December 8, 2026: Futures Rise Before the Fed Meeting After Two Tech Sell-Offs",
-   "ts": 1796725809.0,
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUTR6c3EtVjcxd0FIQWZNYXlDaDV5V2lBWU44ekRtMHgwNFpXWDR0cjdjWEZwQ0l6VDVpQXdNdWV6bWpVZ0JSSldPQm14elpaTWhrZllzbVJNczUwTDNPRGkxdkhXVmFtY19GVzgyQUt6SVhPTU1OSUhaclFWX1BRYVFRdTVaNW1RNXcyd3JxbVR3Vkgxcy1VVDJUU2tCU0hSQk52dlo3ckh0VU1RMTB5VDJyTWlZZ09ORG9FSzNhRVp1RUxUYmlweElsLUZmZkY2VkpYbGpB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Crypto Briefing",
-   "t": 1796726274.097538,
-   "title": "Meta reports record Q3 revenue of $64.6 billion amid rising capital costs",
-   "ts": 1796724691.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yMDNxNU8teUF1Znc1OVJKQ1hHb0FzU0Q2S0JjajNOQWYtbEJ3WFNOVmZ6NGFhSVJiSWpjd2pXT3NhYnhUNElhMnVQOEd3T2E0RHlmdlVVOHRjU3ZWSkM1ZFhYb1VsSEw1ZlJCTVdqOHY5V0dWVFE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "StoneX",
-   "t": 1796726274.097538,
-   "title": "S&P, Nasdaq Rallies Stall as Markets Ready for the Fed",
-   "ts": 1796723059.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVU9KQ0VlbURKZHFwdlFPbXBGaXNHV0Y0MnVZZlFhOXVPTlBBMVE2RVNoTXFVeVJmTm16NnJTRWRyZC1nTGxsVnVxSUEybTdWbVU5M3RhRExQTGhiUUVDOTZaWThLREVzbFhPNWdZWWt4dU5oanBPdmNsdHRGNm5EZGx3dUNzQUw1ZWJ5dlJCNlFoYjY3UUcxM25QYjc3bWVqaFRRazFR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796726274.097538,
-   "title": "Nuclear Diamond Batteries reports FY results",
-   "ts": 1796726056.0,
-   "url": "https://seekingalpha.com/news/4680247-nuclear-diamond-batteries-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "Yahoo Finance",
-   "t": 1796726693.945852,
-   "title": "US Stock Futures Rise as Investors Monitor Nvidia Filing Uncertainty, Federal Reserve Decision and Falling Oil Prices: Dow Jones, S&P, Nasdaq, Wall Street",
-   "ts": 1796724706.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLU1RYjZ1N0tHNzVTVVhrWlFULTQ3UG1WM1luRlZ0X0V1YUEwTFZLUVlaQkNZa1QxbDd3RXpFVmpQeC1XN0RDREgxektiQmhrOG00M1BwLW5yS1U5MmhELUdyQ1FmbFpPRnBoSF9EcElqUFdZY2R4TWRUOTF5b2RkR3FUMVJjczVsYk1tOEtJSkY4S3JJVndDVUZQblA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "TipRanks",
-   "t": 1796727100.260646,
-   "title": "Stock Market Today, Dec. 8: Markets Focus on Fed’s Interest Rate Decision",
-   "ts": 1796726825.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUVhvbVBaMGFrODFoOXA1MlVSbGs4RGdsYTVfeVk4bzQ1dU51b2IyUXB6NTQ1M2dFM0Z3UkNGX2pQYXdEYXhwSzFCbE5qM3A4TjZJa1FTXzYtZmxGaW44eVF2eDZCblE2elh6clJZNFk5bGFWTjlxSUR0SjNpenZyWDktOU9uWDUza2hYUFFHTVhmM0hvMk5yb3BVbmp0OUZt?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Opening Bell Daily",
-   "t": 1796727487.701013,
-   "title": "Investors don't think Tesla is as valuable without a SpaceX merger",
-   "ts": 1796727146.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPXzdHN2lHYXFyVU5iSlMtb1YwQU5yX09xYVp0djdBVTQ2ZWdRZ0t5dmt3MkRnUk5PZWlxQnNsVnRoaU5hRl82OTgyeDBCWlZyMXBxWUFuVlNaU292bHhfeXVkX19qMGZOQUNFVGFnZUpBTU1FOTBRT2JsdUl0MlJSVC1FNzBxbVlyeE53ZVJqUmF0akQ4NjFlNVlzN1Uxc1d0?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "MarketPulse",
-   "t": 1796728249.437963,
-   "title": "FOMC December 2026 trading playbook: Fed rate hike and 2027 dot plot in focus",
-   "ts": 1796726160.0,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYjVIbGtTdFhfVW5RSEVFZDVsQVEzbWZHcUNrNld2cmlQVE53Q2pkRlBDNGZ0YmFySjZKX3k3ckJtQkpSN1g5V0syYUp5aTVrcnAzZ3FIQ3pjd2gzSEl2R1ZFREFsd2hOLVdNbnZSM3RfNEwxSHBEN0xOSWxCRzl6QUtFS3RKc2hLUmZ0eXh0elBva2lVWHZiVk9iUGlJX3JZS1J5TWRVTUl6ZmVGc1lFbFJKWQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "TradingKey",
-   "t": 1796728249.437963,
-   "title": "JPMorgan Stock Before the Fed Hike: Can JPM Hold $309.48 Support?",
-   "ts": 1796727766.0,
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOek1BcnlYTERpZFNMMmc3TW9rTkxTR3V5NHdPNnZZN1R6anBMM1lPLVFVY0J2WHEzbWk0UGFiSE1BamJ6a19Wcl90Z2toc0Z2MlIxTk5OeC1UbVlFTVBaeWJhZ3JoOV84dTlRRERkX1FFc0ZPQjdvNy1vR29CMmE1UVlWamo4R1NWNXZPTlVyV3U3U1lmV0l5eHZfV0p4cXZydUlWUkplV21BbVhaNTZYWlVsRkdNZ2t4cUZNZXppWFpyZFRUVGVGMlpJeXduUjltZ0FuTmdB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "ChartMill",
-   "t": 1796728249.437963,
-   "title": "Stock Market Today: Nvidia's (NVDA) Slide Deepens and Tesla (TSLA) Loses Its SpaceX (SPCX) Lifeline as Chips Drag the Nasdaq Lower",
-   "ts": 1796727084.0,
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcFdhZ3BuWjctNFNncFRVWDUzcVBYbEFYM0Z6T19WQUc5NVRVd3BjZkh2N25HaW9fUE51MElDa0w1SjhmQWx6MnJFbEJ0M2tnX0JDdGtjdExhMk1ETXpHUzdZMTJDR0hmVnU1c2twSEVJNVpFalZYLXl4SGJqNXphUTRyc2I4am5OSENkTTBBaXIyclZIZzlaZjFQZUVpem8zT2NtU2x5bGJybGF0Nl9qV0xKdGoteGJFZG5RUW1qV2JkN1RYVWRFdTdvc3ktZEM1?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Le Revenu",
    "t": 1796728663.911021,
@@ -979,6 +889,96 @@
    "title": "Bitcoin Bounces but Big Questions Remain Ahead of the Fed",
    "ts": 1796742000.0,
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUmg0aEQ1Y0xVYnJiMkNQX1YwZjZURHg4eU8xTldJNWw0bXczbTFUOG14Y0pBQ1lJNE5YWFFKS3pkTGhycXFnVTFUdk12TlhqcTFyMzZ6NkFzMzhZbmN4UDZjbDZLRC1QZzRWNFQ2NkdJb3ZwTUhzdUhkNENCVlpScC1XeUM3TTNpUDZDZW5B?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "CryptoRank",
+   "t": 1796743497.032661,
+   "title": "Bitcoin, Ethereum & Altcoins Face Fresh Volatility Ahead of the Fed Rate Decision – Is Another Downfall Ahead?",
+   "ts": 1796742914.0,
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcXNMTU16cENCUGpBZDl1NXd5RHlLYzNnQi1kT0FmWVZlRTlrRGVXbnlyQ0UybFN0dUoxdVVNLWczVTN6RjE1WVJvYnNYTm5ndENXc25iNzdCX0RNbVFsbDI0RVFrZGlLTjdrNkt3Vlcxa21vSFRuQzU1SzBBVHQ2ZjJWTkxiZ0VsSTVqYk5zRHN2Q3FQZ2hGVExfdXJzT1hlc1ktOFlqZWlZWlhCQ053ZkZFV0QzYUdwazhJWUlqSzAzNkZYR0NxcW5GWEVjQy12WWRycHBPcjVxUQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796743497.032661,
+   "title": "Citi’s Tyler Radke Still Sees $270 for Oracle Even After Cutting His Target. The Stock Is Up 2% After a 50% Tumble This Year. Here’s What It Means for a 65-Year-Old With $100,000 in Oracle",
+   "ts": 1796742135.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlVKc0NGMjh3MFRiVUZLcmVYSjBrLTB1X3NfenNvbngtbFFxaGRSR1ZBQjZmNlNoRUZ3VEpXbVVXbzRqS28yMVJkUVFFYV95UkNMd2kxWWR4Y1VRNWk4bXo1MzVzLTFoVEt6SkduQ2NraVFfRFllQnhkSmFSMVlaQTlKU2N5QXFDLXphSWlVS0pyWEF4ZFQw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "GuruFocus",
+   "t": 1796743497.032661,
+   "title": "NVDA Leads AI Stock Pullback as Investors Weigh Fed Rate Hike",
+   "ts": 1796742996.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSTQ4M3BCLXctODhrXzRONVo5TXN5U3Y1NFJhaDFmZ0JRRGVORXRfMGs5UVJVMWlkWk9YU0tXNjMwUTVsQ0FvLTlMeGE1NXNmQ242OVlmR1JmT2FrUTNjUU05MkxLN2tSeTY1MkdqeHh2cHNSbzJoMjAzYWJBTXRXV1c2enN4Q3lzLTh1RzdmRjJBa2lhYlJaMDJKNUhOMVBRNmc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796743497.032661,
+   "title": "Tesla-SpaceX Merger: Dan Ives Says $430 To $450 Per Share Offer Could Bring Both Sides Back To The Table",
+   "ts": 1796733210.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFNpcjRFMjVHM1FNaS1xbWNISUtROXZWOFFBelpiYUtyaFlFR05ybXRTWGd2b1F2V3JxZ2VXbGxaN2ZjSVpWZUg1bmRsNk84ZTJ4Njh2YndlSG9KXzNUUnUyRnFQZGxNclMtcURvSzhwYkpmU043Yk1oM0lXN2RXbnVQeXEybDI3aWtWdVdIbDdhaTI4a3VIRA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Investor's Business Daily",
+   "t": 1796743497.032661,
+   "title": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
+   "ts": 1796743140.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSm5uelRkQ0FwSWNJenJGSks4N1l2QU0wTWlGNklWZG10MU51cm52M1hlTGlFcjg4a0dNZmZDU1VRQXEtZ1hfVktqdEwyNUNwSk1UQTdsUUVINmZNOHJtdkEwUC1DdTB0cmo1ZXpKTW1YUTVjTkpEZ1p1c2U0c1o5SjZ4ekZjNzkwNDdRN3lheFl6bkdVUXc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1796743497.032661,
+   "title": "SEALSQ sheds 17%, reversing five-day gains as one-month rally continues",
+   "ts": 1796743125.0,
+   "url": "https://seekingalpha.com/news/4680395-sealsq-sheds-17-percent-reversing-five-day-gains-as-one-month-rally-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796743497.032661,
+   "title": "Academy Sports Shares Fall More Than 13% Following Third-Quarter Earnings Miss Despite Raised Full-Year Guidance",
+   "ts": 1796741960.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTI1YlBkUkJNbVFTOXdrUFZMdTJpMUJDcm5hRDNXR2hoaTFPMHE2NWxFb1p5Vm9TbmFKVmtpWV9XelVmbnFNaWRDVW1vMmdRVGFEcDVqaDVwWVBTRi1sX2V5aUx3TVJEV2Vna1ptUnNHaHZPbjR0N2VlcUFqaUlEZW9oVVA3QjdzZmtiZmgxNkswN2g5THk5Z3lDR0g?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796743497.032661,
+   "title": "Ollie’s Bargain Outlet Shares Fall More Than 10% Despite Third-Quarter Earnings Beat and Increased Full-Year Guidance",
+   "ts": 1796741209.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVW5pN2NjTi1JRE5RSEhHd1hPVEU0SVMzV2N4UUpFX2hLQVpIakplN1NnRkFTdi1kSzZlaV95WHhJV1ZfajBodktha21SYTUxUlZodFc2X2VyTkRJaWxJY3YtMW9WVjE2WXhsTkZ1UmRCR1NwS0pKczZaT3ZLZmFfNkZlSEhLR2lLSG5PanU2bjZTUWp3Qnk1TGVZTXhndw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "GuruFocus",
+   "t": 1796743497.032661,
+   "title": "Why United Natural Foods (UNFI) Stock Is Up 9.7% Today: Q1 Earnings Beat Lifts Shares",
+   "ts": 1796742996.0,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLUZRbVVTeHc2RU5nOGFmcHFxQk9RUzdnVjlJRFdzU3daWHlLNzZMaFBRd0FzVm01dU1SUngwM0pRWkpYRkphbXpZX2R3ZDZ3Qld1dDB0YzZUX0J3ZGxBZmRDblZ0d0FaOFp5VldTVUtHTWtVVGpVLS1wR2U3RXJtaFpTblMxd3g1U1p4Q0RGQURhVzRSQlBJel9MdktCUmhtc2x5OGE1ZjhxMm9UM1ozOGpMTzBBbU9NWE5V?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Hill",
+   "t": 1796743497.032661,
+   "title": "Schumer: Stock trading ban, healthcare, tariffs to be top Democratic priorities",
+   "ts": 1796742240.0,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSjNyTTdScW9NYms5RFJQZFBpbExuM1BpMzJxTkJLdGQ4clh0S1RrZi1HdUpmMlp0N2tRVW83TWY3SDdHeXo5LTR1R0Vsd0VmMHp1ODl2WHhkWUU5bEw0SUJsLUJqMjRWM3RCcGtpQTEwUGNTdUhxNU5HcnpaYndnbDBCMjdyV0Qy0gGOAUFVX3lxTE8zWHFwMGJUVjY2TTdEb0ZVYU1oeVBqTWx5MTJCeXhldHVxa3M3YlhhRTJZdjVfU3d3dElUem5yZGV4WGdFeThJNHM4OHBWUHFRTmdTTTMyWk05a2JrWnZvcHpReDdQSEV3NzNTU1k3RnNCTUJnYnJNbGFqY1VVQ3BWbE5DRjNwWjBlaldQNVE?oc=5"
   }
  ],
  "journal": [],
@@ -1035,6 +1035,7 @@
   "0b131f7cfae5": 1796674999.796524,
   "0b314264b9ec": 1796656659.057105,
   "0ca126dc559d": 1796733117.050259,
+  "0ce53237f06f": 1796743497.032661,
   "0cf15293acad": 1796680658.249049,
   "0e4aab8708b2": 1796735653.423739,
   "0f806999c09d": 1796732296.125415,
@@ -1068,6 +1069,7 @@
   "1b1d799c979d": 1796663531.917247,
   "1ba360fe188c": 1796645944.303541,
   "1c028713af3f": 1796723568.603625,
+  "1c5f224e0dd1": 1796743497.032661,
   "1ca5f7d1d486": 1796673897.737435,
   "1cca223be37e": 1796651384.930555,
   "1e565f3db6bd": 1796710729.260359,
@@ -1076,6 +1078,7 @@
   "1f9e5c1157f7": 1796720081.53377,
   "20fc0b117f89": 1796669565.016498,
   "21a4438f8193": 1796726693.945852,
+  "225cb4306662": 1796743497.032661,
   "22afcab94bac": 1796663531.917247,
   "22bd173d69a5": 1796648173.51946,
   "22c00790e668": 1796651762.328976,
@@ -1105,6 +1108,7 @@
   "2f46025d7f7b": 1796734091.383578,
   "310082781356": 1796742352.142989,
   "317242cfda48": 1796678120.247187,
+  "31f2ad3a108b": 1796743497.032661,
   "325fe007082e": 1796656100.00918,
   "3271f95efbf7": 1796677622.321531,
   "3318c156f99d": 1796653663.834423,
@@ -1197,6 +1201,7 @@
   "68bdc5b0190d": 1796726274.097538,
   "698202882bca": 1796738247.056053,
   "69fd2fb1857f": 1796654581.480654,
+  "6a2e6aed6151": 1796743497.032661,
   "6ad2fa55e146": 1796665680.950265,
   "6b2203686fef": 1796679003.109472,
   "6b7fd1e80171": 1796730343.84044,
@@ -1211,6 +1216,8 @@
   "6fe28b15dc2b": 1796668718.078496,
   "70bec30c4f3c": 1796649506.970334,
   "7143339331e6": 1796723568.603625,
+  "71628afb4e27": 1796743497.032661,
+  "71da6c114356": 1796743497.032661,
   "72546e333b27": 1796717669.908483,
   "756e94068f50": 1796731115.201836,
   "76856ce95779": 1796732296.125415,
@@ -1234,6 +1241,7 @@
   "809a74b02f38": 1796653663.834423,
   "80d2032e72c5": 1796673897.737435,
   "8129ed660b43": 1796669130.237196,
+  "81625b5084cf": 1796743497.032661,
   "81ae011cd2cc": 1796679475.62074,
   "82898931f788": 1796661132.249158,
   "82d20b3f76ca": 1796741385.927478,
@@ -1285,6 +1293,7 @@
   "99abb4dc3443": 1796663531.917247,
   "99c6175d71c0": 1796657604.103877,
   "99fd094a39dd": 1796646784.714331,
+  "9ae4a2e1abfe": 1796743497.032661,
   "9b1b6bef400f": 1796651762.328976,
   "9b53b6a77683": 1796674507.38533,
   "9b583b36f686": 1796737864.896938,
@@ -1416,6 +1425,7 @@
   "e2d9e44d6adf": 1796670730.526723,
   "e30aa3775a5d": 1796663981.822258,
   "e39e7f50d20b": 1796635158.772391,
+  "e42a6e913692": 1796743497.032661,
   "e5883e9692b5": 1796656659.057105,
   "e5acfb14930c": 1796663981.822258,
   "e5f976d43d63": 1796729933.291108,
@@ -1449,6 +1459,7 @@
   "fa4005c00e04": 1796681834.702655,
   "fa44738c7023": 1796648173.51946,
   "fb8666560e4b": 1796657604.103877,
+  "fbb667cd815e": 1796743497.032661,
   "fc324dc605e8": 1796645944.303541,
   "fcce8943faaa": 1796681375.283734,
   "fd3dc604d5f4": 1796680658.249049,
@@ -1830,6 +1841,28 @@
     "talks",
     "tesla",
     "value"
+   ]
+  },
+  "0ce53237f06f": {
+   "t": 1796743497.032661,
+   "tk": null,
+   "w": [
+    "430",
+    "450",
+    "back",
+    "both",
+    "bring",
+    "could",
+    "dan",
+    "ives",
+    "merger",
+    "offer",
+    "per",
+    "share",
+    "sides",
+    "spacex",
+    "table",
+    "tesla"
    ]
   },
   "0e4aab8708b2": {
@@ -2317,6 +2350,24 @@
     "will"
    ]
   },
+  "1c5f224e0dd1": {
+   "t": 1796743497.032661,
+   "tk": null,
+   "w": [
+    "ahead",
+    "altcoins",
+    "another",
+    "bitcoin",
+    "decision",
+    "downfall",
+    "ethereum",
+    "face",
+    "fed",
+    "fresh",
+    "rate",
+    "volatility"
+   ]
+  },
   "1e565f3db6bd": {
    "t": 1796710729.260359,
    "tk": null,
@@ -2395,6 +2446,20 @@
     "rendre",
     "visant",
     "vont"
+   ]
+  },
+  "225cb4306662": {
+   "t": 1796743497.032661,
+   "tk": null,
+   "w": [
+    "ban",
+    "democratic",
+    "healthcare",
+    "priorities",
+    "schumer",
+    "tariffs",
+    "top",
+    "trading"
    ]
   },
   "22afcab94bac": {
@@ -2842,6 +2907,27 @@
     "red",
     "spacex",
     "tesla"
+   ]
+  },
+  "31f2ad3a108b": {
+   "t": 1796743497.032661,
+   "tk": null,
+   "w": [
+    "13",
+    "academy",
+    "despite",
+    "earnings",
+    "fall",
+    "following",
+    "full",
+    "guidance",
+    "miss",
+    "more",
+    "quarter",
+    "raised",
+    "sports",
+    "third",
+    "year"
    ]
   },
   "325fe007082e": {
@@ -4138,6 +4224,23 @@
     "tumble"
    ]
   },
+  "6a2e6aed6151": {
+   "t": 1796743497.032661,
+   "tk": null,
+   "w": [
+    "17",
+    "continues",
+    "day",
+    "five",
+    "gains",
+    "month",
+    "one",
+    "rally",
+    "reversing",
+    "sealsq",
+    "sheds"
+   ]
+  },
   "6ad2fa55e146": {
    "t": 1796665680.950265,
    "tk": null,
@@ -4315,6 +4418,27 @@
     "shock",
     "since",
     "what"
+   ]
+  },
+  "71628afb4e27": {
+   "t": 1796743497.032661,
+   "tk": null,
+   "w": [
+    "10",
+    "bargain",
+    "beat",
+    "despite",
+    "earnings",
+    "fall",
+    "full",
+    "guidance",
+    "increased",
+    "more",
+    "ollie",
+    "outlet",
+    "quarter",
+    "third",
+    "year"
    ]
   },
   "72546e333b27": {
@@ -4650,6 +4774,34 @@
     "made",
     "nvidia",
     "secret"
+   ]
+  },
+  "81625b5084cf": {
+   "t": 1796743497.032661,
+   "tk": null,
+   "w": [
+    "000",
+    "100",
+    "2",
+    "270",
+    "50",
+    "65",
+    "citi",
+    "cutting",
+    "even",
+    "here",
+    "his",
+    "means",
+    "old",
+    "oracle",
+    "radke",
+    "sees",
+    "still",
+    "target",
+    "tumble",
+    "tyler",
+    "what",
+    "year"
    ]
   },
   "81ae011cd2cc": {
@@ -5359,6 +5511,20 @@
     "premarket",
     "sentinelone",
     "through"
+   ]
+  },
+  "9ae4a2e1abfe": {
+   "t": 1796743497.032661,
+   "tk": null,
+   "w": [
+    "fed",
+    "hike",
+    "investors",
+    "leads",
+    "nvda",
+    "pullback",
+    "rate",
+    "weigh"
    ]
   },
   "9b1b6bef400f": {
@@ -7372,6 +7538,26 @@
     "unfounded"
    ]
   },
+  "e42a6e913692": {
+   "t": 1796743497.032661,
+   "tk": null,
+   "w": [
+    "ark",
+    "buys",
+    "force",
+    "jokes",
+    "lab",
+    "makes",
+    "merger",
+    "mission",
+    "musk",
+    "rocket",
+    "space",
+    "spacex",
+    "spcx",
+    "taps"
+   ]
+  },
   "e5883e9692b5": {
    "t": 1796656659.057105,
    "tk": null,
@@ -7873,6 +8059,23 @@
     "open",
     "out",
     "wiping"
+   ]
+  },
+  "fbb667cd815e": {
+   "t": 1796743497.032661,
+   "tk": null,
+   "w": [
+    "7",
+    "9",
+    "beat",
+    "earnings",
+    "foods",
+    "lifts",
+    "natural",
+    "today",
+    "unfi",
+    "united",
+    "why"
    ]
   },
   "fc324dc605e8": {
