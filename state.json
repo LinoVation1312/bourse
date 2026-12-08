@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "CNBC",
-   "t": 1796672364.720946,
-   "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-   "ts": 1796672311.0,
-   "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Bourse Direct",
    "t": 1796672364.720946,
    "title": "SpaceX et Tesla renoncent à leur union, le constructeur automobile chute en Bourse",
@@ -979,6 +970,15 @@
    "title": "Germany's AfD bids for first far-right state government since World War Two - Reuters",
    "ts": 1796714094.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1796718374.069512,
+   "title": "Cathie Wood continues buying SpaceX despite Tesla merger collapse",
+   "ts": 1796717758.0,
+   "url": "https://seekingalpha.com/news/4680202-cathie-wood-continues-buying-spacex-despite-tesla-merger-collapse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1015,7 +1015,6 @@
   "02c539e1ad58": 1796647355.073146,
   "037e8005b5dd": 1796674507.38533,
   "03e67c9fb74f": 1796649506.970334,
-  "0401cc0165e7": 1796372390.679696,
   "0561cb167572": 1796662757.862639,
   "07240d771283": 1796673897.737435,
   "0835dd7272f3": 1796656659.057105,
@@ -1068,6 +1067,7 @@
   "24d4c243a317": 1796409879.235982,
   "26c94f407b83": 1796646784.714331,
   "2741110c47f6": 1796717669.908483,
+  "281aaf0009b9": 1796718374.069512,
   "2991c0e57f02": 1796657604.103877,
   "2acbe5adfd34": 1796657604.103877,
   "2b02216f4f81": 1796670730.526723,
@@ -1095,6 +1095,7 @@
   "386b736d8c96": 1796658832.49517,
   "389246296ec8": 1796652373.798609,
   "3be9af0ea8a2": 1796650585.101759,
+  "3d0e0551872c": 1796718374.069512,
   "3e6bf640d9c0": 1796659216.066875,
   "3f76412950ec": 1796646784.714331,
   "3fa86e64473a": 1796645944.303541,
@@ -1245,7 +1246,6 @@
   "aeef7a249167": 1796648173.51946,
   "af325c43e258": 1796637508.64892,
   "b2f1099f61ab": 1796657604.103877,
-  "b4f2bd363e6d": 1796372390.679696,
   "b789f76ccfd3": 1796682298.6117,
   "b7979cf07b3f": 1796663981.822258,
   "b88c4de4492e": 1796659216.066875,
@@ -1431,18 +1431,6 @@
     "spacex",
     "talks",
     "tesla"
-   ]
-  },
-  "0401cc0165e7": {
-   "t": 1796372390.679696,
-   "tk": null,
-   "w": [
-    "area",
-    "boris",
-    "ecb",
-    "euro",
-    "opportunity",
-    "vuj"
    ]
   },
   "0561cb167572": {
@@ -2153,6 +2141,21 @@
     "star",
     "sweetened",
     "takeover"
+   ]
+  },
+  "281aaf0009b9": {
+   "t": 1796718374.069512,
+   "tk": null,
+   "w": [
+    "buying",
+    "cathie",
+    "collapse",
+    "continues",
+    "despite",
+    "merger",
+    "spacex",
+    "tesla",
+    "wood"
    ]
   },
   "2991c0e57f02": {
@@ -4721,23 +4724,6 @@
     "talks",
     "terms",
     "tesla"
-   ]
-  },
-  "b4f2bd363e6d": {
-   "t": 1796372390.679696,
-   "tk": "NVDA",
-   "w": [
-    "etfs",
-    "morningstar",
-    "november",
-    "nvda",
-    "nvidia",
-    "overnight",
-    "selloff",
-    "sent",
-    "shockwaves",
-    "through",
-    "tumbles"
    ]
   },
   "b789f76ccfd3": {
