@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 7,
-   "src": "TipRanks",
-   "t": 1796674507.38533,
-   "title": "Nvidia Stock (NVDA) Falls over 6% on a New Investor Lawsuit Focused on Huang’s Return",
-   "ts": 1796671644.0,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZl9hZHZlcU5KYkFMZ3kyOF8zWmJrNFozd0IwR1B5V3BFQ293WVlGM1B0Q2pYZUh5cjhRbmJITWpIY0oxeUV6RjJoS29WQXFkZHRxVl9YOS1RbThscUtKNkZKVUo3RzE1azA0ZFhxbW5xaHhLQzRsQk9ZVmdNTkJQM1BBV3lxZTh5OVQ1THJERW9SSjV5WW1uRHJIUHUtamFoS2tfTUxxNDZrZkxQX3pTQQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Bloomberg.com",
@@ -979,6 +970,15 @@
    "title": "EXCLUSIVE: Chinese experts installed machinery at Iranian factory run by US-sanctioned aerospace firm, sources say - Reuters",
    "ts": 1796714225.0,
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "CryptoRank",
+   "t": 1796722421.909056,
+   "title": "Bitcoin Defies Wall Street Sell-Off as Markets Brace for December Fed Rate Hike",
+   "ts": 1796721942.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbmlBeHdtY3lBV1Q2dkhncnhxWFNlbWpmZHpyanhaQ0wwekZjb1h0b3gya2FZeGVPUmJlYk81LXhfNkJKRlJ4ai1TT1RGZE1MODNrRDJUMGdUZHB3aHE1Nm1nSUVHbUlvZGhiVnJiVmF1NnR4aXJ4TFQzNklSQ3JqWDFkdks0c0UxRHFzZGt4OHJoUjVGRVBsZGpVXzBDU1E5VElZR2Jza0ZiSW5XVDlPV2h1dlMzSzJE?oc=5"
   }
  ],
  "journal": [],
@@ -1105,7 +1105,6 @@
   "3fa86e64473a": 1796645944.303541,
   "416e2bcb715d": 1796655410.824602,
   "42d08750613b": 1796395555.199158,
-  "43853ce9a8ca": 1796376750.039695,
   "441c767625e3": 1796413058.689864,
   "4458e7db3c99": 1796710729.260359,
   "445f25a575fc": 1796661132.249158,
@@ -1154,6 +1153,7 @@
   "64b0386ea577": 1796660693.996089,
   "671a99f2ec43": 1796674507.38533,
   "67bcfb69dbd0": 1796673897.737435,
+  "67dca0db1b89": 1796722421.909056,
   "68005703e179": 1796678120.247187,
   "6881f9dbf5ab": 1796385536.800361,
   "6888647b25df": 1796665680.950265,
@@ -2728,20 +2728,6 @@
     "using"
    ]
   },
-  "43853ce9a8ca": {
-   "t": 1796376750.039695,
-   "tk": null,
-   "w": [
-    "fourth",
-    "neocloud",
-    "openai",
-    "plunge",
-    "quarter",
-    "revenue",
-    "weakness",
-    "wsj"
-   ]
-  },
   "441c767625e3": {
    "t": 1796413058.689864,
    "tk": null,
@@ -3450,6 +3436,24 @@
     "warned",
     "week",
     "without"
+   ]
+  },
+  "67dca0db1b89": {
+   "t": 1796722421.909056,
+   "tk": null,
+   "w": [
+    "bitcoin",
+    "brace",
+    "december",
+    "defies",
+    "fed",
+    "hike",
+    "markets",
+    "off",
+    "rate",
+    "sell",
+    "street",
+    "wall"
    ]
   },
   "68005703e179": {
