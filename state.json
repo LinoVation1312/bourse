@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796733698.285158,
-   "title": "Nvidia Just Lost Its Top-3 Spot. Microsoft Passed It in Market Cap",
-   "ts": 1796732541.0,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc0ZKbnhaZVlVSFlkaFRVZVF6VWZqWDQxMGVuVnFQQVRfMElTWF9mQ3Jtcng4MlF6b0pwcWNwaUZNZTFqeVRKVG5KbFRCNFZUYXpzOW1kQ0pOaTZEZzNERllqQkREcnpVeDA3V1FPc1hYVjBISTlxY3YxQndlVnoteG9xSmVxS290VGtISTJZTVo?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "富途牛牛",
-   "t": 1796733698.285158,
-   "title": "U.S. Stock Preview | All three major futures are up, with the Nasdaq rising 0.67%; finance chiefs from five U.S. states are calling for a delay in Anthropic's inclusion in U.S. stock indexes; NVIDIA is up nearly 2% in pre-market trading, as reports suggest it may su",
-   "ts": 1796732520.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNG1VTC0zTnR6RGFGcVdVYkcxaDZxWHBpYmZJYlNkWlZvdE54WUM2enFyQVRMWE1XZVNUeS0tV0Y4OGZSQmlSUndjTUNUM01Gb2NISWg1RlZBWkxEaERUTzdiR0VkWVpodkg2TzJNMl9kODBMU2pkTWVIelBLT2pPaWpxVURTZHdnWmplSFZYZFh1SXVIUU5OMzZYaw?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 6,
-   "src": "MarketWatch",
-   "t": 1796734091.383578,
-   "title": "Amazon’s stock could surge more than 40% as heavy AI spending pays off, analyst says",
-   "ts": 1796733720.0,
-   "url": "https://www.marketwatch.com/story/amazons-stock-could-surge-more-than-40-as-heavy-ai-spending-pays-off-analyst-says-024383ff?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1796734091.383578,
@@ -979,6 +952,33 @@
    "title": "Fed Rate Hike Expected Dec. 9: What Borrowers and Savers Can Do",
    "ts": 1796746182.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcnRkdlRtMEJSbm01aHlxZWItM0FHRG43MHo0V0ozUjMyZXJST29OVVhURWp3eFFqV204VE5OTDVGU2x1M2RnMlVWamFaaDZQOGNUOWtNcWlPX1p4MXJvUXVxLXA2Vmw4eWFENDl5QXU4OXUyQy1Mb2lpX3J1c3VXOVRIZnVoR3RrYWxDdmtzcXU3TTVCd1hr?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "CNBC",
+   "t": 1796749917.353202,
+   "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+   "ts": 1796747247.0,
+   "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "24/7 Wall St.",
+   "t": 1796749917.353202,
+   "title": "A 65-Year-Old Who Bought 1,000 Broadcom Shares at $54 Five Years Ago Watched AI Fears Sink It 11% This Year. Here's What's Left of His $290,000 Gain Before Earnings",
+   "ts": 1796748900.0,
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOY3Q4VU1JZzJQN0NkdUR1Q3VSSnZKemZVb3YyQml3RGpLdTI5ZXMxN2puWnk1Qkd4dGdMSWd4XzM2MzdsdDhrVWlKbnZpNWlNMExHcUpsVjJreHN6OXczeEx2OUYyeG1SX1BlRGt2UVA3VkMyWWNvd0RiSVItZDhEYzJhV0ZSV2I2T2VxQ3hqLUNZNDcycWZlMWZkS3VjTU1mZkk0NjlZWHVkdWpkdUZuNWtWenVtcHlweVV0bERWT2xaTG5yc0REN1MwWFVSdG9aWFB1a2NwRk9jbmFVTUgxNlEyY2pKSGxPUWdtTERlcHE3SExMR21uSHlpRjdPeXB5bWxMQWtITmM3aTI1VW9NWVpmdlpMUTB3cHJaQWEzeFdBZmxJdmY4?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796749917.353202,
+   "title": "Stock Bounce Fades as Nvidia Wavers, JPMorgan Dips: Markets Wrap",
+   "ts": 1796747177.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeW5uWnRZUzBwRzc4Ni1sYkZkdUVZS0lUX0hrTlp2eXJCWU5GMUJKQ3hVOHpUUlYzM3ZyZV81UTZMOUYxdWE4X2xiQkhyWnl1NmRSQW9zQzhDVzdFNjdCLWh1Q2VtSHQwTEhRa2pBREV0ajRzdmx2c1ZaNDFfVllTa3drdndvN0dpVnZ3ajRfZWxDOUF0U1o4NTNGQmhIRGlzVHEyU0xCaU5jbk56azFuclN5SQ?oc=5"
   }
  ],
  "journal": [],
@@ -1016,6 +1016,7 @@
   "028746783037": 1796666539.383959,
   "02982d7084fd": 1796743923.863047,
   "02c539e1ad58": 1796647355.073146,
+  "0352cfdd37c8": 1796749917.353202,
   "037e8005b5dd": 1796674507.38533,
   "03e67c9fb74f": 1796649506.970334,
   "0425df3ab78b": 1796729933.291108,
@@ -1094,6 +1095,7 @@
   "24058a70952e": 1796668718.078496,
   "2461f1a21b5c": 1796653093.179028,
   "24d4c243a317": 1796409879.235982,
+  "25efe67ba451": 1796749917.353202,
   "26c94f407b83": 1796646784.714331,
   "2741110c47f6": 1796717669.908483,
   "281aaf0009b9": 1796718374.069512,
@@ -1290,6 +1292,7 @@
   "8d78707b0ccd": 1796714106.8016,
   "8d99e65ca979": 1796663981.822258,
   "8db794b5a2a5": 1796656100.00918,
+  "8df4dd18bde4": 1796749917.353202,
   "8e2bbe5b4c8a": 1796742352.142989,
   "8f32ae5e416e": 1796725754.908898,
   "8f474d93768e": 1796714106.8016,
@@ -1571,6 +1574,20 @@
     "spacex",
     "talks",
     "tesla"
+   ]
+  },
+  "0352cfdd37c8": {
+   "t": 1796749917.353202,
+   "tk": null,
+   "w": [
+    "bounce",
+    "dips",
+    "fades",
+    "jpmorgan",
+    "markets",
+    "nvidia",
+    "wavers",
+    "wrap"
    ]
   },
   "03e67c9fb74f": {
@@ -2717,6 +2734,36 @@
     "shutdown",
     "threat",
     "travel"
+   ]
+  },
+  "25efe67ba451": {
+   "t": 1796749917.353202,
+   "tk": null,
+   "w": [
+    "000",
+    "1",
+    "11",
+    "290",
+    "54",
+    "65",
+    "ago",
+    "before",
+    "bought",
+    "broadcom",
+    "earnings",
+    "fears",
+    "five",
+    "gain",
+    "here",
+    "his",
+    "left",
+    "old",
+    "sink",
+    "watched",
+    "what",
+    "who",
+    "year",
+    "years"
    ]
   },
   "26c94f407b83": {
@@ -5492,6 +5539,26 @@
     "street",
     "tesla",
     "wall"
+   ]
+  },
+  "8df4dd18bde4": {
+   "t": 1796749917.353202,
+   "tk": null,
+   "w": [
+    "5",
+    "bonds",
+    "fed",
+    "hike",
+    "keep",
+    "market",
+    "may",
+    "moving",
+    "next",
+    "rate",
+    "take",
+    "through",
+    "why",
+    "your"
    ]
   },
   "8e2bbe5b4c8a": {
