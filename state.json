@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Bloomberg",
-   "t": 1796679003.109472,
-   "title": "Nvidia Slides 5.7% as Congressional Testimony Raises New Questions About China Ties | Closing Bell",
-   "ts": 1796678592.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-slides-on-china-scrutiny-closing-bell-video"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Kiplinger",
    "t": 1796679003.109472,
@@ -979,6 +970,15 @@
    "title": "US Stock Futures Rise as Investors Monitor Nvidia Filing Uncertainty, Federal Reserve Decision and Falling Oil Prices: Dow Jones, S&P, Nasdaq, Wall Street",
    "ts": 1796724706.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLU1RYjZ1N0tHNzVTVVhrWlFULTQ3UG1WM1luRlZ0X0V1YUEwTFZLUVlaQkNZa1QxbDd3RXpFVmpQeC1XN0RDREgxektiQmhrOG00M1BwLW5yS1U5MmhELUdyQ1FmbFpPRnBoSF9EcElqUFdZY2R4TWRUOTF5b2RkR3FUMVJjczVsYk1tOEtJSkY4S3JJVndDVUZQblA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TipRanks",
+   "t": 1796727100.260646,
+   "title": "Stock Market Today, Dec. 8: Markets Focus on Fed’s Interest Rate Decision",
+   "ts": 1796726825.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUVhvbVBaMGFrODFoOXA1MlVSbGs4RGdsYTVfeVk4bzQ1dU51b2IyUXB6NTQ1M2dFM0Z3UkNGX2pQYXdEYXhwSzFCbE5qM3A4TjZJa1FTXzYtZmxGaW44eVF2eDZCblE2elh6clJZNFk5bGFWTjlxSUR0SjNpenZyWDktOU9uWDUza2hYUFFHTVhmM0hvMk5yb3BVbmp0OUZt?oc=5"
   }
  ],
  "journal": [],
@@ -1363,6 +1363,7 @@
   "f07e1615a06e": 1796384330.68389,
   "f0b5abadc291": 1796397190.242133,
   "f18242cdb7fe": 1796664421.902112,
+  "f1c41c77222f": 1796727100.260646,
   "f20cc26f4a17": 1796658832.49517,
   "f28ab2b24326": 1796646784.714331,
   "f50d425cd6c3": 1796717669.908483,
@@ -6562,6 +6563,22 @@
     "monday",
     "more",
     "why"
+   ]
+  },
+  "f1c41c77222f": {
+   "t": 1796727100.260646,
+   "tk": null,
+   "w": [
+    "8",
+    "dec",
+    "decision",
+    "fed",
+    "focus",
+    "interest",
+    "market",
+    "markets",
+    "rate",
+    "today"
    ]
   },
   "f50d425cd6c3": {
