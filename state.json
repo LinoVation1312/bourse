@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "TipRanks",
-   "t": 1796729100.512264,
-   "title": "Cathie Wood Buys the Dip in SPCX and AMD Stocks, Sells $8.3M of META",
-   "ts": 1796728753.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVnZ1WWtoQzI4U0ZFVEl5X294M2w0Smo1LU1zZWQ1czNxTlFjanJSYjl0U2p5cmxjVGpzWVEtNFNrTTViZWVHcVdmd1Q1OW9waE5paldNT2ZmbDNXRnlMTUtkRjQyT1NldGdZRy1ZMUdPN3VHVnh5NU41d3N5QnEyYVV1eVJ1NGRfRmFjNm5lRXJsV0pzXzV1TlBTdTM?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 9,
    "src": "GuruFocus",
    "t": 1796729523.715192,
@@ -979,6 +970,15 @@
    "title": "U.S. Stocks Edge Higher as Investors Focus on Fed’s Rate Decision",
    "ts": 1796741296.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0k0QTVlYWlzN2JCQmJpZUJxZ0RZN1dNUnd4dlZkY0Ryb190OUozbzNteXRRNF9oNnVzazZmbTZkVU9BVEg4WXBhUTJET1NJeWE1dTFjMmZLZTRNTC1BcmZ4V1VsWmJleExVb0xKZ2M5QlNiNEtRVG5yUjAxODJCYVloMndZUWRkazJUUU1mdzB2SkJNeHpWRw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Boursorama",
+   "t": 1796744348.700362,
+   "title": "Après l'euphorie, Goldman Sachs craint un coup de frein pour JCDecaux",
+   "ts": 1796743020.0,
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRUpUTDdRUDlMX3FMN2RGVnhIVVZGZ25IT3FZZmQtMTJpTDJDYWlLdVgzcEozeTZsWTlpYjVwbmNCQXhwM3FVby10WkdicmxnV3IybndmeGpRY01keG1HNG5sS2t4dW9fNHZFZi01TFY4clNvUVBGTWFBSk1MenJjeGZwYXVMeThveXZfaGwtd1NQdnBRQnU1SFhmZGwyZVo3cVoyQkFRN0JpZmpTbnpQUFVWYy1TNEFMVHBneUZqTFZSZ0RQZ3Y4aktGeHdGclVGbEZKWWpseE11eHBsaERz0gHkAUFVX3lxTE1HQktSblROdEdyOFBMdk9CRVJFQll4YmdWYUgzaHg1NE5Xb3ZmYnJaVDdrUUMyV2VNZ3NueXNqMDQ1bC1zbWtNVGExM08xZ1dOU3lROW96ajczWlU5eHJNZE1kdTI3RklpU2x3ei15ZlZUZU9XN1FQcndfMjZTOWtwWkNVejE5bXd2UDNGVmRweDljeDFHODRMQ3pNRTV5amZsUUV0X3JYd2lHQlBvMHJQZ2FPSEdOb1lvVnktOGV6Ml83WDNscDlteEl3Mzl0cXZjTlpTa0FUOFc3U3NwR0VOcC12aw?oc=5"
   }
  ],
  "journal": [],
@@ -1168,6 +1168,7 @@
   "52e0c8515d09": 1796647355.073146,
   "544f7272fc49": 1796669965.974931,
   "551fcd50bad2": 1796647786.265067,
+  "5553a235c94a": 1796744348.700362,
   "56be5a5836c0": 1796670730.526723,
   "5777bb08ed5a": 1796711750.258106,
   "579e1a157426": 1796648173.51946,
@@ -3787,6 +3788,20 @@
     "retreats",
     "tesla",
     "updates"
+   ]
+  },
+  "5553a235c94a": {
+   "t": 1796744348.700362,
+   "tk": null,
+   "w": [
+    "après",
+    "coup",
+    "craint",
+    "euphorie",
+    "frein",
+    "goldman",
+    "jcdecaux",
+    "sachs"
    ]
   },
   "579e1a157426": {
