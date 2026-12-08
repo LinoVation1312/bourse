@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Barron's",
-   "t": 1796668718.078496,
-   "title": "Tesla, SpaceX, Nvidia, Oracle, CoreWeave, Coinbase, and More Stocks That Explain Today’s Market",
-   "ts": 1796666460.0,
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iSVpXRlltS0V4b21DRUt3LUFPakZlMldWYkRTV3dROWJiR2JWRHJMZENNVlhJdnZQajhmVFpRZWhDVVlUMFFTWEtoZWJKVHZ1RFJGYXRkdXhfVmJFYTlINWdkZ1E?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Seeking Alpha",
    "t": 1796669130.237196,
    "title": "Nvidia made 'secret agreement' with Beijing back in 2020: report",
@@ -979,6 +970,15 @@
    "title": "Schumer tells AP Democratic majority will start with bills on stock trading, healthcare and tariffs",
    "ts": 1796710302.0,
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaGpiUDZyREtJOUMweXNWcm1pMlFLbTMxbTNDdnFoOS1CbW9keGY4WGpyTTZTMUF1OUV4Z2dXSE1BZ2dfSGtSWGkwQnNmNWNSOTlVLU1sNXpheEw3RjRrZHlFM1VGVUtQaHNwNEpPTGNZYmFvbnNtSnB3b1V5RU5NWGZUMkphUlBHVHc3SXdMTTU5OXBnODFQUmZxVEYtdmdPSEJhWDlDVGQzelh3bnlsSGIzdHpUV3F6X3dBYTJWaHROb1hrSG9zV1plLUpsRVhKWmtXRmRkUlJSVC15SzJKYQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TradingView",
+   "t": 1796712420.621666,
+   "title": "Fed December Decision: David Rosenberg Warns Rate Hike Would Come Amid Weakest Job Growth In 30 Years, While James Thorne Backs Trump’s Call For A Cut",
+   "ts": 1796711580.0,
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPOHFIZ2N1TklCNEhscENXamdqRlRhTWtfN2hLc3FxVjRHNFVKNlR5aEUxay15XzN1YmVjR19vZXZPSXpESS1zSEp5YW5TcG80MGRWeTVXbmdFZjZYc3MzbVA4WGNwN0xlZlk3NDRSRTRyWURoZGFyek00S3NDdFJxUkZXTGxkWEFSMjc1YVpBRFlTQ2t0VzBucm5nNTBEUng3NUsycFdhYk9WdFdFLVgxbTFOSjFSVXRHR0NyX3hISTlOb0ZJc3dhODVDT245WmZaek9vX3gxd2s1SHhmUVVrRnRudEZhSWh1NlVKYks5dktjbTRfbTNMVkhPZXlQZXZsYlV5cFB1aTdCOTlaSlNpR2xTekI2bjlUejZ2d2ROV244a3VRU3A0b1Bpcm9sMFJRMDRz?oc=5"
   }
  ],
  "journal": [],
@@ -1309,6 +1309,7 @@
   "e778052d9c33": 1796680280.273402,
   "ec86fb98cdf6": 1796645944.303541,
   "ecc86b7a4706": 1796672364.720946,
+  "ee3cdc1f421d": 1796712420.621666,
   "eeda8acd9349": 1796650077.532835,
   "ef39af6ae6e3": 1796648173.51946,
   "efaf601abfbc": 1796663981.822258,
@@ -5632,6 +5633,34 @@
     "talks",
     "tesla",
     "wall"
+   ]
+  },
+  "ee3cdc1f421d": {
+   "t": 1796712420.621666,
+   "tk": null,
+   "w": [
+    "30",
+    "backs",
+    "call",
+    "come",
+    "cut",
+    "david",
+    "december",
+    "decision",
+    "fed",
+    "growth",
+    "hike",
+    "james",
+    "job",
+    "rate",
+    "rosenberg",
+    "thorne",
+    "trump",
+    "warns",
+    "weakest",
+    "while",
+    "would",
+    "years"
    ]
   },
   "eeda8acd9349": {
