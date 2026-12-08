@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Kiplinger",
-   "t": 1796679003.109472,
-   "title": "Nvidia, Tesla Drag the Nasdaq Down 360 Points: Stock Market Today",
-   "ts": 1796677836.0,
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTlJYM3BVTVFYTEhOWm05Q2MxOEFLY0RpdGZ3TkRUU1JzT0l0bUxIZkFfcUd5Rzh6MkxlSGl5STBxM3FmZUplX3IwaFZjTkI2SEZ2WEtrcWNXQ25IQUxsUnJrOXQwX0pqQnVlNmdybmtrNmxuNDRjWjZwaHJXRzhJSU9DRlMwbGJVc0FzX3RhRTN1QWdlVDhzemJIZnR3TmpaMG5vMkN0dHowZw?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 7,
    "src": "The Motley Fool",
@@ -979,6 +970,15 @@
    "title": "Stock Market Today, Dec. 8: Markets Focus on Fed’s Interest Rate Decision",
    "ts": 1796726825.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUVhvbVBaMGFrODFoOXA1MlVSbGs4RGdsYTVfeVk4bzQ1dU51b2IyUXB6NTQ1M2dFM0Z3UkNGX2pQYXdEYXhwSzFCbE5qM3A4TjZJa1FTXzYtZmxGaW44eVF2eDZCblE2elh6clJZNFk5bGFWTjlxSUR0SjNpenZyWDktOU9uWDUza2hYUFFHTVhmM0hvMk5yb3BVbmp0OUZt?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Opening Bell Daily",
+   "t": 1796727487.701013,
+   "title": "Investors don't think Tesla is as valuable without a SpaceX merger",
+   "ts": 1796727146.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPXzdHN2lHYXFyVU5iSlMtb1YwQU5yX09xYVp0djdBVTQ2ZWdRZ0t5dmt3MkRnUk5PZWlxQnNsVnRoaU5hRl82OTgyeDBCWlZyMXBxWUFuVlNaU292bHhfeXVkX19qMGZOQUNFVGFnZUpBTU1FOTBRT2JsdUl0MlJSVC1FNzBxbVlyeE53ZVJqUmF0akQ4NjFlNVlzN1Uxc1d0?oc=5"
   }
  ],
  "journal": [],
@@ -1176,6 +1176,7 @@
   "6def69db2701": 1796666539.383959,
   "6e61f2a27fc9": 1796660103.058895,
   "6ed324214bc5": 1796655014.825287,
+  "6efb0ce8e2a7": 1796727487.701013,
   "6fcb63f44f55": 1796660693.996089,
   "6fdd92011350": 1796662757.862639,
   "6fe28b15dc2b": 1796668718.078496,
@@ -3768,6 +3769,20 @@
     "tesla",
     "tumbles",
     "turmoil"
+   ]
+  },
+  "6efb0ce8e2a7": {
+   "t": 1796727487.701013,
+   "tk": null,
+   "w": [
+    "don",
+    "investors",
+    "merger",
+    "spacex",
+    "tesla",
+    "think",
+    "valuable",
+    "without"
    ]
   },
   "6fcb63f44f55": {
