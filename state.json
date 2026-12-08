@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "24/7 Wall St.",
-   "t": 1796669965.974931,
-   "title": "A 65-Year-Old Who Bought 1,000 Applied Optoelectronics Shares at $5 Five Years Ago Just Watched the AI Selloff Send It Down 9%. Here's What's Left of His $34,000 Gain",
-   "ts": 1796669580.0,
-   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxORm91R2VLNEtEajdYdmtFNzgwSHR0aDQtSlROWVFLUFhuenZzU3h1cjFOMmUtaTh6dmRJWjY5MDhQUXhMSlo0VTlxY0JpcDdRSXdTN054My1KNmpVUGgzcUhiWXB3Rl9BV09DUXNiNVFlYUhleXdENVB2UWFUMEplVWlOZ203YWMxMjFEdXRrVFpwenNFMGZPT0lNeS1pNzBzVjN2TEhlMWFIZXVmTjJEWjVSOWtydFBkcHo5Wk9jRUM2M1FiQXVLeGxTbGtueGJreDRydTFINGhxOWJ2NWtNZllsb1Z1aWRDYVNjb0VVRGcxVVRmYVhod2UyS3I4WENqeldLT1J0VlNtZ25GcjRjX1dROTVWaE83dVJneTlEYTQwTzNZcUJGcmZB?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1796670730.526723,
-   "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
-   "ts": 1796670129.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEZER0xUVEViRG1sZFZqZ015NU81RkdBWTV1LXRnRTNpOURRRnRTTHY1QnVoVXBWN24tQzBTSWdRQVJjR0RjR2hLYnN6cjBLendaNnhENkpwMTdmeExOd050TFl1LU5INHAzYnpTc0tYVDhXS1habGlNQll4VnRmQjJZSF9rN0tSNFV3eUh5YWk5dXhwVVNYRmh3bnAxLTg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "Yahoo Finance",
    "t": 1796670730.526723,
    "title": "CSIQ, BHF Stocks Crash To New Multi-Year Lows – Here’s What Investors Are Watching",
@@ -979,6 +961,24 @@
    "title": "JPMorgan Slashes Korean Stock Target by 42% as AI Trade Stutters",
    "ts": 1796712836.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-slashes-kospi-korean-stock-target-ai-trade-stutters"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investing.com",
+   "t": 1796714106.8016,
+   "title": "Bitcoin Dropped 30% in 3 Days - Is the Stock Market Next to Crack?",
+   "ts": 1796713749.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYWY5ZjZweHlFNW04STc3Y3RoOGEyTURJTUZzeVN0ZXU5amdsdU40ZTh2bnJGZ09tby1JbWpzVnpJX2x4WlozamY4Q2dqT1QzblU1amt1Z0tiMmZrMzdqT0NpRFhBQ2F6WDRycWZxUUJ2alRsMEcyTnNIZlhUMmtlcG9IVjhMQ3lVM0dBck5VQjNvdzRjTV9pWU5WUjhtR0FWR3JySjNhaEU4UjBM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796714106.8016,
+   "title": "JPMorgan Cuts Korea’s Kospi Target by 42% as AI Trade Stutters",
+   "ts": 1796712836.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-slashes-kospi-korean-stock-target-ai-trade-stutters"
   }
  ],
  "journal": [],
@@ -1192,8 +1192,10 @@
   "8af4ad1faeeb": 1796635844.26538,
   "8b3f611d92fd": 1796643963.728823,
   "8b77c35ff141": 1796655410.824602,
+  "8d78707b0ccd": 1796714106.8016,
   "8d99e65ca979": 1796663981.822258,
   "8db794b5a2a5": 1796656100.00918,
+  "8f474d93768e": 1796714106.8016,
   "8f6b535b2727": 1796645944.303541,
   "90247f4d08f8": 1796655014.825287,
   "9078cad7c22d": 1796415588.212109,
@@ -3882,6 +3884,20 @@
     "sustainability"
    ]
   },
+  "8d78707b0ccd": {
+   "t": 1796714106.8016,
+   "tk": null,
+   "w": [
+    "42",
+    "cuts",
+    "jpmorgan",
+    "korea",
+    "kospi",
+    "stutters",
+    "target",
+    "trade"
+   ]
+  },
   "8db794b5a2a5": {
    "t": 1796656100.00918,
    "tk": null,
@@ -3894,6 +3910,20 @@
     "street",
     "tesla",
     "wall"
+   ]
+  },
+  "8f474d93768e": {
+   "t": 1796714106.8016,
+   "tk": null,
+   "w": [
+    "3",
+    "30",
+    "bitcoin",
+    "crack",
+    "days",
+    "dropped",
+    "market",
+    "next"
    ]
   },
   "8f6b535b2727": {
