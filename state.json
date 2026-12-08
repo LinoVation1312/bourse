@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796670730.526723,
-   "title": "CSIQ, BHF Stocks Crash To New Multi-Year Lows – Here’s What Investors Are Watching",
-   "ts": 1796667916.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZEwyNUx0R0x6bGtiUnYzVUNkTEp2SzdTVmpQY2N2U0h0OEhKTGJRZ1NWMjdhM1F4eHViMVNTTXhTNGc1YkRCYWZiMTVjNUhOVEtDbktyWjNMTFpTeDF1U2FiREpBVXpIQWpwc0dCV0VpVjZIUVBFeWk1VmRFN0xfM1dURC1idXpnNDRXWkVyRjEzWUliWkd3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Crypto Briefing",
    "t": 1796670730.526723,
@@ -979,6 +970,15 @@
    "title": "JPMorgan Cuts Korea’s Kospi Target by 42% as AI Trade Stutters",
    "ts": 1796712836.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-slashes-kospi-korean-stock-target-ai-trade-stutters"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Invezz",
+   "t": 1796715506.177774,
+   "title": "Cathie Wood bets millions on SpaceX stock ahead of its $100 billion reckoning",
+   "ts": 1796715424.0,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX0VpOFBKNlFIQy1oaW54N2lKUEN1UGNnVDRFcmJwT0JnMEVDdVkyc3RTdkpmck1QeDBZMGV4Tk1yQm9lSFV6ZnJIMmhOZTBZLTZHMm9tbzExX1FHUzllbVpCNG8xb18zcGxzOUpqSjdXUUZJS3ZLa3FlRVpZc3ByVElQejRZM24zNFF6dXBn?oc=5"
   }
  ],
  "journal": [],
@@ -1024,6 +1024,7 @@
   "08778054f625": 1796673897.737435,
   "08ec4ff102ed": 1796646784.714331,
   "0946d996c6d1": 1796672364.720946,
+  "099ce6306b67": 1796715506.177774,
   "09c989dcad34": 1796668718.078496,
   "09de173417fe": 1796676635.769883,
   "0b131f7cfae5": 1796674999.796524,
@@ -1547,6 +1548,21 @@
     "spacex",
     "tesla",
     "union"
+   ]
+  },
+  "099ce6306b67": {
+   "t": 1796715506.177774,
+   "tk": null,
+   "w": [
+    "100",
+    "ahead",
+    "bets",
+    "billion",
+    "cathie",
+    "millions",
+    "reckoning",
+    "spacex",
+    "wood"
    ]
   },
   "09c989dcad34": {
