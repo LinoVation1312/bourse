@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Mon Valley Independent",
-   "t": 1796723568.603625,
-   "title": "Schumer: Democrats will launch majority with bills on stock trading, healthcare and tariffs",
-   "ts": 1796721177.0,
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObm90TWpoVUNKY2F3aGVGZlJuYjZFTWpWMmNhRG1UWlBIdWJ2aHhHX0RjNlllY2ZLdk5vRS1EcVdrOE5WUnlDcnB1ckd1MkFzS2xMbWQ4N3ZkZllpMnM1VER0dlhPa0JnTTdVN3RoRnh5MTRyMGhKWEZZb0JhekVjc1VGNl9jZm1JQzU2VWhsbXdYR0pOM2t4eXdHREZrR0xuNTZjQ0R2Wl84bTdaU3J4bTVyVVY2d2FlM0VhN1VVMzViQi1qaUdQZnIzelV6ZVJHN1RoNA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Business Standard",
-   "t": 1796724823.410739,
-   "title": "Sharda Motor rallies 5%, hits 52-week high; stock up 47% from October low",
-   "ts": 1796722050.0,
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEUzYUdEZTJNbFZ3M2dsLTRkNzNBSlU2ZWVLbldPTGFtRm9LclI5UUNENzQ2SXFuVlprU0FpYzEtaXhGQjkxazh3cW5HS3NacGR4VTVQV292X2ZkN3d6U18yeFprY0NfVDN1ME9BeWFWLXM1WGpWVTVHWFhMZktCNmxrSlYtc2x3UW9OX2xvdmg0dEhVbklXSng5MlVjODRGeGV6NGRPLWlMRk9pUHFNaU5ZSF92SFRrNDduemRJemVXUlA0NlpYcjlrdlc1T0w3eGfSAdcBQVVfeXFMUERzX3FwOGozS0lqeDBlMEpSN1RXYlBnaldscV80c19kUXlDaEJDZWxyamRleFFqZno5dGVYQUhTTFhEY2ZTVURwVjczbFZieVFLczhpTU5pVVZJd1VZTE9PaWtpdi1CbmcyZEc5azRHUkpBVkxHSm9oYzc2WFdmQXg2MVp0UDd3bnBPeTNlVk9UejNseFZwaVQzNTRocFVtaDZSQ2hYaHBIYzVMSVpiWHo3dnlRaElLbEFMdTh5blFqWHJNbHNRM1BKSG9TNEpnMHkzN0JScEE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Reuters",
    "t": 1796724823.410739,
@@ -979,6 +961,24 @@
    "title": "3 AI Software Stocks Could Soar Between 35% and 124% in 2027, According to Wall Street",
    "ts": 1796739302.0,
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ0FvLU1IY250Njc2bEJuQWJXSVkza0FLZHdSbENtM0gxS2N2MmZGTkJBVUFBLVhoUW9Zb25Zb2hreDRNUFo2UnhaRENqS0hoMUozLS1QQjR0dE1hWG5mUVZubmdRNzY5ckk1cmRhemFJeHVkbnVwRE92OWNCZ25vcEM0Mnl5ZXBKOWxhYVAwZmZJU0RmblVkR0doSHd5VlI0U3pWd3UydTNtOFlya014RlZZVUlrX09PNzh6NXY1STBDYUwt?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796740582.685978,
+   "title": "Trafigura to pay a record $8 billion to its 1,400 traders on Iran war windfall",
+   "ts": 1796740274.0,
+   "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "WSJ",
+   "t": 1796740582.685978,
+   "title": "Stock Market Today: Futures Point to Tech Rebound; Tesla, SpaceX in Focus — Live Updates",
+   "ts": 1796739480.0,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYW82VEp5UXFiVzI0bElmVjdvYnBNZld0U1Q1cHZrd19Idk5tR2c5UmJpQzVIVk5rSlVVdEJ4aEJ5c1Q4eWJuUl83dTdzbmJJcDQ1NGNkVkIzOWtJVXBObHdnMThxTzRINnpONnJQZDQtMVZvZ2FEZDdGak1Ib0JVWHNRZ1kyWm8?oc=5"
   }
  ],
  "journal": [],
@@ -1046,6 +1046,7 @@
   "10efba0253f2": 1796653663.834423,
   "113f83ca0183": 1796681375.283734,
   "1166e3056163": 1796728249.437963,
+  "11a9fa7beeb1": 1796740582.685978,
   "123b862cadc3": 1796728663.911021,
   "13acb29a0b7a": 1796725360.394771,
   "13d0662a3f03": 1796674507.38533,
@@ -1321,6 +1322,7 @@
   "aeef7a249167": 1796648173.51946,
   "af325c43e258": 1796637508.64892,
   "b00779e5cad3": 1796724823.410739,
+  "b007c244a61e": 1796740582.685978,
   "b2f1099f61ab": 1796657604.103877,
   "b789f76ccfd3": 1796682298.6117,
   "b7979cf07b3f": 1796663981.822258,
@@ -1357,6 +1359,7 @@
   "c99049632763": 1796662757.862639,
   "c9cd91fafb8f": 1796655410.824602,
   "cb26a602cc78": 1796672926.759236,
+  "cc814045ff5f": 1796740582.685978,
   "cd01479f437b": 1796711750.258106,
   "cd03a560be8f": 1796650977.472358,
   "cdf3bfed83b2": 1796722823.457006,
@@ -1998,6 +2001,23 @@
     "plot",
     "rate",
     "trading"
+   ]
+  },
+  "11a9fa7beeb1": {
+   "t": 1796740582.685978,
+   "tk": null,
+   "w": [
+    "1",
+    "400",
+    "8",
+    "billion",
+    "iran",
+    "pay",
+    "record",
+    "traders",
+    "trafigura",
+    "war",
+    "windfall"
    ]
   },
   "123b862cadc3": {
@@ -6548,6 +6568,23 @@
     "selloff",
     "sportswear",
     "today"
+   ]
+  },
+  "cc814045ff5f": {
+   "t": 1796740582.685978,
+   "tk": null,
+   "w": [
+    "focus",
+    "futures",
+    "live",
+    "market",
+    "point",
+    "rebound",
+    "spacex",
+    "tech",
+    "tesla",
+    "today",
+    "updates"
    ]
   },
   "cd01479f437b": {
