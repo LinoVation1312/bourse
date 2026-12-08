@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Bourse Direct",
-   "t": 1796672364.720946,
-   "title": "SpaceX et Tesla renoncent à leur union, le constructeur automobile chute en Bourse",
-   "ts": 1796670300.0,
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQYWo1MDFrS1dzV1lnNmVCMUlhTVB4enBrX0NhQWlVRnpHczR2V05SeE82c2t6WFhCSHF0YUxoc0tOSjVmVmpzdUZjRVhQZTlpMndmMEE2QTBlR3RqV25DeGZ0cTJpeDFvR1RpQ1pkemJQNkN1SkJ1aGpzcGVxZ3FoTS1QdXVGV3dDNC1PVmhoU3NoaUpnR2dsT241R0t1RmVlR2FYZ2Q4cF9admc1R0Zhd3htdlF3UXd1TkV0bi1BdlFycXg5TWYwbURFV0pnY29hakhxM1VoVi01SXFSdk85T0o4QXMyNWl2d1FhVE95aEtzQ19VQXMwRTdIQWtnMVRwRWkyMVJDUGQxOUhjX2xjWQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "marketscreener.com",
    "t": 1796672364.720946,
    "title": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed",
@@ -979,6 +970,15 @@
    "title": "Cathie Wood continues buying SpaceX despite Tesla merger collapse",
    "ts": 1796717758.0,
    "url": "https://seekingalpha.com/news/4680202-cathie-wood-continues-buying-spacex-despite-tesla-merger-collapse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "BFM",
+   "t": 1796718885.737256,
+   "title": "Morning Meeting : Nvidia cède plus de 13% en deux jours - 08/12",
+   "ts": 1796718341.0,
+   "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-market/morning-meeting-nvidia-cede-plus-de-13-en-deux-jours-08-12_EN-202612080285.html"
   }
  ],
  "journal": [],
@@ -1077,6 +1077,7 @@
   "2d06723e9e53": 1796408890.42501,
   "2d848d6090c7": 1796385536.800361,
   "2dbc83517dda": 1796673353.073991,
+  "2dd4ae5f33a9": 1796718885.737256,
   "317242cfda48": 1796678120.247187,
   "325fe007082e": 1796656100.00918,
   "3271f95efbf7": 1796677622.321531,
@@ -2294,6 +2295,22 @@
     "selloff",
     "tech",
     "tesla"
+   ]
+  },
+  "2dd4ae5f33a9": {
+   "t": 1796718885.737256,
+   "tk": null,
+   "w": [
+    "08",
+    "12",
+    "13",
+    "cède",
+    "deux",
+    "jours",
+    "meeting",
+    "morning",
+    "nvidia",
+    "plus"
    ]
   },
   "317242cfda48": {
