@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796746479.97207,
-   "title": "Generative AI Market to Reach $150.4 Billion by 2031, Driven by Massive AI Infrastructure Investment and Enterprise Adoption",
-   "ts": 1796744340.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTmZvam5iU0JSRGQ3dDBvZ1BpckctbURTLVNYUXlTOEdlS3l2LXNZcEZpY3ItWEUzd3pvQ0ViLWpUZ0U2OTV1aDA3WHNQTzNHdUd0VXBPclhxZzU4Mzg0UVp1VzUxM2tXWDdIQzVOdjh3Yi1RczZZejd3MF93RV9aZDlSdnpkaWxYQzZ6eXpRSDNaNS1HdEM5cnNR?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Yahoo Finance",
    "t": 1796747072.958069,
@@ -979,6 +970,15 @@
    "title": "Markets News, Dec. 8, 2026: Stocks Rise After Two Days of AI-Fueled Losses as Investors Brace for Fed Interest Rate Decision",
    "ts": 1796764519.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS1h0U0toQmM0SmJRNVZ3b244T2g1bnhJanNaVlF0VmhLYUNhc0FtSWpoUTZpc2Rhandlblo3Z0RqOHFZcjJLUkZoRXEzUG5HMS1YRFp1bXFNdDhmSXVMSHVLeW9BMkFZOTB0Qi1qQl9xVGR2cFFFMWpMa29BamhHb25wODhOdkxvYTk2Mk9YNW8ydmxtWHlOSUpR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "JournalArta",
+   "t": 1796765992.245359,
+   "title": "Trump Tariffs on Canada Face Repeal Push as Democrats Prepare to Take Congress",
+   "ts": 1796762815.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblBNUVpvUndnMkE0Y21sa2pudURpNnlmRE55THowRXBiMlI0RV8zWl9YbWFfZ3lieDBPOU5NeFhVbFVXbWFVTXRhZG1qT2ZLQkxxaDg4WEpiWHFfM3lXdFRQTGt4Y3QtdC1DbDFYTUJPbFZPNjd2aHdpUkJ5MjZZQ3NGOFNfc0kwLXBOWHZndUxrbmxCZ0UtbGEyRFo3dmp0MFZVM01NdnpUdHVfSDRPdUVNN0c4ZDBp?oc=5"
   }
  ],
  "journal": [],
@@ -1559,6 +1559,7 @@
   "f96dcca885b8": 1796681375.283734,
   "fa4005c00e04": 1796681834.702655,
   "fa44738c7023": 1796648173.51946,
+  "fb7ede9a3a56": 1796765992.245359,
   "fb8666560e4b": 1796657604.103877,
   "fbb667cd815e": 1796743497.032661,
   "fc324dc605e8": 1796645944.303541,
@@ -9779,6 +9780,22 @@
     "rates",
     "set",
     "week"
+   ]
+  },
+  "fb7ede9a3a56": {
+   "t": 1796765992.245359,
+   "tk": null,
+   "w": [
+    "canada",
+    "congress",
+    "democrats",
+    "face",
+    "prepare",
+    "push",
+    "repeal",
+    "take",
+    "tariffs",
+    "trump"
    ]
   },
   "fb8666560e4b": {
