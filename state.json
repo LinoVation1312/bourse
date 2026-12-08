@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796747502.982508,
-   "title": "Robinhood’s 3% Card Crossed “a Million Cardholders,” Says CEO Vlad Tenev. That’s a Hedge as Crypto Crashes",
-   "ts": 1796745027.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUlZ5VW91RDJiMjQ5LWgtZGlTaFgzajQxRTB4Y3VJWi1sLWxmMmhoWHlBZ19ObDRJLUVlU3JjVmZhWG5mM1RYaGFBUk9teVRKU1R2UHJhb3NEQ1JHdUxjLU1XZk9QSnF3ckRodFgwcXRPb3J5SG44SnJadzQyNVpDVmJZR3psc2I5a2xDaHdoT1dnYU01M0pJTzhtd24xdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796747946.185963,
-   "title": "Manchester United shares jump over 15% on report of Saudi takeover interest",
-   "ts": 1796746320.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ01IXzVwTmV5a0ZqZzlrTl9xb0w0djJpYzI0dHZqVlJENC1fczE1YkIyYjBETEVnSXJOUElZVEVTMWdQcTJ5ZzNaTXBzQ1R5QzhxeTVseTNDeHRPVVR6aV8tVVloOGdodWpydTMzU3N1Q3d4ME5YVFhhS1R3UUZIOGhVUk02VElMTmRka01nTTNNUlk4NXBfa2JzNXE1bEpC?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "AP News",
@@ -979,6 +961,24 @@
    "title": "Lululemon (LULU) Q3 Earnings Beat, Weak Q4 Guidance Sends Shares Down 6.55%",
    "ts": 1796767556.0,
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd1ZqcVU2Vnk3SVdNTTBDWDUzZjNIV29ReXJEbzBzRGxIcnVfNGpsTGhjU3o1azd4YUNfT0Q1Qks5T21pLXppSmk5cV9KUENsMTR3M1Y4RFJidHFRNlhuNDRMVGxRVGRCc0FTSzJNOVNyTUs1ZU9fS1pLQkpCYkh4bTFPaml4RnpqQmRDQ3kxVWxmbC1zTGxqZzZ6T3VDUHJUbWVXeGJESkRWMTlYRGc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796768303.01942,
+   "title": "Nvidia Stock Price Forecast — What Top Analysts Expect After 21% Slide in NVDA Shares",
+   "ts": 1796766760.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTG0waHpuVE5YbVV5OXhPLU8wNXIxa3hRM01MWlZrTWVSN0xNbzFJbXc5NUtmVnBtOVlzdmNGRnpMVVlQNEdZMW5MQ1Zva2pkMThmZG1sdzFzWm1jRkJlRXpkWl83enR0aEJta3R3WWNuTEQzVm9qbXhwMVRXdndmcE9nOUVUd0lkWEFfbjRDUFJZQ0pnMFJyTmtiTWE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1796768303.01942,
+   "title": "Lululemon athletica in charts: China & Rest of the world climb while U.S. sales drop 17.2% YoY",
+   "ts": 1796768197.0,
+   "url": "https://seekingalpha.com/news/4680465-lululemon-athletica-in-charts-china-rest-of-the-world-climb-while-us-sales-drop-172-yoy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1154,6 +1154,7 @@
   "386b736d8c96": 1796658832.49517,
   "389246296ec8": 1796652373.798609,
   "3895ebbd157e": 1796728663.911021,
+  "3898e9f715e1": 1796768303.01942,
   "3a9c36972b07": 1796734899.863439,
   "3be9af0ea8a2": 1796650585.101759,
   "3cd1e7aa2694": 1796764717.624732,
@@ -1443,6 +1444,7 @@
   "bc649ac97049": 1796715895.650439,
   "bdf8cffe0b89": 1796670730.526723,
   "bf0f74ebdbc3": 1796645944.303541,
+  "bf2976340a42": 1796768303.01942,
   "c1263033f1b6": 1796648173.51946,
   "c1601981cf14": 1796721363.301655,
   "c1d24023d6af": 1796656659.057105,
@@ -3762,6 +3764,22 @@
     "tariff",
     "trade",
     "whisky"
+   ]
+  },
+  "3898e9f715e1": {
+   "t": 1796768303.01942,
+   "tk": null,
+   "w": [
+    "21",
+    "analysts",
+    "expect",
+    "forecast",
+    "nvda",
+    "nvidia",
+    "price",
+    "slide",
+    "top",
+    "what"
    ]
   },
   "3a9c36972b07": {
@@ -7973,6 +7991,25 @@
     "spacex",
     "talks",
     "tesla"
+   ]
+  },
+  "bf2976340a42": {
+   "t": 1796768303.01942,
+   "tk": null,
+   "w": [
+    "17",
+    "2",
+    "athletica",
+    "charts",
+    "china",
+    "climb",
+    "drop",
+    "lululemon",
+    "rest",
+    "sales",
+    "while",
+    "world",
+    "yoy"
    ]
   },
   "c1263033f1b6": {
