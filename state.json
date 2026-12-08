@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Bloomberg",
-   "t": 1796734485.628459,
-   "title": "JPM’s Herr Watching for Dissents in FOMC Rate Decision",
-   "ts": 1796734290.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-08/jpm-s-herr-watching-for-dissents-in-fomc-rate-decision-video"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Invezz",
-   "t": 1796734485.628459,
-   "title": "Why Nvidia, AMD and Intel stocks are surging sharply today",
-   "ts": 1796734314.0,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWpCdW1uYXloOFI1X3JBczBsUjN6UExDRjhhcXVKX1RwcXNSdURVSUFqaWk5d2cycGlCeHNNR2dzZmY4MjNma0VYczJnZUVyaUlET2VwNXZtRjFUMFk5M3c2Vk5LNDh1U3dJa3lOSjdhX2tSOG14VUg1UXEteTlyd2xHS2FJb0tj?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "marketscreener.com",
-   "t": 1796734899.863439,
-   "title": "US stock futures inch up after AI selloff; Nvidia gains",
-   "ts": 1796734523.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNTBXRE5HdGVFaDZ3ZXlZLVB6b21Ud0VtRmdaYjNwT21HNTk2UWp6NWdyeVUwdFBDdFJMMlQ4SENEMVk4MlRIVnZ6NkkyUjBxLVFxVThrN1hqNVNnbUEwWWxIbENZVzA0eEZjdm1TaEFhR1UwWXYwNnVDQ1c4V0tuZHZGZm1fZE5JRU1JNTBCYjBxUUxCY2loLUtOX1NjUWFuUU1ZbjRJS3ZfUE0?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Bloomberg.com",
    "t": 1796734899.863439,
@@ -979,6 +952,33 @@
    "title": "Billionaire Karthik Sarma’s SRS Has 17.5% of Its $10.6 Billion Portfolio in One Stock, Avis Budget, Across 37 Positions",
    "ts": 1796747996.0,
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORlJOd1JoMFZjRFBBWFdjZGpMaWxjT09DckhlVUxaWWZzblpJd0pkeEphXzI0MGRIRkdnV3pPWlU3TXUtaUYtNmNicTEza3hYSEZZbnRRdUx4VUFUX3luVEFRazBjeHNJT255RC15eTUwcktVYXRRaDJ4MklwZzFGTkZheEFiOGlXbXZkOWVqcWYxV3FKc1N2MmtZRGs5UQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796750801.693092,
+   "title": "Modexus Stock Jumps 33% as Samsung Nears a $15 Billion Deal",
+   "ts": 1796749639.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOTRPR0p0Rkl3dGRjTEpUWU9xdkp4cHZDTkMzbkdXOXc1dFVvQ3ZRREpBbGpUOUhrbC1IZ3dZZC1RSXR3RnNRdUwxcTREX1I5X1N5eHpXTFBpUXphbWNoM0NMejE1dHhWZ0hwR3VfME1NTGtGc2dEb0pBXzd4TTEyNDBGREdmM3FibW1lS0VYTm44NEs4c0YtZ3E1OA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796750801.693092,
+   "title": "Opinion: Microsoft Is 19% Below Its High. 23x Fiscal 2028 Earnings Would Take It Back to $556",
+   "ts": 1796748794.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNnZvbzRtdEVoWGozd3ZDLUNYV0VXXzhNOHJJd1VXWXhweXA2cy1CT1ZHdWVkZkRwYTg3OTh4U2dkSEdDZXZhc1hMRUpUbC1qdWJJem5Pa21RS0lZLWZlbllUeFY1UjFPT0txTG1DTi1LTG5FQnJhdlB4a3Z6LWdERzZGdTd5UWF3a2Zaakh3bnFZU0lCdk5QeDdJTTI?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "JournalArta",
+   "t": 1796750801.693092,
+   "title": "Nvidia slides for a fifth session, sitting 46% below its October peak as Huang heads to Congress",
+   "ts": 1796747586.0,
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeHFZZ00tSmgxVFhTc1VOMFhvb0FUVGJQd1BzWWdjRVJQRHFFOHBqOC1DUWNYQTlxeHZBTFp2Qy04X1lKWGFhOGJraEdxTkFFVlpKWE42R1E5QzVXZW0yWThMWnFyWmVvdWhVNEpJWGRKMXBwZURFYzRXQmNtNzV5UkFTcV96RVdPNDREZXNTc21hUVQ3UHNkb3JhLVRPT1M4d3pSNnhjakxQbjZPQ2Fhb19VZEhYRmt3ampJM1BiV2M0dldmVEZxdURnUUVQdw?oc=5"
   }
  ],
  "journal": [],
@@ -1197,6 +1197,7 @@
   "5c15237cf917": 1796655014.825287,
   "5c724cb53313": 1796655014.825287,
   "5d3437557c7f": 1796715895.650439,
+  "5d41561329fc": 1796750801.693092,
   "5de952462e17": 1796668188.908475,
   "5deef7486283": 1796732296.125415,
   "5e39364e355e": 1796678605.359592,
@@ -1211,6 +1212,7 @@
   "63e726e33aec": 1796721363.301655,
   "643c8b9898f3": 1796731115.201836,
   "64b0386ea577": 1796660693.996089,
+  "655f3b16455c": 1796750801.693092,
   "671a99f2ec43": 1796674507.38533,
   "67bcfb69dbd0": 1796673897.737435,
   "67dca0db1b89": 1796722421.909056,
@@ -1230,6 +1232,7 @@
   "6e61f2a27fc9": 1796660103.058895,
   "6ed324214bc5": 1796655014.825287,
   "6efb0ce8e2a7": 1796727487.701013,
+  "6f37b8654f08": 1796750801.693092,
   "6fcb63f44f55": 1796660693.996089,
   "6fdd92011350": 1796662757.862639,
   "6fe28b15dc2b": 1796668718.078496,
@@ -4219,6 +4222,25 @@
     "wall"
    ]
   },
+  "5d41561329fc": {
+   "t": 1796750801.693092,
+   "tk": null,
+   "w": [
+    "19",
+    "2028",
+    "23x",
+    "556",
+    "back",
+    "below",
+    "earnings",
+    "fiscal",
+    "high",
+    "microsoft",
+    "opinion",
+    "take",
+    "would"
+   ]
+  },
   "5de952462e17": {
    "t": 1796668188.908475,
    "tk": null,
@@ -4436,6 +4458,20 @@
     "today",
     "valuation",
     "why"
+   ]
+  },
+  "655f3b16455c": {
+   "t": 1796750801.693092,
+   "tk": null,
+   "w": [
+    "15",
+    "33",
+    "billion",
+    "deal",
+    "jumps",
+    "modexus",
+    "nears",
+    "samsung"
    ]
   },
   "671a99f2ec43": {
@@ -4696,6 +4732,24 @@
     "think",
     "valuable",
     "without"
+   ]
+  },
+  "6f37b8654f08": {
+   "t": 1796750801.693092,
+   "tk": null,
+   "w": [
+    "46",
+    "below",
+    "congress",
+    "fifth",
+    "heads",
+    "huang",
+    "nvidia",
+    "october",
+    "peak",
+    "session",
+    "sitting",
+    "slides"
    ]
   },
   "6fcb63f44f55": {
