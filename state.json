@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 8,
-   "src": "CryptoRank",
-   "t": 1796743497.032661,
-   "title": "Bitcoin, Ethereum & Altcoins Face Fresh Volatility Ahead of the Fed Rate Decision – Is Another Downfall Ahead?",
-   "ts": 1796742914.0,
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcXNMTU16cENCUGpBZDl1NXd5RHlLYzNnQi1kT0FmWVZlRTlrRGVXbnlyQ0UybFN0dUoxdVVNLWczVTN6RjE1WVJvYnNYTm5ndENXc25iNzdCX0RNbVFsbDI0RVFrZGlLTjdrNkt3Vlcxa21vSFRuQzU1SzBBVHQ2ZjJWTkxiZ0VsSTVqYk5zRHN2Q3FQZ2hGVExfdXJzT1hlc1ktOFlqZWlZWlhCQ053ZkZFV0QzYUdwazhJWUlqSzAzNkZYR0NxcW5GWEVjQy12WWRycHBPcjVxUQ?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 7,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
    "ts": 1796755440.0,
    "url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "AP News",
+   "t": 1796756235.683798,
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+   "ts": 1796751840.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5"
   }
  ],
  "journal": [],
@@ -1511,6 +1511,7 @@
   "e778052d9c33": 1796680280.273402,
   "e8d6e3598169": 1796755449.616792,
   "ea31dc445d16": 1796735653.423739,
+  "ea7d74bf416f": 1796756235.683798,
   "eb03384eb247": 1796729933.291108,
   "ec86fb98cdf6": 1796645944.303541,
   "ecc86b7a4706": 1796672364.720946,
@@ -9011,6 +9012,21 @@
     "nvidia",
     "rise",
     "rout"
+   ]
+  },
+  "ea7d74bf416f": {
+   "t": 1796756235.683798,
+   "tk": null,
+   "w": [
+    "anticipated",
+    "fed",
+    "hike",
+    "inflation",
+    "interest",
+    "persistent",
+    "rate",
+    "remaining",
+    "stubbornly"
    ]
   },
   "eb03384eb247": {
