@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "CryptoRank",
-   "t": 1796723186.664218,
-   "title": "Tesla Stock Price Prediction 2027 Amid Termination of SpaceX Merger",
-   "ts": 1796719786.0,
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTGVKM2lIU3JlMEhvRzdzazZueGRMSFJOd0NLM3pDLU9TZGs3R3JDMVJUTUU0TXB2RDZzOUk3dW5ZRlZORTJENThoQkE2V2NlZFVxZmtSOE5BMHFBOGtwdnByM0lGVXFBcWl3MzNiOVZOX29faWV1N0VQTnhYVXJzMlNqNVh5NXF6bEdUUGpORGdhY2Z1WXFnVlBJZzdpZjA0QmREclJWQXc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "The Motley Fool",
-   "t": 1796723568.603625,
-   "title": "Anthropic Stock Is Up 40% Since Its IPO. What Happens Next May Shock Investors.",
-   "ts": 1796723281.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb1VYU3FxSS1lNUd6ZUhWZmt6VkFTQmRsLXdPTWNsY1Faang1UU16bzBTMFcxOWpLd0VibmJfV3p1MmRhN2RzdHpKNFhsZWxYbkZVS2R4Q2E3dFZvdl9pajhDcUxod3l3ZmhIYnZ6LTMwSXJBRzRVWWtKdlZ2T2UteFlGZndGNk52RGFvZ0l5SFZMT1E4LWZZ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "The Motley Fool",
    "t": 1796723568.603625,
@@ -979,6 +961,24 @@
    "title": "AI Boom to Fuel $1.9 Trillion in Debt Through 2029, KBRA Says",
    "ts": 1796738400.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-08/ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-kbra-says"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Invezz",
+   "t": 1796739541.213121,
+   "title": "Oracle stock down 50% in 2026 while analysts slash PTs: can earnings spark a rebound?",
+   "ts": 1796739123.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcTJMd0V5N1VtdjQ4eFYzMm9tUDFjMnppYXIzQ1hLMmtZWmhqckxIVlZ5TlRiaEluWmpKdjU5TENoMG1waUtqd0t2aG16M0t6RGlrNTluT1NZWGIxLVpHU1RGUjFVSzA1RmZReGVhWnY1ZWJXRjNjbUJPWlVCcWhMaXMxaU9leGZNSWs5MXJWYUJsOUVPaWpJLWFyQm90WDZVRk01azhjMlNmOGNDMl9jWVAtSnIyX2Vhc0E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CryptoRank",
+   "t": 1796739541.213121,
+   "title": "Extreme Fear Hits 7: Is Bitcoin’s $47K Bounce the Bottom or Just a Liquidation Pause Before the Fed?",
+   "ts": 1796736003.0,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeF95Y3VzZFViS2Z1UURLNHRoMDQta25CQ01xblVZUjB3VF9RSHNDZHp6ampyMHFoWEFsVjZzVzF1cmN4U0VyaGlZdVlwTy02ZkhaY3QzQ2NrcTd4bk9MSi1PcGdsWDRELU4tc19ycENQSEYydHdnRmRpTW9DTlFHX0syaDFPSmJXSWNLNE5NSXpsQ3VBSGc2bXRqZ0dSMk1HdjV0b1d1dVZtaUFxZXhSclhWSGY4LTRFb0t3UzIyYmZqTGRCSlVtVWFQd0VCOW8?oc=5"
   }
  ],
  "journal": [],
@@ -1132,6 +1132,7 @@
   "4169a954fc77": 1796729100.512264,
   "416e2bcb715d": 1796655410.824602,
   "42d08750613b": 1796395555.199158,
+  "43cc973b7492": 1796739541.213121,
   "441c767625e3": 1796413058.689864,
   "4458e7db3c99": 1796710729.260359,
   "445f25a575fc": 1796661132.249158,
@@ -1288,6 +1289,7 @@
   "9e05231ec743": 1796717669.908483,
   "9e29021536fd": 1796680280.273402,
   "9ff0edcc5cb3": 1796726274.097538,
+  "a0331b3caf48": 1796739541.213121,
   "a084da2ab0af": 1796737439.365519,
   "a0acd1f334f2": 1796717669.908483,
   "a14de8867826": 1796728249.437963,
@@ -3254,6 +3256,23 @@
     "theft",
     "turns",
     "using"
+   ]
+  },
+  "43cc973b7492": {
+   "t": 1796739541.213121,
+   "tk": null,
+   "w": [
+    "2026",
+    "50",
+    "analysts",
+    "can",
+    "earnings",
+    "oracle",
+    "pts",
+    "rebound",
+    "slash",
+    "spark",
+    "while"
    ]
   },
   "441c767625e3": {
@@ -5492,6 +5511,25 @@
     "record",
     "revenue",
     "rising"
+   ]
+  },
+  "a0331b3caf48": {
+   "t": 1796739541.213121,
+   "tk": null,
+   "w": [
+    "47k",
+    "7",
+    "before",
+    "bitcoin",
+    "bottom",
+    "bounce",
+    "extreme",
+    "fear",
+    "fed",
+    "hits",
+    "just",
+    "liquidation",
+    "pause"
    ]
   },
   "a084da2ab0af": {
