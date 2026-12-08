@@ -261,51 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 7,
-   "src": "조선일보",
-   "t": 1796681375.283734,
-   "title": "Tesla and Nvidia Plunge as U.S. Tech Stocks Wobble",
-   "ts": 1796681119.0,
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcjVKZkdRZVg0VFRuZHlQWENaMGZTckh4MlctUTZyaXBZckJyZXZGUHV0WGVWZTlQaWNPdjJhWmNoa3VyamdQamQxMmN4Um9KUEFFdkhzNGJnX0VUVEVUNEVlU3NGS0x2WjR1RHpORjNyQnItbnVST2RaTzRYLURTMXhNN0lJWVZnSFFWeXl3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Investopedia",
-   "t": 1796681375.283734,
-   "title": "Will the Fed Raise Interest Rates This Week?",
-   "ts": 1796680823.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVk5SlM2ZE4weHhEejNFWUlLWU5uYUR1dVozVlVGTl9hWi1nclkxWFVubVhlZ1JVb1lqc3U1OWxIN0hDSUJfZTN0OE1QMVhmTlVJUTBpSUR2bzQ0TVB3ek9CdVVKTTNHZXBVczJxeDVMcjFHd0ZDNlVCa25aWTdTNG1lbnB5RUktektwa1FMSGZxcGwtQkp0cjd3bTJrNWxpeGFmUEExZUZCYlU?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "MarketBeat",
-   "t": 1796681375.283734,
-   "title": "Tesla (NASDAQ:TSLA) Stock Price Down 10.4% After Analyst Downgrade",
-   "ts": 1796681148.0,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaFJiMlUyR0l4RFZYT190STJfUkZBcVc2d3l3RWV2ZVQwOWFHcl9JVG5CRHpVSUNzM1ZXTklVcGZ3NXBQU0g4ZWRGb2plMXloZVNvaVBGem5rUmoydmZTeTktY29xTzBBYWROM014eVZIRm5OV3RhcThlYmlSZXFSVWtCQ2Z3M0NXN01vWnRiSEhncnhYcTJLazNaTHpHcXprNGg2NmRKSlNYaWNub1E1UktUNV9EZW1udXJjXzJvbw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "The Motley Fool",
-   "t": 1796681375.283734,
-   "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
-   "ts": 1796680802.0,
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYm5sNjFwY2VPUWRkSWZxTkM1eEFTUVVsdmNvSHd2eWlPUktQR1ZTWkQyZHdsVDYyUlVtVzk2T0M1eExlbFF4SER0UVY4VFRlNnNxQ3NRODVvdzJtWXhtUmQyOVVIMXc5OUp2YlU0S1hkaWFSTEdHVFhLZnlDMWxtVTR6VzFrTlpmak9HTFZyUXdMSXBZZVZRR3BMY0VIUDZxcHVZQ1RkQkNlcDdvUGtsMUNFckhwNGZ2TXVMLWFPT2hZMk5tQ01WMnhvU3NWd0tQV1V0UGZsUGdVWUpiWFJvX1JrSzRwRGVXaUZhcg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "The Motley Fool",
-   "t": 1796681834.702655,
-   "title": "Tesla Lost $170 Billion in Value as SpaceX Deal Collapsed, and Analysts Cut Price Targets by Up to 21%. Should You Sell?",
-   "ts": 1796681307.0,
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVHBfWm92ekstdkFDbEVpRGgwak0tdEZNbUtweFdDRkRPbVh2bEw1NjFzc001SU1URnB4SmZZV3Q1V2lZNVFMUGtzVzlOQ1JvclA1VmxzcnlUVWpsUXpVNWh0bkRyUk90dHlmejVNWGhaci1IcTUwYjJ6OWx3Z1gycEd5X1oyWFhyc0pFcjJQaWtxX2FBR0VRNkFvUGJiMnB6UzJQejhRTVo5T3JQWU5aLUJIZl9ZQ3VOMWVib0R1YkZsTHdiMTJRVlFXTjBtQUUwQjYyV2hGbXNVSGhUNEhNdXdKdlZPcjBoNXZUTmF1Tk8zLU0?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "TechCrunch",
@@ -979,6 +934,51 @@
    "title": "HSBC Sees Year-End Stock Market Rally After Nvidia, Broadcom and Micron Sell-Off",
    "ts": 1796729157.0,
    "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQUTIzN1ZLeGgtY0toNDlUeENSVzMxRUtMQVB4ZnlUd2xuTGZoYjcxLUZETnBsNlVRRmtOOWZQZE5LVHdzR3Z4UmFEQWFrckVjSUNXQW9kYTRNYnVfT2xadFNWQThaWGNCR095SjlNMXlOS2k4YWJIU3ZDQS1ON3dEcXRtTzZ2dXhaSHRnWjh1c0hIMVRsSjhGMC1mbjVHd29wblVNQVNFRGNSV0szbUROTVpqalFranYxT2RpRVhkRjNfNUNkOWlORDgxUkhMTjVPNmhPUlVlMk5wSUNUNzYxcWxsYWtsbHJuZ0x3cEJmMWcyRklQYkNuU1VaLUZybGFvWVFDM3F6bkpHVmtBMl9zaVVkdTdwNk9nR0xIS0o2MXZpaGo4Q3RGQXpyazNBcFJVZ3dtN1RjNVdBakJOeF9XRG9GUWY?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Stocktwits",
+   "t": 1796729933.291108,
+   "title": "COGT Stock Crashes Over 30% Pre-Market: Stifel Sees $500M Hit To Peak Drug Sales Potential As FDA Raises Safety Concerns For Bezuclastinib",
+   "ts": 1796726591.0,
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQOHFyRjhoRlZxT1FSWG1pR21yeU41TnhDa2p0aTc5aFdadkFET21TT1hnTU04ZlpXdjc2Yjh2X3J2dlYzeE5xTDZsNHhDTHVRYVlDal9Sc19ZY2FWblJqbUlFZUMxWlJlRzJxS2xpZTFhbnNfbmNLVDU0ZGRUaW9xYXVLTVlZbWhzRklhcHc0UXMyby1PQ1N2SWVOSFE2V2ttb2VrbUNnOXlWWmFiVzhuUlZqdjg3RmhFSzVmd2FCdkhlclA5aTNBVEFqejh1NmcxelE5cUZScFBOM1hvS0ZCRnZmcmFmV0dZam9MQzNpb3RzdHdIOWs1ZkNEQldoVGwwdjVydGtB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Motley Fool",
+   "t": 1796729933.291108,
+   "title": "Prediction: Bitcoin Will Be Worth $2 Trillion by 2030",
+   "ts": 1796729402.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWkpxbGRuRWhzVUJMT1F3Njl2MnlXa0c0THB0ZzdPaHd0SExKaVdBZnBQZ2ZKRGlwVnlrWVlKWFZZTjBES2ktMTJ0WXAwNTh1WE9FWEdiaXlfRnphUGVoeWhGY3hTcnYySG9JX1ZCdkdNalF2MEo2Y0pjRkNQeDBFZ25fRFR2bXBaUW94X2hzVVh6dFNSUDYtLVVWa2ZLdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Kotak Neo",
+   "t": 1796729933.291108,
+   "title": "Defence Stocks Are Up Today: Shares of Bharat Forge, BEML and Data Patterns Rally Up to 12.5% After ₹15,000 Crore AMCA Project Win",
+   "ts": 1796726851.0,
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vNGZrT3B5X1JYYi1OcnI2NWJwaWMzNy1Zc3FZdHZrZUlKOTBrUFJRbU1QWjVheUFmLS1nTmp1VkRwb2I5OXo1WWd4QnVtOURKaGxGNTJlXzB3V0RLOTYxaDd3ZlVTVFNKeV9jbko0UEtxRngwQlMxZA?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796729933.291108,
+   "title": "Micron Stock Plunged After Bernstein Downgrade. But AI Memory Demand Could Change the Outlook, AI Expert Says.",
+   "ts": 1796729043.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbko3WTljcWhQdXVrUVBpUXFfZm1HOUo5em83ZkRHUW9JbmFxYm1SSnd2RzFGbXR3UXVVTXNoaTFjMFJjeDVkb2hMQzJ0WXFMRFRrTWZUVE13UzZwOFdBdU9FU2xlTG9yRUhxN3BKc1JJWlpZZmt0bHBvdnN3X29oc29DREEzX2Z6MXlFV282X3hPdFlFd2liOTBUQ2l3SXZ3QzR1Y19icDQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TipRanks",
+   "t": 1796729933.291108,
+   "title": "CoreWeave Stock Rallies on $9.5 Billion Funding: What It Means for CRWV Investors",
+   "ts": 1796726880.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSUxiVlkwaXItNVVWYzVTOHV5UU14UkY4Z0JJV3VXSXN2Wkl2cDFUNnhLRWJpV2xGZ0lyYzlmWExMeGNhQzAxQnlqOUxtSkJzRlhpZW9FMHZKcFBweldsZnRkT3l3cXdBMThwbW9NZ195Vlo3MUw5WGhOY2VtTG1sanFybURYNXVnMlhwYmg3eFRuNHprZE8xSTlkeXJxbGJWR2pQSWI0bWoyM2szaHZ3QlNQVQ?oc=5"
   }
  ],
  "journal": [],
@@ -1015,6 +1015,7 @@
   "02c539e1ad58": 1796647355.073146,
   "037e8005b5dd": 1796674507.38533,
   "03e67c9fb74f": 1796649506.970334,
+  "0425df3ab78b": 1796729933.291108,
   "0561cb167572": 1796662757.862639,
   "063ed468262e": 1796725754.908898,
   "07240d771283": 1796673897.737435,
@@ -1080,6 +1081,7 @@
   "281aaf0009b9": 1796718374.069512,
   "2991c0e57f02": 1796657604.103877,
   "2acbe5adfd34": 1796657604.103877,
+  "2af3abde8dbe": 1796729933.291108,
   "2b02216f4f81": 1796670730.526723,
   "2c1aa416fd95": 1796672364.720946,
   "2c3b022afd40": 1796651762.328976,
@@ -1165,6 +1167,7 @@
   "60adc033ee0d": 1796676252.497275,
   "61016730f4c1": 1796650585.101759,
   "611340b38fca": 1796410666.844992,
+  "6174a9edbfb6": 1796729933.291108,
   "61a2abcd2fe8": 1796679475.62074,
   "63e726e33aec": 1796721363.301655,
   "64b0386ea577": 1796660693.996089,
@@ -1362,9 +1365,11 @@
   "e39e7f50d20b": 1796635158.772391,
   "e5883e9692b5": 1796656659.057105,
   "e5acfb14930c": 1796663981.822258,
+  "e5f976d43d63": 1796729933.291108,
   "e606a63dddd8": 1796391215.744067,
   "e6e3c96575ef": 1796661531.36118,
   "e778052d9c33": 1796680280.273402,
+  "eb03384eb247": 1796729933.291108,
   "ec86fb98cdf6": 1796645944.303541,
   "ecc86b7a4706": 1796672364.720946,
   "ecfda7c1735d": 1796729100.512264,
@@ -1373,7 +1378,6 @@
   "ef39af6ae6e3": 1796648173.51946,
   "efaf601abfbc": 1796663981.822258,
   "f04fdbc91b34": 1796710729.260359,
-  "f07e1615a06e": 1796384330.68389,
   "f0b5abadc291": 1796397190.242133,
   "f18242cdb7fe": 1796664421.902112,
   "f1c41c77222f": 1796727100.260646,
@@ -1477,6 +1481,28 @@
     "spacex",
     "talks",
     "tesla"
+   ]
+  },
+  "0425df3ab78b": {
+   "t": 1796729933.291108,
+   "tk": null,
+   "w": [
+    "000",
+    "12",
+    "15",
+    "5",
+    "amca",
+    "beml",
+    "bharat",
+    "crore",
+    "data",
+    "defence",
+    "forge",
+    "patterns",
+    "project",
+    "rally",
+    "today",
+    "win"
    ]
   },
   "0561cb167572": {
@@ -2408,6 +2434,23 @@
     "talks",
     "tesla",
     "valuation"
+   ]
+  },
+  "2af3abde8dbe": {
+   "t": 1796729933.291108,
+   "tk": null,
+   "w": [
+    "bernstein",
+    "but",
+    "change",
+    "could",
+    "demand",
+    "downgrade",
+    "expert",
+    "memory",
+    "micron",
+    "outlook",
+    "plunged"
    ]
   },
   "2b02216f4f81": {
@@ -3610,6 +3653,22 @@
     "spacex",
     "tesla",
     "updates"
+   ]
+  },
+  "6174a9edbfb6": {
+   "t": 1796729933.291108,
+   "tk": null,
+   "w": [
+    "5",
+    "9",
+    "billion",
+    "coreweave",
+    "crwv",
+    "funding",
+    "investors",
+    "means",
+    "rallies",
+    "what"
    ]
   },
   "61a2abcd2fe8": {
@@ -6513,6 +6572,19 @@
     "verizon"
    ]
   },
+  "e5f976d43d63": {
+   "t": 1796729933.291108,
+   "tk": null,
+   "w": [
+    "2",
+    "2030",
+    "bitcoin",
+    "prediction",
+    "trillion",
+    "will",
+    "worth"
+   ]
+  },
   "e606a63dddd8": {
    "t": 1796391215.744067,
    "tk": null,
@@ -6559,6 +6631,30 @@
     "pressure",
     "tesla",
     "under"
+   ]
+  },
+  "eb03384eb247": {
+   "t": 1796729933.291108,
+   "tk": null,
+   "w": [
+    "30",
+    "500m",
+    "bezuclastinib",
+    "cogt",
+    "concerns",
+    "crashes",
+    "drug",
+    "fda",
+    "hit",
+    "market",
+    "peak",
+    "potential",
+    "pre",
+    "raises",
+    "safety",
+    "sales",
+    "sees",
+    "stifel"
    ]
   },
   "ec86fb98cdf6": {
@@ -6702,20 +6798,6 @@
     "surplus",
     "trade",
     "trillion"
-   ]
-  },
-  "f07e1615a06e": {
-   "t": 1796384330.68389,
-   "tk": "NVDA",
-   "w": [
-    "amd",
-    "fear",
-    "grips",
-    "micron",
-    "nvidia",
-    "street",
-    "tumble",
-    "wall"
    ]
   },
   "f0b5abadc291": {
