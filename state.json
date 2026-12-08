@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1796735653.423739,
-   "title": "US Stock Futures Rise as Nvidia Gains After Four-Day Rout",
-   "ts": 1796734649.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Gotrade",
-   "t": 1796735653.423739,
-   "title": "Nvidia Stock Falls 5.7% After Delayed 10-Q Flags Weaknesses",
-   "ts": 1796733000.0,
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVGJwWGROdl9WUlZzX2d5S1FiMVBfbW9MaHNyMF9iLVB1U2ltTEZqbFdTM1htUFRCTlpVcDR0V1hqazhBbkxTVUNxZ21FM0JpRUVDLWJ6VkoyZDFiamJsWUw1ejhHb0prUF8tNzFBemZJQ3pxbEVHSlM1MldFeXpILUx2YXRNUFNCcWROYw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "FinanceFeeds",
    "t": 1796736189.300462,
@@ -979,6 +961,24 @@
    "title": "US Bonds Draw Buyers Near 5% Yield Ahead of Expected Fed Rate Hike",
    "ts": 1796751399.0,
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYVVpOE9KdEswWVQ5Tktqb3ktcUVSbTNQZUhtT2tlcU1uQWE4c0pPZUsyZDJFX0RXSkNRSTBMX28zdmd5RUlaVnNnWUxyTUNLdE1EMVYzMUlwSUJCdmw0a3kxb09YVmZFTkZUaWRuZGxrc21HQnNnOTUxVjZIbGVETERxR2J1blJCMGhJX3pkMTZBZzZKRkExcFo1SjVyMUNyX21fUU5R?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Benzinga",
+   "t": 1796752104.525626,
+   "title": "Cyber Stocks Rebound, Charter Soars 13.1%: Stock Market Today",
+   "ts": 1796751421.0,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb1RvMHVZTkoxZjBnYThrVkhHVDFwVzRsN3JKVUtMaHVZZGxzUmpDSW1qcXlncUVoR1RlZUgyb2lqejFqMkdldkQ0Vi1VSlQxQ1duMWlmNFJ0eGhoNWFJYnNvUWtwZjloQmE0S0xacDNMblFNZzhFMHg1d1c1b3pPM2oxb1N3cnR1MUtJempEekJZaGVkSnJaSzA1U21XYTdRWG9yc3p0SGdmdndjMHNEMVhmUTNZeXZGbl9uczd5Zjl3OHM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796752104.525626,
+   "title": "Billionaire Richard Chilton’s Chilton Investment Has 32% of Its $3.9 Billion Portfolio in Just 5 Stocks, Led by Microsoft, Costco and Republic Services",
+   "ts": 1796750812.0,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW5FaS1GblRQSVFlRTM4WWh4c2d1UTdKckZHLXZHQmtaZ291MjZWYkFfZEdsdkI3ZnRIajBKRDhTbVlNZXZjTnEzbEx3RXAxZ3d3VVN4djlZallraDB6OERtSVhnRS00Zy1hRUZ3cVdyanZsMEZNWEdNdFhZZW83U01hS1QtTXlDODJJMDZZRmlvcnhqUTRDQnVpS3RIS1RZdnBfUDVlT2xyLW1oMXBmMw?oc=5"
   }
  ],
  "journal": [],
@@ -1243,6 +1243,7 @@
   "71628afb4e27": 1796743497.032661,
   "71da6c114356": 1796743497.032661,
   "72546e333b27": 1796717669.908483,
+  "727ba600eb3a": 1796752104.525626,
   "732f0a99efeb": 1796749119.049213,
   "756e94068f50": 1796731115.201836,
   "7571f000b82b": 1796747502.982508,
@@ -1360,6 +1361,7 @@
   "a3f09a6e799c": 1796738247.056053,
   "a566e5f8aaef": 1796722823.457006,
   "a5938d9d45d9": 1796734899.863439,
+  "a5a5d24bb42c": 1796752104.525626,
   "a5c8bc71bcfa": 1796715895.650439,
   "a71c942bc2f6": 1796665680.950265,
   "a79afba6d55f": 1796656100.00918,
@@ -1367,6 +1369,7 @@
   "a8c0ba225fa0": 1796710729.260359,
   "a8d32fd766e6": 1796655014.825287,
   "aa8a84819f61": 1796748746.695079,
+  "ab463745666c": 1796752104.525626,
   "ab5646b19412": 1796658832.49517,
   "ab5eea6d7b0c": 1796660693.996089,
   "ab662d305c73": 1796670730.526723,
@@ -4896,6 +4899,21 @@
     "quarter"
    ]
   },
+  "727ba600eb3a": {
+   "t": 1796752104.525626,
+   "tk": "NVDA",
+   "w": [
+    "case",
+    "chinese",
+    "chip",
+    "department",
+    "executive",
+    "indicts",
+    "justice",
+    "nvidia",
+    "smuggling"
+   ]
+  },
   "732f0a99efeb": {
    "t": 1796749119.049213,
    "tk": null,
@@ -6597,6 +6615,29 @@
     "traders"
    ]
   },
+  "a5a5d24bb42c": {
+   "t": 1796752104.525626,
+   "tk": null,
+   "w": [
+    "3",
+    "32",
+    "5",
+    "9",
+    "billion",
+    "billionaire",
+    "chilton",
+    "costco",
+    "has",
+    "investment",
+    "just",
+    "led",
+    "microsoft",
+    "portfolio",
+    "republic",
+    "richard",
+    "services"
+   ]
+  },
   "a5c8bc71bcfa": {
    "t": 1796715895.650439,
    "tk": null,
@@ -6726,6 +6767,20 @@
     "there",
     "trump",
     "would"
+   ]
+  },
+  "ab463745666c": {
+   "t": 1796752104.525626,
+   "tk": null,
+   "w": [
+    "1",
+    "13",
+    "charter",
+    "cyber",
+    "market",
+    "rebound",
+    "soars",
+    "today"
    ]
   },
   "ab5646b19412": {
