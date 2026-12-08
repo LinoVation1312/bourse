@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Investment Week",
-   "t": 1796720081.53377,
-   "title": "Market Movers blog: US markets fall as Nvidia dives another 7% after reporting delay",
-   "ts": 1796717532.0,
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "Nasdaq",
@@ -979,6 +970,15 @@
    "title": "Academy Sports stock tumbles on third-quarter earnings miss",
    "ts": 1796736044.0,
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVi1KWjFKaUt4cWZDSkNRbGZvY3laUDU4RFkwZ1pFZjZPTFRhZXdFMEE4QldoQXVQdWpsYlF4TE41STJ4ZE9JQ05Xdi1UckFfU3k3bHd0eUpZTVdZdHdGc1dKbHlESVNjcWU0czZxNWI3Q1Y5SFU4bGRaVzVweE44eU53TUlGY1NkclBhMVdrNjJBZXoxdmxpUHN3UkNCMHNOSVBuWWMwa3g5TTkySTFBMDUxdFJOQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TipRanks",
+   "t": 1796737068.954067,
+   "title": "Stock Futures Try to Recover After Monday’s Decline; Investors Await Fed’s Rate Decision",
+   "ts": 1796736745.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcWpVUVVHSzZLcWYwQlptazRlampYdC1aYW1zVENRV2hMbHItY3lxZ08xd0QzX3pvNXJ1dHpVSWhnWE9WeXlZN1hEUFRJa0N2OTdISm1Ycm1iM1VfOTFrcl9zU25IdXVWR3NGT1dweExRN1c4Z1ozQTZ3T055YlozQ2VGekFzRjAweUlJM2xvYjFsR1hxWXU3V2pkZFpMWjJnVUlJRnJtVzdCdnN0Vzg0a3NqdC1VQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1393,7 +1393,6 @@
   "e5883e9692b5": 1796656659.057105,
   "e5acfb14930c": 1796663981.822258,
   "e5f976d43d63": 1796729933.291108,
-  "e606a63dddd8": 1796391215.744067,
   "e6e3c96575ef": 1796661531.36118,
   "e778052d9c33": 1796680280.273402,
   "ea31dc445d16": 1796735653.423739,
@@ -1405,6 +1404,7 @@
   "eeda8acd9349": 1796650077.532835,
   "ef39af6ae6e3": 1796648173.51946,
   "efaf601abfbc": 1796663981.822258,
+  "efcef682fc3d": 1796737068.954067,
   "f04fdbc91b34": 1796710729.260359,
   "f0b5abadc291": 1796397190.242133,
   "f136d3a1c563": 1796734485.628459,
@@ -7069,21 +7069,6 @@
     "worth"
    ]
   },
-  "e606a63dddd8": {
-   "t": 1796391215.744067,
-   "tk": null,
-   "w": [
-    "000",
-    "4",
-    "6",
-    "fell",
-    "november",
-    "payrolls",
-    "rate",
-    "unemployment",
-    "unexpectedly"
-   ]
-  },
   "e6e3c96575ef": {
    "t": 1796661531.36118,
    "tk": null,
@@ -7277,6 +7262,22 @@
     "talks",
     "tesla",
     "valuation"
+   ]
+  },
+  "efcef682fc3d": {
+   "t": 1796737068.954067,
+   "tk": null,
+   "w": [
+    "await",
+    "decision",
+    "decline",
+    "fed",
+    "futures",
+    "investors",
+    "monday",
+    "rate",
+    "recover",
+    "try"
    ]
   },
   "f04fdbc91b34": {
