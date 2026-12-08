@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Businesskorea",
-   "t": 1796721363.301655,
-   "title": "[Closing Market] KOSPI Surges 2% Despite Foreign Sell-Off Amid Weakened Won",
-   "ts": 1796720720.0,
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzVWI3RTVKU2xSZkEtUFpLQ01SX3dVejJUOEZwN0RiSGpZUDdrOTdkdGNEWXlKd2dELVdOQnJJR2lNLUVKczN1X0tvVFJzcW5jUUJRdG1RcWhCNkdETHFTejFLQzZLaU5YMXdWc05yR25YdkNE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Forbes",
-   "t": 1796721363.301655,
-   "title": "Nvidia Pledged Extra $20 Million To White House Ballroom Weeks Before China Chip Sales Approval",
-   "ts": 1796711420.0,
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWU9TZ1pmUmtqSEh5bmtQQ2g0UE5rY293MW5VcFhKODhOQTVrSkFFNDZMWmJTcWxSZ0pudlRaQWVJSm9UbzJzOHotYlI4VFVNci1IckRnbXhVSm1maU9JUFZsakl1Qllja1YwWGU4cHBSemR4WGIzMmttbHphZzc0LXN0T2lXZjFXdGtLWVRoa3RzaFp1MFBHQ05xWG5wbjdKUjNremNZa2MtZXFuODRndV9XVm9JNVo5ZmVOLVlDUzI2Z192Y0d6d2k2Xy1GZC1TWlE4djlPSzhPbWZMZE5sU0RnVVVZWWJMb2xOUzdR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Le Revenu",
-   "t": 1796721363.301655,
-   "title": "Tesla-SpaceX : l'échec du rapprochement ramène Musk aux résultats",
-   "ts": 1796720640.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQlBudEx5QVdlWDh5TUF1WXp3dGxkTlBHWnBVSG8wR1JKUnMzdVpsYjlvYm10UlJKR28zVUNaeUdFcTFVU0dMY0VXd2ZzTC15R3FZcjF4NFptckdJU05wVm5HczVpS3pIMm9tb1huTnpIYUVCcUxzWU1hLUtFMzB2SkZxSnFOc3AwLTZxZFpHRUNoOGFVRE5lQzMycGhiX0hoY0NXc1ZMYkUzNktJd0RpdW1NRUhodw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Le Revenu",
-   "t": 1796721363.301655,
-   "title": "Wall Street : Nvidia et Tesla font reculer le Nasdaq de 1,49 %",
-   "ts": 1796720460.0,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRFplcTJYZF9iQlR5YXFqTWZDc05XYmZfei0yR0RERk0tcUx2SEktSVpXQnFBTk40YWhiSVk4Q1FjQnc5c2otTjJWYlFleXZlbVBSTWNqbTJ3cDJRMFQtc3RkWkRsb3BtYzFsOXJadG1NblFyekY0VUNyMVVHaVlESFNuUVlnLW02RjR5X0xiNmtVNTRfYml6Tk9NYjdENTFMaVBVdm5WZkgzMWZ3bkdWWHlhSQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Reuters",
@@ -979,6 +943,42 @@
    "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
    "ts": 1796736952.0,
    "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "Investor's Business Daily",
+   "t": 1796737864.896938,
+   "title": "Tesla China Retail Sales Rebound 519% In November; Shares Continue To Tumble",
+   "ts": 1796735520.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb3dUTndaM0x5Vm9JRzNoNUlWekJnSWdjMUROSGZfZTNEanlXazEycU5IdzFZVEFUQ0xIdURackFwdlp2ZXBGWWdNVG5BYkRTNE5JdTFySjl3MDBLY05rUk50cHZsQVR6dEJjeTN3ZVJNeS0wYy02OTVGUzJRUlg5QUJsZGNBR1luWHgxMkkwMmE1dU0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "GuruFocus",
+   "t": 1796737864.896938,
+   "title": "Academy Sports and Outdoors (ASO) Stock Falls 14.6% Premarket: Earnings Miss",
+   "ts": 1796737461.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeDRnRnRaN3kycnJyYnVabXhsS0JJbHhVQTQ3emdfZjNOTEtfMUJhT1AyTUkxcnpTLUQzYjlYUDh1SHpBWkNpQ2RRV3ZaU0J6RS1uZkNYaUVwWmZBTHBDaWtoeWdnT0kwZ2tfUXdBQi1PWGRYOUFkTENOTnB1LS1IODM5X0swbFQtTjVHaHM2RW44OWNRaVU4SkRZZW9sbm1BUDdhUG9XSm90b2VCem5r?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Motley Fool",
+   "t": 1796737864.896938,
+   "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next.",
+   "ts": 1796737321.0,
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSW5VTFNjbVIyVEJ0Qm1mMnN1MnI2X0dDdjd1NW03cU54RTlwV1IwNWlOaVhpNGtPdUtKaGlfNTV2VzFodVZLVDgzM0VRSFdLQlFZelQzaUstQW14QTVfclByLTJUY1BxbWVYalhUNEhILWY2dTdHdGVCWW1OLUxEZWhBYU00YmFTV0JjYU5SSVJBemFOYXpPbjkwR1pjMkMtNVQydFY1bHMwdGE5SGhjYlpsVk5WYldEY3Ftcjk1cFU5ZlJtajF3aW9JU25tc3BqOHpDTW5nRGxtaUZsR3l5NmJHR2lnQS1pWUcyRmJRV2IyWlgxTzhz?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Moomoo",
+   "t": 1796737864.896938,
+   "title": "NVIDIA rebounds in pre-market trading as three major U.S. stock index futures rise together",
+   "ts": 1796737548.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM3dEUU9udlViSzVUYWRIWlFMZWtJOHhLYWFxdUVZVElNYXBrMWZBLTZRYlNRVUhYTzN3RlUyeTBxNjl6d1pEbERrZUZ5TWllOG5FZ0hNdFBVVWtEQ2VjODZ0d29mXzVjaEZsalpkbzhLNE1uUGwwaXpmczNnNU04dlpUUDNiTDBXdWVESmpBdTNQeFg5ckFkOVFqWVdLcHhZ?oc=5"
   }
  ],
  "journal": [],
@@ -1071,7 +1071,6 @@
   "1e565f3db6bd": 1796710729.260359,
   "1e981e0bdb8d": 1796712831.688428,
   "1eccf18f332d": 1796732296.125415,
-  "1f4e764a8b22": 1796392042.760773,
   "1f9e5c1157f7": 1796720081.53377,
   "20fc0b117f89": 1796669565.016498,
   "21a4438f8193": 1796726693.945852,
@@ -1255,7 +1254,10 @@
   "8f6b535b2727": 1796645944.303541,
   "90247f4d08f8": 1796655014.825287,
   "9078cad7c22d": 1796415588.212109,
+  "911a909ace03": 1796737864.896938,
   "916fcf5bf889": 1796660103.058895,
+  "91b850a0515f": 1796737864.896938,
+  "9242d5b4ba27": 1796737864.896938,
   "9281cec92afb": 1796657154.917595,
   "950e3cd168e0": 1796415095.740397,
   "95a9f0e937f7": 1796657154.917595,
@@ -1270,6 +1272,7 @@
   "99fd094a39dd": 1796646784.714331,
   "9b1b6bef400f": 1796651762.328976,
   "9b53b6a77683": 1796674507.38533,
+  "9b583b36f686": 1796737864.896938,
   "9bb9658be702": 1796646784.714331,
   "9c382d54d41a": 1796674507.38533,
   "9c624a4c30ed": 1796665307.768919,
@@ -4942,6 +4945,23 @@
     "tsmc"
    ]
   },
+  "911a909ace03": {
+   "t": 1796737864.896938,
+   "tk": null,
+   "w": [
+    "futures",
+    "index",
+    "major",
+    "market",
+    "nvidia",
+    "pre",
+    "rebounds",
+    "rise",
+    "three",
+    "together",
+    "trading"
+   ]
+  },
   "916fcf5bf889": {
    "t": 1796660103.058895,
    "tk": null,
@@ -4954,6 +4974,42 @@
     "talks",
     "tesla",
     "valuation"
+   ]
+  },
+  "91b850a0515f": {
+   "t": 1796737864.896938,
+   "tk": null,
+   "w": [
+    "14",
+    "6",
+    "academy",
+    "aso",
+    "earnings",
+    "falls",
+    "miss",
+    "outdoors",
+    "premarket",
+    "sports"
+   ]
+  },
+  "9242d5b4ba27": {
+   "t": 1796737864.896938,
+   "tk": null,
+   "w": [
+    "3",
+    "artificial",
+    "bounce",
+    "could",
+    "didn",
+    "here",
+    "huang",
+    "intelligence",
+    "jensen",
+    "next",
+    "nvidia",
+    "return",
+    "sent",
+    "soaring"
    ]
   },
   "9281cec92afb": {
@@ -5174,6 +5230,21 @@
     "selloff",
     "tech",
     "wrap"
+   ]
+  },
+  "9b583b36f686": {
+   "t": 1796737864.896938,
+   "tk": null,
+   "w": [
+    "519",
+    "china",
+    "continue",
+    "november",
+    "rebound",
+    "retail",
+    "sales",
+    "tesla",
+    "tumble"
    ]
   },
   "9bb9658be702": {
