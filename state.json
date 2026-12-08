@@ -262,60 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Le Revenu",
-   "t": 1796728663.911021,
-   "title": "Elon Musk rate son grand rapprochement entre Tesla et SpaceX",
-   "ts": 1796728080.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVGNWZ2lmbGg1cEhmLUlKak5CV2VocFUxUlNTel84V1Y1b1BCYXpPT2t4dld1b1lrQW5yQm9xQk5LX09xQjh1Rl82dERlSU9xR3NPS0NqUFJZUFBMd3VVX0xDZEZZUzRkZU5vdGVnRFJZSUxWVGZSNXE2VkRUR2tWLXY1RlNWdWFzMXJfOGx3NTJBQmF6ZHctbnNyeGRqdEd2a0Z3WXFjRDYwOVRQcldmRG4xYVVuUFpGTnp3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "BBC",
-   "t": 1796728663.911021,
-   "title": "India releases bulk whisky held in trade tariff row",
-   "ts": 1796728402.0,
-   "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "FinanceFeeds",
-   "t": 1796728663.911021,
-   "title": "MU Stock $727: Fed, Broadcom, Nvidia 10-Q All on Wednesday",
-   "ts": 1796725260.0,
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWDdfekpkamNEQkxYc2Zxd2E5czVnZlhpelViUVRwamgxYjhVQUJYbGp0Z3d1clNCY1ZsQk5xcFJLX1NKWGtrZjNvS2U4RVZIclJuRmV2cjl3eXhVVGJGeXJHbFpldXN1YUZhRTIxRTRLTFZJZlBzS2ktR2Z4YkNjNFpkcVBPZmhXRVZpUUNWcE5mclV5N25WUi1WTzRWXzVGUHJVZGJEZHU?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Bloomberg",
-   "t": 1796729100.512264,
-   "title": "Trafigura Profits Soared 213% as Iran War Drove Trading Boom",
-   "ts": 1796727504.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/trafigura-profits-soared-213-as-iran-war-drove-trading-boom"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Finbold",
-   "t": 1796729100.512264,
-   "title": "Trading expert reveals best price to buy Nvidia stock after latest crash",
-   "ts": 1796728509.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYjNSNi0wWUJXT2YzeUt0S09May1WZkdpTm10LXdySWVBVEFHZ0JfVWlQYWNrSW9YNHdCZGt1QzBOVW5wRGtmX1FfQXFoMDJqVjNWYzhGVXd6SlFXOERRYjZXZDdTYXN1YnIwYzVCSzAxdFFTcVZKMm41X3ROaE9YUjlkSEhSWVVYNXRNQlAwZmRtZU5XNU5qNw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Investing.com",
-   "t": 1796729100.512264,
-   "title": "Nvidia’s Rally Sets Up a Bigger Test Ahead of Earnings",
-   "ts": 1796727012.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOblZoMS1nSVkzaWlyTWNOWllIaXc5YmNwSU52czJ2a3Fmdm5rVnVPZU85Rzltem5aNkZ1ZTZaeVlOM24teVhJTzJNVnMza1VwMnlpeWZWZG9CSDFJdlpyTlQzN25wSFFCME1IR2xxTGRDVjZ1bTFyTkpkTURrT3NSTXVTVWN5c2I1TlJmTjlubUdJbG5KNkRGM0hYZDEyODg?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "TipRanks",
    "t": 1796729100.512264,
@@ -979,6 +925,60 @@
    "title": "Schumer: Stock trading ban, healthcare, tariffs to be top Democratic priorities",
    "ts": 1796742240.0,
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSjNyTTdScW9NYms5RFJQZFBpbExuM1BpMzJxTkJLdGQ4clh0S1RrZi1HdUpmMlp0N2tRVW83TWY3SDdHeXo5LTR1R0Vsd0VmMHp1ODl2WHhkWUU5bEw0SUJsLUJqMjRWM3RCcGtpQTEwUGNTdUhxNU5HcnpaYndnbDBCMjdyV0Qy0gGOAUFVX3lxTE8zWHFwMGJUVjY2TTdEb0ZVYU1oeVBqTWx5MTJCeXhldHVxa3M3YlhhRTJZdjVfU3d3dElUem5yZGV4WGdFeThJNHM4OHBWUHFRTmdTTTMyWk05a2JrWnZvcHpReDdQSEV3NzNTU1k3RnNCTUJnYnJNbGFqY1VVQ3BWbE5DRjNwWjBlaldQNVE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796743923.863047,
+   "title": "‘Micron Just Needs to Buy Back the Whole Company,’ Says Gerber Kawasaki’s Ross Gerber. The Stock Has Soared 140% This Year. Here’s What It Means for a 65-Year-Old With $250,000 in Micron",
+   "ts": 1796742240.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmw4QlVHdHBRQVlsSlpzRzVSclo3dXJZekZmU1BsUnhzUFdNYVVzV0tnMU83NXFQbTdwZ20xQkU5ZjVoeW5kdkJQZVhwQVFSQTZsblBYWVNad0pPX1dyOEJwWk5oTjFSVGVfRlZyNTdZQlhvNWt5dC02YjhsaHNWb3l6WkhYWHFiNTlodzZBc3RvTzNWdFE?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1796743923.863047,
+   "title": "AIFU advances 17% amid ginseng asset acquisition",
+   "ts": 1796743736.0,
+   "url": "https://seekingalpha.com/news/4680398-aifu-advances-17-percent-amid-ginseng-asset-acquisition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796743923.863047,
+   "title": "United Natural Foods Shares Rise as First-Quarter Adjusted Earnings Increase 44.6% and Full-Year Guidance Is Maintained",
+   "ts": 1796741286.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON242Q3JhbjRMWEtBbXpMcGNFUGcxM2wyNjdrWVFfUVZSNUdKbF9ZNHJET09qcjIzZkswX2tQNU4xY2VETnBlZl9JRFNEWGt3TkNEZFVxRjRXams2UnZzeWQ5VzJ3N20wazdSRHVPRTJXT09La2ZBYkxDZEZscVZOanUzbEdNRVR2Vm56YWpzM0VYaC1ZNGFaczBmalI4UQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796743923.863047,
+   "title": "Cogent Biosciences shares fall about 33% after FDA demands extra safety controls on bezuclastinib",
+   "ts": 1796742600.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPalNqS0VNLWp3REJCdmJscmN5ek1RZ0pOdDNzQVVjdmc4UzFTcnA1SVhqZTQ1a2RPaXc5ZC1SVXJ1T09XczJVRi01LUtueGphMjhVX09tZlVaVkRRMXoyNHpqSTRFbTd1N2N4Y2Eyc1hKLUF5R0F1b21vbG5HazQxYVVjdjlSelFLLVZSQkgwYkNubmtySjhmNzJB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1796743923.863047,
+   "title": "US sanctions shipping network it says transported oil for Iran - Reuters",
+   "ts": 1796741529.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TipRanks",
+   "t": 1796743923.863047,
+   "title": "U.S. Stocks Edge Higher as Investors Focus on Fed’s Rate Decision",
+   "ts": 1796741296.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0k0QTVlYWlzN2JCQmJpZUJxZ0RZN1dNUnd4dlZkY0Ryb190OUozbzNteXRRNF9oNnVzazZmbTZkVU9BVEg4WXBhUTJET1NJeWE1dTFjMmZLZTRNTC1BcmZ4V1VsWmJleExVb0xKZ2M5QlNiNEtRVG5yUjAxODJCYVloMndZUWRkazJUUU1mdzB2SkJNeHpWRw?oc=5"
   }
  ],
  "journal": [],
@@ -1014,6 +1014,7 @@
   "014f638e161c": 1796648173.51946,
   "01d411f16227": 1796733117.050259,
   "028746783037": 1796666539.383959,
+  "02982d7084fd": 1796743923.863047,
   "02c539e1ad58": 1796647355.073146,
   "037e8005b5dd": 1796674507.38533,
   "03e67c9fb74f": 1796649506.970334,
@@ -1110,6 +1111,7 @@
   "317242cfda48": 1796678120.247187,
   "31f2ad3a108b": 1796743497.032661,
   "325fe007082e": 1796656100.00918,
+  "3260a13d4037": 1796743923.863047,
   "3271f95efbf7": 1796677622.321531,
   "3318c156f99d": 1796653663.834423,
   "344381c4d8ef": 1796740965.80937,
@@ -1162,6 +1164,7 @@
   "4f20fbfe58d7": 1796728663.911021,
   "4f715f113328": 1796657154.917595,
   "4fedcf032278": 1796651762.328976,
+  "50c55a1c0fb5": 1796743923.863047,
   "52e0c8515d09": 1796647355.073146,
   "544f7272fc49": 1796669965.974931,
   "551fcd50bad2": 1796647786.265067,
@@ -1346,6 +1349,7 @@
   "b789f76ccfd3": 1796682298.6117,
   "b7979cf07b3f": 1796663981.822258,
   "b79d6f1a061b": 1796732296.125415,
+  "b826840b19a9": 1796743923.863047,
   "b828d899690a": 1796734485.628459,
   "b88c4de4492e": 1796659216.066875,
   "b9074d3f0bbe": 1796645944.303541,
@@ -1372,6 +1376,7 @@
   "c4caff6ec6f5": 1796665680.950265,
   "c57f487c0fbe": 1796660103.058895,
   "c5a2e38d908d": 1796648173.51946,
+  "c6d08f005b79": 1796743923.863047,
   "c752532a840b": 1796656100.00918,
   "c79c9a334668": 1796681375.283734,
   "c858c82cac9d": 1796677622.321531,
@@ -1404,6 +1409,7 @@
   "d590eabcbec0": 1796645944.303541,
   "d75bf95fa369": 1796647786.265067,
   "d7e9f45b7a67": 1796680280.273402,
+  "d8686a174732": 1796743923.863047,
   "d8926cbf31ae": 1796679003.109472,
   "d8ba5ea52f14": 1796675872.838015,
   "d93d9f756132": 1796670730.526723,
@@ -1515,6 +1521,18 @@
     "plans",
     "power",
     "produce"
+   ]
+  },
+  "02982d7084fd": {
+   "t": 1796743923.863047,
+   "tk": null,
+   "w": [
+    "17",
+    "acquisition",
+    "advances",
+    "aifu",
+    "asset",
+    "ginseng"
    ]
   },
   "02c539e1ad58": {
@@ -2950,6 +2968,19 @@
     "what"
    ]
   },
+  "3260a13d4037": {
+   "t": 1796743923.863047,
+   "tk": null,
+   "w": [
+    "iran",
+    "network",
+    "oil",
+    "reuters",
+    "sanctions",
+    "shipping",
+    "transported"
+   ]
+  },
   "3271f95efbf7": {
    "t": 1796677622.321531,
    "tk": null,
@@ -3681,6 +3712,19 @@
     "spacex",
     "talks",
     "tesla"
+   ]
+  },
+  "50c55a1c0fb5": {
+   "t": 1796743923.863047,
+   "tk": null,
+   "w": [
+    "decision",
+    "edge",
+    "fed",
+    "focus",
+    "higher",
+    "investors",
+    "rate"
    ]
   },
   "52e0c8515d09": {
@@ -6344,6 +6388,27 @@
     "today"
    ]
   },
+  "b826840b19a9": {
+   "t": 1796743923.863047,
+   "tk": null,
+   "w": [
+    "44",
+    "6",
+    "adjusted",
+    "earnings",
+    "first",
+    "foods",
+    "full",
+    "guidance",
+    "increase",
+    "maintained",
+    "natural",
+    "quarter",
+    "rise",
+    "united",
+    "year"
+   ]
+  },
   "b828d899690a": {
    "t": 1796734485.628459,
    "tk": null,
@@ -6710,6 +6775,23 @@
     "reality",
     "tesla",
     "trading"
+   ]
+  },
+  "c6d08f005b79": {
+   "t": 1796743923.863047,
+   "tk": null,
+   "w": [
+    "33",
+    "about",
+    "bezuclastinib",
+    "biosciences",
+    "cogent",
+    "controls",
+    "demands",
+    "extra",
+    "fall",
+    "fda",
+    "safety"
    ]
   },
   "c752532a840b": {
@@ -7215,6 +7297,33 @@
     "hikes",
     "rate",
     "traders"
+   ]
+  },
+  "d8686a174732": {
+   "t": 1796743923.863047,
+   "tk": null,
+   "w": [
+    "000",
+    "140",
+    "250",
+    "65",
+    "back",
+    "buy",
+    "company",
+    "gerber",
+    "has",
+    "here",
+    "just",
+    "kawasaki",
+    "means",
+    "micron",
+    "needs",
+    "old",
+    "ross",
+    "soared",
+    "what",
+    "whole",
+    "year"
    ]
   },
   "d8926cbf31ae": {
@@ -8160,7 +8269,7 @@
  "offset": 125508288,
  "positions": {},
  "sent": {
-  "flash|CSIQ": "2026-12-07T20:23:19+00:00",
+  "flash|CSIQ": "2026-12-08T15:32:03+00:00",
   "flash|GC=F": "2026-12-04T13:53:37+00:00",
   "flash|QBTS": "2026-12-04T20:11:35+00:00",
   "flash|QNC": "2026-12-07T20:04:57+00:00",
