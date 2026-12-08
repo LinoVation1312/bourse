@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "AP News",
-   "t": 1796748332.33341,
-   "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
-   "ts": 1796745900.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Lululemon athletica in charts: China & Rest of the world climb while U.S. sales drop 17.2% YoY",
    "ts": 1796768197.0,
    "url": "https://seekingalpha.com/news/4680465-lululemon-athletica-in-charts-china-rest-of-the-world-climb-while-us-sales-drop-172-yoy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1796768724.796359,
+   "title": "DOJ indicts Chinese executive who helped divert Nvidia chips to China",
+   "ts": 1796768484.0,
+   "url": "https://seekingalpha.com/news/4680514-doj-indicts-chinese-executive-who-helped-divert-nvidia-chips-to-china?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1110,6 +1110,7 @@
   "26c94f407b83": 1796646784.714331,
   "2741110c47f6": 1796717669.908483,
   "281aaf0009b9": 1796718374.069512,
+  "283bd28a96c6": 1796768724.796359,
   "2991c0e57f02": 1796657604.103877,
   "2acbe5adfd34": 1796657604.103877,
   "2af3abde8dbe": 1796729933.291108,
@@ -3086,6 +3087,22 @@
     "spacex",
     "tesla",
     "wood"
+   ]
+  },
+  "283bd28a96c6": {
+   "t": 1796768724.796359,
+   "tk": null,
+   "w": [
+    "china",
+    "chinese",
+    "chips",
+    "divert",
+    "doj",
+    "executive",
+    "helped",
+    "indicts",
+    "nvidia",
+    "who"
    ]
   },
   "2991c0e57f02": {
