@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796679475.62074,
-   "title": "Nvidia, Microsoft and OpenAI partner to enhance AI agents: report",
-   "ts": 1796679041.0,
-   "url": "https://seekingalpha.com/news/4680126-nvidia-microsoft-and-openai-partner-to-enhance-ai-agents-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1796679475.62074,
-   "title": "Northern Star Rejects Sweetened Takeover Bid From Gold Fields",
-   "ts": 1796679032.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields"
-  },
-  {
-   "kind": "info",
-   "score": 10,
-   "src": "Yahoo Finance",
-   "t": 1796679885.499225,
-   "title": "Tesla's record $168 billion wipeout erases its entire SpaceX merger run",
-   "ts": 1796679533.0,
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUlhnaEVTU0k0UHBHSTRybHJlazRJMm5IXzRLbEJJMUNsdW9SQXg3aUZlaEFiU3FPbDBIT3Q2bmJZNzE2NzhkVTFLRm9mOU8wZkV1S1NrWk1LSWpEZ0FKbXl2MnNXc3psUGV4eWQyWmNkU3NDcThILWhVLTlSLUFqN1VzTy1ZSDliWERsWW5oLWljRTg4LWp0WnFlMFV0eFdSUjlxcy1jR2Q1RFNuNzUwR3I2d1JTd0JhWFp4ZGhfaDNfQ1k?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "MLQ.ai",
    "t": 1796679885.499225,
@@ -979,6 +952,33 @@
    "title": "Stock Market Today: Nvidia's (NVDA) Slide Deepens and Tesla (TSLA) Loses Its SpaceX (SPCX) Lifeline as Chips Drag the Nasdaq Lower",
    "ts": 1796727084.0,
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcFdhZ3BuWjctNFNncFRVWDUzcVBYbEFYM0Z6T19WQUc5NVRVd3BjZkh2N25HaW9fUE51MElDa0w1SjhmQWx6MnJFbEJ0M2tnX0JDdGtjdExhMk1ETXpHUzdZMTJDR0hmVnU1c2twSEVJNVpFalZYLXl4SGJqNXphUTRyc2I4am5OSENkTTBBaXIyclZIZzlaZjFQZUVpem8zT2NtU2x5bGJybGF0Nl9qV0xKdGoteGJFZG5RUW1qV2JkN1RYVWRFdTdvc3ktZEM1?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Le Revenu",
+   "t": 1796728663.911021,
+   "title": "Elon Musk rate son grand rapprochement entre Tesla et SpaceX",
+   "ts": 1796728080.0,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVGNWZ2lmbGg1cEhmLUlKak5CV2VocFUxUlNTel84V1Y1b1BCYXpPT2t4dld1b1lrQW5yQm9xQk5LX09xQjh1Rl82dERlSU9xR3NPS0NqUFJZUFBMd3VVX0xDZEZZUzRkZU5vdGVnRFJZSUxWVGZSNXE2VkRUR2tWLXY1RlNWdWFzMXJfOGx3NTJBQmF6ZHctbnNyeGRqdEd2a0Z3WXFjRDYwOVRQcldmRG4xYVVuUFpGTnp3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BBC",
+   "t": 1796728663.911021,
+   "title": "India releases bulk whisky held in trade tariff row",
+   "ts": 1796728402.0,
+   "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "FinanceFeeds",
+   "t": 1796728663.911021,
+   "title": "MU Stock $727: Fed, Broadcom, Nvidia 10-Q All on Wednesday",
+   "ts": 1796725260.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWDdfekpkamNEQkxYc2Zxd2E5czVnZlhpelViUVRwamgxYjhVQUJYbGp0Z3d1clNCY1ZsQk5xcFJLX1NKWGtrZjNvS2U4RVZIclJuRmV2cjl3eXhVVGJGeXJHbFpldXN1YUZhRTIxRTRLTFZJZlBzS2ktR2Z4YkNjNFpkcVBPZmhXRVZpUUNWcE5mclV5N25WUi1WTzRWXzVGUHJVZGJEZHU?oc=5"
   }
  ],
  "journal": [],
@@ -1040,6 +1040,7 @@
   "10efba0253f2": 1796653663.834423,
   "113f83ca0183": 1796681375.283734,
   "1166e3056163": 1796728249.437963,
+  "123b862cadc3": 1796728663.911021,
   "13444e23c03f": 1796394258.161748,
   "13acb29a0b7a": 1796725360.394771,
   "13d0662a3f03": 1796674507.38533,
@@ -1087,6 +1088,7 @@
   "2d848d6090c7": 1796385536.800361,
   "2dbc83517dda": 1796673353.073991,
   "2dd4ae5f33a9": 1796718885.737256,
+  "2ec1f37df771": 1796728663.911021,
   "2efbe4336e73": 1796721363.301655,
   "317242cfda48": 1796678120.247187,
   "325fe007082e": 1796656100.00918,
@@ -1107,6 +1109,7 @@
   "381704f6b505": 1796660103.058895,
   "386b736d8c96": 1796658832.49517,
   "389246296ec8": 1796652373.798609,
+  "3895ebbd157e": 1796728663.911021,
   "3be9af0ea8a2": 1796650585.101759,
   "3d0e0551872c": 1796718374.069512,
   "3e6bf640d9c0": 1796659216.066875,
@@ -1131,6 +1134,7 @@
   "4dd8abf84e3d": 1796656100.00918,
   "4dfc7cd808be": 1796670730.526723,
   "4e4d6665f694": 1796650585.101759,
+  "4f20fbfe58d7": 1796728663.911021,
   "4f715f113328": 1796657154.917595,
   "4f77062babd3": 1796383851.776903,
   "4fedcf032278": 1796651762.328976,
@@ -1837,6 +1841,19 @@
     "trading"
    ]
   },
+  "123b862cadc3": {
+   "t": 1796728663.911021,
+   "tk": null,
+   "w": [
+    "10",
+    "727",
+    "all",
+    "broadcom",
+    "fed",
+    "nvidia",
+    "wednesday"
+   ]
+  },
   "13444e23c03f": {
    "t": 1796394258.161748,
    "tk": null,
@@ -2505,6 +2522,21 @@
     "plus"
    ]
   },
+  "2ec1f37df771": {
+   "t": 1796728663.911021,
+   "tk": null,
+   "w": [
+    "elon",
+    "entre",
+    "grand",
+    "musk",
+    "rapprochement",
+    "rate",
+    "son",
+    "spacex",
+    "tesla"
+   ]
+  },
   "2efbe4336e73": {
    "t": 1796721363.301655,
    "tk": null,
@@ -2804,6 +2836,20 @@
     "nears",
     "samsung",
     "soars"
+   ]
+  },
+  "3895ebbd157e": {
+   "t": 1796728663.911021,
+   "tk": null,
+   "w": [
+    "bulk",
+    "held",
+    "india",
+    "releases",
+    "row",
+    "tariff",
+    "trade",
+    "whisky"
    ]
   },
   "3be9af0ea8a2": {
