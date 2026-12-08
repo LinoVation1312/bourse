@@ -261,60 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 7,
-   "src": "Investor's Business Daily",
-   "t": 1796737864.896938,
-   "title": "Tesla China Retail Sales Rebound 519% In November; Shares Continue To Tumble",
-   "ts": 1796735520.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb3dUTndaM0x5Vm9JRzNoNUlWekJnSWdjMUROSGZfZTNEanlXazEycU5IdzFZVEFUQ0xIdURackFwdlp2ZXBGWWdNVG5BYkRTNE5JdTFySjl3MDBLY05rUk50cHZsQVR6dEJjeTN3ZVJNeS0wYy02OTVGUzJRUlg5QUJsZGNBR1luWHgxMkkwMmE1dU0?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "GuruFocus",
-   "t": 1796737864.896938,
-   "title": "Academy Sports and Outdoors (ASO) Stock Falls 14.6% Premarket: Earnings Miss",
-   "ts": 1796737461.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeDRnRnRaN3kycnJyYnVabXhsS0JJbHhVQTQ3emdfZjNOTEtfMUJhT1AyTUkxcnpTLUQzYjlYUDh1SHpBWkNpQ2RRV3ZaU0J6RS1uZkNYaUVwWmZBTHBDaWtoeWdnT0kwZ2tfUXdBQi1PWGRYOUFkTENOTnB1LS1IODM5X0swbFQtTjVHaHM2RW44OWNRaVU4SkRZZW9sbm1BUDdhUG9XSm90b2VCem5r?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "The Motley Fool",
-   "t": 1796737864.896938,
-   "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next.",
-   "ts": 1796737321.0,
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSW5VTFNjbVIyVEJ0Qm1mMnN1MnI2X0dDdjd1NW03cU54RTlwV1IwNWlOaVhpNGtPdUtKaGlfNTV2VzFodVZLVDgzM0VRSFdLQlFZelQzaUstQW14QTVfclByLTJUY1BxbWVYalhUNEhILWY2dTdHdGVCWW1OLUxEZWhBYU00YmFTV0JjYU5SSVJBemFOYXpPbjkwR1pjMkMtNVQydFY1bHMwdGE5SGhjYlpsVk5WYldEY3Ftcjk1cFU5ZlJtajF3aW9JU25tc3BqOHpDTW5nRGxtaUZsR3l5NmJHR2lnQS1pWUcyRmJRV2IyWlgxTzhz?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Moomoo",
-   "t": 1796737864.896938,
-   "title": "NVIDIA rebounds in pre-market trading as three major U.S. stock index futures rise together",
-   "ts": 1796737548.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM3dEUU9udlViSzVUYWRIWlFMZWtJOHhLYWFxdUVZVElNYXBrMWZBLTZRYlNRVUhYTzN3RlUyeTBxNjl6d1pEbERrZUZ5TWllOG5FZ0hNdFBVVWtEQ2VjODZ0d29mXzVjaEZsalpkbzhLNE1uUGwwaXpmczNnNU04dlpUUDNiTDBXdWVESmpBdTNQeFg5ckFkOVFqWVdLcHhZ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "24/7 Wall St.",
-   "t": 1796738247.056053,
-   "title": "Eli Lilly Stock: The $100 Billion Question Every Investor Should Be Asking",
-   "ts": 1796737620.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdFpyd1lZSmE3Yy1kNUZEZEFzMjBzaUZ1b1ZFZXFrTndSWVpidE9fcF9NRWhjZDlwa0ZueGgyR2tXN2dqTWNBWHpZbGdJWG03UkMyRG1pT0MtWGVWb01sSG5IN1Y0TEZFUTJoUHp5N0RXckhNTk1SbmtWWGxtV1J1YXItU29hT1RyVUkwS29pMFlDX0E3SnVsTmtkTVRfOUg3aXlScGlzaWh4dklQVWEtRk53bDM5THM?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Trefis",
-   "t": 1796738247.056053,
-   "title": "Why Anthropic’s IPO Hasn’t Lifted Amazon Stock",
-   "ts": 1796735949.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaURqeVRBR1ViMUNpenk5Z0JqeVU4VGFuRjZ4MzBWTVJYb2pSYTlzdGNab1J3anJPYWNveEMzQ3k4YnNoT2xrUGlzQzhfdUxnNk9WREZiSmNzVmtUam5QcERmQU5xOWQ0M3M3b3pCSmlzY2s5MmxVU1BBZ1dRa3BTaWQwOTc4V0pwRURDN3hqWUw5T2s5QmRfZ0E2dExHcEUxSEw0bWdkXzdFeHM?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "The Economic Times",
@@ -979,6 +925,60 @@
    "title": "Caterpillar (CAT) Could Be 31% Undervalued After Recent Selloff",
    "ts": 1796749908.0,
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZm83X2hucWYtOE1RcUI4YWZoUE5VQ21sNjhTaTdZWUdDSFJtZk1ZNURjRzNaNmREZmRsZDliRlNYM2VkSVI5cnh5Zm9RQnBMTG1qWXJvajY5dnYyZjhKWk1nQ1FmbTdadWpNenI3WE5EUFA3Uy1NNHRobnQ2RVpYNmpjbHNxczVmaW5yVkhTMTFnLTcwb3dQM3FSMVBCY25uVW9V?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796753912.226062,
+   "title": "A 65-Year-Old Who Bought 1,000 SanDisk Shares at $29 a Year Ago Watched a Two-Day Selloff Sink It 15%. Here’s What’s Left of His $74,000 Gain",
+   "ts": 1796752520.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNWZMRXRVNlVoVXcydjh1VTZQcWZzZlRIa3RRcS1TMjZVbTdFVGNoX3J6QWdyUEQzc0lhX3NveExtNHljYTZBdUNVNENVR0NiaTRvTDd4Qi05UGZtYUhaejd0WEpfMVgzS1B1WjlOS2s1bkZMS1FiNDVZdG9DdEVsd3R4ZHd1N044U1JDWQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796753912.226062,
+   "title": "Albemarle Stock Is Already Down 62% From Its High. Now Comes a $2.6 Billion Lithium Hit",
+   "ts": 1796752932.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzhNSG14RDVNTE44QnFsUmdDOFlTOW1xQjJqVHpyTUlzT01XZDRDYUVxUENWbHNzQXM5clhPY1Fnb1o5cVV1UHA5cUNiTnlRLWFmRDN6QzVNemk5X0Z3T3ZnbUhROWdCMjdDR1c3MU5wallKdm9zTldJSE5BX3FEWWY0VlVUNjVZcjdzOWFZb3E4T2Y5Q2kxbnZfQng?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796753912.226062,
+   "title": "SpaceX Faces Final Standard Lockup Expiry A Day After TSLA-SPCX Merger Talks Collapse – Here’s What Investors Are Watching",
+   "ts": 1796752179.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWDJMTXBua3p0NDlGZVhjYUpVYkpkaWZOTUVXMGtNWWNMNXR1cjFZUm5Hc21CNzA2T0VTd1BhTG9YOHJ1X0NSRzRDaUZFZnhjeHZsVFR2X2R2OVgxSk0zQzk3VmpmTEVCNElFYXBhMlJHSlFRZkEyZ2ZtUkRteklqMjhwTDFpcGt1OFo5UHhaSERXM2IwRV9xbHgzUUIzb1dR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796753912.226062,
+   "title": "TSLA Stock Loses $168B After SpaceX Merger Talks Collapse, But Fund Manager Still Won’t Buy: ‘I Can’t Make the Math Work’",
+   "ts": 1796751304.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVo4OXFIa2xmQ1Z2cFc5MFFDLTJKOHR3VGFfcVhTbFZVTFo2YUxHMXJPc09RZTdVU3JTTnJ4UVRhWDJQV2xQdTYzd1pYaWJxM3ByczhMTkw3eVVVMVlrYVE3eUYtajlzeXZoR3Jmc2NoVGFkOVdVY2pIOHhfLWtGb3o4aUtwMk40cjlVamp1VGhvV2RhYWR6dw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CryptoRank",
+   "t": 1796753912.226062,
+   "title": "Bitcoin Crash Forces Four Companies to Offload 1,100 BTC to Repay Loans",
+   "ts": 1796751410.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmxjQUZzMTZNdkpadFBRT0JBdjhTbFFTc2tqMHZxM3N0MkVWS0xmX3h1bFd5d0F6ZFlpUXNuZUVCeWtxazdVY0tLbUR2N2p1RXc1M1hQbGdIQ2VOUGpXSnBuNUhDNkNNQlhoOXFraGhfN1Q4X2ZqY0VzUU12eTFXNXFKRVBRTmVOQ20xYkpWNlozcGpiV0xic2VsZm9LMmdkbVJwVmNMcFhWYmJCUGc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Livemint",
+   "t": 1796753912.226062,
+   "title": "Tesla stock extends losing streak, falls another 4.3% after SpaceX deal collapse; why are investors turning cautious?",
+   "ts": 1796750722.0,
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPLU41ZEZfTTZyelBBS0lRSnBQeXVnbTV1RVZ4RFhDVEVEY2d3NkYyWG45WGJxNHFRNWl2cXcySkxjUExCOEppWEp1Wkp1OEpjYlBnZGVaeGVQbDVxUEZtRFE1TDQ4d2c1NTJ6Z1NsNHVQSVowQ19tdEl6QVhqRkZTcmdCQVBlNW4zR1B5SDBEWEg3TG9FRzhRcGluUXRXeUZSX3pwa285Vi1ETzZVbHRfZzcwbjk3a2hpWTJPRjZCQWx3YTVYVGpfMThrUVBmT2lrRlFxRUhGbzEyenhEYkplaHBQTWdFN0xQcmtOT0dLS2Y0R1Q0M2pvTW1YTDFJeGZYcUNXSGFOSlQ2RWJtcFNtQkI5RnJTd9IBlgJBVV95cUxPLU41ZEZfTTZyelBBS0lRSnBQeXVnbTV1RVZ4RFhDVEVEY2d3NkYyWG45WGJxNHFRNWl2cXcySkxjUExCOEppWEp1Wkp1OEpjYlBnZGVaeGVQbDVxUEZtRFE1TDQ4d2c1NTJ6Z1NsNHVQSVowQ19tdEl6QVhqRkZTcmdCQVBlNW4zR1B5SDBEWEg3TG9FRzhRcGluUXRXeUZSX3pwa285Vi1ETzZVbHRfZzcwbjk3a2hpWTJPRjZCQWx3YTVYVGpfMThrUVBmT2lrRlFxRUhGbzEyenhEYkplaHBQTWdFN0xQcmtOT0dLS2Y0R1Q0M2pvTW1YTDFJeGZYcUNXSGFOSlQ2RWJtcFNtQkI5RnJTdw?oc=5"
   }
  ],
  "journal": [],
@@ -1080,6 +1080,7 @@
   "1c955dddf2f1": 1796753046.293057,
   "1ca5f7d1d486": 1796673897.737435,
   "1cca223be37e": 1796651384.930555,
+  "1d6129d63814": 1796753912.226062,
   "1e565f3db6bd": 1796710729.260359,
   "1e981e0bdb8d": 1796712831.688428,
   "1ea5ed697851": 1796747072.958069,
@@ -1106,6 +1107,7 @@
   "2acbe5adfd34": 1796657604.103877,
   "2af3abde8dbe": 1796729933.291108,
   "2b02216f4f81": 1796670730.526723,
+  "2bdf98f5fe0a": 1796753912.226062,
   "2c1aa416fd95": 1796672364.720946,
   "2c3b022afd40": 1796651762.328976,
   "2c727f142986": 1796729100.512264,
@@ -1182,6 +1184,7 @@
   "4f715f113328": 1796657154.917595,
   "4fedcf032278": 1796651762.328976,
   "50c55a1c0fb5": 1796743923.863047,
+  "52826d17a59f": 1796753912.226062,
   "52e0c8515d09": 1796647355.073146,
   "544f7272fc49": 1796669965.974931,
   "551fcd50bad2": 1796647786.265067,
@@ -1238,6 +1241,7 @@
   "6ed324214bc5": 1796655014.825287,
   "6efb0ce8e2a7": 1796727487.701013,
   "6f37b8654f08": 1796750801.693092,
+  "6f3d659e1900": 1796753912.226062,
   "6fcb63f44f55": 1796660693.996089,
   "6fdd92011350": 1796662757.862639,
   "6fe28b15dc2b": 1796668718.078496,
@@ -1270,6 +1274,7 @@
   "7eb14aae4329": 1796665307.768919,
   "7f6bbc8987fb": 1796653663.834423,
   "7fb4aa83002c": 1796655014.825287,
+  "7fbc750662f7": 1796753912.226062,
   "80145b2595d4": 1796654581.480654,
   "809a74b02f38": 1796653663.834423,
   "80d2032e72c5": 1796673897.737435,
@@ -1299,6 +1304,7 @@
   "8af4ad1faeeb": 1796635844.26538,
   "8b398162b552": 1796750371.105336,
   "8b3f611d92fd": 1796643963.728823,
+  "8b5a3d7429a1": 1796753912.226062,
   "8b77c35ff141": 1796655410.824602,
   "8c908022a983": 1796738247.056053,
   "8c9cecaa496b": 1796742352.142989,
@@ -1386,6 +1392,7 @@
   "ae7c3e06fbdc": 1796657604.103877,
   "aeef7a249167": 1796648173.51946,
   "af325c43e258": 1796637508.64892,
+  "af55d8c629f0": 1796753912.226062,
   "b00779e5cad3": 1796724823.410739,
   "b007c244a61e": 1796740582.685978,
   "b2f1099f61ab": 1796657604.103877,
@@ -1431,6 +1438,7 @@
   "c9cd91fafb8f": 1796655410.824602,
   "ca494c1ef37f": 1796741385.927478,
   "cb26a602cc78": 1796672926.759236,
+  "cc761a230094": 1796753912.226062,
   "cc814045ff5f": 1796740582.685978,
   "cd01479f437b": 1796711750.258106,
   "cd03a560be8f": 1796650977.472358,
@@ -2534,6 +2542,34 @@
     "volatility"
    ]
   },
+  "1d6129d63814": {
+   "t": 1796753912.226062,
+   "tk": null,
+   "w": [
+    "000",
+    "1",
+    "15",
+    "29",
+    "65",
+    "74",
+    "ago",
+    "bought",
+    "day",
+    "gain",
+    "here",
+    "his",
+    "left",
+    "old",
+    "sandisk",
+    "selloff",
+    "sink",
+    "two",
+    "watched",
+    "what",
+    "who",
+    "year"
+   ]
+  },
   "1e565f3db6bd": {
    "t": 1796710729.260359,
    "tk": null,
@@ -2945,6 +2981,29 @@
     "toyota",
     "tse",
     "year"
+   ]
+  },
+  "2bdf98f5fe0a": {
+   "t": 1796753912.226062,
+   "tk": null,
+   "w": [
+    "168b",
+    "but",
+    "buy",
+    "can",
+    "collapse",
+    "fund",
+    "loses",
+    "make",
+    "manager",
+    "math",
+    "merger",
+    "spacex",
+    "still",
+    "talks",
+    "tsla",
+    "won",
+    "work"
    ]
   },
   "2c1aa416fd95": {
@@ -4049,6 +4108,23 @@
     "rate"
    ]
   },
+  "52826d17a59f": {
+   "t": 1796753912.226062,
+   "tk": null,
+   "w": [
+    "2",
+    "6",
+    "62",
+    "albemarle",
+    "already",
+    "billion",
+    "comes",
+    "high",
+    "hit",
+    "lithium",
+    "now"
+   ]
+  },
   "52e0c8515d09": {
    "t": 1796647355.073146,
    "tk": null,
@@ -4837,6 +4913,23 @@
     "session",
     "sitting",
     "slides"
+   ]
+  },
+  "6f3d659e1900": {
+   "t": 1796753912.226062,
+   "tk": "NVDA",
+   "w": [
+    "charged",
+    "china",
+    "conspiring",
+    "defendants",
+    "divert",
+    "doj",
+    "indictment",
+    "nvidia",
+    "superseding",
+    "technology",
+    "three"
    ]
   },
   "6fcb63f44f55": {
@@ -5698,6 +5791,27 @@
     "investigation",
     "megaspeed",
     "nvidia"
+   ]
+  },
+  "8b5a3d7429a1": {
+   "t": 1796753912.226062,
+   "tk": null,
+   "w": [
+    "3",
+    "4",
+    "another",
+    "cautious",
+    "collapse",
+    "deal",
+    "extends",
+    "falls",
+    "investors",
+    "losing",
+    "spacex",
+    "streak",
+    "tesla",
+    "turning",
+    "why"
    ]
   },
   "8b77c35ff141": {
@@ -7025,6 +7139,28 @@
     "risk"
    ]
   },
+  "af55d8c629f0": {
+   "t": 1796753912.226062,
+   "tk": null,
+   "w": [
+    "collapse",
+    "day",
+    "expiry",
+    "faces",
+    "final",
+    "here",
+    "investors",
+    "lockup",
+    "merger",
+    "spacex",
+    "spcx",
+    "standard",
+    "talks",
+    "tsla",
+    "watching",
+    "what"
+   ]
+  },
   "b00779e5cad3": {
    "t": 1796724823.410739,
    "tk": null,
@@ -7683,6 +7819,23 @@
     "selloff",
     "sportswear",
     "today"
+   ]
+  },
+  "cc761a230094": {
+   "t": 1796753912.226062,
+   "tk": null,
+   "w": [
+    "1",
+    "100",
+    "bitcoin",
+    "btc",
+    "companies",
+    "crash",
+    "forces",
+    "four",
+    "loans",
+    "offload",
+    "repay"
    ]
   },
   "cc814045ff5f": {
