@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796743923.863047,
-   "title": "AIFU advances 17% amid ginseng asset acquisition",
-   "ts": 1796743736.0,
-   "url": "https://seekingalpha.com/news/4680398-aifu-advances-17-percent-amid-ginseng-asset-acquisition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Evening digest: Chinese tech CEO charged in Nvidia probe, Bitcoin recovers",
    "ts": 1796760629.0,
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWGdHYTVFUGEyb0dWZW5PM3l3YkF3M1N6S2hyV2dkc1dHT2RPcnk3RXB4RHhvR1djR1RadzI3d0F4YTFSeTNKeGhlcF9MbVBCMC1XLVlYb25YZExac0IzS0lzMWFjeXJrRVItSjZDcmx3YXdtZVVIQ3Y2RlpqS21JRC03Zmk5Smk5VnZJODNMcXRZNV9zZWxjYzR6NV9IamJfUTBrTVpQTW5jZjEx?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "The Peoples Person",
+   "t": 1796761525.177249,
+   "title": "Man United shares surge on stock market following report of Saudi takeover worth up to £7.7bn",
+   "ts": 1796757990.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcGFpejRWalJCc0NyMjEwODZ4LXhZcm12aHlyMkl5dHVKS0ZJaHllVFFfNmpmemotYVN6d1Z0d3d2UmpULXBvc05vM3RzOXNLa1d4U19mWlhiZllKTlNLWFE2bmxPOFBxOFB5X2NZNFR5Q1ZncmhRNUZ1NnBYZ2tlWmlSMVlLTmVtLWczUVRrdHlaa1dyQ2syb0xNY0VtMWtwQzAwM1JB?oc=5"
   }
  ],
  "journal": [],
@@ -1199,6 +1199,7 @@
   "5553a235c94a": 1796744348.700362,
   "56be5a5836c0": 1796670730.526723,
   "5777bb08ed5a": 1796711750.258106,
+  "577f76e0f173": 1796761525.177249,
   "579e1a157426": 1796648173.51946,
   "57df7291c37b": 1796712831.688428,
   "583d8b5ea212": 1796712831.688428,
@@ -1330,7 +1331,6 @@
   "900829cdcd99": 1796758157.53595,
   "90247f4d08f8": 1796655014.825287,
   "9063c3e3bac5": 1796755046.19176,
-  "9078cad7c22d": 1796415588.212109,
   "911a909ace03": 1796737864.896938,
   "916fcf5bf889": 1796660103.058895,
   "91b850a0515f": 1796737864.896938,
@@ -1552,6 +1552,7 @@
   "fc324dc605e8": 1796645944.303541,
   "fcce8943faaa": 1796681375.283734,
   "fd3dc604d5f4": 1796680658.249049,
+  "fd8e49dc88e5": 1796761525.177249,
   "fdc3bdc7092b": 1796681375.283734,
   "febc32f09c72": 1796758990.764066,
   "fecebf4da4e8": 1796733698.285158
@@ -4359,6 +4360,22 @@
     "sachs"
    ]
   },
+  "577f76e0f173": {
+   "t": 1796761525.177249,
+   "tk": null,
+   "w": [
+    "7",
+    "7bn",
+    "following",
+    "man",
+    "market",
+    "saudi",
+    "surge",
+    "takeover",
+    "united",
+    "worth"
+   ]
+  },
   "579e1a157426": {
    "t": 1796648173.51946,
    "tk": null,
@@ -6208,22 +6225,6 @@
     "spacex",
     "tesla",
     "triggers"
-   ]
-  },
-  "9078cad7c22d": {
-   "t": 1796415588.212109,
-   "tk": null,
-   "w": [
-    "100",
-    "adds",
-    "ahead",
-    "arizona",
-    "billion",
-    "buildout",
-    "chipmaking",
-    "speech",
-    "trump",
-    "tsmc"
    ]
   },
   "911a909ace03": {
@@ -9649,6 +9650,24 @@
     "tesla",
     "today",
     "tumbling"
+   ]
+  },
+  "fd8e49dc88e5": {
+   "t": 1796761525.177249,
+   "tk": "SPCX",
+   "w": [
+    "300",
+    "6",
+    "collapse",
+    "merger",
+    "morgan",
+    "soars",
+    "spacex",
+    "stands",
+    "stanley",
+    "talks",
+    "target",
+    "tesla"
    ]
   },
   "fdc3bdc7092b": {
