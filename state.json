@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "GuruFocus",
-   "t": 1796747072.958069,
-   "title": "Yext (YEXT) Stock Jumps 17% on Q3 Fiscal 2027 Earnings Beat",
-   "ts": 1796746506.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXdhRXR5Q0t0VGZBWjRGTGFRSnZmNWxTMlFjc1g0VFJzTjJ6emtCNGFwVXJhSHB0QWRMU3F1ZndEYlpzYjctUVdYN3o1blBza1NPYXhZV1FGZHlqcUphRDFranZScjVjMWNmbVVudUVUMXEyVy1PYWlEVVVqM04tcDUyaFlfVEZQdWNaTS1KWFIzYkxrQ0JkMkREWQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796747072.958069,
-   "title": "Okta rallies 10%, coinciding with gains in software peers",
-   "ts": 1796746435.0,
-   "url": "https://seekingalpha.com/news/4680420-okta-rallies-10-coinciding-with-gains-in-software-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "Yahoo Finance",
    "t": 1796747072.958069,
    "title": "‘The World’s Most Capable Quantum Systems,’ Says IonQ CEO Niccolo de Masi. The Stock Has Jumped 17% in a Week. Here’s What It Means for a 65-Year-Old With $100,000 in IonQ",
@@ -979,6 +961,24 @@
    "title": "Congress scrambles to avoid government shutdown looming days away",
    "ts": 1796765910.0,
    "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1796767198.38543,
+   "title": "Otis plunges 5% as CEO sees service margins facing productivity, churn pressure in Q4",
+   "ts": 1796766895.0,
+   "url": "https://seekingalpha.com/news/4680530-otis-plunges-5-as-ceo-sees-service-margins-facing-productivity-churn-pressure-in-q4?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "The Motley Fool",
+   "t": 1796767198.38543,
+   "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
+   "ts": 1796766663.0,
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdkdQam9sMHgtTWk3NUxqWVVrcnVoVGlDZzdaSzZ1WkJJSUNXRUtIeTVrRV9zc21nOGNJODdkeUVqc2hNVHR4TUJodThkWXpfdTBnLXNscXRQUTY5RmxZaUluRXNPVmNKbnA5N0FMV25HRlhqUFRQYjlsS3Z3eWxmRGh2T2lENVI5cWxJa0U2dnZvTmd3OUZDemxqZ2tRTmQ1VnBPZFJmXzFEYmhuWEFMTG9yd0VpeG9uTzFBcm1hMGtTLVc0aldHUjNDM0lPVERXM2E1cnhUMTQwTlpsOVVxb0tfLWdVR0RocmZtUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1079,6 +1079,7 @@
   "196ec6c89460": 1796673897.737435,
   "1a421e58926d": 1796721363.301655,
   "1b1d799c979d": 1796663531.917247,
+  "1b54439cddd1": 1796767198.38543,
   "1ba360fe188c": 1796645944.303541,
   "1c028713af3f": 1796723568.603625,
   "1c052eac44b8": 1796755449.616792,
@@ -1557,6 +1558,7 @@
   "f78bcdc0516f": 1796740965.80937,
   "f79e4bd3d8e4": 1796645944.303541,
   "f7dbfece18ba": 1796679003.109472,
+  "f7df71969445": 1796767198.38543,
   "f96dcca885b8": 1796681375.283734,
   "fa4005c00e04": 1796681834.702655,
   "fa44738c7023": 1796648173.51946,
@@ -2620,6 +2622,24 @@
     "revenue",
     "slide",
     "weigh"
+   ]
+  },
+  "1b54439cddd1": {
+   "t": 1796767198.38543,
+   "tk": null,
+   "w": [
+    "4",
+    "8",
+    "dec",
+    "find",
+    "footing",
+    "market",
+    "microsoft",
+    "nasdaq",
+    "rebounds",
+    "surges",
+    "their",
+    "today"
    ]
   },
   "1ba360fe188c": {
@@ -9758,6 +9778,23 @@
     "slides",
     "testimony",
     "ties"
+   ]
+  },
+  "f7df71969445": {
+   "t": 1796767198.38543,
+   "tk": null,
+   "w": [
+    "5",
+    "ceo",
+    "churn",
+    "facing",
+    "margins",
+    "otis",
+    "plunges",
+    "pressure",
+    "productivity",
+    "sees",
+    "service"
    ]
   },
   "fa4005c00e04": {
