@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796673353.073991,
-   "title": "Nasdaq Drops as Tesla and Nvidia Rout Deepens Tech Selloff",
-   "ts": 1796670410.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZTdsUVpETnUtWXh5cF9xcEF0NGRpUXUxYjZVT2xKbGFPRzVzYlVtOENxanFuT19zX051VnNST2JwQjYzei1EOEVXaDB6OW1SNnZ1NFZPSkVrVGNWTDFQSXViRGczeGt4cVFZTmFHRXVvSHNxLVZicUdzYU4wV2MtM1M4YTI5VmVINDdLYWdqZ1dnLTVuYS1rbEJYbw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "marketscreener.com",
-   "t": 1796673897.737435,
-   "title": "US Equity Indexes Drop as Nvidia Mires Technology in Negative Sentiment, Tesla Plunges",
-   "ts": 1796671282.0,
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeElWTzBDT280QlVGTm9WczFTSTVld2lfWnd4MG5BZ1cxbk9qV1A3Z0dWdEpCZXA5WU5zUVBpSk9vRDM5Q3hDNjIyNExJZ2F1cUZiWVRGbDRxa1RwelhFSjh1eTRpSUktM012bnJJSXpjcmVUeHE1NzRBc2V5X002Y256YTQ4cmdtaTl2bGxpZmZKU0hUeFlWOWtPSmVPWXFkaVhoS005Q0trcVdJU3Z3MVZrcG9MMTUtUHhkSW42NnNvek9KSHVDMFJkTWFpTXNqYVZiNw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Beinsure",
    "t": 1796673897.737435,
@@ -979,6 +961,24 @@
    "title": "EU designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
    "ts": 1796718651.0,
    "url": "https://seekingalpha.com/news/4680211-eu-designates-amazons-and-microsofts-cloud-services-under-the-digital-markets-act?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Báo VietNamNet",
+   "t": 1796719696.294973,
+   "title": "Apple gains $146 billion in market value after iPhone Duo debut",
+   "ts": 1796716693.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNTk2SjJqX3hId21aVjh5bzBBRWVtMk1aZnhGcjBaQkthWHFKazMtYkF4bEs4S2htM1h3VHBNeW5zSzZnai1mMEN0WThLUDk3VHhTRTJPNk1vUEZKV2J6SUswZGNMekhETndvSTF3eWp0cFZ4V1EwTWNjVjlXSjU4MmlVek9uRjUwUDY1d3kzWGdfOXNXMmF2aVAya1N4djh1dmc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Benzinga",
+   "t": 1796719696.294973,
+   "title": "BlackRock Spots 26 'Top-Ranking AI Adopters' in S&P 500 as Hyperscalers Including GOOGL, META, MSFT, AMZN",
+   "ts": 1796719061.0,
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNM0VPcTFNYjZDdlNkWVRkeTBEZ2pjZjNrdS01bnNXcDNFNFgzQVQ5TVNuSEQzOUFBdFJHZ3JtRzJQTFhDMW9tVmlLcEdKOUNJaG1wZ0taOExhZXRKUVRDTW12cExLNUFDQU5nN2RyeXo0UGsyRWFVZ3hFWFhFSVdfRzR1M2RsYnY3SFFGQUNDb3lxS2NzRWVJQU8takRsOTVvNUFnTWxaWGFReFlTNHViaEIyWWZrUlZBdEl6WnlSUURhZE1Dcl9Xa3ByV2FjZVJ4MVZVVTJzTmRIaEc2QTRiODR4eHpjMUJGNWF6cnBnUGprekJXSXA4emNFZ1p6MFE2LWhJcWtHY2xFOWRjQzczal9QNlAydEg2cVJrSkduU2g?oc=5"
   }
  ],
  "journal": [],
@@ -1174,6 +1174,7 @@
   "7dc93e68ae0d": 1796646784.714331,
   "7de4f174aa4f": 1796679885.499225,
   "7df174577faf": 1796645944.303541,
+  "7eaf9c7b33de": 1796719696.294973,
   "7eb14aae4329": 1796665307.768919,
   "7f6bbc8987fb": 1796653663.834423,
   "7fb4aa83002c": 1796655014.825287,
@@ -1191,6 +1192,7 @@
   "85ea7e1976c4": 1796710729.260359,
   "86b7fbd5e427": 1796657154.917595,
   "87a44f28d7fd": 1796678120.247187,
+  "894046951e4f": 1796719696.294973,
   "8957bc5a4df8": 1796653093.179028,
   "89767578df4b": 1796654152.6436,
   "8a2ac68f4fed": 1796680658.249049,
@@ -3673,6 +3675,21 @@
     "tesla"
    ]
   },
+  "7eaf9c7b33de": {
+   "t": 1796719696.294973,
+   "tk": null,
+   "w": [
+    "146",
+    "apple",
+    "billion",
+    "debut",
+    "duo",
+    "gains",
+    "iphone",
+    "market",
+    "value"
+   ]
+  },
   "7eb14aae4329": {
    "t": 1796665307.768919,
    "tk": null,
@@ -3909,6 +3926,25 @@
     "tesla",
     "tumbles",
     "updates"
+   ]
+  },
+  "894046951e4f": {
+   "t": 1796719696.294973,
+   "tk": null,
+   "w": [
+    "26",
+    "500",
+    "adopters",
+    "amzn",
+    "blackrock",
+    "googl",
+    "hyperscalers",
+    "including",
+    "meta",
+    "msft",
+    "ranking",
+    "spots",
+    "top"
    ]
   },
   "89767578df4b": {
