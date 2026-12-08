@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Boursorama",
-   "t": 1796669565.016498,
-   "title": "Nvidia, OpenAI et Microsoft vont former un consortium visant à rendre les agents d'IA interopérables",
-   "ts": 1796668777.0,
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZ04yWTdZT3hMWXpfcEZleFZYajN2RjJZTnd5MFBQbHNqV0J5Y21sdHd0R3FtWEJleWR2bjV6UzJIVWJoR0ttVlk1bDllaWp6U0x1WGlWMzd3bTRTRHQ3Yjl6VUxVQzlGSDNMbVRFUURkR3Y1NmNVZ3k2UGVBaWVPbmtENFhCSXYtQm9oN0JpRU5sSDVKaXhXU2RkREdkTFYtbjR4aHFxWjN4em1pZDFSX0FMRVBHNUloeDNmUURvQkZrQXl1WjdCWE9FaVI1ZVVzU185U0JxcDZuXzdtUFMwdVpsTkh3S2tKdzJ0RW1QQUxUVlhVSEhxN3dUWlRGZUdKTmtaZ3lCUHfSAY4CQVVfeXFMUC1TVnZDM0JhWVA3M1RONlVGYXgzQzg2VjVmZ3lTWk5kQWViSHdocG1vRVNuVmptcV92Zm9uZTg3aXdsdWxZYzlJRHFKRjNRaXQzbjZ4Wk9wdFYxQkRuUjlXWTJzYkFZRHJldGFWYlpOa1VTek4tZkJONDhkcUc3SVJmVmxxN2xPUG92RThQdWl1WEdxdVRJRTRyNXhjT2ZXQUZUamVVODBsZG5rV3lZVjNzdVdtYlpFMWoyNkFqek5ZUzNBZnhLU1hwY0FINHZMbTFlVXdlempxSVZXb1NSTDltR2lLMmpqX3RMTDR2T2VQeXFob0N0Q2lfVEx5TlllUHBQM2hqQk9Oa04yc3ln?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "24/7 Wall St.",
    "t": 1796669965.974931,
@@ -979,6 +970,15 @@
    "title": "IndiGo, Asian Paints, Indian Oil, HPCL shares surge: Oil-sensitive stocks gain on 4.6% pullback in crude oil prices",
    "ts": 1796710356.0,
    "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNc1k1RG9oYmJYdEJIMFYyclktekNCXzNFbG0tZ2hpM1FILUQtUHVpOGZzV0tPN0RvbVgwSFNoeXp5dFdzVHFfNjZZR0doaWtLS29pQUlCek9aRkhXTDRXWUMxcFNxeURIV21LSndDNVVobG8taUprWHh4d2dGaFRXWDRULWpPMmlQWmlpeGpLelhwTXp3cllhdlQxMjFmcFlFd3J1N1VzWFEzU1BNOHVnbDBkOXBGTllicXUtSk9GTDd1ZkVYVnZNMDBFUGhhWDBvNThVT2RqR09xRWwyaTNhLWRqX1ZpN3M5bzExaWV6WGdKdzNNUGMtZ3pCV2gzWXRHZjVLUHo3ZDYzdVpjM3dxbGlraE9BOXZyaWZGSWplemw4cHFqTTdxelhEcm5XY2JBVmgwRzlTUmdOd0tET3h1d2xsZVBwVFF3ZVVTT1NadzJlOFJRTElJd3BRbmN6RG00Y1JKbExaeFlnZHdrRTdYTmVjRndIMThNQ1A3WWd3YTRCUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796713195.789816,
+   "title": "JPMorgan Slashes Korean Stock Target by 42% as AI Trade Stutters",
+   "ts": 1796712836.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-slashes-kospi-korean-stock-target-ai-trade-stutters"
   }
  ],
  "journal": [],
@@ -1277,6 +1277,7 @@
   "d0ea79d31bc4": 1796650977.472358,
   "d10b3d5ad684": 1796650077.532835,
   "d10ea3fde018": 1796656659.057105,
+  "d1b0c9a33888": 1796713195.789816,
   "d232da2cfe10": 1796662757.862639,
   "d24d38fe1e05": 1796652373.798609,
   "d35ee55f9a6c": 1796654581.480654,
@@ -5184,6 +5185,19 @@
     "retreats",
     "smith",
     "spin"
+   ]
+  },
+  "d1b0c9a33888": {
+   "t": 1796713195.789816,
+   "tk": null,
+   "w": [
+    "42",
+    "jpmorgan",
+    "korean",
+    "slashes",
+    "stutters",
+    "target",
+    "trade"
    ]
   },
   "d232da2cfe10": {
