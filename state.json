@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1796672364.720946,
-   "title": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed",
-   "ts": 1796668874.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVjFySzJzVllYOWVGQjRrSzlKaEl5MnYxZEJHUU9xcmJMSXpRMktTWmh5N1V2SWJ2ZkYwcmNiWTBnM2d5SFozWEt1X2ZWNG9TQU1kSmJBdnRyV0xPdDdhRXRwcnVuMDR2UE5mRWxjRzI2VC10LVhHVzJ1X2FZMDZvUHF1ZzlNOVNRcl9uOS1OaERhS2NnRXVPbEVyaXNBZzF1OE9jN1JXeGRpU1VKbzJNQmdDRVVMYUJhOUE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "GuruFocus",
-   "t": 1796672926.759236,
-   "title": "Columbia Sportswear (COLM) Stock Is Down 5.1% Today Amid Broad Market Selloff",
-   "ts": 1796672539.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUlZPQVBBMV9KU0FCeGpKdUh5N0Y4OTB1UDN6NmNMVGdJYkQ1cUV3czVuY2ZGSklmN2N4aVVUV0w2NjMxSmxxbTlMODlHcEZOMlBKSnZJTzB6cWp5QVRCM21ySGEzZWZ2WGRKSUNDVWlST0FRZDNDTEIzUkhyT3VXZ3lmSU92bV9ocEk0d1JJdnQtbHNnenRUQ2x6dUc2OFJ5S3B1c29FaFNNanl1UVVkMHV3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Yahoo Finance",
    "t": 1796673353.073991,
@@ -979,6 +961,24 @@
    "title": "Morning Meeting : Nvidia cède plus de 13% en deux jours - 08/12",
    "ts": 1796718341.0,
    "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-market/morning-meeting-nvidia-cede-plus-de-13-en-deux-jours-08-12_EN-202612080285.html"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Invezz",
+   "t": 1796719290.300981,
+   "title": "Will Jensen Huang be forced out of Nvidia again? The odds are nearly 50%",
+   "ts": 1796718410.0,
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wVnFyNkRPMkllaE05eWc5bXJFcVJBTldINlBuc0g1Y2hYdUZFRGdwdThKYm5hU014aXNuN2F3ZG1UaXU0cWc3cjVHOGlxR0M0d1J4TkVLSWpmeWRIc3NXZTJYVWZ2LVJiZ1FUN0lYbnJnMWRWZGtXSA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796719290.300981,
+   "title": "EU designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+   "ts": 1796718651.0,
+   "url": "https://seekingalpha.com/news/4680211-eu-designates-amazons-and-microsofts-cloud-services-under-the-digital-markets-act?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1030,7 +1030,6 @@
   "0b131f7cfae5": 1796674999.796524,
   "0b2ce16d16eb": 1796387538.597511,
   "0b314264b9ec": 1796656659.057105,
-  "0b705d303914": 1796373524.909237,
   "0cf15293acad": 1796680658.249049,
   "0fce1d6b31b9": 1796648173.51946,
   "0ff6242b5671": 1796653663.834423,
@@ -1083,6 +1082,7 @@
   "3271f95efbf7": 1796677622.321531,
   "3318c156f99d": 1796653663.834423,
   "34743a4ccc1c": 1796651762.328976,
+  "356afbb162aa": 1796719290.300981,
   "35cee9848caf": 1796675872.838015,
   "36156ffd5300": 1796672364.720946,
   "362ba78a6e1f": 1796645944.303541,
@@ -1222,6 +1222,7 @@
   "9bb9658be702": 1796646784.714331,
   "9c382d54d41a": 1796674507.38533,
   "9c624a4c30ed": 1796665307.768919,
+  "9cf53ae920df": 1796719290.300981,
   "9d450422c70c": 1796677622.321531,
   "9e05231ec743": 1796717669.908483,
   "9e29021536fd": 1796680280.273402,
@@ -1658,22 +1659,6 @@
     "rally",
     "recent",
     "tevogen"
-   ]
-  },
-  "0b705d303914": {
-   "t": 1796373524.909237,
-   "tk": null,
-   "w": [
-    "avoid",
-    "clock",
-    "deal",
-    "government",
-    "path",
-    "reuters",
-    "see",
-    "senators",
-    "shutdown",
-    "ticking"
    ]
   },
   "0fce1d6b31b9": {
@@ -2401,6 +2386,21 @@
     "day",
     "million",
     "wood"
+   ]
+  },
+  "356afbb162aa": {
+   "t": 1796719290.300981,
+   "tk": null,
+   "w": [
+    "act",
+    "amazon",
+    "cloud",
+    "designates",
+    "digital",
+    "markets",
+    "microsoft",
+    "services",
+    "under"
    ]
   },
   "35cee9848caf": {
@@ -4343,6 +4343,22 @@
     "post",
     "survives",
     "what"
+   ]
+  },
+  "9cf53ae920df": {
+   "t": 1796719290.300981,
+   "tk": null,
+   "w": [
+    "50",
+    "again",
+    "forced",
+    "huang",
+    "jensen",
+    "nearly",
+    "nvidia",
+    "odds",
+    "out",
+    "will"
    ]
   },
   "9d450422c70c": {
