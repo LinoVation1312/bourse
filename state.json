@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Reuters",
-   "t": 1796717669.908483,
-   "title": "Australia's Northern Star rebuffs Gold Fields' sweetened $25.9 billion takeover bid - Reuters",
-   "ts": 1796714412.0,
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWDNYTHNpcThveUpzSHBfQkhCUnBwS2t0STFhN0hmNDJpQ3VMc2JRaHAzRHpWVUdpUG15eTg3Ujh5SWF0WjlBR1d0cHFrWVZsSzRpSkM0RFJRRXdOZWJhSHpORFFXTkwyZTEwS2ZVQVo1QnlZWU9RSXVSVE1SQkduOXpoakNmNnhKUGxJTVdIa1M0SVhPUVFEZzN5Rm5aZ2xJRGY3c1JpQ0czM0FQTkhZVXhlTC1uR2JDREE1ckY5RU5hODduTkZqc2N4ZlE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "The Crypto Times",
-   "t": 1796717669.908483,
-   "title": "Strategy’s MSTR Stock Price Is Down 57% YTD: Why Is the Bullish Bitcoin Bull Falling?",
-   "ts": 1796716822.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdDFVUHBWVDMyZmViMWd2OFNKRDBseE5tWVZ0X0swZ3JTRU41dlNtRWc5VlJ2MEVNYVFuWHFxLUpnMVRiaV9pZU1MbU9MQ3FnY0dNaDR1NVlRSTlITEROMjF3V2dvcVE5ZmVINEc3akIxaTNlMjNsTUZ5MWJoTGpzR0pJZDlGcVBIZDNteUdqREhpTjVUTGFJTEF1czlOMnBzQXV6OTFvdV9YRGlXQzItNkI5MzhPcVlIYkZodw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "The Motley Fool",
    "t": 1796717669.908483,
@@ -979,6 +961,24 @@
    "title": "ASML (ENXTAM:ASML) Stock Could Be 21% Overvalued After Export Curbs Threaten China Sales",
    "ts": 1796732105.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLVprbG5yUFVLdU1uTDNGMzd1NUdSWS1nQ1RVN1VkeUowdld0MlJsSXZaMzFkdzhxRE9qbWFyaHRDQjNDMzMxOHUwOGxXV2U3QVdBSEtoYmIyd25wSE43blJkTmYxRDljYTZjQzVTMFd4bkhad3VZbXJjZ3FvcnRMclZBbHJrTjc0bi05LU0yOElnN3N3Z0NYSA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Bloomberg",
+   "t": 1796734485.628459,
+   "title": "JPM’s Herr Watching for Dissents in FOMC Rate Decision",
+   "ts": 1796734290.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-08/jpm-s-herr-watching-for-dissents-in-fomc-rate-decision-video"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Invezz",
+   "t": 1796734485.628459,
+   "title": "Why Nvidia, AMD and Intel stocks are surging sharply today",
+   "ts": 1796734314.0,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWpCdW1uYXloOFI1X3JBczBsUjN6UExDRjhhcXVKX1RwcXNSdURVSUFqaWk5d2cycGlCeHNNR2dzZmY4MjNma0VYczJnZUVyaUlET2VwNXZtRjFUMFk5M3c2Vk5LNDh1U3dJa3lOSjdhX2tSOG14VUg1UXEteTlyd2xHS2FJb0tj?oc=5"
   }
  ],
  "journal": [],
@@ -1059,6 +1059,7 @@
   "179e8be3864b": 1796651384.930555,
   "17b2d1369678": 1796645944.303541,
   "17d374cbe408": 1796652373.798609,
+  "1938cdd678fe": 1796734485.628459,
   "196ec6c89460": 1796673897.737435,
   "1a421e58926d": 1796721363.301655,
   "1b1d799c979d": 1796663531.917247,
@@ -1274,7 +1275,6 @@
   "9e05231ec743": 1796717669.908483,
   "9e29021536fd": 1796680280.273402,
   "9ff0edcc5cb3": 1796726274.097538,
-  "a034f6813a95": 1796388577.957389,
   "a0acd1f334f2": 1796717669.908483,
   "a14de8867826": 1796728249.437963,
   "a1a1acc7bba3": 1796670730.526723,
@@ -1306,6 +1306,7 @@
   "b789f76ccfd3": 1796682298.6117,
   "b7979cf07b3f": 1796663981.822258,
   "b79d6f1a061b": 1796732296.125415,
+  "b828d899690a": 1796734485.628459,
   "b88c4de4492e": 1796659216.066875,
   "b9074d3f0bbe": 1796645944.303541,
   "b9191a1edaf8": 1796650077.532835,
@@ -1397,6 +1398,7 @@
   "efaf601abfbc": 1796663981.822258,
   "f04fdbc91b34": 1796710729.260359,
   "f0b5abadc291": 1796397190.242133,
+  "f136d3a1c563": 1796734485.628459,
   "f18242cdb7fe": 1796664421.902112,
   "f1c41c77222f": 1796727100.260646,
   "f20cc26f4a17": 1796658832.49517,
@@ -2181,6 +2183,19 @@
     "problems",
     "pulling",
     "there"
+   ]
+  },
+  "1938cdd678fe": {
+   "t": 1796734485.628459,
+   "tk": null,
+   "w": [
+    "decision",
+    "dissents",
+    "fomc",
+    "herr",
+    "jpm",
+    "rate",
+    "watching"
    ]
   },
   "196ec6c89460": {
@@ -5242,23 +5257,6 @@
     "rising"
    ]
   },
-  "a034f6813a95": {
-   "t": 1796388577.957389,
-   "tk": null,
-   "w": [
-    "gathering",
-    "hikes",
-    "horizon",
-    "interest",
-    "market",
-    "means",
-    "now",
-    "rate",
-    "right",
-    "swarm",
-    "what"
-   ]
-  },
   "a0acd1f334f2": {
    "t": 1796717669.908483,
    "tk": "SPCX",
@@ -5760,6 +5758,19 @@
     "nvidia",
     "spacex",
     "today"
+   ]
+  },
+  "b828d899690a": {
+   "t": 1796734485.628459,
+   "tk": null,
+   "w": [
+    "amd",
+    "intel",
+    "nvidia",
+    "sharply",
+    "surging",
+    "today",
+    "why"
    ]
   },
   "b88c4de4492e": {
@@ -7165,6 +7176,21 @@
     "shipments",
     "ukraine",
     "weigh"
+   ]
+  },
+  "f136d3a1c563": {
+   "t": 1796734485.628459,
+   "tk": "NVDA",
+   "w": [
+    "cogent",
+    "fda",
+    "movers",
+    "nvidia",
+    "plunges",
+    "premarket",
+    "rebounds",
+    "requirements",
+    "safety"
    ]
   },
   "f18242cdb7fe": {
