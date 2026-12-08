@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1796743923.863047,
-   "title": "‘Micron Just Needs to Buy Back the Whole Company,’ Says Gerber Kawasaki’s Ross Gerber. The Stock Has Soared 140% This Year. Here’s What It Means for a 65-Year-Old With $250,000 in Micron",
-   "ts": 1796742240.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmw4QlVHdHBRQVlsSlpzRzVSclo3dXJZekZmU1BsUnhzUFdNYVVzV0tnMU83NXFQbTdwZ20xQkU5ZjVoeW5kdkJQZVhwQVFSQTZsblBYWVNad0pPX1dyOEJwWk5oTjFSVGVfRlZyNTdZQlhvNWt5dC02YjhsaHNWb3l6WkhYWHFiNTlodzZBc3RvTzNWdFE?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "Urgent recall: Popular Post cereals pulled from major grocery stores",
    "ts": 1796757511.0,
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ3FESDBQaUs5bGxuck1LdnJTRGUtR25qRXY0d3pxUEl0eHU5aFNRbHp0bzQzcmQwNURZa1JvaUhSeDI2NVNRM0JiMWZId25Oejd1cFdNcURsXy1aemp3N2RWeEJoUWxJWkozS2ZHc0dIcEF3UkRVYUJ4b01UT1UwS0Z2YjlxaXJEOVNocU9oY2dVQjJo0gGaAUFVX3lxTE5ndFBWX2lZWEhWX0ZRMm9xcnFveVR5WndwZC15aGFwZDFicDFlYTNkUkZlQzF6TUdiQ3dpZE5Gb1BQQWhSXzR2d0s4MFB1Uk9qaVFBU1loNWRkMzJ6cFpLNjF6WVplWjZ0djlBeExmUUZCampjUE5TZGZCX3hKTWk5bTBPUUQxUlpYbEFpZXJIeWRENkdiWFFqSnc?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Invezz",
+   "t": 1796761040.819488,
+   "title": "Evening digest: Chinese tech CEO charged in Nvidia probe, Bitcoin recovers",
+   "ts": 1796760629.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWGdHYTVFUGEyb0dWZW5PM3l3YkF3M1N6S2hyV2dkc1dHT2RPcnk3RXB4RHhvR1djR1RadzI3d0F4YTFSeTNKeGhlcF9MbVBCMC1XLVlYb25YZExac0IzS0lzMWFjeXJrRVItSjZDcmx3YXdtZVVIQ3Y2RlpqS21JRC03Zmk5Smk5VnZJODNMcXRZNV9zZWxjYzR6NV9IamJfUTBrTVpQTW5jZjEx?oc=5"
   }
  ],
  "journal": [],
@@ -1167,6 +1167,7 @@
   "4458e7db3c99": 1796710729.260359,
   "445f25a575fc": 1796661132.249158,
   "45dcd9192e36": 1796726274.097538,
+  "4658aa8c06c1": 1796761040.819488,
   "4689a995f7a5": 1796754582.231749,
   "46c0ea7ea47c": 1796656659.057105,
   "47e2c70aa395": 1796650585.101759,
@@ -1336,7 +1337,6 @@
   "9242d5b4ba27": 1796737864.896938,
   "9247ce3fa3aa": 1796742352.142989,
   "9281cec92afb": 1796657154.917595,
-  "950e3cd168e0": 1796415095.740397,
   "952e6bab7a79": 1796748746.695079,
   "95a9f0e937f7": 1796657154.917595,
   "96202610864f": 1796677006.603281,
@@ -3922,6 +3922,22 @@
     "results"
    ]
   },
+  "4658aa8c06c1": {
+   "t": 1796761040.819488,
+   "tk": null,
+   "w": [
+    "bitcoin",
+    "ceo",
+    "charged",
+    "chinese",
+    "digest",
+    "evening",
+    "nvidia",
+    "probe",
+    "recovers",
+    "tech"
+   ]
+  },
   "4689a995f7a5": {
    "t": 1796754582.231749,
    "tk": null,
@@ -6319,23 +6335,6 @@
     "what",
     "who",
     "year"
-   ]
-  },
-  "950e3cd168e0": {
-   "t": 1796415095.740397,
-   "tk": "SPCX",
-   "w": [
-    "50",
-    "could",
-    "dilute",
-    "elon",
-    "kedrosky",
-    "merger",
-    "musk",
-    "paul",
-    "shareholders",
-    "spacex",
-    "tesla"
    ]
   },
   "952e6bab7a79": {
