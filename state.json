@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Benzinga",
-   "t": 1796674999.796524,
-   "title": "Cerebras Stock Plummets After Nvidia Filing Delay, NHN Cloud Security Breach",
-   "ts": 1796674369.0,
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQWdGT0hZTFZIVWZmOFl2RG5sS0l1c04zTnFVc0MtTF9OSTNrdzhnVkFraW9LanVMWkVzWHFhU214WnJOZE45eHo1dE4zbkMwY2VuQWxqTHNIZGVZN1JwS0hDcDhNZ2l0N0IxSDlIVE0tcXdKekJCZ00yX1RJMWw5V0lNNjlET0Vqd3VsTE9waERrV3lwNnQ2b1ZoMTB3TlZteHNaSGxyaVJiU2tsd3VLTURndDQxN21qbDVsVjVvUU9hMnhaVjNia3I2M2hSQ1J6c2c?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "The Motley Fool",
    "t": 1796675872.838015,
@@ -979,6 +970,15 @@
    "title": "Tesla Stock After the SpaceX Deal Collapse: Can TSLA Hold $351.04?",
    "ts": 1796722365.0,
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZ0J5UEZKNENJVDh5WG9RYmpEaUhZUTR4akpsS0dFemFfdU5Lbi1PdFRPU0pHazZUdjdwVjVoVlFtdV9DMGlGVVBBZExUS0NlUFkyRzQ0dHpWMF9kWG95c3hVMWtyZ3VxY0szWENGT0pNd0ViaDJxOVVNYnZKZU85dGlsSWp5WDNkbmdDbEZrWS1vbElHRGhCWEJ1TWRqVm1PZV9aY0J4MTQxSm5zZnVYOWd0M2JQZEZOUkZwOHI1VDcxTmxlTm5MajVJc21acUt4NnU4SkVBWUQ0WTUybDNFS1JB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "CryptoRank",
+   "t": 1796723186.664218,
+   "title": "Tesla Stock Price Prediction 2027 Amid Termination of SpaceX Merger",
+   "ts": 1796719786.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTGVKM2lIU3JlMEhvRzdzazZueGRMSFJOd0NLM3pDLU9TZGs3R3JDMVJUTUU0TXB2RDZzOUk3dW5ZRlZORTJENThoQkE2V2NlZFVxZmtSOE5BMHFBOGtwdnByM0lGVXFBcWl3MzNiOVZOX29faWV1N0VQTnhYVXJzMlNqNVh5NXF6bEdUUGpORGdhY2Z1WXFnVlBJZzdpZjA0QmREclJWQXc?oc=5"
   }
  ],
  "journal": [],
@@ -1094,6 +1094,7 @@
   "36cec5547775": 1796663981.822258,
   "371c045fce99": 1796648798.097291,
   "37a66412c2ae": 1796679475.62074,
+  "37fbe6c2b038": 1796723186.664218,
   "37feb42f8b69": 1796710729.260359,
   "381704f6b505": 1796660103.058895,
   "386b736d8c96": 1796658832.49517,
@@ -2573,6 +2574,19 @@
     "nears",
     "nvidia",
     "signal",
+    "tesla"
+   ]
+  },
+  "37fbe6c2b038": {
+   "t": 1796723186.664218,
+   "tk": null,
+   "w": [
+    "2027",
+    "merger",
+    "prediction",
+    "price",
+    "spacex",
+    "termination",
     "tesla"
    ]
   },
