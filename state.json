@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "Nasdaq",
-   "t": 1796720506.836538,
-   "title": "BKV Withdraws Proposed $475 Mln Stock Offering Citing Market Conditions; Shares Plunge 35%",
-   "ts": 1796716980.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMktvZ2tVcy14aUVaTjFLQmdYQjhvQ0Jyck1yMmt0NnBZNl9zNm1vcGNlLTBsUXBlVWhMY0ZUdXhSVHFfY2Vjd2wyRFk2M3RVSXVRNGVWbVVGT0I4Y0tLTmRxTzdPOG9xTEhkTGVDRDc3bHhoRXE3NUxzMWxhNnVEdno4bmk1OHR6Sm9GNzVOOERuaG5wQVJKdkVoVmp4X1BnaFR3NE1SOVpDcE5reFl1U0lQRVpjYTZTUVpn?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Businesskorea",
@@ -979,6 +970,15 @@
    "title": "Stock Futures Try to Recover After Monday’s Decline; Investors Await Fed’s Rate Decision",
    "ts": 1796736745.0,
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcWpVUVVHSzZLcWYwQlptazRlampYdC1aYW1zVENRV2hMbHItY3lxZ08xd0QzX3pvNXJ1dHpVSWhnWE9WeXlZN1hEUFRJa0N2OTdISm1Ycm1iM1VfOTFrcl9zU25IdXVWR3NGT1dweExRN1c4Z1ozQTZ3T055YlozQ2VGekFzRjAweUlJM2xvYjFsR1hxWXU3V2pkZFpMWjJnVUlJRnJtVzdCdnN0Vzg0a3NqdC1VQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC Monde",
+   "t": 1796737439.365519,
+   "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+   "ts": 1796736952.0,
+   "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html"
   }
  ],
  "journal": [],
@@ -1275,10 +1275,12 @@
   "9c624a4c30ed": 1796665307.768919,
   "9cf53ae920df": 1796719290.300981,
   "9cfabb1268e3": 1796729100.512264,
+  "9d27afda643a": 1796737439.365519,
   "9d450422c70c": 1796677622.321531,
   "9e05231ec743": 1796717669.908483,
   "9e29021536fd": 1796680280.273402,
   "9ff0edcc5cb3": 1796726274.097538,
+  "a084da2ab0af": 1796737439.365519,
   "a0acd1f334f2": 1796717669.908483,
   "a14de8867826": 1796728249.437963,
   "a1a1acc7bba3": 1796670730.526723,
@@ -1287,6 +1289,7 @@
   "a2788bdf59d4": 1796645944.303541,
   "a293c4f345ef": 1796725754.908898,
   "a296a55e5def": 1796733698.285158,
+  "a2eb110464bb": 1796737439.365519,
   "a566e5f8aaef": 1796722823.457006,
   "a5938d9d45d9": 1796734899.863439,
   "a5c8bc71bcfa": 1796715895.650439,
@@ -5257,6 +5260,23 @@
     "test"
    ]
   },
+  "9d27afda643a": {
+   "t": 1796737439.365519,
+   "tk": null,
+   "w": [
+    "500",
+    "average",
+    "bitcoin",
+    "heads",
+    "just",
+    "nvidia",
+    "return",
+    "santoli",
+    "tesla",
+    "turmoil",
+    "year"
+   ]
+  },
   "9d450422c70c": {
    "t": 1796677622.321531,
    "tk": null,
@@ -5322,6 +5342,18 @@
     "record",
     "revenue",
     "rising"
+   ]
+  },
+  "a084da2ab0af": {
+   "t": 1796737439.365519,
+   "tk": "QBTS",
+   "w": [
+    "acquire",
+    "agreement",
+    "announces",
+    "davidson",
+    "technologies",
+    "wave"
    ]
   },
   "a0acd1f334f2": {
@@ -5448,6 +5480,22 @@
     "passed",
     "spot",
     "top"
+   ]
+  },
+  "a2eb110464bb": {
+   "t": 1796737439.365519,
+   "tk": "QBTS",
+   "w": [
+    "21",
+    "22",
+    "drill",
+    "encryption",
+    "longer",
+    "rigetti",
+    "scare",
+    "soars",
+    "wave",
+    "week"
    ]
   },
   "a566e5f8aaef": {
