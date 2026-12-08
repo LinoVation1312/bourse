@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796746479.97207,
-   "title": "Cathie Wood Added CoreWeave as It Priced a $3 Billion Stock Sale. The Stock Is Up 2% Today but Down 36% This Year. Here’s What It Means for a 65-Year-Old With $100,000 in CoreWeave",
-   "ts": 1796745204.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVmZCLXBUX3RucmdDeUMzeHhWWDhEZUQzNjU3WVYtRHk0M0FHcEcwellQRC1tTkZrS1YwZTI4Y1k0blRId2tRRkJmOHBKVGYxZlBEdFFKeURxT2N3Tlp3a0p4TGRrZU1WanRqRGh2NE5PeTBDTmxSNHEyNkJBRTVQbEFtM0pGQTBkM0ZWR01lbVFVd3F0VGVKN04zUUtmZTRl?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1796746479.97207,
-   "title": "Debt Ceiling Seen Jolting US Funding Markets in Coming Year",
-   "ts": 1796745282.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/debt-ceiling-seen-jolting-us-funding-markets-in-coming-year"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "The Motley Fool",
-   "t": 1796746479.97207,
-   "title": "Goldman Sachs vs. JPMorgan Chase: Which Financial Stock Is a Better Buy for 2027?",
-   "ts": 1796745121.0,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWUVkSEpMZDM3MVJMZTdDU1RBMjV5OTVPSDhYRllBRGplNWZqSTdHTnJWYWxpcVlPbVYwYXFna2hORFlrVGdKYXFzYklNNGJWMXdINGY5Z0pxU2h0SFVELTEyajBTSHpoc01Pa2dhbzY1bC0xUG85R1d6SElrU2pRZU8tcEJaWEtfT1JyekVlVUdyRWJINzRXTVc0SGxJTm9xT3NPU2RDeVk5bk5tRGU4X3NmazdJVmg3OGxiZUpjOGFfNWZVWFplTTFrcw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1796746479.97207,
@@ -979,6 +952,33 @@
    "title": "Stocks Rise as Fed Prepares for Rate Hike: Stock Market Today",
    "ts": 1796764276.0,
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX1duZ3hWTjhQcFljZFRBVkJLYXFSaFBlbUJIQVZZWGh5OThPZHVmWmM0MWpBTjJpMXhTUHhxeDVnMnY0YVhLYzYtMm50RkQtckhzckhPUC1wX1NfMF9JamFMTE5CNXpnbkhFcUpFS3NtbjI2R2Ixb0lsVlVlNWc4ZjVPTmRDVDhPVUtWMzVWX1h5cTRwMnRXZjNPRG1mS1Vpa1pYd1dR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "CNBC",
+   "t": 1796765571.6412,
+   "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+   "ts": 1796764630.0,
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796765571.6412,
+   "title": "Earnings Snapshot: Lululemon Athletica Q3 sales top $2.34B as tariff refunds lift EPS",
+   "ts": 1796765046.0,
+   "url": "https://seekingalpha.com/news/4680517-earnings-snapshot-lululemon-athletica-q3-sales-top-234b-as-tariff-refunds-lift-eps?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investopedia",
+   "t": 1796765571.6412,
+   "title": "Markets News, Dec. 8, 2026: Stocks Rise After Two Days of AI-Fueled Losses as Investors Brace for Fed Interest Rate Decision",
+   "ts": 1796764519.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS1h0U0toQmM0SmJRNVZ3b244T2g1bnhJanNaVlF0VmhLYUNhc0FtSWpoUTZpc2Rhandlblo3Z0RqOHFZcjJLUkZoRXEzUG5HMS1YRFp1bXFNdDhmSXVMSHVLeW9BMkFZOTB0Qi1qQl9xVGR2cFFFMWpMa29BamhHb25wODhOdkxvYTk2Mk9YNW8ydmxtWHlOSUpR?oc=5"
   }
  ],
  "journal": [],
@@ -1125,9 +1125,11 @@
   "2ecd633cd220": 1796732296.125415,
   "2efbe4336e73": 1796721363.301655,
   "2f46025d7f7b": 1796734091.383578,
+  "2f4ed6954990": 1796765571.6412,
   "310082781356": 1796742352.142989,
   "317242cfda48": 1796678120.247187,
   "31f2ad3a108b": 1796743497.032661,
+  "321d162f0bc5": 1796765571.6412,
   "325fe007082e": 1796656100.00918,
   "3260a13d4037": 1796743923.863047,
   "3271f95efbf7": 1796677622.321531,
@@ -1470,6 +1472,7 @@
   "cd01479f437b": 1796711750.258106,
   "cd03a560be8f": 1796650977.472358,
   "cdf3bfed83b2": 1796722823.457006,
+  "ce4fb53522c2": 1796765571.6412,
   "ce6b210d83fd": 1796656659.057105,
   "cf33de912780": 1796710729.260359,
   "cf3b8e1066cd": 1796637508.64892,
@@ -3312,6 +3315,24 @@
     "threaten"
    ]
   },
+  "2f4ed6954990": {
+   "t": 1796765571.6412,
+   "tk": null,
+   "w": [
+    "2",
+    "34b",
+    "athletica",
+    "earnings",
+    "eps",
+    "lift",
+    "lululemon",
+    "refunds",
+    "sales",
+    "snapshot",
+    "tariff",
+    "top"
+   ]
+  },
   "310082781356": {
    "t": 1796742352.142989,
    "tk": null,
@@ -3365,6 +3386,21 @@
     "sports",
     "third",
     "year"
+   ]
+  },
+  "321d162f0bc5": {
+   "t": 1796765571.6412,
+   "tk": null,
+   "w": [
+    "casualty",
+    "could",
+    "credit",
+    "huang",
+    "jensen",
+    "next",
+    "nvidia",
+    "rating",
+    "scandal"
    ]
   },
   "325fe007082e": {
@@ -8396,6 +8432,28 @@
     "spacex",
     "tesla",
     "tsla"
+   ]
+  },
+  "ce4fb53522c2": {
+   "t": 1796765571.6412,
+   "tk": null,
+   "w": [
+    "2026",
+    "8",
+    "brace",
+    "days",
+    "dec",
+    "decision",
+    "fed",
+    "fueled",
+    "interest",
+    "investors",
+    "losses",
+    "markets",
+    "news",
+    "rate",
+    "rise",
+    "two"
    ]
   },
   "ce6b210d83fd": {
