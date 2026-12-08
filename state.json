@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "MarketWatch",
-   "t": 1796733117.050259,
-   "title": "Tesla shed $168 billion in market value as SpaceX talks ended. Value stocks are on pace to beat growth by a record margin.",
-   "ts": 1796732700.0,
-   "url": "https://www.marketwatch.com/story/tesla-shed-168-billion-in-market-value-as-spacex-talks-ended-value-stocks-are-on-pace-to-beat-growth-by-a-record-margin-a7848f69?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "NPR",
-   "t": 1796733117.050259,
-   "title": "Inside one company’s plans to mass-produce nuclear power",
-   "ts": 1796724000.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMGxHS2dqSDNMaGJMalhQeFNVdk5wRzhKMHNfWjhBVWhwVFBRMnRRYXFIeWU4T05pZ0JGZTUySjI2dVdXVTJiOVE1c0trLV81cl9RUllQdWtIU1JVREZoc3FhR2VtMWc2RVhvWWdmLWhMZ0Vpdk5zVEJvTmRROU5sakNLWXJMUGlzbDR6Z3hWSmt0OVBiT2hSY2Uzdw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "24/7 Wall St.",
    "t": 1796733698.285158,
@@ -979,6 +961,24 @@
    "title": "3 European Dividend Stocks That Could Benefit From Higher ECB Rates",
    "ts": 1796746289.0,
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR2NPQWEyT3JJQm1lVkdGdzlTakNOMTVzTi1BZHpCenIwX2w0d3NmbjZNOHJrVkpILTJPN3FDYV9MbU1FSkVkaVNJd3pnd08tRV9tSkxaQzA0WEVYdWV4N1lVOU5UZko2bHFwYU9XblRYdzM1ekFkOFZnSkk2eWtscWR1MURMQU5DM0Nfa19vbElpeDV5eUdCU1FJR0R3dw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796748746.695079,
+   "title": "Tesla Merger Breakdown Positive for SpaceX Shares: Deutsche Bank",
+   "ts": 1796746508.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbUJIazktM2hESjR2VFU5ZlpoVFFmRzVqaTg1N2JEanNYWXZKT3MybTlrMzIwY05odnJWbHNsbVlBdHlBaDFYN19CMnluVjR3c3BNM3JCcG1xamh6TlVvMHUyR1V0blgxZ3RRWTRrWFRKVTM3QTVoRHNHaFRDUEV4bDZ2NkNnaUR4QlBzVl8yaGk0WWRVb29sbGhudlRucDhDNTNDdzBB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796748746.695079,
+   "title": "A Trump Admin Stake in Nvidia Would Cost Far More Than Intel’s. But There Is a Cheaper Route",
+   "ts": 1796747025.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGdINkR0bWEzNDVZcjFfbFFRZkVsejgxZWtndW5CRTZpV2RaYW56RmlVS3R6RnRUVm0tVUthc3pOQUhRRXJuamJKVHJwQ1JIUktTWDNSc0JJMllnUnh1QXNOQVM4WUdXSWVwUXhlZ0pLTG4teGRxbHhkSHI1R2RHME9ZQUw3MTFUWGZzd2pIcnNQeVpsb0JvOVhR?oc=5"
   }
  ],
  "journal": [],
@@ -1300,6 +1300,7 @@
   "9247ce3fa3aa": 1796742352.142989,
   "9281cec92afb": 1796657154.917595,
   "950e3cd168e0": 1796415095.740397,
+  "952e6bab7a79": 1796748746.695079,
   "95a9f0e937f7": 1796657154.917595,
   "96202610864f": 1796677006.603281,
   "966490349c29": 1796660103.058895,
@@ -1348,6 +1349,7 @@
   "a7b614e08f10": 1796664914.963506,
   "a8c0ba225fa0": 1796710729.260359,
   "a8d32fd766e6": 1796655014.825287,
+  "aa8a84819f61": 1796748746.695079,
   "ab5646b19412": 1796658832.49517,
   "ab5eea6d7b0c": 1796660693.996089,
   "ab662d305c73": 1796670730.526723,
@@ -5663,6 +5665,19 @@
     "tesla"
    ]
   },
+  "952e6bab7a79": {
+   "t": 1796748746.695079,
+   "tk": null,
+   "w": [
+    "bank",
+    "breakdown",
+    "deutsche",
+    "merger",
+    "positive",
+    "spacex",
+    "tesla"
+   ]
+  },
   "95a9f0e937f7": {
    "t": 1796657154.917595,
    "tk": null,
@@ -6405,6 +6420,25 @@
     "talks",
     "tesla",
     "updates"
+   ]
+  },
+  "aa8a84819f61": {
+   "t": 1796748746.695079,
+   "tk": null,
+   "w": [
+    "admin",
+    "but",
+    "cheaper",
+    "cost",
+    "far",
+    "intel",
+    "more",
+    "nvidia",
+    "route",
+    "stake",
+    "there",
+    "trump",
+    "would"
    ]
   },
   "ab5646b19412": {
