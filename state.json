@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Bourse Direct",
-   "t": 1796732296.125415,
-   "title": "Orage dans le cloud : l'UE serre la vis à Amazon et Microsoft, qui protestent",
-   "ts": 1796731080.0,
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNWVE2dWhCV1ZYc3VVU2lnNi13VnZkZ2ZkOWVJaHM5c19NS1IzV2RwYUNwb05ETGl6ZXk3NGpHQkZwUk1jc2xXdkcxVkhNUmFjUldISXJib1gzeEd3V0cyUWRiMHhuNUZfeUxjSFVvN3NkcXVEQm95WGRpVnlDbDZValNvTnMyZlRlWXh2VnJLWWdmVjgwb1hZcUktM19GVFlZdWtOTy1VdTlrZ3JRQmZEUld2OWNPOFZOeVlObTBCT1A1U24wZWFKaUQ3eGhPTGVHc1FYc0xrWnRzbHdoZjAtSTk2cHV4d1p0QkRSdVlaOFZLYlFIWW0zcW9GbllJR0lLRWRVMVpfNDU5M0c3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Investing.com Nigeria",
    "t": 1796732296.125415,
    "title": "Designer Brands shares rally after Q3 earnings beat By Investing.com",
@@ -979,6 +970,15 @@
    "title": "Robinhood’s 3% Card Crossed “a Million Cardholders,” Says CEO Vlad Tenev. That’s a Hedge as Crypto Crashes",
    "ts": 1796745027.0,
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUlZ5VW91RDJiMjQ5LWgtZGlTaFgzajQxRTB4Y3VJWi1sLWxmMmhoWHlBZ19ObDRJLUVlU3JjVmZhWG5mM1RYaGFBUk9teVRKU1R2UHJhb3NEQ1JHdUxjLU1XZk9QSnF3ckRodFgwcXRPb3J5SG44SnJadzQyNVpDVmJZR3psc2I5a2xDaHdoT1dnYU01M0pJTzhtd24xdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796747946.185963,
+   "title": "Manchester United shares jump over 15% on report of Saudi takeover interest",
+   "ts": 1796746320.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ01IXzVwTmV5a0ZqZzlrTl9xb0w0djJpYzI0dHZqVlJENC1fczE1YkIyYjBETEVnSXJOUElZVEVTMWdQcTJ5ZzNaTXBzQ1R5QzhxeTVseTNDeHRPVVR6aV8tVVloOGdodWpydTMzU3N1Q3d4ME5YVFhhS1R3UUZIOGhVUk02VElMTmRka01nTTNNUlk4NXBfa2JzNXE1bEpC?oc=5"
   }
  ],
  "journal": [],
@@ -1336,6 +1336,7 @@
   "a293c4f345ef": 1796725754.908898,
   "a296a55e5def": 1796733698.285158,
   "a2eb110464bb": 1796737439.365519,
+  "a3ad4162986a": 1796747946.185963,
   "a3f09a6e799c": 1796738247.056053,
   "a566e5f8aaef": 1796722823.457006,
   "a5938d9d45d9": 1796734899.863439,
@@ -1366,6 +1367,7 @@
   "b826840b19a9": 1796743923.863047,
   "b828d899690a": 1796734485.628459,
   "b88c4de4492e": 1796659216.066875,
+  "b8ff66bd09d7": 1796747946.185963,
   "b9074d3f0bbe": 1796645944.303541,
   "b9191a1edaf8": 1796650077.532835,
   "b9d06ac814b2": 1796667476.254675,
@@ -6682,6 +6684,19 @@
     "talks",
     "tesla",
     "worth"
+   ]
+  },
+  "b8ff66bd09d7": {
+   "t": 1796747946.185963,
+   "tk": null,
+   "w": [
+    "15",
+    "interest",
+    "jump",
+    "manchester",
+    "saudi",
+    "takeover",
+    "united"
    ]
   },
   "b9074d3f0bbe": {
