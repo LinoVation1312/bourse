@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 6,
-   "src": "Beinsure",
-   "t": 1796673897.737435,
-   "title": "Tesla and SpaceX scrap merger talks over valuation: TSLA down, SPCX flat",
-   "ts": 1796673775.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNkhwUV84SVJkV0dQelZPSXFxN3Z4RFhiaHV5c3lhS0hJRzNDb20zb3N6SkdCUXVqLVVWOHp3LUFOSm5FWkUwWVZ2eTdfVWwzNEp5Y2xsb3pGMVZxNzdCVF9ocXBQVzVSSVQ4Vk5uYTFxMFNOX2ZpQl9faDJONV82RWl5Ml9SUU9SVlpBbWpuRjZvRHJXakpESDJ0NzJuUQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
    "src": "AP News",
    "t": 1796673897.737435,
    "title": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price",
@@ -979,6 +970,15 @@
    "title": "BlackRock Spots 26 'Top-Ranking AI Adopters' in S&P 500 as Hyperscalers Including GOOGL, META, MSFT, AMZN",
    "ts": 1796719061.0,
    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNM0VPcTFNYjZDdlNkWVRkeTBEZ2pjZjNrdS01bnNXcDNFNFgzQVQ5TVNuSEQzOUFBdFJHZ3JtRzJQTFhDMW9tVmlLcEdKOUNJaG1wZ0taOExhZXRKUVRDTW12cExLNUFDQU5nN2RyeXo0UGsyRWFVZ3hFWFhFSVdfRzR1M2RsYnY3SFFGQUNDb3lxS2NzRWVJQU8takRsOTVvNUFnTWxaWGFReFlTNHViaEIyWWZrUlZBdEl6WnlSUURhZE1Dcl9Xa3ByV2FjZVJ4MVZVVTJzTmRIaEc2QTRiODR4eHpjMUJGNWF6cnBnUGprekJXSXA4emNFZ1p6MFE2LWhJcWtHY2xFOWRjQzczal9QNlAydEg2cVJrSkduU2g?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Investment Week",
+   "t": 1796720081.53377,
+   "title": "Market Movers blog: US markets fall as Nvidia dives another 7% after reporting delay",
+   "ts": 1796717532.0,
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5"
   }
  ],
  "journal": [],
@@ -1055,6 +1055,7 @@
   "1e565f3db6bd": 1796710729.260359,
   "1e981e0bdb8d": 1796712831.688428,
   "1f4e764a8b22": 1796392042.760773,
+  "1f9e5c1157f7": 1796720081.53377,
   "20fc0b117f89": 1796669565.016498,
   "22afcab94bac": 1796663531.917247,
   "22bd173d69a5": 1796648173.51946,
@@ -1966,6 +1967,23 @@
     "tesla",
     "what",
     "why"
+   ]
+  },
+  "1f9e5c1157f7": {
+   "t": 1796720081.53377,
+   "tk": null,
+   "w": [
+    "7",
+    "another",
+    "blog",
+    "delay",
+    "dives",
+    "fall",
+    "market",
+    "markets",
+    "movers",
+    "nvidia",
+    "reporting"
    ]
   },
   "20fc0b117f89": {
