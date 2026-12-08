@@ -261,60 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 7,
-   "src": "Hindustan Times",
-   "t": 1796665680.950265,
-   "title": "Chip stocks slide as Nvidia, AMD and Micron fall amid AI sell-off and analyst downgrades | Hindustan Times",
-   "ts": 1796663616.0,
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV2RZUW1YQlRJWjdXSFM4a1ZDR0ZKQjFGZG1LM3VHVG54cFZBMmkyYXQ2YzhYX05pMkhLNW93OEN0ajFteFhpZzlsbjdVUFNTemU2MDM0S3FsanI1OThiSmJjMTkxcGtGSTBWOURsTzRsTmxpY0xKMzY2V0lwaTN3VUM3OHRWZVRRanRLZUF2cDZaQ3ZGNmlBTWV6VmZXX2lfMjhpRWVrcU9IUmtKeTFmRVJkVnZaMEJtMHBRTTUwR29jTmJLNUNwTk80d1FKYzJ4Uk9keDZ1YWpEU2RPNlBTeUhkM1lGWkFkYzhIMTJfUdIB9AFBVV95cUxQeU4ySENZbm5VaTd3M3lSU2xuVzBMNlQtbVJMMTl3cVFGa1VlWTcxSTExazlPLTBaS3hLdEMtVm5abldMeUVvTmhwZktka21LY2pBb0ZGMklSSlVmMkFEU3pCeHNBdEtydEhoekdpX2xxcFdiVVpvVThDdDh1ZldOWktxX25wb3dlVUpORW5MM0NRdFU2VWVGaUY1WU54Z1BNdjAwdlFFZ2p3MFZIa0NDUGJTMEh4YlpSOWhQalRCVXJBajNZdHBnXzVEejZSWkRDNXRYcGNjUDFfRHlCVV9uWExVbno0ZHdpRG51U0V3eEZlclBF?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Around Prague",
-   "t": 1796665680.950265,
-   "title": "Why Is Lucid Stock Down Today? Shares Fall 10.7% to $2.46 as Tesla Deal Doubts Hit EV Stocks",
-   "ts": 1796662380.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRXBPSlVnaV9pZmhDV2ZkOWR2WFBNMTN0bkdXUEpNbDd4aFZoc0JzUGFfNkpiWkxfZ1R1YnpfR1lRakFxUDJZcjI4eTRQeGJxd1FkLUl6cmFnaGZpOV9BdkIwTHZVQTYwcElkeS1rN0hqS25FamRWcUhNMldMdENDa0JqMnhBRUZxaHlxb3RwTjlETUpsdGM2dkhCakVyb3l4dE9WbUVYYWNFaWhHTmZhR21TbWY?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "TipRanks",
-   "t": 1796666539.383959,
-   "title": "Cathie Wood Swaps $3.4 Million of Tesla into SpaceX Stock (SPCX) Days Before Merger Collapse",
-   "ts": 1796665310.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdTRpbHdiSndxd2pnejlRemdvb2hnNjRtX3NYMERveXVOaWJTb0ZlbzctWUhjVDFyZW5VWGpYVE81bjBBTGsxX1RpZURFVEdoWXhycjY1YTFLZWQ3Z2hCeUljd3Rhc1ZWWlU0R2hMSV9QYWpKelkydHNqNEE4aTE3RTlNM0FadUM5aUZPbmJGN2xXV2JtY0JlcnVod3JlU3NJei1QalRLd1Z0RlRFeXoxSTZ5ZkM?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Bloomberg",
-   "t": 1796666539.383959,
-   "title": "Lilly Plans Up to $30 Billion Buyback as Obesity Drug Sales Soar",
-   "ts": 1796665779.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/eli-lilly-to-buy-back-30-billion-in-stock-after-glp-1-windfall"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796666539.383959,
-   "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
-   "ts": 1796666400.0,
-   "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Simply Wall St",
-   "t": 1796666539.383959,
-   "title": "HSBC (LSE:HSBA) Stock Could Be Cheap Even After A 303% Rise",
-   "ts": 1796663568.0,
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQckhrSS1VdUo5bzZmNFRWOU1vcXgtQVhKeHQ1WDZlQ01kUXpfQU5mVEJNOF9Id0toOHQtQjJRcW95MHlxQ1hqdGhiSFNsRWUxSm9kQ2xqR2RER2F4amRSUXhPalJqZlBmX1d6UExkRmptMk9NNDRreUZTTEVNeGwwaEhQSVhEbEVyLWFvYktvdmVZRDg0MnhOV2F5NlhVMWVTV3NlLU1LMy1MNXhEcjQ1Nk44RDJTbjRjczlKYjZUQlpqTmU5TTVxRmg0ZlPSAcwBQVVfeXFMUHJIa0ktVXVKOW82ZjRUVjlNb3F4LUFYSnh0NVg2ZUNNZFF6X0FOZlRCTThfSHdLaDh0LUIyUXFveTB5cUNYanRoYkhTbEVlMUpvZENsakdkREdheGpkUlF4T2pSamZQZl9XelBMZEZqbTJPTTQ0a3lGU0xFTXhsMGhIUElYRGxFci1hb2JLb3ZlWUQ4NDJ4TldheTZYVTFlU1dzZS1NSzMtTDV4RHI0NTZOOEQyU240Y3M5SmI2VEJaak5lOU01cUZoNGZT?oc=5"
-  },
-  {
    "kind": "info",
    "score": 9,
    "src": "The Motley Fool",
@@ -979,14 +925,64 @@
    "title": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
    "ts": 1796681533.0,
    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNQklFRjgtbF9NTmRRVldhWnNoOGFwRXpISGVNM1pLWXlORUJ0azJ4TjBRZVFZZHB3VUNVeE8xTkNWa09YdmJMRzdnaFViZXhubTNOSzZrSXktd0trR2U1RHdWS3l2QTM0eWlScnVrUE00NW1ZTUVVTDd1cklrbUVaRjE5dHdnOUxlZHljUTFRd1BpcDVKNFVjZWV6d3ZrSTR6WmluR1B5MWJMNjhuMGI1VzNLUVZ1ZFptSExpY3dkWEFKZjlaVFlBWmxtWFM1ZXg4d1VtQWdpQ2c5eXlPV0hwWnZWY3JsWXhrWVBNa21aVHZTanEtTXVTaEJOaGZONmFhQTh4TlI3bmpub0lKQmR4eA?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1796710729.260359,
+   "title": "Nvidia's top lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+   "ts": 1796706386.0,
+   "url": "https://seekingalpha.com/news/4680196-nvidia-lawyer-links-earliest-china-chip-diversion-concern-to-supermicro-disputes-jensen-huang-on-megaspeed-block?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796710729.260359,
+   "title": "Australian Bond Yields Signal Growing Bets on 2027 RBA Rate Cuts",
+   "ts": 1796709902.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/australia-bond-yields-signal-growing-bets-2027-rba-rate-cuts"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Economic Times",
+   "t": 1796710729.260359,
+   "title": "​Nomura, Goldman Sachs, JPMorgan set Nifty targets for 2027. How much upside do they see?",
+   "ts": 1796708175.0,
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa0s3VGF5Slp6NHhDeVpXbndocjVlTkdWemhZcFpieDFva1pyaUFCdkR6cFZxa0lBYUdhOXdCcFEwYnB3ZXNvS1huUFRYZjRqVVBWTzVueGtTWl9IeE5FeVlhcFN3eEtCOWl1alRIaDFWMlQtNG4zOEVUOHJYbTRzSXpCOWdhYVV3MDJDNmhxMF9MWmt4TGFycXpUQVNVcEZyaUt3eFhWSzdBU2E5SWUtVTdudVhCY09uak4yVy1LTDFLUldVMGN5Vm1Ndm5QSnZIM1NEMkV5T25GUm9BZ2t3V002QmxPQXFaU3FPag?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BFM",
+   "t": 1796710729.260359,
+   "title": "Le Monde qui bouge : la revue de presse : Tesla et SpaceX, une fusion ratée - 08/12",
+   "ts": 1796707553.0,
+   "url": "https://www.bfmtv.com/economie/replay-emissions/le-monde-qui-bouge/video-le-monde-qui-bouge-la-revue-de-presse-tesla-et-space-x-une-fusion-ratee-08-12_VN-202612080093.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1796710729.260359,
+   "title": "China's trade surplus hits record $1.16 trillion as AI demand powers exports - Reuters",
+   "ts": 1796707145.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796710729.260359,
+   "title": "Australia’s RBA holds rates steady as inflation clouds outlook",
+   "ts": 1796706303.0,
+   "url": "https://seekingalpha.com/news/4680193-rba-holds-rates-at-485-as-inflation-clouds-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
- "levels": {
-  "day|2026-12-07|CSIQ|-": 2,
-  "day|2026-12-07|NVDA|-": 1,
-  "day|2026-12-07|QNC|+": 1
- },
+ "levels": {},
  "modes": {
   "date": "2026-12-07",
   "scores": {
@@ -1057,6 +1053,7 @@
   "1ba360fe188c": 1796645944.303541,
   "1ca5f7d1d486": 1796673897.737435,
   "1cca223be37e": 1796651384.930555,
+  "1e565f3db6bd": 1796710729.260359,
   "1f4e764a8b22": 1796392042.760773,
   "20fc0b117f89": 1796669565.016498,
   "22afcab94bac": 1796663531.917247,
@@ -1090,6 +1087,7 @@
   "36cec5547775": 1796663981.822258,
   "371c045fce99": 1796648798.097291,
   "37a66412c2ae": 1796679475.62074,
+  "37feb42f8b69": 1796710729.260359,
   "381704f6b505": 1796660103.058895,
   "386b736d8c96": 1796658832.49517,
   "389246296ec8": 1796652373.798609,
@@ -1101,6 +1099,7 @@
   "42d08750613b": 1796395555.199158,
   "43853ce9a8ca": 1796376750.039695,
   "441c767625e3": 1796413058.689864,
+  "4458e7db3c99": 1796710729.260359,
   "445f25a575fc": 1796661132.249158,
   "46c0ea7ea47c": 1796656659.057105,
   "47e2c70aa395": 1796650585.101759,
@@ -1180,6 +1179,7 @@
   "84a323761480": 1796659216.066875,
   "8512da69f9c1": 1796655014.825287,
   "858a2ad696a9": 1796653663.834423,
+  "85ea7e1976c4": 1796710729.260359,
   "86b7fbd5e427": 1796657154.917595,
   "87a44f28d7fd": 1796678120.247187,
   "8957bc5a4df8": 1796653093.179028,
@@ -1220,6 +1220,7 @@
   "a71c942bc2f6": 1796665680.950265,
   "a79afba6d55f": 1796656100.00918,
   "a7b614e08f10": 1796664914.963506,
+  "a8c0ba225fa0": 1796710729.260359,
   "a8d32fd766e6": 1796655014.825287,
   "ab5646b19412": 1796658832.49517,
   "ab5eea6d7b0c": 1796660693.996089,
@@ -1265,6 +1266,7 @@
   "cb26a602cc78": 1796672926.759236,
   "cd03a560be8f": 1796650977.472358,
   "ce6b210d83fd": 1796656659.057105,
+  "cf33de912780": 1796710729.260359,
   "cf3b8e1066cd": 1796637508.64892,
   "d0036c334f44": 1796645944.303541,
   "d0af6fa6eff9": 1796673897.737435,
@@ -1308,6 +1310,7 @@
   "eeda8acd9349": 1796650077.532835,
   "ef39af6ae6e3": 1796648173.51946,
   "efaf601abfbc": 1796663981.822258,
+  "f04fdbc91b34": 1796710729.260359,
   "f07e1615a06e": 1796384330.68389,
   "f0b5abadc291": 1796397190.242133,
   "f18242cdb7fe": 1796664421.902112,
@@ -1926,6 +1929,22 @@
     "tesla"
    ]
   },
+  "1e565f3db6bd": {
+   "t": 1796710729.260359,
+   "tk": null,
+   "w": [
+    "2027",
+    "australian",
+    "bets",
+    "bond",
+    "cuts",
+    "growing",
+    "rate",
+    "rba",
+    "signal",
+    "yields"
+   ]
+  },
   "20fc0b117f89": {
    "t": 1796669565.016498,
    "tk": null,
@@ -2402,6 +2421,20 @@
     "tesla"
    ]
   },
+  "37feb42f8b69": {
+   "t": 1796710729.260359,
+   "tk": null,
+   "w": [
+    "australia",
+    "clouds",
+    "holds",
+    "inflation",
+    "outlook",
+    "rates",
+    "rba",
+    "steady"
+   ]
+  },
   "381704f6b505": {
    "t": 1796660103.058895,
    "tk": null,
@@ -2569,6 +2602,25 @@
     "nearly",
     "seeking",
     "tumbles"
+   ]
+  },
+  "4458e7db3c99": {
+   "t": 1796710729.260359,
+   "tk": null,
+   "w": [
+    "2027",
+    "goldman",
+    "how",
+    "jpmorgan",
+    "much",
+    "nifty",
+    "nomura",
+    "sachs",
+    "see",
+    "set",
+    "targets",
+    "they",
+    "upside"
    ]
   },
   "445f25a575fc": {
@@ -3664,6 +3716,23 @@
     "dip",
     "high",
     "time"
+   ]
+  },
+  "85ea7e1976c4": {
+   "t": 1796710729.260359,
+   "tk": null,
+   "w": [
+    "08",
+    "12",
+    "bouge",
+    "fusion",
+    "monde",
+    "presse",
+    "qui",
+    "ratée",
+    "revue",
+    "spacex",
+    "tesla"
    ]
   },
   "86b7fbd5e427": {
@@ -4949,6 +5018,24 @@
     "year"
    ]
   },
+  "cf33de912780": {
+   "t": 1796710729.260359,
+   "tk": null,
+   "w": [
+    "china",
+    "chip",
+    "concern",
+    "diversion",
+    "earliest",
+    "involved",
+    "lawyer",
+    "likely",
+    "nvidia",
+    "recalls",
+    "supermicro",
+    "top"
+   ]
+  },
   "cf3b8e1066cd": {
    "t": 1796637508.64892,
    "tk": null,
@@ -5570,6 +5657,24 @@
     "talks",
     "tesla",
     "valuation"
+   ]
+  },
+  "f04fdbc91b34": {
+   "t": 1796710729.260359,
+   "tk": null,
+   "w": [
+    "1",
+    "16",
+    "china",
+    "demand",
+    "exports",
+    "hits",
+    "powers",
+    "record",
+    "reuters",
+    "surplus",
+    "trade",
+    "trillion"
    ]
   },
   "f07e1615a06e": {
