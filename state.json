@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "Yahoo",
-   "t": 1796676635.769883,
-   "title": "Child actor from 'The Ring' is leading investigation into Nvidia CEO Jensen Huang",
-   "ts": 1796666926.0,
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQT3NCVzlFUUR2d21WMV9WTmk2OUxNVUcwb2RhdzVlZmN6emNEQzIwT2RIYnhkYVZsRDRiUW94QU1YOG55MzdZWFpiZ2pVd1l1U0xjSGFidlBpRXdZaEp4WlZMOG53d2NGQUJTdXdDalJ1REpUX1ZZOE9VQ3lUdC1yX0lpOHhQTFpsNWpwZXJULXMzaVFEbHhrU1ItanB4c1k4eE1URVQtZ2NSWjlXRC00RWVzYWZBckdwNndTdThoS3J3SkpHSVJRWWt0YkRZX1pVRDY1S0RrY3lOaDJpb2RMWTZ3?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Coinpaper",
@@ -979,6 +970,15 @@
    "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
    "ts": 1796714720.0,
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Economic Times",
+   "t": 1796725360.394771,
+   "title": "European shares open higher as oil prices extend fall; Thyssenkrupp sheds 5%",
+   "ts": 1796722750.0,
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPU3IxRV83bmkyRUZpdEk0QXRFZk4zdWN2dUszUnFieG5rSC0xOERpclJpcHNpanFZQ0xVazhROHhkLUVSY2lyaTNQN1didGtRZzBkcDNGVklJb213aDJoV0hNOGJRWmxCMUFvdXhKckJqdDJiYUgzVEEwSTY5YnlhcWVLMUdaVWtfOWFoRXBxS0hOUWF0cV96SkFzMTR0ZHppMHE3cGtTazRTREFUM1RCZHRWNXFuVGx2NlpVZ0VGWFNRZ2RHN1pVM0F3YlN3aWpjalBwZWtLWUExYmNDZFRCZ1Y0YThVcHJ0VWFxOVFGLWE1MjhfSUJv0gH8AUFVX3lxTFBMQ1ZkWlM1VjNOdUdvT1lIeEVnS01WTW80cUxkUkxlSDNEMDRYYWRrWnRlZWQ1bkZtSDZXRzUyMXBaanotWHBKVUcyeVlKZTVvX1M3VFVXMXJiM3dVZTZ5Rl9Ja2NzbGItQ0IwOXFlYTRSZzNfQ2dQVFljVF9PQ29LaGxVbGNGUTRWZWJ1cHVQdmNOdGxkaVpWTHdyV0NHaWljeWFtOWRWcXhTc0J0ZENpcWJSTGtvZFJwdThlbWpLb1RIbENuaWZsbFQ4b2p2dUJRc08yVEJLUXZlOGVzcUxjNjcyUDFFbFdnem9aeV9yaDc0RmRZaHlZU3JGUw?oc=5"
   }
  ],
  "journal": [],
@@ -1038,6 +1038,7 @@
   "10efba0253f2": 1796653663.834423,
   "113f83ca0183": 1796681375.283734,
   "13444e23c03f": 1796394258.161748,
+  "13acb29a0b7a": 1796725360.394771,
   "13d0662a3f03": 1796674507.38533,
   "13f03d5a6f00": 1796681834.702655,
   "1450bddeff51": 1796665680.950265,
@@ -1767,6 +1768,22 @@
     "warns",
     "wearing",
     "world"
+   ]
+  },
+  "13acb29a0b7a": {
+   "t": 1796725360.394771,
+   "tk": null,
+   "w": [
+    "5",
+    "european",
+    "extend",
+    "fall",
+    "higher",
+    "oil",
+    "open",
+    "prices",
+    "sheds",
+    "thyssenkrupp"
    ]
   },
   "13d0662a3f03": {
