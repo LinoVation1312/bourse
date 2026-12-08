@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "CNBC",
-   "t": 1796676635.769883,
-   "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-   "ts": 1796676139.0,
-   "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "BFM",
-   "t": 1796676635.769883,
-   "title": "Plafonnement de l'abattement de 10% et réindexation des pensions sur l'inflation: ce que va proposer le gouvernement pour les retraités dans la copie finale de son budget",
-   "ts": 1796676586.0,
-   "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/plafonnement-de-l-abattement-de-10-et-reindexation-des-pensions-sur-l-inflation-ce-que-va-proposer-le-gouvernement-pour-les-retraites-dans-la-copie-finale-de-son-budget_AD-202612070873.html"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "Yahoo",
@@ -979,6 +961,24 @@
    "title": "Schumer: Democrats will launch majority with bills on stock trading, healthcare and tariffs",
    "ts": 1796721177.0,
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObm90TWpoVUNKY2F3aGVGZlJuYjZFTWpWMmNhRG1UWlBIdWJ2aHhHX0RjNlllY2ZLdk5vRS1EcVdrOE5WUnlDcnB1ckd1MkFzS2xMbWQ4N3ZkZllpMnM1VER0dlhPa0JnTTdVN3RoRnh5MTRyMGhKWEZZb0JhekVjc1VGNl9jZm1JQzU2VWhsbXdYR0pOM2t4eXdHREZrR0xuNTZjQ0R2Wl84bTdaU3J4bTVyVVY2d2FlM0VhN1VVMzViQi1qaUdQZnIzelV6ZVJHN1RoNA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Business Standard",
+   "t": 1796724823.410739,
+   "title": "Sharda Motor rallies 5%, hits 52-week high; stock up 47% from October low",
+   "ts": 1796722050.0,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEUzYUdEZTJNbFZ3M2dsLTRkNzNBSlU2ZWVLbldPTGFtRm9LclI5UUNENzQ2SXFuVlprU0FpYzEtaXhGQjkxazh3cW5HS3NacGR4VTVQV292X2ZkN3d6U18yeFprY0NfVDN1ME9BeWFWLXM1WGpWVTVHWFhMZktCNmxrSlYtc2x3UW9OX2xvdmg0dEhVbklXSng5MlVjODRGeGV6NGRPLWlMRk9pUHFNaU5ZSF92SFRrNDduemRJemVXUlA0NlpYcjlrdlc1T0w3eGfSAdcBQVVfeXFMUERzX3FwOGozS0lqeDBlMEpSN1RXYlBnaldscV80c19kUXlDaEJDZWxyamRleFFqZno5dGVYQUhTTFhEY2ZTVURwVjczbFZieVFLczhpTU5pVVZJd1VZTE9PaWtpdi1CbmcyZEc5azRHUkpBVkxHSm9oYzc2WFdmQXg2MVp0UDd3bnBPeTNlVk9UejNseFZwaVQzNTRocFVtaDZSQ2hYaHBIYzVMSVpiWHo3dnlRaElLbEFMdTh5blFqWHJNbHNRM1BKSG9TNEpnMHkzN0JScEE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Reuters",
+   "t": 1796724823.410739,
+   "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
+   "ts": 1796714720.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5"
   }
  ],
  "journal": [],
@@ -1045,6 +1045,7 @@
   "15af552881ca": 1796660693.996089,
   "15f2b056da17": 1796674507.38533,
   "16bc886a4666": 1796646784.714331,
+  "175a59a54fcc": 1796724823.410739,
   "179e8be3864b": 1796651384.930555,
   "17b2d1369678": 1796645944.303541,
   "17d374cbe408": 1796652373.798609,
@@ -1260,6 +1261,7 @@
   "ae7c3e06fbdc": 1796657604.103877,
   "aeef7a249167": 1796648173.51946,
   "af325c43e258": 1796637508.64892,
+  "b00779e5cad3": 1796724823.410739,
   "b2f1099f61ab": 1796657604.103877,
   "b789f76ccfd3": 1796682298.6117,
   "b7979cf07b3f": 1796663981.822258,
@@ -1878,6 +1880,23 @@
     "jumps",
     "premarket",
     "rally"
+   ]
+  },
+  "175a59a54fcc": {
+   "t": 1796724823.410739,
+   "tk": null,
+   "w": [
+    "1",
+    "16",
+    "china",
+    "raises",
+    "reuters",
+    "stakes",
+    "summit",
+    "surplus",
+    "trade",
+    "trillion",
+    "trump"
    ]
   },
   "179e8be3864b": {
@@ -4975,6 +4994,23 @@
     "near",
     "quantum",
     "risk"
+   ]
+  },
+  "b00779e5cad3": {
+   "t": 1796724823.410739,
+   "tk": null,
+   "w": [
+    "47",
+    "5",
+    "52",
+    "high",
+    "hits",
+    "low",
+    "motor",
+    "october",
+    "rallies",
+    "sharda",
+    "week"
    ]
   },
   "b2f1099f61ab": {
