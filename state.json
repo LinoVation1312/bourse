@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1796718374.069512,
-   "title": "Cathie Wood continues buying SpaceX despite Tesla merger collapse",
-   "ts": 1796717758.0,
-   "url": "https://seekingalpha.com/news/4680202-cathie-wood-continues-buying-spacex-despite-tesla-merger-collapse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "BFM",
-   "t": 1796718885.737256,
-   "title": "Morning Meeting : Nvidia cède plus de 13% en deux jours - 08/12",
-   "ts": 1796718341.0,
-   "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-market/morning-meeting-nvidia-cede-plus-de-13-en-deux-jours-08-12_EN-202612080285.html"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Invezz",
-   "t": 1796719290.300981,
-   "title": "Will Jensen Huang be forced out of Nvidia again? The odds are nearly 50%",
-   "ts": 1796718410.0,
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wVnFyNkRPMkllaE05eWc5bXJFcVJBTldINlBuc0g1Y2hYdUZFRGdwdThKYm5hU014aXNuN2F3ZG1UaXU0cWc3cjVHOGlxR0M0d1J4TkVLSWpmeWRIc3NXZTJYVWZ2LVJiZ1FUN0lYbnJnMWRWZGtXSA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796719290.300981,
-   "title": "EU designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
-   "ts": 1796718651.0,
-   "url": "https://seekingalpha.com/news/4680211-eu-designates-amazons-and-microsofts-cloud-services-under-the-digital-markets-act?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Báo VietNamNet",
    "t": 1796719696.294973,
@@ -979,6 +943,42 @@
    "title": "Stock Futures Rise as Traders Await Fed Rate Decision",
    "ts": 1796734651.0,
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbjFuSVJJb1MxR3VLNWVtdkMwSFQxU0hGeFdLYnFqN1JHX0tQUU5ITFZKaFp0UmtVdnpKVkRqbmw1aWQ4NC1sZHh2UTZJVHhIS25yQ2ZwZXEyMlo1SmZnQlVaajA0bkcxZTMxVFFhdy1jMlRxTlpSd2NMZkl4MXdENTlqeHowc3czZHRQOUtnUXhQRGtzdG5RR2dFR3JNSzdBTDBieE9nYWhNUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796735653.423739,
+   "title": "Cogent Biosciences Stock Crashes 31% After the FDA Flags Liver-Injury Risk",
+   "ts": 1796734635.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOFQwYTVWRXdnSU84eV9DdFkxZkdmQUVlYnBIbFdDTUg5OGM0ZUdCVldvUmlCZUdwM3Q1WVdPLUk2MEdOWXZZTko1ZnpsZWRpMy1qVndRcWF3dmh2MW1PNnQ0cVgyb2R5enRUMVRiNDk0TURQUi1kbGR1RWJ1RjU0cG9TcXJqOGVhczlnejdvblZCSU5LQnhpUXd1djA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "MarketWatch",
+   "t": 1796735653.423739,
+   "title": "Elon Musk’s Tesla-SpaceX merger is dead. A resurrection isn’t off the table.",
+   "ts": 1796734800.0,
+   "url": "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1796735653.423739,
+   "title": "US Stock Futures Rise as Nvidia Gains After Four-Day Rout",
+   "ts": 1796734649.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Gotrade",
+   "t": 1796735653.423739,
+   "title": "Nvidia Stock Falls 5.7% After Delayed 10-Q Flags Weaknesses",
+   "ts": 1796733000.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVGJwWGROdl9WUlZzX2d5S1FiMVBfbW9MaHNyMF9iLVB1U2ltTEZqbFdTM1htUFRCTlpVcDR0V1hqazhBbkxTVUNxZ21FM0JpRUVDLWJ6VkoyZDFiamJsWUw1ejhHb0prUF8tNzFBemZJQ3pxbEVHSlM1MldFeXpILUx2YXRNUFNCcWROYw?oc=5"
   }
  ],
  "journal": [],
@@ -1036,6 +1036,7 @@
   "0b314264b9ec": 1796656659.057105,
   "0ca126dc559d": 1796733117.050259,
   "0cf15293acad": 1796680658.249049,
+  "0e4aab8708b2": 1796735653.423739,
   "0f806999c09d": 1796732296.125415,
   "0fce1d6b31b9": 1796648173.51946,
   "0ff6242b5671": 1796653663.834423,
@@ -1096,6 +1097,7 @@
   "2d06723e9e53": 1796408890.42501,
   "2dbc83517dda": 1796673353.073991,
   "2dd4ae5f33a9": 1796718885.737256,
+  "2e0e62caf15f": 1796735653.423739,
   "2ec1f37df771": 1796728663.911021,
   "2ecd633cd220": 1796732296.125415,
   "2efbe4336e73": 1796721363.301655,
@@ -1359,6 +1361,7 @@
   "d35ee55f9a6c": 1796654581.480654,
   "d384e8a84aa0": 1796647786.265067,
   "d3bac5018532": 1796647786.265067,
+  "d3bdcc8c9858": 1796735653.423739,
   "d4352b68be61": 1796395555.199158,
   "d590eabcbec0": 1796645944.303541,
   "d75bf95fa369": 1796647786.265067,
@@ -1391,6 +1394,7 @@
   "e606a63dddd8": 1796391215.744067,
   "e6e3c96575ef": 1796661531.36118,
   "e778052d9c33": 1796680280.273402,
+  "ea31dc445d16": 1796735653.423739,
   "eb03384eb247": 1796729933.291108,
   "ec86fb98cdf6": 1796645944.303541,
   "ecc86b7a4706": 1796672364.720946,
@@ -1403,6 +1407,7 @@
   "f0b5abadc291": 1796397190.242133,
   "f136d3a1c563": 1796734485.628459,
   "f18242cdb7fe": 1796664421.902112,
+  "f1c1f17f77f6": 1796735653.423739,
   "f1c41c77222f": 1796727100.260646,
   "f20cc26f4a17": 1796658832.49517,
   "f28ab2b24326": 1796646784.714331,
@@ -1838,6 +1843,21 @@
     "talks",
     "tesla",
     "value"
+   ]
+  },
+  "0e4aab8708b2": {
+   "t": 1796735653.423739,
+   "tk": null,
+   "w": [
+    "31",
+    "biosciences",
+    "cogent",
+    "crashes",
+    "fda",
+    "flags",
+    "injury",
+    "liver",
+    "risk"
    ]
   },
   "0f806999c09d": {
@@ -2690,6 +2710,22 @@
     "morning",
     "nvidia",
     "plus"
+   ]
+  },
+  "2e0e62caf15f": {
+   "t": 1796735653.423739,
+   "tk": null,
+   "w": [
+    "dead",
+    "elon",
+    "isn",
+    "merger",
+    "musk",
+    "off",
+    "resurrection",
+    "spacex",
+    "table",
+    "tesla"
    ]
   },
   "2ec1f37df771": {
@@ -6576,6 +6612,20 @@
     "unable"
    ]
   },
+  "d3bdcc8c9858": {
+   "t": 1796735653.423739,
+   "tk": null,
+   "w": [
+    "10",
+    "5",
+    "7",
+    "delayed",
+    "falls",
+    "flags",
+    "nvidia",
+    "weaknesses"
+   ]
+  },
   "d4352b68be61": {
    "t": 1796395555.199158,
    "tk": "SPCX",
@@ -7035,6 +7085,19 @@
     "pressure",
     "tesla",
     "under"
+   ]
+  },
+  "ea31dc445d16": {
+   "t": 1796735653.423739,
+   "tk": null,
+   "w": [
+    "day",
+    "four",
+    "futures",
+    "gains",
+    "nvidia",
+    "rise",
+    "rout"
    ]
   },
   "eb03384eb247": {
