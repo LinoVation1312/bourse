@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Investing.com Nigeria",
-   "t": 1796732296.125415,
-   "title": "Designer Brands shares rally after Q3 earnings beat By Investing.com",
-   "ts": 1796730928.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVVVzdW9LLTVSS2tybUFfdHpQUEkzV3NBcHlCM01nTmMxRUhmNEtnZDhmSlQyUmR0ZnBLR29NOU1MaVNyZGFHVVQzZjRpTDVqSENidjZqMUxEa0YtSWNxTUQ3cl85Yk1scEV1YzN1MGJqWFQtdVcwMWtUZjMxVXNuMFcyWTV3ZHZKaTYwYnctdm1VdXV3T2NpenBJN1BfSDhUczZCM1B2Q1hFVUxiNmprZUx3?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1796732296.125415,
-   "title": "Milan Stock Exchange Extends Gains on Light Volumes, Led by Banks, Saipem Surges",
-   "ts": 1796730537.0,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQam16ajBNZTdnVmlvalpUMDdYODNQNXM4WGJobEJMbEZaZUtDWGp5RHBqR3FzR0o1VGtxUVdIcV8wVEhDVHp6NW1wRnFXTEd3amlybE9Vam5QWjE3VWx2ZmVzNmNpX0dpRkJ6LVVrOXg1enZBaUt4S1Bfek9HaVdiekw0aFg2NmlONXZzZzFJdFQ1NEZ2MGctRmhMXzliNUZBU3p4bDZCWlRoaUtCUmtfMG4zV19FMEk1NlJscE1lUHd1cU1pQTExTFdpTQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "MarketWatch",
    "t": 1796733117.050259,
@@ -979,6 +961,24 @@
    "title": "Manchester United shares jump over 15% on report of Saudi takeover interest",
    "ts": 1796746320.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ01IXzVwTmV5a0ZqZzlrTl9xb0w0djJpYzI0dHZqVlJENC1fczE1YkIyYjBETEVnSXJOUElZVEVTMWdQcTJ5ZzNaTXBzQ1R5QzhxeTVseTNDeHRPVVR6aV8tVVloOGdodWpydTMzU3N1Q3d4ME5YVFhhS1R3UUZIOGhVUk02VElMTmRka01nTTNNUlk4NXBfa2JzNXE1bEpC?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "AP News",
+   "t": 1796748332.33341,
+   "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+   "ts": 1796745900.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796748332.33341,
+   "title": "3 European Dividend Stocks That Could Benefit From Higher ECB Rates",
+   "ts": 1796746289.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR2NPQWEyT3JJQm1lVkdGdzlTakNOMTVzTi1BZHpCenIwX2w0d3NmbjZNOHJrVkpILTJPN3FDYV9MbU1FSkVkaVNJd3pnd08tRV9tSkxaQzA0WEVYdWV4N1lVOU5UZko2bHFwYU9XblRYdzM1ekFkOFZnSkk2eWtscWR1MURMQU5DM0Nfa19vbElpeDV5eUdCU1FJR0R3dw?oc=5"
   }
  ],
  "journal": [],
@@ -1049,6 +1049,7 @@
   "10214d5b3f99": 1796648173.51946,
   "10bfa9c176bd": 1796723568.603625,
   "10efba0253f2": 1796653663.834423,
+  "111fe53cf342": 1796748332.33341,
   "113f83ca0183": 1796681375.283734,
   "1166e3056163": 1796728249.437963,
   "11a9fa7beeb1": 1796740582.685978,
@@ -1321,6 +1322,7 @@
   "9cfabb1268e3": 1796729100.512264,
   "9d27afda643a": 1796737439.365519,
   "9d450422c70c": 1796677622.321531,
+  "9d5b36437e10": 1796748332.33341,
   "9e05231ec743": 1796717669.908483,
   "9e29021536fd": 1796680280.273402,
   "9ff0edcc5cb3": 1796726274.097538,
@@ -2057,6 +2059,20 @@
     "load",
     "spend",
     "trillion"
+   ]
+  },
+  "111fe53cf342": {
+   "t": 1796748332.33341,
+   "tk": null,
+   "w": [
+    "3",
+    "benefit",
+    "could",
+    "dividend",
+    "ecb",
+    "european",
+    "higher",
+    "rates"
    ]
   },
   "113f83ca0183": {
@@ -5981,6 +5997,23 @@
     "reuters",
     "tops",
     "valuation"
+   ]
+  },
+  "9d5b36437e10": {
+   "t": 1796748332.33341,
+   "tk": null,
+   "w": [
+    "alleges",
+    "behalf",
+    "ceo",
+    "china",
+    "chinese",
+    "chips",
+    "diverted",
+    "indictment",
+    "megaspeed",
+    "nvidia",
+    "working"
    ]
   },
   "9e05231ec743": {
