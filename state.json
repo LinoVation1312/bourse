@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1796721363.301655,
-   "title": "EXCLUSIVE: Chinese experts installed machinery at Iranian factory run by US-sanctioned aerospace firm, sources say - Reuters",
-   "ts": 1796714225.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "CryptoRank",
-   "t": 1796722421.909056,
-   "title": "Bitcoin Defies Wall Street Sell-Off as Markets Brace for December Fed Rate Hike",
-   "ts": 1796721942.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbmlBeHdtY3lBV1Q2dkhncnhxWFNlbWpmZHpyanhaQ0wwekZjb1h0b3gya2FZeGVPUmJlYk81LXhfNkJKRlJ4ai1TT1RGZE1MODNrRDJUMGdUZHB3aHE1Nm1nSUVHbUlvZGhiVnJiVmF1NnR4aXJ4TFQzNklSQ3JqWDFkdks0c0UxRHFzZGt4OHJoUjVGRVBsZGpVXzBDU1E5VElZR2Jza0ZiSW5XVDlPV2h1dlMzSzJE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Financial Times",
    "t": 1796722823.457006,
@@ -979,6 +961,24 @@
    "title": "NVIDIA rebounds in pre-market trading as three major U.S. stock index futures rise together",
    "ts": 1796737548.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM3dEUU9udlViSzVUYWRIWlFMZWtJOHhLYWFxdUVZVElNYXBrMWZBLTZRYlNRVUhYTzN3RlUyeTBxNjl6d1pEbERrZUZ5TWllOG5FZ0hNdFBVVWtEQ2VjODZ0d29mXzVjaEZsalpkbzhLNE1uUGwwaXpmczNnNU04dlpUUDNiTDBXdWVESmpBdTNQeFg5ckFkOVFqWVdLcHhZ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "24/7 Wall St.",
+   "t": 1796738247.056053,
+   "title": "Eli Lilly Stock: The $100 Billion Question Every Investor Should Be Asking",
+   "ts": 1796737620.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdFpyd1lZSmE3Yy1kNUZEZEFzMjBzaUZ1b1ZFZXFrTndSWVpidE9fcF9NRWhjZDlwa0ZueGgyR2tXN2dqTWNBWHpZbGdJWG03UkMyRG1pT0MtWGVWb01sSG5IN1Y0TEZFUTJoUHp5N0RXckhNTk1SbmtWWGxtV1J1YXItU29hT1RyVUkwS29pMFlDX0E3SnVsTmtkTVRfOUg3aXlScGlzaWh4dklQVWEtRk53bDM5THM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Trefis",
+   "t": 1796738247.056053,
+   "title": "Why Anthropic’s IPO Hasn’t Lifted Amazon Stock",
+   "ts": 1796735949.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaURqeVRBR1ViMUNpenk5Z0JqeVU4VGFuRjZ4MzBWTVJYb2pSYTlzdGNab1J3anJPYWNveEMzQ3k4YnNoT2xrUGlzQzhfdUxnNk9WREZiSmNzVmtUam5QcERmQU5xOWQ0M3M3b3pCSmlzY2s5MmxVU1BBZ1dRa3BTaWQwOTc4V0pwRURDN3hqWUw5T2s5QmRfZ0E2dExHcEUxSEw0bWdkXzdFeHM?oc=5"
   }
  ],
  "journal": [],
@@ -1188,6 +1188,7 @@
   "68005703e179": 1796678120.247187,
   "6888647b25df": 1796665680.950265,
   "68bdc5b0190d": 1796726274.097538,
+  "698202882bca": 1796738247.056053,
   "69fd2fb1857f": 1796654581.480654,
   "6ad2fa55e146": 1796665680.950265,
   "6b2203686fef": 1796679003.109472,
@@ -1246,6 +1247,7 @@
   "8af4ad1faeeb": 1796635844.26538,
   "8b3f611d92fd": 1796643963.728823,
   "8b77c35ff141": 1796655410.824602,
+  "8c908022a983": 1796738247.056053,
   "8d78707b0ccd": 1796714106.8016,
   "8d99e65ca979": 1796663981.822258,
   "8db794b5a2a5": 1796656100.00918,
@@ -1293,6 +1295,7 @@
   "a293c4f345ef": 1796725754.908898,
   "a296a55e5def": 1796733698.285158,
   "a2eb110464bb": 1796737439.365519,
+  "a3f09a6e799c": 1796738247.056053,
   "a566e5f8aaef": 1796722823.457006,
   "a5938d9d45d9": 1796734899.863439,
   "a5c8bc71bcfa": 1796715895.650439,
@@ -1377,7 +1380,6 @@
   "d8926cbf31ae": 1796679003.109472,
   "d8ba5ea52f14": 1796675872.838015,
   "d93d9f756132": 1796670730.526723,
-  "d9529eafa7d8": 1796392417.23934,
   "dad87cbc93fa": 1796679885.499225,
   "dd90452bc594": 1796677006.603281,
   "ddb84b0068b8": 1796646784.714331,
@@ -4051,6 +4053,21 @@
     "stall"
    ]
   },
+  "698202882bca": {
+   "t": 1796738247.056053,
+   "tk": null,
+   "w": [
+    "100",
+    "asking",
+    "billion",
+    "eli",
+    "every",
+    "investor",
+    "lilly",
+    "question",
+    "should"
+   ]
+  },
   "69fd2fb1857f": {
    "t": 1796654581.480654,
    "tk": "NVDA",
@@ -4834,6 +4851,18 @@
     "rwt",
     "service",
     "sustainability"
+   ]
+  },
+  "8c908022a983": {
+   "t": 1796738247.056053,
+   "tk": null,
+   "w": [
+    "amazon",
+    "anthropic",
+    "hasn",
+    "ipo",
+    "lifted",
+    "why"
    ]
   },
   "8d78707b0ccd": {
