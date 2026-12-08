@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Reuters",
-   "t": 1796724823.410739,
-   "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
-   "ts": 1796714720.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "The Economic Times",
-   "t": 1796725360.394771,
-   "title": "European shares open higher as oil prices extend fall; Thyssenkrupp sheds 5%",
-   "ts": 1796722750.0,
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPU3IxRV83bmkyRUZpdEk0QXRFZk4zdWN2dUszUnFieG5rSC0xOERpclJpcHNpanFZQ0xVazhROHhkLUVSY2lyaTNQN1didGtRZzBkcDNGVklJb213aDJoV0hNOGJRWmxCMUFvdXhKckJqdDJiYUgzVEEwSTY5YnlhcWVLMUdaVWtfOWFoRXBxS0hOUWF0cV96SkFzMTR0ZHppMHE3cGtTazRTREFUM1RCZHRWNXFuVGx2NlpVZ0VGWFNRZ2RHN1pVM0F3YlN3aWpjalBwZWtLWUExYmNDZFRCZ1Y0YThVcHJ0VWFxOVFGLWE1MjhfSUJv0gH8AUFVX3lxTFBMQ1ZkWlM1VjNOdUdvT1lIeEVnS01WTW80cUxkUkxlSDNEMDRYYWRrWnRlZWQ1bkZtSDZXRzUyMXBaanotWHBKVUcyeVlKZTVvX1M3VFVXMXJiM3dVZTZ5Rl9Ja2NzbGItQ0IwOXFlYTRSZzNfQ2dQVFljVF9PQ29LaGxVbGNGUTRWZWJ1cHVQdmNOdGxkaVpWTHdyV0NHaWljeWFtOWRWcXhTc0J0ZENpcWJSTGtvZFJwdThlbWpLb1RIbENuaWZsbFQ4b2p2dUJRc08yVEJLUXZlOGVzcUxjNjcyUDFFbFdnem9aeV9yaDc0RmRZaHlZU3JGUw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "CryptoRank",
-   "t": 1796725754.908898,
-   "title": "FOMC Meeting Today: FED Expected to Raise Interest Rates by 25 BPS",
-   "ts": 1796725413.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT2hSWlpxTFV1NEJsQ2RON0paSmtWcEgzdk9DMGxDbDgtN2hQN1dLMjNKdUxRNU00MHQyTDRGTmFGdW95ZDA3cURXbXhQQ3Y0RmZicXkyWmhacFpRMTFocEd1NzNoc3dOV0lYLW1xTy1ZbU9YRXJLNHlMMV9ERWlicUNJQjlKaE1KcHA5Q0VBT0s5eElDQ2loUUZXSi1DOGZRNl9URlNB?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 7,
    "src": "Benzinga",
@@ -979,10 +952,39 @@
    "title": "Stock Market Today: Futures Point to Tech Rebound; Tesla, SpaceX in Focus — Live Updates",
    "ts": 1796739480.0,
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYW82VEp5UXFiVzI0bElmVjdvYnBNZld0U1Q1cHZrd19Idk5tR2c5UmJpQzVIVk5rSlVVdEJ4aEJ5c1Q4eWJuUl83dTdzbmJJcDQ1NGNkVkIzOWtJVXBObHdnMThxTzRINnpONnJQZDQtMVZvZ2FEZDdGak1Ib0JVWHNRZ1kyWm8?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "www.marketscreener.com",
+   "t": 1796741385.927478,
+   "title": "Gold edges up as traders brace for Fed's final rate decision of the year",
+   "ts": 1796741129.0,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSkF6V19vRHQ3ci1RUWR1QU5xbHF4ektwTk1GejV6aDZhWUo1U1d6WFlWSWZxSG41SmJGQmw0Tm1Ycjd0WEMzUnd0d0hVZHJXVm1STnYxbEpFMnN4ZW1yUl9hbFdvbVZOeDhLNk5wMmt6U2xMNEVCazF1ZTlkaEk3YllORjgzRThSY1Zha1NPR1VIdDNuS3o0dk5idGRLQjY3ZVg1aDNBaUhRSWRORGtYZ1BRV0cyekVJTUlXQzhBbml3TEU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796741385.927478,
+   "title": "Goldman Sachs (GS) Stock Looks Undervalued After Its 143% Run",
+   "ts": 1796739110.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbHpXZGZtaWhjZ2EwejhIbERUR1JSWFUzaUgxQUtYMGlZbmNGdTNfRzlwbVFNTVJPRFczUHFXblVxM2RNNmszTDlLajJYYi1Ba1NQZXRPNWtfU0FnTDItQ2dhV0hfOGswRkVVRHhuMmFPYTdETnAyWUR3MHVkRVRnZUstazMwSjk5TGdVYnBNQjJEUmNjeHc3Yg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796741385.927478,
+   "title": "Government shutdown risks rise as lawmakers remain deadlocked",
+   "ts": 1796740666.0,
+   "url": "https://seekingalpha.com/news/4680369-government-shutdown-risks-rise-as-lawmakers-remain-deadlocked?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
- "levels": {},
+ "levels": {
+  "day|2026-12-08|CSIQ|-": 1
+ },
  "modes": {
   "date": "2026-12-07",
   "scores": {
@@ -1010,9 +1012,7 @@
  "news_seen": {
   "004422be7106": 1796734091.383578,
   "014f638e161c": 1796648173.51946,
-  "01a40db52d64": 1796395555.199158,
   "01d411f16227": 1796733117.050259,
-  "01d88fcca6d8": 1796395555.199158,
   "028746783037": 1796666539.383959,
   "02c539e1ad58": 1796647355.073146,
   "037e8005b5dd": 1796674507.38533,
@@ -1048,6 +1048,7 @@
   "1166e3056163": 1796728249.437963,
   "11a9fa7beeb1": 1796740582.685978,
   "123b862cadc3": 1796728663.911021,
+  "13197b5a4eba": 1796741385.927478,
   "13acb29a0b7a": 1796725360.394771,
   "13d0662a3f03": 1796674507.38533,
   "13f03d5a6f00": 1796681834.702655,
@@ -1132,7 +1133,6 @@
   "4095ff566caa": 1796729523.715192,
   "4169a954fc77": 1796729100.512264,
   "416e2bcb715d": 1796655410.824602,
-  "42d08750613b": 1796395555.199158,
   "42f4e02e331a": 1796740965.80937,
   "43cc973b7492": 1796739541.213121,
   "441c767625e3": 1796413058.689864,
@@ -1233,6 +1233,7 @@
   "8129ed660b43": 1796669130.237196,
   "81ae011cd2cc": 1796679475.62074,
   "82898931f788": 1796661132.249158,
+  "82d20b3f76ca": 1796741385.927478,
   "830978647fb8": 1796655014.825287,
   "8467ab4df339": 1796650077.532835,
   "84899cf7076a": 1796736189.300462,
@@ -1316,6 +1317,7 @@
   "ab5eea6d7b0c": 1796660693.996089,
   "ab662d305c73": 1796670730.526723,
   "abbaa7c4a07b": 1796734091.383578,
+  "acf7825532c5": 1796741385.927478,
   "ad3e3d96f837": 1796733698.285158,
   "ad4386e7648a": 1796647355.073146,
   "adb01b6f23f2": 1796650077.532835,
@@ -1360,6 +1362,7 @@
   "c858c82cac9d": 1796677622.321531,
   "c99049632763": 1796662757.862639,
   "c9cd91fafb8f": 1796655410.824602,
+  "ca494c1ef37f": 1796741385.927478,
   "cb26a602cc78": 1796672926.759236,
   "cc814045ff5f": 1796740582.685978,
   "cd01479f437b": 1796711750.258106,
@@ -1383,7 +1386,6 @@
   "d384e8a84aa0": 1796647786.265067,
   "d3bac5018532": 1796647786.265067,
   "d3bdcc8c9858": 1796735653.423739,
-  "d4352b68be61": 1796395555.199158,
   "d590eabcbec0": 1796645944.303541,
   "d75bf95fa369": 1796647786.265067,
   "d7e9f45b7a67": 1796680280.273402,
@@ -1485,29 +1487,6 @@
     "zeno"
    ]
   },
-  "01a40db52d64": {
-   "t": 1796395555.199158,
-   "tk": "SPCX",
-   "w": [
-    "20",
-    "500",
-    "black",
-    "but",
-    "could",
-    "deal",
-    "end",
-    "gary",
-    "merger",
-    "plunge",
-    "predicts",
-    "share",
-    "spacex",
-    "spcx",
-    "tesla",
-    "warns",
-    "year"
-   ]
-  },
   "01d411f16227": {
    "t": 1796733117.050259,
    "tk": null,
@@ -1520,25 +1499,6 @@
     "plans",
     "power",
     "produce"
-   ]
-  },
-  "01d88fcca6d8": {
-   "t": 1796395555.199158,
-   "tk": "NVDA",
-   "w": [
-    "20",
-    "5",
-    "500",
-    "6",
-    "but",
-    "buying",
-    "could",
-    "fund",
-    "manager",
-    "nvidia",
-    "other",
-    "plunge",
-    "warns"
    ]
   },
   "02c539e1ad58": {
@@ -2035,6 +1995,24 @@
     "fed",
     "nvidia",
     "wednesday"
+   ]
+  },
+  "13197b5a4eba": {
+   "t": 1796741385.927478,
+   "tk": "SPCX",
+   "w": [
+    "1",
+    "48",
+    "bnp",
+    "downgrades",
+    "end",
+    "fall",
+    "following",
+    "merger",
+    "paribas",
+    "spacex",
+    "talks",
+    "tesla"
    ]
   },
   "13acb29a0b7a": {
@@ -3238,30 +3216,6 @@
     "struggle",
     "talks",
     "tesla"
-   ]
-  },
-  "42d08750613b": {
-   "t": 1796395555.199158,
-   "tk": "NVDA",
-   "w": [
-    "6",
-    "auto",
-    "china",
-    "chip",
-    "chips",
-    "deepens",
-    "grand",
-    "kennedy",
-    "lutnick",
-    "not",
-    "nvidia",
-    "our",
-    "play",
-    "pressure",
-    "probe",
-    "theft",
-    "turns",
-    "using"
    ]
   },
   "42f4e02e331a": {
@@ -4692,6 +4646,19 @@
     "weighs"
    ]
   },
+  "82d20b3f76ca": {
+   "t": 1796741385.927478,
+   "tk": null,
+   "w": [
+    "deadlocked",
+    "government",
+    "lawmakers",
+    "remain",
+    "rise",
+    "risks",
+    "shutdown"
+   ]
+  },
   "830978647fb8": {
    "t": 1796655014.825287,
    "tk": null,
@@ -5956,6 +5923,18 @@
     "surge"
    ]
   },
+  "acf7825532c5": {
+   "t": 1796741385.927478,
+   "tk": null,
+   "w": [
+    "143",
+    "goldman",
+    "looks",
+    "run",
+    "sachs",
+    "undervalued"
+   ]
+  },
   "ad3e3d96f837": {
    "t": 1796733698.285158,
    "tk": null,
@@ -6582,6 +6561,21 @@
     "survive"
    ]
   },
+  "ca494c1ef37f": {
+   "t": 1796741385.927478,
+   "tk": null,
+   "w": [
+    "brace",
+    "decision",
+    "edges",
+    "fed",
+    "final",
+    "gold",
+    "rate",
+    "traders",
+    "year"
+   ]
+  },
   "cb26a602cc78": {
    "t": 1796672926.759236,
    "tk": null,
@@ -6966,21 +6960,6 @@
     "flags",
     "nvidia",
     "weaknesses"
-   ]
-  },
-  "d4352b68be61": {
-   "t": 1796395555.199158,
-   "tk": "SPCX",
-   "w": [
-    "210",
-    "backs",
-    "cramer",
-    "issues",
-    "jim",
-    "spacex",
-    "strict",
-    "target",
-    "warning"
    ]
   },
   "d590eabcbec0": {
