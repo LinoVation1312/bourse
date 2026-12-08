@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1796741385.927478,
-   "title": "Goldman Sachs (GS) Stock Looks Undervalued After Its 143% Run",
-   "ts": 1796739110.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbHpXZGZtaWhjZ2EwejhIbERUR1JSWFUzaUgxQUtYMGlZbmNGdTNfRzlwbVFNTVJPRFczUHFXblVxM2RNNmszTDlLajJYYi1Ba1NQZXRPNWtfU0FnTDItQ2dhV0hfOGswRkVVRHhuMmFPYTdETnAyWUR3MHVkRVRnZUstazMwSjk5TGdVYnBNQjJEUmNjeHc3Yg?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1796741385.927478,
@@ -979,6 +970,15 @@
    "title": "Wall Street Sees Record Muni Sales Above $600 Billion in 2027",
    "ts": 1796753562.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-sees-record-muni-sales-above-600-billion-in-2027"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796755046.19176,
+   "title": "Strategy Falls 4% as Bitcoin Slides Before Expected Fed Hike: Saylor Says “Buy What Fear Is Putting on Sale”",
+   "ts": 1796751626.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEdUOTFZdF9GeVpHX0t0N2RRS1JqdGdINzlyY0Y0TXdLQXppQnlWZmdCTmNJem1rQlVfWUE2bkFRTTFuRGtNR0VvXzFkZnl1U2Vlck5sNGFuS1NBR3JOdklWbzUwaDRCRW5Bc2g0dmpnNEh4dTc0MkRLdVNQUWlWaGxUWFRpWDNhSnhNbmdPMmVSMkZoajR0dkxqaEs?oc=5"
   }
  ],
  "journal": [],
@@ -1320,6 +1320,7 @@
   "8f474d93768e": 1796714106.8016,
   "8f6b535b2727": 1796645944.303541,
   "90247f4d08f8": 1796655014.825287,
+  "9063c3e3bac5": 1796755046.19176,
   "9078cad7c22d": 1796415588.212109,
   "911a909ace03": 1796737864.896938,
   "916fcf5bf889": 1796660103.058895,
@@ -1339,6 +1340,7 @@
   "98e65f57b48e": 1796676635.769883,
   "98e9601fd3f2": 1796751265.612762,
   "9921a8ec0aa4": 1796751265.612762,
+  "996b6fd09173": 1796755046.19176,
   "99abb4dc3443": 1796663531.917247,
   "99c6175d71c0": 1796657604.103877,
   "99fd094a39dd": 1796646784.714331,
@@ -6027,6 +6029,22 @@
     "spacex"
    ]
   },
+  "9063c3e3bac5": {
+   "t": 1796755046.19176,
+   "tk": "SPCX",
+   "w": [
+    "brutal",
+    "collapse",
+    "downgrades",
+    "extends",
+    "fresh",
+    "merger",
+    "selloff",
+    "spacex",
+    "tesla",
+    "triggers"
+   ]
+  },
   "9078cad7c22d": {
    "t": 1796415588.212109,
    "tk": null,
@@ -6326,6 +6344,27 @@
     "washington",
     "week",
     "why"
+   ]
+  },
+  "996b6fd09173": {
+   "t": 1796755046.19176,
+   "tk": null,
+   "w": [
+    "4",
+    "before",
+    "bitcoin",
+    "buy",
+    "expected",
+    "falls",
+    "fear",
+    "fed",
+    "hike",
+    "putting",
+    "sale",
+    "saylor",
+    "slides",
+    "strategy",
+    "what"
    ]
   },
   "99c6175d71c0": {
