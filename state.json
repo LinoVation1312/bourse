@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796743497.032661,
-   "title": "Citi’s Tyler Radke Still Sees $270 for Oracle Even After Cutting His Target. The Stock Is Up 2% After a 50% Tumble This Year. Here’s What It Means for a 65-Year-Old With $100,000 in Oracle",
-   "ts": 1796742135.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlVKc0NGMjh3MFRiVUZLcmVYSjBrLTB1X3NfenNvbngtbFFxaGRSR1ZBQjZmNlNoRUZ3VEpXbVVXbzRqS28yMVJkUVFFYV95UkNMd2kxWWR4Y1VRNWk4bXo1MzVzLTFoVEt6SkduQ2NraVFfRFllQnhkSmFSMVlaQTlKU2N5QXFDLXphSWlVS0pyWEF4ZFQw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "GuruFocus",
-   "t": 1796743497.032661,
-   "title": "NVDA Leads AI Stock Pullback as Investors Weigh Fed Rate Hike",
-   "ts": 1796742996.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSTQ4M3BCLXctODhrXzRONVo5TXN5U3Y1NFJhaDFmZ0JRRGVORXRfMGs5UVJVMWlkWk9YU0tXNjMwUTVsQ0FvLTlMeGE1NXNmQ242OVlmR1JmT2FrUTNjUU05MkxLN2tSeTY1MkdqeHh2cHNSbzJoMjAzYWJBTXRXV1c2enN4Q3lzLTh1RzdmRjJBa2lhYlJaMDJKNUhOMVBRNmc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1796743497.032661,
-   "title": "Tesla-SpaceX Merger: Dan Ives Says $430 To $450 Per Share Offer Could Bring Both Sides Back To The Table",
-   "ts": 1796733210.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFNpcjRFMjVHM1FNaS1xbWNISUtROXZWOFFBelpiYUtyaFlFR05ybXRTWGd2b1F2V3JxZ2VXbGxaN2ZjSVpWZUg1bmRsNk84ZTJ4Njh2YndlSG9KXzNUUnUyRnFQZGxNclMtcURvSzhwYkpmU043Yk1oM0lXN2RXbnVQeXEybDI3aWtWdVdIbDdhaTI4a3VIRA?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Investor's Business Daily",
@@ -979,6 +952,33 @@
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
    "ts": 1796751840.0,
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796756859.827788,
+   "title": "Pressure building for AI limitations, December Fed Rate decision looms, divergence inside Nvidia",
+   "ts": 1796755988.0,
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUlVIWGljTERPak9SWENMTi13OWxfVDZJR0RYZzRSY0lxZVl0ODl2dkZyVWZqbnExN1Z3ZUhsX1pCWHlWZFF1UVZGZlRqbkE1RUp2Z0l2cXpoWXF5d2ZGVFhxRmJWN0V5SUwxTU96TXdHR2tNT3dvR1ozZWJrTDE2SGQwdGdwSllhSW00STAyWUJDZE1ieVNsa01TcWpvVFJrbzhYMHdVVk1TVVVZTzlEM2JnTmdBM2hvWnNtS0xaRThMSVBPVUJXaEQ4Q3lCREJzWldyYzMxRHA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "JournalArta",
+   "t": 1796756859.827788,
+   "title": "Broadcom, Adobe and Ciena Report Around Fed Hike and CPI This Week",
+   "ts": 1796753485.0,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOVp2X3k3bUlyLVVobXk3UHJvYXpwcElCUnFiRmVxa1dUMllmQi1wM19UdnhLMVBqaDZCak9JaTVhZW8wby1lRGFwWFlXb3I5M1c3c19reG01VEFGRl9pd3ZqNWYzbnhRakpITFRrUFhmLTNaaVZMRXQwMndvZk5DdlBVQktyVzY5SXE1aDdRSQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Investor's Business Daily",
+   "t": 1796756859.827788,
+   "title": "China Chip-Smuggling Indictments Weigh On Nvidia Stock",
+   "ts": 1796756460.0,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPelV2V1kycTBZRFpHMEJlczhvMTVhZEd3d0hURzJHYUlMRmRTbHRkaVVTQnh6LWtJTEtTVDJpWnA3WEd5VFlDZXN1WDZibDMwZWFxeDJxOWFpVUNmTTRqanpPeVdQTURDN2JRX1VhS2xxcUdicG1JWFE5WmpvQW1fUlN6dlpzeU9r?oc=5"
   }
  ],
  "journal": [],
@@ -1021,6 +1021,7 @@
   "03e67c9fb74f": 1796649506.970334,
   "0425df3ab78b": 1796729933.291108,
   "0561cb167572": 1796662757.862639,
+  "056e3de7be4c": 1796756859.827788,
   "05ac5ecbc32b": 1796730343.84044,
   "05e04d622dcc": 1796754582.231749,
   "063ed468262e": 1796725754.908898,
@@ -1217,7 +1218,6 @@
   "60ad485554b9": 1796646784.714331,
   "60adc033ee0d": 1796676252.497275,
   "61016730f4c1": 1796650585.101759,
-  "611340b38fca": 1796410666.844992,
   "6174a9edbfb6": 1796729933.291108,
   "61a2abcd2fe8": 1796679475.62074,
   "63868ee28390": 1796751690.672499,
@@ -1435,6 +1435,7 @@
   "c39f05032d2e": 1796658029.342352,
   "c3e98a5dc748": 1796676635.769883,
   "c3fdcd3091e3": 1796657604.103877,
+  "c41c72cee812": 1796756859.827788,
   "c461a87982d3": 1796679475.62074,
   "c4b162ae844a": 1796653663.834423,
   "c4caff6ec6f5": 1796665680.950265,
@@ -1510,6 +1511,7 @@
   "e6e3c96575ef": 1796661531.36118,
   "e778052d9c33": 1796680280.273402,
   "e8d6e3598169": 1796755449.616792,
+  "ea26839eefd7": 1796756859.827788,
   "ea31dc445d16": 1796735653.423739,
   "ea7d74bf416f": 1796756235.683798,
   "eb03384eb247": 1796729933.291108,
@@ -1685,6 +1687,20 @@
     "nvidia",
     "secret",
     "until",
+    "week"
+   ]
+  },
+  "056e3de7be4c": {
+   "t": 1796756859.827788,
+   "tk": null,
+   "w": [
+    "adobe",
+    "around",
+    "broadcom",
+    "ciena",
+    "cpi",
+    "fed",
+    "hike",
     "week"
    ]
   },
@@ -7823,6 +7839,23 @@
     "year"
    ]
   },
+  "c41c72cee812": {
+   "t": 1796756859.827788,
+   "tk": null,
+   "w": [
+    "building",
+    "december",
+    "decision",
+    "divergence",
+    "fed",
+    "inside",
+    "limitations",
+    "looms",
+    "nvidia",
+    "pressure",
+    "rate"
+   ]
+  },
   "c461a87982d3": {
    "t": 1796679475.62074,
    "tk": null,
@@ -8999,6 +9032,18 @@
     "times",
     "unit",
     "york"
+   ]
+  },
+  "ea26839eefd7": {
+   "t": 1796756859.827788,
+   "tk": null,
+   "w": [
+    "china",
+    "chip",
+    "indictments",
+    "nvidia",
+    "smuggling",
+    "weigh"
    ]
   },
   "ea31dc445d16": {
