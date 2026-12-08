@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Stocks Down Under",
-   "t": 1796679003.109472,
-   "title": "Why Is the US Stock Market Falling Today? Tesla and Nvidia Lead Tech Sell-Off Ahead of Fed Decision",
-   "ts": 1796678014.0,
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Kc20xN0cwaVBka2hobzZRWDlGTlRqY3ZXdUhLNDN1ZWd2QXoxR2lhSmlJbUtpNkh4WnRlMXRDSVVJOVJwcjBTVWE1SVhLdWE1UGFyNGtnRWFVZjZUU042UGJsbEpJMUtxMm13Q0VrZTJpLXpNbWJwbU92OA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Bloomberg",
    "t": 1796679003.109472,
@@ -979,6 +970,15 @@
    "title": "Nuclear Diamond Batteries reports FY results",
    "ts": 1796726056.0,
    "url": "https://seekingalpha.com/news/4680247-nuclear-diamond-batteries-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Yahoo Finance",
+   "t": 1796726693.945852,
+   "title": "US Stock Futures Rise as Investors Monitor Nvidia Filing Uncertainty, Federal Reserve Decision and Falling Oil Prices: Dow Jones, S&P, Nasdaq, Wall Street",
+   "ts": 1796724706.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLU1RYjZ1N0tHNzVTVVhrWlFULTQ3UG1WM1luRlZ0X0V1YUEwTFZLUVlaQkNZa1QxbDd3RXpFVmpQeC1XN0RDREgxektiQmhrOG00M1BwLW5yS1U5MmhELUdyQ1FmbFpPRnBoSF9EcElqUFdZY2R4TWRUOTF5b2RkR3FUMVJjczVsYk1tOEtJSkY4S3JJVndDVUZQblA?oc=5"
   }
  ],
  "journal": [],
@@ -1064,6 +1064,7 @@
   "1f4e764a8b22": 1796392042.760773,
   "1f9e5c1157f7": 1796720081.53377,
   "20fc0b117f89": 1796669565.016498,
+  "21a4438f8193": 1796726693.945852,
   "22afcab94bac": 1796663531.917247,
   "22bd173d69a5": 1796648173.51946,
   "22c00790e668": 1796651762.328976,
@@ -1336,6 +1337,7 @@
   "ddb84b0068b8": 1796646784.714331,
   "de2842e9f4e5": 1796651384.930555,
   "deadfbcc33f4": 1796660693.996089,
+  "decd9a02e8d3": 1796726693.945852,
   "df8bdde67bda": 1796722823.457006,
   "e0512029e6ac": 1796711750.258106,
   "e154d7c07865": 1796663531.917247,
@@ -6139,6 +6141,30 @@
     "since",
     "wednesday",
     "would"
+   ]
+  },
+  "decd9a02e8d3": {
+   "t": 1796726693.945852,
+   "tk": null,
+   "w": [
+    "decision",
+    "dow",
+    "falling",
+    "federal",
+    "filing",
+    "futures",
+    "investors",
+    "jones",
+    "monitor",
+    "nasdaq",
+    "nvidia",
+    "oil",
+    "prices",
+    "reserve",
+    "rise",
+    "street",
+    "uncertainty",
+    "wall"
    ]
   },
   "df8bdde67bda": {
