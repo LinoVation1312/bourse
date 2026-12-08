@@ -261,51 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Wisevoter",
-   "t": 1796673897.737435,
-   "title": "CleanSpark Shares Fall 5.81% Amid AI Stock Sell-Off",
-   "ts": 1796671440.0,
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVHJqTnFfVEY5QWFWUW5PdXc2U1dIMU9iR1NCSE1aTHl3VzBCa1Z4cGtsNHZMZ3BfUENGQm56eEdXVVZ2MWVrRWY1UmZXYzR3N0lGQ2tianpqUUhFX0QxWHRuTVdPdlNvZVhMcUliUlpEeXhNVHJPYllMcVd6ZlRwdlFnNElXcVBIZ3c?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "24/7 Wall St.",
-   "t": 1796673897.737435,
-   "title": "Anthropic CEO Dario Amodei Warned Against an AI Pause Without China. The Stock Is Down 8% After a 27% Run Over the Past Week",
-   "ts": 1796673300.0,
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOLXN4YWE5YS1fNHFQRWE1MGFSWU1GcGNPLWpHQ0hPVlNyNlp2SEQ3NXcybGVWS1Z1Y1l3cXJTSzNhQkRGNVI3NFNLcGVuSzJFaHhwQ2dsVG5XZ2xKeVVCeXhPSW5mOUlTTTY2eUpCYUdtN3VLYi1NT1Q3eENOd01ZMFpyczhsckpJaldjV0hJc0hZUVlMMXl5LXZNTFVMUUVhWFFoWllNOWhKeUs5UkZGZW5vYnpPajcxdGdkV0JFdWVzX2xRbnl3elM5LXJsQXNUbmFHOHBibGJ4YkJ4ZW5XaFFXek5lalgzM044aFh5VW1qV0ZiRGhnLQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "kalkine.ca",
-   "t": 1796673897.737435,
-   "title": "Metalla Royalty & Streaming Stock Rallies as Record Earnings and Expanding Royalty Cash Flows Fuel Growth Optimism",
-   "ts": 1796671107.0,
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcEJUWldvSGQtLVNNLW1SSzJLMXNRdzg3Q3BJNkw2Q3VKb29xQ1U0MUJ1cTRhcVJ4RXhVRlptaktkeWJTbWtjYldvekxjbnBvZXp2dldPUkh6LWtfZ2J1R3RBVVh2dm1leXdnbkRxQ0Rldm0weUZfa0NRQlkyMlVvS2NOQzFoWE03VmFhNTVwa2dwVUpzTDJUcDMyNnNEc0dDR19DZU15Y3BoZ05RQnZrRXEySVZxb1JEdjFtR0MwaVAwSFFHQWE3cVNsYTZQdF9rVnNRUlJWa0xaVE0?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "XTB.com",
-   "t": 1796673897.737435,
-   "title": "Résumé quotidien : échec de la fusion Tesla, déboires de Nvidia et fébrilité avant la Fed",
-   "ts": 1796670720.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdmg0MnI5aDVQMmlybkwtTzg2cUtES3dtb2dzOVoxLUtuVTRHSG8wMmpkTV9XSkRrOVpwQzQwXzFRbld5TjJmN0lScmxGNThyMGlLRE9iRVd6SzMwRjNtVW9vd1hKOFdXNVRhdkhXY0lhNnEyck9aLTJDT1cydUVERWo1UF9ES1hoT2lxQm51eU1MUUpDLUZod1RCeC0?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 12,
-   "src": "Stocks Down Under",
-   "t": 1796674507.38533,
-   "title": "Why Is Tesla (NASDAQ:TSLA) Stock Falling Today? TSLA Plunges 11% as SpaceX Merger Talks Collapse",
-   "ts": 1796671260.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMXFQWXlSOEZPcTBYRGpaeFhhbXh2NWhXZnVuVmp5SkVHRnpwdGNqNWR3SWplNFJLNzNVRGxsVHFYT3NSellaX1k0ZHdlNnpVME1xT2NDZktseWROQlBQbkpuWWtVM1Rxb3RSR1RoVDRIYzA3RDJkZnNaLTB5U3VYRg?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 7,
    "src": "TipRanks",
@@ -979,6 +934,51 @@
    "title": "BKV Withdraws Proposed $475 Mln Stock Offering Citing Market Conditions; Shares Plunge 35%",
    "ts": 1796716980.0,
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMktvZ2tVcy14aUVaTjFLQmdYQjhvQ0Jyck1yMmt0NnBZNl9zNm1vcGNlLTBsUXBlVWhMY0ZUdXhSVHFfY2Vjd2wyRFk2M3RVSXVRNGVWbVVGT0I4Y0tLTmRxTzdPOG9xTEhkTGVDRDc3bHhoRXE3NUxzMWxhNnVEdno4bmk1OHR6Sm9GNzVOOERuaG5wQVJKdkVoVmp4X1BnaFR3NE1SOVpDcE5reFl1U0lQRVpjYTZTUVpn?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Businesskorea",
+   "t": 1796721363.301655,
+   "title": "[Closing Market] KOSPI Surges 2% Despite Foreign Sell-Off Amid Weakened Won",
+   "ts": 1796720720.0,
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzVWI3RTVKU2xSZkEtUFpLQ01SX3dVejJUOEZwN0RiSGpZUDdrOTdkdGNEWXlKd2dELVdOQnJJR2lNLUVKczN1X0tvVFJzcW5jUUJRdG1RcWhCNkdETHFTejFLQzZLaU5YMXdWc05yR25YdkNE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Forbes",
+   "t": 1796721363.301655,
+   "title": "Nvidia Pledged Extra $20 Million To White House Ballroom Weeks Before China Chip Sales Approval",
+   "ts": 1796711420.0,
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWU9TZ1pmUmtqSEh5bmtQQ2g0UE5rY293MW5VcFhKODhOQTVrSkFFNDZMWmJTcWxSZ0pudlRaQWVJSm9UbzJzOHotYlI4VFVNci1IckRnbXhVSm1maU9JUFZsakl1Qllja1YwWGU4cHBSemR4WGIzMmttbHphZzc0LXN0T2lXZjFXdGtLWVRoa3RzaFp1MFBHQ05xWG5wbjdKUjNremNZa2MtZXFuODRndV9XVm9JNVo5ZmVOLVlDUzI2Z192Y0d6d2k2Xy1GZC1TWlE4djlPSzhPbWZMZE5sU0RnVVVZWWJMb2xOUzdR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Le Revenu",
+   "t": 1796721363.301655,
+   "title": "Tesla-SpaceX : l'échec du rapprochement ramène Musk aux résultats",
+   "ts": 1796720640.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQlBudEx5QVdlWDh5TUF1WXp3dGxkTlBHWnBVSG8wR1JKUnMzdVpsYjlvYm10UlJKR28zVUNaeUdFcTFVU0dMY0VXd2ZzTC15R3FZcjF4NFptckdJU05wVm5HczVpS3pIMm9tb1huTnpIYUVCcUxzWU1hLUtFMzB2SkZxSnFOc3AwLTZxZFpHRUNoOGFVRE5lQzMycGhiX0hoY0NXc1ZMYkUzNktJd0RpdW1NRUhodw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Le Revenu",
+   "t": 1796721363.301655,
+   "title": "Wall Street : Nvidia et Tesla font reculer le Nasdaq de 1,49 %",
+   "ts": 1796720460.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRFplcTJYZF9iQlR5YXFqTWZDc05XYmZfei0yR0RERk0tcUx2SEktSVpXQnFBTk40YWhiSVk4Q1FjQnc5c2otTjJWYlFleXZlbVBSTWNqbTJ3cDJRMFQtc3RkWkRsb3BtYzFsOXJadG1NblFyekY0VUNyMVVHaVlESFNuUVlnLW02RjR5X0xiNmtVNTRfYml6Tk9NYjdENTFMaVBVdm5WZkgzMWZ3bkdWWHlhSQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1796721363.301655,
+   "title": "EXCLUSIVE: Chinese experts installed machinery at Iranian factory run by US-sanctioned aerospace firm, sources say - Reuters",
+   "ts": 1796714225.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5"
   }
  ],
  "journal": [],
@@ -1048,6 +1048,7 @@
   "17b2d1369678": 1796645944.303541,
   "17d374cbe408": 1796652373.798609,
   "196ec6c89460": 1796673897.737435,
+  "1a421e58926d": 1796721363.301655,
   "1b1d799c979d": 1796663531.917247,
   "1ba360fe188c": 1796645944.303541,
   "1ca5f7d1d486": 1796673897.737435,
@@ -1078,6 +1079,7 @@
   "2d848d6090c7": 1796385536.800361,
   "2dbc83517dda": 1796673353.073991,
   "2dd4ae5f33a9": 1796718885.737256,
+  "2efbe4336e73": 1796721363.301655,
   "317242cfda48": 1796678120.247187,
   "325fe007082e": 1796656100.00918,
   "3271f95efbf7": 1796677622.321531,
@@ -1113,6 +1115,7 @@
   "4b7ab8a54d62": 1796662369.518848,
   "4c9409c751da": 1796656100.00918,
   "4d4c6ebf5192": 1796658453.307448,
+  "4d4e6a6d97be": 1796721363.301655,
   "4d89a6f7f6ea": 1796660103.058895,
   "4d979d480735": 1796666539.383959,
   "4dd8abf84e3d": 1796656100.00918,
@@ -1147,6 +1150,7 @@
   "61016730f4c1": 1796650585.101759,
   "611340b38fca": 1796410666.844992,
   "61a2abcd2fe8": 1796679475.62074,
+  "63e726e33aec": 1796721363.301655,
   "64b0386ea577": 1796660693.996089,
   "671a99f2ec43": 1796674507.38533,
   "67bcfb69dbd0": 1796673897.737435,
@@ -1265,6 +1269,7 @@
   "bdf8cffe0b89": 1796670730.526723,
   "bf0f74ebdbc3": 1796645944.303541,
   "c1263033f1b6": 1796648173.51946,
+  "c1601981cf14": 1796721363.301655,
   "c1d24023d6af": 1796656659.057105,
   "c21a2ccdf902": 1796658029.342352,
   "c356a62d9b41": 1796663531.917247,
@@ -1914,6 +1919,26 @@
     "streaming"
    ]
   },
+  "1a421e58926d": {
+   "t": 1796721363.301655,
+   "tk": null,
+   "w": [
+    "20",
+    "approval",
+    "ballroom",
+    "before",
+    "china",
+    "chip",
+    "extra",
+    "house",
+    "million",
+    "nvidia",
+    "pledged",
+    "sales",
+    "weeks",
+    "white"
+   ]
+  },
   "1b1d799c979d": {
    "t": 1796663531.917247,
    "tk": null,
@@ -2317,6 +2342,26 @@
     "morning",
     "nvidia",
     "plus"
+   ]
+  },
+  "2efbe4336e73": {
+   "t": 1796721363.301655,
+   "tk": null,
+   "w": [
+    "aerospace",
+    "chinese",
+    "exclusive",
+    "experts",
+    "factory",
+    "firm",
+    "installed",
+    "iranian",
+    "machinery",
+    "reuters",
+    "run",
+    "sanctioned",
+    "say",
+    "sources"
    ]
   },
   "317242cfda48": {
@@ -2855,6 +2900,19 @@
     "spin"
    ]
   },
+  "4d4e6a6d97be": {
+   "t": 1796721363.301655,
+   "tk": null,
+   "w": [
+    "musk",
+    "ramène",
+    "rapprochement",
+    "résultats",
+    "spacex",
+    "tesla",
+    "échec"
+   ]
+  },
   "4d89a6f7f6ea": {
    "t": 1796660103.058895,
    "tk": null,
@@ -3321,6 +3379,23 @@
     "tech",
     "tesla",
     "today"
+   ]
+  },
+  "63e726e33aec": {
+   "t": 1796721363.301655,
+   "tk": null,
+   "w": [
+    "2",
+    "closing",
+    "despite",
+    "foreign",
+    "kospi",
+    "market",
+    "off",
+    "sell",
+    "surges",
+    "weakened",
+    "won"
    ]
   },
   "64b0386ea577": {
@@ -5025,6 +5100,21 @@
     "robinhood",
     "tests",
     "two"
+   ]
+  },
+  "c1601981cf14": {
+   "t": 1796721363.301655,
+   "tk": null,
+   "w": [
+    "1",
+    "49",
+    "font",
+    "nasdaq",
+    "nvidia",
+    "reculer",
+    "street",
+    "tesla",
+    "wall"
    ]
   },
   "c1d24023d6af": {
