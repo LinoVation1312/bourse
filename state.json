@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "FinanceFeeds",
-   "t": 1796736189.300462,
-   "title": "Intel Stock $56.76: INTC Rebounds After a 12% Two-Day Chip Rout",
-   "ts": 1796735693.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUExORE1XVDZINk9vYXVSWTRPN0xTSUE5NVdMRFF1U0FrcUtKQlc0cURVRW5McUZaZXlnWDZ0Z0JOc3R2Yk8xX29DWVR4Q0lpZG9TUUc1SmNqWGs0RE8taEhDRWFvb1FGZjVSeWJOMWRoLWlmZk5DbXpXOXFjNGZRNjFnYUdfRlBGSVFmMXA1UUNsOHRqcll3al92Qmk5T1gwRjhGa2pMWUVwOUhP?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "Investing.com",
-   "t": 1796736189.300462,
-   "title": "Academy Sports stock tumbles on third-quarter earnings miss",
-   "ts": 1796736044.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVi1KWjFKaUt4cWZDSkNRbGZvY3laUDU4RFkwZ1pFZjZPTFRhZXdFMEE4QldoQXVQdWpsYlF4TE41STJ4ZE9JQ05Xdi1UckFfU3k3bHd0eUpZTVdZdHdGc1dKbHlESVNjcWU0czZxNWI3Q1Y5SFU4bGRaVzVweE44eU53TUlGY1NkclBhMVdrNjJBZXoxdmxpUHN3UkNCMHNOSVBuWWMwa3g5TTkySTFBMDUxdFJOQQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "TipRanks",
    "t": 1796737068.954067,
@@ -979,6 +961,24 @@
    "title": "Billionaire Richard Chilton’s Chilton Investment Has 32% of Its $3.9 Billion Portfolio in Just 5 Stocks, Led by Microsoft, Costco and Republic Services",
    "ts": 1796750812.0,
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW5FaS1GblRQSVFlRTM4WWh4c2d1UTdKckZHLXZHQmtaZ291MjZWYkFfZEdsdkI3ZnRIajBKRDhTbVlNZXZjTnEzbEx3RXAxZ3d3VVN4djlZallraDB6OERtSVhnRS00Zy1hRUZ3cVdyanZsMEZNWEdNdFhZZW83U01hS1QtTXlDODJJMDZZRmlvcnhqUTRDQnVpS3RIS1RZdnBfUDVlT2xyLW1oMXBmMw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Seeking Alpha",
+   "t": 1796752521.510407,
+   "title": "FOMC preview: A 25-bp rate hike is baked in, but how many more will follow?",
+   "ts": 1796752180.0,
+   "url": "https://seekingalpha.com/news/4680414-fomc-preview-a-25-bp-rate-hike-is-baked-in-but-how-many-more-will-follow?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "MarketBeat",
+   "t": 1796752521.510407,
+   "title": "Tesla Loses Its SpaceX Merger Premium—Can the Stock Stand on Its Own?",
+   "ts": 1796751992.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYWhXMDd4bjV4NUIxdHFQNFlMRWFWTy1FX0RjSGs1bldnVVB6ZGJTdmVIa3oySXNSMGNLekI5Y09hMTk1czV4WTVGM21OODhVNXo5Vk5ybHBMREZNYWNFRUNOQTlRTUhIcDZfMjQyS2NNSVlWU3FhUldmaE14VDhjWTQtLVpYeGZmalRVMXAtWmNGR0lEOWdLTGZBOWUxY3hLREZHZVF2TQ?oc=5"
   }
  ],
  "journal": [],
@@ -1172,6 +1172,7 @@
   "4d4e6a6d97be": 1796721363.301655,
   "4d89a6f7f6ea": 1796660103.058895,
   "4d979d480735": 1796666539.383959,
+  "4d9a448d7053": 1796752521.510407,
   "4dd8abf84e3d": 1796656100.00918,
   "4dfc7cd808be": 1796670730.526723,
   "4e4d6665f694": 1796650585.101759,
@@ -1338,6 +1339,7 @@
   "9c382d54d41a": 1796674507.38533,
   "9c624a4c30ed": 1796665307.768919,
   "9cf53ae920df": 1796719290.300981,
+  "9cf7eb6c5e53": 1796752521.510407,
   "9cfabb1268e3": 1796729100.512264,
   "9d27afda643a": 1796737439.365519,
   "9d450422c70c": 1796677622.321531,
@@ -3918,6 +3920,20 @@
     "rise"
    ]
   },
+  "4d9a448d7053": {
+   "t": 1796752521.510407,
+   "tk": null,
+   "w": [
+    "can",
+    "loses",
+    "merger",
+    "own",
+    "premium",
+    "spacex",
+    "stand",
+    "tesla"
+   ]
+  },
   "4dd8abf84e3d": {
    "t": 1796656100.00918,
    "tk": null,
@@ -6269,6 +6285,24 @@
     "nvidia",
     "odds",
     "out",
+    "will"
+   ]
+  },
+  "9cf7eb6c5e53": {
+   "t": 1796752521.510407,
+   "tk": null,
+   "w": [
+    "25",
+    "baked",
+    "but",
+    "follow",
+    "fomc",
+    "hike",
+    "how",
+    "many",
+    "more",
+    "preview",
+    "rate",
     "will"
    ]
   },
