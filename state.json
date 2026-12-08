@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796747072.958069,
-   "title": "Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade",
-   "ts": 1796743832.0,
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZWI2cDc3dHN2Y0N2WjJQMU9zQm5DYkUxM1BtMTBPQ1UxNlk3UkVKaGpnMVBoOWRPbDJqc09FajJBckwzcUlaOEVVUDB3V2p6WDBNWXNqVXBHQW95ZnA3cW03cEZ5WWc1ZUpvNjFjekttVWE5bGI0eFhOWDBwNWRlVFF5LWNxMEJRdXVwbzFzUmozNDk5aHhtRm9RT0RRelU1UDh6VFBrc3BJZ1h2UDVBeE8zNENRdHFKLThUWUF2dUdreEVQRkpGc1FhLW9TTVNBV2Y5Vg?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "GuruFocus",
    "t": 1796747072.958069,
@@ -979,6 +970,15 @@
    "title": "Trump Tariffs on Canada Face Repeal Push as Democrats Prepare to Take Congress",
    "ts": 1796762815.0,
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblBNUVpvUndnMkE0Y21sa2pudURpNnlmRE55THowRXBiMlI0RV8zWl9YbWFfZ3lieDBPOU5NeFhVbFVXbWFVTXRhZG1qT2ZLQkxxaDg4WEpiWHFfM3lXdFRQTGt4Y3QtdC1DbDFYTUJPbFZPNjd2aHdpUkJ5MjZZQ3NGOFNfc0kwLXBOWHZndUxrbmxCZ0UtbGEyRFo3dmp0MFZVM01NdnpUdHVfSDRPdUVNN0c4ZDBp?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796766407.780399,
+   "title": "Congress scrambles to avoid government shutdown looming days away",
+   "ts": 1796765910.0,
+   "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html"
   }
  ],
  "journal": [],
@@ -1240,6 +1240,7 @@
   "64b0386ea577": 1796660693.996089,
   "64f2dee421ce": 1796764717.624732,
   "655f3b16455c": 1796750801.693092,
+  "65ae1c73c021": 1796766407.780399,
   "671a99f2ec43": 1796674507.38533,
   "67bcfb69dbd0": 1796673897.737435,
   "67dca0db1b89": 1796722421.909056,
@@ -4988,6 +4989,20 @@
     "modexus",
     "nears",
     "samsung"
+   ]
+  },
+  "65ae1c73c021": {
+   "t": 1796766407.780399,
+   "tk": null,
+   "w": [
+    "avoid",
+    "away",
+    "congress",
+    "days",
+    "government",
+    "looming",
+    "scrambles",
+    "shutdown"
    ]
   },
   "671a99f2ec43": {
