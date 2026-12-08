@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "GuruFocus",
-   "t": 1796743497.032661,
-   "title": "Why United Natural Foods (UNFI) Stock Is Up 9.7% Today: Q1 Earnings Beat Lifts Shares",
-   "ts": 1796742996.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLUZRbVVTeHc2RU5nOGFmcHFxQk9RUzdnVjlJRFdzU3daWHlLNzZMaFBRd0FzVm01dU1SUngwM0pRWkpYRkphbXpZX2R3ZDZ3Qld1dDB0YzZUX0J3ZGxBZmRDblZ0d0FaOFp5VldTVUtHTWtVVGpVLS1wR2U3RXJtaFpTblMxd3g1U1p4Q0RGQURhVzRSQlBJel9MdktCUmhtc2x5OGE1ZjhxMm9UM1ozOGpMTzBBbU9NWE5V?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "The Hill",
-   "t": 1796743497.032661,
-   "title": "Schumer: Stock trading ban, healthcare, tariffs to be top Democratic priorities",
-   "ts": 1796742240.0,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSjNyTTdScW9NYms5RFJQZFBpbExuM1BpMzJxTkJLdGQ4clh0S1RrZi1HdUpmMlp0N2tRVW83TWY3SDdHeXo5LTR1R0Vsd0VmMHp1ODl2WHhkWUU5bEw0SUJsLUJqMjRWM3RCcGtpQTEwUGNTdUhxNU5HcnpaYndnbDBCMjdyV0Qy0gGOAUFVX3lxTE8zWHFwMGJUVjY2TTdEb0ZVYU1oeVBqTWx5MTJCeXhldHVxa3M3YlhhRTJZdjVfU3d3dElUem5yZGV4WGdFeThJNHM4OHBWUHFRTmdTTTMyWk05a2JrWnZvcHpReDdQSEV3NzNTU1k3RnNCTUJnYnJNbGFqY1VVQ3BWbE5DRjNwWjBlaldQNVE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
    "t": 1796743923.863047,
@@ -979,6 +961,24 @@
    "title": "Nvidia put stocks on shaky ground. The Fed could add to the pressure",
    "ts": 1796756700.0,
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CNk12bTRXZlUtN0RMMmgtaTB4Y190MDJtcy0ycUJFdnNiNXRVNnRhRFo5N0lqTWt0S3ZQNXpYVkxianBfYkstTExsUF9IV1dEeXlEdHJoYkJaLUNla181MzZUNWxvNEh6N0xNaw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Ars Technica",
+   "t": 1796760462.177828,
+   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+   "ts": 1796757749.0,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaTVzZFdCSGN4bTBJb09nWlVOTC1UUjhhckNITl9SZlRzTmRlQ0c5WUtHU0RHTGFRaWZFbDhyc3I0LWw0SFpKREE5eGdjWXZzaFdnQTR3S3B6d2FEY2xILVZWOTAtZGUtYXQ1MjNlejJHREpsMUtRb0wyYjZ4WHY3UjVydUw2NGZjTkZjc0RSUjRydG93YkoxSDRoNEN2TDhOc2xoT2xlcWZFaVZCNGo5OVZTbV9CekVvT1NpeDBoRzg?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "FOX 8 News",
+   "t": 1796760462.177828,
+   "title": "Urgent recall: Popular Post cereals pulled from major grocery stores",
+   "ts": 1796757511.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ3FESDBQaUs5bGxuck1LdnJTRGUtR25qRXY0d3pxUEl0eHU5aFNRbHp0bzQzcmQwNURZa1JvaUhSeDI2NVNRM0JiMWZId25Oejd1cFdNcURsXy1aemp3N2RWeEJoUWxJWkozS2ZHc0dIcEF3UkRVYUJ4b01UT1UwS0Z2YjlxaXJEOVNocU9oY2dVQjJo0gGaAUFVX3lxTE5ndFBWX2lZWEhWX0ZRMm9xcnFveVR5WndwZC15aGFwZDFicDFlYTNkUkZlQzF6TUdiQ3dpZE5Gb1BQQWhSXzR2d0s4MFB1Uk9qaVFBU1loNWRkMzJ6cFpLNjF6WVplWjZ0djlBeExmUUZCampjUE5TZGZCX3hKTWk5bTBPUUQxUlpYbEFpZXJIeWRENkdiWFFqSnc?oc=5"
   }
  ],
  "journal": [],
@@ -1161,6 +1161,7 @@
   "40d33ed73867": 1796749119.049213,
   "4169a954fc77": 1796729100.512264,
   "416e2bcb715d": 1796655410.824602,
+  "423b8a3f5bbc": 1796760462.177828,
   "42f4e02e331a": 1796740965.80937,
   "43cc973b7492": 1796739541.213121,
   "4458e7db3c99": 1796710729.260359,
@@ -1201,6 +1202,7 @@
   "57df7291c37b": 1796712831.688428,
   "583d8b5ea212": 1796712831.688428,
   "59e3f99377ca": 1796666539.383959,
+  "5a38671d9925": 1796760462.177828,
   "5a562e0da892": 1796717669.908483,
   "5a9e4309194d": 1796669130.237196,
   "5b9b42df5635": 1796679003.109472,
@@ -3819,6 +3821,21 @@
     "tesla"
    ]
   },
+  "423b8a3f5bbc": {
+   "t": 1796760462.177828,
+   "tk": null,
+   "w": [
+    "cereals",
+    "grocery",
+    "major",
+    "popular",
+    "post",
+    "pulled",
+    "recall",
+    "stores",
+    "urgent"
+   ]
+  },
   "42f4e02e331a": {
    "t": 1796740965.80937,
    "tk": "NVDA",
@@ -4394,6 +4411,22 @@
     "swaps",
     "tesla",
     "wood"
+   ]
+  },
+  "5a38671d9925": {
+   "t": 1796760462.177828,
+   "tk": null,
+   "w": [
+    "grok",
+    "news",
+    "real",
+    "spacex",
+    "stealing",
+    "stop",
+    "sues",
+    "time",
+    "times",
+    "york"
    ]
   },
   "5a562e0da892": {
