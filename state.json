@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796710729.260359,
-   "title": "Nvidia's top lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-   "ts": 1796706386.0,
-   "url": "https://seekingalpha.com/news/4680196-nvidia-lawyer-links-earliest-china-chip-diversion-concern-to-supermicro-disputes-jensen-huang-on-megaspeed-block?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1796710729.260359,
-   "title": "Australian Bond Yields Signal Growing Bets on 2027 RBA Rate Cuts",
-   "ts": 1796709902.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/australia-bond-yields-signal-growing-bets-2027-rba-rate-cuts"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "The Economic Times",
@@ -979,6 +961,24 @@
    "title": "Worldline shares rebound 6.5% over seven days and regain their 50-day moving average",
    "ts": 1796727720.0,
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT2M2eklITE5VRGJfel9scVhLUzAyd3l4eFVySHRFNGpVQ3N3UWdTN3dfcTJsSWJhVWg1N3VnSHJxblBheEhXczJFQ3NCbko2YzVJQzJBb3FEb0MyMER3eHFnT0RVSGh6NWIwM2NtTEhJUzd1S2ozWVhOTnF1dE5ObnRKUUJrTDJpUHBBU0hoOG91Nmhnc05Sc3FqeTRlS1N3YmQ3MjZpS25XdDl4Z1JvYUZSRWJfR0E3LTV4anZ1dzNOVmNmUVVfV1BIZEppeE8yQVJnSXdDNE9lQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Opening Bell Daily",
+   "t": 1796731115.201836,
+   "title": "Tesla stock earns 79% less per share than it did in 2023",
+   "ts": 1796730738.0,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUTR2cDdjdU5lQzgwZ1poVllOWTg5NGpMemhSYXI0N2JLQ1gtX004R05Eb1lPRnk0ZTlaeWpDMXJ2TWJ0dS1UaFMwX2VJTUlnUVFsNmhfTTRKZHZ5QjBXY3BmTWpQeXVwdVpmRUcwdUZ3X2ljYk9kbHVQQmFSU1RZZHpQQWdQbDlzSmc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Motley Fool",
+   "t": 1796731115.201836,
+   "title": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here’s What Happened When SpaceX Did the Same Thing.",
+   "ts": 1796730661.0,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNGFtNHRQZG5ibkFFOVZYNEhmNV9ZeUxYbmV6RUtDMHdpR3pYV1ZJSVRiTnBDSU9tMzJic0poRkh0UzVGOXBWOXViREdyc2t2MlRUNlFFRGVyTm5iTS13OTh1Mzh2VDdjcTljaWZlR05Qa1haOVBuVTBOQm5hMkgxNi1DY1NfLWxkZjlocDVNZzh1bjM0MzdQN3RTZzd3OGttcDBBeDdRRzhpbm9idlNoTGo3TGs4SjR5U2RTamYzbFVFR3RwajIyVHBkcVgtTWRm?oc=5"
   }
  ],
  "journal": [],
@@ -1171,6 +1171,7 @@
   "6174a9edbfb6": 1796729933.291108,
   "61a2abcd2fe8": 1796679475.62074,
   "63e726e33aec": 1796721363.301655,
+  "643c8b9898f3": 1796731115.201836,
   "64b0386ea577": 1796660693.996089,
   "671a99f2ec43": 1796674507.38533,
   "67bcfb69dbd0": 1796673897.737435,
@@ -1195,6 +1196,7 @@
   "70bec30c4f3c": 1796649506.970334,
   "7143339331e6": 1796723568.603625,
   "72546e333b27": 1796717669.908483,
+  "756e94068f50": 1796731115.201836,
   "76b153374e26": 1796661952.387664,
   "774d258930c4": 1796665307.768919,
   "777bc5c05cd5": 1796682298.6117,
@@ -3728,6 +3730,26 @@
     "won"
    ]
   },
+  "643c8b9898f3": {
+   "t": 1796731115.201836,
+   "tk": null,
+   "w": [
+    "100",
+    "21",
+    "anthropic",
+    "dec",
+    "did",
+    "happened",
+    "here",
+    "joins",
+    "nasdaq",
+    "same",
+    "spacex",
+    "thing",
+    "what",
+    "when"
+   ]
+  },
   "64b0386ea577": {
    "t": 1796660693.996089,
    "tk": null,
@@ -4048,6 +4070,20 @@
     "money",
     "now",
     "quarter"
+   ]
+  },
+  "756e94068f50": {
+   "t": 1796731115.201836,
+   "tk": null,
+   "w": [
+    "2023",
+    "79",
+    "did",
+    "earns",
+    "less",
+    "per",
+    "share",
+    "tesla"
    ]
   },
   "774d258930c4": {
