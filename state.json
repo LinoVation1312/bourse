@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796743497.032661,
-   "title": "Ollie’s Bargain Outlet Shares Fall More Than 10% Despite Third-Quarter Earnings Beat and Increased Full-Year Guidance",
-   "ts": 1796741209.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVW5pN2NjTi1JRE5RSEhHd1hPVEU0SVMzV2N4UUpFX2hLQVpIakplN1NnRkFTdi1kSzZlaV95WHhJV1ZfajBodktha21SYTUxUlZodFc2X2VyTkRJaWxJY3YtMW9WVjE2WXhsTkZ1UmRCR1NwS0pKczZaT3ZLZmFfNkZlSEhLR2lLSG5PanU2bjZTUWp3Qnk1TGVZTXhndw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "GuruFocus",
    "t": 1796743497.032661,
@@ -979,6 +970,15 @@
    "title": "The Fed Could Raise Rates on Dec. 9. Here's What That Has Historically Meant for Silver.",
    "ts": 1796758201.0,
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSXo1eFBqVXI3aTlRM0QwbnhCTzdaX1BZZkEtak52TkdNRVN3dk1ybkIxVkpELTU5ZGo5LWZNOGQycG5TSGdncEIzTHNoOE5Xbm1uWnVDUWxuaGlrclphaGhiYkx2SkhsLWNsQkpCb0xfRFRxRWZ6ZkR3RFJfcHVrYUpGVUFLMjZnZGNlckRVb2pxZWdyRXdlSXlaeGpRazlzU09Ec0xmcFhsdzhjY191VWlKTHRHS3FyTEJqTGltZjNlUjJoYjgw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "CNN",
+   "t": 1796758990.764066,
+   "title": "Nvidia put stocks on shaky ground. The Fed could add to the pressure",
+   "ts": 1796756700.0,
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CNk12bTRXZlUtN0RMMmgtaTB4Y190MDJtcy0ycUJFdnNiNXRVNnRhRFo5N0lqTWt0S3ZQNXpYVkxianBfYkstTExsUF9IV1dEeXlEdHJoYkJaLUNla181MzZUNWxvNEh6N0xNaw?oc=5"
   }
  ],
  "journal": [],
@@ -1163,7 +1163,6 @@
   "416e2bcb715d": 1796655410.824602,
   "42f4e02e331a": 1796740965.80937,
   "43cc973b7492": 1796739541.213121,
-  "441c767625e3": 1796413058.689864,
   "4458e7db3c99": 1796710729.260359,
   "445f25a575fc": 1796661132.249158,
   "45dcd9192e36": 1796726274.097538,
@@ -1552,6 +1551,7 @@
   "fcce8943faaa": 1796681375.283734,
   "fd3dc604d5f4": 1796680658.249049,
   "fdc3bdc7092b": 1796681375.283734,
+  "febc32f09c72": 1796758990.764066,
   "fecebf4da4e8": 1796733698.285158
  },
  "news_sigs": {
@@ -3857,20 +3857,6 @@
     "slash",
     "spark",
     "while"
-   ]
-  },
-  "441c767625e3": {
-   "t": 1796413058.689864,
-   "tk": null,
-   "w": [
-    "20",
-    "action",
-    "carl",
-    "creditors",
-    "icahn",
-    "nearly",
-    "seeking",
-    "tumbles"
    ]
   },
   "4458e7db3c99": {
@@ -9642,6 +9628,20 @@
     "tech",
     "tesla",
     "wobble"
+   ]
+  },
+  "febc32f09c72": {
+   "t": 1796758990.764066,
+   "tk": null,
+   "w": [
+    "add",
+    "could",
+    "fed",
+    "ground",
+    "nvidia",
+    "pressure",
+    "put",
+    "shaky"
    ]
   },
   "fecebf4da4e8": {
