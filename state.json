@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "The Economist",
-   "t": 1796680658.249049,
-   "title": "Stock markets are tuning out Trump on tariffs",
-   "ts": 1796680199.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFEtdWcxekdjaWVDU0h6bTRMWHplaGZPcnhINU5aNl94MEdfaVJKbkhYX01FVmtXRGlrOHY1ekxhb25uRHd3cDFpYktRZENiaEIxZWtYZHBPM3lzSXBLblk4dTNVMURIZUpkVm9TeXdIeng1R29GQm9FcVZ3em4xRXJSS2FFX2lGZmlBazJYTi1MR2VXVVdxamhlVkVWRlVJcDJ5Y2dnVQ?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 7,
    "src": "조선일보",
@@ -979,6 +970,15 @@
    "title": "Cathie Wood Buys the Dip in SPCX and AMD Stocks, Sells $8.3M of META",
    "ts": 1796728753.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVnZ1WWtoQzI4U0ZFVEl5X294M2w0Smo1LU1zZWQ1czNxTlFjanJSYjl0U2p5cmxjVGpzWVEtNFNrTTViZWVHcVdmd1Q1OW9waE5paldNT2ZmbDNXRnlMTUtkRjQyT1NldGdZRy1ZMUdPN3VHVnh5NU41d3N5QnEyYVV1eVJ1NGRfRmFjNm5lRXJsV0pzXzV1TlBTdTM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "GuruFocus",
+   "t": 1796729523.715192,
+   "title": "HSBC Sees Year-End Stock Market Rally After Nvidia, Broadcom and Micron Sell-Off",
+   "ts": 1796729157.0,
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQUTIzN1ZLeGgtY0toNDlUeENSVzMxRUtMQVB4ZnlUd2xuTGZoYjcxLUZETnBsNlVRRmtOOWZQZE5LVHdzR3Z4UmFEQWFrckVjSUNXQW9kYTRNYnVfT2xadFNWQThaWGNCR095SjlNMXlOS2k4YWJIU3ZDQS1ON3dEcXRtTzZ2dXhaSHRnWjh1c0hIMVRsSjhGMC1mbjVHd29wblVNQVNFRGNSV0szbUROTVpqalFranYxT2RpRVhkRjNfNUNkOWlORDgxUkhMTjVPNmhPUlVlMk5wSUNUNzYxcWxsYWtsbHJuZ0x3cEJmMWcyRklQYkNuU1VaLUZybGFvWVFDM3F6bkpHVmtBMl9zaVVkdTdwNk9nR0xIS0o2MXZpaGo4Q3RGQXpyazNBcFJVZ3dtN1RjNVdBakJOeF9XRG9GUWY?oc=5"
   }
  ],
  "journal": [],
@@ -1116,6 +1116,7 @@
   "3e6bf640d9c0": 1796659216.066875,
   "3f76412950ec": 1796646784.714331,
   "3fa86e64473a": 1796645944.303541,
+  "4095ff566caa": 1796729523.715192,
   "4169a954fc77": 1796729100.512264,
   "416e2bcb715d": 1796655410.824602,
   "42d08750613b": 1796395555.199158,
@@ -1138,7 +1139,6 @@
   "4e4d6665f694": 1796650585.101759,
   "4f20fbfe58d7": 1796728663.911021,
   "4f715f113328": 1796657154.917595,
-  "4f77062babd3": 1796383851.776903,
   "4fedcf032278": 1796651762.328976,
   "52e0c8515d09": 1796647355.073146,
   "544f7272fc49": 1796669965.974931,
@@ -2913,6 +2913,23 @@
     "tesla"
    ]
   },
+  "4095ff566caa": {
+   "t": 1796729523.715192,
+   "tk": null,
+   "w": [
+    "broadcom",
+    "end",
+    "hsbc",
+    "market",
+    "micron",
+    "nvidia",
+    "off",
+    "rally",
+    "sees",
+    "sell",
+    "year"
+   ]
+  },
   "4169a954fc77": {
    "t": 1796729100.512264,
    "tk": null,
@@ -3249,25 +3266,6 @@
     "talks",
     "tesla",
     "would"
-   ]
-  },
-  "4f77062babd3": {
-   "t": 1796383851.776903,
-   "tk": "NVDA",
-   "w": [
-    "anthropic",
-    "but",
-    "dow",
-    "futures",
-    "hit",
-    "jones",
-    "news",
-    "nvidia",
-    "openai",
-    "other",
-    "rise",
-    "techs",
-    "tumble"
    ]
   },
   "4fedcf032278": {
