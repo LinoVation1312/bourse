@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796741385.927478,
-   "title": "Government shutdown risks rise as lawmakers remain deadlocked",
-   "ts": 1796740666.0,
-   "url": "https://seekingalpha.com/news/4680369-government-shutdown-risks-rise-as-lawmakers-remain-deadlocked?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Blockonomi",
-   "t": 1796742352.142989,
-   "title": "Is SpaceX (SPCX) Stock a Buy After Tesla Merger Talks Collapse?",
-   "ts": 1796739517.0,
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLTFjb1VZRGNxdWxleG9Rck5zdXNQNm9nMWZPTzBiVEhiLVIwQ1drMW9JUnM3eTNndXE3dWxhckZhMVQ1RjZVZ19KSmYwTG1PSHYtT2pLRk5mbWMzOVk0cG9FeXd4c3J6N0x6WWthNGJaNXZtR0JscTVLVHN6ZllhNGx1bWtwbHNQS3F5eA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Le Revenu",
    "t": 1796742352.142989,
@@ -979,6 +961,24 @@
    "title": "Strategy Falls 4% as Bitcoin Slides Before Expected Fed Hike: Saylor Says “Buy What Fear Is Putting on Sale”",
    "ts": 1796751626.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEdUOTFZdF9GeVpHX0t0N2RRS1JqdGdINzlyY0Y0TXdLQXppQnlWZmdCTmNJem1rQlVfWUE2bkFRTTFuRGtNR0VvXzFkZnl1U2Vlck5sNGFuS1NBR3JOdklWbzUwaDRCRW5Bc2g0dmpnNEh4dTc0MkRLdVNQUWlWaGxUWFRpWDNhSnhNbmdPMmVSMkZoajR0dkxqaEs?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796755449.616792,
+   "title": "Meta Wants 10% of AMD. That Alone Is a Compelling Reason to Buy the Stock",
+   "ts": 1796751936.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdEpJSEN3T3NhdzVNM2FDTVRKbVZBQWpma1A4SlI0dGFMNU9kLWliSzJ4RTVQVVc4anpYSXZMajBBbTVfOWRzY3JYckhmVzQ0SWE0TDBfeDAzUU84cjRrWHN6QjhTODZ3RnIyVl8wcUhWQXg1RFY2M1R2MWtoVHpFeDNzMjVvTEU1amg3Mjd4akJtUQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "The Guardian",
+   "t": 1796755449.616792,
+   "title": "Nvidia investor sues board for damages caused by rehiring Jensen Huang",
+   "ts": 1796749500.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVVob2JETE1NRjQ0eVYwdTBQSlZfcTBCWHJZNHRhMGxBbTREOXk1Q2hydWhrQjYxLU5WbzlIUEk2ck5pUWgxamZfX01yWUkyVm1YcWh0WlFmcHJUaFQ4NHBkSlNSVTFGWng2SUtqVW1rNDlJRWdKOVo1MTVUMzFwMFhzRTFxUGZGVmpWTkZqZ0t3SnYxMGJvVA?oc=5"
   }
  ],
  "journal": [],
@@ -1072,12 +1072,14 @@
   "179e8be3864b": 1796651384.930555,
   "17b2d1369678": 1796645944.303541,
   "17d374cbe408": 1796652373.798609,
+  "17ef741eceef": 1796755449.616792,
   "1938cdd678fe": 1796734485.628459,
   "196ec6c89460": 1796673897.737435,
   "1a421e58926d": 1796721363.301655,
   "1b1d799c979d": 1796663531.917247,
   "1ba360fe188c": 1796645944.303541,
   "1c028713af3f": 1796723568.603625,
+  "1c052eac44b8": 1796755449.616792,
   "1c5f224e0dd1": 1796743497.032661,
   "1c955dddf2f1": 1796753046.293057,
   "1ca5f7d1d486": 1796673897.737435,
@@ -1505,6 +1507,7 @@
   "e5f976d43d63": 1796729933.291108,
   "e6e3c96575ef": 1796661531.36118,
   "e778052d9c33": 1796680280.273402,
+  "e8d6e3598169": 1796755449.616792,
   "ea31dc445d16": 1796735653.423739,
   "eb03384eb247": 1796729933.291108,
   "ec86fb98cdf6": 1796645944.303541,
@@ -1523,6 +1526,7 @@
   "f20cc26f4a17": 1796658832.49517,
   "f27e7ba25940": 1796740965.80937,
   "f28ab2b24326": 1796646784.714331,
+  "f43ffffb7ebc": 1796755449.616792,
   "f4e4f9dbdeb3": 1796740060.141353,
   "f50d425cd6c3": 1796717669.908483,
   "f537c0ae9c80": 1796754582.231749,
@@ -2482,6 +2486,20 @@
     "there"
    ]
   },
+  "17ef741eceef": {
+   "t": 1796755449.616792,
+   "tk": null,
+   "w": [
+    "10",
+    "alone",
+    "amd",
+    "buy",
+    "compelling",
+    "meta",
+    "reason",
+    "wants"
+   ]
+  },
   "1938cdd678fe": {
    "t": 1796734485.628459,
    "tk": null,
@@ -2571,6 +2589,24 @@
     "tariffs",
     "trading",
     "will"
+   ]
+  },
+  "1c052eac44b8": {
+   "t": 1796755449.616792,
+   "tk": "SPCX",
+   "w": [
+    "downgrade",
+    "downright",
+    "launchpad",
+    "looks",
+    "mobile",
+    "month",
+    "musk",
+    "next",
+    "operational",
+    "prescient",
+    "second",
+    "spacex"
    ]
   },
   "1c5f224e0dd1": {
@@ -8912,6 +8948,21 @@
     "under"
    ]
   },
+  "e8d6e3598169": {
+   "t": 1796755449.616792,
+   "tk": "SPCX",
+   "w": [
+    "2",
+    "89",
+    "fall",
+    "grok",
+    "spacex",
+    "sues",
+    "times",
+    "unit",
+    "york"
+   ]
+  },
   "ea31dc445d16": {
    "t": 1796735653.423739,
    "tk": null,
@@ -9168,6 +9219,21 @@
     "tesla",
     "usually",
     "what"
+   ]
+  },
+  "f43ffffb7ebc": {
+   "t": 1796755449.616792,
+   "tk": null,
+   "w": [
+    "board",
+    "caused",
+    "damages",
+    "huang",
+    "investor",
+    "jensen",
+    "nvidia",
+    "rehiring",
+    "sues"
    ]
   },
   "f4e4f9dbdeb3": {
