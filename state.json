@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "TradingView",
-   "t": 1796712420.621666,
-   "title": "Fed December Decision: David Rosenberg Warns Rate Hike Would Come Amid Weakest Job Growth In 30 Years, While James Thorne Backs Trump’s Call For A Cut",
-   "ts": 1796711580.0,
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPOHFIZ2N1TklCNEhscENXamdqRlRhTWtfN2hLc3FxVjRHNFVKNlR5aEUxay15XzN1YmVjR19vZXZPSXpESS1zSEp5YW5TcG80MGRWeTVXbmdFZjZYc3MzbVA4WGNwN0xlZlk3NDRSRTRyWURoZGFyek00S3NDdFJxUkZXTGxkWEFSMjc1YVpBRFlTQ2t0VzBucm5nNTBEUng3NUsycFdhYk9WdFdFLVgxbTFOSjFSVXRHR0NyX3hISTlOb0ZJc3dhODVDT245WmZaek9vX3gxd2s1SHhmUVVrRnRudEZhSWh1NlVKYks5dktjbTRfbTNMVkhPZXlQZXZsYlV5cFB1aTdCOTlaSlNpR2xTekI2bjlUejZ2d2ROV244a3VRU3A0b1Bpcm9sMFJRMDRz?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 9,
-   "src": "BeInCrypto",
-   "t": 1796712831.688428,
-   "title": "Eli Lilly Stock Barely Moves on $30 Billion Buyback After 33% Rally",
-   "ts": 1796710557.0,
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LcXlKTjAzTzlaaFZ3bWNvcWVGeGRNbUVhWGNuVlhNUEZic1BfNHFzQk5UUkJDaHpHQmt4R2FsbzBCUnFNa3NkRVRqeW5PLThVT3B0XzJELUhrUV9oRjFhaVU2UXpQMGktU2c?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "BeInCrypto",
    "t": 1796712831.688428,
@@ -979,6 +961,24 @@
    "title": "Milan Stock Exchange Extends Gains on Light Volumes, Led by Banks, Saipem Surges",
    "ts": 1796730537.0,
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQam16ajBNZTdnVmlvalpUMDdYODNQNXM4WGJobEJMbEZaZUtDWGp5RHBqR3FzR0o1VGtxUVdIcV8wVEhDVHp6NW1wRnFXTEd3amlybE9Vam5QWjE3VWx2ZmVzNmNpX0dpRkJ6LVVrOXg1enZBaUt4S1Bfek9HaVdiekw0aFg2NmlONXZzZzFJdFQ1NEZ2MGctRmhMXzliNUZBU3p4bDZCWlRoaUtCUmtfMG4zV19FMEk1NlJscE1lUHd1cU1pQTExTFdpTQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "MarketWatch",
+   "t": 1796733117.050259,
+   "title": "Tesla shed $168 billion in market value as SpaceX talks ended. Value stocks are on pace to beat growth by a record margin.",
+   "ts": 1796732700.0,
+   "url": "https://www.marketwatch.com/story/tesla-shed-168-billion-in-market-value-as-spacex-talks-ended-value-stocks-are-on-pace-to-beat-growth-by-a-record-margin-a7848f69?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "NPR",
+   "t": 1796733117.050259,
+   "title": "Inside one company’s plans to mass-produce nuclear power",
+   "ts": 1796724000.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMGxHS2dqSDNMaGJMalhQeFNVdk5wRzhKMHNfWjhBVWhwVFBRMnRRYXFIeWU4T05pZ0JGZTUySjI2dVdXVTJiOVE1c0trLV81cl9RUllQdWtIU1JVREZoc3FhR2VtMWc2RVhvWWdmLWhMZ0Vpdk5zVEJvTmRROU5sakNLWXJMUGlzbDR6Z3hWSmt0OVBiT2hSY2Uzdw?oc=5"
   }
  ],
  "journal": [],
@@ -1010,6 +1010,7 @@
  "news_seen": {
   "014f638e161c": 1796648173.51946,
   "01a40db52d64": 1796395555.199158,
+  "01d411f16227": 1796733117.050259,
   "01d88fcca6d8": 1796395555.199158,
   "028746783037": 1796666539.383959,
   "02c539e1ad58": 1796647355.073146,
@@ -1033,6 +1034,7 @@
   "0b131f7cfae5": 1796674999.796524,
   "0b2ce16d16eb": 1796387538.597511,
   "0b314264b9ec": 1796656659.057105,
+  "0ca126dc559d": 1796733117.050259,
   "0cf15293acad": 1796680658.249049,
   "0f806999c09d": 1796732296.125415,
   "0fce1d6b31b9": 1796648173.51946,
@@ -1448,6 +1450,20 @@
     "year"
    ]
   },
+  "01d411f16227": {
+   "t": 1796733117.050259,
+   "tk": null,
+   "w": [
+    "company",
+    "inside",
+    "mass",
+    "nuclear",
+    "one",
+    "plans",
+    "power",
+    "produce"
+   ]
+  },
   "01d88fcca6d8": {
    "t": 1796395555.199158,
    "tk": "NVDA",
@@ -1786,6 +1802,26 @@
     "rally",
     "recent",
     "tevogen"
+   ]
+  },
+  "0ca126dc559d": {
+   "t": 1796733117.050259,
+   "tk": null,
+   "w": [
+    "168",
+    "beat",
+    "billion",
+    "ended",
+    "growth",
+    "margin",
+    "market",
+    "pace",
+    "record",
+    "shed",
+    "spacex",
+    "talks",
+    "tesla",
+    "value"
    ]
   },
   "0f806999c09d": {
