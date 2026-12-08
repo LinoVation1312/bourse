@@ -261,51 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Idéal Investisseur",
-   "t": 1796730343.84044,
-   "title": "Worldline shares rebound 6.5% over seven days and regain their 50-day moving average",
-   "ts": 1796727720.0,
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT2M2eklITE5VRGJfel9scVhLUzAyd3l4eFVySHRFNGpVQ3N3UWdTN3dfcTJsSWJhVWg1N3VnSHJxblBheEhXczJFQ3NCbko2YzVJQzJBb3FEb0MyMER3eHFnT0RVSGh6NWIwM2NtTEhJUzd1S2ozWVhOTnF1dE5ObnRKUUJrTDJpUHBBU0hoOG91Nmhnc05Sc3FqeTRlS1N3YmQ3MjZpS25XdDl4Z1JvYUZSRWJfR0E3LTV4anZ1dzNOVmNmUVVfV1BIZEppeE8yQVJnSXdDNE9lQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Opening Bell Daily",
-   "t": 1796731115.201836,
-   "title": "Tesla stock earns 79% less per share than it did in 2023",
-   "ts": 1796730738.0,
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUTR2cDdjdU5lQzgwZ1poVllOWTg5NGpMemhSYXI0N2JLQ1gtX004R05Eb1lPRnk0ZTlaeWpDMXJ2TWJ0dS1UaFMwX2VJTUlnUVFsNmhfTTRKZHZ5QjBXY3BmTWpQeXVwdVpmRUcwdUZ3X2ljYk9kbHVQQmFSU1RZZHpQQWdQbDlzSmc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "The Motley Fool",
-   "t": 1796731115.201836,
-   "title": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here’s What Happened When SpaceX Did the Same Thing.",
-   "ts": 1796730661.0,
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNGFtNHRQZG5ibkFFOVZYNEhmNV9ZeUxYbmV6RUtDMHdpR3pYV1ZJSVRiTnBDSU9tMzJic0poRkh0UzVGOXBWOXViREdyc2t2MlRUNlFFRGVyTm5iTS13OTh1Mzh2VDdjcTljaWZlR05Qa1haOVBuVTBOQm5hMkgxNi1DY1NfLWxkZjlocDVNZzh1bjM0MzdQN3RTZzd3OGttcDBBeDdRRzhpbm9idlNoTGo3TGs4SjR5U2RTamYzbFVFR3RwajIyVHBkcVgtTWRm?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "The Motley Fool",
-   "t": 1796732296.125415,
-   "title": "Will Nvidia Stock Plunge Below $100 in 2027? History Says There's a Clear Answer.",
-   "ts": 1796731562.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObDNBZjllVkNRM29RWmIybmNiTTZQQkQtV2pvT3N6NVhxT21HOEFRTkU2RUV6SDJQemlzM1lIeVoxV3k4cGFEM1JxSUVjOUVVeDV6RjZuSXBCQjUxZWNFdGliQ0Z6YlpWOUJKVzB5dUdnOWJLS0t6c0w1azdDNzVSOTF5d3JNMVBSVW5lUXBKXzZlTmVTSkxVMGJnYk1YRjd0cDBfT3FkRkhLNm1KM1ZjWWZpdkF4WndwZVVYbw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Invezz",
-   "t": 1796732296.125415,
-   "title": "Tesla stock slips again: how much further could TSLA fall after SpaceX deal collapse?",
-   "ts": 1796731856.0,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdmJ4NWJHc2JuMzhQa0hlZkVGclVfdzZxM0ZkRXcwYlBkWnlUUzJOeVJST2UxNkNNbVF5bjVmU19oMTVsMW1qUmg3S1VIYWJhMEFIeFdCQzJsT2gxRks2RldCZUc1ZFJWWWRVTGhVdVpUcWRaNFdKMUhVOHlRd2N1eXVWZXNFUjd6a3hYYkl3dW5OY0d1UjRrZVh1RXJNZE55cmNHX0stOTJlSEx3enFrM1dYbm1lMnI2NG5uQmpHRQ?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +934,51 @@
    "title": "Generative AI Market to Reach $150.4 Billion by 2031, Driven by Massive AI Infrastructure Investment and Enterprise Adoption",
    "ts": 1796744340.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTmZvam5iU0JSRGQ3dDBvZ1BpckctbURTLVNYUXlTOEdlS3l2LXNZcEZpY3ItWEUzd3pvQ0ViLWpUZ0U2OTV1aDA3WHNQTzNHdUd0VXBPclhxZzU4Mzg0UVp1VzUxM2tXWDdIQzVOdjh3Yi1RczZZejd3MF93RV9aZDlSdnpkaWxYQzZ6eXpRSDNaNS1HdEM5cnNR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796747072.958069,
+   "title": "Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade",
+   "ts": 1796743832.0,
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZWI2cDc3dHN2Y0N2WjJQMU9zQm5DYkUxM1BtMTBPQ1UxNlk3UkVKaGpnMVBoOWRPbDJqc09FajJBckwzcUlaOEVVUDB3V2p6WDBNWXNqVXBHQW95ZnA3cW03cEZ5WWc1ZUpvNjFjekttVWE5bGI0eFhOWDBwNWRlVFF5LWNxMEJRdXVwbzFzUmozNDk5aHhtRm9RT0RRelU1UDh6VFBrc3BJZ1h2UDVBeE8zNENRdHFKLThUWUF2dUdreEVQRkpGc1FhLW9TTVNBV2Y5Vg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "GuruFocus",
+   "t": 1796747072.958069,
+   "title": "Yext (YEXT) Stock Jumps 17% on Q3 Fiscal 2027 Earnings Beat",
+   "ts": 1796746506.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXdhRXR5Q0t0VGZBWjRGTGFRSnZmNWxTMlFjc1g0VFJzTjJ6emtCNGFwVXJhSHB0QWRMU3F1ZndEYlpzYjctUVdYN3o1blBza1NPYXhZV1FGZHlqcUphRDFranZScjVjMWNmbVVudUVUMXEyVy1PYWlEVVVqM04tcDUyaFlfVEZQdWNaTS1KWFIzYkxrQ0JkMkREWQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1796747072.958069,
+   "title": "Okta rallies 10%, coinciding with gains in software peers",
+   "ts": 1796746435.0,
+   "url": "https://seekingalpha.com/news/4680420-okta-rallies-10-coinciding-with-gains-in-software-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796747072.958069,
+   "title": "‘The World’s Most Capable Quantum Systems,’ Says IonQ CEO Niccolo de Masi. The Stock Has Jumped 17% in a Week. Here’s What It Means for a 65-Year-Old With $100,000 in IonQ",
+   "ts": 1796745130.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdGYxTFAtMEppSkljQVYxYlBJR2JVcTBnY01PeFM3a0s1d3VScDRTWnlFZUg5ajY4Q0tUSGtqa28xaE5rTFM4b0dvY3hVNWE1cVhPY2gzYzF1ZjY2OWlmalYwdGllcElJS2FiX0d4V281cVN0UjhpNDVKUDJ5d1k2NEEzYTFLVV9YbkltNHI1dG5EZVRGaU9WYU9oanNKa1pp?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796747072.958069,
+   "title": "Manchester United rallies on takeover speculation—Telegraph Sport",
+   "ts": 1796746593.0,
+   "url": "https://seekingalpha.com/news/4680404-manchester-united-rallies-on-takeover-speculation---telegragh-sport?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1044,6 +1044,7 @@
   "0f806999c09d": 1796732296.125415,
   "0fce1d6b31b9": 1796648173.51946,
   "0ff6242b5671": 1796653663.834423,
+  "0ff6c166b14a": 1796747072.958069,
   "101b84950cb2": 1796726274.097538,
   "10214d5b3f99": 1796648173.51946,
   "10bfa9c176bd": 1796723568.603625,
@@ -1077,6 +1078,7 @@
   "1cca223be37e": 1796651384.930555,
   "1e565f3db6bd": 1796710729.260359,
   "1e981e0bdb8d": 1796712831.688428,
+  "1ea5ed697851": 1796747072.958069,
   "1eccf18f332d": 1796732296.125415,
   "1f9e5c1157f7": 1796720081.53377,
   "20fc0b117f89": 1796669565.016498,
@@ -1237,6 +1239,7 @@
   "777bc5c05cd5": 1796682298.6117,
   "781321ebfdae": 1796739010.358478,
   "785a2182b2d1": 1796662757.862639,
+  "79a97f8c749c": 1796747072.958069,
   "79bb7b012425": 1796730343.84044,
   "7a43a5af7b1f": 1796648798.097291,
   "7a953e7a5900": 1796647355.073146,
@@ -1252,6 +1255,7 @@
   "809a74b02f38": 1796653663.834423,
   "80d2032e72c5": 1796673897.737435,
   "8129ed660b43": 1796669130.237196,
+  "8138c980406d": 1796747072.958069,
   "81625b5084cf": 1796743497.032661,
   "81ae011cd2cc": 1796679475.62074,
   "82898931f788": 1796661132.249158,
@@ -1417,6 +1421,7 @@
   "d3bdcc8c9858": 1796735653.423739,
   "d5023cdf09a7": 1796744738.165497,
   "d590eabcbec0": 1796645944.303541,
+  "d5bcfa34ecf2": 1796747072.958069,
   "d75bf95fa369": 1796647786.265067,
   "d7e9f45b7a67": 1796680280.273402,
   "d8686a174732": 1796743923.863047,
@@ -1985,6 +1990,19 @@
     "rebounds"
    ]
   },
+  "0ff6c166b14a": {
+   "t": 1796747072.958069,
+   "tk": null,
+   "w": [
+    "17",
+    "2027",
+    "beat",
+    "earnings",
+    "fiscal",
+    "jumps",
+    "yext"
+   ]
+  },
   "101b84950cb2": {
    "t": 1796726274.097538,
    "tk": null,
@@ -2459,6 +2477,19 @@
     "tesla",
     "what",
     "why"
+   ]
+  },
+  "1ea5ed697851": {
+   "t": 1796747072.958069,
+   "tk": null,
+   "w": [
+    "10",
+    "coinciding",
+    "gains",
+    "okta",
+    "peers",
+    "rallies",
+    "software"
    ]
   },
   "1eccf18f332d": {
@@ -4743,6 +4774,33 @@
     "wall"
    ]
   },
+  "79a97f8c749c": {
+   "t": 1796747072.958069,
+   "tk": null,
+   "w": [
+    "000",
+    "100",
+    "17",
+    "65",
+    "capable",
+    "ceo",
+    "has",
+    "here",
+    "ionq",
+    "jumped",
+    "masi",
+    "means",
+    "most",
+    "niccolo",
+    "old",
+    "quantum",
+    "systems",
+    "week",
+    "what",
+    "world",
+    "year"
+   ]
+  },
   "79bb7b012425": {
    "t": 1796730343.84044,
    "tk": null,
@@ -4958,6 +5016,19 @@
     "made",
     "nvidia",
     "secret"
+   ]
+  },
+  "8138c980406d": {
+   "t": 1796747072.958069,
+   "tk": null,
+   "w": [
+    "manchester",
+    "rallies",
+    "speculation",
+    "sport",
+    "takeover",
+    "telegraph",
+    "united"
    ]
   },
   "81625b5084cf": {
@@ -7451,6 +7522,23 @@
     "talks",
     "terminate",
     "tesla"
+   ]
+  },
+  "d5bcfa34ecf2": {
+   "t": 1796747072.958069,
+   "tk": null,
+   "w": [
+    "check",
+    "fed",
+    "interest",
+    "investors",
+    "looms",
+    "nvidia",
+    "rate",
+    "rethinking",
+    "trade",
+    "valuation",
+    "why"
    ]
   },
   "d75bf95fa369": {
