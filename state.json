@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "TipRanks",
-   "t": 1796737068.954067,
-   "title": "Stock Futures Try to Recover After Monday’s Decline; Investors Await Fed’s Rate Decision",
-   "ts": 1796736745.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcWpVUVVHSzZLcWYwQlptazRlampYdC1aYW1zVENRV2hMbHItY3lxZ08xd0QzX3pvNXJ1dHpVSWhnWE9WeXlZN1hEUFRJa0N2OTdISm1Ycm1iM1VfOTFrcl9zU25IdXVWR3NGT1dweExRN1c4Z1ozQTZ3T055YlozQ2VGekFzRjAweUlJM2xvYjFsR1hxWXU3V2pkZFpMWjJnVUlJRnJtVzdCdnN0Vzg0a3NqdC1VQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "CNBC Monde",
-   "t": 1796737439.365519,
-   "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
-   "ts": 1796736952.0,
-   "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html"
-  },
-  {
    "kind": "neg",
    "score": 7,
    "src": "Investor's Business Daily",
@@ -979,6 +961,24 @@
    "title": "Tesla Loses Its SpaceX Merger Premium—Can the Stock Stand on Its Own?",
    "ts": 1796751992.0,
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYWhXMDd4bjV4NUIxdHFQNFlMRWFWTy1FX0RjSGs1bldnVVB6ZGJTdmVIa3oySXNSMGNLekI5Y09hMTk1czV4WTVGM21OODhVNXo5Vk5ybHBMREZNYWNFRUNOQTlRTUhIcDZfMjQyS2NNSVlWU3FhUldmaE14VDhjWTQtLVpYeGZmalRVMXAtWmNGR0lEOWdLTGZBOWUxY3hLREZHZVF2TQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "24/7 Wall St.",
+   "t": 1796753046.293057,
+   "title": "Anthropic Has Jumped 20% Since Its First Close in November, Giving It a Market Value Near $905 Billion. Can ANT Stock Reach $150 by 2027?",
+   "ts": 1796752620.0,
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNR056MHZfdHhFbHJZQTdCeURVRzhvanJadFRkRXg3akdDakhFRlhyalZJQmtaN0REVHB2Y1dIWDZyR3VvbjJ4UDlVUDFMUU5sTU43bFRoOFlQYnVqLVZ1YTZXQ2xEYnRQRUpyeERZRWhqVTlNdWFtbzhxTDZHcURETnRsRzdzaTVzX1VVOGkyRUZNSnF5S1g4cnFzTWVGZHljMHBDVmpsUEpFY09IMmFBUWVMU0hnWUtxN3NiVE9NRUVYQnFEOW8yN0pYMG9BYXJ5VFU5eURyNUd2eWtXd2EwdUlQRUxIRFpzU2lBVzhxbm5iZ2xNRFFWOEhVdjczUUNPdmEwQkln?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796753046.293057,
+   "title": "Caterpillar (CAT) Could Be 31% Undervalued After Recent Selloff",
+   "ts": 1796749908.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZm83X2hucWYtOE1RcUI4YWZoUE5VQ21sNjhTaTdZWUdDSFJtZk1ZNURjRzNaNmREZmRsZDliRlNYM2VkSVI5cnh5Zm9RQnBMTG1qWXJvajY5dnYyZjhKWk1nQ1FmbTdadWpNenI3WE5EUFA3Uy1NNHRobnQ2RVpYNmpjbHNxczVmaW5yVkhTMTFnLTcwb3dQM3FSMVBCY25uVW9V?oc=5"
   }
  ],
  "journal": [],
@@ -1077,6 +1077,7 @@
   "1ba360fe188c": 1796645944.303541,
   "1c028713af3f": 1796723568.603625,
   "1c5f224e0dd1": 1796743497.032661,
+  "1c955dddf2f1": 1796753046.293057,
   "1ca5f7d1d486": 1796673897.737435,
   "1cca223be37e": 1796651384.930555,
   "1e565f3db6bd": 1796710729.260359,
@@ -1133,6 +1134,7 @@
   "368408bba2d2": 1796654152.6436,
   "36acd20aa159": 1796673897.737435,
   "36cec5547775": 1796663981.822258,
+  "36e20b4520f2": 1796753046.293057,
   "371c045fce99": 1796648798.097291,
   "37a66412c2ae": 1796679475.62074,
   "37fbe6c2b038": 1796723186.664218,
@@ -1479,6 +1481,7 @@
   "e30aa3775a5d": 1796663981.822258,
   "e39e7f50d20b": 1796635158.772391,
   "e42a6e913692": 1796743497.032661,
+  "e4d681ac66c0": 1796753046.293057,
   "e5883e9692b5": 1796656659.057105,
   "e5acfb14930c": 1796663981.822258,
   "e5f976d43d63": 1796729933.291108,
@@ -3364,6 +3367,31 @@
     "tesla",
     "tumble",
     "why"
+   ]
+  },
+  "36e20b4520f2": {
+   "t": 1796753046.293057,
+   "tk": null,
+   "w": [
+    "150",
+    "20",
+    "2027",
+    "905",
+    "ant",
+    "anthropic",
+    "billion",
+    "can",
+    "close",
+    "first",
+    "giving",
+    "has",
+    "jumped",
+    "market",
+    "near",
+    "november",
+    "reach",
+    "since",
+    "value"
    ]
   },
   "37a66412c2ae": {
@@ -8450,6 +8478,19 @@
     "spacex",
     "spcx",
     "taps"
+   ]
+  },
+  "e4d681ac66c0": {
+   "t": 1796753046.293057,
+   "tk": null,
+   "w": [
+    "31",
+    "cat",
+    "caterpillar",
+    "could",
+    "recent",
+    "selloff",
+    "undervalued"
    ]
   },
   "e5883e9692b5": {
