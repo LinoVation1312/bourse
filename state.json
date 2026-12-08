@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Le Revenu",
-   "t": 1796742352.142989,
-   "title": "Voyageurs du Monde : 96,7 % du capital contrôlé après l'OPR",
-   "ts": 1796742120.0,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX28xM2syaFg2YjZ3Z3Y5SnphNUtkTVV2MXlVNlFUelZCSGFBNkxmd3lwczZXcVhGelBEODFtd3pLLUxoRlVWZzBDc3hzMzF1TFZxYUd0N3lrT0xoN3FDUzVueUZ5RUQwZllXQkVJV0dCSHpXd2MyY29oVVB5UjlYSDBVMEhkZUdwYWw1a0lIc21zbWMtVWlXc1FZMnVWaE9DSmgtOTNmWGhsOVIxemxkMTRzRFVmQzJ6RFVKc3hYS25NS3pKbXFJ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796742352.142989,
-   "title": "Charter Communications climbs 11% as broadband losses ease and cost cuts target $2 billion",
-   "ts": 1796741835.0,
-   "url": "https://seekingalpha.com/news/4680374-charter-communications-climbs-11-percent-as-broadband-losses-ease-and-cost-cuts-target-2?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Briefs Finance",
-   "t": 1796742352.142989,
-   "title": "Bitcoin Bounces but Big Questions Remain Ahead of the Fed",
-   "ts": 1796742000.0,
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUmg0aEQ1Y0xVYnJiMkNQX1YwZjZURHg4eU8xTldJNWw0bXczbTFUOG14Y0pBQ1lJNE5YWFFKS3pkTGhycXFnVTFUdk12TlhqcTFyMzZ6NkFzMzhZbmN4UDZjbDZLRC1QZzRWNFQ2NkdJb3ZwTUhzdUhkNENCVlpScC1XeUM3TTNpUDZDZW5B?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "CryptoRank",
    "t": 1796743497.032661,
@@ -979,6 +952,33 @@
    "title": "Nvidia investor sues board for damages caused by rehiring Jensen Huang",
    "ts": 1796749500.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVVob2JETE1NRjQ0eVYwdTBQSlZfcTBCWHJZNHRhMGxBbTREOXk1Q2hydWhrQjYxLU5WbzlIUEk2ck5pUWgxamZfX01yWUkyVm1YcWh0WlFmcHJUaFQ4NHBkSlNSVTFGWng2SUtqVW1rNDlJRWdKOVo1MTVUMzFwMFhzRTFxUGZGVmpWTkZqZ0t3SnYxMGJvVA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "The Motley Fool",
+   "t": 1796755850.657637,
+   "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO",
+   "ts": 1796755561.0,
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT1ZqR2tCOFNsRzNLbUlyakw0aE5SYlhhaDNQOHRhN3gyM1pzckt2VV9tblZ1TmlucmxIaGVOYXBtSmk0T05YSFZGZE9PZVM3TFFKcC1kN1VRY2hWMHdkeUgzN21SOHRhaVdKcHoxaUpGS1BGaDREMDk3NjNWNmhmcFJYb3UwSTNIZ1ZJQmVhazZHWWs2SUVWVEdsV3dfMDUxbFdtbXFKb1ZkOGdmZGlSSmFIektvUmZJbFk3MzdKUzNNekVIQ1hqaWRDcWpSaHdYZ1ExVkVtbw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Stocks Down Under",
+   "t": 1796755850.657637,
+   "title": "Cisco (NASDAQ:CSCO) Stock Surges 7% as US$9 Billion AI Outlook and Cybersecurity Demand Fuel Rally",
+   "ts": 1796753880.0,
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Pbi1ZdXFiWnYtX0pQa3k3UUJSUXZLY3pEUHYtMzc2WkFZTmdDa25SNjVSMWFtZklwbmExYnBOWGJwRDZzMXRNN09UQXB1X2x2U0VORFFubkdyYVdNeVFpMGF5OHpHYTVuRV9Dd2FoNHpzcmc1Rnh6bGFMd20?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1796755850.657637,
+   "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+   "ts": 1796755440.0,
+   "url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories"
   }
  ],
  "journal": [],
@@ -1102,7 +1102,6 @@
   "23c9f5fff416": 1796746479.97207,
   "24058a70952e": 1796668718.078496,
   "2461f1a21b5c": 1796653093.179028,
-  "24d4c243a317": 1796409879.235982,
   "25efe67ba451": 1796749917.353202,
   "26c94f407b83": 1796646784.714331,
   "2741110c47f6": 1796717669.908483,
@@ -1154,6 +1153,7 @@
   "3e6bf640d9c0": 1796659216.066875,
   "3f76412950ec": 1796646784.714331,
   "3fa86e64473a": 1796645944.303541,
+  "40071de0a0de": 1796755850.657637,
   "4095ff566caa": 1796729523.715192,
   "40d33ed73867": 1796749119.049213,
   "4169a954fc77": 1796729100.512264,
@@ -1254,6 +1254,7 @@
   "71628afb4e27": 1796743497.032661,
   "71da6c114356": 1796743497.032661,
   "72546e333b27": 1796717669.908483,
+  "725a56d8110e": 1796755850.657637,
   "727ba600eb3a": 1796752104.525626,
   "732f0a99efeb": 1796749119.049213,
   "756e94068f50": 1796731115.201836,
@@ -1406,6 +1407,7 @@
   "b00779e5cad3": 1796724823.410739,
   "b007c244a61e": 1796740582.685978,
   "b2f1099f61ab": 1796657604.103877,
+  "b5fc14a9223e": 1796755850.657637,
   "b789f76ccfd3": 1796682298.6117,
   "b7979cf07b3f": 1796663981.822258,
   "b79d6f1a061b": 1796732296.125415,
@@ -2906,19 +2908,6 @@
     "tesla"
    ]
   },
-  "24d4c243a317": {
-   "t": 1796409879.235982,
-   "tk": null,
-   "w": [
-    "could",
-    "derail",
-    "government",
-    "holiday",
-    "shutdown",
-    "threat",
-    "travel"
-   ]
-  },
   "25efe67ba451": {
    "t": 1796749917.353202,
    "tk": null,
@@ -3693,6 +3682,20 @@
     "spacex",
     "talks",
     "tesla"
+   ]
+  },
+  "40071de0a0de": {
+   "t": 1796755850.657637,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "artificial",
+    "buy",
+    "intelligence",
+    "ipo",
+    "not",
+    "nvidia",
+    "spacex"
    ]
   },
   "4095ff566caa": {
@@ -5113,6 +5116,22 @@
     "money",
     "now",
     "quarter"
+   ]
+  },
+  "725a56d8110e": {
+   "t": 1796755850.657637,
+   "tk": null,
+   "w": [
+    "ahead",
+    "despite",
+    "fed",
+    "forge",
+    "hikes",
+    "likely",
+    "rate",
+    "street",
+    "wall",
+    "warnings"
    ]
   },
   "727ba600eb3a": {
@@ -7368,6 +7387,24 @@
     "talks",
     "terms",
     "tesla"
+   ]
+  },
+  "b5fc14a9223e": {
+   "t": 1796755850.657637,
+   "tk": null,
+   "w": [
+    "7",
+    "9",
+    "billion",
+    "cisco",
+    "csco",
+    "cybersecurity",
+    "demand",
+    "fuel",
+    "nasdaq",
+    "outlook",
+    "rally",
+    "surges"
    ]
   },
   "b789f76ccfd3": {
