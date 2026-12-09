@@ -262,87 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1796753912.226062,
-   "title": "A 65-Year-Old Who Bought 1,000 SanDisk Shares at $29 a Year Ago Watched a Two-Day Selloff Sink It 15%. Here’s What’s Left of His $74,000 Gain",
-   "ts": 1796752520.0,
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNWZMRXRVNlVoVXcydjh1VTZQcWZzZlRIa3RRcS1TMjZVbTdFVGNoX3J6QWdyUEQzc0lhX3NveExtNHljYTZBdUNVNENVR0NiaTRvTDd4Qi05UGZtYUhaejd0WEpfMVgzS1B1WjlOS2s1bkZMS1FiNDVZdG9DdEVsd3R4ZHd1N044U1JDWQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796753912.226062,
-   "title": "Albemarle Stock Is Already Down 62% From Its High. Now Comes a $2.6 Billion Lithium Hit",
-   "ts": 1796752932.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzhNSG14RDVNTE44QnFsUmdDOFlTOW1xQjJqVHpyTUlzT01XZDRDYUVxUENWbHNzQXM5clhPY1Fnb1o5cVV1UHA5cUNiTnlRLWFmRDN6QzVNemk5X0Z3T3ZnbUhROWdCMjdDR1c3MU5wallKdm9zTldJSE5BX3FEWWY0VlVUNjVZcjdzOWFZb3E4T2Y5Q2kxbnZfQng?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796753912.226062,
-   "title": "SpaceX Faces Final Standard Lockup Expiry A Day After TSLA-SPCX Merger Talks Collapse – Here’s What Investors Are Watching",
-   "ts": 1796752179.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWDJMTXBua3p0NDlGZVhjYUpVYkpkaWZOTUVXMGtNWWNMNXR1cjFZUm5Hc21CNzA2T0VTd1BhTG9YOHJ1X0NSRzRDaUZFZnhjeHZsVFR2X2R2OVgxSk0zQzk3VmpmTEVCNElFYXBhMlJHSlFRZkEyZ2ZtUkRteklqMjhwTDFpcGt1OFo5UHhaSERXM2IwRV9xbHgzUUIzb1dR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796753912.226062,
-   "title": "TSLA Stock Loses $168B After SpaceX Merger Talks Collapse, But Fund Manager Still Won’t Buy: ‘I Can’t Make the Math Work’",
-   "ts": 1796751304.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVo4OXFIa2xmQ1Z2cFc5MFFDLTJKOHR3VGFfcVhTbFZVTFo2YUxHMXJPc09RZTdVU3JTTnJ4UVRhWDJQV2xQdTYzd1pYaWJxM3ByczhMTkw3eVVVMVlrYVE3eUYtajlzeXZoR3Jmc2NoVGFkOVdVY2pIOHhfLWtGb3o4aUtwMk40cjlVamp1VGhvV2RhYWR6dw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CryptoRank",
-   "t": 1796753912.226062,
-   "title": "Bitcoin Crash Forces Four Companies to Offload 1,100 BTC to Repay Loans",
-   "ts": 1796751410.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmxjQUZzMTZNdkpadFBRT0JBdjhTbFFTc2tqMHZxM3N0MkVWS0xmX3h1bFd5d0F6ZFlpUXNuZUVCeWtxazdVY0tLbUR2N2p1RXc1M1hQbGdIQ2VOUGpXSnBuNUhDNkNNQlhoOXFraGhfN1Q4X2ZqY0VzUU12eTFXNXFKRVBRTmVOQ20xYkpWNlozcGpiV0xic2VsZm9LMmdkbVJwVmNMcFhWYmJCUGc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Livemint",
-   "t": 1796753912.226062,
-   "title": "Tesla stock extends losing streak, falls another 4.3% after SpaceX deal collapse; why are investors turning cautious?",
-   "ts": 1796750722.0,
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPLU41ZEZfTTZyelBBS0lRSnBQeXVnbTV1RVZ4RFhDVEVEY2d3NkYyWG45WGJxNHFRNWl2cXcySkxjUExCOEppWEp1Wkp1OEpjYlBnZGVaeGVQbDVxUEZtRFE1TDQ4d2c1NTJ6Z1NsNHVQSVowQ19tdEl6QVhqRkZTcmdCQVBlNW4zR1B5SDBEWEg3TG9FRzhRcGluUXRXeUZSX3pwa285Vi1ETzZVbHRfZzcwbjk3a2hpWTJPRjZCQWx3YTVYVGpfMThrUVBmT2lrRlFxRUhGbzEyenhEYkplaHBQTWdFN0xQcmtOT0dLS2Y0R1Q0M2pvTW1YTDFJeGZYcUNXSGFOSlQ2RWJtcFNtQkI5RnJTd9IBlgJBVV95cUxPLU41ZEZfTTZyelBBS0lRSnBQeXVnbTV1RVZ4RFhDVEVEY2d3NkYyWG45WGJxNHFRNWl2cXcySkxjUExCOEppWEp1Wkp1OEpjYlBnZGVaeGVQbDVxUEZtRFE1TDQ4d2c1NTJ6Z1NsNHVQSVowQ19tdEl6QVhqRkZTcmdCQVBlNW4zR1B5SDBEWEg3TG9FRzhRcGluUXRXeUZSX3pwa285Vi1ETzZVbHRfZzcwbjk3a2hpWTJPRjZCQWx3YTVYVGpfMThrUVBmT2lrRlFxRUhGbzEyenhEYkplaHBQTWdFN0xQcmtOT0dLS2Y0R1Q0M2pvTW1YTDFJeGZYcUNXSGFOSlQ2RWJtcFNtQkI5RnJTdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 10,
-   "src": "Gotrade",
-   "t": 1796754582.231749,
-   "title": "FOMC Meeting Begins as Traders Price 95% Odds of Rate Hike",
-   "ts": 1796751780.0,
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLVVJbV83TG9aYWtSd1dGSW9PX0xfUjZIc3hqdUhfc2QzVHBVT1hYSHBRRzlSWmY0NDNTLXU2SVBleTRpTVA3XzRuLXNMUi1vYmJ4WWRoeVBYT3ZwUkJLT2xYcXIwb3E5U3pmUGFWR1cxeWZOX2pOU0JqeFdBWnZwWEE3Z1l1dw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1796754582.231749,
-   "title": "Citi Sees 39% Upside In META Stock As Muse Reaches 36 Markets — Calls AI Agent Key Share Catalyst",
-   "ts": 1796751057.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQl9nNkNsMUtVbVpxT0VPTC10UGk3Y1pBSngxRHZ4WjJNdTJOVEJLbTE3clBLTXJURU5qZkU5N2NjcWx0Q285bzhYeURyalprQ010eDNrVF8tbkIzcTI3RGZPVjRsVEhIdFlfcEw3V1BGSEw2aE9hdGs4cEs1ZTlHcFgtMG1YQ3FNcVJ6blRrbTh4dw?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Benzinga",
-   "t": 1796754582.231749,
-   "title": "Datadog Stock Soars as Industry Recovers from Monday's Sell-Off",
-   "ts": 1796753650.0,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZnFIRnRIaTVEQmxYd3c5RlNoRkM0eGZXNldqN3dOMTNaNlpjX1A1UTdIaW1IZW5MV0V5WnBWMjNmN1VBUTFtbFZHemNtYjg2dnc3NjV2TEQwSk5Bb2NCZHJSZGZTcjlEQmc3NnR1ZFFtTjVqa2RvdE9GYVNZOUJZdzZ3VjRBUjNJR1UwcDh5SDdUR3EzWVlWdEJVYkx5OWp1TzhFUjM0emtNdGlYMm9BcDJUdXNGQWJDejdocjdRUQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "MarketBeat",
    "t": 1796754582.231749,
@@ -979,6 +898,87 @@
    "title": "Gold ticks up with Fed rate decision on tap - Reuters",
    "ts": 1796790104.0,
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Free Press Journal",
+   "t": 1796802124.101566,
+   "title": "Monomark Engineering Rewards IPO Investors With Stellar Debut, Shares Rally Over 27% Amid Strong Buying",
+   "ts": 1796798890.0,
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYzc3cWRkZkQyMFZ5SlFDWlFiMWpmVllfclJkUG1Ud3E0N21qTHJyU1RqdXBBb2JHUlJnT05oSTZuS1BOM3RET0picmgzWEhKZDd3U0s5UTNxNVZLTl9EMFpnV010WHRMRjNtand2OXIyQ2FLcmJSMG1wNUpkV3l2cDhUNlRNMUFKVkIxUUY1cEVyOFEybmNHRTcwSng1NXI0ak9WZTBmbDhFZlQ4XzltRmk3ZXVNR2xtbjRKYXRoR0hRLUE4ZF9oSFNBWnBIZkdxS09FTFhRWDEtUm44anBpSjdURk54Nm80QlA00gHrAUFVX3lxTFBjNzdxZGRmRDIwVnlKUUNaUWIxamZWWV9yUmRQbVR3cTQ3bWpMcnJTVGp1cEFvYkdSUmdPTmhJNm5LUE4zdERPSmJyaDNYSEpkN3dTSzlRM3E1VktOX0QwWmdXTXRYdExGM21qd3Y5cjJDYUtyYlIwbXA1SmRXeXZwOFQ2VE0xQUpWQjFRRjVwRXI4UTJuY0dFNzBKeDU1cjRqT1ZlMGZsOEVmVDhfOW1GaTdldU1HbG1uNEphdGhHSFEtQThkX2hIU0FacEhmR3FLT0VMWFFYMS1SbjhqcGlKN1RGTng2bzRCUDQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Investing.com South Africa",
+   "t": 1796802124.101566,
+   "title": "U.S. futures fall, Nasdaq down 1% with Fed rate hike, Nvidia filing in focus By Investing.com",
+   "ts": 1796798700.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb3k3RjlkN1I1MndOeFNXNThuanFNZ2VZYUJ1YUl5REIzeEtxWHZPTVlBZU9iQzhuSmxIZjI5Y2xmRHNjSVUtQnE3WmJBX0dTTUUyTmpLbU02S01aNUhsSFVMdmlBcVNjcGtrbUg5SlY2MTkwYkEwc0hxYVdGOS1qYjJackVpUDVWSTBaQUljSjVyUV9UN0JTOUJiQ1pVUW1PV1J3aUhWNm1qeVhYM240SG9rNFFydUZ0NFE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Invezz",
+   "t": 1796802124.101566,
+   "title": "Adobe stock has crashed 38%: can tonight’s earnings stop the bleeding?",
+   "ts": 1796801975.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFhwMUgtcXFFTjhObW9aa01ILUZKZjFnODZWYzZwVEVkNm51dS15anp0cTNpaTNqTTh0MUNNM2RxalFvWXVDOF9lT2xXaDBHMnF6c3lPYURZb21oQi1pbHN4Zm8tdmxzQzBqYlI1WVplUlJ0RkhMTGF6bHZNWDJibEpIUkFuLWg4QnRaVnhXVDB1ZTU5TWlPTV9kVzRSSkpQZzFSSG82WHNLQ19ZeUJkclBR?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Invezz",
+   "t": 1796802124.101566,
+   "title": "MiniMax stock surges 90% from November low: Is more upside ahead?",
+   "ts": 1796800906.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGJTRVhrQ0RlMlg4M1VRMU9MR3RuWlYzWUlUeS03eUpEWFJXMmVLeFJhN1NEcGpZazRCQUNpTzhKY3p1N3E4aGlsZVRQUnVVUUFJTGtWS0JyQXNKUmtxcnZVeld5TWI3R1ZjUkhPeERGZTNWcU55U1VGYnRHNEJZZ3hyUUt2YmN5cTVGN1dvX1F0d2x4ZmlKbkpWUk0wcVE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796802124.101566,
+   "title": "KKR, Blackstone target majority stake in TEPCO's non-nuclear businesses",
+   "ts": 1796801866.0,
+   "url": "https://seekingalpha.com/news/4680621-kkr-blackstone-target-majority-stake-in-tepcos-non-nuclear-businesses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796802124.101566,
+   "title": "Carlsberg Is Said to Value India Unit at $2.7 Billion for IPO",
+   "ts": 1796801619.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/carlsberg-is-said-to-value-india-unit-at-2-7-billion-for-ipo"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Stocktwits",
+   "t": 1796802124.101566,
+   "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’",
+   "ts": 1796801142.0,
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVzJvM1VETFFERTdRWnptQlgwQ2tZNlNNVFVzeV91N2N3VWlXSWpVUjNEMUFQNF92TDNPdjljQnVJdFQ2Z0JuSFRyZEdNMjkzTjU0cTBGUWE2WjVablRGSFRmYzZSXzFCTENTcVhTOVBhbXI2elBqNTdrODBtd2ViTUlDRFJCWVpmNC1wdE5xQThXQXpmME91UzBseEFKNk1JeGlXeU1mTG83eWpEWnFCZ2RQWTBpVXdmTVdoTFdsTWR0UHpFMU9sSlVBcG1RUHZRZGVGT3d2YVlGLVdFZ05MMV9UTl9nU3o3ZTBXSV9KX05MQ3BUM3VXM1FtVUFWbENjZlB1UGpGOA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Moomoo",
+   "t": 1796802124.101566,
+   "title": "Tracking Cathie Wood: Buying nuclear and precision medicine, selling AI compute and defense stocks",
+   "ts": 1796800222.0,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdThKS0JoY1I3UWt5bm1GSFRuSGNUUkdrLW4tMFhYU2JIYU9odFU1V1E0ZElVOWJqZVZLR3I5azZqcXJrYjd0LWRZU2ZfSlZramdVNE9sTEtrdnFZS2xGdnh4dDA4Wkl4RUJNRHlPZnVvRktfeENUbG5RNkNodHZlbFdnSkZiMkNFdi1UYno4TjdDTG9xanhWNjZwTEdqUjIxc2dLRElsT1RCWjFrR2wwaXVfUVN6eUlDYXVpVzd1cVE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "www.marketscreener.com",
+   "t": 1796802124.101566,
+   "title": "South Korean Shares Close Lower Ahead of Fed Rate Decision",
+   "ts": 1796800045.0,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS05vX1hYNkNQWFpJTlVDcm5USGkxV3NKMlpKOFJKOFAtb3VzUnBsMTZueEl6TVRjN2VudC1CU3pmcEg0dldYNzNRYVlIaVJJX2dTcVRtZHdCODJRQ0dRVXl1dmRkbFZ3bTAzQnhYSkdlQzlSeXVNVEhQdUdYN09oOGlzWVJfak1WUUNTempncl9Bdjd3bkJUd3MxYXNyQV9rUTlrUWpGU1hvd2xxRHhsUA?oc=5"
   }
  ],
  "journal": [],
@@ -1107,6 +1107,7 @@
   "23c9f5fff416": 1796746479.97207,
   "24058a70952e": 1796668718.078496,
   "2461f1a21b5c": 1796653093.179028,
+  "24de0d69c86e": 1796802124.101566,
   "25efe67ba451": 1796749917.353202,
   "26c94f407b83": 1796646784.714331,
   "2741110c47f6": 1796717669.908483,
@@ -1153,6 +1154,7 @@
   "36cec5547775": 1796663981.822258,
   "36e20b4520f2": 1796753046.293057,
   "371c045fce99": 1796648798.097291,
+  "3769fd5a7c6f": 1796802124.101566,
   "37a66412c2ae": 1796679475.62074,
   "37fbe6c2b038": 1796723186.664218,
   "37feb42f8b69": 1796710729.260359,
@@ -1245,6 +1247,7 @@
   "61016730f4c1": 1796650585.101759,
   "6174a9edbfb6": 1796729933.291108,
   "61a2abcd2fe8": 1796679475.62074,
+  "623853e6d6d8": 1796802124.101566,
   "63868ee28390": 1796751690.672499,
   "63e726e33aec": 1796721363.301655,
   "643c8b9898f3": 1796731115.201836,
@@ -1314,6 +1317,7 @@
   "8138c980406d": 1796747072.958069,
   "81625b5084cf": 1796743497.032661,
   "81ae011cd2cc": 1796679475.62074,
+  "82099fa07fa0": 1796802124.101566,
   "82898931f788": 1796661132.249158,
   "82d20b3f76ca": 1796741385.927478,
   "830978647fb8": 1796655014.825287,
@@ -1356,6 +1360,7 @@
   "9063c3e3bac5": 1796755046.19176,
   "9073016e2a98": 1796797330.872909,
   "911a909ace03": 1796737864.896938,
+  "913b45b6fc25": 1796802124.101566,
   "916fcf5bf889": 1796660103.058895,
   "91b850a0515f": 1796737864.896938,
   "9242d5b4ba27": 1796737864.896938,
@@ -1443,6 +1448,7 @@
   "b117a2cc91c2": 1796799579.273152,
   "b2f1099f61ab": 1796657604.103877,
   "b5fc14a9223e": 1796755850.657637,
+  "b72027da1825": 1796802124.101566,
   "b789f76ccfd3": 1796682298.6117,
   "b7979cf07b3f": 1796663981.822258,
   "b79d6f1a061b": 1796732296.125415,
@@ -1490,6 +1496,7 @@
   "c9cb9052384a": 1796799579.273152,
   "c9cd91fafb8f": 1796655410.824602,
   "ca494c1ef37f": 1796741385.927478,
+  "cb17059a9111": 1796802124.101566,
   "cb26a602cc78": 1796672926.759236,
   "cc761a230094": 1796753912.226062,
   "cc814045ff5f": 1796740582.685978,
@@ -1543,6 +1550,7 @@
   "e296d22488b5": 1796651762.328976,
   "e2d9e44d6adf": 1796670730.526723,
   "e30aa3775a5d": 1796663981.822258,
+  "e30fd15e2243": 1796802124.101566,
   "e39e7f50d20b": 1796635158.772391,
   "e42a6e913692": 1796743497.032661,
   "e4d681ac66c0": 1796753046.293057,
@@ -1553,7 +1561,9 @@
   "e6e3c96575ef": 1796661531.36118,
   "e778052d9c33": 1796680280.273402,
   "e789ecf6d374": 1796765135.204549,
+  "e86439a3d4a5": 1796802124.101566,
   "e8d6e3598169": 1796755449.616792,
+  "e9b8d181311d": 1796802124.101566,
   "ea26839eefd7": 1796756859.827788,
   "ea31dc445d16": 1796735653.423739,
   "ea7d74bf416f": 1796756235.683798,
@@ -3081,6 +3091,24 @@
     "tesla"
    ]
   },
+  "24de0d69c86e": {
+   "t": 1796802124.101566,
+   "tk": null,
+   "w": [
+    "1",
+    "com",
+    "fall",
+    "fed",
+    "filing",
+    "focus",
+    "futures",
+    "hike",
+    "investing",
+    "nasdaq",
+    "nvidia",
+    "rate"
+   ]
+  },
   "25efe67ba451": {
    "t": 1796749917.353202,
    "tk": null,
@@ -3814,6 +3842,27 @@
     "reach",
     "since",
     "value"
+   ]
+  },
+  "3769fd5a7c6f": {
+   "t": 1796802124.101566,
+   "tk": null,
+   "w": [
+    "500",
+    "ahead",
+    "any",
+    "country",
+    "decision",
+    "demands",
+    "dow",
+    "fed",
+    "futures",
+    "interest",
+    "lowest",
+    "nasdaq",
+    "rate",
+    "slip",
+    "trump"
    ]
   },
   "37a66412c2ae": {
@@ -5131,6 +5180,20 @@
     "today"
    ]
   },
+  "623853e6d6d8": {
+   "t": 1796802124.101566,
+   "tk": null,
+   "w": [
+    "ahead",
+    "close",
+    "decision",
+    "fed",
+    "korean",
+    "lower",
+    "rate",
+    "south"
+   ]
+  },
   "63868ee28390": {
    "t": 1796751690.672499,
    "tk": null,
@@ -6152,6 +6215,22 @@
     "takeover"
    ]
   },
+  "82099fa07fa0": {
+   "t": 1796802124.101566,
+   "tk": null,
+   "w": [
+    "buying",
+    "cathie",
+    "compute",
+    "defense",
+    "medicine",
+    "nuclear",
+    "precision",
+    "selling",
+    "tracking",
+    "wood"
+   ]
+  },
   "82898931f788": {
    "t": 1796661132.249158,
    "tk": null,
@@ -6695,6 +6774,23 @@
     "three",
     "together",
     "trading"
+   ]
+  },
+  "913b45b6fc25": {
+   "t": 1796802124.101566,
+   "tk": null,
+   "w": [
+    "27",
+    "buying",
+    "debut",
+    "engineering",
+    "investors",
+    "ipo",
+    "monomark",
+    "rally",
+    "rewards",
+    "stellar",
+    "strong"
    ]
   },
   "916fcf5bf889": {
@@ -8771,6 +8867,21 @@
     "year"
    ]
   },
+  "cb17059a9111": {
+   "t": 1796802124.101566,
+   "tk": null,
+   "w": [
+    "blackstone",
+    "businesses",
+    "kkr",
+    "majority",
+    "non",
+    "nuclear",
+    "stake",
+    "target",
+    "tepco"
+   ]
+  },
   "cb26a602cc78": {
    "t": 1796672926.759236,
    "tk": null,
@@ -9618,6 +9729,20 @@
     "terawulf"
    ]
   },
+  "e30fd15e2243": {
+   "t": 1796802124.101566,
+   "tk": null,
+   "w": [
+    "2",
+    "7",
+    "billion",
+    "carlsberg",
+    "india",
+    "ipo",
+    "unit",
+    "value"
+   ]
+  },
   "e39e7f50d20b": {
    "t": 1796635158.772391,
    "tk": null,
@@ -9784,6 +9909,20 @@
     "spacex"
    ]
   },
+  "e86439a3d4a5": {
+   "t": 1796802124.101566,
+   "tk": null,
+   "w": [
+    "90",
+    "ahead",
+    "low",
+    "minimax",
+    "more",
+    "november",
+    "surges",
+    "upside"
+   ]
+  },
   "e8d6e3598169": {
    "t": 1796755449.616792,
    "tk": "SPCX",
@@ -9797,6 +9936,21 @@
     "times",
     "unit",
     "york"
+   ]
+  },
+  "e9b8d181311d": {
+   "t": 1796802124.101566,
+   "tk": null,
+   "w": [
+    "38",
+    "adobe",
+    "bleeding",
+    "can",
+    "crashed",
+    "earnings",
+    "has",
+    "stop",
+    "tonight"
    ]
   },
   "ea26839eefd7": {
