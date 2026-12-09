@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796752104.525626,
-   "title": "Billionaire Richard Chilton’s Chilton Investment Has 32% of Its $3.9 Billion Portfolio in Just 5 Stocks, Led by Microsoft, Costco and Republic Services",
-   "ts": 1796750812.0,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW5FaS1GblRQSVFlRTM4WWh4c2d1UTdKckZHLXZHQmtaZ291MjZWYkFfZEdsdkI3ZnRIajBKRDhTbVlNZXZjTnEzbEx3RXAxZ3d3VVN4djlZallraDB6OERtSVhnRS00Zy1hRUZ3cVdyanZsMEZNWEdNdFhZZW83U01hS1QtTXlDODJJMDZZRmlvcnhqUTRDQnVpS3RIS1RZdnBfUDVlT2xyLW1oMXBmMw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "Seeking Alpha",
-   "t": 1796752521.510407,
-   "title": "FOMC preview: A 25-bp rate hike is baked in, but how many more will follow?",
-   "ts": 1796752180.0,
-   "url": "https://seekingalpha.com/news/4680414-fomc-preview-a-25-bp-rate-hike-is-baked-in-but-how-many-more-will-follow?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "MarketBeat",
-   "t": 1796752521.510407,
-   "title": "Tesla Loses Its SpaceX Merger Premium—Can the Stock Stand on Its Own?",
-   "ts": 1796751992.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYWhXMDd4bjV4NUIxdHFQNFlMRWFWTy1FX0RjSGs1bldnVVB6ZGJTdmVIa3oySXNSMGNLekI5Y09hMTk1czV4WTVGM21OODhVNXo5Vk5ybHBMREZNYWNFRUNOQTlRTUhIcDZfMjQyS2NNSVlWU3FhUldmaE14VDhjWTQtLVpYeGZmalRVMXAtWmNGR0lEOWdLTGZBOWUxY3hLREZHZVF2TQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "24/7 Wall St.",
-   "t": 1796753046.293057,
-   "title": "Anthropic Has Jumped 20% Since Its First Close in November, Giving It a Market Value Near $905 Billion. Can ANT Stock Reach $150 by 2027?",
-   "ts": 1796752620.0,
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNR056MHZfdHhFbHJZQTdCeURVRzhvanJadFRkRXg3akdDakhFRlhyalZJQmtaN0REVHB2Y1dIWDZyR3VvbjJ4UDlVUDFMUU5sTU43bFRoOFlQYnVqLVZ1YTZXQ2xEYnRQRUpyeERZRWhqVTlNdWFtbzhxTDZHcURETnRsRzdzaTVzX1VVOGkyRUZNSnF5S1g4cnFzTWVGZHljMHBDVmpsUEpFY09IMmFBUWVMU0hnWUtxN3NiVE9NRUVYQnFEOW8yN0pYMG9BYXJ5VFU5eURyNUd2eWtXd2EwdUlQRUxIRFpzU2lBVzhxbm5iZ2xNRFFWOEhVdjczUUNPdmEwQkln?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
    "t": 1796753046.293057,
@@ -979,6 +943,42 @@
    "title": "Asia markets retreat ahead of Fed rate decision; China inflation eases to 0.6%",
    "ts": 1796797366.0,
    "url": "https://seekingalpha.com/news/4680605-asia-markets-retreat-ahead-of-fed-rate-decision-china-inflation-eases-to-06?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Livemint",
+   "t": 1796799579.273152,
+   "title": "Gold price outlook: Why the Fed's 2027 rate projections could decide bullion's next move",
+   "ts": 1796798616.0,
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdjRBejI2UDhrZHRFNDFKQWh2Z2lCQjhqa0JNX1dMVDNjbFlKMF9rdi13ek9UeFZwSVRzN2FLSGt4Wk9DOU1yaW84aFh1WEJNcFJZSnRuSGZzNEk1aWJ5UUNHZXJScFBJSGdYWTdXUTZpYklQTk9oMXpuTEpTSW0ySXNmekFPbWZlRWtlSFJkbWJBUUU1MnktTmxlU3BvZzhIN294SV8tN3lGSXVvMzhpeThtNmZEdXYwRGphcFU5cl9MR0Joc003dDNiRU16MHViTEFwY0xzZzFaVmctOFlwREVxb9IB6AFBVV95cUxQckZvNGFQOUtPYXcwckR0dWc4TGs1WlhxNWxkVU13WGZWTVF4SWZFNkFlb1pHblVLSXBOMS1aRmQ2RGxBQWNtaDc5dmRCQ3F1UGItVjBVbTh0bFhhYS01UmdpMjVPbEJUT1FaMTlpbGs0b3h1OG5ZRVRoaUFRb1pSc3pJRVhPcUV5X1BobDlHRkE2Y1BWaFRpQ0Y4eld4ZGlUZFJjYUZNVkpPeVlGNjVaSHJGNXdzXzJkbWxPd3NtSlB2Zm02elhScWhsOHRWb19ieFkwV09vWG9lMko4TXcwQUdpSHhSVjd2?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "FinanceFeeds",
+   "t": 1796799579.273152,
+   "title": "MU Stock $665: Micron Waits on Broadcom and the Fed",
+   "ts": 1796798891.0,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQVkwOENkRTRqaHNnYnVzNVVZLTZzX0l3c21zal9xM19LM1k3VnQ2bVVkRV90cTJuNWVkYTY1UkM3NXVqdmp6YUpiZjZkSWg3Y3VuNWNGMG5qVGpRdnBxZVU4d3hZcnM0U3BGNmt3SUdNVkJUMC1TYnhxQjJTV1hBZlhjZlFibUxJak0xYTF1WXE4ckMtZUhsNkVGQXJlZjRVRVJZUGJZT3dPaWhBbDVfbQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Jagran Josh",
+   "t": 1796799579.273152,
+   "title": "Stock Market Today: Why Is Dalal Street Rising? How Is The US Fed Rate Decision Influencing The Market?",
+   "ts": 1796798804.0,
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMEI3NzlQNG1jaGNKcmJHNnRqbWVrdS1sOUI2cXI2b0ZyNnNUTGlwUWI4ZEtGZ3pHSzI3VVA4dWZ6R1M3b2l6ZWNoX0ZjX3NPWjRqNTVHNzU5MjdJdzlQNVVoUTJXMEVrMHhEd01pVDNIb2tIT0R5TEd5Qk4xRGtucGZjVENJUXFEa0lDc1VUWDRXSGFDQXJ0ZFRsNnNQeGxUaDdua210ZkNJejhaMjRnd0JXc1RRN1hLSEdEbzl4ejFkOGlUaUtUcUYtQzFBQzFmTmFlVmRJNkRIWTJnNmtGVlVodGs2b3Y5T0dCZ0tjb9IB9gFBVV95cUxQWUVOQ1RNZ1JZXzdQYmpHd2FvcEJubi1JSWF5azYzX1VjX0cwcXJlYUtjMl9nVEhETjZ0NkVVMjBBbEVvcFFJTDFEYUpWWVBuRFFYUkxEQnhteXBwQ3lTaVlEa3VCaEZrRFp1TTF0UzZiQ1lRekF6WDFZUVpiTURfNkFFNHA3eVhGeVBLOXlUVlJiaE8yLWR2cFhUaHEza0hNRnJMaDZZMlQ0cHlZMHlIS095TmNjVUlHaE9SdjlDZzlnd3JSRzhkQUh4T29Wa0Y3endWWjlpV1RCYXFxSVpKUmxNUlUyV2plV2g0RmI4c0Z6bWtQQ2c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TipRanks",
+   "t": 1796799579.273152,
+   "title": "Markets Await Fed’s Interest Rate Decision",
+   "ts": 1796798685.0,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNE53czNFU2E5TnQ1ZTh1YjZLNmR5NnNmV0NyZ2lobFQ4WmJsclNXMmpfRTVRMHZicFZWZHVXeFVTSFBzTXg3UEpPdmw1YWlxSENydnJIS01rb0pqemItWkFVb09vU1F5OXJMTFl0WEk4aHB6YUlSa2pncHBXTFl6WGt4SzRWZEFu?oc=5"
   }
  ],
  "journal": [],
@@ -1439,6 +1439,7 @@
   "af55d8c629f0": 1796753912.226062,
   "b00779e5cad3": 1796724823.410739,
   "b007c244a61e": 1796740582.685978,
+  "b117a2cc91c2": 1796799579.273152,
   "b2f1099f61ab": 1796657604.103877,
   "b5fc14a9223e": 1796755850.657637,
   "b789f76ccfd3": 1796682298.6117,
@@ -1485,6 +1486,7 @@
   "c7a26de40d0e": 1796754582.231749,
   "c858c82cac9d": 1796677622.321531,
   "c99049632763": 1796662757.862639,
+  "c9cb9052384a": 1796799579.273152,
   "c9cd91fafb8f": 1796655410.824602,
   "ca494c1ef37f": 1796741385.927478,
   "cb26a602cc78": 1796672926.759236,
@@ -1561,6 +1563,7 @@
   "ee3cdc1f421d": 1796712420.621666,
   "eeda8acd9349": 1796650077.532835,
   "ef39af6ae6e3": 1796648173.51946,
+  "ef42cd3e99f4": 1796799579.273152,
   "efaf601abfbc": 1796663981.822258,
   "efcef682fc3d": 1796737068.954067,
   "f04fdbc91b34": 1796710729.260359,
@@ -1593,6 +1596,7 @@
   "fc324dc605e8": 1796645944.303541,
   "fcce8943faaa": 1796681375.283734,
   "fd3dc604d5f4": 1796680658.249049,
+  "fd6fea804578": 1796799579.273152,
   "fd8e49dc88e5": 1796761525.177249,
   "fdbf8222358f": 1796764308.787417,
   "fdc3bdc7092b": 1796681375.283734,
@@ -7990,6 +7994,25 @@
     "week"
    ]
   },
+  "b117a2cc91c2": {
+   "t": 1796799579.273152,
+   "tk": null,
+   "w": [
+    "2027",
+    "bullion",
+    "could",
+    "decide",
+    "fed",
+    "gold",
+    "move",
+    "next",
+    "outlook",
+    "price",
+    "projections",
+    "rate",
+    "why"
+   ]
+  },
   "b2f1099f61ab": {
    "t": 1796657604.103877,
    "tk": null,
@@ -8691,6 +8714,18 @@
     "target",
     "there",
     "week"
+   ]
+  },
+  "c9cb9052384a": {
+   "t": 1796799579.273152,
+   "tk": null,
+   "w": [
+    "await",
+    "decision",
+    "fed",
+    "interest",
+    "markets",
+    "rate"
    ]
   },
   "c9cd91fafb8f": {
@@ -9920,6 +9955,17 @@
     "year"
    ]
   },
+  "ef42cd3e99f4": {
+   "t": 1796799579.273152,
+   "tk": null,
+   "w": [
+    "665",
+    "broadcom",
+    "fed",
+    "micron",
+    "waits"
+   ]
+  },
   "efaf601abfbc": {
    "t": 1796663981.822258,
    "tk": null,
@@ -10389,6 +10435,23 @@
     "tesla",
     "today",
     "tumbling"
+   ]
+  },
+  "fd6fea804578": {
+   "t": 1796799579.273152,
+   "tk": null,
+   "w": [
+    "dalal",
+    "decision",
+    "fed",
+    "how",
+    "influencing",
+    "market",
+    "rate",
+    "rising",
+    "street",
+    "today",
+    "why"
    ]
   },
   "fd8e49dc88e5": {
