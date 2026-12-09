@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Bloomberg",
-   "t": 1796808302.407718,
-   "title": "Thakoor: Inflation Leaves Limited Scope for Rates Cuts (Video)",
-   "ts": 1796808277.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-09/thakoor-inflation-leaves-limited-scope-for-rates-cuts-video"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1796808302.407718,
-   "title": "FTSE 100 rises ahead of Fed rate decision",
-   "ts": 1796807789.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd29JR0tNNzZPR3BVZFc0djZWcXRPa2R4VERBdW1VYTlua240bXB1VGZGSjFpSFpLdjRkVFBPNGdWaTMyRWZZRE5pN215TkJmWXRFWURaQmRGSk8zelRDcnFzYlhPOGxWZWFJSDFsTnByTUNGN2g4YzZEQ0pXeE5CODl6X1BoM21sN2ZiWExrblFFZnp3Zzh0ZGdB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "The Motley Fool",
    "t": 1796808302.407718,
    "title": "31.4% of Berkshire's Portfolio Is Parked in 3 AI Stocks. Here's the One I'd Buy Today.",
@@ -979,6 +961,24 @@
    "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
    "ts": 1796817780.0,
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWRvZ0VqdTlycVBIbDU5aWRINjBybmpMQjdnX2kyT29Ncy1uTnU4OEc1Qzh6TUFXUEE3OHdlUGFtV1dLdGhCS0lYdmFXeEdCQzJRVzFIZUFpZE9hRDFHaThQOGo4QWxFSTNwQlhXaTFSaml5T3hOS3pxc2lnYmhiUURzYmJBOEhE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Investopedia",
+   "t": 1796823783.532787,
+   "title": "What to Expect from the Fed’s Decision on Interest Rates Today",
+   "ts": 1796823128.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMUh4TUo3NlYwdWxvdGFFdTlhZmtPenpHZjNic0xUN0daTkZOcnBiTEtJMy1NWk9ZSzBEclo2bDE1czBpdEpURDUzV25zY1FiVmJoNW04Z1B4cE8xNXhMQkFUOUhDZDVzTnVwTDdtanZEMnRqeEo0cnJvaEo2VW5ZYmVIMTdIMkNKS2V4ajl0RlNtNm81MVNKaGpyM2xlWUd3YnZfV0FmMzdGV3MtNmdlWnpUNlQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796823783.532787,
+   "title": "JPMorgan, Goldman CEOs among leaders invited to attend Trump's AI taskforce roundtable - report",
+   "ts": 1796823067.0,
+   "url": "https://seekingalpha.com/news/4680722-jpmorgan-goldman-ceos-among-leaders-invited-to-attend-trumps-ai-taskforce-roundtable---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1055,6 +1055,7 @@
   "0e5fb22dc33a": 1796811376.552906,
   "0e6ccb915a58": 1796750371.105336,
   "0e8f2003837b": 1796746479.97207,
+  "0e9ad30a3a97": 1796823783.532787,
   "0f1c4fb54fde": 1796818756.570337,
   "0f806999c09d": 1796732296.125415,
   "0fce1d6b31b9": 1796648173.51946,
@@ -1475,6 +1476,7 @@
   "a3f09a6e799c": 1796738247.056053,
   "a408ab7e5379": 1796819880.693708,
   "a44cbd6fbe23": 1796797330.872909,
+  "a53225f6986f": 1796823783.532787,
   "a566e5f8aaef": 1796722823.457006,
   "a5938d9d45d9": 1796734899.863439,
   "a5a5d24bb42c": 1796752104.525626,
@@ -2456,6 +2458,22 @@
     "market",
     "massive",
     "reach"
+   ]
+  },
+  "0e9ad30a3a97": {
+   "t": 1796823783.532787,
+   "tk": null,
+   "w": [
+    "among",
+    "attend",
+    "ceos",
+    "goldman",
+    "invited",
+    "jpmorgan",
+    "leaders",
+    "roundtable",
+    "taskforce",
+    "trump"
    ]
   },
   "0f1c4fb54fde": {
@@ -8640,6 +8658,19 @@
     "record",
     "samsung",
     "spooks"
+   ]
+  },
+  "a53225f6986f": {
+   "t": 1796823783.532787,
+   "tk": null,
+   "w": [
+    "decision",
+    "expect",
+    "fed",
+    "interest",
+    "rates",
+    "today",
+    "what"
    ]
   },
   "a566e5f8aaef": {
