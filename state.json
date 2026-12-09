@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "financialjuice (Telegram)",
-   "t": 1796815673.266392,
-   "title": "ECB's Nagel: ECB may need another rate hike -Wirtschaftswoche reports|FJ",
-   "ts": 1796815053.0,
-   "url": "https://t.me/FinancialJuice/152392"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Business Insider",
-   "t": 1796815673.266392,
-   "title": "The Fed's rate hike is the easy part. Inflation and jobs are making its next move much trickier.",
-   "ts": 1796813400.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa2x6dTBlS1h3MlgxV1l0ZGhpZmVReG5hWktrelVYNnhtT2w0S3ZRYUlSX0hPdHJFaHozNU1hOFlnWl9oLUZyZEU5NmxLNzJreFRwZWdZWEFrVG1KakVuVjhLRVVmXzdjNm94eEsxQ2RUYmRZU3RWc3laZExWc3B0d3pGUlZHSW9TQjlkTHlIWThrNENESnVTc3lMRHhsd1R6RldfcnVYZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Stocktwits",
-   "t": 1796815673.266392,
-   "title": "Trump Says US Economy Needs ‘A Giant Rate Cut’ – But Markets See Another Fed Hike Coming This Week",
-   "ts": 1796812154.0,
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmtqQWRTd240azliRVNFUGoxMnFySnhqd0x1Yl9tM0E4V1R5bEYzNDVXcHJkcHlpUUJNdEc3OE8yRngzTFFoTTU0Nzg2RDN2QkFGOHlkWDJnOTdWU1B6UVEyTm1aZWR4MWV4NE5LVVF5cmk2TWtKV3JpN2oySmZETUUwcklQTHY5Qi1DcTRvZFgxTDJOTTlHZ21abmwzWVFPZW9ZcUpQcHc3ekFIaXpWdVotd2Q5VlJkaTNmNW1zLUlJeWV6cWM3MEJ4RUNwSFhhVGJpT3V0YWUwdHJFOElYcnV3dG8zdDB6U0p4aE9ndw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Financial Times",
-   "t": 1796815673.266392,
-   "title": "Melrose in talks over £8.8bn private equity takeover",
-   "ts": 1796815245.0,
-   "url": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Barron's",
    "t": 1796815673.266392,
@@ -979,6 +943,42 @@
    "title": "Bitcoin hits record 37% discount to its 200-week average",
    "ts": 1796828597.0,
    "url": "https://seekingalpha.com/news/4680816-bitcoin-hits-record-37-percent-discount-to-its-200-week-average?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1796829765.268335,
+   "title": "UK's CMA investigating whether Meta abused dominant position by blocking third-party AI assistants and agents on WhatsApp; minded to impose interim measures to prevent the restriction while probe is ongoing. $META|FJ",
+   "ts": 1796829273.0,
+   "url": "https://t.me/FinancialJuice/152448"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796829765.268335,
+   "title": "Cathie Wood’s ARK Held $33 Million of AeroVironment Before Earnings. The Stock Is Soaring 25% on a Record $2 Billion Backlog, Adding $8 Million to That Stake",
+   "ts": 1796828632.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU2doUExrcF9aNDF0VmNxUVQyV1phck9vM0EzYUQ0QUhLVkdGLVk2VTczdlhEUlgwb0luVGw5SGVnUi1tbWNUNThpVDZUcnZTemo0T2JxT09UaWVlOFNRVTgxLWxRbGdETE82UndFRDFTY19zdUszY2tVSktqWkxiYWUyZjZ0RzEtTG9VNURpNmIxUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "CNBC",
+   "t": 1796829765.268335,
+   "title": "Goldman predicts the S&P 500 could pop 1% if the Fed does this",
+   "ts": 1796827997.0,
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBob3dYanlyU2oxbVI4ams4dU9MU2JZME5kbUR0QTBpQkVQcWd0ZjM5N0J0RDVCcEt3TXEyZTdiV1RrMU5XUDFycElBLUlENEtpQURCSklIelFYYXJaeEE3WWZUVzE3RGU0U2wxamcxYzZPSi0wbDlDUg?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Barron's",
+   "t": 1796829765.268335,
+   "title": "Chewy Stock Soars 28% as Recurring Deliveries and Margin Growth Drive Strong Earnings",
+   "ts": 1796828880.0,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEZHdpV19fbG5SajljdC0tdHNBbUxRaTA4RVhZYjNFV3RqeTVTUzl1Ujhha0JFSFZtdHZ5Q29qMEMxZ1RMQUNhdzBueTZ4dXNCR0NLNjlVQXhrV1E2M2NLb0Y2bE9FLWs2S2NsbDZsVnBXeC15R3l3?oc=5"
   }
  ],
  "journal": [],
@@ -1150,6 +1150,7 @@
   "2c3b022afd40": 1796651762.328976,
   "2c727f142986": 1796729100.512264,
   "2c83d002baf2": 1796631628.699914,
+  "2c9d8f537a7d": 1796829765.268335,
   "2dbc83517dda": 1796673353.073991,
   "2dd4ae5f33a9": 1796718885.737256,
   "2e0e62caf15f": 1796735653.423739,
@@ -1297,6 +1298,7 @@
   "6370fde8c54a": 1796829085.158929,
   "63868ee28390": 1796751690.672499,
   "63e726e33aec": 1796721363.301655,
+  "63e781117570": 1796829765.268335,
   "643c8b9898f3": 1796731115.201836,
   "64b0386ea577": 1796660693.996089,
   "64f2dee421ce": 1796764717.624732,
@@ -1390,6 +1392,7 @@
   "84a323761480": 1796659216.066875,
   "8512da69f9c1": 1796655014.825287,
   "858a2ad696a9": 1796653663.834423,
+  "85b2c4a998f7": 1796829765.268335,
   "85ea7e1976c4": 1796710729.260359,
   "86993eb136d4": 1796797330.872909,
   "86b7fbd5e427": 1796657154.917595,
@@ -1576,6 +1579,7 @@
   "c1263033f1b6": 1796648173.51946,
   "c1601981cf14": 1796721363.301655,
   "c1ac76232d33": 1796815673.266392,
+  "c1ba219b4bb5": 1796829765.268335,
   "c1d24023d6af": 1796656659.057105,
   "c21a2ccdf902": 1796658029.342352,
   "c2e14e04fcb2": 1796822629.491269,
@@ -1698,6 +1702,7 @@
   "e5f8aa31bbd4": 1796797330.872909,
   "e5f976d43d63": 1796729933.291108,
   "e6e3c96575ef": 1796661531.36118,
+  "e727ff30bec9": 1796829765.268335,
   "e73f68496c26": 1796809999.366573,
   "e778052d9c33": 1796680280.273402,
   "e789ecf6d374": 1796765135.204549,
@@ -3876,6 +3881,22 @@
     "taiwan",
     "teams",
     "troubles"
+   ]
+  },
+  "2c9d8f537a7d": {
+   "t": 1796829765.268335,
+   "tk": null,
+   "w": [
+    "28",
+    "chewy",
+    "deliveries",
+    "drive",
+    "earnings",
+    "growth",
+    "margin",
+    "recurring",
+    "soars",
+    "strong"
    ]
   },
   "2dbc83517dda": {
@@ -6067,6 +6088,20 @@
     "won"
    ]
   },
+  "63e781117570": {
+   "t": 1796829765.268335,
+   "tk": null,
+   "w": [
+    "1",
+    "500",
+    "could",
+    "does",
+    "fed",
+    "goldman",
+    "pop",
+    "predicts"
+   ]
+  },
   "643c8b9898f3": {
    "t": 1796731115.201836,
    "tk": null,
@@ -7429,6 +7464,34 @@
     "dip",
     "high",
     "time"
+   ]
+  },
+  "85b2c4a998f7": {
+   "t": 1796829765.268335,
+   "tk": null,
+   "w": [
+    "abused",
+    "agents",
+    "assistants",
+    "blocking",
+    "cma",
+    "dominant",
+    "impose",
+    "interim",
+    "investigating",
+    "measures",
+    "meta",
+    "minded",
+    "ongoing",
+    "party",
+    "position",
+    "prevent",
+    "probe",
+    "restriction",
+    "third",
+    "whatsapp",
+    "whether",
+    "while"
    ]
   },
   "85ea7e1976c4": {
@@ -12056,6 +12119,30 @@
     "raise",
     "rates",
     "what"
+   ]
+  },
+  "e727ff30bec9": {
+   "t": 1796829765.268335,
+   "tk": null,
+   "w": [
+    "2",
+    "25",
+    "33",
+    "8",
+    "adding",
+    "aerovironment",
+    "ark",
+    "backlog",
+    "before",
+    "billion",
+    "cathie",
+    "earnings",
+    "held",
+    "million",
+    "record",
+    "soaring",
+    "stake",
+    "wood"
    ]
   },
   "e73f68496c26": {
