@@ -265,15 +265,6 @@
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1796843975.715265,
-   "title": "Fed median projection for longer-run GDP growth rises to 2.2%.|FJ",
-   "ts": 1796843579.0,
-   "url": "https://t.me/FinancialJuice/152528"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796843975.715265,
    "title": "Fed median projection sees 2.7% core PCE in '27, 2.3% in '28|FJ",
    "ts": 1796843564.0,
    "url": "https://t.me/FinancialJuice/152524"
@@ -979,6 +970,15 @@
    "title": "Warsh: 'The committee will deliver price stability' as Fed hikes rate",
    "ts": 1796846520.0,
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeXJHbVJmOXRUdTR4MGFwM0tsVzJqZExrZV9KT2ZNbGM4eUcyeUhwM3JfMzRKSFBYWW1jb2RDejktc2N4SDU2Q0FXaWREMEdhUUUzTkQ2QkJSMDBGN1p2eExlTmR1TzFENGlSN3pBUnZsc0tHaWZWWFU1TWlKMXRuakJtSmxIMVh4N2JrRlc5b3FKRWZGVF9RWnV5NGtxcVVudGNSQlI5ci01bmNBLW1GcmtJaw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1796849005.219639,
+   "title": "Micron’s stock is bouncing back from a bruising selloff",
+   "ts": 1796848380.0,
+   "url": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories"
   }
  ],
  "journal": [],
@@ -1903,6 +1903,7 @@
   "ecc86b7a4706": 1796672364.720946,
   "eccf1bf1cdb0": 1796838369.361487,
   "ecfda7c1735d": 1796729100.512264,
+  "ed51c73d271e": 1796849005.219639,
   "ee1792c4315a": 1796843526.385863,
   "ee3cdc1f421d": 1796712420.621666,
   "ee6c739da45a": 1796847282.503935,
@@ -1910,6 +1911,7 @@
   "ef05fd48ae3b": 1796817075.656261,
   "ef0ce8239913": 1796847282.503935,
   "ef1beff84258": 1796848494.737773,
+  "ef2931fdaf3f": 1796849005.219639,
   "ef39af6ae6e3": 1796648173.51946,
   "ef42cd3e99f4": 1796799579.273152,
   "efaf601abfbc": 1796663981.822258,
@@ -15519,6 +15521,17 @@
     "updates",
     "warsh",
     "worsening"
+   ]
+  },
+  "ef2931fdaf3f": {
+   "t": 1796849005.219639,
+   "tk": null,
+   "w": [
+    "back",
+    "bouncing",
+    "bruising",
+    "micron",
+    "selloff"
    ]
   },
   "ef39af6ae6e3": {
