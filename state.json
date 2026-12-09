@@ -262,60 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "JournalArta",
-   "t": 1796750801.693092,
-   "title": "Nvidia slides for a fifth session, sitting 46% below its October peak as Huang heads to Congress",
-   "ts": 1796747586.0,
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeHFZZ00tSmgxVFhTc1VOMFhvb0FUVGJQd1BzWWdjRVJQRHFFOHBqOC1DUWNYQTlxeHZBTFp2Qy04X1lKWGFhOGJraEdxTkFFVlpKWE42R1E5QzVXZW0yWThMWnFyWmVvdWhVNEpJWGRKMXBwZURFYzRXQmNtNzV5UkFTcV96RVdPNDREZXNTc21hUVQ3UHNkb3JhLVRPT1M4d3pSNnhjakxQbjZPQ2Fhb19VZEhYRmt3ampJM1BiV2M0dldmVEZxdURnUUVQdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796751265.612762,
-   "title": "Goldman Sachs Raises Alternatives Fundraising Target to $150 Billion, Cites Strong Deal Backlog",
-   "ts": 1796750048.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWWhnNDFlR0lHRzlXSmlxUzdsNngtUWpEeDhtVGJQOHZXMUhyT0xaNWVfSkZ6S1YzYWotZTlzN3dDWUFIR1hTQk91MUJvX1ZOV0l5M0lxRGNHZjZ2enR5VHNNLVBSQnhMUDFiVmdRUmo1SjRhV3lNaEFWTkljb2FnV1JnQUJDMnRsVmNLQ0V0cXd6V1VjYURNTzRadkVZYlNXckZPeVB6TGRIRmJlcVhz?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "MarketWatch",
-   "t": 1796751265.612762,
-   "title": "Why the risks for a government shutdown this week are rising in Washington",
-   "ts": 1796751000.0,
-   "url": "https://www.marketwatch.com/story/why-the-risks-for-a-government-shutdown-this-week-are-rising-in-washington-ba7a7864?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1796751265.612762,
-   "title": "Bessent says Iran's economy is collapsing as more sanctions target oil transport - Reuters",
-   "ts": 1796748527.0,
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "JournalArta",
-   "t": 1796751690.672499,
-   "title": "US Bonds Draw Buyers Near 5% Yield Ahead of Expected Fed Rate Hike",
-   "ts": 1796751399.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYVVpOE9KdEswWVQ5Tktqb3ktcUVSbTNQZUhtT2tlcU1uQWE4c0pPZUsyZDJFX0RXSkNRSTBMX28zdmd5RUlaVnNnWUxyTUNLdE1EMVYzMUlwSUJCdmw0a3kxb09YVmZFTkZUaWRuZGxrc21HQnNnOTUxVjZIbGVETERxR2J1blJCMGhJX3pkMTZBZzZKRkExcFo1SjVyMUNyX21fUU5R?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Benzinga",
-   "t": 1796752104.525626,
-   "title": "Cyber Stocks Rebound, Charter Soars 13.1%: Stock Market Today",
-   "ts": 1796751421.0,
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb1RvMHVZTkoxZjBnYThrVkhHVDFwVzRsN3JKVUtMaHVZZGxzUmpDSW1qcXlncUVoR1RlZUgyb2lqejFqMkdldkQ0Vi1VSlQxQ1duMWlmNFJ0eGhoNWFJYnNvUWtwZjloQmE0S0xacDNMblFNZzhFMHg1d1c1b3pPM2oxb1N3cnR1MUtJempEekJZaGVkSnJaSzA1U21XYTdRWG9yc3p0SGdmdndjMHNEMVhmUTNZeXZGbl9uczd5Zjl3OHM?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1796752104.525626,
@@ -979,6 +925,60 @@
    "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
    "ts": 1796788642.0,
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMk0wQ1A3MXplX0lNQklyM2tyeXo0dWgtOFZPS2xyX1dNWEpBY0pjb3I1aHhxSFZWaUVvLUYtbllsd0w1LVEwaHNlSy1fUkZBOW8wRXd4c1RXNlNTM0NROS1VMzdtSWF5Qlh0OF9xejRKSXBMOEdTQ0lrMUpNclNxcXN1emd0TTBvLWlESFFmWG1FdkRHUVFpUTlxTFhqUER4Vk5jbTBXUnRBYzBUZmt3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Financial Times",
+   "t": 1796798685.032129,
+   "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+   "ts": 1796792095.0,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0xCdTE5dVFhZS1DWVlwVFNNQ0gxOGJOT2Q2ZHB6eVM1WkZ3WEhZdUoxUnREd2ZkcUlrcnFaeW9ab3B4bWZPTWp6Yno5V3p5c3h4MDQ3OUN0Y0NCQ0xTaUpLVmtGY0VPNzZpLXd4TTk5SmNXYWFWdThuR0dIQ2d2cVNFclo?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Financial Times",
+   "t": 1796798685.032129,
+   "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
+   "ts": 1796792413.0,
+   "url": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Motley Fool",
+   "t": 1796798685.032129,
+   "title": "If You'd Invested $10,000 in SpaceX at Its IPO, Here's How Much You'd Have Today",
+   "ts": 1796797802.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZHhUSFpDQ3kweHRON1lFbE5CWnk0RWl2Z1BmMUE3ajdwQmRqZDZPTS02S1o5QUtRRGRIWVFTSTdoanJIZVBrSU9vTk85WHRVRXE3b2RJWmd5VlpHS1phLUlrcUlCVk9TV2FtVWpDdnRLLXVvYkFGMk9ETUlZSVI2ZjlwcUtJd1BRZkM2WTZ4MVIzR19EU2JWejRwN1FQa1R1elk2aUZGZXdRT3Y0UDBscDViVnB2c2hfbXc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796798685.032129,
+   "title": "Federal Reserve Seen Hiking Rates",
+   "ts": 1796798007.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-09/federal-reserve-seen-hiking-rates-video"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796798685.032129,
+   "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+   "ts": 1796797455.0,
+   "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796798685.032129,
+   "title": "Asia markets retreat ahead of Fed rate decision; China inflation eases to 0.6%",
+   "ts": 1796797366.0,
+   "url": "https://seekingalpha.com/news/4680605-asia-markets-retreat-ahead-of-fed-rate-decision-china-inflation-eases-to-06?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1018,6 +1018,7 @@
   "0352cfdd37c8": 1796749917.353202,
   "037e8005b5dd": 1796674507.38533,
   "03e67c9fb74f": 1796649506.970334,
+  "03f9fda1410b": 1796798685.032129,
   "0425df3ab78b": 1796729933.291108,
   "0561cb167572": 1796662757.862639,
   "056e3de7be4c": 1796756859.827788,
@@ -1166,6 +1167,7 @@
   "3d0e0551872c": 1796718374.069512,
   "3e6bf640d9c0": 1796659216.066875,
   "3e72fef85182": 1796764717.624732,
+  "3f204855b46d": 1796798685.032129,
   "3f76412950ec": 1796646784.714331,
   "3fa86e64473a": 1796645944.303541,
   "40071de0a0de": 1796755850.657637,
@@ -1230,6 +1232,7 @@
   "5c724cb53313": 1796655014.825287,
   "5d3437557c7f": 1796715895.650439,
   "5d41561329fc": 1796750801.693092,
+  "5d658572dc8b": 1796798685.032129,
   "5de952462e17": 1796668188.908475,
   "5deef7486283": 1796732296.125415,
   "5df37a81d9b9": 1796757311.42662,
@@ -1378,6 +1381,7 @@
   "9b583b36f686": 1796737864.896938,
   "9bb9658be702": 1796646784.714331,
   "9c382d54d41a": 1796674507.38533,
+  "9c523bea865e": 1796798685.032129,
   "9c624a4c30ed": 1796665307.768919,
   "9c91294ce8bb": 1796754582.231749,
   "9cf53ae920df": 1796719290.300981,
@@ -1574,10 +1578,12 @@
   "f537c0ae9c80": 1796754582.231749,
   "f5e2aa9c9eba": 1796660103.058895,
   "f6f99baa14fd": 1796767885.222063,
+  "f71ac515e6a2": 1796798685.032129,
   "f78bcdc0516f": 1796740965.80937,
   "f79e4bd3d8e4": 1796645944.303541,
   "f7dbfece18ba": 1796679003.109472,
   "f7df71969445": 1796767198.38543,
+  "f94827e69576": 1796798685.032129,
   "f96dcca885b8": 1796681375.283734,
   "fa4005c00e04": 1796681834.702655,
   "fa44738c7023": 1796648173.51946,
@@ -1709,6 +1715,23 @@
     "spacex",
     "talks",
     "tesla"
+   ]
+  },
+  "03f9fda1410b": {
+   "t": 1796798685.032129,
+   "tk": null,
+   "w": [
+    "2",
+    "5bn",
+    "bet",
+    "bitcoin",
+    "crypto",
+    "group",
+    "media",
+    "plummet",
+    "prices",
+    "trump",
+    "unravels"
    ]
   },
   "0425df3ab78b": {
@@ -3976,6 +3999,24 @@
     "turbine"
    ]
   },
+  "3f204855b46d": {
+   "t": 1796798685.032129,
+   "tk": null,
+   "w": [
+    "0",
+    "6",
+    "ahead",
+    "asia",
+    "china",
+    "decision",
+    "eases",
+    "fed",
+    "inflation",
+    "markets",
+    "rate",
+    "retreat"
+   ]
+  },
   "3f76412950ec": {
    "t": 1796646784.714331,
    "tk": null,
@@ -4888,6 +4929,22 @@
     "opinion",
     "take",
     "would"
+   ]
+  },
+  "5d658572dc8b": {
+   "t": 1796798685.032129,
+   "tk": null,
+   "w": [
+    "aide",
+    "cut",
+    "demand",
+    "emailed",
+    "fed",
+    "harp",
+    "natalie",
+    "officials",
+    "rate",
+    "trump"
    ]
   },
   "5de952462e17": {
@@ -7019,6 +7076,22 @@
     "prem",
     "watsa",
     "while"
+   ]
+  },
+  "9c523bea865e": {
+   "t": 1796798685.032129,
+   "tk": null,
+   "w": [
+    "13",
+    "doubles",
+    "houthi",
+    "injures",
+    "iran",
+    "oil",
+    "riyadh",
+    "sanctions",
+    "strike",
+    "tower"
    ]
   },
   "9c624a4c30ed": {
@@ -10080,6 +10153,17 @@
     "trade"
    ]
   },
+  "f71ac515e6a2": {
+   "t": 1796798685.032129,
+   "tk": null,
+   "w": [
+    "federal",
+    "hiking",
+    "rates",
+    "reserve",
+    "seen"
+   ]
+  },
   "f78bcdc0516f": {
    "t": 1796740965.80937,
    "tk": "NVDA",
@@ -10151,6 +10235,23 @@
     "productivity",
     "sees",
     "service"
+   ]
+  },
+  "f94827e69576": {
+   "t": 1796798685.032129,
+   "tk": null,
+   "w": [
+    "000",
+    "10",
+    "have",
+    "here",
+    "how",
+    "invested",
+    "ipo",
+    "much",
+    "spacex",
+    "today",
+    "you"
    ]
   },
   "fa4005c00e04": {
