@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Bloomberg",
-   "t": 1796797330.872909,
-   "title": "Australia Pension ART Flags Recession Risk as Rate Hikes Bite",
-   "ts": 1796796464.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/australia-retirement-trust-pension-art-recession-risk-rba-rate-hikes-inflation-andrew-fisher"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Invezz",
-   "t": 1796797330.872909,
-   "title": "Samsung stock falls as its record $14.5 billion AI gamble spooks investors",
-   "ts": 1796794754.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUlpuZEwxWFJyWEh2bGNub1R4N19MbnlFSmNUQ0EtRS1jajhSZ2xTXy1DVFFzVFp6d2xsMTJUaE1rUzBEWE40b2w0bW5CTlRmNFNteVpYTUY3NXFqaG5QRGkwdzNnWHRXX3g1dllxUGJ1TU1fUFh6eUZUYzFNaG1jLXRad0Vkdk1ZWFM4aHptOVlZMHRiZzhJVkxiNE5PUWFXRGp0RFVqX3otcmRXZmRxN1ZsRFcyU3lF?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Kotak Neo",
-   "t": 1796797330.872909,
-   "title": "Hang Seng Index Falls Over 220 Points as US Fed Rate Hike Concerns Weigh on Hong Kong Stocks",
-   "ts": 1796794556.0,
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWi1uZ0ZCazlwMFJaYXBBX0tELS1KTTBxUWR2VlgyYXJYVDRnUF9BSmg2Qnhhb1dwYi1idGJsU25hMmExSURPR2NGcllBZlZRT1Ntdldmb2daS2o2RUFyZzhSZzVnd3BxZkRnZzlQSHFwVDVWdlRBaXp3aVFiSFF2bjU4aERfMHI3VFQtZUtOdTEzSFFvX19mMjUwM3FDUHVVdkZDWjQzVlkwVmN3SlhXcmJxSnBVUDQzS1BMZk5kMTUzY3lVemN4TngxNkxhS1hpYXgzOQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "CNBC",
    "t": 1796797330.872909,
    "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
@@ -979,6 +952,33 @@
    "title": "German economic institute DIW sees German GDP growth at +1.3% in 2026, +0.9% in 2027, +0.4% in 2028.|FJ",
    "ts": 1796806856.0,
    "url": "https://t.me/FinancialJuice/152381"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796814949.792645,
+   "title": "Trump Blames The Fed For A “Dead” Housing Market And Demands A “Giant” Rate Cut, Before His Own Fed Chair Kevin Warsh Is Expected To Raise Rates",
+   "ts": 1796807199.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbnhwNjB3VTdiUUJ4cVlELUwxN193dExoc01DVEhRdW9SSnQxSG5PUDFSdUptSG5pbzVJcXd2QnpBelgtTFh1YWRkdk9PbEpvdFNJNm9KZXJWRjZtbHpqcndKNjZaS09aVXRHbHFlVTV5WXE5ZDdGdkhzSFYya0hjazFTcDhsVjVZZGV1QzdDbV9QcFNpMDZRSFVB?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Boursier.com",
+   "t": 1796814949.792645,
+   "title": "Mi-séance Paris : un projet d'acquisition fortement sanctionné pour Nexans",
+   "ts": 1796814000.0,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSUp4MlNtQ0RwRjRwMDJKeHhlVWo2QjVxRk56RzhhUVRxc05OSlBpR2V4T3dOeWNleVhTN3pMdzIxTnhqTmlCellLTTAtWjNYR29ZUUtrOGVXX284U0dHTFAyUkN4SUZWdGdkTkRON3hhR3ZSQkFFSDhscGtzNU1zZEJxaktYOERPdVFsd09IQ1dmYWJwdnV0VnE0SllDX2JJNnVOSTNnX0pFcVNPc01UUEN0clFENE45WlZQS1FqY0h0aERlY21mOGt6RDE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Morningstar",
+   "t": 1796814949.792645,
+   "title": "Salesforce Earnings Review: Shares Fell 5% as Weak Guidance Overshadowed Solid Quarter",
+   "ts": 1796814000.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQUZEY0JRamJKTHNwc25PWm96bE41OHNkbXUya2lUcjRYM2JMOTZmMlBEWlZaVnlDZjR6VjkzeTRESE1zcmFEbGlNTnZuLVR0RzVCR0pjSWsxT1ViMkRXZk9GU1haWTY0aGIyM0ZNeS12NkVPaFQyYUotXzlaWmM2alVpOUFDcTdSVkNpTlc2Mk1pNS1rLXozTGhzQjd4QmZ1Rlh3T3JRSlJqVXdLVlhuVkZSX1lYT0E?oc=5"
   }
  ],
  "journal": [],
@@ -1027,6 +1027,7 @@
   "05e04d622dcc": 1796754582.231749,
   "063ed468262e": 1796725754.908898,
   "06b7c84deaff": 1796802617.312243,
+  "06e3ea354743": 1796814949.792645,
   "07240d771283": 1796673897.737435,
   "0835dd7272f3": 1796656659.057105,
   "086aaaa43339": 1796655410.824602,
@@ -1189,6 +1190,7 @@
   "4095ff566caa": 1796729523.715192,
   "40d33ed73867": 1796749119.049213,
   "4101b5a8904b": 1796812113.054375,
+  "410feefac060": 1796814949.792645,
   "4169a954fc77": 1796729100.512264,
   "416e2bcb715d": 1796655410.824602,
   "423b8a3f5bbc": 1796760462.177828,
@@ -1540,6 +1542,7 @@
   "c9cb9052384a": 1796799579.273152,
   "c9cd91fafb8f": 1796655410.824602,
   "ca494c1ef37f": 1796741385.927478,
+  "cac014789e95": 1796814949.792645,
   "cb17059a9111": 1796802124.101566,
   "cb26a602cc78": 1796672926.759236,
   "cc761a230094": 1796753912.226062,
@@ -1965,6 +1968,22 @@
     "plunges",
     "profit",
     "senshu"
+   ]
+  },
+  "06e3ea354743": {
+   "t": 1796814949.792645,
+   "tk": null,
+   "w": [
+    "5",
+    "earnings",
+    "fell",
+    "guidance",
+    "overshadowed",
+    "quarter",
+    "review",
+    "salesforce",
+    "solid",
+    "weak"
    ]
   },
   "07240d771283": {
@@ -4431,6 +4450,31 @@
     "rebound",
     "wall",
     "world"
+   ]
+  },
+  "410feefac060": {
+   "t": 1796814949.792645,
+   "tk": null,
+   "w": [
+    "before",
+    "blames",
+    "chair",
+    "cut",
+    "dead",
+    "demands",
+    "expected",
+    "fed",
+    "giant",
+    "his",
+    "housing",
+    "kevin",
+    "market",
+    "own",
+    "raise",
+    "rate",
+    "rates",
+    "trump",
+    "warsh"
    ]
   },
   "4169a954fc77": {
@@ -9564,6 +9608,19 @@
     "rate",
     "traders",
     "year"
+   ]
+  },
+  "cac014789e95": {
+   "t": 1796814949.792645,
+   "tk": null,
+   "w": [
+    "acquisition",
+    "fortement",
+    "nexans",
+    "paris",
+    "projet",
+    "sanctionné",
+    "séance"
    ]
   },
   "cb17059a9111": {
