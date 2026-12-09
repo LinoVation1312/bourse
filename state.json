@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "Stocks Down Under",
-   "t": 1796755850.657637,
-   "title": "Cisco (NASDAQ:CSCO) Stock Surges 7% as US$9 Billion AI Outlook and Cybersecurity Demand Fuel Rally",
-   "ts": 1796753880.0,
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Pbi1ZdXFiWnYtX0pQa3k3UUJSUXZLY3pEUHYtMzc2WkFZTmdDa25SNjVSMWFtZklwbmExYnBOWGJwRDZzMXRNN09UQXB1X2x2U0VORFFubkdyYVdNeVFpMGF5OHpHYTVuRV9Dd2FoNHpzcmc1Rnh6bGFMd20?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "MarketWatch",
-   "t": 1796755850.657637,
-   "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-   "ts": 1796755440.0,
-   "url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "AP News",
@@ -979,6 +961,24 @@
    "title": "Nvidia Fears Overshadow the FOMC: Market Analysis",
    "ts": 1796803992.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-09/nvidia-fears-overshadow-the-fomc-3-minutes-mliv-video"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "India TV News",
+   "t": 1796805719.481862,
+   "title": "Stock under Rs 10 hits 20% upper circuit even as market remains volatile, what's behind the rally?",
+   "ts": 1796802200.0,
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNX24wd2Nnd1o3dWRvS204TjRwUlFBdGxYTThkSWUxVkpvcUs5TnUzbWxFR0FHQUxyb1YwdDhNeFhFWHlmbE1RLTllR3hZQzBtajQ4QmhyLTNWZ19hUjJnVHJoTXotT24tRjhlSk9aNkJtZFFuYVBwSzQzRFRsSko1aEJyZlFiRWhvd1NUVGhEZTk0bjQ1R2QzQVh4SDNGb3pWVk9wdVVYc0dyOWNWZXowS0dOQnBhRVBiOHhSbUw4NDBaTzdHVVhhZ0JvUGNFNV9SQXd4REFhdlhMTUVyV0JnbUx6TDF0QjdqUU9Cd1dOWXJhbWVjSWfSAfYBQVVfeXFMTV9uMHdjZ3daN3Vkb0ttOE40cFJRQXRsWE04ZEllMVZKb3FLOU51M21sRUdBR0FMcm9WMHQ4TXhYRVh5ZmxNUS05ZUd4WUMwbWo0OEJoci0zVmdfYVIyZ1RyaE16LU9uLUY4ZUpPWjZCbWRRbmFQcEs0M0RUbEpKNWhCcmZRYkVob3dTVFRoRGU5NG40NUdkM0FYeEgzRm96VlZPcHVVWHNHcjljVmV6MEtHTkJwYUVQYjh4Um1MODQwWk83R1VYYWdCb1BjRTVfUkF3eERBYXZYTE1FcldCZ21MekwxdEI3alFPQndXTllyYW1lY0ln?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Kotak Neo",
+   "t": 1796805719.481862,
+   "title": "South Korea Stock Market Today: KOSPI Falls as Samsung Electronics and SK Hynix Shares Decline Ahead of US Fed Rate Decision",
+   "ts": 1796802138.0,
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcW55WHQ2RzNxRW9fYzJveTdLVHhyWW84RGw5MWp1WDk3WVRlOGQ3QXVSdU9KQ1c5dGVLWDNhSnlNckxZeFg1aVVVdXRkaWZEOXU5eGxsNjdscjRYY00zSUtlQ2ZBdjU2Sl95MS1uMHd6MlpLeTJfZlR2Znh3ajQ5SkZmaGc1OGhWbEc3V01VaUtqUXQ2dDhIT0kxd1pjcFdzdFhfNS0wM3BRWEtBRXd6R2lDc0taTXRaNmFhUFdwdm0tOF9TYmFmazNhSE9SR2l5UVpVSkxKSXBIU3llZ1ZOanhtYnlpT1BYLXJxRGs4cVFwUV83UlE0cnI4Ui1tZw?oc=5"
   }
  ],
  "journal": [],
@@ -1209,6 +1209,7 @@
   "4d9a448d7053": 1796752521.510407,
   "4dd8abf84e3d": 1796656100.00918,
   "4dfc7cd808be": 1796670730.526723,
+  "4e37b8393110": 1796805719.481862,
   "4e4d6665f694": 1796650585.101759,
   "4f20fbfe58d7": 1796728663.911021,
   "4f715f113328": 1796657154.917595,
@@ -1500,6 +1501,7 @@
   "c752532a840b": 1796656100.00918,
   "c79c9a334668": 1796681375.283734,
   "c7a26de40d0e": 1796754582.231749,
+  "c7cf8d6be7b0": 1796805719.481862,
   "c858c82cac9d": 1796677622.321531,
   "c99049632763": 1796662757.862639,
   "c9cb9052384a": 1796799579.273152,
@@ -1613,6 +1615,7 @@
   "f96dcca885b8": 1796681375.283734,
   "fa4005c00e04": 1796681834.702655,
   "fa44738c7023": 1796648173.51946,
+  "fb28bcac8df7": 1796805719.481862,
   "fb7ede9a3a56": 1796765992.245359,
   "fb8666560e4b": 1796657604.103877,
   "fbb667cd815e": 1796743497.032661,
@@ -8914,6 +8917,25 @@
     "upside"
    ]
   },
+  "c7cf8d6be7b0": {
+   "t": 1796805719.481862,
+   "tk": null,
+   "w": [
+    "10",
+    "20",
+    "behind",
+    "circuit",
+    "even",
+    "hits",
+    "market",
+    "rally",
+    "remains",
+    "under",
+    "upper",
+    "volatile",
+    "what"
+   ]
+  },
   "c858c82cac9d": {
    "t": 1796677622.321531,
    "tk": null,
@@ -10685,6 +10707,26 @@
     "rates",
     "set",
     "week"
+   ]
+  },
+  "fb28bcac8df7": {
+   "t": 1796805719.481862,
+   "tk": null,
+   "w": [
+    "ahead",
+    "decision",
+    "decline",
+    "electronics",
+    "falls",
+    "fed",
+    "hynix",
+    "korea",
+    "kospi",
+    "market",
+    "rate",
+    "samsung",
+    "south",
+    "today"
    ]
   },
   "fb7ede9a3a56": {
