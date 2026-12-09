@@ -264,33 +264,6 @@
    "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
-   "t": 1796764717.624732,
-   "title": "Leonardo DRS picked as turbine generator source for US Navy's nuclear shipbuilding program",
-   "ts": 1796764617.0,
-   "url": "https://seekingalpha.com/news/4680503-leonardo-drs-picked-as-turbine-generator-source-for-us-navys-nuclear-shipbuilding-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Kiplinger",
-   "t": 1796764717.624732,
-   "title": "Stocks Rise as Fed Prepares for Rate Hike: Stock Market Today",
-   "ts": 1796764276.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX1duZ3hWTjhQcFljZFRBVkJLYXFSaFBlbUJIQVZZWGh5OThPZHVmWmM0MWpBTjJpMXhTUHhxeDVnMnY0YVhLYzYtMm50RkQtckhzckhPUC1wX1NfMF9JamFMTE5CNXpnbkhFcUpFS3NtbjI2R2Ixb0lsVlVlNWc4ZjVPTmRDVDhPVUtWMzVWX1h5cTRwMnRXZjNPRG1mS1Vpa1pYd1dR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "CNBC",
-   "t": 1796765571.6412,
-   "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
-   "ts": 1796764630.0,
-   "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
    "t": 1796765571.6412,
    "title": "Earnings Snapshot: Lululemon Athletica Q3 sales top $2.34B as tariff refunds lift EPS",
    "ts": 1796765046.0,
@@ -979,6 +952,33 @@
    "title": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
    "ts": 1796809737.0,
    "url": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Invezz",
+   "t": 1796810396.102981,
+   "title": "Micron stock: could a $130B buyback fuel an 80% rally despite fading memory prices?",
+   "ts": 1796809966.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ0pjMDVkclpNQ1NkaVh3ZTF0Y2UtMkdESHp2aXltbUxTeU04N2hNVWpudzZNdGJlVmVHZC14bmFfbkhhNWM3T0F3RlYtUTlrRmhLcmFrNXFWYUNwVVdtRU9pb1BLaWp4ZHU3eXViUnVIeGVZM1JMc1c4MmNLbDVrbGEwaUtSTWg3T0Z0V2FaWVYwTWRTVDFCTXljckt1MnM1Rl9JY1Y0SGFLd1NCRElqTENEMmVsZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Motley Fool",
+   "t": 1796810396.102981,
+   "title": "Broadcom Is Down Around 30% From Its High. Is It a Buy for 2027?",
+   "ts": 1796809502.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ1h0WWRwdFU1Z2g5YnRKdnVPMTRGZHd5LXZfaExyb0YzWDBUS1RPQklnc1ZISlM2VUxqUlpEa1NmVGU5anVYam84ZmtEQ3lYWm1wTUdjeFdRX0ZFbmh5Xy1HRDlySW1xbF9LRXhjQTlVY0dCNWJpZkhiZWxGd3JKUVpaX3MzTnNPenRSZDJPVGVoZE13Q1liTGJJbEFXMEF3NzZ4d1lUdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "AOL.com",
+   "t": 1796810396.102981,
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
+   "ts": 1796807861.0,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NaGk5c08tZk5YT183Tmp5MUFSTElVMmRPSTBmc0xfTHJRMDBEMFNISi1EeU96aWo5eEFGQ1R1ZFZ3blZPNk9NYVJkZGY3NlFCYXpjMXVHakJLN0NRRkptM2RoUHFtRmc5d2JsTWJ0SWpZYjdJc3Nr?oc=5"
   }
  ],
  "journal": [],
@@ -1296,6 +1296,7 @@
   "725a56d8110e": 1796755850.657637,
   "727ba600eb3a": 1796752104.525626,
   "732f0a99efeb": 1796749119.049213,
+  "7408a14a1a28": 1796810396.102981,
   "756e94068f50": 1796731115.201836,
   "7571f000b82b": 1796747502.982508,
   "7669c0672c7a": 1796744738.165497,
@@ -1418,6 +1419,7 @@
   "9e05231ec743": 1796717669.908483,
   "9e29021536fd": 1796680280.273402,
   "9f0e30fe57a8": 1796754582.231749,
+  "9f46c4b51c4e": 1796810396.102981,
   "9ff0edcc5cb3": 1796726274.097538,
   "9ff446021f19": 1796740060.141353,
   "a0331b3caf48": 1796739541.213121,
@@ -1446,6 +1448,7 @@
   "a7b614e08f10": 1796664914.963506,
   "a8c0ba225fa0": 1796710729.260359,
   "a8d32fd766e6": 1796655014.825287,
+  "a9e8a8ee3f0b": 1796810396.102981,
   "aa8a84819f61": 1796748746.695079,
   "ab463745666c": 1796752104.525626,
   "ab5646b19412": 1796658832.49517,
@@ -5935,6 +5938,18 @@
     "technology"
    ]
   },
+  "7408a14a1a28": {
+   "t": 1796810396.102981,
+   "tk": null,
+   "w": [
+    "2027",
+    "30",
+    "around",
+    "broadcom",
+    "buy",
+    "high"
+   ]
+  },
   "756e94068f50": {
    "t": 1796731115.201836,
    "tk": null,
@@ -7694,6 +7709,23 @@
     "wall"
    ]
   },
+  "9f46c4b51c4e": {
+   "t": 1796810396.102981,
+   "tk": null,
+   "w": [
+    "130b",
+    "80",
+    "buyback",
+    "could",
+    "despite",
+    "fading",
+    "fuel",
+    "memory",
+    "micron",
+    "prices",
+    "rally"
+   ]
+  },
   "9ff0edcc5cb3": {
    "t": 1796726274.097538,
    "tk": null,
@@ -8138,6 +8170,24 @@
     "talks",
     "tesla",
     "updates"
+   ]
+  },
+  "a9e8a8ee3f0b": {
+   "t": 1796810396.102981,
+   "tk": null,
+   "w": [
+    "500",
+    "ahead",
+    "decision",
+    "dow",
+    "fed",
+    "futures",
+    "interest",
+    "market",
+    "nasdaq",
+    "rate",
+    "slump",
+    "today"
    ]
   },
   "aa8a84819f61": {
