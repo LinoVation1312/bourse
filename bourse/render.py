@@ -104,7 +104,7 @@ def clean_title(text):
     return text
 
 
-def short(text, n=120):
+def short(text, n=260):
     """Coupe proprement à n caractères (sur un mot) avec « … »."""
     if len(text) <= n:
         return text
@@ -120,7 +120,7 @@ def meta(parts, url=None):
 
 
 def news_lines(items_by_ticker, cfg_names):
-    """Actus par valeur : « ⚠️ Nvidia : titre » puis, en dessous, la source, l'heure et le lien."""
+    """Actus par valeur : « ⚠️ Nvidia : titre », puis « → conséquence possible », puis la source, l'heure et le lien."""
     lines = []
     translate.fr_many(clean_title(it["title"]) for items in items_by_ticker.values() for it in items)
     for t, items in items_by_ticker.items():
@@ -128,6 +128,10 @@ def news_lines(items_by_ticker, cfg_names):
             ico = "⚠️" if it["kind"] == "neg" else "📰"
             title = short(translate.fr(clean_title(it["title"])))
             lines.append(f"{ico} {b(cfg_names.get(t, t))} : {esc(title)}")
+            from .impact import for_stock
+            c = for_stock(it["title"], it.get("kind"))
+            if c:
+                lines.append(f"    → {esc(c)}")
             m = meta([it.get("src"), hhmm(it.get("ts"))], it.get("url"))
             if m:
                 lines.append(m)

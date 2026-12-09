@@ -228,7 +228,7 @@ class TestFlows(unittest.TestCase):
 
     def check_html(self, msgs):
         import re
-        for m in msgs:
+        for m in (part for msg in msgs for part in chunk(msg)):      # Telegram.send découpe comme ceci avant l'envoi
             self.assertLessEqual(len(m), 4096)
             for tag in ("b", "i", "a"):
                 self.assertEqual(len(re.findall(rf"<{tag}[ >]", m)), len(re.findall(rf"</{tag}>", m)), m[:200])

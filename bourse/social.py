@@ -47,7 +47,7 @@ def parse_telegram(page, channel, bonus=0, now=None):
             ts = dt.datetime.fromisoformat(tm.group(1)).timestamp() if tm else None
         except ValueError:
             ts = None
-        out.append({"title": text[:300], "src": f"{channel} (Telegram)", "url": f"https://t.me/{post}",
+        out.append({"title": text[:400], "src": f"{channel} (Telegram)", "url": f"https://t.me/{post}",
                     "ts": ts or (now.timestamp() if now else dt.datetime.now(dt.timezone.utc).timestamp()),
                     "bonus": bonus})
     return out

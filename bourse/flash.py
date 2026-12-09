@@ -332,11 +332,13 @@ def src_name(src):
 
 
 def lines(picks, cap, now=None):
-    """Une info = deux lignes :
-        🔴 Titre court, en français
+    """Une info = trois lignes :
+        🔴 Titre complet, en français
+            → conséquence possible (impact.py)
             🏦 Banques centrales / taux · 💼 Nvidia · Reuters · 11h09 · lien
     Pastille = importance (🔴 majeure, 🟠 importante, 🟡 à noter), puis pourquoi ça compte (thème), si ça touche
     une de tes valeurs (💼 position, 👀 suivie), la source et l'heure de publication (Paris)."""
+    from .impact import consequence
     from .render import clean_title, hhmm, meta, short
     shown = picks[:cap]
     translate.fr_many(clean_title(it["title"]) for it in shown)
@@ -346,8 +348,12 @@ def lines(picks, cap, now=None):
         title = short(translate.fr(clean_title(it["title"])))
         who = it.get("who")
         tag = (f"💼 {who} (ta position)" if it.get("touch") == "held" else f"👀 {who}") if who else None
+        th = theme(it["title"])
         out.append(f"{dot} {b(title)}")
-        out.append(meta([theme(it["title"]), tag, src_name(it.get("src")), hhmm(it.get("ts"))], it.get("url")))
+        c = consequence(it["title"], th)
+        if c:
+            out.append(f"    → {esc(c)}")
+        out.append(meta([th, tag, src_name(it.get("src")), hhmm(it.get("ts"))], it.get("url")))
     if len(picks) > cap:
         out.append(f"<i>+ {len(picks) - cap} autre(s) info(s) moins importante(s) dans /synthese</i>")
     return out
