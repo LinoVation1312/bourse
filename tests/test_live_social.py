@@ -65,7 +65,7 @@ class TestLisibilite(unittest.TestCase):
         fool = {"title": "Amazon is one of the best stocks with 40% upside", "src": "The Motley Fool", "url": "", "ts": NOW.timestamp(), "bonus": 0}
         self.assertEqual(F.pick(c, [fool], mark=False), [])
 
-    def test_format_deux_lignes(self):
+    def test_format_trois_lignes(self):
         c = ctx({"NVDA": {"type": "long", "entry": 100.0, "date": "2026-12-01", "peak": 100.0, "qty": None, "setup": None}})
         it = {"title": "FED'S POWELL: NOT IN A HURRY TO CUT RATES, NVIDIA SLIPS|FJ", "src": "WalterBloomberg (Telegram)",
               "url": "https://t.me/WalterBloomberg/1", "ts": NOW.timestamp() - 120, "bonus": 1}
@@ -74,10 +74,11 @@ class TestLisibilite(unittest.TestCase):
         self.assertTrue(out[0].startswith(("🔴", "🟠")))
         self.assertIn("Fed's powell", out[0])
         self.assertNotIn("|FJ", out[0])
-        self.assertIn("Banques centrales", out[1])
-        self.assertIn("💼 Nvidia (ta position)", out[1])
-        self.assertIn("Walter Bloomberg (via X)", out[1])
-        self.assertIn("15h58", out[1])                                  # heure de Paris
+        self.assertIn("→ taux élevés plus longtemps", out[1])          # info -> conséquence possible
+        self.assertIn("Banques centrales", out[2])
+        self.assertIn("💼 Nvidia (ta position)", out[2])
+        self.assertIn("Walter Bloomberg (via X)", out[2])
+        self.assertIn("15h58", out[2])                                  # heure de Paris
 
 
 class TestLive(unittest.TestCase):
