@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "marketscreener.com",
-   "t": 1796818756.570337,
-   "title": "Gold rises as dollar pauses ahead of Fed rate decision",
-   "ts": 1796817585.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnVJTGdCNXhGaFNTalVuSk5uY1hDRDdWdnQ5em54YUNucnNsOXY5SjR1LVMxTEotVURvbWIyc1NHQTV4dmlHYm9SQ055eFg1c2h4eVZJWE9kZ1A0QWM2YkEwZ1NnRG9GSnNUaVk0Wkc3ZG5fUmpObEpCQTZYaGRaLTZ6Qm1ESnFjaG1vUEQ3dE1GTThBZUVTT3dyS3B1UnR6WlZEUnh6bWxLQ0U?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1796818756.570337,
-   "title": "Poll: ECB to raise deposit rate to 2.75% in December, said all 73 economists.|FJ",
-   "ts": 1796818679.0,
-   "url": "https://t.me/FinancialJuice/152397"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1796818756.570337,
@@ -979,6 +961,24 @@
    "title": "Coinbase Global advances 11%, rebounding after a steep monthly decline",
    "ts": 1796831100.0,
    "url": "https://seekingalpha.com/news/4680845-coinbase-global-advances-11-percent-rebounding-after-a-steep-monthly-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "pos",
+   "score": 8,
+   "src": "Yahoo Finance",
+   "t": 1796831849.857804,
+   "title": "Modexus stock soars on Samsung's $15 billion buyout",
+   "ts": 1796831116.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVzlPUWtaaENhMXlkX2Y3SlFHaUM0eFBRQWhic0FIMEJid1dsdTFwMW5jWGc0a2pBeWNVWnpZdXBJMVZXajFPd1JCeVRtZmJGRzF3dWJMaXh2TTl2Y2diaWlaVTFUNmh6dWUxUHVjc2ppbzBjbjdjdGhpQmRjUFFzRE9kVlJwS1hQNkZubWpNZUtJTmpLQ0ItU1hmRUNoLUMzc0c0dUhpVk1zdlotdUJNbXBXRQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796831849.857804,
+   "title": "AeroVironment soars 15% on a record $2 billion backlog",
+   "ts": 1796830122.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1ZHRDItOFZxTUM2NGEzYk0xR19HaFViUm5PYV9ubXhXVC1EX2hyVWU0VEhsMGszdUFxWXVZRWhOZ29kQ1VEb05jbU1pNFU0azgzYTJrazNZc0ZOWEdXRDczamduQXJtbFllY1VzZGJGZnQzMjMzT3dkeVd5MkswUlZXeXZhTmdNdnNKVjUtVHVOajFyS3dZSktkV0w?oc=5"
   }
  ],
  "journal": [],
@@ -1213,6 +1213,7 @@
   "3fa86e64473a": 1796645944.303541,
   "40071de0a0de": 1796755850.657637,
   "4095ff566caa": 1796729523.715192,
+  "40c7f854447f": 1796831849.857804,
   "40d33ed73867": 1796749119.049213,
   "4101b5a8904b": 1796812113.054375,
   "410feefac060": 1796814949.792645,
@@ -1353,6 +1354,7 @@
   "7408a14a1a28": 1796810396.102981,
   "756e94068f50": 1796731115.201836,
   "7571f000b82b": 1796747502.982508,
+  "757a1475a5d9": 1796831849.857804,
   "7669c0672c7a": 1796744738.165497,
   "76856ce95779": 1796732296.125415,
   "76b153374e26": 1796661952.387664,
@@ -1680,6 +1682,7 @@
   "d984904750a8": 1796812762.35679,
   "d9c4d171d161": 1796803930.086651,
   "dad87cbc93fa": 1796679885.499225,
+  "db2fd568c4ef": 1796831849.857804,
   "dd824fde5122": 1796821044.847616,
   "dd90452bc594": 1796677006.603281,
   "ddb84b0068b8": 1796646784.714331,
@@ -4863,6 +4866,18 @@
     "year"
    ]
   },
+  "40c7f854447f": {
+   "t": 1796831849.857804,
+   "tk": null,
+   "w": [
+    "15",
+    "billion",
+    "buyout",
+    "modexus",
+    "samsung",
+    "soars"
+   ]
+  },
   "40d33ed73867": {
    "t": 1796749119.049213,
    "tk": null,
@@ -6896,6 +6911,19 @@
     "robinhood",
     "tenev",
     "vlad"
+   ]
+  },
+  "757a1475a5d9": {
+   "t": 1796831849.857804,
+   "tk": "META",
+   "w": [
+    "access",
+    "agents",
+    "britain",
+    "meta",
+    "probes",
+    "rival",
+    "whatsapp"
    ]
   },
   "7669c0672c7a": {
@@ -11783,6 +11811,19 @@
     "wipeout"
    ]
   },
+  "db2fd568c4ef": {
+   "t": 1796831849.857804,
+   "tk": null,
+   "w": [
+    "15",
+    "2",
+    "aerovironment",
+    "backlog",
+    "billion",
+    "record",
+    "soars"
+   ]
+  },
   "dd824fde5122": {
    "t": 1796821044.847616,
    "tk": null,
@@ -13436,7 +13477,7 @@
  "offset": 125508288,
  "positions": {},
  "sent": {
-  "flash|CSIQ": "2026-12-08T17:34:25+00:00",
+  "flash|CSIQ": "2026-12-09T15:57:29+00:00",
   "flash|GC=F": "2026-12-04T13:53:37+00:00",
   "flash|QBTS": "2026-12-04T20:11:35+00:00",
   "flash|QNC": "2026-12-07T20:04:57+00:00",
