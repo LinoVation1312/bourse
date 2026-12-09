@@ -262,177 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796828242.479817,
-   "title": "Coinbase Tokenized Stocks Hit $10 Billion In Trading Volumes",
-   "ts": 1796826960.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV0dkTTZsdy1IQmVTSlFpYmduTEYwSjlpZWpYQ2lBTUl6LXp0bmFSLUJCdnRyVEppMWphQ1dVeXBDcEJOb2xMbm91VXUxRDZDTkxwLTdzRVFMdlFqbEJyWTFUa0xWenctcm9yM0Z6WUtQc3JndlZvNU9Gb0tLY3liZXR4RTNhWU0wUEotNm54aGlfTkYxVWlOdGUycXFQZw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "CNBC",
-   "t": 1796829085.158929,
-   "title": "November home sales plunge nearly 15%, even as prices finally fall",
-   "ts": 1796828572.0,
-   "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796829085.158929,
-   "title": "Wall Street Shrugs Off Short Seller Report on AppLovin as Stock Surges 11%",
-   "ts": 1796827941.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTZ5Ymtkam5UYXlQX3dEN3RPU1VGcmU5UTN6NklOSFkzR2hxeFJra2lsYjRNeFEwbnV3c0pUZ2gxcmdMSmoyMmR4dTI1Qy1nbnpFMThVRWp6RUFZT0VLRnlBNHpnTnc4d210Und1M3dpaGtVZ2tkX1RjbVhIdjlTZjRZN3EwVWFyeTkzdUhMNWNna1ZzWmhTTA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796829085.158929,
-   "title": "Bitcoin hits record 37% discount to its 200-week average",
-   "ts": 1796828597.0,
-   "url": "https://seekingalpha.com/news/4680816-bitcoin-hits-record-37-percent-discount-to-its-200-week-average?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1796829765.268335,
-   "title": "UK's CMA investigating whether Meta abused dominant position by blocking third-party AI assistants and agents on WhatsApp; minded to impose interim measures to prevent the restriction while probe is ongoing. $META|FJ",
-   "ts": 1796829273.0,
-   "url": "https://t.me/FinancialJuice/152448"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796829765.268335,
-   "title": "Cathie Wood’s ARK Held $33 Million of AeroVironment Before Earnings. The Stock Is Soaring 25% on a Record $2 Billion Backlog, Adding $8 Million to That Stake",
-   "ts": 1796828632.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU2doUExrcF9aNDF0VmNxUVQyV1phck9vM0EzYUQ0QUhLVkdGLVk2VTczdlhEUlgwb0luVGw5SGVnUi1tbWNUNThpVDZUcnZTemo0T2JxT09UaWVlOFNRVTgxLWxRbGdETE82UndFRDFTY19zdUszY2tVSktqWkxiYWUyZjZ0RzEtTG9VNURpNmIxUQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "CNBC",
-   "t": 1796829765.268335,
-   "title": "Goldman predicts the S&P 500 could pop 1% if the Fed does this",
-   "ts": 1796827997.0,
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBob3dYanlyU2oxbVI4ams4dU9MU2JZME5kbUR0QTBpQkVQcWd0ZjM5N0J0RDVCcEt3TXEyZTdiV1RrMU5XUDFycElBLUlENEtpQURCSklIelFYYXJaeEE3WWZUVzE3RGU0U2wxamcxYzZPSi0wbDlDUg?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Barron's",
-   "t": 1796829765.268335,
-   "title": "Chewy Stock Soars 28% as Recurring Deliveries and Margin Growth Drive Strong Earnings",
-   "ts": 1796828880.0,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEZHdpV19fbG5SajljdC0tdHNBbUxRaTA4RVhZYjNFV3RqeTVTUzl1Ujhha0JFSFZtdHZ5Q29qMEMxZ1RMQUNhdzBueTZ4dXNCR0NLNjlVQXhrV1E2M2NLb0Y2bE9FLWs2S2NsbDZsVnBXeC15R3l3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 9,
-   "src": "BigGo Finance",
-   "t": 1796830405.968528,
-   "title": "Strategy Shares Rise as Bitcoin Rebounds 22% From Quantum-Fear Rout, Fed Decision in Focus",
-   "ts": 1796826900.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VMEY0UzRXcFJnNGk1VGlhZjhtaEVBbmVJV1dBejYydnhNSzFkWGFTSGtadWJiSVZoZUQ5NUF3dl9ra3pPSWFpNzNrQVc2SUFBLVhublh5bGhncWt3YWNpRUhQSjVpZUVNVXlWeHo1aWZ1eU1nZlE?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796830405.968528,
-   "title": "AeroVironment rallies 27% amid record revenue and higher fiscal 2027 outlook",
-   "ts": 1796829956.0,
-   "url": "https://seekingalpha.com/news/4680828-aerovironment-rallies-27-percent-amid-record-revenue-and-higher-fiscal-2027-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796830405.968528,
-   "title": "Nu Skin surges after Sandlot-led group agrees to acquire for $320M",
-   "ts": 1796830126.0,
-   "url": "https://seekingalpha.com/news/4680833-nu-skin-surges-after-sandlot-led-group-agrees-to-acquire-for-320m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796830405.968528,
-   "title": "MARA Holdings advances 17% alongside gains in crypto-linked stocks",
-   "ts": 1796829733.0,
-   "url": "https://seekingalpha.com/news/4680829-mara-holdings-advances-17-percent-alongside-gains-in-crypto-linked-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1796830988.467817,
-   "title": "BoC's Gov. Macklem: Lower tariffs would be good for exports and would lower costs.|FJ",
-   "ts": 1796830915.0,
-   "url": "https://t.me/FinancialJuice/152461"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796830988.467817,
-   "title": "Navan rallies 19% amid upbeat fiscal third-quarter results",
-   "ts": 1796830714.0,
-   "url": "https://seekingalpha.com/news/4680843-navan-rallies-19-percent-amid-upbeat-fiscal-third-quarter-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796830988.467817,
-   "title": "UK watchdog opens investigation into Meta’s WhatsApp AI restrictions",
-   "ts": 1796830462.0,
-   "url": "https://seekingalpha.com/news/4680825-uk-watchdog-opens-investigation-into-metas-whatsapp-ai-restrictions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796830988.467817,
-   "title": "Circle Internet Group advances 10% as crypto peers climb",
-   "ts": 1796830759.0,
-   "url": "https://seekingalpha.com/news/4680842-circle-internet-group-advances-10-percent-as-crypto-peers-climb?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "AP News",
-   "t": 1796830988.467817,
-   "title": "Trump emails Federal Reserve officials to call for lower rates; Fed likely to lift rates Wednesday",
-   "ts": 1796828340.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1796831445.788186,
-   "title": "Marriott Vacations Worldwide adds 9% as 2026 guidance rises, 2027 outlook unveiled",
-   "ts": 1796831022.0,
-   "url": "https://seekingalpha.com/news/4680826-marriott-vacations-worldwide-adds-9-percent-as-2026-guidance-rises-2027-outlook-unveiled?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1796831445.788186,
-   "title": "SpaceX Just Named This Industrial Stock in Plans for a $24 Billion AI Data Center",
-   "ts": 1796829602.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMmpLNTUzUlZpNzhKUzZyQmpHOGV4ZEptckZPemx5X0xRbjFhbWhPSko0bVJaZ0pXS3I0X0xVVVBVd04yRU1WZ0h5R1BlQVV0TTFhZmkyUFMtdXV1dlNGcTdTNkY2YmhvYjU3MUJQZVRwQW5TU3FsTk9taVFCcF9YREpJNVRBemgxaGJBS0Q3TG1pVHVoRTdTNlMtdmVqalk?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Investor's Business Daily",
    "t": 1796831445.788186,
@@ -979,6 +808,177 @@
    "title": "Societe Generale US Research Head Rajappa: Broader concern is on inflation, been high and sticky.|FJ",
    "ts": 1796842430.0,
    "url": "https://t.me/FinancialJuice/152509"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "financialjuice (Telegram)",
+   "t": 1796843526.385863,
+   "title": "❗Federal Reserve raises key overnight interest rate 25 basis points to 4.00-4.25% range, policymakers project 50 bps of hikes in 2027|FJ",
+   "ts": 1796842925.0,
+   "url": "https://t.me/FinancialJuice/152516"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1796843526.385863,
+   "title": "‼ BREAKING: US INTEREST RATE DECISION ACTUAL 4.25% (FORECAST 4.25%, PREVIOUS 4%) $MACRO|FJ",
+   "ts": 1796842831.0,
+   "url": "https://t.me/FinancialJuice/152512"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "The New York Times",
+   "t": 1796843526.385863,
+   "title": "Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+   "ts": 1796839276.0,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSjdsWmIwQmc5MFRGaFlPX2U5RE1pU3EyWkJ3SkxtakoxR3FKV3ZyMUQ5c2dmTU5rcl9qMDh4UmhrMnJ5SXc4dnJzVmJRQjcwbUlLR2h2cGt6Rm15WUJwRkdOcGZYQVpyQWw2bjBNcjhCVHA4elJQaGxUSmJZZlN1RVZDaU56QXhscHc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "AP News",
+   "t": 1796843526.385863,
+   "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
+   "ts": 1796837820.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1796843526.385863,
+   "title": "The Fed raises IOR to 4.15%, discount rate to 4.25%|FJ",
+   "ts": 1796843003.0,
+   "url": "https://t.me/FinancialJuice/152521"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1796843526.385863,
+   "title": "Fed approves rate hike, signals two more coming in 2027 despite Trump's protests: Live updates",
+   "ts": 1796841681.0,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWRvZ0VqdTlycVBIbDU5aWRINjBybmpMQjdnX2kyT29Ncy1uTnU4OEc1Qzh6TUFXUEE3OHdlUGFtV1dLdGhCS0lYdmFXeEdCQzJRVzFIZUFpZE9hRDFHaThQOGo4QWxFSTNwQlhXaTFSaml5T3hOS3pxc2lnYmhiUURzYmJBOEhE0gGOAUFVX3lxTE9tVHE0U1FCMkcya3k4MFVJcnpuekdscklqM2o3ajJVZ1p1YTd3OWxzNy1lXzZoTlFOcWc1Tk5vd2ZZVWpUbC1UVVJ5SlNTNG53Y3RackV4Y2tMYzJOYkF6cXpKbC0xekFpenJXT2pxakJySVZpWktNdDd4ektjaGNWZDZUTlBsb2JZMXFQenc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investing.com",
+   "t": 1796843526.385863,
+   "title": "Micron Tech, Microsoft among market cap stock movers on Wednesday",
+   "ts": 1796843343.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdzdMVHRoSXlEaEhVNHJnaEwtVUtCcWlIc254aTFCQk00a29nbFFZOU54cy1HS2dBNG1pWUNjYkZad0kzbU9saTZEdWJ4RUkyZFFSX2dqZWttVG9GWjdQR1dGYkhURDZqVDlIamNwXzgtYmJWa2N0RHFWeHFORTl4T1RtMVVxZGRGcUt2REFpdHg4Zml1clpLdG9VMkgwUjltc1FEd3N5VjlmZmtTRC0wMW9IbDN0VmpDVzA5dGEtUE9NYlRl?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796843526.385863,
+   "title": "❗Traders maintain bets on two more Fed hikes in 2027|FJ",
+   "ts": 1796843019.0,
+   "url": "https://t.me/FinancialJuice/152522"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "StockTitan",
+   "t": 1796843526.385863,
+   "title": "Fed Rate Decision Brings a Second Rate Hike in Three Months",
+   "ts": 1796843009.0,
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yVjltOGVJYy1kQlN6MjhscXZiNW1QXzRKUTk3WHU2U1V0YnBvSm0tOWI0bFdNUEl5a19NRG0zUlpOblE3eWk5dzNLWHVQa2ZvLUtScFVZazBrc1E4Y3ctQ2xicFhJQl90U3VaUjhXeS1idVY2eFYzTA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796843526.385863,
+   "title": "Fed: Inflation 'elevated' amid uncertainty over economic outlook|FJ",
+   "ts": 1796842980.0,
+   "url": "https://t.me/FinancialJuice/152520"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796843526.385863,
+   "title": "Fed sees two rate hikes in 2027 - December dot plot",
+   "ts": 1796842966.0,
+   "url": "https://seekingalpha.com/news/4680909-fed-sees-two-rate-hikes-in-2027---december-dot-plot?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796843526.385863,
+   "title": "Fed Policymakers see 2.5% GDP growth in 2027 versus 2.4% in September, see longer-run growth at 2.2% vs 2.0% in September|FJ",
+   "ts": 1796842892.0,
+   "url": "https://t.me/FinancialJuice/152515"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796843526.385863,
+   "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+   "ts": 1796842885.0,
+   "url": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796843526.385863,
+   "title": "Fed Raises Rates, Projects Two Additional Hikes in 2027",
+   "ts": 1796842801.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-rates-projects-two-additional-hikes-in-2027"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796843526.385863,
+   "title": "Key Takeaways From Fed Decision to Raise Interest Rates",
+   "ts": 1796842801.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/key-takeaways-from-fed-decision-to-raise-interest-rates"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Réserve fédérale",
+   "t": 1796843526.385863,
+   "title": "Federal Reserve issues FOMC statement",
+   "ts": 1796842800.0,
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Réserve fédérale",
+   "t": 1796843526.385863,
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "ts": 1796842800.0,
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796843526.385863,
+   "title": "Charles Schwab Stock And Other Rate Sensitive Financials To Watch After The Fed",
+   "ts": 1796839953.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYzQxaVE3ajBqM2lrLTF2TGJ0eDN5MENIcW9KcHVUSmVaS1FtTkEzVnltdjE4SXk5UnZ3NUFfQlk4SEFHQVpyNnE1VlAzU3g5eHlVOFZiMzBYUVVMWGNEcTNpVHFlLTFsRFpBVGJpQnVCQVo4QUZYaGpBSGFaTUJwVTFOWmZIQWx1VE1JU0trcEM0eTY1MDI1c0s4N2I?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1796843526.385863,
+   "title": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal - Reuters",
+   "ts": 1796838361.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5"
   }
  ],
  "journal": [],
@@ -1013,6 +1013,7 @@
   "004422be7106": 1796734091.383578,
   "014f638e161c": 1796648173.51946,
   "01d411f16227": 1796733117.050259,
+  "01e488b560ef": 1796843526.385863,
   "02729afdb86d": 1796797330.872909,
   "028746783037": 1796666539.383959,
   "02982d7084fd": 1796743923.863047,
@@ -1141,6 +1142,7 @@
   "2461f1a21b5c": 1796653093.179028,
   "2491e88a77cc": 1796825473.988255,
   "24de0d69c86e": 1796802124.101566,
+  "2528a347ee91": 1796843526.385863,
   "25318e8e4167": 1796833542.452755,
   "253e6871229b": 1796815673.266392,
   "25d5ff176719": 1796840236.267305,
@@ -1157,6 +1159,7 @@
   "2acbe5adfd34": 1796657604.103877,
   "2af3abde8dbe": 1796729933.291108,
   "2b02216f4f81": 1796670730.526723,
+  "2b3b87f4750c": 1796843526.385863,
   "2b8239ae3e54": 1796840236.267305,
   "2bdf98f5fe0a": 1796753912.226062,
   "2c1aa416fd95": 1796672364.720946,
@@ -1179,6 +1182,7 @@
   "30359e268b94": 1796836984.882829,
   "30cd1fabb132": 1796826846.453031,
   "310082781356": 1796742352.142989,
+  "3160cdc0c3b3": 1796843526.385863,
   "317242cfda48": 1796678120.247187,
   "318c7d722ef0": 1796797330.872909,
   "31982c634e17": 1796797330.872909,
@@ -1189,6 +1193,7 @@
   "3260a13d4037": 1796743923.863047,
   "3271f95efbf7": 1796677622.321531,
   "32cd0799e764": 1796803930.086651,
+  "32d1825ee61f": 1796843526.385863,
   "3318c156f99d": 1796653663.834423,
   "3385777dbe9d": 1796835625.480798,
   "342b38bee15d": 1796814075.188645,
@@ -1215,8 +1220,10 @@
   "389246296ec8": 1796652373.798609,
   "3895ebbd157e": 1796728663.911021,
   "3898e9f715e1": 1796768303.01942,
+  "3a9b05584f05": 1796843526.385863,
   "3a9c36972b07": 1796734899.863439,
   "3be9af0ea8a2": 1796650585.101759,
+  "3c4edf2b3702": 1796843526.385863,
   "3cd1e7aa2694": 1796764717.624732,
   "3d0e0551872c": 1796718374.069512,
   "3d63ae65b07c": 1796831445.788186,
@@ -1297,6 +1304,7 @@
   "579e1a157426": 1796648173.51946,
   "57df7291c37b": 1796712831.688428,
   "583d8b5ea212": 1796712831.688428,
+  "596330f72305": 1796843526.385863,
   "5975493d841d": 1796837942.623423,
   "59e3f99377ca": 1796666539.383959,
   "5a38671d9925": 1796760462.177828,
@@ -1310,6 +1318,7 @@
   "5c15237cf917": 1796655014.825287,
   "5c724cb53313": 1796655014.825287,
   "5c84098550b5": 1796800662.702515,
+  "5cb337ca7490": 1796843526.385863,
   "5d3437557c7f": 1796715895.650439,
   "5d41561329fc": 1796750801.693092,
   "5d658572dc8b": 1796798685.032129,
@@ -1351,6 +1360,7 @@
   "6888647b25df": 1796665680.950265,
   "68bdc5b0190d": 1796726274.097538,
   "698202882bca": 1796738247.056053,
+  "69b9e7316a48": 1796843526.385863,
   "69fd2fb1857f": 1796654581.480654,
   "6a2e6aed6151": 1796743497.032661,
   "6ad2fa55e146": 1796665680.950265,
@@ -1370,6 +1380,7 @@
   "6fcb63f44f55": 1796660693.996089,
   "6fdd92011350": 1796662757.862639,
   "6fe28b15dc2b": 1796668718.078496,
+  "7038b3b23cc6": 1796843526.385863,
   "706aacaa12ba": 1796815673.266392,
   "70bec30c4f3c": 1796649506.970334,
   "7143339331e6": 1796723568.603625,
@@ -1383,6 +1394,7 @@
   "732f0a99efeb": 1796749119.049213,
   "73a33b3c1423": 1796826180.541213,
   "7408a14a1a28": 1796810396.102981,
+  "74c91cd4cf33": 1796843526.385863,
   "756e94068f50": 1796731115.201836,
   "7571f000b82b": 1796747502.982508,
   "757a1475a5d9": 1796831849.857804,
@@ -1494,6 +1506,7 @@
   "952e6bab7a79": 1796748746.695079,
   "95a9f0e937f7": 1796657154.917595,
   "95b83500ed2f": 1796804910.807064,
+  "95f6fec05761": 1796843526.385863,
   "96202610864f": 1796677006.603281,
   "966490349c29": 1796660103.058895,
   "96f2a922e2c8": 1796840236.267305,
@@ -1540,6 +1553,7 @@
   "9d5b36437e10": 1796748332.33341,
   "9e05231ec743": 1796717669.908483,
   "9e29021536fd": 1796680280.273402,
+  "9e2b03b831c5": 1796843526.385863,
   "9e5230a11144": 1796840953.193283,
   "9f0e30fe57a8": 1796754582.231749,
   "9f46c4b51c4e": 1796810396.102981,
@@ -1600,6 +1614,7 @@
   "adb01b6f23f2": 1796650077.532835,
   "adb2726cbd0f": 1796667476.254675,
   "ae7c3e06fbdc": 1796657604.103877,
+  "aea64fbbce12": 1796843526.385863,
   "aeef7a249167": 1796648173.51946,
   "af325c43e258": 1796637508.64892,
   "af55d8c629f0": 1796753912.226062,
@@ -1613,6 +1628,7 @@
   "b2ebc3964ce1": 1796823224.861844,
   "b2f1099f61ab": 1796657604.103877,
   "b3cadc6774eb": 1796832734.064049,
+  "b48b88f45ad0": 1796843526.385863,
   "b53f0d77a85e": 1796832734.064049,
   "b5fc14a9223e": 1796755850.657637,
   "b6faf2c159b7": 1796820594.419353,
@@ -1640,6 +1656,7 @@
   "bb12a55218f3": 1796654152.6436,
   "bb59db8cbdf8": 1796656100.00918,
   "bc649ac97049": 1796715895.650439,
+  "bcac792d5908": 1796843526.385863,
   "bdf8cffe0b89": 1796670730.526723,
   "bf0f74ebdbc3": 1796645944.303541,
   "bf2976340a42": 1796768303.01942,
@@ -1733,6 +1750,7 @@
   "d5ac7ab6b190": 1796841510.911009,
   "d5bcfa34ecf2": 1796747072.958069,
   "d5c234a7a04d": 1796808302.407718,
+  "d690c9a2be93": 1796843526.385863,
   "d725a0142c74": 1796809020.047129,
   "d75bf95fa369": 1796647786.265067,
   "d7e9f45b7a67": 1796680280.273402,
@@ -1800,6 +1818,7 @@
   "ecc86b7a4706": 1796672364.720946,
   "eccf1bf1cdb0": 1796838369.361487,
   "ecfda7c1735d": 1796729100.512264,
+  "ee1792c4315a": 1796843526.385863,
   "ee3cdc1f421d": 1796712420.621666,
   "eeda8acd9349": 1796650077.532835,
   "ef05fd48ae3b": 1796817075.656261,
@@ -1907,6 +1926,20 @@
     "plans",
     "power",
     "produce"
+   ]
+  },
+  "01e488b560ef": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "15",
+    "25",
+    "4",
+    "discount",
+    "fed",
+    "ior",
+    "raises",
+    "rate"
    ]
   },
   "02729afdb86d": {
@@ -3794,6 +3827,26 @@
     "rate"
    ]
   },
+  "2528a347ee91": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "8",
+    "9",
+    "board",
+    "committee",
+    "december",
+    "economic",
+    "federal",
+    "fomc",
+    "market",
+    "meeting",
+    "open",
+    "projections",
+    "release",
+    "reserve"
+   ]
+  },
   "25318e8e4167": {
    "t": 1796833542.452755,
    "tk": "MSFT",
@@ -4082,6 +4135,20 @@
     "toyota",
     "tse",
     "year"
+   ]
+  },
+  "2b3b87f4750c": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "among",
+    "cap",
+    "market",
+    "micron",
+    "microsoft",
+    "movers",
+    "tech",
+    "wednesday"
    ]
   },
   "2b8239ae3e54": {
@@ -4447,6 +4514,31 @@
     "target"
    ]
   },
+  "3160cdc0c3b3": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "00",
+    "2027",
+    "25",
+    "4",
+    "50",
+    "basis",
+    "bps",
+    "federal",
+    "hikes",
+    "interest",
+    "key",
+    "overnight",
+    "points",
+    "policymakers",
+    "project",
+    "raises",
+    "range",
+    "rate",
+    "reserve"
+   ]
+  },
   "317242cfda48": {
    "t": 1796678120.247187,
    "tk": null,
@@ -4616,6 +4708,21 @@
     "results",
     "selloff",
     "semiconductor"
+   ]
+  },
+  "32d1825ee61f": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "2027",
+    "december",
+    "dot",
+    "fed",
+    "hikes",
+    "plot",
+    "rate",
+    "sees",
+    "two"
    ]
   },
   "3318c156f99d": {
@@ -5005,6 +5112,19 @@
     "what"
    ]
   },
+  "3a9b05584f05": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "decision",
+    "fed",
+    "interest",
+    "key",
+    "raise",
+    "rates",
+    "takeaways"
+   ]
+  },
   "3a9c36972b07": {
    "t": 1796734899.863439,
    "tk": null,
@@ -5030,6 +5150,20 @@
     "lower",
     "micron",
     "nvidia"
+   ]
+  },
+  "3c4edf2b3702": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "brings",
+    "decision",
+    "fed",
+    "hike",
+    "months",
+    "rate",
+    "second",
+    "three"
    ]
   },
   "3cd1e7aa2694": {
@@ -6178,6 +6312,25 @@
     "surge"
    ]
   },
+  "596330f72305": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "come",
+    "despite",
+    "federal",
+    "hikes",
+    "interest",
+    "key",
+    "lifts",
+    "more",
+    "pressure",
+    "rate",
+    "reserve",
+    "signals",
+    "trump"
+   ]
+  },
   "5975493d841d": {
    "t": 1796837942.623423,
    "tk": null,
@@ -6337,6 +6490,20 @@
     "reuters",
     "tap",
     "ticks"
+   ]
+  },
+  "5cb337ca7490": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "charles",
+    "fed",
+    "financials",
+    "other",
+    "rate",
+    "schwab",
+    "sensitive",
+    "watch"
    ]
   },
   "5d3437557c7f": {
@@ -6957,6 +7124,23 @@
     "should"
    ]
   },
+  "69b9e7316a48": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "2010",
+    "high",
+    "home",
+    "inflation",
+    "lowest",
+    "mortgage",
+    "plunge",
+    "point",
+    "rates",
+    "sales",
+    "since"
+   ]
+  },
   "69fd2fb1857f": {
    "t": 1796654581.480654,
    "tk": "NVDA",
@@ -7228,6 +7412,18 @@
     "worthless"
    ]
   },
+  "7038b3b23cc6": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "economic",
+    "elevated",
+    "fed",
+    "inflation",
+    "outlook",
+    "uncertainty"
+   ]
+  },
   "706aacaa12ba": {
    "t": 1796815673.266392,
    "tk": null,
@@ -7414,6 +7610,26 @@
     "broadcom",
     "buy",
     "high"
+   ]
+  },
+  "74c91cd4cf33": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "2027",
+    "approves",
+    "coming",
+    "despite",
+    "fed",
+    "hike",
+    "live",
+    "more",
+    "protests",
+    "rate",
+    "signals",
+    "trump",
+    "two",
+    "updates"
    ]
   },
   "756e94068f50": {
@@ -9070,6 +9286,26 @@
     "overshadow"
    ]
   },
+  "95f6fec05761": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "0",
+    "2",
+    "2027",
+    "4",
+    "5",
+    "fed",
+    "gdp",
+    "growth",
+    "longer",
+    "policymakers",
+    "run",
+    "see",
+    "september",
+    "versus"
+   ]
+  },
   "96202610864f": {
    "t": 1796677006.603281,
    "tk": null,
@@ -9738,6 +9974,22 @@
     "rate",
     "selloff",
     "tesla"
+   ]
+  },
+  "9e2b03b831c5": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "25",
+    "4",
+    "actual",
+    "breaking",
+    "decision",
+    "forecast",
+    "interest",
+    "macro",
+    "previous",
+    "rate"
    ]
   },
   "9e5230a11144": {
@@ -10682,6 +10934,17 @@
     "why"
    ]
   },
+  "aea64fbbce12": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "federal",
+    "fomc",
+    "issues",
+    "reserve",
+    "statement"
+   ]
+  },
   "aeef7a249167": {
    "t": 1796648173.51946,
    "tk": null,
@@ -10856,6 +11119,22 @@
     "two",
     "what",
     "when"
+   ]
+  },
+  "b48b88f45ad0": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "bid",
+    "deal",
+    "narrowly",
+    "nuclear",
+    "rejects",
+    "reuters",
+    "saudi",
+    "senate",
+    "stop",
+    "trump"
    ]
   },
   "b5fc14a9223e": {
@@ -11225,6 +11504,20 @@
     "spacex",
     "talks",
     "tesla"
+   ]
+  },
+  "bcac792d5908": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "2027",
+    "additional",
+    "fed",
+    "hikes",
+    "projects",
+    "raises",
+    "rates",
+    "two"
    ]
   },
   "bdf8cffe0b89": {
@@ -12655,6 +12948,20 @@
     "today"
    ]
   },
+  "d690c9a2be93": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "2027",
+    "bets",
+    "fed",
+    "hikes",
+    "maintain",
+    "more",
+    "traders",
+    "two"
+   ]
+  },
   "d75bf95fa369": {
    "t": 1796647786.265067,
    "tk": null,
@@ -13665,6 +13972,24 @@
     "trading",
     "trafigura",
     "war"
+   ]
+  },
+  "ee1792c4315a": {
+   "t": 1796843526.385863,
+   "tk": null,
+   "w": [
+    "car",
+    "cards",
+    "credit",
+    "fed",
+    "loans",
+    "means",
+    "mortgages",
+    "raises",
+    "rates",
+    "savings",
+    "what",
+    "your"
    ]
   },
   "ee3cdc1f421d": {
