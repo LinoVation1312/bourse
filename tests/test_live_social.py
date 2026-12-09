@@ -58,6 +58,28 @@ class TestSocial(unittest.TestCase):
             self.assertEqual(F.collect(c), [])
 
 
+class TestLisibilite(unittest.TestCase):
+    def test_bruit_ecarte(self):
+        self.assertLess(F.score("Will the Fed hike rates? Here's what investors should know"), 4)
+        c = ctx()
+        fool = {"title": "Amazon is one of the best stocks with 40% upside", "src": "The Motley Fool", "url": "", "ts": NOW.timestamp(), "bonus": 0}
+        self.assertEqual(F.pick(c, [fool], mark=False), [])
+
+    def test_format_deux_lignes(self):
+        c = ctx({"NVDA": {"type": "long", "entry": 100.0, "date": "2026-12-01", "peak": 100.0, "qty": None, "setup": None}})
+        it = {"title": "FED'S POWELL: NOT IN A HURRY TO CUT RATES, NVIDIA SLIPS|FJ", "src": "WalterBloomberg (Telegram)",
+              "url": "https://t.me/WalterBloomberg/1", "ts": NOW.timestamp() - 120, "bonus": 1}
+        with mock.patch.dict("os.environ", {"BOURSE_NO_TRANSLATE": "1"}):
+            out = F.lines(F.pick(c, [it], mark=False), 5, NOW)
+        self.assertTrue(out[0].startswith(("🔴", "🟠")))
+        self.assertIn("Fed's powell", out[0])
+        self.assertNotIn("|FJ", out[0])
+        self.assertIn("Banques centrales", out[1])
+        self.assertIn("💼 Nvidia (ta position)", out[1])
+        self.assertIn("Walter Bloomberg (via X)", out[1])
+        self.assertIn("15h58", out[1])                                  # heure de Paris
+
+
 class TestLive(unittest.TestCase):
     def test_overlay_prefers_fresher_quote(self):
         st = {"price": 100.0, "prev": 98.0, "day": 100 / 98 - 1, "flash": 0.01, "age_min": 4}

@@ -67,7 +67,7 @@ DEFAULTS = {"seuil": 4, "fenetre": ["07:00", "23:30"], "intervalle_s": 30, "max_
 KEYWORDS = [
     (r"\bfomc\b|federal reserve|\bthe fed\b|\bfed (?:cuts?|hikes?|raises?|holds?|chair|governor|minutes|officials?)|powell|"
      r"lagarde|\becb\b|bank of japan|\bboj\b|bank of england|\bboe\b", 3),
-    (r"rate (?:cut|hike|decision)|interest rates?|\bcpi\b|inflation|jobs report|nonfarm|payrolls|unemployment rate|"
+    (r"rate (?:cut|hike|decision)|(?:cut|cutting|raise|raising|hike|hiking) (?:interest )?rates|interest rates?|\bcpi\b|inflation|jobs report|nonfarm|payrolls|unemployment rate|"
      r"\bgdp\b|recession|\bpce\b", 3),
     (r"\brates?\b", 1),
     (r"tariffs?|trade war|sanctions?|embargo|export controls?", 4),
@@ -93,9 +93,43 @@ BIG_NAMES = ("apple", "microsoft", "nvidia", "amazon", "alphabet", "google", "me
              "palantir", "netflix", "eli lilly", "novo nordisk", "toyota", "sony", "nestle", "shell", "bp", "hsbc",
              "blackrock", "softbank", "arm", "micron", "oracle", "salesforce", "walmart", "costco", "byd", "xiaomi")
 NOISE = (r"stocks? to (?:buy|watch|sell)|should you (?:buy|sell)|best (?:stocks?|etfs?)|here'?s why|motley fool|zacks|"
+         r"here'?s what|what (?:investors|traders|you) (?:need|should|must) (?:to )?know|one of the best|"
+         r"(?:growth|dividend|ai) stocks? (?:to|for)|millionaire|retire (?:early|rich)|could (?:soar|double|make you)|"
          r"top \d+ |\d+ (?:stocks|etfs)|price target|analyst picks?|what to know|things to know|horoscope|"
          r"announces? (?:approval|termination|enforcement)|written agreement|\bapplication\b")
 AMOUNT = re.compile(r"[$€£]\s?(\d[\d,.]*)\s?(trillion|tn|billion|bn|million|m)\b|(\d[\d,.]*)\s?(trillion|billion|bn)\s?(?:of\s)?(?:dollars|euros)", re.I)
+NOISE_SRC = re.compile(r"motley fool|zacks|investorplace|24/7 wall|tipranks|gurufocus|insider monkey|upstox", re.I)
+
+# Thème de l'info, pour dire en un coup d'œil pourquoi elle compte (le premier qui correspond l'emporte).
+THEMES = [
+    (r"\bfomc\b|federal reserve|\bthe fed\b|\bfed\b|powell|lagarde|\becb\b|\bbce\b|bank of japan|\bboj\b|bank of england|"
+     r"rate (?:cut|hike|decision)|interest rates?|taux (?:directeurs?|d'intérêt)|banque centrale", "🏦 Banques centrales / taux"),
+    (r"\bcpi\b|inflation|jobs report|nonfarm|payrolls|unemployment|\bgdp\b|recession|\bpce\b|chômage|\bpib\b|récession", "📊 Macro (inflation, emploi…)"),
+    (r"tariffs?|trade war|sanctions?|embargo|export controls?|droits de douane|guerre commerciale", "🌐 Commerce / droits de douane"),
+    (r"ceasefire|invasion|missile|airstrikes?|military|troops|\bwar\b|\bcoup\b|guerre|cessez-le-feu|frappes?", "⚔️ Géopolitique"),
+    (r"\bopec\b|oil|crude|natural gas|pétrole|\bgaz\b|brent", "🛢️ Pétrole / énergie"),
+    (r"bank run|bank failure|bailout|liquidity crisis|\bdefaults?\b|bankrupt|chapter 11|insolven|faillite|défaut", "🏚️ Crise / faillite"),
+    (r"shutdown|debt ceiling|credit rating|downgrade|plafond de la dette|note souveraine", "🏛️ Dette / notation"),
+    (r"merger|acquir|acquisition|takeover|buyout|\bipo\b|spin-?off|rachat|fusion|introduction en bourse|\bopa\b", "🤝 Fusion / rachat"),
+    (r"earnings|guidance|profit warning|beats? estimates|misses? estimates|layoffs?|job cuts|résultats|chiffre d'affaires|"
+     r"avertissement|licenciements", "🧾 Résultats / entreprise"),
+    (r"investigation|antitrust|lawsuit|\bsues\b|subpoena|indict|fraud|\bprobe\b|enquête|amende|procès", "⚖️ Justice / enquête"),
+    (r"crash|plunge|plummet|tumble|sell-?off|\brout\b|halt|plonge|chute|s'effondre|dégringole", "📉 Forte baisse"),
+    (r"surge|soar|skyrocket|\brall(?:y|ies)\b|record high|all-time high|bondit|s'envole|flambe|record", "📈 Forte hausse"),
+    (r"bitcoin|crypto|ether(?:eum)?\b|stablecoin", "₿ Crypto"),
+]
+LEVELS = ((9, "🔴", "majeure"), (6, "🟠", "importante"), (0, "🟡", "à noter"))
+
+
+def theme(title):
+    low = title.lower()
+    return next((lab for pat, lab in THEMES if re.search(pat, low)), None)
+
+
+def level(sc):
+    return next(l for l in LEVELS if sc >= l[0])
+
+
 PCT = re.compile(r"(\d+(?:[.,]\d+)?)\s?(?:%|percent)")
 
 
@@ -215,18 +249,26 @@ def score(title, bonus=0):
     pts += min(2, sum(1 for n in BIG_NAMES if re.search(rf"\b{re.escape(n)}\b", low)))
     if re.search(NOISE, low):
         pts -= 4
+    if title.rstrip().endswith("?"):                  # « La Fed va-t-elle… ? » : un avant-papier, pas une nouvelle
+        pts -= 2
     return pts + bonus
+
+
+def touch_info(ctx, title, entries):
+    """('held', nom) si le titre cite une de tes positions, ('watch', nom) s'il cite une valeur suivie, sinon (None, None)."""
+    held, hit = ctx.state["positions"], (None, None)
+    for w in entries:
+        if N.mentions(title, w):
+            if w["ticker"] in held:
+                return "held", w["nom"]
+            if hit[0] is None:
+                hit = ("watch", w["nom"])
+    return hit
 
 
 def touches(ctx, title, entries):
     """'held' si le titre cite une de tes positions, 'watch' s'il cite une valeur suivie, sinon None."""
-    held, hit = ctx.state["positions"], None
-    for w in entries:
-        if N.mentions(title, w):
-            if w["ticker"] in held:
-                return "held"
-            hit = "watch"
-    return hit
+    return touch_info(ctx, title, entries)[0]
 
 
 # ------------------------------------------------------------------ sélection
@@ -246,8 +288,10 @@ def pick(ctx, items, hours=None, thr=None, mark=True):
         k = N.key(it["title"])
         if k in seen:
             continue
-        touch = touches(ctx, it["title"], entries)
+        touch, who = touch_info(ctx, it["title"], entries)
         sc = score(it["title"], it.get("bonus", 0)) + {"held": 3, "watch": 2}.get(touch, 0)
+        if NOISE_SRC.search(it.get("src") or ""):
+            sc -= 4                                   # sites d'opinion / listes d'actions : rarement une vraie nouvelle
         if sc < thr:
             continue
         w = N.words(it["title"])
@@ -256,7 +300,7 @@ def pick(ctx, items, hours=None, thr=None, mark=True):
                 seen[k] = ctx.now.timestamp()
             continue
         batch.append(w)
-        out.append({**it, "score": sc, "touch": touch, "kind": N.classify(it["title"]) or "info", "_k": k, "_w": w})
+        out.append({**it, "score": sc, "touch": touch, "who": who, "kind": N.classify(it["title"]) or "info", "_k": k, "_w": w})
     out.sort(key=lambda x: (-x["score"], -x["ts"]))
     if mark:
         log = ctx.state.setdefault("flash_log", [])
@@ -279,17 +323,33 @@ def age(it, now):
     return f" · il y a {m} min" if m < 90 else f" · il y a {m // 60} h"
 
 
+def src_name(src):
+    """« WalterBloomberg (Telegram) » -> « Walter Bloomberg (via X) » ; les autres sources telles quelles."""
+    m = re.match(r"(\w+) \(Telegram\)$", src or "")
+    if m:
+        return {"WalterBloomberg": "Walter Bloomberg", "financialjuice": "FinancialJuice"}.get(m.group(1), m.group(1)) + " (via X)"
+    return src or ""
+
+
 def lines(picks, cap, now=None):
+    """Une info = deux lignes :
+        🔴 Titre court, en français
+            🏦 Banques centrales / taux · 💼 Nvidia · Reuters · 11h09 · lien
+    Pastille = importance (🔴 majeure, 🟠 importante, 🟡 à noter), puis pourquoi ça compte (thème), si ça touche
+    une de tes valeurs (💼 position, 👀 suivie), la source et l'heure de publication (Paris)."""
+    from .render import clean_title, hhmm, meta, short
     shown = picks[:cap]
-    translate.fr_many(it["title"] for it in shown)
+    translate.fr_many(clean_title(it["title"]) for it in shown)
     out = []
     for it in shown:
-        ico = "⚠️" if it["kind"] == "neg" else "📰"
-        tag = "💼 " if it.get("touch") == "held" else ""
-        link = f' <a href="{esc(it["url"])}">lien</a>' if it.get("url") else ""
-        out.append(f"{ico} {tag}{esc(translate.fr(it['title'])[:170])} ({esc(it['src'])}{age(it, now)}){link}")
+        dot = level(it.get("score", 0))[1]
+        title = short(translate.fr(clean_title(it["title"])))
+        who = it.get("who")
+        tag = (f"💼 {who} (ta position)" if it.get("touch") == "held" else f"👀 {who}") if who else None
+        out.append(f"{dot} {b(title)}")
+        out.append(meta([theme(it["title"]), tag, src_name(it.get("src")), hhmm(it.get("ts"))], it.get("url")))
     if len(picks) > cap:
-        out.append(f"<i>+ {len(picks) - cap} autre(s) info(s) importante(s) : /synthese</i>")
+        out.append(f"<i>+ {len(picks) - cap} autre(s) info(s) moins importante(s) dans /synthese</i>")
     return out
 
 
@@ -299,7 +359,7 @@ def block(ctx):
     if not c["actif"]:
         return None
     picks = pick(ctx, collect(ctx))
-    return (b("⚡ Flash marché") + "\n" + "\n".join(lines(picks, c["max_par_message"], ctx.now))) if picks else None
+    return (b("⚡ Infos marché") + "\n" + "\n".join(lines(picks, c["max_par_message"], ctx.now))) if picks else None
 
 
 def recent(ctx, hours):

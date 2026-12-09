@@ -41,7 +41,7 @@ class TestTraduction(unittest.TestCase):
     def test_news_lines_en_francais(self):
         items = {"NVDA": [{"title": "Nvidia opens probe", "kind": "neg", "src": "Reuters", "url": "https://x.test/a"}]}
         with mock.patch("requests.get", return_value=FakeResp()):
-            line = R.news_lines(items, {"NVDA": "Nvidia"})[0]
+            line = "\n".join(R.news_lines(items, {"NVDA": "Nvidia"}))
         self.assertIn("enquête", line)
         self.assertIn("Reuters", line)
 

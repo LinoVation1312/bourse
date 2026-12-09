@@ -620,7 +620,7 @@ class TestFlash(unittest.TestCase):
         with mock.patch.object(F, "collect", lambda c: [self.item(t) for t in titles]):
             jobs.flash(ctx)
             self.assertEqual(len(ctx.tg.sent), 1)
-            self.assertIn("Flash marché", ctx.tg.sent[0])
+            self.assertIn("Infos marché", ctx.tg.sent[0])
             self.assertEqual(ctx.tg.sent[0].count("<a href"), 5)             # 5 par message au plus
             self.assertIn("autre(s) info(s)", ctx.tg.sent[0])
             jobs.flash(ctx)
