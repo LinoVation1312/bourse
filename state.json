@@ -261,141 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1796836984.882829,
-   "title": "US plans space-based missile interceptor test in 2027 as part of Golden Dome program, if funded - Air Force Chief|FJ",
-   "ts": 1796836431.0,
-   "url": "https://t.me/FinancialJuice/152480"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796836984.882829,
-   "title": "Micron shares jump 10% as CHIPS Act ban on share buybacks expires",
-   "ts": 1796834400.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObmNKN3dTVXlsbG9sQmJCb29XSE4zX1lQZkNJcXNIcm1pUWtBYjYwblZCNmtwRkJnN0Q1YmpXSjdic1dfdzIzeUF3aFFjOFRRYW92U3FvazdFSTM0enlEMkdJcVotQ0RNN29OUUF4R3Q5NUFueUFRcGxiTW9EckhtZHQycXM5Z1BwMUg3Tkhob0lMTDE5RzZ3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1796837438.30377,
-   "title": "Fed Expected to Raise Rates, Signal 2027 Hikes",
-   "ts": 1796836809.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-expected-to-raise-rates-signal-2027-hikes-video"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796837942.623423,
-   "title": "Jim Cramer Says the Fed’s Rate Hike Is “Not Going to Work”",
-   "ts": 1796836023.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMjd4ZEN4X0F6dkdlNkJBajFtT1FROVVDTXhoN3Fma0ZCbV9sSFlFaVA0dTZwWG5obFVkOUxzVE5VdDVXWTRrLTVwOTVKZzQ4b0pPNV9GSmJkWnF3QkJUVElac0R0R2g5bVlIRTdMNWpSOFVxM3FNRVBhNzd5MTZuRTc4aVF0SHVrM3BEdWtCWldBUWc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1796837942.623423,
-   "title": "Palantir Stock Has Another 50% Rally Potential",
-   "ts": 1796835790.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdHk3eVlrU2REa1BfRG9zWF9BcFAtMm9mQU9xZmpJckdYNkJUOGo5SVQ0enFubTRmdWd3TmVUTEtvSnJwOGhrRDRBM1RGUWFmYjRKdjAzcmZ0RFkyd25INDFOTGlVc2tiR0dBVVRaWEowdU9INUhUS29vUy1NTXBjX1R5QlpidTBKdm54azhfRUtLb3Y2TFppaW5VNm4?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1796837942.623423,
-   "title": "Tax Loophole at Center of US ETF Industry to Cost $240 Billion",
-   "ts": 1796837239.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/tax-loophole-at-center-of-us-etf-industry-to-cost-240-billion"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796838369.361487,
-   "title": "Anthropic Stock Plunged 12.9% on Day One — What History Says About Mega-IPOs",
-   "ts": 1796835643.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSEdsbExtT1dtS1cwRFBvbWxGTmhBekt0TEE0TUJsQ2NtZ24tenBLVVdUeHpfSURTRW5uczBDTUU2bGkxNkI3NC1ob0cwQnZCVUx3aURyUnk1bmlGMkppOUlvU2RlSUdoeDc1aXRMVmZIMkdseHlqU3RZa0ZvV0ZWVm1KcHdxY0tWM0lOMkhhOXhNSkZvWDlsNA?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1796838369.361487,
-   "title": "Mama's Creations tumbles 27% following Q3 earnings and revenue misses",
-   "ts": 1796838060.0,
-   "url": "https://seekingalpha.com/news/4680861-mamas-creations-tumbles-27-following-q3-earnings-and-revenue-misses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796838369.361487,
-   "title": "Fitch Ratings: Advances in AI & quantum computing raising perceived threat to encryption systems & pressure on companies to strengthen cryptographic security.|FJ",
-   "ts": 1796838092.0,
-   "url": "https://t.me/FinancialJuice/152487"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796838369.361487,
-   "title": "Fitch Ratings: AI and quantum advances raise cryptographic transition risks.|FJ",
-   "ts": 1796837971.0,
-   "url": "https://t.me/FinancialJuice/152485"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1796838369.361487,
-   "title": "European shares end higher on defence boost ahead of Fed rate decision",
-   "ts": 1796837895.0,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcHhHN2hvRDRqaWx0VEY5enNuQ3JaaW96bkxSLUlIelI0RzFWaVZjbkRLaHRLNmZ4bjBZdkMyXzYyUXU5QlkxN0VsR20xaklSY09nUGY1dGF5dzU2cTd6Nk85OFJfN2RqYUlfckZJeUJWLVZQOEVZaGw3Xzhhd3RJczduVXg2c1JUTHRZSDI4U2h6UlAxUDJFQUdWenZPeXVHVzdzOWRsMjNsOUhJb2F3blhQQlR4S2RLVnUzUzVZS1g?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1796838792.800666,
-   "title": "US Secretary of State Rubio: Export controls on advanced chips need to be enforced.|FJ",
-   "ts": 1796838436.0,
-   "url": "https://t.me/FinancialJuice/152488"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "BFM",
-   "t": 1796838792.800666,
-   "title": "Du métal remplacé par du carton et 40% de hausse de prix: le patron d'Intermarché sort une boîte de biscuits bien connue devant les sénateurs pour s'insurger contre les industriels",
-   "ts": 1796838336.0,
-   "url": "https://www.bfmtv.com/economie/entreprises/du-metal-remplace-par-du-carton-et-40-de-hausse-de-prix-le-patron-d-intermarche-sort-une-boite-de-biscuits-bien-connue-devant-les-senateurs-pour-s-insurger-contre-les-industriels_AV-202612090744.html"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Benzinga",
-   "t": 1796839185.857299,
-   "title": "Saronic Private Shares Surge 89% In A Year As L3Harris Stock Drops Nearly 7% - L3Harris Technologies (NYS",
-   "ts": 1796838574.0,
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd0tJTzl2MHJuMjlDeEFYcFo2c3BhbUZiM1F1QmhqdEhSb0l6UzdRRkNhZ1pESVV5UURILVh6OVRLNUhlMHJlSkw0R3UzQnpLNXVRMG03OFdHeDY0Q1A2dFZqY1Q5REpzeWpyTWljV2lUMlV1UkJ6LWJ5ZEo1NlR4bWRyQ1Ayb3BMM3JEMlFueG9jcW1TNS1vUjRKRmdIdDhHRXpGVHR3OWdGcWJaZk9lN0V3aUp3bnoycWlpYXUxcVZleW1tSzgwaFM5QkU5SzN2MEE?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "RealMoney Pro",
-   "t": 1796840236.267305,
-   "title": "As Nvidia Stumbles, Housing Fumbles, I’m Netting This Small-Cap Stock",
-   "ts": 1796839200.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcUNqT2E4clFpMmhULUhPSlZ4Yjgyd1hBTWtUOXhHbzN3N182d0NlVmR4Q0JITU1RVmZiVDFiYnVaakRqc2RRYi12aWhYS0I4NV94MVd1UlF1SE5mbmk1bVl2MVNoQW5MNDUya0ctZFNBM0puVlRlcHZNUGZISUJLMm5YdEFkNHZHeW1fSkFHRUM2c3hacGptMjEyUDV5LWx6Wmt1US1XRQ?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "BigGo Finance",
@@ -979,6 +844,141 @@
    "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027",
    "ts": 1796844188.0,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMVVtYU1MS091U2pWLTZBdDVUa3lmMlV5WDFGZXY2WXQ5dExvWDNCaU4wS2dicXJPcllFUUlWZ3p4QXM0cHdSY0dXUnhzX1R4a00wRjN0eTExN2pLdTJFM01zTDhOZ1JTUXVadVZPcjRUOGNPZWtBRnFLZ05aWGZNNi1kbjB2WU9EX25seER6RU1xN3NYWDluUTg0bzVndERkR1E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845422.904535,
+   "title": "Fed Chair Warsh: Other central banks are making similar judgments; inflation is a problem not confined to the US, so synchronous tightening is to be expected|FJ",
+   "ts": 1796845384.0,
+   "url": "https://t.me/FinancialJuice/152567"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845422.904535,
+   "title": "Fed Chair Warsh: Dollar's appreciation since September rate hike has put downward pressure on inflation|FJ",
+   "ts": 1796845216.0,
+   "url": "https://t.me/FinancialJuice/152558"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845422.904535,
+   "title": "Fed Chair Warsh: Have to be confident that underlying inflation is moving to objective clearly, and at sufficient speed|FJ",
+   "ts": 1796845339.0,
+   "url": "https://t.me/FinancialJuice/152563"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845422.904535,
+   "title": "Fed Chair Warsh: Forward-looking market-based measures of inflation have moved in the right direction|FJ",
+   "ts": 1796845276.0,
+   "url": "https://t.me/FinancialJuice/152560"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845422.904535,
+   "title": "Fed's Chair Warsh: 52% of PCE components showed price increases above 3%|FJ",
+   "ts": 1796845109.0,
+   "url": "https://t.me/FinancialJuice/152556"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796845422.904535,
+   "title": "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments",
+   "ts": 1796842924.0,
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRmI0cnh0clcwd1ZNOVJBZTRXQUxidXA5ZFk0Q05CVkZZTzgyaTJDYk9fVWJ0NmZWMXh6SlpEVmhJaEtELW5PUGRzenhDV09samZFOUFGNnNja2Fwc0xTbGVOYWJUZk5najFpTlFjSFd1WkUxdm80N2JOTmw5LUlXM2o1M2hzNnptM3M3M1k3emFiLXlFQW9BT29TT1VhdVUzdkR3WnhGRy1vdHhTMzdwM0NrS2xvTFpQb0VJbXFQNU5FQlItZjZkZVhCSjFUT3lzZzUwZ0RRcHFCUFczcndNcEhKZkQxVEY2RjBOaVRUQWpmdmZaNG9NVjd0M2ltU3M?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845422.904535,
+   "title": "Fed Chair Warsh: Today we removed a second dose of accommodation|FJ",
+   "ts": 1796845375.0,
+   "url": "https://t.me/FinancialJuice/152566"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845422.904535,
+   "title": "Fed Chair Warsh: Our aim is to make the period of expansion longer, durable and far reaching|FJ",
+   "ts": 1796845362.0,
+   "url": "https://t.me/FinancialJuice/152565"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845422.904535,
+   "title": "Fed Chair Warsh: Trends going into today's meeting showed further action was needed|FJ",
+   "ts": 1796845349.0,
+   "url": "https://t.me/FinancialJuice/152564"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845422.904535,
+   "title": "Fed's Chair Warsh: The fed must be serious, steady, deliberative, decisive|FJ",
+   "ts": 1796845326.0,
+   "url": "https://t.me/FinancialJuice/152562"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845422.904535,
+   "title": "Fed's Chair Warsh: six-month PCE measure has shown a bit of improvement|FJ",
+   "ts": 1796845166.0,
+   "url": "https://t.me/FinancialJuice/152557"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845422.904535,
+   "title": "Fed's Chair Warsh: we at Fed are working to do something about inflation|FJ",
+   "ts": 1796845098.0,
+   "url": "https://t.me/FinancialJuice/152555"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845422.904535,
+   "title": "Fed's Chair Warsh: Inflation too high|FJ",
+   "ts": 1796845077.0,
+   "url": "https://t.me/FinancialJuice/152554"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1796845422.904535,
+   "title": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
+   "ts": 1796845020.0,
+   "url": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796845422.904535,
+   "title": "European markets close higher ahead of Fed rate decision",
+   "ts": 1796843016.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ0tqVWE2Y1JEMzlyc2dMWlhPa05nQVJKZExZT2lzS28zRVZlWW11NHcwZnA2ZnhGVnFWeW9lOEJ4VUdhMGhTTW1wZDVHV0h4aVRacUFDVGdGdHYyS2dya1F6VjlhbjNKNWhpWTBBeER5MGdMZHpUT0hVQzNuTHpWYmFMejMzWHhTV3oxV2M2U050YUZfdkRiQ3p4NEhCMlk1bG9fUjNpVHVMOVE?oc=5"
   }
  ],
  "journal": [],
@@ -1110,6 +1110,7 @@
   "196ec6c89460": 1796673897.737435,
   "19d0e51c4b9a": 1796830988.467817,
   "1a421e58926d": 1796721363.301655,
+  "1a7506f6b2f2": 1796845422.904535,
   "1b1d799c979d": 1796663531.917247,
   "1b54439cddd1": 1796767198.38543,
   "1b5d6c841e39": 1796835625.480798,
@@ -1123,6 +1124,7 @@
   "1ca5f7d1d486": 1796673897.737435,
   "1cca223be37e": 1796651384.930555,
   "1d6129d63814": 1796753912.226062,
+  "1db797ec4b22": 1796845422.904535,
   "1e565f3db6bd": 1796710729.260359,
   "1e981e0bdb8d": 1796712831.688428,
   "1ea5ed697851": 1796747072.958069,
@@ -1292,6 +1294,7 @@
   "4e4d6665f694": 1796650585.101759,
   "4e79c0ca2111": 1796829085.158929,
   "4e80d96a51a9": 1796838792.800666,
+  "4eaaa71dcb8d": 1796845422.904535,
   "4f20fbfe58d7": 1796728663.911021,
   "4f41e21023f0": 1796834232.544277,
   "4f715f113328": 1796657154.917595,
@@ -1351,6 +1354,7 @@
   "6298f78a537a": 1796838369.361487,
   "62a0d99fa9d1": 1796818756.570337,
   "62ded858af73": 1796806200.233954,
+  "6350366240ca": 1796845422.904535,
   "6370fde8c54a": 1796829085.158929,
   "637f042326ce": 1796838369.361487,
   "63868ee28390": 1796751690.672499,
@@ -1364,6 +1368,7 @@
   "6561809fcdf2": 1796820594.419353,
   "659474937eab": 1796843975.715265,
   "65ae1c73c021": 1796766407.780399,
+  "65f2e416faff": 1796845422.904535,
   "671a99f2ec43": 1796674507.38533,
   "67240513fdd1": 1796827850.237367,
   "67a2cf8619da": 1796811376.552906,
@@ -1416,6 +1421,7 @@
   "7669c0672c7a": 1796744738.165497,
   "76856ce95779": 1796732296.125415,
   "76b153374e26": 1796661952.387664,
+  "76eca8a5c824": 1796845422.904535,
   "774d258930c4": 1796665307.768919,
   "777bc5c05cd5": 1796682298.6117,
   "7807b0af3444": 1796807495.355366,
@@ -1423,6 +1429,7 @@
   "785a2182b2d1": 1796662757.862639,
   "7885efa0aace": 1796837438.30377,
   "78a00cf3ea4b": 1796830405.968528,
+  "794aa010c98e": 1796845422.904535,
   "7983daf3ce65": 1796812762.35679,
   "79a97f8c749c": 1796747072.958069,
   "79bb7b012425": 1796730343.84044,
@@ -1441,6 +1448,7 @@
   "7eb14aae4329": 1796665307.768919,
   "7eb1cd919db4": 1796825473.988255,
   "7ef3b4b3c99d": 1796809569.850726,
+  "7f4d1bf640fb": 1796845422.904535,
   "7f6bbc8987fb": 1796653663.834423,
   "7fb4aa83002c": 1796655014.825287,
   "7fbc750662f7": 1796753912.226062,
@@ -1486,6 +1494,7 @@
   "8b3f611d92fd": 1796643963.728823,
   "8b52f5dbb762": 1796836984.882829,
   "8b5a3d7429a1": 1796753912.226062,
+  "8b6304743ad2": 1796845422.904535,
   "8b77c35ff141": 1796655410.824602,
   "8b802555fba3": 1796836984.882829,
   "8c908022a983": 1796738247.056053,
@@ -1634,6 +1643,7 @@
   "acf7825532c5": 1796741385.927478,
   "ad3e3d96f837": 1796733698.285158,
   "ad4386e7648a": 1796647355.073146,
+  "ad69dcaf5f8d": 1796845422.904535,
   "adb01b6f23f2": 1796650077.532835,
   "adb2726cbd0f": 1796667476.254675,
   "ae7c3e06fbdc": 1796657604.103877,
@@ -1687,6 +1697,7 @@
   "bf0f74ebdbc3": 1796645944.303541,
   "bf2976340a42": 1796768303.01942,
   "c037e43ba61a": 1796816652.637359,
+  "c0b46412b2c7": 1796845422.904535,
   "c0d3dcb7d44a": 1796802617.312243,
   "c1263033f1b6": 1796648173.51946,
   "c1601981cf14": 1796721363.301655,
@@ -1724,6 +1735,7 @@
   "c858c82cac9d": 1796677622.321531,
   "c88cb5cbc7a6": 1796828242.479817,
   "c90e31b1c82e": 1796815673.266392,
+  "c948a0c1e848": 1796845422.904535,
   "c99049632763": 1796662757.862639,
   "c9cb9052384a": 1796799579.273152,
   "c9cd91fafb8f": 1796655410.824602,
@@ -1793,6 +1805,7 @@
   "d9c4d171d161": 1796803930.086651,
   "dad87cbc93fa": 1796679885.499225,
   "db2fd568c4ef": 1796831849.857804,
+  "db5a9a73516d": 1796845422.904535,
   "dd824fde5122": 1796821044.847616,
   "dd90452bc594": 1796677006.603281,
   "ddb84b0068b8": 1796646784.714331,
@@ -1846,6 +1859,7 @@
   "eb03384eb247": 1796729933.291108,
   "eb3ff09897df": 1796843975.715265,
   "ec1a42fb0f38": 1796831445.788186,
+  "ec50b01456a8": 1796845422.904535,
   "ec86fb98cdf6": 1796645944.303541,
   "ecc86b7a4706": 1796672364.720946,
   "eccf1bf1cdb0": 1796838369.361487,
@@ -1887,6 +1901,7 @@
   "f7dbfece18ba": 1796679003.109472,
   "f7df71969445": 1796767198.38543,
   "f7fd836dd855": 1796807495.355366,
+  "f86b75bbe3d6": 1796845422.904535,
   "f88cdf20d7a4": 1796803930.086651,
   "f94827e69576": 1796798685.032129,
   "f96dcca885b8": 1796681375.283734,
@@ -3427,6 +3442,20 @@
     "white"
    ]
   },
+  "1a7506f6b2f2": {
+   "t": 1796845422.904535,
+   "tk": null,
+   "w": [
+    "accommodation",
+    "chair",
+    "dose",
+    "fed",
+    "removed",
+    "second",
+    "today",
+    "warsh"
+   ]
+  },
   "1b1d799c979d": {
    "t": 1796663531.917247,
    "tk": null,
@@ -3578,6 +3607,20 @@
     "what",
     "who",
     "year"
+   ]
+  },
+  "1db797ec4b22": {
+   "t": 1796845422.904535,
+   "tk": null,
+   "w": [
+    "chair",
+    "decisive",
+    "deliberative",
+    "fed",
+    "must",
+    "serious",
+    "steady",
+    "warsh"
    ]
   },
   "1e565f3db6bd": {
@@ -6170,6 +6213,25 @@
     "wall"
    ]
   },
+  "4eaaa71dcb8d": {
+   "t": 1796845422.904535,
+   "tk": null,
+   "w": [
+    "accounts",
+    "bank",
+    "cards",
+    "credit",
+    "fed",
+    "hike",
+    "interest",
+    "investments",
+    "loans",
+    "means",
+    "rate",
+    "what",
+    "your"
+   ]
+  },
   "4f41e21023f0": {
    "t": 1796834232.544277,
    "tk": null,
@@ -7005,6 +7067,24 @@
     "week"
    ]
   },
+  "6350366240ca": {
+   "t": 1796845422.904535,
+   "tk": null,
+   "w": [
+    "action",
+    "chair",
+    "fed",
+    "further",
+    "going",
+    "meeting",
+    "needed",
+    "showed",
+    "today",
+    "trends",
+    "warsh",
+    "was"
+   ]
+  },
   "6370fde8c54a": {
    "t": 1796829085.158929,
    "tk": null,
@@ -7210,6 +7290,25 @@
     "looming",
     "scrambles",
     "shutdown"
+   ]
+  },
+  "65f2e416faff": {
+   "t": 1796845422.904535,
+   "tk": null,
+   "w": [
+    "based",
+    "chair",
+    "direction",
+    "fed",
+    "forward",
+    "have",
+    "inflation",
+    "looking",
+    "market",
+    "measures",
+    "moved",
+    "right",
+    "warsh"
    ]
   },
   "671a99f2ec43": {
@@ -7971,6 +8070,18 @@
     "tsla"
    ]
   },
+  "76eca8a5c824": {
+   "t": 1796845422.904535,
+   "tk": null,
+   "w": [
+    "chair",
+    "fed",
+    "high",
+    "inflation",
+    "too",
+    "warsh"
+   ]
+  },
   "774d258930c4": {
    "t": 1796665307.768919,
    "tk": null,
@@ -8082,6 +8193,27 @@
     "rise",
     "rout",
     "strategy"
+   ]
+  },
+  "794aa010c98e": {
+   "t": 1796845422.904535,
+   "tk": null,
+   "w": [
+    "2027",
+    "debt",
+    "fed",
+    "financial",
+    "hikes",
+    "mean",
+    "more",
+    "off",
+    "pay",
+    "planning",
+    "rate",
+    "resolutions",
+    "save",
+    "what",
+    "your"
    ]
   },
   "7983daf3ce65": {
@@ -8370,6 +8502,23 @@
     "interest",
     "rates",
     "traders"
+   ]
+  },
+  "7f4d1bf640fb": {
+   "t": 1796845422.904535,
+   "tk": null,
+   "w": [
+    "3",
+    "52",
+    "above",
+    "chair",
+    "components",
+    "fed",
+    "increases",
+    "pce",
+    "price",
+    "showed",
+    "warsh"
    ]
   },
   "7f6bbc8987fb": {
@@ -9011,6 +9160,19 @@
     "tesla",
     "turning",
     "why"
+   ]
+  },
+  "8b6304743ad2": {
+   "t": 1796845422.904535,
+   "tk": null,
+   "w": [
+    "about",
+    "chair",
+    "fed",
+    "inflation",
+    "something",
+    "warsh",
+    "working"
    ]
   },
   "8b77c35ff141": {
@@ -11303,6 +11465,24 @@
     "trading"
    ]
   },
+  "ad69dcaf5f8d": {
+   "t": 1796845422.904535,
+   "tk": null,
+   "w": [
+    "aim",
+    "chair",
+    "durable",
+    "expansion",
+    "far",
+    "fed",
+    "longer",
+    "make",
+    "our",
+    "period",
+    "reaching",
+    "warsh"
+   ]
+  },
   "adb01b6f23f2": {
    "t": 1796650077.532835,
    "tk": null,
@@ -12023,6 +12203,20 @@
     "times"
    ]
   },
+  "c0b46412b2c7": {
+   "t": 1796845422.904535,
+   "tk": null,
+   "w": [
+    "ahead",
+    "close",
+    "decision",
+    "european",
+    "fed",
+    "higher",
+    "markets",
+    "rate"
+   ]
+  },
   "c1263033f1b6": {
    "t": 1796648173.51946,
    "tk": null,
@@ -12546,6 +12740,28 @@
     "see",
     "trump",
     "week"
+   ]
+  },
+  "c948a0c1e848": {
+   "t": 1796845422.904535,
+   "tk": null,
+   "w": [
+    "banks",
+    "central",
+    "chair",
+    "confined",
+    "expected",
+    "fed",
+    "inflation",
+    "judgments",
+    "making",
+    "not",
+    "other",
+    "problem",
+    "similar",
+    "synchronous",
+    "tightening",
+    "warsh"
    ]
   },
   "c99049632763": {
@@ -13584,6 +13800,23 @@
     "soars"
    ]
   },
+  "db5a9a73516d": {
+   "t": 1796845422.904535,
+   "tk": null,
+   "w": [
+    "bit",
+    "chair",
+    "fed",
+    "has",
+    "improvement",
+    "measure",
+    "month",
+    "pce",
+    "shown",
+    "six",
+    "warsh"
+   ]
+  },
   "dd824fde5122": {
    "t": 1796821044.847616,
    "tk": null,
@@ -14415,6 +14648,24 @@
     "steep"
    ]
   },
+  "ec50b01456a8": {
+   "t": 1796845422.904535,
+   "tk": null,
+   "w": [
+    "chair",
+    "clearly",
+    "confident",
+    "fed",
+    "have",
+    "inflation",
+    "moving",
+    "objective",
+    "speed",
+    "sufficient",
+    "underlying",
+    "warsh"
+   ]
+  },
   "ec86fb98cdf6": {
    "t": 1796645944.303541,
    "tk": null,
@@ -15037,6 +15288,26 @@
     "higher",
     "open",
     "rate"
+   ]
+  },
+  "f86b75bbe3d6": {
+   "t": 1796845422.904535,
+   "tk": null,
+   "w": [
+    "appreciation",
+    "chair",
+    "dollar",
+    "downward",
+    "fed",
+    "has",
+    "hike",
+    "inflation",
+    "pressure",
+    "put",
+    "rate",
+    "september",
+    "since",
+    "warsh"
    ]
   },
   "f88cdf20d7a4": {
