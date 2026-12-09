@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "Investor's Business Daily",
-   "t": 1796756859.827788,
-   "title": "China Chip-Smuggling Indictments Weigh On Nvidia Stock",
-   "ts": 1796756460.0,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPelV2V1kycTBZRFpHMEJlczhvMTVhZEd3d0hURzJHYUlMRmRTbHRkaVVTQnh6LWtJTEtTVDJpWnA3WEd5VFlDZXN1WDZibDMwZWFxeDJxOWFpVUNmTTRqanpPeVdQTURDN2JRX1VhS2xxcUdicG1JWFE5WmpvQW1fUlN6dlpzeU9r?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "The Motley Fool",
-   "t": 1796758157.53595,
-   "title": "Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments",
-   "ts": 1796757661.0,
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMm93NVZNTl9XUU1SNVBfLXNoVmNzcGs4MnpTSkFSR3dfU1J1UWQybUlXOHJJUEVwM0ZURGVKUm1SNjRGVzNkaG1hbUljaUNJU3d2Z2NKYkc2cFNSeFhqcnJnZHpScUpxYnVWQTkzWmVkZXdzNDdQLXdKaDVtbUZ3RVN2a1ZYNDR1c3NmSlBDdWdyeU1HbTAybFpIdmRFUEgxcTFBb1RBZGFaV3UxN0NTSGJ0ZTItRGI0b0dwMUZIZ1dfWXhYUkswdzFkX1VUSDNqb2xKZll1MjZrQlpLdTF2OUt5WG1MZTk5QUt6aXdMdVA?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Kotak Neo",
@@ -979,6 +961,24 @@
    "title": "3 US Market Stocks Built for Interest Rate Volatility",
    "ts": 1796803918.0,
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZENrY3djY18tTWFaamZueGtzcDlSOWJZVUtGcVF0RmRVaUZub1VfZklXZHZFTjBpWEhJQmxfTHF6dVF2cTFNcTBXb0dNbGgxbm5ucTBTVUdHUThaNjFPZWdlbkdmbU9UR29jSDlmMkdFZlRSaGEyUUROeUptVnJwdHp0OTBVZnh0V1hiRTQzUWRQODg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Le Revenu",
+   "t": 1796806620.167164,
+   "title": "Clôture Wall Street : le Nasdaq rebondit de 0,84% avant la Fed, Microsoft et Amazon en soutien",
+   "ts": 1796806320.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMmd4bndfQ2JOYWtUTy1pX0tmbFlMNi1jNE02VGtqSlZtTC1xbVJDMG93RWh5eU5YcFpPV0tlblIzdDZDMUkybHBvMXNKUEFrcmY0UkFSNG9NU2ZpQ0ZSNlFLMnU0amtJaUl4RU1ZM2dZNWRNTlVJcVYyZWhEN1p5RE1nRGJBSHJrdWFESGZXbjBVMkhNNEtfVlhEZFRWeTAxT0k3ZTZ2dTNsbDV3VXVwX1lTOWhTU1ZJ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "FXStreet",
+   "t": 1796806620.167164,
+   "title": "Dow Jones futures decline as traders brace for Fed rate decision",
+   "ts": 1796806001.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeVBielhkc2txaDJMWDU3WlhQQUIzLVpWX3hWLVE3dXlVSklXRmF0eHBNa1UyTTcyYXFDaS1mWDZoYktoYVFjSVBhblRWbFFWNGVUWDZKU3NiaE42akZVV0c4bW1XRWd1d3dCc25SNFBDUHY4dVVRS19mZWJxYW5sZnFMRVV1RmphRDBaVlhPUldOMk1RbFBWT0FueTVZdThyemJPN1ZKR0tGblU?oc=5"
   }
  ],
  "journal": [],
@@ -1379,7 +1379,9 @@
   "95b83500ed2f": 1796804910.807064,
   "96202610864f": 1796677006.603281,
   "966490349c29": 1796660103.058895,
+  "9711bb15b98a": 1796806620.167164,
   "97a14d5a2a3a": 1796806200.233954,
+  "97edfdf8b444": 1796806620.167164,
   "9824af45a709": 1796739010.358478,
   "9862f2882833": 1796678605.359592,
   "98a123d5d94a": 1796720506.836538,
@@ -7096,6 +7098,21 @@
     "signal"
    ]
   },
+  "9711bb15b98a": {
+   "t": 1796806620.167164,
+   "tk": null,
+   "w": [
+    "brace",
+    "decision",
+    "decline",
+    "dow",
+    "fed",
+    "futures",
+    "jones",
+    "rate",
+    "traders"
+   ]
+  },
   "97a14d5a2a3a": {
    "t": 1796806200.233954,
    "tk": null,
@@ -7106,6 +7123,24 @@
     "market",
     "rate",
     "volatility"
+   ]
+  },
+  "97edfdf8b444": {
+   "t": 1796806620.167164,
+   "tk": null,
+   "w": [
+    "0",
+    "84",
+    "amazon",
+    "avant",
+    "clôture",
+    "fed",
+    "microsoft",
+    "nasdaq",
+    "rebondit",
+    "soutien",
+    "street",
+    "wall"
    ]
   },
   "9824af45a709": {
