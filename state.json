@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 7,
-   "src": "JournalArta",
-   "t": 1796822629.491269,
-   "title": "Melrose shares surge 22% after GKN owner says it is minded to accept £8.8bn private equity bid",
-   "ts": 1796819057.0,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWVlFMGxNRDB0aXl2azg1UnEzVkllYndiQllrSDdPbkdPRDNCdEdIY1ZhakwyQUh4ZHJjVmFsUTZPVElSVllxdkg1SzhubDZFSjJOMXJkTlRSbWRCbEJvZjNwZzI0QndmTW5yY19ZS1doZHNYbzBCbDJVUVdjMkVqNVRkdDdWYUJOcU9kSlUwdWJEQW5zLVZLYjYwX0FyR29fQWZ4S1ZQZHRIamhmaVVMUExZN0tRMnZpdlotbUgyanRhVG5keFpmRkZ3SQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "PrimeXBT",
-   "t": 1796822629.491269,
-   "title": "Options traders price in a 15% Oracle earnings swing, the largest implied move since 2011",
-   "ts": 1796821358.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZEs0ZVRRd2VqSnEyWDd6RmZLb3haU0ZzWGhyZ0xjOWc0T2d2aVpXRVBIZVpnRE04b2ZhYmgzYVhCZWR6OGh4MXVNbFB4UUNBcVludURRYUtYQldBalpIY2tLRDRudTV0V3g0cVBjaFdyTTNQYjdOa1JoTjhJR3A1N2E3M0NxWXQ0akpsTUM4WlpFenk2cFdzOWMyTThlaXFSVG53LTBTOTltWXc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Quartz",
-   "t": 1796823224.861844,
-   "title": "Futures slip ahead of the Fed, which traders see raising rates by a quarter point",
-   "ts": 1796821370.0,
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lZi1oRmVNQTIwS2drQ1R4Q0lodXkzbHB6cUp1blV1amJFTkh4Sk9BcEpSUXF3SXhuM2V6b0RkN1NaZ21jZGVTaElfaTFNSWpWemlLOGU5MW04NUdzdWdsZEtfZ1ItT2VrMXhzckg2Z24?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
@@ -979,6 +952,33 @@
    "title": "Goldman Sachs Says Wall Street Has Already Done the Fed’s Job. Kevin Warsh Is Going to Raise Rates Anyway.",
    "ts": 1796833620.0,
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTVhHOGFuNVNKYk5UdEo1YTNWX3ZURXFGNER6cXg3OU9Bd0lLbFk1M3laZkZ1LXVpVHVlZmZzNzFhQXJkMV8xZGYyWnVCTlh2ck5qSml3Q0V4aGpWVmVfTUx1N0ZOSzBIY0p4UF9yYjNLRDE3WkdfeWVFQlBON2ZSWGgwekdBWGJlVExMU2F1aS1mQ21EZFVrYXFrUGFQcUtzSURWVUlsaTVTZHV6Vnp5SlNJUGJBYTJ1ZGx3SktIQmhFdHNUWm1iR3FFOUVmS21WdTRPOGRVZnVTd3NZdWxIag?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Investor's Business Daily",
+   "t": 1796836410.072929,
+   "title": "No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says",
+   "ts": 1796830860.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNemRyVmE5ejNGUmZEZlRfMEQwZXh2ODVxbUlnemRMUEloMVNsYWdMcTFfR3I2Z0FTTGlpS0xadWp6aGZFd1hDWDhyX3VWM3V2TlQzeFh6b0dLR3B4bWhXcnlXSzFvM01EVW1UcnVkOWwtekhxd1d0c2ZsX2NVeldYQ0F4NC15Nzg0S2M5ZWFodGRxWTlNYTg0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TIKR.com",
+   "t": 1796836410.072929,
+   "title": "“80 Percent of It Is Tech”: The S&P 500’s 2027 Earnings Hinge on Nvidia and Micron",
+   "ts": 1796834843.0,
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSUVfTnBreUlVejlhWEEzbzZhMllyb2E0SUZ5VkxPLXIxOEU0N0FheWJYc0tSUkZTTzJ5cjl1WE1yM2RjMVpEb21zSGpEUzFzNzBXd2RnOVc1NFpyX0VLbjF4blBxaEE1NjBBQ1ZoM04wazJfVHFrOWRINnZwTi0xeHk2VXJCV0RIZ2czNGZXQlBHc0FoTTdFNjlNVVMtZ05Kb3ZfNC01TUtKTkFDUV9ZcVF0TzZVeHRPQllOaEpNR2tOd1RHWDVOaGpTS3I4SnNkQTVUbXVrdkpBOUJr?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Hiru News",
+   "t": 1796836410.072929,
+   "title": "Higher interest rates drive shift away from equities as CSE closes lower",
+   "ts": 1796834414.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaTZ0cFhrdmFfZGQybHJJMUpIcXhIdzMtelFrOTdpci1hNEN2OVM1UjB4YllvZ0E5elF4ajZMZGZKNEk4UjlyVVREYkdnMjc3QWZWLU96a0ZxU3FSQzBINjA3NF9LUWJscTFqN0xfbndnbFhNS3BsUjItZHl5SnlJMXplb1luUXV3c1BFWm83YjFXaktEQWstZVIwUnBMdEh6bUxWeEhMY2dLdGl5cC1qS1hReFBlZVk?oc=5"
   }
  ],
  "journal": [],
@@ -1031,6 +1031,7 @@
   "063ed468262e": 1796725754.908898,
   "06b7c84deaff": 1796802617.312243,
   "06b933c0d838": 1796830405.968528,
+  "06b9f9f50172": 1796836410.072929,
   "06e3ea354743": 1796814949.792645,
   "07240d771283": 1796673897.737435,
   "0835dd7272f3": 1796656659.057105,
@@ -1269,6 +1270,7 @@
   "4f41e21023f0": 1796834232.544277,
   "4f715f113328": 1796657154.917595,
   "4fedcf032278": 1796651762.328976,
+  "502df1aab247": 1796836410.072929,
   "50c55a1c0fb5": 1796743923.863047,
   "51b4c42e9b1d": 1796827850.237367,
   "51f8368fee5c": 1796802617.312243,
@@ -1588,6 +1590,7 @@
   "b789f76ccfd3": 1796682298.6117,
   "b7979cf07b3f": 1796663981.822258,
   "b79d6f1a061b": 1796732296.125415,
+  "b7c8d3c7bb8d": 1796836410.072929,
   "b8125598371f": 1796827850.237367,
   "b826840b19a9": 1796743923.863047,
   "b828d899690a": 1796734485.628459,
@@ -2137,6 +2140,21 @@
     "rallies",
     "record",
     "revenue"
+   ]
+  },
+  "06b9f9f50172": {
+   "t": 1796836410.072929,
+   "tk": null,
+   "w": [
+    "2027",
+    "500",
+    "80",
+    "earnings",
+    "hinge",
+    "micron",
+    "nvidia",
+    "percent",
+    "tech"
    ]
   },
   "06e3ea354743": {
@@ -5714,6 +5732,22 @@
     "spacex",
     "talks",
     "tesla"
+   ]
+  },
+  "502df1aab247": {
+   "t": 1796836410.072929,
+   "tk": null,
+   "w": [
+    "away",
+    "closes",
+    "cse",
+    "drive",
+    "equities",
+    "higher",
+    "interest",
+    "lower",
+    "rates",
+    "shift"
    ]
   },
   "50c55a1c0fb5": {
@@ -10428,6 +10462,22 @@
     "nvidia",
     "spacex",
     "today"
+   ]
+  },
+  "b7c8d3c7bb8d": {
+   "t": 1796836410.072929,
+   "tk": null,
+   "w": [
+    "arm",
+    "cfo",
+    "even",
+    "length",
+    "merger",
+    "problem",
+    "spacex",
+    "tesla",
+    "will",
+    "work"
    ]
   },
   "b8125598371f": {
