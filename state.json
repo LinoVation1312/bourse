@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Reuters",
-   "t": 1796800662.702515,
-   "title": "Gold ticks up with Fed rate decision on tap - Reuters",
-   "ts": 1796790104.0,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Free Press Journal",
    "t": 1796802124.101566,
@@ -979,6 +970,15 @@
    "title": "US stock futures fall as Dow, S&P 500 and Nasdaq-100 drop ahead of Fed's final 2026 rate decision | Hindustan Times",
    "ts": 1796815534.0,
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbzE2ZHNfZnJwWjdCVnUydnR4Y1VhMnZFTUc5WVQ0QWNGc3hVdjFQZGN3dGpxbVU3SUFxbjBoNno2WjZ3aEpsWHYwMENKTU44MkNxTU1TQ2RDSXQtODFZQVBWWW91SWdQMnZsQ0JJMGpqV3VjUG5MVG1EYUVLMHBiNnBqOW9ReVpEZkdhU01PSEhuUTBZcVZLSlotR3NFQTJ6VlIxUXhTWW1YODI3cEl5YkcwV0FyYzFKeGo4dVpVTTN1U1psWU1QUVZrUWFFY1FqazFSWHViX2tWRkhZams5Mmk3VXJHbFRuSHlFcjF0VGJmcmFPUW1qZzZR0gH_AUFVX3lxTE11MkxaMDdjUG5aRUl6TEt1S3BNdkdjV3NQekxVTXBvZUw2Wm5WU1BETHM0NURtN0RROEh3SkdXSDlmR0ZzbVpwRFJRb2h0ZXFUMDkwa2M2SklqN2QzZF9CZ2RjbEoxSUUtcDhGT2tMNzhQQ19CWDdvQVpGRUlVZGVYU2JjYi1GczVVVXZYV2I5TmU1WlhjaVhrUVcxbHkxdjNaR0RLcUJSRU1Zem91dklJajRCOTh3VE9hZ2phZUF5XzAzWHQ4cXJhaENXRTIwbW0wbmFqa1ZTMVBJMEl0d2g0ZGlmZ1drQmZreVk2S0FzUDBPWU1lX1hfR2JaX1ozSQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Bloomberg",
+   "t": 1796817075.656261,
+   "title": "Trump Demands Fed Governors Cut Rates in Reported Email",
+   "ts": 1796816807.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-09/trump-demands-fed-governors-cut-rates-in-reported-email-video"
   }
  ],
  "journal": [],
@@ -1643,6 +1643,7 @@
   "ecfda7c1735d": 1796729100.512264,
   "ee3cdc1f421d": 1796712420.621666,
   "eeda8acd9349": 1796650077.532835,
+  "ef05fd48ae3b": 1796817075.656261,
   "ef39af6ae6e3": 1796648173.51946,
   "ef42cd3e99f4": 1796799579.273152,
   "efaf601abfbc": 1796663981.822258,
@@ -11210,6 +11211,20 @@
     "spacex",
     "talks",
     "tesla"
+   ]
+  },
+  "ef05fd48ae3b": {
+   "t": 1796817075.656261,
+   "tk": null,
+   "w": [
+    "cut",
+    "demands",
+    "email",
+    "fed",
+    "governors",
+    "rates",
+    "reported",
+    "trump"
    ]
   },
   "ef39af6ae6e3": {
