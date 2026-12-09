@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796798685.032129,
-   "title": "Asia markets retreat ahead of Fed rate decision; China inflation eases to 0.6%",
-   "ts": 1796797366.0,
-   "url": "https://seekingalpha.com/news/4680605-asia-markets-retreat-ahead-of-fed-rate-decision-china-inflation-eases-to-06?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Livemint",
    "t": 1796799579.273152,
@@ -979,6 +970,15 @@
    "title": "Lagarde says digital euro will be ‘much better’ than stablecoins",
    "ts": 1796813625.0,
    "url": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21?syn-25a6b1a6=1"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1796816236.429411,
+   "title": "FTSE 100 nears record high as Melrose surges on takeover interest",
+   "ts": 1796815775.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQnVSWXRDQmxQUlVLUmxPd0UtUjk3NWxwck5GNlJyN25vQ1hBNThfR1dMSUdXUWtDdnhrV3d1ckgwSHl3eTk5UjhRYlNkUDBjWk5BUTJDTDVVQWhNZkdqZDEzemQza0ZRdXg0NVNKckdhUXlfTm1mUnlyRzBsOGdCbnExdnctcmg3V3VkeGlOa3FoYkVBYnhEb2ZoR3BnRUpMdHlLbXVRaUhhZWdyRFVWbXVodENKQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1095,6 +1095,7 @@
   "1c028713af3f": 1796723568.603625,
   "1c052eac44b8": 1796755449.616792,
   "1c5f224e0dd1": 1796743497.032661,
+  "1c6d7d123c20": 1796816236.429411,
   "1c955dddf2f1": 1796753046.293057,
   "1ca5f7d1d486": 1796673897.737435,
   "1cca223be37e": 1796651384.930555,
@@ -3016,6 +3017,21 @@
     "fresh",
     "rate",
     "volatility"
+   ]
+  },
+  "1c6d7d123c20": {
+   "t": 1796816236.429411,
+   "tk": null,
+   "w": [
+    "100",
+    "ftse",
+    "high",
+    "interest",
+    "melrose",
+    "nears",
+    "record",
+    "surges",
+    "takeover"
    ]
   },
   "1d6129d63814": {
