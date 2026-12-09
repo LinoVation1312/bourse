@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796764717.624732,
-   "title": "Owens Corning Soars 10% as Activist Ancora Urges Strategic Review, Citing “Heavily Discounted Shares”",
-   "ts": 1796763336.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc1d6UFJ6UW1sVGxuX2ZuRUlTOGtHNnk2Wjc3aGhmc2V0S0gzUUEtUW5DSHkyWTNGeXRnT2lQNHJpdmhYUUVaby1uTEhQeWtSOHlKeGRBWlJjcmo4UTA2TWFQNHFsSWxLb2d4bzVvUXZ2YkZkeXZPYkdVUzY3VGRBNmtTaWx4bFkxZ29IMmtVY1dxQzJRdVMyRWJDemI?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "Traders said to bet on higher interest rates into 2029",
    "ts": 1796809340.0,
    "url": "https://seekingalpha.com/news/4680629-investors-bet-on-higher-interest-rates-into-2029?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "CNBC Monde",
+   "t": 1796809999.366573,
+   "title": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+   "ts": 1796809737.0,
+   "url": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html"
   }
  ],
  "journal": [],
@@ -1588,6 +1588,7 @@
   "e5f8aa31bbd4": 1796797330.872909,
   "e5f976d43d63": 1796729933.291108,
   "e6e3c96575ef": 1796661531.36118,
+  "e73f68496c26": 1796809999.366573,
   "e778052d9c33": 1796680280.273402,
   "e789ecf6d374": 1796765135.204549,
   "e86439a3d4a5": 1796802124.101566,
@@ -10299,6 +10300,22 @@
     "raise",
     "rates",
     "what"
+   ]
+  },
+  "e73f68496c26": {
+   "t": 1796809999.366573,
+   "tk": null,
+   "w": [
+    "ahead",
+    "decision",
+    "edge",
+    "federal",
+    "interest",
+    "lower",
+    "rate",
+    "reserve",
+    "treasury",
+    "yields"
    ]
   },
   "e778052d9c33": {
