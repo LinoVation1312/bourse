@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796823224.861844,
-   "title": "US CPI Prep (December 10th)|FJ",
-   "ts": 1796822656.0,
-   "url": "https://t.me/FinancialJuice/152407"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796823224.861844,
-   "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
-   "ts": 1796817780.0,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWRvZ0VqdTlycVBIbDU5aWRINjBybmpMQjdnX2kyT29Ncy1uTnU4OEc1Qzh6TUFXUEE3OHdlUGFtV1dLdGhCS0lYdmFXeEdCQzJRVzFIZUFpZE9hRDFHaThQOGo4QWxFSTNwQlhXaTFSaml5T3hOS3pxc2lnYmhiUURzYmJBOEhE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Investopedia",
-   "t": 1796823783.532787,
-   "title": "What to Expect from the Fed’s Decision on Interest Rates Today",
-   "ts": 1796823128.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMUh4TUo3NlYwdWxvdGFFdTlhZmtPenpHZjNic0xUN0daTkZOcnBiTEtJMy1NWk9ZSzBEclo2bDE1czBpdEpURDUzV25zY1FiVmJoNW04Z1B4cE8xNXhMQkFUOUhDZDVzTnVwTDdtanZEMnRqeEo0cnJvaEo2VW5ZYmVIMTdIMkNKS2V4ajl0RlNtNm81MVNKaGpyM2xlWUd3YnZfV0FmMzdGV3MtNmdlWnpUNlQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796823783.532787,
-   "title": "JPMorgan, Goldman CEOs among leaders invited to attend Trump's AI taskforce roundtable - report",
-   "ts": 1796823067.0,
-   "url": "https://seekingalpha.com/news/4680722-jpmorgan-goldman-ceos-among-leaders-invited-to-attend-trumps-ai-taskforce-roundtable---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Coinpedia",
    "t": 1796824231.809928,
@@ -979,6 +943,42 @@
    "title": "Higher interest rates drive shift away from equities as CSE closes lower",
    "ts": 1796834414.0,
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaTZ0cFhrdmFfZGQybHJJMUpIcXhIdzMtelFrOTdpci1hNEN2OVM1UjB4YllvZ0E5elF4ajZMZGZKNEk4UjlyVVREYkdnMjc3QWZWLU96a0ZxU3FSQzBINjA3NF9LUWJscTFqN0xfbndnbFhNS3BsUjItZHl5SnlJMXplb1luUXV3c1BFWm83YjFXaktEQWstZVIwUnBMdEh6bUxWeEhMY2dLdGl5cC1qS1hReFBlZVk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "MarketWatch",
+   "t": 1796836984.882829,
+   "title": "Stock Market Today: Dow flat, S&P 500 and Nasdaq up ahead of Fed's rate decision and Nvidia’s filing deadline; Broadcom results on tap: live updates",
+   "ts": 1796832360.0,
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSW1fNlVORmRvLU5BRjN6ajB0TUF6eGFiYlNhaTNEVUJEdTJrdnkyemlOczNBNUFqNmdZVVh3QmticlJrQVhaWFRHZWR5eHR6SXhRRnBfeDhkVXRKek5lbTZfTFphRUhJYmpXbWxwMFNQV2l6OTR1dTByazBwMV95ellVUkRJVFJ4Z0ZpOTBFZ0lWYjN4a2NkcVk1b1RZMFR5SVFTbjhLM1V5NjRLY3NUS29VQV9Lc01CSm41azQ4Rll3amxTWXZpbHRtb25QZw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "The Motley Fool",
+   "t": 1796836984.882829,
+   "title": "Stock Market Midday, Dec. 9: Investors Await Fed Rate Decision and Chewy Soars Almost 30%",
+   "ts": 1796836609.0,
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMFJIUmlNWGZUUTcwTExnemo4d1ItTklSUlZQWUpsN2J6VUpfc2ROd3B6bUVpNDltRlB6Yzl6Z1phS1pZa3JzTDhYTGZmUkFRUWJQb0Y0dlJvQjNPaUhieWRaWG5leGFqWnNmUEdnRmJRelZPTDYyT2dpRnZvYzRvcU5MUTh0ZXFrM2J4QzhUcVJ4blVHUGU5MDBWMnAyZmJoWjlmOGRMNDd1VFFSd2ZZcGktYS1EWnRUa2VlaHpVUGpUM01tWVMxQlp4X2hyS0VacVh3TVpCczk0N0dSZHVZ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1796836984.882829,
+   "title": "US plans space-based missile interceptor test in 2027 as part of Golden Dome program, if funded - Air Force Chief|FJ",
+   "ts": 1796836431.0,
+   "url": "https://t.me/FinancialJuice/152480"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796836984.882829,
+   "title": "Micron shares jump 10% as CHIPS Act ban on share buybacks expires",
+   "ts": 1796834400.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObmNKN3dTVXlsbG9sQmJCb29XSE4zX1lQZkNJcXNIcm1pUWtBYjYwblZCNmtwRkJnN0Q1YmpXSjdic1dfdzIzeUF3aFFjOFRRYW92U3FvazdFSTM0enlEMkdJcVotQ0RNN29OUUF4R3Q5NUFueUFRcGxiTW9EckhtZHQycXM5Z1BwMUg3Tkhob0lMTDE5RzZ3?oc=5"
   }
  ],
  "journal": [],
@@ -1150,6 +1150,7 @@
   "283bd28a96c6": 1796768724.796359,
   "2991c0e57f02": 1796657604.103877,
   "29e252ffdf19": 1796797330.872909,
+  "2a4c235d57f9": 1796836984.882829,
   "2aac2ee64eaa": 1796821911.581919,
   "2acbe5adfd34": 1796657604.103877,
   "2af3abde8dbe": 1796729933.291108,
@@ -1172,6 +1173,7 @@
   "2f882ed9a4d3": 1796807495.355366,
   "2fd629be1cf7": 1796804910.807064,
   "2ff0a89b5a7d": 1796818756.570337,
+  "30359e268b94": 1796836984.882829,
   "30cd1fabb132": 1796826846.453031,
   "310082781356": 1796742352.142989,
   "317242cfda48": 1796678120.247187,
@@ -1438,8 +1440,10 @@
   "8af4ad1faeeb": 1796635844.26538,
   "8b398162b552": 1796750371.105336,
   "8b3f611d92fd": 1796643963.728823,
+  "8b52f5dbb762": 1796836984.882829,
   "8b5a3d7429a1": 1796753912.226062,
   "8b77c35ff141": 1796655410.824602,
+  "8b802555fba3": 1796836984.882829,
   "8c908022a983": 1796738247.056053,
   "8c9cecaa496b": 1796742352.142989,
   "8ca268fc683a": 1796767885.222063,
@@ -3918,6 +3922,30 @@
     "wrote"
    ]
   },
+  "2a4c235d57f9": {
+   "t": 1796836984.882829,
+   "tk": null,
+   "w": [
+    "500",
+    "ahead",
+    "broadcom",
+    "deadline",
+    "decision",
+    "dow",
+    "fed",
+    "filing",
+    "flat",
+    "live",
+    "market",
+    "nasdaq",
+    "nvidia",
+    "rate",
+    "results",
+    "tap",
+    "today",
+    "updates"
+   ]
+  },
   "2aac2ee64eaa": {
    "t": 1796821911.581919,
    "tk": null,
@@ -4279,6 +4307,27 @@
     "peak",
     "poll",
     "rate"
+   ]
+  },
+  "30359e268b94": {
+   "t": 1796836984.882829,
+   "tk": null,
+   "w": [
+    "2027",
+    "air",
+    "based",
+    "chief",
+    "dome",
+    "force",
+    "funded",
+    "golden",
+    "interceptor",
+    "missile",
+    "part",
+    "plans",
+    "program",
+    "space",
+    "test"
    ]
   },
   "30cd1fabb132": {
@@ -8188,6 +8237,21 @@
     "nvidia"
    ]
   },
+  "8b52f5dbb762": {
+   "t": 1796836984.882829,
+   "tk": null,
+   "w": [
+    "10",
+    "act",
+    "ban",
+    "buybacks",
+    "chips",
+    "expires",
+    "jump",
+    "micron",
+    "share"
+   ]
+  },
   "8b5a3d7429a1": {
    "t": 1796753912.226062,
    "tk": null,
@@ -8225,6 +8289,25 @@
     "rwt",
     "service",
     "sustainability"
+   ]
+  },
+  "8b802555fba3": {
+   "t": 1796836984.882829,
+   "tk": null,
+   "w": [
+    "30",
+    "9",
+    "almost",
+    "await",
+    "chewy",
+    "dec",
+    "decision",
+    "fed",
+    "investors",
+    "market",
+    "midday",
+    "rate",
+    "soars"
    ]
   },
   "8c908022a983": {
