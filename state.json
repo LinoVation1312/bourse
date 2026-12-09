@@ -261,60 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Kotak Neo",
-   "t": 1796758157.53595,
-   "title": "Why is the Stock Market Up Today? Fall in Oil Prices and FII Buying Among Others are Driving Today’s Market Rally",
-   "ts": 1796754569.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "The Motley Fool",
-   "t": 1796758592.531797,
-   "title": "The Fed Could Raise Rates on Dec. 9. Here's What That Has Historically Meant for Silver.",
-   "ts": 1796758201.0,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSXo1eFBqVXI3aTlRM0QwbnhCTzdaX1BZZkEtak52TkdNRVN3dk1ybkIxVkpELTU5ZGo5LWZNOGQycG5TSGdncEIzTHNoOE5Xbm1uWnVDUWxuaGlrclphaGhiYkx2SkhsLWNsQkpCb0xfRFRxRWZ6ZkR3RFJfcHVrYUpGVUFLMjZnZGNlckRVb2pxZWdyRXdlSXlaeGpRazlzU09Ec0xmcFhsdzhjY191VWlKTHRHS3FyTEJqTGltZjNlUjJoYjgw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "CNN",
-   "t": 1796758990.764066,
-   "title": "Nvidia put stocks on shaky ground. The Fed could add to the pressure",
-   "ts": 1796756700.0,
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CNk12bTRXZlUtN0RMMmgtaTB4Y190MDJtcy0ycUJFdnNiNXRVNnRhRFo5N0lqTWt0S3ZQNXpYVkxianBfYkstTExsUF9IV1dEeXlEdHJoYkJaLUNla181MzZUNWxvNEh6N0xNaw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "Ars Technica",
-   "t": 1796760462.177828,
-   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-   "ts": 1796757749.0,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaTVzZFdCSGN4bTBJb09nWlVOTC1UUjhhckNITl9SZlRzTmRlQ0c5WUtHU0RHTGFRaWZFbDhyc3I0LWw0SFpKREE5eGdjWXZzaFdnQTR3S3B6d2FEY2xILVZWOTAtZGUtYXQ1MjNlejJHREpsMUtRb0wyYjZ4WHY3UjVydUw2NGZjTkZjc0RSUjRydG93YkoxSDRoNEN2TDhOc2xoT2xlcWZFaVZCNGo5OVZTbV9CekVvT1NpeDBoRzg?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "FOX 8 News",
-   "t": 1796760462.177828,
-   "title": "Urgent recall: Popular Post cereals pulled from major grocery stores",
-   "ts": 1796757511.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ3FESDBQaUs5bGxuck1LdnJTRGUtR25qRXY0d3pxUEl0eHU5aFNRbHp0bzQzcmQwNURZa1JvaUhSeDI2NVNRM0JiMWZId25Oejd1cFdNcURsXy1aemp3N2RWeEJoUWxJWkozS2ZHc0dIcEF3UkRVYUJ4b01UT1UwS0Z2YjlxaXJEOVNocU9oY2dVQjJo0gGaAUFVX3lxTE5ndFBWX2lZWEhWX0ZRMm9xcnFveVR5WndwZC15aGFwZDFicDFlYTNkUkZlQzF6TUdiQ3dpZE5Gb1BQQWhSXzR2d0s4MFB1Uk9qaVFBU1loNWRkMzJ6cFpLNjF6WVplWjZ0djlBeExmUUZCampjUE5TZGZCX3hKTWk5bTBPUUQxUlpYbEFpZXJIeWRENkdiWFFqSnc?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "Invezz",
-   "t": 1796761040.819488,
-   "title": "Evening digest: Chinese tech CEO charged in Nvidia probe, Bitcoin recovers",
-   "ts": 1796760629.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWGdHYTVFUGEyb0dWZW5PM3l3YkF3M1N6S2hyV2dkc1dHT2RPcnk3RXB4RHhvR1djR1RadzI3d0F4YTFSeTNKeGhlcF9MbVBCMC1XLVlYb25YZExac0IzS0lzMWFjeXJrRVItSjZDcmx3YXdtZVVIQ3Y2RlpqS21JRC03Zmk5Smk5VnZJODNMcXRZNV9zZWxjYzR6NV9IamJfUTBrTVpQTW5jZjEx?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 6,
    "src": "The Peoples Person",
@@ -979,6 +925,60 @@
    "title": "Dow Jones futures decline as traders brace for Fed rate decision",
    "ts": 1796806001.0,
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeVBielhkc2txaDJMWDU3WlhQQUIzLVpWX3hWLVE3dXlVSklXRmF0eHBNa1UyTTcyYXFDaS1mWDZoYktoYVFjSVBhblRWbFFWNGVUWDZKU3NiaE42akZVV0c4bW1XRWd1d3dCc25SNFBDUHY4dVVRS19mZWJxYW5sZnFMRVV1RmphRDBaVlhPUldOMk1RbFBWT0FueTVZdThyemJPN1ZKR0tGblU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "The Motley Fool",
+   "t": 1796807495.355366,
+   "title": "The Fed Is Expected to Raise Interest Rates Today -- but There's Even Worse News for Wall Street",
+   "ts": 1796807162.0,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTUd4SEh3V2hBVWUwdkEwd1l5eG5uTXVsV2hVOUxOX2Y1RTYxOFVWX05ad0NZdjBpZTZDT24xZWo2bHBTNGNpMExraGF6OHpkeno5UDRWMG1fN0N1TG9XcURLOWgtVlg0WXY5LWFFUURSN21tanhoazl3QUVoVjBYZnBPNjNnSHhtMWVHaGMxdmNtdjJaQUVyX1ZISHR5QlppbExiMGZEckhCVllnczVTc2swVWtmOFV6bE40b0JLOXUyaUFreXhhQkJCWjd2V0hz?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Bloomberg",
+   "t": 1796807495.355366,
+   "title": "What to Expect From the Next Congress on Nvidia, Iran, Tariffs and More",
+   "ts": 1796806807.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/what-to-expect-from-the-next-congress-on-nvidia-iran-tariffs-and-more"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "marketscreener.com",
+   "t": 1796807495.355366,
+   "title": "Frankfurt stocks open higher ahead of US rate decision and Broadcom",
+   "ts": 1796804543.0,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOangzdjFNRmk5NGpDSnhDbEYydVFIMXJ0SnJwYlYyYndCZllwYWtQQWJGdzRRc0JQV0N5ZHdWc0NVMG5Pb0pjMFBORWVNcGRrMGJ3ay1KaWFLR25NOG5aTTZaUWhCWFhaUGhpaGRpZnVqR0tCVTRyclk5SVNzM1JvSnBpY1RIenZyRmlHUm5pSVFlbDlTQVplMFNGV0p0YUd5SDFLeTlndUJOZDBXd1FmYUdxSHMzRGhfUS1neA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Stocktwits",
+   "t": 1796807495.355366,
+   "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
+   "ts": 1796806678.0,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTHp1ZWRQZ2p5ejlub2VBMUNuS3JBYWM1YnVRMGxwYnJpektsMndwVFZyemxsM21MUi14UjV2dFBQZnIzOVBrSUlRcFlUemRqaU9EcllSYjk5ekhuQmdVbjhrck9WNmlVOWFLNzljU0Via2JqLWJfQWRBNWp1OUFYWUJVOUV1eFFvSWVDODdXQ2E0cUZjU0pyM1l4WmxFZjVtSkN4WHplcS12Zk1NQzRJbGIzUGdzNGRPYWRWRXhDelRsTWh1WVIxUTF1elFaNDFNVnc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "marketscreener.com",
+   "t": 1796807495.355366,
+   "title": "Hong Kong Stocks Fall on Wednesday Ahead of Fed Rate Decision; Asymchem Laboratories Slips 4%",
+   "ts": 1796806404.0,
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONmxJYzdNckc1Y2Zlb3NLUExjWndHNzg5VHJPQklEblRDOHRoUV9pU2ZUWERZRW9IaGJ3dGN5MWFfVzhOSDFRNU9pTl9rVEV0MmkyYUxQSVFCMmljVFhQWVNWXzI4SjBBVUdBb1kzWkgzbjBQeWRBTURvel9Ub0lTV3B5V2N0Ym82aTJRanMyM21Gc2R2VXBHU3NTTHZUeXNvMi1wMm14SEU2dVYxaGxVbFg4N1BKQ25oMkZBSFFXc2xpTGtxQWVRQkhCcXRvWXRYTml3aGZfQVpXY3Br?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "www.marketscreener.com",
+   "t": 1796807495.355366,
+   "title": "Asian stocks slip on AI fears; firm dollar weighs on FX ahead of Fed rate hike",
+   "ts": 1796805515.0,
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVy0zQUdIVzdVWDY0dUJFSF9QOUFMaGtXalhpZ20zWWZFSy1PU3ZWNzRaQy1ad1BNWWNoZmpyWFgyR19lWmFEU2VpSUsxcVFjSEdWYmk5X052eS1qcXRTYzd0QWZmeFplc2F2aHFSNG9ZVDlXdko2Z1NZTkxQRWFBYmhTSFlEeVdIM3pZUWR6dFNLa25pLUdnWWRRaTdZRzBHX2FqY3Z4MzdfWFJabEllM1hqWk1Id29BZDBnem1MY3V1dldkaXlLWGFR?oc=5"
   }
  ],
  "journal": [],
@@ -1133,6 +1133,7 @@
   "2efbe4336e73": 1796721363.301655,
   "2f46025d7f7b": 1796734091.383578,
   "2f4ed6954990": 1796765571.6412,
+  "2f882ed9a4d3": 1796807495.355366,
   "2fd629be1cf7": 1796804910.807064,
   "310082781356": 1796742352.142989,
   "317242cfda48": 1796678120.247187,
@@ -1301,6 +1302,7 @@
   "76b153374e26": 1796661952.387664,
   "774d258930c4": 1796665307.768919,
   "777bc5c05cd5": 1796682298.6117,
+  "7807b0af3444": 1796807495.355366,
   "781321ebfdae": 1796739010.358478,
   "785a2182b2d1": 1796662757.862639,
   "79a97f8c749c": 1796747072.958069,
@@ -1500,6 +1502,7 @@
   "c4caff6ec6f5": 1796665680.950265,
   "c57f487c0fbe": 1796660103.058895,
   "c5a2e38d908d": 1796648173.51946,
+  "c5c50760ab93": 1796807495.355366,
   "c6082d377ba6": 1796750371.105336,
   "c6d08f005b79": 1796743923.863047,
   "c74e72f48799": 1796746479.97207,
@@ -1547,6 +1550,7 @@
   "d8686a174732": 1796743923.863047,
   "d8926cbf31ae": 1796679003.109472,
   "d8ba5ea52f14": 1796675872.838015,
+  "d917be7d7c30": 1796807495.355366,
   "d93d9f756132": 1796670730.526723,
   "d9c4d171d161": 1796803930.086651,
   "dad87cbc93fa": 1796679885.499225,
@@ -1604,6 +1608,7 @@
   "f20cc26f4a17": 1796658832.49517,
   "f27e7ba25940": 1796740965.80937,
   "f28ab2b24326": 1796646784.714331,
+  "f2c47f6a9a82": 1796807495.355366,
   "f43ffffb7ebc": 1796755449.616792,
   "f4e4f9dbdeb3": 1796740060.141353,
   "f50d425cd6c3": 1796717669.908483,
@@ -1615,6 +1620,7 @@
   "f79e4bd3d8e4": 1796645944.303541,
   "f7dbfece18ba": 1796679003.109472,
   "f7df71969445": 1796767198.38543,
+  "f7fd836dd855": 1796807495.355366,
   "f88cdf20d7a4": 1796803930.086651,
   "f94827e69576": 1796798685.032129,
   "f96dcca885b8": 1796681375.283734,
@@ -1627,6 +1633,7 @@
   "fc324dc605e8": 1796645944.303541,
   "fcce8943faaa": 1796681375.283734,
   "fd3dc604d5f4": 1796680658.249049,
+  "fd40c95b72b4": 1796807495.355366,
   "fd6fea804578": 1796799579.273152,
   "fd8e49dc88e5": 1796761525.177249,
   "fdbf8222358f": 1796764308.787417,
@@ -3548,6 +3555,28 @@
     "snapshot",
     "tariff",
     "top"
+   ]
+  },
+  "2f882ed9a4d3": {
+   "t": 1796807495.355366,
+   "tk": null,
+   "w": [
+    "agents",
+    "bets",
+    "but",
+    "could",
+    "cpu",
+    "double",
+    "intc",
+    "intel",
+    "nvidia",
+    "opportunity",
+    "overnight",
+    "sees",
+    "server",
+    "share",
+    "slides",
+    "taking"
    ]
   },
   "2fd629be1cf7": {
@@ -5989,6 +6018,20 @@
     "tumbles",
     "wall",
     "warning"
+   ]
+  },
+  "7807b0af3444": {
+   "t": 1796807495.355366,
+   "tk": null,
+   "w": [
+    "congress",
+    "expect",
+    "iran",
+    "more",
+    "next",
+    "nvidia",
+    "tariffs",
+    "what"
    ]
   },
   "781321ebfdae": {
@@ -8901,6 +8944,24 @@
     "trading"
    ]
   },
+  "c5c50760ab93": {
+   "t": 1796807495.355366,
+   "tk": null,
+   "w": [
+    "4",
+    "ahead",
+    "asymchem",
+    "decision",
+    "fall",
+    "fed",
+    "hong",
+    "kong",
+    "laboratories",
+    "rate",
+    "slips",
+    "wednesday"
+   ]
+  },
   "c6082d377ba6": {
    "t": 1796750371.105336,
    "tk": null,
@@ -10540,6 +10601,22 @@
     "what"
    ]
   },
+  "f2c47f6a9a82": {
+   "t": 1796807495.355366,
+   "tk": null,
+   "w": [
+    "ahead",
+    "asian",
+    "dollar",
+    "fears",
+    "fed",
+    "firm",
+    "hike",
+    "rate",
+    "slip",
+    "weighs"
+   ]
+  },
   "f43ffffb7ebc": {
    "t": 1796755449.616792,
    "tk": null,
@@ -10722,6 +10799,19 @@
     "productivity",
     "sees",
     "service"
+   ]
+  },
+  "f7fd836dd855": {
+   "t": 1796807495.355366,
+   "tk": null,
+   "w": [
+    "ahead",
+    "broadcom",
+    "decision",
+    "frankfurt",
+    "higher",
+    "open",
+    "rate"
    ]
   },
   "f88cdf20d7a4": {
@@ -10908,6 +10998,25 @@
     "tesla",
     "today",
     "tumbling"
+   ]
+  },
+  "fd40c95b72b4": {
+   "t": 1796807495.355366,
+   "tk": null,
+   "w": [
+    "but",
+    "even",
+    "expected",
+    "fed",
+    "interest",
+    "news",
+    "raise",
+    "rates",
+    "street",
+    "there",
+    "today",
+    "wall",
+    "worse"
    ]
   },
   "fd6fea804578": {
