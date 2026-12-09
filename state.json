@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "The Motley Fool",
-   "t": 1796808302.407718,
-   "title": "31.4% of Berkshire's Portfolio Is Parked in 3 AI Stocks. Here's the One I'd Buy Today.",
-   "ts": 1796807702.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdngxanVuTkI0US1ibkpPUDh3VTM2OUd1bHloa2w2eTVXZjl3M3Y5QnE0M1hacU9VNE92dUtUVG1TSTJWS05NY3F3dS1jeWRKVVdrdnBfWURBQkpsN1FnbEd3RkdvZ3UzS2ZQamxCay11WmdIRVNnU0x0NUQzc0xuWnBCZU1fMHo1OW9HT1JOUFlyNUg0WlA3ZU9jcEE1blVvbkdtTWFqaw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "The Motley Fool",
-   "t": 1796809020.047129,
-   "title": "Boeing's $745 Billion Backlog, Explained",
-   "ts": 1796808602.0,
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU2dwQWpfTWNhbEcwWEtzYVBQWjlxekpia2UycU10YnIwVnJta3E4NlBzUmVwUk9mME5nQV8xX3hTTzdEaXV3a0R6cVJXVlFvZ3FodXVCQkxVczhWZzlxSllOM0NhSGVDb0x0T0hTN043b0JibkVaSk5MUDJfY0VaaDBYOXR1d28?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "CryptoRank",
    "t": 1796809569.850726,
    "title": "FED Rate Decision Today: Donald Trump Demands Rate Cuts as Markets Expect 25 BPS Hike",
@@ -979,6 +961,24 @@
    "title": "JPMorgan, Goldman CEOs among leaders invited to attend Trump's AI taskforce roundtable - report",
    "ts": 1796823067.0,
    "url": "https://seekingalpha.com/news/4680722-jpmorgan-goldman-ceos-among-leaders-invited-to-attend-trumps-ai-taskforce-roundtable---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Coinpedia",
+   "t": 1796824231.809928,
+   "title": "Fed’s December Rate Decision Could Trigger Another US Stock Market Sell-Off",
+   "ts": 1796823437.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOGZWdTE2R0tjeWJHMDlfQXB6ZmVoMjl6SkgxYm4tdzJWZHlTczBKREl0X1FqeXdqWTFtQjR0VDZ5VENHNldMeFh4VmJ6MS11azNNa1Q0Ung2bEhvVktVeGJKZW9kZUM1S19lS01VdDJUWjNtZXZrMzNKM0wyeUc2T0NjemlGQXl0dExjRXcydjdkRUVhR0Z2QnhPWnAxdkVaaWtCVNIBqgFBVV95cUxPX3FoSFlxYm9uS1RRWHE5dV9tNmNKaHlob1NBblZFSVlCRVhoTjFpRktCMUFES3I1QVJncTdES2E3QWhoMTVuNFpZa0VHUkhPaVZqY3JJWVN0LThSSE1rakxWYWw4YWk5aXBxbmJhM1BuQzBxOGhsU0xFaXYxMjVUYmxmTjAtV1pGZERQZk9yZGRpQ2M4eFQ0R2xSdjdMWmdCYnAyRmxyU1BjQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796824231.809928,
+   "title": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
+   "ts": 1796819224.0,
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbXJBY2RXcDUzTGpsX2lHSnhtX1hlaVN4N0owZk1CZWt4SnNESG5aRTlSandUSXVHZlN6c1l3NGU2RHIzUTdldXF6ZVFOSTN1R3o5OHhIYUtBMU9YemJwRzNJallncWFCZlQ1MkwydzJpYWF2ZHprZ1N2ZlVqWE1WdWFPU2k1VHJRaWhsbTNBWnJpaUd3bEt6bldWM190dnhTM1BHb216b015eGt0YTVoMTlOZHRJelRYNThZb1ZOMl92ckhxZTE0SjBqS3l5ci1vNEVIRG5QYVNDZw?oc=5"
   }
  ],
  "journal": [],
@@ -1203,6 +1203,7 @@
   "410feefac060": 1796814949.792645,
   "4169a954fc77": 1796729100.512264,
   "416e2bcb715d": 1796655410.824602,
+  "4221bf94aa54": 1796824231.809928,
   "423b8a3f5bbc": 1796760462.177828,
   "42f4e02e331a": 1796740965.80937,
   "43cc973b7492": 1796739541.213121,
@@ -1579,6 +1580,7 @@
   "ca494c1ef37f": 1796741385.927478,
   "ca5ee59bca1b": 1796819880.693708,
   "cac014789e95": 1796814949.792645,
+  "cadf9d137e04": 1796824231.809928,
   "cb17059a9111": 1796802124.101566,
   "cb26a602cc78": 1796672926.759236,
   "cb75d2c4fd78": 1796820594.419353,
@@ -4707,6 +4709,22 @@
     "struggle",
     "talks",
     "tesla"
+   ]
+  },
+  "4221bf94aa54": {
+   "t": 1796824231.809928,
+   "tk": null,
+   "w": [
+    "another",
+    "could",
+    "december",
+    "decision",
+    "fed",
+    "market",
+    "off",
+    "rate",
+    "sell",
+    "trigger"
    ]
   },
   "423b8a3f5bbc": {
@@ -10208,6 +10226,22 @@
     "projet",
     "sanctionné",
     "séance"
+   ]
+  },
+  "cadf9d137e04": {
+   "t": 1796824231.809928,
+   "tk": null,
+   "w": [
+    "china",
+    "chip",
+    "congress",
+    "controls",
+    "export",
+    "mounting",
+    "moves",
+    "nvidia",
+    "scrutiny",
+    "tighten"
    ]
   },
   "cb17059a9111": {
