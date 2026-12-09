@@ -265,15 +265,6 @@
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1796827850.237367,
-   "title": "BoC: Elevated producer and import price inflation is expected to put upward pressure on consumer prices in the months ahead.|FJ",
-   "ts": 1796827698.0,
-   "url": "https://t.me/FinancialJuice/152434"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796827850.237367,
    "title": "BoC: Lower energy prices have improved near-term outlook for inflation.|FJ",
    "ts": 1796827698.0,
    "url": "https://t.me/FinancialJuice/152435"
@@ -979,6 +970,15 @@
    "title": "Fed meeting live updates: Trump pushes for lower interest rates ahead of Fed's final interest rate decision of 2026",
    "ts": 1796838333.0,
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSU9QSzlGaG4zakJqRU11dm9EbFlwaWxvM1JCejBzWGFVWi1kcUlBZmh4YUREaGpwYUxjMmlGTUxNTzdJVGxuNzlBMDl6M04wN2dITEZoYlJ0UzhGUVZrYWFhYmF0MjJxa1BQaS1pYlVfcGVGUjZVUjNsdDVXT1dkaW53WVYycjBrajVrY1c4ZjIwaTlvMktoV012X3pSdkxmTlQ1TnlpVmNOUjVtQXlrWFFLNjVFVWJzYXF0X3JROHJGYXhjUEZGQXhnaTFaa1h4QU5ERk9RNGVDS2lqTFNQY2hTTWsxNy1GQ1JTQktYZDEtVlpYRUFLWE1pVQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Benzinga",
+   "t": 1796841510.911009,
+   "title": "Costco Q1 Preview: After a 25% Stock Rally, Retail Giant Faces High-Stakes Earnings Test",
+   "ts": 1796840767.0,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXlsSXVacGQ3TThOazlPNTR4WjM2MnJwck5vZXpSMHd4eTBNYVNDalcwUG4yaVN0SFlBaDVRdHhvcmpwaldmWUxOX3VJX29MOFQ4UGIxSm14eFU4N1hHVWo1NkN0UmV4bEtLTmloUy0xbXBjX2VUZnh1ckpaeU1VTERENjNCZUZaY1dNZW1FZHBLRy10S0hTMlpXNEFiNWZ4QVhmMVVOQWhFdDNyckZicTRFdXpEdUY4Sk14X1dUTHdGdzg?oc=5"
   }
  ],
  "journal": [],
@@ -1617,6 +1617,7 @@
   "b7979cf07b3f": 1796663981.822258,
   "b79d6f1a061b": 1796732296.125415,
   "b7c8d3c7bb8d": 1796836410.072929,
+  "b7e3f5ac2a37": 1796841510.911009,
   "b8125598371f": 1796827850.237367,
   "b826840b19a9": 1796743923.863047,
   "b828d899690a": 1796734485.628459,
@@ -1725,6 +1726,7 @@
   "d50f84c9aecf": 1796816652.637359,
   "d535b26cf7cd": 1796815673.266392,
   "d590eabcbec0": 1796645944.303541,
+  "d5ac7ab6b190": 1796841510.911009,
   "d5bcfa34ecf2": 1796747072.958069,
   "d5c234a7a04d": 1796808302.407718,
   "d725a0142c74": 1796809020.047129,
@@ -12529,6 +12531,23 @@
     "talks",
     "terminate",
     "tesla"
+   ]
+  },
+  "d5ac7ab6b190": {
+   "t": 1796841510.911009,
+   "tk": null,
+   "w": [
+    "25",
+    "costco",
+    "earnings",
+    "faces",
+    "giant",
+    "high",
+    "preview",
+    "rally",
+    "retail",
+    "stakes",
+    "test"
    ]
   },
   "d5bcfa34ecf2": {
