@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "Invezz",
-   "t": 1796764308.787417,
-   "title": "SpaceX stock gains 5% ahead of next share lockup expiry",
-   "ts": 1796764124.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdXFjRXp2TFBYb0dwclJtUFhnTVB3SnJTNFUxQ1JrVnY2LW9DN1ZtZkxsWTV6cE52VGZ2SDRwODNxM3EySU5QUklvMHhqbXQ4bVVlWXR1ZFRteE9TMFpWclJZM1NXNWpidjFzejFiMVJZVXV6NmUwUWw1ZG8zOG11V1RlblB0VkpJa2lqdWFpQlppS29XTVQxeFBwTDh0cXRVVXc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "The Economic Times",
    "t": 1796764308.787417,
    "title": "AI security fears fuel cybersecurity stock rally, with ETF up nearly 85% in 2026",
@@ -979,6 +970,15 @@
    "title": "31.4% of Berkshire's Portfolio Is Parked in 3 AI Stocks. Here's the One I'd Buy Today.",
    "ts": 1796807702.0,
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdngxanVuTkI0US1ibkpPUDh3VTM2OUd1bHloa2w2eTVXZjl3M3Y5QnE0M1hacU9VNE92dUtUVG1TSTJWS05NY3F3dS1jeWRKVVdrdnBfWURBQkpsN1FnbEd3RkdvZ3UzS2ZQamxCay11WmdIRVNnU0x0NUQzc0xuWnBCZU1fMHo1OW9HT1JOUFlyNUg0WlA3ZU9jcEE1blVvbkdtTWFqaw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Motley Fool",
+   "t": 1796809020.047129,
+   "title": "Boeing's $745 Billion Backlog, Explained",
+   "ts": 1796808602.0,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU2dwQWpfTWNhbEcwWEtzYVBQWjlxekpia2UycU10YnIwVnJta3E4NlBzUmVwUk9mME5nQV8xX3hTTzdEaXV3a0R6cVJXVlFvZ3FodXVCQkxVczhWZzlxSllOM0NhSGVDb0x0T0hTN043b0JibkVaSk5MUDJfY0VaaDBYOXR1d28?oc=5"
   }
  ],
  "journal": [],
@@ -1539,6 +1539,7 @@
   "d1b0c9a33888": 1796713195.789816,
   "d1d0c0f17fe1": 1796754582.231749,
   "d232da2cfe10": 1796662757.862639,
+  "d23b783ba7df": 1796809020.047129,
   "d24d38fe1e05": 1796652373.798609,
   "d3108a6de1c7": 1796728249.437963,
   "d35ee55f9a6c": 1796654581.480654,
@@ -1549,6 +1550,7 @@
   "d590eabcbec0": 1796645944.303541,
   "d5bcfa34ecf2": 1796747072.958069,
   "d5c234a7a04d": 1796808302.407718,
+  "d725a0142c74": 1796809020.047129,
   "d75bf95fa369": 1796647786.265067,
   "d7e9f45b7a67": 1796680280.273402,
   "d8686a174732": 1796743923.863047,
@@ -9561,6 +9563,17 @@
     "tech",
     "tesla",
     "today"
+   ]
+  },
+  "d23b783ba7df": {
+   "t": 1796809020.047129,
+   "tk": null,
+   "w": [
+    "745",
+    "backlog",
+    "billion",
+    "boeing",
+    "explained"
    ]
   },
   "d24d38fe1e05": {
