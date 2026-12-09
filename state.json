@@ -261,51 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796825473.988255,
-   "title": "The Fed is all but certain to raise rates today. The bigger questions: How many more hikes are coming, and what will Warsh say?",
-   "ts": 1796821957.0,
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOY1A2TDRCQ0lCSGtVdnJyanhEWk1CaHBaX2Y2cEI1ZWxFZ3BvNTBYUnpkS1VUeVNoOVFwcm5aenNId1RmVlVsY0o3RnJteUpwTWxLWXk1X0NpTlNWQjVjMFFfMkg2Q1RwenlVaE5UR3Nfa1Y1OFphckdrU1N3S0drTUdtemY0ME9SSXZ2QlU5Yl9RSDFaNmRkOGdjMC1MdnpkYkc2aUFscVd2YTJtal9RNEtqUmQzX09abk16ZVQ3NU5TeWwwM2dWbU5lVlZOZ3Y2a3hON3RNR0h1clB6aEV3Szk5UGxSOVFDZk1Yem5JQkFGYmkyVzNMalRCbjJzQ24zY2NKVkVaazFXLVVucVVBMnUtQXpCdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "WSJ",
-   "t": 1796825473.988255,
-   "title": "Fed Meeting Today: Tech Stocks Under Pressure Again Ahead of Interest Rate Decision — Live Updates",
-   "ts": 1796824920.0,
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xOGJGRHBlR3l6cHd2MnlQLXFUbDV5d0t4VmNtSUpjS0h3dTNBNVU1Y1R2djZtaVY0YmdvT2tmRkk3bUpsaGk3VXY5OFZmM2pBWHJFNWw1azJNOWZFZ1FlWFZ1S3p2aHRjUG0zUlFCd0dPNXVnTGVieHdR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg.com",
-   "t": 1796825473.988255,
-   "title": "Inflation Replaces Fed Rate Move as Stock Traders’ Biggest Worry",
-   "ts": 1796824473.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2dDb3NTcXVtdFFqci1KYjM2eUpabFZYa0ZVeGZieVpMUmE4TmdEeVJEVy1LMEIzcGY3RkZqTEljVWhtMWR2RkUzekNBaDVXWHVPN1J3Wi1DZnh5NDlEc3dTNFJrM1dwQXlxcXB0SlhrQjROSHN3YXc5UnhSQUtla2NCcWx5cGs0dVVKYWNSUVpJM2xVS09BR0I1QVh6T2JhMHFuaE1peEV4ODJIUDc4Ujdsdjg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "ChartMill",
-   "t": 1796825473.988255,
-   "title": "Bitcoin Stocks Remain in a Deep Selloff, but the Group Is Starting to Split",
-   "ts": 1796823365.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY2ZHZ0FlajFmRHZlWGNtTm4zV3FBTXp0d1pST256VFRsdF9TZlYtQ0VZeGJfcHhCaFhPVm1xZ2Y2LTZXR3hzNXZNaHlZQmljeHJRRTQyUDJMdG9HeGpQeTczdkxQMnRKMGl6ZWNqVm9BN0tzZEtqdmREWk83ck5wR3I1OUxYcXdBRG5jZzU3cXNXZFZvX3ZKOVVSa2t2SW1pRmFLT3RMVElsMkl6WXJDVng3Q0R0OXBkbjRXOThOdGp2MFdX?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 9,
-   "src": "Yahoo Finance",
-   "t": 1796826180.541213,
-   "title": "Elon Musk Must Wait Until June to Sell SpaceX Shares, but Tesla’s $2.9 Billion Stake Unlocks This Month. SpaceX Is Down 2% as BNP Paribas Exane Sees 25% Downside",
-   "ts": 1796825215.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0tfZU1SUkZZc053Yzczcms3MzNoRG1GQWFQNXRxTGNkcE1lMTVkQ090TTdIbDBya2VqcC0xSndYN09RYWd0YmtoQzhYbHdhdkgxTkEwTHFGdjZBd1h5VjA0QXRBNExPMkVNNmhqY3VwZi1qSTdyVkwtQXJub3V5M1FBUElvNC11eTA5eVBQNng4TG9S?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Moomoo",
@@ -979,6 +934,51 @@
    "title": "Tax Loophole at Center of US ETF Industry to Cost $240 Billion",
    "ts": 1796837239.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-09/tax-loophole-at-center-of-us-etf-industry-to-cost-240-billion"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796838369.361487,
+   "title": "Anthropic Stock Plunged 12.9% on Day One — What History Says About Mega-IPOs",
+   "ts": 1796835643.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSEdsbExtT1dtS1cwRFBvbWxGTmhBekt0TEE0TUJsQ2NtZ24tenBLVVdUeHpfSURTRW5uczBDTUU2bGkxNkI3NC1ob0cwQnZCVUx3aURyUnk1bmlGMkppOUlvU2RlSUdoeDc1aXRMVmZIMkdseHlqU3RZa0ZvV0ZWVm1KcHdxY0tWM0lOMkhhOXhNSkZvWDlsNA?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1796838369.361487,
+   "title": "Mama's Creations tumbles 27% following Q3 earnings and revenue misses",
+   "ts": 1796838060.0,
+   "url": "https://seekingalpha.com/news/4680861-mamas-creations-tumbles-27-following-q3-earnings-and-revenue-misses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796838369.361487,
+   "title": "Fitch Ratings: Advances in AI & quantum computing raising perceived threat to encryption systems & pressure on companies to strengthen cryptographic security.|FJ",
+   "ts": 1796838092.0,
+   "url": "https://t.me/FinancialJuice/152487"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796838369.361487,
+   "title": "Fitch Ratings: AI and quantum advances raise cryptographic transition risks.|FJ",
+   "ts": 1796837971.0,
+   "url": "https://t.me/FinancialJuice/152485"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "marketscreener.com",
+   "t": 1796838369.361487,
+   "title": "European shares end higher on defence boost ahead of Fed rate decision",
+   "ts": 1796837895.0,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcHhHN2hvRDRqaWx0VEY5enNuQ3JaaW96bkxSLUlIelI0RzFWaVZjbkRLaHRLNmZ4bjBZdkMyXzYyUXU5QlkxN0VsR20xaklSY09nUGY1dGF5dzU2cTd6Nk85OFJfN2RqYUlfckZJeUJWLVZQOEVZaGw3Xzhhd3RJczduVXg2c1JUTHRZSDI4U2h6UlAxUDJFQUdWenZPeXVHVzdzOWRsMjNsOUhJb2F3blhQQlR4S2RLVnUzUzVZS1g?oc=5"
   }
  ],
  "journal": [],
@@ -1319,9 +1319,11 @@
   "61a2abcd2fe8": 1796679475.62074,
   "623853e6d6d8": 1796802124.101566,
   "629619ad13e5": 1796806200.233954,
+  "6298f78a537a": 1796838369.361487,
   "62a0d99fa9d1": 1796818756.570337,
   "62ded858af73": 1796806200.233954,
   "6370fde8c54a": 1796829085.158929,
+  "637f042326ce": 1796838369.361487,
   "63868ee28390": 1796751690.672499,
   "63e726e33aec": 1796721363.301655,
   "63e781117570": 1796829765.268335,
@@ -1533,6 +1535,7 @@
   "a0331b3caf48": 1796739541.213121,
   "a084da2ab0af": 1796737439.365519,
   "a0acd1f334f2": 1796717669.908483,
+  "a0e0de466d4e": 1796838369.361487,
   "a14de8867826": 1796728249.437963,
   "a1a1acc7bba3": 1796670730.526723,
   "a1fd97d9f19d": 1796828242.479817,
@@ -1587,6 +1590,7 @@
   "b007c244a61e": 1796740582.685978,
   "b03cfa265f11": 1796811376.552906,
   "b117a2cc91c2": 1796799579.273152,
+  "b16ac5d1bf71": 1796838369.361487,
   "b1929ced05c7": 1796808302.407718,
   "b2c2936af679": 1796815673.266392,
   "b2ebc3964ce1": 1796823224.861844,
@@ -1669,6 +1673,7 @@
   "cb17059a9111": 1796802124.101566,
   "cb26a602cc78": 1796672926.759236,
   "cb75d2c4fd78": 1796820594.419353,
+  "cc2fd964a066": 1796838369.361487,
   "cc761a230094": 1796753912.226062,
   "cc7b1ef42f99": 1796818756.570337,
   "cc814045ff5f": 1796740582.685978,
@@ -1772,6 +1777,7 @@
   "ec1a42fb0f38": 1796831445.788186,
   "ec86fb98cdf6": 1796645944.303541,
   "ecc86b7a4706": 1796672364.720946,
+  "eccf1bf1cdb0": 1796838369.361487,
   "ecfda7c1735d": 1796729100.512264,
   "ee3cdc1f421d": 1796712420.621666,
   "eeda8acd9349": 1796650077.532835,
@@ -6457,6 +6463,27 @@
     "trial"
    ]
   },
+  "6298f78a537a": {
+   "t": 1796838369.361487,
+   "tk": null,
+   "w": [
+    "advances",
+    "companies",
+    "computing",
+    "cryptographic",
+    "encryption",
+    "fitch",
+    "perceived",
+    "pressure",
+    "quantum",
+    "raising",
+    "ratings",
+    "security",
+    "strengthen",
+    "systems",
+    "threat"
+   ]
+  },
   "62a0d99fa9d1": {
    "t": 1796818756.570337,
    "tk": null,
@@ -6504,6 +6531,21 @@
     "plunge",
     "prices",
     "sales"
+   ]
+  },
+  "637f042326ce": {
+   "t": 1796838369.361487,
+   "tk": null,
+   "w": [
+    "ahead",
+    "boost",
+    "decision",
+    "defence",
+    "end",
+    "european",
+    "fed",
+    "higher",
+    "rate"
    ]
   },
   "63868ee28390": {
@@ -9638,6 +9680,20 @@
     "sues"
    ]
   },
+  "a0e0de466d4e": {
+   "t": 1796838369.361487,
+   "tk": null,
+   "w": [
+    "advances",
+    "cryptographic",
+    "fitch",
+    "quantum",
+    "raise",
+    "ratings",
+    "risks",
+    "transition"
+   ]
+  },
   "a14de8867826": {
    "t": 1796728249.437963,
    "tk": null,
@@ -11651,6 +11707,23 @@
     "warns"
    ]
   },
+  "cc2fd964a066": {
+   "t": 1796838369.361487,
+   "tk": null,
+   "w": [
+    "12",
+    "9",
+    "about",
+    "anthropic",
+    "day",
+    "history",
+    "ipos",
+    "mega",
+    "one",
+    "plunged",
+    "what"
+   ]
+  },
   "cc761a230094": {
    "t": 1796753912.226062,
    "tk": null,
@@ -13239,6 +13312,20 @@
     "talks",
     "tesla",
     "wall"
+   ]
+  },
+  "eccf1bf1cdb0": {
+   "t": 1796838369.361487,
+   "tk": null,
+   "w": [
+    "27",
+    "creations",
+    "earnings",
+    "following",
+    "mama",
+    "misses",
+    "revenue",
+    "tumbles"
    ]
   },
   "ecfda7c1735d": {
