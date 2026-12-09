@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Free Press Journal",
-   "t": 1796802124.101566,
-   "title": "Monomark Engineering Rewards IPO Investors With Stellar Debut, Shares Rally Over 27% Amid Strong Buying",
-   "ts": 1796798890.0,
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYzc3cWRkZkQyMFZ5SlFDWlFiMWpmVllfclJkUG1Ud3E0N21qTHJyU1RqdXBBb2JHUlJnT05oSTZuS1BOM3RET0picmgzWEhKZDd3U0s5UTNxNVZLTl9EMFpnV010WHRMRjNtand2OXIyQ2FLcmJSMG1wNUpkV3l2cDhUNlRNMUFKVkIxUUY1cEVyOFEybmNHRTcwSng1NXI0ak9WZTBmbDhFZlQ4XzltRmk3ZXVNR2xtbjRKYXRoR0hRLUE4ZF9oSFNBWnBIZkdxS09FTFhRWDEtUm44anBpSjdURk54Nm80QlA00gHrAUFVX3lxTFBjNzdxZGRmRDIwVnlKUUNaUWIxamZWWV9yUmRQbVR3cTQ3bWpMcnJTVGp1cEFvYkdSUmdPTmhJNm5LUE4zdERPSmJyaDNYSEpkN3dTSzlRM3E1VktOX0QwWmdXTXRYdExGM21qd3Y5cjJDYUtyYlIwbXA1SmRXeXZwOFQ2VE0xQUpWQjFRRjVwRXI4UTJuY0dFNzBKeDU1cjRqT1ZlMGZsOEVmVDhfOW1GaTdldU1HbG1uNEphdGhHSFEtQThkX2hIU0FacEhmR3FLT0VMWFFYMS1SbjhqcGlKN1RGTng2bzRCUDQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Investing.com South Africa",
-   "t": 1796802124.101566,
-   "title": "U.S. futures fall, Nasdaq down 1% with Fed rate hike, Nvidia filing in focus By Investing.com",
-   "ts": 1796798700.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb3k3RjlkN1I1MndOeFNXNThuanFNZ2VZYUJ1YUl5REIzeEtxWHZPTVlBZU9iQzhuSmxIZjI5Y2xmRHNjSVUtQnE3WmJBX0dTTUUyTmpLbU02S01aNUhsSFVMdmlBcVNjcGtrbUg5SlY2MTkwYkEwc0hxYVdGOS1qYjJackVpUDVWSTBaQUljSjVyUV9UN0JTOUJiQ1pVUW1PV1J3aUhWNm1qeVhYM240SG9rNFFydUZ0NFE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Invezz",
    "t": 1796802124.101566,
@@ -979,6 +961,24 @@
    "title": "Trump Demands Fed Governors Cut Rates in Reported Email",
    "ts": 1796816807.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-09/trump-demands-fed-governors-cut-rates-in-reported-email-video"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1796817477.26872,
+   "title": "ECB's Nagel: Long-term inflation expectations are strongly anchored|FJ",
+   "ts": 1796817143.0,
+   "url": "https://t.me/FinancialJuice/152393"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796817477.26872,
+   "title": "ECB's Nagel: The ECB potentially has to act again in December.|FJ",
+   "ts": 1796817147.0,
+   "url": "https://t.me/FinancialJuice/152394"
   }
  ],
  "journal": [],
@@ -1400,6 +1400,7 @@
   "9242d5b4ba27": 1796737864.896938,
   "9247ce3fa3aa": 1796742352.142989,
   "9281cec92afb": 1796657154.917595,
+  "9319960711a8": 1796817477.26872,
   "941c30b6a568": 1796804910.807064,
   "94fea6aaaba0": 1796812762.35679,
   "952e6bab7a79": 1796748746.695079,
@@ -1569,6 +1570,7 @@
   "d0036c334f44": 1796645944.303541,
   "d0af6fa6eff9": 1796673897.737435,
   "d0ea79d31bc4": 1796650977.472358,
+  "d0f0f05e456f": 1796817477.26872,
   "d100059dfdde": 1796733698.285158,
   "d10b3d5ad684": 1796650077.532835,
   "d10ea3fde018": 1796656659.057105,
@@ -1608,6 +1610,7 @@
   "df8bdde67bda": 1796722823.457006,
   "dffe96601aa2": 1796767885.222063,
   "e0512029e6ac": 1796711750.258106,
+  "e05fa8bb171c": 1796817477.26872,
   "e154d7c07865": 1796663531.917247,
   "e175bde05cef": 1796734899.863439,
   "e1c2b4e12520": 1796659216.066875,
@@ -7478,6 +7481,20 @@
     "year"
    ]
   },
+  "9319960711a8": {
+   "t": 1796817477.26872,
+   "tk": null,
+   "w": [
+    "anchored",
+    "ecb",
+    "expectations",
+    "inflation",
+    "long",
+    "nagel",
+    "strongly",
+    "term"
+   ]
+  },
   "941c30b6a568": {
    "t": 1796804910.807064,
    "tk": null,
@@ -10663,6 +10680,19 @@
     "tells",
     "trading",
     "will"
+   ]
+  },
+  "e05fa8bb171c": {
+   "t": 1796817477.26872,
+   "tk": null,
+   "w": [
+    "act",
+    "again",
+    "december",
+    "ecb",
+    "has",
+    "nagel",
+    "potentially"
    ]
   },
   "e154d7c07865": {
