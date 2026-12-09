@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "FinanceFeeds",
-   "t": 1796822629.491269,
-   "title": "Tesla Stock $360: TSLA 15% Below Last Week as the Fed Meets",
-   "ts": 1796822267.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdkZVaUdHWUZld09HTGx4ZUJGU0N0cVFlMmcyd1JvNl85RDVTMFRqRmpOdlNneTlkQVRkRnBHSjE4ZU9nM0FKU3VwN2psRTBwcGJ3eVNic0FUVnBwOC1TdHNHSVI3cFZyZkJIMV8zYmx3dlFGNkM3ZUF0WF83RWFxZmZXMFdMM2VEb1hFdmJnVTNXeFQ2UzBKREhWTTdNeXpwanBqclM1YkJsNEFaMnc?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 7,
    "src": "JournalArta",
@@ -979,6 +970,15 @@
    "title": "Midday Need to Know: Google expands Gemini enterprise, chip stocks rally on Micron’s buyback limits, & more",
    "ts": 1796834914.0,
    "url": "https://seekingalpha.com/news/4680868-midday-need-to-know-google-expands-gemini-enterprise-chip-stocks-rally-on-micron-s-buyback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "24/7 Wall St.",
+   "t": 1796835625.480798,
+   "title": "Goldman Sachs Says Wall Street Has Already Done the Fed’s Job. Kevin Warsh Is Going to Raise Rates Anyway.",
+   "ts": 1796833620.0,
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTVhHOGFuNVNKYk5UdEo1YTNWX3ZURXFGNER6cXg3OU9Bd0lLbFk1M3laZkZ1LXVpVHVlZmZzNzFhQXJkMV8xZGYyWnVCTlh2ck5qSml3Q0V4aGpWVmVfTUx1N0ZOSzBIY0p4UF9yYjNLRDE3WkdfeWVFQlBON2ZSWGgwekdBWGJlVExMU2F1aS1mQ21EZFVrYXFrUGFQcUtzSURWVUlsaTVTZHV6Vnp5SlNJUGJBYTJ1ZGx3SktIQmhFdHNUWm1iR3FFOUVmS21WdTRPOGRVZnVTd3NZdWxIag?oc=5"
   }
  ],
  "journal": [],
@@ -1106,6 +1106,7 @@
   "1a421e58926d": 1796721363.301655,
   "1b1d799c979d": 1796663531.917247,
   "1b54439cddd1": 1796767198.38543,
+  "1b5d6c841e39": 1796835625.480798,
   "1b726e1e54fd": 1796808302.407718,
   "1ba360fe188c": 1796645944.303541,
   "1c028713af3f": 1796723568.603625,
@@ -1183,6 +1184,7 @@
   "3271f95efbf7": 1796677622.321531,
   "32cd0799e764": 1796803930.086651,
   "3318c156f99d": 1796653663.834423,
+  "3385777dbe9d": 1796835625.480798,
   "342b38bee15d": 1796814075.188645,
   "344381c4d8ef": 1796740965.80937,
   "34743a4ccc1c": 1796651762.328976,
@@ -1318,6 +1320,7 @@
   "63e726e33aec": 1796721363.301655,
   "63e781117570": 1796829765.268335,
   "643c8b9898f3": 1796731115.201836,
+  "643fdd74d686": 1796835625.480798,
   "64b0386ea577": 1796660693.996089,
   "64f2dee421ce": 1796764717.624732,
   "655f3b16455c": 1796750801.693092,
@@ -4481,6 +4484,27 @@
     "spacex"
    ]
   },
+  "3385777dbe9d": {
+   "t": 1796835625.480798,
+   "tk": null,
+   "w": [
+    "already",
+    "anyway",
+    "done",
+    "fed",
+    "going",
+    "goldman",
+    "has",
+    "job",
+    "kevin",
+    "raise",
+    "rates",
+    "sachs",
+    "street",
+    "wall",
+    "warsh"
+   ]
+  },
   "342b38bee15d": {
    "t": 1796814075.188645,
    "tk": null,
@@ -6434,6 +6458,20 @@
     "thing",
     "what",
     "when"
+   ]
+  },
+  "643fdd74d686": {
+   "t": 1796835625.480798,
+   "tk": "META",
+   "w": [
+    "antitrust",
+    "curbing",
+    "draws",
+    "meta",
+    "rival",
+    "scrutiny",
+    "tools",
+    "whatsapp"
    ]
   },
   "64b0386ea577": {
