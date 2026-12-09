@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1796817477.26872,
-   "title": "ECB's Nagel: Long-term inflation expectations are strongly anchored|FJ",
-   "ts": 1796817143.0,
-   "url": "https://t.me/FinancialJuice/152393"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796817477.26872,
-   "title": "ECB's Nagel: The ECB potentially has to act again in December.|FJ",
-   "ts": 1796817147.0,
-   "url": "https://t.me/FinancialJuice/152394"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Benzinga",
-   "t": 1796818756.570337,
-   "title": "Microsoft Lifts Stocks, Urges Congress To Pass Sweeping AI Safety Laws; Fed Expected To Raise Interest Rates",
-   "ts": 1796817872.0,
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPX0ZjV1hpSVpGRGVxSVFBTGtlNVQ3aHBTcHpfYlVVLU52ZHRKbUFhU29UclFrTGpDUnJKeFl3amx0UkJCdTlOV3dsVlFWUUVyVC1NMmxTYW83Y3psYVdGRDRUcm4zLVdzQ1JGRE90ODM4OXd3RkIwTEZTZHFlYTBiOWs2NkUyR2I3Umg1TWJxQURYZ2Q0c2pndkVRNjRKUlhReXl3aFF0eWo5YVQ0bkdxTzM4WEsyLW9XNXAzMEs2LXFoMm16MVhiblZpbS1tN0R1dURxNVBfSWhRTW1XaGtJN2dPcllXMkJxT3c?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Stock Titan",
-   "t": 1796818756.570337,
-   "title": "Chip Stocks Slip Hours Before the Fed's Rate Decision",
-   "ts": 1796817608.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTHRhNjdWMWtiSmZvYUd6ZllReFVmTmg3QlZBeDV1VGEtUFBJUngteGxDcl9fcnRwYU11OU9oUy04YkNTNUFYckszQmVvWGVFMTlNTENycjJkNEJCeE1xVHJzdFdNblhmWkdZdzU1MkM0ZkVGRTZiYTd4RGtvZVRhQw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "marketscreener.com",
    "t": 1796818756.570337,
@@ -979,6 +943,42 @@
    "title": "Trump emails Federal Reserve officials to call for lower rates; Fed likely to lift rates Wednesday",
    "ts": 1796828340.0,
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1796831445.788186,
+   "title": "Marriott Vacations Worldwide adds 9% as 2026 guidance rises, 2027 outlook unveiled",
+   "ts": 1796831022.0,
+   "url": "https://seekingalpha.com/news/4680826-marriott-vacations-worldwide-adds-9-percent-as-2026-guidance-rises-2027-outlook-unveiled?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796831445.788186,
+   "title": "SpaceX Just Named This Industrial Stock in Plans for a $24 Billion AI Data Center",
+   "ts": 1796829602.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMmpLNTUzUlZpNzhKUzZyQmpHOGV4ZEptckZPemx5X0xRbjFhbWhPSko0bVJaZ0pXS3I0X0xVVVBVd04yRU1WZ0h5R1BlQVV0TTFhZmkyUFMtdXV1dlNGcTdTNkY2YmhvYjU3MUJQZVRwQW5TU3FsTk9taVFCcF9YREpJNVRBemgxaGJBS0Q3TG1pVHVoRTdTNlMtdmVqalk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Investor's Business Daily",
+   "t": 1796831445.788186,
+   "title": "Nvidia Rallies As Investors Brace For 10-Q Report",
+   "ts": 1796831280.0,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTFVoaUZtTnI3MEM2QzNkTDBXNnIzd3FGMjMtS001RVBjVWJCWk5aT1I3YTUtSFY4RXA5d1hDSDNXMm84Q1FKRUlqbTRCbGNjY3dwd2hvOXg3QWgxR1diU3hvUERURDJRNWtHeS1iSDlETkFoWlZ4Skd4aDNsV3YtSF9YX2FpV0R1UGZzeGt3WDc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796831445.788186,
+   "title": "Coinbase Global advances 11%, rebounding after a steep monthly decline",
+   "ts": 1796831100.0,
+   "url": "https://seekingalpha.com/news/4680845-coinbase-global-advances-11-percent-rebounding-after-a-steep-monthly-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1205,6 +1205,7 @@
   "3be9af0ea8a2": 1796650585.101759,
   "3cd1e7aa2694": 1796764717.624732,
   "3d0e0551872c": 1796718374.069512,
+  "3d63ae65b07c": 1796831445.788186,
   "3e6bf640d9c0": 1796659216.066875,
   "3e72fef85182": 1796764717.624732,
   "3f204855b46d": 1796798685.032129,
@@ -1366,7 +1367,9 @@
   "79bb7b012425": 1796730343.84044,
   "7a43a5af7b1f": 1796648798.097291,
   "7a953e7a5900": 1796647355.073146,
+  "7b56a4bebd71": 1796831445.788186,
   "7ce3c42e3799": 1796815673.266392,
+  "7d1d3ce338f6": 1796831445.788186,
   "7d940e2e6608": 1796726274.097538,
   "7dc93e68ae0d": 1796646784.714331,
   "7de4f174aa4f": 1796679885.499225,
@@ -1590,6 +1593,7 @@
   "c1ba219b4bb5": 1796829765.268335,
   "c1d24023d6af": 1796656659.057105,
   "c21a2ccdf902": 1796658029.342352,
+  "c2aa3839f3b0": 1796831445.788186,
   "c2e14e04fcb2": 1796822629.491269,
   "c356a62d9b41": 1796663531.917247,
   "c36336a0560c": 1796652373.798609,
@@ -1724,6 +1728,7 @@
   "ea31dc445d16": 1796735653.423739,
   "ea7d74bf416f": 1796756235.683798,
   "eb03384eb247": 1796729933.291108,
+  "ec1a42fb0f38": 1796831445.788186,
   "ec86fb98cdf6": 1796645944.303541,
   "ecc86b7a4706": 1796672364.720946,
   "ecfda7c1735d": 1796729100.512264,
@@ -4735,6 +4740,21 @@
     "today"
    ]
   },
+  "3d63ae65b07c": {
+   "t": 1796831445.788186,
+   "tk": null,
+   "w": [
+    "24",
+    "billion",
+    "center",
+    "data",
+    "industrial",
+    "just",
+    "named",
+    "plans",
+    "spacex"
+   ]
+  },
   "3e6bf640d9c0": {
    "t": 1796659216.066875,
    "tk": null,
@@ -7107,6 +7127,21 @@
     "turmoil"
    ]
   },
+  "7b56a4bebd71": {
+   "t": 1796831445.788186,
+   "tk": "NVDA",
+   "w": [
+    "broadcom",
+    "buyback",
+    "earnings",
+    "fed",
+    "key",
+    "micron",
+    "nvidia",
+    "stories",
+    "watch"
+   ]
+  },
   "7ce3c42e3799": {
    "t": 1796815673.266392,
    "tk": null,
@@ -7123,6 +7158,23 @@
     "part",
     "rate",
     "trickier"
+   ]
+  },
+  "7d1d3ce338f6": {
+   "t": 1796831445.788186,
+   "tk": null,
+   "w": [
+    "2026",
+    "2027",
+    "9",
+    "adds",
+    "guidance",
+    "marriott",
+    "outlook",
+    "rises",
+    "unveiled",
+    "vacations",
+    "worldwide"
    ]
   },
   "7d940e2e6608": {
@@ -10399,6 +10451,17 @@
     "valuation"
    ]
   },
+  "c2aa3839f3b0": {
+   "t": 1796831445.788186,
+   "tk": null,
+   "w": [
+    "10",
+    "brace",
+    "investors",
+    "nvidia",
+    "rallies"
+   ]
+  },
   "c2e14e04fcb2": {
    "t": 1796822629.491269,
    "tk": null,
@@ -12484,6 +12547,20 @@
     "sales",
     "sees",
     "stifel"
+   ]
+  },
+  "ec1a42fb0f38": {
+   "t": 1796831445.788186,
+   "tk": null,
+   "w": [
+    "11",
+    "advances",
+    "coinbase",
+    "decline",
+    "global",
+    "monthly",
+    "rebounding",
+    "steep"
    ]
   },
   "ec86fb98cdf6": {
