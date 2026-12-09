@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "The Peoples Person",
-   "t": 1796761525.177249,
-   "title": "Man United shares surge on stock market following report of Saudi takeover worth up to £7.7bn",
-   "ts": 1796757990.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcGFpejRWalJCc0NyMjEwODZ4LXhZcm12aHlyMkl5dHVKS0ZJaHllVFFfNmpmemotYVN6d1Z0d3d2UmpULXBvc05vM3RzOXNLa1d4U19mWlhiZllKTlNLWFE2bmxPOFBxOFB5X2NZNFR5Q1ZncmhRNUZ1NnBYZ2tlWmlSMVlLTmVtLWczUVRrdHlaa1dyQ2syb0xNY0VtMWtwQzAwM1JB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Benzinga",
-   "t": 1796762340.16096,
-   "title": "Broadcom Could Swing By $159 Billion After Earnings",
-   "ts": 1796761927.0,
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWHQtT0dORVJ6WUdOamdqX1JSZWhLUDdJVUI0cnVoMzBNUXk0Z2FEUmJXZVNlcUgtQTVsbFJLdUZtM1FqbU9qR0dDSlZ6djVWOW15ZTFXZTZpM0tSQkMzX0NRaV9UaVJxN25PZGpPVVZVN0prb3JGbjN5Z05xSU03SzJPejF2VTZnUzRrS1pad1dZXzZ6N2xjRm92SUlLQUN6QTBNc3UwMEpUUQ?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 6,
-   "src": "Dailyhunt",
-   "t": 1796763550.507847,
-   "title": "US markets take a breather on Tuesday, open in green; Nvidia, Alphabet, Microsoft surge up to 3%",
-   "ts": 1796760931.0,
-   "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPdDRoNVY4Z0RuWXVPMXktVWNiSVhZb2lCNkd0U0VObDdYUnVPTUlweXpPUFJveWhMZTdXbm1obTluZE5mY1B4UjgwOUJBckVPbzRSVXpLdzhnMHNvMG96VnlES1lhc3VBN1M0ODBmbW43TVZIaW0wRHFlakliRURYekI5VjFIelVzNWhJR2loRDhjSTVDc1RucTRoWnVfdWJVU3VQV25tNjBsNm1Zbm9KNzZNcmR4VDFvZXBmRVU2QXFKYVlER0dxOXBFV2hqUXY3aVFLVkVnWWpFOGVhTFFGeEYyeFZ3ZlFrNldqOGhnR0szOHVNdFFtU1VWUGRsLUpnQXdHRXBja2tzTUJWUGtDTnB1M09zWV9lMWgtRzA3U2lxUlRUQ0NfV0RkV1FZX3RMWFFuRVhnclh6ak9EMk02WXhBQVhubXJoLXgwQzRzMkRTNHBtelFEVFpzbzFkV3UyTUE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "PBS",
-   "t": 1796764308.787417,
-   "title": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
-   "ts": 1796762852.0,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObWVXc3J1eTZPWFp3NlNBbFRVS1dRZkJOUy1RUkw1dlpMU3paWDNwcW53WGNwX29TN29QR2lFaF9adDUtU3A3bEp3MGl6bTc2LU1YWXR4MmY4U0VJT3RnRlBBOWp3MFNaOWdpU1luTlBHR1lLQ0owcmNIMGFVM0M0THNwbmxUMURfYlpYNDI1SC02Vm1PSVhsRmI4OHNEanFFakNWXy1kNm9nY0MzdGlYTGlIR25mWld4R0h0dEFCOTDSAcYBQVVfeXFMTTREZThJS0JBd3hRVElpOGVoVEctTGc5VFoteGxxdmYzaHVVTzF0WHFxVFEtdGh1eTVYeHZuQkxfaU1wLUJnc1N2Rzk4czJpWlcyemJKTi1qSzY2cnljcjgxdHdwUFJNeTZKNlBpMDBJMFdMV1N2VzYxZmkxNzhJNDBqQUhfZ21rRERjRWtIYVdrcDQ4cEVRdnJ5dTM5aGNHdGtOeXYyQ3ZlZnlDLWZKb3poNnQ3OTNQQUoxZTlTVDVRVFNmNXNn?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Invezz",
@@ -979,6 +943,42 @@
    "title": "Asian stocks slip on AI fears; firm dollar weighs on FX ahead of Fed rate hike",
    "ts": 1796805515.0,
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVy0zQUdIVzdVWDY0dUJFSF9QOUFMaGtXalhpZ20zWWZFSy1PU3ZWNzRaQy1ad1BNWWNoZmpyWFgyR19lWmFEU2VpSUsxcVFjSEdWYmk5X052eS1qcXRTYzd0QWZmeFplc2F2aHFSNG9ZVDlXdko2Z1NZTkxQRWFBYmhTSFlEeVdIM3pZUWR6dFNLa25pLUdnWWRRaTdZRzBHX2FqY3Z4MzdfWFJabEllM1hqWk1Id29BZDBnem1MY3V1dldkaXlLWGFR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Investing.com Canada",
+   "t": 1796808302.407718,
+   "title": "Hormel Foods stock rating cut by Goldman Sachs on weak guidance, rising costs",
+   "ts": 1796807787.0,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVGxqcnhZVWdYX3FtdEVBcWdCcld2NlR5Z1pJNXMzd1FfeXYwR0dXS0RRSF9JMUxQUFZ0LVo0eGwzX1dwcGh2Y3ZkeFpZQnBzeXRXTXJLcldrUnRJUHRZOVNuTEVkYU11aUZhNTdpVGFCR3BkTnJiTWxDUXd3eldfQmYwOGQydlVfWXQxVnlEdlUzVVR6MDlzT1paV003U00wbm5qU3BpUDlCNTJZSEdPMTJRUWlPd05yb3BvRzNmRXpWZy10LVhoQ09HNFRxTHpJd1VF?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796808302.407718,
+   "title": "Thakoor: Inflation Leaves Limited Scope for Rates Cuts (Video)",
+   "ts": 1796808277.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-09/thakoor-inflation-leaves-limited-scope-for-rates-cuts-video"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "marketscreener.com",
+   "t": 1796808302.407718,
+   "title": "FTSE 100 rises ahead of Fed rate decision",
+   "ts": 1796807789.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd29JR0tNNzZPR3BVZFc0djZWcXRPa2R4VERBdW1VYTlua240bXB1VGZGSjFpSFpLdjRkVFBPNGdWaTMyRWZZRE5pN215TkJmWXRFWURaQmRGSk8zelRDcnFzYlhPOGxWZWFJSDFsTnByTUNGN2g4YzZEQ0pXeE5CODl6X1BoM21sN2ZiWExrblFFZnp3Zzh0ZGdB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Motley Fool",
+   "t": 1796808302.407718,
+   "title": "31.4% of Berkshire's Portfolio Is Parked in 3 AI Stocks. Here's the One I'd Buy Today.",
+   "ts": 1796807702.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdngxanVuTkI0US1ibkpPUDh3VTM2OUd1bHloa2w2eTVXZjl3M3Y5QnE0M1hacU9VNE92dUtUVG1TSTJWS05NY3F3dS1jeWRKVVdrdnBfWURBQkpsN1FnbEd3RkdvZ3UzS2ZQamxCay11WmdIRVNnU0x0NUQzc0xuWnBCZU1fMHo1OW9HT1JOUFlyNUg0WlA3ZU9jcEE1blVvbkdtTWFqaw?oc=5"
   }
  ],
  "journal": [],
@@ -1082,6 +1082,7 @@
   "1a421e58926d": 1796721363.301655,
   "1b1d799c979d": 1796663531.917247,
   "1b54439cddd1": 1796767198.38543,
+  "1b726e1e54fd": 1796808302.407718,
   "1ba360fe188c": 1796645944.303541,
   "1c028713af3f": 1796723568.603625,
   "1c052eac44b8": 1796755449.616792,
@@ -1340,6 +1341,7 @@
   "86993eb136d4": 1796797330.872909,
   "86b7fbd5e427": 1796657154.917595,
   "87a44f28d7fd": 1796678120.247187,
+  "8909db851b58": 1796808302.407718,
   "894046951e4f": 1796719696.294973,
   "8957bc5a4df8": 1796653093.179028,
   "89767578df4b": 1796654152.6436,
@@ -1461,6 +1463,7 @@
   "b00779e5cad3": 1796724823.410739,
   "b007c244a61e": 1796740582.685978,
   "b117a2cc91c2": 1796799579.273152,
+  "b1929ced05c7": 1796808302.407718,
   "b2f1099f61ab": 1796657604.103877,
   "b5fc14a9223e": 1796755850.657637,
   "b72027da1825": 1796802124.101566,
@@ -1545,6 +1548,7 @@
   "d5023cdf09a7": 1796744738.165497,
   "d590eabcbec0": 1796645944.303541,
   "d5bcfa34ecf2": 1796747072.958069,
+  "d5c234a7a04d": 1796808302.407718,
   "d75bf95fa369": 1796647786.265067,
   "d7e9f45b7a67": 1796680280.273402,
   "d8686a174732": 1796743923.863047,
@@ -2777,6 +2781,22 @@
     "surges",
     "their",
     "today"
+   ]
+  },
+  "1b726e1e54fd": {
+   "t": 1796808302.407718,
+   "tk": null,
+   "w": [
+    "costs",
+    "cut",
+    "foods",
+    "goldman",
+    "guidance",
+    "hormel",
+    "rating",
+    "rising",
+    "sachs",
+    "weak"
    ]
   },
   "1ba360fe188c": {
@@ -6583,6 +6603,19 @@
     "updates"
    ]
   },
+  "8909db851b58": {
+   "t": 1796808302.407718,
+   "tk": null,
+   "w": [
+    "100",
+    "ahead",
+    "decision",
+    "fed",
+    "ftse",
+    "rate",
+    "rises"
+   ]
+  },
   "894046951e4f": {
    "t": 1796719696.294973,
    "tk": null,
@@ -8361,6 +8394,20 @@
     "why"
    ]
   },
+  "b1929ced05c7": {
+   "t": 1796808302.407718,
+   "tk": null,
+   "w": [
+    "cuts",
+    "inflation",
+    "leaves",
+    "limited",
+    "rates",
+    "scope",
+    "thakoor",
+    "video"
+   ]
+  },
   "b2f1099f61ab": {
    "t": 1796657604.103877,
    "tk": null,
@@ -9656,6 +9703,22 @@
     "trade",
     "valuation",
     "why"
+   ]
+  },
+  "d5c234a7a04d": {
+   "t": 1796808302.407718,
+   "tk": null,
+   "w": [
+    "3",
+    "31",
+    "4",
+    "berkshire",
+    "buy",
+    "here",
+    "one",
+    "parked",
+    "portfolio",
+    "today"
    ]
   },
   "d75bf95fa369": {
