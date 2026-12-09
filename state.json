@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796768724.796359,
-   "title": "DOJ indicts Chinese executive who helped divert Nvidia chips to China",
-   "ts": 1796768484.0,
-   "url": "https://seekingalpha.com/news/4680514-doj-indicts-chinese-executive-who-helped-divert-nvidia-chips-to-china?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Benzinga",
-   "t": 1796797330.872909,
-   "title": "Golden Heaven Group Stock Rallies 60% in Overnight - Golden Heaven Group Hldgs (NASDAQ:GDHG)",
-   "ts": 1796795601.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkg3Ul9sNDN3Snd1M2NfWWZBYlZ5aEtjbk9kS0NOWHR3amYwdVF1ZGFoWGlXUzBmWVlPMjBaNGxOWEZpUmY3QW5JOVVwc2RVVEpzTXVoQlNDQW5SUkN1dEpCWUM0cWk4M09iZWVTc1RUV1h0bHFHZlE0YjJpbDlUYVA3OG1sRFN6YTFZOTRvWFNtZlBVWUY2X2h6TWU1cWpDOGx4QkZ5UmxWUWpkLVhfRl9Tc3VJZmNRczhB?oc=5"
-  },
-  {
    "kind": "info",
    "score": 7,
    "src": "Seeking Alpha",
@@ -979,6 +961,24 @@
    "title": "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says.",
    "ts": 1796812802.0,
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdko5cEgtZkFvNTE3RG5PR1owNWxvQ3hYWnZGaGQzaHplbG1DUTNTdFQxQjRhaVQ2R2lUMzdVcEk0c09Ta2NrTjlLa3lYMjdsY2VOazBrRFFwOXZZYXl2SExSUkp6M0NzWXBOZXkyNnVrTmZtMm5VeW83N1p6VEdEY2pqRjFtQUxka2VtMHNFNE9IVnRnemlES0dwZ2VSa0pVdjdQdGhZa1psbmlzbjF1VW5JMjB1MUNQX04ybHBPTTd1UHpG?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Opening Bell Daily",
+   "t": 1796813640.217831,
+   "title": "Nvidia is dominating headlines but the Fed poses the bigger overhang on markets",
+   "ts": 1796813554.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWdXSkJYd1NnQUdzTHpaMEJWNmUxVVh0dDc1TDNuVDRuQmtFR3oxNVpVd1ZkYktBSUVoeGZRWW5KOWhRVTJCRWN0QWxtLVRVX0xoNWRfcnVqSlR0M1RYY3RxTHhrcTdjQkpZVG9JTU9YVmwwV3A2UVlaZjNuOVJUQlZBSEdXZWhCcTNGVDFKbU9IalE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Invezz",
+   "t": 1796813640.217831,
+   "title": "Broadcom earnings today: why is Wall Street bracing for a 10% stock swing?",
+   "ts": 1796813353.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUC1nY1hnMS1OME81X2k5Y1VYVVZTZ2p6cVpKbHNoeTFadlQwX1ItVGpRTnFGQ3hSemJKZ2FkeF9XQWZsZld2SDJLTWxJdHhZa0p0eVpEdGZ2TnFrTWxNV1ZpVmRsSHQ1UFlpOGM2NVg5NEhDaWltUmJVbHplZ1FjWXNxbzZVVXhPcm9xOXNGd0tPQlN3SjZ3YmdqLXFQNjZRa0VqQlAtbkpTdlhfU1ppbTNrYmtoTXE5?oc=5"
   }
  ],
  "journal": [],
@@ -1036,6 +1036,7 @@
   "0946d996c6d1": 1796672364.720946,
   "09620903ccad": 1796717669.908483,
   "099ce6306b67": 1796715506.177774,
+  "09c70eb4f682": 1796813640.217831,
   "09c989dcad34": 1796668718.078496,
   "09de173417fe": 1796676635.769883,
   "0a1ed7c2b185": 1796745501.660713,
@@ -1063,6 +1064,7 @@
   "1166e3056163": 1796728249.437963,
   "11a9fa7beeb1": 1796740582.685978,
   "123b862cadc3": 1796728663.911021,
+  "12838aafa8e3": 1796813640.217831,
   "12f35c9dc7d7": 1796797330.872909,
   "13197b5a4eba": 1796741385.927478,
   "13acb29a0b7a": 1796725360.394771,
@@ -1491,6 +1493,7 @@
   "b9191a1edaf8": 1796650077.532835,
   "b9d06ac814b2": 1796667476.254675,
   "b9d70f025191": 1796736189.300462,
+  "b9f7a9ac9284": 1796813640.217831,
   "b9fcb677eeb9": 1796661132.249158,
   "baacb711b326": 1796750371.105336,
   "bb12a55218f3": 1796654152.6436,
@@ -2080,6 +2083,21 @@
     "reckoning",
     "spacex",
     "wood"
+   ]
+  },
+  "09c70eb4f682": {
+   "t": 1796813640.217831,
+   "tk": null,
+   "w": [
+    "10",
+    "bracing",
+    "broadcom",
+    "earnings",
+    "street",
+    "swing",
+    "today",
+    "wall",
+    "why"
    ]
   },
   "09c989dcad34": {
@@ -8813,6 +8831,21 @@
     "rebounds",
     "rout",
     "two"
+   ]
+  },
+  "b9f7a9ac9284": {
+   "t": 1796813640.217831,
+   "tk": null,
+   "w": [
+    "bigger",
+    "but",
+    "dominating",
+    "fed",
+    "headlines",
+    "markets",
+    "nvidia",
+    "overhang",
+    "poses"
    ]
   },
   "b9fcb677eeb9": {
