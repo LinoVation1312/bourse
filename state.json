@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796765571.6412,
-   "title": "Earnings Snapshot: Lululemon Athletica Q3 sales top $2.34B as tariff refunds lift EPS",
-   "ts": 1796765046.0,
-   "url": "https://seekingalpha.com/news/4680517-earnings-snapshot-lululemon-athletica-q3-sales-top-234b-as-tariff-refunds-lift-eps?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Investopedia",
-   "t": 1796765571.6412,
-   "title": "Markets News, Dec. 8, 2026: Stocks Rise After Two Days of AI-Fueled Losses as Investors Brace for Fed Interest Rate Decision",
-   "ts": 1796764519.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS1h0U0toQmM0SmJRNVZ3b244T2g1bnhJanNaVlF0VmhLYUNhc0FtSWpoUTZpc2Rhandlblo3Z0RqOHFZcjJLUkZoRXEzUG5HMS1YRFp1bXFNdDhmSXVMSHVLeW9BMkFZOTB0Qi1qQl9xVGR2cFFFMWpMa29BamhHb25wODhOdkxvYTk2Mk9YNW8ydmxtWHlOSUpR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "JournalArta",
-   "t": 1796765992.245359,
-   "title": "Trump Tariffs on Canada Face Repeal Push as Democrats Prepare to Take Congress",
-   "ts": 1796762815.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblBNUVpvUndnMkE0Y21sa2pudURpNnlmRE55THowRXBiMlI0RV8zWl9YbWFfZ3lieDBPOU5NeFhVbFVXbWFVTXRhZG1qT2ZLQkxxaDg4WEpiWHFfM3lXdFRQTGt4Y3QtdC1DbDFYTUJPbFZPNjd2aHdpUkJ5MjZZQ3NGOFNfc0kwLXBOWHZndUxrbmxCZ0UtbGEyRFo3dmp0MFZVM01NdnpUdHVfSDRPdUVNN0c4ZDBp?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796766407.780399,
-   "title": "Congress scrambles to avoid government shutdown looming days away",
-   "ts": 1796765910.0,
-   "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +943,42 @@
    "title": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
    "ts": 1796807861.0,
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NaGk5c08tZk5YT183Tmp5MUFSTElVMmRPSTBmc0xfTHJRMDBEMFNISi1EeU96aWo5eEFGQ1R1ZFZ3blZPNk9NYVJkZGY3NlFCYXpjMXVHakJLN0NRRkptM2RoUHFtRmc5d2JsTWJ0SWpZYjdJc3Nr?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Business Standard",
+   "t": 1796811376.552906,
+   "title": "Fed guidance, US CPI to decide whether Gold extends recovery toward $3,900",
+   "ts": 1796809754.0,
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYWRNTWZwS2NNSGF4YXdoUlpfY3pUSjBHM2tCSnBTTmFxaTdrLWNVeEZMUW5WaUdJM0FJcXc0V05nT2FGUjBJWEdnT0xLcGY0YllXdzdGUDNxZThBX19MWjlqd2dheDlxRnc5aXNlaklCSTB1WjN0MC1TWDVXdjJRM3ZnMDhKdHpyWnZqVHUzNmJlV2FvNUt4RE1aSzJFeXJjUG16QlhhVGJyLW9MbVBRa1FqZzh1QWV0OG4zWUd3Q2ktVV80TjF0c3BGWm4tQkUzaERWdml30gHbAUFVX3lxTFBkRm1LNDU1eGlaYkw5X01ILUpFTFgyX3I0QWpUQjVNTThfUlNETTM2TzI2SVN0Y3VkS3RvY3V0ZzRDdWY5UllLZEFxd0NkRm0waGF1X05KbGNSV0UxMEhwUTZ2ZHNTbE5mNk9FWWRFa3F6anZkM3dfdkhQa2lRbWdDNVBZQUhMZGR5bjVFeEFSY3d0NEZNZEc4NEpDSHhVR1dEd1JHaTlsMlBfQmZ5VVlJQWFYdGRYUUhoUVVaLXNDQkQyQ1d4RDFmNEtBOHpkSEVqMWp3NFJiOGFPOA?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "marketscreener.com",
+   "t": 1796811376.552906,
+   "title": "Nexans plunges as market struggles to digest financing for Viakable acquisition",
+   "ts": 1796810604.0,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUFRpUzFWTmtRU2IzYklqRGUwQzVSZkFvZDc0VEFrS24xQUc4elVvc29GY1NGbnhIZXJHTDd0Zy1FZGhPeWNOQ2czbVlkT1Y0OFJpNklxWExkR1FhbmVNTk91aUttMjlyc1JsNTU2ZFZpSDhWWmVQMUw1TlVJZXliVlEzb0VLX3ZXTUZlZGlPX0QwUWhNV2NrTEFpdUlEREpJVVRiNUdQUnhwdlBNOEhPTVhpZ19XeFJjaEduN0FqVzBUUmlpUHlhaC1qUTA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Trefis",
+   "t": 1796811376.552906,
+   "title": "Costco At 52x Earnings. Last Time It Fell 21%",
+   "ts": 1796809796.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNGdyWmgzLUV1QVlPcW9keTRsd0F6OGJiNzNVcGJNZTlRSzY2dXJGcXhuQ0loX09fMFJBZm4zd2Z2STNPdXJyLUcyLVozQ2xTbmJ5MmhlRG5KQmllalItWEpGU29PNVlHb2FKY0RFWTl2Z2ZEalNGa3N4djExRURTZjBlVURSVVUtb3RXT091WUJLX0tPQUJ4MVh0bm0wVW41QkZyWjE4MA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "WSJ",
+   "t": 1796811376.552906,
+   "title": "Samsung to Buy Modexus for $14.5 Billion in AI Infrastructure Push",
+   "ts": 1796804571.0,
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXllY3ZYRU9oTjNVVk8xT2dlMWdrYjYxYlpUU2cwSGdwZEZQdnhBWmt0MGlUeGwwcDJJZWd3S2o4QXgzZzFSbU83SnR4X25oZUlUaTVVQmFrYmtvREl0RmhuZFJRZDZoSTNwdWVEeU13RlV2S3FwSXZkMExNRlEyT3BR?oc=5"
   }
  ],
  "journal": [],
@@ -1046,6 +1046,7 @@
   "0cf15293acad": 1796680658.249049,
   "0e093b78bafd": 1796754582.231749,
   "0e4aab8708b2": 1796735653.423739,
+  "0e5fb22dc33a": 1796811376.552906,
   "0e6ccb915a58": 1796750371.105336,
   "0e8f2003837b": 1796746479.97207,
   "0f806999c09d": 1796732296.125415,
@@ -1095,6 +1096,7 @@
   "1e981e0bdb8d": 1796712831.688428,
   "1ea5ed697851": 1796747072.958069,
   "1eccf18f332d": 1796732296.125415,
+  "1efe5ed97c4b": 1796811376.552906,
   "1f9e5c1157f7": 1796720081.53377,
   "1fc6154a51db": 1796758592.531797,
   "20fc0b117f89": 1796669565.016498,
@@ -1265,6 +1267,7 @@
   "655f3b16455c": 1796750801.693092,
   "65ae1c73c021": 1796766407.780399,
   "671a99f2ec43": 1796674507.38533,
+  "67a2cf8619da": 1796811376.552906,
   "67bcfb69dbd0": 1796673897.737435,
   "67dca0db1b89": 1796722421.909056,
   "68005703e179": 1796678120.247187,
@@ -1466,6 +1469,7 @@
   "af55d8c629f0": 1796753912.226062,
   "b00779e5cad3": 1796724823.410739,
   "b007c244a61e": 1796740582.685978,
+  "b03cfa265f11": 1796811376.552906,
   "b117a2cc91c2": 1796799579.273152,
   "b1929ced05c7": 1796808302.407718,
   "b2f1099f61ab": 1796657604.103877,
@@ -2232,6 +2236,23 @@
     "risk"
    ]
   },
+  "0e5fb22dc33a": {
+   "t": 1796811376.552906,
+   "tk": null,
+   "w": [
+    "3",
+    "900",
+    "cpi",
+    "decide",
+    "extends",
+    "fed",
+    "gold",
+    "guidance",
+    "recovery",
+    "toward",
+    "whether"
+   ]
+  },
   "0e6ccb915a58": {
    "t": 1796750371.105336,
    "tk": null,
@@ -2957,6 +2978,19 @@
     "plunge",
     "there",
     "will"
+   ]
+  },
+  "1efe5ed97c4b": {
+   "t": 1796811376.552906,
+   "tk": null,
+   "w": [
+    "21",
+    "52x",
+    "costco",
+    "earnings",
+    "fell",
+    "last",
+    "time"
    ]
   },
   "1f9e5c1157f7": {
@@ -5510,6 +5544,20 @@
     "today",
     "tsla",
     "why"
+   ]
+  },
+  "67a2cf8619da": {
+   "t": 1796811376.552906,
+   "tk": null,
+   "w": [
+    "acquisition",
+    "digest",
+    "financing",
+    "market",
+    "nexans",
+    "plunges",
+    "struggles",
+    "viakable"
    ]
   },
   "67bcfb69dbd0": {
@@ -8440,6 +8488,20 @@
     "rallies",
     "sharda",
     "week"
+   ]
+  },
+  "b03cfa265f11": {
+   "t": 1796811376.552906,
+   "tk": null,
+   "w": [
+    "14",
+    "5",
+    "billion",
+    "buy",
+    "infrastructure",
+    "modexus",
+    "push",
+    "samsung"
    ]
   },
   "b117a2cc91c2": {
