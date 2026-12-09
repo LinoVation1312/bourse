@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796755449.616792,
-   "title": "Meta Wants 10% of AMD. That Alone Is a Compelling Reason to Buy the Stock",
-   "ts": 1796751936.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdEpJSEN3T3NhdzVNM2FDTVRKbVZBQWpma1A4SlI0dGFMNU9kLWliSzJ4RTVQVVc4anpYSXZMajBBbTVfOWRzY3JYckhmVzQ0SWE0TDBfeDAzUU84cjRrWHN6QjhTODZ3RnIyVl8wcUhWQXg1RFY2M1R2MWtoVHpFeDNzMjVvTEU1amg3Mjd4akJtUQ?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "The Guardian",
-   "t": 1796755449.616792,
-   "title": "Nvidia investor sues board for damages caused by rehiring Jensen Huang",
-   "ts": 1796749500.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVVob2JETE1NRjQ0eVYwdTBQSlZfcTBCWHJZNHRhMGxBbTREOXk1Q2hydWhrQjYxLU5WbzlIUEk2ck5pUWgxamZfX01yWUkyVm1YcWh0WlFmcHJUaFQ4NHBkSlNSVTFGWng2SUtqVW1rNDlJRWdKOVo1MTVUMzFwMFhzRTFxUGZGVmpWTkZqZ0t3SnYxMGJvVA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "The Motley Fool",
-   "t": 1796755850.657637,
-   "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO",
-   "ts": 1796755561.0,
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT1ZqR2tCOFNsRzNLbUlyakw0aE5SYlhhaDNQOHRhN3gyM1pzckt2VV9tblZ1TmlucmxIaGVOYXBtSmk0T05YSFZGZE9PZVM3TFFKcC1kN1VRY2hWMHdkeUgzN21SOHRhaVdKcHoxaUpGS1BGaDREMDk3NjNWNmhmcFJYb3UwSTNIZ1ZJQmVhazZHWWs2SUVWVEdsV3dfMDUxbFdtbXFKb1ZkOGdmZGlSSmFIektvUmZJbFk3MzdKUzNNekVIQ1hqaWRDcWpSaHdYZ1ExVkVtbw?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 6,
    "src": "Stocks Down Under",
@@ -979,6 +952,33 @@
    "title": "What's driving Microsoft's latest stock market rally?",
    "ts": 1796801220.0,
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZ3ZNZEdpbElJYWZPYkRGUkdYb1ROUVRMcG4xem1fdFp4b2FqblRlblNwT0pKckotVnNIOXJOWjZvUXVFcmxCbTZENi1oOWJYblkxYmtlcU5TNlcyNnpheW1vdEV1NnhnSWc4dHZJeDFjeS1mY1NMZjRCRG9OV29Ha3BSNFZKVjNwc1lzalBEdlY0TEpOVDVmMkhtd1RYQWotNTRuQkczemZydGYyNEN1Yy1tQUJEakJpSTlDMUhLMF9NNTVzYkE5WXdBdHBVWHFRUVBBSg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Investing.com",
+   "t": 1796804910.807064,
+   "title": "+113%, +82%: Fed hike ahead — these 5 AI-picked stocks are built for higher rates",
+   "ts": 1796804028.0,
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZnJXbWlVRXdXa2VlQUhYZkxGT3FBanJiMmkzNVYxY25kRU44ZmRhT3EtWDJ2Q2tpTExiVXE2d3JSUjJTVUFvSXRBaERrMXRpZzN0MXJ1MkFpOHhxMnJqWVI4Qi13NFBHZHdKTWZ0aUZaZDFRbXNoWDV0eXQ2eVd2VFVaMGtRb1hpT3c5UkhMMHVkcWYxQXNpRVdFQ3ZyTF9OT3pPa1FleFFaeDlwWDhpMnJCcnlHNXFiREgyeUFvYTFqeWh1R2ZlYkhn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "www.marketscreener.com",
+   "t": 1796804910.807064,
+   "title": "Gold trades steady as investors await Fed rate decision",
+   "ts": 1796804782.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa1BLdXY1X3B4dUtGRVVCRFVnMVUxVl9pRlcwZ1hEay01TmY4UUxuS05zTzFZQmthcnNtN1B3dFJBVmQ3Mnc0S0xSQjJEM2xhbU9WTElUaFUzMktqX3dUcFpvUWhjZTZPaDd6WERpTVJvSkZiZnZVRTI4VjBOQnV4UnRZWGJ6SE9LNi1rQ2RqLXQ3dS0yc0hDanRrRzFCNjJnblRObWdTVEJiTGtC?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1796804910.807064,
+   "title": "Nvidia Fears Overshadow the FOMC: Market Analysis",
+   "ts": 1796803992.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-09/nvidia-fears-overshadow-the-fomc-3-minutes-mliv-video"
   }
  ],
  "journal": [],
@@ -1133,6 +1133,7 @@
   "2efbe4336e73": 1796721363.301655,
   "2f46025d7f7b": 1796734091.383578,
   "2f4ed6954990": 1796765571.6412,
+  "2fd629be1cf7": 1796804910.807064,
   "310082781356": 1796742352.142989,
   "317242cfda48": 1796678120.247187,
   "318c7d722ef0": 1796797330.872909,
@@ -1369,8 +1370,10 @@
   "9242d5b4ba27": 1796737864.896938,
   "9247ce3fa3aa": 1796742352.142989,
   "9281cec92afb": 1796657154.917595,
+  "941c30b6a568": 1796804910.807064,
   "952e6bab7a79": 1796748746.695079,
   "95a9f0e937f7": 1796657154.917595,
+  "95b83500ed2f": 1796804910.807064,
   "96202610864f": 1796677006.603281,
   "966490349c29": 1796660103.058895,
   "9824af45a709": 1796739010.358478,
@@ -1380,6 +1383,7 @@
   "98e65f57b48e": 1796676635.769883,
   "98e9601fd3f2": 1796751265.612762,
   "9921a8ec0aa4": 1796751265.612762,
+  "9922b6bf0a65": 1796804910.807064,
   "996b6fd09173": 1796755046.19176,
   "99abb4dc3443": 1796663531.917247,
   "99c6175d71c0": 1796657604.103877,
@@ -3536,6 +3540,23 @@
     "snapshot",
     "tariff",
     "top"
+   ]
+  },
+  "2fd629be1cf7": {
+   "t": 1796804910.807064,
+   "tk": null,
+   "w": [
+    "113",
+    "5",
+    "82",
+    "ahead",
+    "built",
+    "fed",
+    "higher",
+    "hike",
+    "picked",
+    "rates",
+    "these"
    ]
   },
   "310082781356": {
@@ -6951,6 +6972,20 @@
     "year"
    ]
   },
+  "941c30b6a568": {
+   "t": 1796804910.807064,
+   "tk": null,
+   "w": [
+    "await",
+    "decision",
+    "fed",
+    "gold",
+    "investors",
+    "rate",
+    "steady",
+    "trades"
+   ]
+  },
   "952e6bab7a79": {
    "t": 1796748746.695079,
    "tk": null,
@@ -6981,6 +7016,18 @@
     "stake",
     "warren",
     "what"
+   ]
+  },
+  "95b83500ed2f": {
+   "t": 1796804910.807064,
+   "tk": null,
+   "w": [
+    "analysis",
+    "fears",
+    "fomc",
+    "market",
+    "nvidia",
+    "overshadow"
    ]
   },
   "96202610864f": {
