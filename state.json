@@ -264,15 +264,6 @@
    "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
-   "t": 1796753046.293057,
-   "title": "Caterpillar (CAT) Could Be 31% Undervalued After Recent Selloff",
-   "ts": 1796749908.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZm83X2hucWYtOE1RcUI4YWZoUE5VQ21sNjhTaTdZWUdDSFJtZk1ZNURjRzNaNmREZmRsZDliRlNYM2VkSVI5cnh5Zm9RQnBMTG1qWXJvajY5dnYyZjhKWk1nQ1FmbTdadWpNenI3WE5EUFA3Uy1NNHRobnQ2RVpYNmpjbHNxczVmaW5yVkhTMTFnLTcwb3dQM3FSMVBCY25uVW9V?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
    "t": 1796753912.226062,
    "title": "A 65-Year-Old Who Bought 1,000 SanDisk Shares at $29 a Year Ago Watched a Two-Day Selloff Sink It 15%. Here’s What’s Left of His $74,000 Gain",
    "ts": 1796752520.0,
@@ -979,6 +970,15 @@
    "title": "Markets Await Fed’s Interest Rate Decision",
    "ts": 1796798685.0,
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNE53czNFU2E5TnQ1ZTh1YjZLNmR5NnNmV0NyZ2lobFQ4WmJsclNXMmpfRTVRMHZicFZWZHVXeFVTSFBzTXg3UEpPdmw1YWlxSENydnJIS01rb0pqemItWkFVb09vU1F5OXJMTFl0WEk4aHB6YUlSa2pncHBXTFl6WGt4SzRWZEFu?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Reuters",
+   "t": 1796800662.702515,
+   "title": "Gold ticks up with Fed rate decision on tap - Reuters",
+   "ts": 1796790104.0,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5"
   }
  ],
  "journal": [],
@@ -1230,6 +1230,7 @@
   "5bf4a6173bfb": 1796679475.62074,
   "5c15237cf917": 1796655014.825287,
   "5c724cb53313": 1796655014.825287,
+  "5c84098550b5": 1796800662.702515,
   "5d3437557c7f": 1796715895.650439,
   "5d41561329fc": 1796750801.693092,
   "5d658572dc8b": 1796798685.032129,
@@ -4900,6 +4901,19 @@
     "tesla",
     "tour",
     "vaste"
+   ]
+  },
+  "5c84098550b5": {
+   "t": 1796800662.702515,
+   "tk": null,
+   "w": [
+    "decision",
+    "fed",
+    "gold",
+    "rate",
+    "reuters",
+    "tap",
+    "ticks"
    ]
   },
   "5d3437557c7f": {
