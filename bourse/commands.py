@@ -1,7 +1,7 @@
 """Commandes Telegram : /modes /idees /avis /achat /stop /vente /statut /bilan /aide."""
 import datetime as dt
 
-from . import analysis as A, data, positions as P, render as R, setups as S, trend as T
+from . import analysis as A, data, live as L, markets, positions as P, render as R, setups as S, trend as T
 from .config import resolve, scan_entries, watch_entries, entry_for
 from .fmt import b, esc, num, pct, price, short_date
 
@@ -45,6 +45,7 @@ def help_text():
             "    • <i>long</i> : suivi sans stop, alertes de recul seulement\n"
             "/stop nvidia 138,5 : change ton stop suivi\n"
             "/vente nvidia [prix] : clôture le suivi et note le résultat\n"
+            "/cours : tes positions et ta watchlist au cours en direct (/cours nvidia meta : seulement ces valeurs)\n"
             "/statut : tes positions et la tendance de tes valeurs\n"
             "/bilan : tes trades clôturés\n\n"
             "Écris ton achat sans prix (/achat nvidia) : je prends le cours Yahoo, dans la même devise que mes calculs.")
@@ -59,6 +60,7 @@ def handle(ctx, text):
           "/statut": statut, "/positions": statut, "/bilan": bilan, "/tendances": tendances,
           "/tendance": tendances, "/synthese": synthese, "/synthèse": synthese,
           "/apercu": synthese, "/aperçu": synthese,
+          "/cours": cours, "/prix": cours, "/live": cours,
           "/modes": modes, "/mode": modes, "/themes": modes, "/thèmes": modes}.get(cmd)
     if cmd in ("/start", "/aide", "/help") or fn is None:
         ctx.tg.send(help_text())
@@ -83,6 +85,49 @@ def synthese(ctx, args):
     text = S_.compose(ctx, "instant")
     if text:
         ctx.tg.send(text)
+
+
+def quote_line(w, q, now):
+    """« Nvidia  142,50 $  +1,2 %  · ouvert, il y a 1 min (Finnhub) »."""
+    t = w["ticker"]
+    if not q:
+        return f"{esc(w['nom'])} : pas de cours"
+    m = int(max(0, now.timestamp() - q["ts"]) // 60)
+    when = "à l'instant" if m < 1 else f"il y a {m} min" if m < 90 else f"il y a {m // 60} h"
+    etat = "🟢 ouvert" if markets.is_open(t, now) else "⚪ fermé"
+    return f"{b(w['nom'])} {price(t, q['price'])} {pct(q['day'])} · {etat}, {esc(when)} ({esc(q['src'])})"
+
+
+def cours(ctx, args):
+    """Cours en direct : positions puis watchlist, ou seulement les valeurs demandées."""
+    if args:
+        ws = []
+        for a in args:
+            w = resolve(ctx.cfg, a)
+            if w:
+                ws.append(w)
+            else:
+                ctx.tg.send(f"Je ne connais pas « {esc(a)} ». Essaie le nom court (nvidia) ou le ticker Yahoo (NVDA).")
+        if not ws:
+            return
+    else:
+        seen = {t: entry_for(ctx.cfg, t) for t in ctx.state["positions"]}
+        for w in watch_entries(ctx.cfg):
+            seen.setdefault(w["ticker"], w)
+        ws = list(seen.values())
+    q = L.quotes([w["ticker"] for w in ws], ctx.finnhub)
+    held = ctx.state["positions"]
+    out = [f"📡 {b('Cours en direct')}"]
+    for w in ws:
+        line = quote_line(w, q.get(w["ticker"]), ctx.now)
+        pos = held.get(w["ticker"])
+        if pos and q.get(w["ticker"]):
+            line += f"\n    💼 ta position : {pct(q[w['ticker']]['price'] / pos['entry'] - 1)}"
+            if pos.get("stop"):
+                line += f" · stop {price(w['ticker'], pos['stop'])}"
+        out.append(line)
+    out.append("<i>Yahoo peut avoir jusqu'à 15 min de retard sur certaines places européennes ; l'âge du cours est indiqué.</i>")
+    ctx.tg.send("\n".join(out))
 
 
 def modes(ctx, args):

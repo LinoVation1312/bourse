@@ -23,6 +23,19 @@ Tous les récapitulatifs ont **la même structure, dans le même ordre**, en un 
 - Chaque info indique sa source d'origine (« Reuters », « Bloomberg »…) et son âge si elle n'est plus toute fraîche (« il y a 40 min »).
 - Vitesse : en boucle permanente (`python run.py daemon`), les flux sont relus **toutes les 30 s** (`"intervalle_s": 30`) avec des requêtes conditionnelles (un flux inchangé répond instantanément, sans rien retélécharger).
 
+## 📡 Cours en direct (gratuit)
+- **`/cours`** : tes positions puis ta watchlist au cours du moment, avec la variation du jour, l'état de la place (🟢 ouverte / ⚪ fermée), l'âge du cours et sa source. `/cours nvidia meta` : seulement ces valeurs.
+- Sources, toutes gratuites : **flux temps réel Yahoo** (WebSocket, sans clé, en boucle permanente), **Finnhub** pour les actions US si `FINNHUB_KEY` (clé gratuite, temps réel), sinon le dernier cours **Yahoo**. Certaines places européennes peuvent avoir jusqu'à 15 min de retard chez Yahoo : l'âge du cours est toujours affiché.
+- En boucle permanente (`python run.py daemon`), le bot s'abonne au flux temps réel de toutes tes valeurs et vérifie **toutes les minutes** stops, objectifs et gros mouvements du jour au cours en direct (sans attendre le passage de 5 min). Une alerte déjà envoyée n'est pas répétée.
+- Réglages : `"cours": {"actif": true, "intervalle_s": 60, "flux_temps_reel": true}`.
+
+## 🐦 Les news de X, gratuitement
+- L'API de X et celle de Grok (xAI) sont **payantes** (≈ 0,005 $ par post lu, plus les jetons pour Grok). Le bot passe donc par les **chaînes Telegram publiques qui recopient en direct les comptes X les plus rapides**, lues sans compte ni clé :
+  - `WalterBloomberg` = @DeItaone (Walter Bloomberg), le compte de dépêches marché le plus suivi sur X ;
+  - `financialjuice` = @financialjuice (macro, banques centrales, géopolitique).
+- Leurs messages passent par le même filtre que le flash (score d'importance, doublons, traduction) et sont relus à chaque passage (30 s en boucle permanente).
+- Réglages : `"flash": {"telegram": ["WalterBloomberg", "financialjuice"], "bonus_telegram": 1}`. Toute chaîne publique dont la page `https://t.me/s/<nom>` s'affiche fonctionne ; `"telegram": []` pour couper.
+
 ## 🔥 Les modes du moment (lundi, mercredi, vendredi ≈ 8h30, et `/modes` à tout moment)
 Un récap des **thèmes qui montent** (quantique, IA, nucléaire, spatial, défense, crypto…), de leurs **leaders** et de **pourquoi ils montent** :
 - 16 thèmes suivis, chacun un panier d'actions (ex. Quantique : IonQ, Rigetti, D-Wave, Quantum Computing Inc, Arqit). Pour chaque thème : variation médiane sur 5 j, 1 mois et 3 mois, nombre de valeurs en hausse, afflux de volume. Les thèmes « 🔥 en feu » / « 📈 haussiers » sont détaillés, du plus fort au moins fort ; 🆕 = absent du récap précédent.
@@ -70,7 +83,7 @@ Tout le texte envoyé est en français. Les titres d'actualité (souvent en angl
 - Limite : les jours fériés ne sont pas gérés, donc si le vendredi est férié le bilan de semaine saute.
 
 ## Commandes
-`/synthese` · `/modes` · `/tendances` · `/idees` (`/idees tout`) · `/avis nvidia` · `/achat nvidia [prix] [quantité] [tendance|pullback|breakout|capitulation|long]` · `/stop nvidia 138,5` · `/vente nvidia [prix]` · `/statut` · `/bilan` · `/aide`
+`/synthese` · `/cours` (`/cours nvidia`) · `/modes` · `/tendances` · `/idees` (`/idees tout`) · `/avis nvidia` · `/achat nvidia [prix] [quantité] [tendance|pullback|breakout|capitulation|long]` · `/stop nvidia 138,5` · `/vente nvidia [prix]` · `/statut` · `/bilan` · `/aide`
 
 ## Tendance de fond
 États : 🟢 haussière (au-dessus des moyennes 50 et 200 j) · 🟡 repli dans la tendance · 🔴 baissière (sous la moyenne 200 j) · ⚪ trop récente pour juger (moins de 200 séances, ex. SpaceX).

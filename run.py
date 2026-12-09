@@ -3,8 +3,8 @@
 
   python run.py gate            décide du mode (stdlib seulement) ; écrit mode=... dans $GITHUB_OUTPUT
   python run.py auto            choisit ouverture / watch / soir / skip selon l'heure de Paris
-  python run.py ouverture|matin|watch|soir|modes|flash|commands|test|backtest
-  python run.py daemon          boucle permanente (Raspberry Pi, VPS…) : flash chaque minute, commandes en quelques secondes
+  python run.py ouverture|matin|watch|cours|soir|modes|flash|commands|test|backtest
+  python run.py daemon          boucle permanente (Raspberry Pi, VPS…) : cours temps réel, flash toutes les 30 s, commandes en quelques secondes
   (commands : ne traite que les messages Telegram, sans rien analyser ; lancé par le webhook, voir README)
   Option --dry : rien n'est envoyé, les messages s'affichent dans le terminal (pas besoin de token Telegram)
 """
@@ -99,6 +99,8 @@ def main(mode, dry, poll=0):
                 pass
             elif mode == "flash":
                 jobs.flash(ctx)
+            elif mode == "cours":
+                jobs.cours(ctx)
             elif mode == "ouverture":
                 jobs.ouverture(ctx)
             elif mode == "matin":
@@ -124,13 +126,15 @@ def main(mode, dry, poll=0):
             ST.save(state)
 
 
-def next_mode(mode, last, now_s, every_flash=30, every_watch=300):
-    """Mode du prochain tour de la boucle permanente : un briefing dû passe avant tout ; sinon watch / flash à leur
-    rythme ; sinon on écoute seulement Telegram (long polling : réponse aux commandes en quelques secondes)."""
+def next_mode(mode, last, now_s, every_flash=30, every_watch=300, every_cours=None):
+    """Mode du prochain tour de la boucle permanente : un briefing dû passe avant tout ; sinon watch / cours / flash à
+    leur rythme ; sinon on écoute seulement Telegram (long polling : réponse aux commandes en quelques secondes)."""
     if mode in ("ouverture", "soir", "matin", "modes"):
         return mode
     if mode == "watch" and now_s - last.get("watch", 0) >= every_watch:
         return "watch"
+    if mode == "watch" and every_cours and now_s - last.get("cours", 0) >= every_cours:
+        return "cours"
     if mode in ("watch", "flash") and now_s - last.get("flash", 0) >= every_flash:
         return "flash"
     return "commands"
@@ -139,15 +143,20 @@ def next_mode(mode, last, now_s, every_flash=30, every_watch=300):
 def daemon(dry=False):
     import time
     from bourse.schedule import decide
-    from bourse import flash as F
+    from bourse import flash as F, live as L
     last = {}
+    L.start_stream(current_cfg())             # cours temps réel (WebSocket Yahoo, gratuit) en arrière-plan
     print("Boucle permanente démarrée (Ctrl+C pour arrêter).")
     while True:
         cfg, now_s = current_cfg(), time.time()
         mode = decide(dt.datetime.now(dt.timezone.utc), current_slots(), cfg=cfg)
-        chosen = next_mode(mode, last, now_s, F.conf(cfg)["intervalle_s"], cfg.get("alertes", {}).get("intervalle_watch_s", 300))
+        lc = L.conf(cfg)
+        chosen = next_mode(mode, last, now_s, F.conf(cfg)["intervalle_s"], cfg.get("alertes", {}).get("intervalle_watch_s", 300),
+                           lc["intervalle_s"] if lc["actif"] else None)
         if chosen in ("watch", "flash"):
             last["flash"] = now_s
+        if chosen in ("watch", "cours"):
+            last["cours"] = now_s
         if chosen == "watch":
             last["watch"] = now_s
         try:

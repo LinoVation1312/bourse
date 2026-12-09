@@ -3,7 +3,7 @@ import datetime as dt
 from zoneinfo import ZoneInfo
 from dataclasses import dataclass, field
 
-from . import agenda, analysis as A, data, flash as F, markets, modes as M, news as N, positions as P, render as R, state as ST, synthese, trend as T
+from . import agenda, analysis as A, data, flash as F, live as L, markets, modes as M, news as N, positions as P, render as R, state as ST, synthese, trend as T
 from .config import scan_entries, watch_entries, entry_for
 from .fmt import b, esc, fr_date, pct, price
 
@@ -186,25 +186,58 @@ def watch(ctx):
     live = [w for w in tracked if markets.is_open(w["ticker"], now)]
     if live:
         raw = data.intraday([w["ticker"] for w in live])
+        if L.STREAM is not None:
+            L.STREAM.ensure([w["ticker"] for w in live])
         if not raw:
             warn_data(ctx, "Aucun cours reçu en séance")
         for w in live:
             t, cat = w["ticker"], w["cat"]
             st = data.live_stats(raw.get(t), t, now)
+            if L.STREAM is not None:                       # boucle permanente : cours temps réel plus frais que la barre de 5 min
+                st = L.overlay(st, L.STREAM.get(t), now) if st else st
             if st is None or st["age_min"] > 45:
                 continue
-            alerts += market_alerts(ctx, w, st, today)
-            pos = state["positions"].get(t)
-            if pos:
-                for kind, _, text in P.intraday_events(w, pos, st["price"], today, cfg):
-                    key = f"pos|{t}|{pos['date']}|{kind}"
-                    if ST.fresh(state, key, now, COOLDOWN.get(kind, 24)):
-                        alerts.append(text)
+            alerts += market_alerts(ctx, w, st, today) + position_alerts(ctx, w, st["price"], today)
     fl = F.block(ctx)                                    # grosses infos de marché d'abord, sans filtre sur tes valeurs
     alerts = ([fl] if fl else []) + alerts + news_alerts(ctx, tracked)
     if alerts:
         hhmm = now.astimezone(PARIS).strftime("%H:%M")
         ctx.tg.send(f"🚨 {b('Alertes')} · {hhmm}\n\n" + "\n\n".join(alerts) + "\n\n<i>/synthese : l'aperçu global à l'instant</i>")
+
+
+def position_alerts(ctx, w, last, today):
+    """Stop / objectif / remontée de stop touchés au cours `last` (chaque événement une fois par période de COOLDOWN)."""
+    t, out = w["ticker"], []
+    pos = ctx.state["positions"].get(t)
+    if pos:
+        for kind, _, text in P.intraday_events(w, pos, last, today, ctx.cfg):
+            if ST.fresh(ctx.state, f"pos|{t}|{pos['date']}|{kind}", ctx.now, COOLDOWN.get(kind, 24)):
+                out.append(text)
+    return out
+
+
+# ------------------------------------------------------------------ cours (contrôle rapide)
+def cours(ctx):
+    """Contrôle rapide au cours en direct (boucle permanente, toutes les minutes par défaut) : stop / objectif touché
+    et gros mouvement du jour, sans attendre le passage « watch » des 5 min. Les alertes déjà envoyées ne sont pas
+    répétées (mêmes clés que « watch »). Le mouvement brutal sur 1 h reste du ressort de « watch »."""
+    if not L.conf(ctx.cfg)["actif"]:
+        return
+    now, today = ctx.now, ctx.now.date()
+    live = [w for w in tracked_entries(ctx) if markets.is_open(w["ticker"], now)]
+    if not live:
+        return
+    q = L.quotes([w["ticker"] for w in live], ctx.finnhub)
+    alerts = []
+    for w in live:
+        x = q.get(w["ticker"])
+        if not x or now.timestamp() - x["ts"] > 20 * 60:
+            continue
+        st = {"price": x["price"], "day": x["day"], "flash": None}
+        alerts += market_alerts(ctx, w, st, today) + position_alerts(ctx, w, x["price"], today)
+    if alerts:
+        hhmm = now.astimezone(PARIS).strftime("%H:%M")
+        ctx.tg.send(f"🚨 {b('Alertes')} · {hhmm}\n\n" + "\n\n".join(alerts) + "\n\n<i>/cours : tes cours en direct</i>")
 
 
 def market_alerts(ctx, w, st, today):
