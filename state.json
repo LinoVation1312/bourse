@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Investor's Business Daily",
-   "t": 1796821911.581919,
-   "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-   "ts": 1796821260.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMms3S1FVUUp2ZUZGWUw1S2k3aE9WSnBsMjA2SmtNTndaYnFBWWdJaFo1amkxZGhEbDBha3JtazVDNmVBOXBDRVNRSG8xUS1pMGdLWW5HR1pHMHpxWHBCSU1CYjA5OGY3OURlVTQ5aXRpT3lKOWRQYWM2RUdxaHJMOWE0RmROcWZBOFRXNGFNdW9Pcnd4S2t2WVJKQTN3MEEyX2xUUzdaTndxemx5bnM1VUFabkxzYkk?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796821911.581919,
-   "title": "Marriott Vacations Worldwide rises after raising 2026 guidance",
-   "ts": 1796821114.0,
-   "url": "https://seekingalpha.com/news/4680715-marriott-vacations-worldwide-rises-after-raises-2026-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1796821911.581919,
    "title": "TSX futures point lower ahead of Bank of Canada, Fed rate decisions",
@@ -979,6 +961,24 @@
    "title": "Fed poised to unveil rate hike, updated policymakers' projections - Reuters",
    "ts": 1796823805.0,
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 7,
+   "src": "Coinpaper",
+   "t": 1796834772.080396,
+   "title": "Micron Stock Jumps 11% as $35 Billion Share Buyback Authorization Takes Effect",
+   "ts": 1796834017.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOODRkLXE2YWx2Sm5mNllqZE1nb1o2a0h1ZS05aU1fVTd4X1dZSzl1ZnQ4NVVOYi00UDlneUI5VWhwR28xQXpncWV2cWlfai1RWjRIWkVkMkdOLTJKS3ZseENiRzFwSnN4Q0dTSlMydWVuMWQ0UnF6WW04S2UzT2RaVGd3WTJRTnZrZVU2UENtMDJBTG9Ta3V0YlRIY09FQWNlYlJPU2hUbw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796834772.080396,
+   "title": "FCC's Carr: More data center approvals in space are coming. $SPCX|FJ",
+   "ts": 1796834331.0,
+   "url": "https://t.me/FinancialJuice/152476"
   }
  ],
  "journal": [],
@@ -1218,6 +1218,7 @@
   "3f76412950ec": 1796646784.714331,
   "3fa86e64473a": 1796645944.303541,
   "40071de0a0de": 1796755850.657637,
+  "408a59567a41": 1796834772.080396,
   "4095ff566caa": 1796729523.715192,
   "40c7f854447f": 1796831849.857804,
   "40d33ed73867": 1796749119.049213,
@@ -1238,6 +1239,7 @@
   "4689a995f7a5": 1796754582.231749,
   "46c0ea7ea47c": 1796656659.057105,
   "46cc914ba8de": 1796762340.16096,
+  "473cf1282bac": 1796834772.080396,
   "475442a82a84": 1796832734.064049,
   "47e2c70aa395": 1796650585.101759,
   "47fac42bf223": 1796745501.660713,
@@ -4973,6 +4975,22 @@
     "spacex"
    ]
   },
+  "408a59567a41": {
+   "t": 1796834772.080396,
+   "tk": null,
+   "w": [
+    "11",
+    "35",
+    "authorization",
+    "billion",
+    "buyback",
+    "effect",
+    "jumps",
+    "micron",
+    "share",
+    "takes"
+   ]
+  },
   "4095ff566caa": {
    "t": 1796729523.715192,
    "tk": null,
@@ -5288,6 +5306,21 @@
     "could",
     "earnings",
     "swing"
+   ]
+  },
+  "473cf1282bac": {
+   "t": 1796834772.080396,
+   "tk": null,
+   "w": [
+    "approvals",
+    "carr",
+    "center",
+    "coming",
+    "data",
+    "fcc",
+    "more",
+    "space",
+    "spcx"
    ]
   },
   "475442a82a84": {
