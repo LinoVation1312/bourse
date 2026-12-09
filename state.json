@@ -261,78 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "BigGo Finance",
-   "t": 1796840236.267305,
-   "title": "Taiwan ETF Popularity Holds Up Amid Stock Market Swings as Taishin Taiwan AI ETF (00962) Tops List With 180% Surge in Beneficiaries in Second Half",
-   "ts": 1796838900.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XNWR0Y0Q2MlNQd01YMmplbTNfZ2RuMjA1YzdaWWU5enEteWFpSW1NY0FVaUhMb3pDLUQ1eDNPbWZaaXVsSXlBQUdLcjJHckp4cHBVZXdHd01fQ1BWWkVfM1YwaEJIQ0tDenRfcHZHaVhlU3Z2cGc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796840236.267305,
-   "title": "BofA CEO Moynihan: Q4 investment banking revenue to be down approx 10%; markets revenue expected flat to up 1% or 2%. $BAC|FJ",
-   "ts": 1796839573.0,
-   "url": "https://t.me/FinancialJuice/152493"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796840236.267305,
-   "title": "House, Senate tee up dueling proposals to avert government shutdown",
-   "ts": 1796838915.0,
-   "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bourse Direct",
-   "t": 1796840236.267305,
-   "title": "Micron bondit de 10% avec 35 milliards de dollars de rachats d'actions en vue",
-   "ts": 1796838180.0,
-   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPU1dXWm9PZ3laSnE1N1NFLW1hSmtlNm1YbmdrbTF3WERFOUx2Y18xR0p4RU1xdnR0elFCdlRGWUdwMlRiZjNOS0NHWGhVNWhvUkpmdU5feE80OVU5TnRxREVDR0JkWE5CTnJVRzh1Z1hOR2FMQl9hc2V5Skl4Rm8yZ0xxaWN6anhDZ3JlQ3A0V2Y2bGVKN2ppWXBid2c1NkdTeUV5ZnJSV05IS0h5RVBPeWsxWTZWRUJkLWRMLWliU1JObmF1SzFjZHFjVURZbTNQRlYxekhYaGpRSEJFbnc3OUQxUmtOMU9UXy0wTmRwNndWUmJZQThWdVBIckwxV3c1Sk10RkM5UDdfa3NLdHctN2xFczEyT1Y5UFFyYVV4T21TQ3hNR0tEMjd2YjA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1796840953.193283,
-   "title": "Gold Gains Ahead Of Fed Rate Decision — Strategist Says It’s Making Him ‘A Little Nervous’",
-   "ts": 1796837511.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUTJUVThJZndjaFdBNS11b0xxZlVFNW43ZlFkZWZVTWUyWFhoMkNOWEl4NnB5Ulh5dWVPRzRQWXBQeHl2WkJ5d0lEcmNSc3hmbnlua1ZWbVlqUzEzaHh3ZFd4Y3FBNXI3YkNMeUZwN1JTMTNINWF0WnRlNDc1SjlVZUJzc1BUTkxGNTJNc05jdGZRbVVha0hHQXExdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1796840953.193283,
-   "title": "US Trade Rep Greer: Tariffs on oil and gas not in the works.|FJ",
-   "ts": 1796840897.0,
-   "url": "https://t.me/FinancialJuice/152498"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "CryptoRank",
-   "t": 1796840953.193283,
-   "title": "Bitcoin’s 27% Crash Failed to Reset Leverage: Could Another Selloff Follow?",
-   "ts": 1796837720.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUm1pMVBpZzhWNzRlS2s1eGRIdUdZeHNETlZ0QXZrc0xJblpyNjRST0hFamp2SGpNbmhzbG1EdmpEWDYxVzJHbGQ4RXEzTlNCeGZDaXd0R0xuQmp4eUtld2ZSRFlGbUVhV1ljRXNiUkZmVTdhajBZS1VVdVlHODF0eUNQdTdxTTNhdlkwTVQ4aVJMQ28wRjhHX1hLZXFGdWxCVlJsZm1HXzRtcEpFS21r?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796840953.193283,
-   "title": "Fed meeting live updates: Trump pushes for lower interest rates ahead of Fed's final interest rate decision of 2026",
-   "ts": 1796838333.0,
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSU9QSzlGaG4zakJqRU11dm9EbFlwaWxvM1JCejBzWGFVWi1kcUlBZmh4YUREaGpwYUxjMmlGTUxNTzdJVGxuNzlBMDl6M04wN2dITEZoYlJ0UzhGUVZrYWFhYmF0MjJxa1BQaS1pYlVfcGVGUjZVUjNsdDVXT1dkaW53WVYycjBrajVrY1c4ZjIwaTlvMktoV012X3pSdkxmTlQ1TnlpVmNOUjVtQXlrWFFLNjVFVWJzYXF0X3JROHJGYXhjUEZGQXhnaTFaa1h4QU5ERk9RNGVDS2lqTFNQY2hTTWsxNy1GQ1JTQktYZDEtVlpYRUFLWE1pVQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Benzinga",
@@ -979,6 +907,78 @@
    "title": "European markets close higher ahead of Fed rate decision",
    "ts": 1796843016.0,
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ0tqVWE2Y1JEMzlyc2dMWlhPa05nQVJKZExZT2lzS28zRVZlWW11NHcwZnA2ZnhGVnFWeW9lOEJ4VUdhMGhTTW1wZDVHV0h4aVRacUFDVGdGdHYyS2dya1F6VjlhbjNKNWhpWTBBeER5MGdMZHpUT0hVQzNuTHpWYmFMejMzWHhTV3oxV2M2U050YUZfdkRiQ3p4NEhCMlk1bG9fUjNpVHVMOVE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Yahoo Finance",
+   "t": 1796845889.423512,
+   "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+   "ts": 1796843407.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3BZdi1EVkttSjUyUVNDZ2xpcks5R1gxZ2MzSTV1dFk4bDRnR2V1RjlvUmJKU3JUSHU1V21ZeXNHV2JxZWtVaThtRW9aOUJNQjBfamZFQTJfX0Q2VXZSQWtEY2s3RmZyejdxNzkteTBvanNzbTBxZXJpcnR2M19FdlBJX0JlWEZtOGlXT2c3WmNOSmRBZGVpeQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845889.423512,
+   "title": "Fed Chair Warsh: Prepared to do what we have to about inflation|FJ",
+   "ts": 1796845477.0,
+   "url": "https://t.me/FinancialJuice/152573"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845889.423512,
+   "title": "Fed Chair Warsh: Last six weeks turned out to be pretty information-rich|FJ",
+   "ts": 1796845788.0,
+   "url": "https://t.me/FinancialJuice/152580"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845889.423512,
+   "title": "Fed Chair Warsh: Don't want to say that the equity markets are irrelevant; they affect wealth, confidence and consumption|FJ",
+   "ts": 1796845710.0,
+   "url": "https://t.me/FinancialJuice/152578"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845889.423512,
+   "title": "Fed Chair Warsh: Haven't over-read signals from recent labor readings|FJ",
+   "ts": 1796845484.0,
+   "url": "https://t.me/FinancialJuice/152574"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845889.423512,
+   "title": "Fed Chair Warsh: Would say it's wrong that the Fed is behind the curve|FJ",
+   "ts": 1796845431.0,
+   "url": "https://t.me/FinancialJuice/152570"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845889.423512,
+   "title": "Fed Chair Warsh: Will consider more changes to improve conduct of monetary policy with results of task forces in new year|FJ",
+   "ts": 1796845421.0,
+   "url": "https://t.me/FinancialJuice/152569"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796845889.423512,
+   "title": "Fed Chair Warsh: Will start receiving task-force findings in coming weeks|FJ",
+   "ts": 1796845397.0,
+   "url": "https://t.me/FinancialJuice/152568"
   }
  ],
  "journal": [],
@@ -1160,6 +1160,7 @@
   "281aaf0009b9": 1796718374.069512,
   "283bd28a96c6": 1796768724.796359,
   "28bf049138f6": 1796844420.07948,
+  "29403da5726d": 1796845889.423512,
   "2991c0e57f02": 1796657604.103877,
   "29e252ffdf19": 1796797330.872909,
   "2a4c235d57f9": 1796836984.882829,
@@ -1275,6 +1276,7 @@
   "482af98deba8": 1796764717.624732,
   "48bd483cd8a3": 1796725754.908898,
   "48d6ff747ded": 1796750371.105336,
+  "49cb4f3be20f": 1796845889.423512,
   "49f7fe08b8b7": 1796844969.675792,
   "4aa414fed89a": 1796672364.720946,
   "4b304980131a": 1796742352.142989,
@@ -1285,6 +1287,7 @@
   "4cfe163cf5ea": 1796742352.142989,
   "4d4c6ebf5192": 1796658453.307448,
   "4d4e6a6d97be": 1796721363.301655,
+  "4d7044944c29": 1796845889.423512,
   "4d89a6f7f6ea": 1796660103.058895,
   "4d979d480735": 1796666539.383959,
   "4d9a448d7053": 1796752521.510407,
@@ -1497,6 +1500,7 @@
   "8b6304743ad2": 1796845422.904535,
   "8b77c35ff141": 1796655410.824602,
   "8b802555fba3": 1796836984.882829,
+  "8c691919ec81": 1796845889.423512,
   "8c908022a983": 1796738247.056053,
   "8c9cecaa496b": 1796742352.142989,
   "8ca268fc683a": 1796767885.222063,
@@ -1529,11 +1533,13 @@
   "9319960711a8": 1796817477.26872,
   "933228892604": 1796843975.715265,
   "941c30b6a568": 1796804910.807064,
+  "949927450d9d": 1796845889.423512,
   "94e35c6f6dce": 1796841894.924773,
   "94fea6aaaba0": 1796812762.35679,
   "9507968dcd67": 1796840953.193283,
   "952e6bab7a79": 1796748746.695079,
   "95a9f0e937f7": 1796657154.917595,
+  "95b5a20c4392": 1796845889.423512,
   "95b83500ed2f": 1796804910.807064,
   "95f6fec05761": 1796843526.385863,
   "96202610864f": 1796677006.603281,
@@ -1572,6 +1578,7 @@
   "9c523bea865e": 1796798685.032129,
   "9c624a4c30ed": 1796665307.768919,
   "9c91294ce8bb": 1796754582.231749,
+  "9cb484a42d17": 1796845889.423512,
   "9cf53ae920df": 1796719290.300981,
   "9cf7eb6c5e53": 1796752521.510407,
   "9cfabb1268e3": 1796729100.512264,
@@ -1589,6 +1596,7 @@
   "9f4c821c75a1": 1796832734.064049,
   "9ff0edcc5cb3": 1796726274.097538,
   "9ff446021f19": 1796740060.141353,
+  "a022e63789a9": 1796845889.423512,
   "a0331b3caf48": 1796739541.213121,
   "a06df4481dfc": 1796844969.675792,
   "a084da2ab0af": 1796737439.365519,
@@ -4181,6 +4189,26 @@
     "pretty"
    ]
   },
+  "29403da5726d": {
+   "t": 1796845889.423512,
+   "tk": null,
+   "w": [
+    "affect",
+    "chair",
+    "confidence",
+    "consumption",
+    "don",
+    "equity",
+    "fed",
+    "irrelevant",
+    "markets",
+    "say",
+    "they",
+    "want",
+    "warsh",
+    "wealth"
+   ]
+  },
   "2991c0e57f02": {
    "t": 1796657604.103877,
    "tk": "NVDA",
@@ -5985,6 +6013,20 @@
     "surcharge"
    ]
   },
+  "49cb4f3be20f": {
+   "t": 1796845889.423512,
+   "tk": null,
+   "w": [
+    "about",
+    "chair",
+    "fed",
+    "have",
+    "inflation",
+    "prepared",
+    "warsh",
+    "what"
+   ]
+  },
   "4aa414fed89a": {
    "t": 1796672364.720946,
    "tk": null,
@@ -6115,6 +6157,21 @@
     "spacex",
     "tesla",
     "échec"
+   ]
+  },
+  "4d7044944c29": {
+   "t": 1796845889.423512,
+   "tk": null,
+   "w": [
+    "chair",
+    "fed",
+    "haven",
+    "labor",
+    "read",
+    "readings",
+    "recent",
+    "signals",
+    "warsh"
    ]
   },
   "4d89a6f7f6ea": {
@@ -9212,6 +9269,23 @@
     "soars"
    ]
   },
+  "8c691919ec81": {
+   "t": 1796845889.423512,
+   "tk": null,
+   "w": [
+    "chair",
+    "coming",
+    "fed",
+    "findings",
+    "force",
+    "receiving",
+    "start",
+    "task",
+    "warsh",
+    "weeks",
+    "will"
+   ]
+  },
   "8c908022a983": {
    "t": 1796738247.056053,
    "tk": null,
@@ -9698,6 +9772,27 @@
     "trades"
    ]
   },
+  "949927450d9d": {
+   "t": 1796845889.423512,
+   "tk": null,
+   "w": [
+    "chair",
+    "changes",
+    "conduct",
+    "consider",
+    "fed",
+    "forces",
+    "improve",
+    "monetary",
+    "more",
+    "policy",
+    "results",
+    "task",
+    "warsh",
+    "will",
+    "year"
+   ]
+  },
   "94e35c6f6dce": {
    "t": 1796841894.924773,
    "tk": null,
@@ -9773,6 +9868,23 @@
     "stake",
     "warren",
     "what"
+   ]
+  },
+  "95b5a20c4392": {
+   "t": 1796845889.423512,
+   "tk": null,
+   "w": [
+    "chair",
+    "fed",
+    "information",
+    "last",
+    "out",
+    "pretty",
+    "rich",
+    "six",
+    "turned",
+    "warsh",
+    "weeks"
    ]
   },
   "95b83500ed2f": {
@@ -10314,6 +10426,20 @@
     "therapeutics"
    ]
   },
+  "9cb484a42d17": {
+   "t": 1796845889.423512,
+   "tk": null,
+   "w": [
+    "behind",
+    "chair",
+    "curve",
+    "fed",
+    "say",
+    "warsh",
+    "would",
+    "wrong"
+   ]
+  },
   "9cf53ae920df": {
    "t": 1796719290.300981,
    "tk": null,
@@ -10603,6 +10729,24 @@
     "values",
     "what",
     "year"
+   ]
+  },
+  "a022e63789a9": {
+   "t": 1796845889.423512,
+   "tk": null,
+   "w": [
+    "25",
+    "50k",
+    "above",
+    "again",
+    "basis",
+    "bitcoin",
+    "fed",
+    "interest",
+    "points",
+    "raises",
+    "rates",
+    "trades"
    ]
   },
   "a0331b3caf48": {
