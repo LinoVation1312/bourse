@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796821911.581919,
-   "title": "TSX futures point lower ahead of Bank of Canada, Fed rate decisions",
-   "ts": 1796820377.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUp6eUtBRVoxNWU5UVNpY3RoNXMwY3dhWGxYQzhXb2ZTUS1pRm5YamgtSFU2VUtfb2QyZWdjTGZXLUpzM3Zid2pGSzFVWXRhTVFXVnJuYWsycGU0MGtyS3p6WEJIZjhqbXZ3bUlSZlJIS01wd2RDeEhaWVgtWnJRQjBoX2wxV05WMFRvYVA2UEpaQmFUR19qSEZ3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796821911.581919,
-   "title": "Samsung Is Buying AI Cooling Stock Modexus on an 87% Premium",
-   "ts": 1796819880.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVjJGVDVCNjV6WFQzS1ZnYkZJcVZvaTdoZ0RFZjcyMlkwanctWkk4cnIyR05TSEcwRkdwUXpuVXowUmZFemVzQW5DVHNSVHVEZzkwX21vQzBmczJaSHJWMFlBWVVSSndpekFWTkxDYjNUWG40ZzJjWlFIOEcyUHhuVmNoMHV0WWxzSENDcTFCLU1MUU1NUkw0MEcxU2M?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "FinanceFeeds",
    "t": 1796822629.491269,
@@ -979,6 +961,24 @@
    "title": "FCC's Carr: More data center approvals in space are coming. $SPCX|FJ",
    "ts": 1796834331.0,
    "url": "https://t.me/FinancialJuice/152476"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "CNBC",
+   "t": 1796835178.651486,
+   "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+   "ts": 1796835163.0,
+   "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796835178.651486,
+   "title": "Midday Need to Know: Google expands Gemini enterprise, chip stocks rally on Micron’s buyback limits, & more",
+   "ts": 1796834914.0,
+   "url": "https://seekingalpha.com/news/4680868-midday-need-to-know-google-expands-gemini-enterprise-chip-stocks-rally-on-micron-s-buyback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1610,6 +1610,7 @@
   "c0d3dcb7d44a": 1796802617.312243,
   "c1263033f1b6": 1796648173.51946,
   "c1601981cf14": 1796721363.301655,
+  "c1a8d9b38980": 1796835178.651486,
   "c1ac76232d33": 1796815673.266392,
   "c1ba219b4bb5": 1796829765.268335,
   "c1d24023d6af": 1796656659.057105,
@@ -1732,6 +1733,7 @@
   "e4d681ac66c0": 1796753046.293057,
   "e539d0b7a782": 1796821911.581919,
   "e55c77b5d6c8": 1796830988.467817,
+  "e5806e9823ac": 1796835178.651486,
   "e5883e9692b5": 1796656659.057105,
   "e59554f2cdee": 1796827850.237367,
   "e5acfb14930c": 1796663981.822258,
@@ -10759,6 +10761,25 @@
     "wall"
    ]
   },
+  "c1a8d9b38980": {
+   "t": 1796835178.651486,
+   "tk": null,
+   "w": [
+    "buyback",
+    "chip",
+    "enterprise",
+    "expands",
+    "gemini",
+    "google",
+    "know",
+    "limits",
+    "micron",
+    "midday",
+    "more",
+    "need",
+    "rally"
+   ]
+  },
   "c1d24023d6af": {
    "t": 1796656659.057105,
    "tk": null,
@@ -12578,6 +12599,23 @@
     "results",
     "third",
     "upbeat"
+   ]
+  },
+  "e5806e9823ac": {
+   "t": 1796835178.651486,
+   "tk": null,
+   "w": [
+    "000",
+    "50",
+    "bitcoin",
+    "computing",
+    "crypto",
+    "eases",
+    "fears",
+    "google",
+    "quantum",
+    "rally",
+    "reclaims"
    ]
   },
   "e5883e9692b5": {
