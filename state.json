@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Bloomberg",
-   "t": 1796807495.355366,
-   "title": "What to Expect From the Next Congress on Nvidia, Iran, Tariffs and More",
-   "ts": 1796806807.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/what-to-expect-from-the-next-congress-on-nvidia-iran-tariffs-and-more"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "marketscreener.com",
-   "t": 1796807495.355366,
-   "title": "Frankfurt stocks open higher ahead of US rate decision and Broadcom",
-   "ts": 1796804543.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOangzdjFNRmk5NGpDSnhDbEYydVFIMXJ0SnJwYlYyYndCZllwYWtQQWJGdzRRc0JQV0N5ZHdWc0NVMG5Pb0pjMFBORWVNcGRrMGJ3ay1KaWFLR25NOG5aTTZaUWhCWFhaUGhpaGRpZnVqR0tCVTRyclk5SVNzM1JvSnBpY1RIenZyRmlHUm5pSVFlbDlTQVplMFNGV0p0YUd5SDFLeTlndUJOZDBXd1FmYUdxSHMzRGhfUS1neA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Stocktwits",
-   "t": 1796807495.355366,
-   "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
-   "ts": 1796806678.0,
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTHp1ZWRQZ2p5ejlub2VBMUNuS3JBYWM1YnVRMGxwYnJpektsMndwVFZyemxsM21MUi14UjV2dFBQZnIzOVBrSUlRcFlUemRqaU9EcllSYjk5ekhuQmdVbjhrck9WNmlVOWFLNzljU0Via2JqLWJfQWRBNWp1OUFYWUJVOUV1eFFvSWVDODdXQ2E0cUZjU0pyM1l4WmxFZjVtSkN4WHplcS12Zk1NQzRJbGIzUGdzNGRPYWRWRXhDelRsTWh1WVIxUTF1elFaNDFNVnc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "marketscreener.com",
    "t": 1796807495.355366,
@@ -979,6 +952,33 @@
    "title": "Samsung Is Buying AI Cooling Stock Modexus on an 87% Premium",
    "ts": 1796819880.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVjJGVDVCNjV6WFQzS1ZnYkZJcVZvaTdoZ0RFZjcyMlkwanctWkk4cnIyR05TSEcwRkdwUXpuVXowUmZFemVzQW5DVHNSVHVEZzkwX21vQzBmczJaSHJWMFlBWVVSSndpekFWTkxDYjNUWG40ZzJjWlFIOEcyUHhuVmNoMHV0WWxzSENDcTFCLU1MUU1NUkw0MEcxU2M?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "FinanceFeeds",
+   "t": 1796822629.491269,
+   "title": "Tesla Stock $360: TSLA 15% Below Last Week as the Fed Meets",
+   "ts": 1796822267.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdkZVaUdHWUZld09HTGx4ZUJGU0N0cVFlMmcyd1JvNl85RDVTMFRqRmpOdlNneTlkQVRkRnBHSjE4ZU9nM0FKU3VwN2psRTBwcGJ3eVNic0FUVnBwOC1TdHNHSVI3cFZyZkJIMV8zYmx3dlFGNkM3ZUF0WF83RWFxZmZXMFdMM2VEb1hFdmJnVTNXeFQ2UzBKREhWTTdNeXpwanBqclM1YkJsNEFaMnc?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 7,
+   "src": "JournalArta",
+   "t": 1796822629.491269,
+   "title": "Melrose shares surge 22% after GKN owner says it is minded to accept £8.8bn private equity bid",
+   "ts": 1796819057.0,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWVlFMGxNRDB0aXl2azg1UnEzVkllYndiQllrSDdPbkdPRDNCdEdIY1ZhakwyQUh4ZHJjVmFsUTZPVElSVllxdkg1SzhubDZFSjJOMXJkTlRSbWRCbEJvZjNwZzI0QndmTW5yY19ZS1doZHNYbzBCbDJVUVdjMkVqNVRkdDdWYUJOcU9kSlUwdWJEQW5zLVZLYjYwX0FyR29fQWZ4S1ZQZHRIamhmaVVMUExZN0tRMnZpdlotbUgyanRhVG5keFpmRkZ3SQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "PrimeXBT",
+   "t": 1796822629.491269,
+   "title": "Options traders price in a 15% Oracle earnings swing, the largest implied move since 2011",
+   "ts": 1796821358.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZEs0ZVRRd2VqSnEyWDd6RmZLb3haU0ZzWGhyZ0xjOWc0T2d2aVpXRVBIZVpnRE04b2ZhYmgzYVhCZWR6OGh4MXVNbFB4UUNBcVludURRYUtYQldBalpIY2tLRDRudTV0V3g0cVBjaFdyTTNQYjdOa1JoTjhJR3A1N2E3M0NxWXQ0akpsTUM4WlpFenk2cFdzOWMyTThlaXFSVG53LTBTOTltWXc?oc=5"
   }
  ],
  "journal": [],
@@ -1240,6 +1240,7 @@
   "50c55a1c0fb5": 1796743923.863047,
   "51f8368fee5c": 1796802617.312243,
   "52826d17a59f": 1796753912.226062,
+  "52d7db89e3d7": 1796822629.491269,
   "52e0c8515d09": 1796647355.073146,
   "544f7272fc49": 1796669965.974931,
   "551fcd50bad2": 1796647786.265067,
@@ -1485,6 +1486,7 @@
   "a8c0ba225fa0": 1796710729.260359,
   "a8d32fd766e6": 1796655014.825287,
   "a9e8a8ee3f0b": 1796810396.102981,
+  "aa67bfa61b7c": 1796822629.491269,
   "aa8a84819f61": 1796748746.695079,
   "ab463745666c": 1796752104.525626,
   "ab5646b19412": 1796658832.49517,
@@ -1541,6 +1543,7 @@
   "c1ac76232d33": 1796815673.266392,
   "c1d24023d6af": 1796656659.057105,
   "c21a2ccdf902": 1796658029.342352,
+  "c2e14e04fcb2": 1796822629.491269,
   "c356a62d9b41": 1796663531.917247,
   "c36336a0560c": 1796652373.798609,
   "c3689d71d3cb": 1796764308.787417,
@@ -5228,6 +5231,24 @@
     "now"
    ]
   },
+  "52d7db89e3d7": {
+   "t": 1796822629.491269,
+   "tk": null,
+   "w": [
+    "22",
+    "8",
+    "8bn",
+    "accept",
+    "bid",
+    "equity",
+    "gkn",
+    "melrose",
+    "minded",
+    "owner",
+    "private",
+    "surge"
+   ]
+  },
   "52e0c8515d09": {
    "t": 1796647355.073146,
    "tk": null,
@@ -8812,6 +8833,24 @@
     "today"
    ]
   },
+  "aa67bfa61b7c": {
+   "t": 1796822629.491269,
+   "tk": null,
+   "w": [
+    "15",
+    "2011",
+    "earnings",
+    "implied",
+    "largest",
+    "move",
+    "options",
+    "oracle",
+    "price",
+    "since",
+    "swing",
+    "traders"
+   ]
+  },
   "aa8a84819f61": {
    "t": 1796748746.695079,
    "tk": null,
@@ -9617,6 +9656,21 @@
     "talks",
     "tesla",
     "valuation"
+   ]
+  },
+  "c2e14e04fcb2": {
+   "t": 1796822629.491269,
+   "tk": null,
+   "w": [
+    "15",
+    "360",
+    "below",
+    "fed",
+    "last",
+    "meets",
+    "tesla",
+    "tsla",
+    "week"
    ]
   },
   "c356a62d9b41": {
