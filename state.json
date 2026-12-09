@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "AP News",
-   "t": 1796756235.683798,
-   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
-   "ts": 1796751840.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796756859.827788,
-   "title": "Pressure building for AI limitations, December Fed Rate decision looms, divergence inside Nvidia",
-   "ts": 1796755988.0,
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUlVIWGljTERPak9SWENMTi13OWxfVDZJR0RYZzRSY0lxZVl0ODl2dkZyVWZqbnExN1Z3ZUhsX1pCWHlWZFF1UVZGZlRqbkE1RUp2Z0l2cXpoWXF5d2ZGVFhxRmJWN0V5SUwxTU96TXdHR2tNT3dvR1ozZWJrTDE2SGQwdGdwSllhSW00STAyWUJDZE1ieVNsa01TcWpvVFJrbzhYMHdVVk1TVVVZTzlEM2JnTmdBM2hvWnNtS0xaRThMSVBPVUJXaEQ4Q3lCREJzWldyYzMxRHA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "JournalArta",
-   "t": 1796756859.827788,
-   "title": "Broadcom, Adobe and Ciena Report Around Fed Hike and CPI This Week",
-   "ts": 1796753485.0,
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOVp2X3k3bUlyLVVobXk3UHJvYXpwcElCUnFiRmVxa1dUMllmQi1wM19UdnhLMVBqaDZCak9JaTVhZW8wby1lRGFwWFlXb3I5M1c3c19reG01VEFGRl9pd3ZqNWYzbnhRakpITFRrUFhmLTNaaVZMRXQwMndvZk5DdlBVQktyVzY5SXE1aDdRSQ?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "Investor's Business Daily",
@@ -979,6 +952,33 @@
    "title": "South Korea Stock Market Today: KOSPI Falls as Samsung Electronics and SK Hynix Shares Decline Ahead of US Fed Rate Decision",
    "ts": 1796802138.0,
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcW55WHQ2RzNxRW9fYzJveTdLVHhyWW84RGw5MWp1WDk3WVRlOGQ3QXVSdU9KQ1c5dGVLWDNhSnlNckxZeFg1aVVVdXRkaWZEOXU5eGxsNjdscjRYY00zSUtlQ2ZBdjU2Sl95MS1uMHd6MlpLeTJfZlR2Znh3ajQ5SkZmaGc1OGhWbEc3V01VaUtqUXQ2dDhIT0kxd1pjcFdzdFhfNS0wM3BRWEtBRXd6R2lDc0taTXRaNmFhUFdwdm0tOF9TYmFmazNhSE9SR2l5UVpVSkxKSXBIU3llZ1ZOanhtYnlpT1BYLXJxRGs4cVFwUV83UlE0cnI4Ui1tZw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1796806200.233954,
+   "title": "Inventiva plunges 82% after delaying Phase 3 MASH trial results",
+   "ts": 1796806101.0,
+   "url": "https://seekingalpha.com/news/4680636-inventiva-plunges-82-after-delaying-phase-3-mash-trial-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "머니투데이",
+   "t": 1796806200.233954,
+   "title": "Super Week begins tonight… FOMC and NVIDIA quarterly report to determine the direction of the stock market",
+   "ts": 1796803048.0,
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ULUZSeERJLXpaZ0NNYnJIZlN2eUNGTFdmSGNoWVNESW9JRGRSRkJwMlYwLVhISGl2d2c3MFBHT0tlVThnWkxOWGw3OWQ4dGJXUFJnRnlRVEdOckQ3WFNEWXF4eDJCZlFtZDNzeQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796806200.233954,
+   "title": "3 US Market Stocks Built for Interest Rate Volatility",
+   "ts": 1796803918.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZENrY3djY18tTWFaamZueGtzcDlSOWJZVUtGcVF0RmRVaUZub1VfZklXZHZFTjBpWEhJQmxfTHF6dVF2cTFNcTBXb0dNbGgxbm5ucTBTVUdHUThaNjFPZWdlbkdmbU9UR29jSDlmMkdFZlRSaGEyUUROeUptVnJwdHp0OTBVZnh0V1hiRTQzUWRQODg?oc=5"
   }
  ],
  "journal": [],
@@ -1253,6 +1253,8 @@
   "6174a9edbfb6": 1796729933.291108,
   "61a2abcd2fe8": 1796679475.62074,
   "623853e6d6d8": 1796802124.101566,
+  "629619ad13e5": 1796806200.233954,
+  "62ded858af73": 1796806200.233954,
   "63868ee28390": 1796751690.672499,
   "63e726e33aec": 1796721363.301655,
   "643c8b9898f3": 1796731115.201836,
@@ -1377,6 +1379,7 @@
   "95b83500ed2f": 1796804910.807064,
   "96202610864f": 1796677006.603281,
   "966490349c29": 1796660103.058895,
+  "97a14d5a2a3a": 1796806200.233954,
   "9824af45a709": 1796739010.358478,
   "9862f2882833": 1796678605.359592,
   "98a123d5d94a": 1796720506.836538,
@@ -5282,6 +5285,37 @@
     "south"
    ]
   },
+  "629619ad13e5": {
+   "t": 1796806200.233954,
+   "tk": null,
+   "w": [
+    "3",
+    "82",
+    "delaying",
+    "inventiva",
+    "mash",
+    "phase",
+    "plunges",
+    "results",
+    "trial"
+   ]
+  },
+  "62ded858af73": {
+   "t": 1796806200.233954,
+   "tk": null,
+   "w": [
+    "begins",
+    "determine",
+    "direction",
+    "fomc",
+    "market",
+    "nvidia",
+    "quarterly",
+    "super",
+    "tonight",
+    "week"
+   ]
+  },
   "63868ee28390": {
    "t": 1796751690.672499,
    "tk": null,
@@ -7060,6 +7094,18 @@
     "options",
     "oracle",
     "signal"
+   ]
+  },
+  "97a14d5a2a3a": {
+   "t": 1796806200.233954,
+   "tk": null,
+   "w": [
+    "3",
+    "built",
+    "interest",
+    "market",
+    "rate",
+    "volatility"
    ]
   },
   "9824af45a709": {
