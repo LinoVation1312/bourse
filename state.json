@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796814949.792645,
-   "title": "Trump Blames The Fed For A “Dead” Housing Market And Demands A “Giant” Rate Cut, Before His Own Fed Chair Kevin Warsh Is Expected To Raise Rates",
-   "ts": 1796807199.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbnhwNjB3VTdiUUJ4cVlELUwxN193dExoc01DVEhRdW9SSnQxSG5PUDFSdUptSG5pbzVJcXd2QnpBelgtTFh1YWRkdk9PbEpvdFNJNm9KZXJWRjZtbHpqcndKNjZaS09aVXRHbHFlVTV5WXE5ZDdGdkhzSFYya0hjazFTcDhsVjVZZGV1QzdDbV9QcFNpMDZRSFVB?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 6,
-   "src": "Boursier.com",
-   "t": 1796814949.792645,
-   "title": "Mi-séance Paris : un projet d'acquisition fortement sanctionné pour Nexans",
-   "ts": 1796814000.0,
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSUp4MlNtQ0RwRjRwMDJKeHhlVWo2QjVxRk56RzhhUVRxc05OSlBpR2V4T3dOeWNleVhTN3pMdzIxTnhqTmlCellLTTAtWjNYR29ZUUtrOGVXX284U0dHTFAyUkN4SUZWdGdkTkRON3hhR3ZSQkFFSDhscGtzNU1zZEJxaktYOERPdVFsd09IQ1dmYWJwdnV0VnE0SllDX2JJNnVOSTNnX0pFcVNPc01UUEN0clFENE45WlZQS1FqY0h0aERlY21mOGt6RDE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Morningstar",
-   "t": 1796814949.792645,
-   "title": "Salesforce Earnings Review: Shares Fell 5% as Weak Guidance Overshadowed Solid Quarter",
-   "ts": 1796814000.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQUZEY0JRamJKTHNwc25PWm96bE41OHNkbXUya2lUcjRYM2JMOTZmMlBEWlZaVnlDZjR6VjkzeTRESE1zcmFEbGlNTnZuLVR0RzVCR0pjSWsxT1ViMkRXZk9GU1haWTY0aGIyM0ZNeS12NkVPaFQyYUotXzlaWmM2alVpOUFDcTdSVkNpTlc2Mk1pNS1rLXozTGhzQjd4QmZ1Rlh3T3JRSlJqVXdLVlhuVkZSX1lYT0E?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "financialjuice (Telegram)",
    "t": 1796815673.266392,
@@ -979,6 +952,33 @@
    "title": "Coinbase Tokenized Stocks Hit $10 Billion In Trading Volumes",
    "ts": 1796826960.0,
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV0dkTTZsdy1IQmVTSlFpYmduTEYwSjlpZWpYQ2lBTUl6LXp0bmFSLUJCdnRyVEppMWphQ1dVeXBDcEJOb2xMbm91VXUxRDZDTkxwLTdzRVFMdlFqbEJyWTFUa0xWenctcm9yM0Z6WUtQc3JndlZvNU9Gb0tLY3liZXR4RTNhWU0wUEotNm54aGlfTkYxVWlOdGUycXFQZw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "CNBC",
+   "t": 1796829085.158929,
+   "title": "November home sales plunge nearly 15%, even as prices finally fall",
+   "ts": 1796828572.0,
+   "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796829085.158929,
+   "title": "Wall Street Shrugs Off Short Seller Report on AppLovin as Stock Surges 11%",
+   "ts": 1796827941.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTZ5Ymtkam5UYXlQX3dEN3RPU1VGcmU5UTN6NklOSFkzR2hxeFJra2lsYjRNeFEwbnV3c0pUZ2gxcmdMSmoyMmR4dTI1Qy1nbnpFMThVRWp6RUFZT0VLRnlBNHpnTnc4d210Und1M3dpaGtVZ2tkX1RjbVhIdjlTZjRZN3EwVWFyeTkzdUhMNWNna1ZzWmhTTA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796829085.158929,
+   "title": "Bitcoin hits record 37% discount to its 200-week average",
+   "ts": 1796828597.0,
+   "url": "https://seekingalpha.com/news/4680816-bitcoin-hits-record-37-percent-discount-to-its-200-week-average?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1246,6 +1246,7 @@
   "4dfc7cd808be": 1796670730.526723,
   "4e37b8393110": 1796805719.481862,
   "4e4d6665f694": 1796650585.101759,
+  "4e79c0ca2111": 1796829085.158929,
   "4f20fbfe58d7": 1796728663.911021,
   "4f715f113328": 1796657154.917595,
   "4fedcf032278": 1796651762.328976,
@@ -1293,6 +1294,7 @@
   "629619ad13e5": 1796806200.233954,
   "62a0d99fa9d1": 1796818756.570337,
   "62ded858af73": 1796806200.233954,
+  "6370fde8c54a": 1796829085.158929,
   "63868ee28390": 1796751690.672499,
   "63e726e33aec": 1796721363.301655,
   "643c8b9898f3": 1796731115.201836,
@@ -1333,6 +1335,7 @@
   "7143339331e6": 1796723568.603625,
   "71628afb4e27": 1796743497.032661,
   "71da6c114356": 1796743497.032661,
+  "721f4b030669": 1796829085.158929,
   "723c703cccc5": 1796827850.237367,
   "72546e333b27": 1796717669.908483,
   "725a56d8110e": 1796755850.657637,
@@ -5330,6 +5333,21 @@
     "tsla"
    ]
   },
+  "4e79c0ca2111": {
+   "t": 1796829085.158929,
+   "tk": null,
+   "w": [
+    "11",
+    "applovin",
+    "off",
+    "seller",
+    "short",
+    "shrugs",
+    "street",
+    "surges",
+    "wall"
+   ]
+  },
   "4f715f113328": {
    "t": 1796657154.917595,
    "tk": null,
@@ -5999,6 +6017,22 @@
     "week"
    ]
   },
+  "6370fde8c54a": {
+   "t": 1796829085.158929,
+   "tk": null,
+   "w": [
+    "15",
+    "even",
+    "fall",
+    "finally",
+    "home",
+    "nearly",
+    "november",
+    "plunge",
+    "prices",
+    "sales"
+   ]
+  },
   "63868ee28390": {
    "t": 1796751690.672499,
    "tk": null,
@@ -6573,6 +6607,20 @@
     "quarter",
     "third",
     "year"
+   ]
+  },
+  "721f4b030669": {
+   "t": 1796829085.158929,
+   "tk": null,
+   "w": [
+    "200",
+    "37",
+    "average",
+    "bitcoin",
+    "discount",
+    "hits",
+    "record",
+    "week"
    ]
   },
   "723c703cccc5": {
