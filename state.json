@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1796843975.715265,
-   "title": "❗ Traders fully price in two more fed rate hikes by April.|FJ",
-   "ts": 1796843610.0,
-   "url": "https://t.me/FinancialJuice/152535"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1796843975.715265,
-   "title": "FOMC Rate Statement|FJ",
-   "ts": 1796843559.0,
-   "url": "https://t.me/FinancialJuice/152523"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796843975.715265,
-   "title": "Tesla Is Down 14% in a Week and Now Flat Over Five Years. Could a $450 Offer Revive the SpaceX Deal?",
-   "ts": 1796843039.0,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ3FpT1A1QWxSNFk1U2ZrUGsxWk41Q1dlNUltZ0p3SkoyTkU1SVJmWWFqUy1JNzZ6c3ZST1VOeTdtNzJCMTVOUE9CNXAxOE4xTE1neHNIemZDMm12VXJ1UHZtT1Q3eEFDa0pNMHVFU0NHdjY2SkRFT2YzeDJGQzc1VUxBNG9MQVJiOXFxZ1o4ZXQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796843975.715265,
-   "title": "Nvidia spokesperson: Majority of information presented by threat actor is technical information from a third-party supplier's environment; no indication threat actor possesses Nvidia customer or employee data $NVDA|FJ",
-   "ts": 1796843603.0,
-   "url": "https://t.me/FinancialJuice/152533"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1796843975.715265,
@@ -979,6 +943,42 @@
    "title": "Wall Street loses ground after Fed raises rates, flags more hikes",
    "ts": 1796844571.0,
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbU5YMG9nUllOTUR3OUlZRVpQUDJLSWszOXlXMm5fejlCQ1N4X0M3VUtJTnlXTDlReUwyZmhvLTBnTlpDd0hmOF9VdnVncTgyc3lQS0lYMW1rMjBNY3NmcWt2UU1yT2dra3hJU285ZHhPRVllOGlfTExHSVpSbjhkb3h5a1Y3UFJtUTdYVHM5OHp4MDc5bkRpUXJ4cDE0Wko1d3RYdFlKVUt1Q2J0WXFkSnh6Y29fdnls?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "MarketWatch",
+   "t": 1796848494.737773,
+   "title": "Stock Market Today: Dow off 340 points, S&P 500 and Nasdaq lose more ground after Fed hikes rates; Nvidia’s filing deadline on deck; Broadcom results on tap: live updates",
+   "ts": 1796843220.0,
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSW1fNlVORmRvLU5BRjN6ajB0TUF6eGFiYlNhaTNEVUJEdTJrdnkyemlOczNBNUFqNmdZVVh3QmticlJrQVhaWFRHZWR5eHR6SXhRRnBfeDhkVXRKek5lbTZfTFphRUhJYmpXbWxwMFNQV2l6OTR1dTByazBwMV95ellVUkRJVFJ4Z0ZpOTBFZ0lWYjN4a2NkcVk1b1RZMFR5SVFTbjhLM1V5NjRLY3NUS29VQV9Lc01CSm41azQ4Rll3amxTWXZpbHRtb25QZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "CNBC",
+   "t": 1796848494.737773,
+   "title": "Fed raises rates, signals two more hikes in 2027; Warsh says inflation isn’t worsening: Live updates",
+   "ts": 1796847780.0,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWRvZ0VqdTlycVBIbDU5aWRINjBybmpMQjdnX2kyT29Ncy1uTnU4OEc1Qzh6TUFXUEE3OHdlUGFtV1dLdGhCS0lYdmFXeEdCQzJRVzFIZUFpZE9hRDFHaThQOGo4QWxFSTNwQlhXaTFSaml5T3hOS3pxc2lnYmhiUURzYmJBOEhE0gGOAUFVX3lxTE9tVHE0U1FCMkcya3k4MFVJcnpuekdscklqM2o3ajJVZ1p1YTd3OWxzNy1lXzZoTlFOcWc1Tk5vd2ZZVWpUbC1UVVJ5SlNTNG53Y3RackV4Y2tMYzJOYkF6cXpKbC0xekFpenJXT2pxakJySVZpWktNdDd4ektjaGNWZDZUTlBsb2JZMXFQenc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796848494.737773,
+   "title": "Romania’s Nuclearelectrica Just Dropped NuScale From Its Small Modular Reactor Project. The Stock Is Down 7%. Here’s What It Means for a 65-Year-Old With $100,000 in NuScale",
+   "ts": 1796845812.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeW9STDZyaXg4dF9aQkJFRGhMMUdvZ1VEeWVrSzdYMjMxdjQzV1dHVGlIOXItNTJBeTQ3Uy1rZkxCODRQZU1zMFRlV09MVXlKcUh2cW54LWdoaTItQWhIQWUxV3lXWDVqN1Zyc1ZYN2g1R1JDLXpiXzhrYm1mcVJsOXhBZDJfQ09lXzBsZnliRUNQbThSbC1EQURlV2p1bHRaTGZ3dFpkWVY1ZHVBMVpj?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796848494.737773,
+   "title": "Warsh: 'The committee will deliver price stability' as Fed hikes rate",
+   "ts": 1796846520.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeXJHbVJmOXRUdTR4MGFwM0tsVzJqZExrZV9KT2ZNbGM4eUcyeUhwM3JfMzRKSFBYWW1jb2RDejktc2N4SDU2Q0FXaWREMEdhUUUzTkQ2QkJSMDBGN1p2eExlTmR1TzFENGlSN3pBUnZsc0tHaWZWWFU1TWlKMXRuakJtSmxIMVh4N2JrRlc5b3FKRWZGVF9RWnV5NGtxcVVudGNSQlI5ci01bmNBLW1GcmtJaw?oc=5"
   }
  ],
  "journal": [],
@@ -1064,6 +1064,7 @@
   "0d7eaedbdcee": 1796827850.237367,
   "0dbb4be6104a": 1796833542.452755,
   "0e093b78bafd": 1796754582.231749,
+  "0e38cf31de99": 1796848494.737773,
   "0e4aab8708b2": 1796735653.423739,
   "0e5fb22dc33a": 1796811376.552906,
   "0e6ccb915a58": 1796750371.105336,
@@ -1290,6 +1291,7 @@
   "4aa414fed89a": 1796672364.720946,
   "4b304980131a": 1796742352.142989,
   "4b7ab8a54d62": 1796662369.518848,
+  "4bff4cbc9c67": 1796848494.737773,
   "4c68bd2e2c82": 1796746479.97207,
   "4c9409c751da": 1796656100.00918,
   "4ce21acbe04c": 1796763550.507847,
@@ -1460,6 +1462,7 @@
   "7dc93e68ae0d": 1796646784.714331,
   "7de4f174aa4f": 1796679885.499225,
   "7df174577faf": 1796645944.303541,
+  "7e575f39ecfc": 1796848494.737773,
   "7ea584d609eb": 1796749119.049213,
   "7eaf9c7b33de": 1796719696.294973,
   "7eb14aae4329": 1796665307.768919,
@@ -1906,6 +1909,7 @@
   "eeda8acd9349": 1796650077.532835,
   "ef05fd48ae3b": 1796817075.656261,
   "ef0ce8239913": 1796847282.503935,
+  "ef1beff84258": 1796848494.737773,
   "ef39af6ae6e3": 1796648173.51946,
   "ef42cd3e99f4": 1796799579.273152,
   "efaf601abfbc": 1796663981.822258,
@@ -2780,6 +2784,21 @@
     "rebound",
     "struggle",
     "today"
+   ]
+  },
+  "0e38cf31de99": {
+   "t": 1796848494.737773,
+   "tk": null,
+   "w": [
+    "committee",
+    "deliver",
+    "fed",
+    "hikes",
+    "price",
+    "rate",
+    "stability",
+    "warsh",
+    "will"
    ]
   },
   "0e4aab8708b2": {
@@ -6228,6 +6247,30 @@
     "what"
    ]
   },
+  "4bff4cbc9c67": {
+   "t": 1796848494.737773,
+   "tk": null,
+   "w": [
+    "000",
+    "100",
+    "65",
+    "7",
+    "dropped",
+    "here",
+    "just",
+    "means",
+    "modular",
+    "nuclearelectrica",
+    "nuscale",
+    "old",
+    "project",
+    "reactor",
+    "romania",
+    "small",
+    "what",
+    "year"
+   ]
+  },
   "4c68bd2e2c82": {
    "t": 1796746479.97207,
    "tk": null,
@@ -8713,6 +8756,35 @@
     "spacex",
     "talks",
     "tesla"
+   ]
+  },
+  "7e575f39ecfc": {
+   "t": 1796848494.737773,
+   "tk": null,
+   "w": [
+    "340",
+    "500",
+    "broadcom",
+    "deadline",
+    "deck",
+    "dow",
+    "fed",
+    "filing",
+    "ground",
+    "hikes",
+    "live",
+    "lose",
+    "market",
+    "more",
+    "nasdaq",
+    "nvidia",
+    "off",
+    "points",
+    "rates",
+    "results",
+    "tap",
+    "today",
+    "updates"
    ]
   },
   "7ea584d609eb": {
@@ -15427,6 +15499,26 @@
     "pretty",
     "state",
     "warsh"
+   ]
+  },
+  "ef1beff84258": {
+   "t": 1796848494.737773,
+   "tk": null,
+   "w": [
+    "2027",
+    "fed",
+    "hikes",
+    "inflation",
+    "isn",
+    "live",
+    "more",
+    "raises",
+    "rates",
+    "signals",
+    "two",
+    "updates",
+    "warsh",
+    "worsening"
    ]
   },
   "ef39af6ae6e3": {
