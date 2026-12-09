@@ -199,10 +199,17 @@ def watch(ctx):
                 continue
             alerts += market_alerts(ctx, w, st, today) + position_alerts(ctx, w, st["price"], today)
     fl = F.block(ctx)                                    # grosses infos de marché d'abord, sans filtre sur tes valeurs
-    alerts = ([fl] if fl else []) + alerts + news_alerts(ctx, tracked)
-    if alerts:
-        hhmm = now.astimezone(PARIS).strftime("%H:%M")
-        ctx.tg.send(f"🚨 {b('Alertes')} · {hhmm}\n\n" + "\n\n".join(alerts) + "\n\n<i>/synthese : l'aperçu global à l'instant</i>")
+    nl = news_alerts(ctx, tracked)
+    sections = ([fl] if fl else []) + ([b("📊 Tes valeurs") + "\n" + "\n".join(alerts)] if alerts else []) \
+        + ([b("📰 Actus de tes valeurs") + "\n" + "\n".join(nl)] if nl else [])
+    if sections:
+        ctx.tg.send(alert_message(now, sections, "/synthese : l'aperçu global à l'instant"))
+
+
+def alert_message(now, sections, hint):
+    """🚨 Alertes · 12h01, puis les sections (infos marché, tes valeurs, actus de tes valeurs), puis une aide d'une ligne."""
+    hhmm = now.astimezone(PARIS).strftime("%Hh%M")
+    return f"🚨 {b('Alertes')} · {hhmm}\n\n" + "\n\n".join(sections) + f"\n\n<i>{esc(hint)}</i>"
 
 
 def position_alerts(ctx, w, last, today):
@@ -236,8 +243,7 @@ def cours(ctx):
         st = {"price": x["price"], "day": x["day"], "flash": None}
         alerts += market_alerts(ctx, w, st, today) + position_alerts(ctx, w, x["price"], today)
     if alerts:
-        hhmm = now.astimezone(PARIS).strftime("%H:%M")
-        ctx.tg.send(f"🚨 {b('Alertes')} · {hhmm}\n\n" + "\n\n".join(alerts) + "\n\n<i>/cours : tes cours en direct</i>")
+        ctx.tg.send(alert_message(now, [b("📊 Tes valeurs") + "\n" + "\n".join(alerts)], "/cours : tes cours en direct"))
 
 
 def market_alerts(ctx, w, st, today):
@@ -274,7 +280,7 @@ def news_alerts(ctx, tracked):
     cands = [w for w in tracked if w["cat"] != "etf" or w["ticker"] in state["positions"]]
     items = N.fetch_many([w["ticker"] for w in cands], now, ctx.finnhub)
     hot = hot_news(ctx, items, hours=4)
-    return R.news_lines({t: h for t, h in hot.items() if h}, names(ctx))[:6]
+    return R.news_lines({t: h for t, h in hot.items() if h}, names(ctx))[:12]          # 6 titres (2 lignes chacun)
 
 
 # ------------------------------------------------------------------ flash
@@ -282,7 +288,7 @@ def flash(ctx):
     """Grosses infos de marché uniquement (rapide : aucun cours, aucune donnée quotidienne)."""
     fl = F.block(ctx)
     if fl:
-        ctx.tg.send(f"{fl}\n\n<i>{ctx.now.astimezone(PARIS).strftime('%H:%M')} · /synthese : l'aperçu global</i>")
+        ctx.tg.send(alert_message(ctx.now, [fl], "/synthese : l'aperçu global"))
 
 
 # ------------------------------------------------------------------ modes

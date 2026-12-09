@@ -83,13 +83,52 @@ def regime_line(rg):
     return "🌍 " + " · ".join(parts) if parts else None
 
 
+def hhmm(ts):
+    """Heure de Paris d'une info (« 11h09 »), ou '' si inconnue."""
+    import datetime as dt
+    from zoneinfo import ZoneInfo
+    if not ts:
+        return ""
+    return dt.datetime.fromtimestamp(ts, ZoneInfo("Europe/Paris")).strftime("%Hh%M")
+
+
+def clean_title(text):
+    """Titre débarrassé des signatures de source (« |FJ », « - Reuters »…) et des espaces superflus."""
+    import re
+    text = re.sub(r"\s*\|\s*[A-Z]{1,4}\s*$", "", text or "")
+    text = re.sub(r"\s+[-–|]\s+(Reuters|Bloomberg|CNBC|AP|AFP|MarketWatch|Yahoo Finance)\s*$", "", text)
+    text = re.sub(r"\s+", " ", text).strip()
+    letters = [c for c in text if c.isalpha()]
+    if letters and sum(c.isupper() for c in letters) > 0.8 * len(letters):     # dépêches en MAJUSCULES
+        text = text[:1] + text[1:].lower()
+    return text
+
+
+def short(text, n=120):
+    """Coupe proprement à n caractères (sur un mot) avec « … »."""
+    if len(text) <= n:
+        return text
+    cut = text[:n].rsplit(" ", 1)[0].rstrip(",;:-–")
+    return cut + "…"
+
+
+def meta(parts, url=None):
+    """Seconde ligne discrète : « Fed / taux · Reuters · 11h09 · lien »."""
+    txt = " · ".join(esc(p) for p in parts if p)
+    link = f' · <a href="{esc(url)}">lien</a>' if url else ""
+    return f"    <i>{txt}</i>{link}" if txt or link else ""
+
+
 def news_lines(items_by_ticker, cfg_names):
+    """Actus par valeur : « ⚠️ Nvidia : titre » puis, en dessous, la source, l'heure et le lien."""
     lines = []
-    translate.fr_many(it["title"] for items in items_by_ticker.values() for it in items)
+    translate.fr_many(clean_title(it["title"]) for items in items_by_ticker.values() for it in items)
     for t, items in items_by_ticker.items():
         for it in items:
             ico = "⚠️" if it["kind"] == "neg" else "📰"
-            src = f" ({esc(it['src'])})" if it.get("src") else ""
-            link = f' <a href="{esc(it["url"])}">lien</a>' if it.get("url") else ""
-            lines.append(f"{ico} {b(cfg_names.get(t, t))} : {esc(translate.fr(it['title'])[:140])}{src}{link}")
+            title = short(translate.fr(clean_title(it["title"])))
+            lines.append(f"{ico} {b(cfg_names.get(t, t))} : {esc(title)}")
+            m = meta([it.get("src"), hhmm(it.get("ts"))], it.get("url"))
+            if m:
+                lines.append(m)
     return lines
