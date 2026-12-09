@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1796826846.453031,
-   "title": "Banks Sweeten Terms on $6.25 Billion of Debt to Fund ADT Buyout",
-   "ts": 1796825864.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/banks-sweeten-terms-on-6-25-billion-of-debt-to-fund-adt-buyout"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Benzinga",
    "t": 1796826846.453031,
@@ -979,6 +970,15 @@
    "title": "Du métal remplacé par du carton et 40% de hausse de prix: le patron d'Intermarché sort une boîte de biscuits bien connue devant les sénateurs pour s'insurger contre les industriels",
    "ts": 1796838336.0,
    "url": "https://www.bfmtv.com/economie/entreprises/du-metal-remplace-par-du-carton-et-40-de-hausse-de-prix-le-patron-d-intermarche-sort-une-boite-de-biscuits-bien-connue-devant-les-senateurs-pour-s-insurger-contre-les-industriels_AV-202612090744.html"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Benzinga",
+   "t": 1796839185.857299,
+   "title": "Saronic Private Shares Surge 89% In A Year As L3Harris Stock Drops Nearly 7% - L3Harris Technologies (NYS",
+   "ts": 1796838574.0,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd0tJTzl2MHJuMjlDeEFYcFo2c3BhbUZiM1F1QmhqdEhSb0l6UzdRRkNhZ1pESVV5UURILVh6OVRLNUhlMHJlSkw0R3UzQnpLNXVRMG03OFdHeDY0Q1A2dFZqY1Q5REpzeWpyTWljV2lUMlV1UkJ6LWJ5ZEo1NlR4bWRyQ1Ayb3BMM3JEMlFueG9jcW1TNS1vUjRKRmdIdDhHRXpGVHR3OWdGcWJaZk9lN0V3aUp3bnoycWlpYXUxcVZleW1tSzgwaFM5QkU5SzN2MEE?oc=5"
   }
  ],
  "journal": [],
@@ -1223,6 +1223,7 @@
   "3f76412950ec": 1796646784.714331,
   "3fa86e64473a": 1796645944.303541,
   "40071de0a0de": 1796755850.657637,
+  "40113f4b1c71": 1796839185.857299,
   "4042fdb783ff": 1796837942.623423,
   "408a59567a41": 1796834772.080396,
   "4095ff566caa": 1796729523.715192,
@@ -5080,6 +5081,23 @@
     "not",
     "nvidia",
     "spacex"
+   ]
+  },
+  "40113f4b1c71": {
+   "t": 1796839185.857299,
+   "tk": null,
+   "w": [
+    "7",
+    "89",
+    "drops",
+    "l3harris",
+    "nearly",
+    "nys",
+    "private",
+    "saronic",
+    "surge",
+    "technologies",
+    "year"
    ]
   },
   "4042fdb783ff": {
