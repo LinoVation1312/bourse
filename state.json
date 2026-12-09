@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "The Economic Times",
-   "t": 1796764308.787417,
-   "title": "AI security fears fuel cybersecurity stock rally, with ETF up nearly 85% in 2026",
-   "ts": 1796761616.0,
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOc3pjeVQwQzctd2hWamFQeVNEaVd6MmMtN1hQWVh0Vmwtb2xzYUYzU2FzZ0NUWUJ5cWVieFNfa0lYR0k0d3BFRWszTXpkYVE0bU8zbHlaZjlrWld6alpXaG9XQ3M3Wm9xSWtXdXBCUjdTUWJiU3VJekxnc2xBMGtZMklxa3RLRldvaXRtWF9JMGNYVmVNenFkR0tpUlBZTTVmNHBmTUpmOC1SS2dmWGk3SVlwWVRseW5VSmNvLU9FdWk1TTktMXhrR3ZhQTYyeEZPaV9uQ0hrczBNYmJZWGp4b3V2WThBZ2lxOVR5d2tPRHJVSndiWENUOURmNGV3R03SAYQCQVVfeXFMTUp0QWtjR25UblFoZjdPejI4bHY1NGtyOEllbEdueVI2ZmpuTVdQNnZVVFFlOTBudVMyY21WU0ZSYkF5QnV6OTdKcXk2clNoajFxckxrLWQzdjh0b2thcEtqNWtSVVhnMV95OGZLS2Rqam92cnF4TEF0WGFEaFo2T3Y0akU5RklhOGdPNjVoMjhTTE9iS3B1bkd2LVhBcHBZekdPMkF3NGFzNk1WTm16R0Y3WEpDcThjOElkd19EQjRaRmRkNkpSQ05FWGd3amVxZ2tUVEoyaGx4X0ZMYW9zVmlyQVFQTHdXcnh5V1VsZnhlakdFMXdhMHBCaGZ3c21feENLRzQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Eurasia Business News",
-   "t": 1796764717.624732,
-   "title": "Stock Market Today, December 8, 2026: U.S. Stocks Edge Higher Before the Fed as Tesla’s Slide Deepens, Oil price at $82",
-   "ts": 1796764682.0,
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT29MVDcxcnQ1QWFDQWRCUkZpajJjVTFiSFlEeU5HZ0luNGJEN2ktMWZ3ZmlDRC1VUEc4c2cycS1LenhsUVBHM19jLVBaT1dzQ19JMXdxRmdXRUJGTEZTMEE1d0FBam1kVlMxLWxpXzc3dVRpaGRscTNyS3B4b3ZicnA3akNqMjI1amRtcklVbUlxUUVob0I5Tnh5cFVCNGJlM0FFNGc1SXh4S1pvTUtIbVRhNUljR3gwQm9FOU9mbDJMV3NYTWpSQk1tX1BpVE9HY3VFbzlDVVNubEpUSVZURXhEek5UWEMxVWxubg?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +961,24 @@
    "title": "Boeing's $745 Billion Backlog, Explained",
    "ts": 1796808602.0,
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU2dwQWpfTWNhbEcwWEtzYVBQWjlxekpia2UycU10YnIwVnJta3E4NlBzUmVwUk9mME5nQV8xX3hTTzdEaXV3a0R6cVJXVlFvZ3FodXVCQkxVczhWZzlxSllOM0NhSGVDb0x0T0hTN043b0JibkVaSk5MUDJfY0VaaDBYOXR1d28?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CryptoRank",
+   "t": 1796809569.850726,
+   "title": "FED Rate Decision Today: Donald Trump Demands Rate Cuts as Markets Expect 25 BPS Hike",
+   "ts": 1796809461.0,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYjNjaHppQW90bTlUR1JuLUY4UDB6MlZ5M3h4NnlxMVZXYmppSDZodVBnVjFqbjhqM1Y5SUE3T2Qxb2V6S2Y1NG1vNTR2V2xpdGZWRVBydFhZN24xaGdYSVZSanNvVmJYMWVfZmt0cVpLeXd3aThvYUlNN1ZibDlxMC1QVGN4Y0c4MjQyelBYM1I0SjVTTUJiM1d0ZUtTVGwyS2hycjdvMTNfWGtTRlU4NjJTeDBtbDNfMUxHdm9nQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796809569.850726,
+   "title": "Traders said to bet on higher interest rates into 2029",
+   "ts": 1796809340.0,
+   "url": "https://seekingalpha.com/news/4680629-investors-bet-on-higher-interest-rates-into-2029?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1317,6 +1317,7 @@
   "7ea584d609eb": 1796749119.049213,
   "7eaf9c7b33de": 1796719696.294973,
   "7eb14aae4329": 1796665307.768919,
+  "7ef3b4b3c99d": 1796809569.850726,
   "7f6bbc8987fb": 1796653663.834423,
   "7fb4aa83002c": 1796655014.825287,
   "7fbc750662f7": 1796753912.226062,
@@ -1592,6 +1593,7 @@
   "e86439a3d4a5": 1796802124.101566,
   "e8d6e3598169": 1796755449.616792,
   "e9b8d181311d": 1796802124.101566,
+  "ea1effd55342": 1796809569.850726,
   "ea26839eefd7": 1796756859.827788,
   "ea31dc445d16": 1796735653.423739,
   "ea7d74bf416f": 1796756235.683798,
@@ -6269,6 +6271,18 @@
     "tumbles"
    ]
   },
+  "7ef3b4b3c99d": {
+   "t": 1796809569.850726,
+   "tk": null,
+   "w": [
+    "2029",
+    "bet",
+    "higher",
+    "interest",
+    "rates",
+    "traders"
+   ]
+  },
   "7f6bbc8987fb": {
    "t": 1796653663.834423,
    "tk": null,
@@ -10361,6 +10375,25 @@
     "has",
     "stop",
     "tonight"
+   ]
+  },
+  "ea1effd55342": {
+   "t": 1796809569.850726,
+   "tk": null,
+   "w": [
+    "25",
+    "bps",
+    "cuts",
+    "decision",
+    "demands",
+    "donald",
+    "expect",
+    "fed",
+    "hike",
+    "markets",
+    "rate",
+    "today",
+    "trump"
    ]
   },
   "ea26839eefd7": {
