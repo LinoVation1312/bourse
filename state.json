@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796824231.809928,
-   "title": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
-   "ts": 1796819224.0,
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbXJBY2RXcDUzTGpsX2lHSnhtX1hlaVN4N0owZk1CZWt4SnNESG5aRTlSandUSXVHZlN6c1l3NGU2RHIzUTdldXF6ZVFOSTN1R3o5OHhIYUtBMU9YemJwRzNJallncWFCZlQ1MkwydzJpYWF2ZHprZ1N2ZlVqWE1WdWFPU2k1VHJRaWhsbTNBWnJpaUd3bEt6bldWM190dnhTM1BHb216b015eGt0YTVoMTlOZHRJelRYNThZb1ZOMl92ckhxZTE0SjBqS3l5ci1vNEVIRG5QYVNDZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Bloomberg",
-   "t": 1796825473.988255,
-   "title": "What to Expect From the Fed’s Rate Decision",
-   "ts": 1796824917.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-09/what-to-expect-from-the-fed-s-rate-decision-video"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Benzinga",
-   "t": 1796825473.988255,
-   "title": "Strategy Stock Climbs as Bitcoin Rallies Nearly 22% off Weekend Low",
-   "ts": 1796824994.0,
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMUJCUThXNlVuMC15MXh1a1daOC1GVnhKdXFyU2NEbV93V0N3RWRLZFE0Q0hYbVRKdUNTdW5mZkVmRjc2d2twV0pNbDFNb2FUTGl0ODAzbW4yOENuTXVuUkVFTnk5d3o2OTI2QmJnUFcxWklLb05kTE5YaC1vWHdIWndISVVKVm82cy05S0lxdjlKbENwNXR1cW02WWVFM21Ba20xN0xGczZwN3locW1sSTFlVnVBUnE0c0pWcWdsRWo4X3ZPNkE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1796825473.988255,
@@ -979,6 +952,33 @@
    "title": "Fed Expected to Raise Rates, Signal 2027 Hikes",
    "ts": 1796836809.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-expected-to-raise-rates-signal-2027-hikes-video"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796837942.623423,
+   "title": "Jim Cramer Says the Fed’s Rate Hike Is “Not Going to Work”",
+   "ts": 1796836023.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMjd4ZEN4X0F6dkdlNkJBajFtT1FROVVDTXhoN3Fma0ZCbV9sSFlFaVA0dTZwWG5obFVkOUxzVE5VdDVXWTRrLTVwOTVKZzQ4b0pPNV9GSmJkWnF3QkJUVElac0R0R2g5bVlIRTdMNWpSOFVxM3FNRVBhNzd5MTZuRTc4aVF0SHVrM3BEdWtCWldBUWc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796837942.623423,
+   "title": "Palantir Stock Has Another 50% Rally Potential",
+   "ts": 1796835790.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdHk3eVlrU2REa1BfRG9zWF9BcFAtMm9mQU9xZmpJckdYNkJUOGo5SVQ0enFubTRmdWd3TmVUTEtvSnJwOGhrRDRBM1RGUWFmYjRKdjAzcmZ0RFkyd25INDFOTGlVc2tiR0dBVVRaWEowdU9INUhUS29vUy1NTXBjX1R5QlpidTBKdm54azhfRUtLb3Y2TFppaW5VNm4?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796837942.623423,
+   "title": "Tax Loophole at Center of US ETF Industry to Cost $240 Billion",
+   "ts": 1796837239.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/tax-loophole-at-center-of-us-etf-industry-to-cost-240-billion"
   }
  ],
  "journal": [],
@@ -1223,6 +1223,7 @@
   "3f76412950ec": 1796646784.714331,
   "3fa86e64473a": 1796645944.303541,
   "40071de0a0de": 1796755850.657637,
+  "4042fdb783ff": 1796837942.623423,
   "408a59567a41": 1796834772.080396,
   "4095ff566caa": 1796729523.715192,
   "40c7f854447f": 1796831849.857804,
@@ -1290,6 +1291,7 @@
   "579e1a157426": 1796648173.51946,
   "57df7291c37b": 1796712831.688428,
   "583d8b5ea212": 1796712831.688428,
+  "5975493d841d": 1796837942.623423,
   "59e3f99377ca": 1796666539.383959,
   "5a38671d9925": 1796760462.177828,
   "5a562e0da892": 1796717669.908483,
@@ -1407,6 +1409,7 @@
   "80145b2595d4": 1796654581.480654,
   "809a74b02f38": 1796653663.834423,
   "80d2032e72c5": 1796673897.737435,
+  "80d6bbc90134": 1796837942.623423,
   "8129ed660b43": 1796669130.237196,
   "8138c980406d": 1796747072.958069,
   "81625b5084cf": 1796743497.032661,
@@ -5070,6 +5073,18 @@
     "spacex"
    ]
   },
+  "4042fdb783ff": {
+   "t": 1796837942.623423,
+   "tk": null,
+   "w": [
+    "50",
+    "another",
+    "has",
+    "palantir",
+    "potential",
+    "rally"
+   ]
+  },
   "408a59567a41": {
    "t": 1796834772.080396,
    "tk": null,
@@ -6051,6 +6066,20 @@
     "pullback",
     "sensitive",
     "surge"
+   ]
+  },
+  "5975493d841d": {
+   "t": 1796837942.623423,
+   "tk": null,
+   "w": [
+    "240",
+    "billion",
+    "center",
+    "cost",
+    "etf",
+    "industry",
+    "loophole",
+    "tax"
    ]
   },
   "59e3f99377ca": {
@@ -7761,6 +7790,20 @@
     "price",
     "spacex",
     "tesla"
+   ]
+  },
+  "80d6bbc90134": {
+   "t": 1796837942.623423,
+   "tk": null,
+   "w": [
+    "cramer",
+    "fed",
+    "going",
+    "hike",
+    "jim",
+    "not",
+    "rate",
+    "work"
    ]
   },
   "8129ed660b43": {
