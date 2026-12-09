@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Herald Bulletin",
-   "t": 1796828242.479817,
-   "title": "US stocks drift as the countdown ticks toward the Federal Reserve's announcement on interest rates",
-   "ts": 1796827395.0,
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOSG5teGhtQ0RYbE9NajBwZFozeUhOMFdiQ1d1TU5sUTQ3U0NxamU0RTQxbGtBejVyNUNZWGFyZjE3NW1uSlRKM2FsWWVsUlhncDh2ZHJyUkhMSkZjOTBJZ1NaSUFnVHhLcVhFaGFYNFd4UEtPeXY5VlhDNXBtQU8yMVRkT0doTlFzbkxxWEJSRjNGOVo3VXYydGxEX3Z3RGZjUEFfZnFrOWk2UkMzbjdNbUVSQm5xTXpCcGRNdGpQM1RhUkZLRXctOHpYUkYwWUJ1eFZLdjdTWG1xWXF2TjFxNnRIMF80OWowcG52QlhhQ1pFVzI2cjZGWDZvRV8wcXBJcGZOaXNWQzQ2TU85Z0huS3o3aHFUMWgxRDIzVjFTcw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1796828242.479817,
@@ -979,6 +970,15 @@
    "title": "AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact",
    "ts": 1796841180.0,
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUDh0WlgxSTY2S1NKSGVsdmo5c0hIRnpob29KYmZhZFpDSk5EcWo1WjNOMmNxdGFQdjhrdnZYbW9ZbUw2SVFrTElzVUdWdEVWWjVlR2FjcU9kQnRueHNwN0twVFdHMW1veEJhZzlwb2VMX3lCYkthQ2wzMzFuYk1EeUNrQks3bkVDN2ZNUUNDNXJHYjJvVjVldzZ2R1p0cS02bXBvVWtkMEtUaTd4S1hCeVVzWHdPS1M5TFdwaFctM1JyRm1nc081YnVJWFpDZHVFZFpFNU1VdU1TQVJBaUVyeVBwckxmYWFabkNPbWdXT3N2Y2s?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796842749.749435,
+   "title": "Societe Generale US Research Head Rajappa: Broader concern is on inflation, been high and sticky.|FJ",
+   "ts": 1796842430.0,
+   "url": "https://t.me/FinancialJuice/152509"
   }
  ],
  "journal": [],
@@ -1853,6 +1853,7 @@
   "fd8e49dc88e5": 1796761525.177249,
   "fdbf8222358f": 1796764308.787417,
   "fdc3bdc7092b": 1796681375.283734,
+  "fdfef0703c7b": 1796842749.749435,
   "febc32f09c72": 1796758990.764066,
   "fecebf4da4e8": 1796733698.285158,
   "fef7ce77cd70": 1796821044.847616
@@ -14479,6 +14480,23 @@
     "tech",
     "tesla",
     "wobble"
+   ]
+  },
+  "fdfef0703c7b": {
+   "t": 1796842749.749435,
+   "tk": null,
+   "w": [
+    "been",
+    "broader",
+    "concern",
+    "generale",
+    "head",
+    "high",
+    "inflation",
+    "rajappa",
+    "research",
+    "societe",
+    "sticky"
    ]
   },
   "febc32f09c72": {
