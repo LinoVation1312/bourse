@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Moomoo",
-   "t": 1796826180.541213,
-   "title": "U.S. Stock Market Moves | Bitcoin Surges Nearly 7%, Crypto-Related Stocks Rise in Pre-Market Trading",
-   "ts": 1796825914.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN3FITnhtMXphd3pYWjdTaVpsUS1YWUgwOG9NQU9CY3RyTG8tTU1ySEl5SVNGOEd1eFAxUlJGZjhTcXdCS3Rod2tVcFdSWkNScUZsck80S2oyZjZmck1MaXFKQzV3M1E5U0pWWkRUT1BSRHdDNHZGX0pHc0NRejVRRjFyOUF1VnJrV0QxMFR4SGNadmYyY0FKRzZXQmN2dVJ5ZW1FSGdvbw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "Fortune",
-   "t": 1796826846.453031,
-   "title": "CBO: US Treasury ran a deficit of $588 billion in October, November, tariffs don't cover interest",
-   "ts": 1796817240.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWk2VWwwTFY2dXE2VGZZTkhCeFA5RG9FN00ya2ZiXzN0TzFXc0gydHhZWUlXSUhCVTBtUDJpMzY1eXFyb2s2eVJydE1OUmxZNzAwSk1wekx4T0tMNFRqY29OY0g4dGNGaE1IWWlPLUZacXVqMzg5aW5lV0JVemZLYUFDbk4tM05tcUdUVzlwTGdzbW53dmc?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Bloomberg",
@@ -979,6 +961,24 @@
    "title": "European shares end higher on defence boost ahead of Fed rate decision",
    "ts": 1796837895.0,
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcHhHN2hvRDRqaWx0VEY5enNuQ3JaaW96bkxSLUlIelI0RzFWaVZjbkRLaHRLNmZ4bjBZdkMyXzYyUXU5QlkxN0VsR20xaklSY09nUGY1dGF5dzU2cTd6Nk85OFJfN2RqYUlfckZJeUJWLVZQOEVZaGw3Xzhhd3RJczduVXg2c1JUTHRZSDI4U2h6UlAxUDJFQUdWenZPeXVHVzdzOWRsMjNsOUhJb2F3blhQQlR4S2RLVnUzUzVZS1g?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1796838792.800666,
+   "title": "US Secretary of State Rubio: Export controls on advanced chips need to be enforced.|FJ",
+   "ts": 1796838436.0,
+   "url": "https://t.me/FinancialJuice/152488"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "BFM",
+   "t": 1796838792.800666,
+   "title": "Du métal remplacé par du carton et 40% de hausse de prix: le patron d'Intermarché sort une boîte de biscuits bien connue devant les sénateurs pour s'insurger contre les industriels",
+   "ts": 1796838336.0,
+   "url": "https://www.bfmtv.com/economie/entreprises/du-metal-remplace-par-du-carton-et-40-de-hausse-de-prix-le-patron-d-intermarche-sort-une-boite-de-biscuits-bien-connue-devant-les-senateurs-pour-s-insurger-contre-les-industriels_AV-202612090744.html"
   }
  ],
  "journal": [],
@@ -1240,6 +1240,7 @@
   "4458e7db3c99": 1796710729.260359,
   "445f25a575fc": 1796661132.249158,
   "447f3e9f0afa": 1796818756.570337,
+  "45222bd506ba": 1796838792.800666,
   "45dcd9192e36": 1796726274.097538,
   "4658aa8c06c1": 1796761040.819488,
   "4689a995f7a5": 1796754582.231749,
@@ -1269,6 +1270,7 @@
   "4e37b8393110": 1796805719.481862,
   "4e4d6665f694": 1796650585.101759,
   "4e79c0ca2111": 1796829085.158929,
+  "4e80d96a51a9": 1796838792.800666,
   "4f20fbfe58d7": 1796728663.911021,
   "4f41e21023f0": 1796834232.544277,
   "4f715f113328": 1796657154.917595,
@@ -1539,6 +1541,7 @@
   "a14de8867826": 1796728249.437963,
   "a1a1acc7bba3": 1796670730.526723,
   "a1fd97d9f19d": 1796828242.479817,
+  "a20ca7cad549": 1796838792.800666,
   "a21290834c18": 1796679475.62074,
   "a213f54d51d6": 1796830405.968528,
   "a23a18418eb6": 1796647786.265067,
@@ -5357,6 +5360,21 @@
     "slip",
     "street",
     "wall"
+   ]
+  },
+  "45222bd506ba": {
+   "t": 1796838792.800666,
+   "tk": null,
+   "w": [
+    "advanced",
+    "chips",
+    "controls",
+    "enforced",
+    "export",
+    "need",
+    "rubio",
+    "secretary",
+    "state"
    ]
   },
   "45dcd9192e36": {
@@ -9737,6 +9755,30 @@
     "top",
     "uber",
     "wall"
+   ]
+  },
+  "a20ca7cad549": {
+   "t": 1796838792.800666,
+   "tk": null,
+   "w": [
+    "40",
+    "bien",
+    "biscuits",
+    "boîte",
+    "carton",
+    "connue",
+    "contre",
+    "devant",
+    "hausse",
+    "industriels",
+    "insurger",
+    "intermarché",
+    "métal",
+    "patron",
+    "prix",
+    "remplacé",
+    "sort",
+    "sénateurs"
    ]
   },
   "a21290834c18": {
