@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 7,
-   "src": "Coinpedia",
-   "t": 1796824231.809928,
-   "title": "Fed’s December Rate Decision Could Trigger Another US Stock Market Sell-Off",
-   "ts": 1796823437.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOGZWdTE2R0tjeWJHMDlfQXB6ZmVoMjl6SkgxYm4tdzJWZHlTczBKREl0X1FqeXdqWTFtQjR0VDZ5VENHNldMeFh4VmJ6MS11azNNa1Q0Ung2bEhvVktVeGJKZW9kZUM1S19lS01VdDJUWjNtZXZrMzNKM0wyeUc2T0NjemlGQXl0dExjRXcydjdkRUVhR0Z2QnhPWnAxdkVaaWtCVNIBqgFBVV95cUxPX3FoSFlxYm9uS1RRWHE5dV9tNmNKaHlob1NBblZFSVlCRVhoTjFpRktCMUFES3I1QVJncTdES2E3QWhoMTVuNFpZa0VHUkhPaVZqY3JJWVN0LThSSE1rakxWYWw4YWk5aXBxbmJhM1BuQzBxOGhsU0xFaXYxMjVUYmxmTjAtV1pGZERQZk9yZGRpQ2M4eFQ0R2xSdjdMWmdCYnAyRmxyU1BjQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
    "src": "Yahoo Finance",
    "t": 1796824231.809928,
    "title": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
@@ -979,6 +970,15 @@
    "title": "Micron shares jump 10% as CHIPS Act ban on share buybacks expires",
    "ts": 1796834400.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObmNKN3dTVXlsbG9sQmJCb29XSE4zX1lQZkNJcXNIcm1pUWtBYjYwblZCNmtwRkJnN0Q1YmpXSjdic1dfdzIzeUF3aFFjOFRRYW92U3FvazdFSTM0enlEMkdJcVotQ0RNN29OUUF4R3Q5NUFueUFRcGxiTW9EckhtZHQycXM5Z1BwMUg3Tkhob0lMTDE5RzZ3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796837438.30377,
+   "title": "Fed Expected to Raise Rates, Signal 2027 Hikes",
+   "ts": 1796836809.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-expected-to-raise-rates-signal-2027-hikes-video"
   }
  ],
  "journal": [],
@@ -1382,6 +1382,7 @@
   "7807b0af3444": 1796807495.355366,
   "781321ebfdae": 1796739010.358478,
   "785a2182b2d1": 1796662757.862639,
+  "7885efa0aace": 1796837438.30377,
   "78a00cf3ea4b": 1796830405.968528,
   "7983daf3ce65": 1796812762.35679,
   "79a97f8c749c": 1796747072.958069,
@@ -1559,6 +1560,7 @@
   "a87145067335": 1796820594.419353,
   "a8c0ba225fa0": 1796710729.260359,
   "a8d32fd766e6": 1796655014.825287,
+  "a9e2e8786d07": 1796837438.30377,
   "a9e8a8ee3f0b": 1796810396.102981,
   "aa67bfa61b7c": 1796822629.491269,
   "aa8a84819f61": 1796748746.695079,
@@ -7390,6 +7392,19 @@
     "wall"
    ]
   },
+  "7885efa0aace": {
+   "t": 1796837438.30377,
+   "tk": null,
+   "w": [
+    "2027",
+    "expected",
+    "fed",
+    "hikes",
+    "raise",
+    "rates",
+    "signal"
+   ]
+  },
   "78a00cf3ea4b": {
    "t": 1796830405.968528,
    "tk": null,
@@ -10038,6 +10053,18 @@
     "talks",
     "tesla",
     "updates"
+   ]
+  },
+  "a9e2e8786d07": {
+   "t": 1796837438.30377,
+   "tk": "MSFT",
+   "w": [
+    "2027",
+    "issues",
+    "microsoft",
+    "president",
+    "stark",
+    "warning"
    ]
   },
   "a9e8a8ee3f0b": {
