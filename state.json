@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796767198.38543,
-   "title": "Otis plunges 5% as CEO sees service margins facing productivity, churn pressure in Q4",
-   "ts": 1796766895.0,
-   "url": "https://seekingalpha.com/news/4680530-otis-plunges-5-as-ceo-sees-service-margins-facing-productivity-churn-pressure-in-q4?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "The Motley Fool",
-   "t": 1796767198.38543,
-   "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
-   "ts": 1796766663.0,
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdkdQam9sMHgtTWk3NUxqWVVrcnVoVGlDZzdaSzZ1WkJJSUNXRUtIeTVrRV9zc21nOGNJODdkeUVqc2hNVHR4TUJodThkWXpfdTBnLXNscXRQUTY5RmxZaUluRXNPVmNKbnA5N0FMV25HRlhqUFRQYjlsS3Z3eWxmRGh2T2lENVI5cWxJa0U2dnZvTmd3OUZDemxqZ2tRTmQ1VnBPZFJmXzFEYmhuWEFMTG9yd0VpeG9uTzFBcm1hMGtTLVc0aldHUjNDM0lPVERXM2E1cnhUMTQwTlpsOVVxb0tfLWdVR0RocmZtUQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 10,
    "src": "Yahoo Finance",
@@ -979,6 +961,24 @@
    "title": "Samsung to Buy Modexus for $14.5 Billion in AI Infrastructure Push",
    "ts": 1796804571.0,
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXllY3ZYRU9oTjNVVk8xT2dlMWdrYjYxYlpUU2cwSGdwZEZQdnhBWmt0MGlUeGwwcDJJZWd3S2o4QXgzZzFSbU83SnR4X25oZUlUaTVVQmFrYmtvREl0RmhuZFJRZDZoSTNwdWVEeU13RlV2S3FwSXZkMExNRlEyT3BR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "LancasterOnline",
+   "t": 1796812113.054375,
+   "title": "World stocks are mixed after a rebound on Wall St ahead of the Fed’s rate decision",
+   "ts": 1796811217.0,
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZ2puelkxdVlxTkFoSHFtTWphRkt1ejZLM2NxOEFCdWg4NG1VajFKcVppaFQ1eDVsX0pTZ1lwbnduUnpXSi00WWFyTDJnZ2Rnb3hHa25oQ3BEY0tJRFBLQTRJc2EwUUd4NFItdW1WMTlDS21DU3JWYnQ4bjA0UFJ0aG14dU44V3MxVmZmT2tjRUw5ajFRV29RbWJ1OFVVRTFaOWNVWGtXdi10NlEzMnJ5eG0td0J4dEZfTTZjZFB4am5Vc2tpOVg0UE8yMkdJR0JRb1U5bE82OTFLOWoxeEVXV1ZMeWVFNGNlWWdnekxCV3NPTVpHeUYtOVpKS1I?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Benzinga",
+   "t": 1796812113.054375,
+   "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall Ahead of Fed Rate Decision — MOD, SNPS, CASY in Focus",
+   "ts": 1796811800.0,
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT0VNYktYREVLV0cwVlpFcmhyM2w2RnA0Z093M2x2ZERDcnZ1TEEtUDB6U1VQZ3BMTnhyOGduS3pRbW5LdmxGMUdNV0ZaSmpodUJidlhUV09vY0Q3TXpMYkRPdHZLZEpwRXFiXzdGWmU5a0NyUmlYc1FWaFpHNmp2WWd2ekVMcGtBbjRERVJhQ09TQklXel90SUtPOXptVTQwUWhKWG1ORTNmZnB3SWFieXJ1R09PdWhXWjNGSHJiTnQxWmZYbXAycDIyX0Q2d0VWT196MzlqZ0pkM0htM2NsQnZYTDNaenROTTBz?oc=5"
   }
  ],
  "journal": [],
@@ -1182,6 +1182,7 @@
   "40071de0a0de": 1796755850.657637,
   "4095ff566caa": 1796729523.715192,
   "40d33ed73867": 1796749119.049213,
+  "4101b5a8904b": 1796812113.054375,
   "4169a954fc77": 1796729100.512264,
   "416e2bcb715d": 1796655410.824602,
   "423b8a3f5bbc": 1796760462.177828,
@@ -1537,6 +1538,7 @@
   "ce6b210d83fd": 1796656659.057105,
   "cf33de912780": 1796710729.260359,
   "cf3b8e1066cd": 1796637508.64892,
+  "cf97097b8c1c": 1796812113.054375,
   "d00237f606e0": 1796732296.125415,
   "d0036c334f44": 1796645944.303541,
   "d0af6fa6eff9": 1796673897.737435,
@@ -4314,6 +4316,20 @@
     "rate",
     "savers",
     "what"
+   ]
+  },
+  "4101b5a8904b": {
+   "t": 1796812113.054375,
+   "tk": null,
+   "w": [
+    "ahead",
+    "decision",
+    "fed",
+    "mixed",
+    "rate",
+    "rebound",
+    "wall",
+    "world"
    ]
   },
   "4169a954fc77": {
@@ -9539,6 +9555,27 @@
     "steady",
     "treasury",
     "yields"
+   ]
+  },
+  "cf97097b8c1c": {
+   "t": 1796812113.054375,
+   "tk": null,
+   "w": [
+    "500",
+    "ahead",
+    "casy",
+    "decision",
+    "dow",
+    "fall",
+    "fed",
+    "focus",
+    "futures",
+    "jones",
+    "market",
+    "mod",
+    "rate",
+    "snps",
+    "today"
    ]
   },
   "d00237f606e0": {
