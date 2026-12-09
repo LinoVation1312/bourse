@@ -31,6 +31,22 @@ class TestImpact(unittest.TestCase):
         self.assertIn("cible", c("Amazon to acquire Decart for $7 billion"))
         self.assertIsNone(c("Apple unveils new iPhone colors"))
 
+    def test_pas_de_fausse_conclusion(self):
+        # vraie alerte du 9 déc. : analyse IBD sur une fusion hypothétique, opinion Simply Wall St, fait divers « sanctions »
+        tesla = "Tesla Stock: Without SpaceX Merger, Tesla Faces 'Immense Future Cash Burn'"
+        self.assertNotEqual(F.theme(tesla), "🤝 Fusion / rachat")
+        self.assertIsNone(c(tesla))
+        self.assertLess(F.score(tesla), 4)                                   # article d'analyse : écarté
+        bloom = "Tariffs Rewrite The Case For Reshoring Bloom Energy Stock And Other US Manufacturers"
+        self.assertIsNone(c(bloom))
+        self.assertLess(F.score(bloom), 4)
+        iran = "Sanctions-busting Iranian oil trader escapes death row, resumes business in London"
+        self.assertEqual(F.theme(iran), "🚫 Sanctions")                     # plus confondu avec les droits de douane
+        self.assertIsNone(c(iran))
+        self.assertLess(F.score(iran), 4)
+        self.assertIn("sanctions", c("US imposes new sanctions on Russian oil exporters"))
+        self.assertGreaterEqual(F.score("US imposes new sanctions on Russian oil exporters"), 4)
+
     def test_actu_de_valeur(self):
         self.assertIn("pression possible sur l'action", I.for_stock("Nvidia shares under pressure", "neg"))
         self.assertIsNone(I.for_stock("Nvidia holds annual meeting", None))
