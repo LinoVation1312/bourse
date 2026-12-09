@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796845422.904535,
-   "title": "Fed's Chair Warsh: we at Fed are working to do something about inflation|FJ",
-   "ts": 1796845098.0,
-   "url": "https://t.me/FinancialJuice/152555"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796845422.904535,
-   "title": "Fed's Chair Warsh: Inflation too high|FJ",
-   "ts": 1796845077.0,
-   "url": "https://t.me/FinancialJuice/152554"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "MarketWatch",
-   "t": 1796845422.904535,
-   "title": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
-   "ts": 1796845020.0,
-   "url": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1796845422.904535,
    "title": "European markets close higher ahead of Fed rate decision",
@@ -979,6 +952,33 @@
    "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
    "ts": 1796851860.0,
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BWlQ0QWdUZGJhV0ZSbENBSWlJcWp0Vi1TeEpGTEhINVlYV2t4SmNoc0NLZV9keW5XRFU2S1daSGtZbmZmZ1JmSS10VG5EbEIyQjMwRWxhWTNqQmNKNW5qZkE2OXpfYlVyZDZ1VUo3Z0VWeDdkN29j0gF8QVVfeXFMUFBadUNVcFhQVVB4MG4weE51TDZEbXRaUEY1amVjOXFNQnc4Ui1KSnhnSTMxSFpDS0RzS2xxcnhXeEplak1QbHQ3eERVQ0FpOXMzZHB2eGJkcDcwNVpWeS1ySmF1ZG9fZVVwNlRpZGxtU2F6U2hvRW50Q3Vxaw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "CNBC",
+   "t": 1796853156.803905,
+   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+   "ts": 1796852562.0,
+   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Investor's Business Daily",
+   "t": 1796853156.803905,
+   "title": "Futures: Nvidia 10-Q, Broadcom Key After Stocks Rally Off Fed Lows",
+   "ts": 1796852160.0,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796853156.803905,
+   "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes",
+   "ts": 1796852304.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU3gxMG5lRHNVM2dEU0hkNVdaR2xJbkJOdG5ValBSbVJOUVhlNFk5dmtpYmszLUdHM1lFYVZxV25RUHdVLXc5WnA4anZKclFzVGwyczJqWEpUSnd0d0I0dE9RRHlOUDFvQjZOMFVpWDliWDllam56c050czAteHJjcURjaVRzOVo5WW15UWNDSzRESVZvWlE?oc=5"
   }
  ],
  "journal": [],
@@ -1137,6 +1137,7 @@
   "1d6129d63814": 1796753912.226062,
   "1db797ec4b22": 1796845422.904535,
   "1e565f3db6bd": 1796710729.260359,
+  "1e7ef67bfbc4": 1796853156.803905,
   "1e981e0bdb8d": 1796712831.688428,
   "1ea5ed697851": 1796747072.958069,
   "1eccf18f332d": 1796732296.125415,
@@ -1187,6 +1188,7 @@
   "2c1aa416fd95": 1796672364.720946,
   "2c3b022afd40": 1796651762.328976,
   "2c727f142986": 1796729100.512264,
+  "2c780415fc2d": 1796853156.803905,
   "2c83d002baf2": 1796631628.699914,
   "2c9d8f537a7d": 1796829765.268335,
   "2dbc83517dda": 1796673353.073991,
@@ -1592,6 +1594,7 @@
   "976a253bb10e": 1796833542.452755,
   "97a14d5a2a3a": 1796806200.233954,
   "97edfdf8b444": 1796806620.167164,
+  "97eef27a9df9": 1796853156.803905,
   "9824af45a709": 1796739010.358478,
   "9862f2882833": 1796678605.359592,
   "98a123d5d94a": 1796720506.836538,
@@ -3889,6 +3892,21 @@
     "yields"
    ]
   },
+  "1e7ef67bfbc4": {
+   "t": 1796853156.803905,
+   "tk": null,
+   "w": [
+    "10",
+    "broadcom",
+    "fed",
+    "futures",
+    "key",
+    "lows",
+    "nvidia",
+    "off",
+    "rally"
+   ]
+  },
   "1e981e0bdb8d": {
    "t": 1796712831.688428,
    "tk": null,
@@ -4687,6 +4705,22 @@
     "güntner",
     "holding",
     "koç"
+   ]
+  },
+  "2c780415fc2d": {
+   "t": 1796853156.803905,
+   "tk": null,
+   "w": [
+    "conference",
+    "decision",
+    "fed",
+    "five",
+    "here",
+    "key",
+    "press",
+    "rate",
+    "takeaways",
+    "warsh"
    ]
   },
   "2c83d002baf2": {
@@ -10757,6 +10791,22 @@
     "soutien",
     "street",
     "wall"
+   ]
+  },
+  "97eef27a9df9": {
+   "t": 1796853156.803905,
+   "tk": null,
+   "w": [
+    "500",
+    "fed",
+    "finishes",
+    "flags",
+    "flat",
+    "hikes",
+    "more",
+    "near",
+    "raises",
+    "rates"
    ]
   },
   "9824af45a709": {
