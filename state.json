@@ -262,87 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Invezz",
-   "t": 1796802124.101566,
-   "title": "Adobe stock has crashed 38%: can tonight’s earnings stop the bleeding?",
-   "ts": 1796801975.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFhwMUgtcXFFTjhObW9aa01ILUZKZjFnODZWYzZwVEVkNm51dS15anp0cTNpaTNqTTh0MUNNM2RxalFvWXVDOF9lT2xXaDBHMnF6c3lPYURZb21oQi1pbHN4Zm8tdmxzQzBqYlI1WVplUlJ0RkhMTGF6bHZNWDJibEpIUkFuLWg4QnRaVnhXVDB1ZTU5TWlPTV9kVzRSSkpQZzFSSG82WHNLQ19ZeUJkclBR?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Invezz",
-   "t": 1796802124.101566,
-   "title": "MiniMax stock surges 90% from November low: Is more upside ahead?",
-   "ts": 1796800906.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGJTRVhrQ0RlMlg4M1VRMU9MR3RuWlYzWUlUeS03eUpEWFJXMmVLeFJhN1NEcGpZazRCQUNpTzhKY3p1N3E4aGlsZVRQUnVVUUFJTGtWS0JyQXNKUmtxcnZVeld5TWI3R1ZjUkhPeERGZTNWcU55U1VGYnRHNEJZZ3hyUUt2YmN5cTVGN1dvX1F0d2x4ZmlKbkpWUk0wcVE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796802124.101566,
-   "title": "KKR, Blackstone target majority stake in TEPCO's non-nuclear businesses",
-   "ts": 1796801866.0,
-   "url": "https://seekingalpha.com/news/4680621-kkr-blackstone-target-majority-stake-in-tepcos-non-nuclear-businesses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1796802124.101566,
-   "title": "Carlsberg Is Said to Value India Unit at $2.7 Billion for IPO",
-   "ts": 1796801619.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/carlsberg-is-said-to-value-india-unit-at-2-7-billion-for-ipo"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Stocktwits",
-   "t": 1796802124.101566,
-   "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’",
-   "ts": 1796801142.0,
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVzJvM1VETFFERTdRWnptQlgwQ2tZNlNNVFVzeV91N2N3VWlXSWpVUjNEMUFQNF92TDNPdjljQnVJdFQ2Z0JuSFRyZEdNMjkzTjU0cTBGUWE2WjVablRGSFRmYzZSXzFCTENTcVhTOVBhbXI2elBqNTdrODBtd2ViTUlDRFJCWVpmNC1wdE5xQThXQXpmME91UzBseEFKNk1JeGlXeU1mTG83eWpEWnFCZ2RQWTBpVXdmTVdoTFdsTWR0UHpFMU9sSlVBcG1RUHZRZGVGT3d2YVlGLVdFZ05MMV9UTl9nU3o3ZTBXSV9KX05MQ3BUM3VXM1FtVUFWbENjZlB1UGpGOA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Moomoo",
-   "t": 1796802124.101566,
-   "title": "Tracking Cathie Wood: Buying nuclear and precision medicine, selling AI compute and defense stocks",
-   "ts": 1796800222.0,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdThKS0JoY1I3UWt5bm1GSFRuSGNUUkdrLW4tMFhYU2JIYU9odFU1V1E0ZElVOWJqZVZLR3I5azZqcXJrYjd0LWRZU2ZfSlZramdVNE9sTEtrdnFZS2xGdnh4dDA4Wkl4RUJNRHlPZnVvRktfeENUbG5RNkNodHZlbFdnSkZiMkNFdi1UYno4TjdDTG9xanhWNjZwTEdqUjIxc2dLRElsT1RCWjFrR2wwaXVfUVN6eUlDYXVpVzd1cVE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "www.marketscreener.com",
-   "t": 1796802124.101566,
-   "title": "South Korean Shares Close Lower Ahead of Fed Rate Decision",
-   "ts": 1796800045.0,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS05vX1hYNkNQWFpJTlVDcm5USGkxV3NKMlpKOFJKOFAtb3VzUnBsMTZueEl6TVRjN2VudC1CU3pmcEg0dldYNzNRYVlIaVJJX2dTcVRtZHdCODJRQ0dRVXl1dmRkbFZ3bTAzQnhYSkdlQzlSeXVNVEhQdUdYN09oOGlzWVJfak1WUUNTempncl9Bdjd3bkJUd3MxYXNyQV9rUTlrUWpGU1hvd2xxRHhsUA?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 8,
-   "src": "BigGo Finance",
-   "t": 1796802617.312243,
-   "title": "Japan's Senshu Electric beats guidance with 52% profit gain, lifts dividend to ¥180; Mitsubishi Gas Chemical plunges on downgrade",
-   "ts": 1796801700.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EMGp2N2ZwYnYwc2duNTRoSWh1Qnp2LTI5TGJsdU5mWE9idEFwbUVVTUJTeUh3Zm12RVZIaFhvQnB5WVhzMExLNTVFVm9ISFhRSGtMaVpRVVFTQjlfbDJJcHNnZktUU0NTT0pRcFRZaXE2NHJhdkE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Kotak Neo",
-   "t": 1796802617.312243,
-   "title": "US Fed Rate Decision: What Indian Equity, Gold and Rupee Investors Should Watch as Policy Outlook Takes Centre Stage",
-   "ts": 1796799839.0,
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb0ZPTUpfd043NWlzdEgtblNlZjZwczhVa3VxdURFQzR1NEhXZ1ZYa2hlRlB6cHFDcW5ENkFXN1hqcVpfUWU3X3pHYjBYRHBjNU82Yi1nU25yeVgwVXp4YjhkRElmaVFNWElLcE1icGY4M3ctcTM0SW9sTlN3eC1HZGtaeVFxcUR6Rk5MUEprc1JldW1xWWtoWXA1MUJKaFZaRzE5bHotMkdVZUJfbTV1b2Y0SUk1ZUw5bjliUUlCOXFiaVB6dTVhd2dDMWRqRTdPeEJ6LTdSSkFOMXB0bXByN2Y5cVQwWHBjazJiemZldjFaUQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "CBS News",
    "t": 1796802617.312243,
@@ -979,6 +898,87 @@
    "title": "ECB's Nagel: The ECB potentially has to act again in December.|FJ",
    "ts": 1796817147.0,
    "url": "https://t.me/FinancialJuice/152394"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Benzinga",
+   "t": 1796818756.570337,
+   "title": "Microsoft Lifts Stocks, Urges Congress To Pass Sweeping AI Safety Laws; Fed Expected To Raise Interest Rates",
+   "ts": 1796817872.0,
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPX0ZjV1hpSVpGRGVxSVFBTGtlNVQ3aHBTcHpfYlVVLU52ZHRKbUFhU29UclFrTGpDUnJKeFl3amx0UkJCdTlOV3dsVlFWUUVyVC1NMmxTYW83Y3psYVdGRDRUcm4zLVdzQ1JGRE90ODM4OXd3RkIwTEZTZHFlYTBiOWs2NkUyR2I3Umg1TWJxQURYZ2Q0c2pndkVRNjRKUlhReXl3aFF0eWo5YVQ0bkdxTzM4WEsyLW9XNXAzMEs2LXFoMm16MVhiblZpbS1tN0R1dURxNVBfSWhRTW1XaGtJN2dPcllXMkJxT3c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Stock Titan",
+   "t": 1796818756.570337,
+   "title": "Chip Stocks Slip Hours Before the Fed's Rate Decision",
+   "ts": 1796817608.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTHRhNjdWMWtiSmZvYUd6ZllReFVmTmg3QlZBeDV1VGEtUFBJUngteGxDcl9fcnRwYU11OU9oUy04YkNTNUFYckszQmVvWGVFMTlNTENycjJkNEJCeE1xVHJzdFdNblhmWkdZdzU1MkM0ZkVGRTZiYTd4RGtvZVRhQw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "marketscreener.com",
+   "t": 1796818756.570337,
+   "title": "Gold rises as dollar pauses ahead of Fed rate decision",
+   "ts": 1796817585.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnVJTGdCNXhGaFNTalVuSk5uY1hDRDdWdnQ5em54YUNucnNsOXY5SjR1LVMxTEotVURvbWIyc1NHQTV4dmlHYm9SQ055eFg1c2h4eVZJWE9kZ1A0QWM2YkEwZ1NnRG9GSnNUaVk0Wkc3ZG5fUmpObEpCQTZYaGRaLTZ6Qm1ESnFjaG1vUEQ3dE1GTThBZUVTT3dyS3B1UnR6WlZEUnh6bWxLQ0U?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1796818756.570337,
+   "title": "Poll: ECB to raise deposit rate to 2.75% in December, said all 73 economists.|FJ",
+   "ts": 1796818679.0,
+   "url": "https://t.me/FinancialJuice/152397"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1796818756.570337,
+   "title": "Poll: ECB deposit rate to peak at 3.00%, said 39 of 73 economists (vs 25 of 71 in November poll)|FJ",
+   "ts": 1796818666.0,
+   "url": "https://t.me/FinancialJuice/152396"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CoinGape",
+   "t": 1796818756.570337,
+   "title": "US Stock Futures Slip as Wall Street Awaits Fed’s Interest Rate Decision",
+   "ts": 1796818328.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmhLbGE0aWhTQU1YR1RRUFpjay1rT2Fsek16dHdDWHNaRnNVQldlczBOM3pSb0FHaGpfN2RIRWpmb2ZtTk83T0JiWi1iczJWMnktV0pmTEsxSkFIYW94cDJLNWNEVWtPRFRLd0lMMG9SSGZSZUdlUm5XZ1ZETlJPejJZcHNUWmgtN2lKOU1YcW9jRG1Bc3NKdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CoinCodex",
+   "t": 1796818756.570337,
+   "title": "Stock Market Today: Dow, S&P 500, Nasdaq-100 Futures Slip as Investors Brace for Fed Rate Hike",
+   "ts": 1796818320.0,
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZnBmR3E3VzRUQXA1OVltRXA0dHppNHV1ckVuaEJyRGxON2hWLTJJZU9EaC1ZQXp4SFRkWUxuczJuWFU1V2kzclIwWk0wTkRDblQ4Zml5dlpRVElSWGtCemdxTXdVNlZYcFJCUGhSRlhVb0ZXTGszcmw1cm5VS1NxdXQwc1cyZmk0cWlpamZHRDc1QkNTWmJTcjdJaUNob1AxQnlHRGlRdE9mVG5tM2NIWkFGN2FqcDd1LTdFT21Va05EZV91VEE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796818756.570337,
+   "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+   "ts": 1796817602.0,
+   "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "marketscreener.com",
+   "t": 1796818756.570337,
+   "title": "Copper moves higher as traders await Fed rate decision",
+   "ts": 1796815425.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeGgwSjJNU1NFNEVXOFFQOU9PVGdkNC1KckFlcnZFM1pHV0J1NEpWU3FvMDVZdE5mTkR0Q1pzeWhhYVhUYldHZkpjcFJEeWJlM2Q0LUxibTh0dUlnVGZRbExVaFUxS2xfNWJwLVZGM2ZGZENiMHVoRExWNWdwQnREZ1AwZXc2Vmxyc2ZoUW9MQmNWRnRFSnBiV1hjMGFpLWk2Zkx4dkVJZGtnSWM?oc=5"
   }
  ],
  "journal": [],
@@ -1046,6 +1046,7 @@
   "0b314264b9ec": 1796656659.057105,
   "0c3593a9b472": 1796764308.787417,
   "0ca126dc559d": 1796733117.050259,
+  "0cadc2795b08": 1796818756.570337,
   "0ce53237f06f": 1796743497.032661,
   "0cf15293acad": 1796680658.249049,
   "0e093b78bafd": 1796754582.231749,
@@ -1053,6 +1054,7 @@
   "0e5fb22dc33a": 1796811376.552906,
   "0e6ccb915a58": 1796750371.105336,
   "0e8f2003837b": 1796746479.97207,
+  "0f1c4fb54fde": 1796818756.570337,
   "0f806999c09d": 1796732296.125415,
   "0fce1d6b31b9": 1796648173.51946,
   "0ff6242b5671": 1796653663.834423,
@@ -1148,6 +1150,7 @@
   "2f4ed6954990": 1796765571.6412,
   "2f882ed9a4d3": 1796807495.355366,
   "2fd629be1cf7": 1796804910.807064,
+  "2ff0a89b5a7d": 1796818756.570337,
   "310082781356": 1796742352.142989,
   "317242cfda48": 1796678120.247187,
   "318c7d722ef0": 1796797330.872909,
@@ -1202,6 +1205,7 @@
   "43cc973b7492": 1796739541.213121,
   "4458e7db3c99": 1796710729.260359,
   "445f25a575fc": 1796661132.249158,
+  "447f3e9f0afa": 1796818756.570337,
   "45dcd9192e36": 1796726274.097538,
   "4658aa8c06c1": 1796761040.819488,
   "4689a995f7a5": 1796754582.231749,
@@ -1271,6 +1275,7 @@
   "61a2abcd2fe8": 1796679475.62074,
   "623853e6d6d8": 1796802124.101566,
   "629619ad13e5": 1796806200.233954,
+  "62a0d99fa9d1": 1796818756.570337,
   "62ded858af73": 1796806200.233954,
   "63868ee28390": 1796751690.672499,
   "63e726e33aec": 1796721363.301655,
@@ -1552,11 +1557,13 @@
   "c99049632763": 1796662757.862639,
   "c9cb9052384a": 1796799579.273152,
   "c9cd91fafb8f": 1796655410.824602,
+  "ca0c94268867": 1796818756.570337,
   "ca494c1ef37f": 1796741385.927478,
   "cac014789e95": 1796814949.792645,
   "cb17059a9111": 1796802124.101566,
   "cb26a602cc78": 1796672926.759236,
   "cc761a230094": 1796753912.226062,
+  "cc7b1ef42f99": 1796818756.570337,
   "cc814045ff5f": 1796740582.685978,
   "cd01479f437b": 1796711750.258106,
   "cd03a560be8f": 1796650977.472358,
@@ -1622,6 +1629,7 @@
   "e30aa3775a5d": 1796663981.822258,
   "e30fd15e2243": 1796802124.101566,
   "e39e7f50d20b": 1796635158.772391,
+  "e40aa431d0c0": 1796818756.570337,
   "e42a6e913692": 1796743497.032661,
   "e4d681ac66c0": 1796753046.293057,
   "e5883e9692b5": 1796656659.057105,
@@ -1661,6 +1669,7 @@
   "f27e7ba25940": 1796740965.80937,
   "f28ab2b24326": 1796646784.714331,
   "f2c47f6a9a82": 1796807495.355366,
+  "f43bcb82f137": 1796818756.570337,
   "f43ffffb7ebc": 1796755449.616792,
   "f4e4f9dbdeb3": 1796740060.141353,
   "f506568ea295": 1796813195.704937,
@@ -2281,6 +2290,20 @@
     "value"
    ]
   },
+  "0cadc2795b08": {
+   "t": 1796818756.570337,
+   "tk": null,
+   "w": [
+    "await",
+    "copper",
+    "decision",
+    "fed",
+    "higher",
+    "moves",
+    "rate",
+    "traders"
+   ]
+  },
   "0ce53237f06f": {
    "t": 1796743497.032661,
    "tk": null,
@@ -2393,6 +2416,20 @@
     "market",
     "massive",
     "reach"
+   ]
+  },
+  "0f1c4fb54fde": {
+   "t": 1796818756.570337,
+   "tk": null,
+   "w": [
+    "ahead",
+    "decision",
+    "dollar",
+    "fed",
+    "gold",
+    "pauses",
+    "rate",
+    "rises"
    ]
   },
   "0f806999c09d": {
@@ -3836,6 +3873,25 @@
     "these"
    ]
   },
+  "2ff0a89b5a7d": {
+   "t": 1796818756.570337,
+   "tk": null,
+   "w": [
+    "00",
+    "25",
+    "3",
+    "39",
+    "71",
+    "73",
+    "deposit",
+    "ecb",
+    "economists",
+    "november",
+    "peak",
+    "poll",
+    "rate"
+   ]
+  },
   "310082781356": {
    "t": 1796742352.142989,
    "tk": null,
@@ -4671,6 +4727,21 @@
     "musk",
     "spacex",
     "tesla"
+   ]
+  },
+  "447f3e9f0afa": {
+   "t": 1796818756.570337,
+   "tk": null,
+   "w": [
+    "awaits",
+    "decision",
+    "fed",
+    "futures",
+    "interest",
+    "rate",
+    "slip",
+    "street",
+    "wall"
    ]
   },
   "45dcd9192e36": {
@@ -5626,6 +5697,23 @@
     "plunges",
     "results",
     "trial"
+   ]
+  },
+  "62a0d99fa9d1": {
+   "t": 1796818756.570337,
+   "tk": null,
+   "w": [
+    "2",
+    "73",
+    "75",
+    "all",
+    "december",
+    "deposit",
+    "ecb",
+    "economists",
+    "poll",
+    "raise",
+    "rate"
    ]
   },
   "62ded858af73": {
@@ -9769,6 +9857,25 @@
     "survive"
    ]
   },
+  "ca0c94268867": {
+   "t": 1796818756.570337,
+   "tk": null,
+   "w": [
+    "congress",
+    "expected",
+    "fed",
+    "interest",
+    "laws",
+    "lifts",
+    "microsoft",
+    "pass",
+    "raise",
+    "rates",
+    "safety",
+    "sweeping",
+    "urges"
+   ]
+  },
   "ca494c1ef37f": {
    "t": 1796741385.927478,
    "tk": null,
@@ -9842,6 +9949,21 @@
     "loans",
     "offload",
     "repay"
+   ]
+  },
+  "cc7b1ef42f99": {
+   "t": 1796818756.570337,
+   "tk": null,
+   "w": [
+    "ahead",
+    "decision",
+    "demand",
+    "fed",
+    "interest",
+    "mortgage",
+    "rate",
+    "stalls",
+    "weekly"
    ]
   },
   "cc814045ff5f": {
@@ -10845,6 +10967,19 @@
     "unfounded"
    ]
   },
+  "e40aa431d0c0": {
+   "t": 1796818756.570337,
+   "tk": null,
+   "w": [
+    "before",
+    "chip",
+    "decision",
+    "fed",
+    "hours",
+    "rate",
+    "slip"
+   ]
+  },
   "e42a6e913692": {
    "t": 1796743497.032661,
    "tk": null,
@@ -11431,6 +11566,25 @@
     "rate",
     "slip",
     "weighs"
+   ]
+  },
+  "f43bcb82f137": {
+   "t": 1796818756.570337,
+   "tk": null,
+   "w": [
+    "100",
+    "500",
+    "brace",
+    "dow",
+    "fed",
+    "futures",
+    "hike",
+    "investors",
+    "market",
+    "nasdaq",
+    "rate",
+    "slip",
+    "today"
    ]
   },
   "f43ffffb7ebc": {
