@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1796804910.807064,
-   "title": "Nvidia Fears Overshadow the FOMC: Market Analysis",
-   "ts": 1796803992.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-09/nvidia-fears-overshadow-the-fomc-3-minutes-mliv-video"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "India TV News",
-   "t": 1796805719.481862,
-   "title": "Stock under Rs 10 hits 20% upper circuit even as market remains volatile, what's behind the rally?",
-   "ts": 1796802200.0,
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNX24wd2Nnd1o3dWRvS204TjRwUlFBdGxYTThkSWUxVkpvcUs5TnUzbWxFR0FHQUxyb1YwdDhNeFhFWHlmbE1RLTllR3hZQzBtajQ4QmhyLTNWZ19hUjJnVHJoTXotT24tRjhlSk9aNkJtZFFuYVBwSzQzRFRsSko1aEJyZlFiRWhvd1NUVGhEZTk0bjQ1R2QzQVh4SDNGb3pWVk9wdVVYc0dyOWNWZXowS0dOQnBhRVBiOHhSbUw4NDBaTzdHVVhhZ0JvUGNFNV9SQXd4REFhdlhMTUVyV0JnbUx6TDF0QjdqUU9Cd1dOWXJhbWVjSWfSAfYBQVVfeXFMTV9uMHdjZ3daN3Vkb0ttOE40cFJRQXRsWE04ZEllMVZKb3FLOU51M21sRUdBR0FMcm9WMHQ4TXhYRVh5ZmxNUS05ZUd4WUMwbWo0OEJoci0zVmdfYVIyZ1RyaE16LU9uLUY4ZUpPWjZCbWRRbmFQcEs0M0RUbEpKNWhCcmZRYkVob3dTVFRoRGU5NG40NUdkM0FYeEgzRm96VlZPcHVVWHNHcjljVmV6MEtHTkJwYUVQYjh4Um1MODQwWk83R1VYYWdCb1BjRTVfUkF3eERBYXZYTE1FcldCZ21MekwxdEI3alFPQndXTllyYW1lY0ln?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Kotak Neo",
    "t": 1796805719.481862,
@@ -979,6 +961,24 @@
    "title": "Fed rate hikes could crush stocks: Barclays warns inflation fight may get much uglier",
    "ts": 1796818547.0,
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYm9GVzlzRmdldVlvTVVDSDkxZU51Y3d5bEFKaE1rNFNFakFjLXhxRWY1R3ktMzBlYUZ2SmFaZlloVnBEcC0tcG1DNUF5cXhzVHg1c2U3akJLZGlnZTlYU21zV1EwY1AyMkRUcXBFU3RSa1VVbU1xbENYZzlUSjRUMHlCZ2JYWkszR0tTMXNrYjROSTE2eEI2eXYtdGlDaklfWjJVZHNvZXBEUUhoQ29KQTZyOGhsQlotRVRXMjFTeUZsTUdHR2kyNnByY2xULUgySWpqQnRPdlg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796821044.847616,
+   "title": "BNP Paribas Says Wall Street Is Too Optimistic About SpaceX’s Launch Capacity From 2029 — Firm Sees Around 25% Downside In SPCX Stock",
+   "ts": 1796819675.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeTAyclU5emNZX1BHWnpldGFicjV0Q0hKSWV2R3ZKVDZ2cVczMUpxM3EwNGdocXNuZmJQQnJxQ2NDSHVUZF91Y1R2eDdWb29kMHFYeXJGSmxUUDFZRVV0WkNqN0ZOaTloZUZIczViRktJbXpHSzJZX2FaNUtjbnF0MFBIdnVMTkwweVBvX0FxQmppS0RLc1lkag?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796821044.847616,
+   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+   "ts": 1796820758.0,
+   "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
   }
  ],
  "journal": [],
@@ -1615,6 +1615,7 @@
   "d984904750a8": 1796812762.35679,
   "d9c4d171d161": 1796803930.086651,
   "dad87cbc93fa": 1796679885.499225,
+  "dd824fde5122": 1796821044.847616,
   "dd90452bc594": 1796677006.603281,
   "ddb84b0068b8": 1796646784.714331,
   "de2842e9f4e5": 1796651384.930555,
@@ -1709,7 +1710,8 @@
   "fdbf8222358f": 1796764308.787417,
   "fdc3bdc7092b": 1796681375.283734,
   "febc32f09c72": 1796758990.764066,
-  "fecebf4da4e8": 1796733698.285158
+  "fecebf4da4e8": 1796733698.285158,
+  "fef7ce77cd70": 1796821044.847616
  },
  "news_sigs": {
   "004422be7106": {
@@ -10759,6 +10761,29 @@
     "wipeout"
    ]
   },
+  "dd824fde5122": {
+   "t": 1796821044.847616,
+   "tk": null,
+   "w": [
+    "2029",
+    "25",
+    "about",
+    "around",
+    "bnp",
+    "capacity",
+    "downside",
+    "firm",
+    "launch",
+    "optimistic",
+    "paribas",
+    "sees",
+    "spacex",
+    "spcx",
+    "street",
+    "too",
+    "wall"
+   ]
+  },
   "dd90452bc594": {
    "t": 1796677006.603281,
    "tk": null,
@@ -12231,6 +12256,24 @@
     "spacex",
     "tesla",
     "why"
+   ]
+  },
+  "fef7ce77cd70": {
+   "t": 1796821044.847616,
+   "tk": null,
+   "w": [
+    "aide",
+    "board",
+    "cuts",
+    "demand",
+    "emailed",
+    "fed",
+    "harp",
+    "interest",
+    "members",
+    "natalie",
+    "rate",
+    "trump"
    ]
   }
  },
