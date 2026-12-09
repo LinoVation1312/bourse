@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796845422.904535,
-   "title": "European markets close higher ahead of Fed rate decision",
-   "ts": 1796843016.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ0tqVWE2Y1JEMzlyc2dMWlhPa05nQVJKZExZT2lzS28zRVZlWW11NHcwZnA2ZnhGVnFWeW9lOEJ4VUdhMGhTTW1wZDVHV0h4aVRacUFDVGdGdHYyS2dya1F6VjlhbjNKNWhpWTBBeER5MGdMZHpUT0hVQzNuTHpWYmFMejMzWHhTV3oxV2M2U050YUZfdkRiQ3p4NEhCMlk1bG9fUjNpVHVMOVE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "Yahoo Finance",
-   "t": 1796845889.423512,
-   "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-   "ts": 1796843407.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3BZdi1EVkttSjUyUVNDZ2xpcks5R1gxZ2MzSTV1dFk4bDRnR2V1RjlvUmJKU3JUSHU1V21ZeXNHV2JxZWtVaThtRW9aOUJNQjBfamZFQTJfX0Q2VXZSQWtEY2s3RmZyejdxNzkteTBvanNzbTBxZXJpcnR2M19FdlBJX0JlWEZtOGlXT2c3WmNOSmRBZGVpeQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1796845889.423512,
-   "title": "Fed Chair Warsh: Prepared to do what we have to about inflation|FJ",
-   "ts": 1796845477.0,
-   "url": "https://t.me/FinancialJuice/152573"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1796845889.423512,
    "title": "Fed Chair Warsh: Last six weeks turned out to be pretty information-rich|FJ",
@@ -979,6 +952,33 @@
    "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes",
    "ts": 1796852304.0,
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU3gxMG5lRHNVM2dEU0hkNVdaR2xJbkJOdG5ValBSbVJOUVhlNFk5dmtpYmszLUdHM1lFYVZxV25RUHdVLXc5WnA4anZKclFzVGwyczJqWEpUSnd0d0I0dE9RRHlOUDFvQjZOMFVpWDliWDllam56c050czAteHJjcURjaVRzOVo5WW15UWNDSzRESVZvWlE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1796853555.644292,
+   "title": "Women, Money & Power, SpaceX-Tesla Merger Nixed",
+   "ts": 1796852035.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-deals-12-9-2026-video"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Benzinga",
+   "t": 1796853555.644292,
+   "title": "Costco Wholesale Could Swing $14.8 Billion After Earnings",
+   "ts": 1796853002.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN0xmMUczeGVyN19nWks5RkszTWtmQVhxRVdzdHRTaWc2eDBQOW9zWE5HLUU4VEg3Mk9SMDhHYlhUN1M5MFRiZm1GSy1vb0RJdnh5ZWtsUkVxQWxvMGl4SlJmNzNDQUstb012UUQ1aXpwTXRWVG92X05pUzJOM05fUEZJTFI0ZkhQN1ZVWGR1bHIyZC1kcW9KRHduNG5FOTcwX1ZwTFM5dzBuT05yZFY2THJR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796853555.644292,
+   "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
+   "ts": 1796850405.0,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZWhCT3ptQnpPdjhwNjlYck9QdE5CUnFiMVI2b0FqMzVSSFEzZTY0eUxEb1dDZzJ1dzl2cGI5eUdWdFNWRnFLU1czZm5uZjhPWkl0NGNhakNTUDduUHZWUzV1cFBCZkJabHhLUzhyUFZWMDI3c0ZLUGFmUlRqQzdURkIzcEhXYXk5ZjZKdmlWQWl0ZnY1VEo4R1Y1bUxjNXg1M0xJSHY4eEFsMk1XTm1lYkF5RG9XNHNUaE9Mb296Ri1yQ0tqZU41ZmNTNUVTUUNpYWc?oc=5"
   }
  ],
  "journal": [],
@@ -1280,6 +1280,7 @@
   "4221bf94aa54": 1796824231.809928,
   "423b8a3f5bbc": 1796760462.177828,
   "42f4e02e331a": 1796740965.80937,
+  "43abe1f32b0c": 1796853555.644292,
   "43cc973b7492": 1796739541.213121,
   "4458e7db3c99": 1796710729.260359,
   "445f25a575fc": 1796661132.249158,
@@ -1522,6 +1523,7 @@
   "86b7fbd5e427": 1796657154.917595,
   "87a44f28d7fd": 1796678120.247187,
   "882e4614ea38": 1796826180.541213,
+  "882fe0cfe486": 1796853555.644292,
   "8852501d679b": 1796841894.924773,
   "8909db851b58": 1796808302.407718,
   "894046951e4f": 1796719696.294973,
@@ -1724,6 +1726,7 @@
   "b48b88f45ad0": 1796843526.385863,
   "b53f0d77a85e": 1796832734.064049,
   "b5fc14a9223e": 1796755850.657637,
+  "b6c92a07d2d8": 1796853555.644292,
   "b6faf2c159b7": 1796820594.419353,
   "b72027da1825": 1796802124.101566,
   "b789f76ccfd3": 1796682298.6117,
@@ -6142,6 +6145,20 @@
     "volume"
    ]
   },
+  "43abe1f32b0c": {
+   "t": 1796853555.644292,
+   "tk": null,
+   "w": [
+    "14",
+    "8",
+    "billion",
+    "costco",
+    "could",
+    "earnings",
+    "swing",
+    "wholesale"
+   ]
+  },
   "43cc973b7492": {
    "t": 1796739541.213121,
    "tk": null,
@@ -9744,6 +9761,27 @@
     "wait"
    ]
   },
+  "882fe0cfe486": {
+   "t": 1796853555.644292,
+   "tk": null,
+   "w": [
+    "2027",
+    "500",
+    "dow",
+    "eke",
+    "fed",
+    "gains",
+    "hikes",
+    "market",
+    "more",
+    "nasdaq",
+    "out",
+    "rate",
+    "signals",
+    "slips",
+    "today"
+   ]
+  },
   "8852501d679b": {
    "t": 1796841894.924773,
    "tk": null,
@@ -12758,6 +12796,19 @@
     "outlook",
     "rally",
     "surges"
+   ]
+  },
+  "b6c92a07d2d8": {
+   "t": 1796853555.644292,
+   "tk": null,
+   "w": [
+    "merger",
+    "money",
+    "nixed",
+    "power",
+    "spacex",
+    "tesla",
+    "women"
    ]
   },
   "b6faf2c159b7": {
