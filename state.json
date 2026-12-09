@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796845889.423512,
-   "title": "Fed Chair Warsh: Will start receiving task-force findings in coming weeks|FJ",
-   "ts": 1796845397.0,
-   "url": "https://t.me/FinancialJuice/152568"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1796846347.788154,
-   "title": "Fed Chair Warsh: Inflation is from a mix of shocks and past policy decisions|FJ",
-   "ts": 1796846221.0,
-   "url": "https://t.me/FinancialJuice/152585"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796846347.788154,
-   "title": "The Fed Signaled Two More Rate Hikes Next Year After the Latest Increase. Stocks Are Falling.",
-   "ts": 1796844420.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTmVIdjN2V3FKOHdJNUtlcTI0blc0S2tDYzA2dFE0a3RMZFNlbThMWndkWEs4dlBtdGNMQ1ZKM05GV3Joamd5SkszUkdIMHFZRmN6Ymw5a2ZNRF8tNG9qYVVsVDNVVVNTMF9obzExd0Q3b2JBdGMwMkFTNFZ6ZS02Ung4cXNaZURpWFduZkZ3bWd5SE41LVE?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "Seeking Alpha",
@@ -979,6 +952,33 @@
    "title": "US Stock Market Today: Dow Jones Recovers From 500-Point Drop as Fed Signals Two More Rate Hikes in 2027",
    "ts": 1796853360.0,
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53MXRsb0NhajA5T2ZpeFU4WjRmQllDRXhCT05EYk9OVzA4TjV0YnFxSVFfTnR3LVloZWVKZENjLXVKRlBZYjdqM2RFSjZWVmcteVR0aktDOS1XVlJ1YXY2eXNKcGNJa2Nmdjh1RkdQVzNxeld0RE9UOFdwbHFyZ00?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "MarketWatch",
+   "t": 1796854979.570225,
+   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+   "ts": 1796854500.0,
+   "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Simply Wall St",
+   "t": 1796854979.570225,
+   "title": "Boeing (BA) Stock Still Looks Like A Bargain After 34% Slide",
+   "ts": 1796854270.0,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVTJsVEJ0Vl82TWdhSHlmb0NBRW9yVC1vVDU2UG5sZGFfNk1uTVdYajBlQ1BKUTBQbnV3NTlMZEpwTkl3NlpWOXJPS0ItNXEyOWoxSXFXdnJBSDZjTVp5TFlveVNxTEpSSjhHa1lFVnlsTjAxbTNERnNNMXd4Rkd0UElGQzljYllsLTc5ME5IaW5jSnVRems5cHZQdF9pVy1MR0VzVkN4c2hwRVcySkdQbDNKLVBfZTRnQTNkbjcxY1DSAcYBQVVfeXFMTTlnY1EzTV8yNkJ2YjBEOVp3cTVNSVZKUnZ2WERyWGxOT0tTRE9QdVBsNXRVLWJnNzduVEJBMWl0SWRVU0NILVdFM0hnaDFEQzBaVmI4QVZ5ZjVsYnlGMG13Qm85NUdvX2pPSFNMUUlPTVNnRVZKOEY4UzdGcG50WmVLaXZkNWRvdm5WaHlkYW92RVBJTkM0bW1CZ3dZdy1PT3MtaEVjY3BoVDBWWVlBWlNHRzJUeVFNM2ctbzR5V0VOcjN1bHVn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Invezz",
+   "t": 1796854979.570225,
+   "title": "S&P 500 ends flat as Fed signals two more rate hikes in 2027",
+   "ts": 1796851967.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFpUTHdMd0h4Smdqbml6bGxGTHUxYXB6bzFIck5yaW0wdndjQVZTLVhxT3V2VEtfNTJJU0h2QjZnbmVOanpiVDFyOFkwS1ZrdjRsVV9DaVVkaDZXMHJHUFg2TUxPazkydVpsS0twLVBhSjQ5d0kwa0hlb2xqd3plTGN5d18zNjRoQlFIZHIzWmZsWDRieEQ4SnptUUwxaGFXQ2ZGWkVoZw?oc=5"
   }
  ],
  "journal": [],
@@ -1045,6 +1045,7 @@
   "086d2a6d7d2f": 1796656659.057105,
   "08778054f625": 1796673897.737435,
   "08a016659f3d": 1796813195.704937,
+  "08dce1893217": 1796854979.570225,
   "08ec4ff102ed": 1796646784.714331,
   "0946d996c6d1": 1796672364.720946,
   "09620903ccad": 1796717669.908483,
@@ -1247,6 +1248,7 @@
   "37feb42f8b69": 1796710729.260359,
   "381704f6b505": 1796660103.058895,
   "386b736d8c96": 1796658832.49517,
+  "388c1205a9d6": 1796854979.570225,
   "389246296ec8": 1796652373.798609,
   "3895ebbd157e": 1796728663.911021,
   "3898e9f715e1": 1796768303.01942,
@@ -1693,6 +1695,7 @@
   "a9e8a8ee3f0b": 1796810396.102981,
   "aa67bfa61b7c": 1796822629.491269,
   "aa8a84819f61": 1796748746.695079,
+  "aaacb5749bae": 1796854979.570225,
   "ab463745666c": 1796752104.525626,
   "ab5646b19412": 1796658832.49517,
   "ab5eea6d7b0c": 1796660693.996089,
@@ -2550,6 +2553,19 @@
     "rally",
     "what",
     "will"
+   ]
+  },
+  "08dce1893217": {
+   "t": 1796854979.570225,
+   "tk": null,
+   "w": [
+    "34",
+    "bargain",
+    "boeing",
+    "like",
+    "looks",
+    "slide",
+    "still"
    ]
   },
   "0946d996c6d1": {
@@ -5657,6 +5673,22 @@
     "tesla",
     "why",
     "worse"
+   ]
+  },
+  "388c1205a9d6": {
+   "t": 1796854979.570225,
+   "tk": null,
+   "w": [
+    "2027",
+    "500",
+    "ends",
+    "fed",
+    "flat",
+    "hikes",
+    "more",
+    "rate",
+    "signals",
+    "two"
    ]
   },
   "389246296ec8": {
@@ -12347,6 +12379,20 @@
     "there",
     "trump",
     "would"
+   ]
+  },
+  "aaacb5749bae": {
+   "t": 1796854979.570225,
+   "tk": null,
+   "w": [
+    "10",
+    "files",
+    "finally",
+    "investor",
+    "lawsuits",
+    "nvidia",
+    "volatility",
+    "warns"
    ]
   },
   "ab463745666c": {
