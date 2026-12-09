@@ -262,123 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1796844420.07948,
-   "title": "Fed Rejects Trump and Raises Interest Rates by 25 Bps",
-   "ts": 1796844115.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-rejects-trump-and-raises-benchmark-rate-by-25-bps-video"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1796844420.07948,
-   "title": "Fed’s Inflation Expectation ‘Pretty Nasty,’ JPMorgan’s Michele Says",
-   "ts": 1796844037.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-inflation-expectation-pretty-nasty-jpm-s-michele-video"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796844420.07948,
-   "title": "WATCH LIVE: FOMC Press Conference 2:30 PM ET|FJ",
-   "ts": 1796844014.0,
-   "url": "https://t.me/FinancialJuice/152539"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796844420.07948,
-   "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
-   "ts": 1796843073.0,
-   "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Stocktwits",
-   "t": 1796844420.07948,
-   "title": "Fed Unanimously Hikes Rates As Elevated Inflation Leads To Projections Of Additional Hikes In 2027",
-   "ts": 1796842524.0,
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSll3a2xmV0c4NlhQamU5VEEzUURqOHdULWVqdUFnR04xa3pTYUVEXzFWWW9QMjBiUDZVbGNDclRWRlpIbkJIVl9qRFhtdFlkRV91OUU3T0oyckJpSnhkLVBpTHhXRTE3ZVE2elpVVUNldFNYYk5oX2FhMVh2QlNrM2ZrQ1NsYVFwdUxCRWgwMi1HaFdxMF9CWlMyNWVoUTU2OERMYVpvV1BVQkd1WThzZk1sT3pJUXQtR1MxRzdKZHhuY2JPcVU4TFNYbmItTnVmWHRwV1Zrekp0aTV6U3N5UE9TV2FFeHA2Z0x0SmJhc01Rd25k?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1796844969.675792,
-   "title": "Fed Chair Warsh: Fed voted to raise rate in support of dual mandate|FJ",
-   "ts": 1796844724.0,
-   "url": "https://t.me/FinancialJuice/152542"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Reuters",
-   "t": 1796844969.675792,
-   "title": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters",
-   "ts": 1796835122.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "TIKR.com",
-   "t": 1796844969.675792,
-   "title": "Nvidia, AMD or Broadcom: The One AI Chip Stock I’d Own Through 2027",
-   "ts": 1796844832.0,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaDB1a05NUzllaTl3SlE4VkVaMnRrc3paSXhjUGd1MHp3NUk3V3RNSjJldGJSOFZ0bGZsdWRhVUt0d29NVFpvc2FTdkt1SXhuZnFKVm8wNzhoMC1BQ0pfOWlrN0szS3Y2aTMtN2h6RHpvaXRWT3IxVk1FVUlhMWM2eDB6OWRubmVFVnN3eUhxTE5nVHdSVnhyX3RFMkVTVWtWZ1IzbXpxTm1QRGc4VzVfekJHb1JkZjlaNmxOdkhUX1Z5MzloMFZoUGE0TQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796844969.675792,
-   "title": "Fed Chair Warsh: Uncertainty elevated, in part due to geopolitics|FJ",
-   "ts": 1796844752.0,
-   "url": "https://t.me/FinancialJuice/152543"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796844969.675792,
-   "title": "Adobe retreats 5% as fiscal Q4 report approaches, with guidance in focus",
-   "ts": 1796844641.0,
-   "url": "https://seekingalpha.com/news/4680916-adobe-retreats-5-percent-as-fiscal-q4-report-approaches-with-guidance-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796844969.675792,
-   "title": "Fed hikes rates and signals two more coming in 2027. Watch Chairman Warsh live",
-   "ts": 1796844600.0,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWRvZ0VqdTlycVBIbDU5aWRINjBybmpMQjdnX2kyT29Ncy1uTnU4OEc1Qzh6TUFXUEE3OHdlUGFtV1dLdGhCS0lYdmFXeEdCQzJRVzFIZUFpZE9hRDFHaThQOGo4QWxFSTNwQlhXaTFSaml5T3hOS3pxc2lnYmhiUURzYmJBOEhE0gGOAUFVX3lxTE9tVHE0U1FCMkcya3k4MFVJcnpuekdscklqM2o3ajJVZ1p1YTd3OWxzNy1lXzZoTlFOcWc1Tk5vd2ZZVWpUbC1UVVJ5SlNTNG53Y3RackV4Y2tMYzJOYkF6cXpKbC0xekFpenJXT2pxakJySVZpWktNdDd4ektjaGNWZDZUTlBsb2JZMXFQenc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796844969.675792,
-   "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027",
-   "ts": 1796844188.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMVVtYU1MS091U2pWLTZBdDVUa3lmMlV5WDFGZXY2WXQ5dExvWDNCaU4wS2dicXJPcllFUUlWZ3p4QXM0cHdSY0dXUnhzX1R4a00wRjN0eTExN2pLdTJFM01zTDhOZ1JTUXVadVZPcjRUOGNPZWtBRnFLZ05aWGZNNi1kbjB2WU9EX25seER6RU1xN3NYWDluUTg0bzVndERkR1E?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 9,
-   "src": "financialjuice (Telegram)",
-   "t": 1796845422.904535,
-   "title": "Fed Chair Warsh: Other central banks are making similar judgments; inflation is a problem not confined to the US, so synchronous tightening is to be expected|FJ",
-   "ts": 1796845384.0,
-   "url": "https://t.me/FinancialJuice/152567"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "financialjuice (Telegram)",
    "t": 1796845422.904535,
@@ -979,6 +862,123 @@
    "title": "US stocks and yields fall; Fed hikes, signals more rate increases",
    "ts": 1796848364.0,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmlUNkh2UVg0YmZtNENkNVYzVl9JU0M1cmdwRVFWY05SRmpHYkw3bHNDNmJfZ3RJcV9YcmJlVXV2eVVSdUtHQjRWOGJpR2VRZUpmVHpJekZJY3F1aU1OQTNXbmxTQkp0QmhVRzQ4MzJOSy1YcTFDZkpJaHpLYTFyYzJadWxYZVFGLXVmdmdkUzVRZlotdmFiV29QVmhxc3YzMkE?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 8,
+   "src": "CNBC",
+   "t": 1796851775.783181,
+   "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+   "ts": 1796851734.0,
+   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "MLQ.ai",
+   "t": 1796851775.783181,
+   "title": "S&P 500 ends flat after Fed hike, erasing a 1.4% drop; Micron jumps 11%",
+   "ts": 1796851636.0,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVUxlMFUxS3pXcl94YkhYZkNfcExLZ1R4NFZ1a1JnLXNkNG40THBFbmxweEVFdG5WUEVoXzU2Y2hjSjg3WlJKcy01T1dYU1paeUxIbnBmQUNMelAyVDVXNUN3X0hHMW0wUXJIS21OQ081N0pEbEowTEc3MmNMQkdUSVpYWTNsQUdHSk9KaTRBaw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "MarketWatch",
+   "t": 1796851775.783181,
+   "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
+   "ts": 1796851380.0,
+   "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Kiplinger",
+   "t": 1796851775.783181,
+   "title": "Stocks Stabilize After Hawkish Fed Raises Interest Rates: Stock Market Today",
+   "ts": 1796850712.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTks2TlZTUEJMNTc5cGFBWDdGTEJISnFKNTBSS3pwSjlabkgxSUYtZ1gxYjJZRUpRd0ZXNUhRazdram9tX1NxRUYtSEZ2Q05jeEhkZ3ZpTDJ3UEd0LVlNS01BWnpBLXlJbFlRQWVQUFBScjM0b1FlbXRSalQ1U0xVTHB1QjlGZnFWeDlpVjBPQ1lLdGtyeEVVOWNtZ1p5NVU1aEhuOFBvaENhaE9iTWJrTXNtdmhWTmY4WlE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796851775.783181,
+   "title": "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email",
+   "ts": 1796843448.0,
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcWtHemVhaVpzM29JT201Sk53UVFsZl9jc29hdkRVNmZ0Wkx1N2RPNkxPbUNmZGNtZG9ocWdZZ3FZQk9nSE9vak16WllCdHYwTTlGTWdtZmNfYkJ4c2liMWVIcGhpU3F4bFcwaHJuV1ctc0N2akJVakVEQmF0VkdHb2F5VHZKZFIwQ2tCUVlBQTVBQXJRYVVXR0d1d2NCMkZDd21IQlFRcC1kalBXWTJBc25SWkN1YXJWbFJUVml3LUxUNTdIMU9JVnVsRVdNUUR4UDhMc2lBVFBFdWxL?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Crypto Briefing",
+   "t": 1796851775.783181,
+   "title": "Fed Chair Kevin Warsh downplays stock market concerns and reiterates 2% inflation goal",
+   "ts": 1796850362.0,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhMnJjV3Y1T1JTM3FHa3lGSFBFaGJCR0hsLXJoVEU4UWY3WktiNklNTWtHdHdYM1hldERCMnhIbF9qQXZSMWFiVENvUWxPVTM5S0VIZ2V3eEtyMWZYeHhMY3MwRlJhZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "TradingView",
+   "t": 1796851775.783181,
+   "title": "AeroVironment Shares Soar 15% as Earnings Crush Estimates and Outlook Jumps",
+   "ts": 1796848870.0,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOFVha3NQd19VNHJ1dVNDbWpEWmFqUl9OTnRYV3RnZEZMcHd2eHYzZkEwTDBZeWN1ZVc0Zm1HQkNQdngyN1RXcXllc1VfendFMXNqNFBfUGMxZlRrYTQzcmc2VDJBNkxxTnlic2NJeG10elpsampuaGN3Uk1ZaVBBZDU4TzBralhpSGtObEg1YVE0SHdiUnZhUWw3aE05UkpBT0l6NWRpaERqc1gzUmNnWmhKNW1GZjZiUnZRQnlWNTFOZlpuc25QYlZBRWx3YkU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "StockTitan",
+   "t": 1796851775.783181,
+   "title": "AI chip revenue reached $22.3 billion at Broadcom. The company expects $26 billion next quarter.",
+   "ts": 1796850900.0,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdUMtcnhEbGlhNUJJUVRySk1hNXhxQU02VzJZTVZPQl9oMnp4MmJHZ08tZ2t6RkxwQlRzLWNmbmNQQmRUcDBLQWQwNDNkdnZWU2JSdXlMaDBtVDV5LUFrOVg2d19DZzgxRENHQjd5WHVmQlNVQVAyUjFIOWdSTjFNNzdTWGh0VnMwdFZPbnB3cnBkN1ZGcU1hYmV3T3I3emJpZnRpcDNXWDVJWG8zZzZxVmFZZUd1MzhzcEdINWo3WFE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "LancasterOnline",
+   "t": 1796851775.783181,
+   "title": "Wall Street swings sharply on worries about interest rates but ends nearly exactly where it began",
+   "ts": 1796850349.0,
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQaGdjcVhxUWxpc1YxNkZfdmt0RWU4WHpSc2J5cmJhejhhZEVRZC1CMWNfZFBtNDBiX0pma2JrVFBOVU9NSG5ja0sxQ2o1ZDJENnU0NlJCUFV5Z0lNdDJaMWhCRGVWLV9OUy1aVXFPOVphYmhoR0xyM04wTkI5bnVjeXRnekdNVVltN3hwU1ZjWExEaktYcW1MUGw0MWZTTGdaVWlNNmJDNmJqaUVWT3JSN2t3bXVnZlpLRDc2bUVWUmV2NmR3OHBhTU5RcHI4Y25qTVotUVZvVkc0SHdsLTgyX3ltNjhBQVhEZk9XVGNUQzVVbFRQR1ZaRlFPU1FUd25NX3hQLUR3ek5PdU1xZ19SdHcyUlowU2x4aVFR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796851775.783181,
+   "title": "World-Beating Aussie Bonds to Extend Rally in 2027, Funds Say",
+   "ts": 1796850275.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/world-beating-aussie-bonds-to-extend-rally-in-2027-funds-say"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796851775.783181,
+   "title": "AI chip export controls added to defense bill with days before possible shutdown",
+   "ts": 1796850066.0,
+   "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796851775.783181,
+   "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+   "ts": 1796849864.0,
+   "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "WSJ",
+   "t": 1796851775.783181,
+   "title": "Stock Market Today: Warsh Defends Fed Inflation Record After Rate Hike",
+   "ts": 1796849220.0,
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xOGJGRHBlR3l6cHd2MnlQLXFUbDV5d0t4VmNtSUpjS0h3dTNBNVU1Y1R2djZtaVY0YmdvT2tmRkk3bUpsaGk3VXY5OFZmM2pBWHJFNWw1azJNOWZFZ1FlWFZ1S3p2aHRjUG0zUlFCd0dPNXVnTGVieHdR?oc=5"
   }
  ],
  "journal": [],
@@ -1038,6 +1038,8 @@
   "06b9f9f50172": 1796836410.072929,
   "06e3ea354743": 1796814949.792645,
   "07240d771283": 1796673897.737435,
+  "07da52403d79": 1796851775.783181,
+  "083246e0b209": 1796851775.783181,
   "0835dd7272f3": 1796656659.057105,
   "086aaaa43339": 1796655410.824602,
   "086d2a6d7d2f": 1796656659.057105,
@@ -1130,6 +1132,7 @@
   "1c955dddf2f1": 1796753046.293057,
   "1ca5f7d1d486": 1796673897.737435,
   "1cca223be37e": 1796651384.930555,
+  "1ced358f29ce": 1796851775.783181,
   "1d6129d63814": 1796753912.226062,
   "1db797ec4b22": 1796845422.904535,
   "1e565f3db6bd": 1796710729.260359,
@@ -1160,6 +1163,7 @@
   "2528a347ee91": 1796843526.385863,
   "25318e8e4167": 1796833542.452755,
   "253e6871229b": 1796815673.266392,
+  "25829cb7b00b": 1796851775.783181,
   "25d5ff176719": 1796840236.267305,
   "25efe67ba451": 1796749917.353202,
   "26c94f407b83": 1796646784.714331,
@@ -1199,6 +1203,7 @@
   "2fd629be1cf7": 1796804910.807064,
   "2ff0a89b5a7d": 1796818756.570337,
   "30359e268b94": 1796836984.882829,
+  "309843f65e80": 1796851775.783181,
   "30cd1fabb132": 1796826846.453031,
   "310082781356": 1796742352.142989,
   "3118971ec364": 1796847282.503935,
@@ -1283,6 +1288,7 @@
   "46c0ea7ea47c": 1796656659.057105,
   "46cc914ba8de": 1796762340.16096,
   "473cf1282bac": 1796834772.080396,
+  "473e906bef66": 1796851775.783181,
   "475442a82a84": 1796832734.064049,
   "47e2c70aa395": 1796650585.101759,
   "47fac42bf223": 1796745501.660713,
@@ -1329,6 +1335,7 @@
   "52d7db89e3d7": 1796822629.491269,
   "52e0c8515d09": 1796647355.073146,
   "544f7272fc49": 1796669965.974931,
+  "54cfc60b24a3": 1796851775.783181,
   "551fcd50bad2": 1796647786.265067,
   "5553a235c94a": 1796744348.700362,
   "557e7cd0f26d": 1796830405.968528,
@@ -1346,6 +1353,7 @@
   "5a562e0da892": 1796717669.908483,
   "5a9e4309194d": 1796669130.237196,
   "5b9b42df5635": 1796679003.109472,
+  "5bc15a625761": 1796851775.783181,
   "5bd4a6d005ad": 1796840236.267305,
   "5be139d5fee4": 1796747502.982508,
   "5bee5e59d7f3": 1796655410.824602,
@@ -1354,6 +1362,7 @@
   "5c724cb53313": 1796655014.825287,
   "5c84098550b5": 1796800662.702515,
   "5cb337ca7490": 1796843526.385863,
+  "5d21b029bef5": 1796851775.783181,
   "5d3437557c7f": 1796715895.650439,
   "5d41561329fc": 1796750801.693092,
   "5d658572dc8b": 1796798685.032129,
@@ -1424,6 +1433,7 @@
   "6fe28b15dc2b": 1796668718.078496,
   "7038b3b23cc6": 1796843526.385863,
   "706aacaa12ba": 1796815673.266392,
+  "7086b3fc3bf0": 1796851775.783181,
   "70bec30c4f3c": 1796649506.970334,
   "7143339331e6": 1796723568.603625,
   "71628afb4e27": 1796743497.032661,
@@ -1852,6 +1862,7 @@
   "dad87cbc93fa": 1796679885.499225,
   "db2fd568c4ef": 1796831849.857804,
   "db5a9a73516d": 1796845422.904535,
+  "dd5790ff387b": 1796851775.783181,
   "dd824fde5122": 1796821044.847616,
   "dd90452bc594": 1796677006.603281,
   "ddb84b0068b8": 1796646784.714331,
@@ -1876,6 +1887,7 @@
   "e30aa3775a5d": 1796663981.822258,
   "e30fd15e2243": 1796802124.101566,
   "e39e7f50d20b": 1796635158.772391,
+  "e40285bffd13": 1796851775.783181,
   "e40aa431d0c0": 1796818756.570337,
   "e42a6e913692": 1796743497.032661,
   "e496e761b739": 1796846347.788154,
@@ -1938,6 +1950,7 @@
   "f20cc26f4a17": 1796658832.49517,
   "f264104cb930": 1796827850.237367,
   "f27e7ba25940": 1796740965.80937,
+  "f288f01465fa": 1796851775.783181,
   "f28ab2b24326": 1796646784.714331,
   "f2c47f6a9a82": 1796807495.355366,
   "f3d503f78a56": 1796832734.064049,
@@ -1980,7 +1993,8 @@
   "febc32f09c72": 1796758990.764066,
   "fecebf4da4e8": 1796733698.285158,
   "feebd7c2bd92": 1796843975.715265,
-  "fef7ce77cd70": 1796821044.847616
+  "fef7ce77cd70": 1796821044.847616,
+  "ff0bf2776b40": 1796851775.783181
  },
  "news_sigs": {
   "004422be7106": {
@@ -2418,6 +2432,22 @@
     "sentiment",
     "technology",
     "tesla"
+   ]
+  },
+  "083246e0b209": {
+   "t": 1796851775.783181,
+   "tk": null,
+   "w": [
+    "added",
+    "before",
+    "bill",
+    "chip",
+    "controls",
+    "days",
+    "defense",
+    "export",
+    "possible",
+    "shutdown"
    ]
   },
   "0835dd7272f3": {
@@ -3758,6 +3788,20 @@
     "takeover"
    ]
   },
+  "1ced358f29ce": {
+   "t": 1796851775.783181,
+   "tk": null,
+   "w": [
+    "15",
+    "aerovironment",
+    "crush",
+    "earnings",
+    "estimates",
+    "jumps",
+    "outlook",
+    "soar"
+   ]
+  },
   "1d6129d63814": {
    "t": 1796753912.226062,
    "tk": null,
@@ -4229,6 +4273,24 @@
     "much",
     "stablecoins",
     "will"
+   ]
+  },
+  "25829cb7b00b": {
+   "t": 1796851775.783181,
+   "tk": null,
+   "w": [
+    "brings",
+    "fed",
+    "fight",
+    "hikes",
+    "inflation",
+    "knife",
+    "many",
+    "next",
+    "rate",
+    "sees",
+    "three",
+    "year"
    ]
   },
   "25d5ff176719": {
@@ -4890,6 +4952,25 @@
     "program",
     "space",
     "test"
+   ]
+  },
+  "309843f65e80": {
+   "t": 1796851775.783181,
+   "tk": null,
+   "w": [
+    "ahead",
+    "classic",
+    "credit",
+    "deterioration",
+    "doubleline",
+    "fed",
+    "gundlach",
+    "hikes",
+    "more",
+    "points",
+    "rate",
+    "signs",
+    "warns"
    ]
   },
   "30cd1fabb132": {
@@ -6161,6 +6242,21 @@
     "spcx"
    ]
   },
+  "473e906bef66": {
+   "t": 1796851775.783181,
+   "tk": null,
+   "w": [
+    "2027",
+    "aussie",
+    "beating",
+    "bonds",
+    "extend",
+    "funds",
+    "rally",
+    "say",
+    "world"
+   ]
+  },
   "475442a82a84": {
    "t": 1796832734.064049,
    "tk": null,
@@ -6819,6 +6915,26 @@
     "years"
    ]
   },
+  "54cfc60b24a3": {
+   "t": 1796851775.783181,
+   "tk": null,
+   "w": [
+    "about",
+    "began",
+    "but",
+    "ends",
+    "exactly",
+    "interest",
+    "nearly",
+    "rates",
+    "sharply",
+    "street",
+    "swings",
+    "wall",
+    "where",
+    "worries"
+   ]
+  },
   "551fcd50bad2": {
    "t": 1796647786.265067,
    "tk": null,
@@ -7045,6 +7161,24 @@
     "little"
    ]
   },
+  "5bc15a625761": {
+   "t": 1796851775.783181,
+   "tk": null,
+   "w": [
+    "1",
+    "11",
+    "4",
+    "500",
+    "drop",
+    "ends",
+    "erasing",
+    "fed",
+    "flat",
+    "hike",
+    "jumps",
+    "micron"
+   ]
+  },
   "5bd4a6d005ad": {
    "t": 1796840236.267305,
    "tk": null,
@@ -7136,6 +7270,24 @@
     "schwab",
     "sensitive",
     "watch"
+   ]
+  },
+  "5d21b029bef5": {
+   "t": 1796851775.783181,
+   "tk": null,
+   "w": [
+    "22",
+    "26",
+    "3",
+    "billion",
+    "broadcom",
+    "chip",
+    "company",
+    "expects",
+    "next",
+    "quarter",
+    "reached",
+    "revenue"
    ]
   },
   "5d3437557c7f": {
@@ -8172,6 +8324,20 @@
     "private",
     "takeover",
     "talks"
+   ]
+  },
+  "7086b3fc3bf0": {
+   "t": 1796851775.783181,
+   "tk": null,
+   "w": [
+    "fed",
+    "hawkish",
+    "interest",
+    "market",
+    "raises",
+    "rates",
+    "stabilize",
+    "today"
    ]
   },
   "70bec30c4f3c": {
@@ -14606,6 +14772,22 @@
     "warsh"
    ]
   },
+  "dd5790ff387b": {
+   "t": 1796851775.783181,
+   "tk": null,
+   "w": [
+    "245",
+    "beats",
+    "broadcom",
+    "chip",
+    "earnings",
+    "guidance",
+    "issues",
+    "sales",
+    "soar",
+    "strong"
+   ]
+  },
   "dd824fde5122": {
    "t": 1796821044.847616,
    "tk": null,
@@ -14957,6 +15139,23 @@
     "risk",
     "rumors",
     "unfounded"
+   ]
+  },
+  "e40285bffd13": {
+   "t": 1796851775.783181,
+   "tk": null,
+   "w": [
+    "2",
+    "chair",
+    "concerns",
+    "downplays",
+    "fed",
+    "goal",
+    "inflation",
+    "kevin",
+    "market",
+    "reiterates",
+    "warsh"
    ]
   },
   "e40aa431d0c0": {
@@ -15917,6 +16116,21 @@
     "what"
    ]
   },
+  "f288f01465fa": {
+   "t": 1796851775.783181,
+   "tk": null,
+   "w": [
+    "defends",
+    "fed",
+    "hike",
+    "inflation",
+    "market",
+    "rate",
+    "record",
+    "today",
+    "warsh"
+   ]
+  },
   "f2c47f6a9a82": {
    "t": 1796807495.355366,
    "tk": null,
@@ -16596,6 +16810,28 @@
     "natalie",
     "rate",
     "trump"
+   ]
+  },
+  "ff0bf2776b40": {
+   "t": 1796851775.783181,
+   "tk": null,
+   "w": [
+    "25",
+    "basis",
+    "did",
+    "email",
+    "federal",
+    "interest",
+    "live",
+    "not",
+    "points",
+    "raises",
+    "rates",
+    "receive",
+    "reserve",
+    "trump",
+    "updates",
+    "warsh"
    ]
   }
  },
