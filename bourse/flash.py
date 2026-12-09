@@ -2,7 +2,8 @@
 
 Sources (gratuites, sans clé, toutes interrogées en parallèle) : Google News (dépêches Reuters / Bloomberg / AP / AFP,
 en anglais et en français), Yahoo Finance, CNBC, MarketWatch, Bloomberg, WSJ, Financial Times, Seeking Alpha, BBC,
-Les Echos, BFM, Réserve fédérale, BCE ; + Finnhub (général, fusions) si FINNHUB_KEY. Chaque titre reçoit un score d'importance (mots-clés macro / géopolitique / crise / fusions, montants en
+Les Echos, BFM, Réserve fédérale, BCE, les comptes X les plus rapides via leurs chaînes Telegram publiques
+(WalterBloomberg = @DeItaone, financialjuice ; voir social.py) ; + Finnhub (général, fusions) si FINNHUB_KEY. Chaque titre reçoit un score d'importance (mots-clés macro / géopolitique / crise / fusions, montants en
 milliards, gros mouvements en %, grands noms) ; au-dessus du seuil (4 par défaut) il part immédiatement. Tes valeurs et
 tes positions *ajoutent* des points, elles ne servent jamais de filtre. Les titres de type « 5 actions à acheter » sont
 pénalisés. Une même histoire n'est envoyée qu'une fois, quelle que soit la source.
@@ -20,7 +21,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
-from . import news as N, translate
+from . import news as N, social, translate
 from .fmt import b, esc
 
 def gnews(query, lang="en", when="1h"):
@@ -60,7 +61,7 @@ FEEDS = [
 ]
 UA = {"User-Agent": "Mozilla/5.0 (compatible; bourse-bot)"}
 DEFAULTS = {"seuil": 4, "fenetre": ["07:00", "23:30"], "intervalle_s": 30, "max_par_message": 5, "heures": 3,
-            "week_end": False, "actif": True}
+            "week_end": False, "actif": True, "telegram": social.CHANNELS, "bonus_telegram": 1}
 
 # (motif, points) : chaque groupe compte une fois ; total des mots-clés plafonné à 8.
 KEYWORDS = [
@@ -187,6 +188,7 @@ def collect(ctx):
     c = conf(ctx)
     feeds = (c.get("flux") or FEEDS) + c.get("flux_en_plus", [])
     jobs = [lambda f=f: fetch_feed(f, ctx.now) for f in feeds]
+    jobs += [lambda ch=ch: social.fetch_telegram(ch, ctx.now, c["bonus_telegram"]) for ch in c.get("telegram") or []]
     if ctx.finnhub:
         jobs += [lambda k=k: fetch_finnhub(ctx.finnhub, ctx.now, (k,)) for k in ("general", "merger")]
     with ThreadPoolExecutor(max_workers=min(24, len(jobs))) as ex:

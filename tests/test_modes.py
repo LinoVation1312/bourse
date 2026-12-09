@@ -185,8 +185,9 @@ class TestNewFeeds(unittest.TestCase):
         self.assertGreaterEqual(len(F.FEEDS), 15)
         self.assertTrue(any("news.google.com" in f["url"] for f in F.FEEDS))
         c = ctx()
-        with mock.patch.object(F, "fetch_feed", lambda f, now: [{"title": f["nom"], "src": f["nom"], "url": "", "ts": 0, "bonus": 0}]):
-            self.assertEqual(len(F.collect(c)), len(F.FEEDS))
+        with mock.patch.object(F, "fetch_feed", lambda f, now: [{"title": f["nom"], "src": f["nom"], "url": "", "ts": 0, "bonus": 0}]), \
+                mock.patch.object(F.social, "fetch_telegram", lambda ch, now, bonus=0: [{"title": ch, "src": ch, "url": "", "ts": 0, "bonus": bonus}]):
+            self.assertEqual(len(F.collect(c)), len(F.FEEDS) + len(F.social.CHANNELS))
 
 
 if __name__ == "__main__":
