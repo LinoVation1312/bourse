@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1796846347.788154,
-   "title": "Photronics tumbles 25% after cautious quarterly outlook",
-   "ts": 1796845767.0,
-   "url": "https://seekingalpha.com/news/4680920-photronics-tumbles-25-after-cautious-quarterly-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796846347.788154,
-   "title": "Why Shares in MBX Biosciences Surged More Than 60% on Weight-Loss Drug Trial Results",
-   "ts": 1796845251.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbnc4Z2FBOXE0c2NYeEhtM1p2LW9icmFBb29zMEl6WHhDWEpCSTVOREhHZ19qWWx3SGx4UnB2S3F6VE9UUUpBb2hlMDF4dnVuY3dqQkxKR3ktQWdJd1JOYjdJY1lmb1l3R0cxY1Bzclh6Wk1Ka2NZbmh6bEtRNTZWRWdhclVNTmFPckdCLVpHVVFkRUtWN3ZONXd3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796846347.788154,
-   "title": "Fed Chair Warsh: There is a positive supply shock affecting the US economy|FJ",
-   "ts": 1796846292.0,
-   "url": "https://t.me/FinancialJuice/152587"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
@@ -979,6 +952,33 @@
    "title": "S&P 500 ends flat as Fed signals two more rate hikes in 2027",
    "ts": 1796851967.0,
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFpUTHdMd0h4Smdqbml6bGxGTHUxYXB6bzFIck5yaW0wdndjQVZTLVhxT3V2VEtfNTJJU0h2QjZnbmVOanpiVDFyOFkwS1ZrdjRsVV9DaVVkaDZXMHJHUFg2TUxPazkydVpsS0twLVBhSjQ5d0kwa0hlb2xqd3plTGN5d18zNjRoQlFIZHIzWmZsWDRieEQ4SnptUUwxaGFXQ2ZGWkVoZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "MarketWatch",
+   "t": 1796855412.813892,
+   "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+   "ts": 1796855220.0,
+   "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Financial Times",
+   "t": 1796855412.813892,
+   "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+   "ts": 1796855352.0,
+   "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796855412.813892,
+   "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' to Megaspeed, Jensen Huang's salary falls to $1",
+   "ts": 1796853905.0,
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUDhIZ2pPM0FBMWhtTml4aTVLQTg4M1JZOTBTRDlRV3VWRndlR0lyS0RkeF90OFBYdWVQdzlVMWdkcDlIWV9ma0NYWDd5Q081VEkwUmpCWHp0QjAxc3lIcXltenEzOGUzSEdKQWJEcHlzbTkzNkNFNEpxSG12aE92QWxlM0RESGVSYURpN0VSbU9ZMlh4Zzh6WXgtLTRwdjVhZUNGX3pkZDN6RHNRN3VoR1lJMzcwUkJjOTNTc0lYdkRlZ1NmQjJodjZGODZzdk1wTzcweVRjWWJqc0h4VHRNX091MFFJeU5UM3Z0dXQ2V01QMXlJcm50ZTRxWm1Hdw?oc=5"
   }
  ],
  "journal": [],
@@ -1018,6 +1018,7 @@
   "028746783037": 1796666539.383959,
   "02982d7084fd": 1796743923.863047,
   "02c539e1ad58": 1796647355.073146,
+  "02f1aaf1f97c": 1796855412.813892,
   "0349e3ceaf90": 1796814075.188645,
   "0352cfdd37c8": 1796749917.353202,
   "037dfcda5d67": 1796846347.788154,
@@ -1058,6 +1059,7 @@
   "0b131f7cfae5": 1796674999.796524,
   "0b28485a307e": 1796826846.453031,
   "0b314264b9ec": 1796656659.057105,
+  "0bafb0d721e6": 1796855412.813892,
   "0c1217cbe785": 1796850726.436804,
   "0c3593a9b472": 1796764308.787417,
   "0c39a294b649": 1796843975.715265,
@@ -1480,6 +1482,7 @@
   "7a953e7a5900": 1796647355.073146,
   "7b56a4bebd71": 1796831445.788186,
   "7ce3c42e3799": 1796815673.266392,
+  "7d1060f98bb4": 1796855412.813892,
   "7d1d3ce338f6": 1796831445.788186,
   "7d5c66bf80d8": 1796844969.675792,
   "7d940e2e6608": 1796726274.097538,
@@ -1995,6 +1998,7 @@
   "f7fd836dd855": 1796807495.355366,
   "f86b75bbe3d6": 1796845422.904535,
   "f88cdf20d7a4": 1796803930.086651,
+  "f9466504ba0a": 1796855412.813892,
   "f94827e69576": 1796798685.032129,
   "f96dcca885b8": 1796681375.283734,
   "f9d5fe8da744": 1796847282.503935,
@@ -2122,6 +2126,26 @@
     "spacex",
     "talks",
     "tesla"
+   ]
+  },
+  "02f1aaf1f97c": {
+   "t": 1796855412.813892,
+   "tk": null,
+   "w": [
+    "1",
+    "10",
+    "delayed",
+    "falls",
+    "files",
+    "huang",
+    "jensen",
+    "lawsuits",
+    "megaspeed",
+    "multiple",
+    "nvidia",
+    "revealing",
+    "salary",
+    "securities"
    ]
   },
   "0349e3ceaf90": {
@@ -9088,6 +9112,19 @@
     "part",
     "rate",
     "trickier"
+   ]
+  },
+  "7d1060f98bb4": {
+   "t": 1796855412.813892,
+   "tk": null,
+   "w": [
+    "delayed",
+    "filing",
+    "financial",
+    "megaspeed",
+    "nvidia",
+    "subpoenaed",
+    "was"
    ]
   },
   "7d1d3ce338f6": {
@@ -16880,6 +16917,28 @@
     "microsoft",
     "rally",
     "what"
+   ]
+  },
+  "f9466504ba0a": {
+   "t": 1796855412.813892,
+   "tk": null,
+   "w": [
+    "3",
+    "fed",
+    "four",
+    "hikes",
+    "inflation",
+    "just",
+    "may",
+    "months",
+    "more",
+    "raised",
+    "rates",
+    "second",
+    "take",
+    "tame",
+    "time",
+    "why"
    ]
   },
   "f94827e69576": {
