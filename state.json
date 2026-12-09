@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1796821911.581919,
-   "title": "ECB’s Lane: Consumers convinced inflation will get to 2% in the mid-term|FJ",
-   "ts": 1796821778.0,
-   "url": "https://t.me/FinancialJuice/152403"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796821911.581919,
-   "title": "Genpact: 30% Rally And Still Remains A 'Buy' (NYSE:G)",
-   "ts": 1796821200.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeDJ4aFc0d2txMlFPLXhiMXBCTWN5Z2hrdkQ2VEhDenY1WDRxUFdhbWdRMEs5eHNOd1NHcUVRbi1FTVVLUnhnY01wWUdDNnZ5Vk9yRXhtOUUyX3dDcjlHUzJieFNGdzZxemM1VlU4TXFUU0JjUk5McEw5b2N6dkR4LURGYVM1dzgzMW9nVV91WDZrVzQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Quartz",
-   "t": 1796821911.581919,
-   "title": "Stock futures slip ahead of Fed decision expected to raise rates",
-   "ts": 1796821370.0,
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lZi1oRmVNQTIwS2drQ1R4Q0lodXkzbHB6cUp1blV1amJFTkh4Sk9BcEpSUXF3SXhuM2V6b0RkN1NaZ21jZGVTaElfaTFNSWpWemlLOGU5MW04NUdzdWdsZEtfZ1ItT2VrMXhzckg2Z24?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Investor's Business Daily",
    "t": 1796821911.581919,
@@ -979,6 +952,33 @@
    "title": "HIVE Digital Technologies gains 12% amid crypto rebound",
    "ts": 1796832915.0,
    "url": "https://seekingalpha.com/news/4680855-hive-digital-technologies-gains-12-amid-crypto-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796834232.544277,
+   "title": "Wall Street turns negative as traders await Fed's rate decision",
+   "ts": 1796833971.0,
+   "url": "https://seekingalpha.com/news/4680765-sp500-nasdaq-composite-dow-jones-wall-street-news?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796834232.544277,
+   "title": "1 Nuclear Energy Stock to Load Up on Before 2027",
+   "ts": 1796833202.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRGlHS2pubE9CYjY5VFZCNWhkeHQ3ekNqdjhkYWo2YkJUQ1oxSXhxYjBsUlZnekFPNnZENURGaUtnajZFUDRZdXRrcFRrTmlhRTJIMU9yY3ZxekVZSlBoNnNVVk05LVgtY1AxNTZCM05TWkpuUmRub295OERsU1R0WGlIamdNcTZDWGFTSg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1796834232.544277,
+   "title": "Fed poised to unveil rate hike, updated policymakers' projections - Reuters",
+   "ts": 1796823805.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1023,6 +1023,7 @@
   "03e67c9fb74f": 1796649506.970334,
   "03f9fda1410b": 1796798685.032129,
   "0425df3ab78b": 1796729933.291108,
+  "047557c79f34": 1796834232.544277,
   "0561cb167572": 1796662757.862639,
   "056e3de7be4c": 1796756859.827788,
   "05ac5ecbc32b": 1796730343.84044,
@@ -1261,6 +1262,7 @@
   "4e4d6665f694": 1796650585.101759,
   "4e79c0ca2111": 1796829085.158929,
   "4f20fbfe58d7": 1796728663.911021,
+  "4f41e21023f0": 1796834232.544277,
   "4f715f113328": 1796657154.917595,
   "4fedcf032278": 1796651762.328976,
   "50c55a1c0fb5": 1796743923.863047,
@@ -1494,6 +1496,7 @@
   "9bb4a34022e5": 1796830988.467817,
   "9bb9658be702": 1796646784.714331,
   "9c382d54d41a": 1796674507.38533,
+  "9c4f141e235d": 1796834232.544277,
   "9c523bea865e": 1796798685.032129,
   "9c624a4c30ed": 1796665307.768919,
   "9c91294ce8bb": 1796754582.231749,
@@ -1979,6 +1982,21 @@
     "rally",
     "today",
     "win"
+   ]
+  },
+  "047557c79f34": {
+   "t": 1796834232.544277,
+   "tk": null,
+   "w": [
+    "fed",
+    "hike",
+    "poised",
+    "policymakers",
+    "projections",
+    "rate",
+    "reuters",
+    "unveil",
+    "updated"
    ]
   },
   "0561cb167572": {
@@ -5592,6 +5610,18 @@
     "wall"
    ]
   },
+  "4f41e21023f0": {
+   "t": 1796834232.544277,
+   "tk": null,
+   "w": [
+    "1",
+    "2027",
+    "before",
+    "energy",
+    "load",
+    "nuclear"
+   ]
+  },
   "4f715f113328": {
    "t": 1796657154.917595,
    "tk": null,
@@ -8995,6 +9025,21 @@
     "prem",
     "watsa",
     "while"
+   ]
+  },
+  "9c4f141e235d": {
+   "t": 1796834232.544277,
+   "tk": null,
+   "w": [
+    "await",
+    "decision",
+    "fed",
+    "negative",
+    "rate",
+    "street",
+    "traders",
+    "turns",
+    "wall"
    ]
   },
   "9c523bea865e": {
