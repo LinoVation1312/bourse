@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1796768303.01942,
-   "title": "Nvidia Stock Price Forecast — What Top Analysts Expect After 21% Slide in NVDA Shares",
-   "ts": 1796766760.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTG0waHpuVE5YbVV5OXhPLU8wNXIxa3hRM01MWlZrTWVSN0xNbzFJbXc5NUtmVnBtOVlzdmNGRnpMVVlQNEdZMW5MQ1Zva2pkMThmZG1sdzFzWm1jRkJlRXpkWl83enR0aEJta3R3WWNuTEQzVm9qbXhwMVRXdndmcE9nOUVUd0lkWEFfbjRDUFJZQ0pnMFJyTmtiTWE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796768303.01942,
-   "title": "Lululemon athletica in charts: China & Rest of the world climb while U.S. sales drop 17.2% YoY",
-   "ts": 1796768197.0,
-   "url": "https://seekingalpha.com/news/4680465-lululemon-athletica-in-charts-china-rest-of-the-world-climb-while-us-sales-drop-172-yoy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +961,24 @@
    "title": "Trabuco Honeymoon Unlikely to Spur Brazil Rate Cut: Day Guide",
    "ts": 1796812200.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-09/trabuco-honeymoon-unlikely-to-spur-brazil-rate-cut-day-guide"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "BigGo Finance",
+   "t": 1796813195.704937,
+   "title": "Taiwan Stocks Fall 343 Points on Fed, Nvidia Earnings Caution as Foreign Investors Sell for Fourth Straight Day, Withdrawing NT$35.7 Billion",
+   "ts": 1796812101.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TdXppc2N0WkFkV0NjbnJaNkd2eXFMeE1UZ1pYd3N5NGV3LWVNU2ZuYTZsNHBZdFpVUGdyQV96dndxUUJoSlNvVVkzYXh0emtuQWVqZ1hhSUpsd2lfNzRjXzJpNkptWXJBT2FPc3Q3REIwMlpGSVE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Motley Fool",
+   "t": 1796813195.704937,
+   "title": "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says.",
+   "ts": 1796812802.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdko5cEgtZkFvNTE3RG5PR1owNWxvQ3hYWnZGaGQzaHplbG1DUTNTdFQxQjRhaVQ2R2lUMzdVcEk0c09Ta2NrTjlLa3lYMjdsY2VOazBrRFFwOXZZYXl2SExSUkp6M0NzWXBOZXkyNnVrTmZtMm5VeW83N1p6VEdEY2pqRjFtQUxka2VtMHNFNE9IVnRnemlES0dwZ2VSa0pVdjdQdGhZa1psbmlzbjF1VW5JMjB1MUNQX04ybHBPTTd1UHpG?oc=5"
   }
  ],
  "journal": [],
@@ -1031,6 +1031,7 @@
   "086aaaa43339": 1796655410.824602,
   "086d2a6d7d2f": 1796656659.057105,
   "08778054f625": 1796673897.737435,
+  "08a016659f3d": 1796813195.704937,
   "08ec4ff102ed": 1796646784.714331,
   "0946d996c6d1": 1796672364.720946,
   "09620903ccad": 1796717669.908483,
@@ -1632,6 +1633,7 @@
   "f2c47f6a9a82": 1796807495.355366,
   "f43ffffb7ebc": 1796755449.616792,
   "f4e4f9dbdeb3": 1796740060.141353,
+  "f506568ea295": 1796813195.704937,
   "f50d425cd6c3": 1796717669.908483,
   "f537c0ae9c80": 1796754582.231749,
   "f5e2aa9c9eba": 1796660103.058895,
@@ -2018,6 +2020,20 @@
     "tesla",
     "tsla",
     "valuation"
+   ]
+  },
+  "08a016659f3d": {
+   "t": 1796813195.704937,
+   "tk": null,
+   "w": [
+    "artificial",
+    "crash",
+    "december",
+    "history",
+    "intelligence",
+    "rally",
+    "what",
+    "will"
    ]
   },
   "0946d996c6d1": {
@@ -10974,6 +10990,30 @@
     "software",
     "street",
     "wall"
+   ]
+  },
+  "f506568ea295": {
+   "t": 1796813195.704937,
+   "tk": null,
+   "w": [
+    "343",
+    "35",
+    "7",
+    "billion",
+    "caution",
+    "day",
+    "earnings",
+    "fall",
+    "fed",
+    "foreign",
+    "fourth",
+    "investors",
+    "nvidia",
+    "points",
+    "sell",
+    "straight",
+    "taiwan",
+    "withdrawing"
    ]
   },
   "f50d425cd6c3": {
