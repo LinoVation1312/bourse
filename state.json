@@ -262,69 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Kotak Neo",
-   "t": 1796805719.481862,
-   "title": "South Korea Stock Market Today: KOSPI Falls as Samsung Electronics and SK Hynix Shares Decline Ahead of US Fed Rate Decision",
-   "ts": 1796802138.0,
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcW55WHQ2RzNxRW9fYzJveTdLVHhyWW84RGw5MWp1WDk3WVRlOGQ3QXVSdU9KQ1c5dGVLWDNhSnlNckxZeFg1aVVVdXRkaWZEOXU5eGxsNjdscjRYY00zSUtlQ2ZBdjU2Sl95MS1uMHd6MlpLeTJfZlR2Znh3ajQ5SkZmaGc1OGhWbEc3V01VaUtqUXQ2dDhIT0kxd1pjcFdzdFhfNS0wM3BRWEtBRXd6R2lDc0taTXRaNmFhUFdwdm0tOF9TYmFmazNhSE9SR2l5UVpVSkxKSXBIU3llZ1ZOanhtYnlpT1BYLXJxRGs4cVFwUV83UlE0cnI4Ui1tZw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1796806200.233954,
-   "title": "Inventiva plunges 82% after delaying Phase 3 MASH trial results",
-   "ts": 1796806101.0,
-   "url": "https://seekingalpha.com/news/4680636-inventiva-plunges-82-after-delaying-phase-3-mash-trial-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "머니투데이",
-   "t": 1796806200.233954,
-   "title": "Super Week begins tonight… FOMC and NVIDIA quarterly report to determine the direction of the stock market",
-   "ts": 1796803048.0,
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ULUZSeERJLXpaZ0NNYnJIZlN2eUNGTFdmSGNoWVNESW9JRGRSRkJwMlYwLVhISGl2d2c3MFBHT0tlVThnWkxOWGw3OWQ4dGJXUFJnRnlRVEdOckQ3WFNEWXF4eDJCZlFtZDNzeQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796806200.233954,
-   "title": "3 US Market Stocks Built for Interest Rate Volatility",
-   "ts": 1796803918.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZENrY3djY18tTWFaamZueGtzcDlSOWJZVUtGcVF0RmRVaUZub1VfZklXZHZFTjBpWEhJQmxfTHF6dVF2cTFNcTBXb0dNbGgxbm5ucTBTVUdHUThaNjFPZWdlbkdmbU9UR29jSDlmMkdFZlRSaGEyUUROeUptVnJwdHp0OTBVZnh0V1hiRTQzUWRQODg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Le Revenu",
-   "t": 1796806620.167164,
-   "title": "Clôture Wall Street : le Nasdaq rebondit de 0,84% avant la Fed, Microsoft et Amazon en soutien",
-   "ts": 1796806320.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMmd4bndfQ2JOYWtUTy1pX0tmbFlMNi1jNE02VGtqSlZtTC1xbVJDMG93RWh5eU5YcFpPV0tlblIzdDZDMUkybHBvMXNKUEFrcmY0UkFSNG9NU2ZpQ0ZSNlFLMnU0amtJaUl4RU1ZM2dZNWRNTlVJcVYyZWhEN1p5RE1nRGJBSHJrdWFESGZXbjBVMkhNNEtfVlhEZFRWeTAxT0k3ZTZ2dTNsbDV3VXVwX1lTOWhTU1ZJ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "FXStreet",
-   "t": 1796806620.167164,
-   "title": "Dow Jones futures decline as traders brace for Fed rate decision",
-   "ts": 1796806001.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeVBielhkc2txaDJMWDU3WlhQQUIzLVpWX3hWLVE3dXlVSklXRmF0eHBNa1UyTTcyYXFDaS1mWDZoYktoYVFjSVBhblRWbFFWNGVUWDZKU3NiaE42akZVV0c4bW1XRWd1d3dCc25SNFBDUHY4dVVRS19mZWJxYW5sZnFMRVV1RmphRDBaVlhPUldOMk1RbFBWT0FueTVZdThyemJPN1ZKR0tGblU?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "The Motley Fool",
-   "t": 1796807495.355366,
-   "title": "The Fed Is Expected to Raise Interest Rates Today -- but There's Even Worse News for Wall Street",
-   "ts": 1796807162.0,
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTUd4SEh3V2hBVWUwdkEwd1l5eG5uTXVsV2hVOUxOX2Y1RTYxOFVWX05ad0NZdjBpZTZDT24xZWo2bHBTNGNpMExraGF6OHpkeno5UDRWMG1fN0N1TG9XcURLOWgtVlg0WXY5LWFFUURSN21tanhoazl3QUVoVjBYZnBPNjNnSHhtMWVHaGMxdmNtdjJaQUVyX1ZISHR5QlppbExiMGZEckhCVllnczVTc2swVWtmOFV6bE40b0JLOXUyaUFreXhhQkJCWjd2V0hz?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Bloomberg",
    "t": 1796807495.355366,
@@ -979,6 +916,69 @@
    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
    "ts": 1796820758.0,
    "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1796821911.581919,
+   "title": "ECB’s Lane: Consumers convinced inflation will get to 2% in the mid-term|FJ",
+   "ts": 1796821778.0,
+   "url": "https://t.me/FinancialJuice/152403"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1796821911.581919,
+   "title": "Genpact: 30% Rally And Still Remains A 'Buy' (NYSE:G)",
+   "ts": 1796821200.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeDJ4aFc0d2txMlFPLXhiMXBCTWN5Z2hrdkQ2VEhDenY1WDRxUFdhbWdRMEs5eHNOd1NHcUVRbi1FTVVLUnhnY01wWUdDNnZ5Vk9yRXhtOUUyX3dDcjlHUzJieFNGdzZxemM1VlU4TXFUU0JjUk5McEw5b2N6dkR4LURGYVM1dzgzMW9nVV91WDZrVzQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Quartz",
+   "t": 1796821911.581919,
+   "title": "Stock futures slip ahead of Fed decision expected to raise rates",
+   "ts": 1796821370.0,
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lZi1oRmVNQTIwS2drQ1R4Q0lodXkzbHB6cUp1blV1amJFTkh4Sk9BcEpSUXF3SXhuM2V6b0RkN1NaZ21jZGVTaElfaTFNSWpWemlLOGU5MW04NUdzdWdsZEtfZ1ItT2VrMXhzckg2Z24?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investor's Business Daily",
+   "t": 1796821911.581919,
+   "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+   "ts": 1796821260.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMms3S1FVUUp2ZUZGWUw1S2k3aE9WSnBsMjA2SmtNTndaYnFBWWdJaFo1amkxZGhEbDBha3JtazVDNmVBOXBDRVNRSG8xUS1pMGdLWW5HR1pHMHpxWHBCSU1CYjA5OGY3OURlVTQ5aXRpT3lKOWRQYWM2RUdxaHJMOWE0RmROcWZBOFRXNGFNdW9Pcnd4S2t2WVJKQTN3MEEyX2xUUzdaTndxemx5bnM1VUFabkxzYkk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796821911.581919,
+   "title": "Marriott Vacations Worldwide rises after raising 2026 guidance",
+   "ts": 1796821114.0,
+   "url": "https://seekingalpha.com/news/4680715-marriott-vacations-worldwide-rises-after-raises-2026-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796821911.581919,
+   "title": "TSX futures point lower ahead of Bank of Canada, Fed rate decisions",
+   "ts": 1796820377.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUp6eUtBRVoxNWU5UVNpY3RoNXMwY3dhWGxYQzhXb2ZTUS1pRm5YamgtSFU2VUtfb2QyZWdjTGZXLUpzM3Zid2pGSzFVWXRhTVFXVnJuYWsycGU0MGtyS3p6WEJIZjhqbXZ3bUlSZlJIS01wd2RDeEhaWVgtWnJRQjBoX2wxV05WMFRvYVA2UEpaQmFUR19qSEZ3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796821911.581919,
+   "title": "Samsung Is Buying AI Cooling Stock Modexus on an 87% Premium",
+   "ts": 1796819880.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVjJGVDVCNjV6WFQzS1ZnYkZJcVZvaTdoZ0RFZjcyMlkwanctWkk4cnIyR05TSEcwRkdwUXpuVXowUmZFemVzQW5DVHNSVHVEZzkwX21vQzBmczJaSHJWMFlBWVVSSndpekFWTkxDYjNUWG40ZzJjWlFIOEcyUHhuVmNoMHV0WWxzSENDcTFCLU1MUU1NUkw0MEcxU2M?oc=5"
   }
  ],
  "journal": [],
@@ -1041,6 +1041,7 @@
   "09c70eb4f682": 1796813640.217831,
   "09c989dcad34": 1796668718.078496,
   "09de173417fe": 1796676635.769883,
+  "0a1a2a1f9578": 1796821911.581919,
   "0a1ed7c2b185": 1796745501.660713,
   "0b131f7cfae5": 1796674999.796524,
   "0b314264b9ec": 1796656659.057105,
@@ -1131,6 +1132,7 @@
   "283bd28a96c6": 1796768724.796359,
   "2991c0e57f02": 1796657604.103877,
   "29e252ffdf19": 1796797330.872909,
+  "2aac2ee64eaa": 1796821911.581919,
   "2acbe5adfd34": 1796657604.103877,
   "2af3abde8dbe": 1796729933.291108,
   "2b02216f4f81": 1796670730.526723,
@@ -1406,6 +1408,7 @@
   "9242d5b4ba27": 1796737864.896938,
   "9247ce3fa3aa": 1796742352.142989,
   "9281cec92afb": 1796657154.917595,
+  "9307835131b6": 1796821911.581919,
   "9319960711a8": 1796817477.26872,
   "941c30b6a568": 1796804910.807064,
   "94fea6aaaba0": 1796812762.35679,
@@ -1444,6 +1447,7 @@
   "9cfabb1268e3": 1796729100.512264,
   "9d18544f561e": 1796797330.872909,
   "9d27afda643a": 1796737439.365519,
+  "9d3d303b2c3d": 1796821911.581919,
   "9d450422c70c": 1796677622.321531,
   "9d5b36437e10": 1796748332.33341,
   "9e05231ec743": 1796717669.908483,
@@ -1518,6 +1522,7 @@
   "b8ff66bd09d7": 1796747946.185963,
   "b9074d3f0bbe": 1796645944.303541,
   "b9191a1edaf8": 1796650077.532835,
+  "b99b304027b6": 1796821911.581919,
   "b9d06ac814b2": 1796667476.254675,
   "b9d70f025191": 1796736189.300462,
   "b9f7a9ac9284": 1796813640.217831,
@@ -1598,6 +1603,8 @@
   "d384e8a84aa0": 1796647786.265067,
   "d3bac5018532": 1796647786.265067,
   "d3bdcc8c9858": 1796735653.423739,
+  "d44edc407097": 1796821911.581919,
+  "d4cce74707d9": 1796821911.581919,
   "d5023cdf09a7": 1796744738.165497,
   "d50f84c9aecf": 1796816652.637359,
   "d535b26cf7cd": 1796815673.266392,
@@ -1640,6 +1647,7 @@
   "e40aa431d0c0": 1796818756.570337,
   "e42a6e913692": 1796743497.032661,
   "e4d681ac66c0": 1796753046.293057,
+  "e539d0b7a782": 1796821911.581919,
   "e5883e9692b5": 1796656659.057105,
   "e5acfb14930c": 1796663981.822258,
   "e5cecfe04674": 1796816652.637359,
@@ -2217,6 +2225,23 @@
     "retraités",
     "réindexation",
     "son"
+   ]
+  },
+  "0a1a2a1f9578": {
+   "t": 1796821911.581919,
+   "tk": null,
+   "w": [
+    "ahead",
+    "demand",
+    "dow",
+    "fall",
+    "fed",
+    "futures",
+    "hike",
+    "jones",
+    "makes",
+    "rate",
+    "trump"
    ]
   },
   "0a1ed7c2b185": {
@@ -3565,6 +3590,19 @@
     "rates",
     "trump",
     "wrote"
+   ]
+  },
+  "2aac2ee64eaa": {
+   "t": 1796821911.581919,
+   "tk": null,
+   "w": [
+    "30",
+    "buy",
+    "genpact",
+    "nyse",
+    "rally",
+    "remains",
+    "still"
    ]
   },
   "2acbe5adfd34": {
@@ -7591,6 +7629,22 @@
     "year"
    ]
   },
+  "9307835131b6": {
+   "t": 1796821911.581919,
+   "tk": null,
+   "w": [
+    "2",
+    "consumers",
+    "convinced",
+    "ecb",
+    "get",
+    "inflation",
+    "lane",
+    "mid",
+    "term",
+    "will"
+   ]
+  },
   "9319960711a8": {
    "t": 1796817477.26872,
    "tk": null,
@@ -8147,6 +8201,18 @@
     "tesla",
     "turmoil",
     "year"
+   ]
+  },
+  "9d3d303b2c3d": {
+   "t": 1796821911.581919,
+   "tk": null,
+   "w": [
+    "87",
+    "buying",
+    "cooling",
+    "modexus",
+    "premium",
+    "samsung"
    ]
   },
   "9d450422c70c": {
@@ -9294,6 +9360,20 @@
     "satoshi",
     "saylor",
     "strategy"
+   ]
+  },
+  "b99b304027b6": {
+   "t": 1796821911.581919,
+   "tk": null,
+   "w": [
+    "ahead",
+    "decision",
+    "expected",
+    "fed",
+    "futures",
+    "raise",
+    "rates",
+    "slip"
    ]
   },
   "b9d70f025191": {
@@ -10524,6 +10604,22 @@
     "weaknesses"
    ]
   },
+  "d44edc407097": {
+   "t": 1796821911.581919,
+   "tk": null,
+   "w": [
+    "ahead",
+    "bank",
+    "canada",
+    "decisions",
+    "fed",
+    "futures",
+    "lower",
+    "point",
+    "rate",
+    "tsx"
+   ]
+  },
   "d5023cdf09a7": {
    "t": 1796744738.165497,
    "tk": null,
@@ -11148,6 +11244,19 @@
     "recent",
     "selloff",
     "undervalued"
+   ]
+  },
+  "e539d0b7a782": {
+   "t": 1796821911.581919,
+   "tk": null,
+   "w": [
+    "2026",
+    "guidance",
+    "marriott",
+    "raising",
+    "rises",
+    "vacations",
+    "worldwide"
    ]
   },
   "e5883e9692b5": {
