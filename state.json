@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 7,
-   "src": "JournalArta",
-   "t": 1796907258.064424,
-   "title": "AeroVironment surges 33.8% after earnings beat and raised outlook",
-   "ts": 1796906269.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORUhKa1N4Z2VUVHBOMExrVVI4OWFoT3JDMmoyNlZDUTlGWFp6bHMyTkVEaG5oM2pqNlNnYXFHRzh5NjcycTZLbXp3RUo2V0Q4NS12WnFBbEktMFRUdldHUjhtYjBwcFBXVndNNVJhTC15cW93Qk4xUEVCa2N5M0syeU4yTS1DdFU3cnBUTG83bDJROUVCMUg0RWFqa2gzTEs5bEg0NkpR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Le Revenu",
-   "t": 1796907258.064424,
-   "title": "Australie : TikTok sanctionné, les autres géants de la tech dans le viseur",
-   "ts": 1796904060.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQTZOUGRKUnVyU2F4SmJCaWE3LWhJTm9qUVN0bFpjRG5EZFdNU1Z4WXAwNlJmUEpqY1ZFOEhVT2k5cnZ4VWxPbFhkSHhsRVpzSXlRaXNFMGItTTBZOGQxcVdFclVITHN4RU9UeFhmMlZqNTZ0OGpvSU1ZSklQMDAxZDdidFdrQnVWM3A5MHlEZzRLMUd5Y0lVeng4UG05TUNQSjRNMmRtYjItdnhpWG9mMF9mVHgwelJ4LW9KNlVoNld3QQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 10,
-   "src": "富途牛牛",
-   "t": 1796907672.945785,
-   "title": "US Stock Preview | November CPI to be released at 21:30; Nscale halts data center due to NVIDIA credit guarantee, SpaceX's 6 GW data center approved; Taiwan Semiconductor's Q4 revenue up 63% year-on-year; Citi names Broadcom its top pick for semico",
-   "ts": 1796905920.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOEhvTzBtQy1mOG5mN3VIUkljYWNkeDJmbi1mNDFPcjJZRnhKbk9xdjcwaTNOY2JYTEdvd3NPeEVBOXl4MjhmUW8xcEJlWDFIUDZoRHg1TnVIdHRQbGdLTUJESkZIYWl0aTBNenRNRmxwMWh4X0tmN3FNQjcwRXRDam13QVdpUU9YemRnOEVjN1dZeVJBSklpOQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Invezz",
@@ -979,6 +952,33 @@
    "title": "Frequency Electronics Soars 28% on Record 56% Margins: CEO Weighs Raising “Minimum Margin Targets”",
    "ts": 1796916511.0,
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMms3LUl1U2FoRWlXRElyYldZZVNvdjcxZ1FGd2FXbER0bzFzWVBseVdhOFRkRy0tVFc0ZkY4TnZPSy1LN1VCbW52TGJYeTQ4YzV1N3I3TlFpelZGTXFtQ2syVVpmUFIwTk9WZEpsbHVPdHp0VHo3cmRqZjlTeEt6UmV1YlktX0NFODlsU3doenMtajZrMkl0Njd2UmNpc0V2ZW1rUg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Fox News",
+   "t": 1796918826.061502,
+   "title": "Federal Reserve Chair Kevin Warsh warns AI cyber threats target US banks, state portals",
+   "ts": 1796914921.0,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOODdjT29adk5rcmEtQ3VzdXFVXzhJUGJFSzc5RmRxRkhRY29mX0VQLTdFeGUwZy1qOUpQb3JBUkpqd28wZzJic082OVpvdldFTWZfN1FaVEdaMUlxbWd5dmplYVhyZDRlRnJ0NnR3cUwyQ1NqS1NFM0VRSGlZUTVHR1RBSWRGdmtTS1Uw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Barron's",
+   "t": 1796918826.061502,
+   "title": "Nvidia 10-Q Gives Heads-Up That Huang Investigations Are Just Getting Started",
+   "ts": 1796913540.0,
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uWnQ0VnNuRWRQd3pGZEpXQTVfYzljTzhrQXItbjU2TEEwNGdxQXFUeElBdW9tTVVwSDZUdUJKNDE4MzhNd19lcmJidUNVTnFmZGpOOU16bENPak1XSXpjWHN3c3Y4WV9pblow?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796918826.061502,
+   "title": "IMF: US Fed is appropriately in tightening cycle, fully supports Fed's focus on price stability and willingness to act to bring down inflation|FJ",
+   "ts": 1796918486.0,
+   "url": "https://t.me/FinancialJuice/152760"
   }
  ],
  "journal": [],
@@ -1081,6 +1081,7 @@
   "0ce53237f06f": 1796743497.032661,
   "0cf15293acad": 1796680658.249049,
   "0cf20810b31d": 1796889141.224663,
+  "0d3191b6d468": 1796918826.061502,
   "0d7eaedbdcee": 1796827850.237367,
   "0dbb4be6104a": 1796833542.452755,
   "0e01d7f3b5f3": 1796899246.970814,
@@ -1177,6 +1178,7 @@
   "1ea5ed697851": 1796747072.958069,
   "1eccf18f332d": 1796732296.125415,
   "1efe5ed97c4b": 1796811376.552906,
+  "1f7a3c1e53bf": 1796918826.061502,
   "1f8304d000aa": 1796844420.07948,
   "1f9e5c1157f7": 1796720081.53377,
   "1fc6154a51db": 1796758592.531797,
@@ -1203,6 +1205,7 @@
   "2459f870c1de": 1796913175.46386,
   "2461f1a21b5c": 1796653093.179028,
   "2491e88a77cc": 1796825473.988255,
+  "24a38560db6e": 1796918826.061502,
   "24de0d69c86e": 1796802124.101566,
   "2528a347ee91": 1796843526.385863,
   "25318e8e4167": 1796833542.452755,
@@ -3345,6 +3348,21 @@
     "strong"
    ]
   },
+  "0d3191b6d468": {
+   "t": 1796918826.061502,
+   "tk": null,
+   "w": [
+    "10",
+    "getting",
+    "gives",
+    "heads",
+    "huang",
+    "investigations",
+    "just",
+    "nvidia",
+    "started"
+   ]
+  },
   "0dbb4be6104a": {
    "t": 1796833542.452755,
    "tk": null,
@@ -4722,6 +4740,24 @@
     "time"
    ]
   },
+  "1f7a3c1e53bf": {
+   "t": 1796918826.061502,
+   "tk": null,
+   "w": [
+    "banks",
+    "chair",
+    "cyber",
+    "federal",
+    "kevin",
+    "portals",
+    "reserve",
+    "state",
+    "target",
+    "threats",
+    "warns",
+    "warsh"
+   ]
+  },
   "1f8304d000aa": {
    "t": 1796844420.07948,
    "tk": null,
@@ -5116,6 +5152,26 @@
     "fed",
     "rate",
     "what"
+   ]
+  },
+  "24a38560db6e": {
+   "t": 1796918826.061502,
+   "tk": null,
+   "w": [
+    "act",
+    "appropriately",
+    "bring",
+    "cycle",
+    "fed",
+    "focus",
+    "fully",
+    "imf",
+    "inflation",
+    "price",
+    "stability",
+    "supports",
+    "tightening",
+    "willingness"
    ]
   },
   "24de0d69c86e": {
