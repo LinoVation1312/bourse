@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "www.marketscreener.com",
-   "t": 1796847957.466908,
-   "title": "Wall Street loses ground after Fed raises rates, flags more hikes",
-   "ts": 1796844571.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbU5YMG9nUllOTUR3OUlZRVpQUDJLSWszOXlXMm5fejlCQ1N4X0M3VUtJTnlXTDlReUwyZmhvLTBnTlpDd0hmOF9VdnVncTgyc3lQS0lYMW1rMjBNY3NmcWt2UU1yT2dra3hJU285ZHhPRVllOGlfTExHSVpSbjhkb3h5a1Y3UFJtUTdYVHM5OHp4MDc5bkRpUXJ4cDE0Wko1d3RYdFlKVUt1Q2J0WXFkSnh6Y29fdnls?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "MarketWatch",
-   "t": 1796848494.737773,
-   "title": "Stock Market Today: Dow off 340 points, S&P 500 and Nasdaq lose more ground after Fed hikes rates; Nvidia’s filing deadline on deck; Broadcom results on tap: live updates",
-   "ts": 1796843220.0,
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSW1fNlVORmRvLU5BRjN6ajB0TUF6eGFiYlNhaTNEVUJEdTJrdnkyemlOczNBNUFqNmdZVVh3QmticlJrQVhaWFRHZWR5eHR6SXhRRnBfeDhkVXRKek5lbTZfTFphRUhJYmpXbWxwMFNQV2l6OTR1dTByazBwMV95ellVUkRJVFJ4Z0ZpOTBFZ0lWYjN4a2NkcVk1b1RZMFR5SVFTbjhLM1V5NjRLY3NUS29VQV9Lc01CSm41azQ4Rll3amxTWXZpbHRtb25QZw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "CNBC",
    "t": 1796848494.737773,
@@ -979,6 +961,24 @@
    "title": "FTSE 100 seen flat after Fed rate hike",
    "ts": 1796886085.0,
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVGt6aHF3czhwSGNneEV0R0xMQU9vaGVoSWdXUjVYTElTa2F6dkZvek5PR05MOWtfVEwxcFhEM0pESnJsVGo2dVpob0tqMFo1eE1LVU9vbXVsQkFiTUdEclRaQUVfdU5iSjVZRkl5OFdHS3JnLVQxY2NDR0tZWHBIWEVscUU0c1hlRzZsbG16Y1lrSmRDUlE?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "JournalArta",
+   "t": 1796888005.781845,
+   "title": "Micron Surges 11% as CHIPS Act Buyback Limit Expires Ahead of Earnings",
+   "ts": 1796886926.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSUpxLTFTa0NtbFdYbXl4TFZ2b0l6bTNjSWV2ODlIUEhCeV80Tk16dkN5c0NMNUg5dlh6NUlXM0xYYkJEMHotWXp0elo2MnNSbGs3MjRCZjgwdTVjN08wdkk1ZXZoOUFtbFY0UGNPdkg3MXhYU1J2ZXk1NExWanNiRzh6NktrbXpzc09CZ1dyOHFkOGlZX1hZWlhxUnJGeDVyekdkcDhSSG9BVi1h?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Korea Times",
+   "t": 1796888005.781845,
+   "title": "[ANALYSIS] Fed's hawkish move puts BOK under pressure to accelerate rate hikes",
+   "ts": 1796887023.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOazMzVjAzVGZDcndGWE1ULUEzNDNlWWxXSVhVS3ZrWTJjSHBub2dCNEt5SndzMnFPS1l0bVBnbjAtSHU1Ymp6MlJmMXR0TGtRTHVXS2RhYWhMY0hXMG5OTmh2RUYxVjZoR0RiNy1KUFozTG43cFNtQ3JSU2FOVE1ydUtZWGFxWkFkTnNFdHlQLUJCdzJybkx2Y2hSS3pUTDI0U1lZV2REeW9hcjZSTGd2LWh30gG3AUFVX3lxTE04dm9EaTFJNUZ4UDRmX3FRckl0cDZHTklQZk4tQk83dVVpTzBfbFl2amV2QkhWMkRmTVVIYTV2X1FSamd0Y2V4RVVmM0JCTnc5UG10eTJlRERxSlF3RldPOVYwSGIwekwxdTNyUExrOGt3UjhNTXltQVk4dm5lalJ3MUE0LUpGbkQ5SVJ5ekZtS3hOdkJzVWVjMU1vcTkxYVRRcEQ3X2ZiNmFVc2hXbDlmZWk0RE5WQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1433,6 +1433,7 @@
   "69b9e7316a48": 1796843526.385863,
   "69fd2fb1857f": 1796654581.480654,
   "6a2e6aed6151": 1796743497.032661,
+  "6a7e4d1857c0": 1796888005.781845,
   "6ad2fa55e146": 1796665680.950265,
   "6b2203686fef": 1796679003.109472,
   "6b7fd1e80171": 1796730343.84044,
@@ -1484,6 +1485,7 @@
   "785a2182b2d1": 1796662757.862639,
   "7885efa0aace": 1796837438.30377,
   "78a00cf3ea4b": 1796830405.968528,
+  "78cdc449cdd8": 1796888005.781845,
   "794aa010c98e": 1796845422.904535,
   "7983daf3ce65": 1796812762.35679,
   "79a97f8c749c": 1796747072.958069,
@@ -8424,6 +8426,22 @@
     "sheds"
    ]
   },
+  "6a7e4d1857c0": {
+   "t": 1796888005.781845,
+   "tk": null,
+   "w": [
+    "11",
+    "act",
+    "ahead",
+    "buyback",
+    "chips",
+    "earnings",
+    "expires",
+    "limit",
+    "micron",
+    "surges"
+   ]
+  },
   "6ad2fa55e146": {
    "t": 1796665680.950265,
    "tk": null,
@@ -9175,6 +9193,23 @@
     "rise",
     "rout",
     "strategy"
+   ]
+  },
+  "78cdc449cdd8": {
+   "t": 1796888005.781845,
+   "tk": null,
+   "w": [
+    "accelerate",
+    "analysis",
+    "bok",
+    "fed",
+    "hawkish",
+    "hikes",
+    "move",
+    "pressure",
+    "puts",
+    "rate",
+    "under"
    ]
   },
   "794aa010c98e": {
