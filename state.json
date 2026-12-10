@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796902199.170531,
-   "title": "AM Need to Know: Neocloud risks, DeepSeek IPO, inflation yips and more",
-   "ts": 1796901572.0,
-   "url": "https://seekingalpha.com/news/4681125-am-need-to-know-neocloud-risks-deepseek-ipo-inflation-yips-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796902199.170531,
-   "title": "Adobe Shares Fall More Than 5% as Annual Recurring Revenue Misses Guidance and FY2027 Revenue Outlook Trails Expectations",
-   "ts": 1796899452.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFhJNVVkT2hlS2lOaWY5UExFSjFxQ3VmV19YN0NOVktHTVBhMnRqRmRFVXRxQWYyUnEzUnBGT1E2UEtua2ZaN3VFVFV3WFhDZEVFNm9fdXBRQ2FDdWRmMmpweGY3WmVTelAyMm9xTkk0R0tKRjdiN0J2TXNITW5HVHJmX185ZWQ3M2hudS1NbnJWbmM?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 10,
-   "src": "Yahoo Finance",
-   "t": 1796902785.169966,
-   "title": "The Fed just raised interest rates. Goldman says the next hikes could come even sooner.",
-   "ts": 1796902260.0,
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONVdIOEk1YkRCSndDZ0syS3VZS2FLbHFvQ3VsdjVRNGZRR2UwU1N5VWVOQ3JSTE1aVVZ6MTByQWZ6SS1FQS1hSjhqT0FWSnJuaFBrM1BQdjRUNlRqVUxpNkZ4Q1ZiRml3ajBFcnFWR19lQUkzMUtTU0twRWI5TlRpejV4UVRELXdEODNiLUI4b0dfTXBzY0QzVWtMSGJBTzB6VUFreVlmN2RaLWpVTDBnaVJlVTBEdlpkNS1RYzZWbHNVTUVUSXhOUTU4QTZhaVVtZFBKZGVCeXM2Zw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "CNBC",
    "t": 1796903619.658591,
@@ -979,6 +952,33 @@
    "title": "Sticky core inflation reading for November keeps Fed's focus on further rate hikes",
    "ts": 1796910729.0,
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcjQ5aXdOaWZUNEpTQlRHd1VBUXhveVJPMUNjR1J5Wm1MdFhCNTBZaTJfVFV6OXY3NHY5X1BnWDdSUnN3ZmI3RnhVZGswRWJwanBuRU85cFBGenRCcHBaaUtxS3NyZFdidUdxSTF3cm9wcDV0WVJUQ3lPNWJfaXBGVnZ0ZWNrdzRKOHotQlVoTUpfb2JPeE1wbDRIejRXM2tJd0ZOcHY3QW42S0NLbEo4RzRaSEk3LWQ2eVlRNVJqNFVxWHZ2SmZkdkl6NUZDWXU1U2RrUnpzN3V1S0dCc3c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1796916034.401202,
+   "title": "HSBC expects US Fed to deliver a 25 BPS rate hike in March 2027 vs prior forecast of no change.|FJ",
+   "ts": 1796915494.0,
+   "url": "https://t.me/FinancialJuice/152732"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796916034.401202,
+   "title": "WH Sr. Adviser Hassett: Jones Act, letting Brazilian beef in affected CPI.|FJ",
+   "ts": 1796915833.0,
+   "url": "https://t.me/FinancialJuice/152736"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796916034.401202,
+   "title": "WH Sr. Adviser Hassett: Fantastic inflation number.|FJ",
+   "ts": 1796915789.0,
+   "url": "https://t.me/FinancialJuice/152735"
   }
  ],
  "journal": [],
@@ -1123,6 +1123,7 @@
   "13dd605fc3dc": 1796847282.503935,
   "13f03d5a6f00": 1796681834.702655,
   "1450bddeff51": 1796665680.950265,
+  "14ba6e38ff2e": 1796916034.401202,
   "153180beb1f6": 1796832734.064049,
   "1557f74a8459": 1796844420.07948,
   "15ae7c4aa90b": 1796664421.902112,
@@ -1300,6 +1301,7 @@
   "37fbe6c2b038": 1796723186.664218,
   "37feb42f8b69": 1796710729.260359,
   "381704f6b505": 1796660103.058895,
+  "382554151375": 1796916034.401202,
   "386b736d8c96": 1796658832.49517,
   "388c1205a9d6": 1796854979.570225,
   "389246296ec8": 1796652373.798609,
@@ -1728,6 +1730,7 @@
   "9824af45a709": 1796739010.358478,
   "9862f2882833": 1796678605.359592,
   "98a123d5d94a": 1796720506.836538,
+  "98c4da0203f7": 1796916034.401202,
   "98e2020c5767": 1796711750.258106,
   "98e65f57b48e": 1796676635.769883,
   "98e9601fd3f2": 1796751265.612762,
@@ -1837,6 +1840,7 @@
   "abdca8be60d3": 1796832734.064049,
   "abf9b9a25339": 1796844420.07948,
   "ac1305f497c6": 1796910076.331013,
+  "ac21227a1352": 1796916034.401202,
   "ac359a962f2f": 1796819880.693708,
   "acf7825532c5": 1796741385.927478,
   "ad3e3d96f837": 1796733698.285158,
@@ -1909,6 +1913,7 @@
   "be33f2ce3610": 1796843975.715265,
   "be661c3f435b": 1796914222.69716,
   "bf0f74ebdbc3": 1796645944.303541,
+  "bf122f1694a6": 1796916034.401202,
   "bf2976340a42": 1796768303.01942,
   "bf42ef851372": 1796915451.944164,
   "bff92eefc152": 1796912427.667682,
@@ -3932,6 +3937,17 @@
     "sell",
     "slide",
     "times"
+   ]
+  },
+  "14ba6e38ff2e": {
+   "t": 1796916034.401202,
+   "tk": null,
+   "w": [
+    "adviser",
+    "fantastic",
+    "hassett",
+    "inflation",
+    "number"
    ]
   },
   "153180beb1f6": {
@@ -6673,6 +6689,21 @@
     "rallies",
     "security",
     "today"
+   ]
+  },
+  "382554151375": {
+   "t": 1796916034.401202,
+   "tk": null,
+   "w": [
+    "act",
+    "adviser",
+    "affected",
+    "beef",
+    "brazilian",
+    "cpi",
+    "hassett",
+    "jones",
+    "letting"
    ]
   },
   "386b736d8c96": {
@@ -15710,6 +15741,25 @@
     "spacex",
     "talks",
     "tesla"
+   ]
+  },
+  "bf122f1694a6": {
+   "t": 1796916034.401202,
+   "tk": null,
+   "w": [
+    "2027",
+    "25",
+    "bps",
+    "change",
+    "deliver",
+    "expects",
+    "fed",
+    "forecast",
+    "hike",
+    "hsbc",
+    "march",
+    "prior",
+    "rate"
    ]
   },
   "bf2976340a42": {
