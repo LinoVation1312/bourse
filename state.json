@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1796909418.591906,
-   "title": "Stock Futures Fall Ahead of Key Consumer Inflation Report Following Fed Rate Hike",
-   "ts": 1796908638.0,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdWE3VjV0MFBlTWxFZEVoLWpxTFA5aUE5OHdmNFFMLWRXRXVrQ2ExSXhpWXl3cnkwWDBRQm5CY1N5dUhnTnQwYUZoemZ2SnhpUXJNSU9IRXRjUC1FT1V5R2ttTnpGZkZwUkVrNW5rZnh5REtfN0tmc19zSTlsX01lRTF3Qm1PSl9GYWdfMlZaeXdoVnRCSUpxUEkzUnQyb2U1Y21rdmtzSjhjUzRYUWxoVjAwdkszSzhUdk9OVlR1QzRNdGFvOTJrang5RjMxaGs?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "www.trendingtopics.eu",
-   "t": 1796909418.591906,
-   "title": "DeepSeek Wants a $250 Billion I.P.O. Z.ai Is Worth a Tenth of That.",
-   "ts": 1796908618.0,
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XMjY4QXcwdUVuT3Qzakt4Mmp3bm9sX3piNGxoVFRkZkgtOVVCS19PNkRXREZ0WnVJWHBRWm4zQk9NS25xS1pkZzZRckZ0YzJKcF9Fc195UGxCT2F6ckJzWGwtcE55Qk55bHlQSTFXYUFKeUk?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,6 +961,24 @@
    "title": "US 4-Week Bill Auction High Yield 4.105% Bid-to-cover 2.92 Sells $100 bln Awards 67.44% of bids at high|FJ",
    "ts": 1796920465.0,
    "url": "https://t.me/FinancialJuice/152766"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796921339.324032,
+   "title": "Ciena Sinks 11% on Inventory-Driven Earnings Miss: CEO Insists “AI Cannot Scale Without the Network”",
+   "ts": 1796919860.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ1hLeURYajBkdnhwSHRlOHVxU19aV1RmRVh0dGR2czVIQ0JxNkdxNFJrdHZnZ05FcG94SmZCSnd1NmJ6OVAyRm1xWkw1ak9TZHl4bmIzTlUxZFhORjRTSFpPbHBIYVBjU1l2NXhNeUpTYjg1c2JwTENXRmRGWFJsN2ZudGZpbVpQVkVRR0tLejE2bENoMnM2Ni13QWo?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Barron's",
+   "t": 1796921339.324032,
+   "title": "Why Nvidia Stock’s 10-Q Relief Rally Is Already Fading",
+   "ts": 1796914800.0,
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MREhJU2dPclhOUzBjaTZqUDRIazRQbFlIX1E1dzd4ejR4bWx3VFc2RFZudy02aWJ2YjEwcnA0OFF0cGdVMmVKMHg3UE05T3NaQ3Q1TVNCTGhIOFhjT2VSVHN5Z3Y3dmZZLW1uLU9za3VkdEd2Sl9nUE54d04?oc=5"
   }
  ],
  "journal": [],
@@ -1229,6 +1229,7 @@
   "29568f862a40": 1796897786.726535,
   "2991c0e57f02": 1796657604.103877,
   "29e252ffdf19": 1796797330.872909,
+  "2a399ad98c7e": 1796921339.324032,
   "2a4c235d57f9": 1796836984.882829,
   "2aac2ee64eaa": 1796821911.581919,
   "2acbe5adfd34": 1796657604.103877,
@@ -1918,6 +1919,7 @@
   "b88c4de4492e": 1796659216.066875,
   "b88e0ddc1ffa": 1796814075.188645,
   "b8e3e9da51d6": 1796803930.086651,
+  "b8ea349d1da1": 1796921339.324032,
   "b8ff66bd09d7": 1796747946.185963,
   "b9074d3f0bbe": 1796645944.303541,
   "b9191a1edaf8": 1796650077.532835,
@@ -5556,6 +5558,19 @@
     "rates",
     "trump",
     "wrote"
+   ]
+  },
+  "2a399ad98c7e": {
+   "t": 1796921339.324032,
+   "tk": null,
+   "w": [
+    "10",
+    "already",
+    "fading",
+    "nvidia",
+    "rally",
+    "relief",
+    "why"
    ]
   },
   "2a4c235d57f9": {
@@ -15824,6 +15839,25 @@
     "revenue",
     "surges",
     "technology"
+   ]
+  },
+  "b8ea349d1da1": {
+   "t": 1796921339.324032,
+   "tk": null,
+   "w": [
+    "11",
+    "cannot",
+    "ceo",
+    "ciena",
+    "driven",
+    "earnings",
+    "insists",
+    "inventory",
+    "miss",
+    "network",
+    "scale",
+    "sinks",
+    "without"
    ]
   },
   "b8ff66bd09d7": {
