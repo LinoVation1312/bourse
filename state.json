@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796851775.783181,
-   "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "ts": 1796849864.0,
-   "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "WSJ",
-   "t": 1796851775.783181,
-   "title": "Stock Market Today: Warsh Defends Fed Inflation Record After Rate Hike",
-   "ts": 1796849220.0,
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xOGJGRHBlR3l6cHd2MnlQLXFUbDV5d0t4VmNtSUpjS0h3dTNBNVU1Y1R2djZtaVY0YmdvT2tmRkk3bUpsaGk3VXY5OFZmM2pBWHJFNWw1azJNOWZFZ1FlWFZ1S3p2aHRjUG0zUlFCd0dPNXVnTGVieHdR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "JournalArta",
-   "t": 1796852346.529498,
-   "title": "US Stock Market Today: S&P 500, Nasdaq Recover From Fed Hike to Close Near Flat as Micron and Bitcoin Rally",
-   "ts": 1796851038.0,
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWWJlYWRtUFZxdFFaUFk1aGFNc29xbEtyY242TENBa0lLUDBWQi0wYTV2U1hlQ01ac09LaVhiTjVDZG9qY0dDeC13RWVEcWFVMVoyQkFWbC1IckMzRDdGek5VbFVTdC0yS19TQmI5cHFpMk1fczRjMUtiRUR5YVREVEl6VGdvYV9IdFJSZWphSERRYXlnbmVQUWJ1WWpXYjV0aWQ5MHB5eTV5V2psYlVTMVBSLURSMFhhcGdacTZ5bVBSTkdJanpFRnB6YlZ6OFBHcVNvRnR1WXp0Z3M?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Investor's Business Daily",
    "t": 1796852346.529498,
@@ -979,6 +952,33 @@
    "title": "Cintas (CTAS) Stock May Be Fully Priced As Merger Lawsuit Looms",
    "ts": 1796890272.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdTVpaTU1WkFzSE01OGd4RlZwLW5rQWhQMVQ3emR5U205d1N2Ml9YWllDUXoyMlZYN09tcnBITDhhb1hsMm0zQ3hpNUlJTDVjNVNwWnFCZjByRGN1X25TQ1dZa0JOVm5HWVZ0eEVsY1JPS3pjX2FDOTJETlgxYkhKTV9PQnRfaDFTSXVUaDZwWXZIWXkxblJJ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1796893610.246735,
+   "title": "UBS expects Fed to deliver an additional 25 bp rate hike in March 2027 vs prior forecast of a single hike in January.|FJ",
+   "ts": 1796893424.0,
+   "url": "https://t.me/FinancialJuice/152657"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Startup Fortune",
+   "t": 1796893610.246735,
+   "title": "Planet Labs earnings test whether the stock's 39% slide went too far",
+   "ts": 1796892802.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVG04Q2N0VElGSkVHNE95UXN2NGNWWlRQTkV0ZDdvSHRNcEZ4dnJrVjM1M0NPZ24wS09IR1FXM3R1SFpZamg3eUZoekxSYUVmNFNGOUhqbFBpNFBLeFlEWFFKNEM4VDVuQmkyc2xhYVNKV3c5YVB4Y3RBV0JPNG8xbzE3aDJCWFdYSUpTOXBpNERqNGp3V2dHSG5n?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "GMA Network",
+   "t": 1796893610.246735,
+   "title": "PH shares decline on Fed rate hike",
+   "ts": 1796892293.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEZZX0VBcFBld3VhV0UxanEtLUpBdWhFbDZYZTNZM0VtWl9QZ01HRXNuNFk0Nkx4UWxaSzN4SmpBTWhxX3NOY3kzVmVWNnRmaVNzSVV3R3lvT3F1eE1QVGNVRWpPZTh5VmI5UGhRWTRQb0FDcVliMG1zWlF3VVBHSTlXRVFlNlVFSHpWMnQ3dmlNc253dWZNU2tmOTFZUdIBowFBVV95cUxOdU1INW91aWxTdEVzRE5ka1Y2YURLMHpZbjFxQzV3R3VDVFBmYVRjNUpmN21BUlpwSlQ1UlRCMGZqSVMzUG8tbmoyd0JqSlF1WEEtYmhyVTlocGtvS0E2UTZhaFFzNzVTWmFweXZtUG5OcXZTaGdzZnBLazNJYkdqZ2J2aTh0UlNsdmJ5NG8tTzUzelJpUk4wUFJJZDQ0U2R2ZkRF?oc=5"
   }
  ],
  "journal": [],
@@ -1169,6 +1169,7 @@
   "230ec873b272": 1796639850.741203,
   "2326353fa7e2": 1796658029.342352,
   "23c9f5fff416": 1796746479.97207,
+  "23e9cebeaa11": 1796893610.246735,
   "24058a70952e": 1796668718.078496,
   "2461f1a21b5c": 1796653093.179028,
   "2491e88a77cc": 1796825473.988255,
@@ -1402,6 +1403,7 @@
   "5deef7486283": 1796732296.125415,
   "5df37a81d9b9": 1796757311.42662,
   "5e39364e355e": 1796678605.359592,
+  "5e4e410f5f9f": 1796893610.246735,
   "5f40b9787db7": 1796844969.675792,
   "5f74ad9f14a8": 1796850726.436804,
   "5f78668e7947": 1796891785.609064,
@@ -1762,6 +1764,7 @@
   "b007c244a61e": 1796740582.685978,
   "b03cfa265f11": 1796811376.552906,
   "b117a2cc91c2": 1796799579.273152,
+  "b15c0b240cc3": 1796893610.246735,
   "b16ac5d1bf71": 1796838369.361487,
   "b1929ced05c7": 1796808302.407718,
   "b1c5f79f2fc3": 1796844420.07948,
@@ -4453,6 +4456,22 @@
     "what",
     "wood",
     "year"
+   ]
+  },
+  "23e9cebeaa11": {
+   "t": 1796893610.246735,
+   "tk": null,
+   "w": [
+    "39",
+    "earnings",
+    "far",
+    "labs",
+    "planet",
+    "slide",
+    "test",
+    "too",
+    "went",
+    "whether"
    ]
   },
   "24058a70952e": {
@@ -7975,6 +7994,26 @@
     "rating",
     "upgrade",
     "valuation"
+   ]
+  },
+  "5e4e410f5f9f": {
+   "t": 1796893610.246735,
+   "tk": null,
+   "w": [
+    "2027",
+    "25",
+    "additional",
+    "deliver",
+    "expects",
+    "fed",
+    "forecast",
+    "hike",
+    "january",
+    "march",
+    "prior",
+    "rate",
+    "single",
+    "ubs"
    ]
   },
   "5f40b9787db7": {
@@ -13445,6 +13484,16 @@
     "projections",
     "rate",
     "why"
+   ]
+  },
+  "b15c0b240cc3": {
+   "t": 1796893610.246735,
+   "tk": null,
+   "w": [
+    "decline",
+    "fed",
+    "hike",
+    "rate"
    ]
   },
   "b1929ced05c7": {
