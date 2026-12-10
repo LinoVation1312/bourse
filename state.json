@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1796883988.755526,
-   "title": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap",
-   "ts": 1796878860.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Reuters",
-   "t": 1796883988.755526,
-   "title": "Asia markets choppy after Fed hikes, Nvidia files 10-Q",
-   "ts": 1796874776.0,
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Phemex",
    "t": 1796883988.755526,
@@ -979,6 +961,24 @@
    "title": "After Plummeting 27%, Is IonQ Stock a Buy Heading Into 2027?",
    "ts": 1796899201.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRlpNUFp4UDNrc0FUSHJOQUt2Z2ltV1FHX2xBcXBzZ3pRM3pLVHd1Y2pkSnN3UmJYdG9HUlhERzRYMm55Mjl4Sk9NUDZOdXpvclZYQWd0bWJ3SXFKdC1ldU8wMmEwb1NOVVRtLUpMZl92dnl2MTRHak9jRzVFdlVEcVNHU040MkFrM05zSlllWEkxNE5xVmRTVg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1796902199.170531,
+   "title": "AM Need to Know: Neocloud risks, DeepSeek IPO, inflation yips and more",
+   "ts": 1796901572.0,
+   "url": "https://seekingalpha.com/news/4681125-am-need-to-know-neocloud-risks-deepseek-ipo-inflation-yips-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796902199.170531,
+   "title": "Adobe Shares Fall More Than 5% as Annual Recurring Revenue Misses Guidance and FY2027 Revenue Outlook Trails Expectations",
+   "ts": 1796899452.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFhJNVVkT2hlS2lOaWY5UExFSjFxQ3VmV19YN0NOVktHTVBhMnRqRmRFVXRxQWYyUnEzUnBGT1E2UEtua2ZaN3VFVFV3WFhDZEVFNm9fdXBRQ2FDdWRmMmpweGY3WmVTelAyMm9xTkk0R0tKRjdiN0J2TXNITW5HVHJmX185ZWQ3M2hudS1NbnJWbmM?oc=5"
   }
  ],
  "journal": [],
@@ -1101,6 +1101,7 @@
   "11694d08c59a": 1796827850.237367,
   "11a9fa7beeb1": 1796740582.685978,
   "11e605de2ad8": 1796895295.184723,
+  "12398c1b9f3a": 1796902199.170531,
   "123b862cadc3": 1796728663.911021,
   "12838aafa8e3": 1796813640.217831,
   "12f35c9dc7d7": 1796797330.872909,
@@ -1278,6 +1279,7 @@
   "389246296ec8": 1796652373.798609,
   "3895ebbd157e": 1796728663.911021,
   "3898e9f715e1": 1796768303.01942,
+  "398508a8c140": 1796902199.170531,
   "39ebd054053f": 1796844969.675792,
   "3a9b05584f05": 1796843526.385863,
   "3a9c36972b07": 1796734899.863439,
@@ -3495,6 +3497,25 @@
     "trafigura",
     "war",
     "windfall"
+   ]
+  },
+  "12398c1b9f3a": {
+   "t": 1796902199.170531,
+   "tk": null,
+   "w": [
+    "5",
+    "adobe",
+    "annual",
+    "expectations",
+    "fall",
+    "fy2027",
+    "guidance",
+    "misses",
+    "more",
+    "outlook",
+    "recurring",
+    "revenue",
+    "trails"
    ]
   },
   "123b862cadc3": {
@@ -6262,6 +6283,21 @@
     "slide",
     "top",
     "what"
+   ]
+  },
+  "398508a8c140": {
+   "t": 1796902199.170531,
+   "tk": null,
+   "w": [
+    "deepseek",
+    "inflation",
+    "ipo",
+    "know",
+    "more",
+    "need",
+    "neocloud",
+    "risks",
+    "yips"
    ]
   },
   "39ebd054053f": {
