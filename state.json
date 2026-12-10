@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796905445.642337,
-   "title": "Birkenstock Shares Fall 14% as FY2027 Revenue and Earnings Guidance Misses Analyst Expectations",
-   "ts": 1796903204.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeENwVWtESmdXNTFkTFQ0UWVjX2VCUTk2STU5WDZDbzdwSGE2T0toZU9GY0xvMktmakN6N2pGS2hTSnBZUE1hYWRyY3laQXpNOUFaNnp1c1V6MGxqbFpnNmJYM2JYZTZ6eF9iY3o4SjZUcWZpZG1fd0MzUFNiVTBYSjdSQ1RpUXR6Y0xaNHRhQWV3QXNab0J3eXFfdFJ4Z2c?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796905445.642337,
-   "title": "High Interest Rates Won't Stop The REIT Recovery",
-   "ts": 1796904900.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdjdCN2RwZjVCNW4yQjFST0FMaFFhY0x1ZFJEZE1Za25DNEx4SmVoZVlycGJ0SURKZjlHdkd2Y21UMEZ5bWlSb0FYek1LZS1CUnJRWW00VzdvY2w0bUpZNnlTZFNYLW5XLUZBS2hvTlN4OXg5YVlFLXZEVnB5MGRGMnVaWjZIVEEyQV90OVFtNUh6MW1mNEliMzlfbjllN0ZWSHJmNEd0SkxERmM?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CoinCodex",
-   "t": 1796905445.642337,
-   "title": "Stock Market Today: Dow, S&P 500, Nasdaq-100 Futures Sink After Fed Raises Rates and Signals More Hikes Ahead",
-   "ts": 1796904480.0,
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUTNkTnZxV3NvZXJON0ZjbTF1U2hHOURYNlhTVm9Fb2c1eWl1ODZlMXpLM1llcW9HR3Vxc0Rwa3BmUWRzUkVVRnhpcGRqX0NXZldyNldhbjY3RnhFLWFXY192WU0tYXkteHAwMzZ5cmFDYktLR1RFQzN5SEU5dmNWRE1vQi1zenhtZTdha3pzVGxubG93MnpkYk9fYTA3UFZvZ0NIYURNTkI5cnBDaEhveElObXhCNFlLNzVqc3JyMzJlZHotM0hOWWpxaWRib2Q0cWVXZ1VlblREdw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "MarketWatch",
    "t": 1796906487.036059,
@@ -979,6 +952,33 @@
    "title": "IBM showcases scale of its quantum business, projects annual revenue potential of $30 billion within a decade. $IBM|FJ",
    "ts": 1796916656.0,
    "url": "https://t.me/FinancialJuice/152744"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1796917585.11023,
+   "title": "LiveWire Group drops 13% amid Chapter 11 bankruptcy filing",
+   "ts": 1796917165.0,
+   "url": "https://seekingalpha.com/news/4681236-livewire-group-drops-13-percent-amid-chapter-11-bankruptcy-filing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1796917585.11023,
+   "title": "Dollar Rallies to 20-Month High as CPI Cements Rate-Hike Bets",
+   "ts": 1796917001.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/dollar-rallies-to-20-month-high-as-cpi-cements-rate-hike-bets"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1796917585.11023,
+   "title": "Forge Nano surges over 36%, extending previous session's gains",
+   "ts": 1796917266.0,
+   "url": "https://seekingalpha.com/news/4681232-forge-nano-surges-over-36-extending-previous-sessions-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1026,6 +1026,7 @@
   "037a263c800b": 1796904056.343537,
   "037dfcda5d67": 1796846347.788154,
   "037e8005b5dd": 1796674507.38533,
+  "039fa8b28e80": 1796917585.11023,
   "03e67c9fb74f": 1796649506.970334,
   "03f9fda1410b": 1796798685.032129,
   "0425df3ab78b": 1796729933.291108,
@@ -1468,6 +1469,7 @@
   "5f78668e7947": 1796891785.609064,
   "5fde4179cfb9": 1796840236.267305,
   "5fe09da8f6ae": 1796666539.383959,
+  "600e85de2f83": 1796917585.11023,
   "60334881a23d": 1796672364.720946,
   "60ad485554b9": 1796646784.714331,
   "60adc033ee0d": 1796676252.497275,
@@ -1735,6 +1737,7 @@
   "97edfdf8b444": 1796806620.167164,
   "97eef27a9df9": 1796853156.803905,
   "9824af45a709": 1796739010.358478,
+  "9845a834d460": 1796917585.11023,
   "9862f2882833": 1796678605.359592,
   "98a123d5d94a": 1796720506.836538,
   "98c4da0203f7": 1796916034.401202,
@@ -1970,6 +1973,7 @@
   "c83ff782e35c": 1796895295.184723,
   "c858c82cac9d": 1796677622.321531,
   "c88cb5cbc7a6": 1796828242.479817,
+  "c90c6045ab59": 1796917585.11023,
   "c90e31b1c82e": 1796815673.266392,
   "c948a0c1e848": 1796845422.904535,
   "c99049632763": 1796662757.862639,
@@ -2487,6 +2491,20 @@
     "soars",
     "still",
     "target"
+   ]
+  },
+  "039fa8b28e80": {
+   "t": 1796917585.11023,
+   "tk": null,
+   "w": [
+    "11",
+    "13",
+    "bankruptcy",
+    "chapter",
+    "drops",
+    "filing",
+    "group",
+    "livewire"
    ]
   },
   "03e67c9fb74f": {
@@ -13128,6 +13146,20 @@
     "wrong"
    ]
   },
+  "9845a834d460": {
+   "t": 1796917585.11023,
+   "tk": null,
+   "w": [
+    "36",
+    "extending",
+    "forge",
+    "gains",
+    "nano",
+    "previous",
+    "session",
+    "surges"
+   ]
+  },
   "9862f2882833": {
    "t": 1796678605.359592,
    "tk": "NVDA",
@@ -16592,6 +16624,22 @@
     "tokenized",
     "trading",
     "volumes"
+   ]
+  },
+  "c90c6045ab59": {
+   "t": 1796917585.11023,
+   "tk": null,
+   "w": [
+    "20",
+    "bets",
+    "cements",
+    "cpi",
+    "dollar",
+    "high",
+    "hike",
+    "month",
+    "rallies",
+    "rate"
    ]
   },
   "c90e31b1c82e": {
