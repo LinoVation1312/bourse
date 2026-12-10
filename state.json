@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Phemex",
-   "t": 1796883988.755526,
-   "title": "Apple Stock After the Fed Hike: Earnings, Rates and Options Context",
-   "ts": 1796881850.0,
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ESmVYTnI5T1ZjUjcxVXowUUhhZF9FVHlkTmFQMWlwR055aFh4VG43Q1NzQUFYeldPbGRPLTJtYXIxZUp6bmNjRS1pak16OHVhWkE4d2lsRXRnRnRrdWVPVkVfdVZtTUxnTDdKZ2ViSGdPWUZ4WXZqTlpnOA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Livemint",
    "t": 1796883988.755526,
@@ -979,6 +970,15 @@
    "title": "Adobe Shares Fall More Than 5% as Annual Recurring Revenue Misses Guidance and FY2027 Revenue Outlook Trails Expectations",
    "ts": 1796899452.0,
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFhJNVVkT2hlS2lOaWY5UExFSjFxQ3VmV19YN0NOVktHTVBhMnRqRmRFVXRxQWYyUnEzUnBGT1E2UEtua2ZaN3VFVFV3WFhDZEVFNm9fdXBRQ2FDdWRmMmpweGY3WmVTelAyMm9xTkk0R0tKRjdiN0J2TXNITW5HVHJmX185ZWQ3M2hudS1NbnJWbmM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 10,
+   "src": "Yahoo Finance",
+   "t": 1796902785.169966,
+   "title": "The Fed just raised interest rates. Goldman says the next hikes could come even sooner.",
+   "ts": 1796902260.0,
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONVdIOEk1YkRCSndDZ0syS3VZS2FLbHFvQ3VsdjVRNGZRR2UwU1N5VWVOQ3JSTE1aVVZ6MTByQWZ6SS1FQS1hSjhqT0FWSnJuaFBrM1BQdjRUNlRqVUxpNkZ4Q1ZiRml3ajBFcnFWR19lQUkzMUtTU0twRWI5TlRpejV4UVRELXdEODNiLUI4b0dfTXBzY0QzVWtMSGJBTzB6VUFreVlmN2RaLWpVTDBnaVJlVTBEdlpkNS1RYzZWbHNVTUVUSXhOUTU4QTZhaVVtZFBKZGVCeXM2Zw?oc=5"
   }
  ],
  "journal": [],
@@ -1926,6 +1926,7 @@
   "d100059dfdde": 1796733698.285158,
   "d10b3d5ad684": 1796650077.532835,
   "d10ea3fde018": 1796656659.057105,
+  "d18be3703802": 1796902785.169966,
   "d1b0c9a33888": 1796713195.789816,
   "d1d0c0f17fe1": 1796754582.231749,
   "d232da2cfe10": 1796662757.862639,
@@ -15917,6 +15918,24 @@
     "retreats",
     "smith",
     "spin"
+   ]
+  },
+  "d18be3703802": {
+   "t": 1796902785.169966,
+   "tk": null,
+   "w": [
+    "come",
+    "could",
+    "even",
+    "fed",
+    "goldman",
+    "hikes",
+    "interest",
+    "just",
+    "next",
+    "raised",
+    "rates",
+    "sooner"
    ]
   },
   "d1b0c9a33888": {
