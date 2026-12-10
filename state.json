@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Wisevoter",
-   "t": 1796910533.72042,
-   "title": "JPMorgan Study Finds Average Self-Directed Investor Holds 34% of Portfolio in AI Stocks",
-   "ts": 1796907120.0,
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVjBvSlRzMkVwRE5ZQ0F6WkE5YWhMV3liV3ZfeHhFdFlWWGxmdjVoR19ONWxaZUVYNmFaSWUwLWw2V0MyTzlzdV9sbTNKekhIRWRzWVEwRnpPS0R4aHZEU1NtLUdjQ0lXRG82b0xQSnQzZWdsUWkxQi1jNXlIdFRLOU16Sy1RZzBwYURrSQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1796910922.523479,
-   "title": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
-   "ts": 1796910298.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/treasuries-slip-as-cpi-data-backs-the-case-for-more-fed-hikes"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "24/7 Wall St.",
-   "t": 1796910922.523479,
-   "title": "Cerebras Systems Has Plummeted 43% Since Its May IPO: This Respected Wall Street Bank Predicts 125% Gains Despite Chatter",
-   "ts": 1796910300.0,
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWTVOeC01eTdtYnNHb1RmdG5HUkxmQ0NwMEFNUjFqaU1oYjdmbVpXV2I5bUd3bEV3T0ZPSmxCNHZPSmdwbUc3SGtDVVY5TmgzalhrSmFyYWlWQ2tUNnJzUnRWTkdLenVRSUh0c0xLSW9MVVlISS0xYTJ3Zk9IMTh1NEVha1JYNnpBNzFINlYzc3ZmMUJEd09iM1dSbjNQYTI1eFFQNkR2dWpfMjlTV1BDYllJRUdabl9wMlA0QTQwakljU2pxWVY4OHRUUDQ3VWVFRXVkYWdFZllhUEVXa051ZU8xRnZVTTBOcUpzVlpmWW9hMG1J?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Financial Times",
    "t": 1796910922.523479,
    "title": "Turkey holds interest rates after foreign reserves drop",
@@ -979,6 +952,33 @@
    "title": "Congress tries to squeeze chip export controls through year-end logjam",
    "ts": 1796921587.0,
    "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Business Standard",
+   "t": 1796923875.277005,
+   "title": "Gold, silver extend losses as Fed raises rates, signals further hikes",
+   "ts": 1796923194.0,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQazNGQ09YU1A5d3RfUGFyVjVPa18tWG5qajIxZDF5ZXl6TG93WDg4eFRrTzBUNDR3UDBrR1hpb0w1SzRSMkVTYm82RWdIRW9MMS01aEhRNDVKSzJYTnNRWmppUGU4V1duZFZJS3lkV2E5WFF4R0pzTkVfWk95R2lxOE50ZVk2SHRKV0R4aFF1b0JFX0JTSTN5dnFxUnBUd1dJWjdTQlBxVXhjNVlFVS1HRnZneUpnSW1SX2ZpV1pOS0pXUHJnTzd4QllKNHdCU3PSAdQBQVVfeXFMUE1UX2MzSTRMMjVLRVl1emZjUjZHVmlWT1J4YzNvOFRuNzliOVB4NUZOeTNIY2UyX280TDNtc1hrQ2NjN0FuOGE2R2NjQmRWRkk5QVp6d1Z2VXB3UVp1UDk4Y2xYLVR6azZNTk5lOE44T0gzbmp0RmpXNUthVGRDTjBzQy01WURMaWVoSUc2WGFjMzE2TTlJQmE1aFlkWHZaRllkamdBWElyZjJtU1dmOGJrMzdWMUNvVldVSE5CSmdSMHRvV0h0SlpHVVlzX19laV9mWkk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1796923875.277005,
+   "title": "Divided US Congress eyes temporary funding to avert government shutdown - Reuters",
+   "ts": 1796922388.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1796923875.277005,
+   "title": "US stocks fall as tech shares slide and rate hike fears grow",
+   "ts": 1796918961.0,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1724,6 +1724,7 @@
   "911a909ace03": 1796737864.896938,
   "913b45b6fc25": 1796802124.101566,
   "913eb7ebc21b": 1796886118.379296,
+  "914d326baa0b": 1796923875.277005,
   "916fcf5bf889": 1796660103.058895,
   "91b850a0515f": 1796737864.896938,
   "91f85c31c174": 1796814075.188645,
@@ -1950,6 +1951,7 @@
   "bd2d46ad5eb4": 1796909418.591906,
   "bdf8cffe0b89": 1796670730.526723,
   "be33f2ce3610": 1796843975.715265,
+  "be48c82cf1e9": 1796923875.277005,
   "be661c3f435b": 1796914222.69716,
   "bebad5f00a46": 1796923170.721505,
   "bf0011f6ecfc": 1796919610.738579,
@@ -1984,6 +1986,7 @@
   "c3fdcd3091e3": 1796657604.103877,
   "c40c78b021c7": 1796850726.436804,
   "c41c72cee812": 1796756859.827788,
+  "c44018543158": 1796923875.277005,
   "c461a87982d3": 1796679475.62074,
   "c471c64a0f74": 1796797330.872909,
   "c4b162ae844a": 1796653663.834423,
@@ -12912,6 +12915,19 @@
     "wealth"
    ]
   },
+  "914d326baa0b": {
+   "t": 1796923875.277005,
+   "tk": null,
+   "w": [
+    "fall",
+    "fears",
+    "grow",
+    "hike",
+    "rate",
+    "slide",
+    "tech"
+   ]
+  },
   "916fcf5bf889": {
    "t": 1796660103.058895,
    "tk": null,
@@ -16291,6 +16307,21 @@
     "two"
    ]
   },
+  "be48c82cf1e9": {
+   "t": 1796923875.277005,
+   "tk": null,
+   "w": [
+    "avert",
+    "congress",
+    "divided",
+    "eyes",
+    "funding",
+    "government",
+    "reuters",
+    "shutdown",
+    "temporary"
+   ]
+  },
   "be661c3f435b": {
    "t": 1796914222.69716,
    "tk": null,
@@ -16777,6 +16808,22 @@
     "nvidia",
     "pressure",
     "rate"
+   ]
+  },
+  "c44018543158": {
+   "t": 1796923875.277005,
+   "tk": null,
+   "w": [
+    "extend",
+    "fed",
+    "further",
+    "gold",
+    "hikes",
+    "losses",
+    "raises",
+    "rates",
+    "signals",
+    "silver"
    ]
   },
   "c461a87982d3": {
