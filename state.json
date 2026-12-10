@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Kitco",
-   "t": 1796854429.581005,
-   "title": "Gold and silver can ‘rally quite quickly’ once the Fed turns, says BNP Paribas Fortis' Gijsels",
-   "ts": 1796851668.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc01xVGVpMFlUR0VkeGVvWFQwcVJpSEE0eElwWXZzQ0J1Q3NWZ2xxTnB1eFhwNHE4OW1Ud1k2dDVsbGI0MGN0RUI0bGRKVFhteTBVTVhSQ1ZkZmloQlk2eGU2cnU2X3pzODVYVzd1RmpRNk5LTlhMOGgtOXY4R1lEb014Vm9vNU9GdkIyd05fZFhBUHMwV00tUjJEa0JtN2J2ekt4aG1nVmRnNHRGV3daTkRLU21qMlVh?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "The Motley Fool",
-   "t": 1796854429.581005,
-   "title": "Stock Market Today, Dec. 9: Chewy Stock Surges 28% as Earnings Beat and $1.25 Billion Buyback Ignite a Rally",
-   "ts": 1796853784.0,
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQmp3eE1uVEMxVHJiWEwtR3VneGdHNEdST1lBblQzVjVHSmFxY3N2a0NaeXh0NE94LUZBMVJzLUpvQW1IQllzeHdGSG9tbmFzc2RQSXQtYmVabjFjUS1VLXpxWnQxaFNSYkV1M0t1VVhlanNyLWRpQ09Gajh6YXBFOHhPNWdNTkRhNW8yVU84Zk44VWZjQzRjUjloc2JjV1lXUVZheDg1ODNpbkpJckJEclZOMGw5QmZBLVc2YWlub0wxcjJBZXc3QUotYTZCS2dDcHplUnlGU0ZvYWpLZGhrYW9MM0YzbXlOcmVLbHBQQ2R4bEdCaW55V2NkQQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "STL.News",
    "t": 1796854429.581005,
@@ -979,6 +961,24 @@
    "title": "Kevin Warsh Signals More Fed Rate Hikes After December Vote",
    "ts": 1796897477.0,
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zbEh2SnFwN3ZROFhmdkV1aW85RzdnZUttVVBQVnh1ckZLbGsxbEdGck5UQjJHb19lNXBYRGV2WndNM29wV3NoV2hWby1EcUtZaURpaDJtNG5iMkRlZHg5aEdqTE1vcEx5cWh5OFhkYlJtRWhNMGpYUFdR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "eu.36kr.com",
+   "t": 1796899246.970814,
+   "title": "The Fed's rate hike has been implemented, can the rebound of the A-share market be sustained?",
+   "ts": 1796898766.0,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11VEZJWVhNMTFuSnFpeWhpX0VDT0MxekRDN3lHUzhLVVVaZDVCdVY1UWJJVVZRM3hiajVZQ3FiUlhUZl95MnpLYnlKRnZTdmVUbmQ0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796899246.970814,
+   "title": "China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit",
+   "ts": 1796897978.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-reaffirms-pledges-to-cut-rates-maintain-fiscal-deficit"
   }
  ],
  "journal": [],
@@ -1073,6 +1073,7 @@
   "0cf20810b31d": 1796889141.224663,
   "0d7eaedbdcee": 1796827850.237367,
   "0dbb4be6104a": 1796833542.452755,
+  "0e01d7f3b5f3": 1796899246.970814,
   "0e093b78bafd": 1796754582.231749,
   "0e38cf31de99": 1796848494.737773,
   "0e45a84edbae": 1796854429.581005,
@@ -1611,6 +1612,7 @@
   "8df4dd18bde4": 1796749917.353202,
   "8e0f09374198": 1796891785.609064,
   "8e2bbe5b4c8a": 1796742352.142989,
+  "8eeb0403b13b": 1796899246.970814,
   "8f32ae5e416e": 1796725754.908898,
   "8f474d93768e": 1796714106.8016,
   "8f6b535b2727": 1796645944.303541,
@@ -3056,6 +3058,20 @@
     "photronics",
     "plunges",
     "shortage"
+   ]
+  },
+  "0e01d7f3b5f3": {
+   "t": 1796899246.970814,
+   "tk": null,
+   "w": [
+    "china",
+    "cut",
+    "deficit",
+    "fiscal",
+    "maintain",
+    "pledges",
+    "rates",
+    "reaffirms"
    ]
   },
   "0e093b78bafd": {
@@ -11115,6 +11131,23 @@
     "monde",
     "opr",
     "voyageurs"
+   ]
+  },
+  "8eeb0403b13b": {
+   "t": 1796899246.970814,
+   "tk": null,
+   "w": [
+    "been",
+    "can",
+    "fed",
+    "has",
+    "hike",
+    "implemented",
+    "market",
+    "rate",
+    "rebound",
+    "share",
+    "sustained"
    ]
   },
   "8f32ae5e416e": {
