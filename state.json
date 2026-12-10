@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "The Motley Fool",
-   "t": 1796852745.181419,
-   "title": "Stock Market Today, Dec. 9: Nasdaq Gains as Micron Soars 11% Despite Fed's Warning of More Rate Hikes",
-   "ts": 1796852462.0,
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQklsSFJ2WnpMUmRqZU9GZG9yekpfb1F2MnBRMUhDaUVjSXZZNEx6eXJSS2hLLW9YY2VrblY2dnpaZVJyRXk3TTI1WjRvVVg4dl9jOVo1aUxXU040ZDdlc0g1MkQ1OTZxVkJYUE5JYlRTVk14N3dWNkNrMm9DX2V5SUV1SjZZdGtzcXU0MS1qSGNzdm5nUWpMQlBWYjhlZWdyOUY4bmVGakNNRHh4ckxNczFKeXh0RnlLcHU3N0d2cnRLTzZWMFZJa3hrQXZ4QmpYX3gyT19jRThlYi1ha1hqMm5jcjBleDd4NFVzNEtSNA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796852745.181419,
-   "title": "Fed's expectation for two more rate hikes in 2027 adds to stagflationary fears, says SA Analyst",
-   "ts": 1796852442.0,
-   "url": "https://seekingalpha.com/news/4680990-feds-expectation-for-two-more-rate-hikes-in-2027-adds-to-stagflationary-fears-says-sa-analyst?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "CNBC",
@@ -979,6 +961,24 @@
    "title": "NVIDIA, Apple & Google Reject Blockchain Stock Tokenization: Key Reasons & Industry Impact",
    "ts": 1796894563.0,
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FZlhsLWNzVDE4WXJldm1Jc2xUd2RIQ3lmbnZTdzhqTEFuNWdNVDZxbmVGRFVLeVhEMjJnMzIwQjVxNGo3OTEzaEFXQUNCVkJpQWI0?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796896801.262312,
+   "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
+   "ts": 1796894780.0,
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSndJWW9ESGJmWjJCMzlBejlQWHVPbU15MkVaM2FrVTc1VmNOOFNVM0lvRktpWDV0ZUtJNi1mZHJuN1hUVklFNWdCVl8wbHdqU0s0WUVQRThpSVJ2M3JtQm5xZjNRMTN2OVpDTTFHTTg3enNRNHBPMVVQZ3plMXZrbU8zcF9JOFNOU0Fwc3FYQUJnSFhNdVJBUWRZaXNWZnFEUkwxanZGUWxRcy12NzFrdjhoWFpUZ0ZZcXMzWjBtb2pHelVkQXRrTEpwcWFsQ0o0T3VnVUJSemlINEF0SU0xV1VLZEo?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "LancasterOnline",
+   "t": 1796896801.262312,
+   "title": "US futures sink and global stocks are mixed after the Fed hikes rates",
+   "ts": 1796895997.0,
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPanUwSzAySDQyQ05ValR1R1lveGI4cFA2c2N3Z2M3Y3NXaWo5eWVqVlVnZlhWeXJ0dzM5NkZVWEZJcmQ2bG1ld1kzSWZsOUZnTndkYkxvVWxUWWEzaDlTUXNDUlBjenFqb2I1V0RZZm5ZLWdfODEzeHh0UGZuTk02YVRQSWhOZld2aHdLckdiWWlDSjJrTzdGQmM2anR1Qk50aldrVmRkSi1Zak1uNDM0UVlNNnNQTUc2YmhhNGlQaHg1ckI0emVrQjJ1bDJrcjlzNDRSMG1ya0xaa3lyaU1LR05oaUNCOTlFTnVXUzRSSnEtN0JXNW5tSjZwdktHQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1112,6 +1112,7 @@
   "1557f74a8459": 1796844420.07948,
   "15ae7c4aa90b": 1796664421.902112,
   "15af552881ca": 1796660693.996089,
+  "15b1be6b35b4": 1796896801.262312,
   "15f2b056da17": 1796674507.38533,
   "16bc886a4666": 1796646784.714331,
   "170705121ce5": 1796832734.064049,
@@ -1970,6 +1971,7 @@
   "e40aa431d0c0": 1796818756.570337,
   "e42a6e913692": 1796743497.032661,
   "e496e761b739": 1796846347.788154,
+  "e4aee8170874": 1796896801.262312,
   "e4bbf01a7229": 1796852745.181419,
   "e4d681ac66c0": 1796753046.293057,
   "e4dce9bcd86c": 1796847282.503935,
@@ -3621,6 +3623,23 @@
     "share",
     "spent",
     "years"
+   ]
+  },
+  "15b1be6b35b4": {
+   "t": 1796896801.262312,
+   "tk": null,
+   "w": [
+    "10",
+    "delayed",
+    "factors",
+    "filing",
+    "huang",
+    "investigations",
+    "jensen",
+    "lists",
+    "losing",
+    "nvidia",
+    "risk"
    ]
   },
   "15f2b056da17": {
@@ -16500,6 +16519,19 @@
     "photronics",
     "quarterly",
     "tumbles"
+   ]
+  },
+  "e4aee8170874": {
+   "t": 1796896801.262312,
+   "tk": null,
+   "w": [
+    "fed",
+    "futures",
+    "global",
+    "hikes",
+    "mixed",
+    "rates",
+    "sink"
    ]
   },
   "e4bbf01a7229": {
