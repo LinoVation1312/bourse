@@ -262,51 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1796847282.503935,
-   "title": "Musk’s Own SpaceX Lockup Ends “In June Next Year.” Tesla’s $2.9 Billion SpaceX Stake Gets Out First",
-   "ts": 1796845584.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ19pOGZ0dkhJalMxOVVJTmh3WHFuZzgtTURjXzhJUGp3RDJqNVpNT0xQT1d6bmRteW40ZkpWdGtvU2lISGl1RzZKeUwzZzdycU1aMVZUcFZrSlJBc0g3U0VOUU1oVHVwVXJsTXY0NDNCVmJTeW5oS05rM21JcE9ZMzJ4NjB5QlVqX2tzczhObF9UMmQ5X0pB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796847282.503935,
-   "title": "Fed Chair Warsh ends news conference|FJ",
-   "ts": 1796847004.0,
-   "url": "https://t.me/FinancialJuice/152598"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796847282.503935,
-   "title": "Fed's Chair Warsh: at January FOMC one of task forces will report their findings|FJ",
-   "ts": 1796846966.0,
-   "url": "https://t.me/FinancialJuice/152597"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796847282.503935,
-   "title": "Fed's Chair warns: Monetary policy is helping bring inflation down|FJ",
-   "ts": 1796846873.0,
-   "url": "https://t.me/FinancialJuice/152596"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796847282.503935,
-   "title": "Fed Chair Warsh: Feel pretty comfortable about the state of the labor market|FJ",
-   "ts": 1796846812.0,
-   "url": "https://t.me/FinancialJuice/152595"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1796847282.503935,
@@ -979,6 +934,51 @@
    "title": "Fed Raises Rates to 4.00%-4.25%, Pressuring Asian Currencies as Regional Stocks Rise",
    "ts": 1796882100.0,
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOVZoQWVhOHZieGFqcVlBQXF6X3V5M1pwSDNoa1h2Y2xUVTdIbTRxSE5aM3ktR2RRY1hyZXdpMU91SVc5QUFSLVdqSG8yckxPcHI1eWpvSDNpNEpxTExMRGtYYkdRTnJxeUlWbjBaRV9DbmFhVmpnaUVFNm11Q1RqLWNRVmtFQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "Business Standard",
+   "t": 1796885321.27099,
+   "title": "Gold, silver prices fall on MCX after US Fed raises interest rates",
+   "ts": 1796882412.0,
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZzZ3MGliUklILXZ0ZlVZN2FYNzZzaGhwYU8xZHNwYmNzMjZkcEVrSTlHQnJZdV9VSFZGVnMyTTZjR2VxNnR4WnJUcTd5MEJMb0FIU29JeWZKUVhRVkNyNUk4RXRmLUJkQ0diZ01TNTVpVW43SEQ2X2pnVlNjZUlkUzBJSnZXZFNkLTRxM2E5S3lGcFkyMEpZQkhpY0FnbVFhRTd5bm9fcXRtNXpIaW9yYS1nNUxlTGFFblZxZlZ5V0prc09IXy1pcEk3SG1naXBmdlcyZ0NadG95bTTSAdsBQVVfeXFMTmc2dzBpYlJJSC12dGZVWTdhWDc2c2hocGFPMWRzcGJjczI2ZHBFa0k5R0JyWXVfVUhWRlZzMk02Y0dlcTZ0eFpyVHE3eTBCTG9BSFNvSXlmSlFYUVZDcjVJOEV0Zi1CZENHYmdNUzU1aVVuN0hENl9qZ1ZTY2VJZFMwSUp2V2RTZC00cTNhOUt5RnBZMjBKWUJIaWNBZ21RYUU3eW5vX3F0bTV6SGlvcmEtZzVMZUxhRW5WcWZWeVdKa3NPSF8taXBJN0htZ2lwZnZXMmdDWnRveW00?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 8,
+   "src": "TradingView",
+   "t": 1796885321.27099,
+   "title": "CHWY, WOOF: Chewy Stock Soars 28% as Petco Crashes 21% in Tale of Two Pet Retailers",
+   "ts": 1796884440.0,
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUXJZQUE4bHlTc0RueF9DbGJCNGZqTHZlRVJqbHY3cXlZXzZhcGxhNVprR05KMldPQXhQMkxNN2pHWURTaVRBZTl2ZUhBVEtSSVVITjRSQTNyVmtlWUd2ZzB2WEpjSElPWWxjUm5KaklTazE1X0JtTzdjZkNmZ2h1aTVlaUpXdlJFTGItYWlfdzN6REl3NTR2RXkybm51Si1abzZFQlh2SzQyZ081elZaQUF4NDNydDZlQzVvZ2trdlhoQm5WdFpLYWxhdUpmcGwwMWFQRlpxRU8?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "BFM",
+   "t": 1796885321.27099,
+   "title": "Appels frauduleux, vols de données: 21% des Français déclarent avoir déjà été victimes d'une escroquerie sur un placement financier",
+   "ts": 1796884183.0,
+   "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/video-appels-frauduleux-vols-de-donnees-21-des-francais-declarent-avoir-deja-ete-victimes-d-une-escroquerie-sur-un-placement-financier_VN-202612100174.html"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Benzinga",
+   "t": 1796885321.27099,
+   "title": "Toppoint Holdings Shares Surge Overnight on $40 Million AI Acquisition - Toppoint Holdings (AMEX:TOPP)",
+   "ts": 1796884802.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMmdHdWFoeFc1WVpvWmZjNFYzcUx5TnlOanJsRTVOc0g5VWt0WlRPRDJTWjV3SG8zYXd1aWFtQk5rbDRFWU1VeGtoNkpYamJtczk2d29GNlB5anBPUlFmaXpOTW5wRGtmdzVPTGlpbm5wMnhXZXNfS0g1TnptS2I0d1RxSkxqQ3ZPdWYzaXU1RTYyemE1UE9kbDB6Znc1bm5jaEw2TQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Business Recorder",
+   "t": 1796885321.27099,
+   "title": "Indian shares may open marginally lower after Fed rate hike",
+   "ts": 1796882046.0,
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wUTBkZ2lzSmJ5UWc5cXpWZWZkd3hqTUZZT3k1eXdWUTc2aHNWUTh5bG94OWoxbldxeFJENlhJc2JBRWEzcjVITy0xX3AyM1E1VlNUcUFB0gFWQVVfeXFMTjBRMGRnaXNKYnlRZzlxelZlZmR3eGpNRllPeTV5d1ZRNzZoc1ZROHlsb3g5ajFuV3F4UkQ2WElzYkFFYTNyNUhPLTFfcDIzUTVWU1RxQUE?oc=5"
   }
  ],
  "journal": [],
@@ -1227,6 +1227,7 @@
   "32d1825ee61f": 1796843526.385863,
   "3318c156f99d": 1796653663.834423,
   "3385777dbe9d": 1796835625.480798,
+  "340a2c6ee929": 1796885321.27099,
   "342b38bee15d": 1796814075.188645,
   "344381c4d8ef": 1796740965.80937,
   "34743a4ccc1c": 1796651762.328976,
@@ -1257,6 +1258,7 @@
   "3a9b05584f05": 1796843526.385863,
   "3a9c36972b07": 1796734899.863439,
   "3aba13f67812": 1796847282.503935,
+  "3ad3053dd4ea": 1796885321.27099,
   "3be9af0ea8a2": 1796650585.101759,
   "3c4edf2b3702": 1796843526.385863,
   "3cd1e7aa2694": 1796764717.624732,
@@ -1455,6 +1457,7 @@
   "72546e333b27": 1796717669.908483,
   "725a56d8110e": 1796755850.657637,
   "727ba600eb3a": 1796752104.525626,
+  "72993b76b626": 1796885321.27099,
   "732f0a99efeb": 1796749119.049213,
   "733ca5f2a7d7": 1796843975.715265,
   "73a33b3c1423": 1796826180.541213,
@@ -1508,6 +1511,7 @@
   "809a74b02f38": 1796653663.834423,
   "80d2032e72c5": 1796673897.737435,
   "80d6bbc90134": 1796837942.623423,
+  "80e6d8715416": 1796885321.27099,
   "8129ed660b43": 1796669130.237196,
   "8138c980406d": 1796747072.958069,
   "81625b5084cf": 1796743497.032661,
@@ -1697,6 +1701,7 @@
   "a87145067335": 1796820594.419353,
   "a8c0ba225fa0": 1796710729.260359,
   "a8d32fd766e6": 1796655014.825287,
+  "a9d21ed4ba9a": 1796885321.27099,
   "a9e2e8786d07": 1796837438.30377,
   "a9e8a8ee3f0b": 1796810396.102981,
   "aa67bfa61b7c": 1796822629.491269,
@@ -5399,6 +5404,21 @@
     "warsh"
    ]
   },
+  "340a2c6ee929": {
+   "t": 1796885321.27099,
+   "tk": null,
+   "w": [
+    "40",
+    "acquisition",
+    "amex",
+    "holdings",
+    "million",
+    "overnight",
+    "surge",
+    "topp",
+    "toppoint"
+   ]
+  },
   "342b38bee15d": {
    "t": 1796814075.188645,
    "tk": null,
@@ -5830,6 +5850,24 @@
     "fed",
     "news",
     "warsh"
+   ]
+  },
+  "3ad3053dd4ea": {
+   "t": 1796885321.27099,
+   "tk": null,
+   "w": [
+    "21",
+    "28",
+    "chewy",
+    "chwy",
+    "crashes",
+    "pet",
+    "petco",
+    "retailers",
+    "soars",
+    "tale",
+    "two",
+    "woof"
    ]
   },
   "3be9af0ea8a2": {
@@ -8712,6 +8750,20 @@
     "smuggling"
    ]
   },
+  "72993b76b626": {
+   "t": 1796885321.27099,
+   "tk": null,
+   "w": [
+    "fed",
+    "hike",
+    "indian",
+    "lower",
+    "marginally",
+    "may",
+    "open",
+    "rate"
+   ]
+  },
   "732f0a99efeb": {
    "t": 1796749119.049213,
    "tk": null,
@@ -9538,6 +9590,21 @@
     "not",
     "rate",
     "work"
+   ]
+  },
+  "80e6d8715416": {
+   "t": 1796885321.27099,
+   "tk": null,
+   "w": [
+    "fall",
+    "fed",
+    "gold",
+    "interest",
+    "mcx",
+    "prices",
+    "raises",
+    "rates",
+    "silver"
    ]
   },
   "8129ed660b43": {
@@ -12429,6 +12496,26 @@
     "talks",
     "tesla",
     "updates"
+   ]
+  },
+  "a9d21ed4ba9a": {
+   "t": 1796885321.27099,
+   "tk": null,
+   "w": [
+    "21",
+    "appels",
+    "avoir",
+    "données",
+    "déclarent",
+    "déjà",
+    "escroquerie",
+    "financier",
+    "français",
+    "frauduleux",
+    "placement",
+    "victimes",
+    "vols",
+    "été"
    ]
   },
   "a9e2e8786d07": {
