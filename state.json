@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "The Business Times",
-   "t": 1796904056.343537,
-   "title": "Singapore shares rise as Fed hikes rates; STI inches up 0.06%",
-   "ts": 1796901360.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbEItYVl1OUlFMUY1YlZZNVZTUmk0bmRLU2g5eUhLR2QyTjZ2ejFhWUQ2ZlFZcV9QM2RicmlCenFXUGtJcDRobzdDMkxRSXNfYy1DckdVZWdTS1ZuOVNlLU9DTkpmUERUUlp4Y09qVG8tYkw0dGFZaVdIZjhpMHJMNVI4d016eks5WlRZWDNsYU8waVI5bnlXdWNFbmhKdTRkbVYySFVlOA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "JournalArta",
-   "t": 1796904056.343537,
-   "title": "S&P 500 futures fell as traders awaited Fed rate decision",
-   "ts": 1796900500.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbUNiNGo5Ui1XVm1sMGNLdGE5Y1NHTTJmaXFNTkt4eEFjX2hoZnZOUUdHWnJsVzlkSHBPeXV5RVN4NkpjWHJhSEpoVDJ4RkwwMjI1U1NVUHlIckwzMmE3VjN6Z0phZTJxcW1PaHJJVmFxdU85YVNnYkltVkV5RVB0dmwyM0gzTml0aWlzTzdBbVVSSHdpbFE1aDBIRQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "ABC News - Breaking News, Latest News and Videos",
-   "t": 1796905445.642337,
-   "title": "Inflation report will land a day after Fed hikes rates",
-   "ts": 1796898148.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObE9jaGNma2pBQWoya2pzODhXdWVsN1RZTUpmQmw2SnJPSDItb21BTFVoSVpJeVhuek4yMWt6UGl2WHBzRnVZb0pIcHRtODc0VFlVVDhuTjZNMV9nVTNETXhBOVJNLUdwODVVa0hOV2hHckZnTkJ3T3BabUtGR2dkbW44MWhTR2dqYlZBdGJWVXdKa1Roc0IwR096Z9IBoAFBVV95cUxNS0R3QVR1Zk9VY0xEUjVsLXZUVDcyTGprNDM1dk5icERMb1plWHVXcHVPVHNvTV9XRDRMbjBQSUgtR0xFdnJWejNhM0xueGNTcmFOTzktTDRNeUxEMUktYUxZX1NiRmpXMDYxRjJCNmQtbU5LamduU2tneXNrTlc4NUlrWWJZSUwtc24xOU4zR2huQjJwaXVRTldGQU41Ny02?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1796905445.642337,
@@ -979,6 +952,33 @@
    "title": "WH Sr. Adviser Hassett: Inflation story much better than it's being covered.|FJ",
    "ts": 1796916010.0,
    "url": "https://t.me/FinancialJuice/152739"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1796917178.24146,
+   "title": "WH Sr. Adviser Hassett: If there are more CPI reports like this, I don't see 2 Fed hikes|FJ",
+   "ts": 1796916980.0,
+   "url": "https://t.me/FinancialJuice/152751"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "CNBC",
+   "t": 1796917178.24146,
+   "title": "Dow drops 1,000 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
+   "ts": 1796915304.0,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MM3lHaktGMWtzcWdKcE1EcVRFZy1uUnJGdVBPUE5DMl8welBWVTRDa1NJNXBzUVFmbGRfNnU1ME16ZU93UXd4czJOY05aczNXMGlHSVZyM3J6cF9tRDd5VGFQQXprUnIxUjRCZzZEMU13Y19pWUdR0gF8QVVfeXFMTXY4RVJ4XzgzOG42cFpLUTBqQlJPR1dJMThqSjRGX3dZU1JnRjdiUXBLRzlmeTNOWnBndGpHVzlJaHlTSUVmSlJEZTVfcVA4VXNENEhMVTRiNFcxWG0yNnRXdGxVVVcyYlMzZklCaE9LZ05wLVdUTHRIR01PcA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1796917178.24146,
+   "title": "IBM showcases scale of its quantum business, projects annual revenue potential of $30 billion within a decade. $IBM|FJ",
+   "ts": 1796916656.0,
+   "url": "https://t.me/FinancialJuice/152744"
   }
  ],
  "journal": [],
@@ -1348,6 +1348,7 @@
   "423b8a3f5bbc": 1796760462.177828,
   "427191f7064f": 1796883988.755526,
   "42f4e02e331a": 1796740965.80937,
+  "431821e29a4c": 1796917178.24146,
   "43abe1f32b0c": 1796853555.644292,
   "43cc973b7492": 1796739541.213121,
   "4458e7db3c99": 1796710729.260359,
@@ -1557,6 +1558,7 @@
   "74c91cd4cf33": 1796843526.385863,
   "74d1831162fa": 1796888652.169592,
   "752418f9066a": 1796915451.944164,
+  "7534f1df1713": 1796917178.24146,
   "756e94068f50": 1796731115.201836,
   "7571f000b82b": 1796747502.982508,
   "757a1475a5d9": 1796831849.857804,
@@ -1860,6 +1862,7 @@
   "aeef7a249167": 1796648173.51946,
   "af2d8b4afdf1": 1796905445.642337,
   "af325c43e258": 1796637508.64892,
+  "af4912f3d35c": 1796917178.24146,
   "af55d8c629f0": 1796753912.226062,
   "afa9c3cb70e3": 1796846347.788154,
   "b00779e5cad3": 1796724823.410739,
@@ -7395,6 +7398,26 @@
     "volume"
    ]
   },
+  "431821e29a4c": {
+   "t": 1796917178.24146,
+   "tk": null,
+   "w": [
+    "000",
+    "1",
+    "buildout",
+    "dow",
+    "drops",
+    "intensifies",
+    "interest",
+    "live",
+    "off",
+    "points",
+    "rate",
+    "sell",
+    "updates",
+    "worries"
+   ]
+  },
   "43abe1f32b0c": {
    "t": 1796853555.644292,
    "tk": null,
@@ -10417,6 +10440,25 @@
     "outlook",
     "rallies",
     "results"
+   ]
+  },
+  "7534f1df1713": {
+   "t": 1796917178.24146,
+   "tk": null,
+   "w": [
+    "30",
+    "annual",
+    "billion",
+    "business",
+    "decade",
+    "ibm",
+    "potential",
+    "projects",
+    "quantum",
+    "revenue",
+    "scale",
+    "showcases",
+    "within"
    ]
   },
   "756e94068f50": {
@@ -14992,6 +15034,23 @@
     "near",
     "quantum",
     "risk"
+   ]
+  },
+  "af4912f3d35c": {
+   "t": 1796917178.24146,
+   "tk": null,
+   "w": [
+    "2",
+    "adviser",
+    "cpi",
+    "don",
+    "fed",
+    "hassett",
+    "hikes",
+    "like",
+    "more",
+    "see",
+    "there"
    ]
   },
   "af55d8c629f0": {
@@ -20360,6 +20419,7 @@
  "sent": {
   "flash|CSIQ": "2026-12-09T19:19:35+00:00",
   "flash|GC=F": "2026-12-09T19:27:00+00:00",
+  "flash|NVDA": "2026-12-10T15:39:38+00:00",
   "flash|QBTS": "2026-12-04T20:11:35+00:00",
   "flash|QNC": "2026-12-07T20:04:57+00:00",
   "idea|AAPL|pullback|2026-12-03": "2026-12-03T21:27:44+00:00",
