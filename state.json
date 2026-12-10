@@ -261,60 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Invezz",
-   "t": 1796914222.69716,
-   "title": "Dow Jones opens lower as inflation data fuels Fed rate hike bets, AI stocks retreat",
-   "ts": 1796913947.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPenFYM0VuYTE4S3Z6bVJWNGIySXlQeFpsaEM2Ulo3THFxT3duWnRoakF2UV9HcGt6cjRnV0g2SHNSTUtwbUpuNWlTZllyVm5xU1gzX2NMUDVGRy1XTldEd3l5enBEUDhiZGdyakRmRGNiWnNvM1FRUkFMVlJ0bnZTZC1OcVVLamE4N3JpTUI0OGVTeDhrWnliLVFudEtMRUpkNmQxM2lDdFZITGlUTC00bWRFdm5oMGRiYkE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Investing.com Nigeria",
-   "t": 1796914222.69716,
-   "title": "RH earnings in focus as tariff boost fades and stock nears 52-week low",
-   "ts": 1796913574.0,
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdnBiWGcxb0s1bHBMVEtBZkNER1dvRHRGWjBKTnFBVlZYS19DMGdaY0RQN29ib0tRaThSanNTX3pYOHpiemFkRGdPQ1FHWHJaU2RhM0U1TVE4TmlZWEJTTHFvaktSbXUzYTNYYUZuSjkwd1EyRFA5dGpwR1JPTzU4czQ4LUlnQWlKWE5UU1p0UFY1X3FsRG1yUTIxaU15TTdNaVFQM3Q5YXJkMFVWMEFCdGlFMVlpZDM1TTB0dUpwcjRGTXRacGRvOGln?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1796914222.69716,
-   "title": "Coinbase Moves to Shield Clients’ Bitcoin From Quantum Threat",
-   "ts": 1796913468.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/coinbase-moves-to-shield-clients-bitcoin-from-quantum-threat"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Wisevoter",
-   "t": 1796914222.69716,
-   "title": "CoreWeave Stock Falls as AI Infrastructure Debt Concerns Mount After Fed Rate Hike",
-   "ts": 1796913120.0,
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdGJKWngxdmFoZFlLQkdBNjAzODZjcm54RU9Cak44TjFIdVJ2M1FsemV2cWtralAybEp3ekF0S2ZSOFBVMHl3WGN3MFBqVWs5VHU4RHdTVDMxUW5GRFlDZGRXbGh5UzhUOTJMTWNENFNrUG42N0R5T2R6eHFva1dqYjZVV1oyZG9kSDR1aDZxYw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1796914222.69716,
-   "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
-   "ts": 1796907992.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "24/7 Wall St.",
-   "t": 1796914637.834698,
-   "title": "Stock Futures Tumbled Wednesday Night After the Fed’s Rate Hike",
-   "ts": 1796914320.0,
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaWgtQ2dqczFhSy0tai1HUFdvOHN5MmxvVjA0T20tWWhXZUN3c211RGJXVWZpb0ktTXN6VmdXR1JoR3Zxa2JTMnlnNVlQcGFJMk1vTlRUU1JxSVdoNnMyY1MzdGlCczRHREp4QmNEcGFmQ25ETTJ3TnlqSUkyVEN0MlpOWkVwTFMzMlowaTlfVkVFTnF4UkpZTVZucXBCT1dmYTVMSi1TSlA3Zw?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "Seeking Alpha",
@@ -979,6 +925,60 @@
    "title": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027",
    "ts": 1796925902.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX2ZLd1NqSUhBY3E1Z2duWU5aMGY5Q0Z0X3hPaldnLUV5TlFuUEg0VFFXTHZ6T1lKa2VmN1h5Wng2ek5lVzdxZnBCMnA1dlZkWkVpMXVuTDFXZEdVaUd5cHVJME84LVY3SXItbHB3UzhBZXNCQVlfSGkxWmtBTzY5RWZDVEVlWUpTRlVrYkRTcDlCaVNraDhYSjlNQVM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "CNBC",
+   "t": 1796927827.704776,
+   "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+   "ts": 1796926959.0,
+   "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "NBC News",
+   "t": 1796927827.704776,
+   "title": "Stocks sink after Fed hikes rates and signals more are on the way",
+   "ts": 1796927369.0,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGZoLWpabkZKVlU1cmpIN0ZyRlczbG5uQ3lPdjdXNkVpeFZzdGQ3elFudlJEeEVaVmxEQmp2QzhzdlJQY0tNaFdFSjNCY1ZtcTVtTGt4Mk5UZ25vZ0lOVEFNZzdiYmFxeDd3MVR3NmtxTjUzVVhHQVBmTkszWHJCb2JaQXFLS1ptdFdaRV9R?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796927827.704776,
+   "title": "EU's Pierrakakis: Inflation has risen, driven by geopolitics.|FJ",
+   "ts": 1796927360.0,
+   "url": "https://t.me/FinancialJuice/152793"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796927827.704776,
+   "title": "Nvidia CEO Jensen Huang arrives at US House for closed-door testimony. $NVDA|FJ",
+   "ts": 1796927330.0,
+   "url": "https://t.me/FinancialJuice/152792"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Mediaterranee",
+   "t": 1796927827.704776,
+   "title": "Ubisoft grimpe de 16,62 % au lendemain de l'accord avec Tencent",
+   "ts": 1796925879.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWluOWV4STVzeTFPUUlGRUFGLXVIV3UyM0JmQkRlc0tveGoxTzU1S0YtbWp1anBKcWpYeS1zTm5adWlscTRVOXF5bU9GNmpud3A4eU1JT1lKQVgyX0RqVlhlTi1MMGMzTlpxZ3l2a2RLZnVMcmtEVU53dEI2V3lESDU5YU83bEg2Qy1nWkxsTTZaQV9ZVE1CWVlWWWowUG14anJWZA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796927827.704776,
+   "title": "Tesla, Matthews International End Dispute Over Dry Battery Electrode Technology – MATW Stock Jumps 20%",
+   "ts": 1796924890.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWctcDFXS2NrM2VHTlJNSWhLR1B1bUhvSGJBUkR5Q3NzZlExYjNwOHFWLTh1dlVBLTVKVVp2M1ZtUVBuanhicWlYVDQzVkRnbmU1YllrX0piUXp5VVN6WWZoLUdqMVdPREJSZ0pFWDg2eDNVVm53REYxWTV5QkExMm12TWZWaXduMmhqM0RXUm5iQXZraEllamw1ZjNuMkZqTk9mejZTZGg?oc=5"
   }
  ],
  "journal": [],
@@ -1242,6 +1242,7 @@
   "29568f862a40": 1796897786.726535,
   "2991c0e57f02": 1796657604.103877,
   "29e252ffdf19": 1796797330.872909,
+  "2a2d155dad78": 1796927827.704776,
   "2a399ad98c7e": 1796921339.324032,
   "2a4c235d57f9": 1796836984.882829,
   "2aac2ee64eaa": 1796821911.581919,
@@ -1383,6 +1384,7 @@
   "4458e7db3c99": 1796710729.260359,
   "445f25a575fc": 1796661132.249158,
   "447f3e9f0afa": 1796818756.570337,
+  "44dc64ce7ee1": 1796927827.704776,
   "45222bd506ba": 1796838792.800666,
   "45dcd9192e36": 1796726274.097538,
   "4658aa8c06c1": 1796761040.819488,
@@ -1534,6 +1536,7 @@
   "65ae1c73c021": 1796766407.780399,
   "65f2e416faff": 1796845422.904535,
   "66cce5947b18": 1796847957.466908,
+  "66ee4b4af83f": 1796927827.704776,
   "671a99f2ec43": 1796674507.38533,
   "67240513fdd1": 1796827850.237367,
   "67a2cf8619da": 1796811376.552906,
@@ -1578,6 +1581,7 @@
   "706aacaa12ba": 1796815673.266392,
   "7086b3fc3bf0": 1796851775.783181,
   "70bec30c4f3c": 1796649506.970334,
+  "70d71ffd3283": 1796927827.704776,
   "7143339331e6": 1796723568.603625,
   "71628afb4e27": 1796743497.032661,
   "71da6c114356": 1796743497.032661,
@@ -1605,6 +1609,7 @@
   "76856ce95779": 1796732296.125415,
   "76b153374e26": 1796661952.387664,
   "76eca8a5c824": 1796845422.904535,
+  "773d236e4a42": 1796927827.704776,
   "774d258930c4": 1796665307.768919,
   "777bc5c05cd5": 1796682298.6117,
   "7807b0af3444": 1796807495.355366,
@@ -1932,6 +1937,7 @@
   "b47aa1bb2412": 1796915451.944164,
   "b48b88f45ad0": 1796843526.385863,
   "b4bcad8c1f1d": 1796901503.456533,
+  "b5340b3132d0": 1796927827.704776,
   "b53f0d77a85e": 1796832734.064049,
   "b5fc14a9223e": 1796755850.657637,
   "b6c92a07d2d8": 1796853555.644292,
@@ -5773,6 +5779,22 @@
     "wrote"
    ]
   },
+  "2a2d155dad78": {
+   "t": 1796927827.704776,
+   "tk": null,
+   "w": [
+    "arrives",
+    "ceo",
+    "closed",
+    "door",
+    "house",
+    "huang",
+    "jensen",
+    "nvda",
+    "nvidia",
+    "testimony"
+   ]
+  },
   "2a399ad98c7e": {
    "t": 1796921339.324032,
    "tk": null,
@@ -7976,6 +7998,18 @@
     "wall"
    ]
   },
+  "44dc64ce7ee1": {
+   "t": 1796927827.704776,
+   "tk": null,
+   "w": [
+    "driven",
+    "geopolitics",
+    "has",
+    "inflation",
+    "pierrakakis",
+    "risen"
+   ]
+  },
   "45222bd506ba": {
    "t": 1796838792.800666,
    "tk": null,
@@ -10127,6 +10161,20 @@
     "test"
    ]
   },
+  "66ee4b4af83f": {
+   "t": 1796927827.704776,
+   "tk": null,
+   "w": [
+    "16",
+    "62",
+    "accord",
+    "avec",
+    "grimpe",
+    "lendemain",
+    "tencent",
+    "ubisoft"
+   ]
+  },
   "671a99f2ec43": {
    "t": 1796674507.38533,
    "tk": null,
@@ -10762,6 +10810,23 @@
     "valuation"
    ]
   },
+  "70d71ffd3283": {
+   "t": 1796927827.704776,
+   "tk": null,
+   "w": [
+    "affirm",
+    "approval",
+    "bank",
+    "establish",
+    "fdic",
+    "fed",
+    "interest",
+    "own",
+    "raises",
+    "rates",
+    "wins"
+   ]
+  },
   "7143339331e6": {
    "t": 1796723568.603625,
    "tk": null,
@@ -11151,6 +11216,24 @@
     "inflation",
     "too",
     "warsh"
+   ]
+  },
+  "773d236e4a42": {
+   "t": 1796927827.704776,
+   "tk": null,
+   "w": [
+    "20",
+    "battery",
+    "dispute",
+    "dry",
+    "electrode",
+    "end",
+    "international",
+    "jumps",
+    "matthews",
+    "matw",
+    "technology",
+    "tesla"
    ]
   },
   "774d258930c4": {
@@ -16047,6 +16130,19 @@
     "interest",
     "raises",
     "rates"
+   ]
+  },
+  "b5340b3132d0": {
+   "t": 1796927827.704776,
+   "tk": null,
+   "w": [
+    "fed",
+    "hikes",
+    "more",
+    "rates",
+    "signals",
+    "sink",
+    "way"
    ]
   },
   "b5fc14a9223e": {
