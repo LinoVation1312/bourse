@@ -262,69 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "CNBC",
-   "t": 1796903619.658591,
-   "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
-   "ts": 1796903325.0,
-   "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "Bloomberg",
-   "t": 1796903619.658591,
-   "title": "ECB Expands Bank AI Probe as Worry Over Unseen Risks Grows",
-   "ts": 1796902732.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-expands-bank-ai-probe-as-worry-over-unseen-risks-grows"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796903619.658591,
-   "title": "Agricultural Enzymes Market to Reach US$ 1,078.14 Million by 2034 at 8.85% CAGR, Driven by Sustainable Farming Practices and Increasing Demand for Biological Crop Inputs | Exclusive Report by The Insight Partners",
-   "ts": 1796901480.0,
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeDcwWllJSmhldW9uajFrSXJZSEhkUzZkTDVnUVg1OGllaVNsb1VtMUpiWWtkUEpaa2NaZ3lyR3lYaHh5eUxTLVJRUzV3bVR0b2lVRzlZU2hFWFdoRk45SGZTN1NwTnZ2S2VXUmNsdkJUOU9sRndNRHdxVmhwLXZhNzlTVDFqVlN2djE0YUx4bmhsUTJ5c1FsOHhlUHJ1Q3JtOGtlaWU0YWxHUQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "BFM",
-   "t": 1796903619.658591,
-   "title": "\"Il fallait ce coup de pouce\": il soutient David Lisnard et veut libéraliser l'économie française et pourtant l'économiste Nicolas Bouzou approuve la hausse du Smic malgré la récession",
-   "ts": 1796897369.0,
-   "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/le-systeme-fuit-de-partout-et-l-opposition-empeche-le-gouvernement-de-boucher-les-trous-l-economiste-nicolas-bouzou-deplore-la-marche-arriere-de-l-executif-sur-la-desindexation-des-retraites_AV-202612100400.html"
-  },
-  {
-   "kind": "info",
-   "score": 9,
-   "src": "financialjuice (Telegram)",
-   "t": 1796904056.343537,
-   "title": "OPEC oil output is equal to around 90% of February's rate before the Iran war disrupted Middle East exports - Survey|FJ",
-   "ts": 1796903977.0,
-   "url": "https://t.me/FinancialJuice/152676"
-  },
-  {
-   "kind": "pos",
-   "score": 6,
-   "src": "JournalArta",
-   "t": 1796904056.343537,
-   "title": "Chewy shares surge after earnings beat and $1.25 billion buyback expansion",
-   "ts": 1796903143.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQmE0MUozYkpDSllkSGh6LWhLU2xfVzlQemowZFZOZk1SRHBJQnZvdldVc2xLYk9HUl9lOFZ1cms1TkFtajNfWDZQeTktS2EwMjUtZE5kc2VkdkxMeWM1cFN2R0JnZUstODVydzR6bVlncnpxSGFlNG5CUUU5X3ZyTDJiT0d5QlduRllkV21IeTFBM2djc2JGNUVrbnAtbzJOZG1Rd1Nma2JtcHM1VklRdndB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "CNBC",
-   "t": 1796904056.343537,
-   "title": "The Fed hiked — now all eyes are on CPI",
-   "ts": 1796903024.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbzQ5dWs3cUdDekh1YThCZHhFRUd1ZUY5bGRXaFdJRWFMZXdtd21nTTU4UTdLMXlIRUJOZVV4ZklBOVFsV1BmdE4wUUplUF94V3dyMEs3SDkwdGVBTXhLYnZ0VVpGZWdGT0pGN3RjdXRSTXFrUTY2MmF1anJiVjkzUNIBhgFBVV95cUxNdHh1anZycXdzTHEtempGanFaOFIxSThRYWN1NWVsZllIOTEwS3JybkpRTERqOEhaTmNBYVlpQi1tbGhPNDdsQTFObVktMnZLUmVoandvSFhTZ0U0bkVRZDA4T3RaOXVSeXhsWDl2TDZNbkJMWFRPUUFFTFJiTFFtUnRla0d0UQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "The Business Times",
    "t": 1796904056.343537,
@@ -979,6 +916,69 @@
    "title": "WH Sr. Adviser Hassett: Fantastic inflation number.|FJ",
    "ts": 1796915789.0,
    "url": "https://t.me/FinancialJuice/152735"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Benzinga",
+   "t": 1796916600.046374,
+   "title": "Micron Earnings Preview: Street Expects $61.8 Billion Revenue, up 355%",
+   "ts": 1796916395.0,
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRHhlRl9HWkFlcmFUOHhGci1KaWZ5dTl6cGJMZG13ZHRBVWkySHY5cTJWQ1VWa0NkYktqLTJzaVVxaEdXUHU5S2dXaERrT0RLbnY0bjJfZVI3NFA4c0QtT0h3ZHlpdmRFUTFvTThYejQ4RDdwQ1Fnc01PdmhvSTlqaExBekhscG15STZXR0ZGdWVJdW5VUVIteHYtTEx3VGxYUkszUVEtdGl5SWdOeE12Yk5xNnZhSjA5VTlISDBZcEV0ZTJ3a0E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Financial Times",
+   "t": 1796916600.046374,
+   "title": "Wall Street banks given $60bn capital boost by final Basel rules",
+   "ts": 1796916263.0,
+   "url": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1796916600.046374,
+   "title": "Mapping Nvidia's China problem: A visualization from the indictments",
+   "ts": 1796915377.0,
+   "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketBeat",
+   "t": 1796916600.046374,
+   "title": "Marriott Vacations Worldwide (NYSE:VAC) Stock Price Up 5% Following Dividend Announcement",
+   "ts": 1796916189.0,
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOVcyM1pENjFYQmNXN0xzMUNKM1JWbVZ1YllqMk1FV3ZCSnJRaF9RUmIyMENoTUVvNXpHblpjSU5rNENRLUJyb2ZMR29ETkpFV25hVHMtSzdLaU1DN2RoZnoyaWplSmpGSXp4S1hBZ3BwbWRWdzRzbkd2eHh1NUlCT3h1WE50cFlmMFdCcF92bUd0Z1BtaUVpaDZQU1RwMFU1NkV6UnFFY0FRMElFTDdzX2xxaXE2bUhjVWNIZ0VoZV9YbzZjclVoLUJ0elZvYnREaHgzekNnZ1M4aERVZjVv?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Goshen News",
+   "t": 1796916600.046374,
+   "title": "Most US stocks fall following the latest inflation update, but Broadcom helps keep losses in check",
+   "ts": 1796916153.0,
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdUhEWXdDWTN1djdTLVdfMHZpWFU1YWoyX0RqejZqUmRDNXFfTl9KZXVDVTlpNTlicXV1ZmM4NlBsMC05cHFZejdVTXJkaXA4ZmlOTkU0NWIzWTNGVjlnS2lTZURiRHVVQ3ZiaHJHY2JfY1ZnWERndldINlZVcndvWTJaU1pIQnB1N0lWYlFoa1pISnY0X3NZUU1zYjRycDEybFZSeEp1TEhydFh0WDBqUHB3Q09qTHhWeDJsZVQzV0NmOWdVWmgzZUsydEk1RmRMV1E1UXEwZS10eVBPR3lxT191TG5KUkdVN05iWWVqcVFIZDRIUW1SQVUtZWhXTWViMmRzVGl0VjVhRVBoLS12OHh6Nm5Vdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796916600.046374,
+   "title": "WH Sr. Adviser Hassett on CPI report: We'll see more months like this.|FJ",
+   "ts": 1796916085.0,
+   "url": "https://t.me/FinancialJuice/152740"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796916600.046374,
+   "title": "WH Sr. Adviser Hassett: Inflation story much better than it's being covered.|FJ",
+   "ts": 1796916010.0,
+   "url": "https://t.me/FinancialJuice/152739"
   }
  ],
  "journal": [],
@@ -1179,6 +1179,7 @@
   "1f8304d000aa": 1796844420.07948,
   "1f9e5c1157f7": 1796720081.53377,
   "1fc6154a51db": 1796758592.531797,
+  "203abd38d45d": 1796916600.046374,
   "206c592474d2": 1796827850.237367,
   "20da909144b9": 1796904056.343537,
   "20e491b8af07": 1796892964.382057,
@@ -1265,6 +1266,7 @@
   "318c7d722ef0": 1796797330.872909,
   "31982c634e17": 1796797330.872909,
   "31f2ad3a108b": 1796743497.032661,
+  "3202ba462259": 1796916600.046374,
   "321d162f0bc5": 1796765571.6412,
   "323919925337": 1796830988.467817,
   "325fe007082e": 1796656100.00918,
@@ -1290,6 +1292,7 @@
   "36156ffd5300": 1796672364.720946,
   "362ba78a6e1f": 1796645944.303541,
   "365d862e21d0": 1796887219.207174,
+  "366d756e75b6": 1796916600.046374,
   "368408bba2d2": 1796654152.6436,
   "36acd20aa159": 1796673897.737435,
   "36cec5547775": 1796663981.822258,
@@ -1581,6 +1584,7 @@
   "7a47b711333c": 1796847957.466908,
   "7a953e7a5900": 1796647355.073146,
   "7b56a4bebd71": 1796831445.788186,
+  "7b9268091692": 1796916600.046374,
   "7c85524b1b88": 1796915451.944164,
   "7ce3c42e3799": 1796815673.266392,
   "7d1060f98bb4": 1796855412.813892,
@@ -1644,6 +1648,7 @@
   "882e4614ea38": 1796826180.541213,
   "882fe0cfe486": 1796853555.644292,
   "8852501d679b": 1796841894.924773,
+  "88551b43a760": 1796916600.046374,
   "8909db851b58": 1796808302.407718,
   "894046951e4f": 1796719696.294973,
   "8957bc5a4df8": 1796653093.179028,
@@ -1901,6 +1906,7 @@
   "b9f7a9ac9284": 1796813640.217831,
   "b9fcb677eeb9": 1796661132.249158,
   "ba56e3c218b1": 1796904056.343537,
+  "ba5e3e756505": 1796916600.046374,
   "baacb711b326": 1796750371.105336,
   "bb12a55218f3": 1796654152.6436,
   "bb59db8cbdf8": 1796656100.00918,
@@ -2118,6 +2124,7 @@
   "eb03384eb247": 1796729933.291108,
   "eb3ff09897df": 1796843975.715265,
   "eb84c8a18e08": 1796905445.642337,
+  "eb874224ba58": 1796916600.046374,
   "ec1a42fb0f38": 1796831445.788186,
   "ec50b01456a8": 1796845422.904535,
   "ec86fb98cdf6": 1796645944.303541,
@@ -4739,6 +4746,18 @@
     "what"
    ]
   },
+  "203abd38d45d": {
+   "t": 1796916600.046374,
+   "tk": null,
+   "w": [
+    "china",
+    "indictments",
+    "mapping",
+    "nvidia",
+    "problem",
+    "visualization"
+   ]
+  },
   "206c592474d2": {
    "t": 1796827850.237367,
    "tk": null,
@@ -6135,6 +6154,20 @@
     "year"
    ]
   },
+  "3202ba462259": {
+   "t": 1796916600.046374,
+   "tk": null,
+   "w": [
+    "adviser",
+    "being",
+    "better",
+    "covered",
+    "hassett",
+    "inflation",
+    "much",
+    "story"
+   ]
+  },
   "321d162f0bc5": {
    "t": 1796765571.6412,
    "tk": null,
@@ -6523,6 +6556,19 @@
     "since",
     "time",
     "war"
+   ]
+  },
+  "366d756e75b6": {
+   "t": 1796916600.046374,
+   "tk": null,
+   "w": [
+    "adviser",
+    "cpi",
+    "hassett",
+    "like",
+    "months",
+    "more",
+    "see"
    ]
   },
   "368408bba2d2": {
@@ -10793,6 +10839,22 @@
     "watch"
    ]
   },
+  "7b9268091692": {
+   "t": 1796916600.046374,
+   "tk": null,
+   "w": [
+    "355",
+    "61",
+    "8",
+    "billion",
+    "earnings",
+    "expects",
+    "micron",
+    "preview",
+    "revenue",
+    "street"
+   ]
+  },
   "7c85524b1b88": {
    "t": 1796915451.944164,
    "tk": null,
@@ -11770,6 +11832,22 @@
     "what",
     "xrp",
     "you"
+   ]
+  },
+  "88551b43a760": {
+   "t": 1796916600.046374,
+   "tk": null,
+   "w": [
+    "60bn",
+    "banks",
+    "basel",
+    "boost",
+    "capital",
+    "final",
+    "given",
+    "rules",
+    "street",
+    "wall"
    ]
   },
   "8909db851b58": {
@@ -15546,6 +15624,22 @@
     "sti"
    ]
   },
+  "ba5e3e756505": {
+   "t": 1796916600.046374,
+   "tk": null,
+   "w": [
+    "5",
+    "announcement",
+    "dividend",
+    "following",
+    "marriott",
+    "nyse",
+    "price",
+    "vac",
+    "vacations",
+    "worldwide"
+   ]
+  },
   "baacb711b326": {
    "t": 1796750371.105336,
    "tk": "META",
@@ -18859,6 +18953,24 @@
     "guidance",
     "misses",
     "revenue"
+   ]
+  },
+  "eb874224ba58": {
+   "t": 1796916600.046374,
+   "tk": null,
+   "w": [
+    "broadcom",
+    "but",
+    "check",
+    "fall",
+    "following",
+    "helps",
+    "inflation",
+    "keep",
+    "latest",
+    "losses",
+    "most",
+    "update"
    ]
   },
   "ec1a42fb0f38": {
