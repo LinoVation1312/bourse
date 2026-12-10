@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Financial Times",
-   "t": 1796920299.856689,
-   "title": "Brazil taps low Chinese interest rates with its first ‘panda bond’",
-   "ts": 1796919830.0,
-   "url": "https://www.ft.com/content/8af6564e-9a66-47fb-a533-36185b43224b?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "The Motley Fool",
    "t": 1796920299.856689,
    "title": "The Fed Just Hiked Rates Again. Here's the Potential Impact of Higher Interest Rates on Bitcoin, Ethereum, and Solana",
@@ -979,6 +970,15 @@
    "title": "Trump says Fed rate hike erased $2.3T from stock market",
    "ts": 1796931540.0,
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSFJiSnJFSFdoM3FTSkFGUDZZbGZHVzkxLU1FaGRITzJiVDZSLXduSm1hZWpmX29ORzNfR1hPSGl4TncwY3FhVzBQN1ZyWlZ0b1piRHF2WFd0dnEyTFRjVy1lYWh5alB0WWhJZmZkX0doRk8tMHlXQXJfa3BSMkJEUF9XR1Rtc1pDWXhhWnR1NGtZNEZBMUd6ZzFZTHZCaEhCZXdMSXktZUY?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796932553.884551,
+   "title": "Billionaire Cliff Asness’ AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter",
+   "ts": 1796931508.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEtJa3kzT0J2UFl6MnFhaDRMYzVxY1pRd0VTbVp1ajFvX0dmckhfVVhuWDJ2b1Vrc1pjNEs1OENnYmVvQmhfcXZYRlFvajdVVy1kTElLZ3FvWVlLTlZ5dDdySGUyRXlmSl9UM3h1VHJUODFtS1NrQ1RnRWV2UHk2RlVCcloydTBxX3pLUUlqMWtBSmVJaTVreXlkOXNhcXF2LXR3?oc=5"
   }
  ],
  "journal": [],
@@ -2024,6 +2024,7 @@
   "c1263033f1b6": 1796648173.51946,
   "c1601981cf14": 1796721363.301655,
   "c179317f8406": 1796840953.193283,
+  "c199e534f423": 1796932553.884551,
   "c1a8d9b38980": 1796835178.651486,
   "c1ac76232d33": 1796815673.266392,
   "c1ba219b4bb5": 1796829765.268335,
@@ -17444,6 +17445,27 @@
     "leverage",
     "reset",
     "selloff"
+   ]
+  },
+  "c199e534f423": {
+   "t": 1796932553.884551,
+   "tk": null,
+   "w": [
+    "13f",
+    "18",
+    "337",
+    "aqr",
+    "asness",
+    "billion",
+    "billionaire",
+    "capital",
+    "cliff",
+    "management",
+    "nearly",
+    "portfolio",
+    "prior",
+    "quarter",
+    "reported"
    ]
   },
   "c1a8d9b38980": {
