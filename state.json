@@ -262,78 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1796925896.223186,
-   "title": "Treasury WI 30 Yr yield 5.289% before $22 billion auction|FJ",
-   "ts": 1796925635.0,
-   "url": "https://t.me/FinancialJuice/152785"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796925896.223186,
-   "title": "EDF approves $79B plan to build six nuclear reactors in France",
-   "ts": 1796925145.0,
-   "url": "https://seekingalpha.com/news/4681310-edf-approves-79b-plan-to-build-six-nuclear-reactors-in-france?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796925896.223186,
-   "title": "US 30 Yr Bond Auction High Yield 5.300% [Tail 1.1 BPS] Bid-to-cover 2.57 Awards 56.65% of bids at high Primary Dealers take 8.1% Direct 21.1% Indirect 70.8%|FJ",
-   "ts": 1796925785.0,
-   "url": "https://t.me/FinancialJuice/152788"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Coinpaper",
-   "t": 1796925896.223186,
-   "title": "Stock Market Live: S&P 500 and Nasdaq Fall 2% as $1.5 Trillion Is Wiped Out",
-   "ts": 1796925749.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWDY4cEM3dHEwZE5aUWVNdEZXTXpWRUVhOXF3NkRpTjIweGNZQ2hyZ3J1a0JIMl9ScGJ5VFRBWDhXcElfS24wVkJITkRDX0IwMV9wQ1hyTjdLOVBWTjNPOXFyNXRxRWR1U2hjcUpoQXJkNmZJOXllUjA2Ykpzb0hxMXBBczlUUjJpQVdkVDczVVBCZHh3RTFXWHF2cXIwUHNBbTNwcXpXQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Le Revenu",
-   "t": 1796925896.223186,
-   "title": "Wall Street : Nvidia sous pression, Broadcom résiste à la baisse",
-   "ts": 1796925600.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYzQ5dWowUU52YjUwVS1ZdHBBVGdFb3Z5d05KWXZfUFplOC1ZWU10N0RVZkhiOTlNYWE1Szl3TkV6MjVtV2VBQ1h5cUI2NFZ0ekFWVmVVOU1aU2hWejdKVjJwVmtMUy1oMXY3U3NDbms3dE5ZRzJCcEhETTRGMmg1VW9HdG1jODNnYzM2WGk1NkJmZHlYTHJjM2JZdnFPNWhLWXZMNkhpZ3NPcUdNZ3c?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796925896.223186,
-   "title": "SpaceX Stock Is Down 14% Since Its Public Debut. Is It a Buy for 2027?",
-   "ts": 1796923862.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSnVhR3UzWU1CYVotYnp1U3h5OHJQelkyN1FxN3dqb05TWWJoeUFjeGF4elh0VVg5bXJ3RkptWng4RmROUmJUSTBaNTBJU0xMbnZIWnFFai14cS1icUNJRFgxRmRQLVJPU25VTXJ5NF9aanUzTGFrbXlXTnBtR2FEU2RzbDhaMGJLNkJLV01hSGRoOUV0UXc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Benzinga",
-   "t": 1796925896.223186,
-   "title": "Meta Stock Down with European Legal Setbacks, New Google Smart Glasses Threat",
-   "ts": 1796922852.0,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcEtXQVRPY3lkd1l4MmphSkRCbUZ2enVMY3pkT29ZYUJBZ3BLNGhGRlREeGw4NEMyaHlHUTF0c0s3QkpGajZqUDVzUW50S3lZNzQxdE54ZDVLaFA5SVg3VWtod1hpUEpMVVQ2MTVudEN2VnNobnctRGdUSUlKa1NxT2VXalJfVFlOLVFsTUZnUVZGdW43RldYd3ZnTzFqWnlldEVzaGlaS0s2cUtwNEFabEpqQUtDZWd3VzA5NEVNejRyX2dDMzZnNg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Wisevoter",
-   "t": 1796926918.180058,
-   "title": "AST SpaceMobile Shares Fall 7.52% to $24.89 as Fed Hikes Rates and Tech Stocks Sell Off",
-   "ts": 1796926380.0,
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaV80dnNpajZmaVJPeG5YMWFZU2REalpvd3pSTjlNb3FBMVBoMDZCTmZ2UVdkV0R2RkhBNDJVUVFmWndLQndVSWFTeFRwczNKNkJLYU0tNGhIelVtZTZDX3pHdUY0T2NvT2dUdkMyak9qM0JYamFLS1pDX3pxOVg1dGZucGNhLXRuNHpR?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1796926918.180058,
@@ -979,6 +907,78 @@
    "title": "Dianthus Stock Soars 21% on a Trial Win, Then Moves to Sell $300 Million of Shares",
    "ts": 1796935934.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYTBXTXJzdXZZb1kzbzE4NjhJa05qUXNoTTcxdHNsWmhRcXRkU3lMOFViNkxJNzlzZjBSUzV6cGNmV2V4aEJUSi1yOTJwYTk0TTJtOER2RnJhRmlZSkxqbUFyUnhXT0ZNZFFoaS1qcHYwM255cF9JWWdpY1lOaDVMVDUtd19fZHdadWVsblF3UTFRZGNFWnk5Q3h3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1796938311.493186,
+   "title": "Australia raises CPI inflation forecast to 3.5% in 2026/27, sees 2.5% through 2029/30; lifts unemployment rate forecast to 5.0% in 2026/27, 5.25% for 2027/28.|FJ",
+   "ts": 1796938249.0,
+   "url": "https://t.me/FinancialJuice/152835"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796938311.493186,
+   "title": "Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”",
+   "ts": 1796935594.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjh2bmNicHYtV09FSUtQOE9qa0ZBS3dRbnE0RVlJWlA2X1ZRM1Nfb1RLLWRTODVjTjZlTzZzMUhLU0tkd2FFRTYzQ3J2NTRqbGVZcVl2WklyVWxzNGp6dDFQYkpnVnR1VG1HVWl1TUdRWm1GenJyTDdMNFNuOEoxUFNPZnVHRTNsUi1DTTZyaFhrQmM3TVRQMw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "TradingNEWS",
+   "t": 1796938311.493186,
+   "title": "Microsoft Stock Forecast — MSFT ($457.89) $490 Upside Target on 48% Azure Growth After EU and China Cloud Hit",
+   "ts": 1796937354.0,
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZU91d0J3YlJNZDdOSElMWkRMNjdZOW1TRU1sREJfS181NXk4OXBlQUdId0tQLUJrZzE5aEpnNC1aUG1hVmluS0tQbUFyN1JPZi1Yc3E1aWlKaHMzYzJEeDFncGUtaFl3MmFFUzlnTndYSnRCeXBHdUcybGlIdGJTNVVUZDRWRy16YnlvQTZ3cFJ4Q1I2YnBDRjJkVzRSRDltdlo4OU5waC1raXQ1MWpHRWk3dC1PdGx4ckZxaEtOZ1hkVTE3TzZPTnBBdkxueDFCYzZmN3Q2dFVaSW15VjVQbkZOOA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1796938311.493186,
+   "title": "Tech Rout Rattles Wall Street as AI Funding Fears Meet Rising Rates - US Market Wrap|FJ",
+   "ts": 1796938180.0,
+   "url": "https://t.me/FinancialJuice/152833"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796938311.493186,
+   "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries",
+   "ts": 1796937095.0,
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUk5WSlIzOWtNUjI4YjNjR0VYMVc1VU93aG9MWEhWRXhSTXA3NFowTGxOWkE5SXREcjNpdlJaWTMzTnBpbXdta0g4eEpoUW5wc0puVEdXa3duVmNtWnRxUU44VnExcmtNQ3hFNTFod0xyX0JIRW9UMG93VWc3Z1ZVQmVRajB1Y3dvQmZzY2htSnltUVRSU19kN2JzajNVbHplaXk5ZU1GMkg5d0dRRG4xNTZZLWU4a3NtTl9HMldrYXc1cm43UFBOamV2Sm52MHhDS24xanpNVjdOeGFreGVyeg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796938311.493186,
+   "title": "Robinhood Markets equity trading volume rises 7% M/M, crypto trading falls 12% M/M in November",
+   "ts": 1796938158.0,
+   "url": "https://seekingalpha.com/news/4681371-robinhood-markets-equity-trading-volume-rises-7-mm-crypto-trading-falls-12-mm-in-november?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Kiplinger",
+   "t": 1796938311.493186,
+   "title": "Dow Drops 1,586 Points as Rate Hike, AI Questions Abound: Stock Market Today",
+   "ts": 1796937327.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFFLMFdzUzhtTnVxckhPTko5NU4yOU1rTVFlUFdoWUJqLVplLXdrdG9rY0FudzRXN3JobDM0WlJfQWdQbEY4SG1IcHZyNHQ0LWhHT1lndzFRTTAwbFFUcks5SGYtVUVOVEZTVnR3aF84NUM0VEJoZUs5aEtQZGota014V3ZST2JFRkx3dXd1N2xfTmRCMnNrWHF2R0pHOXFQRnlVdjVqcHY2eEpJWU5DOTB0ODA4U2ww?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Simply Wall St",
+   "t": 1796938311.493186,
+   "title": "3 US Software Stocks Sensitive To Interest Rates Including Datadog Stock",
+   "ts": 1796937046.0,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeXFiZHN4d1habXlKN0QxdUZnTDhyWHVlUUVJMlFLVVplOGlzSTdQV0V2SGVRNGhMcnFRZmdzUFRlSVRadXlwY19TQ09xVUROTzRZaklCZG1jc0hURTh0S0ViY0JfNUREYUdlVGJucU03eDFQSnlCdUdUUHZkVDZHenNHLTB0UVBONHZ3dFVqT2tVMldFYm1yVEFPMW9xaDhLY1pGc2phZWpMY3dVTzlZWWM2VmdkSDJ5LUlueEJWN1k?oc=5"
   }
  ],
  "journal": [],
@@ -1231,6 +1231,7 @@
   "2528a347ee91": 1796843526.385863,
   "25318e8e4167": 1796833542.452755,
   "253e6871229b": 1796815673.266392,
+  "2542eaf13529": 1796938311.493186,
   "25829cb7b00b": 1796851775.783181,
   "259bb710a64a": 1796910076.331013,
   "25ae4ef8f421": 1796912427.667682,
@@ -1348,7 +1349,9 @@
   "389246296ec8": 1796652373.798609,
   "3895ebbd157e": 1796728663.911021,
   "3898e9f715e1": 1796768303.01942,
+  "38d4ecc900db": 1796938311.493186,
   "39083ddc7d93": 1796925339.161734,
+  "394a3208017d": 1796938311.493186,
   "398508a8c140": 1796902199.170531,
   "398994c465ae": 1796926918.180058,
   "39c513f3f1a4": 1796929307.191961,
@@ -1469,6 +1472,7 @@
   "508ede5418f2": 1796886118.379296,
   "50c55a1c0fb5": 1796743923.863047,
   "5100e74c9641": 1796846347.788154,
+  "51763d965ca5": 1796938311.493186,
   "51b4c42e9b1d": 1796827850.237367,
   "51f8368fee5c": 1796802617.312243,
   "5203d78c3b63": 1796852745.181419,
@@ -1954,6 +1958,7 @@
   "ad3e3d96f837": 1796733698.285158,
   "ad4386e7648a": 1796647355.073146,
   "ad69dcaf5f8d": 1796845422.904535,
+  "ad6efd3db65e": 1796938311.493186,
   "ada2cd21439c": 1796913776.763364,
   "adb01b6f23f2": 1796650077.532835,
   "adb2726cbd0f": 1796667476.254675,
@@ -2049,6 +2054,7 @@
   "c1a8d9b38980": 1796835178.651486,
   "c1ac76232d33": 1796815673.266392,
   "c1ba219b4bb5": 1796829765.268335,
+  "c1cd5cc969e6": 1796938311.493186,
   "c1d24023d6af": 1796656659.057105,
   "c1e2dcc77ca6": 1796852346.529498,
   "c21a2ccdf902": 1796658029.342352,
@@ -2076,6 +2082,7 @@
   "c6082d377ba6": 1796750371.105336,
   "c64b8741804c": 1796840236.267305,
   "c6d08f005b79": 1796743923.863047,
+  "c6f5f420fc76": 1796938311.493186,
   "c730a5e21075": 1796833542.452755,
   "c74e72f48799": 1796746479.97207,
   "c752532a840b": 1796656100.00918,
@@ -2175,6 +2182,7 @@
   "d8926cbf31ae": 1796679003.109472,
   "d89e2d441978": 1796847282.503935,
   "d8ba5ea52f14": 1796675872.838015,
+  "d8d7adefe7d5": 1796938311.493186,
   "d917be7d7c30": 1796807495.355366,
   "d93d9f756132": 1796670730.526723,
   "d979103baa92": 1796910533.72042,
@@ -2196,6 +2204,7 @@
   "decd9a02e8d3": 1796726693.945852,
   "df8bdde67bda": 1796722823.457006,
   "df9f0ae4ae06": 1796826846.453031,
+  "dfb0fabcc3db": 1796938311.493186,
   "dfc5bd581f50": 1796888652.169592,
   "dffe96601aa2": 1796767885.222063,
   "e032b4da951b": 1796904056.343537,
@@ -5645,6 +5654,24 @@
     "will"
    ]
   },
+  "2542eaf13529": {
+   "t": 1796938311.493186,
+   "tk": null,
+   "w": [
+    "8",
+    "bitcoin",
+    "erases",
+    "fed",
+    "gundlach",
+    "hawkish",
+    "quantum",
+    "rally",
+    "sinks",
+    "strategy",
+    "would",
+    "zero"
+   ]
+  },
   "25829cb7b00b": {
    "t": 1796851775.783181,
    "tk": null,
@@ -7509,6 +7536,19 @@
     "what"
    ]
   },
+  "38d4ecc900db": {
+   "t": 1796938311.493186,
+   "tk": null,
+   "w": [
+    "3",
+    "datadog",
+    "including",
+    "interest",
+    "rates",
+    "sensitive",
+    "software"
+   ]
+  },
   "39083ddc7d93": {
    "t": 1796925339.161734,
    "tk": null,
@@ -9263,6 +9303,23 @@
     "think",
     "warsh",
     "worse"
+   ]
+  },
+  "51763d965ca5": {
+   "t": 1796938311.493186,
+   "tk": null,
+   "w": [
+    "1",
+    "586",
+    "abound",
+    "dow",
+    "drops",
+    "hike",
+    "market",
+    "points",
+    "questions",
+    "rate",
+    "today"
    ]
   },
   "51b4c42e9b1d": {
@@ -16501,6 +16558,23 @@
     "warsh"
    ]
   },
+  "ad6efd3db65e": {
+   "t": 1796938311.493186,
+   "tk": null,
+   "w": [
+    "12",
+    "7",
+    "crypto",
+    "equity",
+    "falls",
+    "markets",
+    "november",
+    "rises",
+    "robinhood",
+    "trading",
+    "volume"
+   ]
+  },
   "ada2cd21439c": {
    "t": 1796913776.763364,
    "tk": "META",
@@ -17855,6 +17929,24 @@
     "rally"
    ]
   },
+  "c1cd5cc969e6": {
+   "t": 1796938311.493186,
+   "tk": null,
+   "w": [
+    "fears",
+    "funding",
+    "market",
+    "meet",
+    "rates",
+    "rattles",
+    "rising",
+    "rout",
+    "street",
+    "tech",
+    "wall",
+    "wrap"
+   ]
+  },
   "c1d24023d6af": {
    "t": 1796656659.057105,
    "tk": null,
@@ -18260,6 +18352,33 @@
     "fall",
     "fda",
     "safety"
+   ]
+  },
+  "c6f5f420fc76": {
+   "t": 1796938311.493186,
+   "tk": null,
+   "w": [
+    "0",
+    "2",
+    "2026",
+    "2027",
+    "2029",
+    "25",
+    "27",
+    "28",
+    "3",
+    "30",
+    "5",
+    "australia",
+    "cpi",
+    "forecast",
+    "inflation",
+    "lifts",
+    "raises",
+    "rate",
+    "sees",
+    "through",
+    "unemployment"
    ]
   },
   "c730a5e21075": {
@@ -19779,6 +19898,26 @@
     "week"
    ]
   },
+  "d8d7adefe7d5": {
+   "t": 1796938311.493186,
+   "tk": null,
+   "w": [
+    "457",
+    "48",
+    "490",
+    "89",
+    "azure",
+    "china",
+    "cloud",
+    "forecast",
+    "growth",
+    "hit",
+    "microsoft",
+    "msft",
+    "target",
+    "upside"
+   ]
+  },
   "d93d9f756132": {
    "t": 1796670730.526723,
    "tk": null,
@@ -20114,6 +20253,23 @@
     "fed",
     "rate",
     "today"
+   ]
+  },
+  "dfb0fabcc3db": {
+   "t": 1796938311.493186,
+   "tk": null,
+   "w": [
+    "5",
+    "chips",
+    "fed",
+    "financing",
+    "hawkish",
+    "hit",
+    "neoclouds",
+    "nvidia",
+    "sinks",
+    "take",
+    "worries"
    ]
   },
   "dfc5bd581f50": {
