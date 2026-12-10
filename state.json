@@ -265,33 +265,6 @@
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1796910076.331013,
-   "title": "Supercore CPI YoY: 3.79%|FJ",
-   "ts": 1796909805.0,
-   "url": "https://t.me/FinancialJuice/152699"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796910076.331013,
-   "title": "❗ US Supercore CPI MoM: 0.45%, Previous 0.4%|FJ",
-   "ts": 1796909797.0,
-   "url": "https://t.me/FinancialJuice/152698"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796910076.331013,
-   "title": "US CPI November 2026 Report|FJ",
-   "ts": 1796909486.0,
-   "url": "https://t.me/FinancialJuice/152697"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796910076.331013,
    "title": "❗ US CORE CPI YOY ACTUAL 2.9% (FORECAST 2.9%, PREVIOUS -) $MACRO|FJ",
    "ts": 1796909444.0,
    "url": "https://t.me/FinancialJuice/152694"
@@ -979,6 +952,33 @@
    "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates",
    "ts": 1796914164.0,
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796922370.020125,
+   "title": "Freddie Mac: US 30-year fixed-rate mortgage averages 7.23% in Dec 10 week vs 7.21% prior week|FJ",
+   "ts": 1796922146.0,
+   "url": "https://t.me/FinancialJuice/152778"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796922370.020125,
+   "title": "Harmony Gold Mining retreats nearly 7% amid weakness in precious-metal miners",
+   "ts": 1796922000.0,
+   "url": "https://seekingalpha.com/news/4681269-harmony-gold-mining-retreats-nearly-7-amid-weakness-in-precious-metals-miners?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796922370.020125,
+   "title": "American Bitcoin slides 12% as broader market pullback coincides with retreat",
+   "ts": 1796921778.0,
+   "url": "https://seekingalpha.com/news/4681290-american-bitcoin-slides-12-as-broader-market-pullback-coincides-with-retreat?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1667,6 +1667,7 @@
   "86b7fbd5e427": 1796657154.917595,
   "86c5b2bc5d54": 1796854429.581005,
   "86ea51e6e8b5": 1796898575.482465,
+  "875e6120a8e9": 1796922370.020125,
   "87a44f28d7fd": 1796678120.247187,
   "882e4614ea38": 1796826180.541213,
   "882fe0cfe486": 1796853555.644292,
@@ -1736,6 +1737,7 @@
   "933228892604": 1796843975.715265,
   "9378786e8a10": 1796905445.642337,
   "940342b0e067": 1796849493.727754,
+  "9413b30a4785": 1796922370.020125,
   "941c30b6a568": 1796804910.807064,
   "949927450d9d": 1796845889.423512,
   "94e35c6f6dce": 1796841894.924773,
@@ -1827,6 +1829,7 @@
   "a21290834c18": 1796679475.62074,
   "a213f54d51d6": 1796830405.968528,
   "a23a18418eb6": 1796647786.265067,
+  "a2721e19d016": 1796922370.020125,
   "a2788bdf59d4": 1796645944.303541,
   "a293c4f345ef": 1796725754.908898,
   "a296a55e5def": 1796733698.285158,
@@ -1950,6 +1953,7 @@
   "bf122f1694a6": 1796916034.401202,
   "bf2976340a42": 1796768303.01942,
   "bf42ef851372": 1796915451.944164,
+  "bf4654c8d0f8": 1796922370.020125,
   "bff92eefc152": 1796912427.667682,
   "c037e43ba61a": 1796816652.637359,
   "c03ef5a15763": 1796852346.529498,
@@ -12091,6 +12095,21 @@
     "turns"
    ]
   },
+  "875e6120a8e9": {
+   "t": 1796922370.020125,
+   "tk": null,
+   "w": [
+    "12",
+    "american",
+    "bitcoin",
+    "broader",
+    "coincides",
+    "market",
+    "pullback",
+    "retreat",
+    "slides"
+   ]
+  },
   "87a44f28d7fd": {
    "t": 1796678120.247187,
    "tk": null,
@@ -14495,6 +14514,27 @@
     "tesla"
    ]
   },
+  "a2721e19d016": {
+   "t": 1796922370.020125,
+   "tk": null,
+   "w": [
+    "10",
+    "21",
+    "23",
+    "30",
+    "7",
+    "averages",
+    "dec",
+    "fixed",
+    "freddie",
+    "mac",
+    "mortgage",
+    "prior",
+    "rate",
+    "week",
+    "year"
+   ]
+  },
   "a2788bdf59d4": {
    "t": 1796645944.303541,
    "tk": null,
@@ -16314,6 +16354,22 @@
     "rate",
     "tees",
     "why"
+   ]
+  },
+  "bf4654c8d0f8": {
+   "t": 1796922370.020125,
+   "tk": null,
+   "w": [
+    "7",
+    "gold",
+    "harmony",
+    "metal",
+    "miners",
+    "mining",
+    "nearly",
+    "precious",
+    "retreats",
+    "weakness"
    ]
   },
   "bff92eefc152": {
