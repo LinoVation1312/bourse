@@ -262,69 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796850726.436804,
-   "title": "The Fed Raises Rates: Reconsider The 60/40 Portfolio, But With A Twist (NASDAQ:SPY)",
-   "ts": 1796848713.0,
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM3lDbXpzNTZXYzZZRmF0dlllUHNTdUludlBQOU1Zc1Z6VVg4WnF1ZV82M3JBcUIyZzBUanZXaTJmbTJQcHM5NDdab2d4TlFZNVpnTVFXWGU1LVhSbG9mRDNnWUxydHJBemdGcGJnTWFoTXZhZVlsWmpCYTI3dWJMVlpWVUM0dndOZTJ4NUZlQTlfRlNFTmQ0ZHRIczVFaGVlVkdKVUVOUzhvTTNyS1FRc2E3V1dOT2ZvV1ExZ2UyN0ZvQTczRGc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796850726.436804,
-   "title": "US stocks and yields fall; Fed hikes, signals more rate increases",
-   "ts": 1796848364.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmlUNkh2UVg0YmZtNENkNVYzVl9JU0M1cmdwRVFWY05SRmpHYkw3bHNDNmJfZ3RJcV9YcmJlVXV2eVVSdUtHQjRWOGJpR2VRZUpmVHpJekZJY3F1aU1OQTNXbmxTQkp0QmhVRzQ4MzJOSy1YcTFDZkpJaHpLYTFyYzJadWxYZVFGLXVmdmdkUzVRZlotdmFiV29QVmhxc3YzMkE?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 8,
-   "src": "CNBC",
-   "t": 1796851775.783181,
-   "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-   "ts": 1796851734.0,
-   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "MLQ.ai",
-   "t": 1796851775.783181,
-   "title": "S&P 500 ends flat after Fed hike, erasing a 1.4% drop; Micron jumps 11%",
-   "ts": 1796851636.0,
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVUxlMFUxS3pXcl94YkhYZkNfcExLZ1R4NFZ1a1JnLXNkNG40THBFbmxweEVFdG5WUEVoXzU2Y2hjSjg3WlJKcy01T1dYU1paeUxIbnBmQUNMelAyVDVXNUN3X0hHMW0wUXJIS21OQ081N0pEbEowTEc3MmNMQkdUSVpYWTNsQUdHSk9KaTRBaw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "MarketWatch",
-   "t": 1796851775.783181,
-   "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
-   "ts": 1796851380.0,
-   "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Kiplinger",
-   "t": 1796851775.783181,
-   "title": "Stocks Stabilize After Hawkish Fed Raises Interest Rates: Stock Market Today",
-   "ts": 1796850712.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTks2TlZTUEJMNTc5cGFBWDdGTEJISnFKNTBSS3pwSjlabkgxSUYtZ1gxYjJZRUpRd0ZXNUhRazdram9tX1NxRUYtSEZ2Q05jeEhkZ3ZpTDJ3UEd0LVlNS01BWnpBLXlJbFlRQWVQUFBScjM0b1FlbXRSalQ1U0xVTHB1QjlGZnFWeDlpVjBPQ1lLdGtyeEVVOWNtZ1p5NVU1aEhuOFBvaENhaE9iTWJrTXNtdmhWTmY4WlE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796851775.783181,
-   "title": "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email",
-   "ts": 1796843448.0,
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcWtHemVhaVpzM29JT201Sk53UVFsZl9jc29hdkRVNmZ0Wkx1N2RPNkxPbUNmZGNtZG9ocWdZZ3FZQk9nSE9vak16WllCdHYwTTlGTWdtZmNfYkJ4c2liMWVIcGhpU3F4bFcwaHJuV1ctc0N2akJVakVEQmF0VkdHb2F5VHZKZFIwQ2tCUVlBQTVBQXJRYVVXR0d1d2NCMkZDd21IQlFRcC1kalBXWTJBc25SWkN1YXJWbFJUVml3LUxUNTdIMU9JVnVsRVdNUUR4UDhMc2lBVFBFdWxL?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Crypto Briefing",
    "t": 1796851775.783181,
@@ -979,6 +916,69 @@
    "title": "VinGroup stocks lead the rally, billionaire Pham Nhat Vuong adds nearly $1 billion to his fortune.",
    "ts": 1796887677.0,
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUJJd3dhT0xsSXJ5OWZPdjdLUlFOU01sLVExV1k5Nk9obDdBaWFUbEhueUlZTXR3b1ZOc0JZbDFCXzB4QU96U2N4bjViZkg1NWkwZ0ZEcHJPR1FvWWRVTDBfN3RlVkU0X0V4NDN4UEczNVdkNU5CMDJKNEtGaWdhUVMyQXFKUnVUcTFiWU92eTRCZEEwZXc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796891785.609064,
+   "title": "SNB: Energy inflation likely to decline in coming quarters.|FJ",
+   "ts": 1796891590.0,
+   "url": "https://t.me/FinancialJuice/152650"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796891785.609064,
+   "title": "SNB: Medium-term inflationary pressure has increased only slightly so far|FJ",
+   "ts": 1796891539.0,
+   "url": "https://t.me/FinancialJuice/152646"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796891785.609064,
+   "title": "SNB: Closely monitoring developments of inflationary pressure.|FJ",
+   "ts": 1796891534.0,
+   "url": "https://t.me/FinancialJuice/152645"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796891785.609064,
+   "title": "SNB sees inflation at 1.1% in Q3/2029|FJ",
+   "ts": 1796891516.0,
+   "url": "https://t.me/FinancialJuice/152643"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796891785.609064,
+   "title": "SNB: Seeing initial signs of broader inflation dynamics|FJ",
+   "ts": 1796891501.0,
+   "url": "https://t.me/FinancialJuice/152641"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796891785.609064,
+   "title": "SNB sees 2026 Swiss GDP growth at 1.7% (previously 1.5-2.0%)|FJ",
+   "ts": 1796891494.0,
+   "url": "https://t.me/FinancialJuice/152639"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796891785.609064,
+   "title": "SNB sees 2026 inflation at 0.7% (previous forecast was for 0.7%)|FJ",
+   "ts": 1796891453.0,
+   "url": "https://t.me/FinancialJuice/152634"
   }
  ],
  "journal": [],
@@ -1144,6 +1144,7 @@
   "1cca223be37e": 1796651384.930555,
   "1ced358f29ce": 1796851775.783181,
   "1d6129d63814": 1796753912.226062,
+  "1d64a71901b5": 1796891785.609064,
   "1db797ec4b22": 1796845422.904535,
   "1e565f3db6bd": 1796710729.260359,
   "1e7ef67bfbc4": 1796853156.803905,
@@ -1267,6 +1268,7 @@
   "3aba13f67812": 1796847282.503935,
   "3ad3053dd4ea": 1796885321.27099,
   "3bb389f9d852": 1796888652.169592,
+  "3bbc0f1a4be4": 1796891785.609064,
   "3be9af0ea8a2": 1796650585.101759,
   "3c4edf2b3702": 1796843526.385863,
   "3cd1e7aa2694": 1796764717.624732,
@@ -1323,6 +1325,7 @@
   "4b7ab8a54d62": 1796662369.518848,
   "4bff4cbc9c67": 1796848494.737773,
   "4c68bd2e2c82": 1796746479.97207,
+  "4c6cc64d164e": 1796891785.609064,
   "4c9409c751da": 1796656100.00918,
   "4ce21acbe04c": 1796763550.507847,
   "4cfe163cf5ea": 1796742352.142989,
@@ -1366,6 +1369,7 @@
   "579e1a157426": 1796648173.51946,
   "57df7291c37b": 1796712831.688428,
   "583d8b5ea212": 1796712831.688428,
+  "58886f53f3e3": 1796891785.609064,
   "59005f3d5c46": 1796844969.675792,
   "596330f72305": 1796843526.385863,
   "5975493d841d": 1796837942.623423,
@@ -1395,6 +1399,7 @@
   "5e39364e355e": 1796678605.359592,
   "5f40b9787db7": 1796844969.675792,
   "5f74ad9f14a8": 1796850726.436804,
+  "5f78668e7947": 1796891785.609064,
   "5fde4179cfb9": 1796840236.267305,
   "5fe09da8f6ae": 1796666539.383959,
   "60334881a23d": 1796672364.720946,
@@ -1474,6 +1479,7 @@
   "733ca5f2a7d7": 1796843975.715265,
   "73a33b3c1423": 1796826180.541213,
   "73cc31a6d14f": 1796843975.715265,
+  "73ff018cd6f7": 1796891785.609064,
   "7408a14a1a28": 1796810396.102981,
   "74c91cd4cf33": 1796843526.385863,
   "74d1831162fa": 1796888652.169592,
@@ -1583,6 +1589,7 @@
   "8db794b5a2a5": 1796656100.00918,
   "8dcdd9167e25": 1796847282.503935,
   "8df4dd18bde4": 1796749917.353202,
+  "8e0f09374198": 1796891785.609064,
   "8e2bbe5b4c8a": 1796742352.142989,
   "8f32ae5e416e": 1796725754.908898,
   "8f474d93768e": 1796714106.8016,
@@ -1654,6 +1661,7 @@
   "9c4f141e235d": 1796834232.544277,
   "9c523bea865e": 1796798685.032129,
   "9c624a4c30ed": 1796665307.768919,
+  "9c72c45ef16b": 1796891785.609064,
   "9c91294ce8bb": 1796754582.231749,
   "9cb484a42d17": 1796845889.423512,
   "9cf53ae920df": 1796719290.300981,
@@ -1853,6 +1861,7 @@
   "cc7b1ef42f99": 1796818756.570337,
   "cc814045ff5f": 1796740582.685978,
   "cc86d33d5fe4": 1796850726.436804,
+  "ccdaaac54e44": 1796891785.609064,
   "cd01479f437b": 1796711750.258106,
   "cd03a560be8f": 1796650977.472358,
   "cd0bcef9fb1c": 1796844969.675792,
@@ -4064,6 +4073,22 @@
     "year"
    ]
   },
+  "1d64a71901b5": {
+   "t": 1796891785.609064,
+   "tk": null,
+   "w": [
+    "far",
+    "has",
+    "increased",
+    "inflationary",
+    "medium",
+    "only",
+    "pressure",
+    "slightly",
+    "snb",
+    "term"
+   ]
+  },
   "1db797ec4b22": {
    "t": 1796845422.904535,
    "tk": null,
@@ -6015,6 +6040,24 @@
     "renewed"
    ]
   },
+  "3bbc0f1a4be4": {
+   "t": 1796891785.609064,
+   "tk": null,
+   "w": [
+    "0",
+    "1",
+    "2",
+    "2026",
+    "5",
+    "7",
+    "gdp",
+    "growth",
+    "previously",
+    "sees",
+    "snb",
+    "swiss"
+   ]
+  },
   "3be9af0ea8a2": {
    "t": 1796650585.101759,
    "tk": null,
@@ -6845,6 +6888,17 @@
     "which"
    ]
   },
+  "4c6cc64d164e": {
+   "t": 1796891785.609064,
+   "tk": null,
+   "w": [
+    "1",
+    "2029",
+    "inflation",
+    "sees",
+    "snb"
+   ]
+  },
   "4c9409c751da": {
    "t": 1796656100.00918,
    "tk": null,
@@ -7453,6 +7507,21 @@
     "surge"
    ]
   },
+  "58886f53f3e3": {
+   "t": 1796891785.609064,
+   "tk": null,
+   "w": [
+    "0",
+    "2026",
+    "7",
+    "forecast",
+    "inflation",
+    "previous",
+    "sees",
+    "snb",
+    "was"
+   ]
+  },
   "59005f3d5c46": {
    "t": 1796844969.675792,
    "tk": null,
@@ -7849,6 +7918,18 @@
     "mistake",
     "rate",
     "slok"
+   ]
+  },
+  "5f78668e7947": {
+   "t": 1796891785.609064,
+   "tk": null,
+   "w": [
+    "closely",
+    "developments",
+    "inflationary",
+    "monitoring",
+    "pressure",
+    "snb"
    ]
   },
   "5fe09da8f6ae": {
@@ -10674,6 +10755,19 @@
     "your"
    ]
   },
+  "8e0f09374198": {
+   "t": 1796891785.609064,
+   "tk": null,
+   "w": [
+    "coming",
+    "decline",
+    "energy",
+    "inflation",
+    "likely",
+    "quarters",
+    "snb"
+   ]
+  },
   "8e2bbe5b4c8a": {
    "t": 1796742352.142989,
    "tk": null,
@@ -11761,6 +11855,19 @@
     "post",
     "survives",
     "what"
+   ]
+  },
+  "9c72c45ef16b": {
+   "t": 1796891785.609064,
+   "tk": null,
+   "w": [
+    "broader",
+    "dynamics",
+    "inflation",
+    "initial",
+    "seeing",
+    "signs",
+    "snb"
    ]
   },
   "9c91294ce8bb": {
