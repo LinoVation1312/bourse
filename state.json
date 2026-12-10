@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Stocktwits",
-   "t": 1796928437.565915,
-   "title": "SpaceX Arizona Facility Buildout Approval Is The ‘Largest Earnings And Valuation Driver’ For SPCX Stock, Jefferies Says",
-   "ts": 1796927601.0,
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORWloN0g0cXhNYTdMUGJnQWQ5YVZycDlvZFlvVi1LTXdPWjczbm1NV25wdjFIcGQ2U1VZVHA5RklHWklLZ2ZfY2hSRjVKQUkwSi1DUEVnaHFadkhEa0I4VVdkRFc1TGxDalRkWkVwcEtpUlNTeDU1UmdvV3dILURUT1pJVjU0b2RJVnNSLWVGM051cGlPVFhwRFkyU3lYcUtrNHV5Tmh0V1BsRW1NZUtSN25PWDRvNU5ROTFpUE1zQWJwcHVsNkNjUGJqTkt1Y0lyOVJpVHN5NFVnbzJ5dFpLSE5NRW1IcU5Rb1NKTlpEV2Z0Zm9JbFFxbkNkQW45RWdXOVl3SzNxemlsM2NtX1E?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1796928437.565915,
    "title": "3 Asian Bank Stocks Retail Investors Are Watching After The Fed Rate Signal",
@@ -979,6 +970,15 @@
    "title": "IMF: executive board approves $105 million in urgent financial aid for Nepal|FJ",
    "ts": 1796940105.0,
    "url": "https://t.me/FinancialJuice/152842"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance Singapore",
+   "t": 1796940996.323576,
+   "title": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane'",
+   "ts": 1796940779.0,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcWttZldfbVowZ3o2YU9FYzdqbGdCRkZjclJVbjdvMXU1cTUwM2JyT0RzX2VIRENQYXZFNGpteEU3aHh5TWloSFNYcHBpNXFoVlJzeDZhdmVNdmRYclpOazNnX2dPTzhrdGpNcVpMamc2NGU3WVF5dmVLQ3g3Ti1kUmdzdExlcjNLYUxoV0hoNkRLSzUwWFBxWEFoSU9tcHVpd1dZSEE4TWZPeWNzaGJBbUtkQTBiX1c4VnZ6ZmJldnE4aWtoNVFMZlFOOHFHWmhE?oc=5"
   }
  ],
  "journal": [],
@@ -1414,6 +1414,7 @@
   "45dcd9192e36": 1796726274.097538,
   "4658aa8c06c1": 1796761040.819488,
   "4689a995f7a5": 1796754582.231749,
+  "469114f01f02": 1796940996.323576,
   "46981a61debd": 1796931656.63456,
   "46c0ea7ea47c": 1796656659.057105,
   "46cc914ba8de": 1796762340.16096,
@@ -8526,6 +8527,24 @@
     "recovers",
     "sell",
     "soars"
+   ]
+  },
+  "469114f01f02": {
+   "t": 1796940996.323576,
+   "tk": null,
+   "w": [
+    "blames",
+    "calls",
+    "fed",
+    "insane",
+    "interest",
+    "market",
+    "off",
+    "policy",
+    "rate",
+    "sell",
+    "steep",
+    "trump"
    ]
   },
   "46981a61debd": {
