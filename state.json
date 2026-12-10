@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796926918.180058,
-   "title": "Corning slides 7% amid broad market sell-off (GLW:NYSE)",
-   "ts": 1796926386.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaEp3YWUxbS1jTHNVMEZ0dzcwQVc1R0U1Q1lUazRLU3BJWGpMWWc3X0c5amNLWV9HZ0Jpajhjbk42RG9ta3JrMF9DazVoRmxIb2tDQmxOMHZLYmhlSmwtMzJVX1poUm9rU1ZsTFk2aVExTnBCdjF4Zkw2YmtTNTNfc0lMSjRTaDdYMlB0NkxwSEJyVzg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Nasdaq",
-   "t": 1796926918.180058,
-   "title": "Stock Market Midday, Dec. 10: Markets Slide on Inflation Data and Caterpillar Falls 6%",
-   "ts": 1796924040.0,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMVBXX3plLUxzRVl6SXRvY1ZJd2JsTkx4MTVDWlBLdl9kM3hNSXdndmphOE4yNXVGMDYxNHFGU21OczBqaG40RWExanVMaWtsYVFjM2ZXZ3hCWXp4SnR5R1A0NGlRRC1iektaVl9fYnVWUnVXekFvS21pZHIxRlR4UWFyMjltVWNZQ255TEFMSE01ZGx0MU1EUXdBN2JObEJ1S1h0MGZxRW9sdW9ZMVR3ZQ?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "Benzinga",
-   "t": 1796926918.180058,
-   "title": "Gold Down Over 1%; Ciena Shares Tumble After Q4 Results",
-   "ts": 1796923553.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNlM1VXVOcTJWRHNBYnBBUlFpZnBBOUV3bWs5YVY4RXlDRVJvcE9WTU1jLS0tRFZPQkJRRV8yMVUtRTB5dEh3MTZnQ0xHdmZHbUNnd1V1NWZOb3ZIZkVuTkVzUFAzNi1DYzhLcjFkd1doMVZvSlFQX3NxMVFZTlJRaG1MaXU3SlNNUENSZ09DWW1JTlN1VXp5czFGN0VRTHRWQ2pIRF9maTF1MGZYUnd4UDZxR0xOX1U?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1796926918.180058,
@@ -979,6 +952,33 @@
    "title": "3 US Software Stocks Sensitive To Interest Rates Including Datadog Stock",
    "ts": 1796937046.0,
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeXFiZHN4d1habXlKN0QxdUZnTDhyWHVlUUVJMlFLVVplOGlzSTdQV0V2SGVRNGhMcnFRZmdzUFRlSVRadXlwY19TQ09xVUROTzRZaklCZG1jc0hURTh0S0ViY0JfNUREYUdlVGJucU03eDFQSnlCdUdUUHZkVDZHenNHLTB0UVBONHZ3dFVqT2tVMldFYm1yVEFPMW9xaDhLY1pGc2phZWpMY3dVTzlZWWM2VmdkSDJ5LUlueEJWN1k?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "MarketWatch",
+   "t": 1796938822.442275,
+   "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+   "ts": 1796938740.0,
+   "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796938822.442275,
+   "title": "Credo Sinks 8% as Ciena’s Earnings Miss Deepens AI Networking Selloff: Barclays Sees “Endless Pessimism”",
+   "ts": 1796936380.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkp4UEo2UVp2dGdCQm5LZ21Kd3BxR0FOQ2ZnRWNKUkpVdTg4NHZnM21uNUl1Sk5oNFZMRkdmT2tvb0lwSnJZc3d5cGF5X29mZ1AtUHcxV1EzUUI4UXlGQUlUR2Q1RkJmR1c0cEtVSFMwb2ZoLVd4NGdNSXd6RnViSjNVRHdDYTdTUEgxQmI0eEhxRWVWNUJ5Yg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796938822.442275,
+   "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+   "ts": 1796938593.0,
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
   }
  ],
  "journal": [],
@@ -1176,6 +1176,7 @@
   "1c052eac44b8": 1796755449.616792,
   "1c5f224e0dd1": 1796743497.032661,
   "1c6d7d123c20": 1796816236.429411,
+  "1c75d763fb0e": 1796938822.442275,
   "1c7d7ff166f2": 1796905445.642337,
   "1c955dddf2f1": 1796753046.293057,
   "1ca5f7d1d486": 1796673897.737435,
@@ -1714,6 +1715,7 @@
   "82d20b3f76ca": 1796741385.927478,
   "82ff9def2930": 1796907258.064424,
   "830978647fb8": 1796655014.825287,
+  "83753d15bc3e": 1796938822.442275,
   "838ad254339b": 1796933127.292036,
   "83940421d264": 1796814075.188645,
   "83a0cb94602c": 1796824629.393442,
@@ -1982,6 +1984,7 @@
   "b1c5f79f2fc3": 1796844420.07948,
   "b2b8e1e7f37f": 1796846347.788154,
   "b2c2936af679": 1796815673.266392,
+  "b2e7e14bdfa7": 1796938822.442275,
   "b2ebc3964ce1": 1796823224.861844,
   "b2f1099f61ab": 1796657604.103877,
   "b3011302a358": 1796935043.854364,
@@ -4862,6 +4865,24 @@
     "record",
     "surges",
     "takeover"
+   ]
+  },
+  "1c75d763fb0e": {
+   "t": 1796938822.442275,
+   "tk": null,
+   "w": [
+    "cracks",
+    "credit",
+    "debt",
+    "did",
+    "far",
+    "fed",
+    "hiking",
+    "just",
+    "rates",
+    "riskier",
+    "say",
+    "too"
    ]
   },
   "1cb716e80b4e": {
@@ -12887,6 +12908,25 @@
     "tesla"
    ]
   },
+  "83753d15bc3e": {
+   "t": 1796938822.442275,
+   "tk": null,
+   "w": [
+    "8",
+    "barclays",
+    "ciena",
+    "credo",
+    "deepens",
+    "earnings",
+    "endless",
+    "miss",
+    "networking",
+    "pessimism",
+    "sees",
+    "selloff",
+    "sinks"
+   ]
+  },
   "838ad254339b": {
    "t": 1796933127.292036,
    "tk": null,
@@ -16878,6 +16918,23 @@
     "turmoil",
     "wednesday",
     "win"
+   ]
+  },
+  "b2e7e14bdfa7": {
+   "t": 1796938822.442275,
+   "tk": null,
+   "w": [
+    "advance",
+    "authorization",
+    "bills",
+    "chip",
+    "control",
+    "defense",
+    "export",
+    "fails",
+    "house",
+    "measure",
+    "peril"
    ]
   },
   "b2ebc3964ce1": {
