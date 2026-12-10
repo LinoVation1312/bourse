@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Bloomberg",
-   "t": 1796847957.466908,
-   "title": "US Federal Reserve Raises Benchmark Rate 25 Basis Points",
-   "ts": 1796847099.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-09/us-federal-reserve-raises-benchmark-rate-25-basis-points-video"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1796847957.466908,
-   "title": "Nvidia SEC Deadline, Broadcom Earnings Test",
-   "ts": 1796845980.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-open-interest-12-9-2026-video"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "www.marketscreener.com",
    "t": 1796847957.466908,
    "title": "Wall Street loses ground after Fed raises rates, flags more hikes",
@@ -979,6 +961,24 @@
    "title": "Quick Heal, Saksoft shares rally up to 9% as AI fears fuel cybersecurity stocks",
    "ts": 1796882598.0,
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTms2bHRuN01Rcm1HUXp3Qlk0UTA5aTRhME1KVmZXVGdiTUd1WVU5QURSdUpNS3BNcFFpVXJJRExrLTliTWoyT3NVUmVkMmFSd0JkbUo4LXNFa2IxYTMyOUtDSUxyRVVCMWppV1haVko4d2IyR0FwRmJ5aTlIUGxjNzEzSGZVYlJpTUFUQzhjeEUycm1aZEdUOE5walRCVDRBRXJLeUU4NjZWc1Q1c3FkcE9aUXlKOHdkSTJTcUJxZC1lX0pDamwxajJYMlFoMU9mU3pJdzFnNnVQUW5Lek1FT3Job1lrUdIB6wFBVV95cUxQQXBnV3lFbmZGc00xODdwNURXLW5CcFpJWExKeVlUVDBvd3BmYU5UcVVkRHY2cV9ENWRqaWJfUC1aS01ZS0MydHdUcV9SS0I2dE9JZjF1SzJVc2NNQVVjaDJEZFlra2F2TFRpeUZNUDY5V1l4OW9NSm5Fa1I3WWVtWlptRzMxV0o4OG5PTVIzLVdIUkhjQUUxZXVxMVpkR1FEUzdCeGY3R1FoanRRbG9TN0dBMGRuMmZVUEpQWHI4NkZhWTd1VjZRSGxqNUZmbXhGdmdYXzBCOTZseU1DQ1JLQ3ZDZlkzNXExdU1F?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Bloomberg",
+   "t": 1796887219.207174,
+   "title": "Egypt Inflation Quickens for First Time Since July on War Impact",
+   "ts": 1796886630.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/egypt-inflation-quickens-for-first-time-since-july-on-war-impact"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "marketscreener.com",
+   "t": 1796887219.207174,
+   "title": "FTSE 100 seen flat after Fed rate hike",
+   "ts": 1796886085.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVGt6aHF3czhwSGNneEV0R0xMQU9vaGVoSWdXUjVYTElTa2F6dkZvek5PR05MOWtfVEwxcFhEM0pESnJsVGo2dVpob0tqMFo1eE1LVU9vbXVsQkFiTUdEclRaQUVfdU5iSjVZRkl5OFdHS3JnLVQxY2NDR0tZWHBIWEVscUU0c1hlRzZsbG16Y1lrSmRDUlE?oc=5"
   }
  ],
  "journal": [],
@@ -1241,6 +1241,7 @@
   "35cee9848caf": 1796675872.838015,
   "36156ffd5300": 1796672364.720946,
   "362ba78a6e1f": 1796645944.303541,
+  "365d862e21d0": 1796887219.207174,
   "368408bba2d2": 1796654152.6436,
   "36acd20aa159": 1796673897.737435,
   "36cec5547775": 1796663981.822258,
@@ -1974,6 +1975,7 @@
   "ee45169c57f8": 1796854429.581005,
   "ee59ee81b730": 1796850726.436804,
   "ee6c739da45a": 1796847282.503935,
+  "eeb583e52ce6": 1796887219.207174,
   "eeda8acd9349": 1796650077.532835,
   "ef05fd48ae3b": 1796817075.656261,
   "ef0ce8239913": 1796847282.503935,
@@ -5612,6 +5614,21 @@
     "fed",
     "interest",
     "rates"
+   ]
+  },
+  "365d862e21d0": {
+   "t": 1796887219.207174,
+   "tk": null,
+   "w": [
+    "egypt",
+    "first",
+    "impact",
+    "inflation",
+    "july",
+    "quickens",
+    "since",
+    "time",
+    "war"
    ]
   },
   "368408bba2d2": {
@@ -16618,6 +16635,19 @@
     "market",
     "strained",
     "warsh"
+   ]
+  },
+  "eeb583e52ce6": {
+   "t": 1796887219.207174,
+   "tk": null,
+   "w": [
+    "100",
+    "fed",
+    "flat",
+    "ftse",
+    "hike",
+    "rate",
+    "seen"
    ]
   },
   "eeda8acd9349": {
