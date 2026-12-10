@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Financial Times",
-   "t": 1796910922.523479,
-   "title": "Turkey holds interest rates after foreign reserves drop",
-   "ts": 1796908893.0,
-   "url": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "financialjuice (Telegram)",
    "t": 1796911495.355235,
@@ -979,6 +970,15 @@
    "title": "US stocks fall as tech shares slide and rate hike fears grow",
    "ts": 1796918961.0,
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1796924467.420177,
+   "title": "Nvidia’s China problem: A map through the indictments",
+   "ts": 1796923892.0,
+   "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
   }
  ],
  "journal": [],
@@ -1421,6 +1421,7 @@
   "4e80d96a51a9": 1796838792.800666,
   "4eaaa71dcb8d": 1796845422.904535,
   "4f20fbfe58d7": 1796728663.911021,
+  "4f332428fe75": 1796924467.420177,
   "4f41e21023f0": 1796834232.544277,
   "4f715f113328": 1796657154.917595,
   "4fedcf032278": 1796651762.328976,
@@ -8453,6 +8454,18 @@
     "rate",
     "what",
     "your"
+   ]
+  },
+  "4f332428fe75": {
+   "t": 1796924467.420177,
+   "tk": null,
+   "w": [
+    "china",
+    "indictments",
+    "map",
+    "nvidia",
+    "problem",
+    "through"
    ]
   },
   "4f41e21023f0": {
