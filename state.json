@@ -262,60 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "The Motley Fool",
-   "t": 1796920299.856689,
-   "title": "The Fed Just Hiked Rates Again. Here's the Potential Impact of Higher Interest Rates on Bitcoin, Ethereum, and Solana",
-   "ts": 1796919601.0,
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb3BJUndvX1ROUURienF0ODNhdEhWaExYX0pyYXRoQ2otY0RqM2N0SlR6d2dGLXA4bndrRlBYdm10bGhYbDZHV1BkNkNVdGVGRnpRcDU2Nkc4RjJyOVFaOHZka3k0anhrNXVVakc1ZWplZDhLMDBQQ3ZRaHVlQlpKMzRPTzhBbjh2MHNpTkQtVllFaWMzclhhb1NoaEpPZzhUTl9xZ3g0SlRRcVZLSXVXdkpSblVkMEFlT2pMd2RyQXdpQXRWUmlzNlM0YjdoUzVtNTQtWHZCSENMU1lRa2YtaFlhVTlwR2xmNjJNT1dn?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796920884.636827,
-   "title": "US 4-Week Bill Auction High Yield 4.105% Bid-to-cover 2.92 Sells $100 bln Awards 67.44% of bids at high|FJ",
-   "ts": 1796920465.0,
-   "url": "https://t.me/FinancialJuice/152766"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796921339.324032,
-   "title": "Ciena Sinks 11% on Inventory-Driven Earnings Miss: CEO Insists “AI Cannot Scale Without the Network”",
-   "ts": 1796919860.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ1hLeURYajBkdnhwSHRlOHVxU19aV1RmRVh0dGR2czVIQ0JxNkdxNFJrdHZnZ05FcG94SmZCSnd1NmJ6OVAyRm1xWkw1ak9TZHl4bmIzTlUxZFhORjRTSFpPbHBIYVBjU1l2NXhNeUpTYjg1c2JwTENXRmRGWFJsN2ZudGZpbVpQVkVRR0tLejE2bENoMnM2Ni13QWo?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Barron's",
-   "t": 1796921339.324032,
-   "title": "Why Nvidia Stock’s 10-Q Relief Rally Is Already Fading",
-   "ts": 1796914800.0,
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MREhJU2dPclhOUzBjaTZqUDRIazRQbFlIX1E1dzd4ejR4bWx3VFc2RFZudy02aWJ2YjEwcnA0OFF0cGdVMmVKMHg3UE05T3NaQ3Q1TVNCTGhIOFhjT2VSVHN5Z3Y3dmZZLW1uLU9za3VkdEd2Sl9nUE54d04?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1796921748.731177,
-   "title": "Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more",
-   "ts": 1796921398.0,
-   "url": "https://seekingalpha.com/news/4681293-midday-need-to-know-broadcom-rallies-nvidia-chip-prices-surge-on-china-black-market-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1796921748.731177,
-   "title": "Venezuela’s $238 Billion Debt Pile Looms Over Wild Bond Rally",
-   "ts": 1796921035.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/venezuela-s-238-billion-debt-pile-looms-over-wild-bond-rally"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Investor's Business Daily",
    "t": 1796921748.731177,
@@ -979,6 +925,60 @@
    "title": "Billionaire Cliff Asness’ AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter",
    "ts": 1796931508.0,
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEtJa3kzT0J2UFl6MnFhaDRMYzVxY1pRd0VTbVp1ajFvX0dmckhfVVhuWDJ2b1Vrc1pjNEs1OENnYmVvQmhfcXZYRlFvajdVVy1kTElLZ3FvWVlLTlZ5dDdySGUyRXlmSl9UM3h1VHJUODFtS1NrQ1RnRWV2UHk2RlVCcloydTBxX3pLUUlqMWtBSmVJaTVreXlkOXNhcXF2LXR3?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 8,
+   "src": "TradingView",
+   "t": 1796933127.292036,
+   "title": "Ciena Stocks Plunge 10.81% as Fourth-Quarter Earnings Miss by 19 Cents",
+   "ts": 1796929936.0,
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ1YzQjJjUXpiekJNYmhwUDB4LWVPU2x3ekx5SERNUk1pNW83TXlJQnd0YzZpTTVSaDdxdGJ0eXNWV0dqdzhFRmYzRGRLZFFPYlJNWFRBNV92b2R3a0Zhc043YlJfcHNBNXBuS2VsUm8zczlHRXFuNm5SMUhnMHBkUVZfNzlNNks1M09GTGhBcV9LRV81cjZGZTJ5T2N5eEgwUWRmSVhJUDFOQTdGOU83REhKLWVfU1NuM3FhUk5JX3lad2gwS0R0Yw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "USA Today",
+   "t": 1796933127.292036,
+   "title": "Dow plunges 1,300 points as inflation and rate hikes squeeze AI",
+   "ts": 1796932440.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZTZvSWQ3QU1GM1R2cXlHaVJPSHZBVlpkTjVYc2RpbGxxUi1ZRUhfTFlpLWM0M2Rmbmg0YXdJRU5MTUhFVWtkZFBlRVVVT3kyZmZnaVZ4NFdhVWVLR3BPY1k1WTBoUm12ZV83UmJfUHM5MllDNjVobEt4d3EwbE0tZG1oNzBoSHc1SHREX3Z3aVp2cGpCcDZ2X2w4ZXQxS1JLcTJ4a3NpSkFFR1dIYkE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1796933127.292036,
+   "title": "November CPI Doesn't Change The Fed's Math (SPX)",
+   "ts": 1796932363.0,
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQakNPcXFfUmFsUTJ2ZGVTaFNxTW9BSmh2dDc2ODRxTDRWNmd6dTI2c2oxLWVIam9HUlZuV0lmLUxEYURPdHBZLVBBbHNpOTVZb1YyODBRcUp4QjQwTFlhNWJSTDlpTGhGUnVfM2FTdTZkeXNCVWl0aUJGWUdha0pGN0xR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Invezz",
+   "t": 1796933127.292036,
+   "title": "Evening digest: Nvidia falls, US inflation fuels Fed bets",
+   "ts": 1796931557.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmdFb2NEM0F2VXNTSjdESXhKUWZVMDUwS3NNZExXdksyTXVyN1ViaFhfWmh2WnJzMTE3SVRHUHB5UkhQTTJvU21yRThvRnZJRjBzRHloVFc1UTk4VGZGUUt4d1J6blc0X1F1TDVaMVVveWtrZFk0MUxaN2dSYU9fX2hmUmNfV2UwMWZGaS0wRThTNmtreTFodXR3?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "marketscreener.com",
+   "t": 1796933127.292036,
+   "title": "US Equity Indexes Sink as Core Inflation Supports Fed's Hawkish Thesis While West Virginia Datacenter Buildout Halted",
+   "ts": 1796931019.0,
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUFZZR0NxRTN2NEVENnE1SDFvNkRNWS1EdUtfQkJZUzU2MHpFeHZGT3JwSTc4clprWDhjdFNiZkhSS09hckJxakJtUDV1QTU5WjA0U3N5Nnk0bEFuWmpPSFZiYTNUNFlRMlhBZkQtNEI3d1M2UlRndVdrb2FGV2Z4VFJFZEFrRnZ6TWRDTVdaOU1KT2hMSUQzcXRibVdxNkd3YkhtNjFMdDN3QnVLQXR2bEZHUEd5YnZDbGU1T21wenRGMFBNWkpZVU0xc2lTLXVONWd6LUcyRVI2dkx6SDl4aVRjeHFUOFhp?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796933127.292036,
+   "title": "Oil and gas industry reaps $1 trillion windfall from Iran war, Wood Mackenzie says",
+   "ts": 1796930687.0,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONElTVE1jTEhhYkdzRDM5Q2FNbXRXbjFZejBSTVVMY0c1cVZnTm5RSDJaekc0R1lENV81X0lRNUVqMEhwdWdBVDRNLVI2cDhyNmJ2aEZ3dFhuaTdqc0VtbW1WcXZaTmJXQXBVeGZ2aFJXdk15N0Rqb1Z1N3R5M2VBa3kzcmg0OXBvNlZMeFRJSk9NNFRkUExDc2s5a2ppYnA2ZU1xV0ROamNzMUk2dGdVQXRGOUFzSHRoaF9MZFJHdXVjMWYwaW8yVEhxa25xQ19VOVFZ?oc=5"
   }
  ],
  "journal": [],
@@ -1452,6 +1452,7 @@
   "4e4d6665f694": 1796650585.101759,
   "4e79c0ca2111": 1796829085.158929,
   "4e80d96a51a9": 1796838792.800666,
+  "4e9b1a75ef3c": 1796933127.292036,
   "4eaaa71dcb8d": 1796845422.904535,
   "4f20fbfe58d7": 1796728663.911021,
   "4f332428fe75": 1796924467.420177,
@@ -1478,6 +1479,7 @@
   "5553a235c94a": 1796744348.700362,
   "557e7cd0f26d": 1796830405.968528,
   "56be5a5836c0": 1796670730.526723,
+  "57086e70129e": 1796933127.292036,
   "5777bb08ed5a": 1796711750.258106,
   "577f76e0f173": 1796761525.177249,
   "579e1a157426": 1796648173.51946,
@@ -1695,6 +1697,7 @@
   "82d20b3f76ca": 1796741385.927478,
   "82ff9def2930": 1796907258.064424,
   "830978647fb8": 1796655014.825287,
+  "838ad254339b": 1796933127.292036,
   "83940421d264": 1796814075.188645,
   "83a0cb94602c": 1796824629.393442,
   "83d9e2acaf3c": 1796751265.612762,
@@ -1755,6 +1758,7 @@
   "8df4dd18bde4": 1796749917.353202,
   "8e0f09374198": 1796891785.609064,
   "8e2bbe5b4c8a": 1796742352.142989,
+  "8e9cbc705289": 1796933127.292036,
   "8eeb0403b13b": 1796899246.970814,
   "8f32ae5e416e": 1796725754.908898,
   "8f474d93768e": 1796714106.8016,
@@ -2143,6 +2147,7 @@
   "d680600e3015": 1796883988.755526,
   "d690c9a2be93": 1796843526.385863,
   "d725a0142c74": 1796809020.047129,
+  "d74a1df94986": 1796933127.292036,
   "d75bf95fa369": 1796647786.265067,
   "d7c637ad77d2": 1796910076.331013,
   "d7e9f45b7a67": 1796680280.273402,
@@ -2325,6 +2330,7 @@
   "fdbf8222358f": 1796764308.787417,
   "fdc3bdc7092b": 1796681375.283734,
   "fdfef0703c7b": 1796842749.749435,
+  "fe2a763380dc": 1796933127.292036,
   "febc32f09c72": 1796758990.764066,
   "fecebf4da4e8": 1796733698.285158,
   "feebd7c2bd92": 1796843975.715265,
@@ -8993,6 +8999,20 @@
     "wall"
    ]
   },
+  "4e9b1a75ef3c": {
+   "t": 1796933127.292036,
+   "tk": null,
+   "w": [
+    "bets",
+    "digest",
+    "evening",
+    "falls",
+    "fed",
+    "fuels",
+    "inflation",
+    "nvidia"
+   ]
+  },
   "4eaaa71dcb8d": {
    "t": 1796845422.904535,
    "tk": null,
@@ -9377,6 +9397,19 @@
     "sandlot",
     "skin",
     "surges"
+   ]
+  },
+  "57086e70129e": {
+   "t": 1796933127.292036,
+   "tk": null,
+   "w": [
+    "change",
+    "cpi",
+    "doesn",
+    "fed",
+    "math",
+    "november",
+    "spx"
    ]
   },
   "577f76e0f173": {
@@ -12564,6 +12597,27 @@
     "tesla"
    ]
   },
+  "838ad254339b": {
+   "t": 1796933127.292036,
+   "tk": null,
+   "w": [
+    "buildout",
+    "core",
+    "datacenter",
+    "equity",
+    "fed",
+    "halted",
+    "hawkish",
+    "indexes",
+    "inflation",
+    "sink",
+    "supports",
+    "thesis",
+    "virginia",
+    "west",
+    "while"
+   ]
+  },
   "83940421d264": {
    "t": 1796814075.188645,
    "tk": null,
@@ -13405,6 +13459,21 @@
     "monde",
     "opr",
     "voyageurs"
+   ]
+  },
+  "8e9cbc705289": {
+   "t": 1796933127.292036,
+   "tk": null,
+   "w": [
+    "1",
+    "300",
+    "dow",
+    "hikes",
+    "inflation",
+    "plunges",
+    "points",
+    "rate",
+    "squeeze"
    ]
   },
   "8eeb0403b13b": {
@@ -19241,6 +19310,23 @@
     "two"
    ]
   },
+  "d74a1df94986": {
+   "t": 1796933127.292036,
+   "tk": null,
+   "w": [
+    "1",
+    "gas",
+    "industry",
+    "iran",
+    "mackenzie",
+    "oil",
+    "reaps",
+    "trillion",
+    "war",
+    "windfall",
+    "wood"
+   ]
+  },
   "d75bf95fa369": {
    "t": 1796647786.265067,
    "tk": null,
@@ -22069,6 +22155,22 @@
     "research",
     "societe",
     "sticky"
+   ]
+  },
+  "fe2a763380dc": {
+   "t": 1796933127.292036,
+   "tk": null,
+   "w": [
+    "10",
+    "19",
+    "81",
+    "cents",
+    "ciena",
+    "earnings",
+    "fourth",
+    "miss",
+    "plunge",
+    "quarter"
    ]
   },
   "febc32f09c72": {
