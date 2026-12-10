@@ -265,24 +265,6 @@
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1796886118.379296,
-   "title": "NORWEGIAN CPI MOM ACTUAL -0.1% (FORECAST -0.1%, PREVIOUS 0.3%) $MACRO|FJ",
-   "ts": 1796886048.0,
-   "url": "https://t.me/FinancialJuice/152627"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796886118.379296,
-   "title": "❗ GERMAN CPI FINAL YOY ACTUAL 2.6% (FORECAST 2.6%, PREVIOUS 2.6%) $MACRO|FJ",
-   "ts": 1796886038.0,
-   "url": "https://t.me/FinancialJuice/152624"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796886118.379296,
    "title": "❗ GERMAN CPI FINAL MOM ACTUAL -0.5% (FORECAST -0.5%, PREVIOUS -0.5%) $MACRO|FJ",
    "ts": 1796886034.0,
    "url": "https://t.me/FinancialJuice/152623"
@@ -979,6 +961,24 @@
    "title": "Stock Market Today: Dow, S&P 500, Nasdaq-100 Futures Sink After Fed Raises Rates and Signals More Hikes Ahead",
    "ts": 1796904480.0,
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUTNkTnZxV3NvZXJON0ZjbTF1U2hHOURYNlhTVm9Fb2c1eWl1ODZlMXpLM1llcW9HR3Vxc0Rwa3BmUWRzUkVVRnhpcGRqX0NXZldyNldhbjY3RnhFLWFXY192WU0tYXkteHAwMzZ5cmFDYktLR1RFQzN5SEU5dmNWRE1vQi1zenhtZTdha3pzVGxubG93MnpkYk9fYTA3UFZvZ0NIYURNTkI5cnBDaEhveElObXhCNFlLNzVqc3JyMzJlZHotM0hOWWpxaWRib2Q0cWVXZ1VlblREdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1796906487.036059,
+   "title": "One more Fed rate hike or three? Today’s inflation report could be the first test.",
+   "ts": 1796905620.0,
+   "url": "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796906487.036059,
+   "title": "Inventiva: FDA Precedent Offers Hope After An 82% Collapse",
+   "ts": 1796905585.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRG1QeXpZMXBBajZoMUF1TzFSaGNCOTM1VlEyS2RCNXVNRmRsWjNfQWpPNWpFOXRMTm5HS1M3V2hoTTEzTDBpUE91Tm14T0tiN19RNGtyV0tJUjI1RXlaSXAxWVVIUG91Yzc4LWY2Y3duenZVcEZZNkJua1ZmbzFfbzg5bVc4d2F2YW9mbnN2RWNidFI5YU1CVWd5eExmbThNdVo3YURMZ0JHSWxB?oc=5"
   }
  ],
  "journal": [],
@@ -1170,6 +1170,7 @@
   "20da909144b9": 1796904056.343537,
   "20e491b8af07": 1796892964.382057,
   "20fc0b117f89": 1796669565.016498,
+  "210788e69bc2": 1796906487.036059,
   "2195d9a8cbaf": 1796751265.612762,
   "21a4438f8193": 1796726693.945852,
   "225cb4306662": 1796743497.032661,
@@ -1589,6 +1590,7 @@
   "85b2c4a998f7": 1796829765.268335,
   "85c9bfd3baa4": 1796903619.658591,
   "85ea7e1976c4": 1796710729.260359,
+  "861fd9674421": 1796906487.036059,
   "86993eb136d4": 1796797330.872909,
   "86b7fbd5e427": 1796657154.917595,
   "86c5b2bc5d54": 1796854429.581005,
@@ -4520,6 +4522,23 @@
     "rendre",
     "visant",
     "vont"
+   ]
+  },
+  "210788e69bc2": {
+   "t": 1796906487.036059,
+   "tk": null,
+   "w": [
+    "could",
+    "fed",
+    "first",
+    "hike",
+    "inflation",
+    "more",
+    "one",
+    "rate",
+    "test",
+    "three",
+    "today"
    ]
   },
   "2195d9a8cbaf": {
@@ -10875,6 +10894,19 @@
     "revue",
     "spacex",
     "tesla"
+   ]
+  },
+  "861fd9674421": {
+   "t": 1796906487.036059,
+   "tk": null,
+   "w": [
+    "82",
+    "collapse",
+    "fda",
+    "hope",
+    "inventiva",
+    "offers",
+    "precedent"
    ]
   },
   "86993eb136d4": {
