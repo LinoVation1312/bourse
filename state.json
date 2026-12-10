@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "Financial Times",
-   "t": 1796855412.813892,
-   "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
-   "ts": 1796855352.0,
-   "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796855412.813892,
-   "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' to Megaspeed, Jensen Huang's salary falls to $1",
-   "ts": 1796853905.0,
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUDhIZ2pPM0FBMWhtTml4aTVLQTg4M1JZOTBTRDlRV3VWRndlR0lyS0RkeF90OFBYdWVQdzlVMWdkcDlIWV9ma0NYWDd5Q081VEkwUmpCWHp0QjAxc3lIcXltenEzOGUzSEdKQWJEcHlzbTkzNkNFNEpxSG12aE92QWxlM0RESGVSYURpN0VSbU9ZMlh4Zzh6WXgtLTRwdjVhZUNGX3pkZDN6RHNRN3VoR1lJMzcwUkJjOTNTc0lYdkRlZ1NmQjJodjZGODZzdk1wTzcweVRjWWJqc0h4VHRNX091MFFJeU5UM3Z0dXQ2V01QMXlJcm50ZTRxWm1Hdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 9,
-   "src": "Invezz",
-   "t": 1796883988.755526,
-   "title": "Why Samsung and SK Hynix stocks are soaring despite the Fed rate hike",
-   "ts": 1796882352.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWVJHYVpBd25ncXJBbTRobVFVZlZiTEc1V0NHczdIUFl5TFVaNGlRNk9mbi1HYWxhY0VjM1M5LWs4SzNRamdUR01TbVRtbVl4R3lkV1lYQVM2dTNMOUUxVXlHb25JcVhEY0F4ME1CaW05Q1Nhc1dmU294bFJZREFFSng5TVVNdjktejVUMWtfS2tlaTJnNVU1QTlxRWd5aGhCYUlwa0szbnJyRUVl?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "CNBC",
-   "t": 1796883988.755526,
-   "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-   "ts": 1796881312.0,
-   "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Bloomberg",
@@ -979,6 +943,42 @@
    "title": "Sterling slips after Fed rate hike, focus turns to data",
    "ts": 1796900268.0,
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSVFxRWtvaXZJMERLUkNZSTZIWl9zc1lxT09fMXloTHRmV1cyTnFFLU5ReGVkRENnMXFneGNHMGtLeDlLdG1BRG1ZUzFQNzR6Y1FIWVVoY3kzdmRMUDljaHpNUWp3WkFhUmlhY2pxNkF6T2MzU2V5OVMzV1ZWTWVXRkhuYm1GNEs5S0NUZEtWNG8wV3VnU2w0eHRuYUlILWROOUN2OGlUTlp6dms?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "MarketWatch",
+   "t": 1796901503.456533,
+   "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+   "ts": 1796900760.0,
+   "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Vietnam.vn",
+   "t": 1796901503.456533,
+   "title": "Fed raises interest rates and forecasts for 2027.",
+   "ts": 1796898425.0,
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JcW5tOHhlSW10dzE2VEhBLWlfTXBUOTJwTmZ3ckdSM2FwOHhMdkxpM1hETjFPYUJVb0dIWkJTZjFFeW54c25WS3BxN0hJMzhyanBPYzNSa25jQlZOQVJ5LXJqdkhkNGtPSmZlb2NhNGlkYThk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Wisevoter",
+   "t": 1796901503.456533,
+   "title": "Stock Index Futures Fall as Fed Delivers Quarter-Point Rate Hike and Signals More in 2027",
+   "ts": 1796900580.0,
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05UkdlQTJyV1hOZTEzVDJQMkM0UFh1YWh3d21EMkNFbGZ1SndqMnYyak5XRmJ6T1JjUm1sbDByMHVKWFctNGt0WGVac1lxMmkwMzJyWTFoSk1RbmhpU29OMEdPenFPM2VJR3J6YlBQWVlnOWNDemVid0VmWnpxbHM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796901503.456533,
+   "title": "After Plummeting 27%, Is IonQ Stock a Buy Heading Into 2027?",
+   "ts": 1796899201.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRlpNUFp4UDNrc0FUSHJOQUt2Z2ltV1FHX2xBcXBzZ3pRM3pLVHd1Y2pkSnN3UmJYdG9HUlhERzRYMm55Mjl4Sk9NUDZOdXpvclZYQWd0bWJ3SXFKdC1ldU8wMmEwb1NOVVRtLUpMZl92dnl2MTRHak9jRzVFdlVEcVNHU040MkFrM05zSlllWEkxNE5xVmRTVg?oc=5"
   }
  ],
  "journal": [],
@@ -1203,6 +1203,7 @@
   "2af3abde8dbe": 1796729933.291108,
   "2b02216f4f81": 1796670730.526723,
   "2b3b87f4750c": 1796843526.385863,
+  "2b62d0291b2a": 1796901503.456533,
   "2b8239ae3e54": 1796840236.267305,
   "2bdf98f5fe0a": 1796753912.226062,
   "2c1aa416fd95": 1796672364.720946,
@@ -1327,10 +1328,12 @@
   "473cf1282bac": 1796834772.080396,
   "473e906bef66": 1796851775.783181,
   "475442a82a84": 1796832734.064049,
+  "4790624f169a": 1796901503.456533,
   "47e2c70aa395": 1796650585.101759,
   "47fac42bf223": 1796745501.660713,
   "48220b1ca131": 1796843975.715265,
   "482af98deba8": 1796764717.624732,
+  "4862ea0b8c68": 1796901503.456533,
   "48bd483cd8a3": 1796725754.908898,
   "48d6ff747ded": 1796750371.105336,
   "49cb4f3be20f": 1796845889.423512,
@@ -1443,6 +1446,7 @@
   "643fdd74d686": 1796835625.480798,
   "64b0386ea577": 1796660693.996089,
   "64f2dee421ce": 1796764717.624732,
+  "6508ada5b8e8": 1796901503.456533,
   "655f3b16455c": 1796750801.693092,
   "6561809fcdf2": 1796820594.419353,
   "659474937eab": 1796843975.715265,
@@ -1457,6 +1461,7 @@
   "67f055145519": 1796889141.224663,
   "68005703e179": 1796678120.247187,
   "68064cf9e700": 1796846347.788154,
+  "6813ab1711db": 1796901503.456533,
   "6888647b25df": 1796665680.950265,
   "68bdc5b0190d": 1796726274.097538,
   "698202882bca": 1796738247.056053,
@@ -1798,6 +1803,7 @@
   "b360882e5820": 1796854429.581005,
   "b3cadc6774eb": 1796832734.064049,
   "b48b88f45ad0": 1796843526.385863,
+  "b4bcad8c1f1d": 1796901503.456533,
   "b53f0d77a85e": 1796832734.064049,
   "b5fc14a9223e": 1796755850.657637,
   "b6c92a07d2d8": 1796853555.644292,
@@ -1846,6 +1852,7 @@
   "c1d24023d6af": 1796656659.057105,
   "c1e2dcc77ca6": 1796852346.529498,
   "c21a2ccdf902": 1796658029.342352,
+  "c2448a25c8a3": 1796901503.456533,
   "c2aa3839f3b0": 1796831445.788186,
   "c2e14e04fcb2": 1796822629.491269,
   "c356a62d9b41": 1796663531.917247,
@@ -5060,6 +5067,24 @@
     "wednesday"
    ]
   },
+  "2b62d0291b2a": {
+   "t": 1796901503.456533,
+   "tk": null,
+   "w": [
+    "2027",
+    "delivers",
+    "fall",
+    "fed",
+    "futures",
+    "hike",
+    "index",
+    "more",
+    "point",
+    "quarter",
+    "rate",
+    "signals"
+   ]
+  },
   "2b8239ae3e54": {
    "t": 1796840236.267305,
    "tk": null,
@@ -6987,6 +7012,25 @@
     "trump"
    ]
   },
+  "4790624f169a": {
+   "t": 1796901503.456533,
+   "tk": null,
+   "w": [
+    "44",
+    "6",
+    "anthropic",
+    "backed",
+    "billion",
+    "center",
+    "construction",
+    "data",
+    "deal",
+    "line",
+    "nscale",
+    "nvidia",
+    "pauses"
+   ]
+  },
   "47e2c70aa395": {
    "t": 1796650585.101759,
    "tk": "NVDA",
@@ -7041,6 +7085,22 @@
     "soars",
     "strategic",
     "urges"
+   ]
+  },
+  "4862ea0b8c68": {
+   "t": 1796901503.456533,
+   "tk": "NVDA",
+   "w": [
+    "black",
+    "bloomberg",
+    "china",
+    "chip",
+    "curbs",
+    "export",
+    "market",
+    "nvidia",
+    "prices",
+    "surge"
    ]
   },
   "48bd483cd8a3": {
@@ -8668,6 +8728,18 @@
     "today"
    ]
   },
+  "6508ada5b8e8": {
+   "t": 1796901503.456533,
+   "tk": null,
+   "w": [
+    "2027",
+    "27",
+    "buy",
+    "heading",
+    "ionq",
+    "plummeting"
+   ]
+  },
   "655f3b16455c": {
    "t": 1796750801.693092,
    "tk": null,
@@ -8884,6 +8956,21 @@
     "lot",
     "ueda",
     "warsh"
+   ]
+  },
+  "6813ab1711db": {
+   "t": 1796901503.456533,
+   "tk": "META",
+   "w": [
+    "antitrust",
+    "challenge",
+    "court",
+    "information",
+    "investigations",
+    "meta",
+    "rejects",
+    "requests",
+    "two"
    ]
   },
   "68bdc5b0190d": {
@@ -13990,6 +14077,18 @@
     "senate",
     "stop",
     "trump"
+   ]
+  },
+  "b4bcad8c1f1d": {
+   "t": 1796901503.456533,
+   "tk": null,
+   "w": [
+    "2027",
+    "fed",
+    "forecasts",
+    "interest",
+    "raises",
+    "rates"
    ]
   },
   "b5fc14a9223e": {
