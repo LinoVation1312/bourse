@@ -263,33 +263,6 @@
   {
    "kind": "neg",
    "score": 4,
-   "src": "CNBC",
-   "t": 1796892471.338991,
-   "title": "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates",
-   "ts": 1796891298.0,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MM3lHaktGMWtzcWdKcE1EcVRFZy1uUnJGdVBPUE5DMl8welBWVTRDa1NJNXBzUVFmbGRfNnU1ME16ZU93UXd4czJOY05aczNXMGlHSVZyM3J6cF9tRDd5VGFQQXprUnIxUjRCZzZEMU13Y19pWUdR0gF8QVVfeXFMTXY4RVJ4XzgzOG42cFpLUTBqQlJPR1dJMThqSjRGX3dZU1JnRjdiUXBLRzlmeTNOWnBndGpHVzlJaHlTSUVmSlJEZTVfcVA4VXNENEhMVTRiNFcxWG0yNnRXdGxVVVcyYlMzZklCaE9LZ05wLVdUTHRIR01PcA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo! Finance Canada",
-   "t": 1796892964.382057,
-   "title": "NANO Nuclear Energy Inc. (NNE) Stock Price, News, Quote & History",
-   "ts": 1796891009.0,
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84UGcyRU04Q0gxVXhsbWZoYlByR1luOE1EbkN0eF9JMzlmdjVWVE13QnEyZldtYmluamI5Nm1ScWNWcHFsVXpidTlHMnJNN3lX?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796892964.382057,
-   "title": "Fervo Energy (FRVO) Could Be 55% Undervalued Following Its Google Power Deal",
-   "ts": 1796890376.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY3IwR25Db19GRlM1T2pGQ0l3ZkFNdFBhWG9IWWNidkxkMm5EbHdUR1QxVEdqeDVCbWVkU0haaU45OWpENUE4QW1zRTVSelhBbk5QblBpSXJBMFNQd2o1R1Z2LUZFaVM3UW1VemNHSnBnUnp4S1RBX1EtSlhtUGdHZDlzUHN6U2w2YkVTR2N2XzlPdkJac2c?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1796892964.382057,
    "title": "Cintas (CTAS) Stock May Be Fully Priced As Merger Lawsuit Looms",
@@ -979,6 +952,33 @@
    "title": "JPMorgan Study Finds Average Self-Directed Investor Holds 34% of Portfolio in AI Stocks",
    "ts": 1796907120.0,
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVjBvSlRzMkVwRE5ZQ0F6WkE5YWhMV3liV3ZfeHhFdFlWWGxmdjVoR19ONWxaZUVYNmFaSWUwLWw2V0MyTzlzdV9sbTNKekhIRWRzWVEwRnpPS0R4aHZEU1NtLUdjQ0lXRG82b0xQSnQzZWdsUWkxQi1jNXlIdFRLOU16Sy1RZzBwYURrSQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1796910922.523479,
+   "title": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
+   "ts": 1796910298.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/treasuries-slip-as-cpi-data-backs-the-case-for-more-fed-hikes"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "24/7 Wall St.",
+   "t": 1796910922.523479,
+   "title": "Cerebras Systems Has Plummeted 43% Since Its May IPO: This Respected Wall Street Bank Predicts 125% Gains Despite Chatter",
+   "ts": 1796910300.0,
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWTVOeC01eTdtYnNHb1RmdG5HUkxmQ0NwMEFNUjFqaU1oYjdmbVpXV2I5bUd3bEV3T0ZPSmxCNHZPSmdwbUc3SGtDVVY5TmgzalhrSmFyYWlWQ2tUNnJzUnRWTkdLenVRSUh0c0xLSW9MVVlISS0xYTJ3Zk9IMTh1NEVha1JYNnpBNzFINlYzc3ZmMUJEd09iM1dSbjNQYTI1eFFQNkR2dWpfMjlTV1BDYllJRUdabl9wMlA0QTQwakljU2pxWVY4OHRUUDQ3VWVFRXVkYWdFZllhUEVXa051ZU8xRnZVTTBOcUpzVlpmWW9hMG1J?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Financial Times",
+   "t": 1796910922.523479,
+   "title": "Turkey holds interest rates after foreign reserves drop",
+   "ts": 1796908893.0,
+   "url": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1"
   }
  ],
  "journal": [],
@@ -1203,6 +1203,7 @@
   "25efe67ba451": 1796749917.353202,
   "26c94f407b83": 1796646784.714331,
   "27157fa81e7d": 1796841894.924773,
+  "27390e95d445": 1796910922.523479,
   "2741110c47f6": 1796717669.908483,
   "275154c24005": 1796907258.064424,
   "281aaf0009b9": 1796718374.069512,
@@ -1500,6 +1501,7 @@
   "6c5c7ce22b91": 1796823224.861844,
   "6cd57385aa30": 1796908653.350077,
   "6cd5ff8839e9": 1796744738.165497,
+  "6d53a69017eb": 1796910922.523479,
   "6d78d89606c6": 1796656659.057105,
   "6da8621559f9": 1796883988.755526,
   "6def69db2701": 1796666539.383959,
@@ -1751,6 +1753,7 @@
   "9fc6ac2a6f4b": 1796846347.788154,
   "9ff0edcc5cb3": 1796726274.097538,
   "9ff446021f19": 1796740060.141353,
+  "a00dd73681f5": 1796910922.523479,
   "a022e63789a9": 1796845889.423512,
   "a0331b3caf48": 1796739541.213121,
   "a0606c5e6c5d": 1796898575.482465,
@@ -5090,6 +5093,21 @@
     "proposal",
     "senate",
     "shutdown"
+   ]
+  },
+  "27390e95d445": {
+   "t": 1796910922.523479,
+   "tk": null,
+   "w": [
+    "backs",
+    "case",
+    "cpi",
+    "data",
+    "fed",
+    "hikes",
+    "more",
+    "slip",
+    "treasuries"
    ]
   },
   "2741110c47f6": {
@@ -9557,6 +9575,19 @@
     "portfolio"
    ]
   },
+  "6d53a69017eb": {
+   "t": 1796910922.523479,
+   "tk": null,
+   "w": [
+    "drop",
+    "foreign",
+    "holds",
+    "interest",
+    "rates",
+    "reserves",
+    "turkey"
+   ]
+  },
   "6d78d89606c6": {
    "t": 1796656659.057105,
    "tk": null,
@@ -13327,6 +13358,29 @@
     "values",
     "what",
     "year"
+   ]
+  },
+  "a00dd73681f5": {
+   "t": 1796910922.523479,
+   "tk": null,
+   "w": [
+    "125",
+    "43",
+    "bank",
+    "cerebras",
+    "chatter",
+    "despite",
+    "gains",
+    "has",
+    "ipo",
+    "may",
+    "plummeted",
+    "predicts",
+    "respected",
+    "since",
+    "street",
+    "systems",
+    "wall"
    ]
   },
   "a022e63789a9": {
