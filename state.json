@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Stocks Down Under",
-   "t": 1796854429.581005,
-   "title": "US Stock Market Today: Dow Jones Recovers From 500-Point Drop as Fed Signals Two More Rate Hikes in 2027",
-   "ts": 1796853360.0,
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53MXRsb0NhajA5T2ZpeFU4WjRmQllDRXhCT05EYk9OVzA4TjV0YnFxSVFfTnR3LVloZWVKZENjLXVKRlBZYjdqM2RFSjZWVmcteVR0aktDOS1XVlJ1YXY2eXNKcGNJa2Nmdjh1RkdQVzNxeld0RE9UOFdwbHFyZ00?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "MarketWatch",
@@ -979,6 +970,15 @@
    "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
    "ts": 1796899320.0,
    "url": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Stocktwits",
+   "t": 1796900137.5592,
+   "title": "Ed Yardeni Expects One More Fed Rate Hike In January — Says He Is Less Hawkish Than The FOMC On 2027",
+   "ts": 1796900040.0,
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPU2ZNNEhBcVEySElNUTZCakFhNWJUWE5adzB4QTF5YXowVTM1LTJGTEw3TVlEcHNzSkNtRFhhVllHQXN2V3BKTjRzRGdrc1Q2MkhoY3N3YzZINjJCQnBnd0Vrb0RrRUN2SDFpdGRESXlMM1l2U1NoZFM3dTlDYXNFZFUwc0dKTVZxVTZTcVo1cUpIQTVnVzg0aU5IRlUyeV9NMWlRUVZoSi11MjJhQ2FISk1tQldoTjZqeDRwQ2FZWkxVeTNkX09Fc3lrRHI4YlRJR3pWVG1xV1hXdEdiREZKWmtENTQ3akNDV2k2RnVmVV9uT2Fu?oc=5"
   }
  ],
  "journal": [],
@@ -1056,6 +1056,7 @@
   "09c70eb4f682": 1796813640.217831,
   "09c989dcad34": 1796668718.078496,
   "09de173417fe": 1796676635.769883,
+  "0a00ea79485b": 1796900137.5592,
   "0a1a2a1f9578": 1796821911.581919,
   "0a1ed7c2b185": 1796745501.660713,
   "0b131f7cfae5": 1796674999.796524,
@@ -2833,6 +2834,24 @@
     "retraités",
     "réindexation",
     "son"
+   ]
+  },
+  "0a00ea79485b": {
+   "t": 1796900137.5592,
+   "tk": null,
+   "w": [
+    "2027",
+    "expects",
+    "fed",
+    "fomc",
+    "hawkish",
+    "hike",
+    "january",
+    "less",
+    "more",
+    "one",
+    "rate",
+    "yardeni"
    ]
   },
   "0a1a2a1f9578": {
