@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796849493.727754,
-   "title": "Applied Materials (AMAT) Agreed To A $252.5 Million Export Control Penalty",
-   "ts": 1796847241.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcVQzSUVWalVjU3lvaU5xemxMR242YWxObThmVVEwUmJ4S1JBbFJZTnF2aVVjWS1SeDBiTmFuRktwYzVoNVhITVhlZkhyMVpGWEpzWnNlTlpmMHB6aUhHYVA1Mzk3UWhjVjRDTWhna2w3a0MzM2Y1Z3E2ZHlLQW1aS3pZNTJabDVuWXp4em9DYThZVmR5SGp3VHA4Ni1RTW8?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796849493.727754,
-   "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
-   "ts": 1796844278.0,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWRvZ0VqdTlycVBIbDU5aWRINjBybmpMQjdnX2kyT29Ncy1uTnU4OEc1Qzh6TUFXUEE3OHdlUGFtV1dLdGhCS0lYdmFXeEdCQzJRVzFIZUFpZE9hRDFHaThQOGo4QWxFSTNwQlhXaTFSaml5T3hOS3pxc2lnYmhiUURzYmJBOEhE0gGOAUFVX3lxTE9tVHE0U1FCMkcya3k4MFVJcnpuekdscklqM2o3ajJVZ1p1YTd3OWxzNy1lXzZoTlFOcWc1Tk5vd2ZZVWpUbC1UVVJ5SlNTNG53Y3RackV4Y2tMYzJOYkF6cXpKbC0xekFpenJXT2pxakJySVZpWktNdDd4ektjaGNWZDZUTlBsb2JZMXFQenc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 10,
    "src": "finance.biggo.com",
    "t": 1796850726.436804,
@@ -979,6 +961,24 @@
    "title": "TSMC November Sales Jumps 64%, But Stock Keeps Sliding",
    "ts": 1796887020.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdjd2OWw0dDBkVkNQbEtTX2JrSXVVMjhFQ1FqaldQZ2NkcHB6YmRfYy0ydHFUWFdBU0U2YllBcWI4c0ZKbkRzMmJrWGFzMlBmRTJISmU4eFFkcUtvOWJRNTlUMW5ZZlQzbndfUm95dGlpNWFsMWVzSmJoMVh1Y0Vyd1RaaGVyWWFfbHJYQm8wUFZCNUN2U1NaQg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Benzinga",
+   "t": 1796889518.632406,
+   "title": "S&P 500 Settles Mostly Flat As Fed Increases Interest Rates; Fear & Greed Index Remains In ‘Fear’ Zone",
+   "ts": 1796889215.0,
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTWxybGZuS2NvWkRnalRaYmYzMlV2UG15TEVaV2lXRUpoVWp1S2dKQTZUUFRIcEVDVVROdWpKVEg2a0NadW5xVEwyc3QzaTNYNEJEbVBqWThWRnBvVHZUS1F4Vnd1VVFJTFBlVG05blhvSFdKRjYwYXUzaVNoa1VCY1JVWjN5dC1mb3AzVlNndnBYM2xvV1Jzdy1udFhyeFVtZlc3VDEtMTJTUG9NT1VlUm9xaW5TZWNhSlBZR0RRUm9uMlFxZTNuLXRGME1oMkNuRU9fQlVZV1JLQk9uRmNYanRlT0tfaVFXT3RKbzFQbHg?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "JournalArta",
+   "t": 1796889518.632406,
+   "title": "Salesforce Co-Founder Discloses $25.4 Million Stock Sale as Shares Tumble 4.7%",
+   "ts": 1796886264.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3pmM0h6c1JjaU1uQnVncHRLLWx2MnpUb3VVX1ZNVlJhMVRkVjZlTmljU2YwTHdJdHVySXAtWDJCaFNsUVFzWDYwLUlwVGl1emFqa2lnX3BUWGhRX0VabUViWnh5VE1DZkFKYXhnMEhyQmx6Q0QydnFHOFVyb051cUFNLWlPbFZoU3Mwd0V3ZDFCRmZrX0R6Y3k3X0MwN1l2YUgtNTZudGNadGlTNHRpSndETlpTUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1119,6 +1119,7 @@
   "17b2d1369678": 1796645944.303541,
   "17b6e4b0fc18": 1796852346.529498,
   "17d374cbe408": 1796652373.798609,
+  "17e3aee5634a": 1796889518.632406,
   "17ef741eceef": 1796755449.616792,
   "183276939509": 1796814075.188645,
   "189fb0fac130": 1796816652.637359,
@@ -1604,6 +1605,7 @@
   "92cbe650a378": 1796843975.715265,
   "9307835131b6": 1796821911.581919,
   "9319960711a8": 1796817477.26872,
+  "9330f39e47da": 1796889518.632406,
   "933228892604": 1796843975.715265,
   "940342b0e067": 1796849493.727754,
   "941c30b6a568": 1796804910.807064,
@@ -3714,6 +3716,21 @@
     "problems",
     "pulling",
     "there"
+   ]
+  },
+  "17e3aee5634a": {
+   "t": 1796889518.632406,
+   "tk": null,
+   "w": [
+    "25",
+    "4",
+    "7",
+    "discloses",
+    "founder",
+    "million",
+    "sale",
+    "salesforce",
+    "tumble"
    ]
   },
   "17ef741eceef": {
@@ -11022,6 +11039,25 @@
     "nagel",
     "strongly",
     "term"
+   ]
+  },
+  "9330f39e47da": {
+   "t": 1796889518.632406,
+   "tk": null,
+   "w": [
+    "500",
+    "fear",
+    "fed",
+    "flat",
+    "greed",
+    "increases",
+    "index",
+    "interest",
+    "mostly",
+    "rates",
+    "remains",
+    "settles",
+    "zone"
    ]
   },
   "933228892604": {
