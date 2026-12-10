@@ -262,51 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1796900700.09421,
-   "title": "Sterling slips after Fed rate hike, focus turns to data",
-   "ts": 1796900268.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSVFxRWtvaXZJMERLUkNZSTZIWl9zc1lxT09fMXloTHRmV1cyTnFFLU5ReGVkRENnMXFneGNHMGtLeDlLdG1BRG1ZUzFQNzR6Y1FIWVVoY3kzdmRMUDljaHpNUWp3WkFhUmlhY2pxNkF6T2MzU2V5OVMzV1ZWTWVXRkhuYm1GNEs5S0NUZEtWNG8wV3VnU2w0eHRuYUlILWROOUN2OGlUTlp6dms?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "MarketWatch",
-   "t": 1796901503.456533,
-   "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
-   "ts": 1796900760.0,
-   "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Vietnam.vn",
-   "t": 1796901503.456533,
-   "title": "Fed raises interest rates and forecasts for 2027.",
-   "ts": 1796898425.0,
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JcW5tOHhlSW10dzE2VEhBLWlfTXBUOTJwTmZ3ckdSM2FwOHhMdkxpM1hETjFPYUJVb0dIWkJTZjFFeW54c25WS3BxN0hJMzhyanBPYzNSa25jQlZOQVJ5LXJqdkhkNGtPSmZlb2NhNGlkYThk?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Wisevoter",
-   "t": 1796901503.456533,
-   "title": "Stock Index Futures Fall as Fed Delivers Quarter-Point Rate Hike and Signals More in 2027",
-   "ts": 1796900580.0,
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05UkdlQTJyV1hOZTEzVDJQMkM0UFh1YWh3d21EMkNFbGZ1SndqMnYyak5XRmJ6T1JjUm1sbDByMHVKWFctNGt0WGVac1lxMmkwMzJyWTFoSk1RbmhpU29OMEdPenFPM2VJR3J6YlBQWVlnOWNDemVid0VmWnpxbHM?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796901503.456533,
-   "title": "After Plummeting 27%, Is IonQ Stock a Buy Heading Into 2027?",
-   "ts": 1796899201.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRlpNUFp4UDNrc0FUSHJOQUt2Z2ltV1FHX2xBcXBzZ3pRM3pLVHd1Y2pkSnN3UmJYdG9HUlhERzRYMm55Mjl4Sk9NUDZOdXpvclZYQWd0bWJ3SXFKdC1ldU8wMmEwb1NOVVRtLUpMZl92dnl2MTRHak9jRzVFdlVEcVNHU040MkFrM05zSlllWEkxNE5xVmRTVg?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1796902199.170531,
@@ -979,6 +934,51 @@
    "title": "Stock Futures Tumbled Wednesday Night After the Fed’s Rate Hike",
    "ts": 1796914320.0,
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaWgtQ2dqczFhSy0tai1HUFdvOHN5MmxvVjA0T20tWWhXZUN3c211RGJXVWZpb0ktTXN6VmdXR1JoR3Zxa2JTMnlnNVlQcGFJMk1vTlRUU1JxSVdoNnMyY1MzdGlCczRHREp4QmNEcGFmQ25ETTJ3TnlqSUkyVEN0MlpOWkVwTFMzMlowaTlfVkVFTnF4UkpZTVZucXBCT1dmYTVMSi1TSlA3Zw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1796915451.944164,
+   "title": "Coty drops 11% on Goldman downgrade",
+   "ts": 1796915315.0,
+   "url": "https://seekingalpha.com/news/4681222-coty-drops-11-on-goldman-downgrade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1796915451.944164,
+   "title": "Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NASDAQ)",
+   "ts": 1796914921.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNODZYM1BHNEdkYjNnVUFsanFIemh2WF9zTVNiSzZsVlQ3MkNKZVB4VEJvWEM1aHZzakFJNTNXaW0zSTEwSERiMGtBYUdmdUdiU3dYdE44WVZscEZTOXBhdVUzOUdpMnVnQjhzM2VIRExZZHVud3FZdkRBV1hqeC1mdlAtd2Z1S0hWV2pMRG5EUHBTNW90bjU0MXNzS1NZT29PSjd3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796915451.944164,
+   "title": "Why A Hot November Core CPI Tees Up A January Fed Rate Hike",
+   "ts": 1796914214.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSzRLNXlpb2NFd0E4YUtpM3BqMzZJck16ajRvdi1xVGxzS1JXZl9SOFFIU0UwaGpTbFVLcDQzV3UzMTFDMUZHemp1REVGWlVzbjBlTDVfUjRtLUd0RXFFQmhZc3dGODVYX2pUS3gyUEw4MVUtRnJXUGh0eFBJWmlFaGpQRm84Tkg1MU9KSWJtb1dFdEQyNEdsd2NPcm5saFZzWXc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796915451.944164,
+   "title": "Prediction: Palantir Stock Could Have Another Breakout Year After 96% Revenue Growth",
+   "ts": 1796914055.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ3BmUlRLdzk5ZnJTQXFURHFQUmpFWUtIb0hCVEtPSVh6TDc3cjc3SWk1ajFHRnQxZXI2Y0h6bHNNZkhqZ0RfVlF6U0VVN3U2a2JNd0ZrMDhLeWtwVFVIV1p3WjVMc2JjV1A0eFk3SWRsYm5nS1lGcHFtM3Y0Ynh0OUh5UHZCQW9SZ0kxdHB1cDZlRW1TM3AxZXFYNWM4YVNJcFdpaFdQdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796915451.944164,
+   "title": "Sticky core inflation reading for November keeps Fed's focus on further rate hikes",
+   "ts": 1796910729.0,
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcjQ5aXdOaWZUNEpTQlRHd1VBUXhveVJPMUNjR1J5Wm1MdFhCNTBZaTJfVFV6OXY3NHY5X1BnWDdSUnN3ZmI3RnhVZGswRWJwanBuRU85cFBGenRCcHBaaUtxS3NyZFdidUdxSTF3cm9wcDV0WVJUQ3lPNWJfaXBGVnZ0ZWNrdzRKOHotQlVoTUpfb2JPeE1wbDRIejRXM2tJd0ZOcHY3QW42S0NLbEo4RzRaSEk3LWQ2eVlRNVJqNFVxWHZ2SmZkdkl6NUZDWXU1U2RrUnpzN3V1S0dCc3c?oc=5"
   }
  ],
  "journal": [],
@@ -1451,6 +1451,7 @@
   "5d41561329fc": 1796750801.693092,
   "5d658572dc8b": 1796798685.032129,
   "5d7a19b9ee10": 1796886118.379296,
+  "5de6f9778830": 1796915451.944164,
   "5de952462e17": 1796668188.908475,
   "5deef7486283": 1796732296.125415,
   "5df37a81d9b9": 1796757311.42662,
@@ -1550,6 +1551,7 @@
   "7408a14a1a28": 1796810396.102981,
   "74c91cd4cf33": 1796843526.385863,
   "74d1831162fa": 1796888652.169592,
+  "752418f9066a": 1796915451.944164,
   "756e94068f50": 1796731115.201836,
   "7571f000b82b": 1796747502.982508,
   "757a1475a5d9": 1796831849.857804,
@@ -1577,6 +1579,7 @@
   "7a47b711333c": 1796847957.466908,
   "7a953e7a5900": 1796647355.073146,
   "7b56a4bebd71": 1796831445.788186,
+  "7c85524b1b88": 1796915451.944164,
   "7ce3c42e3799": 1796815673.266392,
   "7d1060f98bb4": 1796855412.813892,
   "7d1d3ce338f6": 1796831445.788186,
@@ -1783,6 +1786,7 @@
   "a0e0de466d4e": 1796838369.361487,
   "a0f1a53458c2": 1796846347.788154,
   "a11abea65e47": 1796910076.331013,
+  "a12557ebfcdc": 1796915451.944164,
   "a14de8867826": 1796728249.437963,
   "a1a1acc7bba3": 1796670730.526723,
   "a1fd97d9f19d": 1796828242.479817,
@@ -1863,6 +1867,7 @@
   "b2f1099f61ab": 1796657604.103877,
   "b360882e5820": 1796854429.581005,
   "b3cadc6774eb": 1796832734.064049,
+  "b47aa1bb2412": 1796915451.944164,
   "b48b88f45ad0": 1796843526.385863,
   "b4bcad8c1f1d": 1796901503.456533,
   "b53f0d77a85e": 1796832734.064049,
@@ -1905,6 +1910,7 @@
   "be661c3f435b": 1796914222.69716,
   "bf0f74ebdbc3": 1796645944.303541,
   "bf2976340a42": 1796768303.01942,
+  "bf42ef851372": 1796915451.944164,
   "bff92eefc152": 1796912427.667682,
   "c037e43ba61a": 1796816652.637359,
   "c03ef5a15763": 1796852346.529498,
@@ -10321,6 +10327,21 @@
     "won"
    ]
   },
+  "752418f9066a": {
+   "t": 1796915451.944164,
+   "tk": null,
+   "w": [
+    "8",
+    "avgo",
+    "broadcom",
+    "fiscal",
+    "higher",
+    "nasdaq",
+    "outlook",
+    "rallies",
+    "results"
+   ]
+  },
   "756e94068f50": {
    "t": 1796731115.201836,
    "tk": null,
@@ -10739,6 +10760,22 @@
     "nvidia",
     "stories",
     "watch"
+   ]
+  },
+  "7c85524b1b88": {
+   "t": 1796915451.944164,
+   "tk": null,
+   "w": [
+    "96",
+    "another",
+    "breakout",
+    "could",
+    "growth",
+    "have",
+    "palantir",
+    "prediction",
+    "revenue",
+    "year"
    ]
   },
   "7ce3c42e3799": {
@@ -13843,6 +13880,17 @@
     "will"
    ]
   },
+  "a12557ebfcdc": {
+   "t": 1796915451.944164,
+   "tk": null,
+   "w": [
+    "11",
+    "coty",
+    "downgrade",
+    "drops",
+    "goldman"
+   ]
+  },
   "a14de8867826": {
    "t": 1796728249.437963,
    "tk": null,
@@ -15051,6 +15099,23 @@
     "when"
    ]
   },
+  "b47aa1bb2412": {
+   "t": 1796915451.944164,
+   "tk": null,
+   "w": [
+    "core",
+    "fed",
+    "focus",
+    "further",
+    "hikes",
+    "inflation",
+    "keeps",
+    "november",
+    "rate",
+    "reading",
+    "sticky"
+   ]
+  },
   "b48b88f45ad0": {
    "t": 1796843526.385863,
    "tk": null,
@@ -15664,6 +15729,22 @@
     "while",
     "world",
     "yoy"
+   ]
+  },
+  "bf42ef851372": {
+   "t": 1796915451.944164,
+   "tk": null,
+   "w": [
+    "core",
+    "cpi",
+    "fed",
+    "hike",
+    "hot",
+    "january",
+    "november",
+    "rate",
+    "tees",
+    "why"
    ]
   },
   "bff92eefc152": {
