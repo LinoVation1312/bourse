@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Bloomberg",
-   "t": 1796900700.09421,
-   "title": "Abu Dhabi Fund Set for Windfall on IPO of Huawei’s $12 Billion AI Server Spinoff",
-   "ts": 1796900067.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/abu-dhabi-fund-set-for-windfall-on-ipo-of-huawei-s-12-billion-ai-server-spinoff"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "marketscreener.com",
    "t": 1796900700.09421,
@@ -979,6 +970,15 @@
    "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
    "ts": 1796907992.0,
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "24/7 Wall St.",
+   "t": 1796914637.834698,
+   "title": "Stock Futures Tumbled Wednesday Night After the Fed’s Rate Hike",
+   "ts": 1796914320.0,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaWgtQ2dqczFhSy0tai1HUFdvOHN5MmxvVjA0T20tWWhXZUN3c211RGJXVWZpb0ktTXN6VmdXR1JoR3Zxa2JTMnlnNVlQcGFJMk1vTlRUU1JxSVdoNnMyY1MzdGlCczRHREp4QmNEcGFmQ25ETTJ3TnlqSUkyVEN0MlpOWkVwTFMzMlowaTlfVkVFTnF4UkpZTVZucXBCT1dmYTVMSi1TSlA3Zw?oc=5"
   }
  ],
  "journal": [],
@@ -2076,6 +2076,7 @@
   "e42a6e913692": 1796743497.032661,
   "e496e761b739": 1796846347.788154,
   "e4aee8170874": 1796896801.262312,
+  "e4b0dfed838b": 1796914637.834698,
   "e4bbf01a7229": 1796852745.181419,
   "e4d681ac66c0": 1796753046.293057,
   "e4dce9bcd86c": 1796847282.503935,
@@ -18205,6 +18206,19 @@
     "mixed",
     "rates",
     "sink"
+   ]
+  },
+  "e4b0dfed838b": {
+   "t": 1796914637.834698,
+   "tk": null,
+   "w": [
+    "fed",
+    "futures",
+    "hike",
+    "night",
+    "rate",
+    "tumbled",
+    "wednesday"
    ]
   },
   "e4bbf01a7229": {
