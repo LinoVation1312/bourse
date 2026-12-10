@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "MarketWatch",
-   "t": 1796906487.036059,
-   "title": "One more Fed rate hike or three? Today’s inflation report could be the first test.",
-   "ts": 1796905620.0,
-   "url": "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796906487.036059,
-   "title": "Inventiva: FDA Precedent Offers Hope After An 82% Collapse",
-   "ts": 1796905585.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRG1QeXpZMXBBajZoMUF1TzFSaGNCOTM1VlEyS2RCNXVNRmRsWjNfQWpPNWpFOXRMTm5HS1M3V2hoTTEzTDBpUE91Tm14T0tiN19RNGtyV0tJUjI1RXlaSXAxWVVIUG91Yzc4LWY2Y3duenZVcEZZNkJua1ZmbzFfbzg5bVc4d2F2YW9mbnN2RWNidFI5YU1CVWd5eExmbThNdVo3YURMZ0JHSWxB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 9,
-   "src": "Barron's",
-   "t": 1796907258.064424,
-   "title": "Nvidia, Stock Market, Inflation, Fed Hikes | December 10 Barron's Daily",
-   "ts": 1796906820.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMlNDcW1FYWs5MzJRYVRicEoyNHJmTl9tUzZjUTZ2QWh2U1NQVF9HSEhEc05FcDU0RmMtTzBDcUdUMDdFVXRsb3ZEQTlfSEwtWWdyS0NmQ1lUSXBtRFlnSFF1Tkx3djRZNTRXZlllc2Z3MHJpa0hqZHpBeFRmNGZFRQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Investor's Business Daily",
-   "t": 1796907258.064424,
-   "title": "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due",
-   "ts": 1796906460.0,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 7,
    "src": "JournalArta",
@@ -979,6 +943,42 @@
    "title": "Forge Nano surges over 36%, extending previous session's gains",
    "ts": 1796917266.0,
    "url": "https://seekingalpha.com/news/4681232-forge-nano-surges-over-36-extending-previous-sessions-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 11,
+   "src": "Yahoo Finance",
+   "t": 1796918162.370065,
+   "title": "Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom",
+   "ts": 1796915428.0,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSWhCWmhsOW5MZklnVUJuY0ctc280MWpCUkNHVTdzNXpnb3ZwSVNhZEZfQjhwTmI0bmIyQkxyc0llOVItN3VPRW53dmFQMzY5d3RRSnRHdHR3bzVrSzlHdGRpd01PSnNrWmROR3QyRF9NYlpNdm12dlpHUWFFWjNnU2xKal9Fb05MM0ZXNUZfTnpFeVdDSGtsYVUxTlRtRk52RXJEM2p0OFkxYlNLT1lzUFZiajVOQWlxVUxNWmNUdmk1YWM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1796918162.370065,
+   "title": "Big US Bank Stocks On Track for Bear Market After CPI, Fed Hike",
+   "ts": 1796917143.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1796918162.370065,
+   "title": "Frequency Electronics surges 26% on record margins and Q2 results",
+   "ts": 1796917653.0,
+   "url": "https://seekingalpha.com/news/4681243-frequency-electronics-surges-26-on-record-margins-and-q2-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796918162.370065,
+   "title": "Frequency Electronics Soars 28% on Record 56% Margins: CEO Weighs Raising “Minimum Margin Targets”",
+   "ts": 1796916511.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMms3LUl1U2FoRWlXRElyYldZZVNvdjcxZ1FGd2FXbER0bzFzWVBseVdhOFRkRy0tVFc0ZkY4TnZPSy1LN1VCbW52TGJYeTQ4YzV1N3I3TlFpelZGTXFtQ2syVVpmUFIwTk9WZEpsbHVPdHp0VHo3cmRqZjlTeEt6UmV1YlktX0NFODlsU3doenMtajZrMkl0Njd2UmNpc0V2ZW1rUg?oc=5"
   }
  ],
  "journal": [],
@@ -1306,7 +1306,9 @@
   "37feb42f8b69": 1796710729.260359,
   "381704f6b505": 1796660103.058895,
   "382554151375": 1796916034.401202,
+  "385703a01f6f": 1796918162.370065,
   "386b736d8c96": 1796658832.49517,
+  "38796d8ec3dc": 1796918162.370065,
   "388c1205a9d6": 1796854979.570225,
   "389246296ec8": 1796652373.798609,
   "3895ebbd157e": 1796728663.911021,
@@ -1573,6 +1575,7 @@
   "7807b0af3444": 1796807495.355366,
   "781321ebfdae": 1796739010.358478,
   "7832cd60d024": 1796903619.658591,
+  "78599c655e62": 1796918162.370065,
   "785a2182b2d1": 1796662757.862639,
   "7885efa0aace": 1796837438.30377,
   "78a00cf3ea4b": 1796830405.968528,
@@ -2167,6 +2170,7 @@
   "f1c859f73809": 1796852745.181419,
   "f2023b3c0618": 1796767885.222063,
   "f20cc26f4a17": 1796658832.49517,
+  "f233f142c14c": 1796918162.370065,
   "f264104cb930": 1796827850.237367,
   "f27e7ba25940": 1796740965.80937,
   "f288f01465fa": 1796851775.783181,
@@ -6773,6 +6777,21 @@
     "letting"
    ]
   },
+  "385703a01f6f": {
+   "t": 1796918162.370065,
+   "tk": null,
+   "w": [
+    "bottom",
+    "broadcom",
+    "decision",
+    "decoding",
+    "fed",
+    "lines",
+    "nvidia",
+    "rate",
+    "sozzi"
+   ]
+  },
   "386b736d8c96": {
    "t": 1796658832.49517,
    "tk": null,
@@ -6785,6 +6804,25 @@
     "tesla",
     "why",
     "worse"
+   ]
+  },
+  "38796d8ec3dc": {
+   "t": 1796918162.370065,
+   "tk": null,
+   "w": [
+    "28",
+    "56",
+    "ceo",
+    "electronics",
+    "frequency",
+    "margin",
+    "margins",
+    "minimum",
+    "raising",
+    "record",
+    "soars",
+    "targets",
+    "weighs"
    ]
   },
   "388c1205a9d6": {
@@ -10655,6 +10693,19 @@
     "risks",
     "unseen",
     "worry"
+   ]
+  },
+  "78599c655e62": {
+   "t": 1796918162.370065,
+   "tk": null,
+   "w": [
+    "26",
+    "electronics",
+    "frequency",
+    "margins",
+    "record",
+    "results",
+    "surges"
    ]
   },
   "785a2182b2d1": {
@@ -19592,6 +19643,20 @@
     "show",
     "these",
     "why"
+   ]
+  },
+  "f233f142c14c": {
+   "t": 1796918162.370065,
+   "tk": null,
+   "w": [
+    "bank",
+    "bear",
+    "big",
+    "cpi",
+    "fed",
+    "hike",
+    "market",
+    "track"
    ]
   },
   "f264104cb930": {
