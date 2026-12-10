@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "STL.News",
-   "t": 1796854429.581005,
-   "title": "Stock Market Closing Report | Dec. 9: Fed Raises Rates",
-   "ts": 1796853816.0,
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xbEJnbWpqdjN0RkZuMW1XRGtweHhJN1JoTHZUM3FDcjk5OC02eFdjM1I1VEU4TG1ZYW9CNklhekU2U3BpTDAxQUhPSGIyWE9uLU9jR0h5UEhzWFJkemh1Q0d6MnR3TTlYYnc0d3lXRTlsdnM?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Stocks Down Under",
    "t": 1796854429.581005,
    "title": "US Stock Market Today: Dow Jones Recovers From 500-Point Drop as Fed Signals Two More Rate Hikes in 2027",
@@ -979,6 +970,15 @@
    "title": "China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit",
    "ts": 1796897978.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-reaffirms-pledges-to-cut-rates-maintain-fiscal-deficit"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "MarketWatch",
+   "t": 1796899701.887679,
+   "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
+   "ts": 1796899320.0,
+   "url": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories"
   }
  ],
  "journal": [],
@@ -1371,6 +1371,7 @@
   "5203d78c3b63": 1796852745.181419,
   "521e8e5d5e96": 1796832734.064049,
   "52826d17a59f": 1796753912.226062,
+  "52bccde57fd1": 1796899701.887679,
   "52d7db89e3d7": 1796822629.491269,
   "52e0c8515d09": 1796647355.073146,
   "544f7272fc49": 1796669965.974931,
@@ -7582,6 +7583,27 @@
     "hit",
     "lithium",
     "now"
+   ]
+  },
+  "52bccde57fd1": {
+   "t": 1796899701.887679,
+   "tk": null,
+   "w": [
+    "council",
+    "gold",
+    "has",
+    "high",
+    "morgan",
+    "plunged",
+    "potential",
+    "rebound",
+    "record",
+    "see",
+    "stanley",
+    "still",
+    "third",
+    "why",
+    "world"
    ]
   },
   "52d7db89e3d7": {
