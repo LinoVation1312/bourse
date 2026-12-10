@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Investor's Business Daily",
-   "t": 1796852346.529498,
-   "title": "Dow Jones Futures: Nvidia 10-Q Filing, Broadcom Earnings In Focus After Stocks Rally Off Fed Lows",
-   "ts": 1796851800.0,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1796852346.529498,
@@ -979,6 +970,15 @@
    "title": "PH shares decline on Fed rate hike",
    "ts": 1796892293.0,
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEZZX0VBcFBld3VhV0UxanEtLUpBdWhFbDZYZTNZM0VtWl9QZ01HRXNuNFk0Nkx4UWxaSzN4SmpBTWhxX3NOY3kzVmVWNnRmaVNzSVV3R3lvT3F1eE1QVGNVRWpPZTh5VmI5UGhRWTRQb0FDcVliMG1zWlF3VVBHSTlXRVFlNlVFSHpWMnQ3dmlNc253dWZNU2tmOTFZUdIBowFBVV95cUxOdU1INW91aWxTdEVzRE5ka1Y2YURLMHpZbjFxQzV3R3VDVFBmYVRjNUpmN21BUlpwSlQ1UlRCMGZqSVMzUG8tbmoyd0JqSlF1WEEtYmhyVTlocGtvS0E2UTZhaFFzNzVTWmFweXZtUG5OcXZTaGdzZnBLazNJYkdqZ2J2aTh0UlNsdmJ5NG8tTzUzelJpUk4wUFJJZDQ0U2R2ZkRF?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Investing.com",
+   "t": 1796894504.195628,
+   "title": "+119%, +76%: Earnings beats have these new AI-picked small-caps climbing already",
+   "ts": 1796894227.0,
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdG1CaTJxMWNwRUJ6cDRncmUyTWJ0YlVlTWYtYm9YbnpEa3dSZG9aUUJjOUVUbGpRZkl0MVhuNDFVT2JSam9YMkpOV3AtcjR4SXRUNnZmeXFEeWxsRzdkMzV2aUVHMUN4TFo1VDdoSTVIZmdRVU9UVy1SajlwLUdyaXozMWNSSEFpbjRhT2NRV0lUdm4wMnhSVG1WbmNpM09BZDJkZU9PVTd0NzdhZXEyVmdDY3NLcXZ4YUpIcDV2QnU0bFU0V3Ntdw?oc=5"
   }
  ],
  "journal": [],
@@ -1198,6 +1198,7 @@
   "2b8239ae3e54": 1796840236.267305,
   "2bdf98f5fe0a": 1796753912.226062,
   "2c1aa416fd95": 1796672364.720946,
+  "2c3558f2deaa": 1796894504.195628,
   "2c3b022afd40": 1796651762.328976,
   "2c442c5c2d47": 1796892471.338991,
   "2c727f142986": 1796729100.512264,
@@ -4955,6 +4956,23 @@
     "nvidia",
     "tesla",
     "yields"
+   ]
+  },
+  "2c3558f2deaa": {
+   "t": 1796894504.195628,
+   "tk": null,
+   "w": [
+    "119",
+    "76",
+    "already",
+    "beats",
+    "caps",
+    "climbing",
+    "earnings",
+    "have",
+    "picked",
+    "small",
+    "these"
    ]
   },
   "2c3b022afd40": {
