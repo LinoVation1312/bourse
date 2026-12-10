@@ -262,87 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1796912427.667682,
-   "title": "ECB's Elderson: Banking industry also needs 'cryptography agility’|FJ",
-   "ts": 1796912223.0,
-   "url": "https://t.me/FinancialJuice/152707"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "StockTitan",
-   "t": 1796912427.667682,
-   "title": "TSMC's monthly sales jumped 63.5% on the year, and two months already cover about two thirds of its quarterly forecast",
-   "ts": 1796911591.0,
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3VycWpFbnpCZXVzcDU5TGJIbDk3dS1mdXFDcDRtdnVObEdxSnRsY0k5cnNQcVFnQ2p6N1V2VUtGeDFxUkE2RFlNZkp2MTJ5U21SM3JIUFpsbTFucmZDYjIyVTY5U3oyUXBsWlU5aW5MdWZ6RGRZUElCY2tjWVRXaVZfUjM?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796913175.46386,
-   "title": "Nvidia's chip prices surge in Chinese black market after new US rule: report",
-   "ts": 1796912924.0,
-   "url": "https://seekingalpha.com/news/4681200-nvidias-chip-prices-surge-in-chinese-black-market-after-new-us-rule-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "MarketBeat",
-   "t": 1796913175.46386,
-   "title": "Duddell Street Acquisition Corp. (NASDAQ:DSAC) Stock Short Interest Rises 396.6%",
-   "ts": 1796912584.0,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS1c1QTBiN3plSWJHeWlQenBTRUNYdTZWX3doTE80c0g5Y2NsSHE1SGxCQ2xCOHJOd3lWTlhSTXpPTndfTWxtZHdOOG9oaTI2THVDdTRZVWxFTnJWTGtlSHBuUGlnZXZDeGgtM2VRTFJWZHhkNm5iRlJRdzZ3Y1Y0TnlvSHdEaXBLNkNQdXM2NThCZll4Qm5QX2xxRTZsQm80XzV2RkJYMG1ZVF9Na01McV9wZGF0WldjZjZYMWNSSU9iQlVNVExEWGtUejZGTy0wcjJv?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796913175.46386,
-   "title": "Trump on NVIDIA's Huang: There are always limits on support.|FJ",
-   "ts": 1796912588.0,
-   "url": "https://t.me/FinancialJuice/152715"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1796913175.46386,
-   "title": "BlackRock’s Rieder Doesn’t See Fed Hike Creating Stress in the System",
-   "ts": 1796912197.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/fed-hike-won-t-create-stress-in-the-system-rick-rieder-video"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1796913175.46386,
-   "title": "Wall St set to open lower after inflation data fuels rate-hike bets",
-   "ts": 1796911703.0,
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Benzinga",
-   "t": 1796913175.46386,
-   "title": "Inflation Holds Firm at 3.7% in November, Vindicating Fed's Rate Hike",
-   "ts": 1796910402.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQzEtdzJNNWtXb0FXN3dMLWx2SFdqYkhGeTRjX0pPSDFZalc1bE1teDBjU2lrWklsNlBvOXQzYTlDQ1gtWVMzaU91U2dlXy1pamtfM2pfWVdMN0ZQMEtXSlJybE00Q183Ri1FVFBxYXhzcm9sR1VyUnNrUHA0TzVUdzVXcEprR2FtVDFrNjZnUW5qYWM?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796913175.46386,
-   "title": "SpaceX Could Make This AI Stock a Huge Winner Too (Hint: It's Not Tesla)",
-   "ts": 1796910002.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcGZNd2plWHZocW83Z1ZyXzBFcXpWOWNyMzlEcXZQRGU1bS1zLU5oRUxRdWo1V2lZdEZCdUcyektGUHpSV0hSeFJVMVFpbDRwZ3hwVDNNcjdWZXJ1YW05eVN6NTU3M0V3VV9YQlNXZDJXVTc0Sm0tQ2FDSjI3WFhTRGFvRVIwYm4xUUQ3SWthMUhsZC05?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Seeking Alpha",
    "t": 1796914222.69716,
@@ -979,6 +898,87 @@
    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
    "ts": 1796914682.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcE1pZ21zTXpmQWtFMlR5U0pYVzVmb0oya3g0OHgzOTNyNzM3R1I3UmoxbmpNSHM3UjNuaGRfMnpnTldfSkprWDRXYm14d1J4ZFpSRkl5Q25HdV9UTllMSVE2RXJXTkk4eTVBMGlyeGxlZjZjaVF3d1BES1A4eXIxRlBXYXFjeFpQc0pjdGZKUDd0aUhUVnFZR1MtMXlOeVZJ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 11,
+   "src": "Yahoo Finance",
+   "t": 1796925896.223186,
+   "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
+   "ts": 1796925149.0,
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbkwxSXU3M0dYTXNTVlhMYi1Zb2N2bVZuME9mbE9Ubk42YnFBUzdTLWpxLVRvWGkxWXZjV0RUVldmYk0zMGZfNm11SWZDRDQ0WTVVSmdQUGJfbXV4ZDNfSFhzRUZXZ3VLM3RWTW5tZG9xWWo3VGZlSzIxYjQ5ckN2YXFoTi1Ld1RBVngwRFNiOEY3Z21hQW0tN2Zqd29MRDQxX3NUREFVX2NES1I0Q3lWdkI2YnFvcHN2RnBoR2RnUHYxSXZhRlpzVkt6RzdpQmRveFNIempQZFFpR0RqSE5idWtn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796925896.223186,
+   "title": "Dow plummets 1,100 points after inflation report as interest rate, AI fears mount",
+   "ts": 1796923695.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOVJuN1NIM3hpRFBkNFdwTWtUV1poeHF0M1VyY3huVVBMQ0FMbTlSSzlEUktwSUxEQUZhU19TOHZ4dlZ0aFUwVnE4OFNGNXpMWGkxTkY2VEM3Q0x2RnY1QWxvQnlZeFFUM1YzbUFIVGN4WUFoUmpkeklsaGVRWTZJelllbU01NXlld3dJZGk5Rm1SMHUw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1796925896.223186,
+   "title": "Treasury WI 30 Yr yield 5.289% before $22 billion auction|FJ",
+   "ts": 1796925635.0,
+   "url": "https://t.me/FinancialJuice/152785"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1796925896.223186,
+   "title": "EDF approves $79B plan to build six nuclear reactors in France",
+   "ts": 1796925145.0,
+   "url": "https://seekingalpha.com/news/4681310-edf-approves-79b-plan-to-build-six-nuclear-reactors-in-france?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796925896.223186,
+   "title": "US 30 Yr Bond Auction High Yield 5.300% [Tail 1.1 BPS] Bid-to-cover 2.57 Awards 56.65% of bids at high Primary Dealers take 8.1% Direct 21.1% Indirect 70.8%|FJ",
+   "ts": 1796925785.0,
+   "url": "https://t.me/FinancialJuice/152788"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Coinpaper",
+   "t": 1796925896.223186,
+   "title": "Stock Market Live: S&P 500 and Nasdaq Fall 2% as $1.5 Trillion Is Wiped Out",
+   "ts": 1796925749.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWDY4cEM3dHEwZE5aUWVNdEZXTXpWRUVhOXF3NkRpTjIweGNZQ2hyZ3J1a0JIMl9ScGJ5VFRBWDhXcElfS24wVkJITkRDX0IwMV9wQ1hyTjdLOVBWTjNPOXFyNXRxRWR1U2hjcUpoQXJkNmZJOXllUjA2Ykpzb0hxMXBBczlUUjJpQVdkVDczVVBCZHh3RTFXWHF2cXIwUHNBbTNwcXpXQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Le Revenu",
+   "t": 1796925896.223186,
+   "title": "Wall Street : Nvidia sous pression, Broadcom résiste à la baisse",
+   "ts": 1796925600.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYzQ5dWowUU52YjUwVS1ZdHBBVGdFb3Z5d05KWXZfUFplOC1ZWU10N0RVZkhiOTlNYWE1Szl3TkV6MjVtV2VBQ1h5cUI2NFZ0ekFWVmVVOU1aU2hWejdKVjJwVmtMUy1oMXY3U3NDbms3dE5ZRzJCcEhETTRGMmg1VW9HdG1jODNnYzM2WGk1NkJmZHlYTHJjM2JZdnFPNWhLWXZMNkhpZ3NPcUdNZ3c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796925896.223186,
+   "title": "SpaceX Stock Is Down 14% Since Its Public Debut. Is It a Buy for 2027?",
+   "ts": 1796923862.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSnVhR3UzWU1CYVotYnp1U3h5OHJQelkyN1FxN3dqb05TWWJoeUFjeGF4elh0VVg5bXJ3RkptWng4RmROUmJUSTBaNTBJU0xMbnZIWnFFai14cS1icUNJRFgxRmRQLVJPU25VTXJ5NF9aanUzTGFrbXlXTnBtR2FEU2RzbDhaMGJLNkJLV01hSGRoOUV0UXc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Benzinga",
+   "t": 1796925896.223186,
+   "title": "Meta Stock Down with European Legal Setbacks, New Google Smart Glasses Threat",
+   "ts": 1796922852.0,
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcEtXQVRPY3lkd1l4MmphSkRCbUZ2enVMY3pkT29ZYUJBZ3BLNGhGRlREeGw4NEMyaHlHUTF0c0s3QkpGajZqUDVzUW50S3lZNzQxdE54ZDVLaFA5SVg3VWtod1hpUEpMVVQ2MTVudEN2VnNobnctRGdUSUlKa1NxT2VXalJfVFlOLVFsTUZnUVZGdW43RldYd3ZnTzFqWnlldEVzaGlaS0s2cUtwNEFabEpqQUtDZWd3VzA5NEVNejRyX2dDMzZnNg?oc=5"
   }
  ],
  "journal": [],
@@ -1047,6 +1047,7 @@
   "06b7c84deaff": 1796802617.312243,
   "06b933c0d838": 1796830405.968528,
   "06b9f9f50172": 1796836410.072929,
+  "06dd7ae906aa": 1796925896.223186,
   "06e3ea354743": 1796814949.792645,
   "07240d771283": 1796673897.737435,
   "07bf2c134bd0": 1796914222.69716,
@@ -1198,6 +1199,7 @@
   "2195d9a8cbaf": 1796751265.612762,
   "21a4438f8193": 1796726693.945852,
   "225cb4306662": 1796743497.032661,
+  "225ec3dacf7d": 1796925896.223186,
   "22a374310ba9": 1796826846.453031,
   "22a806fe8c4f": 1796908653.350077,
   "22afcab94bac": 1796663531.917247,
@@ -1229,6 +1231,7 @@
   "275154c24005": 1796907258.064424,
   "275dafa7492c": 1796913175.46386,
   "281aaf0009b9": 1796718374.069512,
+  "2835688b9dcd": 1796925896.223186,
   "283bd28a96c6": 1796768724.796359,
   "28bf049138f6": 1796844420.07948,
   "28dae618c8bb": 1796910076.331013,
@@ -1392,11 +1395,13 @@
   "48220b1ca131": 1796843975.715265,
   "482af98deba8": 1796764717.624732,
   "4862ea0b8c68": 1796901503.456533,
+  "488a529d6ea2": 1796925896.223186,
   "48bd483cd8a3": 1796725754.908898,
   "48d6ff747ded": 1796750371.105336,
   "493fff69333d": 1796913776.763364,
   "49cb4f3be20f": 1796845889.423512,
   "49f7fe08b8b7": 1796844969.675792,
+  "4a69a4f57a12": 1796925896.223186,
   "4a8e803bd75a": 1796924923.724471,
   "4aa414fed89a": 1796672364.720946,
   "4ae44e35fa06": 1796850726.436804,
@@ -1851,6 +1856,7 @@
   "a3e7d192ad26": 1796754582.231749,
   "a3f09a6e799c": 1796738247.056053,
   "a408ab7e5379": 1796819880.693708,
+  "a436a0a633b7": 1796925896.223186,
   "a44cbd6fbe23": 1796797330.872909,
   "a53225f6986f": 1796823783.532787,
   "a566e5f8aaef": 1796722823.457006,
@@ -2205,6 +2211,7 @@
   "ef39af6ae6e3": 1796648173.51946,
   "ef42cd3e99f4": 1796799579.273152,
   "efaf601abfbc": 1796663981.822258,
+  "efbd9b6b5ebc": 1796925896.223186,
   "efc1a6323a14": 1796841894.924773,
   "efcef682fc3d": 1796737068.954067,
   "f04fdbc91b34": 1796710729.260359,
@@ -2256,6 +2263,8 @@
   "fb7ede9a3a56": 1796765992.245359,
   "fb8666560e4b": 1796657604.103877,
   "fbb667cd815e": 1796743497.032661,
+  "fbeebad9e182": 1796925896.223186,
+  "fc15d62e8c06": 1796925896.223186,
   "fc324dc605e8": 1796645944.303541,
   "fcce8943faaa": 1796681375.283734,
   "fd3dc604d5f4": 1796680658.249049,
@@ -2892,6 +2901,38 @@
     "nvidia",
     "percent",
     "tech"
+   ]
+  },
+  "06dd7ae906aa": {
+   "t": 1796925896.223186,
+   "tk": null,
+   "w": [
+    "1",
+    "2",
+    "21",
+    "30",
+    "300",
+    "5",
+    "56",
+    "57",
+    "65",
+    "70",
+    "8",
+    "auction",
+    "awards",
+    "bid",
+    "bids",
+    "bond",
+    "bps",
+    "cover",
+    "dealers",
+    "direct",
+    "high",
+    "indirect",
+    "primary",
+    "tail",
+    "take",
+    "yield"
    ]
   },
   "06e3ea354743": {
@@ -5060,6 +5101,21 @@
     "trading"
    ]
   },
+  "225ec3dacf7d": {
+   "t": 1796925896.223186,
+   "tk": null,
+   "w": [
+    "22",
+    "289",
+    "30",
+    "5",
+    "auction",
+    "before",
+    "billion",
+    "treasury",
+    "yield"
+   ]
+  },
   "22a374310ba9": {
    "t": 1796826846.453031,
    "tk": null,
@@ -5570,6 +5626,20 @@
     "spacex",
     "tesla",
     "wood"
+   ]
+  },
+  "2835688b9dcd": {
+   "t": 1796925896.223186,
+   "tk": null,
+   "w": [
+    "baisse",
+    "broadcom",
+    "nvidia",
+    "pression",
+    "résiste",
+    "sous",
+    "street",
+    "wall"
    ]
   },
   "283bd28a96c6": {
@@ -8069,6 +8139,24 @@
     "surge"
    ]
   },
+  "488a529d6ea2": {
+   "t": 1796925896.223186,
+   "tk": null,
+   "w": [
+    "1",
+    "anthropic",
+    "jumps",
+    "market",
+    "nvidia",
+    "off",
+    "sell",
+    "slides",
+    "street",
+    "trillion",
+    "wall",
+    "wipes"
+   ]
+  },
   "48bd483cd8a3": {
    "t": 1796725754.908898,
    "tk": null,
@@ -8136,6 +8224,21 @@
     "prepared",
     "warsh",
     "what"
+   ]
+  },
+  "4a69a4f57a12": {
+   "t": 1796925896.223186,
+   "tk": null,
+   "w": [
+    "79b",
+    "approves",
+    "build",
+    "edf",
+    "france",
+    "nuclear",
+    "plan",
+    "reactors",
+    "six"
    ]
   },
   "4a8e803bd75a": {
@@ -14802,6 +14905,23 @@
     "trader"
    ]
   },
+  "a436a0a633b7": {
+   "t": 1796925896.223186,
+   "tk": null,
+   "w": [
+    "1",
+    "2",
+    "5",
+    "500",
+    "fall",
+    "live",
+    "market",
+    "nasdaq",
+    "out",
+    "trillion",
+    "wiped"
+   ]
+  },
   "a44cbd6fbe23": {
    "t": 1796797330.872909,
    "tk": null,
@@ -20167,6 +20287,22 @@
     "valuation"
    ]
   },
+  "efbd9b6b5ebc": {
+   "t": 1796925896.223186,
+   "tk": null,
+   "w": [
+    "1",
+    "100",
+    "dow",
+    "fears",
+    "inflation",
+    "interest",
+    "mount",
+    "plummets",
+    "points",
+    "rate"
+   ]
+  },
   "efc1a6323a14": {
    "t": 1796841894.924773,
    "tk": null,
@@ -20950,6 +21086,33 @@
     "unfi",
     "united",
     "why"
+   ]
+  },
+  "fbeebad9e182": {
+   "t": 1796925896.223186,
+   "tk": null,
+   "w": [
+    "14",
+    "2027",
+    "buy",
+    "debut",
+    "public",
+    "since",
+    "spacex"
+   ]
+  },
+  "fc15d62e8c06": {
+   "t": 1796925896.223186,
+   "tk": null,
+   "w": [
+    "european",
+    "glasses",
+    "google",
+    "legal",
+    "meta",
+    "setbacks",
+    "smart",
+    "threat"
    ]
   },
   "fc324dc605e8": {
