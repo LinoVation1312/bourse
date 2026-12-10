@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1796853555.644292,
-   "title": "Women, Money & Power, SpaceX-Tesla Merger Nixed",
-   "ts": 1796852035.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-deals-12-9-2026-video"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Benzinga",
-   "t": 1796853555.644292,
-   "title": "Costco Wholesale Could Swing $14.8 Billion After Earnings",
-   "ts": 1796853002.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN0xmMUczeGVyN19nWks5RkszTWtmQVhxRVdzdHRTaWc2eDBQOW9zWE5HLUU4VEg3Mk9SMDhHYlhUN1M5MFRiZm1GSy1vb0RJdnh5ZWtsUkVxQWxvMGl4SlJmNzNDQUstb012UUQ1aXpwTXRWVG92X05pUzJOM05fUEZJTFI0ZkhQN1ZVWGR1bHIyZC1kcW9KRHduNG5FOTcwX1ZwTFM5dzBuT05yZFY2THJR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796853555.644292,
-   "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
-   "ts": 1796850405.0,
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZWhCT3ptQnpPdjhwNjlYck9QdE5CUnFiMVI2b0FqMzVSSFEzZTY0eUxEb1dDZzJ1dzl2cGI5eUdWdFNWRnFLU1czZm5uZjhPWkl0NGNhakNTUDduUHZWUzV1cFBCZkJabHhLUzhyUFZWMDI3c0ZLUGFmUlRqQzdURkIzcEhXYXk5ZjZKdmlWQWl0ZnY1VEo4R1Y1bUxjNXg1M0xJSHY4eEFsMk1XTm1lYkF5RG9XNHNUaE9Mb296Ri1yQ0tqZU41ZmNTNUVTUUNpYWc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "MarketWatch",
-   "t": 1796854429.581005,
-   "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
-   "ts": 1796854200.0,
-   "url": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Kitco",
    "t": 1796854429.581005,
@@ -979,6 +943,42 @@
    "title": "US Equity Indexes Sink Pre-Bell as Investors Await Consumer Inflation Data After Fed Projected Two Rate Increases for 2027",
    "ts": 1796896767.0,
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTTNLdDlnaGVmUFJmWTlfNkRzelptdlVqQUZYYVMtQ3VpRmwtZThvMjVBRmh5QWRYRkZhT2U1U1JFQkRKSVo0dVBtcnY1emU5Mk9nLUpiZ1ZaSmFBVFhCdE5JUTZySWJZcTRXNFJHWFV6N1hYMl8tT2tJZnZlSTRyNHE1bzlNcUl2QmE0RXZjM0FranRHUzQ4Yk91N1hOU3A3V0p6WVR3MVZ1YU52NEVLOHkwSVhCeENQRmNNVGNremRMcUdaRGN0T2FNZlJRVEZDbW00TTZXYnBxSC0wY2hzeDVpSHk3NE9O?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796898575.482465,
+   "title": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street",
+   "ts": 1796896651.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUWVfTkYzMnlKTXJDYTFzZDV4dVFpcnVpNUJBelcwVDhtWlpYb0M5dFVXOXpwVFdkLWR0R013b1NPVHBjcTczaXp4b01KUmFLZ29zeXBFbk1kczNJYnNNM0dOVjM0S0JsT1BnVnUySmcxNEFCVDV2YU1STDFoZHZaNmdqX3BvYUc4ZEk5WHlQQjA1TnkwR1hBSg?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "www.marketscreener.com",
+   "t": 1796898575.482465,
+   "title": "Zeiss disappoints with guidance, stock tumbles",
+   "ts": 1796898333.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeWFfSFBrYklod0ZBdzhnSTZneVdsVDR6ZVZOcGFQRTRRbTMzMUxpRE5DTEN0cVYzaGJUTk8xeGprWWNFZmFwNmQ2SXh1S2FVODBrbmIySU5HVWI4dm9VaVI2djFHZ203cUVjQm5MXzZ0ODZ1c1M4TGk0NUlYZE5ZLXY3Y2RncEo2azJMZnBBZlNQUFNwMEpWOG9tcHl4V28?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796898575.482465,
+   "title": "Assassin’s Creed maker Ubisoft jumps 18% as Tencent pledges to help refinance its debt",
+   "ts": 1796898330.0,
+   "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "JournalArta",
+   "t": 1796898575.482465,
+   "title": "Kevin Warsh Signals More Fed Rate Hikes After December Vote",
+   "ts": 1796897477.0,
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zbEh2SnFwN3ZROFhmdkV1aW85RzdnZUttVVBQVnh1ckZLbGsxbEdGck5UQjJHb19lNXBYRGV2WndNM29wV3NoV2hWby1EcUtZaURpaDJtNG5iMkRlZHg5aEdqTE1vcEx5cWh5OFhkYlJtRWhNMGpYUFdR?oc=5"
   }
  ],
  "journal": [],
@@ -1242,6 +1242,7 @@
   "32cd0799e764": 1796803930.086651,
   "32d1825ee61f": 1796843526.385863,
   "3318c156f99d": 1796653663.834423,
+  "33764d509456": 1796898575.482465,
   "3385777dbe9d": 1796835625.480798,
   "340a2c6ee929": 1796885321.27099,
   "342b38bee15d": 1796814075.188645,
@@ -1537,6 +1538,7 @@
   "7eb14aae4329": 1796665307.768919,
   "7eb1cd919db4": 1796825473.988255,
   "7ef3b4b3c99d": 1796809569.850726,
+  "7f0f8a79e912": 1796898575.482465,
   "7f4d1bf640fb": 1796845422.904535,
   "7f6bbc8987fb": 1796653663.834423,
   "7fb4aa83002c": 1796655014.825287,
@@ -1571,6 +1573,7 @@
   "86993eb136d4": 1796797330.872909,
   "86b7fbd5e427": 1796657154.917595,
   "86c5b2bc5d54": 1796854429.581005,
+  "86ea51e6e8b5": 1796898575.482465,
   "87a44f28d7fd": 1796678120.247187,
   "882e4614ea38": 1796826180.541213,
   "882fe0cfe486": 1796853555.644292,
@@ -1703,6 +1706,7 @@
   "9ff446021f19": 1796740060.141353,
   "a022e63789a9": 1796845889.423512,
   "a0331b3caf48": 1796739541.213121,
+  "a0606c5e6c5d": 1796898575.482465,
   "a06df4481dfc": 1796844969.675792,
   "a084da2ab0af": 1796737439.365519,
   "a0acd1f334f2": 1796717669.908483,
@@ -1729,6 +1733,7 @@
   "a566e5f8aaef": 1796722823.457006,
   "a5938d9d45d9": 1796734899.863439,
   "a5a5d24bb42c": 1796752104.525626,
+  "a5ad9dc466fe": 1796898575.482465,
   "a5c8bc71bcfa": 1796715895.650439,
   "a5ed6ce98bd0": 1796843975.715265,
   "a6c6b1575fb2": 1796797330.872909,
@@ -5689,6 +5694,31 @@
     "million",
     "nearly",
     "spacex"
+   ]
+  },
+  "33764d509456": {
+   "t": 1796898575.482465,
+   "tk": null,
+   "w": [
+    "await",
+    "data",
+    "dow",
+    "fall",
+    "fed",
+    "fines",
+    "following",
+    "futures",
+    "hike",
+    "inflation",
+    "investors",
+    "jones",
+    "nasdaq",
+    "nvidia",
+    "potential",
+    "rate",
+    "street",
+    "wall",
+    "warns"
    ]
   },
   "3385777dbe9d": {
@@ -10047,6 +10077,23 @@
     "traders"
    ]
   },
+  "7f0f8a79e912": {
+   "t": 1796898575.482465,
+   "tk": null,
+   "w": [
+    "18",
+    "assassin",
+    "creed",
+    "debt",
+    "help",
+    "jumps",
+    "maker",
+    "pledges",
+    "refinance",
+    "tencent",
+    "ubisoft"
+   ]
+  },
   "7f4d1bf640fb": {
    "t": 1796845422.904535,
    "tk": null,
@@ -12571,6 +12618,16 @@
     "pause"
    ]
   },
+  "a0606c5e6c5d": {
+   "t": 1796898575.482465,
+   "tk": null,
+   "w": [
+    "disappoints",
+    "guidance",
+    "tumbles",
+    "zeiss"
+   ]
+  },
   "a06df4481dfc": {
    "t": 1796844969.675792,
    "tk": null,
@@ -12947,6 +13004,21 @@
     "republic",
     "richard",
     "services"
+   ]
+  },
+  "a5ad9dc466fe": {
+   "t": 1796898575.482465,
+   "tk": null,
+   "w": [
+    "december",
+    "fed",
+    "hikes",
+    "kevin",
+    "more",
+    "rate",
+    "signals",
+    "vote",
+    "warsh"
    ]
   },
   "a5c8bc71bcfa": {
