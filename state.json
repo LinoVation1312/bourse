@@ -262,69 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "eu.36kr.com",
-   "t": 1796895295.184723,
-   "title": "NVIDIA, Apple & Google Reject Blockchain Stock Tokenization: Key Reasons & Industry Impact",
-   "ts": 1796894563.0,
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FZlhsLWNzVDE4WXJldm1Jc2xUd2RIQ3lmbnZTdzhqTEFuNWdNVDZxbmVGRFVLeVhEMjJnMzIwQjVxNGo3OTEzaEFXQUNCVkJpQWI0?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796896801.262312,
-   "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
-   "ts": 1796894780.0,
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSndJWW9ESGJmWjJCMzlBejlQWHVPbU15MkVaM2FrVTc1VmNOOFNVM0lvRktpWDV0ZUtJNi1mZHJuN1hUVklFNWdCVl8wbHdqU0s0WUVQRThpSVJ2M3JtQm5xZjNRMTN2OVpDTTFHTTg3enNRNHBPMVVQZ3plMXZrbU8zcF9JOFNOU0Fwc3FYQUJnSFhNdVJBUWRZaXNWZnFEUkwxanZGUWxRcy12NzFrdjhoWFpUZ0ZZcXMzWjBtb2pHelVkQXRrTEpwcWFsQ0o0T3VnVUJSemlINEF0SU0xV1VLZEo?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "LancasterOnline",
-   "t": 1796896801.262312,
-   "title": "US futures sink and global stocks are mixed after the Fed hikes rates",
-   "ts": 1796895997.0,
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPanUwSzAySDQyQ05ValR1R1lveGI4cFA2c2N3Z2M3Y3NXaWo5eWVqVlVnZlhWeXJ0dzM5NkZVWEZJcmQ2bG1ld1kzSWZsOUZnTndkYkxvVWxUWWEzaDlTUXNDUlBjenFqb2I1V0RZZm5ZLWdfODEzeHh0UGZuTk02YVRQSWhOZld2aHdLckdiWWlDSjJrTzdGQmM2anR1Qk50aldrVmRkSi1Zak1uNDM0UVlNNnNQTUc2YmhhNGlQaHg1ckI0emVrQjJ1bDJrcjlzNDRSMG1ya0xaa3lyaU1LR05oaUNCOTlFTnVXUzRSSnEtN0JXNW5tSjZwdktHQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "NDTV",
-   "t": 1796897786.726535,
-   "title": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Close In Red As US Fed Hikes Interest Rate",
-   "ts": 1796897052.0,
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR2M4NFhWakhkMGkxVUdTVUoydUxZZnlNX0MzeENqOGI4YnNvRFJNVkd1STBubVVUV3lUN2NPN000OFRQQUZLem10MFNsNUh0Q1VJY1VfUFk2Yi0xdlcyLV9ia0hzbGM5OFJTc2daZ1R0T0JzLWZUR2VCcXNPcG5kVHYtdGNaZzdOZUtPbl9YTEVJaXNEa0hDTHFzaUtUR29DQllRVjE2Q2pTYzNBV0dQd3dCdjhsU1pXTXlWMmVlbjRzYjQwZE5KQjZ3ZFZhVFIxTG5saXk0VdIB3wFBVV95cUxNcUxFTmk3bWRhMWE4SndzOUZVcW1JbWp3TVM0XzhibEJmeXhnMTZ0eG5KNzF3Z1ZUWXFwZVhWZXRqQ2VJcG9VSGdZRTFMOEMwdGJlX3dFcms2elJoMUEzSHJkOUg3Uk5JNTI3U183d1VtMUNyN0JmbFpFUDdGWS1FRVppVUdJdDNYaEtNVUpxTjcyQnlSVGNVZ2ZNQTJRd0stWHZ6TXFjazAyTmc0SXV3aVljYVRiU3JTTEZGbnE2NzB2Y1M2bWI1Rzk0NElXUXEyazZXdGRFb1U4endPVEo0?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "MarketWatch",
-   "t": 1796897786.726535,
-   "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-   "ts": 1796897340.0,
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUzBfemNDcHNBLVQ0Z2hWelB2SHFCdDRHWU1IeS1HcDcwSnNhbG9iSzdiamJvOG1QWTRSRGtxZ0J2SFlvaVhfWXFWaVl3ZTZhNUhmZW9LYVdhUnJsTXBEVjFEU1NTd0FaVGJyVTUxWFpxQWdhQTVZRkFLRmJJdnFkQzllZFlzNUhVN2QtZlp5dVhyWk9Wdk5mc3NSak1QVUJiWGJfMnpsMWJ1ZGs5Z2VNZWhwdmdNVmxwVXpsWmMwM2Vjai1aZ2ttalNERjZpeEFubGhBTU5WOGp6eUk?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1796897786.726535,
-   "title": "US Treasury Yields Rise Early Thursday as Fed Projected Two Rate Increases in 2027 Without Sight of October Inflation Print",
-   "ts": 1796897065.0,
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSXktOGN3SEFIRUxiWFJuOGtkbkRUZGdKNldvVjdHMHdYVWNhdGVSaWVIcFdjazBnUW9PeXYzOWNPQ1VvcmRvczdfNTFoUDNlV0xNMU5FV3VjZnp4NVcyT0h4MjZleFBpalFNci1hcVdleWJPR0J2ZnpDS2VkNGV6NE1vR2tzLWVKY0E3RkJQYi16WWpWYjlhdzZ5TENzQVdLRGU1Y05ROFN0YmRGcXBQLWJZMFRPbnphWllJdlJvM0N0X05sT0lnNHR3aS1DX0NfNlNFYWFPUENuRjlaeWNrSGc5emRaLVU?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1796897786.726535,
-   "title": "US Equity Indexes Sink Pre-Bell as Investors Await Consumer Inflation Data After Fed Projected Two Rate Increases for 2027",
-   "ts": 1796896767.0,
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTTNLdDlnaGVmUFJmWTlfNkRzelptdlVqQUZYYVMtQ3VpRmwtZThvMjVBRmh5QWRYRkZhT2U1U1JFQkRKSVo0dVBtcnY1emU5Mk9nLUpiZ1ZaSmFBVFhCdE5JUTZySWJZcTRXNFJHWFV6N1hYMl8tT2tJZnZlSTRyNHE1bzlNcUl2QmE0RXZjM0FranRHUzQ4Yk91N1hOU3A3V0p6WVR3MVZ1YU52NEVLOHkwSVhCeENQRmNNVGNremRMcUdaRGN0T2FNZlJRVEZDbW00TTZXYnBxSC0wY2hzeDVpSHk3NE9O?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Yahoo Finance",
    "t": 1796898575.482465,
@@ -979,6 +916,69 @@
    "title": "TSMC's monthly sales jumped 63.5% on the year, and two months already cover about two thirds of its quarterly forecast",
    "ts": 1796911591.0,
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3VycWpFbnpCZXVzcDU5TGJIbDk3dS1mdXFDcDRtdnVObEdxSnRsY0k5cnNQcVFnQ2p6N1V2VUtGeDFxUkE2RFlNZkp2MTJ5U21SM3JIUFpsbTFucmZDYjIyVTY5U3oyUXBsWlU5aW5MdWZ6RGRZUElCY2tjWVRXaVZfUjM?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1796913175.46386,
+   "title": "Nvidia's chip prices surge in Chinese black market after new US rule: report",
+   "ts": 1796912924.0,
+   "url": "https://seekingalpha.com/news/4681200-nvidias-chip-prices-surge-in-chinese-black-market-after-new-us-rule-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "MarketBeat",
+   "t": 1796913175.46386,
+   "title": "Duddell Street Acquisition Corp. (NASDAQ:DSAC) Stock Short Interest Rises 396.6%",
+   "ts": 1796912584.0,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS1c1QTBiN3plSWJHeWlQenBTRUNYdTZWX3doTE80c0g5Y2NsSHE1SGxCQ2xCOHJOd3lWTlhSTXpPTndfTWxtZHdOOG9oaTI2THVDdTRZVWxFTnJWTGtlSHBuUGlnZXZDeGgtM2VRTFJWZHhkNm5iRlJRdzZ3Y1Y0TnlvSHdEaXBLNkNQdXM2NThCZll4Qm5QX2xxRTZsQm80XzV2RkJYMG1ZVF9Na01McV9wZGF0WldjZjZYMWNSSU9iQlVNVExEWGtUejZGTy0wcjJv?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796913175.46386,
+   "title": "Trump on NVIDIA's Huang: There are always limits on support.|FJ",
+   "ts": 1796912588.0,
+   "url": "https://t.me/FinancialJuice/152715"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796913175.46386,
+   "title": "BlackRock’s Rieder Doesn’t See Fed Hike Creating Stress in the System",
+   "ts": 1796912197.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/fed-hike-won-t-create-stress-in-the-system-rick-rieder-video"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1796913175.46386,
+   "title": "Wall St set to open lower after inflation data fuels rate-hike bets",
+   "ts": 1796911703.0,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Benzinga",
+   "t": 1796913175.46386,
+   "title": "Inflation Holds Firm at 3.7% in November, Vindicating Fed's Rate Hike",
+   "ts": 1796910402.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQzEtdzJNNWtXb0FXN3dMLWx2SFdqYkhGeTRjX0pPSDFZalc1bE1teDBjU2lrWklsNlBvOXQzYTlDQ1gtWVMzaU91U2dlXy1pamtfM2pfWVdMN0ZQMEtXSlJybE00Q183Ri1FVFBxYXhzcm9sR1VyUnNrUHA0TzVUdzVXcEprR2FtVDFrNjZnUW5qYWM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796913175.46386,
+   "title": "SpaceX Could Make This AI Stock a Huge Winner Too (Hint: It's Not Tesla)",
+   "ts": 1796910002.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcGZNd2plWHZocW83Z1ZyXzBFcXpWOWNyMzlEcXZQRGU1bS1zLU5oRUxRdWo1V2lZdEZCdUcyektGUHpSV0hSeFJVMVFpbDRwZ3hwVDNNcjdWZXJ1YW05eVN6NTU3M0V3VV9YQlNXZDJXVTc0Sm0tQ2FDSjI3WFhTRGFvRVIwYm4xUUQ3SWthMUhsZC05?oc=5"
   }
  ],
  "journal": [],
@@ -1094,6 +1094,7 @@
   "0f1c4fb54fde": 1796818756.570337,
   "0f806999c09d": 1796732296.125415,
   "0fce1d6b31b9": 1796648173.51946,
+  "0fda35db6cb0": 1796913175.46386,
   "0fde75267285": 1796895295.184723,
   "0ff6242b5671": 1796653663.834423,
   "0ff6c166b14a": 1796747072.958069,
@@ -1144,6 +1145,7 @@
   "1a421e58926d": 1796721363.301655,
   "1a7506f6b2f2": 1796845422.904535,
   "1b1d799c979d": 1796663531.917247,
+  "1b4d36984032": 1796913175.46386,
   "1b54439cddd1": 1796767198.38543,
   "1b5d6c841e39": 1796835625.480798,
   "1b726e1e54fd": 1796808302.407718,
@@ -1192,6 +1194,7 @@
   "23c9f5fff416": 1796746479.97207,
   "23e9cebeaa11": 1796893610.246735,
   "24058a70952e": 1796668718.078496,
+  "2459f870c1de": 1796913175.46386,
   "2461f1a21b5c": 1796653093.179028,
   "2491e88a77cc": 1796825473.988255,
   "24de0d69c86e": 1796802124.101566,
@@ -1208,6 +1211,7 @@
   "27390e95d445": 1796910922.523479,
   "2741110c47f6": 1796717669.908483,
   "275154c24005": 1796907258.064424,
+  "275dafa7492c": 1796913175.46386,
   "281aaf0009b9": 1796718374.069512,
   "283bd28a96c6": 1796768724.796359,
   "28bf049138f6": 1796844420.07948,
@@ -1377,6 +1381,7 @@
   "4d89a6f7f6ea": 1796660103.058895,
   "4d979d480735": 1796666539.383959,
   "4d9a448d7053": 1796752521.510407,
+  "4da2feaad95b": 1796913175.46386,
   "4dd8abf84e3d": 1796656100.00918,
   "4dfc7cd808be": 1796670730.526723,
   "4e37b8393110": 1796805719.481862,
@@ -1463,6 +1468,7 @@
   "62ded858af73": 1796806200.233954,
   "6350366240ca": 1796845422.904535,
   "6370fde8c54a": 1796829085.158929,
+  "6376a89fa9c1": 1796913175.46386,
   "637f042326ce": 1796838369.361487,
   "63868ee28390": 1796751690.672499,
   "63e726e33aec": 1796721363.301655,
@@ -1597,6 +1603,7 @@
   "8138c980406d": 1796747072.958069,
   "81625b5084cf": 1796743497.032661,
   "81ae011cd2cc": 1796679475.62074,
+  "81c15b1298c8": 1796913175.46386,
   "81c98da65a27": 1796883988.755526,
   "82099fa07fa0": 1796802124.101566,
   "82898931f788": 1796661132.249158,
@@ -3480,6 +3487,19 @@
     "tumbles"
    ]
   },
+  "0fda35db6cb0": {
+   "t": 1796913175.46386,
+   "tk": null,
+   "w": [
+    "always",
+    "huang",
+    "limits",
+    "nvidia",
+    "support",
+    "there",
+    "trump"
+   ]
+  },
   "0fde75267285": {
    "t": 1796895295.184723,
    "tk": null,
@@ -4233,6 +4253,22 @@
     "weigh"
    ]
   },
+  "1b4d36984032": {
+   "t": 1796913175.46386,
+   "tk": null,
+   "w": [
+    "bets",
+    "data",
+    "fuels",
+    "hike",
+    "inflation",
+    "lower",
+    "open",
+    "rate",
+    "set",
+    "wall"
+   ]
+  },
   "1b54439cddd1": {
    "t": 1796767198.38543,
    "tk": null,
@@ -4907,6 +4943,22 @@
     "today"
    ]
   },
+  "2459f870c1de": {
+   "t": 1796913175.46386,
+   "tk": null,
+   "w": [
+    "396",
+    "6",
+    "acquisition",
+    "dsac",
+    "duddell",
+    "interest",
+    "nasdaq",
+    "rises",
+    "short",
+    "street"
+   ]
+  },
   "2461f1a21b5c": {
    "t": 1796653093.179028,
    "tk": null,
@@ -5174,6 +5226,20 @@
     "tech",
     "tiktok",
     "viseur"
+   ]
+  },
+  "275dafa7492c": {
+   "t": 1796913175.46386,
+   "tk": null,
+   "w": [
+    "black",
+    "chinese",
+    "chip",
+    "market",
+    "nvidia",
+    "prices",
+    "rule",
+    "surge"
    ]
   },
   "281aaf0009b9": {
@@ -7776,6 +7842,21 @@
     "tesla"
    ]
   },
+  "4da2feaad95b": {
+   "t": 1796913175.46386,
+   "tk": null,
+   "w": [
+    "blackrock",
+    "creating",
+    "doesn",
+    "fed",
+    "hike",
+    "rieder",
+    "see",
+    "stress",
+    "system"
+   ]
+  },
   "4dd8abf84e3d": {
    "t": 1796656100.00918,
    "tk": null,
@@ -9005,6 +9086,21 @@
     "plunge",
     "prices",
     "sales"
+   ]
+  },
+  "6376a89fa9c1": {
+   "t": 1796913175.46386,
+   "tk": null,
+   "w": [
+    "could",
+    "hint",
+    "huge",
+    "make",
+    "not",
+    "spacex",
+    "tesla",
+    "too",
+    "winner"
    ]
   },
   "637f042326ce": {
@@ -11014,6 +11110,22 @@
     "star",
     "sweetened",
     "takeover"
+   ]
+  },
+  "81c15b1298c8": {
+   "t": 1796913175.46386,
+   "tk": null,
+   "w": [
+    "3",
+    "7",
+    "fed",
+    "firm",
+    "hike",
+    "holds",
+    "inflation",
+    "november",
+    "rate",
+    "vindicating"
    ]
   },
   "81c98da65a27": {
