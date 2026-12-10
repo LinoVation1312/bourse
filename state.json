@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "MarketBeat",
-   "t": 1796916600.046374,
-   "title": "Marriott Vacations Worldwide (NYSE:VAC) Stock Price Up 5% Following Dividend Announcement",
-   "ts": 1796916189.0,
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOVcyM1pENjFYQmNXN0xzMUNKM1JWbVZ1YllqMk1FV3ZCSnJRaF9RUmIyMENoTUVvNXpHblpjSU5rNENRLUJyb2ZMR29ETkpFV25hVHMtSzdLaU1DN2RoZnoyaWplSmpGSXp4S1hBZ3BwbWRWdzRzbkd2eHh1NUlCT3h1WE50cFlmMFdCcF92bUd0Z1BtaUVpaDZQU1RwMFU1NkV6UnFFY0FRMElFTDdzX2xxaXE2bUhjVWNIZ0VoZV9YbzZjclVoLUJ0elZvYnREaHgzekNnZ1M4aERVZjVv?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Goshen News",
-   "t": 1796916600.046374,
-   "title": "Most US stocks fall following the latest inflation update, but Broadcom helps keep losses in check",
-   "ts": 1796916153.0,
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdUhEWXdDWTN1djdTLVdfMHZpWFU1YWoyX0RqejZqUmRDNXFfTl9KZXVDVTlpNTlicXV1ZmM4NlBsMC05cHFZejdVTXJkaXA4ZmlOTkU0NWIzWTNGVjlnS2lTZURiRHVVQ3ZiaHJHY2JfY1ZnWERndldINlZVcndvWTJaU1pIQnB1N0lWYlFoa1pISnY0X3NZUU1zYjRycDEybFZSeEp1TEhydFh0WDBqUHB3Q09qTHhWeDJsZVQzV0NmOWdVWmgzZUsydEk1RmRMV1E1UXEwZS10eVBPR3lxT191TG5KUkdVN05iWWVqcVFIZDRIUW1SQVUtZWhXTWViMmRzVGl0VjVhRVBoLS12OHh6Nm5Vdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796916600.046374,
-   "title": "WH Sr. Adviser Hassett on CPI report: We'll see more months like this.|FJ",
-   "ts": 1796916085.0,
-   "url": "https://t.me/FinancialJuice/152740"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796916600.046374,
-   "title": "WH Sr. Adviser Hassett: Inflation story much better than it's being covered.|FJ",
-   "ts": 1796916010.0,
-   "url": "https://t.me/FinancialJuice/152739"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "financialjuice (Telegram)",
    "t": 1796917178.24146,
@@ -979,6 +943,42 @@
    "title": "Nvidia's CEO Huang: Nvidia to own computers sent to regional cloud customers. $NVDA|FJ",
    "ts": 1796928458.0,
    "url": "https://t.me/FinancialJuice/152798"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Bloomberg",
+   "t": 1796929307.191961,
+   "title": "Nvidia Set to Erase $952 Billion Jump From Huang’s Return as CEO",
+   "ts": 1796928463.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-set-to-erase-952-billion-jump-from-huang-s-return-as-ceo"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "Benzinga",
+   "t": 1796929307.191961,
+   "title": "Robinhood Stock Tumbles as Fed Hikes Weigh on Crypto Assets",
+   "ts": 1796928219.0,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMDlqbVpSeHVGajVZQUlyUGthSGtMcThXY0tBRGVXd1h3cXcyZnpJMnpfLUpSU0tlNDJ4cWFHcVBtbTNPRHAwWGhuME80Qnh6c0FsVU1XcEhqM2FVWTc2Wm0yd053ckFXamlVMWJkRWxjNGdOOGZlTm01SHFQeEJMSllLem5YZmh0SXEwYUhNc2t6bUNtRWdYMDV1SFBMNllROHpBT0JIWkx2SThJSjRmZkVJME0ySWNxVzVlMQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796929307.191961,
+   "title": "Energy Infrastructure’s $100 Trillion Opportunity",
+   "ts": 1796928783.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/energy-infrastructure-s-100-trillion-opportunity-video"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1796929307.191961,
+   "title": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill - Reuters",
+   "ts": 1796928666.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5"
   }
  ],
  "journal": [],
@@ -1339,6 +1339,7 @@
   "39083ddc7d93": 1796925339.161734,
   "398508a8c140": 1796902199.170531,
   "398994c465ae": 1796926918.180058,
+  "39c513f3f1a4": 1796929307.191961,
   "39ebd054053f": 1796844969.675792,
   "3a3b87aa4dff": 1796914222.69716,
   "3a9b05584f05": 1796843526.385863,
@@ -1351,6 +1352,7 @@
   "3bdfe4eac82f": 1796919610.738579,
   "3be9af0ea8a2": 1796650585.101759,
   "3c4edf2b3702": 1796843526.385863,
+  "3c959db9c8b0": 1796929307.191961,
   "3cd1e7aa2694": 1796764717.624732,
   "3d0e0551872c": 1796718374.069512,
   "3d3bd31019ed": 1796923170.721505,
@@ -1517,6 +1519,7 @@
   "61016730f4c1": 1796650585.101759,
   "6174a9edbfb6": 1796729933.291108,
   "61a2abcd2fe8": 1796679475.62074,
+  "61bf26d5b9df": 1796929307.191961,
   "623853e6d6d8": 1796802124.101566,
   "629619ad13e5": 1796806200.233954,
   "6298f78a537a": 1796838369.361487,
@@ -1707,6 +1710,7 @@
   "8957bc5a4df8": 1796653093.179028,
   "895da41aa2ba": 1796904056.343537,
   "89767578df4b": 1796654152.6436,
+  "8992269e1d57": 1796929307.191961,
   "8a1975ed461c": 1796754582.231749,
   "8a2ac68f4fed": 1796680658.249049,
   "8a3aae0c570c": 1796849493.727754,
@@ -7335,6 +7339,21 @@
     "tech"
    ]
   },
+  "39c513f3f1a4": {
+   "t": 1796929307.191961,
+   "tk": null,
+   "w": [
+    "952",
+    "billion",
+    "ceo",
+    "erase",
+    "huang",
+    "jump",
+    "nvidia",
+    "return",
+    "set"
+   ]
+  },
   "39ebd054053f": {
    "t": 1796844969.675792,
    "tk": null,
@@ -7511,6 +7530,24 @@
     "rate",
     "second",
     "three"
+   ]
+  },
+  "3c959db9c8b0": {
+   "t": 1796929307.191961,
+   "tk": null,
+   "w": [
+    "bill",
+    "clock",
+    "focus",
+    "government",
+    "lawmakers",
+    "narrow",
+    "reuters",
+    "senate",
+    "shift",
+    "shutdown",
+    "spending",
+    "ticks"
    ]
   },
   "3cd1e7aa2694": {
@@ -9878,6 +9915,17 @@
     "tech",
     "tesla",
     "today"
+   ]
+  },
+  "61bf26d5b9df": {
+   "t": 1796929307.191961,
+   "tk": null,
+   "w": [
+    "100",
+    "energy",
+    "infrastructure",
+    "opportunity",
+    "trillion"
    ]
   },
   "623853e6d6d8": {
@@ -12740,6 +12788,19 @@
     "fall",
     "nvidia",
     "quarterly"
+   ]
+  },
+  "8992269e1d57": {
+   "t": 1796929307.191961,
+   "tk": null,
+   "w": [
+    "assets",
+    "crypto",
+    "fed",
+    "hikes",
+    "robinhood",
+    "tumbles",
+    "weigh"
    ]
   },
   "8a1975ed461c": {
