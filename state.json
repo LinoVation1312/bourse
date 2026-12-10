@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "Yahoo Finance",
-   "t": 1796924923.724471,
-   "title": "Kevin Warsh’s Fed Defied White House Demands and Hiked Rates to 4.25%. Hours Later, November CPI Showed Rising Groceries and 3.7% Inflation Wiping Out 22%-Bracket Gains on 4.70% Treasuries",
-   "ts": 1796920579.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTGxoYTQzVmJHSUVFVjlvM1Z1T05qcF9wREVJZWNUdEQ3Nm5xT0ZWaEVtcDE2RTVnVFZPSmtYcFp1LWFHRW1iU1o2TDFoZkp4MzFHLXpKdDI3a0cyVUhQT29CbmpaOXItaXBpSlphaVNqRVExVm9tdDY3eVlEOC12TERXaldxeXNTUnluN2pucGx6MF9raXdVSA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "MarketWatch",
-   "t": 1796924923.724471,
-   "title": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
-   "ts": 1796924760.0,
-   "url": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "WSJ",
-   "t": 1796924923.724471,
-   "title": "Stock Market Today: Stocks Slide After November Inflation Cements Expectations of Fed Hikes",
-   "ts": 1796923860.0,
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUJyRHhaNkN2MERKeEVXTjA4dEVhTEFNazhzNlN0OWs0NVp1YUpxR3A2Y3FZUHNzYVA5RnNkX3UwR3dEWE04ZjMxWm5MWU53NVUweFY4SDFGaXdyQXhLYk9MdlJCTHBPWWlTcEtURmUtVVE1aGlPUXduVE45SEFrakhtWQ?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1796924923.724471,
-   "title": "Wall St tumbles as renewed AI fears jolt tech shares; rate-hike bets build",
-   "ts": 1796923705.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaGlPX0Y0LWVHUC0tcjIxLURqaE5hNGJmZFM3NFROdXRxVF96QXVFMWVfbGtzZXRsU3JtcEdSb0o1Y0owMDRkeGN3QlJOeTZiQVI2emRUV05naFdFX0tjRlRZMHdsbHlQcHlVeDF0TWZsaVZUbEw0Vk4wQmVBWURZb2V3RWRRWTlFRkQtUm53T3RNdXl4Qjl4U3E2M2Y1QXBlM0Vnbm1KR3BxRFoyVk1BbWdzUHVOUVlMNHZiWVhrNnZ5ekt3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1796924923.724471,
@@ -979,6 +943,42 @@
    "title": "What did Trump say about the Fed and the stock market drop? He called its rate policy 'INSANE'",
    "ts": 1796934813.0,
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZXNuMV9obVlpNUpLRlZ0OFB5NTdEYUpPLWVfOGhBNkdXMEFEV1BVWjBkdnNqU2Jkb1B2RUx0TGdTR2JyZ19xek9OSmJiWTR5cXJVUkZ3NXRYaXZPSzJSNnp3Y2l5blFUMno3RG0wUzJMVVItNC1jeVVXTFdCOS1uc0VKR2ZaODFfemEydVdCcGs1NXkxQUk1SS1VeGdRMjhDamN5Z2Z5UXRia25JU3FWQzhWNnJYUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Yahoo Finance",
+   "t": 1796935923.715988,
+   "title": "Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff",
+   "ts": 1796934105.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGNPOEtBXzF2eWFicE91dDBkVTNQYUozNVlxaXVScktjQnFtQzdDOXBId3BaSkx2NXl6STZaRmZHWkxhekxYQWhxMmx3S2s2NlJhTS13MllMVVdWVnpUT3AwbzNhS3ExQVBqbzB1cWlFaUdsRGptaGt1Y0l2aHlZUzE1TEpyR1Q2Y1RMeERkS3VZdzBPRlZQRDJn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796935923.715988,
+   "title": "D-Wave Sinks 7%, IonQ Down 6% as Market Sell-Off Swamps IBM’s Quantum Day",
+   "ts": 1796934456.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWUtYOFNmN0ZnUmF0bkNPWGJmc05aNVRRN0t4d3NQbHJLWDBWOEpjbDE3aXFqdDFBNXhVWDNOYlRFVHNXenRNcHZZVDQ0ekpVRDJzd2tfMHFveTdxZTF6cldRMEFVeGVpMDk0TTN3eXN6UFU3VTBNaHBMdGhJZUFhamxMRWUxdzVpb3Z5aQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796935923.715988,
+   "title": "US Commerce Secretary Lutnick: We have increased end-use checks by 40% this year.|FJ",
+   "ts": 1796935701.0,
+   "url": "https://t.me/FinancialJuice/152824"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796935923.715988,
+   "title": "Micron Stocks Climb 4% as $35.16 Billion Buyback Authorization Becomes Usable",
+   "ts": 1796933314.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOckxkZFR6akVwYUhheXk1UjdOZERGYVJQZG5MS3dOV201NURGTWNmTUxPWTF6aDJnOF9MU1NaRkFBSWF4UUc5ZFBDTE1NZjB6U0pZeVI5UFItZVhscUh5OFJnZnVUenZ3VU1sZ1k2SHFoWEdwZ2hLQ3d6cFktdGJNNi1CMTM1VUROWDZ6YldIMTFFUkk?oc=5"
   }
  ],
  "journal": [],
@@ -1109,6 +1109,7 @@
   "0fce1d6b31b9": 1796648173.51946,
   "0fda35db6cb0": 1796913175.46386,
   "0fde75267285": 1796895295.184723,
+  "0fe002f067f9": 1796935923.715988,
   "0ff6242b5671": 1796653663.834423,
   "0ff6c166b14a": 1796747072.958069,
   "101b84950cb2": 1796726274.097538,
@@ -1305,6 +1306,7 @@
   "32cd0799e764": 1796803930.086651,
   "32d1825ee61f": 1796843526.385863,
   "3318c156f99d": 1796653663.834423,
+  "3346b4f223d6": 1796935923.715988,
   "33764d509456": 1796898575.482465,
   "3385777dbe9d": 1796835625.480798,
   "33dee3c7fb10": 1796919610.738579,
@@ -1541,6 +1543,7 @@
   "6298f78a537a": 1796838369.361487,
   "62a0d99fa9d1": 1796818756.570337,
   "62ded858af73": 1796806200.233954,
+  "6337b67b86a4": 1796935923.715988,
   "6350366240ca": 1796845422.904535,
   "6370fde8c54a": 1796829085.158929,
   "6376a89fa9c1": 1796913175.46386,
@@ -1921,6 +1924,7 @@
   "a87145067335": 1796820594.419353,
   "a8c0ba225fa0": 1796710729.260359,
   "a8d32fd766e6": 1796655014.825287,
+  "a8d43f75c65d": 1796935923.715988,
   "a9d21ed4ba9a": 1796885321.27099,
   "a9e2e8786d07": 1796837438.30377,
   "a9e8a8ee3f0b": 1796810396.102981,
@@ -3867,6 +3871,22 @@
     "soar",
     "underrated",
     "will"
+   ]
+  },
+  "0fe002f067f9": {
+   "t": 1796935923.715988,
+   "tk": null,
+   "w": [
+    "16",
+    "35",
+    "4",
+    "authorization",
+    "becomes",
+    "billion",
+    "buyback",
+    "climb",
+    "micron",
+    "usable"
    ]
   },
   "0ff6242b5671": {
@@ -6856,6 +6876,24 @@
     "million",
     "nearly",
     "spacex"
+   ]
+  },
+  "3346b4f223d6": {
+   "t": 1796935923.715988,
+   "tk": null,
+   "w": [
+    "6",
+    "7",
+    "applied",
+    "chip",
+    "deepens",
+    "fed",
+    "hike",
+    "lam",
+    "materials",
+    "research",
+    "selloff",
+    "sinks"
    ]
   },
   "33764d509456": {
@@ -10274,6 +10312,22 @@
     "super",
     "tonight",
     "week"
+   ]
+  },
+  "6337b67b86a4": {
+   "t": 1796935923.715988,
+   "tk": null,
+   "w": [
+    "40",
+    "checks",
+    "commerce",
+    "end",
+    "have",
+    "increased",
+    "lutnick",
+    "secretary",
+    "use",
+    "year"
    ]
   },
   "6350366240ca": {
@@ -15963,6 +16017,24 @@
     "talks",
     "tesla",
     "updates"
+   ]
+  },
+  "a8d43f75c65d": {
+   "t": 1796935923.715988,
+   "tk": null,
+   "w": [
+    "6",
+    "7",
+    "day",
+    "ibm",
+    "ionq",
+    "market",
+    "off",
+    "quantum",
+    "sell",
+    "sinks",
+    "swamps",
+    "wave"
    ]
   },
   "a9d21ed4ba9a": {
