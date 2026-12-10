@@ -265,15 +265,6 @@
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1796912427.667682,
-   "title": "Trump on Interest Rates: I am disappointed.|FJ",
-   "ts": 1796912288.0,
-   "url": "https://t.me/FinancialJuice/152708"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1796912427.667682,
    "title": "ECB's Elderson: Banking industry also needs 'cryptography agility’|FJ",
    "ts": 1796912223.0,
    "url": "https://t.me/FinancialJuice/152707"
@@ -979,6 +970,15 @@
    "title": "Melius: Micron Could Buy Back 15% of Its Value in a Year. The Ban Lifted Dec. 9",
    "ts": 1796921471.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORktQd0puNkVtZldHS0VidGlzQ2lXS2lKSVdvcmxmeGNmaVplN2pqZnpENko3dU1sWG1TOEo1OExBWmFoYlkwNG5aVDQ0SDMzQ0xwTzJBZDlNMElYUmdhWVFublBzcUx3bE9DY2tCSGo5dWxOS2o2cVNFWV9ONXBzWjRtNEdFSUJWMVBWamtJcHNoTl9NUFNsTQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TechCrunch",
+   "t": 1796925339.161734,
+   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "ts": 1796914682.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcE1pZ21zTXpmQWtFMlR5U0pYVzVmb0oya3g0OHgzOTNyNzM3R1I3UmoxbmpNSHM3UjNuaGRfMnpnTldfSkprWDRXYm14d1J4ZFpSRkl5Q25HdV9UTllMSVE2RXJXTkk4eTVBMGlyeGxlZjZjaVF3d1BES1A4eXIxRlBXYXFjeFpQc0pjdGZKUDd0aUhUVnFZR1MtMXlOeVZJ?oc=5"
   }
  ],
  "journal": [],
@@ -1099,6 +1099,7 @@
   "0e8c0f3010c5": 1796908653.350077,
   "0e8f2003837b": 1796746479.97207,
   "0e9ad30a3a97": 1796823783.532787,
+  "0eac6c16d58e": 1796925339.161734,
   "0f1c4fb54fde": 1796818756.570337,
   "0f806999c09d": 1796732296.125415,
   "0fce1d6b31b9": 1796648173.51946,
@@ -1325,6 +1326,7 @@
   "389246296ec8": 1796652373.798609,
   "3895ebbd157e": 1796728663.911021,
   "3898e9f715e1": 1796768303.01942,
+  "39083ddc7d93": 1796925339.161734,
   "398508a8c140": 1796902199.170531,
   "39ebd054053f": 1796844969.675792,
   "3a3b87aa4dff": 1796914222.69716,
@@ -7090,6 +7092,20 @@
     "slide",
     "top",
     "what"
+   ]
+  },
+  "39083ddc7d93": {
+   "t": 1796925339.161734,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "austerity",
+    "bites",
+    "center",
+    "data",
+    "hold",
+    "nscale",
+    "nvidia"
    ]
   },
   "398508a8c140": {
