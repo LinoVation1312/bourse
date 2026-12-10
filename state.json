@@ -261,69 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1796915451.944164,
-   "title": "Coty drops 11% on Goldman downgrade",
-   "ts": 1796915315.0,
-   "url": "https://seekingalpha.com/news/4681222-coty-drops-11-on-goldman-downgrade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796915451.944164,
-   "title": "Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NASDAQ)",
-   "ts": 1796914921.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNODZYM1BHNEdkYjNnVUFsanFIemh2WF9zTVNiSzZsVlQ3MkNKZVB4VEJvWEM1aHZzakFJNTNXaW0zSTEwSERiMGtBYUdmdUdiU3dYdE44WVZscEZTOXBhdVUzOUdpMnVnQjhzM2VIRExZZHVud3FZdkRBV1hqeC1mdlAtd2Z1S0hWV2pMRG5EUHBTNW90bjU0MXNzS1NZT29PSjd3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796915451.944164,
-   "title": "Why A Hot November Core CPI Tees Up A January Fed Rate Hike",
-   "ts": 1796914214.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSzRLNXlpb2NFd0E4YUtpM3BqMzZJck16ajRvdi1xVGxzS1JXZl9SOFFIU0UwaGpTbFVLcDQzV3UzMTFDMUZHemp1REVGWlVzbjBlTDVfUjRtLUd0RXFFQmhZc3dGODVYX2pUS3gyUEw4MVUtRnJXUGh0eFBJWmlFaGpQRm84Tkg1MU9KSWJtb1dFdEQyNEdsd2NPcm5saFZzWXc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796915451.944164,
-   "title": "Prediction: Palantir Stock Could Have Another Breakout Year After 96% Revenue Growth",
-   "ts": 1796914055.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ3BmUlRLdzk5ZnJTQXFURHFQUmpFWUtIb0hCVEtPSVh6TDc3cjc3SWk1ajFHRnQxZXI2Y0h6bHNNZkhqZ0RfVlF6U0VVN3U2a2JNd0ZrMDhLeWtwVFVIV1p3WjVMc2JjV1A0eFk3SWRsYm5nS1lGcHFtM3Y0Ynh0OUh5UHZCQW9SZ0kxdHB1cDZlRW1TM3AxZXFYNWM4YVNJcFdpaFdQdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796915451.944164,
-   "title": "Sticky core inflation reading for November keeps Fed's focus on further rate hikes",
-   "ts": 1796910729.0,
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcjQ5aXdOaWZUNEpTQlRHd1VBUXhveVJPMUNjR1J5Wm1MdFhCNTBZaTJfVFV6OXY3NHY5X1BnWDdSUnN3ZmI3RnhVZGswRWJwanBuRU85cFBGenRCcHBaaUtxS3NyZFdidUdxSTF3cm9wcDV0WVJUQ3lPNWJfaXBGVnZ0ZWNrdzRKOHotQlVoTUpfb2JPeE1wbDRIejRXM2tJd0ZOcHY3QW42S0NLbEo4RzRaSEk3LWQ2eVlRNVJqNFVxWHZ2SmZkdkl6NUZDWXU1U2RrUnpzN3V1S0dCc3c?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1796916034.401202,
-   "title": "HSBC expects US Fed to deliver a 25 BPS rate hike in March 2027 vs prior forecast of no change.|FJ",
-   "ts": 1796915494.0,
-   "url": "https://t.me/FinancialJuice/152732"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796916034.401202,
-   "title": "WH Sr. Adviser Hassett: Jones Act, letting Brazilian beef in affected CPI.|FJ",
-   "ts": 1796915833.0,
-   "url": "https://t.me/FinancialJuice/152736"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
@@ -979,6 +916,69 @@
    "title": "Tesla, Matthews International End Dispute Over Dry Battery Electrode Technology – MATW Stock Jumps 20%",
    "ts": 1796924890.0,
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWctcDFXS2NrM2VHTlJNSWhLR1B1bUhvSGJBUkR5Q3NzZlExYjNwOHFWLTh1dlVBLTVKVVp2M1ZtUVBuanhicWlYVDQzVkRnbmU1YllrX0piUXp5VVN6WWZoLUdqMVdPREJSZ0pFWDg2eDNVVm53REYxWTV5QkExMm12TWZWaXduMmhqM0RXUm5iQXZraEllamw1ZjNuMkZqTk9mejZTZGg?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 9,
+   "src": "Yahoo Finance",
+   "t": 1796928437.565915,
+   "title": "Broadcom Stocks Jump 6.52% After AI Chip Sales Surge 245% to $22.3 Billion",
+   "ts": 1796925475.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdmE2YlFSWlFJYXVuc1pCeUVMOEgwbi1pM0FRVHdWMlVYNk1ZeGVaeHlIZW9rLVlpU1loWEJ5amxVOF81cngtODlMUGEweDRlYlFkckVBUi1waGJhY2twTC1tWUhKLVkxcW83dFJoN19kV1A3RlBYRGtneXQwU1N3UlFsdGlsdlJZemdXN2hMSld4WXhU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1796928437.565915,
+   "title": "Kash Patel Purchased Chip Stock Fund, Including Nvidia, the Same Day President Trump Paused Tariffs",
+   "ts": 1796926832.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbk1BQkZZSzUtd2NYamVhLWhwVXpSRkRvbmZQNXU2SG5QVmtXZEc5SlZ3d21wajBiM2x1T3JObmlNMUI1V1NONV9LdWxGSmFWYXl4ZzBaQkdrME53TWJnczRuX2cwdjl6VTRzaU53enFOa1BnNDlodC1lNXJzb3FTTHk4eXU3YkNqRW01dXROdHhDNlVTbl9UMDM4eDA?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "CNBC",
+   "t": 1796928437.565915,
+   "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
+   "ts": 1796927309.0,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MM3lHaktGMWtzcWdKcE1EcVRFZy1uUnJGdVBPUE5DMl8welBWVTRDa1NJNXBzUVFmbGRfNnU1ME16ZU93UXd4czJOY05aczNXMGlHSVZyM3J6cF9tRDd5VGFQQXprUnIxUjRCZzZEMU13Y19pWUdR0gF8QVVfeXFMTXY4RVJ4XzgzOG42cFpLUTBqQlJPR1dJMThqSjRGX3dZU1JnRjdiUXBLRzlmeTNOWnBndGpHVzlJaHlTSUVmSlJEZTVfcVA4VXNENEhMVTRiNFcxWG0yNnRXdGxVVVcyYlMzZklCaE9LZ05wLVdUTHRIR01PcA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796928437.565915,
+   "title": "Nvidia set to erase gain since Huang returned as CEO. $NVDA|FJ",
+   "ts": 1796928124.0,
+   "url": "https://t.me/FinancialJuice/152796"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Stocktwits",
+   "t": 1796928437.565915,
+   "title": "SpaceX Arizona Facility Buildout Approval Is The ‘Largest Earnings And Valuation Driver’ For SPCX Stock, Jefferies Says",
+   "ts": 1796927601.0,
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORWloN0g0cXhNYTdMUGJnQWQ5YVZycDlvZFlvVi1LTXdPWjczbm1NV25wdjFIcGQ2U1VZVHA5RklHWklLZ2ZfY2hSRjVKQUkwSi1DUEVnaHFadkhEa0I4VVdkRFc1TGxDalRkWkVwcEtpUlNTeDU1UmdvV3dILURUT1pJVjU0b2RJVnNSLWVGM051cGlPVFhwRFkyU3lYcUtrNHV5Tmh0V1BsRW1NZUtSN25PWDRvNU5ROTFpUE1zQWJwcHVsNkNjUGJqTkt1Y0lyOVJpVHN5NFVnbzJ5dFpLSE5NRW1IcU5Rb1NKTlpEV2Z0Zm9JbFFxbkNkQW45RWdXOVl3SzNxemlsM2NtX1E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796928437.565915,
+   "title": "3 Asian Bank Stocks Retail Investors Are Watching After The Fed Rate Signal",
+   "ts": 1796926317.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa3hHd1czX2I3bHFXMGZxQUNYWDBJODdwYmEzSDNGbkVlaHpENFI0MzUtM3pDTENWS094cEFLS254WnM0ZGRUVk5Db2stUWdYNVF3SWdoUmNaRlNaUlE2UmJ5ejRIUFJKcUJyM2VGNGljUDZhRURVYi1vSEgxRTc0U2FuamNVSGRxeE9FbWFRa0k2Rm9oN1E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796928437.565915,
+   "title": "Berkshire Hathaway (BRK.B) Stock Looks Undervalued On Its 94% Five Year Run",
+   "ts": 1796926254.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZzV1UFV4emhWdUNyMHpzUGduQ0VSTEhxMVBFbXR6UHMtX0tkclpNREwzNDB4bzE1ZmVaOXpFMXlSc19xUVZzWmJnREpjN2FtM2V0aWM4emZOYWsybWdreXV1XzB2aXhQanBDN2VhQXVaUGlfRnVaTHozM3ZVbkY1ZDdKenFxSXVFWWNjYnRpY2VLRzMtY3ZsRGs5Zw?oc=5"
   }
  ],
  "journal": [],
@@ -1037,6 +1037,7 @@
   "042bafdeb943": 1796886118.379296,
   "047557c79f34": 1796834232.544277,
   "04f7e6dfd14f": 1796847957.466908,
+  "055e8be7aadf": 1796928437.565915,
   "0561cb167572": 1796662757.862639,
   "056e3de7be4c": 1796756859.827788,
   "05ac5ecbc32b": 1796730343.84044,
@@ -1262,6 +1263,7 @@
   "2c780415fc2d": 1796853156.803905,
   "2c83d002baf2": 1796631628.699914,
   "2c9d8f537a7d": 1796829765.268335,
+  "2d543ea843b1": 1796928437.565915,
   "2dbc83517dda": 1796673353.073991,
   "2dd4ae5f33a9": 1796718885.737256,
   "2df173950c3a": 1796844420.07948,
@@ -1319,6 +1321,7 @@
   "36cec5547775": 1796663981.822258,
   "36e20b4520f2": 1796753046.293057,
   "371c045fce99": 1796648798.097291,
+  "3762e4bb5574": 1796928437.565915,
   "3769fd5a7c6f": 1796802124.101566,
   "3771f1a1fa8a": 1796851256.578865,
   "37a66412c2ae": 1796679475.62074,
@@ -1781,6 +1784,7 @@
   "9711bb15b98a": 1796806620.167164,
   "97505ff318d5": 1796827850.237367,
   "976a253bb10e": 1796833542.452755,
+  "9794cb760d98": 1796928437.565915,
   "97a14d5a2a3a": 1796806200.233954,
   "97edfdf8b444": 1796806620.167164,
   "97eef27a9df9": 1796853156.803905,
@@ -2040,6 +2044,7 @@
   "c99049632763": 1796662757.862639,
   "c9cb9052384a": 1796799579.273152,
   "c9cd91fafb8f": 1796655410.824602,
+  "c9ce46a56fd0": 1796928437.565915,
   "ca0c94268867": 1796818756.570337,
   "ca150d478833": 1796846347.788154,
   "ca494c1ef37f": 1796741385.927478,
@@ -2093,6 +2098,7 @@
   "d3bac5018532": 1796647786.265067,
   "d3bdcc8c9858": 1796735653.423739,
   "d3c97ccdef44": 1796844420.07948,
+  "d3e00e473df1": 1796928437.565915,
   "d44edc407097": 1796821911.581919,
   "d4cce74707d9": 1796821911.581919,
   "d5023cdf09a7": 1796744738.165497,
@@ -2178,6 +2184,7 @@
   "e5f8aa31bbd4": 1796797330.872909,
   "e5f976d43d63": 1796729933.291108,
   "e62e537b0449": 1796920299.856689,
+  "e6e003551736": 1796928437.565915,
   "e6e3c96575ef": 1796661531.36118,
   "e727ff30bec9": 1796829765.268335,
   "e73f68496c26": 1796809999.366573,
@@ -2731,6 +2738,21 @@
     "two",
     "warsh",
     "worse"
+   ]
+  },
+  "055e8be7aadf": {
+   "t": 1796928437.565915,
+   "tk": null,
+   "w": [
+    "ceo",
+    "erase",
+    "gain",
+    "huang",
+    "nvda",
+    "nvidia",
+    "returned",
+    "set",
+    "since"
    ]
   },
   "0561cb167572": {
@@ -6106,6 +6128,23 @@
     "strong"
    ]
   },
+  "2d543ea843b1": {
+   "t": 1796928437.565915,
+   "tk": null,
+   "w": [
+    "22",
+    "245",
+    "3",
+    "52",
+    "6",
+    "billion",
+    "broadcom",
+    "chip",
+    "jump",
+    "sales",
+    "surge"
+   ]
+  },
   "2dbc83517dda": {
    "t": 1796673353.073991,
    "tk": null,
@@ -6998,6 +7037,27 @@
     "reach",
     "since",
     "value"
+   ]
+  },
+  "3762e4bb5574": {
+   "t": 1796928437.565915,
+   "tk": null,
+   "w": [
+    "1",
+    "2026",
+    "400",
+    "again",
+    "dow",
+    "live",
+    "low",
+    "nearing",
+    "nvidia",
+    "off",
+    "picks",
+    "points",
+    "sell",
+    "tumbles",
+    "updates"
    ]
   },
   "3769fd5a7c6f": {
@@ -13800,6 +13860,23 @@
     "technologies"
    ]
   },
+  "9794cb760d98": {
+   "t": 1796928437.565915,
+   "tk": null,
+   "w": [
+    "approval",
+    "arizona",
+    "buildout",
+    "driver",
+    "earnings",
+    "facility",
+    "jefferies",
+    "largest",
+    "spacex",
+    "spcx",
+    "valuation"
+   ]
+  },
   "97a14d5a2a3a": {
    "t": 1796806200.233954,
    "tk": null,
@@ -17664,6 +17741,25 @@
     "survive"
    ]
   },
+  "c9ce46a56fd0": {
+   "t": 1796928437.565915,
+   "tk": null,
+   "w": [
+    "chip",
+    "day",
+    "fund",
+    "including",
+    "kash",
+    "nvidia",
+    "patel",
+    "paused",
+    "president",
+    "purchased",
+    "same",
+    "tariffs",
+    "trump"
+   ]
+  },
   "ca0c94268867": {
    "t": 1796818756.570337,
    "tk": null,
@@ -18511,6 +18607,21 @@
     "samsung",
     "spacex",
     "tesla"
+   ]
+  },
+  "d3e00e473df1": {
+   "t": 1796928437.565915,
+   "tk": null,
+   "w": [
+    "94",
+    "berkshire",
+    "brk",
+    "five",
+    "hathaway",
+    "looks",
+    "run",
+    "undervalued",
+    "year"
    ]
   },
   "d44edc407097": {
@@ -19745,6 +19856,21 @@
     "january",
     "markets",
     "wrap"
+   ]
+  },
+  "e6e003551736": {
+   "t": 1796928437.565915,
+   "tk": null,
+   "w": [
+    "3",
+    "asian",
+    "bank",
+    "fed",
+    "investors",
+    "rate",
+    "retail",
+    "signal",
+    "watching"
    ]
   },
   "e6e3c96575ef": {
