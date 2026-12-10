@@ -261,51 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 9,
-   "src": "Business Standard",
-   "t": 1796885321.27099,
-   "title": "Gold, silver prices fall on MCX after US Fed raises interest rates",
-   "ts": 1796882412.0,
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZzZ3MGliUklILXZ0ZlVZN2FYNzZzaGhwYU8xZHNwYmNzMjZkcEVrSTlHQnJZdV9VSFZGVnMyTTZjR2VxNnR4WnJUcTd5MEJMb0FIU29JeWZKUVhRVkNyNUk4RXRmLUJkQ0diZ01TNTVpVW43SEQ2X2pnVlNjZUlkUzBJSnZXZFNkLTRxM2E5S3lGcFkyMEpZQkhpY0FnbVFhRTd5bm9fcXRtNXpIaW9yYS1nNUxlTGFFblZxZlZ5V0prc09IXy1pcEk3SG1naXBmdlcyZ0NadG95bTTSAdsBQVVfeXFMTmc2dzBpYlJJSC12dGZVWTdhWDc2c2hocGFPMWRzcGJjczI2ZHBFa0k5R0JyWXVfVUhWRlZzMk02Y0dlcTZ0eFpyVHE3eTBCTG9BSFNvSXlmSlFYUVZDcjVJOEV0Zi1CZENHYmdNUzU1aVVuN0hENl9qZ1ZTY2VJZFMwSUp2V2RTZC00cTNhOUt5RnBZMjBKWUJIaWNBZ21RYUU3eW5vX3F0bTV6SGlvcmEtZzVMZUxhRW5WcWZWeVdKa3NPSF8taXBJN0htZ2lwZnZXMmdDWnRveW00?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 8,
-   "src": "TradingView",
-   "t": 1796885321.27099,
-   "title": "CHWY, WOOF: Chewy Stock Soars 28% as Petco Crashes 21% in Tale of Two Pet Retailers",
-   "ts": 1796884440.0,
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUXJZQUE4bHlTc0RueF9DbGJCNGZqTHZlRVJqbHY3cXlZXzZhcGxhNVprR05KMldPQXhQMkxNN2pHWURTaVRBZTl2ZUhBVEtSSVVITjRSQTNyVmtlWUd2ZzB2WEpjSElPWWxjUm5KaklTazE1X0JtTzdjZkNmZ2h1aTVlaUpXdlJFTGItYWlfdzN6REl3NTR2RXkybm51Si1abzZFQlh2SzQyZ081elZaQUF4NDNydDZlQzVvZ2trdlhoQm5WdFpLYWxhdUpmcGwwMWFQRlpxRU8?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "BFM",
-   "t": 1796885321.27099,
-   "title": "Appels frauduleux, vols de données: 21% des Français déclarent avoir déjà été victimes d'une escroquerie sur un placement financier",
-   "ts": 1796884183.0,
-   "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/video-appels-frauduleux-vols-de-donnees-21-des-francais-declarent-avoir-deja-ete-victimes-d-une-escroquerie-sur-un-placement-financier_VN-202612100174.html"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Benzinga",
-   "t": 1796885321.27099,
-   "title": "Toppoint Holdings Shares Surge Overnight on $40 Million AI Acquisition - Toppoint Holdings (AMEX:TOPP)",
-   "ts": 1796884802.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMmdHdWFoeFc1WVpvWmZjNFYzcUx5TnlOanJsRTVOc0g5VWt0WlRPRDJTWjV3SG8zYXd1aWFtQk5rbDRFWU1VeGtoNkpYamJtczk2d29GNlB5anBPUlFmaXpOTW5wRGtmdzVPTGlpbm5wMnhXZXNfS0g1TnptS2I0d1RxSkxqQ3ZPdWYzaXU1RTYyemE1UE9kbDB6Znc1bm5jaEw2TQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Business Recorder",
-   "t": 1796885321.27099,
-   "title": "Indian shares may open marginally lower after Fed rate hike",
-   "ts": 1796882046.0,
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wUTBkZ2lzSmJ5UWc5cXpWZWZkd3hqTUZZT3k1eXdWUTc2aHNWUTh5bG94OWoxbldxeFJENlhJc2JBRWEzcjVITy0xX3AyM1E1VlNUcUFB0gFWQVVfeXFMTjBRMGRnaXNKYnlRZzlxelZlZmR3eGpNRllPeTV5d1ZRNzZoc1ZROHlsb3g5ajFuV3F4UkQ2WElzYkFFYTNyNUhPLTFfcDIzUTVWU1RxQUE?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "bfsi.economictimes.indiatimes.com",
@@ -979,6 +934,51 @@
    "title": "\"Il fallait ce coup de pouce\": il soutient David Lisnard et veut libéraliser l'économie française et pourtant l'économiste Nicolas Bouzou approuve la hausse du Smic malgré la récession",
    "ts": 1796897369.0,
    "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/le-systeme-fuit-de-partout-et-l-opposition-empeche-le-gouvernement-de-boucher-les-trous-l-economiste-nicolas-bouzou-deplore-la-marche-arriere-de-l-executif-sur-la-desindexation-des-retraites_AV-202612100400.html"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "financialjuice (Telegram)",
+   "t": 1796904056.343537,
+   "title": "OPEC oil output is equal to around 90% of February's rate before the Iran war disrupted Middle East exports - Survey|FJ",
+   "ts": 1796903977.0,
+   "url": "https://t.me/FinancialJuice/152676"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "JournalArta",
+   "t": 1796904056.343537,
+   "title": "Chewy shares surge after earnings beat and $1.25 billion buyback expansion",
+   "ts": 1796903143.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQmE0MUozYkpDSllkSGh6LWhLU2xfVzlQemowZFZOZk1SRHBJQnZvdldVc2xLYk9HUl9lOFZ1cms1TkFtajNfWDZQeTktS2EwMjUtZE5kc2VkdkxMeWM1cFN2R0JnZUstODVydzR6bVlncnpxSGFlNG5CUUU5X3ZyTDJiT0d5QlduRllkV21IeTFBM2djc2JGNUVrbnAtbzJOZG1Rd1Nma2JtcHM1VklRdndB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "CNBC",
+   "t": 1796904056.343537,
+   "title": "The Fed hiked — now all eyes are on CPI",
+   "ts": 1796903024.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbzQ5dWs3cUdDekh1YThCZHhFRUd1ZUY5bGRXaFdJRWFMZXdtd21nTTU4UTdLMXlIRUJOZVV4ZklBOVFsV1BmdE4wUUplUF94V3dyMEs3SDkwdGVBTXhLYnZ0VVpGZWdGT0pGN3RjdXRSTXFrUTY2MmF1anJiVjkzUNIBhgFBVV95cUxNdHh1anZycXdzTHEtempGanFaOFIxSThRYWN1NWVsZllIOTEwS3JybkpRTERqOEhaTmNBYVlpQi1tbGhPNDdsQTFObVktMnZLUmVoandvSFhTZ0U0bkVRZDA4T3RaOXVSeXhsWDl2TDZNbkJMWFRPUUFFTFJiTFFtUnRla0d0UQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Business Times",
+   "t": 1796904056.343537,
+   "title": "Singapore shares rise as Fed hikes rates; STI inches up 0.06%",
+   "ts": 1796901360.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbEItYVl1OUlFMUY1YlZZNVZTUmk0bmRLU2g5eUhLR2QyTjZ2ejFhWUQ2ZlFZcV9QM2RicmlCenFXUGtJcDRobzdDMkxRSXNfYy1DckdVZWdTS1ZuOVNlLU9DTkpmUERUUlp4Y09qVG8tYkw0dGFZaVdIZjhpMHJMNVI4d016eks5WlRZWDNsYU8waVI5bnlXdWNFbmhKdTRkbVYySFVlOA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "JournalArta",
+   "t": 1796904056.343537,
+   "title": "S&P 500 futures fell as traders awaited Fed rate decision",
+   "ts": 1796900500.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbUNiNGo5Ui1XVm1sMGNLdGE5Y1NHTTJmaXFNTkt4eEFjX2hoZnZOUUdHWnJsVzlkSHBPeXV5RVN4NkpjWHJhSEpoVDJ4RkwwMjI1U1NVUHlIckwzMmE3VjN6Z0phZTJxcW1PaHJJVmFxdU85YVNnYkltVkV5RVB0dmwyM0gzTml0aWlzTzdBbVVSSHdpbFE1aDBIRQ?oc=5"
   }
  ],
  "journal": [],
@@ -1021,6 +1021,7 @@
   "02f1aaf1f97c": 1796855412.813892,
   "0349e3ceaf90": 1796814075.188645,
   "0352cfdd37c8": 1796749917.353202,
+  "037a263c800b": 1796904056.343537,
   "037dfcda5d67": 1796846347.788154,
   "037e8005b5dd": 1796674507.38533,
   "03e67c9fb74f": 1796649506.970334,
@@ -1164,6 +1165,7 @@
   "1f9e5c1157f7": 1796720081.53377,
   "1fc6154a51db": 1796758592.531797,
   "206c592474d2": 1796827850.237367,
+  "20da909144b9": 1796904056.343537,
   "20e491b8af07": 1796892964.382057,
   "20fc0b117f89": 1796669565.016498,
   "2195d9a8cbaf": 1796751265.612762,
@@ -1596,6 +1598,7 @@
   "8909db851b58": 1796808302.407718,
   "894046951e4f": 1796719696.294973,
   "8957bc5a4df8": 1796653093.179028,
+  "895da41aa2ba": 1796904056.343537,
   "89767578df4b": 1796654152.6436,
   "8a1975ed461c": 1796754582.231749,
   "8a2ac68f4fed": 1796680658.249049,
@@ -1833,6 +1836,7 @@
   "b9d70f025191": 1796736189.300462,
   "b9f7a9ac9284": 1796813640.217831,
   "b9fcb677eeb9": 1796661132.249158,
+  "ba56e3c218b1": 1796904056.343537,
   "baacb711b326": 1796750371.105336,
   "bb12a55218f3": 1796654152.6436,
   "bb59db8cbdf8": 1796656100.00918,
@@ -1983,6 +1987,7 @@
   "df9f0ae4ae06": 1796826846.453031,
   "dfc5bd581f50": 1796888652.169592,
   "dffe96601aa2": 1796767885.222063,
+  "e032b4da951b": 1796904056.343537,
   "e0512029e6ac": 1796711750.258106,
   "e05fa8bb171c": 1796817477.26872,
   "e154d7c07865": 1796663531.917247,
@@ -2303,6 +2308,18 @@
     "nvidia",
     "wavers",
     "wrap"
+   ]
+  },
+  "037a263c800b": {
+   "t": 1796904056.343537,
+   "tk": null,
+   "w": [
+    "all",
+    "cpi",
+    "eyes",
+    "fed",
+    "hiked",
+    "now"
    ]
   },
   "037dfcda5d67": {
@@ -4431,6 +4448,28 @@
     "nvidia",
     "semafor",
     "track"
+   ]
+  },
+  "20da909144b9": {
+   "t": 1796904056.343537,
+   "tk": null,
+   "w": [
+    "90",
+    "around",
+    "before",
+    "disrupted",
+    "east",
+    "equal",
+    "exports",
+    "february",
+    "iran",
+    "middle",
+    "oil",
+    "opec",
+    "output",
+    "rate",
+    "survey",
+    "war"
    ]
   },
   "20e491b8af07": {
@@ -10992,6 +11031,21 @@
     "top"
    ]
   },
+  "895da41aa2ba": {
+   "t": 1796904056.343537,
+   "tk": null,
+   "w": [
+    "1",
+    "25",
+    "beat",
+    "billion",
+    "buyback",
+    "chewy",
+    "earnings",
+    "expansion",
+    "surge"
+   ]
+  },
   "89767578df4b": {
    "t": 1796654152.6436,
    "tk": null,
@@ -14506,6 +14560,21 @@
     "strive"
    ]
   },
+  "ba56e3c218b1": {
+   "t": 1796904056.343537,
+   "tk": null,
+   "w": [
+    "0",
+    "06",
+    "fed",
+    "hikes",
+    "inches",
+    "rates",
+    "rise",
+    "singapore",
+    "sti"
+   ]
+  },
   "baacb711b326": {
    "t": 1796750371.105336,
    "tk": "META",
@@ -16778,6 +16847,20 @@
     "lululemon",
     "sends",
     "weak"
+   ]
+  },
+  "e032b4da951b": {
+   "t": 1796904056.343537,
+   "tk": null,
+   "w": [
+    "500",
+    "awaited",
+    "decision",
+    "fed",
+    "fell",
+    "futures",
+    "rate",
+    "traders"
    ]
   },
   "e0512029e6ac": {
