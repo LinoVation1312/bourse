@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796891785.609064,
-   "title": "SNB sees 2026 inflation at 0.7% (previous forecast was for 0.7%)|FJ",
-   "ts": 1796891453.0,
-   "url": "https://t.me/FinancialJuice/152634"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Bloomberg",
-   "t": 1796892471.338991,
-   "title": "Nvidia Faces China Curbs, Goldman Sees 30% Upside for China Stocks",
-   "ts": 1796890509.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/insight-with-haslinda-amin-12-10-2026-video"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "India News Network",
-   "t": 1796892471.338991,
-   "title": "Fed Rate Hike Impact on Indian Stock Market: Nifty and Bank Nifty React",
-   "ts": 1796892097.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSlRKaTlEdWV0czlyWUJzUS1UZjFjM3BqSVU4X2tFZHZSTGRMbndZbDViUzVqWVdHcEUybWsyQXlkUVBwd1JJQlljcW1OYTloa2l0bkpMblFnN3BCUlRJaWhESHNTZUI2WFZUbFVrV2pQQmotdlZjVFpJcS1aRnhsQU9hWUpmeVA0SzZodFYtQXA2UHhDclBiRnNMaDdqYjY0dzBxYVBMZ0xVak1E?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 4,
    "src": "CNBC",
@@ -979,6 +952,33 @@
    "title": "❗ US CORE CPI YOY ACTUAL 2.9% (FORECAST 2.9%, PREVIOUS -) $MACRO|FJ",
    "ts": 1796909444.0,
    "url": "https://t.me/FinancialJuice/152694"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1796910533.72042,
+   "title": "Oracle: $288Bn In Additional Lease Commitments Have Been Priced Into The Risk Premium",
+   "ts": 1796909933.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMGhCMXUzdlprTjM3LVlFZmpyT1pSVjVOYkRtbmdzTGdlWVpZN00xenoyUGFtODZLNEVaWVdEbHRyUTYtandxeXpYWGtuSVVtMjJOQUN5ZkVlVGF5TE5fRnd4X1hlVVdIZEJPUzVyVmJNSVNJcTBadmxZd0xXZnA5MElqd3hlcEZPUlAySzk0bzZ3Z1RhM0tXOHhyV3NhMW03MGUxOFRpbVlDakxsNkx5d0ZUNFp4cHc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TIKR.com",
+   "t": 1796910533.72042,
+   "title": "Costco’s November Sales Rose 11.9%. At 53x Earnings, Thursday’s Report Has to Show Profits Keep Up",
+   "ts": 1796910310.0,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcVN6RkZseFNNeDVkSlNJMFhJRzhqMXZGZWsxdjFuak0xcWV1aTNDOG42RUxCbXNrSGRCbUs2Z2N2TFBuVE14TXY2V0NubG1Day1EZXhLUl9MT0dxXzFyaW5CSlBJbzQtYkZjbl92X0JhWV85NWQ3UndrejRKTmVtaFd3d1g?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Wisevoter",
+   "t": 1796910533.72042,
+   "title": "JPMorgan Study Finds Average Self-Directed Investor Holds 34% of Portfolio in AI Stocks",
+   "ts": 1796907120.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVjBvSlRzMkVwRE5ZQ0F6WkE5YWhMV3liV3ZfeHhFdFlWWGxmdjVoR19ONWxaZUVYNmFaSWUwLWw2V0MyTzlzdV9sbTNKekhIRWRzWVEwRnpPS0R4aHZEU1NtLUdjQ0lXRG82b0xQSnQzZWdsUWkxQi1jNXlIdFRLOU16Sy1RZzBwYURrSQ?oc=5"
   }
  ],
  "journal": [],
@@ -1069,6 +1069,7 @@
   "0bb3e374c581": 1796908653.350077,
   "0c1217cbe785": 1796850726.436804,
   "0c3593a9b472": 1796764308.787417,
+  "0c37e73e52e7": 1796910533.72042,
   "0c39a294b649": 1796843975.715265,
   "0c4fdf061b95": 1796843975.715265,
   "0ca126dc559d": 1796733117.050259,
@@ -1410,6 +1411,7 @@
   "57df7291c37b": 1796712831.688428,
   "581e063a3ab0": 1796909418.591906,
   "583d8b5ea212": 1796712831.688428,
+  "5862f1fff739": 1796910533.72042,
   "58886f53f3e3": 1796891785.609064,
   "59005f3d5c46": 1796844969.675792,
   "596330f72305": 1796843526.385863,
@@ -1999,6 +2001,7 @@
   "d8ba5ea52f14": 1796675872.838015,
   "d917be7d7c30": 1796807495.355366,
   "d93d9f756132": 1796670730.526723,
+  "d979103baa92": 1796910533.72042,
   "d984904750a8": 1796812762.35679,
   "d9c4d171d161": 1796803930.086651,
   "dad87cbc93fa": 1796679885.499225,
@@ -3099,6 +3102,22 @@
     "rate",
     "warsh",
     "watch"
+   ]
+  },
+  "0c37e73e52e7": {
+   "t": 1796910533.72042,
+   "tk": null,
+   "w": [
+    "288bn",
+    "additional",
+    "been",
+    "commitments",
+    "have",
+    "lease",
+    "oracle",
+    "premium",
+    "priced",
+    "risk"
    ]
   },
   "0c39a294b649": {
@@ -8216,6 +8235,25 @@
     "pullback",
     "sensitive",
     "surge"
+   ]
+  },
+  "5862f1fff739": {
+   "t": 1796910533.72042,
+   "tk": null,
+   "w": [
+    "11",
+    "53x",
+    "9",
+    "costco",
+    "earnings",
+    "has",
+    "keep",
+    "november",
+    "profits",
+    "rose",
+    "sales",
+    "show",
+    "thursday"
    ]
   },
   "58886f53f3e3": {
@@ -16968,6 +17006,22 @@
     "other",
     "today",
     "why"
+   ]
+  },
+  "d979103baa92": {
+   "t": 1796910533.72042,
+   "tk": null,
+   "w": [
+    "34",
+    "average",
+    "directed",
+    "finds",
+    "holds",
+    "investor",
+    "jpmorgan",
+    "portfolio",
+    "self",
+    "study"
    ]
   },
   "d984904750a8": {
