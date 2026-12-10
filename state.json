@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796922370.020125,
-   "title": "American Bitcoin slides 12% as broader market pullback coincides with retreat",
-   "ts": 1796921778.0,
-   "url": "https://seekingalpha.com/news/4681290-american-bitcoin-slides-12-as-broader-market-pullback-coincides-with-retreat?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "www.tokenpost.com",
    "t": 1796923170.721505,
@@ -979,6 +970,15 @@
    "title": "Sept tonnes de cocaïne saisies dans l'Atlantique, \"coup majeur porté aux narcotrafiquants\", selon Macron",
    "ts": 1796933040.0,
    "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPWHpaTXUzaEtLZjlXc1NhSGV0d3g5RUtSclhfZU9tRS1sZHZzdldNbXljRjMzRmVydFBrOG1BSS0wOXB4V1QtNU03WGxkN3Y0dWR5SDUwU3pVRFM2MFdUZlZjSzJCcHJfa1loRHRPT1lTQThLVjhfXzJ0QjZ0YTA1Y29BaUlXeUNPVmxIWWt0RndRRE9tVWYyWXhaNnRKWUx4QVhCMFZQcTdsUllvUFAxVnp4LW9SVDA0MVlxN3JvWDh1bUhkTkZLVzBOaUlobmF3UElreENOX3ZJQlJJMnhqc0pGb1lOWUQ4NDhDazVDQXVqdFItdWNYMGphU3IzUmEyVFVmOXR5VEJWQjI3UlJkc2VWamdsbDQ3VnV6cVdDc3VOektmbjJXY3lodlcyb2ho?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "Reuters",
+   "t": 1796934476.840327,
+   "title": "Wall St tumbles almost 3% as AI fears jolt tech, more rate hikes seen",
+   "ts": 1796932256.0,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1244,6 +1244,7 @@
   "283bd28a96c6": 1796768724.796359,
   "28bf049138f6": 1796844420.07948,
   "28dae618c8bb": 1796910076.331013,
+  "29280e42dab3": 1796934476.840327,
   "29403da5726d": 1796845889.423512,
   "29568f862a40": 1796897786.726535,
   "2991c0e57f02": 1796657604.103877,
@@ -5827,6 +5828,23 @@
     "michele",
     "nasty",
     "pretty"
+   ]
+  },
+  "29280e42dab3": {
+   "t": 1796934476.840327,
+   "tk": null,
+   "w": [
+    "3",
+    "almost",
+    "fears",
+    "hikes",
+    "jolt",
+    "more",
+    "rate",
+    "seen",
+    "tech",
+    "tumbles",
+    "wall"
    ]
   },
   "29403da5726d": {
