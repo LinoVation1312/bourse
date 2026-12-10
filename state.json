@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796892964.382057,
-   "title": "Cintas (CTAS) Stock May Be Fully Priced As Merger Lawsuit Looms",
-   "ts": 1796890272.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdTVpaTU1WkFzSE01OGd4RlZwLW5rQWhQMVQ3emR5U205d1N2Ml9YWllDUXoyMlZYN09tcnBITDhhb1hsMm0zQ3hpNUlJTDVjNVNwWnFCZjByRGN1X25TQ1dZa0JOVm5HWVZ0eEVsY1JPS3pjX2FDOTJETlgxYkhKTV9PQnRfaDFTSXVUaDZwWXZIWXkxblJJ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1796893610.246735,
-   "title": "UBS expects Fed to deliver an additional 25 bp rate hike in March 2027 vs prior forecast of a single hike in January.|FJ",
-   "ts": 1796893424.0,
-   "url": "https://t.me/FinancialJuice/152657"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Startup Fortune",
@@ -979,6 +961,24 @@
    "title": "Turkey holds interest rates after foreign reserves drop",
    "ts": 1796908893.0,
    "url": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1796911495.355235,
+   "title": "IIF expects two more Fed hikes in 2027 to 4.75% upper end of range; sees 10-year Treasury yield averaging 5.2%.|FJ",
+   "ts": 1796911285.0,
+   "url": "https://t.me/FinancialJuice/152703"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796911495.355235,
+   "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
+   "ts": 1796904105.0,
+   "url": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html"
   }
  ],
  "journal": [],
@@ -1822,6 +1822,7 @@
   "adb2726cbd0f": 1796667476.254675,
   "ae7c3e06fbdc": 1796657604.103877,
   "aea64fbbce12": 1796843526.385863,
+  "aeb9b9d76746": 1796911495.355235,
   "aeef7a249167": 1796648173.51946,
   "af2d8b4afdf1": 1796905445.642337,
   "af325c43e258": 1796637508.64892,
@@ -1950,6 +1951,7 @@
   "cd03a560be8f": 1796650977.472358,
   "cd0bcef9fb1c": 1796844969.675792,
   "cd8b1e0947b0": 1796910076.331013,
+  "cdf386e034a6": 1796911495.355235,
   "cdf3bfed83b2": 1796722823.457006,
   "ce4fb53522c2": 1796765571.6412,
   "ce66e2b685bc": 1796847282.503935,
@@ -14408,6 +14410,32 @@
     "statement"
    ]
   },
+  "aeb9b9d76746": {
+   "t": 1796911495.355235,
+   "tk": null,
+   "w": [
+    "10",
+    "2",
+    "2027",
+    "4",
+    "5",
+    "75",
+    "averaging",
+    "end",
+    "expects",
+    "fed",
+    "hikes",
+    "iif",
+    "more",
+    "range",
+    "sees",
+    "treasury",
+    "two",
+    "upper",
+    "year",
+    "yield"
+   ]
+  },
   "aeef7a249167": {
    "t": 1796648173.51946,
    "tk": null,
@@ -16282,6 +16310,23 @@
     "cpi",
     "supercore",
     "yoy"
+   ]
+  },
+  "cdf386e034a6": {
+   "t": 1796911495.355235,
+   "tk": null,
+   "w": [
+    "about",
+    "bitcoin",
+    "crypto",
+    "etfs",
+    "investor",
+    "pain",
+    "plunge",
+    "prices",
+    "signaling",
+    "tolerance",
+    "what"
    ]
   },
   "cdf3bfed83b2": {
