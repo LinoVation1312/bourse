@@ -263,42 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796916034.401202,
-   "title": "WH Sr. Adviser Hassett: Fantastic inflation number.|FJ",
-   "ts": 1796915789.0,
-   "url": "https://t.me/FinancialJuice/152735"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Benzinga",
-   "t": 1796916600.046374,
-   "title": "Micron Earnings Preview: Street Expects $61.8 Billion Revenue, up 355%",
-   "ts": 1796916395.0,
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRHhlRl9HWkFlcmFUOHhGci1KaWZ5dTl6cGJMZG13ZHRBVWkySHY5cTJWQ1VWa0NkYktqLTJzaVVxaEdXUHU5S2dXaERrT0RLbnY0bjJfZVI3NFA4c0QtT0h3ZHlpdmRFUTFvTThYejQ4RDdwQ1Fnc01PdmhvSTlqaExBekhscG15STZXR0ZGdWVJdW5VUVIteHYtTEx3VGxYUkszUVEtdGl5SWdOeE12Yk5xNnZhSjA5VTlISDBZcEV0ZTJ3a0E?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Financial Times",
-   "t": 1796916600.046374,
-   "title": "Wall Street banks given $60bn capital boost by final Basel rules",
-   "ts": 1796916263.0,
-   "url": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1796916600.046374,
-   "title": "Mapping Nvidia's China problem: A visualization from the indictments",
-   "ts": 1796915377.0,
-   "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "MarketBeat",
    "t": 1796916600.046374,
    "title": "Marriott Vacations Worldwide (NYSE:VAC) Stock Price Up 5% Following Dividend Announcement",
@@ -979,6 +943,42 @@
    "title": "Berkshire Hathaway (BRK.B) Stock Looks Undervalued On Its 94% Five Year Run",
    "ts": 1796926254.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZzV1UFV4emhWdUNyMHpzUGduQ0VSTEhxMVBFbXR6UHMtX0tkclpNREwzNDB4bzE1ZmVaOXpFMXlSc19xUVZzWmJnREpjN2FtM2V0aWM4emZOYWsybWdreXV1XzB2aXhQanBDN2VhQXVaUGlfRnVaTHozM3ZVbkY1ZDdKenFxSXVFWWNjYnRpY2VLRzMtY3ZsRGs5Zw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 10,
+   "src": "Yahoo Finance",
+   "t": 1796928864.932335,
+   "title": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
+   "ts": 1796928746.0,
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796928864.932335,
+   "title": "Nvidia Stock (NVDA) Gains a New Bull in Canaccord as “Risk/Reward Skews Positively” After Recent Selloff",
+   "ts": 1796927400.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQXZEWXhzbmVXZG5YZXFwVVlpOU8yUTNyMXZRdjVERkduTzN0TVJqSURVMHZHWWZDTDExMUZxdlY3Zk83bTdaRnBFOWZqR3o3SG5oMkxyQ3N3UDRrTzMyT0hCSFNtTDBybks2M3FzU0FYblJXNk0za1F6Tlc5b3hzMW9PZXFXY1ppeEZ4QTQzRDUyWjIxTU5qRA?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796928864.932335,
+   "title": "Own the iShares Telecom ETF? Ciena’s 11% Plunge Just Hit About 2.6% of Your Fund",
+   "ts": 1796926395.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNUZ3NndURDdPeHRZdXJBcjIxcGp1dkhrNnJHVl9sUFRZNGFZdTVVODQtNFA1ei05cjZ6RXJ2b254WUFiMDN0UlRNbGswaUpUOUV4b0dTc3ROZlh5N3FfdjZnVXJQdWRzNHZoWlBja2hfaW5laFlDazZIaEVBXy1WQ3BhOFhMWm1OYUs5RmxacW5OdlVVY0hCbk9n?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796928864.932335,
+   "title": "Nvidia's CEO Huang: Nvidia to own computers sent to regional cloud customers. $NVDA|FJ",
+   "ts": 1796928458.0,
+   "url": "https://t.me/FinancialJuice/152798"
   }
  ],
  "journal": [],
@@ -1388,6 +1388,7 @@
   "445f25a575fc": 1796661132.249158,
   "447f3e9f0afa": 1796818756.570337,
   "44dc64ce7ee1": 1796927827.704776,
+  "44f31b90d778": 1796928864.932335,
   "45222bd506ba": 1796838792.800666,
   "45dcd9192e36": 1796726274.097538,
   "4658aa8c06c1": 1796761040.819488,
@@ -1792,6 +1793,7 @@
   "9845a834d460": 1796917585.11023,
   "9862f2882833": 1796678605.359592,
   "98a123d5d94a": 1796720506.836538,
+  "98a967b0e3be": 1796928864.932335,
   "98c4da0203f7": 1796916034.401202,
   "98e2020c5767": 1796711750.258106,
   "98e65f57b48e": 1796676635.769883,
@@ -1908,6 +1910,7 @@
   "ac21227a1352": 1796916034.401202,
   "ac359a962f2f": 1796819880.693708,
   "acf7825532c5": 1796741385.927478,
+  "ad1bfd78d773": 1796928864.932335,
   "ad36bf50aeff": 1796923170.721505,
   "ad3e3d96f837": 1796733698.285158,
   "ad4386e7648a": 1796647355.073146,
@@ -2040,6 +2043,7 @@
   "c88cb5cbc7a6": 1796828242.479817,
   "c90c6045ab59": 1796917585.11023,
   "c90e31b1c82e": 1796815673.266392,
+  "c91971a06096": 1796928864.932335,
   "c948a0c1e848": 1796845422.904535,
   "c99049632763": 1796662757.862639,
   "c9cb9052384a": 1796799579.273152,
@@ -2272,6 +2276,7 @@
   "f938759f04be": 1796926918.180058,
   "f9466504ba0a": 1796855412.813892,
   "f94827e69576": 1796798685.032129,
+  "f9553b3e64db": 1796928864.932335,
   "f96dcca885b8": 1796681375.283734,
   "f9d5fe8da744": 1796847282.503935,
   "fa0137c4c513": 1796844420.07948,
@@ -8068,6 +8073,26 @@
     "inflation",
     "pierrakakis",
     "risen"
+   ]
+  },
+  "44f31b90d778": {
+   "t": 1796928864.932335,
+   "tk": null,
+   "w": [
+    "11",
+    "2",
+    "6",
+    "about",
+    "ciena",
+    "etf",
+    "fund",
+    "hit",
+    "ishares",
+    "just",
+    "own",
+    "plunge",
+    "telecom",
+    "your"
    ]
   },
   "45222bd506ba": {
@@ -15739,6 +15764,22 @@
     "undervalued"
    ]
   },
+  "ad1bfd78d773": {
+   "t": 1796928864.932335,
+   "tk": null,
+   "w": [
+    "ceo",
+    "cloud",
+    "computers",
+    "customers",
+    "huang",
+    "nvda",
+    "nvidia",
+    "own",
+    "regional",
+    "sent"
+   ]
+  },
   "ad36bf50aeff": {
    "t": 1796923170.721505,
    "tk": null,
@@ -17667,6 +17708,23 @@
     "see",
     "trump",
     "week"
+   ]
+  },
+  "c91971a06096": {
+   "t": 1796928864.932335,
+   "tk": null,
+   "w": [
+    "bull",
+    "canaccord",
+    "gains",
+    "nvda",
+    "nvidia",
+    "positively",
+    "recent",
+    "reward",
+    "risk",
+    "selloff",
+    "skews"
    ]
   },
   "c948a0c1e848": {
@@ -21241,6 +21299,25 @@
     "spacex",
     "today",
     "you"
+   ]
+  },
+  "f9553b3e64db": {
+   "t": 1796928864.932335,
+   "tk": null,
+   "w": [
+    "1",
+    "5",
+    "low",
+    "market",
+    "november",
+    "nvidia",
+    "off",
+    "sell",
+    "sinks",
+    "street",
+    "trillion",
+    "wall",
+    "wipes"
    ]
   },
   "f9d5fe8da744": {
