@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Crypto Briefing",
-   "t": 1796851775.783181,
-   "title": "Fed Chair Kevin Warsh downplays stock market concerns and reiterates 2% inflation goal",
-   "ts": 1796850362.0,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhMnJjV3Y1T1JTM3FHa3lGSFBFaGJCR0hsLXJoVEU4UWY3WktiNklNTWtHdHdYM1hldERCMnhIbF9qQXZSMWFiVENvUWxPVTM5S0VIZ2V3eEtyMWZYeHhMY3MwRlJhZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "TradingView",
-   "t": 1796851775.783181,
-   "title": "AeroVironment Shares Soar 15% as Earnings Crush Estimates and Outlook Jumps",
-   "ts": 1796848870.0,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOFVha3NQd19VNHJ1dVNDbWpEWmFqUl9OTnRYV3RnZEZMcHd2eHYzZkEwTDBZeWN1ZVc0Zm1HQkNQdngyN1RXcXllc1VfendFMXNqNFBfUGMxZlRrYTQzcmc2VDJBNkxxTnlic2NJeG10elpsampuaGN3Uk1ZaVBBZDU4TzBralhpSGtObEg1YVE0SHdiUnZhUWw3aE05UkpBT0l6NWRpaERqc1gzUmNnWmhKNW1GZjZiUnZRQnlWNTFOZlpuc25QYlZBRWx3YkU?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "StockTitan",
-   "t": 1796851775.783181,
-   "title": "AI chip revenue reached $22.3 billion at Broadcom. The company expects $26 billion next quarter.",
-   "ts": 1796850900.0,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdUMtcnhEbGlhNUJJUVRySk1hNXhxQU02VzJZTVZPQl9oMnp4MmJHZ08tZ2t6RkxwQlRzLWNmbmNQQmRUcDBLQWQwNDNkdnZWU2JSdXlMaDBtVDV5LUFrOVg2d19DZzgxRENHQjd5WHVmQlNVQVAyUjFIOWdSTjFNNzdTWGh0VnMwdFZPbnB3cnBkN1ZGcU1hYmV3T3I3emJpZnRpcDNXWDVJWG8zZzZxVmFZZUd1MzhzcEdINWo3WFE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "LancasterOnline",
    "t": 1796851775.783181,
@@ -979,6 +952,33 @@
    "title": "SNB sees 2026 inflation at 0.7% (previous forecast was for 0.7%)|FJ",
    "ts": 1796891453.0,
    "url": "https://t.me/FinancialJuice/152634"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Bloomberg",
+   "t": 1796892471.338991,
+   "title": "Nvidia Faces China Curbs, Goldman Sees 30% Upside for China Stocks",
+   "ts": 1796890509.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/insight-with-haslinda-amin-12-10-2026-video"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "India News Network",
+   "t": 1796892471.338991,
+   "title": "Fed Rate Hike Impact on Indian Stock Market: Nifty and Bank Nifty React",
+   "ts": 1796892097.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSlRKaTlEdWV0czlyWUJzUS1UZjFjM3BqSVU4X2tFZHZSTGRMbndZbDViUzVqWVdHcEUybWsyQXlkUVBwd1JJQlljcW1OYTloa2l0bkpMblFnN3BCUlRJaWhESHNTZUI2WFZUbFVrV2pQQmotdlZjVFpJcS1aRnhsQU9hWUpmeVA0SzZodFYtQXA2UHhDclBiRnNMaDdqYjY0dzBxYVBMZ0xVak1E?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796892471.338991,
+   "title": "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates",
+   "ts": 1796891298.0,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MM3lHaktGMWtzcWdKcE1EcVRFZy1uUnJGdVBPUE5DMl8welBWVTRDa1NJNXBzUVFmbGRfNnU1ME16ZU93UXd4czJOY05aczNXMGlHSVZyM3J6cF9tRDd5VGFQQXprUnIxUjRCZzZEMU13Y19pWUdR0gF8QVVfeXFMTXY4RVJ4XzgzOG42cFpLUTBqQlJPR1dJMThqSjRGX3dZU1JnRjdiUXBLRzlmeTNOWnBndGpHVzlJaHlTSUVmSlJEZTVfcVA4VXNENEhMVTRiNFcxWG0yNnRXdGxVVVcyYlMzZklCaE9LZ05wLVdUTHRIR01PcA?oc=5"
   }
  ],
  "journal": [],
@@ -1197,6 +1197,7 @@
   "2bdf98f5fe0a": 1796753912.226062,
   "2c1aa416fd95": 1796672364.720946,
   "2c3b022afd40": 1796651762.328976,
+  "2c442c5c2d47": 1796892471.338991,
   "2c727f142986": 1796729100.512264,
   "2c780415fc2d": 1796853156.803905,
   "2c83d002baf2": 1796631628.699914,
@@ -1242,6 +1243,7 @@
   "34b754236710": 1796828242.479817,
   "34c7e93b2c42": 1796758157.53595,
   "356afbb162aa": 1796719290.300981,
+  "359c23fc506f": 1796892471.338991,
   "35cee9848caf": 1796675872.838015,
   "36156ffd5300": 1796672364.720946,
   "362ba78a6e1f": 1796645944.303541,
@@ -1266,6 +1268,7 @@
   "3a9b05584f05": 1796843526.385863,
   "3a9c36972b07": 1796734899.863439,
   "3aba13f67812": 1796847282.503935,
+  "3ac98f8ae9e9": 1796892471.338991,
   "3ad3053dd4ea": 1796885321.27099,
   "3bb389f9d852": 1796888652.169592,
   "3bbc0f1a4be4": 1796891785.609064,
@@ -4934,6 +4937,24 @@
     "koç"
    ]
   },
+  "2c442c5c2d47": {
+   "t": 1796892471.338991,
+   "tk": null,
+   "w": [
+    "1",
+    "assess",
+    "fed",
+    "futures",
+    "hawkish",
+    "live",
+    "nasdaq",
+    "outlook",
+    "rate",
+    "traders",
+    "tumble",
+    "updates"
+   ]
+  },
   "2c780415fc2d": {
    "t": 1796853156.803905,
    "tk": null,
@@ -5658,6 +5679,21 @@
     "under"
    ]
   },
+  "359c23fc506f": {
+   "t": 1796892471.338991,
+   "tk": null,
+   "w": [
+    "bank",
+    "fed",
+    "hike",
+    "impact",
+    "indian",
+    "market",
+    "nifty",
+    "rate",
+    "react"
+   ]
+  },
   "35cee9848caf": {
    "t": 1796675872.838015,
    "tk": "SPCX",
@@ -6006,6 +6042,20 @@
     "fed",
     "news",
     "warsh"
+   ]
+  },
+  "3ac98f8ae9e9": {
+   "t": 1796892471.338991,
+   "tk": null,
+   "w": [
+    "30",
+    "china",
+    "curbs",
+    "faces",
+    "goldman",
+    "nvidia",
+    "sees",
+    "upside"
    ]
   },
   "3ad3053dd4ea": {
