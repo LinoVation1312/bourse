@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1796917585.11023,
-   "title": "LiveWire Group drops 13% amid Chapter 11 bankruptcy filing",
-   "ts": 1796917165.0,
-   "url": "https://seekingalpha.com/news/4681236-livewire-group-drops-13-percent-amid-chapter-11-bankruptcy-filing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1796917585.11023,
-   "title": "Dollar Rallies to 20-Month High as CPI Cements Rate-Hike Bets",
-   "ts": 1796917001.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/dollar-rallies-to-20-month-high-as-cpi-cements-rate-hike-bets"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796917585.11023,
-   "title": "Forge Nano surges over 36%, extending previous session's gains",
-   "ts": 1796917266.0,
-   "url": "https://seekingalpha.com/news/4681232-forge-nano-surges-over-36-extending-previous-sessions-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 11,
-   "src": "Yahoo Finance",
-   "t": 1796918162.370065,
-   "title": "Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom",
-   "ts": 1796915428.0,
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSWhCWmhsOW5MZklnVUJuY0ctc280MWpCUkNHVTdzNXpnb3ZwSVNhZEZfQjhwTmI0bmIyQkxyc0llOVItN3VPRW53dmFQMzY5d3RRSnRHdHR3bzVrSzlHdGRpd01PSnNrWmROR3QyRF9NYlpNdm12dlpHUWFFWjNnU2xKal9Fb05MM0ZXNUZfTnpFeVdDSGtsYVUxTlRtRk52RXJEM2p0OFkxYlNLT1lzUFZiajVOQWlxVUxNWmNUdmk1YWM?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Bloomberg",
@@ -979,6 +943,42 @@
    "title": "Data Centers Couldn’t Save Methode Electronics Stock From a 28% Plunge",
    "ts": 1796928732.0,
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONThicjMxalhmcF9PaXVlQlFta08wR1B0M21FVWlWUGJLMUZfcFNrbVpLV0R6elJnNHhPZEhjOU11VW15SndwRnJ1SE9Sakk0MVBUM3J3R21TTnI3d1lHSE8zU203d2FEcWNvdjA4SUZCWVAyMGtUZzVzX1oyLUZvWk1zOGJ3bElNZ0Zsa3FlOFQxd1NfUGc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "MarketWatch",
+   "t": 1796930686.495408,
+   "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+   "ts": 1796930460.0,
+   "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Forex Factory",
+   "t": 1796930686.495408,
+   "title": "Trump: The Federal Reserve Board just drove down the Stock Market; Their Interest Rate Policy is INSANE!",
+   "ts": 1796929969.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSllPVXZINW5nYkRlNWxHMk9xR3NDbjF2ejZrWll6THE5c29kOVdJd0d0endqZEJJM3ZrZkdhTUJiVlo3S2NyYlFrZDU0cm11WHdoUE9GR2VDY05zcGNXYll0eGRUQm1TNm1nMXFKZFJIVlZrZDZqR2VZS1UyYm9mSFZ3ZlBqWWl4ZzBmLUp6Y0hQb2fSAZgBQVVfeXFMT2o2YjBabHhGVzI3bkFlVXhYNTRsSWViTHZ6Tk9nWXA4WlZVRFJCSXlONGxoOEZkWmZKVF9fa3JUUWoyTXlkWEctZmVtZEExQW1iTF92RjQxQUNyc0U2UkVmaWx5cHFvSEFZSFNlbEl2alN6MDluRy1lVjhRU1ZSNWtkS0tBV1B4bHluTnVMbk9lSHlZcUUxQWQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796930686.495408,
+   "title": "Anthropic Stock Is Up 46% From Its IPO and Near an All-Time High. Is It Still Worth Buying?",
+   "ts": 1796929442.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS2dnbjZITldnemJDNU56U2hkSzRVVDJqVWtsNWdTVEk5di1EYVNBWU54S3lQbFNnVkRJWDZ1YlZBNDFyaWFXcU9qMFN5Sll3aWczeVJ1YWZVUGNVU1RRMmVXdk5OTTNidGJ0X2hfX3hibk9zZ0IwejJ0SjZEZkgyenl0Q0tWLTkweDFPZnNhUmp4dzlVZ1Vn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796930686.495408,
+   "title": "Mortgage rates remain stuck above 7.2%: Mortgage and refinance interest rates today, Thursday, December 10, 2026",
+   "ts": 1796922000.0,
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNN0tOcEt1TlZZVy1LYUJJLUhIc3A4WGNIckw3bVZHMFJ0ZnJNUm5ES0VtZ2ZUUkxpblFQZG1Dc1ZSNWY4dEdRd3RJX2FKbm9MZEVoOXVPM2ZyS202UVV6RmtZNkhwVzVJeEUzQVU4TjlKeDBLcDRTbHNZbl9iVXEtX3pyNENkMHBwVEhBNXZmQzhmOUVxejh3RlFFQWhuV1BZUmV5emUwRUpPSldRZFVEdENGaG1BQ3J6Z2FxWUlyV0tBUnA0WVFUVHc4SkNnS3BELVZtRnlZQzNDUWRSa1BFNC14bFNzZmRDbHcxeTNwdFA4VVpXVE5aZ1d6MkY0ZHh0RUtCOHdHZ1lCbGdJWHFJ?oc=5"
   }
  ],
  "journal": [],
@@ -1111,6 +1111,7 @@
   "0ff6c166b14a": 1796747072.958069,
   "101b84950cb2": 1796726274.097538,
   "10214d5b3f99": 1796648173.51946,
+  "1084d3cf91c8": 1796930686.495408,
   "10bfa9c176bd": 1796723568.603625,
   "10efba0253f2": 1796653663.834423,
   "10fc94dde886": 1796914222.69716,
@@ -1561,6 +1562,7 @@
   "69b9e7316a48": 1796843526.385863,
   "69fd2fb1857f": 1796654581.480654,
   "6a2e6aed6151": 1796743497.032661,
+  "6a5996805f00": 1796930686.495408,
   "6a7e4d1857c0": 1796888005.781845,
   "6ad2fa55e146": 1796665680.950265,
   "6b2203686fef": 1796679003.109472,
@@ -1614,6 +1616,7 @@
   "756e94068f50": 1796731115.201836,
   "7571f000b82b": 1796747502.982508,
   "757a1475a5d9": 1796831849.857804,
+  "75a13836cee8": 1796930686.495408,
   "7669c0672c7a": 1796744738.165497,
   "76856ce95779": 1796732296.125415,
   "76b153374e26": 1796661952.387664,
@@ -1924,6 +1927,7 @@
   "ada2cd21439c": 1796913776.763364,
   "adb01b6f23f2": 1796650077.532835,
   "adb2726cbd0f": 1796667476.254675,
+  "adf85e450682": 1796930686.495408,
   "ae7c3e06fbdc": 1796657604.103877,
   "aea64fbbce12": 1796843526.385863,
   "aeb9b9d76746": 1796911495.355235,
@@ -2112,6 +2116,7 @@
   "d3e00e473df1": 1796928437.565915,
   "d44edc407097": 1796821911.581919,
   "d4cce74707d9": 1796821911.581919,
+  "d4e07921365a": 1796930686.495408,
   "d5023cdf09a7": 1796744738.165497,
   "d50f84c9aecf": 1796816652.637359,
   "d535b26cf7cd": 1796815673.266392,
@@ -10564,6 +10569,24 @@
     "sheds"
    ]
   },
+  "6a5996805f00": {
+   "t": 1796930686.495408,
+   "tk": null,
+   "w": [
+    "board",
+    "drove",
+    "federal",
+    "insane",
+    "interest",
+    "just",
+    "market",
+    "policy",
+    "rate",
+    "reserve",
+    "their",
+    "trump"
+   ]
+  },
   "6a7e4d1857c0": {
    "t": 1796888005.781845,
    "tk": null,
@@ -11335,6 +11358,22 @@
     "probes",
     "rival",
     "whatsapp"
+   ]
+  },
+  "75a13836cee8": {
+   "t": 1796930686.495408,
+   "tk": null,
+   "w": [
+    "46",
+    "all",
+    "anthropic",
+    "buying",
+    "high",
+    "ipo",
+    "near",
+    "still",
+    "time",
+    "worth"
    ]
   },
   "7669c0672c7a": {
@@ -15990,6 +16029,26 @@
     "why"
    ]
   },
+  "adf85e450682": {
+   "t": 1796930686.495408,
+   "tk": null,
+   "w": [
+    "10",
+    "2",
+    "2026",
+    "7",
+    "above",
+    "december",
+    "interest",
+    "mortgage",
+    "rates",
+    "refinance",
+    "remain",
+    "stuck",
+    "thursday",
+    "today"
+   ]
+  },
   "aea64fbbce12": {
    "t": 1796843526.385863,
    "tk": null,
@@ -18806,6 +18865,27 @@
     "point",
     "rate",
     "tsx"
+   ]
+  },
+  "d4e07921365a": {
+   "t": 1796930686.495408,
+   "tk": null,
+   "w": [
+    "2",
+    "340",
+    "american",
+    "costing",
+    "could",
+    "each",
+    "families",
+    "fed",
+    "hikes",
+    "iran",
+    "make",
+    "rate",
+    "things",
+    "war",
+    "worse"
    ]
   },
   "d5023cdf09a7": {
