@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796926918.180058,
-   "title": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027",
-   "ts": 1796925902.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX2ZLd1NqSUhBY3E1Z2duWU5aMGY5Q0Z0X3hPaldnLUV5TlFuUEg0VFFXTHZ6T1lKa2VmN1h5Wng2ek5lVzdxZnBCMnA1dlZkWkVpMXVuTDFXZEdVaUd5cHVJME84LVY3SXItbHB3UzhBZXNCQVlfSGkxWmtBTzY5RWZDVEVlWUpTRlVrYkRTcDlCaVNraDhYSjlNQVM?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "CNBC",
-   "t": 1796927827.704776,
-   "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-   "ts": 1796926959.0,
-   "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "NBC News",
-   "t": 1796927827.704776,
-   "title": "Stocks sink after Fed hikes rates and signals more are on the way",
-   "ts": 1796927369.0,
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGZoLWpabkZKVlU1cmpIN0ZyRlczbG5uQ3lPdjdXNkVpeFZzdGQ3elFudlJEeEVaVmxEQmp2QzhzdlJQY0tNaFdFSjNCY1ZtcTVtTGt4Mk5UZ25vZ0lOVEFNZzdiYmFxeDd3MVR3NmtxTjUzVVhHQVBmTkszWHJCb2JaQXFLS1ptdFdaRV9R?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1796927827.704776,
    "title": "EU's Pierrakakis: Inflation has risen, driven by geopolitics.|FJ",
@@ -979,6 +952,33 @@
    "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
    "ts": 1796938593.0,
    "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Seeking Alpha",
+   "t": 1796939277.191817,
+   "title": "Gold ends six-session rally amid wariness of Fed rate hikes",
+   "ts": 1796938772.0,
+   "url": "https://seekingalpha.com/news/4681408-gold-ends-six-session-rally-amid-wariness-of-fed-rate-hikes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1796939277.191817,
+   "title": "Stitch Fix climbs 15% after hours amid Q1 earnings beat and Q2 guidance (SFIX:NASDAQ)",
+   "ts": 1796939008.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORUFFd2RabXFQTkdLUHBEaGtPUEtob3ExUmxYX05BSkxWZW1CRkM4T2VTVlEwTUhPdU50cE9sV2JEUWtBa1RWYU1jX3JaSUV6Vlk3UU42TVAwZWJsU3E2WktwLVEwQmtWMGNfZ0FwVTB0RkxKczRoLU5rS1Vndk5oWG5LNThVTWVpYkRPemYwcDIwLWFIMm5wNXJySzVMdFd2SzBpeFdnelBzQXJCbVIyZDNSYkVEWFk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796939277.191817,
+   "title": "The Fed Raised Rates Again. Here’s How JEPI, SCHD and Treasury Bills Stack Up for Income Now",
+   "ts": 1796938420.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0Y2UWFiYXBPX2dOUi1uWW13aDBhM1A3a2VYQnRqdkc1dWNfdG9nZUFOX3JVNVJBU3lGeUJTTkxFTDNCZmVwWjlqbVRzc3FHeS1fTjZ4Q3NtN1EyRUxFYTFUYkZRS1ZweTRxOWt3OG9uLWJGLXg4OXpMejVfdjZqSkZGX1J4SmlLOWpzOHNzM1NzTy1KcWExZw?oc=5"
   }
  ],
  "journal": [],
@@ -1403,6 +1403,7 @@
   "431821e29a4c": 1796917178.24146,
   "43abe1f32b0c": 1796853555.644292,
   "43cc973b7492": 1796739541.213121,
+  "43fb95e266a1": 1796939277.191817,
   "4458e7db3c99": 1796710729.260359,
   "445f25a575fc": 1796661132.249158,
   "447f3e9f0afa": 1796818756.570337,
@@ -1447,6 +1448,7 @@
   "4c9409c751da": 1796656100.00918,
   "4ce21acbe04c": 1796763550.507847,
   "4cfe163cf5ea": 1796742352.142989,
+  "4d3658a65ff4": 1796939277.191817,
   "4d4c6ebf5192": 1796658453.307448,
   "4d4e6a6d97be": 1796721363.301655,
   "4d7044944c29": 1796845889.423512,
@@ -1474,6 +1476,7 @@
   "50c55a1c0fb5": 1796743923.863047,
   "5100e74c9641": 1796846347.788154,
   "51763d965ca5": 1796938311.493186,
+  "51a1110cf2ba": 1796939277.191817,
   "51b4c42e9b1d": 1796827850.237367,
   "51f8368fee5c": 1796802617.312243,
   "5203d78c3b63": 1796852745.181419,
@@ -2119,6 +2122,7 @@
   "cc7b1ef42f99": 1796818756.570337,
   "cc814045ff5f": 1796740582.685978,
   "cc86d33d5fe4": 1796850726.436804,
+  "cc8be80380f9": 1796939277.191817,
   "ccdaaac54e44": 1796891785.609064,
   "cd01479f437b": 1796711750.258106,
   "cd03a560be8f": 1796650977.472358,
@@ -8342,6 +8346,25 @@
     "while"
    ]
   },
+  "43fb95e266a1": {
+   "t": 1796939277.191817,
+   "tk": null,
+   "w": [
+    "again",
+    "bills",
+    "fed",
+    "here",
+    "how",
+    "income",
+    "jepi",
+    "now",
+    "raised",
+    "rates",
+    "schd",
+    "stack",
+    "treasury"
+   ]
+  },
   "4458e7db3c99": {
    "t": 1796710729.260359,
    "tk": null,
@@ -9004,6 +9027,21 @@
     "fed",
     "questions",
     "remain"
+   ]
+  },
+  "4d3658a65ff4": {
+   "t": 1796939277.191817,
+   "tk": null,
+   "w": [
+    "ends",
+    "fed",
+    "gold",
+    "hikes",
+    "rally",
+    "rate",
+    "session",
+    "six",
+    "wariness"
    ]
   },
   "4d4c6ebf5192": {
@@ -18976,6 +19014,22 @@
     "reserve",
     "rises",
     "signals"
+   ]
+  },
+  "cc8be80380f9": {
+   "t": 1796939277.191817,
+   "tk": null,
+   "w": [
+    "15",
+    "beat",
+    "climbs",
+    "earnings",
+    "fix",
+    "guidance",
+    "hours",
+    "nasdaq",
+    "sfix",
+    "stitch"
    ]
   },
   "cd01479f437b": {
