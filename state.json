@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796928437.565915,
-   "title": "Kash Patel Purchased Chip Stock Fund, Including Nvidia, the Same Day President Trump Paused Tariffs",
-   "ts": 1796926832.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbk1BQkZZSzUtd2NYamVhLWhwVXpSRkRvbmZQNXU2SG5QVmtXZEc5SlZ3d21wajBiM2x1T3JObmlNMUI1V1NONV9LdWxGSmFWYXl4ZzBaQkdrME53TWJnczRuX2cwdjl6VTRzaU53enFOa1BnNDlodC1lNXJzb3FTTHk4eXU3YkNqRW01dXROdHhDNlVTbl9UMDM4eDA?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "CNBC",
-   "t": 1796928437.565915,
-   "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
-   "ts": 1796927309.0,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MM3lHaktGMWtzcWdKcE1EcVRFZy1uUnJGdVBPUE5DMl8welBWVTRDa1NJNXBzUVFmbGRfNnU1ME16ZU93UXd4czJOY05aczNXMGlHSVZyM3J6cF9tRDd5VGFQQXprUnIxUjRCZzZEMU13Y19pWUdR0gF8QVVfeXFMTXY4RVJ4XzgzOG42cFpLUTBqQlJPR1dJMThqSjRGX3dZU1JnRjdiUXBLRzlmeTNOWnBndGpHVzlJaHlTSUVmSlJEZTVfcVA4VXNENEhMVTRiNFcxWG0yNnRXdGxVVVcyYlMzZklCaE9LZ05wLVdUTHRIR01PcA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796928437.565915,
-   "title": "Nvidia set to erase gain since Huang returned as CEO. $NVDA|FJ",
-   "ts": 1796928124.0,
-   "url": "https://t.me/FinancialJuice/152796"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Stocktwits",
    "t": 1796928437.565915,
@@ -979,6 +952,33 @@
    "title": "North Korea: Nuclear weapons are inviolable and irreversible|FJ",
    "ts": 1796939554.0,
    "url": "https://t.me/FinancialJuice/152840"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Invezz",
+   "t": 1796940181.687879,
+   "title": "Dow Jones plunges 1,595 points as AI financing fears and inflation weigh on stocks",
+   "ts": 1796937698.0,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWVhHS3Zra2w5ekR4anVnVXdYSFgyVU1tZXk2b2JaY2F5X0tDTjRpbnNMd0xNbllwZ3hxVlpRdWUtX3l5Uk9PRi1LcVJTMjlCYXhBdlloZWZuMGlRNmlkOEFOTnBPSjZUdl9VX0RHYWdHY0xlcDBHLVNIVGRVWDdUZk12S1I4SW03aXU3c0lqYmtpbzdBZnh6VjltZWpVd3VreXlqR0ZiRzdxNWNWQ1NIWld5NUVkTndWYmkzaQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1796940181.687879,
+   "title": "US Stock Rout Resumes as Angst Around CPI, Fed Path Creeps Back",
+   "ts": 1796937522.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlJQSXFjVnBBS0xOVV82UlpnSV9Hdy1kLTJrS2VLdXV6OHVra2wxTUMzdzJESlozTkxPM1VKVEh5dmxUeXJnVjFpZHZLdEhWNUc1R0FOckFsLURCNlEwNEdPZzFQWFJrWVJZSGF0OTh3Q2JCQk1PSEcxNlp3cTF1ajFKaExZSzY2eHZTQk9MeHl4YzFuUzBYLVROOTZvTVhUbGVDNF9sSlZYNk5ySEJNUUtnWQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796940181.687879,
+   "title": "IMF: executive board approves $105 million in urgent financial aid for Nepal|FJ",
+   "ts": 1796940105.0,
+   "url": "https://t.me/FinancialJuice/152842"
   }
  ],
  "journal": [],
@@ -2089,6 +2089,7 @@
   "c57f487c0fbe": 1796660103.058895,
   "c5a2e38d908d": 1796648173.51946,
   "c5c50760ab93": 1796807495.355366,
+  "c5fe7aec302e": 1796940181.687879,
   "c6082d377ba6": 1796750371.105336,
   "c64b8741804c": 1796840236.267305,
   "c6d08f005b79": 1796743923.863047,
@@ -2323,6 +2324,7 @@
   "f233f142c14c": 1796918162.370065,
   "f264104cb930": 1796827850.237367,
   "f27e7ba25940": 1796740965.80937,
+  "f2833edce2ed": 1796940181.687879,
   "f288f01465fa": 1796851775.783181,
   "f28ab2b24326": 1796646784.714331,
   "f2c47f6a9a82": 1796807495.355366,
@@ -2343,6 +2345,7 @@
   "f71b58146d33": 1796897786.726535,
   "f78bcdc0516f": 1796740965.80937,
   "f79e4bd3d8e4": 1796645944.303541,
+  "f7b15f8d2b89": 1796940181.687879,
   "f7dbfece18ba": 1796679003.109472,
   "f7df71969445": 1796767198.38543,
   "f7fd836dd855": 1796807495.355366,
@@ -18461,6 +18464,22 @@
     "wednesday"
    ]
   },
+  "c5fe7aec302e": {
+   "t": 1796940181.687879,
+   "tk": null,
+   "w": [
+    "1",
+    "595",
+    "dow",
+    "fears",
+    "financing",
+    "inflation",
+    "jones",
+    "plunges",
+    "points",
+    "weigh"
+   ]
+  },
   "c6082d377ba6": {
    "t": 1796750371.105336,
    "tk": null,
@@ -22060,6 +22079,22 @@
     "what"
    ]
   },
+  "f2833edce2ed": {
+   "t": 1796940181.687879,
+   "tk": null,
+   "w": [
+    "105",
+    "aid",
+    "approves",
+    "board",
+    "executive",
+    "financial",
+    "imf",
+    "million",
+    "nepal",
+    "urgent"
+   ]
+  },
   "f288f01465fa": {
    "t": 1796851775.783181,
    "tk": null,
@@ -22392,6 +22427,21 @@
     "tesla",
     "their",
     "two"
+   ]
+  },
+  "f7b15f8d2b89": {
+   "t": 1796940181.687879,
+   "tk": null,
+   "w": [
+    "angst",
+    "around",
+    "back",
+    "cpi",
+    "creeps",
+    "fed",
+    "path",
+    "resumes",
+    "rout"
    ]
   },
   "f7dbfece18ba": {
