@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "24/7 Wall St.",
-   "t": 1796909418.591906,
-   "title": "Stock Market Today: The Fed, Inflation, NVIDIA, and Jensen Huang Set to Make For a Volatile Morning",
-   "ts": 1796909040.0,
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZVU2bEc2SFZUdV9rUlpVbVFFd0tncEFWc3VZeEhXUExwM0lkMGFrdHEzVkR0bVBrTERwZ2QwcG1Kbmc1bHZ6TkZBdmNWbWREdnFOdzFuQ0l0NFhKN2Fad0RCVlFCMmZ1R3UtVE5uc0taTU1VVVNKcGs1c1hrWHEzbzdUeWtDeEZIcVFJWmVaWmZlN1BHNC1kVWpLSWRsU0JKS2tkdW9FQ016U2pCTXdRSHR3ZkZSSFJaTmJ0RzM5WDZOQUJGaWZkQm9ReDFaX3ZwWG5wZzN3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "marketscreener.com",
    "t": 1796909418.591906,
@@ -979,6 +970,15 @@
    "title": "The Fed Just Hiked Rates Again. Here's the Potential Impact of Higher Interest Rates on Bitcoin, Ethereum, and Solana",
    "ts": 1796919601.0,
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb3BJUndvX1ROUURienF0ODNhdEhWaExYX0pyYXRoQ2otY0RqM2N0SlR6d2dGLXA4bndrRlBYdm10bGhYbDZHV1BkNkNVdGVGRnpRcDU2Nkc4RjJyOVFaOHZka3k0anhrNXVVakc1ZWplZDhLMDBQQ3ZRaHVlQlpKMzRPTzhBbjh2MHNpTkQtVllFaWMzclhhb1NoaEpPZzhUTl9xZ3g0SlRRcVZLSXVXdkpSblVkMEFlT2pMd2RyQXdpQXRWUmlzNlM0YjdoUzVtNTQtWHZCSENMU1lRa2YtaFlhVTlwR2xmNjJNT1dn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796920884.636827,
+   "title": "US 4-Week Bill Auction High Yield 4.105% Bid-to-cover 2.92 Sells $100 bln Awards 67.44% of bids at high|FJ",
+   "ts": 1796920465.0,
+   "url": "https://t.me/FinancialJuice/152766"
   }
  ],
  "journal": [],
@@ -1391,6 +1391,7 @@
   "4b304980131a": 1796742352.142989,
   "4b7ab8a54d62": 1796662369.518848,
   "4bff4cbc9c67": 1796848494.737773,
+  "4c0d9c8cebc5": 1796920884.636827,
   "4c44e8bdfe3f": 1796895295.184723,
   "4c68bd2e2c82": 1796746479.97207,
   "4c6cc64d164e": 1796891785.609064,
@@ -8073,6 +8074,30 @@
     "small",
     "what",
     "year"
+   ]
+  },
+  "4c0d9c8cebc5": {
+   "t": 1796920884.636827,
+   "tk": null,
+   "w": [
+    "100",
+    "105",
+    "2",
+    "4",
+    "44",
+    "67",
+    "92",
+    "auction",
+    "awards",
+    "bid",
+    "bids",
+    "bill",
+    "bln",
+    "cover",
+    "high",
+    "sells",
+    "week",
+    "yield"
    ]
   },
   "4c44e8bdfe3f": {
