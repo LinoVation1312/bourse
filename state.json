@@ -262,60 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1796911495.355235,
-   "title": "IIF expects two more Fed hikes in 2027 to 4.75% upper end of range; sees 10-year Treasury yield averaging 5.2%.|FJ",
-   "ts": 1796911285.0,
-   "url": "https://t.me/FinancialJuice/152703"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796911495.355235,
-   "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
-   "ts": 1796904105.0,
-   "url": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "Seeking Alpha",
-   "t": 1796912427.667682,
-   "title": "Micron Q1: Nvidia Just Confirmed A $390 Billion Game Changer (NASDAQ:MU)",
-   "ts": 1796911244.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONTZzRW9sUzhmS2xVdlVlMlJYek1LWjlMODRZeTVseGdjdlJ6Y19rYXVSc0VHUUhmUm1vTVhneVRSdG1MSEVZUjFMWGlOR2d1TjdkM2JlRERPQ2lJd2RzWl9KQ0JuNkpBOHlGNWpqNXNYdXlNS1ljWG83ZEVjeU9WVnd3STZMMjRYWGp3eS1XWEJsS201aW9NRWV6cmd4MGln?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1796912427.667682,
-   "title": "ECB's Elderson: We must move to post-quantum cryptography as soon as possible|FJ",
-   "ts": 1796912153.0,
-   "url": "https://t.me/FinancialJuice/152706"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "CNBC TV18",
-   "t": 1796912427.667682,
-   "title": "US stock futures slide as Nvidia filing, inflation data weigh on sentiment",
-   "ts": 1796909016.0,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbzdPWFpJTFpIUlQ4ZF8xRGQ0NlZ6NzN2bmVCMThBcXFfVGk1WDdVeHEyMnBYRk9vd1psdzBqdWJlRy00aUtKczJtLUx3VnEtd3VPVU9ielVJVmF0YW9GOUlpM0Y0c1gxRTRubGQtNVgxMGptblg1SWxZY0ttbnN4cmJRa09JZXBnaFBaOE0xd19HMEZ2elAzTE9wRVp5aS1seXh6U25IMWcwdWJIZ0RNMWVtb9IBswFBVV95cUxPbzdPWFpJTFpIUlQ4ZF8xRGQ0NlZ6NzN2bmVCMThBcXFfVGk1WDdVeHEyMnBYRk9vd1psdzBqdWJlRy00aUtKczJtLUx3VnEtd3VPVU9ielVJVmF0YW9GOUlpM0Y0c1gxRTRubGQtNVgxMGptblg1SWxZY0ttbnN4cmJRa09JZXBnaFBaOE0xd19HMEZ2elAzTE9wRVp5aS1seXh6U25IMWcwdWJIZ0RNMWVtbw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1796912427.667682,
-   "title": "Trump: Rate should be lower, inflation was better than expected|FJ",
-   "ts": 1796912291.0,
-   "url": "https://t.me/FinancialJuice/152709"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1796912427.667682,
@@ -979,10 +925,66 @@
    "title": "Nvidia’s China problem: A map through the indictments",
    "ts": 1796923892.0,
    "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Yahoo Finance",
+   "t": 1796924923.724471,
+   "title": "Kevin Warsh’s Fed Defied White House Demands and Hiked Rates to 4.25%. Hours Later, November CPI Showed Rising Groceries and 3.7% Inflation Wiping Out 22%-Bracket Gains on 4.70% Treasuries",
+   "ts": 1796920579.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTGxoYTQzVmJHSUVFVjlvM1Z1T05qcF9wREVJZWNUdEQ3Nm5xT0ZWaEVtcDE2RTVnVFZPSmtYcFp1LWFHRW1iU1o2TDFoZkp4MzFHLXpKdDI3a0cyVUhQT29CbmpaOXItaXBpSlphaVNqRVExVm9tdDY3eVlEOC12TERXaldxeXNTUnluN2pucGx6MF9raXdVSA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "MarketWatch",
+   "t": 1796924923.724471,
+   "title": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
+   "ts": 1796924760.0,
+   "url": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "WSJ",
+   "t": 1796924923.724471,
+   "title": "Stock Market Today: Stocks Slide After November Inflation Cements Expectations of Fed Hikes",
+   "ts": 1796923860.0,
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUJyRHhaNkN2MERKeEVXTjA4dEVhTEFNazhzNlN0OWs0NVp1YUpxR3A2Y3FZUHNzYVA5RnNkX3UwR3dEWE04ZjMxWm5MWU53NVUweFY4SDFGaXdyQXhLYk9MdlJCTHBPWWlTcEtURmUtVVE1aGlPUXduVE45SEFrakhtWQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "marketscreener.com",
+   "t": 1796924923.724471,
+   "title": "Wall St tumbles as renewed AI fears jolt tech shares; rate-hike bets build",
+   "ts": 1796923705.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaGlPX0Y0LWVHUC0tcjIxLURqaE5hNGJmZFM3NFROdXRxVF96QXVFMWVfbGtzZXRsU3JtcEdSb0o1Y0owMDRkeGN3QlJOeTZiQVI2emRUV05naFdFX0tjRlRZMHdsbHlQcHlVeDF0TWZsaVZUbEw0Vk4wQmVBWURZb2V3RWRRWTlFRkQtUm53T3RNdXl4Qjl4U3E2M2Y1QXBlM0Vnbm1KR3BxRFoyVk1BbWdzUHVOUVlMNHZiWVhrNnZ5ekt3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796924923.724471,
+   "title": "Wheaton Precious Metals Sinks 5%, Agnico Eagle Down 6% as Gold Miners Slide With the Market",
+   "ts": 1796922040.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNnE0VWM2cERLUzFSTEZmVXNYbThFZmkyaEFaTjFKTnBMbm1GSE1UQ3doVy1OR1dFMF8yNk1xOFZnM3lfOUoxczdLVDNZM0lybzJqSTUwdUIzeGZPanFReGRpZ2IybnhnUWdEdlB6Zk12NUdYa1Nab1Qyb1lERkF1TUQ2MkhQYmRvS0k2T0ViQlFKbnl2aGw1NExnbGQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796924923.724471,
+   "title": "Melius: Micron Could Buy Back 15% of Its Value in a Year. The Ban Lifted Dec. 9",
+   "ts": 1796921471.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORktQd0puNkVtZldHS0VidGlzQ2lXS2lKSVdvcmxmeGNmaVplN2pqZnpENko3dU1sWG1TOEo1OExBWmFoYlkwNG5aVDQ0SDMzQ0xwTzJBZDlNMElYUmdhWVFublBzcUx3bE9DY2tCSGo5dWxOS2o2cVNFWV9ONXBzWjRtNEdFSUJWMVBWamtJcHNoTl9NUFNsTQ?oc=5"
   }
  ],
  "journal": [],
- "levels": {},
+ "levels": {
+  "day|2026-12-10|NVDA|-": 1
+ },
  "modes": {
   "date": "2026-12-09",
   "scores": {
@@ -1011,6 +1013,8 @@
   "004422be7106": 1796734091.383578,
   "0048af691b2d": 1796914222.69716,
   "0092f03ae317": 1796900700.09421,
+  "00edc8fd8681": 1796924923.724471,
+  "0124be278016": 1796924923.724471,
   "014f638e161c": 1796648173.51946,
   "01871fd64362": 1796883988.755526,
   "01d411f16227": 1796733117.050259,
@@ -1391,6 +1395,7 @@
   "493fff69333d": 1796913776.763364,
   "49cb4f3be20f": 1796845889.423512,
   "49f7fe08b8b7": 1796844969.675792,
+  "4a8e803bd75a": 1796924923.724471,
   "4aa414fed89a": 1796672364.720946,
   "4ae44e35fa06": 1796850726.436804,
   "4b2d41e70a77": 1796910076.331013,
@@ -1547,6 +1552,7 @@
   "6cd5ff8839e9": 1796744738.165497,
   "6d53a69017eb": 1796910922.523479,
   "6d78d89606c6": 1796656659.057105,
+  "6d7d448947dc": 1796924923.724471,
   "6da8621559f9": 1796883988.755526,
   "6def69db2701": 1796666539.383959,
   "6e61f2a27fc9": 1796660103.058895,
@@ -1943,6 +1949,7 @@
   "ba56e3c218b1": 1796904056.343537,
   "ba5e3e756505": 1796916600.046374,
   "baacb711b326": 1796750371.105336,
+  "babe7097b998": 1796924923.724471,
   "bb12a55218f3": 1796654152.6436,
   "bb59db8cbdf8": 1796656100.00918,
   "bbbf6930771b": 1796843975.715265,
@@ -1961,6 +1968,7 @@
   "bf2976340a42": 1796768303.01942,
   "bf42ef851372": 1796915451.944164,
   "bf4654c8d0f8": 1796922370.020125,
+  "bf9337779b24": 1796924923.724471,
   "bff92eefc152": 1796912427.667682,
   "c037e43ba61a": 1796816652.637359,
   "c03ef5a15763": 1796852346.529498,
@@ -2320,6 +2328,58 @@
     "set",
     "spinoff",
     "windfall"
+   ]
+  },
+  "00edc8fd8681": {
+   "t": 1796924923.724471,
+   "tk": null,
+   "w": [
+    "15",
+    "9",
+    "back",
+    "ban",
+    "buy",
+    "could",
+    "dec",
+    "lifted",
+    "melius",
+    "micron",
+    "value",
+    "year"
+   ]
+  },
+  "0124be278016": {
+   "t": 1796924923.724471,
+   "tk": null,
+   "w": [
+    "22",
+    "25",
+    "3",
+    "4",
+    "7",
+    "70",
+    "bracket",
+    "cpi",
+    "defied",
+    "demands",
+    "fed",
+    "gains",
+    "groceries",
+    "hiked",
+    "hours",
+    "house",
+    "inflation",
+    "kevin",
+    "later",
+    "november",
+    "out",
+    "rates",
+    "rising",
+    "showed",
+    "treasuries",
+    "warsh",
+    "white",
+    "wiping"
    ]
   },
   "014f638e161c": {
@@ -8062,6 +8122,24 @@
     "what"
    ]
   },
+  "4a8e803bd75a": {
+   "t": 1796924923.724471,
+   "tk": null,
+   "w": [
+    "5",
+    "6",
+    "agnico",
+    "eagle",
+    "gold",
+    "market",
+    "metals",
+    "miners",
+    "precious",
+    "sinks",
+    "slide",
+    "wheaton"
+   ]
+  },
   "4aa414fed89a": {
    "t": 1796672364.720946,
    "tk": null,
@@ -10305,6 +10383,21 @@
     "financial",
     "merger",
     "slumps"
+   ]
+  },
+  "6d7d448947dc": {
+   "t": 1796924923.724471,
+   "tk": null,
+   "w": [
+    "cements",
+    "expectations",
+    "fed",
+    "hikes",
+    "inflation",
+    "market",
+    "november",
+    "slide",
+    "today"
    ]
   },
   "6da8621559f9": {
@@ -16169,6 +16262,22 @@
     "teen"
    ]
   },
+  "babe7097b998": {
+   "t": 1796924923.724471,
+   "tk": null,
+   "w": [
+    "bull",
+    "fed",
+    "hike",
+    "interest",
+    "latest",
+    "likely",
+    "market",
+    "rate",
+    "survive",
+    "why"
+   ]
+  },
   "bb12a55218f3": {
    "t": 1796654152.6436,
    "tk": null,
@@ -16465,6 +16574,22 @@
     "precious",
     "retreats",
     "weakness"
+   ]
+  },
+  "bf9337779b24": {
+   "t": 1796924923.724471,
+   "tk": null,
+   "w": [
+    "bets",
+    "build",
+    "fears",
+    "hike",
+    "jolt",
+    "rate",
+    "renewed",
+    "tech",
+    "tumbles",
+    "wall"
    ]
   },
   "bff92eefc152": {
