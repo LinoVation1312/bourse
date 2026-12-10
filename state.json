@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1796917178.24146,
-   "title": "WH Sr. Adviser Hassett: If there are more CPI reports like this, I don't see 2 Fed hikes|FJ",
-   "ts": 1796916980.0,
-   "url": "https://t.me/FinancialJuice/152751"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "CNBC",
-   "t": 1796917178.24146,
-   "title": "Dow drops 1,000 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
-   "ts": 1796915304.0,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MM3lHaktGMWtzcWdKcE1EcVRFZy1uUnJGdVBPUE5DMl8welBWVTRDa1NJNXBzUVFmbGRfNnU1ME16ZU93UXd4czJOY05aczNXMGlHSVZyM3J6cF9tRDd5VGFQQXprUnIxUjRCZzZEMU13Y19pWUdR0gF8QVVfeXFMTXY4RVJ4XzgzOG42cFpLUTBqQlJPR1dJMThqSjRGX3dZU1JnRjdiUXBLRzlmeTNOWnBndGpHVzlJaHlTSUVmSlJEZTVfcVA4VXNENEhMVTRiNFcxWG0yNnRXdGxVVVcyYlMzZklCaE9LZ05wLVdUTHRIR01PcA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1796917178.24146,
-   "title": "IBM showcases scale of its quantum business, projects annual revenue potential of $30 billion within a decade. $IBM|FJ",
-   "ts": 1796916656.0,
-   "url": "https://t.me/FinancialJuice/152744"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "Seeking Alpha",
@@ -979,6 +952,33 @@
    "title": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill - Reuters",
    "ts": 1796928666.0,
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "financialjuice (Telegram)",
+   "t": 1796930074.099285,
+   "title": "Trump: The Federal Reserve Board just drove down the stock market 1500 points, or $2.3 trillion - Truth Social.|FJ",
+   "ts": 1796930004.0,
+   "url": "https://t.me/FinancialJuice/152804"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "Modern Ghana",
+   "t": 1796930074.099285,
+   "title": "LIVE: Stock market PLUNGES on A.I. and interest rate concerns",
+   "ts": 1796928600.0,
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhZ3ZkMmx6MnZkVzBhTkw3NDgwVlNmZGdmRHhmYU12TDlHZnNtUlR1aFBjRmY0S1Z0eW5hUWdGMDFKckNpTDNmM1IybjNXQWdQSnFvMkh4OTg3LW1SNENV0gFcQVVfeXFMT3hDXzFQZHRGRmVUWTNiQV9fTTVRV1daTXJXejByRl9Id25HWGl6V1BIMEkxd29RbU9JUy0tRmNjMXR0XzUwQzA5S2Jqc0RtZFVOVVh0YnFzWkFDLVA?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796930074.099285,
+   "title": "Data Centers Couldn’t Save Methode Electronics Stock From a 28% Plunge",
+   "ts": 1796928732.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONThicjMxalhmcF9PaXVlQlFta08wR1B0M21FVWlWUGJLMUZfcFNrbVpLV0R6elJnNHhPZEhjOU11VW15SndwRnJ1SE9Sakk0MVBUM3J3R21TTnI3d1lHSE8zU203d2FEcWNvdjA4SUZCWVAyMGtUZzVzX1oyLUZvWk1zOGJ3bElNZ0Zsa3FlOFQxd1NfUGc?oc=5"
   }
  ],
  "journal": [],
@@ -1135,6 +1135,7 @@
   "14ba6e38ff2e": 1796916034.401202,
   "153180beb1f6": 1796832734.064049,
   "1557f74a8459": 1796844420.07948,
+  "158b447a9e07": 1796930074.099285,
   "15ae7c4aa90b": 1796664421.902112,
   "15af552881ca": 1796660693.996089,
   "15b1be6b35b4": 1796896801.262312,
@@ -1546,6 +1547,7 @@
   "66ee4b4af83f": 1796927827.704776,
   "671a99f2ec43": 1796674507.38533,
   "67240513fdd1": 1796827850.237367,
+  "6793bc071495": 1796930074.099285,
   "67a2cf8619da": 1796811376.552906,
   "67bcfb69dbd0": 1796673897.737435,
   "67dca0db1b89": 1796722421.909056,
@@ -2073,6 +2075,7 @@
   "cd03a560be8f": 1796650977.472358,
   "cd0bcef9fb1c": 1796844969.675792,
   "cd8b1e0947b0": 1796910076.331013,
+  "cdcbc6a08a06": 1796930074.099285,
   "cdf386e034a6": 1796911495.355235,
   "cdf3bfed83b2": 1796722823.457006,
   "ce4fb53522c2": 1796765571.6412,
@@ -4204,6 +4207,26 @@
     "nvidia",
     "options",
     "trading"
+   ]
+  },
+  "158b447a9e07": {
+   "t": 1796930074.099285,
+   "tk": null,
+   "w": [
+    "1500",
+    "2",
+    "3",
+    "board",
+    "drove",
+    "federal",
+    "just",
+    "market",
+    "points",
+    "reserve",
+    "social",
+    "trillion",
+    "trump",
+    "truth"
    ]
   },
   "15ae7c4aa90b": {
@@ -10342,6 +10365,20 @@
     "rise",
     "street",
     "wall"
+   ]
+  },
+  "6793bc071495": {
+   "t": 1796930074.099285,
+   "tk": null,
+   "w": [
+    "28",
+    "centers",
+    "couldn",
+    "data",
+    "electronics",
+    "methode",
+    "plunge",
+    "save"
    ]
   },
   "67a2cf8619da": {
@@ -18188,6 +18225,18 @@
     "cpi",
     "supercore",
     "yoy"
+   ]
+  },
+  "cdcbc6a08a06": {
+   "t": 1796930074.099285,
+   "tk": null,
+   "w": [
+    "concerns",
+    "interest",
+    "live",
+    "market",
+    "plunges",
+    "rate"
    ]
   },
   "cdf386e034a6": {
