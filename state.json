@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796910076.331013,
-   "title": "❗ US CORE CPI YOY ACTUAL 2.9% (FORECAST 2.9%, PREVIOUS -) $MACRO|FJ",
-   "ts": 1796909444.0,
-   "url": "https://t.me/FinancialJuice/152694"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796910533.72042,
-   "title": "Oracle: $288Bn In Additional Lease Commitments Have Been Priced Into The Risk Premium",
-   "ts": 1796909933.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMGhCMXUzdlprTjM3LVlFZmpyT1pSVjVOYkRtbmdzTGdlWVpZN00xenoyUGFtODZLNEVaWVdEbHRyUTYtandxeXpYWGtuSVVtMjJOQUN5ZkVlVGF5TE5fRnd4X1hlVVdIZEJPUzVyVmJNSVNJcTBadmxZd0xXZnA5MElqd3hlcEZPUlAySzk0bzZ3Z1RhM0tXOHhyV3NhMW03MGUxOFRpbVlDakxsNkx5d0ZUNFp4cHc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "TIKR.com",
-   "t": 1796910533.72042,
-   "title": "Costco’s November Sales Rose 11.9%. At 53x Earnings, Thursday’s Report Has to Show Profits Keep Up",
-   "ts": 1796910310.0,
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcVN6RkZseFNNeDVkSlNJMFhJRzhqMXZGZWsxdjFuak0xcWV1aTNDOG42RUxCbXNrSGRCbUs2Z2N2TFBuVE14TXY2V0NubG1Day1EZXhLUl9MT0dxXzFyaW5CSlBJbzQtYkZjbl92X0JhWV85NWQ3UndrejRKTmVtaFd3d1g?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Wisevoter",
    "t": 1796910533.72042,
    "title": "JPMorgan Study Finds Average Self-Directed Investor Holds 34% of Portfolio in AI Stocks",
@@ -979,6 +952,33 @@
    "title": "American Bitcoin slides 12% as broader market pullback coincides with retreat",
    "ts": 1796921778.0,
    "url": "https://seekingalpha.com/news/4681290-american-bitcoin-slides-12-as-broader-market-pullback-coincides-with-retreat?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "www.tokenpost.com",
+   "t": 1796923170.721505,
+   "title": "Coty Shares Fall 11% After Goldman Sachs Cuts Rating to Sell",
+   "ts": 1796920584.0,
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvWE83WkZVWTNqV3V1Y1dNMGRhNEl5TkdsbHAwUUwxVVVfODJjME84cWFGNzR4M29LcHV4ZnQwREZhMG5UTGpZaTFMeHFXaXlrTTFUcUo2T3dEdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796923170.721505,
+   "title": "SpaceX Tried to Buy Tesla. If They Try Again, It Should Be the Other Way Around.",
+   "ts": 1796921909.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSlVYT1k5UFBuMzc2aU9sX3BRSlFjTVBSMTc5cHBOZDh3YU9JYnFKQTVQRm1iRXFjTlZHbk9EUFlqdkhtcWlJNW5FU19LNWdNSnU0TVc3QVVwMXNMNy0xV3dmTzE0ZzhkSGFRMmQ0anJOSFl3NmRUMzhNc2lZLWhDdzctYlhDNVd2TGJVMEhhUUhNRU5jMEE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796923170.721505,
+   "title": "Congress tries to squeeze chip export controls through year-end logjam",
+   "ts": 1796921587.0,
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
   }
  ],
  "journal": [],
@@ -1150,6 +1150,7 @@
   "19d0e51c4b9a": 1796830988.467817,
   "1a421e58926d": 1796721363.301655,
   "1a7506f6b2f2": 1796845422.904535,
+  "1ad8d22f4c3c": 1796923170.721505,
   "1b1d799c979d": 1796663531.917247,
   "1b4d36984032": 1796913175.46386,
   "1b54439cddd1": 1796767198.38543,
@@ -1335,6 +1336,7 @@
   "3c4edf2b3702": 1796843526.385863,
   "3cd1e7aa2694": 1796764717.624732,
   "3d0e0551872c": 1796718374.069512,
+  "3d3bd31019ed": 1796923170.721505,
   "3d63ae65b07c": 1796831445.788186,
   "3de94bdfcce8": 1796921748.731177,
   "3e6bf640d9c0": 1796659216.066875,
@@ -1876,6 +1878,7 @@
   "ac21227a1352": 1796916034.401202,
   "ac359a962f2f": 1796819880.693708,
   "acf7825532c5": 1796741385.927478,
+  "ad36bf50aeff": 1796923170.721505,
   "ad3e3d96f837": 1796733698.285158,
   "ad4386e7648a": 1796647355.073146,
   "ad69dcaf5f8d": 1796845422.904535,
@@ -1948,6 +1951,7 @@
   "bdf8cffe0b89": 1796670730.526723,
   "be33f2ce3610": 1796843975.715265,
   "be661c3f435b": 1796914222.69716,
+  "bebad5f00a46": 1796923170.721505,
   "bf0011f6ecfc": 1796919610.738579,
   "bf0f74ebdbc3": 1796645944.303541,
   "bf122f1694a6": 1796916034.401202,
@@ -4406,6 +4410,20 @@
     "second",
     "today",
     "warsh"
+   ]
+  },
+  "1ad8d22f4c3c": {
+   "t": 1796923170.721505,
+   "tk": null,
+   "w": [
+    "11",
+    "coty",
+    "cuts",
+    "fall",
+    "goldman",
+    "rating",
+    "sachs",
+    "sell"
    ]
   },
   "1b1d799c979d": {
@@ -15231,6 +15249,22 @@
     "undervalued"
    ]
   },
+  "ad36bf50aeff": {
+   "t": 1796923170.721505,
+   "tk": null,
+   "w": [
+    "chip",
+    "congress",
+    "controls",
+    "end",
+    "export",
+    "logjam",
+    "squeeze",
+    "through",
+    "tries",
+    "year"
+   ]
+  },
   "ad3e3d96f837": {
    "t": 1796733698.285158,
    "tk": null,
@@ -16273,6 +16307,23 @@
     "opens",
     "rate",
     "retreat"
+   ]
+  },
+  "bebad5f00a46": {
+   "t": 1796923170.721505,
+   "tk": null,
+   "w": [
+    "again",
+    "around",
+    "buy",
+    "other",
+    "should",
+    "spacex",
+    "tesla",
+    "they",
+    "tried",
+    "try",
+    "way"
    ]
   },
   "bf0011f6ecfc": {
