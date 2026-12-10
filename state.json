@@ -262,51 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1796918162.370065,
-   "title": "Big US Bank Stocks On Track for Bear Market After CPI, Fed Hike",
-   "ts": 1796917143.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796918162.370065,
-   "title": "Frequency Electronics surges 26% on record margins and Q2 results",
-   "ts": 1796917653.0,
-   "url": "https://seekingalpha.com/news/4681243-frequency-electronics-surges-26-on-record-margins-and-q2-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796918162.370065,
-   "title": "Frequency Electronics Soars 28% on Record 56% Margins: CEO Weighs Raising “Minimum Margin Targets”",
-   "ts": 1796916511.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMms3LUl1U2FoRWlXRElyYldZZVNvdjcxZ1FGd2FXbER0bzFzWVBseVdhOFRkRy0tVFc0ZkY4TnZPSy1LN1VCbW52TGJYeTQ4YzV1N3I3TlFpelZGTXFtQ2syVVpmUFIwTk9WZEpsbHVPdHp0VHo3cmRqZjlTeEt6UmV1YlktX0NFODlsU3doenMtajZrMkl0Njd2UmNpc0V2ZW1rUg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Fox News",
-   "t": 1796918826.061502,
-   "title": "Federal Reserve Chair Kevin Warsh warns AI cyber threats target US banks, state portals",
-   "ts": 1796914921.0,
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOODdjT29adk5rcmEtQ3VzdXFVXzhJUGJFSzc5RmRxRkhRY29mX0VQLTdFeGUwZy1qOUpQb3JBUkpqd28wZzJic082OVpvdldFTWZfN1FaVEdaMUlxbWd5dmplYVhyZDRlRnJ0NnR3cUwyQ1NqS1NFM0VRSGlZUTVHR1RBSWRGdmtTS1Uw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "Barron's",
-   "t": 1796918826.061502,
-   "title": "Nvidia 10-Q Gives Heads-Up That Huang Investigations Are Just Getting Started",
-   "ts": 1796913540.0,
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uWnQ0VnNuRWRQd3pGZEpXQTVfYzljTzhrQXItbjU2TEEwNGdxQXFUeElBdW9tTVVwSDZUdUJKNDE4MzhNd19lcmJidUNVTnFmZGpOOU16bENPak1XSXpjWHN3c3Y4WV9pblow?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1796918826.061502,
@@ -979,6 +934,51 @@
    "title": "Mortgage rates remain stuck above 7.2%: Mortgage and refinance interest rates today, Thursday, December 10, 2026",
    "ts": 1796922000.0,
    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNN0tOcEt1TlZZVy1LYUJJLUhIc3A4WGNIckw3bVZHMFJ0ZnJNUm5ES0VtZ2ZUUkxpblFQZG1Dc1ZSNWY4dEdRd3RJX2FKbm9MZEVoOXVPM2ZyS202UVV6RmtZNkhwVzVJeEUzQVU4TjlKeDBLcDRTbHNZbl9iVXEtX3pyNENkMHBwVEhBNXZmQzhmOUVxejh3RlFFQWhuV1BZUmV5emUwRUpPSldRZFVEdENGaG1BQ3J6Z2FxWUlyV0tBUnA0WVFUVHc4SkNnS3BELVZtRnlZQzNDUWRSa1BFNC14bFNzZmRDbHcxeTNwdFA4VVpXVE5aZ1d6MkY0ZHh0RUtCOHdHZ1lCbGdJWHFJ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "Rolling Out",
+   "t": 1796931137.370469,
+   "title": "Dow plunges nearly 1,400 points after Fed raises rates",
+   "ts": 1796930397.0,
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5feWZ6bGlxTDBncUhsXzRfRDU2Q0x0MUlPcG5QbVJOVkZlZ2J4ZmdEZmcyb19GYUhLbml1WFFTUXpDcjZ0OU9QZGtqRTRwdDVCQmVNRGRNMEliRk81VjFmN1l2d0Q3M3k2Ym1EWmZMN29yQ3BBbkJEeXBSWmZxZ2M?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1796931137.370469,
+   "title": "French PM Lecornu: Spending cuts in planned 2027 budget raised to €58 billion to bring deficit to 5%|FJ",
+   "ts": 1796931021.0,
+   "url": "https://t.me/FinancialJuice/152808"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1796931137.370469,
+   "title": "South Korea, US agree to resume talks on nuclear-powered submarines and nuclear fuel enrichment - Yonhap, citing National Security Adviser Wi Sung-lac.|FJ",
+   "ts": 1796930845.0,
+   "url": "https://t.me/FinancialJuice/152807"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bitcoin Sistemi",
+   "t": 1796931137.370469,
+   "title": "Trump Blames Fed for Stock Market Losses, Demands Interest Rate Cut",
+   "ts": 1796930948.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc1duSXZTWHNlQlV0R2JuQWNmY0lKU3Q2bGx1SUNrMktPY1VrcjFXNS1KbEJlRFNGQ2U2WkhfYnBSeE1RemxheXlrVkJXSWVHTm5GNFRIV3dxWFk5MmdIZERCYS1qbFB5aHR5OVhNLVg2cE1MY3RLVGVGSVJ5UnB1Q2VuYkd2UGJQRDNZZUxRajBIdGtmMjhsZENmT2hiZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796931137.370469,
+   "title": "Microsoft releases an out-of-band IIS security update. $MSFT|FJ",
+   "ts": 1796930669.0,
+   "url": "https://t.me/FinancialJuice/152806"
   }
  ],
  "journal": [],
@@ -1275,6 +1275,7 @@
   "2ec1f37df771": 1796728663.911021,
   "2ecd633cd220": 1796732296.125415,
   "2efbe4336e73": 1796721363.301655,
+  "2f24c806bb66": 1796931137.370469,
   "2f46025d7f7b": 1796734091.383578,
   "2f4ed6954990": 1796765571.6412,
   "2f882ed9a4d3": 1796807495.355366,
@@ -1364,6 +1365,7 @@
   "3e72fef85182": 1796764717.624732,
   "3f204855b46d": 1796798685.032129,
   "3f328382178d": 1796849493.727754,
+  "3f55fbfb651e": 1796931137.370469,
   "3f76412950ec": 1796646784.714331,
   "3fa86e64473a": 1796645944.303541,
   "40071de0a0de": 1796755850.657637,
@@ -2066,6 +2068,7 @@
   "ca5ff9e43ca0": 1796827850.237367,
   "cac014789e95": 1796814949.792645,
   "cadf9d137e04": 1796824231.809928,
+  "caeadf81746f": 1796931137.370469,
   "cb17059a9111": 1796802124.101566,
   "cb26a602cc78": 1796672926.759236,
   "cb75d2c4fd78": 1796820594.419353,
@@ -2082,6 +2085,7 @@
   "cdcbc6a08a06": 1796930074.099285,
   "cdf386e034a6": 1796911495.355235,
   "cdf3bfed83b2": 1796722823.457006,
+  "ce0f18e8629d": 1796931137.370469,
   "ce4fb53522c2": 1796765571.6412,
   "ce66e2b685bc": 1796847282.503935,
   "ce6b210d83fd": 1796656659.057105,
@@ -2307,6 +2311,7 @@
   "fd40c95b72b4": 1796807495.355366,
   "fd6fea804578": 1796799579.273152,
   "fd8e49dc88e5": 1796761525.177249,
+  "fd9190cd3b79": 1796931137.370469,
   "fdbf8222358f": 1796764308.787417,
   "fdc3bdc7092b": 1796681375.283734,
   "fdfef0703c7b": 1796842749.749435,
@@ -6327,6 +6332,29 @@
     "sources"
    ]
   },
+  "2f24c806bb66": {
+   "t": 1796931137.370469,
+   "tk": null,
+   "w": [
+    "adviser",
+    "agree",
+    "citing",
+    "enrichment",
+    "fuel",
+    "korea",
+    "lac",
+    "national",
+    "nuclear",
+    "powered",
+    "resume",
+    "security",
+    "south",
+    "submarines",
+    "sung",
+    "talks",
+    "yonhap"
+   ]
+  },
   "2f46025d7f7b": {
    "t": 1796734091.383578,
    "tk": null,
@@ -7683,6 +7711,20 @@
     "offering",
     "pricing",
     "registered"
+   ]
+  },
+  "3f55fbfb651e": {
+   "t": 1796931137.370469,
+   "tk": null,
+   "w": [
+    "band",
+    "iis",
+    "microsoft",
+    "msft",
+    "out",
+    "releases",
+    "security",
+    "update"
    ]
   },
   "3f76412950ec": {
@@ -18083,6 +18125,21 @@
     "tighten"
    ]
   },
+  "caeadf81746f": {
+   "t": 1796931137.370469,
+   "tk": null,
+   "w": [
+    "blames",
+    "cut",
+    "demands",
+    "fed",
+    "interest",
+    "losses",
+    "market",
+    "rate",
+    "trump"
+   ]
+  },
   "cb17059a9111": {
    "t": 1796802124.101566,
    "tk": null,
@@ -18328,6 +18385,21 @@
     "spacex",
     "tesla",
     "tsla"
+   ]
+  },
+  "ce0f18e8629d": {
+   "t": 1796931137.370469,
+   "tk": null,
+   "w": [
+    "1",
+    "400",
+    "dow",
+    "fed",
+    "nearly",
+    "plunges",
+    "points",
+    "raises",
+    "rates"
    ]
   },
   "ce4fb53522c2": {
@@ -21791,6 +21863,25 @@
     "talks",
     "target",
     "tesla"
+   ]
+  },
+  "fd9190cd3b79": {
+   "t": 1796931137.370469,
+   "tk": null,
+   "w": [
+    "2027",
+    "5",
+    "58",
+    "billion",
+    "bring",
+    "budget",
+    "cuts",
+    "deficit",
+    "french",
+    "lecornu",
+    "planned",
+    "raised",
+    "spending"
    ]
   },
   "fdbf8222358f": {
