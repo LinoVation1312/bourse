@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Business Standard",
-   "t": 1796923875.277005,
-   "title": "Gold, silver extend losses as Fed raises rates, signals further hikes",
-   "ts": 1796923194.0,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQazNGQ09YU1A5d3RfUGFyVjVPa18tWG5qajIxZDF5ZXl6TG93WDg4eFRrTzBUNDR3UDBrR1hpb0w1SzRSMkVTYm82RWdIRW9MMS01aEhRNDVKSzJYTnNRWmppUGU4V1duZFZJS3lkV2E5WFF4R0pzTkVfWk95R2lxOE50ZVk2SHRKV0R4aFF1b0JFX0JTSTN5dnFxUnBUd1dJWjdTQlBxVXhjNVlFVS1HRnZneUpnSW1SX2ZpV1pOS0pXUHJnTzd4QllKNHdCU3PSAdQBQVVfeXFMUE1UX2MzSTRMMjVLRVl1emZjUjZHVmlWT1J4YzNvOFRuNzliOVB4NUZOeTNIY2UyX280TDNtc1hrQ2NjN0FuOGE2R2NjQmRWRkk5QVp6d1Z2VXB3UVp1UDk4Y2xYLVR6azZNTk5lOE44T0gzbmp0RmpXNUthVGRDTjBzQy01WURMaWVoSUc2WGFjMzE2TTlJQmE1aFlkWHZaRllkamdBWElyZjJtU1dmOGJrMzdWMUNvVldVSE5CSmdSMHRvV0h0SlpHVVlzX19laV9mWkk?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1796923875.277005,
-   "title": "Divided US Congress eyes temporary funding to avert government shutdown - Reuters",
-   "ts": 1796922388.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1796923875.277005,
-   "title": "US stocks fall as tech shares slide and rate hike fears grow",
-   "ts": 1796918961.0,
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1796924467.420177,
-   "title": "Nvidia’s China problem: A map through the indictments",
-   "ts": 1796923892.0,
-   "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "Yahoo Finance",
    "t": 1796924923.724471,
@@ -979,6 +943,42 @@
    "title": "Records show Megaspeed authorized a Chinese businessman accused of Nvidia chip smuggling to sell its services in Southeast Asia.|FJ",
    "ts": 1796934585.0,
    "url": "https://t.me/FinancialJuice/152819"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "BigGo Finance",
+   "t": 1796935489.478822,
+   "title": "Trump Blasts Fed Rate Hike: Stock Market Wipes Out $2.3 Trillion, Says 1-Point Rate Cut Would Save $660 Billion",
+   "ts": 1796934900.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aemg1S2p6dW56MGV3SWRMQWlSaTAzbnpyM1p5NTBTX2xMcUVVcFphb1UzUFR2dDBoLXVJdHh6VWpjTmVfNHl6WVJIbWpjdk40a2VvbGRxNTlzbFBralZOY04xbG1uU3Z3djYyYmRJWEpoU2pjeGc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796935489.478822,
+   "title": "AMD Stocks Rise 0.5% as Broadcom's 270% Custom Chip Growth Tests Merchant GPU Case",
+   "ts": 1796933359.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObXJWSUQ1R3ZiTXlJT0lQVjNDQ01yRXFCb0IzSk0zMkk0U1kyM0ZDNFQxR01ZQ05fdl9Ma0cwY1E4aDZzZ3MwRTFzcTBYTEFUVHFDUkZ1TjZqdHI1V3VqbGhGTUJmaFlSRlBybFRPamc0cFdUdUFra0N1TTREbXBlanZUWnBxVnhGMkZmeA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796935489.478822,
+   "title": "Defense act containing chip export controls fails to advance in House vote",
+   "ts": 1796935346.0,
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Nacionale",
+   "t": 1796935489.478822,
+   "title": "What did Trump say about the Fed and the stock market drop? He called its rate policy 'INSANE'",
+   "ts": 1796934813.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZXNuMV9obVlpNUpLRlZ0OFB5NTdEYUpPLWVfOGhBNkdXMEFEV1BVWjBkdnNqU2Jkb1B2RUx0TGdTR2JyZ19xek9OSmJiWTR5cXJVUkZ3NXRYaXZPSzJSNnp3Y2l5blFUMno3RG0wUzJMVVItNC1jeVVXTFdCOS1uc0VKR2ZaODFfemEydVdCcGs1NXkxQUk1SS1VeGdRMjhDamN5Z2Z5UXRia25JU3FWQzhWNnJYUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1418,6 +1418,7 @@
   "482af98deba8": 1796764717.624732,
   "4862ea0b8c68": 1796901503.456533,
   "488a529d6ea2": 1796925896.223186,
+  "489ce0e63def": 1796935489.478822,
   "48bd483cd8a3": 1796725754.908898,
   "48d6ff747ded": 1796750371.105336,
   "493fff69333d": 1796913776.763364,
@@ -1487,6 +1488,7 @@
   "579e1a157426": 1796648173.51946,
   "57df7291c37b": 1796712831.688428,
   "581e063a3ab0": 1796909418.591906,
+  "583ab53129b8": 1796935489.478822,
   "583d8b5ea212": 1796712831.688428,
   "5862f1fff739": 1796910533.72042,
   "58886f53f3e3": 1796891785.609064,
@@ -2044,6 +2046,7 @@
   "c2448a25c8a3": 1796901503.456533,
   "c2aa3839f3b0": 1796831445.788186,
   "c2e14e04fcb2": 1796822629.491269,
+  "c3150328bf02": 1796935489.478822,
   "c356a62d9b41": 1796663531.917247,
   "c36336a0560c": 1796652373.798609,
   "c3689d71d3cb": 1796764308.787417,
@@ -2338,6 +2341,7 @@
   "fd9190cd3b79": 1796931137.370469,
   "fdbf8222358f": 1796764308.787417,
   "fdc3bdc7092b": 1796681375.283734,
+  "fdc41cb48ccf": 1796935489.478822,
   "fdfef0703c7b": 1796842749.749435,
   "fe2a763380dc": 1796933127.292036,
   "febc32f09c72": 1796758990.764066,
@@ -8548,6 +8552,22 @@
     "wipes"
    ]
   },
+  "489ce0e63def": {
+   "t": 1796935489.478822,
+   "tk": null,
+   "w": [
+    "act",
+    "advance",
+    "chip",
+    "containing",
+    "controls",
+    "defense",
+    "export",
+    "fails",
+    "house",
+    "vote"
+   ]
+  },
   "48bd483cd8a3": {
    "t": 1796725754.908898,
    "tk": null,
@@ -9520,6 +9540,24 @@
     "set",
     "today",
     "volatile"
+   ]
+  },
+  "583ab53129b8": {
+   "t": 1796935489.478822,
+   "tk": null,
+   "w": [
+    "about",
+    "called",
+    "did",
+    "drop",
+    "fed",
+    "insane",
+    "market",
+    "policy",
+    "rate",
+    "say",
+    "trump",
+    "what"
    ]
   },
   "583d8b5ea212": {
@@ -17742,6 +17780,25 @@
     "week"
    ]
   },
+  "c3150328bf02": {
+   "t": 1796935489.478822,
+   "tk": null,
+   "w": [
+    "0",
+    "270",
+    "5",
+    "amd",
+    "broadcom",
+    "case",
+    "chip",
+    "custom",
+    "gpu",
+    "growth",
+    "merchant",
+    "rise",
+    "tests"
+   ]
+  },
   "c356a62d9b41": {
    "t": 1796663531.917247,
    "tk": null,
@@ -22299,6 +22356,30 @@
     "tech",
     "tesla",
     "wobble"
+   ]
+  },
+  "fdc41cb48ccf": {
+   "t": 1796935489.478822,
+   "tk": null,
+   "w": [
+    "1",
+    "2",
+    "3",
+    "660",
+    "billion",
+    "blasts",
+    "cut",
+    "fed",
+    "hike",
+    "market",
+    "out",
+    "point",
+    "rate",
+    "save",
+    "trillion",
+    "trump",
+    "wipes",
+    "would"
    ]
   },
   "fdfef0703c7b": {
