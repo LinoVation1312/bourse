@@ -262,87 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1796940181.687879,
-   "title": "US Stock Rout Resumes as Angst Around CPI, Fed Path Creeps Back",
-   "ts": 1796937522.0,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlJQSXFjVnBBS0xOVV82UlpnSV9Hdy1kLTJrS2VLdXV6OHVra2wxTUMzdzJESlozTkxPM1VKVEh5dmxUeXJnVjFpZHZLdEhWNUc1R0FOckFsLURCNlEwNEdPZzFQWFJrWVJZSGF0OTh3Q2JCQk1PSEcxNlp3cTF1ajFKaExZSzY2eHZTQk9MeHl4YzFuUzBYLVROOTZvTVhUbGVDNF9sSlZYNk5ySEJNUUtnWQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796940181.687879,
-   "title": "IMF: executive board approves $105 million in urgent financial aid for Nepal|FJ",
-   "ts": 1796940105.0,
-   "url": "https://t.me/FinancialJuice/152842"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance Singapore",
-   "t": 1796940996.323576,
-   "title": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane'",
-   "ts": 1796940779.0,
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcWttZldfbVowZ3o2YU9FYzdqbGdCRkZjclJVbjdvMXU1cTUwM2JyT0RzX2VIRENQYXZFNGpteEU3aHh5TWloSFNYcHBpNXFoVlJzeDZhdmVNdmRYclpOazNnX2dPTzhrdGpNcVpMamc2NGU3WVF5dmVLQ3g3Ti1kUmdzdExlcjNLYUxoV0hoNkRLSzUwWFBxWEFoSU9tcHVpd1dZSEE4TWZPeWNzaGJBbUtkQTBiX1c4VnZ6ZmJldnE4aWtoNVFMZlFOOHFHWmhE?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "CBS News",
-   "t": 1796941618.105855,
-   "title": "Stocks tumble as investors fret over stubborn inflation and rising interest rates",
-   "ts": 1796938901.0,
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkdySjZGMTc5eG0wdWRodEZKa3h3ek4xMFlldzlvWDFNYm5ILWUxZHdTT1ptSGJTVnFhQ2REeWR5Sl85VnJOYTZiVGFNSkloTHZYZWMtYnZ2S3BZblZrWHJiSHo5eUxLRWdsUDBfZWRRNVFodzJxZDBaYXNReGt5OXN2TTA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796941618.105855,
-   "title": "US House intelligence committee chairman Crawford: disappointed by Nvidia CEO Jensen Huang's failure to answer some questions|FJ",
-   "ts": 1796941437.0,
-   "url": "https://t.me/FinancialJuice/152844"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1796941618.105855,
-   "title": "US racks up $587 billion deficit for first two months of fiscal 2027",
-   "ts": 1796935899.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Livemint",
-   "t": 1796970119.03879,
-   "title": "Titan, Kalyan Jewellers, PC Jeweller to Lalithaa: Jewellery stocks dip up to 5% as gold, silver rate crash; buy or wait?",
-   "ts": 1796967389.0,
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcllhbnhtbDdtVU1VVk5CY0RicEtkdFZvSk9QdmVVcXFycEJ4WDB1TDMxQUJMT2ZFWUhfWFpKT3hKbzc1UlNlMFdDWlVHN3AzQ0UxQTBkQ2FjbGg2QTdjTzRIdWdsOGNFVGkzRm52VkM0VkhRbFFhUUczQnZ5djM0QlpndE9KUGxvM1Z6SjVyTXBJQW91bmFDMGtFWGcySzRHTFQ0U2lFN2huTDFIbGZkbDVTQllCU1hJazcxTW9YWWw2UWRqbTlreUNFRFQ5OWJBZGt6M2JoR0xkek11em1EUjhCMkhGODNIZW1TQXdjRDJ6X1djMEo5eDZJcEhXdlFJT2VrUWRhLWQzdnNqcW81WNIBlgJBVV95cUxOcVhuNWV2ZzlvSXllc2xqb2hYWlhsYl9YY0pTa1VDVkFqV09mZnZIYTBQOGR6WnFkb1lYMTUzRTUxS1RKZmRuc1N2Y195aUJaQnpHdFd3UFpVc1JwNHZTSllUdmx6NnVtdU5Rbm8tcUlTWWRoZ0Q5LUk4RHZ5ejVBLTdCM0RIWGdPbERReG9KZ0hVcXFqVjh6MUU1Rno5RXBjWk5LQVlIX2VjRnk2Q0FoRHlwZ3hWUzZ1dzdOcERyNWdUekpuUHFEVjQwMWMwbWNkY1hCX3Z2bmhOUVhtVHhqbHZtRlB2eU94d0J0NEtrTFZoOHppZVhxYzdsalN1N2YtQ1VLemJLa19QeU9UYWxvZWZMMjFudw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "CNBC",
-   "t": 1796970119.03879,
-   "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-   "ts": 1796963239.0,
-   "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796970119.03879,
-   "title": "Asia markets tumble on Wall Street tech selloff; KOSPI plunges nearly 5%",
-   "ts": 1796969737.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMjBnNlBZaHllbmZZOE4ycDRPZENNRFFScEhXd0tPalBuLUFsRlFFM3NNelJFUHNfX3ZJaVBYYnRLb3JrSlZ0YUZZdkhwTjJ6VHEtbktJQmVTYkNabDVfaHd5TlVnS2piLTlOV2w5bXY0cFVMMWhnWTI3X05Jdld4OVBpQlNFd3BYQ2J2bjlMallTY052OWpBUGV0c2o1R3d5UGwwRGg3Q2w4c05i?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "شبكة تواصل الإخبارية",
    "t": 1796970119.03879,
@@ -979,6 +898,87 @@
    "title": "Indian Stock Markets Rally As Crude Oil Prices Drop Amid Global Fears",
    "ts": 1796986813.0,
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU2t4bDFaZG5ZbUhSZFVETUkxX0lvSGNSTXBZSzhrajZTUUlTSzhvdk5TTWF6TnRhdnBJWnduQU9hNERBcGhTTENlSzF2Vmo0Ykx4N0FRdjNZaDlNd1llei0teTlCcDFJNDFUdEVUd3JHbWNvbjlWLUVJZndUT1RHdFItTUVvV1lDWUVkUVFQX3ROaU5vVUptNUxXZlkwQzFlcGRhTS0tbE5IUnJSWFd3UGhVRWVGOWwzUnZlOHFsN2duUUVKdkpzek16Z9IB0AFBVV95cUxQNkQ4OEFBcmJpNVVmUW5sMDY4c2pSODlTLXdWdmRMR2FQbXJRNG5rZ2NBeUh1eXJkWDBQTmFOWkJCaFdHRVlkX1kweDNuQlA2aXM1dl9TZXZGLUoxVGJya25NM0lIN2tiMF9PM09rYUlnYUx3MTNKcG5nblBERkFIX2JhbTFlTUxmN2xfT2E5QnR3NHRwM0lnTmZVWm1TSy1CLV9JUDBjZGhLMW16UEtLTE4xNGxGdDJWeHNieVNvYXNTdEQwZ0ZkZGVyeVVMRk9n?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 12,
+   "src": "CNBC",
+   "t": 1796991688.622074,
+   "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+   "ts": 1796990609.0,
+   "url": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Fortune",
+   "t": 1796991688.622074,
+   "title": "Bill Ackman is worried the Fed’s rate hike is a recession-sized mistake—and some on Wall Street are inclined to agree",
+   "ts": 1796990760.0,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdlFWTW1yTkczd0dnZ2M5N2szR05LUG5sU1dHMENDQkdZZ0hjejVWQm1JOURNeVh1UWlaaU5vUjhUc0wxM0VRWkpFV01DS2xLSXRuM3VBaEUyVzVld211WFB0emJPUHBPZUZlcmlCU3BsVWV2ckdmZXA2QjVmbEppMGs5RjVRMUhYS01EaUVR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "CNBC",
+   "t": 1796991688.622074,
+   "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+   "ts": 1796990724.0,
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "MarketWatch",
+   "t": 1796991688.622074,
+   "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+   "ts": 1796990640.0,
+   "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Finbold",
+   "t": 1796991688.622074,
+   "title": "GameStop stock plunged 13% overnight; Here’s why GME is crashing",
+   "ts": 1796990575.0,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOVpWZ3o0bWUwOUQxUG1SNlpGUjIwelRmcXd5VzlwOTJPOGtEVnVPZVU5LWJyS2Q5TEZrcnpQckxseVMxZzBYeUJPZC1OUC1CXy05NTdPa2Y5M3RXNmZIVFZqU3V1b3hnWEJMd1RGTzBNal9nQmV1dEZEUWlhNUhHdUFPOGdwV3kwZUE?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796991688.622074,
+   "title": "Trump Rages “The Fed Is Killing the Market!!!” After the Dow’s 1,587-Point Plunge",
+   "ts": 1796990532.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORldlcThtbVdtcTB4OFpqcm5GSFBicWhET1ZYTnowN0pNc2swSW8wdVlXdkE5ZFM0eDFTRHVTb0xOZXY4TGNuVk5TdVBuaVdzSVdoUEVkNllsNHBfQlFmaVJYZkt4TnMtZmtZZ2R2U1JodU4wcHdoU29FNjBRYko1Ny1kSnBjc3JKUHpKN3ZmdTIxRVRlQjExdFBUbw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1796991688.622074,
+   "title": "Poll: BoE to raise bank rate to 4.25% on December 17th, said 34 of 60 economists, majority shifts from no move in updated December 10th poll|FJ",
+   "ts": 1796991387.0,
+   "url": "https://t.me/FinancialJuice/152876"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "StockTitan",
+   "t": 1796991688.622074,
+   "title": "Oil Prices Tumble Before Friday's Stock Market Open",
+   "ts": 1796990318.0,
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZzhRM2RRRVZ1MnRGeUszdVYwSGswM3RybDhmSC1mdVFFWjl0MXVaa3Vtb1hrTHlCNXpmLUFhTC11TGZiUTUwZG9oT1Q0cHNRZC1LcGh1UUxYVTZWQ1U3a0kzNElWRmstdkpURXNuY0ZRVkFjS01XZGRRd3RNYjVGbVNB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "ad-hoc-news.de",
+   "t": 1796991688.622074,
+   "title": "Costco Wholesale stock posts 12.7% Q1 sales growth",
+   "ts": 1796989331.0,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNczdsNFA2Y3Z1QUs0MlNhNFBfQk42bjdUb012V0VsMDJpSEQ5bHFaZEwxOWF2N2paSVYxOXJkYVdhSWdKSW5wLTlybHRNbTZqRDJWZXNhNXFGT2ljOWlYOVU5d0dKcjNqVTFhcFlfWVhvZWdjSkNVbmFHSDJXSXNRbW4yUk9OWmhUa0lGXzNZYnpOQ0Z1VmE0RC0xMkVLZVd4OE9CU2tFUUZVeldPTEw2N19rSDFfOG9wWEpYMg?oc=5"
   }
  ],
  "journal": [],
@@ -1169,7 +1169,6 @@
   "1759af50fab6": 1796739010.358478,
   "175a59a54fcc": 1796724823.410739,
   "179e8be3864b": 1796651384.930555,
-  "17b2d1369678": 1796645944.303541,
   "17b6e4b0fc18": 1796852346.529498,
   "17d374cbe408": 1796652373.798609,
   "17e3aee5634a": 1796889518.632406,
@@ -1191,7 +1190,6 @@
   "1b5d6c841e39": 1796835625.480798,
   "1b726e1e54fd": 1796808302.407718,
   "1b8c934782b0": 1796941618.105855,
-  "1ba360fe188c": 1796645944.303541,
   "1bca83017d19": 1796983618.148315,
   "1c028713af3f": 1796723568.603625,
   "1c052eac44b8": 1796755449.616792,
@@ -1353,11 +1351,11 @@
   "3501c3059be1": 1796892964.382057,
   "356afbb162aa": 1796719290.300981,
   "359c23fc506f": 1796892471.338991,
+  "35ac4f51da36": 1796991688.622074,
   "35cee9848caf": 1796675872.838015,
   "35dd4cabb30d": 1796970119.03879,
   "3609019415b0": 1796913776.763364,
   "36156ffd5300": 1796672364.720946,
-  "362ba78a6e1f": 1796645944.303541,
   "365d862e21d0": 1796887219.207174,
   "366d756e75b6": 1796916600.046374,
   "368408bba2d2": 1796654152.6436,
@@ -1393,6 +1391,7 @@
   "3aba13f67812": 1796847282.503935,
   "3ac98f8ae9e9": 1796892471.338991,
   "3ad3053dd4ea": 1796885321.27099,
+  "3b716bbd8b44": 1796991688.622074,
   "3bb389f9d852": 1796888652.169592,
   "3bbc0f1a4be4": 1796891785.609064,
   "3bdfe4eac82f": 1796919610.738579,
@@ -1410,7 +1409,6 @@
   "3f328382178d": 1796849493.727754,
   "3f55fbfb651e": 1796931137.370469,
   "3f76412950ec": 1796646784.714331,
-  "3fa86e64473a": 1796645944.303541,
   "40071de0a0de": 1796755850.657637,
   "40113f4b1c71": 1796839185.857299,
   "4042fdb783ff": 1796837942.623423,
@@ -1426,6 +1424,7 @@
   "4169a954fc77": 1796729100.512264,
   "416e2bcb715d": 1796655410.824602,
   "419baf74cf70": 1796920299.856689,
+  "41d529b3e471": 1796991688.622074,
   "4221bf94aa54": 1796824231.809928,
   "423b8a3f5bbc": 1796760462.177828,
   "427191f7064f": 1796883988.755526,
@@ -1482,6 +1481,7 @@
   "4c9409c751da": 1796656100.00918,
   "4ce21acbe04c": 1796763550.507847,
   "4cfe163cf5ea": 1796742352.142989,
+  "4d24edf4f6b8": 1796991688.622074,
   "4d3658a65ff4": 1796939277.191817,
   "4d4c6ebf5192": 1796658453.307448,
   "4d4e6a6d97be": 1796721363.301655,
@@ -1697,6 +1697,7 @@
   "7640ce9a2a84": 1796937227.68124,
   "7669c0672c7a": 1796744738.165497,
   "76856ce95779": 1796732296.125415,
+  "768b6ab1c94a": 1796991688.622074,
   "76b153374e26": 1796661952.387664,
   "76db6afc8089": 1796931656.63456,
   "76eca8a5c824": 1796845422.904535,
@@ -1732,7 +1733,6 @@
   "7d940e2e6608": 1796726274.097538,
   "7dc93e68ae0d": 1796646784.714331,
   "7de4f174aa4f": 1796679885.499225,
-  "7df174577faf": 1796645944.303541,
   "7e00101c408a": 1796852346.529498,
   "7e575f39ecfc": 1796848494.737773,
   "7ea584d609eb": 1796749119.049213,
@@ -1770,6 +1770,7 @@
   "83940421d264": 1796814075.188645,
   "83a0cb94602c": 1796824629.393442,
   "83d9e2acaf3c": 1796751265.612762,
+  "8402b9900e64": 1796991688.622074,
   "84530e392235": 1796939713.95455,
   "8467ab4df339": 1796650077.532835,
   "84899cf7076a": 1796736189.300462,
@@ -1835,7 +1836,6 @@
   "8eeb0403b13b": 1796899246.970814,
   "8f32ae5e416e": 1796725754.908898,
   "8f474d93768e": 1796714106.8016,
-  "8f6b535b2727": 1796645944.303541,
   "900829cdcd99": 1796758157.53595,
   "90247f4d08f8": 1796655014.825287,
   "90311e306a55": 1796827850.237367,
@@ -1965,7 +1965,6 @@
   "a213f54d51d6": 1796830405.968528,
   "a23a18418eb6": 1796647786.265067,
   "a2721e19d016": 1796922370.020125,
-  "a2788bdf59d4": 1796645944.303541,
   "a282da78c097": 1796987908.602967,
   "a293c4f345ef": 1796725754.908898,
   "a296a55e5def": 1796733698.285158,
@@ -1977,6 +1976,7 @@
   "a408ab7e5379": 1796819880.693708,
   "a436a0a633b7": 1796925896.223186,
   "a44cbd6fbe23": 1796797330.872909,
+  "a44d1fd302d2": 1796991688.622074,
   "a53225f6986f": 1796823783.532787,
   "a566e5f8aaef": 1796722823.457006,
   "a5938d9d45d9": 1796734899.863439,
@@ -2060,6 +2060,7 @@
   "b4ef701be0ca": 1796989513.55525,
   "b5340b3132d0": 1796927827.704776,
   "b53f0d77a85e": 1796832734.064049,
+  "b56b14f98946": 1796991688.622074,
   "b5fc14a9223e": 1796755850.657637,
   "b6c92a07d2d8": 1796853555.644292,
   "b6faf2c159b7": 1796820594.419353,
@@ -2079,13 +2080,13 @@
   "b8e3e9da51d6": 1796803930.086651,
   "b8ea349d1da1": 1796921339.324032,
   "b8ff66bd09d7": 1796747946.185963,
-  "b9074d3f0bbe": 1796645944.303541,
   "b9191a1edaf8": 1796650077.532835,
   "b99b304027b6": 1796821911.581919,
   "b9d06ac814b2": 1796667476.254675,
   "b9d70f025191": 1796736189.300462,
   "b9f7a9ac9284": 1796813640.217831,
   "b9fcb677eeb9": 1796661132.249158,
+  "ba50eb2d406b": 1796991688.622074,
   "ba56e3c218b1": 1796904056.343537,
   "ba5e3e756505": 1796916600.046374,
   "baacb711b326": 1796750371.105336,
@@ -2104,7 +2105,6 @@
   "be661c3f435b": 1796914222.69716,
   "bebad5f00a46": 1796923170.721505,
   "bf0011f6ecfc": 1796919610.738579,
-  "bf0f74ebdbc3": 1796645944.303541,
   "bf122f1694a6": 1796916034.401202,
   "bf2976340a42": 1796768303.01942,
   "bf42ef851372": 1796915451.944164,
@@ -2214,7 +2214,6 @@
   "cf8bfe534f11": 1796827850.237367,
   "cf97097b8c1c": 1796812113.054375,
   "d00237f606e0": 1796732296.125415,
-  "d0036c334f44": 1796645944.303541,
   "d031ba317714": 1796890855.112016,
   "d04d57cec803": 1796852745.181419,
   "d0af6fa6eff9": 1796673897.737435,
@@ -2247,7 +2246,6 @@
   "d50f84c9aecf": 1796816652.637359,
   "d535b26cf7cd": 1796815673.266392,
   "d56547dba730": 1796843975.715265,
-  "d590eabcbec0": 1796645944.303541,
   "d5ac7ab6b190": 1796841510.911009,
   "d5bcfa34ecf2": 1796747072.958069,
   "d5c234a7a04d": 1796808302.407718,
@@ -2360,7 +2358,6 @@
   "eb874224ba58": 1796916600.046374,
   "ec1a42fb0f38": 1796831445.788186,
   "ec50b01456a8": 1796845422.904535,
-  "ec86fb98cdf6": 1796645944.303541,
   "ecc86b7a4706": 1796672364.720946,
   "eccf1bf1cdb0": 1796838369.361487,
   "ecfda7c1735d": 1796729100.512264,
@@ -2419,7 +2416,6 @@
   "f71ac515e6a2": 1796798685.032129,
   "f71b58146d33": 1796897786.726535,
   "f78bcdc0516f": 1796740965.80937,
-  "f79e4bd3d8e4": 1796645944.303541,
   "f7b15f8d2b89": 1796940181.687879,
   "f7c55a807cca": 1796985127.633471,
   "f7dbfece18ba": 1796679003.109472,
@@ -2445,7 +2441,6 @@
   "fbb667cd815e": 1796743497.032661,
   "fbeebad9e182": 1796925896.223186,
   "fc15d62e8c06": 1796925896.223186,
-  "fc324dc605e8": 1796645944.303541,
   "fcc43f38fb70": 1796988568.219816,
   "fcce8943faaa": 1796681375.283734,
   "fd3dc604d5f4": 1796680658.249049,
@@ -4868,19 +4863,6 @@
     "won"
    ]
   },
-  "17b2d1369678": {
-   "t": 1796645944.303541,
-   "tk": null,
-   "w": [
-    "accelerates",
-    "elon",
-    "merge",
-    "musk",
-    "plans",
-    "spacex",
-    "tesla"
-   ]
-  },
   "17b6e4b0fc18": {
    "t": 1796852346.529498,
    "tk": null,
@@ -5174,19 +5156,6 @@
     "rising",
     "stubborn",
     "tumble"
-   ]
-  },
-  "1ba360fe188c": {
-   "t": 1796645944.303541,
-   "tk": null,
-   "w": [
-    "ending",
-    "merger",
-    "officially",
-    "slides",
-    "spacex",
-    "talks",
-    "tesla"
    ]
   },
   "1bca83017d19": {
@@ -7653,6 +7622,24 @@
     "react"
    ]
   },
+  "35ac4f51da36": {
+   "t": 1796991688.622074,
+   "tk": null,
+   "w": [
+    "1",
+    "cap",
+    "has",
+    "huang",
+    "jensen",
+    "lost",
+    "market",
+    "nearly",
+    "nvidia",
+    "return",
+    "since",
+    "trillion"
+   ]
+  },
   "35cee9848caf": {
    "t": 1796675872.838015,
    "tk": "SPCX",
@@ -7718,18 +7705,6 @@
     "shows",
     "strengthen",
     "vance"
-   ]
-  },
-  "362ba78a6e1f": {
-   "t": 1796645944.303541,
-   "tk": null,
-   "w": [
-    "9",
-    "december",
-    "decide",
-    "fed",
-    "interest",
-    "rates"
    ]
   },
   "365d862e21d0": {
@@ -8246,6 +8221,19 @@
     "woof"
    ]
   },
+  "3b716bbd8b44": {
+   "t": 1796991688.622074,
+   "tk": null,
+   "w": [
+    "12",
+    "7",
+    "costco",
+    "growth",
+    "posts",
+    "sales",
+    "wholesale"
+   ]
+  },
   "3bb389f9d852": {
    "t": 1796888652.169592,
    "tk": null,
@@ -8479,21 +8467,6 @@
     "scraps",
     "valuation",
     "whi"
-   ]
-  },
-  "3fa86e64473a": {
-   "t": 1796645944.303541,
-   "tk": null,
-   "w": [
-    "end",
-    "futures",
-    "hits",
-    "merger",
-    "mixed",
-    "nvidia",
-    "spacex",
-    "talks",
-    "tesla"
    ]
   },
   "40071de0a0de": {
@@ -8733,6 +8706,24 @@
     "potential",
     "rates",
     "solana"
+   ]
+  },
+  "41d529b3e471": {
+   "t": 1796991688.622074,
+   "tk": null,
+   "w": [
+    "107",
+    "billion",
+    "climb",
+    "credit",
+    "default",
+    "interest",
+    "looms",
+    "private",
+    "rates",
+    "refinancing",
+    "risk",
+    "test"
    ]
   },
   "4221bf94aa54": {
@@ -9600,6 +9591,22 @@
     "fed",
     "questions",
     "remain"
+   ]
+  },
+  "4d24edf4f6b8": {
+   "t": 1796991688.622074,
+   "tk": null,
+   "w": [
+    "100",
+    "backed",
+    "billion",
+    "deals",
+    "financing",
+    "now",
+    "nscale",
+    "nvidia",
+    "scrambling",
+    "signed"
    ]
   },
   "4d3658a65ff4": {
@@ -12691,6 +12698,22 @@
     "tsla"
    ]
   },
+  "768b6ab1c94a": {
+   "t": 1796991688.622074,
+   "tk": null,
+   "w": [
+    "1",
+    "587",
+    "dow",
+    "fed",
+    "killing",
+    "market",
+    "plunge",
+    "point",
+    "rages",
+    "trump"
+   ]
+  },
   "76db6afc8089": {
    "t": 1796931656.63456,
    "tk": null,
@@ -13206,20 +13229,6 @@
     "falls",
     "fed",
     "sinks",
-    "tesla"
-   ]
-  },
-  "7df174577faf": {
-   "t": 1796645944.303541,
-   "tk": null,
-   "w": [
-    "call",
-    "elon",
-    "merger",
-    "musk",
-    "off",
-    "spacex",
-    "talks",
     "tesla"
    ]
   },
@@ -13809,6 +13818,20 @@
     "sanctions",
     "target",
     "transport"
+   ]
+  },
+  "8402b9900e64": {
+   "t": 1796991688.622074,
+   "tk": null,
+   "w": [
+    "13",
+    "crashing",
+    "gamestop",
+    "gme",
+    "here",
+    "overnight",
+    "plunged",
+    "why"
    ]
   },
   "84530e392235": {
@@ -14748,24 +14771,6 @@
     "dropped",
     "market",
     "next"
-   ]
-  },
-  "8f6b535b2727": {
-   "t": 1796645944.303541,
-   "tk": null,
-   "w": [
-    "000",
-    "15",
-    "2028",
-    "anthropic",
-    "between",
-    "nvidia",
-    "prediction",
-    "spacex",
-    "split",
-    "what",
-    "will",
-    "worth"
    ]
   },
   "900829cdcd99": {
@@ -16732,23 +16737,6 @@
     "year"
    ]
   },
-  "a2788bdf59d4": {
-   "t": 1796645944.303541,
-   "tk": null,
-   "w": [
-    "bitcoin",
-    "bounces",
-    "falls",
-    "low",
-    "nearing",
-    "nvidia",
-    "tech",
-    "three",
-    "trade",
-    "volatility",
-    "year"
-   ]
-  },
   "a282da78c097": {
    "t": 1796987908.602967,
    "tk": null,
@@ -16888,6 +16876,29 @@
     "record",
     "samsung",
     "spooks"
+   ]
+  },
+  "a44d1fd302d2": {
+   "t": 1796991688.622074,
+   "tk": null,
+   "w": [
+    "10th",
+    "17th",
+    "25",
+    "34",
+    "4",
+    "60",
+    "bank",
+    "boe",
+    "december",
+    "economists",
+    "majority",
+    "move",
+    "poll",
+    "raise",
+    "rate",
+    "shifts",
+    "updated"
    ]
   },
   "a53225f6986f": {
@@ -18150,6 +18161,19 @@
     "way"
    ]
   },
+  "b56b14f98946": {
+   "t": 1796991688.622074,
+   "tk": null,
+   "w": [
+    "before",
+    "friday",
+    "market",
+    "oil",
+    "open",
+    "prices",
+    "tumble"
+   ]
+  },
   "b5fc14a9223e": {
    "t": 1796755850.657637,
    "tk": null,
@@ -18431,22 +18455,6 @@
     "united"
    ]
   },
-  "b9074d3f0bbe": {
-   "t": 1796645944.303541,
-   "tk": null,
-   "w": [
-    "bank",
-    "builds",
-    "december",
-    "england",
-    "market",
-    "pressure",
-    "raising",
-    "rates",
-    "sees",
-    "ubs"
-   ]
-  },
   "b9191a1edaf8": {
    "t": 1796650077.532835,
    "tk": null,
@@ -18523,6 +18531,26 @@
     "off",
     "sell",
     "strive"
+   ]
+  },
+  "ba50eb2d406b": {
+   "t": 1796991688.622074,
+   "tk": null,
+   "w": [
+    "ackman",
+    "agree",
+    "bill",
+    "fed",
+    "hike",
+    "inclined",
+    "mistake",
+    "rate",
+    "recession",
+    "sized",
+    "some",
+    "street",
+    "wall",
+    "worried"
    ]
   },
   "ba56e3c218b1": {
@@ -18812,19 +18840,6 @@
     "say",
     "still",
     "street"
-   ]
-  },
-  "bf0f74ebdbc3": {
-   "t": 1796645944.303541,
-   "tk": null,
-   "w": [
-    "called",
-    "merger",
-    "off",
-    "slides",
-    "spacex",
-    "talks",
-    "tesla"
    ]
   },
   "bf122f1694a6": {
@@ -20530,25 +20545,6 @@
     "rally"
    ]
   },
-  "d0036c334f44": {
-   "t": 1796645944.303541,
-   "tk": null,
-   "w": [
-    "according",
-    "business",
-    "combination",
-    "committee",
-    "discussions",
-    "dissolves",
-    "end",
-    "filing",
-    "sec",
-    "spacex",
-    "special",
-    "tesla",
-    "their"
-   ]
-  },
   "d031ba317714": {
    "t": 1796890855.112016,
    "tk": null,
@@ -20996,17 +20992,6 @@
     "share",
     "trillion",
     "where"
-   ]
-  },
-  "d590eabcbec0": {
-   "t": 1796645944.303541,
-   "tk": null,
-   "w": [
-    "merger",
-    "spacex",
-    "talks",
-    "terminate",
-    "tesla"
    ]
   },
   "d5ac7ab6b190": {
@@ -22706,17 +22691,6 @@
     "warsh"
    ]
   },
-  "ec86fb98cdf6": {
-   "t": 1796645944.303541,
-   "tk": null,
-   "w": [
-    "announces",
-    "grant",
-    "metals",
-    "military",
-    "options"
-   ]
-  },
   "ecc86b7a4706": {
    "t": 1796672364.720946,
    "tk": null,
@@ -23609,21 +23583,6 @@
     "wasn"
    ]
   },
-  "f79e4bd3d8e4": {
-   "t": 1796645944.303541,
-   "tk": null,
-   "w": [
-    "combining",
-    "companies",
-    "ended",
-    "have",
-    "spacex",
-    "talks",
-    "tesla",
-    "their",
-    "two"
-   ]
-  },
   "f7b15f8d2b89": {
    "t": 1796940181.687879,
    "tk": null,
@@ -23992,23 +23951,6 @@
     "setbacks",
     "smart",
     "threat"
-   ]
-  },
-  "fc324dc605e8": {
-   "t": 1796645944.303541,
-   "tk": null,
-   "w": [
-    "ahead",
-    "breaking",
-    "data",
-    "dollar",
-    "fed",
-    "inflation",
-    "key",
-    "market",
-    "out",
-    "should",
-    "worry"
    ]
   },
   "fcc43f38fb70": {
