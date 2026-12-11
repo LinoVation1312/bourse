@@ -265,15 +265,6 @@
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797008982.507658,
-   "title": "Trump: We have additionally asked for ceasefires on December 24th, 25th, and 26th, and that is being considered by both sides.|FJ",
-   "ts": 1797008840.0,
-   "url": "https://t.me/FinancialJuice/152947"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797008982.507658,
    "title": "Trump: Putin agreed to a holiday ceasefire December 31-January 2nd.|FJ",
    "ts": 1797008763.0,
    "url": "https://t.me/FinancialJuice/152946"
@@ -979,6 +970,15 @@
    "title": "Microsoft tracks active exploit of two critical vulnerabilities. $MSFT|FJ",
    "ts": 1797025378.0,
    "url": "https://t.me/FinancialJuice/153023"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797026550.672262,
+   "title": "Cuba military action plan awaits Rubio and Trump approval - The Atlantic.|FJ",
+   "ts": 1797026342.0,
+   "url": "https://t.me/FinancialJuice/153026"
   }
  ],
  "journal": [],
@@ -1093,7 +1093,6 @@
   "0cadc2795b08": 1796818756.570337,
   "0cc34131bae5": 1796973487.727859,
   "0ce53237f06f": 1796743497.032661,
-  "0cf15293acad": 1796680658.249049,
   "0cf20810b31d": 1796889141.224663,
   "0d3191b6d468": 1796918826.061502,
   "0d3a14e92358": 1797001447.839576,
@@ -1606,6 +1605,7 @@
   "6b835898372a": 1796833542.452755,
   "6bd480d7d500": 1796919610.738579,
   "6c0b7d2d336d": 1796985127.633471,
+  "6c13de6cf151": 1797026550.672262,
   "6c31a0faab50": 1796907672.945785,
   "6c5c7ce22b91": 1796823224.861844,
   "6cceb5dccaa8": 1797022135.80063,
@@ -1761,7 +1761,6 @@
   "895da41aa2ba": 1796904056.343537,
   "8992269e1d57": 1796929307.191961,
   "8a1975ed461c": 1796754582.231749,
-  "8a2ac68f4fed": 1796680658.249049,
   "8a3aae0c570c": 1796849493.727754,
   "8ab9529ac9a4": 1796729100.512264,
   "8ad78d46d093": 1796734091.383578,
@@ -2386,7 +2385,6 @@
   "fc1f0554801a": 1796994911.835534,
   "fcc43f38fb70": 1796988568.219816,
   "fcce8943faaa": 1796681375.283734,
-  "fd3dc604d5f4": 1796680658.249049,
   "fd40c95b72b4": 1796807495.355366,
   "fd50a830d2e0": 1797004966.954673,
   "fd6fea804578": 1796799579.273152,
@@ -11382,6 +11380,21 @@
     "war"
    ]
   },
+  "6c13de6cf151": {
+   "t": 1797026550.672262,
+   "tk": null,
+   "w": [
+    "action",
+    "approval",
+    "atlantic",
+    "awaits",
+    "cuba",
+    "military",
+    "plan",
+    "rubio",
+    "trump"
+   ]
+  },
   "6c31a0faab50": {
    "t": 1796907672.945785,
    "tk": null,
@@ -13796,17 +13809,6 @@
     "price",
     "rate",
     "traders"
-   ]
-  },
-  "8a2ac68f4fed": {
-   "t": 1796680658.249049,
-   "tk": null,
-   "w": [
-    "markets",
-    "out",
-    "tariffs",
-    "trump",
-    "tuning"
    ]
   },
   "8a3aae0c570c": {
@@ -23141,25 +23143,6 @@
     "street",
     "underestimating",
     "wall"
-   ]
-  },
-  "fd3dc604d5f4": {
-   "t": 1796680658.249049,
-   "tk": null,
-   "w": [
-    "10",
-    "7",
-    "call",
-    "dec",
-    "historic",
-    "market",
-    "merger",
-    "off",
-    "sending",
-    "spacex",
-    "tesla",
-    "today",
-    "tumbling"
    ]
   },
   "fd40c95b72b4": {
