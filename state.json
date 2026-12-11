@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796939277.191817,
-   "title": "The Fed Raised Rates Again. Here’s How JEPI, SCHD and Treasury Bills Stack Up for Income Now",
-   "ts": 1796938420.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0Y2UWFiYXBPX2dOUi1uWW13aDBhM1A3a2VYQnRqdkc1dWNfdG9nZUFOX3JVNVJBU3lGeUJTTkxFTDNCZmVwWjlqbVRzc3FHeS1fTjZ4Q3NtN1EyRUxFYTFUYkZRS1ZweTRxOWt3OG9uLWJGLXg4OXpMejVfdjZqSkZGX1J4SmlLOWpzOHNzM1NzTy1KcWExZw?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 7,
    "src": "Moneycontrol.com",
@@ -979,6 +970,15 @@
    "title": "Gold Fields: The Acquisition Overhang Is Gone, But The Upside Remains Limited (NYSE:GFI)",
    "ts": 1796987413.0,
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbVg0TjdSalZvTGtGTDZqbXVmS1ZzaWVXWTYwXy1fLUhWb0ZydUJnV1BqY21ycjk3VURsVy11dEpRQnk3R0E3V2NEMnpWZHRod09lYmpUdnEyMlpsTXBrQUlyWUtoUEdxTmJEZFlMYWhxVkw5dk5fWVNvR3FPQWZIOHZWYmNmTDM2aWRQSG0zdl91RGNYV3Z6QVpyaDV1cWJyQl9YX0pXd2J0UzU2MndIMXd0cXU4SEk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Invezz",
+   "t": 1796989129.072865,
+   "title": "Explained: why the Fed let banks hold less capital, and why it may not last",
+   "ts": 1796985906.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHU1QkwyckcwNkNoeVQ5Sl9NNFluMklRY0dLbkdZd3lYTFZUSUVyUnNWRGxCR1ZIT3FtLVZKYk0waHI3ODNmSm5yWjZJb1pESklZczFZbW1LT3B3MVVORjhJOGJzSHprM1ZqN1JubEE5b2hac2JOdlAzeG9vdU1GM09rQVp1R3VhLWFIa05MNGd2RnJBUldwNVloMDR1OXlvbVlvellEWXhuV3NobS1Qa3FR?oc=5"
   }
  ],
  "journal": [],
@@ -1938,6 +1938,7 @@
   "9e748edc5feb": 1796970119.03879,
   "9e8158dcf837": 1796847282.503935,
   "9f0e30fe57a8": 1796754582.231749,
+  "9f396ae2ae85": 1796989129.072865,
   "9f46c4b51c4e": 1796810396.102981,
   "9f4c821c75a1": 1796832734.064049,
   "9fc6ac2a6f4b": 1796846347.788154,
@@ -16292,6 +16293,23 @@
     "sees",
     "street",
     "wall"
+   ]
+  },
+  "9f396ae2ae85": {
+   "t": 1796989129.072865,
+   "tk": null,
+   "w": [
+    "banks",
+    "capital",
+    "explained",
+    "fed",
+    "hold",
+    "last",
+    "less",
+    "let",
+    "may",
+    "not",
+    "why"
    ]
   },
   "9f46c4b51c4e": {
