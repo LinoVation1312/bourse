@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796972426.019355,
-   "title": "Alpha Metallurgical Resources (AMR) Stock Could Be 37% Overvalued On Cash Flow Outlook",
-   "ts": 1796969700.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT2h1elo1VldLZ2lPX2dIaG5ibTFFY3RqNjB6YVp5ZzdJRnE5TWVmaDQ3WkVMN1FFMmwzU2g0WnRuTkdHTkc5SUMxcVZHMGdicXpEZkZHYXBpcExvV0tSMUdqWEd5VGcybDFGNldCUVhtZk1jX3Frb21INHJRUkZ3ekVsTm10ZDVFbGVWQmNCQndicVluSkZjdEl4MkdMRlJNejl5bWxBVQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "Free Press Journal",
    "t": 1796972426.019355,
    "title": "TMC Transformers Powers Up With 9% Listing Premium, Shares Rally Nearly 20% To ₹770 On NSE",
@@ -979,6 +970,15 @@
    "title": "Oracle stock falls 2.61% as AI funding costs cloud $664 billion backlog",
    "ts": 1796990599.0,
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWtzcnVHekNHNkhRaWluRG1sTG9fMDAxM2tfcHQ2NERpMGlhQ0Y0cE5sSXd0ZVBGSUxaS0U3bXNuOGZXaVFESnJIMlJNcTh0TThxanZ2c3pDMlMyMlFlT2FPbm4zVnh6cC1nRzFpN3pMZVpZNm9ZWDR0M0NPXzUya0RDMmt3X2xib3lucElFWUI2YXJVVFE3c0QyZ3M0Mm1oTVFrYVpRUUFMRDJh?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Indian Express",
+   "t": 1796993911.903663,
+   "title": "616 points in 35 minutes: How oil price fall helped stock market shrug off global selloff",
+   "ts": 1796993468.0,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZjR2RWUwMkxGYWNObngwSDE3U0hHME9RQ3I0YmlZUndtc3FFbXRXU1RkSXNLQkdMNW9yOEhEM3NJdVNxcll6cW00QVh6QnUtTFF4b3RtVkQwZTFvVHlJNnFvQVI2RTNOM0JfcF9GcUt5enNIbjczWU1mMU1JNXAyb0tzMWgyTGJlSDBKV3ZjTFFDTF9yYjBldnRHMUpwVEJXSkp6RE83QTR4MHVFeXViZExIUEVqcWpqblVtWlRYVEVfbWVTNV9hejhCR3hQR3BjaTlr0gHaAUFVX3lxTFBkV0VnU2dTeHVhX3VVNlFXcmtQZE1OZE5VaEhPc3l0di1fUkdHVWRFQjB0ckptM3BJTHNZRG5FeHJkY1dYdG1HS0pkWHdIMlJPM3p4NWVOOUM3bVNyYlRNclpSREVqaHhrWC1yNUxEU042MGpKbWlGbmRpd0FSblc4VUpXeXJ3dmF2NFZlUEEwSll5d2xHSW1ieVpZVUhBdnpHVFphZVNlYWhEOExzSDRhcVdPenVfUm03TEc5SHFSUF93R1hyT29jTmdjaXNmbnBXNm9FcUdQbUdR?oc=5"
   }
  ],
  "journal": [],
@@ -1016,7 +1016,6 @@
   "00edc8fd8681": 1796924923.724471,
   "0124be278016": 1796924923.724471,
   "012789f4d428": 1796939713.95455,
-  "014f638e161c": 1796648173.51946,
   "01871fd64362": 1796883988.755526,
   "01d411f16227": 1796733117.050259,
   "01e488b560ef": 1796843526.385863,
@@ -1119,14 +1118,12 @@
   "0eac6c16d58e": 1796925339.161734,
   "0f1c4fb54fde": 1796818756.570337,
   "0f806999c09d": 1796732296.125415,
-  "0fce1d6b31b9": 1796648173.51946,
   "0fda35db6cb0": 1796913175.46386,
   "0fde75267285": 1796895295.184723,
   "0fe002f067f9": 1796935923.715988,
   "0ff6242b5671": 1796653663.834423,
   "0ff6c166b14a": 1796747072.958069,
   "101b84950cb2": 1796726274.097538,
-  "10214d5b3f99": 1796648173.51946,
   "1084d3cf91c8": 1796930686.495408,
   "10bfa9c176bd": 1796723568.603625,
   "10efba0253f2": 1796653663.834423,
@@ -1168,6 +1165,7 @@
   "179e8be3864b": 1796651384.930555,
   "17b6e4b0fc18": 1796852346.529498,
   "17d374cbe408": 1796652373.798609,
+  "17df4ed8685c": 1796993911.903663,
   "17e3aee5634a": 1796889518.632406,
   "17ef741eceef": 1796755449.616792,
   "183276939509": 1796814075.188645,
@@ -1234,7 +1232,6 @@
   "22a374310ba9": 1796826846.453031,
   "22a806fe8c4f": 1796908653.350077,
   "22afcab94bac": 1796663531.917247,
-  "22bd173d69a5": 1796648173.51946,
   "22c00790e668": 1796651762.328976,
   "22f65e865d4b": 1796847957.466908,
   "231d990935bc": 1796931656.63456,
@@ -1527,7 +1524,6 @@
   "57086e70129e": 1796933127.292036,
   "5777bb08ed5a": 1796711750.258106,
   "577f76e0f173": 1796761525.177249,
-  "579e1a157426": 1796648173.51946,
   "57b6ca8910aa": 1796977395.375637,
   "57df7291c37b": 1796712831.688428,
   "581e063a3ab0": 1796909418.591906,
@@ -2022,7 +2018,6 @@
   "ae7c3e06fbdc": 1796657604.103877,
   "aea64fbbce12": 1796843526.385863,
   "aeb9b9d76746": 1796911495.355235,
-  "aeef7a249167": 1796648173.51946,
   "aefae292a931": 1796986551.305922,
   "af2d8b4afdf1": 1796905445.642337,
   "af4912f3d35c": 1796917178.24146,
@@ -2109,7 +2104,6 @@
   "c0b46412b2c7": 1796845422.904535,
   "c0d3dcb7d44a": 1796802617.312243,
   "c0d91319109c": 1796931656.63456,
-  "c1263033f1b6": 1796648173.51946,
   "c140ef64fa98": 1796989513.55525,
   "c1601981cf14": 1796721363.301655,
   "c179317f8406": 1796840953.193283,
@@ -2142,7 +2136,6 @@
   "c4caff6ec6f5": 1796665680.950265,
   "c4cfbc5c2a80": 1796987145.00747,
   "c57f487c0fbe": 1796660103.058895,
-  "c5a2e38d908d": 1796648173.51946,
   "c5c50760ab93": 1796807495.355366,
   "c5fe7aec302e": 1796940181.687879,
   "c6082d377ba6": 1796750371.105336,
@@ -2365,7 +2358,6 @@
   "ef0ce8239913": 1796847282.503935,
   "ef1beff84258": 1796848494.737773,
   "ef2931fdaf3f": 1796849005.219639,
-  "ef39af6ae6e3": 1796648173.51946,
   "ef42cd3e99f4": 1796799579.273152,
   "ef6c0b57de94": 1796941618.105855,
   "efaf601abfbc": 1796663981.822258,
@@ -2419,7 +2411,6 @@
   "f9d5fe8da744": 1796847282.503935,
   "fa0137c4c513": 1796844420.07948,
   "fa4005c00e04": 1796681834.702655,
-  "fa44738c7023": 1796648173.51946,
   "fae11bcf624a": 1796914222.69716,
   "fb28bcac8df7": 1796805719.481862,
   "fb7ede9a3a56": 1796765992.245359,
@@ -2577,23 +2568,6 @@
     "take",
     "trump",
     "want"
-   ]
-  },
-  "014f638e161c": {
-   "t": 1796648173.51946,
-   "tk": null,
-   "w": [
-    "batteries",
-    "contracts",
-    "fuel",
-    "isotope",
-    "nuclear",
-    "oklo",
-    "power",
-    "signs",
-    "space",
-    "supply",
-    "zeno"
    ]
   },
   "01871fd64362": {
@@ -4126,20 +4100,6 @@
     "volumes"
    ]
   },
-  "0fce1d6b31b9": {
-   "t": 1796648173.51946,
-   "tk": "SPCX",
-   "w": [
-    "apart",
-    "falls",
-    "merger",
-    "musk",
-    "plan",
-    "spacex",
-    "tesla",
-    "tumbles"
-   ]
-  },
   "0fda35db6cb0": {
    "t": 1796913175.46386,
    "tk": null,
@@ -4233,21 +4193,6 @@
     "tech",
     "today",
     "two"
-   ]
-  },
-  "10214d5b3f99": {
-   "t": 1796648173.51946,
-   "tk": null,
-   "w": [
-    "all",
-    "deal",
-    "largest",
-    "merger",
-    "spacex",
-    "talks",
-    "terminate",
-    "tesla",
-    "time"
    ]
   },
   "10bfa9c176bd": {
@@ -4854,6 +4799,26 @@
     "problems",
     "pulling",
     "there"
+   ]
+  },
+  "17df4ed8685c": {
+   "t": 1796993911.903663,
+   "tk": null,
+   "w": [
+    "35",
+    "616",
+    "fall",
+    "global",
+    "helped",
+    "how",
+    "market",
+    "minutes",
+    "off",
+    "oil",
+    "points",
+    "price",
+    "selloff",
+    "shrug"
    ]
   },
   "17e3aee5634a": {
@@ -5745,17 +5710,6 @@
     "slide",
     "spacex",
     "talks",
-    "tesla"
-   ]
-  },
-  "22bd173d69a5": {
-   "t": 1796648173.51946,
-   "tk": null,
-   "w": [
-    "abandonnent",
-    "idée",
-    "rapprochement",
-    "spacex",
     "tesla"
    ]
   },
@@ -10205,22 +10159,6 @@
     "takeover",
     "united",
     "worth"
-   ]
-  },
-  "579e1a157426": {
-   "t": 1796648173.51946,
-   "tk": null,
-   "w": [
-    "désaccord",
-    "fin",
-    "fusion",
-    "leurs",
-    "mettent",
-    "négociations",
-    "raison",
-    "spacex",
-    "tesla",
-    "valorisation"
    ]
   },
   "57b6ca8910aa": {
@@ -17665,23 +17603,6 @@
     "yield"
    ]
   },
-  "aeef7a249167": {
-   "t": 1796648173.51946,
-   "tk": null,
-   "w": [
-    "companies",
-    "elon",
-    "falls",
-    "merger",
-    "musk",
-    "plans",
-    "rise",
-    "scrap",
-    "spcx",
-    "tsla",
-    "valuation"
-   ]
-  },
   "aefae292a931": {
    "t": 1796986551.305922,
    "tk": null,
@@ -18927,22 +18848,6 @@
     "return"
    ]
   },
-  "c1263033f1b6": {
-   "t": 1796648173.51946,
-   "tk": null,
-   "w": [
-    "bitcoin",
-    "crash",
-    "crypto",
-    "days",
-    "exposure",
-    "falls",
-    "hood",
-    "robinhood",
-    "tests",
-    "two"
-   ]
-  },
   "c140ef64fa98": {
    "t": 1796989513.55525,
    "tk": null,
@@ -19387,17 +19292,6 @@
     "soars",
     "superintelligence",
     "takes"
-   ]
-  },
-  "c5a2e38d908d": {
-   "t": 1796648173.51946,
-   "tk": null,
-   "w": [
-    "era",
-    "nvidia",
-    "reality",
-    "tesla",
-    "trading"
    ]
   },
   "c5c50760ab93": {
@@ -22823,22 +22717,6 @@
     "selloff"
    ]
   },
-  "ef39af6ae6e3": {
-   "t": 1796648173.51946,
-   "tk": null,
-   "w": [
-    "250",
-    "amc",
-    "continue",
-    "date",
-    "has",
-    "low",
-    "pumped",
-    "surge",
-    "will",
-    "year"
-   ]
-  },
   "ef42cd3e99f4": {
    "t": 1796799579.273152,
    "tk": null,
@@ -23650,21 +23528,6 @@
     "tesla",
     "value",
     "you"
-   ]
-  },
-  "fa44738c7023": {
-   "t": 1796648173.51946,
-   "tk": null,
-   "w": [
-    "clear",
-    "fed",
-    "less",
-    "move",
-    "next",
-    "raise",
-    "rates",
-    "set",
-    "week"
    ]
   },
   "fae11bcf624a": {
