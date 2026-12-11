@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Anadolu Ajansı",
-   "t": 1796933894.093077,
-   "title": "Trump criticizes Fed's interest rate policy, blames it for stock market decline",
-   "ts": 1796933181.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQmp3WkEtbldOX2VDS3EwWnB3d21JakMyOW03aUswYktzVEM3ZGNOdFl3amVtdU1ERlNVRWI2OGVlN0dfSEZITjRKMC16cFMtdGl5MU1pemt2MXlJRUtzeWZxRnZINXVZTGZsaDZGdUp1TWg1a2pzS2FJQU5ReWtmc19oQW4xY09qZkVLdW9MazdWVzdLNDJpR0xQaUdoTkhWLU1ia3JZT1hpZ3B0VUNoSS1HNWlvSmVydnc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bourse Direct",
-   "t": 1796933894.093077,
-   "title": "Sept tonnes de cocaïne saisies dans l'Atlantique, \"coup majeur porté aux narcotrafiquants\", selon Macron",
-   "ts": 1796933040.0,
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPWHpaTXUzaEtLZjlXc1NhSGV0d3g5RUtSclhfZU9tRS1sZHZzdldNbXljRjMzRmVydFBrOG1BSS0wOXB4V1QtNU03WGxkN3Y0dWR5SDUwU3pVRFM2MFdUZlZjSzJCcHJfa1loRHRPT1lTQThLVjhfXzJ0QjZ0YTA1Y29BaUlXeUNPVmxIWWt0RndRRE9tVWYyWXhaNnRKWUx4QVhCMFZQcTdsUllvUFAxVnp4LW9SVDA0MVlxN3JvWDh1bUhkTkZLVzBOaUlobmF3UElreENOX3ZJQlJJMnhqc0pGb1lOWUQ4NDhDazVDQXVqdFItdWNYMGphU3IzUmEyVFVmOXR5VEJWQjI3UlJkc2VWamdsbDQ3VnV6cVdDc3VOektmbjJXY3lodlcyb2ho?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "Reuters",
-   "t": 1796934476.840327,
-   "title": "Wall St tumbles almost 3% as AI fears jolt tech, more rate hikes seen",
-   "ts": 1796932256.0,
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Robin J Brooks | Substack",
    "t": 1796935043.854364,
@@ -979,6 +952,33 @@
    "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
    "ts": 1796978598.0,
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1796982087.115172,
+   "title": "BoE: Savanta survey in November showed year-ahead inflation expectations of 3.5%, up from 3.2% in August|FJ",
+   "ts": 1796981526.0,
+   "url": "https://t.me/FinancialJuice/152871"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "MarketWatch",
+   "t": 1796982087.115172,
+   "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+   "ts": 1796981520.0,
+   "url": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "WSJ",
+   "t": 1796982087.115172,
+   "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup",
+   "ts": 1796980905.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5"
   }
  ],
  "journal": [],
@@ -1049,6 +1049,7 @@
   "05ed718faf71": 1796849493.727754,
   "063162219205": 1796889141.224663,
   "063ed468262e": 1796725754.908898,
+  "06a0bbc629eb": 1796982087.115172,
   "06b7c84deaff": 1796802617.312243,
   "06b933c0d838": 1796830405.968528,
   "06b9f9f50172": 1796836410.072929,
@@ -1249,6 +1250,7 @@
   "25829cb7b00b": 1796851775.783181,
   "259bb710a64a": 1796910076.331013,
   "25ae4ef8f421": 1796912427.667682,
+  "25bacb678071": 1796982087.115172,
   "25d5ff176719": 1796840236.267305,
   "25efe67ba451": 1796749917.353202,
   "26c94f407b83": 1796646784.714331,
@@ -1751,6 +1753,7 @@
   "8467ab4df339": 1796650077.532835,
   "84899cf7076a": 1796736189.300462,
   "84a323761480": 1796659216.066875,
+  "84ca15f9064a": 1796982087.115172,
   "8512da69f9c1": 1796655014.825287,
   "857bd1751a90": 1796914222.69716,
   "858a2ad696a9": 1796653663.834423,
@@ -3060,6 +3063,25 @@
     "sue",
     "tech",
     "touch"
+   ]
+  },
+  "06a0bbc629eb": {
+   "t": 1796982087.115172,
+   "tk": null,
+   "w": [
+    "america",
+    "apple",
+    "bank",
+    "costco",
+    "could",
+    "hiding",
+    "investors",
+    "out",
+    "recession",
+    "trap",
+    "walking",
+    "walmart",
+    "warns"
    ]
   },
   "06b7c84deaff": {
@@ -5953,6 +5975,25 @@
     "elderson",
     "industry",
     "needs"
+   ]
+  },
+  "25bacb678071": {
+   "t": 1796982087.115172,
+   "tk": null,
+   "w": [
+    "2",
+    "3",
+    "5",
+    "ahead",
+    "august",
+    "boe",
+    "expectations",
+    "inflation",
+    "november",
+    "savanta",
+    "showed",
+    "survey",
+    "year"
    ]
   },
   "25d5ff176719": {
@@ -13463,6 +13504,22 @@
     "low",
     "off",
     "sell"
+   ]
+  },
+  "84ca15f9064a": {
+   "t": 1796982087.115172,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "backed",
+    "center",
+    "data",
+    "financing",
+    "holdup",
+    "nscale",
+    "nvidia",
+    "pauses",
+    "work"
    ]
   },
   "8512da69f9c1": {
