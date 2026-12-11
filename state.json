@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Livemint",
-   "t": 1796994911.835534,
-   "title": "Swiggy shares deliver blockbuster rally! Up 21% in week- What's fuelling the surge? More upside left? Check target price",
-   "ts": 1796991446.0,
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNalpEX3pWRXZzVHp1RjBQZ284eDdUeW9WOXpXNHFweENVWVVPWWt1SERpbWdZZDFwZmRMQ2JKX1lJQ21YZElkWGZnV3dJUngteDNBRnZMSUFzZ2xZM21YQkxJY0RTUjFyOGxwd1ozS2dJbTdMTjFwcDdyc2Y1OUY1WkhHQ3ljZ0pVdmZNX1QzU25CT3N1RFBqM0VQUUhURVZreGJNc3M0aFlORE1za3k0TkpJSEQ2QkI2QUQyc0tVOGV6M0JoUjAzV3Y4OWFGWWxNdGJVbXVMbHh1TWRsM2t1Nk9SNkJ5bVlkbzljRnNwUElmZVpUcGlBTDUtQTN2QXFnU295UkFhYXdMQzJkYnfSAZMCQVVfeXFMT0lzcW4zckZkZTdHVHZWSnRUNDFEZlVxOWt4amFkSk5ERVdlalQzRnZudTdTVmZ2YndNc0hkcGtjTFZwcTZ6SG1HUXFQSkVBbjdSM3pOeEZxS1NGdkw2NV91T2luNVRoU3VldDRvOUsxZHRpekJVRWlQbXBJZmlOZ2VjRTJwUFJqNldKU2xFcmdDYjZzcTE0WGdTU2wtSWpMNmdmUjh0SnFkWFRDZTFZU0VaVEpQY1pjYThLaGlHWDB2YkhZQ2dhSXRmLU1vbEJCai1NYXRxck5COGxVSG1ZUVZ2NlB3LVk0bF9PSVBrdUlXZktCYUdfWWNVQ2hnNE1SVWxsYUI0TkNmMWxUZlRWLWxHX0E?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "TIKR.com",
-   "t": 1796995691.39501,
-   "title": "Tech Is “Roughly 40% of Market Value, but Only 4.6% of GDP,” per Morgan Stanley’s Sarah Wolfe",
-   "ts": 1796992425.0,
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUVVYXzJxa0prVXdvYkdsT0U0RjdSM3FlU1l2dWF6V1BZMWo0SWFrV3Nfd3RjQlljVWJZU25NZF9oZjJhU04tdzEtSW9fRWhvay1jbkptQTZIQjduNFdBUXJvcndDM0wyZEN3cTlQR0hZbGx2YTdXQ3FtQ3RSa0FwS3NObF9ZLUczMmpISnp1X01yQjFZNUM4QXMwbVVaeGlhdnRTMVI5M2tQOUdIWThwYi1vN2taQTNTTURmZjJMYWc3R0E?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "BBC",
-   "t": 1796995691.39501,
-   "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-   "ts": 1796995138.0,
-   "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "Українські Національні Новини (УНН)",
-   "t": 1796996372.513144,
-   "title": "Global stock markets plunge amid concerns over AI and a Fed rate hike",
-   "ts": 1796995535.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWlo1el9FVkxlUHhVTUhaSkF2b245d3hGZ3MxeUhtUk9JVVlRMzNCTVhiZG5SNHNlYlNOUnJXWjZZcWk4TjczWVJIeWhzS2cyX0l4SC1zRmwwdG5PdndEenRPbWNaVG5pV0NINHNlbV90bmhUV1QwZVFHM2VfbkNYSkJvYnNYWl9HVjR5a1FIOE50ejE5TUVv0gGWAUFVX3lxTE5NQXRlQmEwaVZqTUJTVl9VTjFVbDFFN2NTV3hUOW4ybmQ0dHJOSFRuaHVCd0I2SWt4eUNtb3gtRWZwcU03dHBMZm1EQnhvTF9Hbi0tV0tIZDBHd1VyRjlTZnhVbC1fSkdybC0yb2dPWl9TeWM2NTB1T2EzSjNQRi1UUmJsWVRWN0FzTi1YdzFNS1VxWWR2UQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 7,
    "src": "Yahoo Finance",
@@ -979,6 +943,42 @@
    "title": "Indian Market Preview After the US Rate Decision",
    "ts": 1797005781.0,
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNTlsT1ZkbnktM3UzNlhwcml2RE84V2NDclVqQnprNjBucmt5bzVJVGRreXBOZ0lCeW5mMUpYWUhidUZkMU9UQWp2eFlWaVNpOUtpQlVZZVpwcFNBNDJqaEdDdnctYTJFYll2alRUcERfWVhFVzM2TUJCQUVpTm5JMUVFbE5FcWxvUUxNSEdYaXc1cHhuRHEyTjdzZTNCX1hDNXpEM2tXbXFQbExrd25aTnk1SmdyWlBaN2Z1eXZxNA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Seeking Alpha",
+   "t": 1797009564.926696,
+   "title": "The Fed will hike rates just once more in January – JPMorgan’s Phil Camporeale",
+   "ts": 1797008822.0,
+   "url": "https://seekingalpha.com/news/4681747-the-fed-will-hike-rates-just-once-more-in-january-jpmorgan-s-phil-camporeale?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Reuters",
+   "t": 1797009564.926696,
+   "title": "US stocks bounce back as oil prices tumble",
+   "ts": 1797006183.0,
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "24/7 Wall St.",
+   "t": 1797009564.926696,
+   "title": "Michael Saylor's Strategy Slides 4% Even as the Stock Market Rebounds, Leaving MSTR Down 49% in a Month After a Fed Rate Hike Rattled Crypto Stocks",
+   "ts": 1797009420.0,
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOVFJRN2cta1NuaGp5Si00cFczQzdheVFkSkt6dFZRSjF0dGtwQkVXUVR1elRRT3A1ZjM2MXppbERlcmR5SXpyMnB2RU5jS2hDVjBfblNNejNGY2JrRXBta1pGQTk4Qzl2Wi00d2c5dnlFREk3S0VYN291dWxhXzFvcUY2ZDQzMG5vTGR1VFh6dTJMQk41NktyQ29VdW44SVpDT3BURTRzOUJhQUNIZm52akM3dnRQQ1VVNkVtSUtNU0pXQ3hmYno4dFRWT2xRTTZFLU1obkZEc3M5WmVyYTJnZXF1OXB4LXBrQXVzTHRzbGNiNXNqblFVS1hHcXJmeElvXzNRT2Q2cG1MOGZlT2JqXzRVR2RyQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Truth About Mortgage",
+   "t": 1797009564.926696,
+   "title": "Mortgage Rates Fall Toward 7.25% Thanks to Stock Market Selloff, But Will It Last?",
+   "ts": 1797009201.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOEpBSVdzUDZpNVJaeUJsbndzOG9nbGloV3VCR1dnbnJ3VXZVNGJLZjBqbURvWFMwZjc3dHZYZUNEbGhaVF9PTUc5dGpyTkR1UXBCaXV3RmlzMm92cnprU1BOUl9VaUdHNkwwSHlFbHFNRng2UklSeTB1VmMtSjgyeFpRUURMb1gwMmszOFBKMnRyLUhsUThpeEktZUtOR083czB1VEhfM1FNc3NkYmhQNTlCREZ0TEExOXc?oc=5"
   }
  ],
  "journal": [],
@@ -1179,7 +1179,6 @@
   "1a78897e05d7": 1797004966.954673,
   "1a7dbb376acb": 1796926918.180058,
   "1ad8d22f4c3c": 1796923170.721505,
-  "1b1d799c979d": 1796663531.917247,
   "1b4d36984032": 1796913175.46386,
   "1b54439cddd1": 1796767198.38543,
   "1b5d6c841e39": 1796835625.480798,
@@ -1233,7 +1232,6 @@
   "225ec3dacf7d": 1796925896.223186,
   "22a374310ba9": 1796826846.453031,
   "22a806fe8c4f": 1796908653.350077,
-  "22afcab94bac": 1796663531.917247,
   "22c7187b53bf": 1797004966.954673,
   "22f65e865d4b": 1796847957.466908,
   "231d990935bc": 1796931656.63456,
@@ -1366,6 +1364,7 @@
   "382554151375": 1796916034.401202,
   "385703a01f6f": 1796918162.370065,
   "38796d8ec3dc": 1796918162.370065,
+  "387d937bb713": 1797009564.926696,
   "388c1205a9d6": 1796854979.570225,
   "3895ebbd157e": 1796728663.911021,
   "3898e9f715e1": 1796768303.01942,
@@ -1387,6 +1386,7 @@
   "3bb389f9d852": 1796888652.169592,
   "3bbc0f1a4be4": 1796891785.609064,
   "3bdfe4eac82f": 1796919610.738579,
+  "3bf0bdf9158f": 1797009564.926696,
   "3c4edf2b3702": 1796843526.385863,
   "3c959db9c8b0": 1796929307.191961,
   "3cd1e7aa2694": 1796764717.624732,
@@ -1726,6 +1726,7 @@
   "7fbc750662f7": 1796753912.226062,
   "7fd4bb2bf67b": 1796846347.788154,
   "80124e1c5c20": 1796852346.529498,
+  "8089b2467e17": 1797009564.926696,
   "80d2032e72c5": 1796673897.737435,
   "80d6bbc90134": 1796837942.623423,
   "80e6d8715416": 1796885321.27099,
@@ -1873,7 +1874,6 @@
   "9921a8ec0aa4": 1796751265.612762,
   "9922b6bf0a65": 1796804910.807064,
   "996b6fd09173": 1796755046.19176,
-  "99abb4dc3443": 1796663531.917247,
   "99f79f3ae883": 1796825473.988255,
   "9a7f2b42dcc5": 1796814075.188645,
   "9ae4a2e1abfe": 1796743497.032661,
@@ -2101,7 +2101,6 @@
   "c2d38ebd7bce": 1797001447.839576,
   "c2e14e04fcb2": 1796822629.491269,
   "c3150328bf02": 1796935489.478822,
-  "c356a62d9b41": 1796663531.917247,
   "c3689d71d3cb": 1796764308.787417,
   "c374e95a54a7": 1797002281.636215,
   "c3b541bafa7a": 1796975725.599757,
@@ -2242,6 +2241,7 @@
   "df9f0ae4ae06": 1796826846.453031,
   "dfb0fabcc3db": 1796938311.493186,
   "dfc5bd581f50": 1796888652.169592,
+  "dfcdca39d250": 1797009564.926696,
   "dffe96601aa2": 1796767885.222063,
   "e0035847b008": 1797006728.523109,
   "e032b4da951b": 1796904056.343537,
@@ -2250,7 +2250,6 @@
   "e0512029e6ac": 1796711750.258106,
   "e05fa8bb171c": 1796817477.26872,
   "e0c499efff1d": 1796907258.064424,
-  "e154d7c07865": 1796663531.917247,
   "e175bde05cef": 1796734899.863439,
   "e1f0c14d04d5": 1796679003.109472,
   "e1fc20c3d7d3": 1796935043.854364,
@@ -4994,18 +4993,6 @@
     "sell"
    ]
   },
-  "1b1d799c979d": {
-   "t": 1796663531.917247,
-   "tk": null,
-   "w": [
-    "controversy",
-    "nvidia",
-    "openai",
-    "revenue",
-    "slide",
-    "weigh"
-   ]
-  },
   "1b4d36984032": {
    "t": 1796913175.46386,
    "tk": null,
@@ -5720,18 +5707,6 @@
     "research",
     "russian",
     "scientists"
-   ]
-  },
-  "22afcab94bac": {
-   "t": 1796663531.917247,
-   "tk": null,
-   "w": [
-    "ends",
-    "merger",
-    "slide",
-    "spacex",
-    "talks",
-    "tesla"
    ]
   },
   "22c7187b53bf": {
@@ -7879,6 +7854,17 @@
     "weighs"
    ]
   },
+  "387d937bb713": {
+   "t": 1797009564.926696,
+   "tk": null,
+   "w": [
+    "back",
+    "bounce",
+    "oil",
+    "prices",
+    "tumble"
+   ]
+  },
   "388c1205a9d6": {
    "t": 1796854979.570225,
    "tk": null,
@@ -8175,6 +8161,23 @@
     "wealth",
     "wealthy",
     "yorkers"
+   ]
+  },
+  "3bf0bdf9158f": {
+   "t": 1797009564.926696,
+   "tk": null,
+   "w": [
+    "camporeale",
+    "fed",
+    "hike",
+    "january",
+    "jpmorgan",
+    "just",
+    "more",
+    "once",
+    "phil",
+    "rates",
+    "will"
    ]
   },
   "3c4edf2b3702": {
@@ -13215,6 +13218,29 @@
     "rally",
     "recover",
     "today"
+   ]
+  },
+  "8089b2467e17": {
+   "t": 1797009564.926696,
+   "tk": null,
+   "w": [
+    "4",
+    "49",
+    "crypto",
+    "even",
+    "fed",
+    "hike",
+    "leaving",
+    "market",
+    "michael",
+    "month",
+    "mstr",
+    "rate",
+    "rattled",
+    "rebounds",
+    "saylor",
+    "slides",
+    "strategy"
    ]
   },
   "80d2032e72c5": {
@@ -18786,24 +18812,6 @@
     "tests"
    ]
   },
-  "c356a62d9b41": {
-   "t": 1796663531.917247,
-   "tk": null,
-   "w": [
-    "1",
-    "2",
-    "2027",
-    "8",
-    "driven",
-    "forecasts",
-    "gdp",
-    "global",
-    "goldman",
-    "growth",
-    "investment",
-    "sachs"
-   ]
-  },
   "c3689d71d3cb": {
    "t": 1796764308.787417,
    "tk": null,
@@ -20914,6 +20922,24 @@
     "signals"
    ]
   },
+  "dfcdca39d250": {
+   "t": 1797009564.926696,
+   "tk": null,
+   "w": [
+    "25",
+    "7",
+    "but",
+    "fall",
+    "last",
+    "market",
+    "mortgage",
+    "rates",
+    "selloff",
+    "thanks",
+    "toward",
+    "will"
+   ]
+  },
   "dffe96601aa2": {
    "t": 1796767885.222063,
    "tk": null,
@@ -21040,21 +21066,6 @@
     "inflation",
     "market",
     "nvidia"
-   ]
-  },
-  "e154d7c07865": {
-   "t": 1796663531.917247,
-   "tk": null,
-   "w": [
-    "agree",
-    "call",
-    "failing",
-    "merger",
-    "off",
-    "spacex",
-    "talks",
-    "terms",
-    "tesla"
    ]
   },
   "e175bde05cef": {
