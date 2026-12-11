@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "Wisevoter",
-   "t": 1797001447.839576,
-   "title": "AMD Shares Fall Nearly 7% as Fed Raises Rates to 4% to 4.25% and Oil Drops",
-   "ts": 1797001020.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdk1IRXpfYkNkMEhTMDdrSTkwQWdZbkV5MzZYZlJPbXJrbHFadUFJdlgyR2FPLTRweDB5WEFlOVBrdnk1c09meWhqZ3pKR2t0N1I5WkFmNHhLZTdoYmxISWpWS1U5YUJRNFpHWGNiRlBaNFpiSVF2NjEwekFpQWRqUQ?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "financialjuice (Telegram)",
@@ -979,6 +970,15 @@
    "title": "National Beverage drops 12% as Q2 EPS misses estimates",
    "ts": 1797014951.0,
    "url": "https://seekingalpha.com/news/4681796-national-beverage-drops-12-as-q2-eps-misses-estimates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797016217.495535,
+   "title": "Airline stocks surge as oil prices fall to lowest point since August",
+   "ts": 1797013951.0,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWRaWVI2M1dEN0dqaFJFdXJFX1p4RDN5cFlTaUZ6bElYcFlkbmJ4LUZiMWVWcnV0UlY5Zmg4T05Kb0VHOWhPQmdsV3U0QzBRVXFuaHFTUXJuRThIcWhJdDBHM2RVWjJZN21pNzRZNHpIdlI0VHh5clEtSE8zM1Q4VDlpRnNSdUd2VllodDNNY3ZsMVRyclZCekZfbUdXTmFqWkJxWEZ2V2ZmUjVocHU1c2FaaURMSE90Qnl4N2s4ZmhjU25zR2ZlN0NWeWc?oc=5"
   }
  ],
  "journal": [],
@@ -1502,7 +1502,6 @@
   "52826d17a59f": 1796753912.226062,
   "52bccde57fd1": 1796899701.887679,
   "52d7db89e3d7": 1796822629.491269,
-  "544f7272fc49": 1796669965.974931,
   "545cb8f11de1": 1796919610.738579,
   "54a4168afbe5": 1796900700.09421,
   "54cfc60b24a3": 1796851775.783181,
@@ -1796,6 +1795,7 @@
   "8d78707b0ccd": 1796714106.8016,
   "8d9561e3e791": 1797002994.731481,
   "8dcdd9167e25": 1796847282.503935,
+  "8dd26e6fb1ed": 1797016217.495535,
   "8df4dd18bde4": 1796749917.353202,
   "8e0f09374198": 1796891785.609064,
   "8e2bbe5b4c8a": 1796742352.142989,
@@ -9842,36 +9842,6 @@
     "surge"
    ]
   },
-  "544f7272fc49": {
-   "t": 1796669965.974931,
-   "tk": null,
-   "w": [
-    "000",
-    "1",
-    "34",
-    "5",
-    "65",
-    "9",
-    "ago",
-    "applied",
-    "bought",
-    "five",
-    "gain",
-    "here",
-    "his",
-    "just",
-    "left",
-    "old",
-    "optoelectronics",
-    "selloff",
-    "send",
-    "watched",
-    "what",
-    "who",
-    "year",
-    "years"
-   ]
-  },
   "54a4168afbe5": {
    "t": 1796900700.09421,
    "tk": null,
@@ -14328,6 +14298,21 @@
     "subset",
     "tight",
     "warsh"
+   ]
+  },
+  "8dd26e6fb1ed": {
+   "t": 1797016217.495535,
+   "tk": null,
+   "w": [
+    "airline",
+    "august",
+    "fall",
+    "lowest",
+    "oil",
+    "point",
+    "prices",
+    "since",
+    "surge"
    ]
   },
   "8df4dd18bde4": {
