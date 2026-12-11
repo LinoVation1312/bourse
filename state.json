@@ -261,60 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 9,
-   "src": "WPLG Local 10",
-   "t": 1796980662.395733,
-   "title": "World shares sink after inflation report sends US stocks tumbling, while Brent crude falls 5%",
-   "ts": 1796979966.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXY3a0lLWVJqcjJoMW5JNjBpNmNvRFh5a0stM050VEhFMV9LUENhb2laUXlmSFFwSHdKWVdBSDMyY3BHRmkyN0tnSDg3ZUFHb2ViMnZzcWpBcWNlSThPSWxZTVczWjJEa1pOY0kzR2dIaXV1WVVfYTZCRmNYMFdnTWNmSFhhOU42bC1Nck01LXczMS0xVkJRVEZKdWhVTzJ5ZERRSVhzWm9PVmtsbWhZ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1796980662.395733,
-   "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
-   "ts": 1796978598.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1796982087.115172,
-   "title": "BoE: Savanta survey in November showed year-ahead inflation expectations of 3.5%, up from 3.2% in August|FJ",
-   "ts": 1796981526.0,
-   "url": "https://t.me/FinancialJuice/152871"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "MarketWatch",
-   "t": 1796982087.115172,
-   "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
-   "ts": 1796981520.0,
-   "url": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "WSJ",
-   "t": 1796982087.115172,
-   "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup",
-   "ts": 1796980905.0,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Invezz",
-   "t": 1796982971.199313,
-   "title": "Why Michael Burry wants to buy more Birkenstock stock after its 23% crash",
-   "ts": 1796982560.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeTVQWFl5anZ6M3hvU3JCbmJ1UDZfVWIxVFNFVzNnMWMtWldqaWJVbUNvcy1TTzZWeGVQWmVYWTI3YWoxLTItaEN4ck9WQXpUajFBQk8wZ0pxajJEcFpKd3FHZjJDcHIySXdqS1I3blhFSHgtY1c1bE1nMnJvc0JrTzl2a0duVW9BMzlkX0NHSUJJekh2MDhF?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 7,
    "src": "The Arkansas Democrat-Gazette",
@@ -979,6 +925,60 @@
    "title": "Bitcoin Price Slides Below $47,000 After Stock Market Rout",
    "ts": 1796997682.0,
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xcXJWNTNGVnVvZVNnZGtZRnJVOHhIMFBKZl9ndjcxaWpxc2pBMHMzUXU2ak0ta0cxVFk1M1o1Q1cxMnlVNnN5OFJoa3AzeTJNVnJ4eFdjSks5cExDY1VvbGhIM3F3N3RsNF9lVmlycE1nWjlHZnpJ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797000478.062952,
+   "title": "‘We Knew There Were Problems,’ Says Larry Ellison of the $27 Billion VA Health Records Deal. Oracle Is Down 50% in 2026 Ahead of Earnings",
+   "ts": 1796998387.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSzV6cm9TN21sZGptNWhDZjAwM1pZZVNoQlNLanVZUk5WS3NsUkN5LVhEaXRPRzI1ZzU5SjFJamFhLUhDQ2tWMS1PbnVMQ0pMZ0x0b3NYSko0Y3VuLVFCNVFMS2k0MGxKdnBaQzlyWHlXdzBpT0lJVzFVbjlub1BCZGY3NDhFd25HakJsQ0hHd1BEZ0dH?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 7,
+   "src": "BigGo Finance",
+   "t": 1797000478.062952,
+   "title": "Micron Options Market Prices 13.5% Swings as $35.2 Billion Buyback Window Opens Ahead of Dec. 17 Earnings",
+   "ts": 1796997300.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ER3VtT2pJa0dPSUlKQ2I4TV9hQWRyblJwa3BmVWlVeUo5eHBzbzFNRGcwZEFRbi1TVE5BRmdDVG4tQ0R3SFlrNjZqMUJCQk93dm5SbkF2QjE3THpvc0taNkdpQkZOcTh4UXNaVUpDQ1E5S3RQNkE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797000478.062952,
+   "title": "Fed's Goolsbee: Inflation at best has stalled out, maybe going the wrong way.|FJ",
+   "ts": 1797000450.0,
+   "url": "https://t.me/FinancialJuice/152895"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797000478.062952,
+   "title": "Fed's Goolsbee: The problem area has been inflation.|FJ",
+   "ts": 1797000437.0,
+   "url": "https://t.me/FinancialJuice/152894"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797000478.062952,
+   "title": "Amazon invests $3 billion in Sidney, Ohio data center campus. $AMZN|FJ",
+   "ts": 1796999800.0,
+   "url": "https://t.me/FinancialJuice/152891"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797000478.062952,
+   "title": "2026’s biggest IPOs: SpaceX, Anthropic and a year of mega-listings",
+   "ts": 1796999745.0,
+   "url": "https://seekingalpha.com/news/4681105-2026s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1170,8 +1170,10 @@
   "18bcc9d51241": 1796815673.266392,
   "18c1bccfc8c2": 1796937842.940861,
   "1938cdd678fe": 1796734485.628459,
+  "194cc9f5e002": 1797000478.062952,
   "196ec6c89460": 1796673897.737435,
   "19d0e51c4b9a": 1796830988.467817,
+  "1a36f3cb090c": 1797000478.062952,
   "1a421e58926d": 1796721363.301655,
   "1a7506f6b2f2": 1796845422.904535,
   "1a7dbb376acb": 1796926918.180058,
@@ -1616,7 +1618,6 @@
   "68bdc5b0190d": 1796726274.097538,
   "698202882bca": 1796738247.056053,
   "69b9e7316a48": 1796843526.385863,
-  "69fd2fb1857f": 1796654581.480654,
   "6a033f13a2db": 1796985127.633471,
   "6a2e6aed6151": 1796743497.032661,
   "6a5996805f00": 1796930686.495408,
@@ -1656,6 +1657,7 @@
   "71da6c114356": 1796743497.032661,
   "721680f8e78b": 1796900700.09421,
   "721f4b030669": 1796829085.158929,
+  "72260f34cfa2": 1797000478.062952,
   "723c703cccc5": 1796827850.237367,
   "72546e333b27": 1796717669.908483,
   "725a56d8110e": 1796755850.657637,
@@ -1731,7 +1733,6 @@
   "7fbc750662f7": 1796753912.226062,
   "7fd4bb2bf67b": 1796846347.788154,
   "80124e1c5c20": 1796852346.529498,
-  "80145b2595d4": 1796654581.480654,
   "80d2032e72c5": 1796673897.737435,
   "80d6bbc90134": 1796837942.623423,
   "80e6d8715416": 1796885321.27099,
@@ -1753,6 +1754,7 @@
   "838ad254339b": 1796933127.292036,
   "83940421d264": 1796814075.188645,
   "83a0cb94602c": 1796824629.393442,
+  "83aaf20e8295": 1797000478.062952,
   "83d9e2acaf3c": 1796751265.612762,
   "8402b9900e64": 1796991688.622074,
   "84530e392235": 1796939713.95455,
@@ -1990,6 +1992,7 @@
   "ab662d305c73": 1796670730.526723,
   "ab6c208c9c57": 1796840953.193283,
   "ab7cfd41e7ed": 1796926918.180058,
+  "ab836f249ce0": 1797000478.062952,
   "abbaa7c4a07b": 1796734091.383578,
   "abdca8be60d3": 1796832734.064049,
   "abf9b9a25339": 1796844420.07948,
@@ -2156,6 +2159,7 @@
   "c9ce46a56fd0": 1796928437.565915,
   "ca0c94268867": 1796818756.570337,
   "ca150d478833": 1796846347.788154,
+  "ca1ad263fa8d": 1797000478.062952,
   "ca494c1ef37f": 1796741385.927478,
   "ca5ee59bca1b": 1796819880.693708,
   "ca5ff9e43ca0": 1796827850.237367,
@@ -2204,7 +2208,6 @@
   "d2eb82286b25": 1796979220.885123,
   "d3108a6de1c7": 1796728249.437963,
   "d3548ad1dce3": 1796921748.731177,
-  "d35ee55f9a6c": 1796654581.480654,
   "d3bdcc8c9858": 1796735653.423739,
   "d3c97ccdef44": 1796844420.07948,
   "d3e00e473df1": 1796928437.565915,
@@ -4875,6 +4878,19 @@
     "watching"
    ]
   },
+  "194cc9f5e002": {
+   "t": 1797000478.062952,
+   "tk": null,
+   "w": [
+    "area",
+    "been",
+    "fed",
+    "goolsbee",
+    "has",
+    "inflation",
+    "problem"
+   ]
+  },
   "196ec6c89460": {
    "t": 1796673897.737435,
    "tk": null,
@@ -4905,6 +4921,20 @@
     "group",
     "internet",
     "peers"
+   ]
+  },
+  "1a36f3cb090c": {
+   "t": 1797000478.062952,
+   "tk": null,
+   "w": [
+    "2026",
+    "anthropic",
+    "biggest",
+    "ipos",
+    "listings",
+    "mega",
+    "spacex",
+    "year"
    ]
   },
   "1a421e58926d": {
@@ -11543,19 +11573,6 @@
     "since"
    ]
   },
-  "69fd2fb1857f": {
-   "t": 1796654581.480654,
-   "tk": "NVDA",
-   "w": [
-    "5",
-    "chip",
-    "nvidia",
-    "reviews",
-    "shipments",
-    "taiwan",
-    "tumble"
-   ]
-  },
   "6a033f13a2db": {
    "t": 1796985127.633471,
    "tk": null,
@@ -12130,6 +12147,22 @@
     "hits",
     "record",
     "week"
+   ]
+  },
+  "72260f34cfa2": {
+   "t": 1797000478.062952,
+   "tk": null,
+   "w": [
+    "3",
+    "amazon",
+    "amzn",
+    "billion",
+    "campus",
+    "center",
+    "data",
+    "invests",
+    "ohio",
+    "sidney"
    ]
   },
   "723c703cccc5": {
@@ -13287,24 +13320,6 @@
     "today"
    ]
   },
-  "80145b2595d4": {
-   "t": 1796654581.480654,
-   "tk": "NVDA",
-   "w": [
-    "2",
-    "dips",
-    "fear",
-    "greed",
-    "index",
-    "investor",
-    "nasdaq",
-    "nvidia",
-    "plunge",
-    "sentiment",
-    "weakens",
-    "zone"
-   ]
-  },
   "80d2032e72c5": {
    "t": 1796673897.737435,
    "tk": null,
@@ -13630,6 +13645,28 @@
     "raised",
     "stumble",
     "void"
+   ]
+  },
+  "83aaf20e8295": {
+   "t": 1797000478.062952,
+   "tk": null,
+   "w": [
+    "2026",
+    "27",
+    "50",
+    "ahead",
+    "billion",
+    "deal",
+    "earnings",
+    "ellison",
+    "health",
+    "knew",
+    "larry",
+    "oracle",
+    "problems",
+    "records",
+    "there",
+    "were"
    ]
   },
   "83d9e2acaf3c": {
@@ -17270,6 +17307,23 @@
     "slide"
    ]
   },
+  "ab836f249ce0": {
+   "t": 1797000478.062952,
+   "tk": null,
+   "w": [
+    "best",
+    "fed",
+    "going",
+    "goolsbee",
+    "has",
+    "inflation",
+    "maybe",
+    "out",
+    "stalled",
+    "way",
+    "wrong"
+   ]
+  },
   "abbaa7c4a07b": {
    "t": 1796734091.383578,
    "tk": null,
@@ -19720,6 +19774,29 @@
     "warsh"
    ]
   },
+  "ca1ad263fa8d": {
+   "t": 1797000478.062952,
+   "tk": null,
+   "w": [
+    "13",
+    "17",
+    "2",
+    "35",
+    "5",
+    "ahead",
+    "billion",
+    "buyback",
+    "dec",
+    "earnings",
+    "market",
+    "micron",
+    "opens",
+    "options",
+    "prices",
+    "swings",
+    "window"
+   ]
+  },
   "ca494c1ef37f": {
    "t": 1796741385.927478,
    "tk": null,
@@ -20462,22 +20539,6 @@
     "pushes",
     "rates",
     "trump"
-   ]
-  },
-  "d35ee55f9a6c": {
-   "t": 1796654581.480654,
-   "tk": "SPCX",
-   "w": [
-    "11",
-    "apart",
-    "dream",
-    "elon",
-    "falls",
-    "merger",
-    "musk",
-    "plunges",
-    "spacex",
-    "tesla"
    ]
   },
   "d3bdcc8c9858": {
