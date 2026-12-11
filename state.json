@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796996819.786494,
-   "title": "Thistle Resources wins TSX nod for Little River Gold acquisition",
-   "ts": 1796996246.0,
-   "url": "https://seekingalpha.com/news/4681604-thistle-resources-wins-tsx-nod-for-little-river-gold-acquisition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796997258.171237,
-   "title": "US Airline Shares Rise as Brent and WTI Crude Prices Fall More Than 5% Amid Middle East Developments",
-   "ts": 1796995596.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbUpXQmNWckVDT2lHWG1KTEdDeU1jNDZZei1FVXNDLVhlYXBDeUNYOHZUUzRKQ25ncjBnXzF2OUtpUFo1bGtLdE81Q1liLWd3ek5yUjNCSkp5TEYzQU0zczU1N3dSMmJySm42aElhdXBEeFBPQzgtMkNDU2ZNSzRMXzhPRTRISGpNekdxODBQZUxGWGs1Ymp2Sw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1796997659.733308,
-   "title": "Fed, inflation uncertainties persist after brutal sell-off",
-   "ts": 1796997263.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNi1hWGMyemdnNVVPRnBycUdlU3VBTzBKQnc3ODRLN1NCaEJoZ21sTlBXVjA2anBKd193XzJ6cjY5b1Fva3F6aUZzS1IzcXpkWjk4UUJROVFhaG9GczdXVlNOdmtqZ042TktUVTBxcDV1LXRDX3RmUXJvWlBlX0UzNnZwbHh3UmJObkVPOVdPTklueVdnejhld05UN3JFVGFQZVkyYVVNNA?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "CTV News",
@@ -979,6 +952,33 @@
    "title": "Stocks Claw Back Some Thursday Losses as Oil Drops and Fed Hikes Rates",
    "ts": 1797009480.0,
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVVpIZGNBX1JERE80Yy02MGZrakJ1VEJmR0xhNFl1Z1J4ajhrYUNxQy1rekRraTF5Zy1JWEtSZzZtVkFteWtHYVo1bnhUMGJvZ0ZaM1o5aXBQd2FWRXF0Ul9FREZxaVQ3MjU4SzdUYURNQnlqQnljZVNKaUx6eWZGNXlZTWJsTUtDTEsw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1797010728.478418,
+   "title": "Government shutdown risk lightens after Senate vote",
+   "ts": 1797010566.0,
+   "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797010728.478418,
+   "title": "Bank Stock Outlook For 2027: Interest Rates And Asset Quality Are In Focus (NYSEARCA:SPY)",
+   "ts": 1797010080.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcEdGTFVFODFfclRPazYwbUdnQkFaUE9qaUsyd3otTHR0c29XUEJGSGh2TlI5blZHVHlxNUpVZDVNRDdveDZIVlE5eU82c1c1MF9xVXBabGRqNHhDNmpWeTZnVFIxYTJwdEg0VDc4dk9GbTFMX2dKN3BWNHUzVTNKLVlzNjBlUVpxNFBZN01qOFdocVgwN0R1ZkJJOGU2ZkdZWG01bnl1QlgwTkM4SHNXNnNvMU8?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797010728.478418,
+   "title": "Palantir Stock Keeps Falling. The Fed's Latest Move Is Adding Pressure",
+   "ts": 1797009977.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWWFYR2ozWFNyMUNvMEFvdUFNQzlOWExxcjVoUl8tMms5QXllU1cxX0hPVF9lb3lxd3lwTm90bEdnWTB0dTYtYmpjYjV6Zk92cTJ1WUVaUnExeFFCQTk4TlVlZzh2VE5sZjZ4Vm5mUVllbG9ZQk1JME5qV2ZHMGpUaFZoWUNneTJSV01pcmZhT1hOOWtTSHNQRjRZekpTNE0?oc=5"
   }
  ],
  "journal": [],
@@ -1172,6 +1172,7 @@
   "194cc9f5e002": 1797000478.062952,
   "196ec6c89460": 1796673897.737435,
   "19d0e51c4b9a": 1796830988.467817,
+  "19e6dc1d970c": 1797010728.478418,
   "1a36f3cb090c": 1797000478.062952,
   "1a421e58926d": 1796721363.301655,
   "1a7506f6b2f2": 1796845422.904535,
@@ -1846,6 +1847,7 @@
   "9503b6de44ee": 1796994911.835534,
   "9507968dcd67": 1796840953.193283,
   "952e6bab7a79": 1796748746.695079,
+  "95807f77d008": 1797010728.478418,
   "958944ae5f73": 1797001447.839576,
   "95b5a20c4392": 1796845889.423512,
   "95b68206a2fd": 1796912427.667682,
@@ -1933,6 +1935,7 @@
   "a12557ebfcdc": 1796915451.944164,
   "a14de8867826": 1796728249.437963,
   "a1a1acc7bba3": 1796670730.526723,
+  "a1a9a00fdf5f": 1797010728.478418,
   "a1fd97d9f19d": 1796828242.479817,
   "a20ca7cad549": 1796838792.800666,
   "a21290834c18": 1796679475.62074,
@@ -1962,7 +1965,6 @@
   "a7194b382ec0": 1796823224.861844,
   "a71c942bc2f6": 1796665680.950265,
   "a75644b96214": 1796852346.529498,
-  "a7b614e08f10": 1796664914.963506,
   "a7bf805c0152": 1796985680.685472,
   "a7d34c010576": 1796827850.237367,
   "a87145067335": 1796820594.419353,
@@ -2277,6 +2279,7 @@
   "e4b0dfed838b": 1796914637.834698,
   "e4bbf01a7229": 1796852745.181419,
   "e4d681ac66c0": 1796753046.293057,
+  "e4dcb07be8f0": 1797010728.478418,
   "e4dce9bcd86c": 1796847282.503935,
   "e539d0b7a782": 1796821911.581919,
   "e55c77b5d6c8": 1796830988.467817,
@@ -4871,6 +4874,18 @@
     "group",
     "internet",
     "peers"
+   ]
+  },
+  "19e6dc1d970c": {
+   "t": 1797010728.478418,
+   "tk": null,
+   "w": [
+    "government",
+    "lightens",
+    "risk",
+    "senate",
+    "shutdown",
+    "vote"
    ]
   },
   "1a36f3cb090c": {
@@ -15079,6 +15094,20 @@
     "tesla"
    ]
   },
+  "95807f77d008": {
+   "t": 1797010728.478418,
+   "tk": null,
+   "w": [
+    "adding",
+    "falling",
+    "fed",
+    "keeps",
+    "latest",
+    "move",
+    "palantir",
+    "pressure"
+   ]
+  },
   "958944ae5f73": {
    "t": 1797001447.839576,
    "tk": null,
@@ -16366,6 +16395,22 @@
     "weigh"
    ]
   },
+  "a1a9a00fdf5f": {
+   "t": 1797010728.478418,
+   "tk": null,
+   "w": [
+    "2027",
+    "asset",
+    "bank",
+    "focus",
+    "interest",
+    "nysearca",
+    "outlook",
+    "quality",
+    "rates",
+    "spy"
+   ]
+  },
   "a1fd97d9f19d": {
    "t": 1796828242.479817,
    "tk": "SPCX",
@@ -16825,27 +16870,6 @@
     "jpmorgan",
     "michele",
     "serious"
-   ]
-  },
-  "a7b614e08f10": {
-   "t": 1796664914.963506,
-   "tk": null,
-   "w": [
-    "10",
-    "7",
-    "dec",
-    "deepen",
-    "fallout",
-    "market",
-    "merger",
-    "nasdaq",
-    "nvidia",
-    "plunges",
-    "slides",
-    "spacex",
-    "tesla",
-    "today",
-    "troubles"
    ]
   },
   "a7bf805c0152": {
