@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1796998635.526393,
-   "title": "Resilient Consumers Overcome Holiday Inflation Headwinds: Goldman Sachs",
-   "ts": 1796997982.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/consumers-overcome-holiday-inflation-headwinds-goldman-video"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "MarketWatch",
    "t": 1796998635.526393,
@@ -979,6 +970,15 @@
    "title": "Congress gets closer to averting government shutdown after Senate vote",
    "ts": 1797010924.0,
    "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797011591.873438,
+   "title": "Billionaire Nat Simons’ Meritage Group Reported a $2.8 Billion 13F Portfolio With Just 13 Stocks, and Microsoft Alone Is Nearly 22% of It",
+   "ts": 1797009929.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQenJ0WGlTQXh2MDRkeEJkanM2aUhmWE9TeEtyM1RXR2JxOG9VSkt6R0N5UkVCM3d5eE5lRUhpR3dHbExZT0FDZlh6T0FIdlZuOWJURl85U0Q2cS1YZkJKcURzYTJKM3plWU5TcXpXMHdpTEJuNmVTeVZUck5ya3ZsS1pKWDVOWXR5TTBUbG9aX1o5aVNBYi0xMzU1UlFKYWtHM3ROTg?oc=5"
   }
  ],
  "journal": [],
@@ -1149,7 +1149,6 @@
   "13dd605fc3dc": 1796847282.503935,
   "13f03d5a6f00": 1796681834.702655,
   "141bd227c2de": 1797002994.731481,
-  "1450bddeff51": 1796665680.950265,
   "14ba6e38ff2e": 1796916034.401202,
   "153180beb1f6": 1796832734.064049,
   "1557f74a8459": 1796844420.07948,
@@ -1606,7 +1605,6 @@
   "68005703e179": 1796678120.247187,
   "68064cf9e700": 1796846347.788154,
   "6813ab1711db": 1796901503.456533,
-  "6888647b25df": 1796665680.950265,
   "68bdc5b0190d": 1796726274.097538,
   "698202882bca": 1796738247.056053,
   "69b9e7316a48": 1796843526.385863,
@@ -1615,7 +1613,6 @@
   "6a2e6aed6151": 1796743497.032661,
   "6a5996805f00": 1796930686.495408,
   "6a7e4d1857c0": 1796888005.781845,
-  "6ad2fa55e146": 1796665680.950265,
   "6b2203686fef": 1796679003.109472,
   "6b50cc36e128": 1796892964.382057,
   "6b7fd1e80171": 1796730343.84044,
@@ -1961,7 +1958,6 @@
   "a6c6b1575fb2": 1796797330.872909,
   "a704cb9f15fe": 1796840236.267305,
   "a7194b382ec0": 1796823224.861844,
-  "a71c942bc2f6": 1796665680.950265,
   "a75644b96214": 1796852346.529498,
   "a7bf805c0152": 1796985680.685472,
   "a7d34c010576": 1796827850.237367,
@@ -2111,7 +2107,6 @@
   "c461a87982d3": 1796679475.62074,
   "c471c64a0f74": 1796797330.872909,
   "c482f61fcb96": 1796997659.733308,
-  "c4caff6ec6f5": 1796665680.950265,
   "c4cfbc5c2a80": 1796987145.00747,
   "c5c50760ab93": 1796807495.355366,
   "c5fe7aec302e": 1796940181.687879,
@@ -2201,6 +2196,7 @@
   "d535b26cf7cd": 1796815673.266392,
   "d56547dba730": 1796843975.715265,
   "d5ac7ab6b190": 1796841510.911009,
+  "d5b743ccf8c6": 1797011591.873438,
   "d5bcfa34ecf2": 1796747072.958069,
   "d5c234a7a04d": 1796808302.407718,
   "d66dd440b31d": 1796843975.715265,
@@ -4514,24 +4510,6 @@
     "tariffs",
     "war",
     "will"
-   ]
-  },
-  "1450bddeff51": {
-   "t": 1796665680.950265,
-   "tk": null,
-   "w": [
-    "amd",
-    "analyst",
-    "chip",
-    "downgrades",
-    "fall",
-    "hindustan",
-    "micron",
-    "nvidia",
-    "off",
-    "sell",
-    "slide",
-    "times"
    ]
   },
   "14ba6e38ff2e": {
@@ -11488,24 +11466,6 @@
     "surges"
    ]
   },
-  "6ad2fa55e146": {
-   "t": 1796665680.950265,
-   "tk": null,
-   "w": [
-    "10",
-    "2",
-    "46",
-    "7",
-    "deal",
-    "doubts",
-    "fall",
-    "hit",
-    "lucid",
-    "tesla",
-    "today",
-    "why"
-   ]
-  },
   "6b2203686fef": {
    "t": 1796679003.109472,
    "tk": null,
@@ -16804,25 +16764,6 @@
     "updates"
    ]
   },
-  "a71c942bc2f6": {
-   "t": 1796665680.950265,
-   "tk": null,
-   "w": [
-    "10",
-    "7",
-    "again",
-    "end",
-    "market",
-    "merger",
-    "nvidia",
-    "slides",
-    "spacex",
-    "talks",
-    "tesla",
-    "today",
-    "tumbles"
-   ]
-  },
   "a75644b96214": {
    "t": 1796852346.529498,
    "tk": null,
@@ -20354,6 +20295,29 @@
     "test"
    ]
   },
+  "d5b743ccf8c6": {
+   "t": 1797011591.873438,
+   "tk": null,
+   "w": [
+    "13",
+    "13f",
+    "2",
+    "22",
+    "8",
+    "alone",
+    "billion",
+    "billionaire",
+    "group",
+    "just",
+    "meritage",
+    "microsoft",
+    "nat",
+    "nearly",
+    "portfolio",
+    "reported",
+    "simons"
+   ]
+  },
   "d5bcfa34ecf2": {
    "t": 1796747072.958069,
    "tk": null,
@@ -23675,7 +23639,7 @@
  "offset": 125508288,
  "positions": {},
  "sent": {
-  "flash|CSIQ": "2026-12-11T15:40:10+00:00",
+  "flash|CSIQ": "2026-12-11T17:53:11+00:00",
   "flash|GC=F": "2026-12-09T19:27:00+00:00",
   "flash|NVDA": "2026-12-10T15:39:38+00:00",
   "flash|QBTS": "2026-12-04T20:11:35+00:00",
