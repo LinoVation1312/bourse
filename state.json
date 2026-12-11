@@ -262,69 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1796928864.932335,
-   "title": "Nvidia Stock (NVDA) Gains a New Bull in Canaccord as “Risk/Reward Skews Positively” After Recent Selloff",
-   "ts": 1796927400.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQXZEWXhzbmVXZG5YZXFwVVlpOU8yUTNyMXZRdjVERkduTzN0TVJqSURVMHZHWWZDTDExMUZxdlY3Zk83bTdaRnBFOWZqR3o3SG5oMkxyQ3N3UDRrTzMyT0hCSFNtTDBybks2M3FzU0FYblJXNk0za1F6Tlc5b3hzMW9PZXFXY1ppeEZ4QTQzRDUyWjIxTU5qRA?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1796928864.932335,
-   "title": "Own the iShares Telecom ETF? Ciena’s 11% Plunge Just Hit About 2.6% of Your Fund",
-   "ts": 1796926395.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNUZ3NndURDdPeHRZdXJBcjIxcGp1dkhrNnJHVl9sUFRZNGFZdTVVODQtNFA1ei05cjZ6RXJ2b254WUFiMDN0UlRNbGswaUpUOUV4b0dTc3ROZlh5N3FfdjZnVXJQdWRzNHZoWlBja2hfaW5laFlDazZIaEVBXy1WQ3BhOFhMWm1OYUs5RmxacW5OdlVVY0hCbk9n?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796928864.932335,
-   "title": "Nvidia's CEO Huang: Nvidia to own computers sent to regional cloud customers. $NVDA|FJ",
-   "ts": 1796928458.0,
-   "url": "https://t.me/FinancialJuice/152798"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Bloomberg",
-   "t": 1796929307.191961,
-   "title": "Nvidia Set to Erase $952 Billion Jump From Huang’s Return as CEO",
-   "ts": 1796928463.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-set-to-erase-952-billion-jump-from-huang-s-return-as-ceo"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "Benzinga",
-   "t": 1796929307.191961,
-   "title": "Robinhood Stock Tumbles as Fed Hikes Weigh on Crypto Assets",
-   "ts": 1796928219.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMDlqbVpSeHVGajVZQUlyUGthSGtMcThXY0tBRGVXd1h3cXcyZnpJMnpfLUpSU0tlNDJ4cWFHcVBtbTNPRHAwWGhuME80Qnh6c0FsVU1XcEhqM2FVWTc2Wm0yd053ckFXamlVMWJkRWxjNGdOOGZlTm01SHFQeEJMSllLem5YZmh0SXEwYUhNc2t6bUNtRWdYMDV1SFBMNllROHpBT0JIWkx2SThJSjRmZkVJME0ySWNxVzVlMQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1796929307.191961,
-   "title": "Energy Infrastructure’s $100 Trillion Opportunity",
-   "ts": 1796928783.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/energy-infrastructure-s-100-trillion-opportunity-video"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1796929307.191961,
-   "title": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill - Reuters",
-   "ts": 1796928666.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "financialjuice (Telegram)",
    "t": 1796930074.099285,
@@ -979,12 +916,73 @@
    "title": "US racks up $587 billion deficit for first two months of fiscal 2027",
    "ts": 1796935899.0,
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Livemint",
+   "t": 1796970119.03879,
+   "title": "Titan, Kalyan Jewellers, PC Jeweller to Lalithaa: Jewellery stocks dip up to 5% as gold, silver rate crash; buy or wait?",
+   "ts": 1796967389.0,
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcllhbnhtbDdtVU1VVk5CY0RicEtkdFZvSk9QdmVVcXFycEJ4WDB1TDMxQUJMT2ZFWUhfWFpKT3hKbzc1UlNlMFdDWlVHN3AzQ0UxQTBkQ2FjbGg2QTdjTzRIdWdsOGNFVGkzRm52VkM0VkhRbFFhUUczQnZ5djM0QlpndE9KUGxvM1Z6SjVyTXBJQW91bmFDMGtFWGcySzRHTFQ0U2lFN2huTDFIbGZkbDVTQllCU1hJazcxTW9YWWw2UWRqbTlreUNFRFQ5OWJBZGt6M2JoR0xkek11em1EUjhCMkhGODNIZW1TQXdjRDJ6X1djMEo5eDZJcEhXdlFJT2VrUWRhLWQzdnNqcW81WNIBlgJBVV95cUxOcVhuNWV2ZzlvSXllc2xqb2hYWlhsYl9YY0pTa1VDVkFqV09mZnZIYTBQOGR6WnFkb1lYMTUzRTUxS1RKZmRuc1N2Y195aUJaQnpHdFd3UFpVc1JwNHZTSllUdmx6NnVtdU5Rbm8tcUlTWWRoZ0Q5LUk4RHZ5ejVBLTdCM0RIWGdPbERReG9KZ0hVcXFqVjh6MUU1Rno5RXBjWk5LQVlIX2VjRnk2Q0FoRHlwZ3hWUzZ1dzdOcERyNWdUekpuUHFEVjQwMWMwbWNkY1hCX3Z2bmhOUVhtVHhqbHZtRlB2eU94d0J0NEtrTFZoOHppZVhxYzdsalN1N2YtQ1VLemJLa19QeU9UYWxvZWZMMjFudw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "CNBC",
+   "t": 1796970119.03879,
+   "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+   "ts": 1796963239.0,
+   "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1796970119.03879,
+   "title": "Asia markets tumble on Wall Street tech selloff; KOSPI plunges nearly 5%",
+   "ts": 1796969737.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMjBnNlBZaHllbmZZOE4ycDRPZENNRFFScEhXd0tPalBuLUFsRlFFM3NNelJFUHNfX3ZJaVBYYnRLb3JrSlZ0YUZZdkhwTjJ6VHEtbktJQmVTYkNabDVfaHd5TlVnS2piLTlOV2w5bXY0cFVMMWhnWTI3X05Jdld4OVBpQlNFd3BYQ2J2bjlMallTY052OWpBUGV0c2o1R3d5UGwwRGg3Q2w4c05i?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "شبكة تواصل الإخبارية",
+   "t": 1796970119.03879,
+   "title": "Adani Energy Shares May Rally Up To 32% Says Motilal Oswal On Multiple Growth Engines; Check Target Price",
+   "ts": 1796969209.0,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hMnBrUGJGZkVVeGo3Zy0zQWwwNmswRzhKaXgwWnJLSFdhR0ZabnhLazNncU5zZ1JvVERSVEVhejI2UU1Ud2ZpS2R0S3JqRUd6SUs4?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796970119.03879,
+   "title": "LAES Stock Heads For Best Week Since December 2024: SEALSQ Sees Up To 93% Revenue Growth In 2027 As Post-Quantum Security Demand Builds",
+   "ts": 1796966940.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSWF3X0xvdWdtQW9WYnc1WWRzWlUycXdXUnMtZmFJR2RiVF9qS2FHVFBhamRGN2ZmdnFOckhFelcwYW1Tbjc3bGFXNWd2eWxPeWNwZGJ0dlZvNTNZQjQybWlFY2VhZnZGUE53bXgwTGRBSFZKam03X3RpalAzdkF2Z0pFM2NBZW9XLUlEcUlzVlVldzNvYWc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Bloomberg",
+   "t": 1796970119.03879,
+   "title": "Japan Bonds Rally as AI-Driven Stock Selloff Spurs Haven Demand",
+   "ts": 1796961830.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/japan-bonds-rally-as-ai-driven-stock-selloff-spurs-haven-demand"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1796970119.03879,
+   "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+   "ts": 1796963230.0,
+   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
   }
  ],
  "journal": [],
- "levels": {
-  "day|2026-12-10|NVDA|-": 1
- },
+ "levels": {},
  "modes": {
   "date": "2026-12-09",
   "scores": {
@@ -1125,6 +1123,7 @@
   "1166e3056163": 1796728249.437963,
   "11694d08c59a": 1796827850.237367,
   "11a9fa7beeb1": 1796740582.685978,
+  "11e5a70f0e66": 1796970119.03879,
   "11e605de2ad8": 1796895295.184723,
   "12398c1b9f3a": 1796902199.170531,
   "123b862cadc3": 1796728663.911021,
@@ -1146,6 +1145,7 @@
   "15af552881ca": 1796660693.996089,
   "15b1be6b35b4": 1796896801.262312,
   "15f2b056da17": 1796674507.38533,
+  "1681525f5941": 1796970119.03879,
   "16bc886a4666": 1796646784.714331,
   "170705121ce5": 1796832734.064049,
   "1759af50fab6": 1796739010.358478,
@@ -1287,6 +1287,7 @@
   "2ec1f37df771": 1796728663.911021,
   "2ecd633cd220": 1796732296.125415,
   "2efbe4336e73": 1796721363.301655,
+  "2f01028ec238": 1796970119.03879,
   "2f24c806bb66": 1796931137.370469,
   "2f46025d7f7b": 1796734091.383578,
   "2f4ed6954990": 1796765571.6412,
@@ -1328,6 +1329,7 @@
   "356afbb162aa": 1796719290.300981,
   "359c23fc506f": 1796892471.338991,
   "35cee9848caf": 1796675872.838015,
+  "35dd4cabb30d": 1796970119.03879,
   "3609019415b0": 1796913776.763364,
   "36156ffd5300": 1796672364.720946,
   "362ba78a6e1f": 1796645944.303541,
@@ -1636,6 +1638,7 @@
   "72546e333b27": 1796717669.908483,
   "725a56d8110e": 1796755850.657637,
   "727ba600eb3a": 1796752104.525626,
+  "7295b9ac8158": 1796970119.03879,
   "72993b76b626": 1796885321.27099,
   "732f0a99efeb": 1796749119.049213,
   "733ca5f2a7d7": 1796843975.715265,
@@ -1745,6 +1748,7 @@
   "86c5b2bc5d54": 1796854429.581005,
   "86ea51e6e8b5": 1796898575.482465,
   "875e6120a8e9": 1796922370.020125,
+  "876bf6f59c01": 1796970119.03879,
   "87a44f28d7fd": 1796678120.247187,
   "882e4614ea38": 1796826180.541213,
   "882fe0cfe486": 1796853555.644292,
@@ -1889,6 +1893,7 @@
   "9e29021536fd": 1796680280.273402,
   "9e2b03b831c5": 1796843526.385863,
   "9e5230a11144": 1796840953.193283,
+  "9e748edc5feb": 1796970119.03879,
   "9e8158dcf837": 1796847282.503935,
   "9f0e30fe57a8": 1796754582.231749,
   "9f46c4b51c4e": 1796810396.102981,
@@ -4138,6 +4143,23 @@
     "windfall"
    ]
   },
+  "11e5a70f0e66": {
+   "t": 1796970119.03879,
+   "tk": null,
+   "w": [
+    "escalation",
+    "hopes",
+    "iran",
+    "israel",
+    "oil",
+    "political",
+    "prices",
+    "raise",
+    "shifts",
+    "slide",
+    "war"
+   ]
+  },
   "12398c1b9f3a": {
    "t": 1796902199.170531,
    "tk": null,
@@ -4442,6 +4464,30 @@
     "tumbles",
     "wall",
     "worries"
+   ]
+  },
+  "1681525f5941": {
+   "t": 1796970119.03879,
+   "tk": null,
+   "w": [
+    "2024",
+    "2027",
+    "93",
+    "best",
+    "builds",
+    "december",
+    "demand",
+    "growth",
+    "heads",
+    "laes",
+    "post",
+    "quantum",
+    "revenue",
+    "sealsq",
+    "security",
+    "sees",
+    "since",
+    "week"
    ]
   },
   "16bc886a4666": {
@@ -6570,6 +6616,20 @@
     "sources"
    ]
   },
+  "2f01028ec238": {
+   "t": 1796970119.03879,
+   "tk": null,
+   "w": [
+    "bonds",
+    "demand",
+    "driven",
+    "haven",
+    "japan",
+    "rally",
+    "selloff",
+    "spurs"
+   ]
+  },
   "2f24c806bb66": {
    "t": 1796931137.370469,
    "tk": null,
@@ -7236,6 +7296,26 @@
     "safety",
     "spacex",
     "tesla"
+   ]
+  },
+  "35dd4cabb30d": {
+   "t": 1796970119.03879,
+   "tk": null,
+   "w": [
+    "5",
+    "buy",
+    "crash",
+    "dip",
+    "gold",
+    "jeweller",
+    "jewellers",
+    "jewellery",
+    "kalyan",
+    "lalithaa",
+    "rate",
+    "silver",
+    "titan",
+    "wait"
    ]
   },
   "3609019415b0": {
@@ -11710,6 +11790,21 @@
     "smuggling"
    ]
   },
+  "7295b9ac8158": {
+   "t": 1796970119.03879,
+   "tk": null,
+   "w": [
+    "advances",
+    "government",
+    "halt",
+    "house",
+    "iran",
+    "looms",
+    "resolution",
+    "shutdown",
+    "war"
+   ]
+  },
   "72993b76b626": {
    "t": 1796885321.27099,
    "tk": null,
@@ -13369,6 +13464,25 @@
     "pullback",
     "retreat",
     "slides"
+   ]
+  },
+  "876bf6f59c01": {
+   "t": 1796970119.03879,
+   "tk": null,
+   "w": [
+    "32",
+    "adani",
+    "check",
+    "energy",
+    "engines",
+    "growth",
+    "may",
+    "motilal",
+    "multiple",
+    "oswal",
+    "price",
+    "rally",
+    "target"
    ]
   },
   "87a44f28d7fd": {
@@ -15484,6 +15598,23 @@
     "rates",
     "trump",
     "updates"
+   ]
+  },
+  "9e748edc5feb": {
+   "t": 1796970119.03879,
+   "tk": null,
+   "w": [
+    "5",
+    "asia",
+    "kospi",
+    "markets",
+    "nearly",
+    "plunges",
+    "selloff",
+    "street",
+    "tech",
+    "tumble",
+    "wall"
    ]
   },
   "9e8158dcf837": {
