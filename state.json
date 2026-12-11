@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Invezz",
-   "t": 1796979220.885123,
-   "title": "Micron stock: why its latest breakthrough could fuel another 107% rally",
-   "ts": 1796979151.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX3hEdWQ1RkVmMzdRRkhkanFYNWZjQzR1STVVelpsdWdabmppWFJlTW40UnZFdmNncTdmYnVwb285LTJhNGhxYWNjNE43LUVFa08tZ0l6cEFwVHBRVkFfMjZ4ckFNa1luRU55Y2Rhekk0emktLTNLcW5rUmQ5UlJwa3Z5aGRub3BTX2ZaV3JhYTl1akxrLWM4Vi11alBlbzUxeUIxWXJ1b2dZR2lzWk4tTEp6SzhtZWtXblE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1796979220.885123,
-   "title": "Ant-Backed TNG Digital Is Said to Pick Banks for Malaysia IPO",
-   "ts": 1796977773.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/ant-backed-tng-digital-is-said-to-pick-banks-for-malaysia-ipo"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "BFM",
-   "t": 1796979616.218487,
-   "title": "L'inflation ralentit plus que prévu en novembre, à 2,8% sur un an, mais les prix du gaz (+31%) et de l'électricité (+4%) accélèrent",
-   "ts": 1796979346.0,
-   "url": "https://www.bfmtv.com/economie/economie-social/l-inflation-ralentit-plus-que-prevu-en-novembre-a-2-8-sur-un-an-mais-les-prix-du-gaz-31-et-de-l-electricite-4-accelerent_AD-202612110336.html"
-  },
-  {
-   "kind": "info",
    "score": 9,
    "src": "WPLG Local 10",
    "t": 1796980662.395733,
@@ -979,6 +952,33 @@
    "title": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders hedge bets on end to Iran war",
    "ts": 1796998260.0,
    "url": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "MarketPulse",
+   "t": 1796999379.780604,
+   "title": "Fed raises interest rates as inflation persists",
+   "ts": 1796997720.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZXh2LXVjaEdJendaLWU2NHhiNkN3MXFIQjVYb3pKanI5UGFENDFYLVhRRlh2MlBOVnVHbENfVGNFMFM5c25MVnBNQmI3TVlsTjBiSUJ0NXg4ZTE4bmh2WWhfaDVBWWxTYXBQdGJxMnZGTHNCU08wUzY3Qmsyb0JuenowcFVBLWFoVFIyWg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796999379.780604,
+   "title": "Dell Shares Fall 5% as Nvidia Plans Changes to AI Infrastructure Supply Model",
+   "ts": 1796996655.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV3FKaFUtN01pZGEtdUo5VFJhZ2tDVS1zbDczWkUzQnBscUJKWnZsSUZ4R0lWeGM2TGZ0bW9tbjZEeGJhVjhvaUtid1dwT0RRclZxcV9MeFR2cEd3Z0VlVi16cGM1LW1RcUdXYllvQnNHTDFERFFfVDNlVWtoSFBrZXhpSmMwdV80WDJiT1pzY09jUGc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bitcoin Magazine",
+   "t": 1796999379.780604,
+   "title": "Bitcoin Price Slides Below $47,000 After Stock Market Rout",
+   "ts": 1796997682.0,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xcXJWNTNGVnVvZVNnZGtZRnJVOHhIMFBKZl9ndjcxaWpxc2pBMHMzUXU2ak0ta0cxVFk1M1o1Q1cxMnlVNnN5OFJoa3AzeTJNVnJ4eFdjSks5cExDY1VvbGhIM3F3N3RsNF9lVmlycE1nWjlHZnpJ?oc=5"
   }
  ],
  "journal": [],
@@ -1122,12 +1122,10 @@
   "0fda35db6cb0": 1796913175.46386,
   "0fde75267285": 1796895295.184723,
   "0fe002f067f9": 1796935923.715988,
-  "0ff6242b5671": 1796653663.834423,
   "0ff6c166b14a": 1796747072.958069,
   "101b84950cb2": 1796726274.097538,
   "1084d3cf91c8": 1796930686.495408,
   "10bfa9c176bd": 1796723568.603625,
-  "10efba0253f2": 1796653663.834423,
   "10fc94dde886": 1796914222.69716,
   "110aedc037d9": 1796990368.542174,
   "111fe53cf342": 1796748332.33341,
@@ -1240,7 +1238,6 @@
   "24058a70952e": 1796668718.078496,
   "2415e73b9ee7": 1796926918.180058,
   "2459f870c1de": 1796913175.46386,
-  "2461f1a21b5c": 1796653093.179028,
   "2491e88a77cc": 1796825473.988255,
   "24a38560db6e": 1796918826.061502,
   "24de0d69c86e": 1796802124.101566,
@@ -1330,7 +1327,6 @@
   "32ac941bf3b7": 1796932116.486453,
   "32cd0799e764": 1796803930.086651,
   "32d1825ee61f": 1796843526.385863,
-  "3318c156f99d": 1796653663.834423,
   "3346b4f223d6": 1796935923.715988,
   "33764d509456": 1796898575.482465,
   "3385777dbe9d": 1796835625.480798,
@@ -1377,6 +1373,7 @@
   "398508a8c140": 1796902199.170531,
   "398994c465ae": 1796926918.180058,
   "39c513f3f1a4": 1796929307.191961,
+  "39d16dc98878": 1796999379.780604,
   "39ebd054053f": 1796844969.675792,
   "3a3b87aa4dff": 1796914222.69716,
   "3a9b05584f05": 1796843526.385863,
@@ -1499,6 +1496,7 @@
   "508ede5418f2": 1796886118.379296,
   "50c55a1c0fb5": 1796743923.863047,
   "5100e74c9641": 1796846347.788154,
+  "515d5907b19f": 1796999379.780604,
   "51763d965ca5": 1796938311.493186,
   "51a1110cf2ba": 1796939277.191817,
   "51b4c42e9b1d": 1796827850.237367,
@@ -1652,6 +1650,7 @@
   "706aacaa12ba": 1796815673.266392,
   "7086b3fc3bf0": 1796851775.783181,
   "70d71ffd3283": 1796927827.704776,
+  "711ccc84cf06": 1796999379.780604,
   "7143339331e6": 1796723568.603625,
   "71628afb4e27": 1796743497.032661,
   "71da6c114356": 1796743497.032661,
@@ -1728,13 +1727,11 @@
   "7ef3b4b3c99d": 1796809569.850726,
   "7f0f8a79e912": 1796898575.482465,
   "7f4d1bf640fb": 1796845422.904535,
-  "7f6bbc8987fb": 1796653663.834423,
   "7fb4aa83002c": 1796655014.825287,
   "7fbc750662f7": 1796753912.226062,
   "7fd4bb2bf67b": 1796846347.788154,
   "80124e1c5c20": 1796852346.529498,
   "80145b2595d4": 1796654581.480654,
-  "809a74b02f38": 1796653663.834423,
   "80d2032e72c5": 1796673897.737435,
   "80d6bbc90134": 1796837942.623423,
   "80e6d8715416": 1796885321.27099,
@@ -1764,7 +1761,6 @@
   "84ca15f9064a": 1796982087.115172,
   "8512da69f9c1": 1796655014.825287,
   "857bd1751a90": 1796914222.69716,
-  "858a2ad696a9": 1796653663.834423,
   "85a4da3f56c7": 1796844420.07948,
   "85b2c4a998f7": 1796829765.268335,
   "85c9bfd3baa4": 1796903619.658591,
@@ -1784,7 +1780,6 @@
   "88551b43a760": 1796916600.046374,
   "8909db851b58": 1796808302.407718,
   "894046951e4f": 1796719696.294973,
-  "8957bc5a4df8": 1796653093.179028,
   "895da41aa2ba": 1796904056.343537,
   "89767578df4b": 1796654152.6436,
   "8992269e1d57": 1796929307.191961,
@@ -2130,7 +2125,6 @@
   "c461a87982d3": 1796679475.62074,
   "c471c64a0f74": 1796797330.872909,
   "c482f61fcb96": 1796997659.733308,
-  "c4b162ae844a": 1796653663.834423,
   "c4caff6ec6f5": 1796665680.950265,
   "c4cfbc5c2a80": 1796987145.00747,
   "c57f487c0fbe": 1796660103.058895,
@@ -2267,6 +2261,7 @@
   "dfc5bd581f50": 1796888652.169592,
   "dffe96601aa2": 1796767885.222063,
   "e032b4da951b": 1796904056.343537,
+  "e045605936ef": 1796999379.780604,
   "e04bf0345612": 1796994911.835534,
   "e0512029e6ac": 1796711750.258106,
   "e05fa8bb171c": 1796817477.26872,
@@ -4163,19 +4158,6 @@
     "usable"
    ]
   },
-  "0ff6242b5671": {
-   "t": 1796653663.834423,
-   "tk": null,
-   "w": [
-    "48000",
-    "above",
-    "bitcoin",
-    "dollars",
-    "fall",
-    "nvidia",
-    "rebounds"
-   ]
-  },
   "0ff6c166b14a": {
    "t": 1796747072.958069,
    "tk": null,
@@ -5869,18 +5851,6 @@
     "street"
    ]
   },
-  "2461f1a21b5c": {
-   "t": 1796653093.179028,
-   "tk": null,
-   "w": [
-    "futures",
-    "headlines",
-    "nasdaq",
-    "nvidia",
-    "slide",
-    "tesla"
-   ]
-  },
   "2491e88a77cc": {
    "t": 1796825473.988255,
    "tk": null,
@@ -7332,22 +7302,6 @@
     "two"
    ]
   },
-  "3318c156f99d": {
-   "t": 1796653663.834423,
-   "tk": null,
-   "w": [
-    "8",
-    "800",
-    "dec",
-    "ends",
-    "freeing",
-    "ipo",
-    "lockup",
-    "million",
-    "nearly",
-    "spacex"
-   ]
-  },
   "3346b4f223d6": {
    "t": 1796935923.715988,
    "tk": null,
@@ -8056,6 +8010,18 @@
     "nvidia",
     "return",
     "set"
+   ]
+  },
+  "39d16dc98878": {
+   "t": 1796999379.780604,
+   "tk": null,
+   "w": [
+    "fed",
+    "inflation",
+    "interest",
+    "persists",
+    "raises",
+    "rates"
    ]
   },
   "39ebd054053f": {
@@ -12076,6 +12042,20 @@
     "wins"
    ]
   },
+  "711ccc84cf06": {
+   "t": 1796999379.780604,
+   "tk": null,
+   "w": [
+    "000",
+    "47",
+    "below",
+    "bitcoin",
+    "market",
+    "price",
+    "rout",
+    "slides"
+   ]
+  },
   "7143339331e6": {
    "t": 1796723568.603625,
    "tk": null,
@@ -13257,23 +13237,6 @@
     "warsh"
    ]
   },
-  "7f6bbc8987fb": {
-   "t": 1796653663.834423,
-   "tk": null,
-   "w": [
-    "alto",
-    "explain",
-    "ionq",
-    "market",
-    "more",
-    "nvidia",
-    "palo",
-    "sandisk",
-    "spacex",
-    "tesla",
-    "today"
-   ]
-  },
   "7fd4bb2bf67b": {
    "t": 1796846347.788154,
    "tk": null,
@@ -13329,21 +13292,6 @@
     "sentiment",
     "weakens",
     "zone"
-   ]
-  },
-  "809a74b02f38": {
-   "t": 1796653663.834423,
-   "tk": null,
-   "w": [
-    "decision",
-    "fed",
-    "focus",
-    "gold",
-    "high",
-    "rate",
-    "retreats",
-    "two",
-    "week"
    ]
   },
   "80d2032e72c5": {
@@ -13790,18 +13738,6 @@
     "inflation",
     "rate",
     "rieder"
-   ]
-  },
-  "858a2ad696a9": {
-   "t": 1796653663.834423,
-   "tk": null,
-   "w": [
-    "64",
-    "arm",
-    "buy",
-    "dip",
-    "high",
-    "time"
    ]
   },
   "85a4da3f56c7": {
@@ -19250,21 +19186,6 @@
     "spending"
    ]
   },
-  "c4b162ae844a": {
-   "t": 1796653663.834423,
-   "tk": null,
-   "w": [
-    "8",
-    "agreement",
-    "discussions",
-    "end",
-    "fall",
-    "merger",
-    "spacex",
-    "tesla",
-    "without"
-   ]
-  },
   "c4cfbc5c2a80": {
    "t": 1796987145.00747,
    "tk": null,
@@ -21331,6 +21252,21 @@
     "futures",
     "rate",
     "traders"
+   ]
+  },
+  "e045605936ef": {
+   "t": 1796999379.780604,
+   "tk": null,
+   "w": [
+    "5",
+    "changes",
+    "dell",
+    "fall",
+    "infrastructure",
+    "model",
+    "nvidia",
+    "plans",
+    "supply"
    ]
   },
   "e04bf0345612": {
