@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Nasdaq",
-   "t": 1796977395.375637,
-   "title": "Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
-   "ts": 1796974260.0,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeXZoU1BOaU5scllNYk82MmJ1clZqRGlzeHJ5Ui11VnZnQ0E3ZENBbmZKanZNMDJwYW1hcGl4Y3dZYXdxdURVenlmazdaMjJNSlAyYXZXVk1xNkl5Q2otbmg2amE3YXBLeHlZYlNicUZ0ZDJjai1EcHR0X3NNSjQ2VFlKX2FwUVg1aWUya1h0R3JVT2dia1NWQVZyQVdFSVhiSGlPNndFOUtZNUwwRkhFNWtOUEZpa0kwQzhzUlprRQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "www.tmgm.com",
    "t": 1796977395.375637,
@@ -979,6 +970,15 @@
    "title": "Broadcom: Strong Earnings, But The $50 Billion Risk Remains (NASDAQ:AVGO)",
    "ts": 1796995927.0,
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd0Nyd0NwSWxScW9yWTN1X0hhckdWbjhnZnJFNnQ2ZVBtUkdPTUJ4T1pKNW11MjlvVThRXzFsZURRdV9xSTR2T2l5dU40Tmp4SmM5cUN6S3BKMlljWVphT2tyOVZZdEo5RHdjbzhvbE1DY3MzVGtGOHJ5QllLR3h2OThfNDNvQWZmU1RfaExnVThoVEJsVnN1blltQlNxQQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1796996819.786494,
+   "title": "Thistle Resources wins TSX nod for Little River Gold acquisition",
+   "ts": 1796996246.0,
+   "url": "https://seekingalpha.com/news/4681604-thistle-resources-wins-tsx-nod-for-little-river-gold-acquisition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1492,6 +1492,7 @@
   "4e80d96a51a9": 1796838792.800666,
   "4e9b1a75ef3c": 1796933127.292036,
   "4eaaa71dcb8d": 1796845422.904535,
+  "4eb7c653f1e4": 1796996819.786494,
   "4f20fbfe58d7": 1796728663.911021,
   "4f332428fe75": 1796924467.420177,
   "4f41e21023f0": 1796834232.544277,
@@ -2184,7 +2185,6 @@
   "cc8be80380f9": 1796939277.191817,
   "ccdaaac54e44": 1796891785.609064,
   "cd01479f437b": 1796711750.258106,
-  "cd03a560be8f": 1796650977.472358,
   "cd0bcef9fb1c": 1796844969.675792,
   "cd8b1e0947b0": 1796910076.331013,
   "cdcbc6a08a06": 1796930074.099285,
@@ -2202,7 +2202,6 @@
   "d031ba317714": 1796890855.112016,
   "d04d57cec803": 1796852745.181419,
   "d0af6fa6eff9": 1796673897.737435,
-  "d0ea79d31bc4": 1796650977.472358,
   "d0f0f05e456f": 1796817477.26872,
   "d100059dfdde": 1796733698.285158,
   "d10ea3fde018": 1796656659.057105,
@@ -9740,6 +9739,21 @@
     "rate",
     "what",
     "your"
+   ]
+  },
+  "4eb7c653f1e4": {
+   "t": 1796996819.786494,
+   "tk": null,
+   "w": [
+    "acquisition",
+    "gold",
+    "little",
+    "nod",
+    "resources",
+    "river",
+    "thistle",
+    "tsx",
+    "wins"
    ]
   },
   "4f332428fe75": {
@@ -20107,26 +20121,6 @@
     "upside",
     "why",
     "ytd"
-   ]
-  },
-  "cd03a560be8f": {
-   "t": 1796650977.472358,
-   "tk": null,
-   "w": [
-    "500",
-    "calls",
-    "cut",
-    "dow",
-    "fed",
-    "futures",
-    "giant",
-    "market",
-    "mixed",
-    "mod",
-    "nasdaq",
-    "rate",
-    "today",
-    "trump"
    ]
   },
   "cd0bcef9fb1c": {
