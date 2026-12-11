@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "MarketWatch",
-   "t": 1796988568.219816,
-   "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
-   "ts": 1796988240.0,
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdDk4NDNKQVZud2xobTZEdER2TzVoMVRzZXlYeE5rOHBhUFBRWGdwQVFfajR3d1ZpdWVTSGgzQ1U4dHNhSVllaEE0enhoeUpMNTBUWFl0X3E5ek53U0VOQjVzdEUwaFpPXzJReGZYMVZpOEZuR3R4Q0JONzZnVWozR2xZU3BWdVp2WnE2bDlUS0c5M0RPTGIwc1pYSHllRUhBYk1UaTFXUThyYy1VMjcyQmVCWnFQT2oyQXoxbGNmSG5sMnNuOEJYLWUtXzBuUQ?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "Caterpillar Stock Plunges 8% as an AI Data Center Hits Pause",
    "ts": 1797001706.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWE95QVpjMTE4MmVGd3BhQy1rOVVsaUh6X3Y3dHgycWFTX1JPN2hlRlhZOUpGR3FvZ0k1Q1FHQ0FlWWpEeDVKdEdIV21nNkdBUV80NXZCeGo2WkZla2ZzMFhqZjlqR1ZJOXB3ZjZQS2d6MGhIenNvb2tVMWN1Z25NMkUxamNSUUhZU3BZb0wyTy1tLVJMUGpGNHcwbw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "Investor's Business Daily",
+   "t": 1797004065.973597,
+   "title": "Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review",
+   "ts": 1797003300.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZGc3WXVaaXhEeUhtaW91aVlNdGZyeXR2ZkpseTFMcW5ybmRiaXZZUG16blZtNmhYRHZ2T0Q5dVZNaWVUR19hbFptQmYwT3pTLUgtRjRCUnJTQlJMekhucnRLRFpvYXVXX2tsNUJxNlhtejY5RmdNRWR6LUxYdzB0Q1NlMlpKUE1Ma1c1QUJDVURBZWUtRHROWE1R?oc=5"
   }
  ],
  "journal": [],
@@ -1234,7 +1234,6 @@
   "22afcab94bac": 1796663531.917247,
   "22f65e865d4b": 1796847957.466908,
   "231d990935bc": 1796931656.63456,
-  "2326353fa7e2": 1796658029.342352,
   "23c9f5fff416": 1796746479.97207,
   "23e9cebeaa11": 1796893610.246735,
   "24058a70952e": 1796668718.078496,
@@ -1466,7 +1465,6 @@
   "4cfe163cf5ea": 1796742352.142989,
   "4d24edf4f6b8": 1796991688.622074,
   "4d3658a65ff4": 1796939277.191817,
-  "4d4c6ebf5192": 1796658453.307448,
   "4d4e6a6d97be": 1796721363.301655,
   "4d7044944c29": 1796845889.423512,
   "4d77eb87b50d": 1796847957.466908,
@@ -1622,6 +1620,7 @@
   "6c0b7d2d336d": 1796985127.633471,
   "6c31a0faab50": 1796907672.945785,
   "6c5c7ce22b91": 1796823224.861844,
+  "6cd034b96ece": 1797004065.973597,
   "6cd57385aa30": 1796908653.350077,
   "6cd5ff8839e9": 1796744738.165497,
   "6ce0a80fd366": 1796937842.940861,
@@ -2095,7 +2094,6 @@
   "c1ba219b4bb5": 1796829765.268335,
   "c1cd5cc969e6": 1796938311.493186,
   "c1e2dcc77ca6": 1796852346.529498,
-  "c21a2ccdf902": 1796658029.342352,
   "c2448a25c8a3": 1796901503.456533,
   "c2aa3839f3b0": 1796831445.788186,
   "c2d38ebd7bce": 1797001447.839576,
@@ -2104,7 +2102,6 @@
   "c356a62d9b41": 1796663531.917247,
   "c3689d71d3cb": 1796764308.787417,
   "c374e95a54a7": 1797002281.636215,
-  "c39f05032d2e": 1796658029.342352,
   "c3b541bafa7a": 1796975725.599757,
   "c3e1213e8ead": 1796903619.658591,
   "c3e98a5dc748": 1796676635.769883,
@@ -5762,21 +5759,6 @@
     "why"
    ]
   },
-  "2326353fa7e2": {
-   "t": 1796658029.342352,
-   "tk": null,
-   "w": [
-    "25",
-    "52",
-    "ace",
-    "green",
-    "holdings",
-    "low",
-    "near",
-    "tumbles",
-    "week"
-   ]
-  },
   "23c9f5fff416": {
    "t": 1796746479.97207,
    "tk": null,
@@ -9389,20 +9371,6 @@
     "wariness"
    ]
   },
-  "4d4c6ebf5192": {
-   "t": 1796658453.307448,
-   "tk": null,
-   "w": [
-    "7",
-    "completed",
-    "drops",
-    "international",
-    "off",
-    "paper",
-    "smith",
-    "spin"
-   ]
-  },
   "4d4e6a6d97be": {
    "t": 1796721363.301655,
    "tk": null,
@@ -11643,6 +11611,25 @@
     "slip",
     "traders",
     "which"
+   ]
+  },
+  "6cd034b96ece": {
+   "t": 1797004065.973597,
+   "tk": null,
+   "w": [
+    "dives",
+    "end",
+    "fed",
+    "hawkish",
+    "market",
+    "nvidia",
+    "review",
+    "spacex",
+    "talks",
+    "tesla",
+    "tumbles",
+    "weekly",
+    "woes"
    ]
   },
   "6cd57385aa30": {
@@ -18717,22 +18704,6 @@
     "selloff"
    ]
   },
-  "c21a2ccdf902": {
-   "t": 1796658029.342352,
-   "tk": null,
-   "w": [
-    "deadlock",
-    "end",
-    "mega",
-    "merger",
-    "reuters",
-    "spacex",
-    "suddenly",
-    "talks",
-    "tesla",
-    "valuation"
-   ]
-  },
   "c2aa3839f3b0": {
    "t": 1796831445.788186,
    "tk": null,
@@ -18844,20 +18815,6 @@
     "nvidia",
     "supply",
     "trading"
-   ]
-  },
-  "c39f05032d2e": {
-   "t": 1796658029.342352,
-   "tk": null,
-   "w": [
-    "cut",
-    "deliver",
-    "fed",
-    "giant",
-    "rate",
-    "trump",
-    "wants",
-    "warsh"
    ]
   },
   "c3b541bafa7a": {
