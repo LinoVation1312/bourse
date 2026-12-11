@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "Investor's Business Daily",
-   "t": 1796994911.835534,
-   "title": "Dow Jones Futures: What To Do After Nvidia Leads Market Sell-Off; Oil Prices Dive",
-   "ts": 1796994660.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlZiT0g4NUtJRE50RU5lcUpROWVnNGQ1c2xwMVV3b0ptU2JKNlVtZ1gyZ193ZkE1X25vbmhBeThOTFNTSjByeVhUTF9fVlNkdFNGS1dxN2xXLVVmQm9jWHVXVGppT1ZpQjFnU3ZkUTY2cXpaZ3pFcnNMT0VRSUZjcFVJZzZsalFFbTZzUDA4WnQyR3NLTU9LNlRoN0gwV292UENhRHFlclVZUGFwaUdnT0dkMVY?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Invezz",
    "t": 1796994911.835534,
@@ -979,6 +970,15 @@
    "title": "Tesla: Why Losing SpaceX Might Be The Better Deal (NASDAQ:TSLA)",
    "ts": 1797007472.0,
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1J6YmxZOFNLOUxYWm9feGk5b2NtUGc1WWlqQ3ZKZzl4YmNvaGxGbFIwY2FmOGVTbGR0N2ZPMThpbWhFVWw5bVU5T1VKTzZtbVllOFQ5VFd5cXV5WmtkekhMNmRiX1B0MEJYMzM1T1Q1WDZDWFh2OTNlTWEteFdjbzlHYzB5UmFMeTFIZG1wTWkzUTg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797008235.763645,
+   "title": "Allegiant Travel climbs 13% as airline peers rally",
+   "ts": 1797007903.0,
+   "url": "https://seekingalpha.com/news/4681697-allegiant-travel-climbs-13-percent-as-airline-peers-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1459,7 +1459,6 @@
   "4ae44e35fa06": 1796850726.436804,
   "4b2d41e70a77": 1796910076.331013,
   "4b304980131a": 1796742352.142989,
-  "4b7ab8a54d62": 1796662369.518848,
   "4bff4cbc9c67": 1796848494.737773,
   "4c0d9c8cebc5": 1796920884.636827,
   "4c44e8bdfe3f": 1796895295.184723,
@@ -2030,6 +2029,7 @@
   "b4ef701be0ca": 1796989513.55525,
   "b5340b3132d0": 1796927827.704776,
   "b53f0d77a85e": 1796832734.064049,
+  "b56849fa679e": 1797008235.763645,
   "b56b14f98946": 1796991688.622074,
   "b5fc14a9223e": 1796755850.657637,
   "b68b6a1fc000": 1797002281.636215,
@@ -9230,23 +9230,6 @@
     "macro",
     "previous",
     "yoy"
-   ]
-  },
-  "4b7ab8a54d62": {
-   "t": 1796662369.518848,
-   "tk": null,
-   "w": [
-    "2027",
-    "350",
-    "berkshire",
-    "billion",
-    "cash",
-    "could",
-    "hathaway",
-    "market",
-    "mean",
-    "sitting",
-    "what"
    ]
   },
   "4bff4cbc9c67": {
@@ -17766,6 +17749,19 @@
     "signals",
     "sink",
     "way"
+   ]
+  },
+  "b56849fa679e": {
+   "t": 1797008235.763645,
+   "tk": null,
+   "w": [
+    "13",
+    "airline",
+    "allegiant",
+    "climbs",
+    "peers",
+    "rally",
+    "travel"
    ]
   },
   "b56b14f98946": {
