@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1796931656.63456,
-   "title": "NVIDIA Falls 5% and Is Down 30% in a Month as Bloomberg Says Nscale’s Cash Crunch Is Hitting Market Sentiment",
-   "ts": 1796929608.0,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR3YzTlJiME9FSnRzTlk1eU9NODRvcUxGS1J4UUwzWDgwemhIZ3B5eGtKbWVXb3lzV0MyYjNqRm53b284U3VUc3o3azh4NDFUZ283U3VfVmtLWmI5bGhaQ3VnMERNMHRxbFA3THZvZllrWHRGM1lfR0dmOU9vSHJRS25rTXVyeWY1ZnNDT3NZdmw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1796931656.63456,
@@ -979,6 +970,15 @@
    "title": "Swiggy extends rally, zooms 12% on huge volume; stock up 24% in three days",
    "ts": 1796972192.0,
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeWVyaFl0aXBRcmZLcFY1MExHeEg1M0FBOVdXZVRnQVp3bVoyOWRRTGp0WWVBMGlKYjZRbXp4eXdJN2s1NkcyZTh3MTVDVmpSNFk2NUhfRnJZVDhHZUdkSnp3Y0JRcGZHZUVzamllZ1pra1hxOTdXRHZyY0xMTFExTEFnUFBWNGItQjNRY3cyV2RvWi1sY3NlZFBxTDZlVmtkT0xVQkFSWno2VGp0WkI1VVhpSGtjSEphNVJ1SVNlN2tLVkhfeThpUFNsTzU5Qld4VzVtcVJLblh6X2hFN04xdUZMUm9ObXlsN0lyTmh0bVFYRmvSAfMBQVVfeXFMTnllcmhZdGlwUXJmS3BWNTBMR3hINTNBQTlXV2VUZ0Fad21aMjlkUUxqdFllQTBpSmI2UW16eHl3STdrNTZHMmU4dzE1Q1ZqUjRZNjVIX0ZyWVQ4R2VHZEp6d2NCUXBmR2VFc2ppZWdaa2tYcTk3V0R2cmNMTExRMUxBZ1BQVjRiLUIzUWN3Mldkb1otbGNzZWRQcUw2ZVZrZE9MVUJBUlp6NlRqdFpCNVVYaUhrY0hKYTVSdUlTZTdrS1ZIX3k4aVBTbE81OUJXeFc1bXFSS25Yel9oRTdOMXVGTFJvTm15bDdJck5odG1RWEZr?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "FinanceFeeds",
+   "t": 1796976293.29917,
+   "title": "Dow Jones 50,735: Futures Fall Before CPI After the Fed Hike",
+   "ts": 1796975581.0,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTzNlSlhTYVpyazgyM0N2eFY3V01nOWVTR3VXbjlHUnN3RXBYRVg1QTk1LXJwQUNVMlR1RmpBbDJSOWd1ay1pc2R4Q0VDNnhFSkhCZ3hSb1Z0Vzd4R3ozTGNNUURCR092cmVhS0hldEQ0WXhFQjV0MHgwWTFCU000WTZjM3IwUUhZUjQyMnlEanVIYWdmWEpqSjFkbFBkUTBsanN3V2tlQkR0MElObUhWMQ?oc=5"
   }
  ],
  "journal": [],
@@ -1774,6 +1774,7 @@
   "8a93edd8d7df": 1796675872.838015,
   "8ab9529ac9a4": 1796729100.512264,
   "8ad78d46d093": 1796734091.383578,
+  "8adad557570c": 1796976293.29917,
   "8ae085752803": 1796895295.184723,
   "8af4ad1faeeb": 1796635844.26538,
   "8b398162b552": 1796750371.105336,
@@ -13865,6 +13866,22 @@
     "strategist",
     "valuation",
     "why"
+   ]
+  },
+  "8adad557570c": {
+   "t": 1796976293.29917,
+   "tk": null,
+   "w": [
+    "50",
+    "735",
+    "before",
+    "cpi",
+    "dow",
+    "fall",
+    "fed",
+    "futures",
+    "hike",
+    "jones"
    ]
   },
   "8ae085752803": {
