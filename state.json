@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797007849.34977,
-   "title": "Tesla: Why Losing SpaceX Might Be The Better Deal (NASDAQ:TSLA)",
-   "ts": 1797007472.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1J6YmxZOFNLOUxYWm9feGk5b2NtUGc1WWlqQ3ZKZzl4YmNvaGxGbFIwY2FmOGVTbGR0N2ZPMThpbWhFVWw5bVU5T1VKTzZtbVllOFQ5VFd5cXV5WmtkekhMNmRiX1B0MEJYMzM1T1Q1WDZDWFh2OTNlTWEteFdjbzlHYzB5UmFMeTFIZG1wTWkzUTg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797008235.763645,
-   "title": "Allegiant Travel climbs 13% as airline peers rally",
-   "ts": 1797007903.0,
-   "url": "https://seekingalpha.com/news/4681697-allegiant-travel-climbs-13-percent-as-airline-peers-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797008982.507658,
@@ -979,6 +961,24 @@
    "title": "Nvidia is giving newer hires extra stock - Business Insider. $NVDA|FJ",
    "ts": 1797025052.0,
    "url": "https://t.me/FinancialJuice/153022"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797025702.176643,
+   "title": "Microsoft released patches for two critical vulnerabilities. $MSFT|FJ",
+   "ts": 1797025442.0,
+   "url": "https://t.me/FinancialJuice/153025"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797025702.176643,
+   "title": "Microsoft tracks active exploit of two critical vulnerabilities. $MSFT|FJ",
+   "ts": 1797025378.0,
+   "url": "https://t.me/FinancialJuice/153023"
   }
  ],
  "journal": [],
@@ -1537,6 +1537,7 @@
   "5c891279ec5e": 1797005953.932264,
   "5cb337ca7490": 1796843526.385863,
   "5ccf70bcb355": 1796985680.685472,
+  "5cd529f6fd71": 1797025702.176643,
   "5d21b029bef5": 1796851775.783181,
   "5d2f5849fa6b": 1796937227.68124,
   "5d3437557c7f": 1796715895.650439,
@@ -1673,6 +1674,7 @@
   "7885efa0aace": 1796837438.30377,
   "78a00cf3ea4b": 1796830405.968528,
   "78cdc449cdd8": 1796888005.781845,
+  "7903444e3c1b": 1797025702.176643,
   "7926504bcb41": 1796910076.331013,
   "794aa010c98e": 1796845422.904535,
   "79740c93fa1a": 1797002281.636215,
@@ -1697,7 +1699,6 @@
   "7d5c66bf80d8": 1796844969.675792,
   "7d940e2e6608": 1796726274.097538,
   "7ddad02ed93d": 1797001447.839576,
-  "7de4f174aa4f": 1796679885.499225,
   "7e00101c408a": 1796852346.529498,
   "7e575f39ecfc": 1796848494.737773,
   "7ea584d609eb": 1796749119.049213,
@@ -2205,7 +2206,6 @@
   "d984904750a8": 1796812762.35679,
   "d9c4d171d161": 1796803930.086651,
   "da7d8251e9f8": 1796982539.633504,
-  "dad87cbc93fa": 1796679885.499225,
   "db2fd568c4ef": 1796831849.857804,
   "db5a9a73516d": 1796845422.904535,
   "db7b81ac3db6": 1796913776.763364,
@@ -10372,6 +10372,19 @@
     "wrap"
    ]
   },
+  "5cd529f6fd71": {
+   "t": 1797025702.176643,
+   "tk": null,
+   "w": [
+    "critical",
+    "microsoft",
+    "msft",
+    "patches",
+    "released",
+    "two",
+    "vulnerabilities"
+   ]
+  },
   "5d21b029bef5": {
    "t": 1796851775.783181,
    "tk": null,
@@ -12403,6 +12416,20 @@
     "under"
    ]
   },
+  "7903444e3c1b": {
+   "t": 1797025702.176643,
+   "tk": null,
+   "w": [
+    "active",
+    "critical",
+    "exploit",
+    "microsoft",
+    "msft",
+    "tracks",
+    "two",
+    "vulnerabilities"
+   ]
+  },
   "7926504bcb41": {
    "t": 1796910076.331013,
    "tk": null,
@@ -12763,23 +12790,6 @@
     "investigation",
     "nvidia",
     "tumble"
-   ]
-  },
-  "7de4f174aa4f": {
-   "t": 1796679885.499225,
-   "tk": null,
-   "w": [
-    "1",
-    "10",
-    "4",
-    "500",
-    "ahead",
-    "chipmakers",
-    "drop",
-    "falls",
-    "fed",
-    "sinks",
-    "tesla"
    ]
   },
   "7e00101c408a": {
@@ -20371,22 +20381,6 @@
     "nvda",
     "playbook",
     "sales"
-   ]
-  },
-  "dad87cbc93fa": {
-   "t": 1796679885.499225,
-   "tk": null,
-   "w": [
-    "168",
-    "billion",
-    "entire",
-    "erases",
-    "merger",
-    "record",
-    "run",
-    "spacex",
-    "tesla",
-    "wipeout"
    ]
   },
   "db2fd568c4ef": {
