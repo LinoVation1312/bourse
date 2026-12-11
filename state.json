@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Moomoo",
-   "t": 1797002281.636215,
-   "title": "U.S. Stock Market Movements | NVIDIA to Change Chip Supply Model; Dell (DELL.US) Falls Nearly 7% in Early Trading",
-   "ts": 1797001691.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbmo5VThrSGR4eFlCd0stRnBWSUM0Y2ZvQnZWcXJLZGJwNFpBYy13OEZ1VlF2cDZjMExNekRKUHFHMjlBT0sxdTlpSDFWekwtZHg5TzJUcFZ3YmZGUi1ObUlNajUwOERpdzdFRWpMN1NFNkV2NGx1UEVuT09NckhPaUx4RE5nM2FvYVRIWUcyMzRXNkJhTWI3bGM2ZTlHQi1xY1EwQktXSQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797002281.636215,
-   "title": "House Minority Leader Jeffries on Nvidia: Still a lot we need to learn. $NVDA|FJ",
-   "ts": 1797002090.0,
-   "url": "https://t.me/FinancialJuice/152912"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797002281.636215,
-   "title": "Fed's Goolsbee: I think data center inflation is starting to spread out|FJ",
-   "ts": 1797001984.0,
-   "url": "https://t.me/FinancialJuice/152911"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797002281.636215,
@@ -979,6 +952,33 @@
    "title": "Fed's Waller: CPI report was softer but not where it needs to be|FJ",
    "ts": 1797016836.0,
    "url": "https://t.me/FinancialJuice/152981"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797017882.91242,
+   "title": "NYMEX WTI crude futures settle at $77.20 a barrel, down $4.71, 5.75%|FJ",
+   "ts": 1797017475.0,
+   "url": "https://t.me/FinancialJuice/152988"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797017882.91242,
+   "title": "Fed's Waller: US households are facing a very high price-to-income ratio when it comes to buying a house; cutting interest rates won't automatically improve affordability|FJ",
+   "ts": 1797017408.0,
+   "url": "https://t.me/FinancialJuice/152987"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investor's Business Daily",
+   "t": 1797017882.91242,
+   "title": "Memory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck",
+   "ts": 1797016680.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPajZqV0xlYXpkckdSMzhjMHpCbnE5Q3dvSFpVSzNuY1h5ZERQSnpEcm1RSmN1YUVjTzlKSlo2WTdHeGRUQUswRzRmSzhrdkZoTHRDeDRqcDRHNm9hdU41bTJlQm9MbW5rRWRxZVRnbmtma2lOMXZGR0Zib1NCMnFPUkhKYURidWpiemM0LVk0VEwydHJaVlBIM0Q0ejJCM1V2aWc?oc=5"
   }
  ],
  "journal": [],
@@ -1448,6 +1448,7 @@
   "4862ea0b8c68": 1796901503.456533,
   "488a529d6ea2": 1796925896.223186,
   "489ce0e63def": 1796935489.478822,
+  "48a9ccad2109": 1797017882.91242,
   "48bd483cd8a3": 1796725754.908898,
   "48d6ff747ded": 1796750371.105336,
   "493fff69333d": 1796913776.763364,
@@ -1925,6 +1926,7 @@
   "a0e05a696242": 1796996372.513144,
   "a0e0de466d4e": 1796838369.361487,
   "a0f1a53458c2": 1796846347.788154,
+  "a11ab54170e5": 1797017882.91242,
   "a11abea65e47": 1796910076.331013,
   "a12557ebfcdc": 1796915451.944164,
   "a13a0fd19e1f": 1797011174.445603,
@@ -2340,6 +2342,7 @@
   "f04fdbc91b34": 1796710729.260359,
   "f08847dd1d0c": 1796825473.988255,
   "f136d3a1c563": 1796734485.628459,
+  "f1993759ab87": 1797017882.91242,
   "f1c1f17f77f6": 1796735653.423739,
   "f1c41c77222f": 1796727100.260646,
   "f1c859f73809": 1796852745.181419,
@@ -9090,6 +9093,32 @@
     "fails",
     "house",
     "vote"
+   ]
+  },
+  "48a9ccad2109": {
+   "t": 1797017882.91242,
+   "tk": null,
+   "w": [
+    "affordability",
+    "automatically",
+    "buying",
+    "comes",
+    "cutting",
+    "facing",
+    "fed",
+    "high",
+    "house",
+    "households",
+    "improve",
+    "income",
+    "interest",
+    "price",
+    "rates",
+    "ratio",
+    "very",
+    "waller",
+    "when",
+    "won"
    ]
   },
   "48bd483cd8a3": {
@@ -16266,6 +16295,22 @@
     "will"
    ]
   },
+  "a11ab54170e5": {
+   "t": 1797017882.91242,
+   "tk": null,
+   "w": [
+    "also",
+    "deck",
+    "due",
+    "earnings",
+    "giant",
+    "memory",
+    "micron",
+    "nike",
+    "oracle",
+    "rallies"
+   ]
+  },
   "a12557ebfcdc": {
    "t": 1796915451.944164,
    "tk": null,
@@ -22505,6 +22550,24 @@
     "rebounds",
     "requirements",
     "safety"
+   ]
+  },
+  "f1993759ab87": {
+   "t": 1797017882.91242,
+   "tk": null,
+   "w": [
+    "20",
+    "4",
+    "5",
+    "71",
+    "75",
+    "77",
+    "barrel",
+    "crude",
+    "futures",
+    "nymex",
+    "settle",
+    "wti"
    ]
   },
   "f1c41c77222f": {
