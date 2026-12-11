@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797001447.839576,
-   "title": "US Rep. Waters asks SEC to probe Huang reinstatement - WSJ $NVDA|FJ",
-   "ts": 1797001425.0,
-   "url": "https://t.me/FinancialJuice/152904"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Investor's Business Daily",
-   "t": 1797001447.839576,
-   "title": "'Buy Now, Pay Later' Platform Sezzle Soars 130% And Wins Over Wall Street",
-   "ts": 1797000480.0,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcmdFT3p4V2lzaXVkY2xXUHRuXzNpSVhSdUJFZGhwWlFKakN6V1c5V0VoSzFVZVFWRkdBVVplUk1BWGotVlhjT0lqV1hqYXVZLVFDRDdaR3JnWjlWUHVRUUNMbHcxOV9YaVJ1dDVsTzRVdk9NVTRIT1NYcW5sRDZ1Z09JTUFOYkZ6WXRpdjJDTGVVc1Y5QnBhc0hDbzdNWnNyandTRDRfMXcyQkxqSDJYeHJTQkFVa09uc1gtbGxrOU81aUxlOFE4?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
@@ -979,6 +961,24 @@
    "title": "Airline stocks surge as oil prices fall to lowest point since August",
    "ts": 1797013951.0,
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWRaWVI2M1dEN0dqaFJFdXJFX1p4RDN5cFlTaUZ6bElYcFlkbmJ4LUZiMWVWcnV0UlY5Zmg4T05Kb0VHOWhPQmdsV3U0QzBRVXFuaHFTUXJuRThIcWhJdDBHM2RVWjJZN21pNzRZNHpIdlI0VHh5clEtSE8zM1Q4VDlpRnNSdUd2VllodDNNY3ZsMVRyclZCekZfbUdXTmFqWkJxWEZ2V2ZmUjVocHU1c2FaaURMSE90Qnl4N2s4ZmhjU25zR2ZlN0NWeWc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797016741.326097,
+   "title": "Fed's Waller: Can't assume more supply shocks won't emerge; 'looking through' individual supply shocks assumes no further shocks will arrive, could put inflation expectations at risk.|FJ",
+   "ts": 1797016593.0,
+   "url": "https://t.me/FinancialJuice/152977"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797016741.326097,
+   "title": "Fed's Waller: Need to see inflation declines sticking before cuts.|FJ",
+   "ts": 1797016500.0,
+   "url": "https://t.me/FinancialJuice/152973"
   }
  ],
  "journal": [],
@@ -1276,7 +1276,6 @@
   "2a4c235d57f9": 1796836984.882829,
   "2aac2ee64eaa": 1796821911.581919,
   "2af3abde8dbe": 1796729933.291108,
-  "2b02216f4f81": 1796670730.526723,
   "2b05492fca23": 1796984408.358318,
   "2b3b87f4750c": 1796843526.385863,
   "2b62d0291b2a": 1796901503.456533,
@@ -1401,6 +1400,7 @@
   "40071de0a0de": 1796755850.657637,
   "40113f4b1c71": 1796839185.857299,
   "4042fdb783ff": 1796837942.623423,
+  "4061f06eb8a1": 1797016741.326097,
   "408a59567a41": 1796834772.080396,
   "4095ff566caa": 1796729523.715192,
   "40ab357b2621": 1796919610.738579,
@@ -1475,7 +1475,6 @@
   "4d77eb87b50d": 1796847957.466908,
   "4d9a448d7053": 1796752521.510407,
   "4da2feaad95b": 1796913175.46386,
-  "4dfc7cd808be": 1796670730.526723,
   "4e37b8393110": 1796805719.481862,
   "4e402a8daf90": 1796910076.331013,
   "4e6cca4ac7c5": 1797014594.73968,
@@ -1509,7 +1508,6 @@
   "5553a235c94a": 1796744348.700362,
   "557e7cd0f26d": 1796830405.968528,
   "55b8669c1499": 1796935043.854364,
-  "56be5a5836c0": 1796670730.526723,
   "57086e70129e": 1796933127.292036,
   "5777bb08ed5a": 1796711750.258106,
   "577f76e0f173": 1796761525.177249,
@@ -1927,7 +1925,6 @@
   "a12557ebfcdc": 1796915451.944164,
   "a13a0fd19e1f": 1797011174.445603,
   "a14de8867826": 1796728249.437963,
-  "a1a1acc7bba3": 1796670730.526723,
   "a1a9a00fdf5f": 1797010728.478418,
   "a1fd97d9f19d": 1796828242.479817,
   "a20ca7cad549": 1796838792.800666,
@@ -1971,7 +1968,6 @@
   "aad5b5065a5a": 1797013118.568981,
   "aae84f03c21f": 1796983618.148315,
   "ab463745666c": 1796752104.525626,
-  "ab662d305c73": 1796670730.526723,
   "ab6c208c9c57": 1796840953.193283,
   "ab7cfd41e7ed": 1796926918.180058,
   "ab836f249ce0": 1797000478.062952,
@@ -2061,7 +2057,6 @@
   "bcac792d5908": 1796843526.385863,
   "bcfb4ed149f4": 1796897786.726535,
   "bd2d46ad5eb4": 1796909418.591906,
-  "bdf8cffe0b89": 1796670730.526723,
   "be33f2ce3610": 1796843975.715265,
   "be48c82cf1e9": 1796923875.277005,
   "be661c3f435b": 1796914222.69716,
@@ -2214,7 +2209,6 @@
   "d8ba5ea52f14": 1796675872.838015,
   "d8d7adefe7d5": 1796938311.493186,
   "d917be7d7c30": 1796807495.355366,
-  "d93d9f756132": 1796670730.526723,
   "d979103baa92": 1796910533.72042,
   "d984904750a8": 1796812762.35679,
   "d9c4d171d161": 1796803930.086651,
@@ -2239,6 +2233,7 @@
   "dfb0fabcc3db": 1796938311.493186,
   "dfc5bd581f50": 1796888652.169592,
   "dfcdca39d250": 1797009564.926696,
+  "dfdf21caeb2b": 1797016741.326097,
   "dffe96601aa2": 1796767885.222063,
   "e0035847b008": 1797006728.523109,
   "e032b4da951b": 1796904056.343537,
@@ -2255,7 +2250,6 @@
   "e25ac6c3cc47": 1796919610.738579,
   "e29c04fa1f5a": 1797001447.839576,
   "e2ca4be7dfd4": 1796920299.856689,
-  "e2d9e44d6adf": 1796670730.526723,
   "e2e9a1e66ff0": 1796890855.112016,
   "e2f13f68d6f8": 1796832734.064049,
   "e2ff6ce9127d": 1796802617.312243,
@@ -6430,22 +6424,6 @@
     "plunged"
    ]
   },
-  "2b02216f4f81": {
-   "t": 1796670730.526723,
-   "tk": null,
-   "w": [
-    "102",
-    "7203",
-    "appears",
-    "cheap",
-    "five",
-    "run",
-    "still",
-    "toyota",
-    "tse",
-    "year"
-   ]
-  },
   "2b05492fca23": {
    "t": 1796984408.358318,
    "tk": null,
@@ -8366,6 +8344,21 @@
     "rally"
    ]
   },
+  "4061f06eb8a1": {
+   "t": 1797016741.326097,
+   "tk": null,
+   "w": [
+    "before",
+    "cuts",
+    "declines",
+    "fed",
+    "inflation",
+    "need",
+    "see",
+    "sticking",
+    "waller"
+   ]
+  },
   "408a59567a41": {
    "t": 1796834772.080396,
    "tk": null,
@@ -9497,29 +9490,6 @@
     "see",
     "stress",
     "system"
-   ]
-  },
-  "4dfc7cd808be": {
-   "t": 1796670730.526723,
-   "tk": null,
-   "w": [
-    "believes",
-    "bid",
-    "but",
-    "can",
-    "carried",
-    "collapse",
-    "deal",
-    "gene",
-    "glj",
-    "gone",
-    "happen",
-    "merger",
-    "munster",
-    "spcx",
-    "still",
-    "talks",
-    "tsla"
    ]
   },
   "4e6cca4ac7c5": {
@@ -16262,20 +16232,6 @@
     "support"
    ]
   },
-  "a1a1acc7bba3": {
-   "t": 1796670730.526723,
-   "tk": null,
-   "w": [
-    "equity",
-    "fall",
-    "intraday",
-    "markets",
-    "nvidia",
-    "tech",
-    "tesla",
-    "weigh"
-   ]
-  },
   "a1a9a00fdf5f": {
    "t": 1797010728.478418,
    "tk": null,
@@ -16955,25 +16911,6 @@
     "rebound",
     "soars",
     "today"
-   ]
-  },
-  "ab662d305c73": {
-   "t": 1796670730.526723,
-   "tk": null,
-   "w": [
-    "deux",
-    "elon",
-    "entre",
-    "explique",
-    "groupes",
-    "musk",
-    "mégafusion",
-    "phares",
-    "pourquoi",
-    "spacex",
-    "tesla",
-    "vous",
-    "échoué"
    ]
   },
   "ab6c208c9c57": {
@@ -18284,23 +18221,6 @@
     "podcast",
     "street",
     "wall"
-   ]
-  },
-  "bdf8cffe0b89": {
-   "t": 1796670730.526723,
-   "tk": null,
-   "w": [
-    "board",
-    "china",
-    "deal",
-    "huang",
-    "jensen",
-    "nvidia",
-    "plunge",
-    "return",
-    "secret",
-    "sued",
-    "surfaces"
    ]
   },
   "be33f2ce3610": {
@@ -20556,21 +20476,6 @@
     "upside"
    ]
   },
-  "d93d9f756132": {
-   "t": 1796670730.526723,
-   "tk": null,
-   "w": [
-    "alongside",
-    "amd",
-    "chip",
-    "fell",
-    "names",
-    "nvidia",
-    "other",
-    "today",
-    "why"
-   ]
-  },
   "d979103baa92": {
    "t": 1796910533.72042,
    "tk": null,
@@ -20923,6 +20828,33 @@
     "will"
    ]
   },
+  "dfdf21caeb2b": {
+   "t": 1797016741.326097,
+   "tk": null,
+   "w": [
+    "arrive",
+    "assume",
+    "assumes",
+    "can",
+    "could",
+    "emerge",
+    "expectations",
+    "fed",
+    "further",
+    "individual",
+    "inflation",
+    "looking",
+    "more",
+    "put",
+    "risk",
+    "shocks",
+    "supply",
+    "through",
+    "waller",
+    "will",
+    "won"
+   ]
+  },
   "dffe96601aa2": {
    "t": 1796767885.222063,
    "tk": null,
@@ -21154,22 +21086,6 @@
     "panda",
     "rates",
     "taps"
-   ]
-  },
-  "e2d9e44d6adf": {
-   "t": 1796670730.526723,
-   "tk": null,
-   "w": [
-    "bhf",
-    "crash",
-    "csiq",
-    "here",
-    "investors",
-    "lows",
-    "multi",
-    "watching",
-    "what",
-    "year"
    ]
   },
   "e2e9a1e66ff0": {
