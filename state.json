@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "BFM",
-   "t": 1797006728.523109,
-   "title": "L’Union européenne adopte un 22e paquet de sanctions contre la Russie et prolonge de trois ans celles existantes",
-   "ts": 1797006690.0,
-   "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/l-union-europeenne-adopte-un-22e-paquet-de-sanctions-contre-la-russie-et-prolonge-de-trois-ans-celles-existantes_AD-202612110655.html"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797006728.523109,
-   "title": "Applied Digital Slides 6% and Is Down 32% in a Week Despite a New $1 Billion AI Data Center Lease as Debt Worries Weigh on the Stock",
-   "ts": 1797004954.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQkxDWUtFTlVIZ0dGTkJqaE9JZVFveFNYazNmZXFuWjlydGpkT0ZxZUNEZkN6N1VzejBEV0lOS2xJZDBQdDJzelNkakdGcWNuY1NqeXVhNmNJM2RGMzFYN29hM09nQVUxZ3BSX3pVdUpqeXJRU2gyWTlFdzM2SEVyTTdlX3g1SS1jd0xhb3BWRnB1MTdnckVFclRB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1797006728.523109,
-   "title": "Nasdaq rallies 1%, but stocks still head for losing week after brutal sell-off: Live updates",
-   "ts": 1797004050.0,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1797006728.523109,
@@ -979,6 +952,33 @@
    "title": "Eli Lilly raises quarterly dividend by 15% to $1.99/share",
    "ts": 1797023046.0,
    "url": "https://seekingalpha.com/news/4681855-eli-lilly-raises-quarterly-dividend-by-15-to-199share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "neg",
+   "score": 9,
+   "src": "Yahoo Finance",
+   "t": 1797023846.952384,
+   "title": "Optimum Communications Stock Plunges as Much as 25% After Hours on a Chapter 11 Report",
+   "ts": 1797022357.0,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX1d0Q0xGeEdXckxnN2NpRUFxSERXeDMxei1qZ0lwQlFjNXF0TG53ZU5UcE9HQzFVSmlCQktkT2tjTnVQX1AzOU1WWXdZOTJhdkpmckFVNUxWWnBScnYtU1gyakhaWjU0Uk00TDNlbFctZkVqeldjUVpQd1VfY1BjZ0k1QnMtY0h3S21rbGtYdFF3T2lyNENCRXdiS3RzY3JPdFZJMmhQaW9CQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1797023846.952384,
+   "title": "Tesla Merger Deal Made No Sense for SpaceX: Chanos",
+   "ts": 1797023333.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/tesla-merger-deal-made-no-sense-for-spacex-chanos-video"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797023846.952384,
+   "title": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
+   "ts": 1797023023.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/fintech-with-venezuelan-oil-stakes-is-in-ipo-talks-with-banks"
   }
  ],
  "journal": [],
@@ -1310,7 +1310,6 @@
   "310082781356": 1796742352.142989,
   "3118971ec364": 1796847282.503935,
   "3160cdc0c3b3": 1796843526.385863,
-  "317242cfda48": 1796678120.247187,
   "318c7d722ef0": 1796797330.872909,
   "31982c634e17": 1796797330.872909,
   "31f2ad3a108b": 1796743497.032661,
@@ -1318,7 +1317,6 @@
   "321d162f0bc5": 1796765571.6412,
   "323919925337": 1796830988.467817,
   "3260a13d4037": 1796743923.863047,
-  "3271f95efbf7": 1796677622.321531,
   "32ac941bf3b7": 1796932116.486453,
   "32cd0799e764": 1796803930.086651,
   "32d1825ee61f": 1796843526.385863,
@@ -1596,7 +1594,6 @@
   "67a2cf8619da": 1796811376.552906,
   "67dca0db1b89": 1796722421.909056,
   "67f055145519": 1796889141.224663,
-  "68005703e179": 1796678120.247187,
   "68064cf9e700": 1796846347.788154,
   "6813ab1711db": 1796901503.456533,
   "68bdc5b0190d": 1796726274.097538,
@@ -1759,7 +1756,6 @@
   "875e6120a8e9": 1796922370.020125,
   "876bf6f59c01": 1796970119.03879,
   "8775290a065b": 1797006728.523109,
-  "87a44f28d7fd": 1796678120.247187,
   "87a57726de3c": 1797000914.559362,
   "882e4614ea38": 1796826180.541213,
   "882fe0cfe486": 1796853555.644292,
@@ -1811,6 +1807,7 @@
   "90f1d107e884": 1796900700.09421,
   "910df26d4603": 1796978165.561864,
   "911a909ace03": 1796737864.896938,
+  "9139e4559cd5": 1797023846.952384,
   "913b45b6fc25": 1796802124.101566,
   "913eb7ebc21b": 1796886118.379296,
   "914d326baa0b": 1796923875.277005,
@@ -1891,7 +1888,6 @@
   "9d18544f561e": 1796797330.872909,
   "9d27afda643a": 1796737439.365519,
   "9d3d303b2c3d": 1796821911.581919,
-  "9d450422c70c": 1796677622.321531,
   "9d5b36437e10": 1796748332.33341,
   "9e05231ec743": 1796717669.908483,
   "9e24dff7547c": 1796854429.581005,
@@ -1987,6 +1983,7 @@
   "ad3e3d96f837": 1796733698.285158,
   "ad69dcaf5f8d": 1796845422.904535,
   "ad6efd3db65e": 1796938311.493186,
+  "ad7318c459a7": 1797023846.952384,
   "ada2cd21439c": 1796913776.763364,
   "adf85e450682": 1796930686.495408,
   "ae0cf4111bfc": 1796939713.95455,
@@ -2124,7 +2121,6 @@
   "c83ff782e35c": 1796895295.184723,
   "c841ee85c0b7": 1796939713.95455,
   "c85675c65fe5": 1796971527.811411,
-  "c858c82cac9d": 1796677622.321531,
   "c88cb5cbc7a6": 1796828242.479817,
   "c89098b08d49": 1796978165.561864,
   "c90c6045ab59": 1796917585.11023,
@@ -2153,6 +2149,7 @@
   "cc814045ff5f": 1796740582.685978,
   "cc86d33d5fe4": 1796850726.436804,
   "cc8be80380f9": 1796939277.191817,
+  "cc9f30d53acf": 1797023846.952384,
   "ccdaaac54e44": 1796891785.609064,
   "ccdc205b9266": 1797011174.445603,
   "cd01479f437b": 1796711750.258106,
@@ -7016,22 +7013,6 @@
     "reserve"
    ]
   },
-  "317242cfda48": {
-   "t": 1796678120.247187,
-   "tk": null,
-   "w": [
-    "call",
-    "close",
-    "deep",
-    "fall",
-    "merger",
-    "nvidia",
-    "off",
-    "red",
-    "spacex",
-    "tesla"
-   ]
-  },
   "318c7d722ef0": {
    "t": 1796797330.872909,
    "tk": null,
@@ -7142,28 +7123,6 @@
     "sanctions",
     "shipping",
     "transported"
-   ]
-  },
-  "3271f95efbf7": {
-   "t": 1796677622.321531,
-   "tk": null,
-   "w": [
-    "2",
-    "20",
-    "actualités",
-    "après",
-    "bas",
-    "bitcoin",
-    "btc",
-    "historique",
-    "indice",
-    "local",
-    "peur",
-    "plancher",
-    "plus",
-    "rebondit",
-    "son",
-    "statistiques"
    ]
   },
   "32ac941bf3b7": {
@@ -11222,20 +11181,6 @@
     "tsmc"
    ]
   },
-  "68005703e179": {
-   "t": 1796678120.247187,
-   "tk": null,
-   "w": [
-    "9",
-    "day",
-    "investor",
-    "market",
-    "repay",
-    "rpay",
-    "selloff",
-    "today"
-   ]
-  },
   "68064cf9e700": {
    "t": 1796846347.788154,
    "tk": null,
@@ -13753,25 +13698,6 @@
     "union"
    ]
   },
-  "87a44f28d7fd": {
-   "t": 1796678120.247187,
-   "tk": null,
-   "w": [
-    "1",
-    "300",
-    "dow",
-    "live",
-    "loses",
-    "nasdaq",
-    "nvidia",
-    "off",
-    "points",
-    "sell",
-    "tesla",
-    "tumbles",
-    "updates"
-   ]
-  },
   "87a57726de3c": {
    "t": 1797000914.559362,
    "tk": null,
@@ -14555,6 +14481,19 @@
     "three",
     "together",
     "trading"
+   ]
+  },
+  "9139e4559cd5": {
+   "t": 1797023846.952384,
+   "tk": null,
+   "w": [
+    "chanos",
+    "deal",
+    "made",
+    "merger",
+    "sense",
+    "spacex",
+    "tesla"
    ]
   },
   "913b45b6fc25": {
@@ -15675,23 +15614,6 @@
     "modexus",
     "premium",
     "samsung"
-   ]
-  },
-  "9d450422c70c": {
-   "t": 1796677622.321531,
-   "tk": null,
-   "w": [
-    "10",
-    "140",
-    "billion",
-    "blue",
-    "first",
-    "fundraising",
-    "origin",
-    "outside",
-    "reuters",
-    "tops",
-    "valuation"
    ]
   },
   "9d5b36437e10": {
@@ -17170,6 +17092,19 @@
     "robinhood",
     "trading",
     "volume"
+   ]
+  },
+  "ad7318c459a7": {
+   "t": 1797023846.952384,
+   "tk": null,
+   "w": [
+    "banks",
+    "fintech",
+    "ipo",
+    "oil",
+    "stakes",
+    "talks",
+    "venezuelan"
    ]
   },
   "ada2cd21439c": {
@@ -19210,20 +19145,6 @@
     "why"
    ]
   },
-  "c858c82cac9d": {
-   "t": 1796677622.321531,
-   "tk": null,
-   "w": [
-    "elon",
-    "investors",
-    "musk",
-    "sends",
-    "signal",
-    "spacex",
-    "strong",
-    "tesla"
-   ]
-  },
   "c88cb5cbc7a6": {
    "t": 1796828242.479817,
    "tk": null,
@@ -19667,6 +19588,20 @@
     "nasdaq",
     "sfix",
     "stitch"
+   ]
+  },
+  "cc9f30d53acf": {
+   "t": 1797023846.952384,
+   "tk": null,
+   "w": [
+    "11",
+    "25",
+    "chapter",
+    "communications",
+    "hours",
+    "much",
+    "optimum",
+    "plunges"
    ]
   },
   "ccdc205b9266": {
