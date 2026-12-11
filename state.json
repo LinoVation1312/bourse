@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796988568.219816,
-   "title": "Gold Fields: The Acquisition Overhang Is Gone, But The Upside Remains Limited (NYSE:GFI)",
-   "ts": 1796987413.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbVg0TjdSalZvTGtGTDZqbXVmS1ZzaWVXWTYwXy1fLUhWb0ZydUJnV1BqY21ycjk3VURsVy11dEpRQnk3R0E3V2NEMnpWZHRod09lYmpUdnEyMlpsTXBrQUlyWUtoUEdxTmJEZFlMYWhxVkw5dk5fWVNvR3FPQWZIOHZWYmNmTDM2aWRQSG0zdl91RGNYV3Z6QVpyaDV1cWJyQl9YX0pXd2J0UzU2MndIMXd0cXU4SEk?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Invezz",
@@ -979,6 +970,15 @@
    "title": "Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review",
    "ts": 1797003300.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZGc3WXVaaXhEeUhtaW91aVlNdGZyeXR2ZkpseTFMcW5ybmRiaXZZUG16blZtNmhYRHZ2T0Q5dVZNaWVUR19hbFptQmYwT3pTLUgtRjRCUnJTQlJMekhucnRLRFpvYXVXX2tsNUJxNlhtejY5RmdNRWR6LUxYdzB0Q1NlMlpKUE1Ma1c1QUJDVURBZWUtRHROWE1R?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1797004497.39046,
+   "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+   "ts": 1797004020.0,
+   "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories"
   }
  ],
  "journal": [],
@@ -1360,7 +1360,6 @@
   "381704f6b505": 1796660103.058895,
   "382554151375": 1796916034.401202,
   "385703a01f6f": 1796918162.370065,
-  "386b736d8c96": 1796658832.49517,
   "38796d8ec3dc": 1796918162.370065,
   "388c1205a9d6": 1796854979.570225,
   "3895ebbd157e": 1796728663.911021,
@@ -1973,7 +1972,6 @@
   "aaacb5749bae": 1796854979.570225,
   "aae84f03c21f": 1796983618.148315,
   "ab463745666c": 1796752104.525626,
-  "ab5646b19412": 1796658832.49517,
   "ab5eea6d7b0c": 1796660693.996089,
   "ab662d305c73": 1796670730.526723,
   "ab6c208c9c57": 1796840953.193283,
@@ -2003,6 +2001,7 @@
   "af4912f3d35c": 1796917178.24146,
   "af55d8c629f0": 1796753912.226062,
   "afa9c3cb70e3": 1796846347.788154,
+  "afefdafb5f09": 1797004497.39046,
   "b00779e5cad3": 1796724823.410739,
   "b007c244a61e": 1796740582.685978,
   "b03cfa265f11": 1796811376.552906,
@@ -2347,7 +2346,6 @@
   "f1c41c77222f": 1796727100.260646,
   "f1c859f73809": 1796852745.181419,
   "f2023b3c0618": 1796767885.222063,
-  "f20cc26f4a17": 1796658832.49517,
   "f233f142c14c": 1796918162.370065,
   "f264104cb930": 1796827850.237367,
   "f27e7ba25940": 1796740965.80937,
@@ -7800,20 +7798,6 @@
     "nvidia",
     "rate",
     "sozzi"
-   ]
-  },
-  "386b736d8c96": {
-   "t": 1796658832.49517,
-   "tk": null,
-   "w": [
-    "canceled",
-    "hurting",
-    "merger",
-    "spacex",
-    "talks",
-    "tesla",
-    "why",
-    "worse"
    ]
   },
   "38796d8ec3dc": {
@@ -16956,25 +16940,6 @@
     "today"
    ]
   },
-  "ab5646b19412": {
-   "t": 1796658832.49517,
-   "tk": null,
-   "w": [
-    "11",
-    "345",
-    "63",
-    "82",
-    "end",
-    "plunge",
-    "risks",
-    "spacex",
-    "support",
-    "talks",
-    "tesla",
-    "testing",
-    "tsla"
-   ]
-  },
   "ab5eea6d7b0c": {
    "t": 1796660693.996089,
    "tk": "NVDA",
@@ -17418,6 +17383,26 @@
     "supply",
     "there",
     "warsh"
+   ]
+  },
+  "afefdafb5f09": {
+   "t": 1797004497.39046,
+   "tk": null,
+   "w": [
+    "avert",
+    "battles",
+    "budget",
+    "but",
+    "congress",
+    "get",
+    "government",
+    "looks",
+    "more",
+    "next",
+    "poised",
+    "ready",
+    "shutdown",
+    "year"
    ]
   },
   "b00779e5cad3": {
