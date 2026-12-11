@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "Robin J Brooks | Substack",
-   "t": 1796935043.854364,
-   "title": "The Fed Gets the Sell-Off It Deserves",
-   "ts": 1796934596.0,
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TSEloNWpMTHN6cV81ODRsclpOc090UUhCR19ETV9iWkpNNV9OeVFVLU80bjZZdlpKZFpWM3VWWTdoc01YWFVjT25MVm5NdEo0MjlJODNVOUZhTlY3YXNRQk5pWjZ1bUNaQ1pFcmMxRVhLT1k2b09kUXQyNmdQdw?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup",
    "ts": 1796980905.0,
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Invezz",
+   "t": 1796982971.199313,
+   "title": "Why Michael Burry wants to buy more Birkenstock stock after its 23% crash",
+   "ts": 1796982560.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeTVQWFl5anZ6M3hvU3JCbmJ1UDZfVWIxVFNFVzNnMWMtWldqaWJVbUNvcy1TTzZWeGVQWmVYWTI3YWoxLTItaEN4ck9WQXpUajFBQk8wZ0pxajJEcFpKd3FHZjJDcHIySXdqS1I3blhFSHgtY1c1bE1nMnJvc0JrTzl2a0duVW9BMzlkX0NHSUJJekh2MDhF?oc=5"
   }
  ],
  "journal": [],
@@ -1450,6 +1450,7 @@
   "48bd483cd8a3": 1796725754.908898,
   "48d6ff747ded": 1796750371.105336,
   "493fff69333d": 1796913776.763364,
+  "49a716268a3e": 1796982971.199313,
   "49cb4f3be20f": 1796845889.423512,
   "49d175fe8382": 1796978165.561864,
   "49f7fe08b8b7": 1796844969.675792,
@@ -9095,6 +9096,21 @@
     "related",
     "revealing",
     "securities"
+   ]
+  },
+  "49a716268a3e": {
+   "t": 1796982971.199313,
+   "tk": null,
+   "w": [
+    "23",
+    "birkenstock",
+    "burry",
+    "buy",
+    "crash",
+    "michael",
+    "more",
+    "wants",
+    "why"
    ]
   },
   "49cb4f3be20f": {
