@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "Invezz",
-   "t": 1796994911.835534,
-   "title": "Why Nvidia, AMD, Intel stocks are rising premarket after Thursday’s steep sell-off",
-   "ts": 1796994266.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZUFOdjdzUzRiNDZoVUdTRkkyNXR2aHJRekRPZ3dIUjhKU2NuRDh5WUJhdHo5X195TjFCZzhTXzAyNFdLWEQyZ29nVGdyOUJ0MTY1dGdUa0ZpNTNBZkRKbkFQek9XZ2FtV1BHbXpTWTZEbmFPQTlrRUQzZEpaWWRJUnBlUk9hVm13TTNvYVN1TzVTOVBYWDhremtLajhfbUdrY0p6WTBGV2RRaEF1QXlpR2djVnBZSElCUGc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1796994911.835534,
-   "title": "RH points to high mortgage rates and tariffs as major headwinds (RH:NYSE)",
-   "ts": 1796994276.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZzd3ZWQVdzZEIwcW1GZGlpMlJlenN6TTZHMmViaUd6YkhGbmVRN2dFdW1CVmNEUm1qT3BoUTJjVVE5RndxZk05QnBkeU1EVjNadThORmQ3WnRCd0N6SE84MHdtYl8tYWdfMnBOVDJ6WnhKLVY3ZUhqaDlzeHdXYzVoVmYzcEhUX3JQa1E2RGE0dklLNGRUYWRvdURZRzJzbzFn?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "investingLive",
-   "t": 1796994911.835534,
-   "title": "investingLive European session wrap: US futures fight back as oil prices tumble",
-   "ts": 1796992938.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeW5sZzRVNjF0a01zbF9IMDZrdUoxRHM5S2VmdEZfdHFSVVNnM3hpTGh3azZrbkthTXRaUlRqQ296VXhtTFB5eU5tQTc3cFBCU1QxMEV1S3R5c2JpVDFaN2ozRWVYa016ZTZyN3RRMTU2TVZ5QUJwYm1yV2M4cVFENlJBUGJrQkhLODBwNkNDLVdjLVB3OXU3OENqaXlxRGFwUW1TRFlDeGdWaTBGWkRR?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Livemint",
@@ -979,6 +952,33 @@
    "title": "Allegiant Travel climbs 13% as airline peers rally",
    "ts": 1797007903.0,
    "url": "https://seekingalpha.com/news/4681697-allegiant-travel-climbs-13-percent-as-airline-peers-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797008982.507658,
+   "title": "Trump: We have additionally asked for ceasefires on December 24th, 25th, and 26th, and that is being considered by both sides.|FJ",
+   "ts": 1797008840.0,
+   "url": "https://t.me/FinancialJuice/152947"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797008982.507658,
+   "title": "Trump: Putin agreed to a holiday ceasefire December 31-January 2nd.|FJ",
+   "ts": 1797008763.0,
+   "url": "https://t.me/FinancialJuice/152946"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Kalkine India",
+   "t": 1797008982.507658,
+   "title": "Indian Market Preview After the US Rate Decision",
+   "ts": 1797005781.0,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNTlsT1ZkbnktM3UzNlhwcml2RE84V2NDclVqQnprNjBucmt5bzVJVGRreXBOZ0lCeW5mMUpYWUhidUZkMU9UQWp2eFlWaVNpOUtpQlVZZVpwcFNBNDJqaEdDdnctYTJFYll2alRUcERfWVhFVzM2TUJCQUVpTm5JMUVFbE5FcWxvUUxNSEdYaXc1cHhuRHEyTjdzZTNCX1hDNXpEM2tXbXFQbExrd25aTnk1SmdyWlBaN2Z1eXZxNA?oc=5"
   }
  ],
  "journal": [],
@@ -1044,7 +1044,6 @@
   "047557c79f34": 1796834232.544277,
   "04f7e6dfd14f": 1796847957.466908,
   "055e8be7aadf": 1796928437.565915,
-  "0561cb167572": 1796662757.862639,
   "056e3de7be4c": 1796756859.827788,
   "05ac5ecbc32b": 1796730343.84044,
   "05e04d622dcc": 1796754582.231749,
@@ -1238,6 +1237,7 @@
   "22c7187b53bf": 1797004966.954673,
   "22f65e865d4b": 1796847957.466908,
   "231d990935bc": 1796931656.63456,
+  "2361877ea1d7": 1797008982.507658,
   "23c9f5fff416": 1796746479.97207,
   "23e9cebeaa11": 1796893610.246735,
   "24058a70952e": 1796668718.078496,
@@ -1391,6 +1391,7 @@
   "3c959db9c8b0": 1796929307.191961,
   "3cd1e7aa2694": 1796764717.624732,
   "3d0e0551872c": 1796718374.069512,
+  "3d29ea1ca158": 1797008982.507658,
   "3d3bd31019ed": 1796923170.721505,
   "3d63ae65b07c": 1796831445.788186,
   "3de94bdfcce8": 1796921748.731177,
@@ -1633,7 +1634,6 @@
   "6efb0ce8e2a7": 1796727487.701013,
   "6f37b8654f08": 1796750801.693092,
   "6f3d659e1900": 1796753912.226062,
-  "6fdd92011350": 1796662757.862639,
   "6fe28b15dc2b": 1796668718.078496,
   "7038b3b23cc6": 1796843526.385863,
   "706aacaa12ba": 1796815673.266392,
@@ -1685,7 +1685,6 @@
   "781321ebfdae": 1796739010.358478,
   "7832cd60d024": 1796903619.658591,
   "78599c655e62": 1796918162.370065,
-  "785a2182b2d1": 1796662757.862639,
   "7885efa0aace": 1796837438.30377,
   "78a00cf3ea4b": 1796830405.968528,
   "78cdc449cdd8": 1796888005.781845,
@@ -2140,7 +2139,6 @@
   "c91971a06096": 1796928864.932335,
   "c934a1e310a3": 1797007373.950651,
   "c948a0c1e848": 1796845422.904535,
-  "c99049632763": 1796662757.862639,
   "c9cb9052384a": 1796799579.273152,
   "c9ce46a56fd0": 1796928437.565915,
   "ca0c94268867": 1796818756.570337,
@@ -2187,7 +2185,6 @@
   "d1b0c9a33888": 1796713195.789816,
   "d1d0c0f17fe1": 1796754582.231749,
   "d1f93a2571d3": 1796979616.218487,
-  "d232da2cfe10": 1796662757.862639,
   "d23b783ba7df": 1796809020.047129,
   "d2eb82286b25": 1796979220.885123,
   "d3108a6de1c7": 1796728249.437963,
@@ -2389,6 +2386,7 @@
   "f9553b3e64db": 1796928864.932335,
   "f96dcca885b8": 1796681375.283734,
   "f96f49f04ef5": 1796986138.812656,
+  "f9ba1f554e53": 1797008982.507658,
   "f9d5fe8da744": 1796847282.503935,
   "fa0137c4c513": 1796844420.07948,
   "fa4005c00e04": 1796681834.702655,
@@ -2946,21 +2944,6 @@
     "returned",
     "set",
     "since"
-   ]
-  },
-  "0561cb167572": {
-   "t": 1796662757.862639,
-   "tk": null,
-   "w": [
-    "agreement",
-    "beijing",
-    "hidden",
-    "inside",
-    "last",
-    "nvidia",
-    "secret",
-    "until",
-    "week"
    ]
   },
   "056e3de7be4c": {
@@ -5803,6 +5786,25 @@
     "why"
    ]
   },
+  "2361877ea1d7": {
+   "t": 1797008982.507658,
+   "tk": null,
+   "w": [
+    "24th",
+    "25th",
+    "26th",
+    "additionally",
+    "asked",
+    "being",
+    "both",
+    "ceasefires",
+    "considered",
+    "december",
+    "have",
+    "sides",
+    "trump"
+   ]
+  },
   "23c9f5fff416": {
    "t": 1796746479.97207,
    "tk": null,
@@ -8218,6 +8220,17 @@
     "rate",
     "rise",
     "today"
+   ]
+  },
+  "3d29ea1ca158": {
+   "t": 1797008982.507658,
+   "tk": null,
+   "w": [
+    "decision",
+    "indian",
+    "market",
+    "preview",
+    "rate"
    ]
   },
   "3d63ae65b07c": {
@@ -12567,21 +12580,6 @@
     "record",
     "results",
     "surges"
-   ]
-  },
-  "785a2182b2d1": {
-   "t": 1796662757.862639,
-   "tk": null,
-   "w": [
-    "40",
-    "cac",
-    "nvidia",
-    "plie",
-    "pression",
-    "sous",
-    "street",
-    "tesla",
-    "wall"
    ]
   },
   "7885efa0aace": {
@@ -19419,30 +19417,6 @@
     "warsh"
    ]
   },
-  "c99049632763": {
-   "t": 1796662757.862639,
-   "tk": null,
-   "w": [
-    "2027",
-    "300",
-    "8",
-    "america",
-    "bank",
-    "can",
-    "encryption",
-    "get",
-    "ibm",
-    "just",
-    "past",
-    "post",
-    "push",
-    "quantum",
-    "raised",
-    "target",
-    "there",
-    "week"
-   ]
-  },
   "c9cb9052384a": {
    "t": 1796799579.273152,
    "tk": null,
@@ -20149,24 +20123,6 @@
     "que",
     "ralentit",
     "électricité"
-   ]
-  },
-  "d232da2cfe10": {
-   "t": 1796662757.862639,
-   "tk": null,
-   "w": [
-    "500",
-    "decline",
-    "dow",
-    "lead",
-    "market",
-    "nasdaq",
-    "nvidia",
-    "off",
-    "sell",
-    "tech",
-    "tesla",
-    "today"
    ]
   },
   "d23b783ba7df": {
@@ -23210,6 +23166,21 @@
     "trillion",
     "wall",
     "wipes"
+   ]
+  },
+  "f9ba1f554e53": {
+   "t": 1797008982.507658,
+   "tk": null,
+   "w": [
+    "2nd",
+    "31",
+    "agreed",
+    "ceasefire",
+    "december",
+    "holiday",
+    "january",
+    "putin",
+    "trump"
    ]
   },
   "f9d5fe8da744": {
