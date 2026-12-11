@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797002281.636215,
-   "title": "BofA's Hartnett Says Wait For Fed Rate Cuts Before Buying Risk Assets — Flags AI Debt Crisis Risk",
-   "ts": 1797001056.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzMwdTJlYlhmV1FxN3Jwel9zcHhTell4R25KVHRjQVNxMW1Vb21qZnRJY1JESUNaZlNGWW1hR0tHVVljV3d6RW9JZHBQc2tMUldyVUotekxlZm1NQW9ubE9Edm5JMVFacVpQd1RNZnpNaGhCVnpfVmF3ak4xYVlBdGIxMEpuWlNBekFWemRTb2pHSE90azExZg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1797002994.731481,
-   "title": "House Minority Leader Jeffries: Will move to end Iran war and also end tariffs in new Congress.|FJ",
-   "ts": 1797002298.0,
-   "url": "https://t.me/FinancialJuice/152916"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "Around Prague",
@@ -979,6 +961,24 @@
    "title": "Fed's Cook: Fed has to get inflation under control.|FJ",
    "ts": 1797018075.0,
    "url": "https://t.me/FinancialJuice/152995"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797018752.370087,
+   "title": "Nvidia Stock Hits a 2026 Low as Nearly $2.8 Trillion Vanishes Since October",
+   "ts": 1797015600.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORjIteUVTMVVVQ0ZPNnlEdFFNVEdPZTJJZGU5RDRETE9Iemw1U25uMmdsdlZUa2FEcTQ0ZUxhUXhLcldHTkxVWUVDamE4YklOOXJFT2JnUzlBMm5oWlBEd0hnenNsS1VoeDJJU3ZwVExsM3dXMk1pR0dCUGVLbFNFeUgwNmZqSDFwM3RzX3Z2MUJYMVVjdEE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "BFM",
+   "t": 1797018752.370087,
+   "title": "Même à Wall Street les diplômés des meilleures écoles ne sont plus à l’abri de l’IA: Goldman Sachs envisage de réduire de 10% ses embauches de jeunes banquiers",
+   "ts": 1797018067.0,
+   "url": "https://www.bfmtv.com/economie/emploi/fini-les-recrutements-et-les-stages-pour-les-jeunes-diplomes-goldman-sachs-pourrait-reduire-ses-embauches-face-aux-gains-de-productivite-permis-par-l-ia_AN-202612110807.html"
   }
  ],
  "journal": [],
@@ -1090,6 +1090,7 @@
   "0c41972eea76": 1796974868.189159,
   "0c4d20e2615c": 1796937227.68124,
   "0c4fdf061b95": 1796843975.715265,
+  "0c59de689f88": 1797018752.370087,
   "0ca126dc559d": 1796733117.050259,
   "0cadc2795b08": 1796818756.570337,
   "0cc34131bae5": 1796973487.727859,
@@ -1971,6 +1972,7 @@
   "aad5b5065a5a": 1797013118.568981,
   "aae84f03c21f": 1796983618.148315,
   "ab463745666c": 1796752104.525626,
+  "ab5f928223cd": 1797018752.370087,
   "ab6c208c9c57": 1796840953.193283,
   "ab7cfd41e7ed": 1796926918.180058,
   "ab836f249ce0": 1797000478.062952,
@@ -2145,7 +2147,6 @@
   "cadf9d137e04": 1796824231.809928,
   "caeadf81746f": 1796931137.370469,
   "cb17059a9111": 1796802124.101566,
-  "cb26a602cc78": 1796672926.759236,
   "cb75d2c4fd78": 1796820594.419353,
   "cbe38cb51713": 1796975313.293692,
   "cc2fd964a066": 1796838369.361487,
@@ -2366,6 +2367,7 @@
   "f71762784c98": 1796814075.188645,
   "f71ac515e6a2": 1796798685.032129,
   "f71b58146d33": 1796897786.726535,
+  "f727925cb5a8": 1797018752.370087,
   "f7851eed4938": 1797006728.523109,
   "f78bcdc0516f": 1796740965.80937,
   "f7b15f8d2b89": 1796940181.687879,
@@ -16973,6 +16975,23 @@
     "today"
    ]
   },
+  "ab5f928223cd": {
+   "t": 1797018752.370087,
+   "tk": null,
+   "w": [
+    "2",
+    "2026",
+    "8",
+    "hits",
+    "low",
+    "nearly",
+    "nvidia",
+    "october",
+    "since",
+    "trillion",
+    "vanishes"
+   ]
+  },
   "ab6c208c9c57": {
    "t": 1796840953.193283,
    "tk": null,
@@ -19591,21 +19610,6 @@
     "stake",
     "target",
     "tepco"
-   ]
-  },
-  "cb26a602cc78": {
-   "t": 1796672926.759236,
-   "tk": null,
-   "w": [
-    "1",
-    "5",
-    "broad",
-    "colm",
-    "columbia",
-    "market",
-    "selloff",
-    "sportswear",
-    "today"
    ]
   },
   "cb75d2c4fd78": {
@@ -22938,6 +22942,30 @@
     "two",
     "wall",
     "warsh"
+   ]
+  },
+  "f727925cb5a8": {
+   "t": 1797018752.370087,
+   "tk": null,
+   "w": [
+    "10",
+    "abri",
+    "banquiers",
+    "diplômés",
+    "embauches",
+    "envisage",
+    "goldman",
+    "jeunes",
+    "meilleures",
+    "même",
+    "plus",
+    "réduire",
+    "sachs",
+    "ses",
+    "sont",
+    "street",
+    "wall",
+    "écoles"
    ]
   },
   "f7851eed4938": {
