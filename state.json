@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Breakingthenews.net",
-   "t": 1796932116.486453,
-   "title": "Trump says Fed rate hike erased $2.3T from stock market",
-   "ts": 1796931540.0,
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSFJiSnJFSFdoM3FTSkFGUDZZbGZHVzkxLU1FaGRITzJiVDZSLXduSm1hZWpmX29ORzNfR1hPSGl4TncwY3FhVzBQN1ZyWlZ0b1piRHF2WFd0dnEyTFRjVy1lYWh5alB0WWhJZmZkX0doRk8tMHlXQXJfa3BSMkJEUF9XR1Rtc1pDWXhhWnR1NGtZNEZBMUd6ZzFZTHZCaEhCZXdMSXktZUY?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796932553.884551,
-   "title": "Billionaire Cliff Asness’ AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter",
-   "ts": 1796931508.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEtJa3kzT0J2UFl6MnFhaDRMYzVxY1pRd0VTbVp1ajFvX0dmckhfVVhuWDJ2b1Vrc1pjNEs1OENnYmVvQmhfcXZYRlFvajdVVy1kTElLZ3FvWVlLTlZ5dDdySGUyRXlmSl9UM3h1VHJUODFtS1NrQ1RnRWV2UHk2RlVCcloydTBxX3pLUUlqMWtBSmVJaTVreXlkOXNhcXF2LXR3?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 8,
-   "src": "TradingView",
-   "t": 1796933127.292036,
-   "title": "Ciena Stocks Plunge 10.81% as Fourth-Quarter Earnings Miss by 19 Cents",
-   "ts": 1796929936.0,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ1YzQjJjUXpiekJNYmhwUDB4LWVPU2x3ekx5SERNUk1pNW83TXlJQnd0YzZpTTVSaDdxdGJ0eXNWV0dqdzhFRmYzRGRLZFFPYlJNWFRBNV92b2R3a0Zhc043YlJfcHNBNXBuS2VsUm8zczlHRXFuNm5SMUhnMHBkUVZfNzlNNks1M09GTGhBcV9LRV81cjZGZTJ5T2N5eEgwUWRmSVhJUDFOQTdGOU83REhKLWVfU1NuM3FhUk5JX3lad2gwS0R0Yw?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 7,
    "src": "USA Today",
@@ -979,6 +952,33 @@
    "title": "Dow Jones futures fall as Fed rate outlook, AI sustainability fears trigger tech selloff",
    "ts": 1796974025.0,
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSTJpTGh4UEpFNkpHM180NXQxTms5NHE5VDRMZ2JGRlVCUzg0MlROQWx2YVF2aWtZenJIbVY4RmhzcHBlaTFUeWthUlNNa0R5THdKRDZlVk4yR2E4SlpMMXNsTXlUOGtZUDFlQUJXUGd6MTVKbDZqSzlVZWc5TFV5N2xwS3AwZ1lPRGFfTG02bHItNzRzZlpEcWJTS2hoS0JlZThRRTk5RUJWdjN0b3M3S0ZZQ2Z5RHNOdVJickVRQUl0STR2a2NwajNBcFREYkMxQUo1eVo4N1FiSUNkNDAzODBjQWNXSnpB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 12,
+   "src": "Nacionale",
+   "t": 1796978165.561864,
+   "title": "Why did gold drop nearly 4% and silver 8%? A Fed hike, inflation data and a stock selloff",
+   "ts": 1796977644.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdmNJOVJ1M04zSVhHbmpDWUVJbTRxcVhfRldybzZRSjlWWjlIc0NEQnN6YzA1TlVLQ3o0bmM0LVJ2SXF6QlRGVTd1OFkyNDU3aE1USDh0cXpobmhZek5FQnhIQkZSUVhUMEZrOURNNDgzb0RGYkpNY0JqcFUtY3NoSldaOThyb2J2V3NUc3hOZ2xRRUZ1eWpnR19rSzdUZGRZU0k4WHo2MkE4V1pJM2c?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "Al Jazeera",
+   "t": 1796978165.561864,
+   "title": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
+   "ts": 1796976225.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMG9jNG94U1VwcjlHd001TmQ2Zk9BTTdmRlZUV0wyTXc2Y0szRUtDaEF3RVpQZHpQNEZLc0pRaFpnOS1zMFBOa3RGRmdnbVdhSkJuUG1COXdvc3I1OUo2QTVZVlJud1V2YXFLOUpBdWFlN29CMHEySmw4UGVVNW4wTVFVencyMjExUlJNMlhmejNPRE9yaVhfTWJ0ejFjeEJKeXVBT0Z1ZndFTGdKS0lVcTBISmLSAboBQVVfeXFMTlhpNlpYM2puWXVGRW80TUlXUHFmTXBlM19vb2NUSE9RQnNUd0ZDSnJLblZ6NEV4aUh0TExXU2hVWnRSZm9pbVVvX2dQNGdXZGhNYlRXY1RjVXBFQjB5VndQTzUzbFFYUXV1Z2laclNkc05vYm9jRlB4cDZhLVR5SVRsRGQtVXlpQXcyaHdmTkEzMXRJdTBwSXVlOFBGUWJhTGh4eHdiT1dMQmdKQnkzSE1XLVJmNm1IMjdn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Benzinga",
+   "t": 1796978165.561864,
+   "title": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge",
+   "ts": 1796974597.0,
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRkk5a2RGbEg1UGpoNFFOR0dtcEFpOU83a1BMWXczeWxKMG50eXVfUEMyZ1NOQ0haSVV0MW1DSTRtdXItZTA2ZnNqYXNGdWV1NE1nUmhkSE4xMjUzVnFwdW00MGQxR3hjVURZdUFBcDRyejRoYlVaMlg5Z254SVR1M2txbjNuWkdQZmhzbWxOdGpYd25pMTFpUUNQclZTSGMtWHdzUjlKVnRJejFod0NTSVBSeVRYSTBCUnVFVURKR0diX05ZZ1BzVU93VVNreXA3c2xvWmlKTU5Ga3lTM2R5TFI0aGhpWUFfQjZRVTlxd1k?oc=5"
   }
  ],
  "journal": [],
@@ -1445,6 +1445,7 @@
   "48d6ff747ded": 1796750371.105336,
   "493fff69333d": 1796913776.763364,
   "49cb4f3be20f": 1796845889.423512,
+  "49d175fe8382": 1796978165.561864,
   "49f7fe08b8b7": 1796844969.675792,
   "4a69a4f57a12": 1796925896.223186,
   "4a8e803bd75a": 1796924923.724471,
@@ -1815,6 +1816,7 @@
   "9073016e2a98": 1796797330.872909,
   "90763fbb9971": 1796909418.591906,
   "90f1d107e884": 1796900700.09421,
+  "910df26d4603": 1796978165.561864,
   "911a909ace03": 1796737864.896938,
   "913b45b6fc25": 1796802124.101566,
   "913eb7ebc21b": 1796886118.379296,
@@ -2128,6 +2130,7 @@
   "c85675c65fe5": 1796971527.811411,
   "c858c82cac9d": 1796677622.321531,
   "c88cb5cbc7a6": 1796828242.479817,
+  "c89098b08d49": 1796978165.561864,
   "c90c6045ab59": 1796917585.11023,
   "c90e31b1c82e": 1796815673.266392,
   "c91971a06096": 1796928864.932335,
@@ -2301,6 +2304,7 @@
   "e8343af4681d": 1796846347.788154,
   "e847664a063f": 1796825473.988255,
   "e86439a3d4a5": 1796802124.101566,
+  "e8a60c9a8e1e": 1796978165.561864,
   "e8d6e3598169": 1796755449.616792,
   "e9b8d181311d": 1796802124.101566,
   "ea1effd55342": 1796809569.850726,
@@ -9044,6 +9048,19 @@
     "what"
    ]
   },
+  "49d175fe8382": {
+   "t": 1796978165.561864,
+   "tk": "NVDA",
+   "w": [
+    "export",
+    "faces",
+    "funding",
+    "nvidia",
+    "probe",
+    "project",
+    "risks"
+   ]
+  },
   "4a69a4f57a12": {
    "t": 1796925896.223186,
    "tk": null,
@@ -14439,6 +14456,20 @@
     "weekly"
    ]
   },
+  "910df26d4603": {
+   "t": 1796978165.561864,
+   "tk": null,
+   "w": [
+    "asia",
+    "fears",
+    "interest",
+    "investors",
+    "markets",
+    "plunge",
+    "rate",
+    "rattle"
+   ]
+  },
   "911a909ace03": {
    "t": 1796737864.896938,
    "tk": null,
@@ -19143,6 +19174,25 @@
     "volumes"
    ]
   },
+  "c89098b08d49": {
+   "t": 1796978165.561864,
+   "tk": null,
+   "w": [
+    "ackman",
+    "alarm",
+    "bill",
+    "could",
+    "economy",
+    "edge",
+    "fed",
+    "hike",
+    "latest",
+    "push",
+    "rate",
+    "recession",
+    "sounds"
+   ]
+  },
   "c90c6045ab59": {
    "t": 1796917585.11023,
    "tk": null,
@@ -21770,6 +21820,25 @@
     "november",
     "surges",
     "upside"
+   ]
+  },
+  "e8a60c9a8e1e": {
+   "t": 1796978165.561864,
+   "tk": null,
+   "w": [
+    "4",
+    "8",
+    "data",
+    "did",
+    "drop",
+    "fed",
+    "gold",
+    "hike",
+    "inflation",
+    "nearly",
+    "selloff",
+    "silver",
+    "why"
    ]
   },
   "e8d6e3598169": {
