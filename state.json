@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "CEO Economy",
-   "t": 1796937227.68124,
-   "title": "Wall Street sell-off deepens, erasing $1.5 trillion as Fed and AI funding fears bite",
-   "ts": 1796935202.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTjNMaFpIcmhFYXh1U21iZUlwZENMZVcwemFleC1jMDFiWGtfczFBS0xvaE05cTQtUUpTY3hnTERDVVhXM0dIWlBUSkc3WHNhRU5FRTdWdmFaYVByN3pXakIwR2ZZMnlsbWNxUmJTS1h2NGF1QUZsLVYza1BEQXRQQTZoQkY2LWxyNDdrejRRcF9fdUlkci1QVDVwbW00eXM5NUpB?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "marketscreener.com",
-   "t": 1796937227.68124,
-   "title": "US Equity Indexes Plunge as Sticky Core Inflation Backs Fed's Hawkish Pivot for 2027, Nscale Datacenter Buildout Pauses",
-   "ts": 1796936292.0,
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPR1RNY3pjXzg2N0FOVk9JSE9EbjJUcDJVMHVQVTY3YW8wQ2hja09XUTdvR0JQbDNSQV9wVXRvX2NqaDNlaFcwQ1pGNDV5NEpLY2ZXdGJ5cGNWZ0gyYkdrMXpYaExQeGhiSktEdkZjcWVoNUdzQm1oNnNGY3dnMFdlRDJiT0RCTjItZ2RWc2FOUlhVaWZYWjk2R3g4amVrLVVZbEVDaExQalB3N2dMb3pQbFFWRGN0X0x1bEFBZVhjQm15YmR4Q2RPWGRUeVdOTXk2c3BLVzhzeHgyMjJuWUk0M1Q0RHZpMms?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1796937227.68124,
-   "title": "North Korea condemns South Korea-US Nuclear Consultative Group - KCNA|FJ",
-   "ts": 1796936854.0,
-   "url": "https://t.me/FinancialJuice/152829"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "WSJ",
-   "t": 1796937227.68124,
-   "title": "Wall Street Fears Markets’ Rally Will Be Collateral Damage in Fed Inflation Fight",
-   "ts": 1796936400.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ0YxYUJkQXhGanNuMURsajNiQVdWcFplVmwybEFxajYwUTFRNXdSYjVZd3Jqa2RIY2ZFMlFiMVdJNWJZYnYtbDZ1bDhUOFdyVGpVZHlhX3kzZ2lEOG5HdG9OTnk0RWM0eUdrTkxmRVFhUDUxZ25ocHpsbm50dWhicnBsRFdiWms3aHB2bkZ0cmc4ckgyUVVlT09HUmZyeGtPbFN0X0NoaHJYWjBqNF9OTzM4MkRNd2VUZTJLZkgxQ0Jodw?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +943,42 @@
    "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
    "ts": 1796983860.0,
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "BigGo Finance",
+   "t": 1796985680.685472,
+   "title": "Taiwan Stock ETF Year-End Performance Ranking Revealed: Semiconductor Themes Sweep Top Seven, 00947 Surges Over 67% to Take Crown",
+   "ts": 1796984760.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbG1vb3NrOXJsYkF3SVdQdlBKV0RsNksyb3M5eFVvWkZ6UXlPOXA1VW5TcVBFeTZsbXFNOC1RNTVTUDZZWUxFUFhCTTFzaGFjT1dtR3FXWlIwNDlKeElOVkN0Z3pBazlsZzRhVU14Y3JJNjlHd0E?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Bloomberg.com",
+   "t": 1796985680.685472,
+   "title": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap",
+   "ts": 1796983730.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796985680.685472,
+   "title": "BoE: New rules on funded reinsurance will take effect from 1st July 2027, retaining the underlying structure of proposals made in April|FJ",
+   "ts": 1796985341.0,
+   "url": "https://t.me/FinancialJuice/152874"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Serrari Group",
+   "t": 1796985680.685472,
+   "title": "Wall Street Slides as Fed Rate Hikes Threaten AI Boom",
+   "ts": 1796985023.0,
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLW9XdEl6VzlGcmZydW1UNkZiYUZ0ekZoWHNxRDllOTRnM2JpcTN1azNyRVlwTjd3Qkd6dmZyaFZSWm5zcE12Sm5Xam9Vd2tFWmVfa3hDN0hnSXRpOVFJU09qMXB0R1lfQzcxNVZrWURwT3ZOQlcydjdhbVZmTlROWVNCV0tQUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1056,6 +1056,7 @@
   "06dd7ae906aa": 1796925896.223186,
   "06e3ea354743": 1796814949.792645,
   "07240d771283": 1796673897.737435,
+  "07bb1fa7341d": 1796985680.685472,
   "07bf2c134bd0": 1796914222.69716,
   "07da52403d79": 1796851775.783181,
   "083246e0b209": 1796851775.783181,
@@ -1234,7 +1235,6 @@
   "22bd173d69a5": 1796648173.51946,
   "22c00790e668": 1796651762.328976,
   "22f65e865d4b": 1796847957.466908,
-  "230ec873b272": 1796639850.741203,
   "231d990935bc": 1796931656.63456,
   "2326353fa7e2": 1796658029.342352,
   "23c9f5fff416": 1796746479.97207,
@@ -1262,6 +1262,7 @@
   "2741110c47f6": 1796717669.908483,
   "275154c24005": 1796907258.064424,
   "275dafa7492c": 1796913175.46386,
+  "27f483767a73": 1796985680.685472,
   "281aaf0009b9": 1796718374.069512,
   "2835688b9dcd": 1796925896.223186,
   "283bd28a96c6": 1796768724.796359,
@@ -1551,6 +1552,7 @@
   "5c724cb53313": 1796655014.825287,
   "5c84098550b5": 1796800662.702515,
   "5cb337ca7490": 1796843526.385863,
+  "5ccf70bcb355": 1796985680.685472,
   "5d21b029bef5": 1796851775.783181,
   "5d2f5849fa6b": 1796937227.68124,
   "5d3437557c7f": 1796715895.650439,
@@ -1665,6 +1667,7 @@
   "727ba600eb3a": 1796752104.525626,
   "7295b9ac8158": 1796970119.03879,
   "72993b76b626": 1796885321.27099,
+  "72b1d53c69a9": 1796985680.685472,
   "7328aebe4cbb": 1796985127.633471,
   "732f0a99efeb": 1796749119.049213,
   "733ca5f2a7d7": 1796843975.715265,
@@ -1975,6 +1978,7 @@
   "a75644b96214": 1796852346.529498,
   "a79afba6d55f": 1796656100.00918,
   "a7b614e08f10": 1796664914.963506,
+  "a7bf805c0152": 1796985680.685472,
   "a7d34c010576": 1796827850.237367,
   "a87145067335": 1796820594.419353,
   "a8c0ba225fa0": 1796710729.260359,
@@ -3208,6 +3212,20 @@
     "sentiment",
     "technology",
     "tesla"
+   ]
+  },
+  "07bb1fa7341d": {
+   "t": 1796985680.685472,
+   "tk": null,
+   "w": [
+    "boom",
+    "fed",
+    "hikes",
+    "rate",
+    "slides",
+    "street",
+    "threaten",
+    "wall"
    ]
   },
   "07bf2c134bd0": {
@@ -5711,24 +5729,6 @@
     "rates",
     "street",
     "wall"
-   ]
-  },
-  "230ec873b272": {
-   "t": 1796639850.741203,
-   "tk": null,
-   "w": [
-    "140",
-    "bezos",
-    "billion",
-    "blue",
-    "closing",
-    "first",
-    "funding",
-    "origin",
-    "outside",
-    "roughly",
-    "round",
-    "valued"
    ]
   },
   "231d990935bc": {
@@ -10533,6 +10533,19 @@
     "watch"
    ]
   },
+  "5ccf70bcb355": {
+   "t": 1796985680.685472,
+   "tk": null,
+   "w": [
+    "bonds",
+    "concerns",
+    "markets",
+    "mount",
+    "plunge",
+    "rally",
+    "wrap"
+   ]
+  },
   "5d21b029bef5": {
    "t": 1796851775.783181,
    "tk": null,
@@ -12176,6 +12189,28 @@
     "may",
     "open",
     "rate"
+   ]
+  },
+  "72b1d53c69a9": {
+   "t": 1796985680.685472,
+   "tk": null,
+   "w": [
+    "1st",
+    "2027",
+    "april",
+    "boe",
+    "effect",
+    "funded",
+    "july",
+    "made",
+    "proposals",
+    "reinsurance",
+    "retaining",
+    "rules",
+    "structure",
+    "take",
+    "underlying",
+    "will"
    ]
   },
   "7328aebe4cbb": {
@@ -16875,6 +16910,29 @@
     "tesla",
     "today",
     "troubles"
+   ]
+  },
+  "a7bf805c0152": {
+   "t": 1796985680.685472,
+   "tk": null,
+   "w": [
+    "00947",
+    "67",
+    "crown",
+    "end",
+    "etf",
+    "performance",
+    "ranking",
+    "revealed",
+    "semiconductor",
+    "seven",
+    "surges",
+    "sweep",
+    "taiwan",
+    "take",
+    "themes",
+    "top",
+    "year"
    ]
   },
   "a7d34c010576": {
