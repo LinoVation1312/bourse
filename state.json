@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 6,
-   "src": "The Korea Herald",
-   "t": 1796978753.007029,
-   "title": "Seoul stocks crash over 5% on AI funding fears, Fed rates",
-   "ts": 1796976900.0,
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01VVNzRzgwSEp2X0tQSzRUamxEWjBTdm0wZ0lfbm12bkNDN29Zbkxnb0p6OUNOYlhhaTJzVlFwRVB4TF9XWEI1TlBMb1B0cUt2dF9oZ2pzcw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Le Revenu",
-   "t": 1796978753.007029,
-   "title": "Anthropic alerte sur les risques de l’IA et critique Nvidia et Meta",
-   "ts": 1796978520.0,
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMDNjdFNYYTh3UGRtRWhvYWI4Vjd2OTlQcjUwdXJyY1JpX0lwWThXbC1wbkxDbzFJNWNSeGcyanRSRTRLQUxYSG5FU0RFejFaNXh2M3Y0Y2lrMC1OV3MyNVJZdnpXWms3TUVtaHg0NHRuQkI1TVhxYjFVdV81Ti11YUJISlpHNmV0Q1E2UjdrTnVHbUl5MUxmemFBSkhmZFE4VUFkaWhzaUNobHh1eEFOQ1dTTXo4aXExUThZUy1WcW50T1libGtIV2xlTFcwRDI1enkwQ1F3QkJ3ajFpQURvaU14c25MdVdveXduZEhDbjdxcW9uLWc2bkZkNHA0WktHR1ZuZjM2N25Qbzg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
    "src": "Invezz",
    "t": 1796979220.885123,
    "title": "Micron stock: why its latest breakthrough could fuel another 107% rally",
@@ -979,6 +961,24 @@
    "title": "US Senate poised to pass spending bill to avert government shutdown - Reuters",
    "ts": 1796991194.0,
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1796998635.526393,
+   "title": "Resilient Consumers Overcome Holiday Inflation Headwinds: Goldman Sachs",
+   "ts": 1796997982.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/consumers-overcome-holiday-inflation-headwinds-goldman-video"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1796998635.526393,
+   "title": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders hedge bets on end to Iran war",
+   "ts": 1796998260.0,
+   "url": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories"
   }
  ],
  "journal": [],
@@ -1020,6 +1020,7 @@
   "01d411f16227": 1796733117.050259,
   "01e488b560ef": 1796843526.385863,
   "020f50ac9174": 1796997258.171237,
+  "02538747952a": 1796998635.526393,
   "02729afdb86d": 1796797330.872909,
   "028746783037": 1796666539.383959,
   "02982d7084fd": 1796743923.863047,
@@ -1163,7 +1164,6 @@
   "1759af50fab6": 1796739010.358478,
   "175a59a54fcc": 1796724823.410739,
   "17b6e4b0fc18": 1796852346.529498,
-  "17d374cbe408": 1796652373.798609,
   "17df4ed8685c": 1796993911.903663,
   "17e3aee5634a": 1796889518.632406,
   "17ef741eceef": 1796755449.616792,
@@ -1352,6 +1352,7 @@
   "36156ffd5300": 1796672364.720946,
   "365d862e21d0": 1796887219.207174,
   "366d756e75b6": 1796916600.046374,
+  "367453c04fd7": 1796998635.526393,
   "368408bba2d2": 1796654152.6436,
   "36acd20aa159": 1796673897.737435,
   "36cec5547775": 1796663981.822258,
@@ -1368,7 +1369,6 @@
   "386b736d8c96": 1796658832.49517,
   "38796d8ec3dc": 1796918162.370065,
   "388c1205a9d6": 1796854979.570225,
-  "389246296ec8": 1796652373.798609,
   "3895ebbd157e": 1796728663.911021,
   "3898e9f715e1": 1796768303.01942,
   "38d4ecc900db": 1796938311.493186,
@@ -2118,7 +2118,6 @@
   "c2e14e04fcb2": 1796822629.491269,
   "c3150328bf02": 1796935489.478822,
   "c356a62d9b41": 1796663531.917247,
-  "c36336a0560c": 1796652373.798609,
   "c3689d71d3cb": 1796764308.787417,
   "c39f05032d2e": 1796658029.342352,
   "c3b541bafa7a": 1796975725.599757,
@@ -2210,7 +2209,6 @@
   "d1f93a2571d3": 1796979616.218487,
   "d232da2cfe10": 1796662757.862639,
   "d23b783ba7df": 1796809020.047129,
-  "d24d38fe1e05": 1796652373.798609,
   "d2eb82286b25": 1796979220.885123,
   "d3108a6de1c7": 1796728249.437963,
   "d3548ad1dce3": 1796921748.731177,
@@ -2625,6 +2623,20 @@
     "prices",
     "rise",
     "wti"
+   ]
+  },
+  "02538747952a": {
+   "t": 1796998635.526393,
+   "tk": null,
+   "w": [
+    "consumers",
+    "goldman",
+    "headwinds",
+    "holiday",
+    "inflation",
+    "overcome",
+    "resilient",
+    "sachs"
    ]
   },
   "02729afdb86d": {
@@ -4769,19 +4781,6 @@
     "nvidia",
     "off",
     "rally"
-   ]
-  },
-  "17d374cbe408": {
-   "t": 1796652373.798609,
-   "tk": null,
-   "w": [
-    "crashes",
-    "don",
-    "end",
-    "guidance",
-    "problems",
-    "pulling",
-    "there"
    ]
   },
   "17df4ed8685c": {
@@ -7666,6 +7665,27 @@
     "see"
    ]
   },
+  "367453c04fd7": {
+   "t": 1796998635.526393,
+   "tk": null,
+   "w": [
+    "bets",
+    "eisenkot",
+    "end",
+    "gadi",
+    "hedge",
+    "iran",
+    "israel",
+    "oil",
+    "power",
+    "prices",
+    "rise",
+    "sending",
+    "traders",
+    "tumbling",
+    "war"
+   ]
+  },
   "368408bba2d2": {
    "t": 1796654152.6436,
    "tk": null,
@@ -7930,20 +7950,6 @@
     "rate",
     "signals",
     "two"
-   ]
-  },
-  "389246296ec8": {
-   "t": 1796652373.798609,
-   "tk": null,
-   "w": [
-    "15",
-    "50",
-    "acquisition",
-    "billion",
-    "modexus",
-    "nears",
-    "samsung",
-    "soars"
    ]
   },
   "3895ebbd157e": {
@@ -19049,18 +19055,6 @@
     "sachs"
    ]
   },
-  "c36336a0560c": {
-   "t": 1796652373.798609,
-   "tk": "NVDA",
-   "w": [
-    "deadline",
-    "filing",
-    "investigation",
-    "misses",
-    "nvidia",
-    "widens"
-   ]
-  },
   "c3689d71d3cb": {
    "t": 1796764308.787417,
    "tk": null,
@@ -20512,21 +20506,6 @@
     "billion",
     "boeing",
     "explained"
-   ]
-  },
-  "d24d38fe1e05": {
-   "t": 1796652373.798609,
-   "tk": null,
-   "w": [
-    "amd",
-    "buy",
-    "calls",
-    "cramer",
-    "here",
-    "jim",
-    "nvidia",
-    "sell",
-    "such"
    ]
   },
   "d2eb82286b25": {
