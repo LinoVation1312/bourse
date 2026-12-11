@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "MarketWatch",
-   "t": 1796998635.526393,
-   "title": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders hedge bets on end to Iran war",
-   "ts": 1796998260.0,
-   "url": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "MarketPulse",
-   "t": 1796999379.780604,
-   "title": "Fed raises interest rates as inflation persists",
-   "ts": 1796997720.0,
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZXh2LXVjaEdJendaLWU2NHhiNkN3MXFIQjVYb3pKanI5UGFENDFYLVhRRlh2MlBOVnVHbENfVGNFMFM5c25MVnBNQmI3TVlsTjBiSUJ0NXg4ZTE4bmh2WWhfaDVBWWxTYXBQdGJxMnZGTHNCU08wUzY3Qmsyb0JuenowcFVBLWFoVFIyWg?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1796999379.780604,
@@ -979,6 +961,24 @@
    "title": "Billionaire Nat Simons’ Meritage Group Reported a $2.8 Billion 13F Portfolio With Just 13 Stocks, and Microsoft Alone Is Nearly 22% of It",
    "ts": 1797009929.0,
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQenJ0WGlTQXh2MDRkeEJkanM2aUhmWE9TeEtyM1RXR2JxOG9VSkt6R0N5UkVCM3d5eE5lRUhpR3dHbExZT0FDZlh6T0FIdlZuOWJURl85U0Q2cS1YZkJKcURzYTJKM3plWU5TcXpXMHdpTEJuNmVTeVZUck5ya3ZsS1pKWDVOWXR5TTBUbG9aX1o5aVNBYi0xMzU1UlFKYWtHM3ROTg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797012009.535308,
+   "title": "Cloudflare CEO Matthew Prince: Added a Cloudflare WAF rule to protect customers against Microsoft's IIS flaw. $MSFT $NET|FJ",
+   "ts": 1797011625.0,
+   "url": "https://t.me/FinancialJuice/152951"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797012009.535308,
+   "title": "Vanguard Drops Surprising Take on Fed Rate Hikes in 2027",
+   "ts": 1797010080.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOXzA0UzNVcDBOMGVIU0lYZGV5WGlUWmdJT3RjSTFBRnNIMGxvYldxbV8yenc0RWhJNnNBTXRZNm10S1pkcXRoVXl1OFZYQlBBcTE4UkFocU93eklXQkJSbVI0NFkxV3g1MFkteFRrTDNVWm9hem9ONEladTZtekNpSU5hSW5PTVg0YnprcW0wNlozbkFwNEdLYWEtRmpnZUFt?oc=5"
   }
  ],
  "journal": [],
@@ -1156,6 +1156,7 @@
   "15b1be6b35b4": 1796896801.262312,
   "15f2b056da17": 1796674507.38533,
   "1681525f5941": 1796970119.03879,
+  "16b2f1cd22ce": 1797012009.535308,
   "170705121ce5": 1796832734.064049,
   "1759af50fab6": 1796739010.358478,
   "175a59a54fcc": 1796724823.410739,
@@ -2249,6 +2250,7 @@
   "e05fa8bb171c": 1796817477.26872,
   "e0c499efff1d": 1796907258.064424,
   "e175bde05cef": 1796734899.863439,
+  "e18ec386dd54": 1797012009.535308,
   "e1f0c14d04d5": 1796679003.109472,
   "e1fc20c3d7d3": 1796935043.854364,
   "e21d85fde5d2": 1796669565.016498,
@@ -4623,6 +4625,20 @@
     "sees",
     "since",
     "week"
+   ]
+  },
+  "16b2f1cd22ce": {
+   "t": 1797012009.535308,
+   "tk": null,
+   "w": [
+    "2027",
+    "drops",
+    "fed",
+    "hikes",
+    "rate",
+    "surprising",
+    "take",
+    "vanguard"
    ]
   },
   "170705121ce5": {
@@ -21056,6 +21072,27 @@
     "inch",
     "nvidia",
     "selloff"
+   ]
+  },
+  "e18ec386dd54": {
+   "t": 1797012009.535308,
+   "tk": null,
+   "w": [
+    "added",
+    "against",
+    "ceo",
+    "cloudflare",
+    "customers",
+    "flaw",
+    "iis",
+    "matthew",
+    "microsoft",
+    "msft",
+    "net",
+    "prince",
+    "protect",
+    "rule",
+    "waf"
    ]
   },
   "e1f0c14d04d5": {
