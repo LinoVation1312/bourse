@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797007373.950651,
-   "title": "Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlook (DELL:NYSE)",
-   "ts": 1797006630.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnVzbkpqRDFnVmFQWmZRdExST05kZWZ3RTROdm9Ta3BkaDR4M1pvQzVnSGRieXljUlg5TkRmNzNqX1MxMnB3YXpzUVZTWmU4aTNQbENOYXF2WXUtRDBiTUlFM0VIM3Q1WnRFbVUtaXRLcWdwOGxHb3RHaTF4MTZTN2dJdjlMSU9LLVlXYktBUk9EampZd1BIR3F2VDdmLThERHZ5eVNEOENPam9aLWR3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797007849.34977,
@@ -979,6 +970,15 @@
    "title": "SpaceX vs. Anthropic: Here's Where I'd Put $1,000 Right Now",
    "ts": 1797023101.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRmZJRWlhNld6Q2J6b2x6clk1UmVmbmRHRG44TDkzQ09VNWxPSmZaSVJxVEczR3g4SFpqY1R5QkRsVEdJREpOVEFTMW9pdDVTX2FHdnd0YmxLZDNRMUp3RDlkNDBvd29mMnhYcTU2UWlPcVFFVDFobkJFMGQyb012a3hrclJzbTNCSE9VYVhNYXNKSzg5Q2lyRVkxczc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797025255.911579,
+   "title": "Nvidia is giving newer hires extra stock - Business Insider. $NVDA|FJ",
+   "ts": 1797025052.0,
+   "url": "https://t.me/FinancialJuice/153022"
   }
  ],
  "journal": [],
@@ -1011,6 +1011,7 @@
   ]
  },
  "news_seen": {
+  "0003a777d10b": 1797025255.911579,
   "004422be7106": 1796734091.383578,
   "0048af691b2d": 1796914222.69716,
   "0086fd43a767": 1797002281.636215,
@@ -1346,7 +1347,6 @@
   "3762e4bb5574": 1796928437.565915,
   "3769fd5a7c6f": 1796802124.101566,
   "3771f1a1fa8a": 1796851256.578865,
-  "37a66412c2ae": 1796679475.62074,
   "37d31305c6d4": 1797005953.932264,
   "37fbe6c2b038": 1796723186.664218,
   "37feb42f8b69": 1796710729.260359,
@@ -1533,7 +1533,6 @@
   "5bc15a625761": 1796851775.783181,
   "5bd4a6d005ad": 1796840236.267305,
   "5be139d5fee4": 1796747502.982508,
-  "5bf4a6173bfb": 1796679475.62074,
   "5c84098550b5": 1796800662.702515,
   "5c891279ec5e": 1797005953.932264,
   "5cb337ca7490": 1796843526.385863,
@@ -1557,7 +1556,6 @@
   "5fde4179cfb9": 1796840236.267305,
   "600e85de2f83": 1796917585.11023,
   "6174a9edbfb6": 1796729933.291108,
-  "61a2abcd2fe8": 1796679475.62074,
   "61bf26d5b9df": 1796929307.191961,
   "623853e6d6d8": 1796802124.101566,
   "629619ad13e5": 1796806200.233954,
@@ -1720,7 +1718,6 @@
   "81420dc6d501": 1796993455.885675,
   "81625b5084cf": 1796743497.032661,
   "819ab68a4ce3": 1796997659.733308,
-  "81ae011cd2cc": 1796679475.62074,
   "81c15b1298c8": 1796913175.46386,
   "81c98da65a27": 1796883988.755526,
   "82099fa07fa0": 1796802124.101566,
@@ -1921,7 +1918,6 @@
   "a1a9a00fdf5f": 1797010728.478418,
   "a1fd97d9f19d": 1796828242.479817,
   "a20ca7cad549": 1796838792.800666,
-  "a21290834c18": 1796679475.62074,
   "a213f54d51d6": 1796830405.968528,
   "a2721e19d016": 1796922370.020125,
   "a282da78c097": 1796987908.602967,
@@ -2096,7 +2092,6 @@
   "c40c78b021c7": 1796850726.436804,
   "c41c72cee812": 1796756859.827788,
   "c44018543158": 1796923875.277005,
-  "c461a87982d3": 1796679475.62074,
   "c471c64a0f74": 1796797330.872909,
   "c482f61fcb96": 1796997659.733308,
   "c4cfbc5c2a80": 1796987145.00747,
@@ -2417,6 +2412,20 @@
   "fff4da9c33df": 1797006728.523109
  },
  "news_sigs": {
+  "0003a777d10b": {
+   "t": 1797025255.911579,
+   "tk": null,
+   "w": [
+    "business",
+    "extra",
+    "giving",
+    "hires",
+    "insider",
+    "newer",
+    "nvda",
+    "nvidia"
+   ]
+  },
   "004422be7106": {
    "t": 1796734091.383578,
    "tk": null,
@@ -7572,26 +7581,6 @@
     "wave"
    ]
   },
-  "37a66412c2ae": {
-   "t": 1796679475.62074,
-   "tk": null,
-   "w": [
-    "anthropic",
-    "bearish",
-    "big",
-    "crowdstrike",
-    "dow",
-    "futures",
-    "jones",
-    "lead",
-    "losers",
-    "nasdaq",
-    "nears",
-    "nvidia",
-    "signal",
-    "tesla"
-   ]
-  },
   "37d31305c6d4": {
    "t": 1797005953.932264,
    "tk": null,
@@ -10615,28 +10604,6 @@
     "what"
    ]
   },
-  "61a2abcd2fe8": {
-   "t": 1796679475.62074,
-   "tk": null,
-   "w": [
-    "300",
-    "500",
-    "closes",
-    "dow",
-    "fall",
-    "market",
-    "more",
-    "nasdaq",
-    "nvidia",
-    "points",
-    "pressure",
-    "sector",
-    "selloff",
-    "tech",
-    "tesla",
-    "today"
-   ]
-  },
   "61bf26d5b9df": {
    "t": 1796929307.191961,
    "tk": null,
@@ -13127,20 +13094,6 @@
     "tyler",
     "what",
     "year"
-   ]
-  },
-  "81ae011cd2cc": {
-   "t": 1796679475.62074,
-   "tk": null,
-   "w": [
-    "bid",
-    "fields",
-    "gold",
-    "northern",
-    "rejects",
-    "star",
-    "sweetened",
-    "takeover"
    ]
   },
   "81c15b1298c8": {
@@ -16166,27 +16119,6 @@
     "sénateurs"
    ]
   },
-  "a21290834c18": {
-   "t": 1796679475.62074,
-   "tk": null,
-   "w": [
-    "15",
-    "30",
-    "announced",
-    "beat",
-    "billion",
-    "blockbuster",
-    "buy",
-    "buyback",
-    "dividend",
-    "drug",
-    "eli",
-    "just",
-    "lilly",
-    "own",
-    "raised"
-   ]
-  },
   "a213f54d51d6": {
    "t": 1796830405.968528,
    "tk": null,
@@ -18748,18 +18680,6 @@
     "rates",
     "signals",
     "silver"
-   ]
-  },
-  "c461a87982d3": {
-   "t": 1796679475.62074,
-   "tk": null,
-   "w": [
-    "agents",
-    "enhance",
-    "microsoft",
-    "nvidia",
-    "openai",
-    "partner"
    ]
   },
   "c471c64a0f74": {
