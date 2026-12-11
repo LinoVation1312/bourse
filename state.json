@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797008982.507658,
-   "title": "Trump: Putin agreed to a holiday ceasefire December 31-January 2nd.|FJ",
-   "ts": 1797008763.0,
-   "url": "https://t.me/FinancialJuice/152946"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Kalkine India",
-   "t": 1797008982.507658,
-   "title": "Indian Market Preview After the US Rate Decision",
-   "ts": 1797005781.0,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNTlsT1ZkbnktM3UzNlhwcml2RE84V2NDclVqQnprNjBucmt5bzVJVGRreXBOZ0lCeW5mMUpYWUhidUZkMU9UQWp2eFlWaVNpOUtpQlVZZVpwcFNBNDJqaEdDdnctYTJFYll2alRUcERfWVhFVzM2TUJCQUVpTm5JMUVFbE5FcWxvUUxNSEdYaXc1cHhuRHEyTjdzZTNCX1hDNXpEM2tXbXFQbExrd25aTnk1SmdyWlBaN2Z1eXZxNA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "Seeking Alpha",
    "t": 1797009564.926696,
@@ -979,6 +961,24 @@
    "title": "Cuba military action plan awaits Rubio and Trump approval - The Atlantic.|FJ",
    "ts": 1797026342.0,
    "url": "https://t.me/FinancialJuice/153026"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797027371.198374,
+   "title": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
+   "ts": 1797026595.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbEpfU0h4YmZZQ3lBX0hiWmkxNDdyYnd3MkZtUE5jQmFEc0RxNUl2ZTc2SlJiM2NLeXRjOTVna0xnZ1VGYjhrN0NSLXpiVXZ6LXhUYTEtNnBIUER3bTRYaUY0cGN6NkxpTGNrN0NLdmhPbmp1dHQ1Z0N1Q2wzaktSRkFrSnlwOFhMS0ZSUVJzb2dya1A4?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Boston Herald",
+   "t": 1797027371.198374,
+   "title": "Oil prices drop, AI stocks stabilize following Wall Street sell-off",
+   "ts": 1797026936.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVN6M2ZXTmd3ZDU5V09zaGhhR0xXMG9NSnBrWUpycHdudXoxcEFmNXRsV3NqcVFabkZrcGluNy14VTlhT0llMm1tcGtfTEtTUTRndnFwdjNvdmViNy1BOGFuZjBjRFYtRTNGRUVKRjBLR25pQnh2TGRDbWoxay13d2o2M2VFa2xTekVKQVNnWl9rTXI1TGZZclJndkpjTldZcV8yZWpPczNHcDQ?oc=5"
   }
  ],
  "journal": [],
@@ -1127,7 +1127,6 @@
   "10fc94dde886": 1796914222.69716,
   "110aedc037d9": 1796990368.542174,
   "111fe53cf342": 1796748332.33341,
-  "113f83ca0183": 1796681375.283734,
   "1166e3056163": 1796728249.437963,
   "11694d08c59a": 1796827850.237367,
   "11a9fa7beeb1": 1796740582.685978,
@@ -1155,11 +1154,13 @@
   "1681525f5941": 1796970119.03879,
   "16b2f1cd22ce": 1797012009.535308,
   "170705121ce5": 1796832734.064049,
+  "170fe40cbe71": 1797027371.198374,
   "1759af50fab6": 1796739010.358478,
   "175a59a54fcc": 1796724823.410739,
   "17b6e4b0fc18": 1796852346.529498,
   "17df4ed8685c": 1796993911.903663,
   "17e3aee5634a": 1796889518.632406,
+  "17e8c372797b": 1797027371.198374,
   "17ef741eceef": 1796755449.616792,
   "183276939509": 1796814075.188645,
   "189fb0fac130": 1796816652.637359,
@@ -2105,7 +2106,6 @@
   "c6f5f420fc76": 1796938311.493186,
   "c730a5e21075": 1796833542.452755,
   "c74e72f48799": 1796746479.97207,
-  "c79c9a334668": 1796681375.283734,
   "c7a26de40d0e": 1796754582.231749,
   "c7cf8d6be7b0": 1796805719.481862,
   "c81c48172f38": 1796980662.395733,
@@ -2368,7 +2368,6 @@
   "f9466504ba0a": 1796855412.813892,
   "f94827e69576": 1796798685.032129,
   "f9553b3e64db": 1796928864.932335,
-  "f96dcca885b8": 1796681375.283734,
   "f96f49f04ef5": 1796986138.812656,
   "f990af0848e2": 1797013981.615881,
   "f9ba1f554e53": 1797008982.507658,
@@ -2384,14 +2383,12 @@
   "fc15d62e8c06": 1796925896.223186,
   "fc1f0554801a": 1796994911.835534,
   "fcc43f38fb70": 1796988568.219816,
-  "fcce8943faaa": 1796681375.283734,
   "fd40c95b72b4": 1796807495.355366,
   "fd50a830d2e0": 1797004966.954673,
   "fd6fea804578": 1796799579.273152,
   "fd8e49dc88e5": 1796761525.177249,
   "fd9190cd3b79": 1796931137.370469,
   "fdbf8222358f": 1796764308.787417,
-  "fdc3bdc7092b": 1796681375.283734,
   "fdc41cb48ccf": 1796935489.478822,
   "fdfef0703c7b": 1796842749.749435,
   "fe2a763380dc": 1796933127.292036,
@@ -4213,18 +4210,6 @@
     "rates"
    ]
   },
-  "113f83ca0183": {
-   "t": 1796681375.283734,
-   "tk": null,
-   "w": [
-    "fed",
-    "interest",
-    "raise",
-    "rates",
-    "week",
-    "will"
-   ]
-  },
   "1166e3056163": {
    "t": 1796728249.437963,
    "tk": null,
@@ -4625,6 +4610,21 @@
     "sinking"
    ]
   },
+  "170fe40cbe71": {
+   "t": 1797027371.198374,
+   "tk": null,
+   "w": [
+    "drop",
+    "following",
+    "off",
+    "oil",
+    "prices",
+    "sell",
+    "stabilize",
+    "street",
+    "wall"
+   ]
+  },
   "1759af50fab6": {
    "t": 1796739010.358478,
    "tk": null,
@@ -4709,6 +4709,26 @@
     "sale",
     "salesforce",
     "tumble"
+   ]
+  },
+  "17e8c372797b": {
+   "t": 1797027371.198374,
+   "tk": null,
+   "w": [
+    "11",
+    "4",
+    "accelerate",
+    "ambitions",
+    "dec",
+    "end",
+    "jumps",
+    "launch",
+    "market",
+    "merger",
+    "spacex",
+    "talks",
+    "tesla",
+    "today"
    ]
   },
   "17ef741eceef": {
@@ -18908,20 +18928,6 @@
     "year"
    ]
   },
-  "c79c9a334668": {
-   "t": 1796681375.283734,
-   "tk": null,
-   "w": [
-    "10",
-    "4",
-    "analyst",
-    "downgrade",
-    "nasdaq",
-    "price",
-    "tesla",
-    "tsla"
-   ]
-  },
   "c7a26de40d0e": {
    "t": 1796754582.231749,
    "tk": null,
@@ -23129,22 +23135,6 @@
     "yields"
    ]
   },
-  "fcce8943faaa": {
-   "t": 1796681375.283734,
-   "tk": null,
-   "w": [
-    "2027",
-    "artificial",
-    "broadcom",
-    "chip",
-    "intelligence",
-    "not",
-    "nvidia",
-    "street",
-    "underestimating",
-    "wall"
-   ]
-  },
   "fd40c95b72b4": {
    "t": 1796807495.355366,
    "tk": null,
@@ -23249,17 +23239,6 @@
     "nearly",
     "rally",
     "security"
-   ]
-  },
-  "fdc3bdc7092b": {
-   "t": 1796681375.283734,
-   "tk": null,
-   "w": [
-    "nvidia",
-    "plunge",
-    "tech",
-    "tesla",
-    "wobble"
    ]
   },
   "fdc41cb48ccf": {
