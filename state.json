@@ -261,60 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "StockTitan",
-   "t": 1796991688.622074,
-   "title": "Oil Prices Tumble Before Friday's Stock Market Open",
-   "ts": 1796990318.0,
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZzhRM2RRRVZ1MnRGeUszdVYwSGswM3RybDhmSC1mdVFFWjl0MXVaa3Vtb1hrTHlCNXpmLUFhTC11TGZiUTUwZG9oT1Q0cHNRZC1LcGh1UUxYVTZWQ1U3a0kzNElWRmstdkpURXNuY0ZRVkFjS01XZGRRd3RNYjVGbVNB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "ad-hoc-news.de",
-   "t": 1796991688.622074,
-   "title": "Costco Wholesale stock posts 12.7% Q1 sales growth",
-   "ts": 1796989331.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNczdsNFA2Y3Z1QUs0MlNhNFBfQk42bjdUb012V0VsMDJpSEQ5bHFaZEwxOWF2N2paSVYxOXJkYVdhSWdKSW5wLTlybHRNbTZqRDJWZXNhNXFGT2ljOWlYOVU5d0dKcjNqVTFhcFlfWVhvZWdjSkNVbmFHSDJXSXNRbW4yUk9OWmhUa0lGXzNZYnpOQ0Z1VmE0RC0xMkVLZVd4OE9CU2tFUUZVeldPTEw2N19rSDFfOG9wWEpYMg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Zonebourse Suisse",
-   "t": 1796992718.225479,
-   "title": "Le fabricant européen de missiles MBDA augmente sa production de 40 % en 2026, selon son directeur général",
-   "ts": 1796990966.0,
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObmZTNWRqMFh6U3pNNkVJWW9qSUU2dkhBVlB6Z1BFcnVOaHZOSGNyaDJLajNHejB0T0k2YlBUcmgxbUpfVjY3eDE3ZXA4MmU1LV9KbFItNkN4eUZESVp0VjJ0YWFOMmMxWHc2UHV4cHpQWGdSWlVHRnZuZ3A1d3RqV2d4R0JjVDJuWmdqUmtWamxaVXdGZGIyV2UtdXowV1pXeWNacjFjWVktbUlid21xNGlDZVlIWTcyWDBablYzemhIZnQyOFU0SjdlWndRSnFiZlg1VUt5ODY0dWZOcVdLbVhtRXhoTjhOczlodEtB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796992718.225479,
-   "title": "Poll: US 30-year mortgage rate to average 6.62% in 2026, 7.02% in 2027, and 6.63% in 2028 (vs 6.43%, 6.40%, and 6.25% respectively in Q3 poll)|FJ",
-   "ts": 1796992244.0,
-   "url": "https://t.me/FinancialJuice/152878"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "TipRanks",
-   "t": 1796992718.225479,
-   "title": "Trump Blames Fed for $2.3 Trillion Stock Wipeout and Calls Rate Policy Insane as Dow Plunges 1,586 Points",
-   "ts": 1796992198.0,
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWXB0WDBycFh3RlFQWFczck9udUlPSVNrMXhKcGE4T2ROa051NDVQNE54cWk2eEFYc3ZNRWxIOXhobHBwVTZBUjhyeEt5QVJsUXA5OU54N2REejVfRzN4MldsbHEyV3BVY1lZMklfSDVuUUgzQnRFUm9IMHJzZ3pDRENLeUpReE1TM1NUb01MTUlubUdKdVpPemwycmhIdzc3NWF1bVQ4VVRxLVNNVVhSeDZzbGVybEhkUDc2ekZ3YXhqQUh0RWFFQkZ6MkljZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1796992718.225479,
-   "title": "BlackRock Sees ‘Buyers’ Strike’ Not Panic Behind Stock Selloff",
-   "ts": 1796991216.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/blackrock-sees-buyers-strike-not-panic-behind-stock-selloff"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Barron's",
@@ -979,11 +925,66 @@
    "title": "Delta Air Lines climbs 8% as airline peers rally amid recent slide (DAL:NYSE)",
    "ts": 1797005090.0,
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORng2U1hoMzBweTBldXZ3aEpoX2wzWnU2Wl9GUTJJcnUwbi1PZEhmVk1LQUdieFB2QUlmQ3FtSk9iaEtwaE9rY0NBckljZmd3MUx6V3FBYjUwSG00N0hsQ3lQM3cwWWNtUWplWUgxdmozQzcyaHdjZWpZY2FCNFRIaWJyWmVSRUVkaG03YlRhMTNtTVJOWUR6dHJrWkpoQU42UklaNS1xcXowQ2pFTTFtSg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797006728.523109,
+   "title": "Money Market Funds Are Giving Dividend Stocks a Run for Their Money After the Fed’s Latest Rate Hike",
+   "ts": 1797004055.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONU81QUdwRkhKQzNidVVLbzdzVURHUmdvSV9NVGpyczd1anJjbnpVajdlMXYzUml4TUxKWWdwWGMwWTV3bGF4NUgyMXlrc3I0SWlMZTFLbGxJc1d1N2U3MGwweUNZeW1nY3kzV1JQWHBVVU90eGN6Rnk5aTZERGFkTGd3amVEblVXSmxPQlhZTjQ4VlFNUDctcVYyMEs3T2Iy?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797006728.523109,
+   "title": "Cable One surges after it tries to avert default with $10M interest payment",
+   "ts": 1797006073.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOUtjem5QNVA4TnpFZ2hkOHh1M0xwSjVoVmg3eVd3T0x0bjhmem1WdGFNUi1SMVgyN0s3NlA1S2s1c09kRDBuNXpqZERVV3MwSHFEclVDVnpCcDFuRDZrZnUyQ0xnUVcwODBlWlZFZ21vVGc5ZHYxa01rV2d2eVUxOHI3bThtc0lvbWtJUGJJVWZSYnBUY21NbnBYS0pENzFYVG5jVlhJeGRfVUhnVFdfdGZB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "BFM",
+   "t": 1797006728.523109,
+   "title": "L’Union européenne adopte un 22e paquet de sanctions contre la Russie et prolonge de trois ans celles existantes",
+   "ts": 1797006690.0,
+   "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/l-union-europeenne-adopte-un-22e-paquet-de-sanctions-contre-la-russie-et-prolonge-de-trois-ans-celles-existantes_AD-202612110655.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797006728.523109,
+   "title": "Applied Digital Slides 6% and Is Down 32% in a Week Despite a New $1 Billion AI Data Center Lease as Debt Worries Weigh on the Stock",
+   "ts": 1797004954.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQkxDWUtFTlVIZ0dGTkJqaE9JZVFveFNYazNmZXFuWjlydGpkT0ZxZUNEZkN6N1VzejBEV0lOS2xJZDBQdDJzelNkakdGcWNuY1NqeXVhNmNJM2RGMzFYN29hM09nQVUxZ3BSX3pVdUpqeXJRU2gyWTlFdzM2SEVyTTdlX3g1SS1jd0xhb3BWRnB1MTdnckVFclRB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1797006728.523109,
+   "title": "Nasdaq rallies 1%, but stocks still head for losing week after brutal sell-off: Live updates",
+   "ts": 1797004050.0,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797006728.523109,
+   "title": "The Tesla-SpaceX Merger Is Off. Or Is It?",
+   "ts": 1797005102.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOVE2MU95T1kwMkIzSHg4XzU3aW9Eak1GNnFQY2tXa1RNalFsX3dnS3RzbWI0UkJSNTdaQWFkZlBTazZPTDFhbGRKdFZWTTVUZzJtNXVTd3BpeHd1WVpCZjZMWV9oNlJlM0pKNUFjQmNJQldTMDBEUnhRN2ZKcGpfZ184QUgwUTc3WERqOVNjc05HZw?oc=5"
   }
  ],
  "journal": [],
  "levels": {
-  "day|2026-12-11|BNK.PA|-": 1
+  "day|2026-12-11|BNK.PA|-": 1,
+  "day|2026-12-11|META|+": 1
  },
  "modes": {
   "date": "2026-12-11",
@@ -1154,7 +1155,6 @@
   "1557f74a8459": 1796844420.07948,
   "158b447a9e07": 1796930074.099285,
   "15ae7c4aa90b": 1796664421.902112,
-  "15af552881ca": 1796660693.996089,
   "15b1be6b35b4": 1796896801.262312,
   "15f2b056da17": 1796674507.38533,
   "1681525f5941": 1796970119.03879,
@@ -1582,7 +1582,6 @@
   "63e781117570": 1796829765.268335,
   "643c8b9898f3": 1796731115.201836,
   "643fdd74d686": 1796835625.480798,
-  "64b0386ea577": 1796660693.996089,
   "64f2dee421ce": 1796764717.624732,
   "6508ada5b8e8": 1796901503.456533,
   "65413fbcb44f": 1796987908.602967,
@@ -1634,11 +1633,11 @@
   "6efb0ce8e2a7": 1796727487.701013,
   "6f37b8654f08": 1796750801.693092,
   "6f3d659e1900": 1796753912.226062,
-  "6fcb63f44f55": 1796660693.996089,
   "6fdd92011350": 1796662757.862639,
   "6fe28b15dc2b": 1796668718.078496,
   "7038b3b23cc6": 1796843526.385863,
   "706aacaa12ba": 1796815673.266392,
+  "707d5f08b174": 1797006728.523109,
   "7086b3fc3bf0": 1796851775.783181,
   "70d71ffd3283": 1796927827.704776,
   "711ccc84cf06": 1796999379.780604,
@@ -1768,6 +1767,7 @@
   "8730e8edc55c": 1796987908.602967,
   "875e6120a8e9": 1796922370.020125,
   "876bf6f59c01": 1796970119.03879,
+  "8775290a065b": 1797006728.523109,
   "87a44f28d7fd": 1796678120.247187,
   "87a57726de3c": 1797000914.559362,
   "882e4614ea38": 1796826180.541213,
@@ -1977,7 +1977,6 @@
   "aaacb5749bae": 1796854979.570225,
   "aae84f03c21f": 1796983618.148315,
   "ab463745666c": 1796752104.525626,
-  "ab5eea6d7b0c": 1796660693.996089,
   "ab662d305c73": 1796670730.526723,
   "ab6c208c9c57": 1796840953.193283,
   "ab7cfd41e7ed": 1796926918.180058,
@@ -2240,13 +2239,13 @@
   "de293cf247eb": 1796733698.285158,
   "de341c6f0918": 1796886118.379296,
   "de59c2a3fa07": 1797000914.559362,
-  "deadfbcc33f4": 1796660693.996089,
   "decd9a02e8d3": 1796726693.945852,
   "df8bdde67bda": 1796722823.457006,
   "df9f0ae4ae06": 1796826846.453031,
   "dfb0fabcc3db": 1796938311.493186,
   "dfc5bd581f50": 1796888652.169592,
   "dffe96601aa2": 1796767885.222063,
+  "e0035847b008": 1797006728.523109,
   "e032b4da951b": 1796904056.343537,
   "e045605936ef": 1796999379.780604,
   "e04bf0345612": 1796994911.835534,
@@ -2313,6 +2312,7 @@
   "ea26839eefd7": 1796756859.827788,
   "ea31dc445d16": 1796735653.423739,
   "ea7d74bf416f": 1796756235.683798,
+  "eac074eecb04": 1797006728.523109,
   "eb03384eb247": 1796729933.291108,
   "eb3ff09897df": 1796843975.715265,
   "eb84c8a18e08": 1796905445.642337,
@@ -2374,6 +2374,7 @@
   "f71762784c98": 1796814075.188645,
   "f71ac515e6a2": 1796798685.032129,
   "f71b58146d33": 1796897786.726535,
+  "f7851eed4938": 1797006728.523109,
   "f78bcdc0516f": 1796740965.80937,
   "f7b15f8d2b89": 1796940181.687879,
   "f7c55a807cca": 1796985127.633471,
@@ -2419,7 +2420,8 @@
   "fef7ce77cd70": 1796821044.847616,
   "ff0bf2776b40": 1796851775.783181,
   "ffbef8f0046b": 1796975725.599757,
-  "ffcbcf4ba688": 1796972426.019355
+  "ffcbcf4ba688": 1796972426.019355,
+  "fff4da9c33df": 1797006728.523109
  },
  "news_sigs": {
   "004422be7106": {
@@ -4605,28 +4607,6 @@
     "there",
     "today",
     "upside"
-   ]
-  },
-  "15af552881ca": {
-   "t": 1796660693.996089,
-   "tk": null,
-   "w": [
-    "3",
-    "5",
-    "agrawal",
-    "billion",
-    "cfo",
-    "coreweave",
-    "developing",
-    "falling",
-    "model",
-    "nebius",
-    "nitin",
-    "offering",
-    "proving",
-    "share",
-    "spent",
-    "years"
    ]
   },
   "15b1be6b35b4": {
@@ -11030,22 +11010,6 @@
     "whatsapp"
    ]
   },
-  "64b0386ea577": {
-   "t": 1796660693.996089,
-   "tk": null,
-   "w": [
-    "11",
-    "collapse",
-    "merger",
-    "plunge",
-    "spacex",
-    "talks",
-    "tesla",
-    "today",
-    "valuation",
-    "why"
-   ]
-  },
   "64f2dee421ce": {
    "t": 1796764717.624732,
    "tk": null,
@@ -11837,23 +11801,6 @@
     "three"
    ]
   },
-  "6fcb63f44f55": {
-   "t": 1796660693.996089,
-   "tk": null,
-   "w": [
-    "8",
-    "administration",
-    "another",
-    "bell",
-    "fox",
-    "gasparino",
-    "mocks",
-    "nvidia",
-    "opening",
-    "tanks",
-    "trump"
-   ]
-  },
   "6fe28b15dc2b": {
    "t": 1796668718.078496,
    "tk": null,
@@ -11895,6 +11842,16 @@
     "private",
     "takeover",
     "talks"
+   ]
+  },
+  "707d5f08b174": {
+   "t": 1797006728.523109,
+   "tk": null,
+   "w": [
+    "merger",
+    "off",
+    "spacex",
+    "tesla"
    ]
   },
   "7086b3fc3bf0": {
@@ -13888,6 +13845,25 @@
     "price",
     "rally",
     "target"
+   ]
+  },
+  "8775290a065b": {
+   "t": 1797006728.523109,
+   "tk": null,
+   "w": [
+    "22e",
+    "adopte",
+    "ans",
+    "celles",
+    "contre",
+    "européenne",
+    "existantes",
+    "paquet",
+    "prolonge",
+    "russie",
+    "sanctions",
+    "trois",
+    "union"
    ]
   },
   "87a44f28d7fd": {
@@ -17035,25 +17011,6 @@
     "rebound",
     "soars",
     "today"
-   ]
-  },
-  "ab5eea6d7b0c": {
-   "t": 1796660693.996089,
-   "tk": "NVDA",
-   "w": [
-    "4",
-    "6",
-    "bernstein",
-    "chip",
-    "downgrade",
-    "drags",
-    "falls",
-    "intel",
-    "memory",
-    "micron",
-    "normalization",
-    "nvidia",
-    "sees"
    ]
   },
   "ab662d305c73": {
@@ -20904,24 +20861,6 @@
     "yield"
    ]
   },
-  "deadfbcc33f4": {
-   "t": 1796660693.996089,
-   "tk": null,
-   "w": [
-    "1994",
-    "decision",
-    "fed",
-    "hike",
-    "loss",
-    "payroll",
-    "rate",
-    "reported",
-    "second",
-    "since",
-    "wednesday",
-    "would"
-   ]
-  },
   "decd9a02e8d3": {
    "t": 1796726693.945852,
    "tk": null,
@@ -21022,6 +20961,25 @@
     "lululemon",
     "sends",
     "weak"
+   ]
+  },
+  "e0035847b008": {
+   "t": 1797006728.523109,
+   "tk": null,
+   "w": [
+    "1",
+    "brutal",
+    "but",
+    "head",
+    "live",
+    "losing",
+    "nasdaq",
+    "off",
+    "rallies",
+    "sell",
+    "still",
+    "updates",
+    "week"
    ]
   },
   "e032b4da951b": {
@@ -22045,6 +22003,21 @@
     "stubbornly"
    ]
   },
+  "eac074eecb04": {
+   "t": 1797006728.523109,
+   "tk": null,
+   "w": [
+    "10m",
+    "avert",
+    "cable",
+    "default",
+    "interest",
+    "one",
+    "payment",
+    "surges",
+    "tries"
+   ]
+  },
   "eb03384eb247": {
    "t": 1796729933.291108,
    "tk": null,
@@ -23024,6 +22997,27 @@
     "warsh"
    ]
   },
+  "f7851eed4938": {
+   "t": 1797006728.523109,
+   "tk": null,
+   "w": [
+    "1",
+    "32",
+    "6",
+    "applied",
+    "billion",
+    "center",
+    "data",
+    "debt",
+    "despite",
+    "digital",
+    "lease",
+    "slides",
+    "week",
+    "weigh",
+    "worries"
+   ]
+  },
   "f78bcdc0516f": {
    "t": 1796740965.80937,
    "tk": "NVDA",
@@ -23731,6 +23725,23 @@
     "hold",
     "picks",
     "slide"
+   ]
+  },
+  "fff4da9c33df": {
+   "t": 1797006728.523109,
+   "tk": null,
+   "w": [
+    "dividend",
+    "fed",
+    "funds",
+    "giving",
+    "hike",
+    "latest",
+    "market",
+    "money",
+    "rate",
+    "run",
+    "their"
    ]
   }
  },
