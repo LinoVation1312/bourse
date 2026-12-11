@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "www.tmgm.com",
-   "t": 1796977395.375637,
-   "title": "Dow Jones futures fall as Fed rate outlook, AI sustainability fears trigger tech selloff",
-   "ts": 1796974025.0,
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSTJpTGh4UEpFNkpHM180NXQxTms5NHE5VDRMZ2JGRlVCUzg0MlROQWx2YVF2aWtZenJIbVY4RmhzcHBlaTFUeWthUlNNa0R5THdKRDZlVk4yR2E4SlpMMXNsTXlUOGtZUDFlQUJXUGd6MTVKbDZqSzlVZWc5TFV5N2xwS3AwZ1lPRGFfTG02bHItNzRzZlpEcWJTS2hoS0JlZThRRTk5RUJWdjN0b3M3S0ZZQ2Z5RHNOdVJickVRQUl0STR2a2NwajNBcFREYkMxQUo1eVo4N1FiSUNkNDAzODBjQWNXSnpB?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 12,
    "src": "Nacionale",
    "t": 1796978165.561864,
@@ -979,6 +970,15 @@
    "title": "Thistle Resources wins TSX nod for Little River Gold acquisition",
    "ts": 1796996246.0,
    "url": "https://seekingalpha.com/news/4681604-thistle-resources-wins-tsx-nod-for-little-river-gold-acquisition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1796997258.171237,
+   "title": "US Airline Shares Rise as Brent and WTI Crude Prices Fall More Than 5% Amid Middle East Developments",
+   "ts": 1796995596.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbUpXQmNWckVDT2lHWG1KTEdDeU1jNDZZei1FVXNDLVhlYXBDeUNYOHZUUzRKQ25ncjBnXzF2OUtpUFo1bGtLdE81Q1liLWd3ek5yUjNCSkp5TEYzQU0zczU1N3dSMmJySm42aElhdXBEeFBPQzgtMkNDU2ZNSzRMXzhPRTRISGpNekdxODBQZUxGWGs1Ymp2Sw?oc=5"
   }
  ],
  "journal": [],
@@ -1019,6 +1019,7 @@
   "01871fd64362": 1796883988.755526,
   "01d411f16227": 1796733117.050259,
   "01e488b560ef": 1796843526.385863,
+  "020f50ac9174": 1796997258.171237,
   "02729afdb86d": 1796797330.872909,
   "028746783037": 1796666539.383959,
   "02982d7084fd": 1796743923.863047,
@@ -1161,7 +1162,6 @@
   "170705121ce5": 1796832734.064049,
   "1759af50fab6": 1796739010.358478,
   "175a59a54fcc": 1796724823.410739,
-  "179e8be3864b": 1796651384.930555,
   "17b6e4b0fc18": 1796852346.529498,
   "17d374cbe408": 1796652373.798609,
   "17df4ed8685c": 1796993911.903663,
@@ -1195,7 +1195,6 @@
   "1ca5f7d1d486": 1796673897.737435,
   "1cb716e80b4e": 1796886118.379296,
   "1cb95ce2ea1a": 1796907258.064424,
-  "1cca223be37e": 1796651384.930555,
   "1ced358f29ce": 1796851775.783181,
   "1d11afd0cc62": 1796905445.642337,
   "1d6129d63814": 1796753912.226062,
@@ -2256,11 +2255,11 @@
   "db5a9a73516d": 1796845422.904535,
   "db7b81ac3db6": 1796913776.763364,
   "dbc6074ab36c": 1796972426.019355,
+  "dc31592238f2": 1796997258.171237,
   "dd06d1e6eb42": 1796883988.755526,
   "dd5790ff387b": 1796851775.783181,
   "dd824fde5122": 1796821044.847616,
   "dd90452bc594": 1796677006.603281,
-  "de2842e9f4e5": 1796651384.930555,
   "de293cf247eb": 1796733698.285158,
   "de341c6f0918": 1796886118.379296,
   "deadfbcc33f4": 1796660693.996089,
@@ -2610,6 +2609,24 @@
     "ior",
     "raises",
     "rate"
+   ]
+  },
+  "020f50ac9174": {
+   "t": 1796997258.171237,
+   "tk": null,
+   "w": [
+    "5",
+    "airline",
+    "brent",
+    "crude",
+    "developments",
+    "east",
+    "fall",
+    "middle",
+    "more",
+    "prices",
+    "rise",
+    "wti"
    ]
   },
   "02729afdb86d": {
@@ -4735,25 +4752,6 @@
     "trade",
     "trillion",
     "trump"
-   ]
-  },
-  "179e8be3864b": {
-   "t": 1796651384.930555,
-   "tk": null,
-   "w": [
-    "23",
-    "5",
-    "80",
-    "back",
-    "billion",
-    "first",
-    "nearly",
-    "night",
-    "nvidia",
-    "overnight",
-    "traders",
-    "trading",
-    "won"
    ]
   },
   "17b6e4b0fc18": {
@@ -21230,25 +21228,6 @@
     "sink",
     "tesla",
     "today"
-   ]
-  },
-  "de2842e9f4e5": {
-   "t": 1796651384.930555,
-   "tk": null,
-   "w": [
-    "40",
-    "abandon",
-    "avec",
-    "cac",
-    "frappé",
-    "fusion",
-    "nvidia",
-    "projet",
-    "qui",
-    "recul",
-    "résiste",
-    "spacex",
-    "tesla"
    ]
   },
   "de293cf247eb": {
