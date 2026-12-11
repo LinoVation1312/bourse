@@ -264,15 +264,6 @@
    "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
-   "t": 1796933127.292036,
-   "title": "Oil and gas industry reaps $1 trillion windfall from Iran war, Wood Mackenzie says",
-   "ts": 1796930687.0,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONElTVE1jTEhhYkdzRDM5Q2FNbXRXbjFZejBSTVVMY0c1cVZnTm5RSDJaekc0R1lENV81X0lRNUVqMEhwdWdBVDRNLVI2cDhyNmJ2aEZ3dFhuaTdqc0VtbW1WcXZaTmJXQXBVeGZ2aFJXdk15N0Rqb1Z1N3R5M2VBa3kzcmg0OXBvNlZMeFRJSk9NNFRkUExDc2s5a2ppYnA2ZU1xV0ROamNzMUk2dGdVQXRGOUFzSHRoaF9MZFJHdXVjMWYwaW8yVEhxa25xQ19VOVFZ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
    "t": 1796933894.093077,
    "title": "Jefferies’ Sheila Kahyaoglu Has a $210 Target on SpaceX. The Stock Is Down 14% Since Its June Debut, and Her Case Rests on the AI Buildout",
    "ts": 1796932971.0,
@@ -979,6 +970,15 @@
    "title": "Ant-Backed TNG Digital Is Said to Pick Banks for Malaysia IPO",
    "ts": 1796977773.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-11/ant-backed-tng-digital-is-said-to-pick-banks-for-malaysia-ipo"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "BFM",
+   "t": 1796979616.218487,
+   "title": "L'inflation ralentit plus que prévu en novembre, à 2,8% sur un an, mais les prix du gaz (+31%) et de l'électricité (+4%) accélèrent",
+   "ts": 1796979346.0,
+   "url": "https://www.bfmtv.com/economie/economie-social/l-inflation-ralentit-plus-que-prevu-en-novembre-a-2-8-sur-un-an-mais-les-prix-du-gaz-31-et-de-l-electricite-4-accelerent_AD-202612110336.html"
   }
  ],
  "journal": [],
@@ -2193,6 +2193,7 @@
   "d18be3703802": 1796902785.169966,
   "d1b0c9a33888": 1796713195.789816,
   "d1d0c0f17fe1": 1796754582.231749,
+  "d1f93a2571d3": 1796979616.218487,
   "d232da2cfe10": 1796662757.862639,
   "d23b783ba7df": 1796809020.047129,
   "d24d38fe1e05": 1796652373.798609,
@@ -20117,6 +20118,27 @@
     "sees",
     "spacex",
     "tesla"
+   ]
+  },
+  "d1f93a2571d3": {
+   "t": 1796979616.218487,
+   "tk": null,
+   "w": [
+    "2",
+    "31",
+    "4",
+    "8",
+    "accélèrent",
+    "gaz",
+    "inflation",
+    "mais",
+    "novembre",
+    "plus",
+    "prix",
+    "prévu",
+    "que",
+    "ralentit",
+    "électricité"
    ]
   },
   "d232da2cfe10": {
