@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "TradingNEWS",
-   "t": 1796938311.493186,
-   "title": "Microsoft Stock Forecast — MSFT ($457.89) $490 Upside Target on 48% Azure Growth After EU and China Cloud Hit",
-   "ts": 1796937354.0,
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZU91d0J3YlJNZDdOSElMWkRMNjdZOW1TRU1sREJfS181NXk4OXBlQUdId0tQLUJrZzE5aEpnNC1aUG1hVmluS0tQbUFyN1JPZi1Yc3E1aWlKaHMzYzJEeDFncGUtaFl3MmFFUzlnTndYSnRCeXBHdUcybGlIdGJTNVVUZDRWRy16YnlvQTZ3cFJ4Q1I2YnBDRjJkVzRSRDltdlo4OU5waC1raXQ1MWpHRWk3dC1PdGx4ckZxaEtOZ1hkVTE3TzZPTnBBdkxueDFCYzZmN3Q2dFVaSW15VjVQbkZOOA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1796938311.493186,
-   "title": "Tech Rout Rattles Wall Street as AI Funding Fears Meet Rising Rates - US Market Wrap|FJ",
-   "ts": 1796938180.0,
-   "url": "https://t.me/FinancialJuice/152833"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1796938311.493186,
@@ -979,6 +961,24 @@
    "title": "Milan Stock Exchange, Avio climbs above €41 after Leonardo approves possible increase to 29.9%",
    "ts": 1796983524.0,
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbVBWMG9kVGVxcjlOeXJsUThwaXlwVU4xWU1rQlNtZ1NnbXo0U1d6SjJDRjM4NG9CbUxCbGtKVW5Tb0NfZ0pNY2xHRThmSDRVcXk1eTd6NzY3ajdsQ2d0SUVhVnZUNkdxYnctY0hHbFdOUTlhc25FT0RnQUtqY1Y1dXAzOEE3UEZNZ2hBMnF1WWd0aFhiYkZGQkQtVnRHRElqNG5waUczUnZBWDhiYkdTN1JPdVdIRjJIWExGNEZ6RldWdjlaTTlzODJPQzN1aHRvMnJWS0J5N1gzbUFGYWFYcE1R?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "marketscreener.com",
+   "t": 1796987145.00747,
+   "title": "European Energy Stocks Fall After Oil Prices Tumble",
+   "ts": 1796986044.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWDZGZVhmWTdaWUxmM3JFaUt0VE5kSWdMQmQtbUZYQTZTTnVieTRXd2N1UjhHZm03S2IwS0xfbG1uZVNnV2hOZThTVENHeThRSmNINWFOZUVoMlN5WXlSVnpGWEU5ZHJfTl9hcXZ5YVB6SWphTTBiVDR5QnVzQ3A2ano1a05zdk9SSl82VnRYbE5YTm9FeDlMNlMtLU1zeWdCYVlCeTE2Zw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MoneyVox",
+   "t": 1796987145.00747,
+   "title": "380 000 euros d'amendes : l'AMF sanctionne un cabinet de conseil en investissements financiers",
+   "ts": 1796983649.0,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbF9ackdSdzUyV3pRVWw3dEJ2aW81M0JhbkF5Tm1zNjBPa1FsS0tjNmxoNUYxSTVHd0tzU1hKUmVjZS1tWDRCdU90YUtfa3NacGU5eGR5Yy0zMTk4ZEt4em5LYlpYZ0oxckRMdGlHcUJ5TEZPYm0ybl9DeGZ5QkxNUXVaWWdFaUYyTDdmQWdpY1F6SFBHUHFmektMb2hNN0ZVR3FXUjFMWHNwR0ZkZG9yTzlrTHY0S0tDcFd6WmRjTVZWYmRfeWhCVUcxNG5iaW5Namsw?oc=5"
   }
  ],
  "journal": [],
@@ -2134,6 +2134,7 @@
   "c471c64a0f74": 1796797330.872909,
   "c4b162ae844a": 1796653663.834423,
   "c4caff6ec6f5": 1796665680.950265,
+  "c4cfbc5c2a80": 1796987145.00747,
   "c57f487c0fbe": 1796660103.058895,
   "c5a2e38d908d": 1796648173.51946,
   "c5c50760ab93": 1796807495.355366,
@@ -2443,6 +2444,7 @@
   "fe2a763380dc": 1796933127.292036,
   "febc32f09c72": 1796758990.764066,
   "fecebf4da4e8": 1796733698.285158,
+  "fedbb233ab4c": 1796987145.00747,
   "feebd7c2bd92": 1796843975.715265,
   "fef7ce77cd70": 1796821044.847616,
   "ff0bf2776b40": 1796851775.783181,
@@ -19216,6 +19218,18 @@
     "without"
    ]
   },
+  "c4cfbc5c2a80": {
+   "t": 1796987145.00747,
+   "tk": null,
+   "w": [
+    "energy",
+    "european",
+    "fall",
+    "oil",
+    "prices",
+    "tumble"
+   ]
+  },
   "c57f487c0fbe": {
    "t": 1796660103.058895,
    "tk": "META",
@@ -23973,6 +23987,22 @@
     "spacex",
     "tesla",
     "why"
+   ]
+  },
+  "fedbb233ab4c": {
+   "t": 1796987145.00747,
+   "tk": null,
+   "w": [
+    "000",
+    "380",
+    "amendes",
+    "amf",
+    "cabinet",
+    "conseil",
+    "euros",
+    "financiers",
+    "investissements",
+    "sanctionne"
    ]
   },
   "feebd7c2bd92": {
