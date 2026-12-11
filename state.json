@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796935489.478822,
-   "title": "AMD Stocks Rise 0.5% as Broadcom's 270% Custom Chip Growth Tests Merchant GPU Case",
-   "ts": 1796933359.0,
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObXJWSUQ1R3ZiTXlJT0lQVjNDQ01yRXFCb0IzSk0zMkk0U1kyM0ZDNFQxR01ZQ05fdl9Ma0cwY1E4aDZzZ3MwRTFzcTBYTEFUVHFDUkZ1TjZqdHI1V3VqbGhGTUJmaFlSRlBybFRPamc0cFdUdUFra0N1TTREbXBlanZUWnBxVnhGMkZmeA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "CNBC",
    "t": 1796935489.478822,
@@ -979,6 +970,15 @@
    "title": "Warren Buffett's Successor, Greg Abel, Has 61% of Berkshire Hathaway's $355 Billion Portfolio Invested in 5 Time-Tested Stocks",
    "ts": 1796983322.0,
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTTk5SVpDdnhoOThjemxBZXNtQzl6NmtZVUxoZ2ZsVkpmRDYtMnB2LUNKMDRfbTNGRk1FN1MyRnB2YnZ0T2E5Vkp5RVhxMVFJdGpGMkIzR1Z6UnpUcm9NWnFneEVJNVg3czdIMVQ0RmlQd3UxQ2FReGxnMl9LbXZPM2s0bFp4UHMtVmk1bGxXSThwbFpIOUpLLVNOak1iRVZNeTk0cmxudmNmN3RaTGdRRkk1emdpWS0wYm9XZXg1VW02djh2QUxDbFg5bXJ2dE1NVmdWd2hoVUFwUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Nasdaq",
+   "t": 1796984408.358318,
+   "title": "SpaceX and Tesla Call Off Merger. This is the Stock I'd Want to Own Now (the Answer Might Surprise You)",
+   "ts": 1796981160.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX1puNVRUVWdYVGdvZmhWRFFyblZEQU5jRDZpU1FEMWRwZkRtYjV0cG9ZZWF6R2k4aWVveFBnOE5HNTdOTHlJZHBtXzBzQ0RrdW5fWFNEZ1ZvcU1Memwtb0RiQ0NvUUM4eWFMdVc0NkNEb2tMMFZjLUIzeXQ4X1FVVWlVLVFZbXBycDhJU3B0OTFUZlA5UTZlUTdXN3M0UnAxT2lVbGt6dVJjOFNN?oc=5"
   }
  ],
  "journal": [],
@@ -1279,6 +1279,7 @@
   "2acbe5adfd34": 1796657604.103877,
   "2af3abde8dbe": 1796729933.291108,
   "2b02216f4f81": 1796670730.526723,
+  "2b05492fca23": 1796984408.358318,
   "2b3b87f4750c": 1796843526.385863,
   "2b62d0291b2a": 1796901503.456533,
   "2b8239ae3e54": 1796840236.267305,
@@ -6449,6 +6450,24 @@
     "toyota",
     "tse",
     "year"
+   ]
+  },
+  "2b05492fca23": {
+   "t": 1796984408.358318,
+   "tk": null,
+   "w": [
+    "answer",
+    "call",
+    "merger",
+    "might",
+    "now",
+    "off",
+    "own",
+    "spacex",
+    "surprise",
+    "tesla",
+    "want",
+    "you"
    ]
   },
   "2b3b87f4750c": {
