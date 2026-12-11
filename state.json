@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "CNBC",
-   "t": 1797000914.559362,
-   "title": "Senate set to take up funding bill, hours before government shutdown deadline",
-   "ts": 1796999537.0,
-   "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Bloomberg",
    "t": 1797000914.559362,
    "title": "Energy Stocks Slide, Airlines Rally as Oil Prices Dip",
@@ -979,6 +970,15 @@
    "title": "Nvidia Pays CFO $20.2M for 11-Day Stint—Broadcom Guides Q1 to $38.7B",
    "ts": 1797011119.0,
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN2o5M1hHZkdKbXR1Wm9OSmpyV0E4d3d3OUZHbTloY1VleXIzQUJkbTVnM1Q1VVRFSDRjaWJfa2M0cHFEMU9hNGNOMXdKZHk3cTF5cnhVVDlfT0hvZzhOY214dGRBdDdPanFZTVhCeEtLTjNfTDZxVklzUlI2d2NnblUwQ2lqZkJkZl9oS0V6cw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Investopedia",
+   "t": 1797015040.578243,
+   "title": "Stock Market Today: S&P 500, Nasdaq Jump as Nvidia, Broadcom Leads Chip Stock Rebound; Airlines Soar as Oil Prices Sink",
+   "ts": 1797005968.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTEV3UUJQM0daSU9MRjlEaUloTmhidDlWelFqb0dTTmdhemVGRlhwbDIzenQ4Q21XOVAycUxIaTBtbG13cElHb3gzRTR4LUxnelBKemRNa1h6QTdqYjRYLTAzRzE5ZVo0WjJrbXF5TkxpZDFhTUJ3V21MdVZsUHQ3VFpDLXhfcjE5bHIyeXNYVzVfUnNqOWtvaUJ3?oc=5"
   }
  ],
  "journal": [],
@@ -1465,6 +1465,7 @@
   "4c44e8bdfe3f": 1796895295.184723,
   "4c68bd2e2c82": 1796746479.97207,
   "4c6cc64d164e": 1796891785.609064,
+  "4cc3abf8b6ea": 1797015040.578243,
   "4ce21acbe04c": 1796763550.507847,
   "4cfe163cf5ea": 1796742352.142989,
   "4d24edf4f6b8": 1796991688.622074,
@@ -1529,7 +1530,6 @@
   "5a478929d978": 1796912427.667682,
   "5a562e0da892": 1796717669.908483,
   "5a8ca8f0f98e": 1796883988.755526,
-  "5a9e4309194d": 1796669130.237196,
   "5aeae73586c0": 1796992718.225479,
   "5b9b42df5635": 1796679003.109472,
   "5bc15a625761": 1796851775.783181,
@@ -1723,7 +1723,6 @@
   "80d2032e72c5": 1796673897.737435,
   "80d6bbc90134": 1796837942.623423,
   "80e6d8715416": 1796885321.27099,
-  "8129ed660b43": 1796669130.237196,
   "8138c980406d": 1796747072.958069,
   "81420dc6d501": 1796993455.885675,
   "81625b5084cf": 1796743497.032661,
@@ -9351,6 +9350,27 @@
     "snb"
    ]
   },
+  "4cc3abf8b6ea": {
+   "t": 1797015040.578243,
+   "tk": null,
+   "w": [
+    "500",
+    "airlines",
+    "broadcom",
+    "chip",
+    "jump",
+    "leads",
+    "market",
+    "nasdaq",
+    "nvidia",
+    "oil",
+    "prices",
+    "rebound",
+    "sink",
+    "soar",
+    "today"
+   ]
+  },
   "4ce21acbe04c": {
    "t": 1796763550.507847,
    "tk": null,
@@ -10256,20 +10276,6 @@
     "earnings",
     "jumps",
     "revenue"
-   ]
-  },
-  "5a9e4309194d": {
-   "t": 1796669130.237196,
-   "tk": null,
-   "w": [
-    "100",
-    "2030",
-    "become",
-    "billion",
-    "company",
-    "could",
-    "known",
-    "little"
    ]
   },
   "5aeae73586c0": {
@@ -13192,19 +13198,6 @@
     "raises",
     "rates",
     "silver"
-   ]
-  },
-  "8129ed660b43": {
-   "t": 1796669130.237196,
-   "tk": null,
-   "w": [
-    "2020",
-    "agreement",
-    "back",
-    "beijing",
-    "made",
-    "nvidia",
-    "secret"
    ]
   },
   "8138c980406d": {
