@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 6,
-   "src": "Invezz",
-   "t": 1796933127.292036,
-   "title": "Evening digest: Nvidia falls, US inflation fuels Fed bets",
-   "ts": 1796931557.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmdFb2NEM0F2VXNTSjdESXhKUWZVMDUwS3NNZExXdksyTXVyN1ViaFhfWmh2WnJzMTE3SVRHUHB5UkhQTTJvU21yRThvRnZJRjBzRHloVFc1UTk4VGZGUUt4d1J6blc0X1F1TDVaMVVveWtrZFk0MUxaN2dSYU9fX2hmUmNfV2UwMWZGaS0wRThTNmtreTFodXR3?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "marketscreener.com",
-   "t": 1796933127.292036,
-   "title": "US Equity Indexes Sink as Core Inflation Supports Fed's Hawkish Thesis While West Virginia Datacenter Buildout Halted",
-   "ts": 1796931019.0,
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUFZZR0NxRTN2NEVENnE1SDFvNkRNWS1EdUtfQkJZUzU2MHpFeHZGT3JwSTc4clprWDhjdFNiZkhSS09hckJxakJtUDV1QTU5WjA0U3N5Nnk0bEFuWmpPSFZiYTNUNFlRMlhBZkQtNEI3d1M2UlRndVdrb2FGV2Z4VFJFZEFrRnZ6TWRDTVdaOU1KT2hMSUQzcXRibVdxNkd3YkhtNjFMdDN3QnVLQXR2bEZHUEd5YnZDbGU1T21wenRGMFBNWkpZVU0xc2lTLXVONWd6LUcyRVI2dkx6SDl4aVRjeHFUOFhp?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
    "src": "Yahoo Finance",
    "t": 1796933127.292036,
    "title": "Oil and gas industry reaps $1 trillion windfall from Iran war, Wood Mackenzie says",
@@ -979,6 +961,24 @@
    "title": "Anthropic alerte sur les risques de l’IA et critique Nvidia et Meta",
    "ts": 1796978520.0,
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMDNjdFNYYTh3UGRtRWhvYWI4Vjd2OTlQcjUwdXJyY1JpX0lwWThXbC1wbkxDbzFJNWNSeGcyanRSRTRLQUxYSG5FU0RFejFaNXh2M3Y0Y2lrMC1OV3MyNVJZdnpXWms3TUVtaHg0NHRuQkI1TVhxYjFVdV81Ti11YUJISlpHNmV0Q1E2UjdrTnVHbUl5MUxmemFBSkhmZFE4VUFkaWhzaUNobHh1eEFOQ1dTTXo4aXExUThZUy1WcW50T1libGtIV2xlTFcwRDI1enkwQ1F3QkJ3ajFpQURvaU14c25MdVdveXduZEhDbjdxcW9uLWc2bkZkNHA0WktHR1ZuZjM2N25Qbzg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Invezz",
+   "t": 1796979220.885123,
+   "title": "Micron stock: why its latest breakthrough could fuel another 107% rally",
+   "ts": 1796979151.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX3hEdWQ1RkVmMzdRRkhkanFYNWZjQzR1STVVelpsdWdabmppWFJlTW40UnZFdmNncTdmYnVwb285LTJhNGhxYWNjNE43LUVFa08tZ0l6cEFwVHBRVkFfMjZ4ckFNa1luRU55Y2Rhekk0emktLTNLcW5rUmQ5UlJwa3Z5aGRub3BTX2ZaV3JhYTl1akxrLWM4Vi11alBlbzUxeUIxWXJ1b2dZR2lzWk4tTEp6SzhtZWtXblE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1796979220.885123,
+   "title": "Ant-Backed TNG Digital Is Said to Pick Banks for Malaysia IPO",
+   "ts": 1796977773.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/ant-backed-tng-digital-is-said-to-pick-banks-for-malaysia-ipo"
   }
  ],
  "journal": [],
@@ -2196,6 +2196,7 @@
   "d232da2cfe10": 1796662757.862639,
   "d23b783ba7df": 1796809020.047129,
   "d24d38fe1e05": 1796652373.798609,
+  "d2eb82286b25": 1796979220.885123,
   "d3108a6de1c7": 1796728249.437963,
   "d3548ad1dce3": 1796921748.731177,
   "d35ee55f9a6c": 1796654581.480654,
@@ -2275,6 +2276,7 @@
   "e2ff6ce9127d": 1796802617.312243,
   "e30aa3775a5d": 1796663981.822258,
   "e30fd15e2243": 1796802124.101566,
+  "e319733491f8": 1796979220.885123,
   "e39e7f50d20b": 1796635158.772391,
   "e3a4c35e6960": 1796895295.184723,
   "e3aa75443066": 1796912427.667682,
@@ -20161,6 +20163,20 @@
     "such"
    ]
   },
+  "d2eb82286b25": {
+   "t": 1796979220.885123,
+   "tk": null,
+   "w": [
+    "ant",
+    "backed",
+    "banks",
+    "digital",
+    "ipo",
+    "malaysia",
+    "pick",
+    "tng"
+   ]
+  },
   "d3108a6de1c7": {
    "t": 1796728249.437963,
    "tk": null,
@@ -21282,6 +21298,21 @@
     "ipo",
     "unit",
     "value"
+   ]
+  },
+  "e319733491f8": {
+   "t": 1796979220.885123,
+   "tk": null,
+   "w": [
+    "107",
+    "another",
+    "breakthrough",
+    "could",
+    "fuel",
+    "latest",
+    "micron",
+    "rally",
+    "why"
    ]
   },
   "e39e7f50d20b": {
