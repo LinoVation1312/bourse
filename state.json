@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 7,
-   "src": "Moneycontrol.com",
-   "t": 1796939713.95455,
-   "title": "Donald Trump slams Fed after US stocks plunge, calls interest rate policy 'Insane'",
-   "ts": 1796936126.0,
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNnFGUEU0RnBRaWFkbjdwb2cxejc0ZWt3Rkx3Rk12RXl4bWlrdEZMWlFpNE1Fa0oxbE84NGhqa1JMc2NHRlBkWUVLNU00N0JXSkNhN3NoOE9qbTRSTWpCLUJTd2RjUDJGM0ZsUFpzeHMwZWNTZnktSVE3dWxNSmNJSkxtQVRuX1Q4c1NubEs0c3VMN3RyOGdmWUN6amdIQnBYd0hYR3Q1Z2JxYktsU1lRbTdzajFUSmR0dWJ4QW1IWWVGUTVSS1NTMjVneDFnUHNTaWfSAdcBQVVfeXFMT1k4TktWOVdGSkZ1TUxpUXZPSEJ0X1AtZzBULWxzQ1R1clZDb0ZkcjVRWFhlREd3RDFVNGd1c2tnSVd1VFotTDQxRFFtb3RjcHJ5djYxQTZGSHM1aE5KRUZnX3J3S2xzNzQ1c1dFcDNQZnJjMEgtSG10MF9Ib19kMUhnNXZqSTBiY0VCX1o1X3R5VHlKOEhiY1gtWFo1TDBkN0pIUHVwR3ZYa2x4MkNld1JSVXZHMnk5bTdfdDdZODJqeG5ieGxyb0R6cWxNQlU1WVNuWW9LUWc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Fox Business",
-   "t": 1796939713.95455,
-   "title": "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
-   "ts": 1796935080.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUGZJVjdUeURUaUdGOFZNU25rbVNXVXNfVk85WGZhYzNtN2ZHcVJTZkU0b1dmMkd6ang5YUlPNG5UbS0xbmx4Vl9uOG9EMEtiS3U2dHprQ0tCaFpDQzcybmcwcVJUMTdpU3ZlZF9IaGtDbEZWSHRiWnVxTTVMVThJUFlfcGhIVXdXb0ZaYUFtT2YwTXFEZ0wzYkRBSFRCUUlfQjAyZTRFaHUtRmVfQUZ5Y05R0gG3AUFVX3lxTE5uelZlM21WODJEN1dCVkNEa19OcGQzOFJvMHdvVkZuSkYweUt0ckhvRS1iOUFTbEZpeE1pTGQtblNHMGZ6VWtBZWtFcExaOFNiVUlmNDltLUF3SHowMTVPa3BUYXZwTU5tcU1vUXZNZDlFX3l3M2Y1NUYtVlE2cXJVTU1xdEhUMDdsTE8tX0dnaWpMWElOMHBWUnhVV2tMZU1fMWd1SHJwYml1N0dheWtBd2FGNWdYMA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1796939713.95455,
-   "title": "SpaceX and Tesla Just Scrapped Their Merger. Why I Wouldn't Buy Either Stock Right Now.",
-   "ts": 1796938761.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2RVenlWYTR1aURtbjJ2dDl1SjNKOE9PNWlPbExqeG9VNXZrR1BSNEdwcU1aNHJybmJMSk1kTkhMd0JQZHBQVHpGMTM2MnlDbmF6NC02czQzT1dEeHhFY2NnbWhyd0Z3QkdvZGJDNlBxSmQzWG9ZWFJjbU9vOEVycnV5eHNSMEI2SUlHUXBlV3RPdlpJb1RHZWVtUnVGaVE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1796939713.95455,
-   "title": "Nebius fell 10% amid Nvidia filing risk disclosures (NBIS:NASDAQ)",
-   "ts": 1796937563.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaVRoZ2tYV3ZwMHV1VEZKc3RYVDVyS3Z3Y3E3LVE0aF82RGs3dXN3emt0U01WeTM2TmozNnF2VG0yWHFkNnVsN1ZENmJXNjdjUGx0UFd4U1pXcHZHaUxSZWtDNkFGd2Ywb2ZXWFhFOUdFdGd5YVp1Y0t5X2JDRGhiWjhHVTFRSG9xSHp1bV83UTl3UQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
@@ -979,6 +943,42 @@
    "title": "Explained: why the Fed let banks hold less capital, and why it may not last",
    "ts": 1796985906.0,
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHU1QkwyckcwNkNoeVQ5Sl9NNFluMklRY0dLbkdZd3lYTFZUSUVyUnNWRGxCR1ZIT3FtLVZKYk0waHI3ODNmSm5yWjZJb1pESklZczFZbW1LT3B3MVVORjhJOGJzSHprM1ZqN1JubEE5b2hac2JOdlAzeG9vdU1GM09rQVp1R3VhLWFIa05MNGd2RnJBUldwNVloMDR1OXlvbVlvellEWXhuV3NobS1Qa3FR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "Bloomberg",
+   "t": 1796989513.55525,
+   "title": "Nvidia’s $952 Billion Rally Fades as Markets Turn",
+   "ts": 1796989306.0,
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/nvidia-s-952-billion-rally-fades-as-markets-turn"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Wisevoter",
+   "t": 1796989513.55525,
+   "title": "Crude Oil Extends Selloff After Eisenkot Becomes Israel's Prime Minister, Breaking Below 80.00",
+   "ts": 1796988840.0,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb3VuUFBNSUJabFBnSWJOTWZCWGxtZzJEREVYTHhqSnFTNkExZFk4aWxTSkQ2UlJFaXBCSEhPcFZNblFxN2FKdjdCV0pYeEpZQ0xxNFdJdl81MDlKd0I1Tkg4Wjk0TXRzdVpoYmtMQWZJdW1Eal94VkRKVWtpTWhnam5aMTZVXzA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1796989513.55525,
+   "title": "Kraft Heinz (KHC) Could Be 29% Undervalued Following Its Q3 Earnings Beat",
+   "ts": 1796987743.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeU9HNmF3NklpcnNEOWg2Y0pKQ2V5cldxdmFMY2l6aTdISDBpT3ZrY3pseGp1bWNKX2JxSUtObWlYRkdjdkJZX3dUdENBSmJ2TU16bGpadHIwMFdLVWY3R1RGbXVvNzRjMVR0U1h3QVlvYnlqOVJ2TVQ5dHgxeGQwVmRucjRJNTNkMnExZzNkNWpWQnc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Idéal Investisseur",
+   "t": 1796989513.55525,
+   "title": "Viridien Shares Fall 5% as Oil Prices Slide",
+   "ts": 1796988840.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSDQ4Q0JmenhKS3JJOWt5TU9zdlpHT05PSjJVU1huTElGNGpmSUU2VUFNUGRPTjN3QXBzX0RnVFA0WGRPc1hfbGJpSUx1QUt3cXZGQmY4RFZnSkxrVFdLZXY3aGVYamN0NDNLTUdlQTZQcGN2eXBFM2M3T2VrOGRDaHY2Nk4zSkM3ZTFZR3FEeGF0M2FBS3BtOTFhcnIxRWdiNDJN?oc=5"
   }
  ],
  "journal": [],
@@ -1254,6 +1254,7 @@
   "25318e8e4167": 1796833542.452755,
   "253e6871229b": 1796815673.266392,
   "2542eaf13529": 1796938311.493186,
+  "257db3d347af": 1796989513.55525,
   "25829cb7b00b": 1796851775.783181,
   "259bb710a64a": 1796910076.331013,
   "25ae4ef8f421": 1796912427.667682,
@@ -2054,6 +2055,7 @@
   "b47aa1bb2412": 1796915451.944164,
   "b48b88f45ad0": 1796843526.385863,
   "b4bcad8c1f1d": 1796901503.456533,
+  "b4ef701be0ca": 1796989513.55525,
   "b5340b3132d0": 1796927827.704776,
   "b53f0d77a85e": 1796832734.064049,
   "b5fc14a9223e": 1796755850.657637,
@@ -2114,6 +2116,7 @@
   "c0d3dcb7d44a": 1796802617.312243,
   "c0d91319109c": 1796931656.63456,
   "c1263033f1b6": 1796648173.51946,
+  "c140ef64fa98": 1796989513.55525,
   "c1601981cf14": 1796721363.301655,
   "c179317f8406": 1796840953.193283,
   "c199e534f423": 1796932553.884551,
@@ -2341,6 +2344,7 @@
   "e8343af4681d": 1796846347.788154,
   "e847664a063f": 1796825473.988255,
   "e86439a3d4a5": 1796802124.101566,
+  "e88818a8817c": 1796989513.55525,
   "e8a60c9a8e1e": 1796978165.561864,
   "e8d6e3598169": 1796755449.616792,
   "e9b8d181311d": 1796802124.101566,
@@ -6069,6 +6073,25 @@
     "strategy",
     "would",
     "zero"
+   ]
+  },
+  "257db3d347af": {
+   "t": 1796989513.55525,
+   "tk": null,
+   "w": [
+    "00",
+    "80",
+    "becomes",
+    "below",
+    "breaking",
+    "crude",
+    "eisenkot",
+    "extends",
+    "israel",
+    "minister",
+    "oil",
+    "prime",
+    "selloff"
    ]
   },
   "25829cb7b00b": {
@@ -18075,6 +18098,18 @@
     "rates"
    ]
   },
+  "b4ef701be0ca": {
+   "t": 1796989513.55525,
+   "tk": null,
+   "w": [
+    "5",
+    "fall",
+    "oil",
+    "prices",
+    "slide",
+    "viridien"
+   ]
+  },
   "b5340b3132d0": {
    "t": 1796927827.704776,
    "tk": null,
@@ -18964,6 +18999,19 @@
     "robinhood",
     "tests",
     "two"
+   ]
+  },
+  "c140ef64fa98": {
+   "t": 1796989513.55525,
+   "tk": null,
+   "w": [
+    "952",
+    "billion",
+    "fades",
+    "markets",
+    "nvidia",
+    "rally",
+    "turn"
    ]
   },
   "c1601981cf14": {
@@ -22398,6 +22446,21 @@
     "november",
     "surges",
     "upside"
+   ]
+  },
+  "e88818a8817c": {
+   "t": 1796989513.55525,
+   "tk": null,
+   "w": [
+    "29",
+    "beat",
+    "could",
+    "earnings",
+    "following",
+    "heinz",
+    "khc",
+    "kraft",
+    "undervalued"
    ]
   },
   "e8a60c9a8e1e": {
