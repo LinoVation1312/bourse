@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796931137.370469,
-   "title": "Microsoft releases an out-of-band IIS security update. $MSFT|FJ",
-   "ts": 1796930669.0,
-   "url": "https://t.me/FinancialJuice/152806"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Around Prague",
    "t": 1796931656.63456,
@@ -979,6 +970,15 @@
    "title": "Trump blames Fed rate policy for U.S. stock plunge",
    "ts": 1796971860.0,
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWkN1d2dWdEVwU1FiaEZjY0sxR3I4U1djN1NpdEFJc3ppSWdNRXJ0VUI1b04zWXNkdS1SNDQ4MDAyYTZ4MVFXT0xHZXNUN01TOVFXSHgxTnM0a2hONDIxNkZmeHZ0ajVhVVp5ZFlFUnZxSVRXMUkzYXF1RmdtdWtVaGQyQUdIOGs1bmRzUmdCbldsYUpNd3M3QzE1YjB3em41c2pN?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796975313.293692,
+   "title": "❗ FRENCH CPI MOM NSA ACTUAL -0.7% (FORECAST -0.7%, PREVIOUS -0.7%) $MACRO|FJ",
+   "ts": 1796975169.0,
+   "url": "https://t.me/FinancialJuice/152859"
   }
  ],
  "journal": [],
@@ -1132,6 +1132,7 @@
   "12398c1b9f3a": 1796902199.170531,
   "123b862cadc3": 1796728663.911021,
   "12838aafa8e3": 1796813640.217831,
+  "129041708a87": 1796975313.293692,
   "12f35c9dc7d7": 1796797330.872909,
   "13197b5a4eba": 1796741385.927478,
   "132c521cb4df": 1796846347.788154,
@@ -2141,6 +2142,7 @@
   "cb17059a9111": 1796802124.101566,
   "cb26a602cc78": 1796672926.759236,
   "cb75d2c4fd78": 1796820594.419353,
+  "cbe38cb51713": 1796975313.293692,
   "cc2fd964a066": 1796838369.361487,
   "cc761a230094": 1796753912.226062,
   "cc7b1ef42f99": 1796818756.570337,
@@ -4249,6 +4251,22 @@
     "fed",
     "nvidia",
     "wednesday"
+   ]
+  },
+  "129041708a87": {
+   "t": 1796975313.293692,
+   "tk": null,
+   "w": [
+    "0",
+    "7",
+    "actual",
+    "cpi",
+    "forecast",
+    "french",
+    "macro",
+    "mom",
+    "nsa",
+    "previous"
    ]
   },
   "12f35c9dc7d7": {
