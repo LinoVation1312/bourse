@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "Around Prague",
-   "t": 1797002994.731481,
-   "title": "Stock Market Today: Dow and S&P 500 Flat, Nasdaq Edges Up After Thursday's Rout as Oil Plunges 7.17%",
-   "ts": 1797001995.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGVLdWI5RDVQYzltdkhnTk5tWmhfUFNZNTNkMUExYWMwcWxWcU44UXlGSTFhODBPWktZaUJHWnEydkxFcUZWYkFRby1Nb0tpdXVUeGdIX2w4YzVZSjRLY2ZwNncySXhMaHEwZzhONXRfUUtCR1Y4cGNaWTZQOF9WVFNKV05MUXVhLWd6ZEFQbnFmTlI4UnlWQ294cm9MLTdJcEZKblVnQURGNnVJekwtcVd3?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797002994.731481,
-   "title": "Caterpillar Stock Plunges 8% as an AI Data Center Hits Pause",
-   "ts": 1797001706.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWE95QVpjMTE4MmVGd3BhQy1rOVVsaUh6X3Y3dHgycWFTX1JPN2hlRlhZOUpGR3FvZ0k1Q1FHQ0FlWWpEeDVKdEdIV21nNkdBUV80NXZCeGo2WkZla2ZzMFhqZjlqR1ZJOXB3ZjZQS2d6MGhIenNvb2tVMWN1Z25NMkUxamNSUUhZU3BZb0wyTy1tLVJMUGpGNHcwbw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "Investor's Business Daily",
-   "t": 1797004065.973597,
-   "title": "Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review",
-   "ts": 1797003300.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZGc3WXVaaXhEeUhtaW91aVlNdGZyeXR2ZkpseTFMcW5ybmRiaXZZUG16blZtNmhYRHZ2T0Q5dVZNaWVUR19hbFptQmYwT3pTLUgtRjRCUnJTQlJMekhucnRLRFpvYXVXX2tsNUJxNlhtejY5RmdNRWR6LUxYdzB0Q1NlMlpKUE1Ma1c1QUJDVURBZWUtRHROWE1R?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "MarketWatch",
-   "t": 1797004497.39046,
-   "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-   "ts": 1797004020.0,
-   "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories"
-  },
-  {
    "kind": "info",
    "score": 7,
    "src": "Seeking Alpha",
@@ -979,6 +943,42 @@
    "title": "Même à Wall Street les diplômés des meilleures écoles ne sont plus à l’abri de l’IA: Goldman Sachs envisage de réduire de 10% ses embauches de jeunes banquiers",
    "ts": 1797018067.0,
    "url": "https://www.bfmtv.com/economie/emploi/fini-les-recrutements-et-les-stages-pour-les-jeunes-diplomes-goldman-sachs-pourrait-reduire-ses-embauches-face-aux-gains-de-productivite-permis-par-l-ia_AN-202612110807.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1797019131.575156,
+   "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
+   "ts": 1797019046.0,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMndtcmU4RlJWVXZMQXVyV1ZTLWtoZGVGUjhQTmFHVlpaNXloMng5NjRPd25jei1WVWJRRUpJNE5abmY5ZXB4MWxLczBCQmdxWVhoWDBRZGdhQkNvMEo1WDhDMFppS2YtMEpVNzZnYTZUX3BEWmVXYTdTRWNjMjR1NVVkY1U0dTBPbXpNVkEwZWg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797019131.575156,
+   "title": "Brent crude futures settle at $84.77/bbl, down $5.41, 6%.|FJ",
+   "ts": 1797018782.0,
+   "url": "https://t.me/FinancialJuice/153003"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797019131.575156,
+   "title": "Fed's Cook: Does not see inflation expectations becoming unanchored in the US so far.|FJ",
+   "ts": 1797018902.0,
+   "url": "https://t.me/FinancialJuice/153005"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797019131.575156,
+   "title": "Fed's Cook: My biggest fear is inflation expectations becoming unanchored|FJ",
+   "ts": 1797018858.0,
+   "url": "https://t.me/FinancialJuice/153004"
   }
  ],
  "journal": [],
@@ -1289,7 +1289,6 @@
   "2c89561d3ca5": 1796996372.513144,
   "2c9d8f537a7d": 1796829765.268335,
   "2d543ea843b1": 1796928437.565915,
-  "2dbc83517dda": 1796673353.073991,
   "2dd4ae5f33a9": 1796718885.737256,
   "2df173950c3a": 1796844420.07948,
   "2e0e62caf15f": 1796735653.423739,
@@ -1359,6 +1358,7 @@
   "37feb42f8b69": 1796710729.260359,
   "382554151375": 1796916034.401202,
   "385703a01f6f": 1796918162.370065,
+  "3863372744d3": 1797019131.575156,
   "38796d8ec3dc": 1796918162.370065,
   "387d937bb713": 1797009564.926696,
   "388c1205a9d6": 1796854979.570225,
@@ -1525,6 +1525,7 @@
   "59005f3d5c46": 1796844969.675792,
   "596330f72305": 1796843526.385863,
   "5975493d841d": 1796837942.623423,
+  "59f98484c658": 1797019131.575156,
   "5a38671d9925": 1796760462.177828,
   "5a478929d978": 1796912427.667682,
   "5a562e0da892": 1796717669.908483,
@@ -1624,6 +1625,7 @@
   "6d53a69017eb": 1796910922.523479,
   "6d7d448947dc": 1796924923.724471,
   "6da8621559f9": 1796883988.755526,
+  "6ecd74a74a6d": 1797019131.575156,
   "6efb0ce8e2a7": 1796727487.701013,
   "6f37b8654f08": 1796750801.693092,
   "6f3d659e1900": 1796753912.226062,
@@ -1940,6 +1942,7 @@
   "a296a55e5def": 1796733698.285158,
   "a2b5918aa532": 1796797330.872909,
   "a2eb110464bb": 1796737439.365519,
+  "a34dbe74f3db": 1797019131.575156,
   "a3ad4162986a": 1796747946.185963,
   "a3e7d192ad26": 1796754582.231749,
   "a3f09a6e799c": 1796738247.056053,
@@ -2285,6 +2288,7 @@
   "e5cecfe04674": 1796816652.637359,
   "e5f8aa31bbd4": 1796797330.872909,
   "e5f976d43d63": 1796729933.291108,
+  "e629fa3d4f85": 1797019131.575156,
   "e62e537b0449": 1796920299.856689,
   "e6e003551736": 1796928437.565915,
   "e6fd5225b52c": 1797005953.932264,
@@ -6619,20 +6623,6 @@
     "surge"
    ]
   },
-  "2dbc83517dda": {
-   "t": 1796673353.073991,
-   "tk": null,
-   "w": [
-    "deepens",
-    "drops",
-    "nasdaq",
-    "nvidia",
-    "rout",
-    "selloff",
-    "tech",
-    "tesla"
-   ]
-  },
   "2dd4ae5f33a9": {
    "t": 1796718885.737256,
    "tk": null,
@@ -7762,6 +7752,20 @@
     "nvidia",
     "rate",
     "sozzi"
+   ]
+  },
+  "3863372744d3": {
+   "t": 1797019131.575156,
+   "tk": null,
+   "w": [
+    "becoming",
+    "biggest",
+    "cook",
+    "expectations",
+    "fear",
+    "fed",
+    "inflation",
+    "unanchored"
    ]
   },
   "38796d8ec3dc": {
@@ -10172,6 +10176,23 @@
     "tax"
    ]
   },
+  "59f98484c658": {
+   "t": 1797019131.575156,
+   "tk": null,
+   "w": [
+    "data",
+    "dim",
+    "earnings",
+    "end",
+    "hopes",
+    "inflation",
+    "more",
+    "next",
+    "rally",
+    "week",
+    "year"
+   ]
+  },
   "5a38671d9925": {
    "t": 1796760462.177828,
    "tk": null,
@@ -11645,6 +11666,22 @@
     "rates",
     "regional",
     "rise"
+   ]
+  },
+  "6ecd74a74a6d": {
+   "t": 1797019131.575156,
+   "tk": null,
+   "w": [
+    "41",
+    "5",
+    "6",
+    "77",
+    "84",
+    "bbl",
+    "brent",
+    "crude",
+    "futures",
+    "settle"
    ]
   },
   "6efb0ce8e2a7": {
@@ -21616,6 +21653,22 @@
     "trillion",
     "will",
     "worth"
+   ]
+  },
+  "e629fa3d4f85": {
+   "t": 1797019131.575156,
+   "tk": null,
+   "w": [
+    "becoming",
+    "cook",
+    "does",
+    "expectations",
+    "far",
+    "fed",
+    "inflation",
+    "not",
+    "see",
+    "unanchored"
    ]
   },
   "e62e537b0449": {
