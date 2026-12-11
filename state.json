@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 7,
-   "src": "USA Today",
-   "t": 1796933127.292036,
-   "title": "Dow plunges 1,300 points as inflation and rate hikes squeeze AI",
-   "ts": 1796932440.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZTZvSWQ3QU1GM1R2cXlHaVJPSHZBVlpkTjVYc2RpbGxxUi1ZRUhfTFlpLWM0M2Rmbmg0YXdJRU5MTUhFVWtkZFBlRVVVT3kyZmZnaVZ4NFdhVWVLR3BPY1k1WTBoUm12ZV83UmJfUHM5MllDNjVobEt4d3EwbE0tZG1oNzBoSHc1SHREX3Z3aVp2cGpCcDZ2X2w4ZXQxS1JLcTJ4a3NpSkFFR1dIYkE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1796933127.292036,
-   "title": "November CPI Doesn't Change The Fed's Math (SPX)",
-   "ts": 1796932363.0,
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQakNPcXFfUmFsUTJ2ZGVTaFNxTW9BSmh2dDc2ODRxTDRWNmd6dTI2c2oxLWVIam9HUlZuV0lmLUxEYURPdHBZLVBBbHNpOTVZb1YyODBRcUp4QjQwTFlhNWJSTDlpTGhGUnVfM2FTdTZkeXNCVWl0aUJGWUdha0pGN0xR?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Invezz",
@@ -979,10 +961,30 @@
    "title": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge",
    "ts": 1796974597.0,
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRkk5a2RGbEg1UGpoNFFOR0dtcEFpOU83a1BMWXczeWxKMG50eXVfUEMyZ1NOQ0haSVV0MW1DSTRtdXItZTA2ZnNqYXNGdWV1NE1nUmhkSE4xMjUzVnFwdW00MGQxR3hjVURZdUFBcDRyejRoYlVaMlg5Z254SVR1M2txbjNuWkdQZmhzbWxOdGpYd25pMTFpUUNQclZTSGMtWHdzUjlKVnRJejFod0NTSVBSeVRYSTBCUnVFVURKR0diX05ZZ1BzVU93VVNreXA3c2xvWmlKTU5Ga3lTM2R5TFI0aGhpWUFfQjZRVTlxd1k?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "The Korea Herald",
+   "t": 1796978753.007029,
+   "title": "Seoul stocks crash over 5% on AI funding fears, Fed rates",
+   "ts": 1796976900.0,
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01VVNzRzgwSEp2X0tQSzRUamxEWjBTdm0wZ0lfbm12bkNDN29Zbkxnb0p6OUNOYlhhaTJzVlFwRVB4TF9XWEI1TlBMb1B0cUt2dF9oZ2pzcw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Le Revenu",
+   "t": 1796978753.007029,
+   "title": "Anthropic alerte sur les risques de l’IA et critique Nvidia et Meta",
+   "ts": 1796978520.0,
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMDNjdFNYYTh3UGRtRWhvYWI4Vjd2OTlQcjUwdXJyY1JpX0lwWThXbC1wbkxDbzFJNWNSeGcyanRSRTRLQUxYSG5FU0RFejFaNXh2M3Y0Y2lrMC1OV3MyNVJZdnpXWms3TUVtaHg0NHRuQkI1TVhxYjFVdV81Ti11YUJISlpHNmV0Q1E2UjdrTnVHbUl5MUxmemFBSkhmZFE4VUFkaWhzaUNobHh1eEFOQ1dTTXo4aXExUThZUy1WcW50T1libGtIV2xlTFcwRDI1enkwQ1F3QkJ3ajFpQURvaU14c25MdVdveXduZEhDbjdxcW9uLWc2bkZkNHA0WktHR1ZuZjM2N25Qbzg?oc=5"
   }
  ],
  "journal": [],
- "levels": {},
+ "levels": {
+  "day|2026-12-11|BNK.PA|-": 1
+ },
  "modes": {
   "date": "2026-12-11",
   "scores": {
@@ -1215,6 +1217,8 @@
   "20e491b8af07": 1796892964.382057,
   "20fc0b117f89": 1796669565.016498,
   "210788e69bc2": 1796906487.036059,
+  "210cae2e8c08": 1796978753.007029,
+  "21329d7f7a64": 1796978753.007029,
   "2195d9a8cbaf": 1796751265.612762,
   "21a4438f8193": 1796726693.945852,
   "222ee70db2be": 1796926918.180058,
@@ -2058,6 +2062,7 @@
   "bb12a55218f3": 1796654152.6436,
   "bb59db8cbdf8": 1796656100.00918,
   "bbbf6930771b": 1796843975.715265,
+  "bc4fe28a151a": 1796978753.007029,
   "bc649ac97049": 1796715895.650439,
   "bcac792d5908": 1796843526.385863,
   "bcfb4ed149f4": 1796897786.726535,
@@ -5478,6 +5483,19 @@
     "test",
     "three",
     "today"
+   ]
+  },
+  "21329d7f7a64": {
+   "t": 1796978753.007029,
+   "tk": null,
+   "w": [
+    "5",
+    "crash",
+    "fears",
+    "fed",
+    "funding",
+    "rates",
+    "seoul"
    ]
   },
   "2195d9a8cbaf": {
@@ -18073,6 +18091,18 @@
     "tesla",
     "week",
     "years"
+   ]
+  },
+  "bc4fe28a151a": {
+   "t": 1796978753.007029,
+   "tk": null,
+   "w": [
+    "alerte",
+    "anthropic",
+    "critique",
+    "meta",
+    "nvidia",
+    "risques"
    ]
   },
   "bc649ac97049": {
