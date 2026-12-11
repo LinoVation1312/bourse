@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796937227.68124,
-   "title": "Dianthus Stock Soars 21% on a Trial Win, Then Moves to Sell $300 Million of Shares",
-   "ts": 1796935934.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYTBXTXJzdXZZb1kzbzE4NjhJa05qUXNoTTcxdHNsWmhRcXRkU3lMOFViNkxJNzlzZjBSUzV6cGNmV2V4aEJUSi1yOTJwYTk0TTJtOER2RnJhRmlZSkxqbUFyUnhXT0ZNZFFoaS1qcHYwM255cF9JWWdpY1lOaDVMVDUtd19fZHdadWVsblF3UTFRZGNFWnk5Q3h3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1796938311.493186,
-   "title": "Australia raises CPI inflation forecast to 3.5% in 2026/27, sees 2.5% through 2029/30; lifts unemployment rate forecast to 5.0% in 2026/27, 5.25% for 2027/28.|FJ",
-   "ts": 1796938249.0,
-   "url": "https://t.me/FinancialJuice/152835"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796938311.493186,
-   "title": "Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”",
-   "ts": 1796935594.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjh2bmNicHYtV09FSUtQOE9qa0ZBS3dRbnE0RVlJWlA2X1ZRM1Nfb1RLLWRTODVjTjZlTzZzMUhLU0tkd2FFRTYzQ3J2NTRqbGVZcVl2WklyVWxzNGp6dDFQYkpnVnR1VG1HVWl1TUdRWm1GenJyTDdMNFNuOEoxUFNPZnVHRTNsUi1DTTZyaFhrQmM3TVRQMw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "TradingNEWS",
@@ -979,6 +952,33 @@
    "title": "Wall Street Slides as Fed Rate Hikes Threaten AI Boom",
    "ts": 1796985023.0,
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLW9XdEl6VzlGcmZydW1UNkZiYUZ0ekZoWHNxRDllOTRnM2JpcTN1azNyRVlwTjd3Qkd6dmZyaFZSWm5zcE12Sm5Xam9Vd2tFWmVfa3hDN0hnSXRpOVFJU09qMXB0R1lfQzcxNVZrWURwT3ZOQlcydjdhbVZmTlROWVNCV0tQUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investing.com Australia",
+   "t": 1796986551.305922,
+   "title": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in",
+   "ts": 1796986214.0,
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNb09ycWZUMHpDX0lFTG9NWGFNQmFveVQ3NElZYUJ1RmFsb0RfTWdNV1VCdUtCV0NxYlQ1TjVyTHVEb0dYdFAyUkp3TWF5YlRidHlvV3JQUnZjSlUzWHJvTkk5X0swVzFfT1Yyck1JWGxZREtscWt2QUpNaWl6WVEwLThtTHI3M3l6ZlZYaU5KdlNRTjRBNERvbXJlYkFJX1VpTGUxc3lSNHJhOXN4RXN2YmNvLUZaYXlvcF9NZ1R1SDVLMGU4VktOMUln?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "marketscreener.com",
+   "t": 1796986551.305922,
+   "title": "US stock futures inch lower after AI, rate-hike bets drive selloff",
+   "ts": 1796985802.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSGREcEY0QzF5UUlMc3I0eTF6OWM0X1JDUlJweDQ0czVVVTc3UUZfdHJVSFU2Q0VndmYxMjd6LWR0YjBsMXpxVFdiaHY1bzF0cVBHeGZLRWV4X25JNGNQeHpFR3hVQnBFZUhhdEtLVWdfQmpGUENBYmFfbUJzYWtOelY4a3NFT1VyZnFFamhnamRTZzQ0TGVWTkNhOWZpYV90eFE0UUdHM19FYVhiVUZCbWFpTVhweWYyVEE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "www.marketscreener.com",
+   "t": 1796986551.305922,
+   "title": "Milan Stock Exchange, Avio climbs above €41 after Leonardo approves possible increase to 29.9%",
+   "ts": 1796983524.0,
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbVBWMG9kVGVxcjlOeXJsUThwaXlwVU4xWU1rQlNtZ1NnbXo0U1d6SjJDRjM4NG9CbUxCbGtKVW5Tb0NfZ0pNY2xHRThmSDRVcXk1eTd6NzY3ajdsQ2d0SUVhVnZUNkdxYnctY0hHbFdOUTlhc25FT0RnQUtqY1Y1dXAzOEE3UEZNZ2hBMnF1WWd0aFhiYkZGQkQtVnRHRElqNG5waUczUnZBWDhiYkdTN1JPdVdIRjJIWExGNEZ6RldWdjlaTTlzODJPQzN1aHRvMnJWS0J5N1gzbUFGYWFYcE1R?oc=5"
   }
  ],
  "journal": [],
@@ -1069,6 +1069,7 @@
   "08c0fc9f939f": 1796974868.189159,
   "08dce1893217": 1796854979.570225,
   "08ec4ff102ed": 1796646784.714331,
+  "094499acf4af": 1796986551.305922,
   "0946d996c6d1": 1796672364.720946,
   "094963e22ee6": 1796983618.148315,
   "09620903ccad": 1796717669.908483,
@@ -1212,6 +1213,7 @@
   "1eb58ef06e09": 1796921748.731177,
   "1eccf18f332d": 1796732296.125415,
   "1efe5ed97c4b": 1796811376.552906,
+  "1f49982812fb": 1796986551.305922,
   "1f7a3c1e53bf": 1796918826.061502,
   "1f8304d000aa": 1796844420.07948,
   "1f9e5c1157f7": 1796720081.53377,
@@ -2019,6 +2021,7 @@
   "aea64fbbce12": 1796843526.385863,
   "aeb9b9d76746": 1796911495.355235,
   "aeef7a249167": 1796648173.51946,
+  "aefae292a931": 1796986551.305922,
   "af2d8b4afdf1": 1796905445.642337,
   "af4912f3d35c": 1796917178.24146,
   "af55d8c629f0": 1796753912.226062,
@@ -3392,6 +3395,20 @@
     "looks",
     "slide",
     "still"
+   ]
+  },
+  "094499acf4af": {
+   "t": 1796986551.305922,
+   "tk": null,
+   "w": [
+    "bets",
+    "drive",
+    "futures",
+    "hike",
+    "inch",
+    "lower",
+    "rate",
+    "selloff"
    ]
   },
   "0946d996c6d1": {
@@ -5418,6 +5435,22 @@
     "fell",
     "last",
     "time"
+   ]
+  },
+  "1f49982812fb": {
+   "t": 1796986551.305922,
+   "tk": null,
+   "w": [
+    "another",
+    "can",
+    "fed",
+    "hikes",
+    "market",
+    "rate",
+    "two",
+    "ubs",
+    "weighs",
+    "withstand"
    ]
   },
   "1f7a3c1e53bf": {
@@ -17547,6 +17580,24 @@
     "spcx",
     "tsla",
     "valuation"
+   ]
+  },
+  "aefae292a931": {
+   "t": 1796986551.305922,
+   "tk": null,
+   "w": [
+    "29",
+    "41",
+    "9",
+    "above",
+    "approves",
+    "avio",
+    "climbs",
+    "exchange",
+    "increase",
+    "leonardo",
+    "milan",
+    "possible"
    ]
   },
   "af2d8b4afdf1": {
