@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797002281.636215,
-   "title": "Fed's Goolsbee: CPI services inflation still very high, not improving.|FJ",
-   "ts": 1797001816.0,
-   "url": "https://t.me/FinancialJuice/152908"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797002281.636215,
-   "title": "Fed's Goolsbee: If we had known 6 months ago that inflation wasn't starting to come down and would be persistent, we would have acted differently.|FJ",
-   "ts": 1797001635.0,
-   "url": "https://t.me/FinancialJuice/152906"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797002281.636215,
-   "title": "Fed's Goolsbee: The Fed has to act and reestablish credibility.|FJ",
-   "ts": 1797001570.0,
-   "url": "https://t.me/FinancialJuice/152905"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1797002281.636215,
    "title": "BofA's Hartnett Says Wait For Fed Rate Cuts Before Buying Risk Assets — Flags AI Debt Crisis Risk",
@@ -979,6 +952,33 @@
    "title": "Memory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck",
    "ts": 1797016680.0,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPajZqV0xlYXpkckdSMzhjMHpCbnE5Q3dvSFpVSzNuY1h5ZERQSnpEcm1RSmN1YUVjTzlKSlo2WTdHeGRUQUswRzRmSzhrdkZoTHRDeDRqcDRHNm9hdU41bTJlQm9MbW5rRWRxZVRnbmtma2lOMXZGR0Zib1NCMnFPUkhKYURidWpiemM0LVk0VEwydHJaVlBIM0Q0ejJCM1V2aWc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797018295.05199,
+   "title": "Fed's Cook: Fed's main focus is on inflation, that drove decision on rates|FJ",
+   "ts": 1797018113.0,
+   "url": "https://t.me/FinancialJuice/152999"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797018295.05199,
+   "title": "Fed's Cook: Inflation has become more broad-based|FJ",
+   "ts": 1797018097.0,
+   "url": "https://t.me/FinancialJuice/152997"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797018295.05199,
+   "title": "Fed's Cook: Fed has to get inflation under control.|FJ",
+   "ts": 1797018075.0,
+   "url": "https://t.me/FinancialJuice/152995"
   }
  ],
  "journal": [],
@@ -1068,7 +1068,6 @@
   "08c0fc9f939f": 1796974868.189159,
   "08dce1893217": 1796854979.570225,
   "094499acf4af": 1796986551.305922,
-  "0946d996c6d1": 1796672364.720946,
   "094963e22ee6": 1796983618.148315,
   "09620903ccad": 1796717669.908483,
   "099ce6306b67": 1796715506.177774,
@@ -1282,7 +1281,6 @@
   "2b8239ae3e54": 1796840236.267305,
   "2bdf98f5fe0a": 1796753912.226062,
   "2be693ada92a": 1796920299.856689,
-  "2c1aa416fd95": 1796672364.720946,
   "2c3558f2deaa": 1796894504.195628,
   "2c442c5c2d47": 1796892471.338991,
   "2c727f142986": 1796729100.512264,
@@ -1331,6 +1329,7 @@
   "33764d509456": 1796898575.482465,
   "3385777dbe9d": 1796835625.480798,
   "33936ef88021": 1796994911.835534,
+  "3393bf44289c": 1797018295.05199,
   "33dee3c7fb10": 1796919610.738579,
   "340a2c6ee929": 1796885321.27099,
   "342b38bee15d": 1796814075.188645,
@@ -1345,7 +1344,6 @@
   "35cee9848caf": 1796675872.838015,
   "35dd4cabb30d": 1796970119.03879,
   "3609019415b0": 1796913776.763364,
-  "36156ffd5300": 1796672364.720946,
   "365d862e21d0": 1796887219.207174,
   "366d756e75b6": 1796916600.046374,
   "367453c04fd7": 1796998635.526393,
@@ -1453,12 +1451,12 @@
   "48d6ff747ded": 1796750371.105336,
   "493fff69333d": 1796913776.763364,
   "49a716268a3e": 1796982971.199313,
+  "49a87a9d2d22": 1797018295.05199,
   "49cb4f3be20f": 1796845889.423512,
   "49d175fe8382": 1796978165.561864,
   "49f7fe08b8b7": 1796844969.675792,
   "4a69a4f57a12": 1796925896.223186,
   "4a8e803bd75a": 1796924923.724471,
-  "4aa414fed89a": 1796672364.720946,
   "4ae44e35fa06": 1796850726.436804,
   "4b2d41e70a77": 1796910076.331013,
   "4b304980131a": 1796742352.142989,
@@ -1559,7 +1557,6 @@
   "5f78668e7947": 1796891785.609064,
   "5fde4179cfb9": 1796840236.267305,
   "600e85de2f83": 1796917585.11023,
-  "60334881a23d": 1796672364.720946,
   "60adc033ee0d": 1796676252.497275,
   "6174a9edbfb6": 1796729933.291108,
   "61a2abcd2fe8": 1796679475.62074,
@@ -2196,6 +2193,7 @@
   "d4e07921365a": 1796930686.495408,
   "d5023cdf09a7": 1796744738.165497,
   "d50f84c9aecf": 1796816652.637359,
+  "d52950778f2c": 1797018295.05199,
   "d535b26cf7cd": 1796815673.266392,
   "d56547dba730": 1796843975.715265,
   "d5ac7ab6b190": 1796841510.911009,
@@ -2315,7 +2313,6 @@
   "eb874224ba58": 1796916600.046374,
   "ec1a42fb0f38": 1796831445.788186,
   "ec50b01456a8": 1796845422.904535,
-  "ecc86b7a4706": 1796672364.720946,
   "eccf1bf1cdb0": 1796838369.361487,
   "ecfda7c1735d": 1796729100.512264,
   "ecff923a05e9": 1796919610.738579,
@@ -3365,21 +3362,6 @@
     "lower",
     "rate",
     "selloff"
-   ]
-  },
-  "0946d996c6d1": {
-   "t": 1796672364.720946,
-   "tk": null,
-   "w": [
-    "automobile",
-    "bourse",
-    "chute",
-    "constructeur",
-    "leur",
-    "renoncent",
-    "spacex",
-    "tesla",
-    "union"
    ]
   },
   "094963e22ee6": {
@@ -6538,20 +6520,6 @@
     "upgrade"
    ]
   },
-  "2c1aa416fd95": {
-   "t": 1796672364.720946,
-   "tk": null,
-   "w": [
-    "ahead",
-    "dollar",
-    "drop",
-    "ease",
-    "fed",
-    "nvidia",
-    "tesla",
-    "yields"
-   ]
-  },
   "2c3558f2deaa": {
    "t": 1796894504.195628,
    "tk": null,
@@ -7352,6 +7320,20 @@
     "tariffs"
    ]
   },
+  "3393bf44289c": {
+   "t": 1797018295.05199,
+   "tk": null,
+   "w": [
+    "cook",
+    "decision",
+    "drove",
+    "fed",
+    "focus",
+    "inflation",
+    "main",
+    "rates"
+   ]
+  },
   "340a2c6ee929": {
    "t": 1796885321.27099,
    "tk": null,
@@ -7545,22 +7527,6 @@
     "more",
     "nvidia",
     "salary"
-   ]
-  },
-  "36156ffd5300": {
-   "t": 1796672364.720946,
-   "tk": null,
-   "w": [
-    "congress",
-    "controls",
-    "export",
-    "hearing",
-    "huang",
-    "jensen",
-    "should",
-    "shows",
-    "strengthen",
-    "vance"
    ]
   },
   "365d862e21d0": {
@@ -9191,6 +9157,20 @@
     "why"
    ]
   },
+  "49a87a9d2d22": {
+   "t": 1797018295.05199,
+   "tk": null,
+   "w": [
+    "based",
+    "become",
+    "broad",
+    "cook",
+    "fed",
+    "has",
+    "inflation",
+    "more"
+   ]
+  },
   "49cb4f3be20f": {
    "t": 1796845889.423512,
    "tk": null,
@@ -9249,29 +9229,6 @@
     "sinks",
     "slide",
     "wheaton"
-   ]
-  },
-  "4aa414fed89a": {
-   "t": 1796672364.720946,
-   "tk": null,
-   "w": [
-    "300",
-    "500",
-    "dow",
-    "hurt",
-    "live",
-    "lower",
-    "market",
-    "nasdaq",
-    "nearly",
-    "nvidia",
-    "off",
-    "points",
-    "selloff",
-    "tech",
-    "tesla",
-    "today",
-    "updates"
    ]
   },
   "4ae44e35fa06": {
@@ -10645,23 +10602,6 @@
     "monitoring",
     "pressure",
     "snb"
-   ]
-  },
-  "60334881a23d": {
-   "t": 1796672364.720946,
-   "tk": null,
-   "w": [
-    "collapsed",
-    "keeps",
-    "merger",
-    "off",
-    "pays",
-    "sliding",
-    "spacex",
-    "spread",
-    "talks",
-    "tesla",
-    "trade"
    ]
   },
   "60adc033ee0d": {
@@ -20354,6 +20294,19 @@
     "synopsys"
    ]
   },
+  "d52950778f2c": {
+   "t": 1797018295.05199,
+   "tk": null,
+   "w": [
+    "control",
+    "cook",
+    "fed",
+    "get",
+    "has",
+    "inflation",
+    "under"
+   ]
+  },
   "d535b26cf7cd": {
    "t": 1796815673.266392,
    "tk": null,
@@ -22145,23 +22098,6 @@
     "sufficient",
     "underlying",
     "warsh"
-   ]
-  },
-  "ecc86b7a4706": {
-   "t": 1796672364.720946,
-   "tk": null,
-   "w": [
-    "1",
-    "drop",
-    "end",
-    "indexes",
-    "merger",
-    "more",
-    "spacex",
-    "street",
-    "talks",
-    "tesla",
-    "wall"
    ]
   },
   "eccf1bf1cdb0": {
