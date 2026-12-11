@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796935043.854364,
-   "title": "Frequency Electronics Stock Soars 22% After Hours on Record Margins",
-   "ts": 1796933597.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaEFJVUNKaXRBajhxVDF6WlBKVUg3Y0dhanBJVWNmMVpNRDM1c2FlSmRFazdBTXZVN2dCNEVPMnUwejRHSnUwSGQzWDZnUGRKblFJMS13NlZobFoyYmd1TXdDeVRqbDNaQTNUY0RkRnljcGY5R2hpd1NYMFFZVm16MnJ1SG5nLWpNYkVlNVBQb3NSOW9MRndvekx6N2ZYdEhmZDBv?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796935043.854364,
-   "title": "Records show Megaspeed authorized a Chinese businessman accused of Nvidia chip smuggling to sell its services in Southeast Asia.|FJ",
-   "ts": 1796934585.0,
-   "url": "https://t.me/FinancialJuice/152819"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "BigGo Finance",
-   "t": 1796935489.478822,
-   "title": "Trump Blasts Fed Rate Hike: Stock Market Wipes Out $2.3 Trillion, Says 1-Point Rate Cut Would Save $660 Billion",
-   "ts": 1796934900.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aemg1S2p6dW56MGV3SWRMQWlSaTAzbnpyM1p5NTBTX2xMcUVVcFphb1UzUFR2dDBoLXVJdHh6VWpjTmVfNHl6WVJIbWpjdk40a2VvbGRxNTlzbFBralZOY04xbG1uU3Z3djYyYmRJWEpoU2pjeGc?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +952,33 @@
    "title": "Why Michael Burry wants to buy more Birkenstock stock after its 23% crash",
    "ts": 1796982560.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeTVQWFl5anZ6M3hvU3JCbmJ1UDZfVWIxVFNFVzNnMWMtWldqaWJVbUNvcy1TTzZWeGVQWmVYWTI3YWoxLTItaEN4ck9WQXpUajFBQk8wZ0pxajJEcFpKd3FHZjJDcHIySXdqS1I3blhFSHgtY1c1bE1nMnJvc0JrTzl2a0duVW9BMzlkX0NHSUJJekh2MDhF?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "The Arkansas Democrat-Gazette",
+   "t": 1796983618.148315,
+   "title": "Wall Street tumbles after Fed rate hike",
+   "ts": 1796980620.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOXZsZkI4cGw0U3pIVFdybE1aWXJETEFvWHNyV1gtS0g0NHR2STdGYVA5V2pVaXlwVzI1UThkZUp3Z0Q4U3B0UGdDS0NWdzBHNnNvZkNPbFU2LW9YMHlWemRFcE5FMU1aQ1lIeTlCZ0lveExsR2h4MVNwMjBCb0czUzdSUEZWZmJZYVc2Uk5Sc0I0Zw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "MarketsMojo",
+   "t": 1796983618.148315,
+   "title": "Markets Rally, But Surana Telecom and Power Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off",
+   "ts": 1796980985.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOXF1a1Y2UWlIV2pYeG5VYi0wY2RCN0I4SWl4ZmtRdW9Ba3RlalU3U21kem92clpRdkp4Ukc1bEYxSHRScURjZnVENlA2bDVCSkx1X3lZY0NoX2Y4UTIyNG53N0FlM2FFWlRNOVJKWVRodlVRRVFrOFFCaS1DUFc5bkh1eTlrcXhXcWZONjdpTVRxenI1T1RZenIzRl9MUnhGQUxUTGJMS284a0taY29KeVpxWmJmTjho?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Motley Fool",
+   "t": 1796983618.148315,
+   "title": "Warren Buffett's Successor, Greg Abel, Has 61% of Berkshire Hathaway's $355 Billion Portfolio Invested in 5 Time-Tested Stocks",
+   "ts": 1796983322.0,
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTTk5SVpDdnhoOThjemxBZXNtQzl6NmtZVUxoZ2ZsVkpmRDYtMnB2LUNKMDRfbTNGRk1FN1MyRnB2YnZ0T2E5Vkp5RVhxMVFJdGpGMkIzR1Z6UnpUcm9NWnFneEVJNVg3czdIMVQ0RmlQd3UxQ2FReGxnMl9LbXZPM2s0bFp4UHMtVmk1bGxXSThwbFpIOUpLLVNOak1iRVZNeTk0cmxudmNmN3RaTGdRRkk1emdpWS0wYm9XZXg1VW02djh2QUxDbFg5bXJ2dE1NVmdWd2hoVUFwUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1069,6 +1069,7 @@
   "08dce1893217": 1796854979.570225,
   "08ec4ff102ed": 1796646784.714331,
   "0946d996c6d1": 1796672364.720946,
+  "094963e22ee6": 1796983618.148315,
   "09620903ccad": 1796717669.908483,
   "099ce6306b67": 1796715506.177774,
   "09ab571107cf": 1796912427.667682,
@@ -1184,6 +1185,7 @@
   "1b726e1e54fd": 1796808302.407718,
   "1b8c934782b0": 1796941618.105855,
   "1ba360fe188c": 1796645944.303541,
+  "1bca83017d19": 1796983618.148315,
   "1c028713af3f": 1796723568.603625,
   "1c052eac44b8": 1796755449.616792,
   "1c5f224e0dd1": 1796743497.032661,
@@ -1978,6 +1980,7 @@
   "aa67bfa61b7c": 1796822629.491269,
   "aa8a84819f61": 1796748746.695079,
   "aaacb5749bae": 1796854979.570225,
+  "aae84f03c21f": 1796983618.148315,
   "ab463745666c": 1796752104.525626,
   "ab5646b19412": 1796658832.49517,
   "ab5eea6d7b0c": 1796660693.996089,
@@ -2007,7 +2010,6 @@
   "aeb9b9d76746": 1796911495.355235,
   "aeef7a249167": 1796648173.51946,
   "af2d8b4afdf1": 1796905445.642337,
-  "af325c43e258": 1796637508.64892,
   "af4912f3d35c": 1796917178.24146,
   "af55d8c629f0": 1796753912.226062,
   "afa9c3cb70e3": 1796846347.788154,
@@ -2181,7 +2183,6 @@
   "ce6b210d83fd": 1796656659.057105,
   "cf225faf99df": 1796912427.667682,
   "cf33de912780": 1796710729.260359,
-  "cf3b8e1066cd": 1796637508.64892,
   "cf8bfe534f11": 1796827850.237367,
   "cf97097b8c1c": 1796812113.054375,
   "d00237f606e0": 1796732296.125415,
@@ -3380,6 +3381,26 @@
     "spacex",
     "tesla",
     "union"
+   ]
+  },
+  "094963e22ee6": {
+   "t": 1796983618.148315,
+   "tk": null,
+   "w": [
+    "52",
+    "but",
+    "low",
+    "ltd",
+    "markets",
+    "off",
+    "power",
+    "rally",
+    "sell",
+    "sinks",
+    "specific",
+    "surana",
+    "telecom",
+    "week"
    ]
   },
   "09620903ccad": {
@@ -5031,6 +5052,18 @@
     "spacex",
     "talks",
     "tesla"
+   ]
+  },
+  "1bca83017d19": {
+   "t": 1796983618.148315,
+   "tk": null,
+   "w": [
+    "fed",
+    "hike",
+    "rate",
+    "street",
+    "tumbles",
+    "wall"
    ]
   },
   "1c028713af3f": {
@@ -16907,6 +16940,28 @@
     "warns"
    ]
   },
+  "aae84f03c21f": {
+   "t": 1796983618.148315,
+   "tk": null,
+   "w": [
+    "355",
+    "5",
+    "61",
+    "abel",
+    "berkshire",
+    "billion",
+    "buffett",
+    "greg",
+    "has",
+    "hathaway",
+    "invested",
+    "portfolio",
+    "successor",
+    "tested",
+    "time",
+    "warren"
+   ]
+  },
   "ab463745666c": {
    "t": 1796752104.525626,
    "tk": null,
@@ -17342,21 +17397,6 @@
     "land",
     "rates",
     "will"
-   ]
-  },
-  "af325c43e258": {
-   "t": 1796637508.64892,
-   "tk": null,
-   "w": [
-    "binance",
-    "bitcoin",
-    "bottom",
-    "ceo",
-    "dismisses",
-    "imminent",
-    "near",
-    "quantum",
-    "risk"
    ]
   },
   "af4912f3d35c": {
@@ -19976,22 +20016,6 @@
     "recalls",
     "supermicro",
     "top"
-   ]
-  },
-  "cf3b8e1066cd": {
-   "t": 1796637508.64892,
-   "tk": null,
-   "w": [
-    "119",
-    "ahead",
-    "auctions",
-    "billion",
-    "decision",
-    "fed",
-    "hold",
-    "steady",
-    "treasury",
-    "yields"
    ]
   },
   "cf8bfe534f11": {
