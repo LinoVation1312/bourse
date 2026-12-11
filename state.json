@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1796933894.093077,
-   "title": "Jefferies’ Sheila Kahyaoglu Has a $210 Target on SpaceX. The Stock Is Down 14% Since Its June Debut, and Her Case Rests on the AI Buildout",
-   "ts": 1796932971.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdTlibzhDS193NXpid2NxSjBwZ0dwa0xObGlwcHJ1MmJ4dU5FSG8xdENVOE1lWm9pN29lVGRvXzN4ZU55cS1VQXpVTzY5OVY0eXNvTGtiYk9XZHpKMlhJUjhsbVpqMmp1T0dJVTdFcEw5UzRZdGhiYWZOMWh1Nzc2Rzk3ZTJGR2tVV0FJS090aFpJUDQ0eHB2eVNJVTZubzZaMFlz?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "BBN Times",
-   "t": 1796933894.093077,
-   "title": "Bitcoin Price Today: BTC Slides Below $48,000 as Hawkish Fed and Wall Street Sell-Off Erase Rebound",
-   "ts": 1796933422.0,
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSmxGQnNHQTRGTXN1ejhiMURFZ29ZYWFlVGNQVHpxalNwRWJGRTNud0JwYVQzaGNvZ09xMnE3d1VoSjh2M2dHVk9abjhTazMxQ1p1R0pSWmxlaWVDbmRYR2IwV053Y2NnQVZfYzN6aTZiOHlOeFp2akhoS2k3M3VoTmJsR3VSQzQwZzhYakFydEpSZ2YzNE84S1EyZ0RfVXpfVDl3bUJGaDlDbGx5dWNMVTBrOTFwcjBmaEFxU0FkR2EyT2QyWUdzdWotTzU?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Anadolu Ajansı",
    "t": 1796933894.093077,
@@ -979,6 +961,24 @@
    "title": "L'inflation ralentit plus que prévu en novembre, à 2,8% sur un an, mais les prix du gaz (+31%) et de l'électricité (+4%) accélèrent",
    "ts": 1796979346.0,
    "url": "https://www.bfmtv.com/economie/economie-social/l-inflation-ralentit-plus-que-prevu-en-novembre-a-2-8-sur-un-an-mais-les-prix-du-gaz-31-et-de-l-electricite-4-accelerent_AD-202612110336.html"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "WPLG Local 10",
+   "t": 1796980662.395733,
+   "title": "World shares sink after inflation report sends US stocks tumbling, while Brent crude falls 5%",
+   "ts": 1796979966.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXY3a0lLWVJqcjJoMW5JNjBpNmNvRFh5a0stM050VEhFMV9LUENhb2laUXlmSFFwSHdKWVdBSDMyY3BHRmkyN0tnSDg3ZUFHb2ViMnZzcWpBcWNlSThPSWxZTVczWjJEa1pOY0kzR2dIaXV1WVVfYTZCRmNYMFdnTWNmSFhhOU42bC1Nck01LXczMS0xVkJRVEZKdWhVTzJ5ZERRSVhzWm9PVmtsbWhZ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1796980662.395733,
+   "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+   "ts": 1796978598.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
   }
  ],
  "journal": [],
@@ -2121,6 +2121,7 @@
   "c5c50760ab93": 1796807495.355366,
   "c5fe7aec302e": 1796940181.687879,
   "c6082d377ba6": 1796750371.105336,
+  "c6377048513f": 1796980662.395733,
   "c64b8741804c": 1796840236.267305,
   "c6d08f005b79": 1796743923.863047,
   "c6f5f420fc76": 1796938311.493186,
@@ -2130,6 +2131,7 @@
   "c79c9a334668": 1796681375.283734,
   "c7a26de40d0e": 1796754582.231749,
   "c7cf8d6be7b0": 1796805719.481862,
+  "c81c48172f38": 1796980662.395733,
   "c83ff782e35c": 1796895295.184723,
   "c841ee85c0b7": 1796939713.95455,
   "c85675c65fe5": 1796971527.811411,
@@ -18969,6 +18971,22 @@
     "tesla"
    ]
   },
+  "c6377048513f": {
+   "t": 1796980662.395733,
+   "tk": null,
+   "w": [
+    "5",
+    "brent",
+    "crude",
+    "falls",
+    "inflation",
+    "sends",
+    "sink",
+    "tumbling",
+    "while",
+    "world"
+   ]
+  },
   "c64b8741804c": {
    "t": 1796840236.267305,
    "tk": null,
@@ -19130,6 +19148,23 @@
     "upper",
     "volatile",
     "what"
+   ]
+  },
+  "c81c48172f38": {
+   "t": 1796980662.395733,
+   "tk": null,
+   "w": [
+    "5",
+    "curb",
+    "falls",
+    "house",
+    "iran",
+    "netanyahu",
+    "oil",
+    "ouster",
+    "reuters",
+    "vote",
+    "war"
    ]
   },
   "c83ff782e35c": {
