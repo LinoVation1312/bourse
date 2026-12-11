@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "South Florida Reporter",
-   "t": 1796971527.811411,
-   "title": "Why AI Jitters, Stubborn Inflation, and Rising Rates Just Sent the Stock Market Tumbling",
-   "ts": 1796969966.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdGlHRTJMRlBCajNyazUtSml6MWdvQnJCVHotV2NNRGphRl85MGdJTUQ1QVNidWExZXBPX19iU3c4emMwMDctYnlqVmFKcm5GMlhmVmMyTXJORG1lS0lnTEZsQkxnc0htS09odVN0SFRjNDRUZ0pZOF9KLUdobERmQ2hPdXpjS2FRYUZ1elU1Ykk1NnBsdi1YY1dGNWt3YWhJUFdDLVhvMlBYNTdmeUZSTGIycXlWbi16Mk53UQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Investing.com Canada",
-   "t": 1796972426.019355,
-   "title": "+50%, +48%, +46%: AI’s healthcare picks hold up as stocks slide after CPI",
-   "ts": 1796968876.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZjZBVFh3S2ZVMDY4VmJnQ2lYT3dKUDlFRC0xbEpSTlZrRGltVW1wVnU1ZmZCZ3QzNldGanpfd3d4SWQxWjNZUG9kZDdaMU0wVGpQQVF5Z194YU11LUt1UERzT2pYeG9ESG1uZktTZll0QUcwdGpQejQ2WlJmOWtMVTZCd1k4VGM1MUVIZ0xrZXVHbHJjdUUtTkRsdGdJU3NBREQxMmtSM0tfNE14V3Bmc1U5RENWZ3JqeGdr?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1796972426.019355,
@@ -979,6 +961,24 @@
    "title": "BlackRock Sees ‘Buyers’ Strike’ Not Panic Behind Stock Selloff",
    "ts": 1796991216.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-11/blackrock-sees-buyers-strike-not-panic-behind-stock-selloff"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Barron's",
+   "t": 1796993455.885675,
+   "title": "Oil Prices, Energy Stocks, Nvidia | December 11 Barron’s Daily",
+   "ts": 1796992740.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNS1NNjJQNWNnR19uSjlST2stcUF3QzFvTklKVzZUYXBoS1RYRzNFYzdZVDAwR1Y0bXIydFl3dWxKdGVReDl3NTBUdTV0R1gzWDhBRHM4MjlqUU5wR2lweE1KNUNVZE5xMjBReHpNdGczNE5NVlhkX2ZyNlFuVWlwVQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "JournalArta",
+   "t": 1796993455.885675,
+   "title": "Oracle stock falls 2.61% as AI funding costs cloud $664 billion backlog",
+   "ts": 1796990599.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWtzcnVHekNHNkhRaWluRG1sTG9fMDAxM2tfcHQ2NERpMGlhQ0Y0cE5sSXd0ZVBGSUxaS0U3bXNuOGZXaVFESnJIMlJNcTh0TThxanZ2c3pDMlMyMlFlT2FPbm4zVnh6cC1nRzFpN3pMZVpZNm9ZWDR0M0NPXzUya0RDMmt3X2xib3lucElFWUI2YXJVVFE3c0QyZ3M0Mm1oTVFrYVpRUUFMRDJh?oc=5"
   }
  ],
  "journal": [],
@@ -1023,7 +1023,6 @@
   "02729afdb86d": 1796797330.872909,
   "028746783037": 1796666539.383959,
   "02982d7084fd": 1796743923.863047,
-  "02c539e1ad58": 1796647355.073146,
   "02de5df65b3c": 1796932116.486453,
   "02f1aaf1f97c": 1796855412.813892,
   "0349e3ceaf90": 1796814075.188645,
@@ -1516,13 +1515,11 @@
   "52826d17a59f": 1796753912.226062,
   "52bccde57fd1": 1796899701.887679,
   "52d7db89e3d7": 1796822629.491269,
-  "52e0c8515d09": 1796647355.073146,
   "544f7272fc49": 1796669965.974931,
   "545cb8f11de1": 1796919610.738579,
   "54a4168afbe5": 1796900700.09421,
   "54cfc60b24a3": 1796851775.783181,
   "551addd235a4": 1796992718.225479,
-  "551fcd50bad2": 1796647786.265067,
   "5553a235c94a": 1796744348.700362,
   "557e7cd0f26d": 1796830405.968528,
   "55b8669c1499": 1796935043.854364,
@@ -1639,7 +1636,6 @@
   "6b7fd1e80171": 1796730343.84044,
   "6b835898372a": 1796833542.452755,
   "6bd480d7d500": 1796919610.738579,
-  "6bfe382b40db": 1796647355.073146,
   "6c0b7d2d336d": 1796985127.633471,
   "6c31a0faab50": 1796907672.945785,
   "6c5c7ce22b91": 1796823224.861844,
@@ -1719,7 +1715,6 @@
   "79c3792a151b": 1796897786.726535,
   "7a43a5af7b1f": 1796648798.097291,
   "7a47b711333c": 1796847957.466908,
-  "7a953e7a5900": 1796647355.073146,
   "7b56a4bebd71": 1796831445.788186,
   "7b9268091692": 1796916600.046374,
   "7c85524b1b88": 1796915451.944164,
@@ -1752,6 +1747,7 @@
   "80e6d8715416": 1796885321.27099,
   "8129ed660b43": 1796669130.237196,
   "8138c980406d": 1796747072.958069,
+  "81420dc6d501": 1796993455.885675,
   "81625b5084cf": 1796743497.032661,
   "81ae011cd2cc": 1796679475.62074,
   "81c15b1298c8": 1796913175.46386,
@@ -1948,6 +1944,7 @@
   "a0606c5e6c5d": 1796898575.482465,
   "a06df4481dfc": 1796844969.675792,
   "a084da2ab0af": 1796737439.365519,
+  "a08d2825307f": 1796993455.885675,
   "a0acd1f334f2": 1796717669.908483,
   "a0e0de466d4e": 1796838369.361487,
   "a0f1a53458c2": 1796846347.788154,
@@ -1959,7 +1956,6 @@
   "a20ca7cad549": 1796838792.800666,
   "a21290834c18": 1796679475.62074,
   "a213f54d51d6": 1796830405.968528,
-  "a23a18418eb6": 1796647786.265067,
   "a2721e19d016": 1796922370.020125,
   "a282da78c097": 1796987908.602967,
   "a293c4f345ef": 1796725754.908898,
@@ -2016,7 +2012,6 @@
   "ad1bfd78d773": 1796928864.932335,
   "ad36bf50aeff": 1796923170.721505,
   "ad3e3d96f837": 1796733698.285158,
-  "ad4386e7648a": 1796647355.073146,
   "ad69dcaf5f8d": 1796845422.904535,
   "ad6efd3db65e": 1796938311.493186,
   "ada2cd21439c": 1796913776.763364,
@@ -2107,6 +2102,7 @@
   "bf4654c8d0f8": 1796922370.020125,
   "bf9337779b24": 1796924923.724471,
   "bff92eefc152": 1796912427.667682,
+  "c00771be9001": 1796993455.885675,
   "c037e43ba61a": 1796816652.637359,
   "c03ef5a15763": 1796852346.529498,
   "c094d00efe8a": 1796974868.189159,
@@ -2230,8 +2226,6 @@
   "d3108a6de1c7": 1796728249.437963,
   "d3548ad1dce3": 1796921748.731177,
   "d35ee55f9a6c": 1796654581.480654,
-  "d384e8a84aa0": 1796647786.265067,
-  "d3bac5018532": 1796647786.265067,
   "d3bdcc8c9858": 1796735653.423739,
   "d3c97ccdef44": 1796844420.07948,
   "d3e00e473df1": 1796928437.565915,
@@ -2250,7 +2244,6 @@
   "d690c9a2be93": 1796843526.385863,
   "d725a0142c74": 1796809020.047129,
   "d74a1df94986": 1796933127.292036,
-  "d75bf95fa369": 1796647786.265067,
   "d78794add01c": 1796933894.093077,
   "d7c637ad77d2": 1796910076.331013,
   "d7e9f45b7a67": 1796680280.273402,
@@ -2669,18 +2662,6 @@
     "aifu",
     "asset",
     "ginseng"
-   ]
-  },
-  "02c539e1ad58": {
-   "t": 1796647355.073146,
-   "tk": null,
-   "w": [
-    "blockbuster",
-    "end",
-    "merger",
-    "spacex",
-    "talks",
-    "tesla"
    ]
   },
   "02de5df65b3c": {
@@ -10064,23 +10045,6 @@
     "surge"
    ]
   },
-  "52e0c8515d09": {
-   "t": 1796647355.073146,
-   "tk": null,
-   "w": [
-    "day",
-    "deadline",
-    "decides",
-    "falls",
-    "fed",
-    "filing",
-    "missed",
-    "next",
-    "nvidia",
-    "one",
-    "rates"
-   ]
-  },
   "544f7272fc49": {
    "t": 1796669965.974931,
    "tk": null,
@@ -10164,21 +10128,6 @@
     "trillion",
     "trump",
     "wipeout"
-   ]
-  },
-  "551fcd50bad2": {
-   "t": 1796647786.265067,
-   "tk": null,
-   "w": [
-    "dive",
-    "fall",
-    "futures",
-    "live",
-    "nasdaq",
-    "nvidia",
-    "retreats",
-    "tesla",
-    "updates"
    ]
   },
   "5553a235c94a": {
@@ -13063,21 +13012,6 @@
     "reserve"
    ]
   },
-  "7a953e7a5900": {
-   "t": 1796647355.073146,
-   "tk": null,
-   "w": [
-    "fear",
-    "lisnard",
-    "more",
-    "nvidia",
-    "polling",
-    "surge",
-    "sustains",
-    "traders",
-    "turmoil"
-   ]
-  },
   "7b56a4bebd71": {
    "t": 1796831445.788186,
    "tk": "NVDA",
@@ -13545,6 +13479,20 @@
     "takeover",
     "telegraph",
     "united"
+   ]
+  },
+  "81420dc6d501": {
+   "t": 1796993455.885675,
+   "tk": null,
+   "w": [
+    "11",
+    "barron",
+    "daily",
+    "december",
+    "energy",
+    "nvidia",
+    "oil",
+    "prices"
    ]
   },
   "81625b5084cf": {
@@ -16507,6 +16455,22 @@
     "wave"
    ]
   },
+  "a08d2825307f": {
+   "t": 1796993455.885675,
+   "tk": null,
+   "w": [
+    "2",
+    "61",
+    "664",
+    "backlog",
+    "billion",
+    "cloud",
+    "costs",
+    "falls",
+    "funding",
+    "oracle"
+   ]
+  },
   "a0acd1f334f2": {
    "t": 1796717669.908483,
    "tk": "SPCX",
@@ -16664,22 +16628,6 @@
     "holdings",
     "linked",
     "mara"
-   ]
-  },
-  "a23a18418eb6": {
-   "t": 1796647786.265067,
-   "tk": null,
-   "w": [
-    "7",
-    "barron",
-    "daily",
-    "december",
-    "fall",
-    "merger",
-    "nvidia",
-    "off",
-    "spacex",
-    "tesla"
    ]
   },
   "a2721e19d016": {
@@ -17578,20 +17526,6 @@
     "states",
     "suggest",
     "three",
-    "trading"
-   ]
-  },
-  "ad4386e7648a": {
-   "t": 1796647355.073146,
-   "tk": null,
-   "w": [
-    "5",
-    "delay",
-    "fall",
-    "market",
-    "nvidia",
-    "pre",
-    "quarterly",
     "trading"
    ]
   },
@@ -20800,39 +20734,6 @@
     "tesla"
    ]
   },
-  "d384e8a84aa0": {
-   "t": 1796647786.265067,
-   "tk": null,
-   "w": [
-    "3",
-    "bank",
-    "before",
-    "bitcoin",
-    "crash",
-    "deutsche",
-    "ends",
-    "off",
-    "sell",
-    "these",
-    "things",
-    "watch"
-   ]
-  },
-  "d3bac5018532": {
-   "t": 1796647786.265067,
-   "tk": null,
-   "w": [
-    "agree",
-    "combine",
-    "ends",
-    "spacex",
-    "talks",
-    "terms",
-    "tesla",
-    "tsla",
-    "unable"
-   ]
-  },
   "d3bdcc8c9858": {
    "t": 1796735653.423739,
    "tk": null,
@@ -21053,20 +20954,6 @@
     "war",
     "windfall",
     "wood"
-   ]
-  },
-  "d75bf95fa369": {
-   "t": 1796647786.265067,
-   "tk": null,
-   "w": [
-    "appetite",
-    "assess",
-    "declines",
-    "fed",
-    "gold",
-    "hikes",
-    "rate",
-    "traders"
    ]
   },
   "d78794add01c": {
