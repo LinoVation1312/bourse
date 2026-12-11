@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796999379.780604,
-   "title": "Dell Shares Fall 5% as Nvidia Plans Changes to AI Infrastructure Supply Model",
-   "ts": 1796996655.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV3FKaFUtN01pZGEtdUo5VFJhZ2tDVS1zbDczWkUzQnBscUJKWnZsSUZ4R0lWeGM2TGZ0bW9tbjZEeGJhVjhvaUtid1dwT0RRclZxcV9MeFR2cEd3Z0VlVi16cGM1LW1RcUdXYllvQnNHTDFERFFfVDNlVWtoSFBrZXhpSmMwdV80WDJiT1pzY09jUGc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bitcoin Magazine",
-   "t": 1796999379.780604,
-   "title": "Bitcoin Price Slides Below $47,000 After Stock Market Rout",
-   "ts": 1796997682.0,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xcXJWNTNGVnVvZVNnZGtZRnJVOHhIMFBKZl9ndjcxaWpxc2pBMHMzUXU2ak0ta0cxVFk1M1o1Q1cxMnlVNnN5OFJoa3AzeTJNVnJ4eFdjSks5cExDY1VvbGhIM3F3N3RsNF9lVmlycE1nWjlHZnpJ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797000478.062952,
-   "title": "‘We Knew There Were Problems,’ Says Larry Ellison of the $27 Billion VA Health Records Deal. Oracle Is Down 50% in 2026 Ahead of Earnings",
-   "ts": 1796998387.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSzV6cm9TN21sZGptNWhDZjAwM1pZZVNoQlNLanVZUk5WS3NsUkN5LVhEaXRPRzI1ZzU5SjFJamFhLUhDQ2tWMS1PbnVMQ0pMZ0x0b3NYSko0Y3VuLVFCNVFMS2k0MGxKdnBaQzlyWHlXdzBpT0lJVzFVbjlub1BCZGY3NDhFd25HakJsQ0hHd1BEZ0dH?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 7,
-   "src": "BigGo Finance",
-   "t": 1797000478.062952,
-   "title": "Micron Options Market Prices 13.5% Swings as $35.2 Billion Buyback Window Opens Ahead of Dec. 17 Earnings",
-   "ts": 1796997300.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ER3VtT2pJa0dPSUlKQ2I4TV9hQWRyblJwa3BmVWlVeUo5eHBzbzFNRGcwZEFRbi1TVE5BRmdDVG4tQ0R3SFlrNjZqMUJCQk93dm5SbkF2QjE3THpvc0taNkdpQkZOcTh4UXNaVUpDQ1E5S3RQNkE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797000478.062952,
@@ -979,6 +943,42 @@
    "title": "Vanguard Drops Surprising Take on Fed Rate Hikes in 2027",
    "ts": 1797010080.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOXzA0UzNVcDBOMGVIU0lYZGV5WGlUWmdJT3RjSTFBRnNIMGxvYldxbV8yenc0RWhJNnNBTXRZNm10S1pkcXRoVXl1OFZYQlBBcTE4UkFocU93eklXQkJSbVI0NFkxV3g1MFkteFRrTDNVWm9hem9ONEladTZtekNpSU5hSW5PTVg0YnprcW0wNlozbkFwNEdLYWEtRmpnZUFt?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "MarketWatch",
+   "t": 1797013118.568981,
+   "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+   "ts": 1797012060.0,
+   "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "Investopedia",
+   "t": 1797013118.568981,
+   "title": "Stock Market Today: Major Indexes Surge After Yesterday’s AI Sell-Off; Airline Stocks Soar as Oil Prices Plunge",
+   "ts": 1797005968.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTEV3UUJQM0daSU9MRjlEaUloTmhidDlWelFqb0dTTmdhemVGRlhwbDIzenQ4Q21XOVAycUxIaTBtbG13cElHb3gzRTR4LUxnelBKemRNa1h6QTdqYjRYLTAzRzE5ZVo0WjJrbXF5TkxpZDFhTUJ3V21MdVZsUHQ3VFpDLXhfcjE5bHIyeXNYVzVfUnNqOWtvaUJ3?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797013118.568981,
+   "title": "Ally Financial (ALLY) Reaffirms Full-Year Guidance Despite $20M Recall Drag",
+   "ts": 1797012092.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbno2ZVJqRGRaUEpvUkRoQjNJWTJUYTRKZEpidHM5dHd4SENUdVpvVE12YkltSkdualZWU2dIQkZqUVlLVVJOQmFEeTVJamJkVi1rX0NRbDFIdXZDcC1ESG9hOVFEQjJnbjJsdW1UMTVtOE5TRklFeXVqcWFZWmVFMWNlb1MySkI5REt5MnZRTGNycHlRSS1jalFTUms1UGM0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1797013118.568981,
+   "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
+   "ts": 1797011991.0,
+   "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
   }
  ],
  "journal": [],
@@ -1024,7 +1024,6 @@
   "020f50ac9174": 1796997258.171237,
   "02538747952a": 1796998635.526393,
   "02729afdb86d": 1796797330.872909,
-  "028746783037": 1796666539.383959,
   "02982d7084fd": 1796743923.863047,
   "02de5df65b3c": 1796932116.486453,
   "02e73faa6f1a": 1797007373.950651,
@@ -1473,7 +1472,6 @@
   "4d4e6a6d97be": 1796721363.301655,
   "4d7044944c29": 1796845889.423512,
   "4d77eb87b50d": 1796847957.466908,
-  "4d979d480735": 1796666539.383959,
   "4d9a448d7053": 1796752521.510407,
   "4da2feaad95b": 1796913175.46386,
   "4dfc7cd808be": 1796670730.526723,
@@ -1526,7 +1524,6 @@
   "59005f3d5c46": 1796844969.675792,
   "596330f72305": 1796843526.385863,
   "5975493d841d": 1796837942.623423,
-  "59e3f99377ca": 1796666539.383959,
   "5a38671d9925": 1796760462.177828,
   "5a478929d978": 1796912427.667682,
   "5a562e0da892": 1796717669.908483,
@@ -1561,7 +1558,6 @@
   "5f74ad9f14a8": 1796850726.436804,
   "5f78668e7947": 1796891785.609064,
   "5fde4179cfb9": 1796840236.267305,
-  "5fe09da8f6ae": 1796666539.383959,
   "600e85de2f83": 1796917585.11023,
   "60334881a23d": 1796672364.720946,
   "60adc033ee0d": 1796676252.497275,
@@ -1629,7 +1625,6 @@
   "6d53a69017eb": 1796910922.523479,
   "6d7d448947dc": 1796924923.724471,
   "6da8621559f9": 1796883988.755526,
-  "6def69db2701": 1796666539.383959,
   "6efb0ce8e2a7": 1796727487.701013,
   "6f37b8654f08": 1796750801.693092,
   "6f3d659e1900": 1796753912.226062,
@@ -1873,6 +1868,7 @@
   "9922b6bf0a65": 1796804910.807064,
   "996b6fd09173": 1796755046.19176,
   "99f79f3ae883": 1796825473.988255,
+  "9a07c4383909": 1797013118.568981,
   "9a7f2b42dcc5": 1796814075.188645,
   "9ae4a2e1abfe": 1796743497.032661,
   "9b4336073bb3": 1796825473.988255,
@@ -1971,6 +1967,7 @@
   "aa67bfa61b7c": 1796822629.491269,
   "aa8a84819f61": 1796748746.695079,
   "aaacb5749bae": 1796854979.570225,
+  "aad5b5065a5a": 1797013118.568981,
   "aae84f03c21f": 1796983618.148315,
   "ab463745666c": 1796752104.525626,
   "ab662d305c73": 1796670730.526723,
@@ -1991,7 +1988,6 @@
   "ad69dcaf5f8d": 1796845422.904535,
   "ad6efd3db65e": 1796938311.493186,
   "ada2cd21439c": 1796913776.763364,
-  "adb2726cbd0f": 1796667476.254675,
   "adf85e450682": 1796930686.495408,
   "ae0cf4111bfc": 1796939713.95455,
   "aea64fbbce12": 1796843526.385863,
@@ -2005,6 +2001,7 @@
   "b00779e5cad3": 1796724823.410739,
   "b007c244a61e": 1796740582.685978,
   "b03cfa265f11": 1796811376.552906,
+  "b0f3f020f8dd": 1797013118.568981,
   "b117a2cc91c2": 1796799579.273152,
   "b15c0b240cc3": 1796893610.246735,
   "b16ac5d1bf71": 1796838369.361487,
@@ -2048,7 +2045,6 @@
   "b8ff66bd09d7": 1796747946.185963,
   "b94756e85c05": 1797000914.559362,
   "b99b304027b6": 1796821911.581919,
-  "b9d06ac814b2": 1796667476.254675,
   "b9d70f025191": 1796736189.300462,
   "b9f7a9ac9284": 1796813640.217831,
   "ba3088f35f88": 1797002281.636215,
@@ -2273,6 +2269,7 @@
   "e45b4eebe931": 1797002281.636215,
   "e496e761b739": 1796846347.788154,
   "e4aee8170874": 1796896801.262312,
+  "e4afd54d587d": 1797013118.568981,
   "e4b0dfed838b": 1796914637.834698,
   "e4bbf01a7229": 1796852745.181419,
   "e4d681ac66c0": 1796753046.293057,
@@ -2409,6 +2406,7 @@
   "fe2a763380dc": 1796933127.292036,
   "febc32f09c72": 1796758990.764066,
   "fecebf4da4e8": 1796733698.285158,
+  "fecee9c52c16": 1797013118.568981,
   "fedbb233ab4c": 1796987145.00747,
   "feebd7c2bd92": 1796843975.715265,
   "fef7ce77cd70": 1796821044.847616,
@@ -9450,20 +9448,6 @@
     "reacts"
    ]
   },
-  "4d979d480735": {
-   "t": 1796666539.383959,
-   "tk": null,
-   "w": [
-    "303",
-    "cheap",
-    "could",
-    "even",
-    "hsba",
-    "hsbc",
-    "lse",
-    "rise"
-   ]
-  },
   "4d9a448d7053": {
    "t": 1796752521.510407,
    "tk": null,
@@ -10182,25 +10166,6 @@
     "tax"
    ]
   },
-  "59e3f99377ca": {
-   "t": 1796666539.383959,
-   "tk": null,
-   "w": [
-    "3",
-    "4",
-    "before",
-    "cathie",
-    "collapse",
-    "days",
-    "merger",
-    "million",
-    "spacex",
-    "spcx",
-    "swaps",
-    "tesla",
-    "wood"
-   ]
-  },
   "5a38671d9925": {
    "t": 1796760462.177828,
    "tk": null,
@@ -10666,22 +10631,6 @@
     "monitoring",
     "pressure",
     "snb"
-   ]
-  },
-  "5fe09da8f6ae": {
-   "t": 1796666539.383959,
-   "tk": null,
-   "w": [
-    "amd",
-    "analysts",
-    "another",
-    "but",
-    "china",
-    "not",
-    "nvidia",
-    "say",
-    "scrutiny",
-    "under"
    ]
   },
   "60334881a23d": {
@@ -11725,21 +11674,6 @@
     "rates",
     "regional",
     "rise"
-   ]
-  },
-  "6def69db2701": {
-   "t": 1796666539.383959,
-   "tk": null,
-   "w": [
-    "30",
-    "billion",
-    "buyback",
-    "drug",
-    "lilly",
-    "obesity",
-    "plans",
-    "sales",
-    "soar"
    ]
   },
   "6efb0ce8e2a7": {
@@ -16963,6 +16897,22 @@
     "warns"
    ]
   },
+  "aad5b5065a5a": {
+   "t": 1797013118.568981,
+   "tk": null,
+   "w": [
+    "20m",
+    "ally",
+    "despite",
+    "drag",
+    "financial",
+    "full",
+    "guidance",
+    "reaffirms",
+    "recall",
+    "year"
+   ]
+  },
   "aae84f03c21f": {
    "t": 1796983618.148315,
    "tk": null,
@@ -17474,6 +17424,22 @@
     "modexus",
     "push",
     "samsung"
+   ]
+  },
+  "b0f3f020f8dd": {
+   "t": 1797013118.568981,
+   "tk": null,
+   "w": [
+    "2030",
+    "2034",
+    "amazon",
+    "cups",
+    "fox",
+    "netflix",
+    "outbids",
+    "rights",
+    "univision",
+    "world"
    ]
   },
   "b117a2cc91c2": {
@@ -21409,6 +21375,24 @@
     "sink"
    ]
   },
+  "e4afd54d587d": {
+   "t": 1797013118.568981,
+   "tk": null,
+   "w": [
+    "about",
+    "change",
+    "fed",
+    "inflation",
+    "made",
+    "raising",
+    "rates",
+    "start",
+    "talking",
+    "tough",
+    "tune",
+    "what"
+   ]
+  },
   "e4b0dfed838b": {
    "t": 1796914637.834698,
    "tk": null,
@@ -23558,6 +23542,25 @@
     "spacex",
     "tesla",
     "why"
+   ]
+  },
+  "fecee9c52c16": {
+   "t": 1797013118.568981,
+   "tk": null,
+   "w": [
+    "airline",
+    "indexes",
+    "major",
+    "market",
+    "off",
+    "oil",
+    "plunge",
+    "prices",
+    "sell",
+    "soar",
+    "surge",
+    "today",
+    "yesterday"
    ]
   },
   "fedbb233ab4c": {
