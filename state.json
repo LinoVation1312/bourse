@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1797006728.523109,
-   "title": "Cable One surges after it tries to avert default with $10M interest payment",
-   "ts": 1797006073.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOUtjem5QNVA4TnpFZ2hkOHh1M0xwSjVoVmg3eVd3T0x0bjhmem1WdGFNUi1SMVgyN0s3NlA1S2s1c09kRDBuNXpqZERVV3MwSHFEclVDVnpCcDFuRDZrZnUyQ0xnUVcwODBlWlZFZ21vVGc5ZHYxa01rV2d2eVUxOHI3bThtc0lvbWtJUGJJVWZSYnBUY21NbnBYS0pENzFYVG5jVlhJeGRfVUhnVFdfdGZB?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "BFM",
@@ -979,6 +970,15 @@
    "title": "Fed’s Barkin Warns of Broad Inflation Pressures, Defends Interest Rate Hike Despite Stock Market Losses",
    "ts": 1797020580.0,
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44VnBFNFAwR1BudHYtMlp5MnhwQmYwa0t5b1hQTjJKS1lPTlc1b29PNFhKcTRoTFZfSWxoRGh4Y0xmWjQwOWZ0cXNSNlpHVUVueTJtaWZlQXYydVVtUi11cWtJZy11N1NvelhQd0hHN1RmQlJ5eEdqSg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797023139.56486,
+   "title": "Eli Lilly raises quarterly dividend by 15% to $1.99/share",
+   "ts": 1797023046.0,
+   "url": "https://seekingalpha.com/news/4681855-eli-lilly-raises-quarterly-dividend-by-15-to-199share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1344,6 +1344,7 @@
   "366d756e75b6": 1796916600.046374,
   "367453c04fd7": 1796998635.526393,
   "36e20b4520f2": 1796753046.293057,
+  "3750b2ffeda2": 1797023139.56486,
   "3762e4bb5574": 1796928437.565915,
   "3769fd5a7c6f": 1796802124.101566,
   "3771f1a1fa8a": 1796851256.578865,
@@ -1388,6 +1389,7 @@
   "3d63ae65b07c": 1796831445.788186,
   "3de94bdfcce8": 1796921748.731177,
   "3e72fef85182": 1796764717.624732,
+  "3ea9a6a82367": 1797023139.56486,
   "3f204855b46d": 1796798685.032129,
   "3f328382178d": 1796849493.727754,
   "3f55fbfb651e": 1796931137.370469,
@@ -1845,7 +1847,6 @@
   "95b83500ed2f": 1796804910.807064,
   "95e804f84cc6": 1797014594.73968,
   "95f6fec05761": 1796843526.385863,
-  "96202610864f": 1796677006.603281,
   "964aca07fae5": 1796933894.093077,
   "96f2a922e2c8": 1796840236.267305,
   "9711bb15b98a": 1796806620.167164,
@@ -2226,7 +2227,6 @@
   "dd06d1e6eb42": 1796883988.755526,
   "dd5790ff387b": 1796851775.783181,
   "dd824fde5122": 1796821044.847616,
-  "dd90452bc594": 1796677006.603281,
   "de293cf247eb": 1796733698.285158,
   "de341c6f0918": 1796886118.379296,
   "de59c2a3fa07": 1797000914.559362,
@@ -8187,6 +8187,21 @@
     "shipbuilding",
     "source",
     "turbine"
+   ]
+  },
+  "3ea9a6a82367": {
+   "t": 1797023139.56486,
+   "tk": null,
+   "w": [
+    "1",
+    "15",
+    "99",
+    "dividend",
+    "eli",
+    "lilly",
+    "quarterly",
+    "raises",
+    "share"
    ]
   },
   "3f204855b46d": {
@@ -15080,20 +15095,6 @@
     "versus"
    ]
   },
-  "96202610864f": {
-   "t": 1796677006.603281,
-   "tk": null,
-   "w": [
-    "asian",
-    "crash",
-    "crypto",
-    "fears",
-    "lower",
-    "markets",
-    "revives",
-    "turn"
-   ]
-  },
   "964aca07fae5": {
    "t": 1796933894.093077,
    "tk": null,
@@ -20694,20 +20695,6 @@
     "street",
     "too",
     "wall"
-   ]
-  },
-  "dd90452bc594": {
-   "t": 1796677006.603281,
-   "tk": null,
-   "w": [
-    "500",
-    "fall",
-    "market",
-    "nasdaq",
-    "nvidia",
-    "sink",
-    "tesla",
-    "today"
    ]
   },
   "de293cf247eb": {
