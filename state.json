@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797000914.559362,
-   "title": "Energy Stocks Slide, Airlines Rally as Oil Prices Dip",
-   "ts": 1796994859.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/energy-stocks-slide-airlines-rally-as-growth-concerns-hit-oil"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Wisevoter",
    "t": 1797001447.839576,
@@ -979,6 +970,15 @@
    "title": "Stock Market Today: S&P 500, Nasdaq Jump as Nvidia, Broadcom Leads Chip Stock Rebound; Airlines Soar as Oil Prices Sink",
    "ts": 1797005968.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTEV3UUJQM0daSU9MRjlEaUloTmhidDlWelFqb0dTTmdhemVGRlhwbDIzenQ4Q21XOVAycUxIaTBtbG13cElHb3gzRTR4LUxnelBKemRNa1h6QTdqYjRYLTAzRzE5ZVo0WjJrbXF5TkxpZDFhTUJ3V21MdVZsUHQ3VFpDLXhfcjE5bHIyeXNYVzVfUnNqOWtvaUJ3?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797015453.636529,
+   "title": "National Beverage drops 12% as Q2 EPS misses estimates",
+   "ts": 1797014951.0,
+   "url": "https://seekingalpha.com/news/4681796-national-beverage-drops-12-as-q2-eps-misses-estimates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1020,6 +1020,7 @@
   "012789f4d428": 1796939713.95455,
   "01871fd64362": 1796883988.755526,
   "01d411f16227": 1796733117.050259,
+  "01dc4e4caf49": 1797015453.636529,
   "01e488b560ef": 1796843526.385863,
   "020f50ac9174": 1796997258.171237,
   "02538747952a": 1796998635.526393,
@@ -1217,7 +1218,6 @@
   "20da909144b9": 1796904056.343537,
   "20e157543df0": 1796997659.733308,
   "20e491b8af07": 1796892964.382057,
-  "20fc0b117f89": 1796669565.016498,
   "210788e69bc2": 1796906487.036059,
   "210cae2e8c08": 1796978753.007029,
   "21329d7f7a64": 1796978753.007029,
@@ -2251,7 +2251,6 @@
   "e18ec386dd54": 1797012009.535308,
   "e1f0c14d04d5": 1796679003.109472,
   "e1fc20c3d7d3": 1796935043.854364,
-  "e21d85fde5d2": 1796669565.016498,
   "e247d0edc8e0": 1796939713.95455,
   "e25ac6c3cc47": 1796919610.738579,
   "e29c04fa1f5a": 1797001447.839576,
@@ -2588,6 +2587,19 @@
     "plans",
     "power",
     "produce"
+   ]
+  },
+  "01dc4e4caf49": {
+   "t": 1797015453.636529,
+   "tk": null,
+   "w": [
+    "12",
+    "beverage",
+    "drops",
+    "eps",
+    "estimates",
+    "misses",
+    "national"
    ]
   },
   "01e488b560ef": {
@@ -5516,22 +5528,6 @@
     "google",
     "power",
     "undervalued"
-   ]
-  },
-  "20fc0b117f89": {
-   "t": 1796669565.016498,
-   "tk": null,
-   "w": [
-    "agents",
-    "consortium",
-    "former",
-    "interopérables",
-    "microsoft",
-    "nvidia",
-    "openai",
-    "rendre",
-    "visant",
-    "vont"
    ]
   },
   "210788e69bc2": {
@@ -21127,21 +21123,6 @@
     "margins",
     "record",
     "soars"
-   ]
-  },
-  "e21d85fde5d2": {
-   "t": 1796669565.016498,
-   "tk": null,
-   "w": [
-    "actions",
-    "affaiblissent",
-    "dollar",
-    "entraînées",
-    "nvidia",
-    "reculent",
-    "rendements",
-    "tesla",
-    "veille"
    ]
   },
   "e25ac6c3cc47": {
