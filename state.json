@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Barron's",
-   "t": 1796993455.885675,
-   "title": "Oil Prices, Energy Stocks, Nvidia | December 11 Barron’s Daily",
-   "ts": 1796992740.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNS1NNjJQNWNnR19uSjlST2stcUF3QzFvTklKVzZUYXBoS1RYRzNFYzdZVDAwR1Y0bXIydFl3dWxKdGVReDl3NTBUdTV0R1gzWDhBRHM4MjlqUU5wR2lweE1KNUNVZE5xMjBReHpNdGczNE5NVlhkX2ZyNlFuVWlwVQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "JournalArta",
-   "t": 1796993455.885675,
-   "title": "Oracle stock falls 2.61% as AI funding costs cloud $664 billion backlog",
-   "ts": 1796990599.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWtzcnVHekNHNkhRaWluRG1sTG9fMDAxM2tfcHQ2NERpMGlhQ0Y0cE5sSXd0ZVBGSUxaS0U3bXNuOGZXaVFESnJIMlJNcTh0TThxanZ2c3pDMlMyMlFlT2FPbm4zVnh6cC1nRzFpN3pMZVpZNm9ZWDR0M0NPXzUya0RDMmt3X2xib3lucElFWUI2YXJVVFE3c0QyZ3M0Mm1oTVFrYVpRUUFMRDJh?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "The Indian Express",
-   "t": 1796993911.903663,
-   "title": "616 points in 35 minutes: How oil price fall helped stock market shrug off global selloff",
-   "ts": 1796993468.0,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZjR2RWUwMkxGYWNObngwSDE3U0hHME9RQ3I0YmlZUndtc3FFbXRXU1RkSXNLQkdMNW9yOEhEM3NJdVNxcll6cW00QVh6QnUtTFF4b3RtVkQwZTFvVHlJNnFvQVI2RTNOM0JfcF9GcUt5enNIbjczWU1mMU1JNXAyb0tzMWgyTGJlSDBKV3ZjTFFDTF9yYjBldnRHMUpwVEJXSkp6RE83QTR4MHVFeXViZExIUEVqcWpqblVtWlRYVEVfbWVTNV9hejhCR3hQR3BjaTlr0gHaAUFVX3lxTFBkV0VnU2dTeHVhX3VVNlFXcmtQZE1OZE5VaEhPc3l0di1fUkdHVWRFQjB0ckptM3BJTHNZRG5FeHJkY1dYdG1HS0pkWHdIMlJPM3p4NWVOOUM3bVNyYlRNclpSREVqaHhrWC1yNUxEU042MGpKbWlGbmRpd0FSblc4VUpXeXJ3dmF2NFZlUEEwSll5d2xHSW1ieVpZVUhBdnpHVFphZVNlYWhEOExzSDRhcVdPenVfUm03TEc5SHFSUF93R1hyT29jTmdjaXNmbnBXNm9FcUdQbUdR?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 10,
    "src": "深潮TechFlow",
    "t": 1796994911.835534,
@@ -979,6 +952,33 @@
    "title": "The Tesla-SpaceX Merger Is Off. Or Is It?",
    "ts": 1797005102.0,
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOVE2MU95T1kwMkIzSHg4XzU3aW9Eak1GNnFQY2tXa1RNalFsX3dnS3RzbWI0UkJSNTdaQWFkZlBTazZPTDFhbGRKdFZWTTVUZzJtNXVTd3BpeHd1WVpCZjZMWV9oNlJlM0pKNUFjQmNJQldTMDBEUnhRN2ZKcGpfZ184QUgwUTc3WERqOVNjc05HZw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797007373.950651,
+   "title": "Planet Labs Stock Plunges 17% Despite Beating Estimates",
+   "ts": 1797006454.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmdxTHBzN2RHWlJ6VVVheVFXSUFNVDFTQXM4MDZWNVd1d2VONzdKTTh0U3NFSW5FZWtpODZnMDBCMDE1LTRpNUVGMzdqbzk5eDdQQlFjR3M0LVFrbDhEa0hjaEZTa05CMlV3ZTdQRGw1TVpiWEMtLUNFYkxOWE93NkkzWTM2TjJKUzYwZ05wTnNwYkc5ck5HQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Northern Virginia Daily",
+   "t": 1797007373.950651,
+   "title": "Wall Street halts a global sell-off after oil prices ease and AI stocks stabilize, at least for now",
+   "ts": 1797007091.0,
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQREpIZld3VU5adzJWVzRHVnNfYnE3WDF6RXA1RlZUQU4yc1Z6M2xoVUEwZDl4cmQ5WklKVDZuTEVTaHd4ckdLdm1jc3NxaGs0V0ZrSm5oT183b2ZkQWl6aGRPMjFiS0N2emhaSW9yc21NMzFVLUQ0dGw4bUJoRm1DZHM3c2FRTzVOS0h6Ny14azRlZThrZlBvekJVR3kyVlNOZGVTMDVVMGdLRmdhQlNGdVBya0RoMzdBMzAtWDRuTGF1ekUtdXFpN1FaTUVHVWNQSlRPRXBRbDBUX0U5eVctbm9WQmh6TkxMODZTWnotT2c3cnBsU0xoNGk5YzVuQS01ZWNCYmctRGc4UElZclE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797007373.950651,
+   "title": "Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlook (DELL:NYSE)",
+   "ts": 1797006630.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnVzbkpqRDFnVmFQWmZRdExST05kZWZ3RTROdm9Ta3BkaDR4M1pvQzVnSGRieXljUlg5TkRmNzNqX1MxMnB3YXpzUVZTWmU4aTNQbENOYXF2WXUtRDBiTUlFM0VIM3Q1WnRFbVUtaXRLcWdwOGxHb3RHaTF4MTZTN2dJdjlMSU9LLVlXYktBUk9EampZd1BIR3F2VDdmLThERHZ5eVNEOENPam9aLWR3?oc=5"
   }
  ],
  "journal": [],
@@ -1027,6 +1027,7 @@
   "028746783037": 1796666539.383959,
   "02982d7084fd": 1796743923.863047,
   "02de5df65b3c": 1796932116.486453,
+  "02e73faa6f1a": 1797007373.950651,
   "02f1aaf1f97c": 1796855412.813892,
   "0349e3ceaf90": 1796814075.188645,
   "0352cfdd37c8": 1796749917.353202,
@@ -1197,6 +1198,7 @@
   "1cb716e80b4e": 1796886118.379296,
   "1cb95ce2ea1a": 1796907258.064424,
   "1ced358f29ce": 1796851775.783181,
+  "1cf17c8cb843": 1797007373.950651,
   "1d11afd0cc62": 1796905445.642337,
   "1d6129d63814": 1796753912.226062,
   "1d64a71901b5": 1796891785.609064,
@@ -1421,7 +1423,6 @@
   "43cc973b7492": 1796739541.213121,
   "43fb95e266a1": 1796939277.191817,
   "4458e7db3c99": 1796710729.260359,
-  "445f25a575fc": 1796661132.249158,
   "447f3e9f0afa": 1796818756.570337,
   "44dc64ce7ee1": 1796927827.704776,
   "44f31b90d778": 1796928864.932335,
@@ -1704,6 +1705,7 @@
   "7b443da3b421": 1797004966.954673,
   "7b56a4bebd71": 1796831445.788186,
   "7b9268091692": 1796916600.046374,
+  "7b93182d7195": 1797007373.950651,
   "7be262475872": 1797004966.954673,
   "7c85524b1b88": 1796915451.944164,
   "7cae96fbcded": 1796919610.738579,
@@ -1739,7 +1741,6 @@
   "81c15b1298c8": 1796913175.46386,
   "81c98da65a27": 1796883988.755526,
   "82099fa07fa0": 1796802124.101566,
-  "82898931f788": 1796661132.249158,
   "82ad61e933fd": 1796914222.69716,
   "82d20b3f76ca": 1796741385.927478,
   "82ff9def2930": 1796907258.064424,
@@ -2055,7 +2056,6 @@
   "b9d06ac814b2": 1796667476.254675,
   "b9d70f025191": 1796736189.300462,
   "b9f7a9ac9284": 1796813640.217831,
-  "b9fcb677eeb9": 1796661132.249158,
   "ba3088f35f88": 1797002281.636215,
   "ba50eb2d406b": 1796991688.622074,
   "ba56e3c218b1": 1796904056.343537,
@@ -2138,6 +2138,7 @@
   "c90c6045ab59": 1796917585.11023,
   "c90e31b1c82e": 1796815673.266392,
   "c91971a06096": 1796928864.932335,
+  "c934a1e310a3": 1797007373.950651,
   "c948a0c1e848": 1796845422.904535,
   "c99049632763": 1796662757.862639,
   "c9cb9052384a": 1796799579.273152,
@@ -2291,7 +2292,6 @@
   "e5f976d43d63": 1796729933.291108,
   "e62e537b0449": 1796920299.856689,
   "e6e003551736": 1796928437.565915,
-  "e6e3c96575ef": 1796661531.36118,
   "e6fd5225b52c": 1797005953.932264,
   "e727ff30bec9": 1796829765.268335,
   "e73f68496c26": 1796809999.366573,
@@ -2679,6 +2679,23 @@
     "market",
     "rate",
     "trump"
+   ]
+  },
+  "02e73faa6f1a": {
+   "t": 1797007373.950651,
+   "tk": null,
+   "w": [
+    "8",
+    "dell",
+    "falls",
+    "market",
+    "nearly",
+    "nvidia",
+    "nyse",
+    "outlook",
+    "shift",
+    "supply",
+    "weakened"
    ]
   },
   "02f1aaf1f97c": {
@@ -8700,23 +8717,6 @@
     "upside"
    ]
   },
-  "445f25a575fc": {
-   "t": 1796661132.249158,
-   "tk": null,
-   "w": [
-    "beat",
-    "can",
-    "collapsed",
-    "elon",
-    "even",
-    "inside",
-    "market",
-    "merger",
-    "musk",
-    "spacex",
-    "tesla"
-   ]
-  },
   "447f3e9f0afa": {
    "t": 1796818756.570337,
    "tk": null,
@@ -12884,6 +12884,24 @@
     "street"
    ]
   },
+  "7b93182d7195": {
+   "t": 1797007373.950651,
+   "tk": null,
+   "w": [
+    "ease",
+    "global",
+    "halts",
+    "least",
+    "now",
+    "off",
+    "oil",
+    "prices",
+    "sell",
+    "stabilize",
+    "street",
+    "wall"
+   ]
+  },
   "7be262475872": {
    "t": 1797004966.954673,
    "tk": null,
@@ -13390,23 +13408,6 @@
     "selling",
     "tracking",
     "wood"
-   ]
-  },
-  "82898931f788": {
-   "t": 1796661132.249158,
-   "tk": null,
-   "w": [
-    "below",
-    "bitcoin",
-    "close",
-    "crypto",
-    "etf",
-    "fund",
-    "ibit",
-    "ipo",
-    "selloff",
-    "slides",
-    "weighs"
    ]
   },
   "82ad61e933fd": {
@@ -18125,21 +18126,6 @@
     "poses"
    ]
   },
-  "b9fcb677eeb9": {
-   "t": 1796661132.249158,
-   "tk": null,
-   "w": [
-    "34",
-    "bitcoin",
-    "buys",
-    "despite",
-    "fears",
-    "market",
-    "off",
-    "sell",
-    "strive"
-   ]
-  },
   "ba3088f35f88": {
    "t": 1797002281.636215,
    "tk": null,
@@ -19385,6 +19371,19 @@
     "risk",
     "selloff",
     "skews"
+   ]
+  },
+  "c934a1e310a3": {
+   "t": 1797007373.950651,
+   "tk": null,
+   "w": [
+    "17",
+    "beating",
+    "despite",
+    "estimates",
+    "labs",
+    "planet",
+    "plunges"
    ]
   },
   "c948a0c1e848": {
@@ -21651,23 +21650,6 @@
     "retail",
     "signal",
     "watching"
-   ]
-  },
-  "e6e3c96575ef": {
-   "t": 1796661531.36118,
-   "tk": null,
-   "w": [
-    "9",
-    "borrowers",
-    "dec",
-    "fed",
-    "here",
-    "interest",
-    "likely",
-    "means",
-    "raise",
-    "rates",
-    "what"
    ]
   },
   "e6fd5225b52c": {
