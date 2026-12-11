@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796996372.513144,
-   "title": "Cathie Wood Sells Nvidia and Palantir, Keeps Buying Kratos, a Drone Stock Down 75%",
-   "ts": 1796995329.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWpEelJHYWJhb2xqelZRQV9qTnZoYkh0eHNaNGl4ZC0xSHhNcWNDUGJDQnp6U2JNU3VTOHpnZ2ZvVlFqYnNaWkRwR1JHdnVPSXFTNXJnc2dXSS1XLVFZWmVrWVZVaUMyOVNlWk1ZcloxWThrLWpLRndmWkRrZTlueE50bHRkVEhGblk5YWVBYjBHQmxZbk13eUhkQ1N0NWs?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1796996372.513144,
-   "title": "CANADIAN BUILDING PERMITS MOM ACTUAL 9% (FORECAST 1%, PREVIOUS -4.1%) $MACRO|FJ",
-   "ts": 1796995831.0,
-   "url": "https://t.me/FinancialJuice/152885"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1796996372.513144,
-   "title": "Bank stocks are crashing. Eight of America's biggest banks are now in a bear market",
-   "ts": 1796995613.0,
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFJLS3hPTW9Rdko1NnNRM0kycE5LOHNwVGdiOVExZGFhT2ViRC1KWV96czdmeDRpVjlFM0dYcDhDVWdFUXRhSTJmZXBNb0dQeVlsMmE4bDJzbERUVjZHNy1HbWh5anhWQ3gxb2Rpc3lHLXhIaXBsQjVCX3JhNGJHQWxPQ0NLUktVdVBiMDZocjZ6ZWtpb3JJSUpMOV9CX3ZNVWYxYlRmOUFOVXVtd2U4NVBmdWg4b0dyeEU5YmtBTlhPd0lGeTBhMUJ4bWZNc2hBNElCSg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1796996372.513144,
-   "title": "Broadcom: Strong Earnings, But The $50 Billion Risk Remains (NASDAQ:AVGO)",
-   "ts": 1796995927.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd0Nyd0NwSWxScW9yWTN1X0hhckdWbjhnZnJFNnQ2ZVBtUkdPTUJ4T1pKNW11MjlvVThRXzFsZURRdV9xSTR2T2l5dU40Tmp4SmM5cUN6S3BKMlljWVphT2tyOVZZdEo5RHdjbzhvbE1DY3MzVGtGOHJ5QllLR3h2OThfNDNvQWZmU1RfaExnVThoVEJsVnN1blltQlNxQQ?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +943,42 @@
    "title": "Mortgage Rates Fall Toward 7.25% Thanks to Stock Market Selloff, But Will It Last?",
    "ts": 1797009201.0,
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOEpBSVdzUDZpNVJaeUJsbndzOG9nbGloV3VCR1dnbnJ3VXZVNGJLZjBqbURvWFMwZjc3dHZYZUNEbGhaVF9PTUc5dGpyTkR1UXBCaXV3RmlzMm92cnprU1BOUl9VaUdHNkwwSHlFbHFNRng2UklSeTB1VmMtSjgyeFpRUURMb1gwMmszOFBKMnRyLUhsUThpeEktZUtOR083czB1VEhfM1FNc3NkYmhQNTlCREZ0TEExOXc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "BFM",
+   "t": 1797010163.247597,
+   "title": "La Data Room : 40%, la proportion du chiffre d'affaires de NVIDIA qui dépend des Neoclouds - 11/12",
+   "ts": 1797009513.0,
+   "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/video-la-data-room-40-la-proportion-du-chiffre-d-affaires-de-nvidia-qui-depend-des-neoclouds-11-12_VN-202612110693.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Eurasia Business News",
+   "t": 1797010163.247597,
+   "title": "Stock Market Today, December 11 : Wall Street Rebounds After the Year’s Broadest Selloff, Gold at $ 3,726",
+   "ts": 1797010002.0,
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUFd3N1h6WENmQ0UtcWh6OTBHMWlWdHY4dkNBU2hreDJEeDZwd2hJeUpkSlpYamFhQlFMOWxfUkhYblF3N2FvS3VBT1NTdnZ5c01aN21Xak1qZ2QxUmZzODdSTW1KTzFqVU44UFFJVHlzZ20xOHB6elFzbFVkdTdOY1RFSi1lTTdjU1BfYV9CZUMwZjlBWHh2aUw5X1l1TkViaUlHMk5jTng3ZkRhQkRfa0FjS05rSFowaGRyYXI2VkxERnc5M29RVjVnMXZ5NUQzeG5lYzNiWHQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1797010163.247597,
+   "title": "Millions of Anthropic shares are set to land in ‘Trump accounts,’ following SpaceX’s lead",
+   "ts": 1797009840.0,
+   "url": "https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Wisevoter",
+   "t": 1797010163.247597,
+   "title": "Stocks Claw Back Some Thursday Losses as Oil Drops and Fed Hikes Rates",
+   "ts": 1797009480.0,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVVpIZGNBX1JERE80Yy02MGZrakJ1VEJmR0xhNFl1Z1J4ajhrYUNxQy1rekRraTF5Zy1JWEtSZzZtVkFteWtHYVo1bnhUMGJvZ0ZaM1o5aXBQd2FWRXF0Ul9FREZxaVQ3MjU4SzdUYURNQnlqQnljZVNKaUx6eWZGNXlZTWJsTUtDTEsw?oc=5"
   }
  ],
  "journal": [],
@@ -1154,7 +1154,6 @@
   "153180beb1f6": 1796832734.064049,
   "1557f74a8459": 1796844420.07948,
   "158b447a9e07": 1796930074.099285,
-  "15ae7c4aa90b": 1796664421.902112,
   "15b1be6b35b4": 1796896801.262312,
   "15f2b056da17": 1796674507.38533,
   "1681525f5941": 1796970119.03879,
@@ -1253,6 +1252,7 @@
   "259bb710a64a": 1796910076.331013,
   "25ae4ef8f421": 1796912427.667682,
   "25bacb678071": 1796982087.115172,
+  "25ce256b2940": 1797010163.247597,
   "25d5ff176719": 1796840236.267305,
   "25efe67ba451": 1796749917.353202,
   "27157fa81e7d": 1796841894.924773,
@@ -1352,7 +1352,6 @@
   "366d756e75b6": 1796916600.046374,
   "367453c04fd7": 1796998635.526393,
   "36acd20aa159": 1796673897.737435,
-  "36cec5547775": 1796663981.822258,
   "36e20b4520f2": 1796753046.293057,
   "3762e4bb5574": 1796928437.565915,
   "3769fd5a7c6f": 1796802124.101566,
@@ -1383,6 +1382,7 @@
   "3ac98f8ae9e9": 1796892471.338991,
   "3ad3053dd4ea": 1796885321.27099,
   "3b716bbd8b44": 1796991688.622074,
+  "3badacc0fecf": 1797010163.247597,
   "3bb389f9d852": 1796888652.169592,
   "3bbc0f1a4be4": 1796891785.609064,
   "3bdfe4eac82f": 1796919610.738579,
@@ -1751,6 +1751,7 @@
   "8402b9900e64": 1796991688.622074,
   "84530e392235": 1796939713.95455,
   "84899cf7076a": 1796736189.300462,
+  "84a26f59a3b7": 1797010163.247597,
   "84ca15f9064a": 1796982087.115172,
   "857bd1751a90": 1796914222.69716,
   "85a4da3f56c7": 1796844420.07948,
@@ -1802,7 +1803,6 @@
   "8d0b61df6ad0": 1796844969.675792,
   "8d78707b0ccd": 1796714106.8016,
   "8d9561e3e791": 1797002994.731481,
-  "8d99e65ca979": 1796663981.822258,
   "8dcdd9167e25": 1796847282.503935,
   "8df4dd18bde4": 1796749917.353202,
   "8e0f09374198": 1796891785.609064,
@@ -2037,7 +2037,6 @@
   "b72027da1825": 1796802124.101566,
   "b72d4038cddb": 1796903619.658591,
   "b789f76ccfd3": 1796682298.6117,
-  "b7979cf07b3f": 1796663981.822258,
   "b79d6f1a061b": 1796732296.125415,
   "b7c8d3c7bb8d": 1796836410.072929,
   "b7e3f5ac2a37": 1796841510.911009,
@@ -2119,6 +2118,7 @@
   "c6082d377ba6": 1796750371.105336,
   "c6377048513f": 1796980662.395733,
   "c64b8741804c": 1796840236.267305,
+  "c65229b1e15d": 1797010163.247597,
   "c6d08f005b79": 1796743923.863047,
   "c6f5f420fc76": 1796938311.493186,
   "c730a5e21075": 1796833542.452755,
@@ -2161,6 +2161,7 @@
   "cc8be80380f9": 1796939277.191817,
   "ccdaaac54e44": 1796891785.609064,
   "cd01479f437b": 1796711750.258106,
+  "cd0b7c62c58b": 1797010163.247597,
   "cd0bcef9fb1c": 1796844969.675792,
   "cd8b1e0947b0": 1796910076.331013,
   "cdcbc6a08a06": 1796930074.099285,
@@ -2262,7 +2263,6 @@
   "e2e9a1e66ff0": 1796890855.112016,
   "e2f13f68d6f8": 1796832734.064049,
   "e2ff6ce9127d": 1796802617.312243,
-  "e30aa3775a5d": 1796663981.822258,
   "e30fd15e2243": 1796802124.101566,
   "e319733491f8": 1796979220.885123,
   "e3a4c35e6960": 1796895295.184723,
@@ -2282,7 +2282,6 @@
   "e55c77b5d6c8": 1796830988.467817,
   "e5806e9823ac": 1796835178.651486,
   "e59554f2cdee": 1796827850.237367,
-  "e5acfb14930c": 1796663981.822258,
   "e5cecfe04674": 1796816652.637359,
   "e5f8aa31bbd4": 1796797330.872909,
   "e5f976d43d63": 1796729933.291108,
@@ -2336,14 +2335,12 @@
   "ef2931fdaf3f": 1796849005.219639,
   "ef42cd3e99f4": 1796799579.273152,
   "ef6c0b57de94": 1796941618.105855,
-  "efaf601abfbc": 1796663981.822258,
   "efbd9b6b5ebc": 1796925896.223186,
   "efc1a6323a14": 1796841894.924773,
   "efcef682fc3d": 1796737068.954067,
   "f04fdbc91b34": 1796710729.260359,
   "f08847dd1d0c": 1796825473.988255,
   "f136d3a1c563": 1796734485.628459,
-  "f18242cdb7fe": 1796664421.902112,
   "f1c1f17f77f6": 1796735653.423739,
   "f1c41c77222f": 1796727100.260646,
   "f1c859f73809": 1796852745.181419,
@@ -4593,21 +4590,6 @@
     "truth"
    ]
   },
-  "15ae7c4aa90b": {
-   "t": 1796664421.902112,
-   "tk": null,
-   "w": [
-    "36",
-    "any",
-    "further",
-    "left",
-    "modexus",
-    "rally",
-    "there",
-    "today",
-    "upside"
-   ]
-  },
   "15b1be6b35b4": {
    "t": 1796896801.262312,
    "tk": null,
@@ -6071,6 +6053,25 @@
     "savanta",
     "showed",
     "survey",
+    "year"
+   ]
+  },
+  "25ce256b2940": {
+   "t": 1797010163.247597,
+   "tk": null,
+   "w": [
+    "11",
+    "3",
+    "726",
+    "broadest",
+    "december",
+    "gold",
+    "market",
+    "rebounds",
+    "selloff",
+    "street",
+    "today",
+    "wall",
     "year"
    ]
   },
@@ -7647,22 +7648,6 @@
     "sell"
    ]
   },
-  "36cec5547775": {
-   "t": 1796663981.822258,
-   "tk": null,
-   "w": [
-    "1",
-    "4",
-    "anthropic",
-    "crashing",
-    "nasdaq",
-    "nvidia",
-    "slides",
-    "tesla",
-    "tumble",
-    "why"
-   ]
-  },
   "36e20b4520f2": {
    "t": 1796753046.293057,
    "tk": null,
@@ -8110,6 +8095,22 @@
     "posts",
     "sales",
     "wholesale"
+   ]
+  },
+  "3badacc0fecf": {
+   "t": 1797010163.247597,
+   "tk": null,
+   "w": [
+    "back",
+    "claw",
+    "drops",
+    "fed",
+    "hikes",
+    "losses",
+    "oil",
+    "rates",
+    "some",
+    "thursday"
    ]
   },
   "3bb389f9d852": {
@@ -13619,6 +13620,24 @@
     "tumbles"
    ]
   },
+  "84a26f59a3b7": {
+   "t": 1797010163.247597,
+   "tk": null,
+   "w": [
+    "11",
+    "12",
+    "40",
+    "affaires",
+    "chiffre",
+    "data",
+    "dépend",
+    "neoclouds",
+    "nvidia",
+    "proportion",
+    "qui",
+    "room"
+   ]
+  },
   "84ca15f9064a": {
    "t": 1796982087.115172,
    "tk": null,
@@ -17909,25 +17928,6 @@
     "why"
    ]
   },
-  "b7979cf07b3f": {
-   "t": 1796663981.822258,
-   "tk": null,
-   "w": [
-    "40",
-    "alors",
-    "cac",
-    "cale",
-    "digère",
-    "entre",
-    "fusion",
-    "que",
-    "spacex",
-    "street",
-    "tesla",
-    "wall",
-    "échec"
-   ]
-  },
   "b79d6f1a061b": {
    "t": 1796732296.125415,
    "tk": null,
@@ -19095,6 +19095,21 @@
     "taishin",
     "taiwan",
     "tops"
+   ]
+  },
+  "c65229b1e15d": {
+   "t": 1797010163.247597,
+   "tk": null,
+   "w": [
+    "accounts",
+    "anthropic",
+    "following",
+    "land",
+    "lead",
+    "millions",
+    "set",
+    "spacex",
+    "trump"
    ]
   },
   "c6d08f005b79": {
@@ -21218,20 +21233,6 @@
     "what"
    ]
   },
-  "e30aa3775a5d": {
-   "t": 1796663981.822258,
-   "tk": null,
-   "w": [
-    "5",
-    "9",
-    "debt",
-    "nvidia",
-    "plan",
-    "shock",
-    "slides",
-    "terawulf"
-   ]
-  },
   "e30fd15e2243": {
    "t": 1796802124.101566,
    "tk": null,
@@ -21537,23 +21538,6 @@
     "macro",
     "previous",
     "rate"
-   ]
-  },
-  "e5acfb14930c": {
-   "t": 1796663981.822258,
-   "tk": null,
-   "w": [
-    "5",
-    "6",
-    "acquire",
-    "billion",
-    "broadband",
-    "deal",
-    "fiber",
-    "fidium",
-    "operator",
-    "optic",
-    "verizon"
    ]
   },
   "e5cecfe04674": {
@@ -22408,25 +22392,6 @@
     "some"
    ]
   },
-  "efaf601abfbc": {
-   "t": 1796663981.822258,
-   "tk": null,
-   "w": [
-    "10",
-    "173x",
-    "but",
-    "end",
-    "falls",
-    "forward",
-    "merger",
-    "real",
-    "shock",
-    "spacex",
-    "talks",
-    "tesla",
-    "valuation"
-   ]
-  },
   "efbd9b6b5ebc": {
    "t": 1796925896.223186,
    "tk": null,
@@ -22508,19 +22473,6 @@
     "rebounds",
     "requirements",
     "safety"
-   ]
-  },
-  "f18242cdb7fe": {
-   "t": 1796664421.902112,
-   "tk": null,
-   "w": [
-    "5",
-    "amd",
-    "falling",
-    "intel",
-    "monday",
-    "more",
-    "why"
    ]
   },
   "f1c41c77222f": {
