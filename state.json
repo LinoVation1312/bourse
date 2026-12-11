@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797004966.954673,
-   "title": "Fed's Barkin: The degree of further tightening remains a judgment call as officials assess sources of inflation, impact of demand.|FJ",
-   "ts": 1797004874.0,
-   "url": "https://t.me/FinancialJuice/152936"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "Réserve fédérale",
-   "t": 1797004966.954673,
-   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-   "ts": 1797004800.0,
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
-  },
-  {
    "kind": "neg",
    "score": 8,
    "src": "Seeking Alpha",
@@ -979,6 +961,24 @@
    "title": "Crude Oil Falls 5.3% Overnight as Inventories Rise Above Expectations",
    "ts": 1797019080.0,
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNEZBTk9jSjZudDRybVV1ZkJzZ3VWamZmLVBYX1BQTG1HX3htSE9mRXJwZlRldUxTSVd3bDNqN0x3dTJKeWY2RkZqc0NwS1htWV9oV1JUekZ5M0xicVVoUS1KNGJfa0VLeDVaT1JpbEdKZVh5eXJPM2tSVmtoRWg0c1BMd0JEUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797021718.815036,
+   "title": "CleanSpark drops 10% as crypto-linked peers also decline (CLSK:NASDAQ)",
+   "ts": 1797021305.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmhia194WHpHSXVsWTdTRlFkS3JyZHFxMDVjZlpKRWxhVGtKSk5qVldVTTJJX0VtX3g1b05Zc2FXNU1UQmlIdzZPS3pkeUF3VUpGMldkaDFWdm5uU0F4RW9EeFM5MUNwMTBxdVRjaHZvM19Yem9YOWFDNkdfNjBSZG45XzNpTFNpUzRzQkRvYXN4czRoUzR2aTN6UlpkZXpUdjdB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797021718.815036,
+   "title": "NFLX Stock Jumps 4%: Netflix Reportedly Wins Streaming Rights For FIFA World Cup For Two Years, Outbidding Fox, Amazon",
+   "ts": 1797020006.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNUFZZEpPMzJlVW9zaTBnZUl0dzN6b3BxTzFuS1MwazhNZjlyX3dOQkpUY050NldDS0RaZEhyWXhOSHo2YzBOX09hbEdkVHlDdVlwbzJGZVd4cHlKVFBvMnUtM3hCS1h2TGk1eE9yeGl5dmJBbllNZXpzX2hDZ1l4Q2dqZHBtMzJBN2U4d1NCN1dYNGV2ek1nQk53?oc=5"
   }
  ],
  "journal": [],
@@ -1336,7 +1336,6 @@
   "356afbb162aa": 1796719290.300981,
   "359c23fc506f": 1796892471.338991,
   "35ac4f51da36": 1796991688.622074,
-  "35cee9848caf": 1796675872.838015,
   "35dd4cabb30d": 1796970119.03879,
   "3609019415b0": 1796913776.763364,
   "365d862e21d0": 1796887219.207174,
@@ -1438,6 +1437,7 @@
   "4819d1418037": 1796921748.731177,
   "48220b1ca131": 1796843975.715265,
   "482af98deba8": 1796764717.624732,
+  "4831574d33cd": 1797021718.815036,
   "4862ea0b8c68": 1796901503.456533,
   "488a529d6ea2": 1796925896.223186,
   "489ce0e63def": 1796935489.478822,
@@ -1766,7 +1766,6 @@
   "8a1975ed461c": 1796754582.231749,
   "8a2ac68f4fed": 1796680658.249049,
   "8a3aae0c570c": 1796849493.727754,
-  "8a93edd8d7df": 1796675872.838015,
   "8ab9529ac9a4": 1796729100.512264,
   "8ad78d46d093": 1796734091.383578,
   "8adad557570c": 1796976293.29917,
@@ -1797,6 +1796,7 @@
   "8eeb0403b13b": 1796899246.970814,
   "8f32ae5e416e": 1796725754.908898,
   "8f474d93768e": 1796714106.8016,
+  "8f688d180e42": 1797021718.815036,
   "900829cdcd99": 1796758157.53595,
   "90311e306a55": 1796827850.237367,
   "9063c3e3bac5": 1796755046.19176,
@@ -2207,7 +2207,6 @@
   "d8686a174732": 1796743923.863047,
   "d8926cbf31ae": 1796679003.109472,
   "d89e2d441978": 1796847282.503935,
-  "d8ba5ea52f14": 1796675872.838015,
   "d8d7adefe7d5": 1796938311.493186,
   "d917be7d7c30": 1796807495.355366,
   "d979103baa92": 1796910533.72042,
@@ -2313,6 +2312,7 @@
   "eb874224ba58": 1796916600.046374,
   "ec1a42fb0f38": 1796831445.788186,
   "ec50b01456a8": 1796845422.904535,
+  "eccb88045285": 1797021718.815036,
   "eccf1bf1cdb0": 1796838369.361487,
   "ecfda7c1735d": 1796729100.512264,
   "ecff923a05e9": 1796919610.738579,
@@ -7417,20 +7417,6 @@
     "trillion"
    ]
   },
-  "35cee9848caf": {
-   "t": 1796675872.838015,
-   "tk": "SPCX",
-   "w": [
-    "deal",
-    "downgraded",
-    "losing",
-    "net",
-    "now",
-    "safety",
-    "spacex",
-    "tesla"
-   ]
-  },
   "35dd4cabb30d": {
    "t": 1796970119.03879,
    "tk": null,
@@ -8950,6 +8936,22 @@
     "soars",
     "strategic",
     "urges"
+   ]
+  },
+  "4831574d33cd": {
+   "t": 1797021718.815036,
+   "tk": null,
+   "w": [
+    "10",
+    "also",
+    "cleanspark",
+    "clsk",
+    "crypto",
+    "decline",
+    "drops",
+    "linked",
+    "nasdaq",
+    "peers"
    ]
   },
   "4862ea0b8c68": {
@@ -13906,18 +13908,6 @@
     "two"
    ]
   },
-  "8a93edd8d7df": {
-   "t": 1796675872.838015,
-   "tk": null,
-   "w": [
-    "48",
-    "buy",
-    "intel",
-    "late",
-    "too",
-    "year"
-   ]
-  },
   "8ab9529ac9a4": {
    "t": 1796729100.512264,
    "tk": null,
@@ -14350,6 +14340,27 @@
     "dropped",
     "market",
     "next"
+   ]
+  },
+  "8f688d180e42": {
+   "t": 1797021718.815036,
+   "tk": null,
+   "w": [
+    "4",
+    "amazon",
+    "cup",
+    "fifa",
+    "fox",
+    "jumps",
+    "netflix",
+    "nflx",
+    "outbidding",
+    "rights",
+    "streaming",
+    "two",
+    "wins",
+    "world",
+    "years"
    ]
   },
   "900829cdcd99": {
@@ -20458,21 +20469,6 @@
     "had",
     "just",
     "warsh"
-   ]
-  },
-  "d8ba5ea52f14": {
-   "t": 1796675872.838015,
-   "tk": null,
-   "w": [
-    "before",
-    "dollar",
-    "eases",
-    "fed",
-    "hike",
-    "likely",
-    "rate",
-    "reuters",
-    "week"
    ]
   },
   "d8d7adefe7d5": {
