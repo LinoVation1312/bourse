@@ -261,60 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 7,
-   "src": "The Arkansas Democrat-Gazette",
-   "t": 1796983618.148315,
-   "title": "Wall Street tumbles after Fed rate hike",
-   "ts": 1796980620.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOXZsZkI4cGw0U3pIVFdybE1aWXJETEFvWHNyV1gtS0g0NHR2STdGYVA5V2pVaXlwVzI1UThkZUp3Z0Q4U3B0UGdDS0NWdzBHNnNvZkNPbFU2LW9YMHlWemRFcE5FMU1aQ1lIeTlCZ0lveExsR2h4MVNwMjBCb0czUzdSUEZWZmJZYVc2Uk5Sc0I0Zw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "MarketsMojo",
-   "t": 1796983618.148315,
-   "title": "Markets Rally, But Surana Telecom and Power Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off",
-   "ts": 1796980985.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOXF1a1Y2UWlIV2pYeG5VYi0wY2RCN0I4SWl4ZmtRdW9Ba3RlalU3U21kem92clpRdkp4Ukc1bEYxSHRScURjZnVENlA2bDVCSkx1X3lZY0NoX2Y4UTIyNG53N0FlM2FFWlRNOVJKWVRodlVRRVFrOFFCaS1DUFc5bkh1eTlrcXhXcWZONjdpTVRxenI1T1RZenIzRl9MUnhGQUxUTGJMS284a0taY29KeVpxWmJmTjho?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "The Motley Fool",
-   "t": 1796983618.148315,
-   "title": "Warren Buffett's Successor, Greg Abel, Has 61% of Berkshire Hathaway's $355 Billion Portfolio Invested in 5 Time-Tested Stocks",
-   "ts": 1796983322.0,
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTTk5SVpDdnhoOThjemxBZXNtQzl6NmtZVUxoZ2ZsVkpmRDYtMnB2LUNKMDRfbTNGRk1FN1MyRnB2YnZ0T2E5Vkp5RVhxMVFJdGpGMkIzR1Z6UnpUcm9NWnFneEVJNVg3czdIMVQ0RmlQd3UxQ2FReGxnMl9LbXZPM2s0bFp4UHMtVmk1bGxXSThwbFpIOUpLLVNOak1iRVZNeTk0cmxudmNmN3RaTGdRRkk1emdpWS0wYm9XZXg1VW02djh2QUxDbFg5bXJ2dE1NVmdWd2hoVUFwUQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Nasdaq",
-   "t": 1796984408.358318,
-   "title": "SpaceX and Tesla Call Off Merger. This is the Stock I'd Want to Own Now (the Answer Might Surprise You)",
-   "ts": 1796981160.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX1puNVRUVWdYVGdvZmhWRFFyblZEQU5jRDZpU1FEMWRwZkRtYjV0cG9ZZWF6R2k4aWVveFBnOE5HNTdOTHlJZHBtXzBzQ0RrdW5fWFNEZ1ZvcU1Memwtb0RiQ0NvUUM4eWFMdVc0NkNEb2tMMFZjLUIzeXQ4X1FVVWlVLVFZbXBycDhJU3B0OTFUZlA5UTZlUTdXN3M0UnAxT2lVbGt6dVJjOFNN?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 10,
-   "src": "Yahoo Finance",
-   "t": 1796985127.633471,
-   "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-   "ts": 1796983580.0,
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "Beinsure",
-   "t": 1796985127.633471,
-   "title": "Nvidia, AMD and Micron stocks tumble as OpenAI revenue growth stalls",
-   "ts": 1796984768.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObENvang1Z28wR3FHRGNoUURBT1lqUDh1ZW5SNVJwMjRLb1FCVzgxMkh1X2c4N2RPUTBFb013eTRQQlczQi1OQ2R1WEJuVUdwZHVCOTJTZnAwTWx2VjhfcXJjS1FiOWhTT0RrVkpsNTFHLXpGVTA3Z252VnhSQ1pYeGlmQ29FN0JaZ0JjMGVEbHp0OU83TXpWRFJB?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "TradingKey",
@@ -979,6 +925,60 @@
    "title": "2026’s biggest IPOs: SpaceX, Anthropic and a year of mega-listings",
    "ts": 1796999745.0,
    "url": "https://seekingalpha.com/news/4681105-2026s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797000914.559362,
+   "title": "Fed's Goolsbee: Disturbing that inflation is shifting to excess demand.|FJ",
+   "ts": 1797000655.0,
+   "url": "https://t.me/FinancialJuice/152898"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797000914.559362,
+   "title": "Fed's Goolsbee: Earlier favorable inflation readings were a blip.|FJ",
+   "ts": 1797000555.0,
+   "url": "https://t.me/FinancialJuice/152897"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797000914.559362,
+   "title": "Fed's Goolsbee: It's definitely possible that the Fed is late.|FJ",
+   "ts": 1797000499.0,
+   "url": "https://t.me/FinancialJuice/152896"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797000914.559362,
+   "title": "Berkshire Hathaway Gets a 65% Yield From Coca-Cola's Dividend on a Cost Basis",
+   "ts": 1796999702.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMEFMdzRpcFNhSGlmdWZhWlgtRFZ1OWl1RXhZa0xMNkh1LVNQYUpZTmxnT3E2S2pKM18xTWowTWNSVi1CT2czRlVHcldkNWx4djlCeWo0SmhvZzJHY2NYQ0MyODV0aXFtdm9wVlpabmdEQ0xoSGhCQ3JXelhudzMtTXk2X18wcE5HLTBLMGN1RW02QmdTU2pSSnJBaTZxUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1797000914.559362,
+   "title": "Senate set to take up funding bill, hours before government shutdown deadline",
+   "ts": 1796999537.0,
+   "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797000914.559362,
+   "title": "Energy Stocks Slide, Airlines Rally as Oil Prices Dip",
+   "ts": 1796994859.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/energy-stocks-slide-airlines-rally-as-growth-concerns-hit-oil"
   }
  ],
  "journal": [],
@@ -1544,8 +1544,6 @@
   "5be139d5fee4": 1796747502.982508,
   "5bee5e59d7f3": 1796655410.824602,
   "5bf4a6173bfb": 1796679475.62074,
-  "5c15237cf917": 1796655014.825287,
-  "5c724cb53313": 1796655014.825287,
   "5c84098550b5": 1796800662.702515,
   "5cb337ca7490": 1796843526.385863,
   "5ccf70bcb355": 1796985680.685472,
@@ -1619,6 +1617,7 @@
   "698202882bca": 1796738247.056053,
   "69b9e7316a48": 1796843526.385863,
   "6a033f13a2db": 1796985127.633471,
+  "6a2a29f96090": 1797000914.559362,
   "6a2e6aed6151": 1796743497.032661,
   "6a5996805f00": 1796930686.495408,
   "6a7e4d1857c0": 1796888005.781845,
@@ -1640,7 +1639,6 @@
   "6da8621559f9": 1796883988.755526,
   "6def69db2701": 1796666539.383959,
   "6e61f2a27fc9": 1796660103.058895,
-  "6ed324214bc5": 1796655014.825287,
   "6efb0ce8e2a7": 1796727487.701013,
   "6f37b8654f08": 1796750801.693092,
   "6f3d659e1900": 1796753912.226062,
@@ -1707,6 +1705,7 @@
   "79a97f8c749c": 1796747072.958069,
   "79bb7b012425": 1796730343.84044,
   "79c3792a151b": 1796897786.726535,
+  "7a31588665fb": 1797000914.559362,
   "7a47b711333c": 1796847957.466908,
   "7aaa9e015c5e": 1796995691.39501,
   "7b56a4bebd71": 1796831445.788186,
@@ -1729,7 +1728,6 @@
   "7ef3b4b3c99d": 1796809569.850726,
   "7f0f8a79e912": 1796898575.482465,
   "7f4d1bf640fb": 1796845422.904535,
-  "7fb4aa83002c": 1796655014.825287,
   "7fbc750662f7": 1796753912.226062,
   "7fd4bb2bf67b": 1796846347.788154,
   "80124e1c5c20": 1796852346.529498,
@@ -1749,7 +1747,6 @@
   "82ad61e933fd": 1796914222.69716,
   "82d20b3f76ca": 1796741385.927478,
   "82ff9def2930": 1796907258.064424,
-  "830978647fb8": 1796655014.825287,
   "83753d15bc3e": 1796938822.442275,
   "838ad254339b": 1796933127.292036,
   "83940421d264": 1796814075.188645,
@@ -1761,7 +1758,6 @@
   "84899cf7076a": 1796736189.300462,
   "84a323761480": 1796659216.066875,
   "84ca15f9064a": 1796982087.115172,
-  "8512da69f9c1": 1796655014.825287,
   "857bd1751a90": 1796914222.69716,
   "85a4da3f56c7": 1796844420.07948,
   "85b2c4a998f7": 1796829765.268335,
@@ -1776,6 +1772,7 @@
   "875e6120a8e9": 1796922370.020125,
   "876bf6f59c01": 1796970119.03879,
   "87a44f28d7fd": 1796678120.247187,
+  "87a57726de3c": 1797000914.559362,
   "882e4614ea38": 1796826180.541213,
   "882fe0cfe486": 1796853555.644292,
   "8852501d679b": 1796841894.924773,
@@ -1797,6 +1794,7 @@
   "8b5a3d7429a1": 1796753912.226062,
   "8b6304743ad2": 1796845422.904535,
   "8b77c35ff141": 1796655410.824602,
+  "8b7b60ec318a": 1797000914.559362,
   "8b802555fba3": 1796836984.882829,
   "8b9102799894": 1796972426.019355,
   "8c691919ec81": 1796845889.423512,
@@ -1819,7 +1817,6 @@
   "8f32ae5e416e": 1796725754.908898,
   "8f474d93768e": 1796714106.8016,
   "900829cdcd99": 1796758157.53595,
-  "90247f4d08f8": 1796655014.825287,
   "90311e306a55": 1796827850.237367,
   "9063c3e3bac5": 1796755046.19176,
   "9073016e2a98": 1796797330.872909,
@@ -1977,7 +1974,6 @@
   "a7d34c010576": 1796827850.237367,
   "a87145067335": 1796820594.419353,
   "a8c0ba225fa0": 1796710729.260359,
-  "a8d32fd766e6": 1796655014.825287,
   "a8d43f75c65d": 1796935923.715988,
   "a9d21ed4ba9a": 1796885321.27099,
   "a9e2e8786d07": 1796837438.30377,
@@ -2062,6 +2058,7 @@
   "b8e3e9da51d6": 1796803930.086651,
   "b8ea349d1da1": 1796921339.324032,
   "b8ff66bd09d7": 1796747946.185963,
+  "b94756e85c05": 1797000914.559362,
   "b99b304027b6": 1796821911.581919,
   "b9d06ac814b2": 1796667476.254675,
   "b9d70f025191": 1796736189.300462,
@@ -2254,6 +2251,7 @@
   "dd90452bc594": 1796677006.603281,
   "de293cf247eb": 1796733698.285158,
   "de341c6f0918": 1796886118.379296,
+  "de59c2a3fa07": 1797000914.559362,
   "deadfbcc33f4": 1796660693.996089,
   "decd9a02e8d3": 1796726693.945852,
   "df8bdde67bda": 1796722823.457006,
@@ -10514,25 +10512,6 @@
     "sinks"
    ]
   },
-  "5c15237cf917": {
-   "t": 1796655014.825287,
-   "tk": null,
-   "w": [
-    "commercial",
-    "discussions",
-    "empire",
-    "fin",
-    "fusion",
-    "horizon",
-    "leurs",
-    "mettent",
-    "musk",
-    "spacex",
-    "tesla",
-    "tour",
-    "vaste"
-   ]
-  },
   "5c84098550b5": {
    "t": 1796800662.702515,
    "tk": null,
@@ -11589,6 +11568,19 @@
     "selloff"
    ]
   },
+  "6a2a29f96090": {
+   "t": 1797000914.559362,
+   "tk": null,
+   "w": [
+    "demand",
+    "disturbing",
+    "excess",
+    "fed",
+    "goolsbee",
+    "inflation",
+    "shifting"
+   ]
+  },
   "6a2e6aed6151": {
    "t": 1796743497.032661,
    "tk": null,
@@ -11910,24 +11902,6 @@
     "plans",
     "sales",
     "soar"
-   ]
-  },
-  "6ed324214bc5": {
-   "t": 1796655014.825287,
-   "tk": null,
-   "w": [
-    "1",
-    "12",
-    "3",
-    "again",
-    "hits",
-    "market",
-    "nasdaq",
-    "slides",
-    "tech",
-    "tesla",
-    "tumbles",
-    "turmoil"
    ]
   },
   "6efb0ce8e2a7": {
@@ -12938,6 +12912,17 @@
     "strengthens"
    ]
   },
+  "7a31588665fb": {
+   "t": 1797000914.559362,
+   "tk": null,
+   "w": [
+    "definitely",
+    "fed",
+    "goolsbee",
+    "late",
+    "possible"
+   ]
+  },
   "7a47b711333c": {
    "t": 1796847957.466908,
    "tk": null,
@@ -13555,23 +13540,6 @@
     "strong"
    ]
   },
-  "830978647fb8": {
-   "t": 1796655014.825287,
-   "tk": null,
-   "w": [
-    "1",
-    "5",
-    "ahead",
-    "decision",
-    "extend",
-    "falls",
-    "fed",
-    "losses",
-    "nasdaq",
-    "nvidia",
-    "tesla"
-   ]
-  },
   "83753d15bc3e": {
    "t": 1796938822.442275,
    "tk": null,
@@ -13756,23 +13724,6 @@
     "nvidia",
     "pauses",
     "work"
-   ]
-  },
-  "8512da69f9c1": {
-   "t": 1796655014.825287,
-   "tk": null,
-   "w": [
-    "8",
-    "acquisition",
-    "drops",
-    "ending",
-    "falls",
-    "spacex",
-    "spx",
-    "street",
-    "talks",
-    "tesla",
-    "wall"
    ]
   },
   "857bd1751a90": {
@@ -13995,6 +13946,19 @@
     "tesla",
     "tumbles",
     "updates"
+   ]
+  },
+  "87a57726de3c": {
+   "t": 1797000914.559362,
+   "tk": null,
+   "w": [
+    "airlines",
+    "dip",
+    "energy",
+    "oil",
+    "prices",
+    "rally",
+    "slide"
    ]
   },
   "882e4614ea38": {
@@ -14328,6 +14292,22 @@
     "sustainability"
    ]
   },
+  "8b7b60ec318a": {
+   "t": 1797000914.559362,
+   "tk": null,
+   "w": [
+    "before",
+    "bill",
+    "deadline",
+    "funding",
+    "government",
+    "hours",
+    "senate",
+    "set",
+    "shutdown",
+    "take"
+   ]
+  },
   "8b802555fba3": {
    "t": 1796836984.882829,
    "tk": null,
@@ -14631,23 +14611,6 @@
     "what",
     "will",
     "years"
-   ]
-  },
-  "90247f4d08f8": {
-   "t": 1796655014.825287,
-   "tk": null,
-   "w": [
-    "10",
-    "bid",
-    "billion",
-    "blue",
-    "challenge",
-    "nvidia",
-    "openai",
-    "origin",
-    "others",
-    "pulls",
-    "spacex"
    ]
   },
   "90311e306a55": {
@@ -17042,25 +17005,6 @@
     "twist"
    ]
   },
-  "a8d32fd766e6": {
-   "t": 1796655014.825287,
-   "tk": null,
-   "w": [
-    "1",
-    "again",
-    "falls",
-    "live",
-    "merger",
-    "nasdaq",
-    "nvidia",
-    "pressured",
-    "scrap",
-    "spacex",
-    "talks",
-    "tesla",
-    "updates"
-   ]
-  },
   "a8d43f75c65d": {
    "t": 1796935923.715988,
    "tk": null,
@@ -18279,6 +18223,20 @@
     "saudi",
     "takeover",
     "united"
+   ]
+  },
+  "b94756e85c05": {
+   "t": 1797000914.559362,
+   "tk": null,
+   "w": [
+    "blip",
+    "earlier",
+    "favorable",
+    "fed",
+    "goolsbee",
+    "inflation",
+    "readings",
+    "were"
    ]
   },
   "b99b304027b6": {
@@ -21163,6 +21121,22 @@
     "mom",
     "norwegian",
     "previous"
+   ]
+  },
+  "de59c2a3fa07": {
+   "t": 1797000914.559362,
+   "tk": null,
+   "w": [
+    "65",
+    "basis",
+    "berkshire",
+    "coca",
+    "cola",
+    "cost",
+    "dividend",
+    "gets",
+    "hathaway",
+    "yield"
    ]
   },
   "deadfbcc33f4": {
