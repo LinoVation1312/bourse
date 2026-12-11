@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Around Prague",
-   "t": 1796931656.63456,
-   "title": "Why Is Intel Stock Down Today? Shares Fall 6.51% to $53.80 as Fed Rate Hike Hits Chip Stocks",
-   "ts": 1796928834.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbkVJQ1ZJN18xd1VUVjZIN1ByUVUtNEZ4elZNV3FBMm4yYXozWTB2enU5UlFoVFk1VVg3WTRSWHR2WVRmTDBqcTYxbXcyczdQOFVYLWF2U05uLXZtMUhvbjc2dUJ2ekszQnVSSEpBRXpKcXU2eVlkUm1QNE51MVZFTmdVQmVVcVdLUm5fLXZVbUpOd0ZteFN2c3dVZXViY1I3SFljbl9zNmtoVjNEZ2NXblZB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Bloomberg",
-   "t": 1796931656.63456,
-   "title": "Nvidia Briefly Erases $952 Billion Jump After Huang’s Return",
-   "ts": 1796928463.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-set-to-erase-952-billion-jump-from-huang-s-return-as-ceo"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
    "t": 1796931656.63456,
@@ -979,6 +961,24 @@
    "title": "❗ FRENCH CPI MOM NSA ACTUAL -0.7% (FORECAST -0.7%, PREVIOUS -0.7%) $MACRO|FJ",
    "ts": 1796975169.0,
    "url": "https://t.me/FinancialJuice/152859"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Red Lake Nation News",
+   "t": 1796975725.599757,
+   "title": "Stock indexes tumble as Trump blames the Fed",
+   "ts": 1796974875.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR2VXUXhKSGl4Wkh4RlV3ZEFCY0t5clBmWldFbVVzbFozMmFxeURNM2NnOHFxX3ZWakFKTVRGdTk5dXZUdkxMZWVMVE5GUy1KeFhYeUtiX2NSMmM2UnRlV1JrdWoyVXB1YUozRjVIR1A3eW5mM2dVcVRoWUUtQUF6eGlOd0pTRzJtTU5xNmVVS2d4bk5iTjFoNkVaZ3NhTHdDWHY4bTNkME1YMkRCeER4emp3MXRMSTA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Business Standard",
+   "t": 1796975725.599757,
+   "title": "Swiggy extends rally, zooms 12% on huge volume; stock up 24% in three days",
+   "ts": 1796972192.0,
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeWVyaFl0aXBRcmZLcFY1MExHeEg1M0FBOVdXZVRnQVp3bVoyOWRRTGp0WWVBMGlKYjZRbXp4eXdJN2s1NkcyZTh3MTVDVmpSNFk2NUhfRnJZVDhHZUdkSnp3Y0JRcGZHZUVzamllZ1pra1hxOTdXRHZyY0xMTFExTEFnUFBWNGItQjNRY3cyV2RvWi1sY3NlZFBxTDZlVmtkT0xVQkFSWno2VGp0WkI1VVhpSGtjSEphNVJ1SVNlN2tLVkhfeThpUFNsTzU5Qld4VzVtcVJLblh6X2hFN04xdUZMUm9ObXlsN0lyTmh0bVFYRmvSAfMBQVVfeXFMTnllcmhZdGlwUXJmS3BWNTBMR3hINTNBQTlXV2VUZ0Fad21aMjlkUUxqdFllQTBpSmI2UW16eHl3STdrNTZHMmU4dzE1Q1ZqUjRZNjVIX0ZyWVQ4R2VHZEp6d2NCUXBmR2VFc2ppZWdaa2tYcTk3V0R2cmNMTExRMUxBZ1BQVjRiLUIzUWN3Mldkb1otbGNzZWRQcUw2ZVZrZE9MVUJBUlp6NlRqdFpCNVVYaUhrY0hKYTVSdUlTZTdrS1ZIX3k4aVBTbE81OUJXeFc1bXFSS25Yel9oRTdOMXVGTFJvTm15bDdJck5odG1RWEZr?oc=5"
   }
  ],
  "journal": [],
@@ -2094,6 +2094,7 @@
   "c36336a0560c": 1796652373.798609,
   "c3689d71d3cb": 1796764308.787417,
   "c39f05032d2e": 1796658029.342352,
+  "c3b541bafa7a": 1796975725.599757,
   "c3e1213e8ead": 1796903619.658591,
   "c3e98a5dc748": 1796676635.769883,
   "c3fdcd3091e3": 1796657604.103877,
@@ -2408,6 +2409,7 @@
   "feebd7c2bd92": 1796843975.715265,
   "fef7ce77cd70": 1796821044.847616,
   "ff0bf2776b40": 1796851775.783181,
+  "ffbef8f0046b": 1796975725.599757,
   "ffcbcf4ba688": 1796972426.019355
  },
  "news_sigs": {
@@ -18600,6 +18602,17 @@
     "warsh"
    ]
   },
+  "c3b541bafa7a": {
+   "t": 1796975725.599757,
+   "tk": null,
+   "w": [
+    "blames",
+    "fed",
+    "indexes",
+    "trump",
+    "tumble"
+   ]
+  },
   "c3e1213e8ead": {
    "t": 1796903619.658591,
    "tk": null,
@@ -23459,6 +23472,22 @@
     "trump",
     "updates",
     "warsh"
+   ]
+  },
+  "ffbef8f0046b": {
+   "t": 1796975725.599757,
+   "tk": null,
+   "w": [
+    "12",
+    "24",
+    "days",
+    "extends",
+    "huge",
+    "rally",
+    "swiggy",
+    "three",
+    "volume",
+    "zooms"
    ]
   },
   "ffcbcf4ba688": {
