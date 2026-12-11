@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 12,
-   "src": "Nacionale",
-   "t": 1796978165.561864,
-   "title": "Why did gold drop nearly 4% and silver 8%? A Fed hike, inflation data and a stock selloff",
-   "ts": 1796977644.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdmNJOVJ1M04zSVhHbmpDWUVJbTRxcVhfRldybzZRSjlWWjlIc0NEQnN6YzA1TlVLQ3o0bmM0LVJ2SXF6QlRGVTd1OFkyNDU3aE1USDh0cXpobmhZek5FQnhIQkZSUVhUMEZrOURNNDgzb0RGYkpNY0JqcFUtY3NoSldaOThyb2J2V3NUc3hOZ2xRRUZ1eWpnR19rSzdUZGRZU0k4WHo2MkE4V1pJM2c?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "Al Jazeera",
-   "t": 1796978165.561864,
-   "title": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
-   "ts": 1796976225.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMG9jNG94U1VwcjlHd001TmQ2Zk9BTTdmRlZUV0wyTXc2Y0szRUtDaEF3RVpQZHpQNEZLc0pRaFpnOS1zMFBOa3RGRmdnbVdhSkJuUG1COXdvc3I1OUo2QTVZVlJud1V2YXFLOUpBdWFlN29CMHEySmw4UGVVNW4wTVFVencyMjExUlJNMlhmejNPRE9yaVhfTWJ0ejFjeEJKeXVBT0Z1ZndFTGdKS0lVcTBISmLSAboBQVVfeXFMTlhpNlpYM2puWXVGRW80TUlXUHFmTXBlM19vb2NUSE9RQnNUd0ZDSnJLblZ6NEV4aUh0TExXU2hVWnRSZm9pbVVvX2dQNGdXZGhNYlRXY1RjVXBFQjB5VndQTzUzbFFYUXV1Z2laclNkc05vYm9jRlB4cDZhLVR5SVRsRGQtVXlpQXcyaHdmTkEzMXRJdTBwSXVlOFBGUWJhTGh4eHdiT1dMQmdKQnkzSE1XLVJmNm1IMjdn?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Benzinga",
-   "t": 1796978165.561864,
-   "title": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge",
-   "ts": 1796974597.0,
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRkk5a2RGbEg1UGpoNFFOR0dtcEFpOU83a1BMWXczeWxKMG50eXVfUEMyZ1NOQ0haSVV0MW1DSTRtdXItZTA2ZnNqYXNGdWV1NE1nUmhkSE4xMjUzVnFwdW00MGQxR3hjVURZdUFBcDRyejRoYlVaMlg5Z254SVR1M2txbjNuWkdQZmhzbWxOdGpYd25pMTFpUUNQclZTSGMtWHdzUjlKVnRJejFod0NTSVBSeVRYSTBCUnVFVURKR0diX05ZZ1BzVU93VVNreXA3c2xvWmlKTU5Ga3lTM2R5TFI0aGhpWUFfQjZRVTlxd1k?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "The Korea Herald",
    "t": 1796978753.007029,
@@ -979,6 +952,33 @@
    "title": "US Airline Shares Rise as Brent and WTI Crude Prices Fall More Than 5% Amid Middle East Developments",
    "ts": 1796995596.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbUpXQmNWckVDT2lHWG1KTEdDeU1jNDZZei1FVXNDLVhlYXBDeUNYOHZUUzRKQ25ncjBnXzF2OUtpUFo1bGtLdE81Q1liLWd3ek5yUjNCSkp5TEYzQU0zczU1N3dSMmJySm42aElhdXBEeFBPQzgtMkNDU2ZNSzRMXzhPRTRISGpNekdxODBQZUxGWGs1Ymp2Sw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1796997659.733308,
+   "title": "Fed, inflation uncertainties persist after brutal sell-off",
+   "ts": 1796997263.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNi1hWGMyemdnNVVPRnBycUdlU3VBTzBKQnc3ODRLN1NCaEJoZ21sTlBXVjA2anBKd193XzJ6cjY5b1Fva3F6aUZzS1IzcXpkWjk4UUJROVFhaG9GczdXVlNOdmtqZ042TktUVTBxcDV1LXRDX3RmUXJvWlBlX0UzNnZwbHh3UmJObkVPOVdPTklueVdnejhld05UN3JFVGFQZVkyYVVNNA?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "CTV News",
+   "t": 1796997659.733308,
+   "title": "U.S. markets point higher as oil prices tumble after power shift in Israel",
+   "ts": 1796996327.0,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcm5udkNEMUU2bUxZZEhzT2EwSm9EWmd1MlY0VDB2cVZXdHRMN1RoNjkzU3dpWjFWV0pNdWhKdkE5OHNhZUo4YUV6REJ4b3h1MFRxVkhlNTdkdW9zalhFODBxZjk3UU1ZSVJBYzRlV2M2RERnREJYWDJTQU04ek1MUmlNQTFjd19nUW00TG5QNVZ3b3ctZmNTNHpOSWdmVXdaVnA0NXYwckJaNXMtdGVDMnNLVlpXSVl0MUY5c3JaaGVScWxuVGFsVjlFUEM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1796997659.733308,
+   "title": "US Senate poised to pass spending bill to avert government shutdown - Reuters",
+   "ts": 1796991194.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5"
   }
  ],
  "journal": [],
@@ -1216,6 +1216,7 @@
   "203abd38d45d": 1796916600.046374,
   "206c592474d2": 1796827850.237367,
   "20da909144b9": 1796904056.343537,
+  "20e157543df0": 1796997659.733308,
   "20e491b8af07": 1796892964.382057,
   "20fc0b117f89": 1796669565.016498,
   "210788e69bc2": 1796906487.036059,
@@ -1231,7 +1232,6 @@
   "22a374310ba9": 1796826846.453031,
   "22a806fe8c4f": 1796908653.350077,
   "22afcab94bac": 1796663531.917247,
-  "22c00790e668": 1796651762.328976,
   "22f65e865d4b": 1796847957.466908,
   "231d990935bc": 1796931656.63456,
   "2326353fa7e2": 1796658029.342352,
@@ -1287,7 +1287,6 @@
   "2be693ada92a": 1796920299.856689,
   "2c1aa416fd95": 1796672364.720946,
   "2c3558f2deaa": 1796894504.195628,
-  "2c3b022afd40": 1796651762.328976,
   "2c442c5c2d47": 1796892471.338991,
   "2c727f142986": 1796729100.512264,
   "2c780415fc2d": 1796853156.803905,
@@ -1340,7 +1339,6 @@
   "340a2c6ee929": 1796885321.27099,
   "342b38bee15d": 1796814075.188645,
   "344381c4d8ef": 1796740965.80937,
-  "34743a4ccc1c": 1796651762.328976,
   "34a09e539390": 1796833542.452755,
   "34b754236710": 1796828242.479817,
   "34c7e93b2c42": 1796758157.53595,
@@ -1497,7 +1495,6 @@
   "4f41e21023f0": 1796834232.544277,
   "4f6b70a8b19a": 1796973487.727859,
   "4f715f113328": 1796657154.917595,
-  "4fedcf032278": 1796651762.328976,
   "502df1aab247": 1796836410.072929,
   "508ede5418f2": 1796886118.379296,
   "50c55a1c0fb5": 1796743923.863047,
@@ -1745,6 +1742,7 @@
   "8138c980406d": 1796747072.958069,
   "81420dc6d501": 1796993455.885675,
   "81625b5084cf": 1796743497.032661,
+  "819ab68a4ce3": 1796997659.733308,
   "81ae011cd2cc": 1796679475.62074,
   "81c15b1298c8": 1796913175.46386,
   "81c98da65a27": 1796883988.755526,
@@ -1895,7 +1893,6 @@
   "99f79f3ae883": 1796825473.988255,
   "9a7f2b42dcc5": 1796814075.188645,
   "9ae4a2e1abfe": 1796743497.032661,
-  "9b1b6bef400f": 1796651762.328976,
   "9b4336073bb3": 1796825473.988255,
   "9b53b6a77683": 1796674507.38533,
   "9b583b36f686": 1796737864.896938,
@@ -2041,6 +2038,7 @@
   "b360882e5820": 1796854429.581005,
   "b39450de38f1": 1796990368.542174,
   "b3cadc6774eb": 1796832734.064049,
+  "b3e16960bb68": 1796997659.733308,
   "b47aa1bb2412": 1796915451.944164,
   "b48b88f45ad0": 1796843526.385863,
   "b4bcad8c1f1d": 1796901503.456533,
@@ -2132,6 +2130,7 @@
   "c44018543158": 1796923875.277005,
   "c461a87982d3": 1796679475.62074,
   "c471c64a0f74": 1796797330.872909,
+  "c482f61fcb96": 1796997659.733308,
   "c4b162ae844a": 1796653663.834423,
   "c4caff6ec6f5": 1796665680.950265,
   "c4cfbc5c2a80": 1796987145.00747,
@@ -2282,7 +2281,6 @@
   "e21d85fde5d2": 1796669565.016498,
   "e247d0edc8e0": 1796939713.95455,
   "e25ac6c3cc47": 1796919610.738579,
-  "e296d22488b5": 1796651762.328976,
   "e2ca4be7dfd4": 1796920299.856689,
   "e2d9e44d6adf": 1796670730.526723,
   "e2e9a1e66ff0": 1796890855.112016,
@@ -5527,6 +5525,21 @@
     "war"
    ]
   },
+  "20e157543df0": {
+   "t": 1796997659.733308,
+   "tk": null,
+   "w": [
+    "higher",
+    "israel",
+    "markets",
+    "oil",
+    "point",
+    "power",
+    "prices",
+    "shift",
+    "tumble"
+   ]
+  },
   "20e491b8af07": {
    "t": 1796892964.382057,
    "tk": null,
@@ -5716,22 +5729,6 @@
     "spacex",
     "talks",
     "tesla"
-   ]
-  },
-  "22c00790e668": {
-   "t": 1796651762.328976,
-   "tk": null,
-   "w": [
-    "2026",
-    "60",
-    "crashes",
-    "demand",
-    "falling",
-    "intel",
-    "lower",
-    "peak",
-    "push",
-    "will"
    ]
   },
   "22f65e865d4b": {
@@ -6630,24 +6627,6 @@
     "these"
    ]
   },
-  "2c3b022afd40": {
-   "t": 1796651762.328976,
-   "tk": null,
-   "w": [
-    "1",
-    "685b",
-    "75",
-    "acquire",
-    "center",
-    "cooling",
-    "data",
-    "deal",
-    "group",
-    "güntner",
-    "holding",
-    "koç"
-   ]
-  },
   "2c442c5c2d47": {
    "t": 1796892471.338991,
    "tk": null,
@@ -7479,22 +7458,6 @@
     "partial",
     "rbi",
     "treasury"
-   ]
-  },
-  "34743a4ccc1c": {
-   "t": 1796651762.328976,
-   "tk": null,
-   "w": [
-    "35",
-    "before",
-    "bitcoin",
-    "bought",
-    "cathie",
-    "crashed",
-    "crypto",
-    "day",
-    "million",
-    "wood"
    ]
   },
   "34a09e539390": {
@@ -9807,25 +9770,6 @@
     "talks",
     "tesla",
     "would"
-   ]
-  },
-  "4fedcf032278": {
-   "t": 1796651762.328976,
-   "tk": null,
-   "w": [
-    "analyst",
-    "but",
-    "called",
-    "lining",
-    "merger",
-    "off",
-    "one",
-    "sees",
-    "silver",
-    "slides",
-    "spacex",
-    "talks",
-    "tesla"
    ]
   },
   "502df1aab247": {
@@ -15734,19 +15678,6 @@
     "weigh"
    ]
   },
-  "9b1b6bef400f": {
-   "t": 1796651762.328976,
-   "tk": null,
-   "w": [
-    "broadcom",
-    "chip",
-    "investors",
-    "selloff",
-    "should",
-    "watch",
-    "what"
-   ]
-  },
   "9b4336073bb3": {
    "t": 1796825473.988255,
    "tk": null,
@@ -17977,6 +17908,19 @@
     "when"
    ]
   },
+  "b3e16960bb68": {
+   "t": 1796997659.733308,
+   "tk": null,
+   "w": [
+    "brutal",
+    "fed",
+    "inflation",
+    "off",
+    "persist",
+    "sell",
+    "uncertainties"
+   ]
+  },
   "b47aa1bb2412": {
    "t": 1796915451.944164,
    "tk": null,
@@ -19295,6 +19239,21 @@
     "rallies",
     "synopsys",
     "then"
+   ]
+  },
+  "c482f61fcb96": {
+   "t": 1796997659.733308,
+   "tk": null,
+   "w": [
+    "avert",
+    "bill",
+    "government",
+    "pass",
+    "poised",
+    "reuters",
+    "senate",
+    "shutdown",
+    "spending"
    ]
   },
   "c4b162ae844a": {
