@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1796931137.370469,
-   "title": "French PM Lecornu: Spending cuts in planned 2027 budget raised to €58 billion to bring deficit to 5%|FJ",
-   "ts": 1796931021.0,
-   "url": "https://t.me/FinancialJuice/152808"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1796931137.370469,
-   "title": "South Korea, US agree to resume talks on nuclear-powered submarines and nuclear fuel enrichment - Yonhap, citing National Security Adviser Wi Sung-lac.|FJ",
-   "ts": 1796930845.0,
-   "url": "https://t.me/FinancialJuice/152807"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bitcoin Sistemi",
-   "t": 1796931137.370469,
-   "title": "Trump Blames Fed for Stock Market Losses, Demands Interest Rate Cut",
-   "ts": 1796930948.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc1duSXZTWHNlQlV0R2JuQWNmY0lKU3Q2bGx1SUNrMktPY1VrcjFXNS1KbEJlRFNGQ2U2WkhfYnBSeE1RemxheXlrVkJXSWVHTm5GNFRIV3dxWFk5MmdIZERCYS1qbFB5aHR5OVhNLVg2cE1MY3RLVGVGSVJ5UnB1Q2VuYkd2UGJQRDNZZUxRajBIdGtmMjhsZENmT2hiZw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1796931137.370469,
@@ -979,6 +952,33 @@
    "title": "❗ UK GDP ESTIMATE 3M/3M ACTUAL 0.6% (FORECAST 0.6%, PREVIOUS 0.7%) $MACRO|FJ",
    "ts": 1796972437.0,
    "url": "https://t.me/FinancialJuice/152850"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Benzinga",
+   "t": 1796974868.189159,
+   "title": "SunCar Technology Shares Surge 30.92% in Overnight Trading - Tesla (NASDAQ:TSLA), NIO (NYSE:NIO)",
+   "ts": 1796973411.0,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaHVza2NHZE9ndXlRSzY5S2xmd2ozYnpDaXBKVmhhY1VUaTdzb295a2xjTFg4U2VsbE1pcTZwLW13VWI0dmZKTURDRzdJN2FPazlnWXpoQjR2dzItcU5JWVh5aXBicGV1cmZNV2VwVDk3T1F1NDR1VDBBelVpNVpvUG13WnhiMXY4dDloMlh5MDJLcFk4dWpZYjJCUDl5OHdoR0tXTjJVeDNuTlJ1OHpXWmRLNFlWSG5kNlVzSmM5bDc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1796974868.189159,
+   "title": "FLXR: The Fed Hiked Again, But This 5.8%-Yielding Bond ETF Is Already Positioned For What Comes Next",
+   "ts": 1796973329.0,
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQamFsUzhzakNBbEFuRVZFbE9scUhMb2hqeXEzMjc4eDdYU3UxZmZVLTdPYldma3pIYV9YWlRlbE43VFhNM3ROaDdJUDBFeWZqMU9mQjdIYjFreU9yN0JVX2ZxYV9YZVk3TVVUOUtUYTNRWEl5aXA4OU1iM24yaEJ4RmlRekI1Uno0T1hNc3FsWExCb2QyQVhxUFRiMy1vbFUwVDEwYXhfVE5sRUxOUlZHQzhYcFFoN2M2MlNVSnpMa25WRDJZV1dwQURodWdIT1laNlpsNjhFc25LbWVlQlJr?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "巴士的報",
+   "t": 1796974868.189159,
+   "title": "Trump blames Fed rate policy for U.S. stock plunge",
+   "ts": 1796971860.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWkN1d2dWdEVwU1FiaEZjY0sxR3I4U1djN1NpdEFJc3ppSWdNRXJ0VUI1b04zWXNkdS1SNDQ4MDAyYTZ4MVFXT0xHZXNUN01TOVFXSHgxTnM0a2hONDIxNkZmeHZ0ajVhVVp5ZFlFUnZxSVRXMUkzYXF1RmdtdWtVaGQyQUdIOGs1bmRzUmdCbldsYUpNd3M3QzE1YjB3em41c2pN?oc=5"
   }
  ],
  "journal": [],
@@ -1060,6 +1060,7 @@
   "08778054f625": 1796673897.737435,
   "0879c6d61d5b": 1796897786.726535,
   "08a016659f3d": 1796813195.704937,
+  "08c0fc9f939f": 1796974868.189159,
   "08dce1893217": 1796854979.570225,
   "08ec4ff102ed": 1796646784.714331,
   "0946d996c6d1": 1796672364.720946,
@@ -1081,6 +1082,7 @@
   "0c3593a9b472": 1796764308.787417,
   "0c37e73e52e7": 1796910533.72042,
   "0c39a294b649": 1796843975.715265,
+  "0c41972eea76": 1796974868.189159,
   "0c4d20e2615c": 1796937227.68124,
   "0c4fdf061b95": 1796843975.715265,
   "0ca126dc559d": 1796733117.050259,
@@ -2068,6 +2070,7 @@
   "bff92eefc152": 1796912427.667682,
   "c037e43ba61a": 1796816652.637359,
   "c03ef5a15763": 1796852346.529498,
+  "c094d00efe8a": 1796974868.189159,
   "c0b46412b2c7": 1796845422.904535,
   "c0d3dcb7d44a": 1796802617.312243,
   "c0d91319109c": 1796931656.63456,
@@ -3271,6 +3274,24 @@
     "will"
    ]
   },
+  "08c0fc9f939f": {
+   "t": 1796974868.189159,
+   "tk": null,
+   "w": [
+    "30",
+    "92",
+    "nasdaq",
+    "nio",
+    "nyse",
+    "overnight",
+    "suncar",
+    "surge",
+    "technology",
+    "tesla",
+    "trading",
+    "tsla"
+   ]
+  },
   "08dce1893217": {
    "t": 1796854979.570225,
    "tk": null,
@@ -3568,6 +3589,18 @@
     "projection",
     "rises",
     "run"
+   ]
+  },
+  "0c41972eea76": {
+   "t": 1796974868.189159,
+   "tk": null,
+   "w": [
+    "blames",
+    "fed",
+    "plunge",
+    "policy",
+    "rate",
+    "trump"
    ]
   },
   "0c4d20e2615c": {
@@ -18245,6 +18278,27 @@
     "quarterly",
     "raises",
     "share"
+   ]
+  },
+  "c094d00efe8a": {
+   "t": 1796974868.189159,
+   "tk": null,
+   "w": [
+    "5",
+    "8",
+    "again",
+    "already",
+    "bond",
+    "but",
+    "comes",
+    "etf",
+    "fed",
+    "flxr",
+    "hiked",
+    "next",
+    "positioned",
+    "what",
+    "yielding"
    ]
   },
   "c0b46412b2c7": {
