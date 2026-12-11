@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 8,
-   "src": "financialjuice (Telegram)",
-   "t": 1796930074.099285,
-   "title": "Trump: The Federal Reserve Board just drove down the stock market 1500 points, or $2.3 trillion - Truth Social.|FJ",
-   "ts": 1796930004.0,
-   "url": "https://t.me/FinancialJuice/152804"
-  },
-  {
    "kind": "neg",
    "score": 7,
    "src": "Modern Ghana",
@@ -979,6 +970,15 @@
    "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
    "ts": 1796963230.0,
    "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "South Florida Reporter",
+   "t": 1796971527.811411,
+   "title": "Why AI Jitters, Stubborn Inflation, and Rising Rates Just Sent the Stock Market Tumbling",
+   "ts": 1796969966.0,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdGlHRTJMRlBCajNyazUtSml6MWdvQnJCVHotV2NNRGphRl85MGdJTUQ1QVNidWExZXBPX19iU3c4emMwMDctYnlqVmFKcm5GMlhmVmMyTXJORG1lS0lnTEZsQkxnc0htS09odVN0SFRjNDRUZ0pZOF9KLUdobERmQ2hPdXpjS2FRYUZ1elU1Ykk1NnBsdi1YY1dGNWt3YWhJUFdDLVhvMlBYNTdmeUZSTGIycXlWbi16Mk53UQ?oc=5"
   }
  ],
  "journal": [],
@@ -2110,6 +2110,7 @@
   "c7cf8d6be7b0": 1796805719.481862,
   "c83ff782e35c": 1796895295.184723,
   "c841ee85c0b7": 1796939713.95455,
+  "c85675c65fe5": 1796971527.811411,
   "c858c82cac9d": 1796677622.321531,
   "c88cb5cbc7a6": 1796828242.479817,
   "c90c6045ab59": 1796917585.11023,
@@ -18875,6 +18876,22 @@
     "nebius",
     "nvidia",
     "risk"
+   ]
+  },
+  "c85675c65fe5": {
+   "t": 1796971527.811411,
+   "tk": null,
+   "w": [
+    "inflation",
+    "jitters",
+    "just",
+    "market",
+    "rates",
+    "rising",
+    "sent",
+    "stubborn",
+    "tumbling",
+    "why"
    ]
   },
   "c858c82cac9d": {
