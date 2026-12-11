@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 8,
-   "src": "Seeking Alpha",
-   "t": 1797009564.926696,
-   "title": "The Fed will hike rates just once more in January – JPMorgan’s Phil Camporeale",
-   "ts": 1797008822.0,
-   "url": "https://seekingalpha.com/news/4681747-the-fed-will-hike-rates-just-once-more-in-january-jpmorgan-s-phil-camporeale?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "Reuters",
@@ -979,6 +970,15 @@
    "title": "Oil prices drop, AI stocks stabilize following Wall Street sell-off",
    "ts": 1797026936.0,
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVN6M2ZXTmd3ZDU5V09zaGhhR0xXMG9NSnBrWUpycHdudXoxcEFmNXRsV3NqcVFabkZrcGluNy14VTlhT0llMm1tcGtfTEtTUTRndnFwdjNvdmViNy1BOGFuZjBjRFYtRTNGRUVKRjBLR25pQnh2TGRDbWoxay13d2o2M2VFa2xTekVKQVNnWl9rTXI1TGZZclJndkpjTldZcV8yZWpPczNHcDQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Stocks Down Under",
+   "t": 1797028016.466063,
+   "title": "US Stock Market Today: Nasdaq Jumps 1% as Nvidia and Broadcom Rally, Dow Falls",
+   "ts": 1797027376.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQkZqWXFhZmhjSnB1SkFVYi1pVUcybm9Pa3FMX0ZjSGFWU2RBNW9EVExFWjE3QXlGSzZqZG1YaTlCY2Nmd2JfSUFoWXhvT1ZlMjlaNWdmaG0zQUt3N3ZDWXZrRkpkdC1vajZuYldWTDdDVm4wVHBDaHhkSTJNcXZoaA?oc=5"
   }
  ],
  "journal": [],
@@ -1144,7 +1144,6 @@
   "13b8946d4c49": 1796843975.715265,
   "13bd8ef60ad1": 1797022135.80063,
   "13dd605fc3dc": 1796847282.503935,
-  "13f03d5a6f00": 1796681834.702655,
   "141bd227c2de": 1797002994.731481,
   "14ba6e38ff2e": 1796916034.401202,
   "153180beb1f6": 1796832734.064049,
@@ -1666,7 +1665,6 @@
   "76db6afc8089": 1796931656.63456,
   "76eca8a5c824": 1796845422.904535,
   "773d236e4a42": 1796927827.704776,
-  "777bc5c05cd5": 1796682298.6117,
   "77b9bd863b01": 1797013981.615881,
   "7807b0af3444": 1796807495.355366,
   "781321ebfdae": 1796739010.358478,
@@ -1684,6 +1682,7 @@
   "79a97f8c749c": 1796747072.958069,
   "79bb7b012425": 1796730343.84044,
   "79c3792a151b": 1796897786.726535,
+  "79fdeaf8f1a3": 1797028016.466063,
   "7a31588665fb": 1797000914.559362,
   "7a47b711333c": 1796847957.466908,
   "7aaa9e015c5e": 1796995691.39501,
@@ -2020,7 +2019,6 @@
   "b6faf2c159b7": 1796820594.419353,
   "b72027da1825": 1796802124.101566,
   "b72d4038cddb": 1796903619.658591,
-  "b789f76ccfd3": 1796682298.6117,
   "b79d6f1a061b": 1796732296.125415,
   "b7c8d3c7bb8d": 1796836410.072929,
   "b7e3f5ac2a37": 1796841510.911009,
@@ -2373,7 +2371,6 @@
   "f9ba1f554e53": 1797008982.507658,
   "f9d5fe8da744": 1796847282.503935,
   "fa0137c4c513": 1796844420.07948,
-  "fa4005c00e04": 1796681834.702655,
   "fae11bcf624a": 1796914222.69716,
   "fb28bcac8df7": 1796805719.481862,
   "fb7ede9a3a56": 1796765992.245359,
@@ -4442,21 +4439,6 @@
     "their",
     "warsh",
     "will"
-   ]
-  },
-  "13f03d5a6f00": {
-   "t": 1796681834.702655,
-   "tk": null,
-   "w": [
-    "beijing",
-    "catch",
-    "chinese",
-    "deal",
-    "helped",
-    "labs",
-    "nvidia",
-    "regulators",
-    "secret"
    ]
   },
   "141bd227c2de": {
@@ -12307,27 +12289,6 @@
     "tesla"
    ]
   },
-  "777bc5c05cd5": {
-   "t": 1796682298.6117,
-   "tk": null,
-   "w": [
-    "7",
-    "anthropic",
-    "ceo",
-    "controversy",
-    "dec",
-    "market",
-    "nasdaq",
-    "nvidia",
-    "rattle",
-    "slowdown",
-    "street",
-    "today",
-    "tumbles",
-    "wall",
-    "warning"
-   ]
-  },
   "77b9bd863b01": {
    "t": 1797013981.615881,
    "tk": null,
@@ -12599,6 +12560,22 @@
     "crimson",
     "microsoft",
     "strengthens"
+   ]
+  },
+  "79fdeaf8f1a3": {
+   "t": 1797028016.466063,
+   "tk": null,
+   "w": [
+    "1",
+    "broadcom",
+    "dow",
+    "falls",
+    "jumps",
+    "market",
+    "nasdaq",
+    "nvidia",
+    "rally",
+    "today"
    ]
   },
   "7a31588665fb": {
@@ -17627,25 +17604,6 @@
     "veut",
     "économie",
     "économiste"
-   ]
-  },
-  "b789f76ccfd3": {
-   "t": 1796682298.6117,
-   "tk": null,
-   "w": [
-    "11",
-    "7",
-    "boom",
-    "chip",
-    "falling",
-    "fears",
-    "grow",
-    "memory",
-    "micron",
-    "plunges",
-    "sandisk",
-    "slides",
-    "why"
    ]
   },
   "b79d6f1a061b": {
@@ -22988,28 +22946,6 @@
     "speaks",
     "warsh",
     "watch"
-   ]
-  },
-  "fa4005c00e04": {
-   "t": 1796681834.702655,
-   "tk": null,
-   "w": [
-    "170",
-    "21",
-    "analysts",
-    "billion",
-    "collapsed",
-    "cut",
-    "deal",
-    "lost",
-    "price",
-    "sell",
-    "should",
-    "spacex",
-    "targets",
-    "tesla",
-    "value",
-    "you"
    ]
   },
   "fae11bcf624a": {
