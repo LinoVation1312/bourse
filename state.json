@@ -262,60 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1796935489.478822,
-   "title": "Defense act containing chip export controls fails to advance in House vote",
-   "ts": 1796935346.0,
-   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Nacionale",
-   "t": 1796935489.478822,
-   "title": "What did Trump say about the Fed and the stock market drop? He called its rate policy 'INSANE'",
-   "ts": 1796934813.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZXNuMV9obVlpNUpLRlZ0OFB5NTdEYUpPLWVfOGhBNkdXMEFEV1BVWjBkdnNqU2Jkb1B2RUx0TGdTR2JyZ19xek9OSmJiWTR5cXJVUkZ3NXRYaXZPSzJSNnp3Y2l5blFUMno3RG0wUzJMVVItNC1jeVVXTFdCOS1uc0VKR2ZaODFfemEydVdCcGs1NXkxQUk1SS1VeGdRMjhDamN5Z2Z5UXRia25JU3FWQzhWNnJYUQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "Yahoo Finance",
-   "t": 1796935923.715988,
-   "title": "Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff",
-   "ts": 1796934105.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGNPOEtBXzF2eWFicE91dDBkVTNQYUozNVlxaXVScktjQnFtQzdDOXBId3BaSkx2NXl6STZaRmZHWkxhekxYQWhxMmx3S2s2NlJhTS13MllMVVdWVnpUT3AwbzNhS3ExQVBqbzB1cWlFaUdsRGptaGt1Y0l2aHlZUzE1TEpyR1Q2Y1RMeERkS3VZdzBPRlZQRDJn?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1796935923.715988,
-   "title": "D-Wave Sinks 7%, IonQ Down 6% as Market Sell-Off Swamps IBM’s Quantum Day",
-   "ts": 1796934456.0,
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWUtYOFNmN0ZnUmF0bkNPWGJmc05aNVRRN0t4d3NQbHJLWDBWOEpjbDE3aXFqdDFBNXhVWDNOYlRFVHNXenRNcHZZVDQ0ekpVRDJzd2tfMHFveTdxZTF6cldRMEFVeGVpMDk0TTN3eXN6UFU3VTBNaHBMdGhJZUFhamxMRWUxdzVpb3Z5aQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1796935923.715988,
-   "title": "US Commerce Secretary Lutnick: We have increased end-use checks by 40% this year.|FJ",
-   "ts": 1796935701.0,
-   "url": "https://t.me/FinancialJuice/152824"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1796935923.715988,
-   "title": "Micron Stocks Climb 4% as $35.16 Billion Buyback Authorization Becomes Usable",
-   "ts": 1796933314.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOckxkZFR6akVwYUhheXk1UjdOZERGYVJQZG5MS3dOV201NURGTWNmTUxPWTF6aDJnOF9MU1NaRkFBSWF4UUc5ZFBDTE1NZjB6U0pZeVI5UFItZVhscUh5OFJnZnVUenZ3VU1sZ1k2SHFoWEdwZ2hLQ3d6cFktdGJNNi1CMTM1VUROWDZ6YldIMTFFUkk?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "CEO Economy",
    "t": 1796937227.68124,
@@ -979,6 +925,60 @@
    "title": "SpaceX and Tesla Call Off Merger. This is the Stock I'd Want to Own Now (the Answer Might Surprise You)",
    "ts": 1796981160.0,
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX1puNVRUVWdYVGdvZmhWRFFyblZEQU5jRDZpU1FEMWRwZkRtYjV0cG9ZZWF6R2k4aWVveFBnOE5HNTdOTHlJZHBtXzBzQ0RrdW5fWFNEZ1ZvcU1Memwtb0RiQ0NvUUM4eWFMdVc0NkNEb2tMMFZjLUIzeXQ4X1FVVWlVLVFZbXBycDhJU3B0OTFUZlA5UTZlUTdXN3M0UnAxT2lVbGt6dVJjOFNN?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 10,
+   "src": "Yahoo Finance",
+   "t": 1796985127.633471,
+   "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+   "ts": 1796983580.0,
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "Beinsure",
+   "t": 1796985127.633471,
+   "title": "Nvidia, AMD and Micron stocks tumble as OpenAI revenue growth stalls",
+   "ts": 1796984768.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObENvang1Z28wR3FHRGNoUURBT1lqUDh1ZW5SNVJwMjRLb1FCVzgxMkh1X2c4N2RPUTBFb013eTRQQlczQi1OQ2R1WEJuVUdwZHVCOTJTZnAwTWx2VjhfcXJjS1FiOWhTT0RrVkpsNTFHLXpGVTA3Z252VnhSQ1pYeGlmQ29FN0JaZ0JjMGVEbHp0OU83TXpWRFJB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TradingKey",
+   "t": 1796985127.633471,
+   "title": "Nvidia Stock Nears 2026 Low: Can NVDA Defend $124.50 After Selloff?",
+   "ts": 1796984706.0,
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU2lJUlVkZm40YTNsSWRsRmd3MXIwNlJxMFYwMXE3dFgzbmhaaHpKejJ6UHNHMWNCb3djcTJOQ1FhOUhISHhQbFNLbjNYb1hWVlZTWGlZSlBLakxZM3ZuTS1uNXZjVlJzY1JBZXJnS2pfdjljMUp6TnRIVzR1NE02czBVUHMwaGdWYzVNZF9YQXdMWVZHYk1XWTUtQUNtZmFpYWdZdHZXTEdzYUlqMW1RNTYtWFJoYm84ZzNkeHBrNU5Yc0N1TWJ6NEVvQXBqeDhQOW9wN1hRdmptbjg5?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1796985127.633471,
+   "title": "BoJ is said to see conditions for more hikes after December move - Sources|FJ",
+   "ts": 1796984657.0,
+   "url": "https://t.me/FinancialJuice/152873"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Beinsure",
+   "t": 1796985127.633471,
+   "title": "Nscale halts Anthropic data center as AI debt crisis hits Nvidia stock",
+   "ts": 1796984505.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkN1NThZSlJXWWdmeU9UOW9vdnVjUkt6NGFxSFF5aDJmZlp2NUxmTFpLNHVtWTFjekR3b01qaXllaHRvVE9xdlg1ekw5X1U3SGs4a1RCcTQ2ZHVzUm5mYkJHTmJxd0xzQUxIRjZudVItd1RuZkx3ZjBWMDEyOV95SlBGTm1JX1pmajZpYjBMNVQtMUdVTTNKRGdLOXV4UQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Guardian",
+   "t": 1796985127.633471,
+   "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+   "ts": 1796983860.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5"
   }
  ],
  "journal": [],
@@ -1082,6 +1082,7 @@
   "0b131f7cfae5": 1796674999.796524,
   "0b28485a307e": 1796826846.453031,
   "0b314264b9ec": 1796656659.057105,
+  "0b6574a09d68": 1796985127.633471,
   "0bafb0d721e6": 1796855412.813892,
   "0bb3e374c581": 1796908653.350077,
   "0c1217cbe785": 1796850726.436804,
@@ -1618,6 +1619,7 @@
   "698202882bca": 1796738247.056053,
   "69b9e7316a48": 1796843526.385863,
   "69fd2fb1857f": 1796654581.480654,
+  "6a033f13a2db": 1796985127.633471,
   "6a2e6aed6151": 1796743497.032661,
   "6a5996805f00": 1796930686.495408,
   "6a7e4d1857c0": 1796888005.781845,
@@ -1628,6 +1630,7 @@
   "6b835898372a": 1796833542.452755,
   "6bd480d7d500": 1796919610.738579,
   "6bfe382b40db": 1796647355.073146,
+  "6c0b7d2d336d": 1796985127.633471,
   "6c31a0faab50": 1796907672.945785,
   "6c5c7ce22b91": 1796823224.861844,
   "6cd57385aa30": 1796908653.350077,
@@ -1662,6 +1665,7 @@
   "727ba600eb3a": 1796752104.525626,
   "7295b9ac8158": 1796970119.03879,
   "72993b76b626": 1796885321.27099,
+  "7328aebe4cbb": 1796985127.633471,
   "732f0a99efeb": 1796749119.049213,
   "733ca5f2a7d7": 1796843975.715265,
   "73a33b3c1423": 1796826180.541213,
@@ -1896,6 +1900,7 @@
   "9bacb92678cf": 1796900700.09421,
   "9bb4a34022e5": 1796830988.467817,
   "9bb9658be702": 1796646784.714331,
+  "9bd8c2e7d395": 1796985127.633471,
   "9bdd39669ba2": 1796841894.924773,
   "9c382d54d41a": 1796674507.38533,
   "9c4f141e235d": 1796834232.544277,
@@ -2393,6 +2398,7 @@
   "f78bcdc0516f": 1796740965.80937,
   "f79e4bd3d8e4": 1796645944.303541,
   "f7b15f8d2b89": 1796940181.687879,
+  "f7c55a807cca": 1796985127.633471,
   "f7dbfece18ba": 1796679003.109472,
   "f7df71969445": 1796767198.38543,
   "f7fd836dd855": 1796807495.355366,
@@ -3593,6 +3599,20 @@
     "rally",
     "recent",
     "tevogen"
+   ]
+  },
+  "0b6574a09d68": {
+   "t": 1796985127.633471,
+   "tk": null,
+   "w": [
+    "boj",
+    "conditions",
+    "december",
+    "hikes",
+    "more",
+    "move",
+    "see",
+    "sources"
    ]
   },
   "0bb3e374c581": {
@@ -11486,6 +11506,22 @@
     "tumble"
    ]
   },
+  "6a033f13a2db": {
+   "t": 1796985127.633471,
+   "tk": null,
+   "w": [
+    "124",
+    "2026",
+    "50",
+    "can",
+    "defend",
+    "low",
+    "nears",
+    "nvda",
+    "nvidia",
+    "selloff"
+   ]
+  },
   "6a2e6aed6151": {
    "t": 1796743497.032661,
    "tk": null,
@@ -11641,6 +11677,23 @@
     "sec",
     "strategy",
     "tax"
+   ]
+  },
+  "6c0b7d2d336d": {
+   "t": 1796985127.633471,
+   "tk": null,
+   "w": [
+    "august",
+    "drop",
+    "escalation",
+    "hopes",
+    "iran",
+    "level",
+    "lowest",
+    "oil",
+    "prices",
+    "since",
+    "war"
    ]
   },
   "6c31a0faab50": {
@@ -12123,6 +12176,21 @@
     "may",
     "open",
     "rate"
+   ]
+  },
+  "7328aebe4cbb": {
+   "t": 1796985127.633471,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "center",
+    "crisis",
+    "data",
+    "debt",
+    "halts",
+    "hits",
+    "nscale",
+    "nvidia"
    ]
   },
   "732f0a99efeb": {
@@ -15608,6 +15676,23 @@
     "stanley",
     "surge",
     "unlocks"
+   ]
+  },
+  "9bd8c2e7d395": {
+   "t": 1796985127.633471,
+   "tk": null,
+   "w": [
+    "1",
+    "9",
+    "leads",
+    "market",
+    "nvidia",
+    "off",
+    "sell",
+    "street",
+    "trillion",
+    "wall",
+    "wiping"
    ]
   },
   "9bdd39669ba2": {
@@ -23186,6 +23271,20 @@
     "path",
     "resumes",
     "rout"
+   ]
+  },
+  "f7c55a807cca": {
+   "t": 1796985127.633471,
+   "tk": null,
+   "w": [
+    "amd",
+    "growth",
+    "micron",
+    "nvidia",
+    "openai",
+    "revenue",
+    "stalls",
+    "tumble"
    ]
   },
   "f7dbfece18ba": {
