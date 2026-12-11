@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 10,
-   "src": "深潮TechFlow",
-   "t": 1796994911.835534,
-   "title": "Wall Street fears the Fed is hiking rates too aggressively: U.S. stocks plummet across the board, while gold and silver…",
-   "ts": 1796993998.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWTBiekVBQUwwLUtSMllxNml3dUxVa05ackx4TUFYN2N3VWpEazFnWHB4ZW1JQThsNEhDbDNLZGluV29jcU5wN2w0bEhoa0s0WEZ6TnhHYzBQWF9QeHFYVGZyaUVvSmNHc1JNNXBrUWMxeVJKWW1ud1lUdVQ0bzhLRENiWS1DT3FaU0s4OUhkYkdoZ1AxSWVDcDhZSG13aXMxTEdLdUduLW1iT0xON2tiVzVxdUc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "Investor's Business Daily",
    "t": 1796994911.835534,
@@ -979,6 +970,15 @@
    "title": "Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlook (DELL:NYSE)",
    "ts": 1797006630.0,
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnVzbkpqRDFnVmFQWmZRdExST05kZWZ3RTROdm9Ta3BkaDR4M1pvQzVnSGRieXljUlg5TkRmNzNqX1MxMnB3YXpzUVZTWmU4aTNQbENOYXF2WXUtRDBiTUlFM0VIM3Q1WnRFbVUtaXRLcWdwOGxHb3RHaTF4MTZTN2dJdjlMSU9LLVlXYktBUk9EampZd1BIR3F2VDdmLThERHZ5eVNEOENPam9aLWR3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797007849.34977,
+   "title": "Tesla: Why Losing SpaceX Might Be The Better Deal (NASDAQ:TSLA)",
+   "ts": 1797007472.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1J6YmxZOFNLOUxYWm9feGk5b2NtUGc1WWlqQ3ZKZzl4YmNvaGxGbFIwY2FmOGVTbGR0N2ZPMThpbWhFVWw5bVU5T1VKTzZtbVllOFQ5VFd5cXV5WmtkekhMNmRiX1B0MEJYMzM1T1Q1WDZDWFh2OTNlTWEteFdjbzlHYzB5UmFMeTFIZG1wTWkzUTg?oc=5"
   }
  ],
  "journal": [],
@@ -1677,7 +1677,6 @@
   "7669c0672c7a": 1796744738.165497,
   "76856ce95779": 1796732296.125415,
   "768b6ab1c94a": 1796991688.622074,
-  "76b153374e26": 1796661952.387664,
   "76db6afc8089": 1796931656.63456,
   "76eca8a5c824": 1796845422.904535,
   "773d236e4a42": 1796927827.704776,
@@ -1916,6 +1915,7 @@
   "9f396ae2ae85": 1796989129.072865,
   "9f46c4b51c4e": 1796810396.102981,
   "9f4c821c75a1": 1796832734.064049,
+  "9f9e6022e4cd": 1797007849.34977,
   "9fc6ac2a6f4b": 1796846347.788154,
   "9ff0edcc5cb3": 1796726274.097538,
   "9ff446021f19": 1796740060.141353,
@@ -16031,6 +16031,21 @@
     "modexus",
     "samsung",
     "solutions"
+   ]
+  },
+  "9f9e6022e4cd": {
+   "t": 1797007849.34977,
+   "tk": null,
+   "w": [
+    "better",
+    "deal",
+    "losing",
+    "might",
+    "nasdaq",
+    "spacex",
+    "tesla",
+    "tsla",
+    "why"
    ]
   },
   "9fc6ac2a6f4b": {
