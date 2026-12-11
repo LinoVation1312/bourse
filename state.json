@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797006728.523109,
-   "title": "The Tesla-SpaceX Merger Is Off. Or Is It?",
-   "ts": 1797005102.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOVE2MU95T1kwMkIzSHg4XzU3aW9Eak1GNnFQY2tXa1RNalFsX3dnS3RzbWI0UkJSNTdaQWFkZlBTazZPTDFhbGRKdFZWTTVUZzJtNXVTd3BpeHd1WVpCZjZMWV9oNlJlM0pKNUFjQmNJQldTMDBEUnhRN2ZKcGpfZ184QUgwUTc3WERqOVNjc05HZw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797007373.950651,
-   "title": "Planet Labs Stock Plunges 17% Despite Beating Estimates",
-   "ts": 1797006454.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmdxTHBzN2RHWlJ6VVVheVFXSUFNVDFTQXM4MDZWNVd1d2VONzdKTTh0U3NFSW5FZWtpODZnMDBCMDE1LTRpNUVGMzdqbzk5eDdQQlFjR3M0LVFrbDhEa0hjaEZTa05CMlV3ZTdQRGw1TVpiWEMtLUNFYkxOWE93NkkzWTM2TjJKUzYwZ05wTnNwYkc5ck5HQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "The Northern Virginia Daily",
-   "t": 1797007373.950651,
-   "title": "Wall Street halts a global sell-off after oil prices ease and AI stocks stabilize, at least for now",
-   "ts": 1797007091.0,
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQREpIZld3VU5adzJWVzRHVnNfYnE3WDF6RXA1RlZUQU4yc1Z6M2xoVUEwZDl4cmQ5WklKVDZuTEVTaHd4ckdLdm1jc3NxaGs0V0ZrSm5oT183b2ZkQWl6aGRPMjFiS0N2emhaSW9yc21NMzFVLUQ0dGw4bUJoRm1DZHM3c2FRTzVOS0h6Ny14azRlZThrZlBvekJVR3kyVlNOZGVTMDVVMGdLRmdhQlNGdVBya0RoMzdBMzAtWDRuTGF1ekUtdXFpN1FaTUVHVWNQSlRPRXBRbDBUX0U5eVctbm9WQmh6TkxMODZTWnotT2c3cnBsU0xoNGk5YzVuQS01ZWNCYmctRGc4UElZclE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1797007373.950651,
@@ -979,6 +952,33 @@
    "title": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
    "ts": 1797023023.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-11/fintech-with-venezuelan-oil-stakes-is-in-ipo-talks-with-banks"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Bloomberg",
+   "t": 1797024824.418119,
+   "title": "Netflix Rallies on Reported $4 Billion World Cup Broadcast Rights Deal | Closing Bell",
+   "ts": 1797024341.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797024824.418119,
+   "title": "Kaixin to acquire 83.17% of Shizong County Yida Natural Gas",
+   "ts": 1797024241.0,
+   "url": "https://seekingalpha.com/news/4681856-kaixin-to-acquire-8317-of-shizong-county-yida-natural-gas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797024824.418119,
+   "title": "SpaceX vs. Anthropic: Here's Where I'd Put $1,000 Right Now",
+   "ts": 1797023101.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRmZJRWlhNld6Q2J6b2x6clk1UmVmbmRHRG44TDkzQ09VNWxPSmZaSVJxVEczR3g4SFpqY1R5QkRsVEdJREpOVEFTMW9pdDVTX2FHdnd0YmxLZDNRMUp3RDlkNDBvd29mMnhYcTU2UWlPcVFFVDFobkJFMGQyb012a3hrclJzbTNCSE9VYVhNYXNKSzg5Q2lyRVkxczc?oc=5"
   }
  ],
  "journal": [],
@@ -1530,7 +1530,6 @@
   "5a562e0da892": 1796717669.908483,
   "5a8ca8f0f98e": 1796883988.755526,
   "5aeae73586c0": 1796992718.225479,
-  "5b9b42df5635": 1796679003.109472,
   "5bc15a625761": 1796851775.783181,
   "5bd4a6d005ad": 1796840236.267305,
   "5be139d5fee4": 1796747502.982508,
@@ -1603,7 +1602,6 @@
   "6a2e6aed6151": 1796743497.032661,
   "6a5996805f00": 1796930686.495408,
   "6a7e4d1857c0": 1796888005.781845,
-  "6b2203686fef": 1796679003.109472,
   "6b50cc36e128": 1796892964.382057,
   "6b7fd1e80171": 1796730343.84044,
   "6b835898372a": 1796833542.452755,
@@ -2049,6 +2047,7 @@
   "ba5e3e756505": 1796916600.046374,
   "baacb711b326": 1796750371.105336,
   "babe7097b998": 1796924923.724471,
+  "baf084cee9ca": 1797024824.418119,
   "bbbf6930771b": 1796843975.715265,
   "bc4fe28a151a": 1796978753.007029,
   "bc649ac97049": 1796715895.650439,
@@ -2204,7 +2203,6 @@
   "d7e9f45b7a67": 1796680280.273402,
   "d84a92b8e983": 1796909418.591906,
   "d8686a174732": 1796743923.863047,
-  "d8926cbf31ae": 1796679003.109472,
   "d89e2d441978": 1796847282.503935,
   "d8d7adefe7d5": 1796938311.493186,
   "d917be7d7c30": 1796807495.355366,
@@ -2247,7 +2245,6 @@
   "e125a2819119": 1797020100.104741,
   "e175bde05cef": 1796734899.863439,
   "e18ec386dd54": 1797012009.535308,
-  "e1f0c14d04d5": 1796679003.109472,
   "e1fc20c3d7d3": 1796935043.854364,
   "e247d0edc8e0": 1796939713.95455,
   "e25ac6c3cc47": 1796919610.738579,
@@ -2265,6 +2262,7 @@
   "e40aa431d0c0": 1796818756.570337,
   "e42a6e913692": 1796743497.032661,
   "e45b4eebe931": 1797002281.636215,
+  "e4783e82b746": 1797024824.418119,
   "e496e761b739": 1796846347.788154,
   "e4aee8170874": 1796896801.262312,
   "e4afd54d587d": 1797013118.568981,
@@ -2312,6 +2310,7 @@
   "ec50b01456a8": 1796845422.904535,
   "eccb88045285": 1797021718.815036,
   "eccf1bf1cdb0": 1796838369.361487,
+  "ecdd9f0bc8c3": 1797024824.418119,
   "ecfda7c1735d": 1796729100.512264,
   "ecff923a05e9": 1796919610.738579,
   "ed51c73d271e": 1796849005.219639,
@@ -2370,7 +2369,6 @@
   "f78bcdc0516f": 1796740965.80937,
   "f7b15f8d2b89": 1796940181.687879,
   "f7c55a807cca": 1796985127.633471,
-  "f7dbfece18ba": 1796679003.109472,
   "f7df71969445": 1796767198.38543,
   "f7fd836dd855": 1796807495.355366,
   "f86b75bbe3d6": 1796845422.904535,
@@ -11317,21 +11315,6 @@
     "surges"
    ]
   },
-  "6b2203686fef": {
-   "t": 1796679003.109472,
-   "tk": null,
-   "w": [
-    "10",
-    "drag",
-    "lower",
-    "nvidia",
-    "other",
-    "street",
-    "tesla",
-    "tumbles",
-    "wall"
-   ]
-  },
   "6b50cc36e128": {
    "t": 1796892964.382057,
    "tk": null,
@@ -18052,6 +18035,24 @@
     "why"
    ]
   },
+  "baf084cee9ca": {
+   "t": 1797024824.418119,
+   "tk": null,
+   "w": [
+    "4",
+    "bell",
+    "billion",
+    "broadcast",
+    "closing",
+    "cup",
+    "deal",
+    "netflix",
+    "rallies",
+    "reported",
+    "rights",
+    "world"
+   ]
+  },
   "bbbf6930771b": {
    "t": 1796843975.715265,
    "tk": null,
@@ -20363,25 +20364,6 @@
     "year"
    ]
   },
-  "d8926cbf31ae": {
-   "t": 1796679003.109472,
-   "tk": null,
-   "w": [
-    "ahead",
-    "decision",
-    "falling",
-    "fed",
-    "lead",
-    "market",
-    "nvidia",
-    "off",
-    "sell",
-    "tech",
-    "tesla",
-    "today",
-    "why"
-   ]
-  },
   "d89e2d441978": {
    "t": 1796847282.503935,
    "tk": null,
@@ -20982,20 +20964,6 @@
     "waf"
    ]
   },
-  "e1f0c14d04d5": {
-   "t": 1796679003.109472,
-   "tk": null,
-   "w": [
-    "360",
-    "drag",
-    "market",
-    "nasdaq",
-    "nvidia",
-    "points",
-    "tesla",
-    "today"
-   ]
-  },
   "e1fc20c3d7d3": {
    "t": 1796935043.854364,
    "tk": null,
@@ -21238,6 +21206,21 @@
     "nvda",
     "nvidia",
     "still"
+   ]
+  },
+  "e4783e82b746": {
+   "t": 1797024824.418119,
+   "tk": null,
+   "w": [
+    "17",
+    "83",
+    "acquire",
+    "county",
+    "gas",
+    "kaixin",
+    "natural",
+    "shizong",
+    "yida"
    ]
   },
   "e496e761b739": {
@@ -21973,6 +21956,21 @@
     "misses",
     "revenue",
     "tumbles"
+   ]
+  },
+  "ecdd9f0bc8c3": {
+   "t": 1797024824.418119,
+   "tk": null,
+   "w": [
+    "000",
+    "1",
+    "anthropic",
+    "here",
+    "now",
+    "put",
+    "right",
+    "spacex",
+    "where"
    ]
   },
   "ecfda7c1735d": {
@@ -22912,25 +22910,6 @@
     "revenue",
     "stalls",
     "tumble"
-   ]
-  },
-  "f7dbfece18ba": {
-   "t": 1796679003.109472,
-   "tk": null,
-   "w": [
-    "5",
-    "7",
-    "about",
-    "bell",
-    "china",
-    "closing",
-    "congressional",
-    "nvidia",
-    "questions",
-    "raises",
-    "slides",
-    "testimony",
-    "ties"
    ]
   },
   "f7df71969445": {
