@@ -21,7 +21,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
-from . import news as N, social, translate
+from . import impact, news as N, social, translate
 from .fmt import b, esc
 
 def gnews(query, lang="en", when="1h"):
@@ -70,7 +70,9 @@ KEYWORDS = [
     (r"rate (?:cut|hike|decision)|(?:cut|cutting|raise|raising|hike|hiking) (?:interest )?rates|interest rates?|\bcpi\b|inflation|jobs report|nonfarm|payrolls|unemployment rate|"
      r"\bgdp\b|recession|\bpce\b", 3),
     (r"\brates?\b", 1),
-    (r"tariffs?|trade war|sanctions?|embargo|export controls?", 4),
+    (r"tariffs?|trade war|export controls?", 4),
+    (impact.SANCTION_ACT, 4),                         # nouvelles sanctions : oui ; fait divers autour des sanctions : peu
+    (r"sanctions?|embargo", 1),
     (r"ceasefire|invasion|missile strikes?|airstrikes?|nuclear|\bcoup\b|terror attack", 4),
     (r"\bwar\b|missile|military|troops", 2),
     (r"\bopec\b|oil prices?|crude|natural gas prices?", 2),
@@ -98,19 +100,31 @@ NOISE = (r"stocks? to (?:buy|watch|sell)|should you (?:buy|sell)|best (?:stocks?
          r"top \d+ |\d+ (?:stocks|etfs)|price target|analyst picks?|what to know|things to know|horoscope|"
          r"announces? (?:approval|termination|enforcement)|written agreement|\bapplication\b")
 AMOUNT = re.compile(r"[$€£]\s?(\d[\d,.]*)\s?(trillion|tn|billion|bn|million|m)\b|(\d[\d,.]*)\s?(trillion|billion|bn)\s?(?:of\s)?(?:dollars|euros)", re.I)
-NOISE_SRC = re.compile(r"motley fool|zacks|investorplace|24/7 wall|tipranks|gurufocus|insider monkey|upstox", re.I)
+NOISE_SRC = re.compile(r"motley fool|zacks|investorplace|24/7 wall|tipranks|gurufocus|insider monkey|upstox|simply wall|"
+                       r"benzinga|validea|marketbeat|stocktwits", re.I)
+# Articles d'analyse / d'opinion, pas des nouvelles : « Tesla Stock: … », « the case for… », « is X a buy? »…
+OPINION = (r"^[\w .&'’-]{2,40} stock:|\bstock(?:s)? (?:is|looks|could|may|might)\b|the case for|rewrites? the case|"
+           r"bull case|bear case|\bis it time to\b|\bbuy the dip\b|\bundervalued\b|\bovervalued\b|"
+           r"\bopinion\b|\banalysis:|\bcommentary\b|\bcolumn\b|\bexplainer\b|\bwhy (?:i|we)\b")
+
+# Rachat réellement annoncé ou proposé (et pas un article qui parle d'une fusion hypothétique)
+DEAL = (r"\b(?:to|will|agrees? to|agreed to|in talks to|offers? to|bids? to|plans? to) (?:acquire|buy|merge with|take over)\b|"
+        r"\bacquires\b|\bbuys\b .*\bfor \$|takeover (?:bid|offer)|tender offer|merger (?:agreement|deal)|\bbuyout (?:deal|offer)|"
+        r"\b(?:launches|files for|prices) (?:an |its )?ipo\b|rachète|va racheter|offre (?:de rachat|publique)|\bopa\b|"
+        r"accord de fusion|introduction en bourse")
 
 # Thème de l'info, pour dire en un coup d'œil pourquoi elle compte (le premier qui correspond l'emporte).
 THEMES = [
     (r"\bfomc\b|federal reserve|\bthe fed\b|\bfed\b|powell|lagarde|\becb\b|\bbce\b|bank of japan|\bboj\b|bank of england|"
      r"rate (?:cut|hike|decision)|interest rates?|taux (?:directeurs?|d'intérêt)|banque centrale", "🏦 Banques centrales / taux"),
     (r"\bcpi\b|inflation|jobs report|nonfarm|payrolls|unemployment|\bgdp\b|recession|\bpce\b|chômage|\bpib\b|récession", "📊 Macro (inflation, emploi…)"),
-    (r"tariffs?|trade war|sanctions?|embargo|export controls?|droits de douane|guerre commerciale", "🌐 Commerce / droits de douane"),
+    (r"tariffs?|trade war|export controls?|droits de douane|guerre commerciale", "🌐 Commerce / droits de douane"),
+    (r"sanctions?|embargo", "🚫 Sanctions"),
     (r"ceasefire|invasion|missile|airstrikes?|military|troops|\bwar\b|\bcoup\b|guerre|cessez-le-feu|frappes?", "⚔️ Géopolitique"),
     (r"\bopec\b|oil|crude|natural gas|pétrole|\bgaz\b|brent", "🛢️ Pétrole / énergie"),
     (r"bank run|bank failure|bailout|liquidity crisis|\bdefaults?\b|bankrupt|chapter 11|insolven|faillite|défaut", "🏚️ Crise / faillite"),
     (r"shutdown|debt ceiling|credit rating|downgrade|plafond de la dette|note souveraine", "🏛️ Dette / notation"),
-    (r"merger|acquir|acquisition|takeover|buyout|\bipo\b|spin-?off|rachat|fusion|introduction en bourse|\bopa\b", "🤝 Fusion / rachat"),
+    (DEAL, "🤝 Fusion / rachat"),
     (r"earnings|guidance|profit warning|beats? estimates|misses? estimates|layoffs?|job cuts|résultats|chiffre d'affaires|"
      r"avertissement|licenciements", "🧾 Résultats / entreprise"),
     (r"investigation|antitrust|lawsuit|\bsues\b|subpoena|indict|fraud|\bprobe\b|enquête|amende|procès", "⚖️ Justice / enquête"),
@@ -248,6 +262,8 @@ def score(title, bonus=0):
     pts += amount + (3 if pct >= 10 else 2 if pct >= 5 else 0)
     pts += min(2, sum(1 for n in BIG_NAMES if re.search(rf"\b{re.escape(n)}\b", low)))
     if re.search(NOISE, low):
+        pts -= 4
+    if re.search(OPINION, low):
         pts -= 4
     if title.rstrip().endswith("?"):                  # « La Fed va-t-elle… ? » : un avant-papier, pas une nouvelle
         pts -= 2

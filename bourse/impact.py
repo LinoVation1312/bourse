@@ -24,8 +24,24 @@ MISS = (r"miss(?:es)?|cuts? (?:guidance|outlook|forecast)|profit warning|below e
         r"job cuts|avertissement|abaisse (?:ses|sa) prévision|licenciements")
 
 
+# Verbes qui montrent qu'un événement a VRAIMENT eu lieu (ou est annoncé), pour chaque thème. Sans eux : pas de
+# conséquence affichée (mieux vaut rien qu'une piste fausse sur un article d'analyse ou un fait divers).
+TARIFF_ACT = (r"(?:impos|announc|rais|hik|extend|slap|threaten|introduc|set|lift|cut|remov|pause|delay|suspend)\w* .{0,40}tariffs?|"
+              r"tariffs? (?:on|of \d)|new tariffs?|droits de douane (?:sur|de \d)|(?:impose|relève|étend|suspend|annonce)\w* .{0,40}droits de douane")
+TARIFF_EASE = r"(?:lift|cut|remov|pause|delay|suspend|exempt|truce|deal)\w*|suspend|lève|réduit|accord"
+SANCTION_ACT = r"(?:impos|announc|slap|expand|widen|tighten|new|lift|eas)\w* .{0,30}sanctions|sanctions (?:on|against)|nouvelles sanctions|sanctions contre"
+GEO_ACT = (r"strikes?|attack|invad|invasion|launch(?:es|ed)? missiles?|fires? missiles?|escalat|ceasefire|truce|peace (?:deal|talks)|"
+           r"declares? war|frappe|attaque|cessez-le-feu|trêve|escalade")
+CRISIS_ACT = (r"files? for (?:bankruptcy|chapter 11)|collapses?|bank run|defaults? on|missed (?:a )?(?:bond )?payment|bailout|"
+              r"faillite|dépôt de bilan|redressement judiciaire|renflouement")
+DEBT_ACT = r"downgrade|cuts? .{0,20}rating|shutdown (?:begins|starts)|abaisse la note|dégrade la note"
+LEGAL_ACT = (r"\bfined\b|\bsues\b|\bsued\b|charged|indicted|opens? (?:an )?(?:probe|investigation)|launch(?:es)? (?:a |an )?(?:probe|investigation)|"
+             r"raid|subpoena|condamn|amende de|poursuit|ouvre une enquête")
+AHEAD = r"ahead of|before|awaits?|due (?:today|tomorrow|this week)|à la veille|avant (?:la|le)|attendu"
+
+
 def consequence(title, theme=None):
-    """Conséquence possible d'un titre (texte court en français), ou None si rien de clair."""
+    """Conséquence possible d'un titre (texte court en français), ou None si l'événement n'est pas clair."""
     low = (title or "").lower()
     t = theme or ""
     if "Banques centrales" in t:
@@ -33,7 +49,9 @@ def consequence(title, theme=None):
             return "taux élevés plus longtemps : pression possible sur la tech et les valeurs de croissance, dollar plus fort"
         if _has(DOVE, low):
             return "baisse des taux : plutôt favorable aux actions (tech, petites valeurs), dollar plus faible"
-        return "décision ou discours de banque centrale à venir : volatilité possible sur les indices et le dollar"
+        if _has(AHEAD, low):
+            return "décision de banque centrale attendue : volatilité possible sur les indices et le dollar"
+        return None
     if "Macro" in t:
         jobs = _has(r"jobs|payrolls|nonfarm|unemployment|emploi|chômage", low)
         hot, cold = _has(HOT, low), _has(COLD, low)
@@ -45,39 +63,53 @@ def consequence(title, theme=None):
         if cold:
             return ("emploi en recul : crainte de ralentissement, mais baisses de taux plus probables" if jobs else
                     "inflation ou croissance plus faible : baisses de taux plus probables, plutôt favorable aux actions")
-        return "chiffre macro attendu : il peut faire bouger les taux et les indices à sa publication"
+        return None
     if "Commerce" in t:
-        return "tensions commerciales : pression possible sur les exportateurs et les secteurs visés"
+        if not _has(TARIFF_ACT, low):
+            return None                                   # article qui parle des droits de douane, pas une décision
+        if _has(TARIFF_EASE, low):
+            return "droits de douane allégés : soulagement possible pour les exportateurs et les secteurs visés"
+        return "droits de douane : pression possible sur les exportateurs et les secteurs visés"
+    if "Sanctions" in t:
+        if not _has(SANCTION_ACT, low):
+            return None                                   # fait divers autour des sanctions : pas d'effet de marché clair
+        if _has(r"\blift|\beas|lève|allège", low):
+            return "sanctions levées : soulagement pour les entreprises exposées au pays concerné"
+        oil = _has(r"russia|iran|venezuela|russie|oil|pétrole", low)
+        return ("sanctions : pétrole possiblement plus cher, pression sur les entreprises exposées au pays visé" if oil else
+                "sanctions : pression possible sur les entreprises exposées au pays visé")
     if "Géopolitique" in t:
-        if _has(r"ceasefire|peace|deal|truce|cessez-le-feu|accord|paix", low):
+        if _has(r"ceasefire|peace (?:deal|talks)|truce|cessez-le-feu|trêve|accord de paix", low):
             return "détente : soulagement possible sur les actions, baisse du pétrole et de l'or"
-        return "tension géopolitique : or et pétrole souvent en hausse, actions sous pression, défense soutenue"
+        if _has(GEO_ACT, low):
+            return "tension géopolitique : or et pétrole souvent en hausse, actions sous pression, défense soutenue"
+        return None
     if "Pétrole" in t:
-        if _has(UP, low) or _has(r"output cut|production cut|baisse de (?:la )?production", low):
+        if _has(r"output cut|production cut|baisse de (?:la )?production", low) or _has(UP, low):
             return "pétrole plus cher : bon pour les pétrolières (TotalEnergies…), mauvais pour l'aérien et l'inflation"
         if _has(DOWN, low):
             return "pétrole moins cher : pression sur les pétrolières, bon pour l'aérien et pour l'inflation"
-        return "mouvement possible sur le pétrole et les valeurs de l'énergie"
+        return None
     if "Crise" in t:
-        return "risque de contagion : pression possible sur les banques et sur l'ensemble du marché"
+        return "risque de contagion : pression possible sur les banques et sur l'ensemble du marché" if _has(CRISIS_ACT, low) else None
     if "Dette" in t:
-        return "taux d'emprunt du pays en hausse possible : pression sur ses obligations et ses banques"
-    if "Fusion" in t:
-        return "la cible monte souvent vers le prix proposé ; l'acheteur peut reculer"
+        return "taux d'emprunt du pays en hausse possible : pression sur ses obligations et ses banques" if _has(DEBT_ACT, low) else None
+    if "Fusion" in t:                                     # le thème n'est posé que sur un rachat annoncé ou proposé
+        return "rachat annoncé : la cible monte souvent vers le prix proposé ; l'acheteur peut reculer"
     if "Résultats" in t:
         if _has(MISS, low):
             return "déception : baisse probable de l'action, ses concurrents peuvent suivre"
         if _has(BEAT, low):
             return "bonne surprise : hausse probable de l'action, parfois de tout son secteur"
-        return "résultats : forte variation possible de l'action à la publication"
+        return None
     if "Justice" in t:
-        return "risque d'amende ou de sanctions : pression possible sur l'action"
+        return "risque d'amende ou de sanctions : pression possible sur l'action" if _has(LEGAL_ACT, low) else None
     if "Forte baisse" in t:
-        return "chute brutale : attendre que ça se stabilise avant d'acheter ; son secteur peut suivre"
+        return "chute brutale : attendre que ça se stabilise avant d'acheter ; son secteur peut suivre" if _has(r"\d+(?:[.,]\d+)?\s?(?:%|percent)", low) else None
     if "Forte hausse" in t:
-        return "mouvement déjà fait : prudence avant d'acheter après coup"
+        return "mouvement déjà fait : prudence avant d'acheter après coup" if _has(r"\d+(?:[.,]\d+)?\s?(?:%|percent)", low) else None
     if "Crypto" in t:
-        return "volatilité probable sur les valeurs liées aux cryptos (Coinbase, MicroStrategy, mineurs)"
+        return "volatilité probable sur les valeurs liées aux cryptos (Coinbase, MicroStrategy, mineurs)" if (_has(UP, low) or _has(DOWN, low)) else None
     return None
 
 
