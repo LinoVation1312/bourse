@@ -265,24 +265,6 @@
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797261394.742656,
-   "title": "Microsoft: Some users may be unable to access 365 services. $MSFT|FJ",
-   "ts": 1797260749.0,
-   "url": "https://t.me/FinancialJuice/153206"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797261394.742656,
-   "title": "ECB names Hernandez de Cos as next President from 8 Feb; ECB's Lagarde to step down Feb 8 2027.|FJ",
-   "ts": 1797260522.0,
-   "url": "https://t.me/FinancialJuice/153205"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797261394.742656,
    "title": "Microsoft: Identified a network-level issue in West Europe impacting multiple Microsoft 365 services - Status Page. $MSFT|FJ",
    "ts": 1797260433.0,
    "url": "https://t.me/FinancialJuice/153203"
@@ -979,6 +961,24 @@
    "title": "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
    "ts": 1797267984.0,
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1VFU2cXpqOUFiSHB2ejRaV3lKUllRNW5mRkUweEgyaTEzQTFQUElRVXZNWUU4TXEtVVI4TXA0RjZ5MDF1ZzhLZENsdzYwSm1OcEtoY040UGlfbWtVbS1mLTQ2MGpic0NzSlZIOHZBR2lUdlhBc0J1UGd1OVA?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797278502.060062,
+   "title": "APLD Stock Extends Sell-Off: Applied Digital Sues Former Executive Over Alleged Trade Secret Theft For Nscale",
+   "ts": 1797277486.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWI2ZWJuUC1wVV80NjQzZGl5UE5ELTN1YzlBNkYzQi1jTTBuV2RPTTdJbG1UZVZhTk4tM3NINVJOUW8zSVhSNDR4NHBYNHdEVERVUXY3RFVfczlsUFZObDBIdzE5UUFNc1MwWWpBb2hrMXZSMW0yNVdHc3dOLU5wM0x3c0tYZ2d4ZjIxTEFxRTh6Sm5raU1V?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investor's Business Daily",
+   "t": 1797278502.060062,
+   "title": "Nvidia Stock Hits New Lows Amid 30% Drop In 2026; Is Nvidia A Buy Now?",
+   "ts": 1797277920.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY0E1S0FhYlM1WHVGb2dWNTdFcVNkbDhHdjIzZzIxeC1wNnpvQ284TG5kOE1JRXhFN3REVDc1WXYzSU5taktqRHhCMDU5Sld6cTFEa1Mza0RqeHAyUGRVNE5oMXRqTExDSVpWbE15UFA4RG9zTEk2VlE2SktqVVQ4eg?oc=5"
   }
  ],
  "journal": [],
@@ -1297,6 +1297,7 @@
   "80e145a8a57c": 1797236543.491375,
   "81420dc6d501": 1796993455.885675,
   "819ab68a4ce3": 1796997659.733308,
+  "83329371c0f7": 1797278502.060062,
   "83753d15bc3e": 1796938822.442275,
   "838ad254339b": 1796933127.292036,
   "83aaf20e8295": 1797000478.062952,
@@ -1423,7 +1424,6 @@
   "c073a6bc3df5": 1797255708.009336,
   "c094d00efe8a": 1796974868.189159,
   "c140ef64fa98": 1796989513.55525,
-  "c199e534f423": 1796932553.884551,
   "c1cd5cc969e6": 1796938311.493186,
   "c1f3bd1bdb39": 1797004966.954673,
   "c2d38ebd7bce": 1797001447.839576,
@@ -1472,6 +1472,7 @@
   "d6d799f382b8": 1796996372.513144,
   "d74a1df94986": 1796933127.292036,
   "d78794add01c": 1796933894.093077,
+  "d7c8f1809484": 1797278502.060062,
   "d8d7adefe7d5": 1796938311.493186,
   "d9150e7e0f4f": 1797261394.742656,
   "d976cd50060d": 1797271618.727878,
@@ -6013,6 +6014,26 @@
     "prices"
    ]
   },
+  "83329371c0f7": {
+   "t": 1797278502.060062,
+   "tk": null,
+   "w": [
+    "alleged",
+    "apld",
+    "applied",
+    "digital",
+    "executive",
+    "extends",
+    "former",
+    "nscale",
+    "off",
+    "secret",
+    "sell",
+    "sues",
+    "theft",
+    "trade"
+   ]
+  },
   "83753d15bc3e": {
    "t": 1796938822.442275,
    "tk": null,
@@ -7889,27 +7910,6 @@
     "turn"
    ]
   },
-  "c199e534f423": {
-   "t": 1796932553.884551,
-   "tk": null,
-   "w": [
-    "13f",
-    "18",
-    "337",
-    "aqr",
-    "asness",
-    "billion",
-    "billionaire",
-    "capital",
-    "cliff",
-    "management",
-    "nearly",
-    "portfolio",
-    "prior",
-    "quarter",
-    "reported"
-   ]
-  },
   "c1cd5cc969e6": {
    "t": 1796938311.493186,
    "tk": null,
@@ -8613,6 +8613,20 @@
     "policy",
     "rate",
     "trump"
+   ]
+  },
+  "d7c8f1809484": {
+   "t": 1797278502.060062,
+   "tk": null,
+   "w": [
+    "2026",
+    "30",
+    "buy",
+    "drop",
+    "hits",
+    "lows",
+    "now",
+    "nvidia"
    ]
   },
   "d8d7adefe7d5": {
