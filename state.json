@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "WSJ",
-   "t": 1797254270.844932,
-   "title": "Exclusive | The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space",
-   "ts": 1797249600.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGFfTVNIcXotYzQwVmJzRjR6eHdTYWJLTFhxN2ZkQjVIUWNibnZIRDFsTFJZNkJUWHBLV0k1cWtFWXpVZ3cwQ3pKRTU4akNQdzNtTVdDTHNFU2pkelpqTHp4XzJOWHZlcjctRlZQaVU2cnNMdkd0MUNDRHV4WWRLbndVeVN5T3E3R3dYWjhmZlRSbG5ZUE9Jb3ppMWNGUzBLbG9Ycm1nRGJ6SDI2WkVsTUhvYklGSEthdTc3MmY4Z0xvME9C?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797254270.844932,
-   "title": "China: US is abusing export control measures.|FJ",
-   "ts": 1797253364.0,
-   "url": "https://t.me/FinancialJuice/153160"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Bloomberg",
-   "t": 1797254270.844932,
-   "title": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month",
-   "ts": 1797253200.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-tell-opec-that-crude-production-retreated-12-last-month"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Reuters",
-   "t": 1797254270.844932,
-   "title": "EU adopts sanctions against Iran over French supermarket cyber attack - Reuters",
-   "ts": 1797247879.0,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS19EMFVONXJNR1RDcU50bWdDRjJEMTdjbnBhU084SFEtUzFLbnNJcUhDaHkyMlViVXUyazNfa2U4TVNBTjJtMEhSOHpENldtX3VBTDNIYWlaMHdrcEViUk9WMkoxT1FOU25aR1pXelh1QUl1VEMwcl96OUVFT1k2TDB4ZUMtb3RBR1ZDQmJSc0h4NHhfMHNtdVhjTzZxaDNDb19NZS1ROGpZUk9GVGdsSkUxNzIyM1JpbEh0OGdSckI?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "FinanceFeeds",
    "t": 1797254270.844932,
@@ -979,6 +943,42 @@
    "title": "Oracle Faces Crucial Earnings Test After 50% Stock Slide",
    "ts": 1797263689.0,
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRVpEVndaQ2NJOV9Ea3M3bU5TWGFaT3NVSmhqdG5YaWJjWU1rMzZUaE1xZjdBWjF3YXd0d3dJdF9IcFRiWjRTNnlJWWlpd3NwY0RTSHVybmZEaFhELU9TalVTNkhyMTJJRndneWsyN0pBTXh4MmQ5VVV3RTZWbUJvRU1aeXRQaDRwdTItM211T1JNSWQ2WDVGajdzNXFIajNCTGdPS2Fyd2VBZ2p3OFRrbWtTNVVOZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Yahoo Finance",
+   "t": 1797266854.120751,
+   "title": "Anthropic's IPO banks are bullish despite a $60 billion cash burn forecast",
+   "ts": 1797263608.0,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON0k3d3E0YlYySUtnS2hodWJLd19tbnZFaUo1b00xc2JPc3Exc2pCLWFMN2JSTHc2YlNBTlp2cTkwY0lfTGsyT0lkSDRWbDc1aVpjNHh2Sl9VeWxNc21UOUcwX2JmVVBPQ2JzajJ1ZTFBbXR6SVV6MzNqMVBYX25ZaUhSaEs3cjhVQXpfc2lEVU5jcFNLb3M1LUM0TW5nb2VMTXFGaDJHbmlvSTJQSTRkek56RFIyS1d1MmlmZUlrTG42RkVENGxubW9jTkc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797266854.120751,
+   "title": "Trulieve Cannabis advances 10% amid revised cannabis banking guidance (TRLV)",
+   "ts": 1797266321.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcGNmUzZJNUNWOGN2RTNmbGs3cHNGd2pma3ZUMUY2RFh6NUV4MWlYZDFraWtHRHJQZzJxdXdQT3VEZm1VdXF3VXR4RTRHYlNDX3N3dU5qNkw0TmZ5Nm45eGJ5aDdUTnJFNHJpcFY5NnBUX2xrMURJVnhQMFNLdTR4cC1pV1Z3M2JSWVlPTUIzN3FYd3JMRkRzQ3EtNFZEaW9sT3N2dzdzaTBiaWg2QU91Q0tBQ3Q?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797266854.120751,
+   "title": "3 Canadian AI Healthcare Stocks With Up To 36% Revenue Growth",
+   "ts": 1797264768.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeU1rbzlNSFRqU2ZuQlhoVllPX0YwQUVKR3VhTXdxVWdhWFpWWjNDTGhNZmRkOW05NDFTd0FhQ3d4YlNMdmVmb3o4T2ZXejAxZHZXR2hzVGdXMTNQbFZ2U1RTQV9ETWo2UVlrck56bTZKWVE1V0Y2Ymw5UUpiRTJoRE9VQTRJSmVWQkU5dTB1LVZmUXJQdzk0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BCE",
+   "t": 1797266854.120751,
+   "title": "ECB selects design for new euro banknotes",
+   "ts": 1797266400.0,
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
   }
  ],
  "journal": [],
@@ -1208,7 +1208,7 @@
   "49f7a168a71c": 1797022135.80063,
   "4a69a4f57a12": 1796925896.223186,
   "4a8e803bd75a": 1796924923.724471,
-  "4c0d9c8cebc5": 1796920884.636827,
+  "4ab4b1222618": 1797266854.120751,
   "4cc3abf8b6ea": 1797015040.578243,
   "4d24edf4f6b8": 1796991688.622074,
   "4d3658a65ff4": 1796939277.191817,
@@ -1225,6 +1225,7 @@
   "515d5907b19f": 1796999379.780604,
   "51763d965ca5": 1796938311.493186,
   "51a1110cf2ba": 1796939277.191817,
+  "51a112273f18": 1797266854.120751,
   "551addd235a4": 1796992718.225479,
   "55ab746ff770": 1797266415.527248,
   "55b8669c1499": 1796935043.854364,
@@ -1280,6 +1281,7 @@
   "707d5f08b174": 1797006728.523109,
   "70d71ffd3283": 1796927827.704776,
   "711ccc84cf06": 1796999379.780604,
+  "71faa5a197cf": 1797266854.120751,
   "72260f34cfa2": 1797000478.062952,
   "7287ad52fe5a": 1797004966.954673,
   "7295b9ac8158": 1796970119.03879,
@@ -1362,6 +1364,7 @@
   "9503b6de44ee": 1796994911.835534,
   "95807f77d008": 1797010728.478418,
   "958944ae5f73": 1797001447.839576,
+  "95954a49aa91": 1797266854.120751,
   "95e804f84cc6": 1797014594.73968,
   "964aca07fae5": 1796933894.093077,
   "96ce72507f00": 1797265881.224548,
@@ -1387,6 +1390,7 @@
   "a11ab54170e5": 1797017882.91242,
   "a13a0fd19e1f": 1797011174.445603,
   "a1a9a00fdf5f": 1797010728.478418,
+  "a25535cbbbbd": 1797266854.120751,
   "a2721e19d016": 1796922370.020125,
   "a282da78c097": 1796987908.602967,
   "a32545efd6ac": 1797228455.460941,
@@ -1419,6 +1423,7 @@
   "b2039eb534b4": 1797252022.212932,
   "b2812c5e0450": 1797264177.984787,
   "b2e7e14bdfa7": 1796938822.442275,
+  "b2f51eb2273e": 1797266854.120751,
   "b3011302a358": 1796935043.854364,
   "b33435ec1a65": 1797228455.460941,
   "b39450de38f1": 1796990368.542174,
@@ -1576,6 +1581,7 @@
   "f2df162cf24a": 1797244669.417831,
   "f326ad7cef3a": 1797252800.174967,
   "f38f263e9877": 1797004966.954673,
+  "f3bd282c1916": 1797266854.120751,
   "f4d42d0b3536": 1797255708.009336,
   "f5407c41c464": 1797021277.722789,
   "f5a86acce023": 1797247702.911629,
@@ -4581,28 +4587,18 @@
     "wheaton"
    ]
   },
-  "4c0d9c8cebc5": {
-   "t": 1796920884.636827,
+  "4ab4b1222618": {
+   "t": 1797266854.120751,
    "tk": null,
    "w": [
-    "100",
-    "105",
-    "2",
-    "4",
-    "44",
-    "67",
-    "92",
-    "auction",
-    "awards",
-    "bid",
-    "bids",
-    "bill",
-    "bln",
-    "cover",
-    "high",
-    "sells",
-    "week",
-    "yield"
+    "10",
+    "advances",
+    "banking",
+    "cannabis",
+    "guidance",
+    "revised",
+    "trlv",
+    "trulieve"
    ]
   },
   "4cc3abf8b6ea": {
@@ -4828,6 +4824,22 @@
     "questions",
     "rate",
     "today"
+   ]
+  },
+  "51a112273f18": {
+   "t": 1797266854.120751,
+   "tk": null,
+   "w": [
+    "60",
+    "anthropic",
+    "banks",
+    "billion",
+    "bullish",
+    "burn",
+    "cash",
+    "despite",
+    "forecast",
+    "ipo"
    ]
   },
   "551addd235a4": {
@@ -5691,6 +5703,17 @@
     "price",
     "rout",
     "slides"
+   ]
+  },
+  "71faa5a197cf": {
+   "t": 1797266854.120751,
+   "tk": null,
+   "w": [
+    "banknotes",
+    "design",
+    "ecb",
+    "euro",
+    "selects"
    ]
   },
   "72260f34cfa2": {
@@ -7338,6 +7361,18 @@
     "quality",
     "rates",
     "spy"
+   ]
+  },
+  "a25535cbbbbd": {
+   "t": 1797266854.120751,
+   "tk": null,
+   "w": [
+    "3",
+    "36",
+    "canadian",
+    "growth",
+    "healthcare",
+    "revenue"
    ]
   },
   "a2721e19d016": {
