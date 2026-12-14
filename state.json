@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1797257316.78288,
-   "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-   "ts": 1797256844.0,
-   "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Investor's Business Daily",
-   "t": 1797258160.889316,
-   "title": "Bristol Myers Crashes 7% On A 'Stunning' Failure",
-   "ts": 1797257460.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVUFFcHNKRVhTTEVvUnk1TVFvNElzaXBHbkxvbnIwYktXbEZzTkwzTjc5QS1ZeUlfU2JOZlFITm1PNEdDSEpBMDRnZUxJSmlWNFl5X0t3Uk81M2luRUlnUEU2R3NUcE9YZ283N1VfUU9NV2YyYk1PWk8ySE5sbEY5eWVJX3NBUndISFplU1JUYWNfbktyQzcxMjdxVXg0QWJrSzlhLVV4dk5pYzg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Bloomberg",
-   "t": 1797258160.889316,
-   "title": "Saudi Arabia Says Crude Production Retreated 12% Last Month",
-   "ts": 1797253200.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-tell-opec-that-crude-production-retreated-12-last-month"
-  },
-  {
    "kind": "neg",
    "score": 4,
    "src": "24/7 Wall St.",
@@ -979,6 +952,33 @@
    "title": "Google Takes on Meta’s Muse With Gemini Agent",
    "ts": 1797267660.0,
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HOEpjZFZQekZoeGdLZ1MzNy02MnZJak8xMEFpM1Q4LXB3VUR0Ymg1Z1VaN0xmYzFUM3pKbmRaU2o1bWRTaDFicy15UXRYQ1pEa2t2YWlnZS1MY0R0NjR5OHJtMktmV3RqdTYwWHpsNEg4RUhvLXBWdklhOFRZdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1797275062.201672,
+   "title": "US Treasury releases statement on US-UK sanctions cooperation|FJ",
+   "ts": 1797274692.0,
+   "url": "https://t.me/FinancialJuice/153280"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "The New York Times",
+   "t": 1797275062.201672,
+   "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
+   "ts": 1797269733.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWk1ibFBfaHBta1lNejVwcTVDYzVJZklSWXA2aTZ6R1YxTDR3TTlPaXYzZHFXa1VOSGFPNDd5VGlldmNOVFB1LVN2eWxwMEZWRmhUVGxWY2RmUnFDeFMzOFFDV3JTOXJSUGxuTTFkbGNyZjJoU1h1ZUFWTmRmZFZDYnItZzBGYlZ5Nk1Pcg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797275062.201672,
+   "title": "When The World Loves Your Shoes, Your Stock Drops 20%",
+   "ts": 1797272473.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcEgzbmZOMlhEdmlDZTNpbENOXzVVbktqWUp2dno1Z2p4QTBPaU85NkhUaFpuVWJQanBkSHc5YWFRN0loU043VmdtTFdkYURIbXBxOGVKNkNGenJFMDBnWEIydVhjTDdZNVFEYzNwU0oxUU9KWnMxOGtjOFV3eUw0TlJreWpQYnU3czFSSzlMdUFLN0ExQTMzZnZR?oc=5"
   }
  ],
  "journal": [],
@@ -1146,7 +1146,6 @@
   "390a2f82f471": 1797265138.193831,
   "3923b289445a": 1797264177.984787,
   "394a3208017d": 1796938311.493186,
-  "39c513f3f1a4": 1796929307.191961,
   "39d16dc98878": 1796999379.780604,
   "3a674602afa6": 1797261394.742656,
   "3ab62dc3ea4b": 1797262156.21773,
@@ -1155,7 +1154,6 @@
   "3ba2ad41c11c": 1797263261.635928,
   "3badacc0fecf": 1797010163.247597,
   "3bf0bdf9158f": 1797009564.926696,
-  "3c959db9c8b0": 1796929307.191961,
   "3cc08d58635d": 1797230444.696553,
   "3d29ea1ca158": 1797008982.507658,
   "3d7cd9882a13": 1797258936.832249,
@@ -1239,7 +1237,6 @@
   "5fd333757f71": 1797256576.282411,
   "6128d664e723": 1797262156.21773,
   "616666fd063f": 1797265881.224548,
-  "61bf26d5b9df": 1796929307.191961,
   "630c28716692": 1797268490.150882,
   "6337b67b86a4": 1796935923.715988,
   "63c45d599057": 1797239443.561615,
@@ -1322,7 +1319,6 @@
   "8775290a065b": 1797006728.523109,
   "87a57726de3c": 1797000914.559362,
   "87c194e1ce37": 1797237455.693062,
-  "8992269e1d57": 1796929307.191961,
   "89a196171ca6": 1797268490.150882,
   "8adad557570c": 1796976293.29917,
   "8b7b60ec318a": 1797000914.559362,
@@ -1442,6 +1438,7 @@
   "c3b541bafa7a": 1796975725.599757,
   "c42334dc06e0": 1797228455.460941,
   "c482f61fcb96": 1796997659.733308,
+  "c4cb14655a77": 1797275062.201672,
   "c4cfbc5c2a80": 1796987145.00747,
   "c5737d710588": 1797261394.742656,
   "c5fc96deb51b": 1797017296.936412,
@@ -1470,6 +1467,7 @@
   "cdac364b3d69": 1797258160.889316,
   "cdcbc6a08a06": 1796930074.099285,
   "ce0f18e8629d": 1796931137.370469,
+  "cee18c558f2e": 1797275062.201672,
   "d05424d6fa15": 1797273336.279095,
   "d0ac203564e8": 1797268490.150882,
   "d12ff0c37073": 1796941618.105855,
@@ -1567,6 +1565,7 @@
   "f96f49f04ef5": 1796986138.812656,
   "f990af0848e2": 1797013981.615881,
   "f9ba1f554e53": 1797008982.507658,
+  "fb176395eb74": 1797275062.201672,
   "fba235787ae7": 1796937227.68124,
   "fc1f0554801a": 1796994911.835534,
   "fcab45c665ea": 1797244669.417831,
@@ -3572,21 +3571,6 @@
     "outages"
    ]
   },
-  "39c513f3f1a4": {
-   "t": 1796929307.191961,
-   "tk": null,
-   "w": [
-    "952",
-    "billion",
-    "ceo",
-    "erase",
-    "huang",
-    "jump",
-    "nvidia",
-    "return",
-    "set"
-   ]
-  },
   "39d16dc98878": {
    "t": 1796999379.780604,
    "tk": null,
@@ -3714,24 +3698,6 @@
     "phil",
     "rates",
     "will"
-   ]
-  },
-  "3c959db9c8b0": {
-   "t": 1796929307.191961,
-   "tk": null,
-   "w": [
-    "bill",
-    "clock",
-    "focus",
-    "government",
-    "lawmakers",
-    "narrow",
-    "reuters",
-    "senate",
-    "shift",
-    "shutdown",
-    "spending",
-    "ticks"
    ]
   },
   "3cc08d58635d": {
@@ -5066,17 +5032,6 @@
     "trump"
    ]
   },
-  "61bf26d5b9df": {
-   "t": 1796929307.191961,
-   "tk": null,
-   "w": [
-    "100",
-    "energy",
-    "infrastructure",
-    "opportunity",
-    "trillion"
-   ]
-  },
   "630c28716692": {
    "t": 1797268490.150882,
    "tk": null,
@@ -6408,19 +6363,6 @@
     "rally",
     "shoes",
     "trade"
-   ]
-  },
-  "8992269e1d57": {
-   "t": 1796929307.191961,
-   "tk": null,
-   "w": [
-    "assets",
-    "crypto",
-    "fed",
-    "hikes",
-    "robinhood",
-    "tumbles",
-    "weigh"
    ]
   },
   "89a196171ca6": {
@@ -8144,6 +8086,20 @@
     "spending"
    ]
   },
+  "c4cb14655a77": {
+   "t": 1797275062.201672,
+   "tk": null,
+   "w": [
+    "approve",
+    "company",
+    "fusion",
+    "media",
+    "merger",
+    "nuclear",
+    "shareholders",
+    "trump"
+   ]
+  },
   "c4cfbc5c2a80": {
    "t": 1796987145.00747,
    "tk": null,
@@ -8547,6 +8503,17 @@
     "points",
     "raises",
     "rates"
+   ]
+  },
+  "cee18c558f2e": {
+   "t": 1797275062.201672,
+   "tk": null,
+   "w": [
+    "cooperation",
+    "releases",
+    "sanctions",
+    "statement",
+    "treasury"
    ]
   },
   "d05424d6fa15": {
@@ -9950,6 +9917,19 @@
     "january",
     "putin",
     "trump"
+   ]
+  },
+  "fb176395eb74": {
+   "t": 1797275062.201672,
+   "tk": null,
+   "w": [
+    "20",
+    "drops",
+    "loves",
+    "shoes",
+    "when",
+    "world",
+    "your"
    ]
   },
   "fba235787ae7": {
