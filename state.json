@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797255708.009336,
-   "title": "Canadian dollar weakens to its lowest since March 2025 after CPI|FJ",
-   "ts": 1797255207.0,
-   "url": "https://t.me/FinancialJuice/153192"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797255708.009336,
-   "title": "CANADIAN CORE CPI MOM ACTUAL 0.1% (FORECAST -, PREVIOUS 0.1%) $MACRO|FJ",
-   "ts": 1797255058.0,
-   "url": "https://t.me/FinancialJuice/153189"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797255708.009336,
-   "title": "CANADIAN CPI TRIM ACTUAL 1.7% (FORECAST 1.9%, PREVIOUS 1.8%) $MACRO|FJ",
-   "ts": 1797255041.0,
-   "url": "https://t.me/FinancialJuice/153187"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "BigGo Finance",
    "t": 1797255708.009336,
@@ -979,6 +952,33 @@
    "title": "Microsoft: Confirmed that the issue affecting multiple Microsoft 365 services due to an Azure DNS networking issue in West Europe has been resolved. $MSFT|FJ",
    "ts": 1797269936.0,
    "url": "https://t.me/FinancialJuice/153262"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Yahoo Finance",
+   "t": 1797270560.094476,
+   "title": "Billionaire Charles Schwab’s Schwab Investment Management Reported a $774 Billion 13F Portfolio, Up 3.1%, Led by Nvidia, Apple and Microsoft",
+   "ts": 1797269545.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeERFSUNvUE96ODlENXVkdU45MVVfTWYyQjFiVUpGZHZWWnhwc2wtbXpIeHdRWnhob2JFc25jQTlMQS1wNmNrUmx4TE53eHNQbGdWRVM4ZVl0YXpMMU9Za0hsdjN1YlFXYkJNX1RQQ210My1MdWpJMzF0M2lodjBGTnJYTWFvU0cyMTVIN1Y0VTZUWGdGa2k5QWVIRmFCaXJpXzM3RUc5QVptZTRSeEE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1797270560.094476,
+   "title": "Senator Blumenthal asks two dozen companies, including Google, Apple, Microsoft, Comcast and T-Mobile, if they made donations to Trump White House ballroom in exchange for favorable treatment - Letters. $GOOGL $AAPL $MSFT $TMUS|FJ",
+   "ts": 1797270315.0,
+   "url": "https://t.me/FinancialJuice/153265"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797270560.094476,
+   "title": "Nvidia's Jensen Huang and Nvidia reps are not on the G20 dinner guest list - Fox. $NVDA|FJ",
+   "ts": 1797270082.0,
+   "url": "https://t.me/FinancialJuice/153264"
   }
  ],
  "journal": [],
@@ -1016,8 +1016,6 @@
   "008ad7e8fc6f": 1797256168.824923,
   "009ed736f3aa": 1797239443.561615,
   "00b066855c2d": 1797230444.696553,
-  "00edc8fd8681": 1796924923.724471,
-  "0124be278016": 1796924923.724471,
   "012789f4d428": 1796939713.95455,
   "01a6182469fc": 1797255708.009336,
   "01dbd04e2279": 1797230444.696553,
@@ -1044,6 +1042,7 @@
   "0a44f2e6a464": 1797020100.104741,
   "0a6aa12b5c44": 1797264177.984787,
   "0a93fd1eb9d1": 1796988568.219816,
+  "0a9982765e26": 1797270560.094476,
   "0b0d8642d4b4": 1797264177.984787,
   "0b6574a09d68": 1796985127.633471,
   "0b850aaaa75c": 1797235135.102801,
@@ -1116,6 +1115,7 @@
   "2835688b9dcd": 1796925896.223186,
   "286c65f1a189": 1797264177.984787,
   "2895c0cfc985": 1796941618.105855,
+  "289de168b047": 1797270560.094476,
   "29280e42dab3": 1796934476.840327,
   "29934688b5ea": 1797004966.954673,
   "2a2d155dad78": 1796927827.704776,
@@ -1204,7 +1204,6 @@
   "49d175fe8382": 1796978165.561864,
   "49f7a168a71c": 1797022135.80063,
   "4a69a4f57a12": 1796925896.223186,
-  "4a8e803bd75a": 1796924923.724471,
   "4ab4b1222618": 1797266854.120751,
   "4cc3abf8b6ea": 1797015040.578243,
   "4d24edf4f6b8": 1796991688.622074,
@@ -1275,7 +1274,6 @@
   "6cd034b96ece": 1797004065.973597,
   "6ce0a80fd366": 1796937842.940861,
   "6d13aa0ba1ce": 1797014594.73968,
-  "6d7d448947dc": 1796924923.724471,
   "6ecd74a74a6d": 1797019131.575156,
   "6f0cd8240ed2": 1797252022.212932,
   "707d5f08b174": 1797006728.523109,
@@ -1439,13 +1437,11 @@
   "ba3088f35f88": 1797002281.636215,
   "ba50eb2d406b": 1796991688.622074,
   "ba7d6a2c2889": 1797263261.635928,
-  "babe7097b998": 1796924923.724471,
   "baf084cee9ca": 1797024824.418119,
   "bb3f6a45b0f2": 1797261394.742656,
   "bc4fe28a151a": 1796978753.007029,
   "bc70d6d2e3a2": 1797017296.936412,
   "bd5794a7b44f": 1797256168.824923,
-  "bf9337779b24": 1796924923.724471,
   "c00771be9001": 1796993455.885675,
   "c0110848f624": 1797234562.434384,
   "c038dd92e510": 1797017296.936412,
@@ -1495,6 +1491,7 @@
   "d0ac203564e8": 1797268490.150882,
   "d12ff0c37073": 1796941618.105855,
   "d1f93a2571d3": 1796979616.218487,
+  "d2914fc780ed": 1797270560.094476,
   "d2eb82286b25": 1796979220.885123,
   "d38f0eb517c9": 1797239443.561615,
   "d3e00e473df1": 1796928437.565915,
@@ -1691,58 +1688,6 @@
     "pointing",
     "price",
     "rare"
-   ]
-  },
-  "00edc8fd8681": {
-   "t": 1796924923.724471,
-   "tk": null,
-   "w": [
-    "15",
-    "9",
-    "back",
-    "ban",
-    "buy",
-    "could",
-    "dec",
-    "lifted",
-    "melius",
-    "micron",
-    "value",
-    "year"
-   ]
-  },
-  "0124be278016": {
-   "t": 1796924923.724471,
-   "tk": null,
-   "w": [
-    "22",
-    "25",
-    "3",
-    "4",
-    "7",
-    "70",
-    "bracket",
-    "cpi",
-    "defied",
-    "demands",
-    "fed",
-    "gains",
-    "groceries",
-    "hiked",
-    "hours",
-    "house",
-    "inflation",
-    "kevin",
-    "later",
-    "november",
-    "out",
-    "rates",
-    "rising",
-    "showed",
-    "treasuries",
-    "warsh",
-    "white",
-    "wiping"
    ]
   },
   "012789f4d428": {
@@ -2140,6 +2085,23 @@
     "mortgage",
     "rates",
     "year"
+   ]
+  },
+  "0a9982765e26": {
+   "t": 1797270560.094476,
+   "tk": null,
+   "w": [
+    "dinner",
+    "fox",
+    "g20",
+    "guest",
+    "huang",
+    "jensen",
+    "list",
+    "not",
+    "nvda",
+    "nvidia",
+    "reps"
    ]
   },
   "0b0d8642d4b4": {
@@ -3116,6 +3078,39 @@
     "months",
     "racks",
     "two"
+   ]
+  },
+  "289de168b047": {
+   "t": 1797270560.094476,
+   "tk": null,
+   "w": [
+    "aapl",
+    "apple",
+    "asks",
+    "ballroom",
+    "blumenthal",
+    "comcast",
+    "companies",
+    "donations",
+    "dozen",
+    "exchange",
+    "favorable",
+    "googl",
+    "google",
+    "house",
+    "including",
+    "letters",
+    "made",
+    "microsoft",
+    "mobile",
+    "msft",
+    "senator",
+    "they",
+    "tmus",
+    "treatment",
+    "trump",
+    "two",
+    "white"
    ]
   },
   "29280e42dab3": {
@@ -4530,24 +4525,6 @@
     "six"
    ]
   },
-  "4a8e803bd75a": {
-   "t": 1796924923.724471,
-   "tk": null,
-   "w": [
-    "5",
-    "6",
-    "agnico",
-    "eagle",
-    "gold",
-    "market",
-    "metals",
-    "miners",
-    "precious",
-    "sinks",
-    "slide",
-    "wheaton"
-   ]
-  },
   "4ab4b1222618": {
    "t": 1797266854.120751,
    "tk": null,
@@ -5631,21 +5608,6 @@
     "preservation",
     "seeks",
     "senator"
-   ]
-  },
-  "6d7d448947dc": {
-   "t": 1796924923.724471,
-   "tk": null,
-   "w": [
-    "cements",
-    "expectations",
-    "fed",
-    "hikes",
-    "inflation",
-    "market",
-    "november",
-    "slide",
-    "today"
    ]
   },
   "6ecd74a74a6d": {
@@ -8100,22 +8062,6 @@
     "top"
    ]
   },
-  "babe7097b998": {
-   "t": 1796924923.724471,
-   "tk": null,
-   "w": [
-    "bull",
-    "fed",
-    "hike",
-    "interest",
-    "latest",
-    "likely",
-    "market",
-    "rate",
-    "survive",
-    "why"
-   ]
-  },
   "baf084cee9ca": {
    "t": 1797024824.418119,
    "tk": null,
@@ -8203,22 +8149,6 @@
     "quiet",
     "street",
     "valuing",
-    "wall"
-   ]
-  },
-  "bf9337779b24": {
-   "t": 1796924923.724471,
-   "tk": null,
-   "w": [
-    "bets",
-    "build",
-    "fears",
-    "hike",
-    "jolt",
-    "rate",
-    "renewed",
-    "tech",
-    "tumbles",
     "wall"
    ]
   },
@@ -8916,6 +8846,28 @@
     "que",
     "ralentit",
     "électricité"
+   ]
+  },
+  "d2914fc780ed": {
+   "t": 1797270560.094476,
+   "tk": null,
+   "w": [
+    "1",
+    "13f",
+    "3",
+    "774",
+    "apple",
+    "billion",
+    "billionaire",
+    "charles",
+    "investment",
+    "led",
+    "management",
+    "microsoft",
+    "nvidia",
+    "portfolio",
+    "reported",
+    "schwab"
    ]
   },
   "d2eb82286b25": {
