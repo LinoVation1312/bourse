@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797020100.104741,
-   "title": "Bitdeer Technologies Group sheds 11% amid soft crypto trading (BTDR:NASDAQ)",
-   "ts": 1797019440.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTVptZGh4TWNwOENHazIzYnRfem85UHBhclB0c3lhamQxOTZ5S2xnU1NjaV9XVzROSTdBYnFBU3RtSWxNeDBFei1zUkxzZDdDaWRIZ0lwalNJVmFIaXlkeGNYZG05R0xrVEpfWWhsQVpQYUt0VVhfeDdPd2F5cC0wcTJNYXd0ZmNNLUlISk9KS3hBaTFrR2xkVFZTSzNUVUE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Cryptonews.net",
-   "t": 1797020100.104741,
-   "title": "Bitcoin's 2022 Repeat Threatens U.S. Stocks With 20% Correction",
-   "ts": 1797019425.0,
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXRWt0LWtMTlVKZThOTmNFbmdaakk2ckljWHZLNlY3RW9hZHVObUF1MUFHLUxnRFBvOXgtQ2V5Z1A2N1pLbXd2WVJLZ3Rrek5UUG94NGdES3U?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797020100.104741,
-   "title": "Fed to buy $10 billion of bills for reserve management.|FJ",
-   "ts": 1797019399.0,
-   "url": "https://t.me/FinancialJuice/153011"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Boursorama",
    "t": 1797020100.104741,
    "title": "Meta bondit, JPMorgan en fait l'un de ses favoris pour 2027",
@@ -979,6 +952,33 @@
    "title": "DeepSeek upgrades flash model using NVIDIA and Huawei chips - Report $NVDA|FJ",
    "ts": 1797249496.0,
    "url": "https://t.me/FinancialJuice/153155"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Bloomberg",
+   "t": 1797250972.787436,
+   "title": "Default Rate for Private Credit’s Small Borrowers Is Spiking Up",
+   "ts": 1797247045.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/default-rate-for-private-credit-s-small-borrowers-is-spiking-up"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797250972.787436,
+   "title": "Cathie Wood's weekly update: trims Shopify and Meta, adds to AMD and aerospace stocks (ARKK:BATS)",
+   "ts": 1797250534.0,
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNc0dmRVNIcGd0cWpIdW1NWVFKRzRqdEhXVzQtb3pHYkRnSnNUX2p5dThuTm5nVXA2VGJfeHR6dWRYb2FoZjBJZnZFUEdhSjRqWW9YTXpvY294di15aWxLQ0pKelNMMmxMazEyd3dKR1NaRG9HaFgtemxUbzFBeU9HUFZuMzBic29NUzJZRmJ3eDFqR21hQW8tTHhnd1lIc1VhZXJUczRFeHFvbVp0c2RPcUtLN2ZXSXpNcENnYVl2eEtjdllfTUF1bnJka0U5bWt2c3d6UTJWLUZCVnR2ODBRMEl4T0F2XzZpLVBsV1FQaUF3dll4TkdaVmV5SThxZVpDbG15SEtrZms4TlJRTXRlNWIyUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797250972.787436,
+   "title": "G20 Diplomacy Begins & Meta Hit By Outages",
+   "ts": 1797249189.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-14/the-pulse-12-14-2026-video"
   }
  ],
  "journal": [],
@@ -1022,9 +1022,9 @@
   "02538747952a": 1796998635.526393,
   "028f3357bed7": 1797022135.80063,
   "02de5df65b3c": 1796932116.486453,
+  "02e5423f484e": 1797250972.787436,
   "02e73faa6f1a": 1797007373.950651,
   "0353211b8dd0": 1796907672.945785,
-  "037a263c800b": 1796904056.343537,
   "039fa8b28e80": 1796917585.11023,
   "0407a67bd32e": 1796977395.375637,
   "044c47e5a30c": 1796977395.375637,
@@ -1099,7 +1099,6 @@
   "1f49982812fb": 1796986551.305922,
   "1f7a3c1e53bf": 1796918826.061502,
   "203abd38d45d": 1796916600.046374,
-  "20da909144b9": 1796904056.343537,
   "20e157543df0": 1796997659.733308,
   "210788e69bc2": 1796906487.036059,
   "210cae2e8c08": 1796978753.007029,
@@ -1257,6 +1256,7 @@
   "5dd3d34a247e": 1797000042.851609,
   "5de6f9778830": 1796915451.944164,
   "5df7a01b3e34": 1796973487.727859,
+  "5e6e36edc55f": 1797250972.787436,
   "5ef814c8f047": 1796932116.486453,
   "600e85de2f83": 1796917585.11023,
   "61bf26d5b9df": 1796929307.191961,
@@ -1270,6 +1270,7 @@
   "66ee4b4af83f": 1796927827.704776,
   "6725e4ec6b3f": 1796994911.835534,
   "6793bc071495": 1796930074.099285,
+  "68635ca5dc93": 1797250972.787436,
   "6a033f13a2db": 1796985127.633471,
   "6a2a29f96090": 1797000914.559362,
   "6a5996805f00": 1796930686.495408,
@@ -1347,7 +1348,6 @@
   "87a57726de3c": 1797000914.559362,
   "87c194e1ce37": 1797237455.693062,
   "88551b43a760": 1796916600.046374,
-  "895da41aa2ba": 1796904056.343537,
   "8992269e1d57": 1796929307.191961,
   "8adad557570c": 1796976293.29917,
   "8b7b60ec318a": 1797000914.559362,
@@ -1450,7 +1450,6 @@
   "b94756e85c05": 1797000914.559362,
   "ba3088f35f88": 1797002281.636215,
   "ba50eb2d406b": 1796991688.622074,
-  "ba56e3c218b1": 1796904056.343537,
   "ba5e3e756505": 1796916600.046374,
   "babe7097b998": 1796924923.724471,
   "baf084cee9ca": 1797024824.418119,
@@ -1545,7 +1544,6 @@
   "dfd39e644adf": 1797021277.722789,
   "dfdf21caeb2b": 1797016741.326097,
   "e0035847b008": 1797006728.523109,
-  "e032b4da951b": 1796904056.343537,
   "e045605936ef": 1796999379.780604,
   "e04bf0345612": 1796994911.835534,
   "e0c499efff1d": 1796907258.064424,
@@ -1620,6 +1618,7 @@
   "fecee9c52c16": 1797013118.568981,
   "fedbb233ab4c": 1796987145.00747,
   "ff0966a09108": 1797236543.491375,
+  "ff48090982aa": 1797250972.787436,
   "ffbef8f0046b": 1796975725.599757,
   "ffcbcf4ba688": 1796972426.019355,
   "fff4da9c33df": 1797006728.523109
@@ -1869,6 +1868,19 @@
     "trump"
    ]
   },
+  "02e5423f484e": {
+   "t": 1797250972.787436,
+   "tk": null,
+   "w": [
+    "borrowers",
+    "credit",
+    "default",
+    "private",
+    "rate",
+    "small",
+    "spiking"
+   ]
+  },
   "02e73faa6f1a": {
    "t": 1797007373.950651,
    "tk": null,
@@ -1918,18 +1930,6 @@
     "taiwan",
     "top",
     "year"
-   ]
-  },
-  "037a263c800b": {
-   "t": 1796904056.343537,
-   "tk": null,
-   "w": [
-    "all",
-    "cpi",
-    "eyes",
-    "fed",
-    "hiked",
-    "now"
    ]
   },
   "039fa8b28e80": {
@@ -2958,28 +2958,6 @@
     "nvidia",
     "problem",
     "visualization"
-   ]
-  },
-  "20da909144b9": {
-   "t": 1796904056.343537,
-   "tk": null,
-   "w": [
-    "90",
-    "around",
-    "before",
-    "disrupted",
-    "east",
-    "equal",
-    "exports",
-    "february",
-    "iran",
-    "middle",
-    "oil",
-    "opec",
-    "output",
-    "rate",
-    "survey",
-    "war"
    ]
   },
   "20e157543df0": {
@@ -5364,6 +5342,18 @@
     "tech"
    ]
   },
+  "5e6e36edc55f": {
+   "t": 1797250972.787436,
+   "tk": null,
+   "w": [
+    "begins",
+    "diplomacy",
+    "g20",
+    "hit",
+    "meta",
+    "outages"
+   ]
+  },
   "61bf26d5b9df": {
    "t": 1796929307.191961,
    "tk": null,
@@ -5536,6 +5526,24 @@
     "methode",
     "plunge",
     "save"
+   ]
+  },
+  "68635ca5dc93": {
+   "t": 1797250972.787436,
+   "tk": null,
+   "w": [
+    "adds",
+    "aerospace",
+    "amd",
+    "arkk",
+    "bats",
+    "cathie",
+    "meta",
+    "shopify",
+    "trims",
+    "update",
+    "weekly",
+    "wood"
    ]
   },
   "6a033f13a2db": {
@@ -6743,21 +6751,6 @@
     "rules",
     "street",
     "wall"
-   ]
-  },
-  "895da41aa2ba": {
-   "t": 1796904056.343537,
-   "tk": null,
-   "w": [
-    "1",
-    "25",
-    "beat",
-    "billion",
-    "buyback",
-    "chewy",
-    "earnings",
-    "expansion",
-    "surge"
    ]
   },
   "8992269e1d57": {
@@ -8252,21 +8245,6 @@
     "worried"
    ]
   },
-  "ba56e3c218b1": {
-   "t": 1796904056.343537,
-   "tk": null,
-   "w": [
-    "0",
-    "06",
-    "fed",
-    "hikes",
-    "inches",
-    "rates",
-    "rise",
-    "singapore",
-    "sti"
-   ]
-  },
   "ba5e3e756505": {
    "t": 1796916600.046374,
    "tk": null,
@@ -9632,20 +9610,6 @@
     "still",
     "updates",
     "week"
-   ]
-  },
-  "e032b4da951b": {
-   "t": 1796904056.343537,
-   "tk": null,
-   "w": [
-    "500",
-    "awaited",
-    "decision",
-    "fed",
-    "fell",
-    "futures",
-    "rate",
-    "traders"
    ]
   },
   "e045605936ef": {
