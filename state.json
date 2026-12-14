@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "PrimeXBT",
-   "t": 1797022135.80063,
-   "title": "Meta Stock Jumps More Than 9% in a Down Week as Muse and JPMorgan Lift Sentiment",
-   "ts": 1797019331.0,
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSlF5WHkxT09ZTHJCVkVPQmJhcXFabmlZZE1yRW56Q2FmQlVxYUppb3NzRU5FQ1U1NE5nT0lKWVk5bFpYcVZBZkJtQm9QNlNaWW5xTjZzYTZndXJsQTFuVFV2cG9CUkVTcmwtZVdHY2JidDd4OFRraEdmeU0xcVhPdC1JMkVxMGNqOURCN0JDQzVyOEthZ3ZQXzRiRko3VUdNZ1ctb2ZiZl80UQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1797022135.80063,
@@ -979,6 +970,15 @@
    "title": "Apple Hits $4.96T at 37x Earnings—Meta’s 3.64B Users Cost Half as Much",
    "ts": 1797250549.0,
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYW1OR1RiZVJtQzk4cVlBcEh2dTRtS2x1OFc5ZHFkbXpoWlhyYk8xSlFjdVZDdW4wcHlLOHNZLWpVZ1BkbHVoNTdSd1BpN1FOTk9VOVJyRWxGUzRxbG9qNEl6OXB4dWtuemZUSTY2OElxWHA1c1BEYkM0NzFPdlJvVndqY0gwcEN4Tmlobnl3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Le Revenu",
+   "t": 1797253204.138526,
+   "title": "Intelligence Artificielle : un sérieux coup de frein commercial pour OpenAI",
+   "ts": 1797252300.0,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNnBzTE5LV2VTVFV5cUZqSG1PVG80dTd0cHJjVDRMdGpPV1JsTm1tam5hSHE0ZEhUN3hTTE96MFBXRnFaTVlLOUtKU1AyX2hqXzRGX0NwNkNzSXYyOE5SRnJNOXROMmZrQ0RvaVFkUHRHWlF1OWo3dktqaVZqa0dKbUpDMHRhWmhfWmdMWTBySVMzanFKWnA5QmwzRUo5c3VDRUR5OGhfUms3OUUtV0w0NEUwNjZJSjFmNlBHc2MwV21XRzYzVnJKMWZqTmQ?oc=5"
   }
  ],
  "journal": [],
@@ -1091,7 +1091,6 @@
   "1bca83017d19": 1796983618.148315,
   "1c75d763fb0e": 1796938822.442275,
   "1c75ef4a1e74": 1797252800.174967,
-  "1cb95ce2ea1a": 1796907258.064424,
   "1cf17c8cb843": 1797007373.950651,
   "1dc7cbc2444a": 1796909418.591906,
   "1e96e83baf96": 1797230444.696553,
@@ -1122,7 +1121,6 @@
   "25bacb678071": 1796982087.115172,
   "25ce256b2940": 1797010163.247597,
   "27390e95d445": 1796910922.523479,
-  "275154c24005": 1796907258.064424,
   "275dafa7492c": 1796913175.46386,
   "27f483767a73": 1796985680.685472,
   "2835688b9dcd": 1796925896.223186,
@@ -1136,6 +1134,7 @@
   "2be693ada92a": 1796920299.856689,
   "2c89561d3ca5": 1796996372.513144,
   "2d543ea843b1": 1796928437.565915,
+  "2e240cf0f14c": 1797253204.138526,
   "2f01028ec238": 1796970119.03879,
   "2f15f664542f": 1797248763.363413,
   "2f24c806bb66": 1796931137.370469,
@@ -1330,7 +1329,6 @@
   "819ab68a4ce3": 1796997659.733308,
   "81c15b1298c8": 1796913175.46386,
   "82ad61e933fd": 1796914222.69716,
-  "82ff9def2930": 1796907258.064424,
   "83753d15bc3e": 1796938822.442275,
   "838ad254339b": 1796933127.292036,
   "83aaf20e8295": 1797000478.062952,
@@ -1547,7 +1545,6 @@
   "e0035847b008": 1797006728.523109,
   "e045605936ef": 1796999379.780604,
   "e04bf0345612": 1796994911.835534,
-  "e0c499efff1d": 1796907258.064424,
   "e10661626262": 1797021277.722789,
   "e125a2819119": 1797020100.104741,
   "e18ec386dd54": 1797012009.535308,
@@ -2887,20 +2884,6 @@
     "users"
    ]
   },
-  "1cb95ce2ea1a": {
-   "t": 1796907258.064424,
-   "tk": null,
-   "w": [
-    "33",
-    "8",
-    "aerovironment",
-    "beat",
-    "earnings",
-    "outlook",
-    "raised",
-    "surges"
-   ]
-  },
   "1dc7cbc2444a": {
    "t": 1796909418.591906,
    "tk": null,
@@ -3341,20 +3324,6 @@
     "treasuries"
    ]
   },
-  "275154c24005": {
-   "t": 1796907258.064424,
-   "tk": null,
-   "w": [
-    "australie",
-    "autres",
-    "dans",
-    "géants",
-    "sanctionné",
-    "tech",
-    "tiktok",
-    "viseur"
-   ]
-  },
   "275dafa7492c": {
    "t": 1796913175.46386,
    "tk": null,
@@ -3522,6 +3491,19 @@
     "jump",
     "sales",
     "surge"
+   ]
+  },
+  "2e240cf0f14c": {
+   "t": 1797253204.138526,
+   "tk": null,
+   "w": [
+    "artificielle",
+    "commercial",
+    "coup",
+    "frein",
+    "intelligence",
+    "openai",
+    "sérieux"
    ]
   },
   "2f01028ec238": {
@@ -6458,25 +6440,6 @@
     "next",
     "rate",
     "will"
-   ]
-  },
-  "82ff9def2930": {
-   "t": 1796907258.064424,
-   "tk": null,
-   "w": [
-    "10",
-    "broadcom",
-    "cpi",
-    "dow",
-    "due",
-    "earnings",
-    "fall",
-    "filing",
-    "futures",
-    "inflation",
-    "jones",
-    "nvidia",
-    "strong"
    ]
   },
   "83753d15bc3e": {
@@ -9674,21 +9637,6 @@
     "upside",
     "week",
     "what"
-   ]
-  },
-  "e0c499efff1d": {
-   "t": 1796907258.064424,
-   "tk": null,
-   "w": [
-    "10",
-    "barron",
-    "daily",
-    "december",
-    "fed",
-    "hikes",
-    "inflation",
-    "market",
-    "nvidia"
    ]
   },
   "e10661626262": {
