@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 4,
-   "src": "24/7 Wall St.",
-   "t": 1797258160.889316,
-   "title": "'Oracle's a White Knuckle Sort of Moment,' Says Dan Ives. Oracle Stock Has Plunged 49% This Year on Fears Over Its Huge OpenAI Bet",
-   "ts": 1797257520.0,
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONGplU2dFSVlSUTkwb3NySFVfekRmWThPV1lDRk92MVhxeTFsVTFrVHJHN1pHNm9VMHhzTjB0Y1ZRSW1UVHFvY203TWNha0N1NGRVUjZFLTN0UElQMmVLNW1RUWU4M2s2eXo1Y2lDZk5paUdSbjB0T3pnYUs1V0RrRUdGQk5OSEpHeGMzeHlISE9meXAyVWpWTk41YndSRjc2V2p5T2xMbVEyRF82WjVGbjVRRDFZWWRrRHhVeGJEZ2RCQi1QR0hIV1pkamVtbmlMalZmblU3X1hxLW45NThBQkZmQXQ2MmR4NEhfTGJGYjAtNUtWZXloT0V2RjI?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Finbold",
-   "t": 1797258936.832249,
-   "title": "Jensen Huang’s next $1 trillion company just got a major Wall Street upgrade",
-   "ts": 1797258063.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaE9jd0NVRXduRnFXNDlfMV9kb1NsWXNRcVo3VGJDNm5hRlJxbk42YTJpd1NpN1I4VzVnM1ZKdmViMjhzT1d6azZvVnQ2aTNsZUdaVTE4VTVjNnRZeEFlWFRkQ0hWSnRuN1FFSmRWNXVZN29JSjVvZUo2UmRTR3VzSFpQMi1scndzckpabGV6U1VWY1VOQndCU3VoOA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1797260014.847268,
-   "title": "Larsen and Toubro: Nvidia holds 14.04% shareholding in LTN Compute; Vyoma holds 85.96% $NVDA|FJ",
-   "ts": 1797259302.0,
-   "url": "https://t.me/FinancialJuice/153202"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Financial Times",
@@ -979,6 +952,33 @@
    "title": "When The World Loves Your Shoes, Your Stock Drops 20%",
    "ts": 1797272473.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcEgzbmZOMlhEdmlDZTNpbENOXzVVbktqWUp2dno1Z2p4QTBPaU85NkhUaFpuVWJQanBkSHc5YWFRN0loU043VmdtTFdkYURIbXBxOGVKNkNGenJFMDBnWEIydVhjTDdZNVFEYzNwU0oxUU9KWnMxOGtjOFV3eUw0TlJreWpQYnU3czFSSzlMdUFLN0ExQTMzZnZR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Yahoo Finance",
+   "t": 1797275751.299435,
+   "title": "IBM Is Up 11% in a Month on Quantum. Its CEO Calls the $30 Billion Projection “Likely a Conservative Number”",
+   "ts": 1797273961.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMzZGUlpnZkVBOHN3cnN3UnZMUnEzZEM5WVlOaFpKT1VfT3pRY0cxNjh2Ykk3ajltZE9JUzFzdzZBT1VtZmEyVWJrOU1mTFVNUHgzeDlJS254clM2MWlUcmJxdEFxTlVqSnM0MjFRMFpXbW5tRHNKejdFbGN1aE52emZHR0FpM2hNOEhnLTJ1RmlnT3M?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797275751.299435,
+   "title": "She’s 74 When Stocks Fall 30% and Her Required IRA Withdrawal Comes Due. All 15 Crashes Since 1929 Recovered, and She Doesn’t Have to Sell to Wait for This One",
+   "ts": 1797274922.0,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcVJ0MDlBNVl6QURaSGIxdmQ5ekhmNFhMWHd4ZWdORnVxNElFOHIxN2FGYlI2UzBFZmxlbURUUTJjNWRic0tKclNhS1dGZ19HaWVoYWw3dXd0UFhtSThxeE9jVkZSTG01em9pZVN6UnUxYnZCRXoxTzhnOWdtVWd4aDk1ekFtZHc3ZjlQQWpONA?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797275751.299435,
+   "title": "Datadog Soars 8%, Snowflake Up 5% as Software Stocks Rebound Without Company News",
+   "ts": 1797272663.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYkNmeDhva0hsNDJ6NDhUMnhnd0VkTElQYTl6dW84WXNQaDlaekZILVNka1JadjIyRlNqeHZvSjdDa1lBb1pybjVpbmtpTFVtanktVEl6X3FTSnQ4cUhwTVhiRnJ2QjNhNl81dGVhdEQyNlFZeEQ0RjdDMFl6VkRIVHlHWVJEY3hJN2RxS2pBSTJvQ1E2SThZ?oc=5"
   }
  ],
  "journal": [],
@@ -1016,6 +1016,7 @@
   "008ad7e8fc6f": 1797256168.824923,
   "009ed736f3aa": 1797239443.561615,
   "00b066855c2d": 1797230444.696553,
+  "00d4fdf247c1": 1797275751.299435,
   "012789f4d428": 1796939713.95455,
   "01a6182469fc": 1797255708.009336,
   "01dbd04e2279": 1797230444.696553,
@@ -1066,10 +1067,10 @@
   "11f8a028e3d9": 1797267632.187382,
   "129041708a87": 1796975313.293692,
   "12f8a61d4d8f": 1797265881.224548,
+  "13302515fe1b": 1797275751.299435,
   "13bd8ef60ad1": 1797022135.80063,
   "141bd227c2de": 1797002994.731481,
   "14e11dd3869b": 1797268490.150882,
-  "158b447a9e07": 1796930074.099285,
   "1681525f5941": 1796970119.03879,
   "16b2f1cd22ce": 1797012009.535308,
   "170fe40cbe71": 1797027371.198374,
@@ -1246,7 +1247,6 @@
   "65e16117a138": 1796996372.513144,
   "6660e1cd1159": 1797245926.14209,
   "6725e4ec6b3f": 1796994911.835534,
-  "6793bc071495": 1796930074.099285,
   "68635ca5dc93": 1797250972.787436,
   "6a033f13a2db": 1796985127.633471,
   "6a2a29f96090": 1797000914.559362,
@@ -1350,6 +1350,7 @@
   "96953066a39a": 1797273336.279095,
   "96ce72507f00": 1797265881.224548,
   "987bdb7d0119": 1796992718.225479,
+  "99d9aa1f9e19": 1797275751.299435,
   "9a07c4383909": 1797013118.568981,
   "9bd8c2e7d395": 1796985127.633471,
   "9ccbf6f7fa19": 1796935043.854364,
@@ -1465,7 +1466,6 @@
   "cd0b7c62c58b": 1797010163.247597,
   "cd7fd3474031": 1797264177.984787,
   "cdac364b3d69": 1797258160.889316,
-  "cdcbc6a08a06": 1796930074.099285,
   "ce0f18e8629d": 1796931137.370469,
   "cee18c558f2e": 1797275062.201672,
   "d05424d6fa15": 1797273336.279095,
@@ -1664,6 +1664,34 @@
     "pointing",
     "price",
     "rare"
+   ]
+  },
+  "00d4fdf247c1": {
+   "t": 1797275751.299435,
+   "tk": null,
+   "w": [
+    "15",
+    "1929",
+    "30",
+    "74",
+    "all",
+    "comes",
+    "crashes",
+    "doesn",
+    "due",
+    "fall",
+    "have",
+    "her",
+    "ira",
+    "one",
+    "recovered",
+    "required",
+    "sell",
+    "she",
+    "since",
+    "wait",
+    "when",
+    "withdrawal"
    ]
   },
   "012789f4d428": {
@@ -2369,6 +2397,24 @@
     "quantum"
    ]
   },
+  "13302515fe1b": {
+   "t": 1797275751.299435,
+   "tk": null,
+   "w": [
+    "11",
+    "30",
+    "billion",
+    "calls",
+    "ceo",
+    "conservative",
+    "ibm",
+    "likely",
+    "month",
+    "number",
+    "projection",
+    "quantum"
+   ]
+  },
   "13bd8ef60ad1": {
    "t": 1797022135.80063,
    "tk": null,
@@ -2414,26 +2460,6 @@
     "launches",
     "meta",
     "openai"
-   ]
-  },
-  "158b447a9e07": {
-   "t": 1796930074.099285,
-   "tk": null,
-   "w": [
-    "1500",
-    "2",
-    "3",
-    "board",
-    "drove",
-    "federal",
-    "just",
-    "market",
-    "points",
-    "reserve",
-    "social",
-    "trillion",
-    "trump",
-    "truth"
    ]
   },
   "1681525f5941": {
@@ -5184,20 +5210,6 @@
     "wrap"
    ]
   },
-  "6793bc071495": {
-   "t": 1796930074.099285,
-   "tk": null,
-   "w": [
-    "28",
-    "centers",
-    "couldn",
-    "data",
-    "electronics",
-    "methode",
-    "plunge",
-    "save"
-   ]
-  },
   "68635ca5dc93": {
    "t": 1797250972.787436,
    "tk": null,
@@ -6819,6 +6831,22 @@
     "sees",
     "selloff",
     "strike"
+   ]
+  },
+  "99d9aa1f9e19": {
+   "t": 1797275751.299435,
+   "tk": null,
+   "w": [
+    "5",
+    "8",
+    "company",
+    "datadog",
+    "news",
+    "rebound",
+    "snowflake",
+    "soars",
+    "software",
+    "without"
    ]
   },
   "9bd8c2e7d395": {
@@ -8476,18 +8504,6 @@
     "sort",
     "white",
     "year"
-   ]
-  },
-  "cdcbc6a08a06": {
-   "t": 1796930074.099285,
-   "tk": null,
-   "w": [
-    "concerns",
-    "interest",
-    "live",
-    "market",
-    "plunges",
-    "rate"
    ]
   },
   "ce0f18e8629d": {
