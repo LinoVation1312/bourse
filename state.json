@@ -261,51 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1797263261.635928,
-   "title": "Nasdaq climbs nearly 1% as tech stocks rebound from last week’s rout, led by Anthropic: Live updates",
-   "ts": 1797262042.0,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjM2tpaTFfbndoRkc0Yzk5dXp2elo2NmtDSUdPaVJLZTliOHphc25XLVRkMl9qMzduYkMtMXhkQmxORE9yd0xqRk1sLVFaN2Ryel9JN3hUNi05b2xEWFhxWXUyTS1lRzBkeGVGSnBYdHd3bHE1Ynpj0gF8QVVfeXFMUFJBdHR4aVVhZ1REZEN0WjRQUVUyMExIanU5ZUNvRFBTZVpzN1JveG5FX0xrRXJHel83OHZsNEhWY21ZSk5qcjZLOHFvWFZ1NHd0Q1poaXJOY0NCckVvZklDQnh1ZGh5OGwwczlYbks3WnA0b3ZoT3NpMDdsZg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Bloomberg",
-   "t": 1797263709.294262,
-   "title": "Canadian Dollar Faces Further Weakness After Cooling Inflation",
-   "ts": 1797263274.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/canadian-dollar-faces-further-weakness-after-cooling-inflation"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797263709.294262,
-   "title": "MarketAxess (MKTX) Agrees to $6 Billion Acquisition by Intercontinental Exchange",
-   "ts": 1797262550.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcWRiaVM0Z0VzS1o2dFhEVlBDS2kzdDdKSDJkSEhvZXp4bnpJWUpfTUZVWUo1SnNJaEhCZm0yMlVHV1FUbUdQdFBKTk1EYjF0QWNxNGQxakgwd3RSQnc1a0tWSDRzekt1ZWNhbnNLX2luQVRPcHRVcGJKYU5JdmRxMXU1RWtGdVVBbmVsZ2t1My04VllOZzBZQU9SWGFmdFk?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797263709.294262,
-   "title": "Nio Soars 8% as Chinese EV Stocks Rally on Policy Hopes, Great Wall’s “Massive Tax Refund Subsidy”",
-   "ts": 1797262167.0,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUFNuYkVYYlNDR2lZVk5TcllaaE9jcklFVXlLX3ZlWGpYRWlFdUd1Uk9HdloyWVgwQlpuNUdIa1hlQXBlM1Rxemo2OVA5cU5NSFB2bHZrVzdSb2s0VV9zWGFSSzlpQ1lFSTJxdVN1Z2VmLXZoV0JWUGM4cTJydVB4S0N2RE5hN2ZnQ0JRQlRSblE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1797264177.984787,
-   "title": "Standard Nuclear gains 13%, rebounding after a three-day slide (STDN)",
-   "ts": 1797263856.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVZ0ZXd1eHV6OTVjckVMTVNkUXNoaGJxdkc3Zl9kXzBDRmRsQkFlUllXV0VDdDY2LWFOWV9YajdRdU5VazN2cndiT0NxaXlkaTlCVU0tOVRXSWZvVHBJVEVMYXlPYWV3UGRXTFVGamFHX1pKaVJER3hlNTl1ZFQzNjlYbEpJdVVPZUtIcEVVRWJjeEthdDVKVV9tNkdjNWM?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "Seeking Alpha",
@@ -979,6 +934,51 @@
    "title": "China Tariff Cuts Could Move Diageo Stock And Other Consumer Exporters",
    "ts": 1797278956.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaW04enBTWHV6cUg1WlJ5eUtKOHd2eXVZUE9TTU5aaW03dVhfQlQyLVFEVHlFZ0ROeEV4R0wtbG9PeDJpUmx4RFZ1MzItNXRKamNaVURicHVmYlNkS2gtOUlCdHZmUkppV1NUaHd5Z09tdlZKZjk1TkRXcl82YnhQbzBfZGI2elNCWDctSWVrZVo3QVVRcGZDOA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1797282659.038321,
+   "title": "$ORCL Oracle Q2 Earnings & Q3/FY Guidance Adjusted Revenue $22.09B, est. $21.31B Adjusted EPS $2.04, est. $1.89 Adjusted Operating Income $9.34B, est. $8.58B Adjusted Operating Margin 42%, est. 40.3% Cloud Revenue (IaaS + SaaS) $14.33B, est. $13.39B Cloud Infrastructure Revenue (IaaS) $10.04B, est. $9.06B Cloud Applications Revenue (SaaS) $4.29B, est. $4.30B Software Revenue $5.64B, est. $5.69B So",
+   "ts": 1797282425.0,
+   "url": "https://t.me/FinancialJuice/153326"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "CNBC",
+   "t": 1797282659.038321,
+   "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+   "ts": 1797282575.0,
+   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797282659.038321,
+   "title": "Meta signs AI MoUs with Vietnam ministries in deal - White House $META|FJ",
+   "ts": 1797282219.0,
+   "url": "https://t.me/FinancialJuice/153325"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797282659.038321,
+   "title": "S. KOREAN EXPORT PRICE YOY ACTUAL 30.7% (FORECAST -, PREVIOUS 36.7% ,REVISION 37.3%) $MACRO|FJ",
+   "ts": 1797282034.0,
+   "url": "https://t.me/FinancialJuice/153322"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797282659.038321,
+   "title": "S. KOREAN IMPORT PRICE YOY ACTUAL 6.8% (FORECAST -, PREVIOUS 13.5% ,REVISION 14.0%) $MACRO|FJ",
+   "ts": 1797282032.0,
+   "url": "https://t.me/FinancialJuice/153321"
   }
  ],
  "journal": [],
@@ -1042,6 +1042,7 @@
   "0a6aa12b5c44": 1797264177.984787,
   "0a93fd1eb9d1": 1796988568.219816,
   "0a9982765e26": 1797270560.094476,
+  "0b06409a06bd": 1797282659.038321,
   "0b0d8642d4b4": 1797264177.984787,
   "0b6574a09d68": 1796985127.633471,
   "0b850aaaa75c": 1797235135.102801,
@@ -1202,6 +1203,7 @@
   "51a1110cf2ba": 1796939277.191817,
   "51a112273f18": 1797266854.120751,
   "52c8ff3105cb": 1797270110.145981,
+  "53bb050d7a52": 1797282659.038321,
   "551addd235a4": 1796992718.225479,
   "55ab746ff770": 1797266415.527248,
   "56f83f6bb623": 1797266415.527248,
@@ -1285,6 +1287,7 @@
   "7bc6dfa3aecb": 1797265881.224548,
   "7bd38d220f0e": 1797255708.009336,
   "7be262475872": 1797004966.954673,
+  "7ca6ead8272c": 1797282659.038321,
   "7ddad02ed93d": 1797001447.839576,
   "7f66fcfcd8cc": 1797252022.212932,
   "7f6c628ae306": 1797017296.936412,
@@ -1420,6 +1423,7 @@
   "c1cd5cc969e6": 1796938311.493186,
   "c1f3bd1bdb39": 1797004966.954673,
   "c2d38ebd7bce": 1797001447.839576,
+  "c34e2f18ea67": 1797282659.038321,
   "c374e95a54a7": 1797002281.636215,
   "c3b541bafa7a": 1796975725.599757,
   "c42334dc06e0": 1797228455.460941,
@@ -1482,6 +1486,7 @@
   "de59c2a3fa07": 1797000914.559362,
   "de7a67c2ddeb": 1797020770.469892,
   "def76274dfb0": 1797249555.880839,
+  "df78e90836ce": 1797282659.038321,
   "df968f576349": 1797020100.104741,
   "dfb0fabcc3db": 1796938311.493186,
   "dfcdca39d250": 1797009564.926696,
@@ -2041,6 +2046,20 @@
     "nvda",
     "nvidia",
     "reps"
+   ]
+  },
+  "0b06409a06bd": {
+   "t": 1797282659.038321,
+   "tk": null,
+   "w": [
+    "deal",
+    "house",
+    "meta",
+    "ministries",
+    "mous",
+    "signs",
+    "vietnam",
+    "white"
    ]
   },
   "0b0d8642d4b4": {
@@ -4458,6 +4477,57 @@
     "spx"
    ]
   },
+  "53bb050d7a52": {
+   "t": 1797282659.038321,
+   "tk": null,
+   "w": [
+    "04",
+    "04b",
+    "06b",
+    "09b",
+    "1",
+    "10",
+    "13",
+    "14",
+    "2",
+    "21",
+    "22",
+    "29b",
+    "3",
+    "30b",
+    "31b",
+    "33b",
+    "34b",
+    "39b",
+    "4",
+    "40",
+    "42",
+    "5",
+    "58b",
+    "64b",
+    "69b",
+    "8",
+    "89",
+    "9",
+    "adjusted",
+    "applications",
+    "cloud",
+    "earnings",
+    "eps",
+    "est",
+    "guidance",
+    "iaas",
+    "income",
+    "infrastructure",
+    "margin",
+    "operating",
+    "oracle",
+    "orcl",
+    "revenue",
+    "saas",
+    "software"
+   ]
+  },
   "551addd235a4": {
    "t": 1796992718.225479,
    "tk": null,
@@ -5804,6 +5874,26 @@
     "raise",
     "rates",
     "set"
+   ]
+  },
+  "7ca6ead8272c": {
+   "t": 1797282659.038321,
+   "tk": null,
+   "w": [
+    "3",
+    "30",
+    "36",
+    "37",
+    "7",
+    "actual",
+    "export",
+    "forecast",
+    "korean",
+    "macro",
+    "previous",
+    "price",
+    "revision",
+    "yoy"
    ]
   },
   "7f66fcfcd8cc": {
@@ -7779,6 +7869,27 @@
     "year"
    ]
   },
+  "c34e2f18ea67": {
+   "t": 1797282659.038321,
+   "tk": null,
+   "w": [
+    "0",
+    "13",
+    "14",
+    "5",
+    "6",
+    "8",
+    "actual",
+    "forecast",
+    "import",
+    "korean",
+    "macro",
+    "previous",
+    "price",
+    "revision",
+    "yoy"
+   ]
+  },
   "c374e95a54a7": {
    "t": 1797002281.636215,
    "tk": null,
@@ -8629,6 +8740,20 @@
     "nvidia",
     "upgrades",
     "using"
+   ]
+  },
+  "df78e90836ce": {
+   "t": 1797282659.038321,
+   "tk": null,
+   "w": [
+    "80",
+    "beat",
+    "cloud",
+    "earnings",
+    "jump",
+    "oracle",
+    "pops",
+    "revenue"
    ]
   },
   "dfb0fabcc3db": {
