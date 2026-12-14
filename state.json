@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 9,
-   "src": "The Economic Times",
-   "t": 1797235135.102801,
-   "title": "Bank stocks bank on RBI rate hikes to rally up to 22% in 2026, but can they cushion these two regulatory d",
-   "ts": 1797232260.0,
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNNmxkU1B4d1U1NTRLUmNsWUhnVzhGcUxxbHZlQ3F1WUUtTk54NkxoQlp4clc5ZVNTR0tralNfWWo5QjFIZW10TGhmUGlSNFQ2YzJIbFBRbWFNWGdlcDREdlRzc0UzVV9LYmR5ZjdOekZNWEJ4X3dtcWJQbmI0SWFPaE5wOEluVFN0cFNFR1R6eFBUYXU1aUc5VUkxYTZWbk5HQ2hyWmoxajBIeVh5eDVVYmFoNWV5OFdyQ3c0cmJVelN1Z2xZRGdlV3lOUkhNWko1YjJxY0txVjcxRWtuNnZyVUhMNWtKR0dmVDN4amJMclVnNVJFOWxrOFpBdzdXei1PNTNDMFlibE5PTTZTaXhycWpWd3BUSjhZemJWN0ZyZ9IBnwJBVV95cUxNNmxkU1B4d1U1NTRLUmNsWUhnVzhGcUxxbHZlQ3F1WUUtTk54NkxoQlp4clc5ZVNTR0tralNfWWo5QjFIZW10TGhmUGlSNFQ2YzJIbFBRbWFNWGdlcDREdlRzc0UzVV9LYmR5ZjdOekZNWEJ4X3dtcWJQbmI0SWFPaE5wOEluVFN0cFNFR1R6eFBUYXU1aUc5VUkxYTZWbk5HQ2hyWmoxajBIeVh5eDVVYmFoNWV5OFdyQ3c0cmJVelN1Z2xZRGdlV3lOUkhNWko1YjJxY0txVjcxRWtuNnZyVUhMNWtKR0dmVDN4amJMclVnNVJFOWxrOFpBdzdXei1PNTNDMFlibE5PTTZTaXhycWpWd3BUSjhZemJWN0ZyZw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1797235135.102801,
@@ -979,10 +970,21 @@
    "title": "'Oracle's a White Knuckle Sort of Moment,' Says Dan Ives. Oracle Stock Has Plunged 49% This Year on Fears Over Its Huge OpenAI Bet",
    "ts": 1797257520.0,
    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONGplU2dFSVlSUTkwb3NySFVfekRmWThPV1lDRk92MVhxeTFsVTFrVHJHN1pHNm9VMHhzTjB0Y1ZRSW1UVHFvY203TWNha0N1NGRVUjZFLTN0UElQMmVLNW1RUWU4M2s2eXo1Y2lDZk5paUdSbjB0T3pnYUs1V0RrRUdGQk5OSEpHeGMzeHlISE9meXAyVWpWTk41YndSRjc2V2p5T2xMbVEyRF82WjVGbjVRRDFZWWRrRHhVeGJEZ2RCQi1QR0hIV1pkamVtbmlMalZmblU3X1hxLW45NThBQkZmQXQ2MmR4NEhfTGJGYjAtNUtWZXloT0V2RjI?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Finbold",
+   "t": 1797258936.832249,
+   "title": "Jensen Huang’s next $1 trillion company just got a major Wall Street upgrade",
+   "ts": 1797258063.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaE9jd0NVRXduRnFXNDlfMV9kb1NsWXNRcVo3VGJDNm5hRlJxbk42YTJpd1NpN1I4VzVnM1ZKdmViMjhzT1d6azZvVnQ2aTNsZUdaVTE4VTVjNnRZeEFlWFRkQ0hWSnRuN1FFSmRWNXVZN29JSjVvZUo2UmRTR3VzSFpQMi1scndzckpabGV6U1VWY1VOQndCU3VoOA?oc=5"
   }
  ],
  "journal": [],
- "levels": {},
+ "levels": {
+  "day|2026-12-14|CSIQ|+": 2
+ },
  "modes": {
   "date": "2026-12-14",
   "scores": {
@@ -1056,7 +1058,6 @@
   "0e526e30791b": 1797020100.104741,
   "0eac6c16d58e": 1796925339.161734,
   "0f89dde9e60a": 1797001447.839576,
-  "0fda35db6cb0": 1796913175.46386,
   "0fe002f067f9": 1796935923.715988,
   "0fefd52c2e28": 1797020100.104741,
   "1084d3cf91c8": 1796930686.495408,
@@ -1083,7 +1084,6 @@
   "1a78897e05d7": 1797004966.954673,
   "1a7dbb376acb": 1796926918.180058,
   "1ad8d22f4c3c": 1796923170.721505,
-  "1b4d36984032": 1796913175.46386,
   "1b8c934782b0": 1796941618.105855,
   "1bca83017d19": 1796983618.148315,
   "1c75d763fb0e": 1796938822.442275,
@@ -1105,7 +1105,6 @@
   "231d990935bc": 1796931656.63456,
   "2361877ea1d7": 1797008982.507658,
   "2415e73b9ee7": 1796926918.180058,
-  "2459f870c1de": 1796913175.46386,
   "2481a39cf684": 1797014594.73968,
   "2496d3718398": 1797241911.885164,
   "24a38560db6e": 1796918826.061502,
@@ -1113,7 +1112,6 @@
   "257db3d347af": 1796989513.55525,
   "25bacb678071": 1796982087.115172,
   "25ce256b2940": 1797010163.247597,
-  "275dafa7492c": 1796913175.46386,
   "27f483767a73": 1796985680.685472,
   "2835688b9dcd": 1796925896.223186,
   "2895c0cfc985": 1796941618.105855,
@@ -1172,12 +1170,14 @@
   "3cc08d58635d": 1797230444.696553,
   "3d29ea1ca158": 1797008982.507658,
   "3d3bd31019ed": 1796923170.721505,
+  "3d7cd9882a13": 1797258936.832249,
   "3de94bdfcce8": 1796921748.731177,
   "3ea9a6a82367": 1797023139.56486,
   "3f55fbfb651e": 1796931137.370469,
   "3f9dd554ecf9": 1797228455.460941,
   "4061f06eb8a1": 1797016741.326097,
   "40ab357b2621": 1796919610.738579,
+  "40f6d4edcd05": 1797258936.832249,
   "419baf74cf70": 1796920299.856689,
   "41d529b3e471": 1796991688.622074,
   "4259bd068938": 1797004966.954673,
@@ -1216,7 +1216,6 @@
   "4cc3abf8b6ea": 1797015040.578243,
   "4d24edf4f6b8": 1796991688.622074,
   "4d3658a65ff4": 1796939277.191817,
-  "4da2feaad95b": 1796913175.46386,
   "4e6cca4ac7c5": 1797014594.73968,
   "4e8633d1afd5": 1797020100.104741,
   "4e9b1a75ef3c": 1796933127.292036,
@@ -1258,7 +1257,6 @@
   "600e85de2f83": 1796917585.11023,
   "61bf26d5b9df": 1796929307.191961,
   "6337b67b86a4": 1796935923.715988,
-  "6376a89fa9c1": 1796913175.46386,
   "63c45d599057": 1797239443.561615,
   "63ca800d72d0": 1796973487.727859,
   "642fcda3d596": 1797258160.889316,
@@ -1324,7 +1322,6 @@
   "80e145a8a57c": 1797236543.491375,
   "81420dc6d501": 1796993455.885675,
   "819ab68a4ce3": 1796997659.733308,
-  "81c15b1298c8": 1796913175.46386,
   "82ad61e933fd": 1796914222.69716,
   "83753d15bc3e": 1796938822.442275,
   "838ad254339b": 1796933127.292036,
@@ -2344,19 +2341,6 @@
     "warsh"
    ]
   },
-  "0fda35db6cb0": {
-   "t": 1796913175.46386,
-   "tk": null,
-   "w": [
-    "always",
-    "huang",
-    "limits",
-    "nvidia",
-    "support",
-    "there",
-    "trump"
-   ]
-  },
   "0fe002f067f9": {
    "t": 1796935923.715988,
    "tk": null,
@@ -2752,22 +2736,6 @@
     "sell"
    ]
   },
-  "1b4d36984032": {
-   "t": 1796913175.46386,
-   "tk": null,
-   "w": [
-    "bets",
-    "data",
-    "fuels",
-    "hike",
-    "inflation",
-    "lower",
-    "open",
-    "rate",
-    "set",
-    "wall"
-   ]
-  },
   "1b8c934782b0": {
    "t": 1796941618.105855,
    "tk": null,
@@ -3055,22 +3023,6 @@
     "wall"
    ]
   },
-  "2459f870c1de": {
-   "t": 1796913175.46386,
-   "tk": null,
-   "w": [
-    "396",
-    "6",
-    "acquisition",
-    "dsac",
-    "duddell",
-    "interest",
-    "nasdaq",
-    "rises",
-    "short",
-    "street"
-   ]
-  },
   "2481a39cf684": {
    "t": 1797014594.73968,
    "tk": null,
@@ -3203,20 +3155,6 @@
     "today",
     "wall",
     "year"
-   ]
-  },
-  "275dafa7492c": {
-   "t": 1796913175.46386,
-   "tk": null,
-   "w": [
-    "black",
-    "chinese",
-    "chip",
-    "market",
-    "nvidia",
-    "prices",
-    "rule",
-    "surge"
    ]
   },
   "2835688b9dcd": {
@@ -4068,6 +4006,20 @@
     "rate"
    ]
   },
+  "3d7cd9882a13": {
+   "t": 1797258936.832249,
+   "tk": "MSFT",
+   "w": [
+    "azure",
+    "cyberattack",
+    "hit",
+    "meta",
+    "microsoft",
+    "neither",
+    "outages",
+    "was"
+   ]
+  },
   "3de94bdfcce8": {
    "t": 1796921748.731177,
    "tk": null,
@@ -4160,6 +4112,24 @@
     "powl",
     "pullback",
     "retreats"
+   ]
+  },
+  "40f6d4edcd05": {
+   "t": 1797258936.832249,
+   "tk": null,
+   "w": [
+    "1",
+    "company",
+    "got",
+    "huang",
+    "jensen",
+    "just",
+    "major",
+    "next",
+    "street",
+    "trillion",
+    "upgrade",
+    "wall"
    ]
   },
   "419baf74cf70": {
@@ -4803,21 +4773,6 @@
     "wariness"
    ]
   },
-  "4da2feaad95b": {
-   "t": 1796913175.46386,
-   "tk": null,
-   "w": [
-    "blackrock",
-    "creating",
-    "doesn",
-    "fed",
-    "hike",
-    "rieder",
-    "see",
-    "stress",
-    "system"
-   ]
-  },
   "4e6cca4ac7c5": {
    "t": 1797014594.73968,
    "tk": null,
@@ -5389,21 +5344,6 @@
     "secretary",
     "use",
     "year"
-   ]
-  },
-  "6376a89fa9c1": {
-   "t": 1796913175.46386,
-   "tk": null,
-   "w": [
-    "could",
-    "hint",
-    "huge",
-    "make",
-    "not",
-    "spacex",
-    "tesla",
-    "too",
-    "winner"
    ]
   },
   "63c45d599057": {
@@ -6406,22 +6346,6 @@
     "nvidia",
     "oil",
     "prices"
-   ]
-  },
-  "81c15b1298c8": {
-   "t": 1796913175.46386,
-   "tk": null,
-   "w": [
-    "3",
-    "7",
-    "fed",
-    "firm",
-    "hike",
-    "holds",
-    "inflation",
-    "november",
-    "rate",
-    "vindicating"
    ]
   },
   "82ad61e933fd": {
