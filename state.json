@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797255065.701256,
-   "title": "Fed's Musalem: The best thing for the economy is to bring inflation down|FJ",
-   "ts": 1797254468.0,
-   "url": "https://t.me/FinancialJuice/153166"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "financialjuice (Telegram)",
-   "t": 1797255708.009336,
-   "title": "‼ BREAKING: CANADIAN CPI YOY ACTUAL 2.4% (FORECAST 2.6%, PREVIOUS 3.1%) $MACRO|FJ",
-   "ts": 1797255035.0,
-   "url": "https://t.me/FinancialJuice/153186"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "financialjuice (Telegram)",
    "t": 1797255708.009336,
@@ -979,6 +961,24 @@
    "title": "Amazon, Google, Meta, SpaceX to accelerate capex in 2027, moderate in 2028: WF",
    "ts": 1797269081.0,
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdzFmN0lXSFM2WF8tMW9CWXJTTVd6aXItcE9zYTVCeHdCV2lTSFgyV2Q4c0g5SFFCOUN1WHhaVmNsZ0wtUDlDM1VRUktyV0MtNkZ2cTJpdVlteklqdDd4UEYzNDVvY25reWZ3VjlOUG5IU0hKX0Z2Rlk3OUx5WldLeE1mUzJLTWJhcnNld2RjYnlLYWw4SzltdXFZWDV6anBrdE9oVEYtOXYzVkNFZjVVZQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797270110.145981,
+   "title": "2027 Outlook: The Fed Is Setting Up The S&P 500 For A Q1 Crash (SPX)",
+   "ts": 1797269638.0,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR01lNDNwOG1zZ2RCMC1GeVIteDBSWUNseHFfZEx6MjEwUm5udkVRQUJVSlFDckM5TlIxYzlMZzhFM05yQzFEaFZBME9OcllicVNrRjg4Vy02eXVBWU55WE9IMmJfSG81ckI0a0dnd0lfMDBmM0p5eTRDeWo4Zm1KVzg0dWNUZHFlYTZiZVkwX3pEODFCalFuaEFucDBrVE5KQ3Fzbkl0QWVqWUp1aDJBdDNLV2tDMW5xcVRJRENqOVFHM28?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797270110.145981,
+   "title": "Microsoft: Confirmed that the issue affecting multiple Microsoft 365 services due to an Azure DNS networking issue in West Europe has been resolved. $MSFT|FJ",
+   "ts": 1797269936.0,
+   "url": "https://t.me/FinancialJuice/153262"
   }
  ],
  "journal": [],
@@ -1214,7 +1214,6 @@
   "4e9b1a75ef3c": 1796933127.292036,
   "4eb7c653f1e4": 1796996819.786494,
   "4f2b826ee911": 1797235135.102801,
-  "4f332428fe75": 1796924467.420177,
   "4f6b70a8b19a": 1796973487.727859,
   "50e97eced20d": 1797236543.491375,
   "50faef983fd2": 1797255708.009336,
@@ -1223,6 +1222,7 @@
   "51763d965ca5": 1796938311.493186,
   "51a1110cf2ba": 1796939277.191817,
   "51a112273f18": 1797266854.120751,
+  "52c8ff3105cb": 1797270110.145981,
   "551addd235a4": 1796992718.225479,
   "55ab746ff770": 1797266415.527248,
   "55b8669c1499": 1796935043.854364,
@@ -1600,6 +1600,7 @@
   "fcc31525bcbe": 1797248763.363413,
   "fcc43f38fb70": 1796988568.219816,
   "fd2e237dea09": 1797261394.742656,
+  "fd317874bb4c": 1797270110.145981,
   "fd50a830d2e0": 1797004966.954673,
   "fd7888daaf01": 1797246946.368636,
   "fd9190cd3b79": 1796931137.370469,
@@ -4693,18 +4694,6 @@
     "two"
    ]
   },
-  "4f332428fe75": {
-   "t": 1796924467.420177,
-   "tk": null,
-   "w": [
-    "china",
-    "indictments",
-    "map",
-    "nvidia",
-    "problem",
-    "through"
-   ]
-  },
   "4f6b70a8b19a": {
    "t": 1796973487.727859,
    "tk": null,
@@ -4800,6 +4789,19 @@
     "despite",
     "forecast",
     "ipo"
+   ]
+  },
+  "52c8ff3105cb": {
+   "t": 1797270110.145981,
+   "tk": null,
+   "w": [
+    "2027",
+    "500",
+    "crash",
+    "fed",
+    "outlook",
+    "setting",
+    "spx"
    ]
   },
   "551addd235a4": {
@@ -10408,6 +10410,29 @@
     "spacex",
     "treasury",
     "worth"
+   ]
+  },
+  "fd317874bb4c": {
+   "t": 1797270110.145981,
+   "tk": null,
+   "w": [
+    "365",
+    "affecting",
+    "azure",
+    "been",
+    "confirmed",
+    "dns",
+    "due",
+    "europe",
+    "has",
+    "issue",
+    "microsoft",
+    "msft",
+    "multiple",
+    "networking",
+    "resolved",
+    "services",
+    "west"
    ]
   },
   "fd50a830d2e0": {
