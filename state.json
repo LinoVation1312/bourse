@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797020100.104741,
-   "title": "fed's cook: fed rate hikes so far have not been 'enough'.|FJ",
-   "ts": 1797019326.0,
-   "url": "https://t.me/FinancialJuice/153007"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797020100.104741,
@@ -979,6 +970,15 @@
    "title": "Hermes intl : Après une année 2026 terrible (les deux actions plongent de 40%), Hermès chutera encore en 2027 et LVMH risque de ne pas rebondir car il devra remettre d'aplomb Louis Vuitton, anticipe Barclays",
    "ts": 1797246630.0,
    "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQaFNycjNHU2V3V015bUtRNExvWjUxUm03Xzl1NWEtUk9raGdmbWswT2lNanBVUjJvYUtJNExOemRka0V4Uk83ajNPOEdXYUhxSGJJY0hxRXRHWGxyTE1qcGh4OUVjSTM0QXBvSDVrNXloQ0c3Yk9pMTJaRWpvRU9maUhKOFFNM3kzNFVYTXpmbXVKbnJYa0tsS25aR051ZlhDb2E0WEZ2dlk4RmZET2FnMHN2Z1BJUkhPNmxyRGZRMFVnNDAyQVNEdUxUa2tGU0NrQ0hSRldvR09yTmcyaFotVFk1bGtvcFFuQmpUZnVBTldHYU5nUmJNYkVlam9jaC03X2tkczlXZUp2bmZtRDMwaGFPdEg4MDZvVkNDUkFBeHEtWndlWHRHbHNRTEUwcGxHMTlVaUFJNGFVRnlUZ19SSjllaDBSVFJHYVc2OVVoWGdtNnAyeF9NenJKaDlnVFAxLVh6S0psZVBQX21NVjdfMFZZX3YwT2xiM0xud2hBSS10RjZPSmxhT2pjNUY?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797249555.880839,
+   "title": "DeepSeek upgrades flash model using NVIDIA and Huawei chips - Report $NVDA|FJ",
+   "ts": 1797249496.0,
+   "url": "https://t.me/FinancialJuice/153155"
   }
  ],
  "journal": [],
@@ -1303,7 +1303,6 @@
   "76db6afc8089": 1796931656.63456,
   "773d236e4a42": 1796927827.704776,
   "77b9bd863b01": 1797013981.615881,
-  "7832cd60d024": 1796903619.658591,
   "78599c655e62": 1796918162.370065,
   "7903444e3c1b": 1797025702.176643,
   "7926504bcb41": 1796910076.331013,
@@ -1338,7 +1337,6 @@
   "84ca15f9064a": 1796982087.115172,
   "857bd1751a90": 1796914222.69716,
   "85847c1f5338": 1797249168.442481,
-  "85c9bfd3baa4": 1796903619.658591,
   "86190fb74491": 1797001447.839576,
   "861fd9674421": 1796906487.036059,
   "8700d5c98537": 1797004966.954673,
@@ -1445,7 +1443,6 @@
   "b56b14f98946": 1796991688.622074,
   "b68b6a1fc000": 1797002281.636215,
   "b6f0074f89a5": 1797246946.368636,
-  "b72d4038cddb": 1796903619.658591,
   "b7ca547d56b0": 1797246946.368636,
   "b84c1d042846": 1796914222.69716,
   "b86752d792b0": 1797001447.839576,
@@ -1482,7 +1479,6 @@
   "c3150328bf02": 1796935489.478822,
   "c374e95a54a7": 1797002281.636215,
   "c3b541bafa7a": 1796975725.599757,
-  "c3e1213e8ead": 1796903619.658591,
   "c42334dc06e0": 1797228455.460941,
   "c44018543158": 1796923875.277005,
   "c482f61fcb96": 1796997659.733308,
@@ -1542,6 +1538,7 @@
   "de2bca34f24f": 1797238127.261734,
   "de59c2a3fa07": 1797000914.559362,
   "de7a67c2ddeb": 1797020770.469892,
+  "def76274dfb0": 1797249555.880839,
   "df968f576349": 1797020100.104741,
   "dfb0fabcc3db": 1796938311.493186,
   "dfcdca39d250": 1797009564.926696,
@@ -6046,20 +6043,6 @@
     "stubborn"
    ]
   },
-  "7832cd60d024": {
-   "t": 1796903619.658591,
-   "tk": null,
-   "w": [
-    "bank",
-    "ecb",
-    "expands",
-    "grows",
-    "probe",
-    "risks",
-    "unseen",
-    "worry"
-   ]
-  },
   "78599c655e62": {
    "t": 1796918162.370065,
    "tk": null,
@@ -6598,23 +6581,6 @@
     "risque",
     "terrible",
     "vuitton"
-   ]
-  },
-  "85c9bfd3baa4": {
-   "t": 1796903619.658591,
-   "tk": null,
-   "w": [
-    "here",
-    "how",
-    "interest",
-    "lowest",
-    "rates",
-    "staying",
-    "switzerland",
-    "trump",
-    "wants",
-    "world",
-    "zero"
    ]
   },
   "86190fb74491": {
@@ -8167,31 +8133,6 @@
     "wider"
    ]
   },
-  "b72d4038cddb": {
-   "t": 1796903619.658591,
-   "tk": null,
-   "w": [
-    "approuve",
-    "bouzou",
-    "coup",
-    "david",
-    "fallait",
-    "française",
-    "hausse",
-    "libéraliser",
-    "lisnard",
-    "malgré",
-    "nicolas",
-    "pouce",
-    "pourtant",
-    "récession",
-    "smic",
-    "soutient",
-    "veut",
-    "économie",
-    "économiste"
-   ]
-  },
   "b7ca547d56b0": {
    "t": 1797246946.368636,
    "tk": null,
@@ -8753,36 +8694,6 @@
     "indexes",
     "trump",
     "tumble"
-   ]
-  },
-  "c3e1213e8ead": {
-   "t": 1796903619.658591,
-   "tk": null,
-   "w": [
-    "078",
-    "1",
-    "14",
-    "2034",
-    "8",
-    "85",
-    "agricultural",
-    "biological",
-    "cagr",
-    "crop",
-    "demand",
-    "driven",
-    "enzymes",
-    "exclusive",
-    "farming",
-    "increasing",
-    "inputs",
-    "insight",
-    "market",
-    "million",
-    "partners",
-    "practices",
-    "reach",
-    "sustainable"
    ]
   },
   "c42334dc06e0": {
@@ -9612,6 +9523,21 @@
     "gets",
     "hathaway",
     "yield"
+   ]
+  },
+  "def76274dfb0": {
+   "t": 1797249555.880839,
+   "tk": null,
+   "w": [
+    "chips",
+    "deepseek",
+    "flash",
+    "huawei",
+    "model",
+    "nvda",
+    "nvidia",
+    "upgrades",
+    "using"
    ]
   },
   "dfb0fabcc3db": {
