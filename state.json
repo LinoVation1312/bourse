@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797228455.460941,
-   "title": "Japan's upper house approves bill to reduce food sales tax to 1% from 8% for two years starting April 2027|FJ",
-   "ts": 1797224925.0,
-   "url": "https://t.me/FinancialJuice/153138"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797228455.460941,
-   "title": "Microsoft service health status: no Azure problems detected currently|FJ",
-   "ts": 1797223009.0,
-   "url": "https://t.me/FinancialJuice/153133"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Financial Times",
-   "t": 1797230444.696553,
-   "title": "Pipeline Politics: Canada's oil and Trump's trade war | FT Film",
-   "ts": 1797224400.0,
-   "url": "https://www.ft.com/video/dcf4d992-11e3-4658-8f48-8bc3cb91934d?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Invezz",
    "t": 1797230444.696553,
@@ -979,6 +952,33 @@
    "title": "Oracle options price in ~15% earnings week swing; $90 puts, $110 calls lead action",
    "ts": 1797255650.0,
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQXzdOekFrTFR0cWhsbWpkM2VCb3owWnFCYVlnZ1FvUXBfWVl5RnFZR0FJVGFLaEVaWWpMay1mVHNrYnEwLUpzMkhZN0tOX0FucjJzRWlNR19PTS1TRVRrZjZLcG9xSk1KR2M4N3lQOGxtcXphemxSVWdocko1MWt3bkxkZjVCLWtKX3otb0o1RThGaDljTnprV0Fjb3gyVjN1SVdycGRCcGlMZkJuTnV3dFFZbDBVNUh2MTdGd1Rxbw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "CoinCodex",
+   "t": 1797256576.282411,
+   "title": "Apple Overtakes Nvidia as Biggest S&P 500 Driver, but 2027 Rally Faces Risks",
+   "ts": 1797253500.0,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQWZuVThZajk4VnNQR2dYS1kzcEtqTTRNcGk3b0pZbUZpY09hZDd6YWd6UmV5V1RnUVdTamN0V3NiOVpnM1ZUNmhTLTZpcXZDMXNfUUEyWEdReDZ1T1RVNl9xVnlqVHAxa1RSbkZVR1RWSThxSkdiQ2xIcnFsWWVTYTBPWHF0RTRnYkQ0dHZjb1ZkZmtuS3ZLTE1yXzJUcmQ3eGx6LUNyaElCNjdRek5BaQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Investor's Business Daily",
+   "t": 1797256576.282411,
+   "title": "Copa Holdings In Buy Zone After Airline Stocks Surge On Oil Prices",
+   "ts": 1797256200.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGZ4SEozZWgwQWk5RFFyeVctWHVHVDNUZGlMRmZraDJnblctVUt1QnNZaDJsZHgyTjBER3FEU080eG54RjZlaHZXNEpnQjVVRlZ2XzM2eGo5V2hPS3hnMWlYWFFuOWtMQlBvNGlhWm4yN012OWtSU2RYLXVpbHlvSXhOS1BRRjJpNjEwWVExTFdYdGtTQ0xabDFNbFFwaWxZSG1OaHFB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797256576.282411,
+   "title": "St. Louis Fed's Musalem says a 'few' more rate hikes are needed",
+   "ts": 1797256110.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQlBYWXM5RlBuVlNFZVRaMG1INmNBREppbXNKWHJxcTZkZE03X29ZUzRlSEFJOWY5a1JLM0lqeVNDaHFWQkVXY3prNzdHTUt5M2ZRS1BXRHlQR0xSYk1sT2tQd1dDLUhUT0JwekRDc1B4VEpFTnBZaTNVb0ozSGtkSVRqd1dMbF9jZ0VQaWZzTEwwSEFwQ3d2S3FqYnQ0QQ?oc=5"
   }
  ],
  "journal": [],
@@ -1115,7 +1115,6 @@
   "25ae4ef8f421": 1796912427.667682,
   "25bacb678071": 1796982087.115172,
   "25ce256b2940": 1797010163.247597,
-  "27390e95d445": 1796910922.523479,
   "275dafa7492c": 1796913175.46386,
   "27f483767a73": 1796985680.685472,
   "2835688b9dcd": 1796925896.223186,
@@ -1144,6 +1143,7 @@
   "33936ef88021": 1796994911.835534,
   "3393bf44289c": 1797018295.05199,
   "33dee3c7fb10": 1796919610.738579,
+  "35182bdda53b": 1797256576.282411,
   "35ac4f51da36": 1796991688.622074,
   "35dd4cabb30d": 1796970119.03879,
   "3609019415b0": 1796913776.763364,
@@ -1254,6 +1254,7 @@
   "5e627a518974": 1797252800.174967,
   "5e6e36edc55f": 1797250972.787436,
   "5ef814c8f047": 1796932116.486453,
+  "5fd333757f71": 1797256576.282411,
   "600e85de2f83": 1796917585.11023,
   "61bf26d5b9df": 1796929307.191961,
   "6337b67b86a4": 1796935923.715988,
@@ -1277,7 +1278,6 @@
   "6cd034b96ece": 1797004065.973597,
   "6ce0a80fd366": 1796937842.940861,
   "6d13aa0ba1ce": 1797014594.73968,
-  "6d53a69017eb": 1796910922.523479,
   "6d7d448947dc": 1796924923.724471,
   "6ecd74a74a6d": 1797019131.575156,
   "6f0cd8240ed2": 1797252022.212932,
@@ -1291,6 +1291,7 @@
   "7328aebe4cbb": 1796985127.633471,
   "73acabf782ed": 1796933894.093077,
   "742ac7cdc644": 1796995691.39501,
+  "747f3838b30f": 1797256576.282411,
   "752418f9066a": 1796915451.944164,
   "7534f1df1713": 1796917178.24146,
   "75a13836cee8": 1796930686.495408,
@@ -1383,7 +1384,6 @@
   "9f70d903403c": 1797238127.261734,
   "9f9e6022e4cd": 1797007849.34977,
   "9ff81f0844da": 1797255065.701256,
-  "a00dd73681f5": 1796910922.523479,
   "a01ad36a1cda": 1797002281.636215,
   "a08d2825307f": 1796993455.885675,
   "a0e05a696242": 1796996372.513144,
@@ -3230,21 +3230,6 @@
     "year"
    ]
   },
-  "27390e95d445": {
-   "t": 1796910922.523479,
-   "tk": null,
-   "w": [
-    "backs",
-    "case",
-    "cpi",
-    "data",
-    "fed",
-    "hikes",
-    "more",
-    "slip",
-    "treasuries"
-   ]
-  },
   "275dafa7492c": {
    "t": 1796913175.46386,
    "tk": null,
@@ -3656,6 +3641,23 @@
     "inflation",
     "main",
     "rates"
+   ]
+  },
+  "35182bdda53b": {
+   "t": 1797256576.282411,
+   "tk": null,
+   "w": [
+    "2027",
+    "500",
+    "apple",
+    "biggest",
+    "but",
+    "driver",
+    "faces",
+    "nvidia",
+    "overtakes",
+    "rally",
+    "risks"
    ]
   },
   "35ac4f51da36": {
@@ -5346,6 +5348,20 @@
     "outages"
    ]
   },
+  "5fd333757f71": {
+   "t": 1797256576.282411,
+   "tk": null,
+   "w": [
+    "airline",
+    "buy",
+    "copa",
+    "holdings",
+    "oil",
+    "prices",
+    "surge",
+    "zone"
+   ]
+  },
   "61bf26d5b9df": {
    "t": 1796929307.191961,
    "tk": null,
@@ -5680,19 +5696,6 @@
     "senator"
    ]
   },
-  "6d53a69017eb": {
-   "t": 1796910922.523479,
-   "tk": null,
-   "w": [
-    "drop",
-    "foreign",
-    "holds",
-    "interest",
-    "rates",
-    "reserves",
-    "turkey"
-   ]
-  },
   "6d7d448947dc": {
    "t": 1796924923.724471,
    "tk": null,
@@ -5897,6 +5900,20 @@
     "price",
     "since",
     "war"
+   ]
+  },
+  "747f3838b30f": {
+   "t": 1797256576.282411,
+   "tk": null,
+   "w": [
+    "fed",
+    "few",
+    "hikes",
+    "louis",
+    "more",
+    "musalem",
+    "needed",
+    "rate"
    ]
   },
   "752418f9066a": {
@@ -7291,29 +7308,6 @@
     "through",
     "towards",
     "work"
-   ]
-  },
-  "a00dd73681f5": {
-   "t": 1796910922.523479,
-   "tk": null,
-   "w": [
-    "125",
-    "43",
-    "bank",
-    "cerebras",
-    "chatter",
-    "despite",
-    "gains",
-    "has",
-    "ipo",
-    "may",
-    "plummeted",
-    "predicts",
-    "respected",
-    "since",
-    "street",
-    "systems",
-    "wall"
    ]
   },
   "a01ad36a1cda": {
