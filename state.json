@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 9,
-   "src": "CNBC",
-   "t": 1797260424.058269,
-   "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-   "ts": 1797258765.0,
-   "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "financialjuice (Telegram)",
@@ -979,6 +970,15 @@
    "title": "RBC Sees Below-Consensus 12% Advance in Canadian Stocks in 2027",
    "ts": 1797274763.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/rbc-sees-below-consensus-12-advance-in-canadian-stocks-in-2027"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797277235.00558,
+   "title": "Nvidia CEO Huang invited by White House to G20 but won't attend - Punchbowl $NVDA|FJ",
+   "ts": 1797277068.0,
+   "url": "https://t.me/FinancialJuice/153298"
   }
  ],
  "journal": [],
@@ -1121,7 +1121,6 @@
   "2efb196d5691": 1797255708.009336,
   "2f01028ec238": 1796970119.03879,
   "2f15f664542f": 1797248763.363413,
-  "2f24c806bb66": 1796931137.370469,
   "2f9985298f24": 1797002281.636215,
   "307352088ed6": 1796987908.602967,
   "30969d6f5e7e": 1796994911.835534,
@@ -1160,7 +1159,6 @@
   "3d7cd9882a13": 1797258936.832249,
   "3e334820aff4": 1797260424.058269,
   "3ea9a6a82367": 1797023139.56486,
-  "3f55fbfb651e": 1796931137.370469,
   "3f9dd554ecf9": 1797228455.460941,
   "4061f06eb8a1": 1797016741.326097,
   "40f6d4edcd05": 1797258936.832249,
@@ -1352,6 +1350,7 @@
   "99d9aa1f9e19": 1797275751.299435,
   "9a07c4383909": 1797013118.568981,
   "9bd8c2e7d395": 1796985127.633471,
+  "9c135f493e6c": 1797277235.00558,
   "9ccbf6f7fa19": 1796935043.854364,
   "9e748edc5feb": 1796970119.03879,
   "9eb5fc6a5d3e": 1797002281.636215,
@@ -1456,7 +1455,6 @@
   "c934a1e310a3": 1797007373.950651,
   "ca1ad263fa8d": 1797000478.062952,
   "ca5cf14836a4": 1797020100.104741,
-  "caeadf81746f": 1796931137.370469,
   "cbc085980b12": 1797255065.701256,
   "cbe38cb51713": 1796975313.293692,
   "cc8be80380f9": 1796939277.191817,
@@ -1465,7 +1463,6 @@
   "cd0b7c62c58b": 1797010163.247597,
   "cd7fd3474031": 1797264177.984787,
   "cdac364b3d69": 1797258160.889316,
-  "ce0f18e8629d": 1796931137.370469,
   "cee18c558f2e": 1797275062.201672,
   "d05424d6fa15": 1797273336.279095,
   "d0ac203564e8": 1797268490.150882,
@@ -1575,7 +1572,6 @@
   "fd317874bb4c": 1797270110.145981,
   "fd50a830d2e0": 1797004966.954673,
   "fd7888daaf01": 1797246946.368636,
-  "fd9190cd3b79": 1796931137.370469,
   "fdc41cb48ccf": 1796935489.478822,
   "fe2a763380dc": 1796933127.292036,
   "fecee9c52c16": 1797013118.568981,
@@ -3215,29 +3211,6 @@
     "trade"
    ]
   },
-  "2f24c806bb66": {
-   "t": 1796931137.370469,
-   "tk": null,
-   "w": [
-    "adviser",
-    "agree",
-    "citing",
-    "enrichment",
-    "fuel",
-    "korea",
-    "lac",
-    "national",
-    "nuclear",
-    "powered",
-    "resume",
-    "security",
-    "south",
-    "submarines",
-    "sung",
-    "talks",
-    "yonhap"
-   ]
-  },
   "2f9985298f24": {
    "t": 1797002281.636215,
    "tk": null,
@@ -3807,20 +3780,6 @@
     "quarterly",
     "raises",
     "share"
-   ]
-  },
-  "3f55fbfb651e": {
-   "t": 1796931137.370469,
-   "tk": null,
-   "w": [
-    "band",
-    "iis",
-    "microsoft",
-    "msft",
-    "out",
-    "releases",
-    "security",
-    "update"
    ]
   },
   "3f9dd554ecf9": {
@@ -6857,6 +6816,24 @@
     "wiping"
    ]
   },
+  "9c135f493e6c": {
+   "t": 1797277235.00558,
+   "tk": null,
+   "w": [
+    "attend",
+    "but",
+    "ceo",
+    "g20",
+    "house",
+    "huang",
+    "invited",
+    "nvda",
+    "nvidia",
+    "punchbowl",
+    "white",
+    "won"
+   ]
+  },
   "9ccbf6f7fa19": {
    "t": 1796935043.854364,
    "tk": null,
@@ -8382,21 +8359,6 @@
     "trading"
    ]
   },
-  "caeadf81746f": {
-   "t": 1796931137.370469,
-   "tk": null,
-   "w": [
-    "blames",
-    "cut",
-    "demands",
-    "fed",
-    "interest",
-    "losses",
-    "market",
-    "rate",
-    "trump"
-   ]
-  },
   "cbc085980b12": {
    "t": 1797255065.701256,
    "tk": null,
@@ -8491,21 +8453,6 @@
     "sort",
     "white",
     "year"
-   ]
-  },
-  "ce0f18e8629d": {
-   "t": 1796931137.370469,
-   "tk": null,
-   "w": [
-    "1",
-    "400",
-    "dow",
-    "fed",
-    "nearly",
-    "plunges",
-    "points",
-    "raises",
-    "rates"
    ]
   },
   "cee18c558f2e": {
@@ -10065,25 +10012,6 @@
     "record",
     "street",
     "wall"
-   ]
-  },
-  "fd9190cd3b79": {
-   "t": 1796931137.370469,
-   "tk": null,
-   "w": [
-    "2027",
-    "5",
-    "58",
-    "billion",
-    "bring",
-    "budget",
-    "cuts",
-    "deficit",
-    "french",
-    "lecornu",
-    "planned",
-    "raised",
-    "spending"
    ]
   },
   "fdc41cb48ccf": {
