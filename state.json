@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797018295.05199,
-   "title": "Fed's Cook: Inflation has become more broad-based|FJ",
-   "ts": 1797018097.0,
-   "url": "https://t.me/FinancialJuice/152997"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797018295.05199,
-   "title": "Fed's Cook: Fed has to get inflation under control.|FJ",
-   "ts": 1797018075.0,
-   "url": "https://t.me/FinancialJuice/152995"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Yahoo Finance",
    "t": 1797018752.370087,
@@ -979,6 +961,24 @@
    "title": "Taiwan's Cathay Financial Posts NT$118.35 Billion Profit in First 11 Months; Retained-Earnings Impact Hits Record NT$258.2 Billion",
    "ts": 1797245700.0,
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lNFBjQ28zaTB4T0lPX0M4OFREeGx5dG5JZkxwM1FQNndKdklQbTktN1p3Vnl1T2UxclJKY3otWG15MU5KblZlUlNpV1JrcE5qdWw4RTFvOGY3ek5jeW5EOU43aGNfOWZYR0xmQTlncE05V2ZBZ2c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Reuters",
+   "t": 1797247702.911629,
+   "title": "Gold falls as rising oil prices stoke rate hike fears",
+   "ts": 1797246655.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1797247702.911629,
+   "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
+   "ts": 1797247320.0,
+   "url": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories"
   }
  ],
  "journal": [],
@@ -1136,7 +1136,6 @@
   "2a2d155dad78": 1796927827.704776,
   "2a399ad98c7e": 1796921339.324032,
   "2b05492fca23": 1796984408.358318,
-  "2b62d0291b2a": 1796901503.456533,
   "2be693ada92a": 1796920299.856689,
   "2c89561d3ca5": 1796996372.513144,
   "2d543ea843b1": 1796928437.565915,
@@ -1205,10 +1204,8 @@
   "46a7fdabc403": 1796977395.375637,
   "46b881c6a18b": 1797022135.80063,
   "471d3403bafc": 1797013981.615881,
-  "4790624f169a": 1796901503.456533,
   "4819d1418037": 1796921748.731177,
   "4831574d33cd": 1797021718.815036,
-  "4862ea0b8c68": 1796901503.456533,
   "488a529d6ea2": 1796925896.223186,
   "489ce0e63def": 1796935489.478822,
   "48a9ccad2109": 1797017882.91242,
@@ -1267,14 +1264,12 @@
   "6376a89fa9c1": 1796913175.46386,
   "63c45d599057": 1797239443.561615,
   "63ca800d72d0": 1796973487.727859,
-  "6508ada5b8e8": 1796901503.456533,
   "65413fbcb44f": 1796987908.602967,
   "65e16117a138": 1796996372.513144,
   "6660e1cd1159": 1797245926.14209,
   "66ee4b4af83f": 1796927827.704776,
   "6725e4ec6b3f": 1796994911.835534,
   "6793bc071495": 1796930074.099285,
-  "6813ab1711db": 1796901503.456533,
   "6a033f13a2db": 1796985127.633471,
   "6a2a29f96090": 1797000914.559362,
   "6a5996805f00": 1796930686.495408,
@@ -1442,7 +1437,6 @@
   "b3e16960bb68": 1796997659.733308,
   "b47aa1bb2412": 1796915451.944164,
   "b4a6ad587c68": 1797014594.73968,
-  "b4bcad8c1f1d": 1796901503.456533,
   "b4ef701be0ca": 1796989513.55525,
   "b5340b3132d0": 1796927827.704776,
   "b56849fa679e": 1797008235.763645,
@@ -1482,7 +1476,6 @@
   "c199e534f423": 1796932553.884551,
   "c1cd5cc969e6": 1796938311.493186,
   "c1f3bd1bdb39": 1797004966.954673,
-  "c2448a25c8a3": 1796901503.456533,
   "c2d38ebd7bce": 1797001447.839576,
   "c3150328bf02": 1796935489.478822,
   "c374e95a54a7": 1797002281.636215,
@@ -1600,6 +1593,7 @@
   "f2df162cf24a": 1797244669.417831,
   "f38f263e9877": 1797004966.954673,
   "f5407c41c464": 1797021277.722789,
+  "f5a86acce023": 1797247702.911629,
   "f6184867dc3d": 1797002281.636215,
   "f727925cb5a8": 1797018752.370087,
   "f7851eed4938": 1797006728.523109,
@@ -1607,6 +1601,7 @@
   "f7c55a807cca": 1796985127.633471,
   "f938759f04be": 1796926918.180058,
   "f9553b3e64db": 1796928864.932335,
+  "f95f7ecbf0d5": 1797247702.911629,
   "f96f49f04ef5": 1796986138.812656,
   "f990af0848e2": 1797013981.615881,
   "f9ba1f554e53": 1797008982.507658,
@@ -3514,24 +3509,6 @@
     "you"
    ]
   },
-  "2b62d0291b2a": {
-   "t": 1796901503.456533,
-   "tk": null,
-   "w": [
-    "2027",
-    "delivers",
-    "fall",
-    "fed",
-    "futures",
-    "hike",
-    "index",
-    "more",
-    "point",
-    "quarter",
-    "rate",
-    "signals"
-   ]
-  },
   "2be693ada92a": {
    "t": 1796920299.856689,
    "tk": null,
@@ -4584,25 +4561,6 @@
     "warns"
    ]
   },
-  "4790624f169a": {
-   "t": 1796901503.456533,
-   "tk": null,
-   "w": [
-    "44",
-    "6",
-    "anthropic",
-    "backed",
-    "billion",
-    "center",
-    "construction",
-    "data",
-    "deal",
-    "line",
-    "nscale",
-    "nvidia",
-    "pauses"
-   ]
-  },
   "4831574d33cd": {
    "t": 1797021718.815036,
    "tk": null,
@@ -4617,22 +4575,6 @@
     "linked",
     "nasdaq",
     "peers"
-   ]
-  },
-  "4862ea0b8c68": {
-   "t": 1796901503.456533,
-   "tk": "NVDA",
-   "w": [
-    "black",
-    "bloomberg",
-    "china",
-    "chip",
-    "curbs",
-    "export",
-    "market",
-    "nvidia",
-    "prices",
-    "surge"
    ]
   },
   "488a529d6ea2": {
@@ -5495,18 +5437,6 @@
     "october"
    ]
   },
-  "6508ada5b8e8": {
-   "t": 1796901503.456533,
-   "tk": null,
-   "w": [
-    "2027",
-    "27",
-    "buy",
-    "heading",
-    "ionq",
-    "plummeting"
-   ]
-  },
   "65413fbcb44f": {
    "t": 1796987908.602967,
    "tk": null,
@@ -5607,21 +5537,6 @@
     "methode",
     "plunge",
     "save"
-   ]
-  },
-  "6813ab1711db": {
-   "t": 1796901503.456533,
-   "tk": "META",
-   "w": [
-    "antitrust",
-    "challenge",
-    "court",
-    "information",
-    "investigations",
-    "meta",
-    "rejects",
-    "requests",
-    "two"
    ]
   },
   "6a033f13a2db": {
@@ -8112,18 +8027,6 @@
     "tests"
    ]
   },
-  "b4bcad8c1f1d": {
-   "t": 1796901503.456533,
-   "tk": null,
-   "w": [
-    "2027",
-    "fed",
-    "forecasts",
-    "interest",
-    "raises",
-    "rates"
-   ]
-  },
   "b4ef701be0ca": {
    "t": 1796989513.55525,
    "tk": null,
@@ -10449,6 +10352,21 @@
     "trades"
    ]
   },
+  "f5a86acce023": {
+   "t": 1797247702.911629,
+   "tk": null,
+   "w": [
+    "falls",
+    "fears",
+    "gold",
+    "hike",
+    "oil",
+    "prices",
+    "rate",
+    "rising",
+    "stoke"
+   ]
+  },
   "f6184867dc3d": {
    "t": 1797002281.636215,
    "tk": null,
@@ -10573,6 +10491,23 @@
     "trillion",
     "wall",
     "wipes"
+   ]
+  },
+  "f95f7ecbf0d5": {
+   "t": 1797247702.911629,
+   "tk": null,
+   "w": [
+    "7",
+    "ahead",
+    "away",
+    "backing",
+    "big",
+    "event",
+    "funds",
+    "just",
+    "options",
+    "record",
+    "trillion"
    ]
   },
   "f990af0848e2": {
