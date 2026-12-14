@@ -261,51 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1797264177.984787,
-   "title": "United States Lime & Minerals shares plunge 10% after Friday rebound (USLM)",
-   "ts": 1797264012.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSDlMMkpnLW9LNG13OFNQWlgtdkVFanBTTndzM2hsVk9xbGViZG1ZUDB6S0N1Q2h6QkxBakhFVW1LeVpETjJFNll3NVk4RGZvMGpYM3MyN3pOREc2MzhhSV9nVHlaZ1JJR0hYdXNaOG96M0RIZkZ2aVVXX0d0QUxyc0dPS1B2a0w2NmQwU2d1eVlNZFFDQ243eW96VWFFYzh1TDBuYW5R?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1797264177.984787,
-   "title": "Deep Fission tumbles 25% as recent gains reverse (FISN)",
-   "ts": 1797264002.0,
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeXZwU0tIeGJhWHIxY29sZk0yTnYxY3ZFS2tIMk1mSHlVVFB5MVV2VHVqYUx5VXJJcVF0aGtNRDY5ai1jZ0ktelFlTDVpeDg5a01sMTFISTYzSHBQa2g2NFlvM25UT0dlcE04QTdEMWRidVQteEdIOHVxNmRqcWNnLU55Y2hIRG5CV1pUdHdR?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1797264177.984787,
-   "title": "CompX International stock tumbles 12%, sheds $6 (CIX)",
-   "ts": 1797263820.0,
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLWdQcy1pdHUtLS1TREpqSmxQOHZJX3BTbWRnZzFmal81NEEwV0gtTF9HQldwa2luZmdnSXU2Yi1jdnZhSGZvZVY2dHhIY1pEMExVTDRLY0owVXFiSDNYSlBpb0NLczZsdWpOWkxsa1pmZ2NYclZCV1pVYlJRbFJYdmR5d2tmcUhncmc?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797264177.984787,
-   "title": "SEALSQ soars 23% as one-month rally continues (LAES)",
-   "ts": 1797263653.0,
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaVdLMW4wTkE0S1hrcFlraHdoVXRlQTRwQXVUeWJXQ0dfRXMyc2JLczV3WDdIbUI0bmJ3WlhMX21FOXBrbkxPREVyLXhsTDdyc1R4Sjd5cVRTTllRVG5ybGZFcTNLblJlSmJoLTZ6ZFUxbjZOcEdwQ3YwdmlQZWNlNGJOcFhTTUZuRmc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797264177.984787,
-   "title": "Perplexity CEO: Last round closed at $35 bln. Last round substantial backing from Nvidia. $NVDA|FJ",
-   "ts": 1797263971.0,
-   "url": "https://t.me/FinancialJuice/153211"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "CBS News",
@@ -979,6 +934,51 @@
    "title": "S. KOREAN IMPORT PRICE YOY ACTUAL 6.8% (FORECAST -, PREVIOUS 13.5% ,REVISION 14.0%) $MACRO|FJ",
    "ts": 1797282032.0,
    "url": "https://t.me/FinancialJuice/153321"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797283184.295357,
+   "title": "North Korea: US-South Korea nuclear talks spurred acceleration of its nuclear activities and will revise, supplement some nuclear buildup plans - KCNA|FJ",
+   "ts": 1797282617.0,
+   "url": "https://t.me/FinancialJuice/153327"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Oracle - Investor Relations",
+   "t": 1797283184.295357,
+   "title": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+   "ts": 1797282392.0,
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZjlLY1g3VnBfYkZJUUIzNVNTMnhHamNyeHRWSW9pX3Azd2RkRFBTdXVHd2NJMW5WeGl4a1BRWU1wcVotajk0clk4U2h5S3R4T0hGYks5QU9ibG1BWGhmeEVLOWFLMHRXVEwtR2N5aXdpR3V3MXNVa0pma1NHaldsSXN2aHNFemVCOGh0VWFkTmFxeUdBWE51S0hjNEpvWHpURWRaU3VwZm9WcllEbk9zY2lzeEV3cVhEYjBhd0FIbXpVY3JLS0VBM2tQYmFrZnN5RkIzRW9OdlFWbUdpZkN4X2VmVE4zSHM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "StockTitan",
+   "t": 1797283184.295357,
+   "title": "Oracle's Cloud Infrastructure Sales Rose 146%",
+   "ts": 1797282933.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTC1YNEd4d21RaVlrdWxmSDhITkJBRVdkS0JWR1BKWVpDTW1UOV9mZW1QaFRCMFBEVW9LOHBWZFAyTUs5cjdxZmpMN2pldlc1TmRwWWU4Mmh4NXp2eEFKMGg5TjQtWjFrUzVGVTg3U0ZqUmRxSnZSVVhoNVBncjNnNF9JbVB2dmVCSFFjQnFsM1lVdXIyN0pMemZsdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Kiplinger",
+   "t": 1797283184.295357,
+   "title": "Dow's Rebound Fails as JPMorgan, Goldman Sachs Slump: Stock Market Today",
+   "ts": 1797282564.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZWZtd2ZrOUwya1NmcjJWcVI1dHppSzRMYmFuM0RGYXo1SFZBeFdJN2FKd2xYOV9PX1Q0c2RDMTRhWm9DdkhsX05JbWNGVkF6bkdweEE3ZGdQaHpxaXpRS2JqVkdvUWxqTVphbjBVNFQySGFsSDNxd29TZzhmQkhMMTh6Zi0tQkkxUjRUY2V1dEVKMnk4TUZzNlBGLUNFYlI4djJJVDR3U01pZ3VCOVo1M3VR?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Invezz",
+   "t": 1797283184.295357,
+   "title": "Evening digest: Microsoft, Meta report outages, AJ Bell struck with cyberattack",
+   "ts": 1797282366.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMWFFTm1sYVNsSzZCV05JTXRCUF9MQjduRlVWMTlOQXNYTm0tdU5BZFJqbDMwYnBfSHk0YkJDWEJXTFR2cTBGUDFDSlhPNFc4WXk4YjNsZDdVeVF5QTFKMlBHNGl2V05LaVZ6ZHd0RXhBTVp5Rkwwc0Fpcno2YkhNVzd5UGc5d2ZYX1pMZXhTeEVWUzZGUV9IMHBXRV9MZVFrNk5oRG9EVWtLOHo3Q3FuLW5R?oc=5"
   }
  ],
  "journal": [],
@@ -1048,7 +1048,6 @@
   "0b850aaaa75c": 1797235135.102801,
   "0bee0614752e": 1797265881.224548,
   "0c41972eea76": 1796974868.189159,
-  "0c4d20e2615c": 1796937227.68124,
   "0c59de689f88": 1797018752.370087,
   "0cc34131bae5": 1796973487.727859,
   "0d3a14e92358": 1797001447.839576,
@@ -1057,6 +1056,7 @@
   "0e526e30791b": 1797020100.104741,
   "0f89dde9e60a": 1797001447.839576,
   "0fefd52c2e28": 1797020100.104741,
+  "0ff74bb1679a": 1797283184.295357,
   "110aedc037d9": 1796990368.542174,
   "1137579cf7cb": 1797252022.212932,
   "11d3ca94dce1": 1797281858.328946,
@@ -1110,6 +1110,7 @@
   "286c65f1a189": 1797264177.984787,
   "2895c0cfc985": 1796941618.105855,
   "289de168b047": 1797270560.094476,
+  "28a1d4cb8b99": 1797283184.295357,
   "29934688b5ea": 1797004966.954673,
   "2b05492fca23": 1796984408.358318,
   "2c89561d3ca5": 1796996372.513144,
@@ -1219,7 +1220,6 @@
   "5c891279ec5e": 1797005953.932264,
   "5ccf70bcb355": 1796985680.685472,
   "5cd529f6fd71": 1797025702.176643,
-  "5d2f5849fa6b": 1796937227.68124,
   "5dd3d34a247e": 1797000042.851609,
   "5df7a01b3e34": 1796973487.727859,
   "5e0d699521bd": 1797263261.635928,
@@ -1266,7 +1266,6 @@
   "747f3838b30f": 1797256576.282411,
   "7548f1caae32": 1797257316.78288,
   "76348b537f5b": 1797261394.742656,
-  "7640ce9a2a84": 1796937227.68124,
   "768b6ab1c94a": 1796991688.622074,
   "77b9bd863b01": 1797013981.615881,
   "783def2b5a04": 1797265881.224548,
@@ -1511,7 +1510,6 @@
   "e629fa3d4f85": 1797019131.575156,
   "e636a13ed6b8": 1797267230.382961,
   "e6fd5225b52c": 1797005953.932264,
-  "e7b613f99466": 1796937227.68124,
   "e867c873fe27": 1797263709.294262,
   "e874d8190372": 1797281434.690447,
   "e88818a8817c": 1796989513.55525,
@@ -1535,6 +1533,7 @@
   "f2d980b93866": 1797238127.261734,
   "f2df162cf24a": 1797244669.417831,
   "f326ad7cef3a": 1797252800.174967,
+  "f361c6e33fee": 1797283184.295357,
   "f38f263e9877": 1797004966.954673,
   "f3bd282c1916": 1797266854.120751,
   "f4d42d0b3536": 1797255708.009336,
@@ -1548,13 +1547,13 @@
   "f7851eed4938": 1797006728.523109,
   "f7b15f8d2b89": 1796940181.687879,
   "f7c55a807cca": 1796985127.633471,
+  "f910a3d90dc2": 1797283184.295357,
   "f95f7ecbf0d5": 1797247702.911629,
   "f96f49f04ef5": 1796986138.812656,
   "f990af0848e2": 1797013981.615881,
   "f9ba1f554e53": 1797008982.507658,
   "fa70efbbbdb6": 1797276302.017972,
   "fb176395eb74": 1797275062.201672,
-  "fba235787ae7": 1796937227.68124,
   "fc1f0554801a": 1796994911.835534,
   "fcab45c665ea": 1797244669.417831,
   "fcc06454f9c1": 1797263261.635928,
@@ -1568,6 +1567,7 @@
   "fedbb233ab4c": 1796987145.00747,
   "ff0966a09108": 1797236543.491375,
   "ff48090982aa": 1797250972.787436,
+  "ff5c9c0dad92": 1797283184.295357,
   "ffbef8f0046b": 1796975725.599757,
   "ffcbcf4ba688": 1796972426.019355,
   "fff4da9c33df": 1797006728.523109
@@ -2141,27 +2141,6 @@
     "trump"
    ]
   },
-  "0c4d20e2615c": {
-   "t": 1796937227.68124,
-   "tk": null,
-   "w": [
-    "2027",
-    "backs",
-    "buildout",
-    "core",
-    "datacenter",
-    "equity",
-    "fed",
-    "hawkish",
-    "indexes",
-    "inflation",
-    "nscale",
-    "pauses",
-    "pivot",
-    "plunge",
-    "sticky"
-   ]
-  },
   "0cc34131bae5": {
    "t": 1796973487.727859,
    "tk": null,
@@ -2258,6 +2237,21 @@
     "pick",
     "soars",
     "top"
+   ]
+  },
+  "0ff74bb1679a": {
+   "t": 1797283184.295357,
+   "tk": null,
+   "w": [
+    "dow",
+    "fails",
+    "goldman",
+    "jpmorgan",
+    "market",
+    "rebound",
+    "sachs",
+    "slump",
+    "today"
    ]
   },
   "110aedc037d9": {
@@ -3035,6 +3029,27 @@
     "trump",
     "two",
     "white"
+   ]
+  },
+  "28a1d4cb8b99": {
+   "t": 1797283184.295357,
+   "tk": null,
+   "w": [
+    "acceleration",
+    "activities",
+    "buildup",
+    "kcna",
+    "korea",
+    "north",
+    "nuclear",
+    "plans",
+    "revise",
+    "some",
+    "south",
+    "spurred",
+    "supplement",
+    "talks",
+    "will"
    ]
   },
   "29934688b5ea": {
@@ -4791,25 +4806,6 @@
     "vulnerabilities"
    ]
   },
-  "5d2f5849fa6b": {
-   "t": 1796937227.68124,
-   "tk": null,
-   "w": [
-    "1",
-    "5",
-    "bite",
-    "deepens",
-    "erasing",
-    "fears",
-    "fed",
-    "funding",
-    "off",
-    "sell",
-    "street",
-    "trillion",
-    "wall"
-   ]
-  },
   "5dd3d34a247e": {
    "t": 1797000042.851609,
    "tk": "NVDA",
@@ -5525,22 +5521,6 @@
     "opinions",
     "president",
     "two"
-   ]
-  },
-  "7640ce9a2a84": {
-   "t": 1796937227.68124,
-   "tk": null,
-   "w": [
-    "21",
-    "300",
-    "dianthus",
-    "million",
-    "moves",
-    "sell",
-    "soars",
-    "then",
-    "trial",
-    "win"
    ]
   },
   "768b6ab1c94a": {
@@ -9113,23 +9093,6 @@
     "wall"
    ]
   },
-  "e7b613f99466": {
-   "t": 1796937227.68124,
-   "tk": null,
-   "w": [
-    "collateral",
-    "damage",
-    "fears",
-    "fed",
-    "fight",
-    "inflation",
-    "markets",
-    "rally",
-    "street",
-    "wall",
-    "will"
-   ]
-  },
   "e867c873fe27": {
    "t": 1797263709.294262,
    "tk": null,
@@ -9484,6 +9447,20 @@
     "signals"
    ]
   },
+  "f361c6e33fee": {
+   "t": 1797283184.295357,
+   "tk": null,
+   "w": [
+    "bell",
+    "cyberattack",
+    "digest",
+    "evening",
+    "meta",
+    "microsoft",
+    "outages",
+    "struck"
+   ]
+  },
   "f38f263e9877": {
    "t": 1797004966.954673,
    "tk": null,
@@ -9663,6 +9640,18 @@
     "tumble"
    ]
   },
+  "f910a3d90dc2": {
+   "t": 1797283184.295357,
+   "tk": null,
+   "w": [
+    "146",
+    "cloud",
+    "infrastructure",
+    "oracle",
+    "rose",
+    "sales"
+   ]
+  },
   "f95f7ecbf0d5": {
    "t": 1797247702.911629,
    "tk": null,
@@ -9735,20 +9724,6 @@
     "when",
     "world",
     "your"
-   ]
-  },
-  "fba235787ae7": {
-   "t": 1796937227.68124,
-   "tk": null,
-   "w": [
-    "condemns",
-    "consultative",
-    "group",
-    "kcna",
-    "korea",
-    "north",
-    "nuclear",
-    "south"
    ]
   },
   "fcab45c665ea": {
@@ -9927,6 +9902,22 @@
     "securities",
     "target",
     "their"
+   ]
+  },
+  "ff5c9c0dad92": {
+   "t": 1797283184.295357,
+   "tk": null,
+   "w": [
+    "1",
+    "announces",
+    "beating",
+    "billion",
+    "guidance",
+    "nearly",
+    "oracle",
+    "results",
+    "revenue",
+    "strong"
    ]
   },
   "ffbef8f0046b": {
