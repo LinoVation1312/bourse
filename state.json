@@ -265,24 +265,6 @@
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797228455.460941,
-   "title": "Meta status and outage page show disruptions affecting Facebook Ads Manager and WhatsApp Business API|FJ",
-   "ts": 1797226242.0,
-   "url": "https://t.me/FinancialJuice/153140"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797228455.460941,
-   "title": "Microsoft on Azure storage issue: restored services after outage affected some customers|FJ",
-   "ts": 1797225467.0,
-   "url": "https://t.me/FinancialJuice/153139"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797228455.460941,
    "title": "Japan's upper house approves bill to reduce food sales tax to 1% from 8% for two years starting April 2027|FJ",
    "ts": 1797224925.0,
    "url": "https://t.me/FinancialJuice/153138"
@@ -979,6 +961,24 @@
    "title": "Dow Jones Futures Rise, Anthropic Falls On OpenAI, IPO Lockup Expiry. Oracle, Micron Earnings Ahead.",
    "ts": 1797253620.0,
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUFMVVZWRWMzc2FHdk96NDV3cFFETUVrM0tQbGlucVdYbFdVWjNlTktXak1ib3Z5S3dFbUt6UnNydTQtd2ZzWF9mZ2V4RHJLalhjNDBYMGZpQVFtUjB0cXlLdEFUbUJ3eGw4X1ZoVHJBRGkwNHl0Zk5wOWxpX25aUS1yTVc3OFhZQ0lQQmVsMDlXUjVSVXFENE04VG1kb3FUT0NaaU5SVk5wMmlTS2NuZ29zYzU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "MarketWatch",
+   "t": 1797256168.824923,
+   "title": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.",
+   "ts": 1797250020.0,
+   "url": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797256168.824923,
+   "title": "Oracle options price in ~15% earnings week swing; $90 puts, $110 calls lead action",
+   "ts": 1797255650.0,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQXzdOekFrTFR0cWhsbWpkM2VCb3owWnFCYVlnZ1FvUXBfWVl5RnFZR0FJVGFLaEVaWWpMay1mVHNrYnEwLUpzMkhZN0tOX0FucjJzRWlNR19PTS1TRVRrZjZLcG9xSk1KR2M4N3lQOGxtcXphemxSVWdocko1MWt3bkxkZjVCLWtKX3otb0o1RThGaDljTnprV0Fjb3gyVjN1SVdycGRCcGlMZkJuTnV3dFFZbDBVNUh2MTdGd1Rxbw?oc=5"
   }
  ],
  "journal": [],
@@ -1011,6 +1011,7 @@
   "0003a777d10b": 1797025255.911579,
   "0048af691b2d": 1796914222.69716,
   "0086fd43a767": 1797002281.636215,
+  "008ad7e8fc6f": 1797256168.824923,
   "009ed736f3aa": 1797239443.561615,
   "00b066855c2d": 1797230444.696553,
   "00edc8fd8681": 1796924923.724471,
@@ -1045,7 +1046,6 @@
   "0a93fd1eb9d1": 1796988568.219816,
   "0b6574a09d68": 1796985127.633471,
   "0b850aaaa75c": 1797235135.102801,
-  "0c37e73e52e7": 1796910533.72042,
   "0c41972eea76": 1796974868.189159,
   "0c4d20e2615c": 1796937227.68124,
   "0c59de689f88": 1797018752.370087,
@@ -1239,7 +1239,6 @@
   "57b6ca8910aa": 1796977395.375637,
   "583ab53129b8": 1796935489.478822,
   "586005c23d21": 1797017296.936412,
-  "5862f1fff739": 1796910533.72042,
   "587af8ccb8db": 1796987908.602967,
   "58910db48391": 1796939713.95455,
   "59f98484c658": 1797019131.575156,
@@ -1450,6 +1449,7 @@
   "baf084cee9ca": 1797024824.418119,
   "bc4fe28a151a": 1796978753.007029,
   "bc70d6d2e3a2": 1797017296.936412,
+  "bd5794a7b44f": 1797256168.824923,
   "be48c82cf1e9": 1796923875.277005,
   "be661c3f435b": 1796914222.69716,
   "bebad5f00a46": 1796923170.721505,
@@ -1519,7 +1519,6 @@
   "d74a1df94986": 1796933127.292036,
   "d78794add01c": 1796933894.093077,
   "d8d7adefe7d5": 1796938311.493186,
-  "d979103baa92": 1796910533.72042,
   "d9d79ae05290": 1797254270.844932,
   "da7d8251e9f8": 1796982539.633504,
   "db7b81ac3db6": 1796913776.763364,
@@ -1675,6 +1674,25 @@
     "spread",
     "starting",
     "think"
+   ]
+  },
+  "008ad7e8fc6f": {
+   "t": 1797256168.824923,
+   "tk": null,
+   "w": [
+    "110",
+    "15",
+    "90",
+    "action",
+    "calls",
+    "earnings",
+    "lead",
+    "options",
+    "oracle",
+    "price",
+    "puts",
+    "swing",
+    "week"
    ]
   },
   "009ed736f3aa": {
@@ -2226,22 +2244,6 @@
     "totalenergies",
     "ventos",
     "éolien"
-   ]
-  },
-  "0c37e73e52e7": {
-   "t": 1796910533.72042,
-   "tk": null,
-   "w": [
-    "288bn",
-    "additional",
-    "been",
-    "commitments",
-    "have",
-    "lease",
-    "oracle",
-    "premium",
-    "priced",
-    "risk"
    ]
   },
   "0c41972eea76": {
@@ -5117,25 +5119,6 @@
     "tough",
     "week",
     "what"
-   ]
-  },
-  "5862f1fff739": {
-   "t": 1796910533.72042,
-   "tk": null,
-   "w": [
-    "11",
-    "53x",
-    "9",
-    "costco",
-    "earnings",
-    "has",
-    "keep",
-    "november",
-    "profits",
-    "rose",
-    "sales",
-    "show",
-    "thursday"
    ]
   },
   "587af8ccb8db": {
@@ -8305,6 +8288,24 @@
     "will"
    ]
   },
+  "bd5794a7b44f": {
+   "t": 1797256168.824923,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "banks",
+    "giant",
+    "here",
+    "how",
+    "ipo",
+    "period",
+    "post",
+    "quiet",
+    "street",
+    "valuing",
+    "wall"
+   ]
+  },
   "be48c82cf1e9": {
    "t": 1796923875.277005,
    "tk": null,
@@ -9310,22 +9311,6 @@
     "msft",
     "target",
     "upside"
-   ]
-  },
-  "d979103baa92": {
-   "t": 1796910533.72042,
-   "tk": null,
-   "w": [
-    "34",
-    "average",
-    "directed",
-    "finds",
-    "holds",
-    "investor",
-    "jpmorgan",
-    "portfolio",
-    "self",
-    "study"
    ]
   },
   "d9d79ae05290": {
