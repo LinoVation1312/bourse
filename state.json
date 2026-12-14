@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1797019131.575156,
-   "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
-   "ts": 1797019046.0,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMndtcmU4RlJWVXZMQXVyV1ZTLWtoZGVGUjhQTmFHVlpaNXloMng5NjRPd25jei1WVWJRRUpJNE5abmY5ZXB4MWxLczBCQmdxWVhoWDBRZGdhQkNvMEo1WDhDMFppS2YtMEpVNzZnYTZUX3BEWmVXYTdTRWNjMjR1NVVkY1U0dTBPbXpNVkEwZWg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797019131.575156,
-   "title": "Brent crude futures settle at $84.77/bbl, down $5.41, 6%.|FJ",
-   "ts": 1797018782.0,
-   "url": "https://t.me/FinancialJuice/153003"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797019131.575156,
@@ -979,6 +961,24 @@
    "title": "US Equity Investors to Focus on Oracle, Micron Technology's Earnings, Secretary Lutnick's Testimony on Nvidia This Week",
    "ts": 1797247635.0,
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMC1jWk5qMXRsUTZzRllqX0ltWFIzNDdsd0V2bE4wWjZ0TGx5c1JMaHZsQUpUY25aWkZZVDEySmpadjZMcmR6cmN5UUJ5M0RYTW5xd0ZVN1ljMXZ2Z04wMDNQQnlHSE5xZUM5M0t2blVGNkk3dTFfZXdVTjV6N0lYdi11Q1ZfdVNjSTRqRWtNaE5IMmtUUnF0OXJOS1FYLUZlZjFpS2kzYmJaWGNoeV8wUG9ZOXozSzhiMGxOZ2ZiSXRocjVtUkM1em8zMGJ4LWRtVEI1bF95X1M0ZkpQaGRCM2lEZWc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1797248763.363413,
+   "title": "Goldman’s Bell Says Falling Inflation Key For European Stocks",
+   "ts": 1797247589.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/goldman-s-bell-says-falling-inflation-key-for-european-stocks"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797248763.363413,
+   "title": "India Posts Record Trade Gap as Gold Surges During Festivals",
+   "ts": 1797242585.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-november-trade-deficit-hits-record-high-as-imports-surge"
   }
  ],
  "journal": [],
@@ -1139,6 +1139,7 @@
   "2c89561d3ca5": 1796996372.513144,
   "2d543ea843b1": 1796928437.565915,
   "2f01028ec238": 1796970119.03879,
+  "2f15f664542f": 1797248763.363413,
   "2f24c806bb66": 1796931137.370469,
   "2f9985298f24": 1797002281.636215,
   "307352088ed6": 1796987908.602967,
@@ -1513,7 +1514,6 @@
   "ce0f18e8629d": 1796931137.370469,
   "cf225faf99df": 1796912427.667682,
   "d12ff0c37073": 1796941618.105855,
-  "d18be3703802": 1796902785.169966,
   "d1f93a2571d3": 1796979616.218487,
   "d2eb82286b25": 1796979220.885123,
   "d3548ad1dce3": 1796921748.731177,
@@ -1611,6 +1611,7 @@
   "fc15d62e8c06": 1796925896.223186,
   "fc1f0554801a": 1796994911.835534,
   "fcab45c665ea": 1797244669.417831,
+  "fcc31525bcbe": 1797248763.363413,
   "fcc43f38fb70": 1796988568.219816,
   "fd50a830d2e0": 1797004966.954673,
   "fd7888daaf01": 1797246946.368636,
@@ -3549,6 +3550,21 @@
     "rally",
     "selloff",
     "spurs"
+   ]
+  },
+  "2f15f664542f": {
+   "t": 1797248763.363413,
+   "tk": null,
+   "w": [
+    "during",
+    "festivals",
+    "gap",
+    "gold",
+    "india",
+    "posts",
+    "record",
+    "surges",
+    "trade"
    ]
   },
   "2f24c806bb66": {
@@ -9196,24 +9212,6 @@
     "soon"
    ]
   },
-  "d18be3703802": {
-   "t": 1796902785.169966,
-   "tk": null,
-   "w": [
-    "come",
-    "could",
-    "even",
-    "fed",
-    "goldman",
-    "hikes",
-    "interest",
-    "just",
-    "next",
-    "raised",
-    "rates",
-    "sooner"
-   ]
-  },
   "d1f93a2571d3": {
    "t": 1796979616.218487,
    "tk": null,
@@ -10622,6 +10620,18 @@
     "rashtriya",
     "today",
     "what"
+   ]
+  },
+  "fcc31525bcbe": {
+   "t": 1797248763.363413,
+   "tk": null,
+   "w": [
+    "bell",
+    "european",
+    "falling",
+    "goldman",
+    "inflation",
+    "key"
    ]
   },
   "fcc43f38fb70": {
