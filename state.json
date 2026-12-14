@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797265138.193831,
-   "title": "Opus Genetics rallies 18%, extending its monthly gain (IRD)",
-   "ts": 1797264420.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUjd5NzZmYklWUUZCY3czOFVsNlBXYXVpTEF5Ulk4cU5UUm9yeUhrTEVneER0clU1aXFDRXBBV25GU19YQ1F5TGFhOTZCWkdVd002WW1QUnExaTVOOUs3UGh4OVFNQ2VKUTkxNlJaRDU1TlJmNk03Z3BrZUs1N3lkcUJnbzJ1MmNDV2lsVVNPLTJOTlNxZkxqR0pvM21Xdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797265138.193831,
-   "title": "Trump: Will discuss trade, war and peace at G20.|FJ",
-   "ts": 1797265061.0,
-   "url": "https://t.me/FinancialJuice/153221"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797265138.193831,
-   "title": "Microsoft: Confirmed an issue affecting Azure Front Door networking routing layer in West Europe, impacting multiple Microsoft 365 services. $MSFT|FJ",
-   "ts": 1797264254.0,
-   "url": "https://t.me/FinancialJuice/153212"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "financialjuice (Telegram)",
    "t": 1797265881.224548,
@@ -979,6 +952,33 @@
    "title": "What ARK Sees In X-Energy, Nuclear Reactor Startup With An Amazon Deal",
    "ts": 1797283680.0,
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZXdQa3NWalp5cXZmNUxmVl9CaERIYWlPVTgtMzYya0s3TTVDUUlMMXk4MzRZUjV2YjFhWWxmeWpjaXZ3Q1I2eTdNSi1EYmI0WENaWGx0d1pNNVl1RURqM1dGMGowdk1DUGpEc2hOSnBiaXpkV0JycjVMUFM5VW80SVlGckN5X3dzZFE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "MarketWatch",
+   "t": 1797285521.458759,
+   "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+   "ts": 1797285120.0,
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNb1JyMFhTOXEyMGFWOFFFdmk4OTVBbG84bWotYWZWS1pRbzNXWUNVVkhIMEtkdDlJaElSTlZvVGxqXzItN0VCMUNRVzl4dkFlbE1BSl93OThVVTRhRjBkNTlyYkFvWXNPQjFScVdWWkVBc21nUVVrUXlQWEU2bW0zZXlnWWJ6bkpaZGR6VTJzR29zSmJjYmxYOEJacmR5N0JDUzdaNndTcFp1bXI0eW1LNE5DUTliSXRoMWExYnprMUozdjZlUl9MRFQwcGJxdXd6TDBDMHhOaWNlMXlRWXIwQkdDVGs5Mzg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Bloomberg",
+   "t": 1797285521.458759,
+   "title": "HRTG Acquires $29 Billion Energy Infrastructure Investor EIG",
+   "ts": 1797277221.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/hrtg-acquires-29-billion-energy-infrastructure-investor-eig"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797285521.458759,
+   "title": "Vietnam Cuts Most Tariffs in New Trade Deal With US",
+   "ts": 1797284971.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-14/vietnam-cuts-most-tariffs-in-new-trade-deal-with-us-video"
   }
  ],
  "journal": [],
@@ -1017,7 +1017,6 @@
   "009ed736f3aa": 1797239443.561615,
   "00b066855c2d": 1797230444.696553,
   "00d4fdf247c1": 1797275751.299435,
-  "012789f4d428": 1796939713.95455,
   "01a6182469fc": 1797255708.009336,
   "01dbd04e2279": 1797230444.696553,
   "01dc4e4caf49": 1797015453.636529,
@@ -1030,6 +1029,7 @@
   "0407a67bd32e": 1796977395.375637,
   "044c47e5a30c": 1796977395.375637,
   "047d08a4d852": 1797228455.460941,
+  "0647cf9b53da": 1797285521.458759,
   "0666d02584e3": 1796988568.219816,
   "06a0bbc629eb": 1796982087.115172,
   "07bb1fa7341d": 1796985680.685472,
@@ -1097,6 +1097,7 @@
   "2227172a6ffb": 1796994911.835534,
   "22bc54b3de03": 1797262156.21773,
   "22c7187b53bf": 1797004966.954673,
+  "22d5df39d039": 1797285521.458759,
   "2361877ea1d7": 1797008982.507658,
   "23bc4b08a459": 1797272466.321692,
   "2481a39cf684": 1797014594.73968,
@@ -1206,13 +1207,13 @@
   "57b6ca8910aa": 1796977395.375637,
   "586005c23d21": 1797017296.936412,
   "587af8ccb8db": 1796987908.602967,
-  "58910db48391": 1796939713.95455,
   "59f98484c658": 1797019131.575156,
   "5aeae73586c0": 1796992718.225479,
   "5b3488e80247": 1797278071.886498,
   "5c891279ec5e": 1797005953.932264,
   "5ccf70bcb355": 1796985680.685472,
   "5cd529f6fd71": 1797025702.176643,
+  "5ce77206f894": 1797285521.458759,
   "5dd3d34a247e": 1797000042.851609,
   "5df7a01b3e34": 1796973487.727859,
   "5e0d699521bd": 1797263261.635928,
@@ -1289,7 +1290,6 @@
   "83329371c0f7": 1797278502.060062,
   "83aaf20e8295": 1797000478.062952,
   "8402b9900e64": 1796991688.622074,
-  "84530e392235": 1796939713.95455,
   "84a26f59a3b7": 1797010163.247597,
   "84ca15f9064a": 1796982087.115172,
   "85847c1f5338": 1797249168.442481,
@@ -1365,7 +1365,6 @@
   "abc5392514dc": 1797240460.387053,
   "ac7bc1430353": 1796994911.835534,
   "ad7318c459a7": 1797023846.952384,
-  "ae0cf4111bfc": 1796939713.95455,
   "aefae292a931": 1796986551.305922,
   "af8d269f9ead": 1797254270.844932,
   "afefdafb5f09": 1797004497.39046,
@@ -1426,7 +1425,6 @@
   "c7c9bd23c216": 1797244669.417831,
   "c81c48172f38": 1796980662.395733,
   "c83e3652dffc": 1797255708.009336,
-  "c841ee85c0b7": 1796939713.95455,
   "c85675c65fe5": 1796971527.811411,
   "c89098b08d49": 1796978165.561864,
   "c90977b397f6": 1797264177.984787,
@@ -1484,7 +1482,6 @@
   "e18ec386dd54": 1797012009.535308,
   "e21a725a200e": 1797259527.598116,
   "e2293d9ce1de": 1797261394.742656,
-  "e247d0edc8e0": 1796939713.95455,
   "e29c04fa1f5a": 1797001447.839576,
   "e319733491f8": 1796979220.885123,
   "e438bf9117dd": 1797232115.815478,
@@ -1664,23 +1661,6 @@
     "withdrawal"
    ]
   },
-  "012789f4d428": {
-   "t": 1796939713.95455,
-   "tk": null,
-   "w": [
-    "board",
-    "chair",
-    "chastises",
-    "doesn",
-    "fed",
-    "hike",
-    "interest",
-    "rate",
-    "take",
-    "trump",
-    "want"
-   ]
-  },
   "01a6182469fc": {
    "t": 1797255708.009336,
    "tk": null,
@@ -1854,6 +1834,20 @@
     "services",
     "some",
     "storage"
+   ]
+  },
+  "0647cf9b53da": {
+   "t": 1797285521.458759,
+   "tk": null,
+   "w": [
+    "29",
+    "acquires",
+    "billion",
+    "eig",
+    "energy",
+    "hrtg",
+    "infrastructure",
+    "investor"
    ]
   },
   "0666d02584e3": {
@@ -2829,6 +2823,18 @@
     "plunge",
     "prices",
     "war"
+   ]
+  },
+  "22d5df39d039": {
+   "t": 1797285521.458759,
+   "tk": null,
+   "w": [
+    "cuts",
+    "deal",
+    "most",
+    "tariffs",
+    "trade",
+    "vietnam"
    ]
   },
   "2361877ea1d7": {
@@ -4602,22 +4608,6 @@
     "overvalued"
    ]
   },
-  "58910db48391": {
-   "t": 1796939713.95455,
-   "tk": null,
-   "w": [
-    "calls",
-    "donald",
-    "fed",
-    "insane",
-    "interest",
-    "plunge",
-    "policy",
-    "rate",
-    "slams",
-    "trump"
-   ]
-  },
   "59f98484c658": {
    "t": 1797019131.575156,
    "tk": null,
@@ -4717,6 +4707,25 @@
     "released",
     "two",
     "vulnerabilities"
+   ]
+  },
+  "5ce77206f894": {
+   "t": 1797285521.458759,
+   "tk": null,
+   "w": [
+    "ahead",
+    "analysts",
+    "breaking",
+    "critical",
+    "few",
+    "imminent",
+    "market",
+    "nearing",
+    "point",
+    "rebound",
+    "see",
+    "selloff",
+    "signs"
    ]
   },
   "5dd3d34a247e": {
@@ -5931,24 +5940,6 @@
     "why"
    ]
   },
-  "84530e392235": {
-   "t": 1796939713.95455,
-   "tk": null,
-   "w": [
-    "buy",
-    "either",
-    "just",
-    "merger",
-    "now",
-    "right",
-    "scrapped",
-    "spacex",
-    "tesla",
-    "their",
-    "why",
-    "wouldn"
-   ]
-  },
   "84a26f59a3b7": {
    "t": 1797010163.247597,
    "tk": null,
@@ -7062,18 +7053,6 @@
     "venezuelan"
    ]
   },
-  "ae0cf4111bfc": {
-   "t": 1796939713.95455,
-   "tk": null,
-   "w": [
-    "inviolable",
-    "irreversible",
-    "korea",
-    "north",
-    "nuclear",
-    "weapons"
-   ]
-  },
   "aefae292a931": {
    "t": 1796986551.305922,
    "tk": null,
@@ -7899,21 +7878,6 @@
     "reuters",
     "vote",
     "war"
-   ]
-  },
-  "c841ee85c0b7": {
-   "t": 1796939713.95455,
-   "tk": null,
-   "w": [
-    "10",
-    "disclosures",
-    "fell",
-    "filing",
-    "nasdaq",
-    "nbis",
-    "nebius",
-    "nvidia",
-    "risk"
    ]
   },
   "c85675c65fe5": {
