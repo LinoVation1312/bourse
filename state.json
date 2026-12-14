@@ -262,60 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Boston Herald",
-   "t": 1797027371.198374,
-   "title": "Oil prices drop, AI stocks stabilize following Wall Street sell-off",
-   "ts": 1797026936.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVN6M2ZXTmd3ZDU5V09zaGhhR0xXMG9NSnBrWUpycHdudXoxcEFmNXRsV3NqcVFabkZrcGluNy14VTlhT0llMm1tcGtfTEtTUTRndnFwdjNvdmViNy1BOGFuZjBjRFYtRTNGRUVKRjBLR25pQnh2TGRDbWoxay13d2o2M2VFa2xTekVKQVNnWl9rTXI1TGZZclJndkpjTldZcV8yZWpPczNHcDQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Stocks Down Under",
-   "t": 1797028016.466063,
-   "title": "US Stock Market Today: Nasdaq Jumps 1% as Nvidia and Broadcom Rally, Dow Falls",
-   "ts": 1797027376.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQkZqWXFhZmhjSnB1SkFVYi1pVUcybm9Pa3FMX0ZjSGFWU2RBNW9EVExFWjE3QXlGSzZqZG1YaTlCY2Nmd2JfSUFoWXhvT1ZlMjlaNWdmaG0zQUt3N3ZDWXZrRkpkdC1vajZuYldWTDdDVm4wVHBDaHhkSTJNcXZoaA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "BFM",
-   "t": 1797228455.460941,
-   "title": "Péages : jusqu’à +61 % en 2027? Le coup de pression de Vinci qui fait bondir le gouvernement",
-   "ts": 1797227359.0,
-   "url": "https://www.bfmtv.com/economie/entreprises/transports/peages-jusqu-a-61-en-2027-le-coup-de-pression-de-vinci-qui-fait-bondir-le-gouvernement_AD-202612140092.html"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1797228455.460941,
-   "title": "Microsoft on azure storage issue: recovery has advanced further, with over 99.99% of affected VMs reported as restored|FJ",
-   "ts": 1797221907.0,
-   "url": "https://t.me/FinancialJuice/153132"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Reuters",
-   "t": 1797228455.460941,
-   "title": "Gold slips on Fed rate-hike fears; inflation data in focus - Reuters",
-   "ts": 1797220997.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1797228455.460941,
-   "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
-   "ts": 1797227179.0,
-   "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797228455.460941,
@@ -979,6 +925,60 @@
    "title": "Fed's Musalem: The best thing for the economy is to bring inflation down|FJ",
    "ts": 1797254468.0,
    "url": "https://t.me/FinancialJuice/153166"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "financialjuice (Telegram)",
+   "t": 1797255708.009336,
+   "title": "‼ BREAKING: CANADIAN CPI YOY ACTUAL 2.4% (FORECAST 2.6%, PREVIOUS 3.1%) $MACRO|FJ",
+   "ts": 1797255035.0,
+   "url": "https://t.me/FinancialJuice/153186"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1797255708.009336,
+   "title": "Canadian dollar weakens to its lowest since March 2025 after CPI|FJ",
+   "ts": 1797255207.0,
+   "url": "https://t.me/FinancialJuice/153192"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1797255708.009336,
+   "title": "CANADIAN CORE CPI MOM ACTUAL 0.1% (FORECAST -, PREVIOUS 0.1%) $MACRO|FJ",
+   "ts": 1797255058.0,
+   "url": "https://t.me/FinancialJuice/153189"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1797255708.009336,
+   "title": "CANADIAN CPI TRIM ACTUAL 1.7% (FORECAST 1.9%, PREVIOUS 1.8%) $MACRO|FJ",
+   "ts": 1797255041.0,
+   "url": "https://t.me/FinancialJuice/153187"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BigGo Finance",
+   "t": 1797255708.009336,
+   "title": "Buffett's $357 Billion Cash Stash: What History Suggests for the Stock Market in 2027",
+   "ts": 1797254700.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNSDE4UnZOSVdmNGdUREZ1WjZUTmxITVc4S0ttb3lYOHpsVkxKNThoOGZlTEVsLVJjM0VYQTNtZm1kOE1nY1JQY0hlUWNzNTFLX0gteHZSMFg4Z3hPMF9WRmFZZnlOak02eWw2bFBQdHFyUTV5UkE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investor's Business Daily",
+   "t": 1797255708.009336,
+   "title": "Dow Jones Futures Rise, Anthropic Falls On OpenAI, IPO Lockup Expiry. Oracle, Micron Earnings Ahead.",
+   "ts": 1797253620.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUFMVVZWRWMzc2FHdk96NDV3cFFETUVrM0tQbGlucVdYbFdVWjNlTktXak1ib3Z5S3dFbUt6UnNydTQtd2ZzWF9mZ2V4RHJLalhjNDBYMGZpQVFtUjB0cXlLdEFUbUJ3eGw4X1ZoVHJBRGkwNHl0Zk5wOWxpX25aUS1yTVc3OFhZQ0lQQmVsMDlXUjVSVXFENE04VG1kb3FUT0NaaU5SVk5wMmlTS2NuZ29zYzU?oc=5"
   }
  ],
  "journal": [],
@@ -1016,6 +1016,7 @@
   "00edc8fd8681": 1796924923.724471,
   "0124be278016": 1796924923.724471,
   "012789f4d428": 1796939713.95455,
+  "01a6182469fc": 1797255708.009336,
   "01dbd04e2279": 1797230444.696553,
   "01dc4e4caf49": 1797015453.636529,
   "020f50ac9174": 1796997258.171237,
@@ -1111,7 +1112,6 @@
   "24a38560db6e": 1796918826.061502,
   "2542eaf13529": 1796938311.493186,
   "257db3d347af": 1796989513.55525,
-  "259bb710a64a": 1796910076.331013,
   "25ae4ef8f421": 1796912427.667682,
   "25bacb678071": 1796982087.115172,
   "25ce256b2940": 1797010163.247597,
@@ -1120,7 +1120,6 @@
   "27f483767a73": 1796985680.685472,
   "2835688b9dcd": 1796925896.223186,
   "2895c0cfc985": 1796941618.105855,
-  "28dae618c8bb": 1796910076.331013,
   "29280e42dab3": 1796934476.840327,
   "29934688b5ea": 1797004966.954673,
   "2a2d155dad78": 1796927827.704776,
@@ -1130,6 +1129,7 @@
   "2c89561d3ca5": 1796996372.513144,
   "2d543ea843b1": 1796928437.565915,
   "2e240cf0f14c": 1797253204.138526,
+  "2efb196d5691": 1797255708.009336,
   "2f01028ec238": 1796970119.03879,
   "2f15f664542f": 1797248763.363413,
   "2f24c806bb66": 1796931137.370469,
@@ -1212,13 +1212,11 @@
   "49f7a168a71c": 1797022135.80063,
   "4a69a4f57a12": 1796925896.223186,
   "4a8e803bd75a": 1796924923.724471,
-  "4b2d41e70a77": 1796910076.331013,
   "4c0d9c8cebc5": 1796920884.636827,
   "4cc3abf8b6ea": 1797015040.578243,
   "4d24edf4f6b8": 1796991688.622074,
   "4d3658a65ff4": 1796939277.191817,
   "4da2feaad95b": 1796913175.46386,
-  "4e402a8daf90": 1796910076.331013,
   "4e6cca4ac7c5": 1797014594.73968,
   "4e8633d1afd5": 1797020100.104741,
   "4e9b1a75ef3c": 1796933127.292036,
@@ -1227,6 +1225,7 @@
   "4f332428fe75": 1796924467.420177,
   "4f6b70a8b19a": 1796973487.727859,
   "50e97eced20d": 1797236543.491375,
+  "50faef983fd2": 1797255708.009336,
   "5147bb53570f": 1797255065.701256,
   "515d5907b19f": 1796999379.780604,
   "51763d965ca5": 1796938311.493186,
@@ -1303,7 +1302,7 @@
   "77b9bd863b01": 1797013981.615881,
   "78599c655e62": 1796918162.370065,
   "7903444e3c1b": 1797025702.176643,
-  "7926504bcb41": 1796910076.331013,
+  "791ae6025630": 1797255708.009336,
   "79740c93fa1a": 1797002281.636215,
   "79fdeaf8f1a3": 1797028016.466063,
   "7a31588665fb": 1797000914.559362,
@@ -1312,6 +1311,7 @@
   "7b79a510414b": 1797248354.569916,
   "7b9268091692": 1796916600.046374,
   "7b93182d7195": 1797007373.950651,
+  "7bd38d220f0e": 1797255708.009336,
   "7be262475872": 1797004966.954673,
   "7c85524b1b88": 1796915451.944164,
   "7cae96fbcded": 1796919610.738579,
@@ -1390,7 +1390,6 @@
   "a0e05a696242": 1796996372.513144,
   "a0eb85d8f409": 1797254270.844932,
   "a11ab54170e5": 1797017882.91242,
-  "a11abea65e47": 1796910076.331013,
   "a12557ebfcdc": 1796915451.944164,
   "a13a0fd19e1f": 1797011174.445603,
   "a1a9a00fdf5f": 1797010728.478418,
@@ -1408,7 +1407,6 @@
   "ab7cfd41e7ed": 1796926918.180058,
   "ab836f249ce0": 1797000478.062952,
   "abc5392514dc": 1797240460.387053,
-  "ac1305f497c6": 1796910076.331013,
   "ac21227a1352": 1796916034.401202,
   "ac7bc1430353": 1796994911.835534,
   "ad1bfd78d773": 1796928864.932335,
@@ -1439,6 +1437,7 @@
   "b56b14f98946": 1796991688.622074,
   "b68b6a1fc000": 1797002281.636215,
   "b6f0074f89a5": 1797246946.368636,
+  "b77b984a85cc": 1797255708.009336,
   "b7ca547d56b0": 1797246946.368636,
   "b84c1d042846": 1796914222.69716,
   "b86752d792b0": 1797001447.839576,
@@ -1463,6 +1462,7 @@
   "c00771be9001": 1796993455.885675,
   "c0110848f624": 1797234562.434384,
   "c038dd92e510": 1797017296.936412,
+  "c073a6bc3df5": 1797255708.009336,
   "c094d00efe8a": 1796974868.189159,
   "c0d91319109c": 1796931656.63456,
   "c140ef64fa98": 1796989513.55525,
@@ -1484,6 +1484,7 @@
   "c6f5f420fc76": 1796938311.493186,
   "c7c9bd23c216": 1797244669.417831,
   "c81c48172f38": 1796980662.395733,
+  "c83e3652dffc": 1797255708.009336,
   "c841ee85c0b7": 1796939713.95455,
   "c85675c65fe5": 1796971527.811411,
   "c89098b08d49": 1796978165.561864,
@@ -1500,7 +1501,6 @@
   "cc9f30d53acf": 1797023846.952384,
   "ccdc205b9266": 1797011174.445603,
   "cd0b7c62c58b": 1797010163.247597,
-  "cd8b1e0947b0": 1796910076.331013,
   "cdcbc6a08a06": 1796930074.099285,
   "cdf386e034a6": 1796911495.355235,
   "ce0f18e8629d": 1796931137.370469,
@@ -1518,7 +1518,6 @@
   "d6d799f382b8": 1796996372.513144,
   "d74a1df94986": 1796933127.292036,
   "d78794add01c": 1796933894.093077,
-  "d7c637ad77d2": 1796910076.331013,
   "d8d7adefe7d5": 1796938311.493186,
   "d979103baa92": 1796910533.72042,
   "d9d79ae05290": 1797254270.844932,
@@ -1587,8 +1586,10 @@
   "f2df162cf24a": 1797244669.417831,
   "f326ad7cef3a": 1797252800.174967,
   "f38f263e9877": 1797004966.954673,
+  "f4d42d0b3536": 1797255708.009336,
   "f5407c41c464": 1797021277.722789,
   "f5a86acce023": 1797247702.911629,
+  "f5ded362ccde": 1797255708.009336,
   "f60e53a78521": 1797255065.701256,
   "f6184867dc3d": 1797002281.636215,
   "f727925cb5a8": 1797018752.370087,
@@ -1773,6 +1774,23 @@
     "take",
     "trump",
     "want"
+   ]
+  },
+  "01a6182469fc": {
+   "t": 1797255708.009336,
+   "tk": null,
+   "w": [
+    "1",
+    "7",
+    "8",
+    "9",
+    "actual",
+    "canadian",
+    "cpi",
+    "forecast",
+    "macro",
+    "previous",
+    "trim"
    ]
   },
   "01dbd04e2279": {
@@ -3158,15 +3176,6 @@
     "selloff"
    ]
   },
-  "259bb710a64a": {
-   "t": 1796910076.331013,
-   "tk": null,
-   "w": [
-    "2026",
-    "cpi",
-    "november"
-   ]
-  },
   "25ae4ef8f421": {
    "t": 1796912427.667682,
    "tk": null,
@@ -3414,6 +3423,20 @@
     "intelligence",
     "openai",
     "sérieux"
+   ]
+  },
+  "2efb196d5691": {
+   "t": 1797255708.009336,
+   "tk": null,
+   "w": [
+    "2025",
+    "canadian",
+    "cpi",
+    "dollar",
+    "lowest",
+    "march",
+    "since",
+    "weakens"
    ]
   },
   "2f01028ec238": {
@@ -4691,21 +4714,6 @@
     "wheaton"
    ]
   },
-  "4b2d41e70a77": {
-   "t": 1796910076.331013,
-   "tk": null,
-   "w": [
-    "2",
-    "9",
-    "actual",
-    "core",
-    "cpi",
-    "forecast",
-    "macro",
-    "previous",
-    "yoy"
-   ]
-  },
   "4c0d9c8cebc5": {
    "t": 1796920884.636827,
    "tk": null,
@@ -4918,6 +4926,26 @@
     "momentum",
     "oracle",
     "rebound"
+   ]
+  },
+  "50faef983fd2": {
+   "t": 1797255708.009336,
+   "tk": null,
+   "w": [
+    "ahead",
+    "anthropic",
+    "dow",
+    "earnings",
+    "expiry",
+    "falls",
+    "futures",
+    "ipo",
+    "jones",
+    "lockup",
+    "micron",
+    "openai",
+    "oracle",
+    "rise"
    ]
   },
   "5147bb53570f": {
@@ -6044,17 +6072,20 @@
     "vulnerabilities"
    ]
   },
-  "7926504bcb41": {
-   "t": 1796910076.331013,
+  "791ae6025630": {
+   "t": 1797255708.009336,
    "tk": null,
    "w": [
-    "0",
-    "4",
-    "45",
-    "cpi",
-    "mom",
-    "previous",
-    "supercore"
+    "2027",
+    "357",
+    "billion",
+    "buffett",
+    "cash",
+    "history",
+    "market",
+    "stash",
+    "suggests",
+    "what"
    ]
   },
   "79740c93fa1a": {
@@ -6198,6 +6229,22 @@
     "stabilize",
     "street",
     "wall"
+   ]
+  },
+  "7bd38d220f0e": {
+   "t": 1797255708.009336,
+   "tk": null,
+   "w": [
+    "0",
+    "1",
+    "actual",
+    "canadian",
+    "core",
+    "cpi",
+    "forecast",
+    "macro",
+    "mom",
+    "previous"
    ]
   },
   "7be262475872": {
@@ -7641,21 +7688,6 @@
     "will"
    ]
   },
-  "ac1305f497c6": {
-   "t": 1796910076.331013,
-   "tk": null,
-   "w": [
-    "50",
-    "cut",
-    "nvidia",
-    "nyse",
-    "really",
-    "tsm",
-    "tsmc",
-    "what",
-    "would"
-   ]
-  },
   "ad1bfd78d773": {
    "t": 1796928864.932335,
    "tk": null,
@@ -9011,17 +9043,6 @@
     "war"
    ]
   },
-  "cd8b1e0947b0": {
-   "t": 1796910076.331013,
-   "tk": null,
-   "w": [
-    "3",
-    "79",
-    "cpi",
-    "supercore",
-    "yoy"
-   ]
-  },
   "cdcbc6a08a06": {
    "t": 1796930074.099285,
    "tk": null,
@@ -9269,20 +9290,6 @@
     "policy",
     "rate",
     "trump"
-   ]
-  },
-  "d7c637ad77d2": {
-   "t": 1796910076.331013,
-   "tk": null,
-   "w": [
-    "data",
-    "drop",
-    "futures",
-    "inflation",
-    "interest",
-    "rate",
-    "short",
-    "term"
    ]
   },
   "d8d7adefe7d5": {
@@ -10247,6 +10254,25 @@
     "quantum",
     "rebounding",
     "stretch"
+   ]
+  },
+  "f4d42d0b3536": {
+   "t": 1797255708.009336,
+   "tk": null,
+   "w": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "6",
+    "actual",
+    "breaking",
+    "canadian",
+    "cpi",
+    "forecast",
+    "macro",
+    "previous",
+    "yoy"
    ]
   },
   "f5407c41c464": {
