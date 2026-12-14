@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "Around Prague",
-   "t": 1797262818.742231,
-   "title": "Why Is Oracle Stock Up Today? Shares Rise 5.8% to $102.83 Ahead of Earnings After Steep Selloff",
-   "ts": 1797262275.0,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSFQ4U243aDNrRTI0SV9WaE95NU44VzdjVy01QUVhVExqTUx0ME1FaUxSWDZjYllSd0N0ck51djhPTGZLdDdCRTg1cVg3c0hoZGtIeVpwMS1uaUNFZnc1Vmc5SEVCb0dhcnl3NUpKSmhvOGVTdVNjWFk2TEd5OEUxYnVRTy1hRFJvV0RKYVNUU0gzQTcwOGJLMHdCWkxJU1hoNkc4c0puMEZod0llM0hYSXVPZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797262818.742231,
-   "title": "W. P. Carey: Fed Rate Hike Triggers Richer Upside And Income Story - Reiterate Buy (WPC)",
-   "ts": 1797262208.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeU93eUJoaVUwQTMxU2dBQWt0UDdIUl9pOHpYcUtNa1VCYWtsS2kwUVE5OHFDSU1va2lHS09JY2xQZmIyemlmZFRFMW9HVHltaEhwVGVCOWdQUXg4LUJyaWNJb0gtSkJUeXFFWEJtRzgzdy12YjJuSklXQmh0bmRJUHQ0N1Q3UjE1a0pNczItbC1iWXBNYmVBV05MdHdQM2JCbWs3akpvNG9QbU53azExOTFjTkNYTHo2QkE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "BBC",
-   "t": 1797263261.635928,
-   "title": "Trade wars, real wars and the economics of the G20",
-   "ts": 1797263095.0,
-   "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +952,33 @@
    "title": "US AG Blanche on whether Alice Huang is a spy: Certainly I'm not saying that $NVDA|FJ",
    "ts": 1797280776.0,
    "url": "https://t.me/FinancialJuice/153306"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797281434.690447,
+   "title": "Trump: We'd like to see if holiday ceasefire could be permanent|FJ",
+   "ts": 1797280995.0,
+   "url": "https://t.me/FinancialJuice/153310"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797281434.690447,
+   "title": "Trump: Spoke to Putin yesterday about holiday ceasefire|FJ",
+   "ts": 1797280980.0,
+   "url": "https://t.me/FinancialJuice/153309"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797281434.690447,
+   "title": "US AG Blanche on Nvidia issue: Working with commerce, will keep probing $NVDA|FJ",
+   "ts": 1797281356.0,
+   "url": "https://t.me/FinancialJuice/153316"
   }
  ],
  "journal": [],
@@ -1155,6 +1155,7 @@
   "3d7cd9882a13": 1797258936.832249,
   "3e334820aff4": 1797260424.058269,
   "3ea9a6a82367": 1797023139.56486,
+  "3ee92a2c7a03": 1797281434.690447,
   "3f9dd554ecf9": 1797228455.460941,
   "4061f06eb8a1": 1797016741.326097,
   "40f6d4edcd05": 1797258936.832249,
@@ -1176,7 +1177,6 @@
   "4831574d33cd": 1797021718.815036,
   "483537ea8d79": 1797280972.594945,
   "4865a70874a1": 1797255065.701256,
-  "489ce0e63def": 1796935489.478822,
   "48a9ccad2109": 1797017882.91242,
   "49073900e392": 1797228455.460941,
   "4914c276a182": 1797232115.815478,
@@ -1209,7 +1209,6 @@
   "577143d65d95": 1797254270.844932,
   "5774b0076457": 1797248354.569916,
   "57b6ca8910aa": 1796977395.375637,
-  "583ab53129b8": 1796935489.478822,
   "586005c23d21": 1797017296.936412,
   "587af8ccb8db": 1796987908.602967,
   "58910db48391": 1796939713.95455,
@@ -1309,6 +1308,7 @@
   "8775290a065b": 1797006728.523109,
   "87a57726de3c": 1797000914.559362,
   "87c194e1ce37": 1797237455.693062,
+  "892524dad988": 1797281434.690447,
   "89a196171ca6": 1797268490.150882,
   "8adad557570c": 1796976293.29917,
   "8b7b60ec318a": 1797000914.559362,
@@ -1323,6 +1323,7 @@
   "910df26d4603": 1796978165.561864,
   "9119ce6034b6": 1797260014.847268,
   "9139e4559cd5": 1797023846.952384,
+  "91558e74068c": 1797281434.690447,
   "9188b1c09aab": 1797005953.932264,
   "920fb9e57b38": 1797246946.368636,
   "9287791e995a": 1797017296.936412,
@@ -1421,7 +1422,6 @@
   "c1cd5cc969e6": 1796938311.493186,
   "c1f3bd1bdb39": 1797004966.954673,
   "c2d38ebd7bce": 1797001447.839576,
-  "c3150328bf02": 1796935489.478822,
   "c374e95a54a7": 1797002281.636215,
   "c3b541bafa7a": 1796975725.599757,
   "c42334dc06e0": 1797228455.460941,
@@ -1510,6 +1510,7 @@
   "e6fd5225b52c": 1797005953.932264,
   "e7b613f99466": 1796937227.68124,
   "e867c873fe27": 1797263709.294262,
+  "e874d8190372": 1797281434.690447,
   "e88818a8817c": 1796989513.55525,
   "e8a60c9a8e1e": 1796978165.561864,
   "e8e63df0d056": 1797255065.701256,
@@ -1560,7 +1561,6 @@
   "fd317874bb4c": 1797270110.145981,
   "fd50a830d2e0": 1797004966.954673,
   "fd7888daaf01": 1797246946.368636,
-  "fdc41cb48ccf": 1796935489.478822,
   "fecee9c52c16": 1797013118.568981,
   "fedbb233ab4c": 1796987145.00747,
   "ff0966a09108": 1797236543.491375,
@@ -3716,6 +3716,21 @@
     "share"
    ]
   },
+  "3ee92a2c7a03": {
+   "t": 1797281434.690447,
+   "tk": null,
+   "w": [
+    "blanche",
+    "commerce",
+    "issue",
+    "keep",
+    "nvda",
+    "nvidia",
+    "probing",
+    "will",
+    "working"
+   ]
+  },
   "3f9dd554ecf9": {
    "t": 1797228455.460941,
    "tk": null,
@@ -4066,22 +4081,6 @@
     "now",
     "policy",
     "right"
-   ]
-  },
-  "489ce0e63def": {
-   "t": 1796935489.478822,
-   "tk": null,
-   "w": [
-    "act",
-    "advance",
-    "chip",
-    "containing",
-    "controls",
-    "defense",
-    "export",
-    "fails",
-    "house",
-    "vote"
    ]
   },
   "48a9ccad2109": {
@@ -4596,24 +4595,6 @@
     "suggests",
     "will",
     "worth"
-   ]
-  },
-  "583ab53129b8": {
-   "t": 1796935489.478822,
-   "tk": null,
-   "w": [
-    "about",
-    "called",
-    "did",
-    "drop",
-    "fed",
-    "insane",
-    "market",
-    "policy",
-    "rate",
-    "say",
-    "trump",
-    "what"
    ]
   },
   "586005c23d21": {
@@ -6458,6 +6439,19 @@
     "tesla"
    ]
   },
+  "91558e74068c": {
+   "t": 1797281434.690447,
+   "tk": null,
+   "w": [
+    "ceasefire",
+    "could",
+    "holiday",
+    "like",
+    "permanent",
+    "see",
+    "trump"
+   ]
+  },
   "920fb9e57b38": {
    "t": 1797246946.368636,
    "tk": null,
@@ -7828,25 +7822,6 @@
     "year"
    ]
   },
-  "c3150328bf02": {
-   "t": 1796935489.478822,
-   "tk": null,
-   "w": [
-    "0",
-    "270",
-    "5",
-    "amd",
-    "broadcom",
-    "case",
-    "chip",
-    "custom",
-    "gpu",
-    "growth",
-    "merchant",
-    "rise",
-    "tests"
-   ]
-  },
   "c374e95a54a7": {
    "t": 1797002281.636215,
    "tk": null,
@@ -9087,6 +9062,19 @@
     "mktx"
    ]
   },
+  "e874d8190372": {
+   "t": 1797281434.690447,
+   "tk": null,
+   "w": [
+    "about",
+    "ceasefire",
+    "holiday",
+    "putin",
+    "spoke",
+    "trump",
+    "yesterday"
+   ]
+  },
   "e88818a8817c": {
    "t": 1796989513.55525,
    "tk": null,
@@ -9807,30 +9795,6 @@
     "record",
     "street",
     "wall"
-   ]
-  },
-  "fdc41cb48ccf": {
-   "t": 1796935489.478822,
-   "tk": null,
-   "w": [
-    "1",
-    "2",
-    "3",
-    "660",
-    "billion",
-    "blasts",
-    "cut",
-    "fed",
-    "hike",
-    "market",
-    "out",
-    "point",
-    "rate",
-    "save",
-    "trillion",
-    "trump",
-    "wipes",
-    "would"
    ]
   },
   "fecee9c52c16": {
