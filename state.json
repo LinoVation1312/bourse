@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797016741.326097,
-   "title": "Fed's Waller: Need to see inflation declines sticking before cuts.|FJ",
-   "ts": 1797016500.0,
-   "url": "https://t.me/FinancialJuice/152973"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "financialjuice (Telegram)",
    "t": 1797017296.936412,
@@ -979,6 +970,15 @@
    "title": "Anthropic stock drops 4% overnight: will a $37 billion unlock trigger a crash?",
    "ts": 1797239673.0,
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbWxjb2xHS2EwRkhDaGRtaFBvOGlEX1A0cER1MUdxdFhHZlVIUm1DSnpFOFo1TkVTLUZtNFhkdXhVS0Z0WE40VnRRbVBOVXB4a1lkMTRTMjVnVkNJWkZuOXZnaXlNTmptQnozaDZIYUJuNWVmUDRBNmNYVFZ1T2VGN0pTTlhjQ0k?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Morningstar",
+   "t": 1797241343.508171,
+   "title": "UK Markets Brief: Another London Stock Market Exit, and a Crucial Week for Interest Rates",
+   "ts": 1797241107.0,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVUl0Qlc3QTlPbWNReUQ5TmlDZ00wTjM4cVVtbExtdjM5Vkc1dENPd0tEQnY4N3dnME8zWDRkc2pwWkdKUzBTNl9DRVd0Z2ZiVDNpLW9FbmlaZ0ZVVkQ1Mjlra0JjVWRXVV9JMWNKOWczc1hQMWVzV0Y0Q1BpblhnSDBlNllRdnJDOWhCNDBOMDF4anNXTGlsNVcwUW1yMmZiVVlRanV4TGV1YWRoaEpyMkdFTTdHYTJ4T01fazYtYw?oc=5"
   }
  ],
  "journal": [],
@@ -1036,6 +1036,7 @@
   "06dd7ae906aa": 1796925896.223186,
   "07bb1fa7341d": 1796985680.685472,
   "07bf2c134bd0": 1796914222.69716,
+  "07ec46c3d670": 1797241343.508171,
   "0879c6d61d5b": 1796897786.726535,
   "08c0fc9f939f": 1796974868.189159,
   "094499acf4af": 1796986551.305922,
@@ -1062,14 +1063,12 @@
   "0eac6c16d58e": 1796925339.161734,
   "0f89dde9e60a": 1797001447.839576,
   "0fda35db6cb0": 1796913175.46386,
-  "0fde75267285": 1796895295.184723,
   "0fe002f067f9": 1796935923.715988,
   "0fefd52c2e28": 1797020100.104741,
   "1084d3cf91c8": 1796930686.495408,
   "10fc94dde886": 1796914222.69716,
   "110aedc037d9": 1796990368.542174,
   "11e5a70f0e66": 1796970119.03879,
-  "11e605de2ad8": 1796895295.184723,
   "11f1e9d93340": 1796989955.138221,
   "12398c1b9f3a": 1796902199.170531,
   "129041708a87": 1796975313.293692,
@@ -1150,6 +1149,7 @@
   "2f9985298f24": 1797002281.636215,
   "307352088ed6": 1796987908.602967,
   "30969d6f5e7e": 1796994911.835534,
+  "31d97bedb0e6": 1797241343.508171,
   "3202ba462259": 1796916600.046374,
   "32ac941bf3b7": 1796932116.486453,
   "3346b4f223d6": 1796935923.715988,
@@ -1228,7 +1228,6 @@
   "4a8e803bd75a": 1796924923.724471,
   "4b2d41e70a77": 1796910076.331013,
   "4c0d9c8cebc5": 1796920884.636827,
-  "4c44e8bdfe3f": 1796895295.184723,
   "4cc3abf8b6ea": 1797015040.578243,
   "4d24edf4f6b8": 1796991688.622074,
   "4d3658a65ff4": 1796939277.191817,
@@ -1366,7 +1365,6 @@
   "895da41aa2ba": 1796904056.343537,
   "8992269e1d57": 1796929307.191961,
   "8adad557570c": 1796976293.29917,
-  "8ae085752803": 1796895295.184723,
   "8b7b60ec318a": 1797000914.559362,
   "8b9102799894": 1796972426.019355,
   "8c6b08eda888": 1796921748.731177,
@@ -1512,7 +1510,6 @@
   "c65229b1e15d": 1797010163.247597,
   "c6f5f420fc76": 1796938311.493186,
   "c81c48172f38": 1796980662.395733,
-  "c83ff782e35c": 1796895295.184723,
   "c841ee85c0b7": 1796939713.95455,
   "c85675c65fe5": 1796971527.811411,
   "c89098b08d49": 1796978165.561864,
@@ -1579,7 +1576,6 @@
   "e29c04fa1f5a": 1797001447.839576,
   "e2ca4be7dfd4": 1796920299.856689,
   "e319733491f8": 1796979220.885123,
-  "e3a4c35e6960": 1796895295.184723,
   "e3aa75443066": 1796912427.667682,
   "e40a8c229fbd": 1796933894.093077,
   "e438bf9117dd": 1797232115.815478,
@@ -2127,6 +2123,22 @@
     "stores"
    ]
   },
+  "07ec46c3d670": {
+   "t": 1797241343.508171,
+   "tk": null,
+   "w": [
+    "another",
+    "brief",
+    "crucial",
+    "exit",
+    "interest",
+    "london",
+    "market",
+    "markets",
+    "rates",
+    "week"
+   ]
+  },
   "0879c6d61d5b": {
    "t": 1796897786.726535,
    "tk": null,
@@ -2469,26 +2481,6 @@
     "support",
     "there",
     "trump"
-   ]
-  },
-  "0fde75267285": {
-   "t": 1796895295.184723,
-   "tk": null,
-   "w": [
-    "101",
-    "2027",
-    "amazon",
-    "amd",
-    "artificial",
-    "customers",
-    "google",
-    "hint",
-    "intelligence",
-    "meta",
-    "prediction",
-    "soar",
-    "underrated",
-    "will"
    ]
   },
   "0fe002f067f9": {
@@ -3759,6 +3751,24 @@
     "what"
    ]
   },
+  "31d97bedb0e6": {
+   "t": 1797241343.508171,
+   "tk": "NVDA",
+   "w": [
+    "alice",
+    "chatter",
+    "chip",
+    "continued",
+    "draws",
+    "huang",
+    "market",
+    "megaspeed",
+    "nvidia",
+    "probe",
+    "role",
+    "scrutiny"
+   ]
+  },
   "3202ba462259": {
    "t": 1796916600.046374,
    "tk": null,
@@ -4971,22 +4981,6 @@
     "sells",
     "week",
     "yield"
-   ]
-  },
-  "4c44e8bdfe3f": {
-   "t": 1796895295.184723,
-   "tk": null,
-   "w": [
-    "apple",
-    "blockchain",
-    "google",
-    "impact",
-    "industry",
-    "key",
-    "nvidia",
-    "reasons",
-    "reject",
-    "tokenization"
    ]
   },
   "4cc3abf8b6ea": {
@@ -7011,21 +7005,6 @@
     "futures",
     "hike",
     "jones"
-   ]
-  },
-  "8ae085752803": {
-   "t": 1796895295.184723,
-   "tk": null,
-   "w": [
-    "cpi",
-    "faces",
-    "fed",
-    "fight",
-    "fizzles",
-    "inflation",
-    "rally",
-    "test",
-    "treasury"
    ]
   },
   "8b7b60ec318a": {
@@ -9185,23 +9164,6 @@
     "war"
    ]
   },
-  "c83ff782e35c": {
-   "t": 1796895295.184723,
-   "tk": null,
-   "w": [
-    "analyst",
-    "broadcom",
-    "chip",
-    "client",
-    "double",
-    "expects",
-    "maker",
-    "mystery",
-    "revenue",
-    "rises",
-    "spacex"
-   ]
-  },
   "c841ee85c0b7": {
    "t": 1796939713.95455,
    "tk": null,
@@ -10121,28 +10083,6 @@
     "micron",
     "rally",
     "why"
-   ]
-  },
-  "e3a4c35e6960": {
-   "t": 1796895295.184723,
-   "tk": null,
-   "w": [
-    "100",
-    "15",
-    "2026",
-    "38",
-    "behind",
-    "cap",
-    "check",
-    "despite",
-    "fall",
-    "jumps",
-    "rally",
-    "returns",
-    "small",
-    "textile",
-    "under",
-    "what"
    ]
   },
   "e3aa75443066": {
