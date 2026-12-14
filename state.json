@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 7,
-   "src": "Investopedia",
-   "t": 1797013118.568981,
-   "title": "Stock Market Today: Major Indexes Surge After Yesterday’s AI Sell-Off; Airline Stocks Soar as Oil Prices Plunge",
-   "ts": 1797005968.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTEV3UUJQM0daSU9MRjlEaUloTmhidDlWelFqb0dTTmdhemVGRlhwbDIzenQ4Q21XOVAycUxIaTBtbG13cElHb3gzRTR4LUxnelBKemRNa1h6QTdqYjRYLTAzRzE5ZVo0WjJrbXF5TkxpZDFhTUJ3V21MdVZsUHQ3VFpDLXhfcjE5bHIyeXNYVzVfUnNqOWtvaUJ3?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797013118.568981,
-   "title": "Ally Financial (ALLY) Reaffirms Full-Year Guidance Despite $20M Recall Drag",
-   "ts": 1797012092.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbno2ZVJqRGRaUEpvUkRoQjNJWTJUYTRKZEpidHM5dHd4SENUdVpvVE12YkltSkdualZWU2dIQkZqUVlLVVJOQmFEeTVJamJkVi1rX0NRbDFIdXZDcC1ESG9hOVFEQjJnbjJsdW1UMTVtOE5TRklFeXVqcWFZWmVFMWNlb1MySkI5REt5MnZRTGNycHlRSS1jalFTUms1UGM0?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1797013118.568981,
-   "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
-   "ts": 1797011991.0,
-   "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +952,33 @@
    "title": "Oracle Earnings Preview: Revenue Seen Surging Over 30%, Yet Stock Remains Under Pressure",
    "ts": 1797233491.0,
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVJqc1BraDVSeFN3cTdDVDFZZm0wTXpYcjF0Q3hnRkRDZU5iRFlyYnVieFh6Q203cFdLbTFVMTVuZEF5M0N1YW9jM1ZvU2x2TlV2OW5kQXkzR1NzdnZlaE9yWjk3Tlk0aWF2Sm9nd05Ycksyc3NvTnVhbFMxcmFEdkIzSXhyaEFid0VieVBScy03cDBITGR5M2V4bGpnZV9rUHRV?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "The Economic Times",
+   "t": 1797235135.102801,
+   "title": "Bank stocks bank on RBI rate hikes to rally up to 22% in 2026, but can they cushion these two regulatory d",
+   "ts": 1797232260.0,
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNNmxkU1B4d1U1NTRLUmNsWUhnVzhGcUxxbHZlQ3F1WUUtTk54NkxoQlp4clc5ZVNTR0tralNfWWo5QjFIZW10TGhmUGlSNFQ2YzJIbFBRbWFNWGdlcDREdlRzc0UzVV9LYmR5ZjdOekZNWEJ4X3dtcWJQbmI0SWFPaE5wOEluVFN0cFNFR1R6eFBUYXU1aUc5VUkxYTZWbk5HQ2hyWmoxajBIeVh5eDVVYmFoNWV5OFdyQ3c0cmJVelN1Z2xZRGdlV3lOUkhNWko1YjJxY0txVjcxRWtuNnZyVUhMNWtKR0dmVDN4amJMclVnNVJFOWxrOFpBdzdXei1PNTNDMFlibE5PTTZTaXhycWpWd3BUSjhZemJWN0ZyZ9IBnwJBVV95cUxNNmxkU1B4d1U1NTRLUmNsWUhnVzhGcUxxbHZlQ3F1WUUtTk54NkxoQlp4clc5ZVNTR0tralNfWWo5QjFIZW10TGhmUGlSNFQ2YzJIbFBRbWFNWGdlcDREdlRzc0UzVV9LYmR5ZjdOekZNWEJ4X3dtcWJQbmI0SWFPaE5wOEluVFN0cFNFR1R6eFBUYXU1aUc5VUkxYTZWbk5HQ2hyWmoxajBIeVh5eDVVYmFoNWV5OFdyQ3c0cmJVelN1Z2xZRGdlV3lOUkhNWko1YjJxY0txVjcxRWtuNnZyVUhMNWtKR0dmVDN4amJMclVnNVJFOWxrOFpBdzdXei1PNTNDMFlibE5PTTZTaXhycWpWd3BUSjhZemJWN0ZyZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797235135.102801,
+   "title": "Michael Burry Hails Tesla Rival BYD As World’s ‘Most Advantaged’ Carmaker — Sees ‘Tremendous Upside’ In His Top HK Bet",
+   "ts": 1797233880.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkhkRDJHSklWaG1CRUpRNk5sa041Nml5OHNiWGVUUnE4SENUX1NCRFRjMWpzc0NQaTVRV0pRN2hydGtDeFN2T2dsNlZYT01kNmFnNTB3S2dRNXdReF9vNzBEMHBKWVczOG5FWVFCMHVvbVZRQ29vNG9oU1IzVF9xeVQwUGdFTXRPd2ozRC1XTWFVRXk5X01wTGp0ZXY?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BusinessWire",
+   "t": 1797235135.102801,
+   "title": "Brésil : TotalEnergies augmente de 34 % à 49 % sa participation dans Casa dos Ventos, numéro 1 de l’éolien au Brésil",
+   "ts": 1797232560.0,
+   "url": "http://www.businesswire.com/news/home/20261213735851/fr/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
   }
  ],
  "journal": [],
@@ -1030,7 +1030,6 @@
   "044c47e5a30c": 1796977395.375637,
   "047d08a4d852": 1797228455.460941,
   "055e8be7aadf": 1796928437.565915,
-  "063162219205": 1796889141.224663,
   "0666d02584e3": 1796988568.219816,
   "06a0bbc629eb": 1796982087.115172,
   "06dd7ae906aa": 1796925896.223186,
@@ -1045,13 +1044,13 @@
   "0a44f2e6a464": 1797020100.104741,
   "0a93fd1eb9d1": 1796988568.219816,
   "0b6574a09d68": 1796985127.633471,
+  "0b850aaaa75c": 1797235135.102801,
   "0bb3e374c581": 1796908653.350077,
   "0c37e73e52e7": 1796910533.72042,
   "0c41972eea76": 1796974868.189159,
   "0c4d20e2615c": 1796937227.68124,
   "0c59de689f88": 1797018752.370087,
   "0cc34131bae5": 1796973487.727859,
-  "0cf20810b31d": 1796889141.224663,
   "0d3191b6d468": 1796918826.061502,
   "0d3a14e92358": 1797001447.839576,
   "0e01d7f3b5f3": 1796899246.970814,
@@ -1082,7 +1081,6 @@
   "16b2f1cd22ce": 1797012009.535308,
   "170fe40cbe71": 1797027371.198374,
   "17df4ed8685c": 1796993911.903663,
-  "17e3aee5634a": 1796889518.632406,
   "17e8c372797b": 1797027371.198374,
   "18c1bccfc8c2": 1796937842.940861,
   "194cc9f5e002": 1797000478.062952,
@@ -1188,6 +1186,7 @@
   "3a3b87aa4dff": 1796914222.69716,
   "3ac98f8ae9e9": 1796892471.338991,
   "3b716bbd8b44": 1796991688.622074,
+  "3b8e67539ca8": 1797235135.102801,
   "3badacc0fecf": 1797010163.247597,
   "3bbc0f1a4be4": 1796891785.609064,
   "3bdfe4eac82f": 1796919610.738579,
@@ -1247,6 +1246,7 @@
   "4e8633d1afd5": 1797020100.104741,
   "4e9b1a75ef3c": 1796933127.292036,
   "4eb7c653f1e4": 1796996819.786494,
+  "4f2b826ee911": 1797235135.102801,
   "4f332428fe75": 1796924467.420177,
   "4f6b70a8b19a": 1796973487.727859,
   "515d5907b19f": 1796999379.780604,
@@ -1290,7 +1290,6 @@
   "66ee4b4af83f": 1796927827.704776,
   "6725e4ec6b3f": 1796994911.835534,
   "6793bc071495": 1796930074.099285,
-  "67f055145519": 1796889141.224663,
   "6813ab1711db": 1796901503.456533,
   "6a033f13a2db": 1796985127.633471,
   "6a2a29f96090": 1797000914.559362,
@@ -1396,7 +1395,6 @@
   "929e8f35819e": 1797022135.80063,
   "92dc957e01c1": 1796914222.69716,
   "932dfa3ce718": 1796932116.486453,
-  "9330f39e47da": 1796889518.632406,
   "9378786e8a10": 1796905445.642337,
   "937e309606c4": 1796988568.219816,
   "9413b30a4785": 1796922370.020125,
@@ -2029,23 +2027,6 @@
     "since"
    ]
   },
-  "063162219205": {
-   "t": 1796889141.224663,
-   "tk": null,
-   "w": [
-    "10",
-    "control",
-    "export",
-    "fargo",
-    "filing",
-    "nvidia",
-    "rating",
-    "reiterated",
-    "reveals",
-    "review",
-    "wells"
-   ]
-  },
   "0666d02584e3": {
    "t": 1796988568.219816,
    "tk": null,
@@ -2288,6 +2269,25 @@
     "sources"
    ]
   },
+  "0b850aaaa75c": {
+   "t": 1797235135.102801,
+   "tk": null,
+   "w": [
+    "1",
+    "34",
+    "49",
+    "augmente",
+    "brésil",
+    "casa",
+    "dans",
+    "dos",
+    "numéro",
+    "participation",
+    "totalenergies",
+    "ventos",
+    "éolien"
+   ]
+  },
   "0bb3e374c581": {
    "t": 1796908653.350077,
    "tk": null,
@@ -2366,19 +2366,6 @@
     "macro",
     "mom",
     "previous"
-   ]
-  },
-  "0cf20810b31d": {
-   "t": 1796889141.224663,
-   "tk": null,
-   "w": [
-    "44",
-    "debut",
-    "encube",
-    "ethicals",
-    "market",
-    "soar",
-    "strong"
    ]
   },
   "0d3191b6d468": {
@@ -2782,21 +2769,6 @@
     "price",
     "selloff",
     "shrug"
-   ]
-  },
-  "17e3aee5634a": {
-   "t": 1796889518.632406,
-   "tk": null,
-   "w": [
-    "25",
-    "4",
-    "7",
-    "discloses",
-    "founder",
-    "million",
-    "sale",
-    "salesforce",
-    "tumble"
    ]
   },
   "17e8c372797b": {
@@ -4327,6 +4299,28 @@
     "wholesale"
    ]
   },
+  "3b8e67539ca8": {
+   "t": 1797235135.102801,
+   "tk": null,
+   "w": [
+    "advantaged",
+    "bet",
+    "burry",
+    "byd",
+    "carmaker",
+    "hails",
+    "his",
+    "michael",
+    "most",
+    "rival",
+    "sees",
+    "tesla",
+    "top",
+    "tremendous",
+    "upside",
+    "world"
+   ]
+  },
   "3badacc0fecf": {
    "t": 1797010163.247597,
    "tk": null,
@@ -5250,6 +5244,26 @@
     "wins"
    ]
   },
+  "4f2b826ee911": {
+   "t": 1797235135.102801,
+   "tk": null,
+   "w": [
+    "2026",
+    "22",
+    "bank",
+    "but",
+    "can",
+    "cushion",
+    "hikes",
+    "rally",
+    "rate",
+    "rbi",
+    "regulatory",
+    "these",
+    "they",
+    "two"
+   ]
+  },
   "4f332428fe75": {
    "t": 1796924467.420177,
    "tk": null,
@@ -5850,20 +5864,6 @@
     "methode",
     "plunge",
     "save"
-   ]
-  },
-  "67f055145519": {
-   "t": 1796889141.224663,
-   "tk": null,
-   "w": [
-    "64",
-    "but",
-    "jumps",
-    "keeps",
-    "november",
-    "sales",
-    "sliding",
-    "tsmc"
    ]
   },
   "6813ab1711db": {
@@ -7409,25 +7409,6 @@
     "nuai",
     "one",
     "tumbles"
-   ]
-  },
-  "9330f39e47da": {
-   "t": 1796889518.632406,
-   "tk": null,
-   "w": [
-    "500",
-    "fear",
-    "fed",
-    "flat",
-    "greed",
-    "increases",
-    "index",
-    "interest",
-    "mostly",
-    "rates",
-    "remains",
-    "settles",
-    "zone"
    ]
   },
   "9378786e8a10": {
