@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "Investopedia",
-   "t": 1797015040.578243,
-   "title": "Stock Market Today: S&P 500, Nasdaq Jump as Nvidia, Broadcom Leads Chip Stock Rebound; Airlines Soar as Oil Prices Sink",
-   "ts": 1797005968.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTEV3UUJQM0daSU9MRjlEaUloTmhidDlWelFqb0dTTmdhemVGRlhwbDIzenQ4Q21XOVAycUxIaTBtbG13cElHb3gzRTR4LUxnelBKemRNa1h6QTdqYjRYLTAzRzE5ZVo0WjJrbXF5TkxpZDFhTUJ3V21MdVZsUHQ3VFpDLXhfcjE5bHIyeXNYVzVfUnNqOWtvaUJ3?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797015453.636529,
-   "title": "National Beverage drops 12% as Q2 EPS misses estimates",
-   "ts": 1797014951.0,
-   "url": "https://seekingalpha.com/news/4681796-national-beverage-drops-12-as-q2-eps-misses-estimates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797016217.495535,
-   "title": "Airline stocks surge as oil prices fall to lowest point since August",
-   "ts": 1797013951.0,
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWRaWVI2M1dEN0dqaFJFdXJFX1p4RDN5cFlTaUZ6bElYcFlkbmJ4LUZiMWVWcnV0UlY5Zmg4T05Kb0VHOWhPQmdsV3U0QzBRVXFuaHFTUXJuRThIcWhJdDBHM2RVWjJZN21pNzRZNHpIdlI0VHh5clEtSE8zM1Q4VDlpRnNSdUd2VllodDNNY3ZsMVRyclZCekZfbUdXTmFqWkJxWEZ2V2ZmUjVocHU1c2FaaURMSE90Qnl4N2s4ZmhjU25zR2ZlN0NWeWc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797016741.326097,
@@ -979,6 +952,33 @@
    "title": "Capital Market Stocks Rally Up To 5.5% Amid Reports Of Possible LTCG Tax Abolition In Union Budget",
    "ts": 1797234540.0,
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUTV3SnlfQ1FnMzBHRHNQcDdvUVBzd1BqbG5pZ3BaV2UxNnZ2QnNpVGxvZTJsX19ja0htX0VKZUgxY1pLMXVwYW05a3c0elEtSmpMdElDRGt4ZEQ0WTU2Mm5uNUtSLThSZVhzaDBkcDFNUFdvQlNGQXdmRVBWMGM0RERsSU1uU0M5MmVjOEpnWVhqazJtT2JMWmZadkJ2SUxGVXhFQ2gtMTdocEEtVG8xU1V6bzdDME1HWUdncmdEWUZuUVpFWWlqS242SEJPWHV5YjZfVHNhQ0jSAdgBQVVfeXFMT1E1d0p5X0NRZzMwR0RzUHA3b1FQc3dQamxuaWdwWldlMTZ2dkJzaVRsb2UybF9fY2tIbV9FSmVIMWNaSzF1cGFtOWt3NHpRLUpqTHRJQ0RreGRENFk1NjJubjVLUi04UmVYc2gwZHAxTVBXb0JTRkF3ZkVQVjBjNEREbElNblNDOTJlYzhKZ1lYamsybU9iTFpmWnZCdklMRlV4RUNoLTE3aHBBLVRvMVNVem83QzBNR1lHZ3JnRFlGblFaRVlpaktuNkhCT1h1eWI2X1RzYUNI?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "BFM",
+   "t": 1797239443.561615,
+   "title": "Morning Meeting : Semaine charnière avec les banques centrales (BoJ, BCE et BoE) et la publication d'Oracle - 14/12",
+   "ts": 1797236962.0,
+   "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-market/video-morning-meeting-apres-la-fed-place-a-la-bce-et-la-banque-du-japon-14-12_VN-202612140305.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "bloomingbit",
+   "t": 1797239443.561615,
+   "title": "Nine Wall Street Banks See S&P 500 Above 8,500 by End-2027, 20% Higher Than Current Levels",
+   "ts": 1797238128.0,
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QRllnRXhVejZwNXZTWTBUdkFVYTcyVjJONkcxSzU4OWZjSklkMnFSdmdjRmNKOG5xOS0tNjh5cHRpOXcxMVZpeHRwNE1jcGJWWjJPQw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "WSJ",
+   "t": 1797239443.561615,
+   "title": "Meta, Microsoft Suffer Outages Across Services",
+   "ts": 1797237420.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5"
   }
  ],
  "journal": [],
@@ -1012,6 +1012,7 @@
   "0048af691b2d": 1796914222.69716,
   "0086fd43a767": 1797002281.636215,
   "0092f03ae317": 1796900700.09421,
+  "009ed736f3aa": 1797239443.561615,
   "00b066855c2d": 1797230444.696553,
   "00edc8fd8681": 1796924923.724471,
   "0124be278016": 1796924923.724471,
@@ -1117,7 +1118,6 @@
   "22c7187b53bf": 1797004966.954673,
   "231d990935bc": 1796931656.63456,
   "2361877ea1d7": 1797008982.507658,
-  "23e9cebeaa11": 1796893610.246735,
   "2415e73b9ee7": 1796926918.180058,
   "2459f870c1de": 1796913175.46386,
   "2481a39cf684": 1797014594.73968,
@@ -1269,12 +1269,12 @@
   "5dd3d34a247e": 1797000042.851609,
   "5de6f9778830": 1796915451.944164,
   "5df7a01b3e34": 1796973487.727859,
-  "5e4e410f5f9f": 1796893610.246735,
   "5ef814c8f047": 1796932116.486453,
   "600e85de2f83": 1796917585.11023,
   "61bf26d5b9df": 1796929307.191961,
   "6337b67b86a4": 1796935923.715988,
   "6376a89fa9c1": 1796913175.46386,
+  "63c45d599057": 1797239443.561615,
   "63ca800d72d0": 1796973487.727859,
   "6508ada5b8e8": 1796901503.456533,
   "65413fbcb44f": 1796987908.602967,
@@ -1450,7 +1450,6 @@
   "af4912f3d35c": 1796917178.24146,
   "afefdafb5f09": 1797004497.39046,
   "b0f3f020f8dd": 1797013118.568981,
-  "b15c0b240cc3": 1796893610.246735,
   "b2e7e14bdfa7": 1796938822.442275,
   "b3011302a358": 1796935043.854364,
   "b33435ec1a65": 1797228455.460941,
@@ -1539,10 +1538,12 @@
   "d1f93a2571d3": 1796979616.218487,
   "d2eb82286b25": 1796979220.885123,
   "d3548ad1dce3": 1796921748.731177,
+  "d38f0eb517c9": 1797239443.561615,
   "d3e00e473df1": 1796928437.565915,
   "d4e07921365a": 1796930686.495408,
   "d52950778f2c": 1797018295.05199,
   "d5b743ccf8c6": 1797011591.873438,
+  "d66b81b1f04a": 1797239443.561615,
   "d6d799f382b8": 1796996372.513144,
   "d74a1df94986": 1796933127.292036,
   "d78794add01c": 1796933894.093077,
@@ -1710,6 +1711,18 @@
     "set",
     "spinoff",
     "windfall"
+   ]
+  },
+  "009ed736f3aa": {
+   "t": 1797239443.561615,
+   "tk": null,
+   "w": [
+    "across",
+    "meta",
+    "microsoft",
+    "outages",
+    "services",
+    "suffer"
    ]
   },
   "00b066855c2d": {
@@ -3252,22 +3265,6 @@
     "have",
     "sides",
     "trump"
-   ]
-  },
-  "23e9cebeaa11": {
-   "t": 1796893610.246735,
-   "tk": null,
-   "w": [
-    "39",
-    "earnings",
-    "far",
-    "labs",
-    "planet",
-    "slide",
-    "test",
-    "too",
-    "went",
-    "whether"
    ]
   },
   "2415e73b9ee7": {
@@ -5589,26 +5586,6 @@
     "tech"
    ]
   },
-  "5e4e410f5f9f": {
-   "t": 1796893610.246735,
-   "tk": null,
-   "w": [
-    "2027",
-    "25",
-    "additional",
-    "deliver",
-    "expects",
-    "fed",
-    "forecast",
-    "hike",
-    "january",
-    "march",
-    "prior",
-    "rate",
-    "single",
-    "ubs"
-   ]
-  },
   "61bf26d5b9df": {
    "t": 1796929307.191961,
    "tk": null,
@@ -5649,6 +5626,26 @@
     "tesla",
     "too",
     "winner"
+   ]
+  },
+  "63c45d599057": {
+   "t": 1797239443.561615,
+   "tk": null,
+   "w": [
+    "20",
+    "2027",
+    "500",
+    "8",
+    "above",
+    "banks",
+    "current",
+    "end",
+    "higher",
+    "levels",
+    "nine",
+    "see",
+    "street",
+    "wall"
    ]
   },
   "63ca800d72d0": {
@@ -8218,16 +8215,6 @@
     "world"
    ]
   },
-  "b15c0b240cc3": {
-   "t": 1796893610.246735,
-   "tk": null,
-   "w": [
-    "decline",
-    "fed",
-    "hike",
-    "rate"
-   ]
-  },
   "b2e7e14bdfa7": {
    "t": 1796938822.442275,
    "tk": null,
@@ -9636,6 +9623,26 @@
     "portfolio",
     "reported",
     "simons"
+   ]
+  },
+  "d66b81b1f04a": {
+   "t": 1797239443.561615,
+   "tk": null,
+   "w": [
+    "12",
+    "14",
+    "avec",
+    "banques",
+    "bce",
+    "boe",
+    "boj",
+    "centrales",
+    "charnière",
+    "meeting",
+    "morning",
+    "oracle",
+    "publication",
+    "semaine"
    ]
   },
   "d6d799f382b8": {
