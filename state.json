@@ -263,42 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797010728.478418,
-   "title": "Bank Stock Outlook For 2027: Interest Rates And Asset Quality Are In Focus (NYSEARCA:SPY)",
-   "ts": 1797010080.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcEdGTFVFODFfclRPazYwbUdnQkFaUE9qaUsyd3otTHR0c29XUEJGSGh2TlI5blZHVHlxNUpVZDVNRDdveDZIVlE5eU82c1c1MF9xVXBabGRqNHhDNmpWeTZnVFIxYTJwdEg0VDc4dk9GbTFMX2dKN3BWNHUzVTNKLVlzNjBlUVpxNFBZN01qOFdocVgwN0R1ZkJJOGU2ZkdZWG01bnl1QlgwTkM4SHNXNnNvMU8?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797010728.478418,
-   "title": "Palantir Stock Keeps Falling. The Fed's Latest Move Is Adding Pressure",
-   "ts": 1797009977.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWWFYR2ozWFNyMUNvMEFvdUFNQzlOWExxcjVoUl8tMms5QXllU1cxX0hPVF9lb3lxd3lwTm90bEdnWTB0dTYtYmpjYjV6Zk92cTJ1WUVaUnExeFFCQTk4TlVlZzh2VE5sZjZ4Vm5mUVllbG9ZQk1JME5qV2ZHMGpUaFZoWUNneTJSV01pcmZhT1hOOWtTSHNQRjRZekpTNE0?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "CNBC",
-   "t": 1797011174.445603,
-   "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
-   "ts": 1797011078.0,
-   "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1797011174.445603,
-   "title": "Congress gets closer to averting government shutdown after Senate vote",
-   "ts": 1797010924.0,
-   "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1797011591.873438,
    "title": "Billionaire Nat Simons’ Meritage Group Reported a $2.8 Billion 13F Portfolio With Just 13 Stocks, and Microsoft Alone Is Nearly 22% of It",
@@ -979,6 +943,42 @@
    "title": "Microsoft service health status: no Azure problems detected currently|FJ",
    "ts": 1797223009.0,
    "url": "https://t.me/FinancialJuice/153133"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Financial Times",
+   "t": 1797230444.696553,
+   "title": "Pipeline Politics: Canada's oil and Trump's trade war | FT Film",
+   "ts": 1797224400.0,
+   "url": "https://www.ft.com/video/dcf4d992-11e3-4658-8f48-8bc3cb91934d?syn-25a6b1a6=1"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Invezz",
+   "t": 1797230444.696553,
+   "title": "Brent crude oil price has formed a rare pattern pointing to a crash to $23 in 2027",
+   "ts": 1797226870.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUlZqcVhicGtORFBIdTRHUXRUaTgzbk5obTdaT2FDMTFrcG1vQmxnSXRiM1FhdThNby14dGJmUDNUSHl0SGhzMWZxazdVRW9USU1ZdEFmdTFaT056T1VRV1UtREp5OFpHYUg0cVZ3c3p6QWNKLU9TX2s0ejJndENsRlotWDVGVzRQbXQwSGZ0LVJxcnpVcWF6dzJwbkxreExEWWJiZHpXM3lGZjJJNFlNbEF4UnJLSU80MjZVSGh3S3BfdVB5?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797230444.696553,
+   "title": "NVIDIA China partner H3C cuts financial backing for chip purchases - FT.|FJ",
+   "ts": 1797229948.0,
+   "url": "https://t.me/FinancialJuice/153143"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797230444.696553,
+   "title": "Anthropic Shares Drop on IPO Lockup Expiry, New OpenAI Model",
+   "ts": 1797227684.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model"
   }
  ],
  "journal": [],
@@ -1012,10 +1012,11 @@
   "0048af691b2d": 1796914222.69716,
   "0086fd43a767": 1797002281.636215,
   "0092f03ae317": 1796900700.09421,
+  "00b066855c2d": 1797230444.696553,
   "00edc8fd8681": 1796924923.724471,
   "0124be278016": 1796924923.724471,
   "012789f4d428": 1796939713.95455,
-  "01871fd64362": 1796883988.755526,
+  "01dbd04e2279": 1797230444.696553,
   "01dc4e4caf49": 1797015453.636529,
   "020f50ac9174": 1796997258.171237,
   "02538747952a": 1796998635.526393,
@@ -1104,6 +1105,7 @@
   "1d11afd0cc62": 1796905445.642337,
   "1d64a71901b5": 1796891785.609064,
   "1dc7cbc2444a": 1796909418.591906,
+  "1e96e83baf96": 1797230444.696553,
   "1eb58ef06e09": 1796921748.731177,
   "1f49982812fb": 1796986551.305922,
   "1f7a3c1e53bf": 1796918826.061502,
@@ -1198,6 +1200,7 @@
   "3bdfe4eac82f": 1796919610.738579,
   "3bf0bdf9158f": 1797009564.926696,
   "3c959db9c8b0": 1796929307.191961,
+  "3cc08d58635d": 1797230444.696553,
   "3d29ea1ca158": 1797008982.507658,
   "3d3bd31019ed": 1796923170.721505,
   "3de94bdfcce8": 1796921748.731177,
@@ -1209,7 +1212,6 @@
   "419baf74cf70": 1796920299.856689,
   "41d529b3e471": 1796991688.622074,
   "4259bd068938": 1797004966.954673,
-  "427191f7064f": 1796883988.755526,
   "428e94f0234d": 1797228455.460941,
   "431821e29a4c": 1796917178.24146,
   "43fb95e266a1": 1796939277.191817,
@@ -1272,7 +1274,6 @@
   "58910db48391": 1796939713.95455,
   "59f98484c658": 1797019131.575156,
   "5a478929d978": 1796912427.667682,
-  "5a8ca8f0f98e": 1796883988.755526,
   "5aeae73586c0": 1796992718.225479,
   "5c891279ec5e": 1797005953.932264,
   "5ccf70bcb355": 1796985680.685472,
@@ -1314,7 +1315,6 @@
   "6d13aa0ba1ce": 1797014594.73968,
   "6d53a69017eb": 1796910922.523479,
   "6d7d448947dc": 1796924923.724471,
-  "6da8621559f9": 1796883988.755526,
   "6ecd74a74a6d": 1797019131.575156,
   "707d5f08b174": 1797006728.523109,
   "70d71ffd3283": 1796927827.704776,
@@ -1364,7 +1364,6 @@
   "81420dc6d501": 1796993455.885675,
   "819ab68a4ce3": 1796997659.733308,
   "81c15b1298c8": 1796913175.46386,
-  "81c98da65a27": 1796883988.755526,
   "82ad61e933fd": 1796914222.69716,
   "82ff9def2930": 1796907258.064424,
   "83753d15bc3e": 1796938822.442275,
@@ -1570,7 +1569,6 @@
   "d4e07921365a": 1796930686.495408,
   "d52950778f2c": 1797018295.05199,
   "d5b743ccf8c6": 1797011591.873438,
-  "d680600e3015": 1796883988.755526,
   "d6d799f382b8": 1796996372.513144,
   "d74a1df94986": 1796933127.292036,
   "d78794add01c": 1796933894.093077,
@@ -1583,7 +1581,6 @@
   "dbc6074ab36c": 1796972426.019355,
   "dbe8bcb3d462": 1797004966.954673,
   "dc31592238f2": 1796997258.171237,
-  "dd06d1e6eb42": 1796883988.755526,
   "de341c6f0918": 1796886118.379296,
   "de59c2a3fa07": 1797000914.559362,
   "de7a67c2ddeb": 1797020770.469892,
@@ -1632,7 +1629,6 @@
   "eccb88045285": 1797021718.815036,
   "ecdd9f0bc8c3": 1797024824.418119,
   "ecff923a05e9": 1796919610.738579,
-  "edf6e7a1028e": 1796883988.755526,
   "ee1e177d0984": 1796907672.945785,
   "ee37f390291c": 1796890855.112016,
   "eeacb4c8e0af": 1796996372.513144,
@@ -1642,7 +1638,6 @@
   "f1993759ab87": 1797017882.91242,
   "f233f142c14c": 1796918162.370065,
   "f2833edce2ed": 1796940181.687879,
-  "f320b63700c2": 1796883988.755526,
   "f38f263e9877": 1797004966.954673,
   "f5407c41c464": 1797021277.722789,
   "f5cd43a74761": 1796886118.379296,
@@ -1745,6 +1740,24 @@
     "windfall"
    ]
   },
+  "00b066855c2d": {
+   "t": 1797230444.696553,
+   "tk": null,
+   "w": [
+    "2027",
+    "23",
+    "brent",
+    "crash",
+    "crude",
+    "formed",
+    "has",
+    "oil",
+    "pattern",
+    "pointing",
+    "price",
+    "rare"
+   ]
+  },
   "00edc8fd8681": {
    "t": 1796924923.724471,
    "tk": null,
@@ -1814,17 +1827,19 @@
     "want"
    ]
   },
-  "01871fd64362": {
-   "t": 1796883988.755526,
+  "01dbd04e2279": {
+   "t": 1797230444.696553,
    "tk": null,
    "w": [
-    "apple",
-    "context",
-    "earnings",
-    "fed",
-    "hike",
-    "options",
-    "rates"
+    "backing",
+    "china",
+    "chip",
+    "cuts",
+    "financial",
+    "h3c",
+    "nvidia",
+    "partner",
+    "purchases"
    ]
   },
   "01dc4e4caf49": {
@@ -3090,6 +3105,19 @@
     "tenth",
     "wants",
     "worth"
+   ]
+  },
+  "1e96e83baf96": {
+   "t": 1797230444.696553,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "drop",
+    "expiry",
+    "ipo",
+    "lockup",
+    "model",
+    "openai"
    ]
   },
   "1eb58ef06e09": {
@@ -4512,6 +4540,20 @@
     "ticks"
    ]
   },
+  "3cc08d58635d": {
+   "t": 1797230444.696553,
+   "tk": null,
+   "w": [
+    "canada",
+    "film",
+    "oil",
+    "pipeline",
+    "politics",
+    "trade",
+    "trump",
+    "war"
+   ]
+  },
   "3d29ea1ca158": {
    "t": 1797008982.507658,
    "tk": null,
@@ -4652,21 +4694,6 @@
     "refinancing",
     "risk",
     "test"
-   ]
-  },
-  "427191f7064f": {
-   "t": 1796883988.755526,
-   "tk": null,
-   "w": [
-    "deals",
-    "india",
-    "inside",
-    "modi",
-    "newsletter",
-    "trade",
-    "trump",
-    "turning",
-    "war"
    ]
   },
   "428e94f0234d": {
@@ -5636,20 +5663,6 @@
     "year"
    ]
   },
-  "5a8ca8f0f98e": {
-   "t": 1796883988.755526,
-   "tk": null,
-   "w": [
-    "35",
-    "4",
-    "avgo",
-    "billion",
-    "broadcom",
-    "earnings",
-    "jumps",
-    "revenue"
-   ]
-  },
   "5aeae73586c0": {
    "t": 1796992718.225479,
    "tk": null,
@@ -6219,23 +6232,6 @@
     "november",
     "slide",
     "today"
-   ]
-  },
-  "6da8621559f9": {
-   "t": 1796883988.755526,
-   "tk": null,
-   "w": [
-    "00",
-    "25",
-    "4",
-    "asian",
-    "currencies",
-    "fed",
-    "pressuring",
-    "raises",
-    "rates",
-    "regional",
-    "rise"
    ]
   },
   "6ecd74a74a6d": {
@@ -6952,20 +6948,6 @@
     "november",
     "rate",
     "vindicating"
-   ]
-  },
-  "81c98da65a27": {
-   "t": 1796883988.755526,
-   "tk": null,
-   "w": [
-    "despite",
-    "fed",
-    "hike",
-    "hynix",
-    "rate",
-    "samsung",
-    "soaring",
-    "why"
    ]
   },
   "82ad61e933fd": {
@@ -10014,20 +9996,6 @@
     "simons"
    ]
   },
-  "d680600e3015": {
-   "t": 1796883988.755526,
-   "tk": null,
-   "w": [
-    "10",
-    "asia",
-    "choppy",
-    "fed",
-    "files",
-    "hikes",
-    "markets",
-    "nvidia"
-   ]
-  },
   "d6d799f382b8": {
    "t": 1796996372.513144,
    "tk": null,
@@ -10171,21 +10139,6 @@
     "outlook",
     "overvalued",
     "resources"
-   ]
-  },
-  "dd06d1e6eb42": {
-   "t": 1796883988.755526,
-   "tk": null,
-   "w": [
-    "64",
-    "chip",
-    "demand",
-    "jump",
-    "november",
-    "remains",
-    "sales",
-    "strong",
-    "tsmc"
    ]
   },
   "de341c6f0918": {
@@ -10871,26 +10824,6 @@
     "where"
    ]
   },
-  "edf6e7a1028e": {
-   "t": 1796883988.755526,
-   "tk": null,
-   "w": [
-    "6",
-    "75",
-    "buy",
-    "dips",
-    "fed",
-    "gold",
-    "hawkish",
-    "jeweller",
-    "months",
-    "pressure",
-    "puts",
-    "rates",
-    "sell",
-    "silver"
-   ]
-  },
   "ee1e177d0984": {
    "t": 1796907672.945785,
    "tk": null,
@@ -11038,20 +10971,6 @@
     "million",
     "nepal",
     "urgent"
-   ]
-  },
-  "f320b63700c2": {
-   "t": 1796883988.755526,
-   "tk": null,
-   "w": [
-    "fed",
-    "futures",
-    "gains",
-    "hike",
-    "markets",
-    "nvidia",
-    "rise",
-    "wrap"
    ]
   },
   "f38f263e9877": {
