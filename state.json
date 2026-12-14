@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 8,
-   "src": "Seeking Alpha",
-   "t": 1797262156.21773,
-   "title": "Saudi says crude production tumbled 12% in November amid escalating attacks (CL1:COM:Commodity)",
-   "ts": 1797261611.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRE1kUGRvSEU5RlV6dWxpbk9oaWpVZGJJeGlLd0pId2t3bjlJOGY2VktzNTBUY3hnWTZuUDMzRjBYNWlSNWZ4akliWjNzdW9VMFR2dWM4cE9uUnRTMDdFeFVGeWVYQmRtVS15S1ctM29NbTV3NFhoTjhLSm05LUdGQnpoM1RFZmxBYktBVVVVdnNvOTg5SzVsOG1sNE9HUzVOZVFFNV9xSk1ZMFZoOUZRcFBR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1797262156.21773,
-   "title": "Nvidia: A Closer Look At 10-Q Disclosures, Export Controls, And Valuation (NASDAQ:NVDA)",
-   "ts": 1797261896.0,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjJTRGlzemtLY1NfN3FubHMtVzB2NGl3cWQtbVl3R2ZmOTBaSUpaaFRTYjNWSzdHZ3lDeTdNd1BhQ1d2NFFWTXhSTXlOOEVKVElITGVpMVRRLXN0NjlHdWI2UHJYdGM1NUdJUExfQW1XLW1GWG9uUXQ3eHVIZXRIZWtVNWQ3Mnl6V1VpMXd4ZUFaMm42Zk53dmpjejM3RzQ4NUEzSUQyRkN2dGtnVThSMg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797262156.21773,
-   "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
-   "ts": 1797261261.0,
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRGU0S1ZNbHZ3MlMwdjlnWjVRQVozRnNFX1ZDZ1R3NnFPZFNvZURjSWhROEtILTRFTnItdDMwekl0c1dvQlVBTGg2SVdpUXYwLVhYVEo2SVRPRC1fRkw5RGw0c3BmeGxTYlBZcmJsNXNTcGVjRnpXQlZ0OThoWU1mYWstcUN1c1c2RHViWXRJTzBQbVctYjNHeUpzMEc4NlpiaVFiVFdJdWlyRHlLblM3VXR3VVU2ZDZJVVRrLXBEbnJMSmZWbVVUekNCdkJUQVgwWkJBMnBOZzFuQQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Around Prague",
@@ -979,6 +952,33 @@
    "title": "Vanda Pharmaceuticals loses 10% amid FDA rejection of QUIMILZA (VNDA)",
    "ts": 1797280079.0,
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRjM1ck0wS1htQUd4YUYxaTJNNEh3Z1B6MmxUeFM1WGZDRHlNTkdWMUY5cE5jTDRXR0JLQk9DVGg3eFJHQlJfWFFjamNFZG5OVFgwMkY1VnZaN2VvVDdiUlJOd0NQbTk5MWVlWHg5OTZtT0M0eHIxMlhMSjktRmZPUVVJU29iRVFRVVFLU0gwajMxWFFBMklmRUZrS3Y4T0hGbVByTzY3UjhVUTA?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1797280972.594945,
+   "title": "US AG Blanche on Nvidia scandal: Multiple investigations underway $NVDA|FJ",
+   "ts": 1797280759.0,
+   "url": "https://t.me/FinancialJuice/153305"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797280972.594945,
+   "title": "Daqo New Energy climbs 10% as solar peers advance (DQ)",
+   "ts": 1797280728.0,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNenZqSWVFajJNM1V4LUZ6dkhUQnZIUTNvcG54NTlUdWEybHVoYXdlRTh5NWJFU241YS1sdXh5a25TLU5aZVNyRnk3aHVMS0VMTmp5V0F3bzVWSkJxbFAwZ3RwWVk4S0RjRGg2VVhBdVBRNzdhRVh5a1g0cUk2V1BzSGZoMDdXWjlwMjM2SmI2dw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797280972.594945,
+   "title": "US AG Blanche on whether Alice Huang is a spy: Certainly I'm not saying that $NVDA|FJ",
+   "ts": 1797280776.0,
+   "url": "https://t.me/FinancialJuice/153306"
   }
  ],
  "journal": [],
@@ -1174,6 +1174,7 @@
   "471d3403bafc": 1797013981.615881,
   "47a7e7ec5dd5": 1797278071.886498,
   "4831574d33cd": 1797021718.815036,
+  "483537ea8d79": 1797280972.594945,
   "4865a70874a1": 1797255065.701256,
   "489ce0e63def": 1796935489.478822,
   "48a9ccad2109": 1797017882.91242,
@@ -1204,7 +1205,6 @@
   "52c8ff3105cb": 1797270110.145981,
   "551addd235a4": 1796992718.225479,
   "55ab746ff770": 1797266415.527248,
-  "55b8669c1499": 1796935043.854364,
   "56f83f6bb623": 1797266415.527248,
   "577143d65d95": 1797254270.844932,
   "5774b0076457": 1797248354.569916,
@@ -1329,6 +1329,7 @@
   "92985cd5dae0": 1797260014.847268,
   "929e8f35819e": 1797022135.80063,
   "937e309606c4": 1796988568.219816,
+  "94239ce8e54b": 1797280972.594945,
   "9503b6de44ee": 1796994911.835534,
   "95807f77d008": 1797010728.478418,
   "958944ae5f73": 1797001447.839576,
@@ -1341,7 +1342,6 @@
   "9a07c4383909": 1797013118.568981,
   "9bd8c2e7d395": 1796985127.633471,
   "9c135f493e6c": 1797277235.00558,
-  "9ccbf6f7fa19": 1796935043.854364,
   "9e748edc5feb": 1796970119.03879,
   "9eb5fc6a5d3e": 1797002281.636215,
   "9eff242b7afb": 1797228455.460941,
@@ -1388,7 +1388,6 @@
   "b2812c5e0450": 1797264177.984787,
   "b2e7e14bdfa7": 1796938822.442275,
   "b2f51eb2273e": 1797266854.120751,
-  "b3011302a358": 1796935043.854364,
   "b33435ec1a65": 1797228455.460941,
   "b39450de38f1": 1796990368.542174,
   "b3e16960bb68": 1796997659.733308,
@@ -1454,6 +1453,7 @@
   "cd0b7c62c58b": 1797010163.247597,
   "cd7fd3474031": 1797264177.984787,
   "cdac364b3d69": 1797258160.889316,
+  "cdf6e4f21265": 1797280972.594945,
   "cee18c558f2e": 1797275062.201672,
   "d05424d6fa15": 1797273336.279095,
   "d0ac203564e8": 1797268490.150882,
@@ -1495,7 +1495,6 @@
   "e10661626262": 1797021277.722789,
   "e125a2819119": 1797020100.104741,
   "e18ec386dd54": 1797012009.535308,
-  "e1fc20c3d7d3": 1796935043.854364,
   "e21a725a200e": 1797259527.598116,
   "e2293d9ce1de": 1797261394.742656,
   "e247d0edc8e0": 1796939713.95455,
@@ -4040,6 +4039,19 @@
     "peers"
    ]
   },
+  "483537ea8d79": {
+   "t": 1797280972.594945,
+   "tk": null,
+   "w": [
+    "blanche",
+    "investigations",
+    "multiple",
+    "nvda",
+    "nvidia",
+    "scandal",
+    "underway"
+   ]
+  },
   "4865a70874a1": {
    "t": 1797255065.701256,
    "tk": null,
@@ -4501,26 +4513,6 @@
     "oracle",
     "slide",
     "test"
-   ]
-  },
-  "55b8669c1499": {
-   "t": 1796935043.854364,
-   "tk": null,
-   "w": [
-    "accused",
-    "asia",
-    "authorized",
-    "businessman",
-    "chinese",
-    "chip",
-    "megaspeed",
-    "nvidia",
-    "records",
-    "sell",
-    "services",
-    "show",
-    "smuggling",
-    "southeast"
    ]
   },
   "56f83f6bb623": {
@@ -6539,6 +6531,21 @@
     "win"
    ]
   },
+  "94239ce8e54b": {
+   "t": 1797280972.594945,
+   "tk": null,
+   "w": [
+    "alice",
+    "blanche",
+    "certainly",
+    "huang",
+    "not",
+    "nvda",
+    "saying",
+    "spy",
+    "whether"
+   ]
+  },
   "9503b6de44ee": {
    "t": 1796994911.835534,
    "tk": null,
@@ -6683,17 +6690,6 @@
     "punchbowl",
     "white",
     "won"
-   ]
-  },
-  "9ccbf6f7fa19": {
-   "t": 1796935043.854364,
-   "tk": null,
-   "w": [
-    "deserves",
-    "fed",
-    "gets",
-    "off",
-    "sell"
    ]
   },
   "9e748edc5feb": {
@@ -7353,21 +7349,6 @@
     "house",
     "measure",
     "peril"
-   ]
-  },
-  "b3011302a358": {
-   "t": 1796935043.854364,
-   "tk": "META",
-   "w": [
-    "12",
-    "2",
-    "court",
-    "defeat",
-    "despite",
-    "meta",
-    "probe",
-    "rise",
-    "whatsapp"
    ]
   },
   "b33435ec1a65": {
@@ -8305,6 +8286,19 @@
     "year"
    ]
   },
+  "cdf6e4f21265": {
+   "t": 1797280972.594945,
+   "tk": null,
+   "w": [
+    "10",
+    "advance",
+    "climbs",
+    "daqo",
+    "energy",
+    "peers",
+    "solar"
+   ]
+  },
   "cee18c558f2e": {
    "t": 1797275062.201672,
    "tk": null,
@@ -8882,19 +8876,6 @@
     "protect",
     "rule",
     "waf"
-   ]
-  },
-  "e1fc20c3d7d3": {
-   "t": 1796935043.854364,
-   "tk": null,
-   "w": [
-    "22",
-    "electronics",
-    "frequency",
-    "hours",
-    "margins",
-    "record",
-    "soars"
    ]
   },
   "e21a725a200e": {
