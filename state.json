@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Morningstar",
-   "t": 1797241343.508171,
-   "title": "UK Markets Brief: Another London Stock Market Exit, and a Crucial Week for Interest Rates",
-   "ts": 1797241107.0,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVUl0Qlc3QTlPbWNReUQ5TmlDZ00wTjM4cVVtbExtdjM5Vkc1dENPd0tEQnY4N3dnME8zWDRkc2pwWkdKUzBTNl9DRVd0Z2ZiVDNpLW9FbmlaZ0ZVVkQ1Mjlra0JjVWRXVV9JMWNKOWczc1hQMWVzV0Y0Q1BpblhnSDBlNllRdnJDOWhCNDBOMDF4anNXTGlsNVcwUW1yMmZiVVlRanV4TGV1YWRoaEpyMkdFTTdHYTJ4T01fazYtYw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Dailyhunt",
-   "t": 1797241911.885164,
-   "title": "Why did ADF Foods shares rally over 16% on Dec 14? Here's how India-Canada trade deal impacts the stock",
-   "ts": 1797239351.0,
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYUJYakVjZnlhWnZMSmp0SVhsRENlZTRtcXA2ZVBQcnl2YXU5UlFLWjA5MTdYN0FKbkF5d0owRVNXZmxCYWpoRlFVOXJ3cENHZldrOW82MllJZ2pUMjV4QXktcEpyck5ySmxWQWQwVnZ4TUU5azZpQVBBcXI5YnlBOExDb1JkRWFxdnhuMDFlOVFtdDM0eE1LZE1uUU9JbHZicEE4azU1SnJ1YU1xNUxmZnFsREdMd1hpcERXcmFJRkJuQU9jMk1TS1FaQVVfMThYNVhZS3l4RVB3RHFKcC13NURnWkI4T3JUVGM4VkU1ekkybkowaFAwcUlFbUExTHV5TGhfUHF6RFNvUWc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Livemint",
-   "t": 1797244669.417831,
-   "title": "108% YTD returns! Speciality retail stock under ₹50 jumps 20% despite Sensex, Nifty sell-off; hits 52-week high",
-   "ts": 1797241517.0,
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQVkd5bW9LcnFOLThUaml2Z3pvZ3NjVUlLRUxveU1GNkhEQmI1UzdtZ3p0Z1VPNlJjcFhFbGFGaEEyRDBKczdMVi1zblMweE5POWtySmR5aER6cHBzUzB4a3FaMTA1S3lzNHN3eENVckJic1B1bXo2QjlVUmY1bGh4TGdEQkxvQmlBMWVjZWtuOWptdmVhbkd4amVjZV9Hc3FhOUt6Q09sTEhVQ3o0Y3NXY2g1S1hYa1g4Y0pDdFo3WnBDZHJNaU5saVFMbHgtSVNfeEx0VWZwNkZBUkhvM2cxZThfMV9KSkdFUlRfZXpVV19wWGx0ODA4WU9UbVRWTGowRE9fQTJPQ3RBWDdvZEpV0gGPAkFVX3lxTFBWR3ltb0tycU4tOFRqaXZnem9nc2NVSUtFTG95TUY2SERCYjVTN21nenRnVU82UmNwWEVsYUZoQTJEMEpzN0xWLXNuUzB4Tk85a3JKZHloRHpwcHNTMHhrcVoxMDVLeXM0c3d4Q1VyQmJzUHVtejZCOVVSZjVsaHhMZ0RCTG9CaUExZWNla245am12ZWFuR3hqZWNlX0dzcWE5S3pDT2xMSFVDejRjc1djaDVLWFhrWDhjSkN0WjdacENkck1pTmxpUUxseC1JU194THRVZnA2RkFSSG8zZzFlOF8xX0pKR0VSVF9lelVXX3BYbHQ4MDhZT1RtVFZMajBET19BMk9DdEFYN29kSlU?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "The Economic Times",
    "t": 1797244669.417831,
@@ -979,6 +952,33 @@
    "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
    "ts": 1797260400.0,
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
+  },
+  {
+   "kind": "neg",
+   "score": 8,
+   "src": "Seeking Alpha",
+   "t": 1797262156.21773,
+   "title": "Saudi says crude production tumbled 12% in November amid escalating attacks (CL1:COM:Commodity)",
+   "ts": 1797261611.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRE1kUGRvSEU5RlV6dWxpbk9oaWpVZGJJeGlLd0pId2t3bjlJOGY2VktzNTBUY3hnWTZuUDMzRjBYNWlSNWZ4akliWjNzdW9VMFR2dWM4cE9uUnRTMDdFeFVGeWVYQmRtVS15S1ctM29NbTV3NFhoTjhLSm05LUdGQnpoM1RFZmxBYktBVVVVdnNvOTg5SzVsOG1sNE9HUzVOZVFFNV9xSk1ZMFZoOUZRcFBR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Seeking Alpha",
+   "t": 1797262156.21773,
+   "title": "Nvidia: A Closer Look At 10-Q Disclosures, Export Controls, And Valuation (NASDAQ:NVDA)",
+   "ts": 1797261896.0,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjJTRGlzemtLY1NfN3FubHMtVzB2NGl3cWQtbVl3R2ZmOTBaSUpaaFRTYjNWSzdHZ3lDeTdNd1BhQ1d2NFFWTXhSTXlOOEVKVElITGVpMVRRLXN0NjlHdWI2UHJYdGM1NUdJUExfQW1XLW1GWG9uUXQ3eHVIZXRIZWtVNWQ3Mnl6V1VpMXd4ZUFaMm42Zk53dmpjejM3RzQ4NUEzSUQyRkN2dGtnVThSMg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797262156.21773,
+   "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
+   "ts": 1797261261.0,
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRGU0S1ZNbHZ3MlMwdjlnWjVRQVozRnNFX1ZDZ1R3NnFPZFNvZURjSWhROEtILTRFTnItdDMwekl0c1dvQlVBTGg2SVdpUXYwLVhYVEo2SVRPRC1fRkw5RGw0c3BmeGxTYlBZcmJsNXNTcGVjRnpXQlZ0OThoWU1mYWstcUN1c1c2RHViWXRJTzBQbVctYjNHeUpzMEc4NlpiaVFiVFdJdWlyRHlLblM3VXR3VVU2ZDZJVVRrLXBEbnJMSmZWbVVUekNCdkJUQVgwWkJBMnBOZzFuQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1067,7 +1067,6 @@
   "129041708a87": 1796975313.293692,
   "13bd8ef60ad1": 1797022135.80063,
   "141bd227c2de": 1797002994.731481,
-  "14ba6e38ff2e": 1796916034.401202,
   "158b447a9e07": 1796930074.099285,
   "1681525f5941": 1796970119.03879,
   "16b2f1cd22ce": 1797012009.535308,
@@ -1099,6 +1098,7 @@
   "2227172a6ffb": 1796994911.835534,
   "222ee70db2be": 1796926918.180058,
   "225ec3dacf7d": 1796925896.223186,
+  "22bc54b3de03": 1797262156.21773,
   "22c7187b53bf": 1797004966.954673,
   "231d990935bc": 1796931656.63456,
   "2361877ea1d7": 1797008982.507658,
@@ -1146,7 +1146,6 @@
   "3750b2ffeda2": 1797023139.56486,
   "3762e4bb5574": 1796928437.565915,
   "37d31305c6d4": 1797005953.932264,
-  "382554151375": 1796916034.401202,
   "385703a01f6f": 1796918162.370065,
   "3863372744d3": 1797019131.575156,
   "38796d8ec3dc": 1796918162.370065,
@@ -1158,6 +1157,7 @@
   "39c513f3f1a4": 1796929307.191961,
   "39d16dc98878": 1796999379.780604,
   "3a674602afa6": 1797261394.742656,
+  "3ab62dc3ea4b": 1797262156.21773,
   "3b716bbd8b44": 1796991688.622074,
   "3b8e67539ca8": 1797235135.102801,
   "3badacc0fecf": 1797010163.247597,
@@ -1251,6 +1251,7 @@
   "5f8e0677d9a9": 1797258160.889316,
   "5fd333757f71": 1797256576.282411,
   "600e85de2f83": 1796917585.11023,
+  "6128d664e723": 1797262156.21773,
   "61bf26d5b9df": 1796929307.191961,
   "6337b67b86a4": 1796935923.715988,
   "63c45d599057": 1797239443.561615,
@@ -1367,7 +1368,6 @@
   "9845a834d460": 1796917585.11023,
   "987bdb7d0119": 1796992718.225479,
   "98a967b0e3be": 1796928864.932335,
-  "98c4da0203f7": 1796916034.401202,
   "9a07c4383909": 1797013118.568981,
   "9bd8c2e7d395": 1796985127.633471,
   "9ccbf6f7fa19": 1796935043.854364,
@@ -1377,6 +1377,7 @@
   "9f396ae2ae85": 1796989129.072865,
   "9f70d903403c": 1797238127.261734,
   "9f9e6022e4cd": 1797007849.34977,
+  "9fdfb9a928e9": 1797262156.21773,
   "9ff81f0844da": 1797255065.701256,
   "a01ad36a1cda": 1797002281.636215,
   "a08d2825307f": 1796993455.885675,
@@ -1399,7 +1400,6 @@
   "ab7cfd41e7ed": 1796926918.180058,
   "ab836f249ce0": 1797000478.062952,
   "abc5392514dc": 1797240460.387053,
-  "ac21227a1352": 1796916034.401202,
   "ac7bc1430353": 1796994911.835534,
   "ad1bfd78d773": 1796928864.932335,
   "ad36bf50aeff": 1796923170.721505,
@@ -1444,7 +1444,6 @@
   "be48c82cf1e9": 1796923875.277005,
   "bebad5f00a46": 1796923170.721505,
   "bf0011f6ecfc": 1796919610.738579,
-  "bf122f1694a6": 1796916034.401202,
   "bf4654c8d0f8": 1796922370.020125,
   "bf9337779b24": 1796924923.724471,
   "c00771be9001": 1796993455.885675,
@@ -1583,6 +1582,7 @@
   "f5ded362ccde": 1797255708.009336,
   "f60e53a78521": 1797255065.701256,
   "f6184867dc3d": 1797002281.636215,
+  "f716c7d84f95": 1797262156.21773,
   "f727925cb5a8": 1797018752.370087,
   "f7851eed4938": 1797006728.523109,
   "f7b15f8d2b89": 1796940181.687879,
@@ -2443,17 +2443,6 @@
     "will"
    ]
   },
-  "14ba6e38ff2e": {
-   "t": 1796916034.401202,
-   "tk": null,
-   "w": [
-    "adviser",
-    "fantastic",
-    "hassett",
-    "inflation",
-    "number"
-   ]
-  },
   "158b447a9e07": {
    "t": 1796930074.099285,
    "tk": null,
@@ -2892,6 +2881,24 @@
     "billion",
     "treasury",
     "yield"
+   ]
+  },
+  "22bc54b3de03": {
+   "t": 1797262156.21773,
+   "tk": null,
+   "w": [
+    "ahead",
+    "anthropic",
+    "busy",
+    "buy",
+    "meta",
+    "msft",
+    "outages",
+    "ratings",
+    "rebound",
+    "sees",
+    "wave",
+    "week"
    ]
   },
   "22c7187b53bf": {
@@ -3638,21 +3645,6 @@
     "will"
    ]
   },
-  "382554151375": {
-   "t": 1796916034.401202,
-   "tk": null,
-   "w": [
-    "act",
-    "adviser",
-    "affected",
-    "beef",
-    "brazilian",
-    "cpi",
-    "hassett",
-    "jones",
-    "letting"
-   ]
-  },
   "385703a01f6f": {
    "t": 1796918162.370065,
    "tk": null,
@@ -3800,6 +3792,22 @@
     "price",
     "rate",
     "traders"
+   ]
+  },
+  "3ab62dc3ea4b": {
+   "t": 1797262156.21773,
+   "tk": null,
+   "w": [
+    "10",
+    "closer",
+    "controls",
+    "disclosures",
+    "export",
+    "look",
+    "nasdaq",
+    "nvda",
+    "nvidia",
+    "valuation"
    ]
   },
   "3b716bbd8b44": {
@@ -5242,6 +5250,23 @@
     "prices",
     "surge",
     "zone"
+   ]
+  },
+  "6128d664e723": {
+   "t": 1797262156.21773,
+   "tk": null,
+   "w": [
+    "12",
+    "attacks",
+    "cl1",
+    "com",
+    "commodity",
+    "crude",
+    "escalating",
+    "november",
+    "production",
+    "saudi",
+    "tumbled"
    ]
   },
   "61bf26d5b9df": {
@@ -8184,25 +8209,6 @@
     "say",
     "still",
     "street"
-   ]
-  },
-  "bf122f1694a6": {
-   "t": 1796916034.401202,
-   "tk": null,
-   "w": [
-    "2027",
-    "25",
-    "bps",
-    "change",
-    "deliver",
-    "expects",
-    "fed",
-    "forecast",
-    "hike",
-    "hsbc",
-    "march",
-    "prior",
-    "rate"
    ]
   },
   "bf4654c8d0f8": {
