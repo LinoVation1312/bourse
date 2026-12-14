@@ -265,15 +265,6 @@
    "score": 7,
    "src": "financialjuice (Telegram)",
    "t": 1797255065.701256,
-   "title": "Fed's Musalem: To bring inflation towards 2% by first half of 2028 the Fed needs to do more work with a few more increases \"through the spring\".|FJ",
-   "ts": 1797254778.0,
-   "url": "https://t.me/FinancialJuice/153175"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1797255065.701256,
    "title": "Fed's Musalem: Moving the inflation goalpost would detract from the Fed's credibility and erode purchasing power|FJ",
    "ts": 1797254666.0,
    "url": "https://t.me/FinancialJuice/153171"
@@ -979,6 +970,15 @@
    "title": "Microsoft: Seeing signs of recovery across impacted services in West Europe. $MSFT|FJ",
    "ts": 1797267053.0,
    "url": "https://t.me/FinancialJuice/153245"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1797267632.187382,
+   "title": "Putin: Russia, China and the US agreed a nuclear war shouldn't be fought|FJ",
+   "ts": 1797267385.0,
+   "url": "https://t.me/FinancialJuice/153252"
   }
  ],
  "journal": [],
@@ -1065,6 +1065,7 @@
   "1137579cf7cb": 1797252022.212932,
   "11e5a70f0e66": 1796970119.03879,
   "11f1e9d93340": 1796989955.138221,
+  "11f8a028e3d9": 1797267632.187382,
   "129041708a87": 1796975313.293692,
   "12f8a61d4d8f": 1797265881.224548,
   "13bd8ef60ad1": 1797022135.80063,
@@ -1090,7 +1091,6 @@
   "1c75ef4a1e74": 1797252800.174967,
   "1cf17c8cb843": 1797007373.950651,
   "1e96e83baf96": 1797230444.696553,
-  "1eb58ef06e09": 1796921748.731177,
   "1f49982812fb": 1796986551.305922,
   "20e157543df0": 1796997659.733308,
   "210cae2e8c08": 1796978753.007029,
@@ -1167,7 +1167,6 @@
   "3d29ea1ca158": 1797008982.507658,
   "3d3bd31019ed": 1796923170.721505,
   "3d7cd9882a13": 1797258936.832249,
-  "3de94bdfcce8": 1796921748.731177,
   "3e334820aff4": 1797260424.058269,
   "3ea9a6a82367": 1797023139.56486,
   "3f55fbfb651e": 1796931137.370469,
@@ -1191,7 +1190,6 @@
   "46a7fdabc403": 1796977395.375637,
   "46b881c6a18b": 1797022135.80063,
   "471d3403bafc": 1797013981.615881,
-  "4819d1418037": 1796921748.731177,
   "4831574d33cd": 1797021718.815036,
   "4865a70874a1": 1797255065.701256,
   "488a529d6ea2": 1796925896.223186,
@@ -1341,7 +1339,6 @@
   "8adad557570c": 1796976293.29917,
   "8b7b60ec318a": 1797000914.559362,
   "8b9102799894": 1796972426.019355,
-  "8c6b08eda888": 1796921748.731177,
   "8d9561e3e791": 1797002994.731481,
   "8dd26e6fb1ed": 1797016217.495535,
   "8e06f56907eb": 1797254270.844932,
@@ -1503,7 +1500,6 @@
   "d12ff0c37073": 1796941618.105855,
   "d1f93a2571d3": 1796979616.218487,
   "d2eb82286b25": 1796979220.885123,
-  "d3548ad1dce3": 1796921748.731177,
   "d38f0eb517c9": 1797239443.561615,
   "d3e00e473df1": 1796928437.565915,
   "d4e07921365a": 1796930686.495408,
@@ -2406,6 +2402,20 @@
     "war"
    ]
   },
+  "11f8a028e3d9": {
+   "t": 1797267632.187382,
+   "tk": null,
+   "w": [
+    "agreed",
+    "china",
+    "fought",
+    "nuclear",
+    "putin",
+    "russia",
+    "shouldn",
+    "war"
+   ]
+  },
   "129041708a87": {
    "t": 1796975313.293692,
    "tk": null,
@@ -2767,20 +2777,6 @@
     "lockup",
     "model",
     "openai"
-   ]
-  },
-  "1eb58ef06e09": {
-   "t": 1796921748.731177,
-   "tk": null,
-   "w": [
-    "30",
-    "billion",
-    "falls",
-    "ibm",
-    "potential",
-    "projects",
-    "quantum",
-    "revenue"
    ]
   },
   "1f49982812fb": {
@@ -3913,25 +3909,6 @@
     "neither",
     "outages",
     "was"
-   ]
-  },
-  "3de94bdfcce8": {
-   "t": 1796921748.731177,
-   "tk": null,
-   "w": [
-    "black",
-    "broadcom",
-    "china",
-    "chip",
-    "know",
-    "market",
-    "midday",
-    "more",
-    "need",
-    "nvidia",
-    "prices",
-    "rallies",
-    "surge"
    ]
   },
   "3e334820aff4": {
@@ -6693,21 +6670,6 @@
     "transformers"
    ]
   },
-  "8c6b08eda888": {
-   "t": 1796921748.731177,
-   "tk": null,
-   "w": [
-    "238",
-    "billion",
-    "bond",
-    "debt",
-    "looms",
-    "pile",
-    "rally",
-    "venezuela",
-    "wild"
-   ]
-  },
   "8d9561e3e791": {
    "t": 1797002994.731481,
    "tk": null,
@@ -9015,21 +8977,6 @@
     "malaysia",
     "pick",
     "tng"
-   ]
-  },
-  "d3548ad1dce3": {
-   "t": 1796921748.731177,
-   "tk": null,
-   "w": [
-    "ahead",
-    "best",
-    "despite",
-    "efforts",
-    "fed",
-    "higher",
-    "pushes",
-    "rates",
-    "trump"
    ]
   },
   "d3e00e473df1": {
