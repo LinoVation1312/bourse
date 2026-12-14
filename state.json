@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797017296.936412,
-   "title": "Fed's Waller: The Fed is 'on it' when it comes to cyber risk.|FJ",
-   "ts": 1797016904.0,
-   "url": "https://t.me/FinancialJuice/152982"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797017296.936412,
-   "title": "Fed's Waller: CPI report was softer but not where it needs to be|FJ",
-   "ts": 1797016836.0,
-   "url": "https://t.me/FinancialJuice/152981"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797017882.91242,
@@ -979,6 +961,24 @@
    "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
    "ts": 1797244646.0,
    "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1797245926.14209,
+   "title": "Cooling Inflation Key for Europe Markets, Goldman’s Bell Says",
+   "ts": 1797245689.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-14/cooling-inflation-key-for-europe-markets-goldman-s-bell-video"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "www.marketscreener.com",
+   "t": 1797245926.14209,
+   "title": "STIC Investments, Inc. signed a stock purchase agreement to acquire 37.16% stake in Eusu Holdings Co., Ltd. from Choi Eun-young, Cho Yu-kyung, and Cho Yu-hong for approximately KRW 130 billion.",
+   "ts": 1797244937.0,
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTUhqdTJPay05aEpSa2UwSFZDWk9kX0xYOHAwUWNpcE45RGczX3JHT3pmYm5pYXBKaGNxRGpKQURWanZXNFk2OTJ1b1IyTXNMOXFITTlQTVdoTXZMSUprMEw2VnhQdzY5ejZjdUpod3JDUHFCUkRGTlg1aHoyU0k0RGxKQmRxUlljTU4xbkp5VWRQbWl4a3ZCeWFjSnJDS0tmSVpyUEowVGRlV3ZBMGc3Nnl0VXhIVmc1LV9maWZHdnp1Q2JOQUcwUTdGUllxMTRkQ3dsNFNGMTUtV1ZCZkNGemRyVkI?oc=5"
   }
  ],
  "journal": [],
@@ -1037,11 +1037,11 @@
   "07bb1fa7341d": 1796985680.685472,
   "07bf2c134bd0": 1796914222.69716,
   "07ec46c3d670": 1797241343.508171,
+  "08a273c2ebbd": 1797245926.14209,
   "08c0fc9f939f": 1796974868.189159,
   "094499acf4af": 1796986551.305922,
   "094963e22ee6": 1796983618.148315,
   "09ab571107cf": 1796912427.667682,
-  "0a00ea79485b": 1796900137.5592,
   "0a44f2e6a464": 1797020100.104741,
   "0a93fd1eb9d1": 1796988568.219816,
   "0b6574a09d68": 1796985127.633471,
@@ -1272,6 +1272,7 @@
   "6508ada5b8e8": 1796901503.456533,
   "65413fbcb44f": 1796987908.602967,
   "65e16117a138": 1796996372.513144,
+  "6660e1cd1159": 1797245926.14209,
   "66ee4b4af83f": 1796927827.704776,
   "6725e4ec6b3f": 1796994911.835534,
   "6793bc071495": 1796930074.099285,
@@ -2129,6 +2130,19 @@
     "week"
    ]
   },
+  "08a273c2ebbd": {
+   "t": 1797245926.14209,
+   "tk": null,
+   "w": [
+    "bell",
+    "cooling",
+    "europe",
+    "goldman",
+    "inflation",
+    "key",
+    "markets"
+   ]
+  },
   "08c0fc9f939f": {
    "t": 1796974868.189159,
    "tk": null,
@@ -2189,24 +2203,6 @@
     "interest",
     "rates",
     "trump"
-   ]
-  },
-  "0a00ea79485b": {
-   "t": 1796900137.5592,
-   "tk": null,
-   "w": [
-    "2027",
-    "expects",
-    "fed",
-    "fomc",
-    "hawkish",
-    "hike",
-    "january",
-    "less",
-    "more",
-    "one",
-    "rate",
-    "yardeni"
    ]
   },
   "0a44f2e6a464": {
@@ -5569,6 +5565,34 @@
     "eight",
     "market",
     "now"
+   ]
+  },
+  "6660e1cd1159": {
+   "t": 1797245926.14209,
+   "tk": null,
+   "w": [
+    "130",
+    "16",
+    "37",
+    "acquire",
+    "agreement",
+    "approximately",
+    "billion",
+    "cho",
+    "choi",
+    "eun",
+    "eusu",
+    "holdings",
+    "hong",
+    "investments",
+    "krw",
+    "kyung",
+    "ltd",
+    "purchase",
+    "signed",
+    "stake",
+    "stic",
+    "young"
    ]
   },
   "66ee4b4af83f": {
