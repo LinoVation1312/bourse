@@ -265,15 +265,6 @@
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797255065.701256,
-   "title": "Fed's Musalem: The economy is strong, the labor market is balance; core inflation is near 3.5% and broad based.|FJ",
-   "ts": 1797254482.0,
-   "url": "https://t.me/FinancialJuice/153167"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797255065.701256,
    "title": "Fed's Musalem: The best thing for the economy is to bring inflation down|FJ",
    "ts": 1797254468.0,
    "url": "https://t.me/FinancialJuice/153166"
@@ -979,6 +970,15 @@
    "title": "The Fed Does the Dollar’s Heavy Lifting, Pressing S&P 500 as Bitcoin Melts Below $47K",
    "ts": 1797267764.0,
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSm5tRGFXNWhwTi1NcDBaWTV6cGRYUVFpdm9GM1dzMU1XcVJsVkRPeml4SkgtVkZvN2VjNC1NdU9oeW1OdG5mNkRnYmI5cFlSazV2eEV2QkZfdVpLbXNhaW1Wak9HSGh0bkxlbExhNUFEd01NTHoyMk1aR2JrSVA0NjNnQVBYd1c3VEdOUk1iSVRSenNiLXJzZDFPZGNyME1SZTVQcmJaNlJ3R3BhOUtFcEZGdW1XeVMxUmM4bU9pRnlGZGpobXBzYkQtQ08?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797269601.495244,
+   "title": "Amazon, Google, Meta, SpaceX to accelerate capex in 2027, moderate in 2028: WF",
+   "ts": 1797269081.0,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdzFmN0lXSFM2WF8tMW9CWXJTTVd6aXItcE9zYTVCeHdCV2lTSFgyV2Q4c0g5SFFCOUN1WHhaVmNsZ0wtUDlDM1VRUktyV0MtNkZ2cTJpdVlteklqdDd4UEYzNDVvY25reWZ3VjlOUG5IU0hKX0Z2Rlk3OUx5WldLeE1mUzJLTWJhcnNld2RjYnlLYWw4SzltdXFZWDV6anBrdE9oVEYtOXYzVkNFZjVVZQ?oc=5"
   }
  ],
  "journal": [],
@@ -1247,6 +1247,7 @@
   "5e627a518974": 1797252800.174967,
   "5e6e36edc55f": 1797250972.787436,
   "5ef814c8f047": 1796932116.486453,
+  "5f4af8491eab": 1797269601.495244,
   "5f8e0677d9a9": 1797258160.889316,
   "5fd333757f71": 1797256576.282411,
   "6128d664e723": 1797262156.21773,
@@ -1351,7 +1352,6 @@
   "910df26d4603": 1796978165.561864,
   "9119ce6034b6": 1797260014.847268,
   "9139e4559cd5": 1797023846.952384,
-  "914d326baa0b": 1796923875.277005,
   "9188b1c09aab": 1797005953.932264,
   "920fb9e57b38": 1797246946.368636,
   "9287791e995a": 1797017296.936412,
@@ -1445,7 +1445,6 @@
   "bc4fe28a151a": 1796978753.007029,
   "bc70d6d2e3a2": 1797017296.936412,
   "bd5794a7b44f": 1797256168.824923,
-  "be48c82cf1e9": 1796923875.277005,
   "bf9337779b24": 1796924923.724471,
   "c00771be9001": 1796993455.885675,
   "c0110848f624": 1797234562.434384,
@@ -1462,7 +1461,6 @@
   "c374e95a54a7": 1797002281.636215,
   "c3b541bafa7a": 1796975725.599757,
   "c42334dc06e0": 1797228455.460941,
-  "c44018543158": 1796923875.277005,
   "c482f61fcb96": 1796997659.733308,
   "c4cfbc5c2a80": 1796987145.00747,
   "c5737d710588": 1797261394.742656,
@@ -5211,6 +5209,21 @@
     "outages"
    ]
   },
+  "5f4af8491eab": {
+   "t": 1797269601.495244,
+   "tk": null,
+   "w": [
+    "2027",
+    "2028",
+    "accelerate",
+    "amazon",
+    "capex",
+    "google",
+    "meta",
+    "moderate",
+    "spacex"
+   ]
+  },
   "5f8e0677d9a9": {
    "t": 1797258160.889316,
    "tk": null,
@@ -6877,19 +6890,6 @@
     "tesla"
    ]
   },
-  "914d326baa0b": {
-   "t": 1796923875.277005,
-   "tk": null,
-   "w": [
-    "fall",
-    "fears",
-    "grow",
-    "hike",
-    "rate",
-    "slide",
-    "tech"
-   ]
-  },
   "920fb9e57b38": {
    "t": 1797246946.368636,
    "tk": null,
@@ -8204,21 +8204,6 @@
     "wall"
    ]
   },
-  "be48c82cf1e9": {
-   "t": 1796923875.277005,
-   "tk": null,
-   "w": [
-    "avert",
-    "congress",
-    "divided",
-    "eyes",
-    "funding",
-    "government",
-    "reuters",
-    "shutdown",
-    "temporary"
-   ]
-  },
   "bf9337779b24": {
    "t": 1796924923.724471,
    "tk": null,
@@ -8435,22 +8420,6 @@
     "péages",
     "qui",
     "vinci"
-   ]
-  },
-  "c44018543158": {
-   "t": 1796923875.277005,
-   "tk": null,
-   "w": [
-    "extend",
-    "fed",
-    "further",
-    "gold",
-    "hikes",
-    "losses",
-    "raises",
-    "rates",
-    "signals",
-    "silver"
    ]
   },
   "c482f61fcb96": {
