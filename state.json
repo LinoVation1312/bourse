@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "marketscreener.com",
-   "t": 1797017296.936412,
-   "title": "Technology Powers US Equity Indexes Rebound While Crude Oil Plunges",
-   "ts": 1797016395.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWmUxMnVYX01jZTYybWM5eVFURjdoNnVQMzBQMGVYUWRhR3ZyUVk5RlEwbDJXbDRVQktRM3ExbVZ3NlEzSS1EZnp2WnZ6dHF1QjRsVXoxZDFfN05DSWw0ZUllQTFRbzRaaDQ0ZVFlR1VId0xYMENOVFdDVjNYV0JLTTIxN2xQR1F4YmEwTE14R01jdTBSSTFDcF9LSlRvTnhVa2ZKRGRIX0o1dkJILXFoT1c5aldWbDdNWVlnNQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
@@ -979,6 +970,15 @@
    "title": "Canada, India finalize landmark trade deal with tariff cuts and market access",
    "ts": 1797244026.0,
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0VHaHpaeHFhNW9RdjZzbkNYY3YwN2hXdzRSdXZRU04xenIyZzduNTlvOEg0TUgySHRjc1JudmdVdDZsVGI2X2gxOF9WWkhnLUY1ZV9iYmYzSE1ud1JmdjFfV2RMRDd5U2twdmlnd0U0MHJIYlg0VDVBSHJ3T0d5aVVnTVdIMkFSZFBQN0x2LUk2anBTazk1LU5samt4eDlRY3h1YU1KbHJYUWlHVGZrUVU3VVg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC Monde",
+   "t": 1797245103.988171,
+   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+   "ts": 1797244646.0,
+   "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
   }
  ],
  "journal": [],
@@ -1054,7 +1054,6 @@
   "0cc34131bae5": 1796973487.727859,
   "0d3191b6d468": 1796918826.061502,
   "0d3a14e92358": 1797001447.839576,
-  "0e01d7f3b5f3": 1796899246.970814,
   "0e26aeb16193": 1796973487.727859,
   "0e333dbabbad": 1796931656.63456,
   "0e526e30791b": 1797020100.104741,
@@ -1365,7 +1364,6 @@
   "8d9561e3e791": 1797002994.731481,
   "8dd26e6fb1ed": 1797016217.495535,
   "8e9cbc705289": 1796933127.292036,
-  "8eeb0403b13b": 1796899246.970814,
   "8f688d180e42": 1797021718.815036,
   "90763fbb9971": 1796909418.591906,
   "90f1d107e884": 1796900700.09421,
@@ -1543,6 +1541,7 @@
   "da7d8251e9f8": 1796982539.633504,
   "db7b81ac3db6": 1796913776.763364,
   "dbc6074ab36c": 1796972426.019355,
+  "dbc60b2efea1": 1797245103.988171,
   "dbe8bcb3d462": 1797004966.954673,
   "dc31592238f2": 1796997258.171237,
   "dc3a077ff95e": 1797236543.491375,
@@ -2383,20 +2382,6 @@
     "oil",
     "raises",
     "rates"
-   ]
-  },
-  "0e01d7f3b5f3": {
-   "t": 1796899246.970814,
-   "tk": null,
-   "w": [
-    "china",
-    "cut",
-    "deficit",
-    "fiscal",
-    "maintain",
-    "pledges",
-    "rates",
-    "reaffirms"
    ]
   },
   "0e526e30791b": {
@@ -7005,23 +6990,6 @@
     "squeeze"
    ]
   },
-  "8eeb0403b13b": {
-   "t": 1796899246.970814,
-   "tk": null,
-   "w": [
-    "been",
-    "can",
-    "fed",
-    "has",
-    "hike",
-    "implemented",
-    "market",
-    "rate",
-    "rebound",
-    "share",
-    "sustained"
-   ]
-  },
   "8f688d180e42": {
    "t": 1797021718.815036,
    "tk": null,
@@ -9619,6 +9587,21 @@
     "outlook",
     "overvalued",
     "resources"
+   ]
+  },
+  "dbc60b2efea1": {
+   "t": 1797245103.988171,
+   "tk": null,
+   "w": [
+    "17",
+    "6",
+    "forecasts",
+    "india",
+    "inflation",
+    "jumps",
+    "november",
+    "retail",
+    "undershooting"
    ]
   },
   "dc3a077ff95e": {
