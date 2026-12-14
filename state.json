@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797261394.742656,
-   "title": "Microsoft: Identified a network-level issue in West Europe impacting multiple Microsoft 365 services - Status Page. $MSFT|FJ",
-   "ts": 1797260433.0,
-   "url": "https://t.me/FinancialJuice/153203"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "BCE",
    "t": 1797261394.742656,
    "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
@@ -979,6 +970,15 @@
    "title": "Nvidia Stock Hits New Lows Amid 30% Drop In 2026; Is Nvidia A Buy Now?",
    "ts": 1797277920.0,
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY0E1S0FhYlM1WHVGb2dWNTdFcVNkbDhHdjIzZzIxeC1wNnpvQ284TG5kOE1JRXhFN3REVDc1WXYzSU5taktqRHhCMDU5Sld6cTFEa1Mza0RqeHAyUGRVNE5oMXRqTExDSVpWbE15UFA4RG9zTEk2VlE2SktqVVQ4eg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Briefs Finance",
+   "t": 1797280000.014984,
+   "title": "Oracle Earnings Preview: AI Buildout, $20 Billion Financing and Rising Credit Stress Before 5 P.m. ET Call",
+   "ts": 1797276604.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTG9WNXB4MDdwZEl5dVg3S3VRVEF1TEIyN1JpdVlXd3NmZC14MXBUOVFEekl5eHJ0NlNvbUk5djdYbDB4U0NFdW80Zi10cVNSMlJldTRKNEd3TTQ5U1hHcVJkSk80UEtQYTRvNThsc3N4aXJPTG85alh0NUVhT29kR0w3TGFTcXgtTjBOdjd1VVlfUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1262,7 +1262,6 @@
   "7295b9ac8158": 1796970119.03879,
   "72b1d53c69a9": 1796985680.685472,
   "7328aebe4cbb": 1796985127.633471,
-  "73acabf782ed": 1796933894.093077,
   "742ac7cdc644": 1796995691.39501,
   "747f3838b30f": 1797256576.282411,
   "7548f1caae32": 1797257316.78288,
@@ -1335,7 +1334,6 @@
   "958944ae5f73": 1797001447.839576,
   "95954a49aa91": 1797266854.120751,
   "95e804f84cc6": 1797014594.73968,
-  "964aca07fae5": 1796933894.093077,
   "96953066a39a": 1797273336.279095,
   "96ce72507f00": 1797265881.224548,
   "987bdb7d0119": 1796992718.225479,
@@ -1410,6 +1408,7 @@
   "ba7d6a2c2889": 1797263261.635928,
   "baf084cee9ca": 1797024824.418119,
   "bb3f6a45b0f2": 1797261394.742656,
+  "bc3c55c586a3": 1797280000.014984,
   "bc4fe28a151a": 1796978753.007029,
   "bc70d6d2e3a2": 1797017296.936412,
   "bd5794a7b44f": 1797256168.824923,
@@ -1466,7 +1465,6 @@
   "d5b743ccf8c6": 1797011591.873438,
   "d66b81b1f04a": 1797239443.561615,
   "d6d799f382b8": 1796996372.513144,
-  "d78794add01c": 1796933894.093077,
   "d7c8f1809484": 1797278502.060062,
   "d8d7adefe7d5": 1796938311.493186,
   "d9150e7e0f4f": 1797261394.742656,
@@ -1502,7 +1500,6 @@
   "e247d0edc8e0": 1796939713.95455,
   "e29c04fa1f5a": 1797001447.839576,
   "e319733491f8": 1796979220.885123,
-  "e40a8c229fbd": 1796933894.093077,
   "e438bf9117dd": 1797232115.815478,
   "e45b4eebe931": 1797002281.636215,
   "e4783e82b746": 1797024824.418119,
@@ -5452,27 +5449,6 @@
     "nvidia"
    ]
   },
-  "73acabf782ed": {
-   "t": 1796933894.093077,
-   "tk": null,
-   "w": [
-    "14",
-    "210",
-    "buildout",
-    "case",
-    "debut",
-    "has",
-    "her",
-    "jefferies",
-    "june",
-    "kahyaoglu",
-    "rests",
-    "sheila",
-    "since",
-    "spacex",
-    "target"
-   ]
-  },
   "742ac7cdc644": {
    "t": 1796995691.39501,
    "tk": null,
@@ -6630,28 +6606,6 @@
     "would"
    ]
   },
-  "964aca07fae5": {
-   "t": 1796933894.093077,
-   "tk": null,
-   "w": [
-    "000",
-    "48",
-    "below",
-    "bitcoin",
-    "btc",
-    "erase",
-    "fed",
-    "hawkish",
-    "off",
-    "price",
-    "rebound",
-    "sell",
-    "slides",
-    "street",
-    "today",
-    "wall"
-   ]
-  },
   "96953066a39a": {
    "t": 1797273336.279095,
    "tk": null,
@@ -7708,6 +7662,25 @@
     "under"
    ]
   },
+  "bc3c55c586a3": {
+   "t": 1797280000.014984,
+   "tk": null,
+   "w": [
+    "20",
+    "5",
+    "before",
+    "billion",
+    "buildout",
+    "call",
+    "credit",
+    "earnings",
+    "financing",
+    "oracle",
+    "preview",
+    "rising",
+    "stress"
+   ]
+  },
   "bc4fe28a151a": {
    "t": 1796978753.007029,
    "tk": null,
@@ -8514,21 +8487,6 @@
     "strong"
    ]
   },
-  "d78794add01c": {
-   "t": 1796933894.093077,
-   "tk": null,
-   "w": [
-    "blames",
-    "criticizes",
-    "decline",
-    "fed",
-    "interest",
-    "market",
-    "policy",
-    "rate",
-    "trump"
-   ]
-  },
   "d7c8f1809484": {
    "t": 1797278502.060062,
    "tk": null,
@@ -9000,24 +8958,6 @@
     "micron",
     "rally",
     "why"
-   ]
-  },
-  "e40a8c229fbd": {
-   "t": 1796933894.093077,
-   "tk": null,
-   "w": [
-    "atlantique",
-    "cocaïne",
-    "coup",
-    "dans",
-    "macron",
-    "majeur",
-    "narcotrafiquants",
-    "porté",
-    "saisies",
-    "selon",
-    "sept",
-    "tonnes"
    ]
   },
   "e438bf9117dd": {
