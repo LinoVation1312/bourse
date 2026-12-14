@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Financial Times",
-   "t": 1797260014.847268,
-   "title": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
-   "ts": 1797254458.0,
-   "url": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797260014.847268,
-   "title": "Fed's Musalem tells CNBC that interest rates need to rise",
-   "ts": 1797259216.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd1JFSUdqMzRyaE9FQkp1Y0VkdGdoRFo3ekwyanMzNlJaVnBMS3EySThFa2o3c2dONThwd3VsZ3daNmxyclNnemx5VFQ0VVlmXzZSTXdlOHBuLW9HeHJqNGk4Yy1qU1hyZV9YYmFxYWgwcFhMd3I1bWppMFFFTWlTMzFmaXpHeXZDVlpVdUozNnduNHhCeHdNa3M2eWJXUQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1797260014.847268,
-   "title": "HSBC, Oppenheimer expect 20% gain for S&P 500 by end of 2027 on earnings optimism",
-   "ts": 1797258716.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN21wYWhKekxtNXBONnozV1A2YktfMFRNREZrd2xvMU9HOWFwUWZUQVViNTU2TWQyczdiWkxUX3NLelBhLUVMMnRhSWpqcHlHb05HTGhIZ3BmZktmOE5wcnUydXNha1Mya0NoM2tDRGt3NGFmbmVVaUQxMVRHZkVTaElSY3QtRGhITmxibDlLdGJ2MzhITExzOWdEZXRiTVlm?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "BigGo Finance",
-   "t": 1797260014.847268,
-   "title": "Micron Earnings, Nvidia Export Scrutiny Collide as AI Chip Stock Showdown Intensifies",
-   "ts": 1797258300.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93dmV3NzE4V2NJdXcxZkR2R1A1eDJlSERQMm04UEdSbUt3MGFrY3BiUGVDMEdmZ0YxMDJ2MGRZNmJCbkp5TFBSQUhNUkhhdV8xNVhnMXIwdkhKZ2V0RDJOTzBnaDB4TUFhN2FUdEUzSEt1QzNSVnc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 9,
    "src": "CNBC",
    "t": 1797260424.058269,
@@ -979,6 +943,42 @@
    "title": "Datadog Soars 8%, Snowflake Up 5% as Software Stocks Rebound Without Company News",
    "ts": 1797272663.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYkNmeDhva0hsNDJ6NDhUMnhnd0VkTElQYTl6dW84WXNQaDlaekZILVNka1JadjIyRlNqeHZvSjdDa1lBb1pybjVpbmtpTFVtanktVEl6X3FTSnQ4cUhwTVhiRnJ2QjNhNl81dGVhdEQyNlFZeEQ0RjdDMFl6VkRIVHlHWVJEY3hJN2RxS2pBSTJvQ1E2SThZ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Yahoo Finance",
+   "t": 1797276302.017972,
+   "title": "A Small China Update Sends Tesla Stock 5% Higher After SpaceX Merger Collapse",
+   "ts": 1797273333.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMDlqMmd2REdrcUxOdlppUXV4cEpXNWY4ZElSakp2VEJIbThDOVA0TVhNdEEwVkV2dHFlWk96NVZoSnJhTV9ZbmxleXVYV2dwTTJPRVdoa1lhYVVydGtQVGJ5U3p1Q1dQa2hVWGw3d3NLQmhZbVl4c1FfWDc0Sm9qYUpUeXY0VWcxVFJFLVp0N0taMHdRNHhjRkZB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Bloomberg",
+   "t": 1797276302.017972,
+   "title": "Trump, Xi at Odds Over Tariffs as G20 Begins",
+   "ts": 1797275839.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797276302.017972,
+   "title": "S&P affirms 'AAA/A-1+' credit ratings on Canada|FJ",
+   "ts": 1797275813.0,
+   "url": "https://t.me/FinancialJuice/153285"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Bloomberg",
+   "t": 1797276302.017972,
+   "title": "RBC Sees Below-Consensus 12% Advance in Canadian Stocks in 2027",
+   "ts": 1797274763.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/rbc-sees-below-consensus-12-advance-in-canadian-stocks-in-2027"
   }
  ],
  "journal": [],
@@ -1059,7 +1059,6 @@
   "0f89dde9e60a": 1797001447.839576,
   "0fe002f067f9": 1796935923.715988,
   "0fefd52c2e28": 1797020100.104741,
-  "1084d3cf91c8": 1796930686.495408,
   "110aedc037d9": 1796990368.542174,
   "1137579cf7cb": 1797252022.212932,
   "11e5a70f0e66": 1796970119.03879,
@@ -1128,6 +1127,7 @@
   "30969d6f5e7e": 1796994911.835534,
   "31bef6b3c7fd": 1797262818.742231,
   "31d97bedb0e6": 1797241343.508171,
+  "31e3b081d2ab": 1797276302.017972,
   "32ac941bf3b7": 1796932116.486453,
   "33223f01655e": 1797255065.701256,
   "3346b4f223d6": 1796935923.715988,
@@ -1250,7 +1250,6 @@
   "68635ca5dc93": 1797250972.787436,
   "6a033f13a2db": 1796985127.633471,
   "6a2a29f96090": 1797000914.559362,
-  "6a5996805f00": 1796930686.495408,
   "6c0b7d2d336d": 1796985127.633471,
   "6c13de6cf151": 1797026550.672262,
   "6ca7b3516e6f": 1797267230.382961,
@@ -1259,6 +1258,7 @@
   "6ce0a80fd366": 1796937842.940861,
   "6d13aa0ba1ce": 1797014594.73968,
   "6dba36437121": 1797274010.689325,
+  "6e49d6d08b5e": 1797276302.017972,
   "6ecd74a74a6d": 1797019131.575156,
   "6f0cd8240ed2": 1797252022.212932,
   "707d5f08b174": 1797006728.523109,
@@ -1273,7 +1273,6 @@
   "742ac7cdc644": 1796995691.39501,
   "747f3838b30f": 1797256576.282411,
   "7548f1caae32": 1797257316.78288,
-  "75a13836cee8": 1796930686.495408,
   "76348b537f5b": 1797261394.742656,
   "7640ce9a2a84": 1796937227.68124,
   "768b6ab1c94a": 1796991688.622074,
@@ -1386,13 +1385,13 @@
   "ac7bc1430353": 1796994911.835534,
   "ad6efd3db65e": 1796938311.493186,
   "ad7318c459a7": 1797023846.952384,
-  "adf85e450682": 1796930686.495408,
   "ae0cf4111bfc": 1796939713.95455,
   "aefae292a931": 1796986551.305922,
   "af8d269f9ead": 1797254270.844932,
   "afefdafb5f09": 1797004497.39046,
   "b0f3f020f8dd": 1797013118.568981,
   "b1306a1a24ab": 1797257316.78288,
+  "b1395e613198": 1797276302.017972,
   "b142aa8e2e4d": 1797266415.527248,
   "b18b3435dd5c": 1797246946.368636,
   "b1dbb29b3085": 1797264177.984787,
@@ -1475,7 +1474,6 @@
   "d2914fc780ed": 1797270560.094476,
   "d2eb82286b25": 1796979220.885123,
   "d38f0eb517c9": 1797239443.561615,
-  "d4e07921365a": 1796930686.495408,
   "d52950778f2c": 1797018295.05199,
   "d5b743ccf8c6": 1797011591.873438,
   "d66b81b1f04a": 1797239443.561615,
@@ -1565,6 +1563,7 @@
   "f96f49f04ef5": 1796986138.812656,
   "f990af0848e2": 1797013981.615881,
   "f9ba1f554e53": 1797008982.507658,
+  "fa70efbbbdb6": 1797276302.017972,
   "fb176395eb74": 1797275062.201672,
   "fba235787ae7": 1796937227.68124,
   "fc1f0554801a": 1796994911.835534,
@@ -3327,6 +3326,18 @@
     "probe",
     "role",
     "scrutiny"
+   ]
+  },
+  "31e3b081d2ab": {
+   "t": 1797276302.017972,
+   "tk": null,
+   "w": [
+    "1",
+    "aaa",
+    "affirms",
+    "canada",
+    "credit",
+    "ratings"
    ]
   },
   "32ac941bf3b7": {
@@ -5257,24 +5268,6 @@
     "shifting"
    ]
   },
-  "6a5996805f00": {
-   "t": 1796930686.495408,
-   "tk": null,
-   "w": [
-    "board",
-    "drove",
-    "federal",
-    "insane",
-    "interest",
-    "just",
-    "market",
-    "policy",
-    "rate",
-    "reserve",
-    "their",
-    "trump"
-   ]
-  },
   "6c0b7d2d336d": {
    "t": 1796985127.633471,
    "tk": null,
@@ -5390,6 +5383,20 @@
     "today",
     "what",
     "will"
+   ]
+  },
+  "6e49d6d08b5e": {
+   "t": 1797276302.017972,
+   "tk": null,
+   "w": [
+    "12",
+    "2027",
+    "advance",
+    "below",
+    "canadian",
+    "consensus",
+    "rbc",
+    "sees"
    ]
   },
   "6ecd74a74a6d": {
@@ -5605,22 +5612,6 @@
     "today",
     "traders",
     "tsx"
-   ]
-  },
-  "75a13836cee8": {
-   "t": 1796930686.495408,
-   "tk": null,
-   "w": [
-    "46",
-    "all",
-    "anthropic",
-    "buying",
-    "high",
-    "ipo",
-    "near",
-    "still",
-    "time",
-    "worth"
    ]
   },
   "76348b537f5b": {
@@ -7360,26 +7351,6 @@
     "venezuelan"
    ]
   },
-  "adf85e450682": {
-   "t": 1796930686.495408,
-   "tk": null,
-   "w": [
-    "10",
-    "2",
-    "2026",
-    "7",
-    "above",
-    "december",
-    "interest",
-    "mortgage",
-    "rates",
-    "refinance",
-    "remain",
-    "stuck",
-    "thursday",
-    "today"
-   ]
-  },
   "ae0cf4111bfc": {
    "t": 1796939713.95455,
    "tk": null,
@@ -7473,6 +7444,22 @@
     "spcx",
     "treasury",
     "trump"
+   ]
+  },
+  "b1395e613198": {
+   "t": 1797276302.017972,
+   "tk": null,
+   "w": [
+    "5",
+    "china",
+    "collapse",
+    "higher",
+    "merger",
+    "sends",
+    "small",
+    "spacex",
+    "tesla",
+    "update"
    ]
   },
   "b142aa8e2e4d": {
@@ -8627,27 +8614,6 @@
     "malaysia",
     "pick",
     "tng"
-   ]
-  },
-  "d4e07921365a": {
-   "t": 1796930686.495408,
-   "tk": null,
-   "w": [
-    "2",
-    "340",
-    "american",
-    "costing",
-    "could",
-    "each",
-    "families",
-    "fed",
-    "hikes",
-    "iran",
-    "make",
-    "rate",
-    "things",
-    "war",
-    "worse"
    ]
   },
   "d52950778f2c": {
@@ -9932,6 +9898,17 @@
     "holiday",
     "january",
     "putin",
+    "trump"
+   ]
+  },
+  "fa70efbbbdb6": {
+   "t": 1797276302.017972,
+   "tk": null,
+   "w": [
+    "begins",
+    "g20",
+    "odds",
+    "tariffs",
     "trump"
    ]
   },
