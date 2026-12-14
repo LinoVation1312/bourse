@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "MarketWatch",
-   "t": 1797013118.568981,
-   "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-   "ts": 1797012060.0,
-   "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories"
-  },
-  {
    "kind": "neg",
    "score": 7,
    "src": "Investopedia",
@@ -979,6 +970,15 @@
    "title": "Oracle ORCL Faces High-Stakes Earnings Test Today After 60% Stock Slide",
    "ts": 1797231741.0,
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOODQtdk5wMWtha2taT1NyOGwtcXdWcVljUGg5Y3JKN2hraTFiWlNxVHlnWWhQR2FydEE1bVNvWnA2ZS1ObjR2cVpFbWtWRDg0T2xQdDRNWFgzYzNkZE9HRlFHbEdUOG9wLWg5Z2NoZmNnREh2RThSR1R2eDdPcm1FUncxV1UxU3RabWhWWmRyYUN1TDF2NmNUN1ZscEJobDFnaktmRG5MNFcwRXVtbnBkVHd3OA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TradingKey",
+   "t": 1797234562.434384,
+   "title": "Oracle Earnings Preview: Revenue Seen Surging Over 30%, Yet Stock Remains Under Pressure",
+   "ts": 1797233491.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVJqc1BraDVSeFN3cTdDVDFZZm0wTXpYcjF0Q3hnRkRDZU5iRFlyYnVieFh6Q203cFdLbTFVMTVuZEF5M0N1YW9jM1ZvU2x2TlV2OW5kQXkzR1NzdnZlaE9yWjk3Tlk0aWF2Sm9nd05Ycksyc3NvTnVhbFMxcmFEdkIzSXhyaEFid0VieVBScy03cDBITGR5M2V4bGpnZV9rUHRV?oc=5"
   }
  ],
  "journal": [],
@@ -1189,7 +1189,6 @@
   "3ac98f8ae9e9": 1796892471.338991,
   "3b716bbd8b44": 1796991688.622074,
   "3badacc0fecf": 1797010163.247597,
-  "3bb389f9d852": 1796888652.169592,
   "3bbc0f1a4be4": 1796891785.609064,
   "3bdfe4eac82f": 1796919610.738579,
   "3bf0bdf9158f": 1797009564.926696,
@@ -1296,7 +1295,6 @@
   "6a033f13a2db": 1796985127.633471,
   "6a2a29f96090": 1797000914.559362,
   "6a5996805f00": 1796930686.495408,
-  "6a7e4d1857c0": 1796888005.781845,
   "6b50cc36e128": 1796892964.382057,
   "6bd480d7d500": 1796919610.738579,
   "6c0b7d2d336d": 1796985127.633471,
@@ -1322,7 +1320,6 @@
   "73acabf782ed": 1796933894.093077,
   "73ff018cd6f7": 1796891785.609064,
   "742ac7cdc644": 1796995691.39501,
-  "74d1831162fa": 1796888652.169592,
   "752418f9066a": 1796915451.944164,
   "7534f1df1713": 1796917178.24146,
   "75a13836cee8": 1796930686.495408,
@@ -1333,7 +1330,6 @@
   "77b9bd863b01": 1797013981.615881,
   "7832cd60d024": 1796903619.658591,
   "78599c655e62": 1796918162.370065,
-  "78cdc449cdd8": 1796888005.781845,
   "7903444e3c1b": 1797025702.176643,
   "7926504bcb41": 1796910076.331013,
   "79740c93fa1a": 1797002281.636215,
@@ -1504,6 +1500,7 @@
   "bf9337779b24": 1796924923.724471,
   "bff92eefc152": 1796912427.667682,
   "c00771be9001": 1796993455.885675,
+  "c0110848f624": 1797234562.434384,
   "c038dd92e510": 1797017296.936412,
   "c094d00efe8a": 1796974868.189159,
   "c0d91319109c": 1796931656.63456,
@@ -1575,7 +1572,6 @@
   "de7a67c2ddeb": 1797020770.469892,
   "df968f576349": 1797020100.104741,
   "dfb0fabcc3db": 1796938311.493186,
-  "dfc5bd581f50": 1796888652.169592,
   "dfcdca39d250": 1797009564.926696,
   "dfd39e644adf": 1797021277.722789,
   "dfdf21caeb2b": 1797016741.326097,
@@ -4347,20 +4343,6 @@
     "thursday"
    ]
   },
-  "3bb389f9d852": {
-   "t": 1796888652.169592,
-   "tk": null,
-   "w": [
-    "china",
-    "decision",
-    "fed",
-    "flows",
-    "fund",
-    "rate",
-    "rebound",
-    "renewed"
-   ]
-  },
   "3bbc0f1a4be4": {
    "t": 1796891785.609064,
    "tk": null,
@@ -5946,22 +5928,6 @@
     "trump"
    ]
   },
-  "6a7e4d1857c0": {
-   "t": 1796888005.781845,
-   "tk": null,
-   "w": [
-    "11",
-    "act",
-    "ahead",
-    "buyback",
-    "chips",
-    "earnings",
-    "expires",
-    "limit",
-    "micron",
-    "surges"
-   ]
-  },
   "6b50cc36e128": {
    "t": 1796892964.382057,
    "tk": null,
@@ -6319,21 +6285,6 @@
     "war"
    ]
   },
-  "74d1831162fa": {
-   "t": 1796888652.169592,
-   "tk": null,
-   "w": [
-    "fed",
-    "hike",
-    "market",
-    "rate",
-    "rescue",
-    "rush",
-    "signals",
-    "warsh",
-    "won"
-   ]
-  },
   "752418f9066a": {
    "t": 1796915451.944164,
    "tk": null,
@@ -6488,23 +6439,6 @@
     "record",
     "results",
     "surges"
-   ]
-  },
-  "78cdc449cdd8": {
-   "t": 1796888005.781845,
-   "tk": null,
-   "w": [
-    "accelerate",
-    "analysis",
-    "bok",
-    "fed",
-    "hawkish",
-    "hikes",
-    "move",
-    "pressure",
-    "puts",
-    "rate",
-    "under"
    ]
   },
   "7903444e3c1b": {
@@ -9008,6 +8942,23 @@
     "was"
    ]
   },
+  "c0110848f624": {
+   "t": 1797234562.434384,
+   "tk": null,
+   "w": [
+    "30",
+    "earnings",
+    "oracle",
+    "pressure",
+    "preview",
+    "remains",
+    "revenue",
+    "seen",
+    "surging",
+    "under",
+    "yet"
+   ]
+  },
   "c038dd92e510": {
    "t": 1797017296.936412,
    "tk": null,
@@ -10001,21 +9952,6 @@
     "sinks",
     "take",
     "worries"
-   ]
-  },
-  "dfc5bd581f50": {
-   "t": 1796888652.169592,
-   "tk": null,
-   "w": [
-    "48",
-    "bitcoin",
-    "crypto",
-    "fall",
-    "fed",
-    "further",
-    "hikes",
-    "rate",
-    "signals"
    ]
   },
   "dfcdca39d250": {
