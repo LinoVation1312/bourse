@@ -262,69 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "Reuters",
-   "t": 1797247702.911629,
-   "title": "Gold falls as rising oil prices stoke rate hike fears",
-   "ts": 1797246655.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "MarketWatch",
-   "t": 1797247702.911629,
-   "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
-   "ts": 1797247320.0,
-   "url": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Vietnam.vn",
-   "t": 1797248354.569916,
-   "title": "Stock market liquidity in December decreased by more than 60% compared to the peak at the beginning of the year, MBS points to the lag in cash flow from interest rates.",
-   "ts": 1797245955.0,
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNblFvdm12RkxmaWZnNTdySTJvcWpLcHRBQXRTVjFIZWlnTG1KYi1UQVotN3RyZHVRS1pSczJwaE5vSGhyNWplOGdFY2hRc21YSE1mYXVLRDdOUjQ5WFRHQ2xVNnBEWmtqb0dUUndQYzVvMUZ5QUJnb2hrX2h5NmcyYnlGVU9GSWdOS2tfMHV3VXRYXzYzdnpadWs5ZG1JR3F4Z1FGSkVNWTlqcWRLaF9sNHBEQTFoZm1uZFVva2YxRW93X1BYSTJqT3N3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1797248354.569916,
-   "title": "US Equity Investors to Focus on Oracle, Micron Technology's Earnings, Secretary Lutnick's Testimony on Nvidia This Week",
-   "ts": 1797247635.0,
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMC1jWk5qMXRsUTZzRllqX0ltWFIzNDdsd0V2bE4wWjZ0TGx5c1JMaHZsQUpUY25aWkZZVDEySmpadjZMcmR6cmN5UUJ5M0RYTW5xd0ZVN1ljMXZ2Z04wMDNQQnlHSE5xZUM5M0t2blVGNkk3dTFfZXdVTjV6N0lYdi11Q1ZfdVNjSTRqRWtNaE5IMmtUUnF0OXJOS1FYLUZlZjFpS2kzYmJaWGNoeV8wUG9ZOXozSzhiMGxOZ2ZiSXRocjVtUkM1em8zMGJ4LWRtVEI1bF95X1M0ZkpQaGRCM2lEZWc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1797248763.363413,
-   "title": "Goldman’s Bell Says Falling Inflation Key For European Stocks",
-   "ts": 1797247589.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/goldman-s-bell-says-falling-inflation-key-for-european-stocks"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797248763.363413,
-   "title": "India Posts Record Trade Gap as Gold Surges During Festivals",
-   "ts": 1797242585.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-november-trade-deficit-hits-record-high-as-imports-surge"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Barron's",
-   "t": 1797249168.442481,
-   "title": "Oracle, Meta, Microsoft, Anthropic, BP, and More Stocks That Explain Today’s Market",
-   "ts": 1797248280.0,
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MZUlXa05lZnFkc3lucEwxemc1SXljR255LWtPa0NEUXMtaURHZVhadkJVaHZnbWJrNlVEWVo0MHBQVnl4WHlmXzg3aVFpcmZMVERaWF9VcFNiOWZWdUVjXzJyUHI?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "BFM Bourse",
    "t": 1797249168.442481,
@@ -979,6 +916,69 @@
    "title": "Nio Soars 8% as Chinese EV Stocks Rally on Policy Hopes, Great Wall’s “Massive Tax Refund Subsidy”",
    "ts": 1797262167.0,
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUFNuYkVYYlNDR2lZVk5TcllaaE9jcklFVXlLX3ZlWGpYRWlFdUd1Uk9HdloyWVgwQlpuNUdIa1hlQXBlM1Rxemo2OVA5cU5NSFB2bHZrVzdSb2s0VV9zWGFSSzlpQ1lFSTJxdVN1Z2VmLXZoV0JWUGM4cTJydVB4S0N2RE5hN2ZnQ0JRQlRSblE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Seeking Alpha",
+   "t": 1797264177.984787,
+   "title": "Standard Nuclear gains 13%, rebounding after a three-day slide (STDN)",
+   "ts": 1797263856.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVZ0ZXd1eHV6OTVjckVMTVNkUXNoaGJxdkc3Zl9kXzBDRmRsQkFlUllXV0VDdDY2LWFOWV9YajdRdU5VazN2cndiT0NxaXlkaTlCVU0tOVRXSWZvVHBJVEVMYXlPYWV3UGRXTFVGamFHX1pKaVJER3hlNTl1ZFQzNjlYbEpJdVVPZUtIcEVVRWJjeEthdDVKVV9tNkdjNWM?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797264177.984787,
+   "title": "United States Lime & Minerals shares plunge 10% after Friday rebound (USLM)",
+   "ts": 1797264012.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSDlMMkpnLW9LNG13OFNQWlgtdkVFanBTTndzM2hsVk9xbGViZG1ZUDB6S0N1Q2h6QkxBakhFVW1LeVpETjJFNll3NVk4RGZvMGpYM3MyN3pOREc2MzhhSV9nVHlaZ1JJR0hYdXNaOG96M0RIZkZ2aVVXX0d0QUxyc0dPS1B2a0w2NmQwU2d1eVlNZFFDQ243eW96VWFFYzh1TDBuYW5R?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797264177.984787,
+   "title": "Deep Fission tumbles 25% as recent gains reverse (FISN)",
+   "ts": 1797264002.0,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeXZwU0tIeGJhWHIxY29sZk0yTnYxY3ZFS2tIMk1mSHlVVFB5MVV2VHVqYUx5VXJJcVF0aGtNRDY5ai1jZ0ktelFlTDVpeDg5a01sMTFISTYzSHBQa2g2NFlvM25UT0dlcE04QTdEMWRidVQteEdIOHVxNmRqcWNnLU55Y2hIRG5CV1pUdHdR?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797264177.984787,
+   "title": "CompX International stock tumbles 12%, sheds $6 (CIX)",
+   "ts": 1797263820.0,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLWdQcy1pdHUtLS1TREpqSmxQOHZJX3BTbWRnZzFmal81NEEwV0gtTF9HQldwa2luZmdnSXU2Yi1jdnZhSGZvZVY2dHhIY1pEMExVTDRLY0owVXFiSDNYSlBpb0NLczZsdWpOWkxsa1pmZ2NYclZCV1pVYlJRbFJYdmR5d2tmcUhncmc?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797264177.984787,
+   "title": "SEALSQ soars 23% as one-month rally continues (LAES)",
+   "ts": 1797263653.0,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaVdLMW4wTkE0S1hrcFlraHdoVXRlQTRwQXVUeWJXQ0dfRXMyc2JLczV3WDdIbUI0bmJ3WlhMX21FOXBrbkxPREVyLXhsTDdyc1R4Sjd5cVRTTllRVG5ybGZFcTNLblJlSmJoLTZ6ZFUxbjZOcEdwQ3YwdmlQZWNlNGJOcFhTTUZuRmc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797264177.984787,
+   "title": "Perplexity CEO: Last round closed at $35 bln. Last round substantial backing from Nvidia. $NVDA|FJ",
+   "ts": 1797263971.0,
+   "url": "https://t.me/FinancialJuice/153211"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CBS News",
+   "t": 1797264177.984787,
+   "title": "Meta and Microsoft hit with Instagram, Facebook, Azure outages",
+   "ts": 1797254880.0,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmpyMnJzRnJjN2pIYzc4ek9BYVZvRHRfMUZSSGRKMmRaUzl3ZHdFTV9NU1M5UVJnSDhOTk9IeUdDT2hMSnlqRU1WdGN5cHktMHJWS3NWWlNLdEZhaW9RcG1LZ0I2eVFvdW1QWWxxV0l3aUVaZGprLXduTUs4cWZGMFlFSzBMWXEz?oc=5"
   }
  ],
  "journal": [],
@@ -1042,7 +1042,9 @@
   "094499acf4af": 1796986551.305922,
   "094963e22ee6": 1796983618.148315,
   "0a44f2e6a464": 1797020100.104741,
+  "0a6aa12b5c44": 1797264177.984787,
   "0a93fd1eb9d1": 1796988568.219816,
+  "0b0d8642d4b4": 1797264177.984787,
   "0b6574a09d68": 1796985127.633471,
   "0b850aaaa75c": 1797235135.102801,
   "0c41972eea76": 1796974868.189159,
@@ -1110,6 +1112,7 @@
   "25ce256b2940": 1797010163.247597,
   "27f483767a73": 1796985680.685472,
   "2835688b9dcd": 1796925896.223186,
+  "286c65f1a189": 1797264177.984787,
   "2895c0cfc985": 1796941618.105855,
   "29280e42dab3": 1796934476.840327,
   "29934688b5ea": 1797004966.954673,
@@ -1143,13 +1146,12 @@
   "3750b2ffeda2": 1797023139.56486,
   "3762e4bb5574": 1796928437.565915,
   "37d31305c6d4": 1797005953.932264,
-  "385703a01f6f": 1796918162.370065,
   "3863372744d3": 1797019131.575156,
-  "38796d8ec3dc": 1796918162.370065,
   "387d937bb713": 1797009564.926696,
   "38d4ecc900db": 1796938311.493186,
   "38f7bbb6efae": 1797262818.742231,
   "39083ddc7d93": 1796925339.161734,
+  "3923b289445a": 1797264177.984787,
   "394a3208017d": 1796938311.493186,
   "398994c465ae": 1796926918.180058,
   "39c513f3f1a4": 1796929307.191961,
@@ -1294,7 +1296,7 @@
   "76db6afc8089": 1796931656.63456,
   "773d236e4a42": 1796927827.704776,
   "77b9bd863b01": 1797013981.615881,
-  "78599c655e62": 1796918162.370065,
+  "784e018fb40f": 1797264177.984787,
   "78661347b119": 1797260014.847268,
   "7903444e3c1b": 1797025702.176643,
   "791ae6025630": 1797255708.009336,
@@ -1408,7 +1410,9 @@
   "b0f3f020f8dd": 1797013118.568981,
   "b1306a1a24ab": 1797257316.78288,
   "b18b3435dd5c": 1797246946.368636,
+  "b1dbb29b3085": 1797264177.984787,
   "b2039eb534b4": 1797252022.212932,
+  "b2812c5e0450": 1797264177.984787,
   "b2e7e14bdfa7": 1796938822.442275,
   "b3011302a358": 1796935043.854364,
   "b33435ec1a65": 1797228455.460941,
@@ -1471,6 +1475,7 @@
   "c841ee85c0b7": 1796939713.95455,
   "c85675c65fe5": 1796971527.811411,
   "c89098b08d49": 1796978165.561864,
+  "c90977b397f6": 1797264177.984787,
   "c91971a06096": 1796928864.932335,
   "c934a1e310a3": 1797007373.950651,
   "c9ce46a56fd0": 1796928437.565915,
@@ -1483,6 +1488,7 @@
   "cc9f30d53acf": 1797023846.952384,
   "ccdc205b9266": 1797011174.445603,
   "cd0b7c62c58b": 1797010163.247597,
+  "cd7fd3474031": 1797264177.984787,
   "cdac364b3d69": 1797258160.889316,
   "cdcbc6a08a06": 1796930074.099285,
   "ce0f18e8629d": 1796931137.370469,
@@ -1562,7 +1568,6 @@
   "ef6c0b57de94": 1796941618.105855,
   "efbd9b6b5ebc": 1796925896.223186,
   "f1993759ab87": 1797017882.91242,
-  "f233f142c14c": 1796918162.370065,
   "f2389edb4712": 1797252800.174967,
   "f253bf20e4d5": 1797260014.847268,
   "f2833edce2ed": 1796940181.687879,
@@ -2135,6 +2140,20 @@
     "mortgage",
     "rates",
     "year"
+   ]
+  },
+  "0b0d8642d4b4": {
+   "t": 1797264177.984787,
+   "tk": null,
+   "w": [
+    "25",
+    "deep",
+    "fisn",
+    "fission",
+    "gains",
+    "recent",
+    "reverse",
+    "tumbles"
    ]
   },
   "0b6574a09d68": {
@@ -3605,21 +3624,6 @@
     "will"
    ]
   },
-  "385703a01f6f": {
-   "t": 1796918162.370065,
-   "tk": null,
-   "w": [
-    "bottom",
-    "broadcom",
-    "decision",
-    "decoding",
-    "fed",
-    "lines",
-    "nvidia",
-    "rate",
-    "sozzi"
-   ]
-  },
   "3863372744d3": {
    "t": 1797019131.575156,
    "tk": null,
@@ -3632,25 +3636,6 @@
     "fed",
     "inflation",
     "unanchored"
-   ]
-  },
-  "38796d8ec3dc": {
-   "t": 1796918162.370065,
-   "tk": null,
-   "w": [
-    "28",
-    "56",
-    "ceo",
-    "electronics",
-    "frequency",
-    "margin",
-    "margins",
-    "minimum",
-    "raising",
-    "record",
-    "soars",
-    "targets",
-    "weighs"
    ]
   },
   "387d937bb713": {
@@ -3707,6 +3692,19 @@
     "hold",
     "nscale",
     "nvidia"
+   ]
+  },
+  "3923b289445a": {
+   "t": 1797264177.984787,
+   "tk": null,
+   "w": [
+    "azure",
+    "facebook",
+    "hit",
+    "instagram",
+    "meta",
+    "microsoft",
+    "outages"
    ]
   },
   "398994c465ae": {
@@ -5940,17 +5938,19 @@
     "stubborn"
    ]
   },
-  "78599c655e62": {
-   "t": 1796918162.370065,
+  "784e018fb40f": {
+   "t": 1797264177.984787,
    "tk": null,
    "w": [
-    "26",
-    "electronics",
-    "frequency",
-    "margins",
-    "record",
-    "results",
-    "surges"
+    "10",
+    "friday",
+    "lime",
+    "minerals",
+    "plunge",
+    "rebound",
+    "states",
+    "united",
+    "uslm"
    ]
   },
   "78661347b119": {
@@ -7691,6 +7691,36 @@
     "trump"
    ]
   },
+  "b1dbb29b3085": {
+   "t": 1797264177.984787,
+   "tk": null,
+   "w": [
+    "12",
+    "6",
+    "cix",
+    "compx",
+    "international",
+    "sheds",
+    "tumbles"
+   ]
+  },
+  "b2812c5e0450": {
+   "t": 1797264177.984787,
+   "tk": null,
+   "w": [
+    "35",
+    "backing",
+    "bln",
+    "ceo",
+    "closed",
+    "last",
+    "nvda",
+    "nvidia",
+    "perplexity",
+    "round",
+    "substantial"
+   ]
+  },
   "b2e7e14bdfa7": {
    "t": 1796938822.442275,
    "tk": null,
@@ -8625,6 +8655,20 @@
     "sounds"
    ]
   },
+  "c90977b397f6": {
+   "t": 1797264177.984787,
+   "tk": null,
+   "w": [
+    "23",
+    "continues",
+    "laes",
+    "month",
+    "one",
+    "rally",
+    "sealsq",
+    "soars"
+   ]
+  },
   "c91971a06096": {
    "t": 1796928864.932335,
    "tk": null,
@@ -8786,6 +8830,21 @@
     "trump",
     "ukraine",
     "war"
+   ]
+  },
+  "cd7fd3474031": {
+   "t": 1797264177.984787,
+   "tk": null,
+   "w": [
+    "13",
+    "day",
+    "gains",
+    "nuclear",
+    "rebounding",
+    "slide",
+    "standard",
+    "stdn",
+    "three"
    ]
   },
   "cdac364b3d69": {
@@ -9911,20 +9970,6 @@
     "nymex",
     "settle",
     "wti"
-   ]
-  },
-  "f233f142c14c": {
-   "t": 1796918162.370065,
-   "tk": null,
-   "w": [
-    "bank",
-    "bear",
-    "big",
-    "cpi",
-    "fed",
-    "hike",
-    "market",
-    "track"
    ]
   },
   "f2389edb4712": {
