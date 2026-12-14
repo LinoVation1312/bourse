@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "FinanceFeeds",
-   "t": 1797254270.844932,
-   "title": "Oracle Stock $99 Before Q2 Results Tonight, Down 50% in 2026",
-   "ts": 1797254051.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUC1TNWlNbWVDYXJoRnNaVWlyUDFQR0RheFVaRlZzcXlMZlpTY3JZcWVPUWpITEppbkRCZXZmaTVKd0dtQ2dsdTF4eHZXVTgxc3Q1RE5NMGNiMzliLU1NR1JfZ3pndW1JRktENGsyczR0SEhVVGFiUEItNU9CMUlnVWlkRC1kckM3NW94MjJlUnlqX1k?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "The Motley Fool",
-   "t": 1797254270.844932,
-   "title": "Tesla Stock Lost $273 Billion After SpaceX Merger Talks Collapsed. Is It a Buy Now?",
-   "ts": 1797253202.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUWtKVnFJRWZPRGNNRzJVdnk0Q1JFZWt1V2hvSmd6bDZDUWYtb2NQLUtVU3BIc0JwQW9DT25qRDdVdy1PWS14aGE2YWFJd1lzcHlySkhiYm1vQ0pZVk5MakJrNTktdExMSlJVeHJKdmtjRHZWOF9oMDBBZGY2Xzkza0RTVUo5SGRlRE9oOEs3Z05uS0paSlI3SkRkYTg5SFQzNmUycDBHVWtVSjU5TlE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "financialjuice (Telegram)",
    "t": 1797255065.701256,
@@ -979,6 +961,24 @@
    "title": "ECB selects design for new euro banknotes",
    "ts": 1797266400.0,
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797267230.382961,
+   "title": "Microsoft: Telemetry begins to show signs of recovery across impacted Microsoft 365 services. $MSFT|FJ",
+   "ts": 1797267205.0,
+   "url": "https://t.me/FinancialJuice/153250"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797267230.382961,
+   "title": "Microsoft: Seeing signs of recovery across impacted services in West Europe. $MSFT|FJ",
+   "ts": 1797267053.0,
+   "url": "https://t.me/FinancialJuice/153245"
   }
  ],
  "journal": [],
@@ -1118,7 +1118,6 @@
   "29280e42dab3": 1796934476.840327,
   "29934688b5ea": 1797004966.954673,
   "2a2d155dad78": 1796927827.704776,
-  "2a399ad98c7e": 1796921339.324032,
   "2b05492fca23": 1796984408.358318,
   "2c89561d3ca5": 1796996372.513144,
   "2d543ea843b1": 1796928437.565915,
@@ -1271,6 +1270,7 @@
   "6a5996805f00": 1796930686.495408,
   "6c0b7d2d336d": 1796985127.633471,
   "6c13de6cf151": 1797026550.672262,
+  "6ca7b3516e6f": 1797267230.382961,
   "6cceb5dccaa8": 1797022135.80063,
   "6cd034b96ece": 1797004065.973597,
   "6ce0a80fd366": 1796937842.940861,
@@ -1438,7 +1438,6 @@
   "b77b984a85cc": 1797255708.009336,
   "b7ca547d56b0": 1797246946.368636,
   "b86752d792b0": 1797001447.839576,
-  "b8ea349d1da1": 1796921339.324032,
   "b94756e85c05": 1797000914.559362,
   "b9c547c7b785": 1797263709.294262,
   "ba3088f35f88": 1797002281.636215,
@@ -1554,6 +1553,7 @@
   "e4afd54d587d": 1797013118.568981,
   "e4dcb07be8f0": 1797010728.478418,
   "e629fa3d4f85": 1797019131.575156,
+  "e636a13ed6b8": 1797267230.382961,
   "e6e003551736": 1796928437.565915,
   "e6fd5225b52c": 1797005953.932264,
   "e7b613f99466": 1796937227.68124,
@@ -3171,19 +3171,6 @@
     "nvda",
     "nvidia",
     "testimony"
-   ]
-  },
-  "2a399ad98c7e": {
-   "t": 1796921339.324032,
-   "tk": null,
-   "w": [
-    "10",
-    "already",
-    "fading",
-    "nvidia",
-    "rally",
-    "relief",
-    "why"
    ]
   },
   "2b05492fca23": {
@@ -5573,6 +5560,22 @@
     "plan",
     "rubio",
     "trump"
+   ]
+  },
+  "6ca7b3516e6f": {
+   "t": 1797267230.382961,
+   "tk": null,
+   "w": [
+    "across",
+    "europe",
+    "impacted",
+    "microsoft",
+    "msft",
+    "recovery",
+    "seeing",
+    "services",
+    "signs",
+    "west"
    ]
   },
   "6cd034b96ece": {
@@ -8053,25 +8056,6 @@
     "wsj"
    ]
   },
-  "b8ea349d1da1": {
-   "t": 1796921339.324032,
-   "tk": null,
-   "w": [
-    "11",
-    "cannot",
-    "ceo",
-    "ciena",
-    "driven",
-    "earnings",
-    "insists",
-    "inventory",
-    "miss",
-    "network",
-    "scale",
-    "sinks",
-    "without"
-   ]
-  },
   "b94756e85c05": {
    "t": 1797000914.559362,
    "tk": null,
@@ -9732,6 +9716,23 @@
     "not",
     "see",
     "unanchored"
+   ]
+  },
+  "e636a13ed6b8": {
+   "t": 1797267230.382961,
+   "tk": null,
+   "w": [
+    "365",
+    "across",
+    "begins",
+    "impacted",
+    "microsoft",
+    "msft",
+    "recovery",
+    "services",
+    "show",
+    "signs",
+    "telemetry"
    ]
   },
   "e6e003551736": {
