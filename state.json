@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797017882.91242,
-   "title": "NYMEX WTI crude futures settle at $77.20 a barrel, down $4.71, 5.75%|FJ",
-   "ts": 1797017475.0,
-   "url": "https://t.me/FinancialJuice/152988"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797017882.91242,
-   "title": "Fed's Waller: US households are facing a very high price-to-income ratio when it comes to buying a house; cutting interest rates won't automatically improve affordability|FJ",
-   "ts": 1797017408.0,
-   "url": "https://t.me/FinancialJuice/152987"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Investor's Business Daily",
-   "t": 1797017882.91242,
-   "title": "Memory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck",
-   "ts": 1797016680.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPajZqV0xlYXpkckdSMzhjMHpCbnE5Q3dvSFpVSzNuY1h5ZERQSnpEcm1RSmN1YUVjTzlKSlo2WTdHeGRUQUswRzRmSzhrdkZoTHRDeDRqcDRHNm9hdU41bTJlQm9MbW5rRWRxZVRnbmtma2lOMXZGR0Zib1NCMnFPUkhKYURidWpiemM0LVk0VEwydHJaVlBIM0Q0ejJCM1V2aWc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797018295.05199,
-   "title": "Fed's Cook: Fed's main focus is on inflation, that drove decision on rates|FJ",
-   "ts": 1797018113.0,
-   "url": "https://t.me/FinancialJuice/152999"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797018295.05199,
@@ -979,6 +943,42 @@
    "title": "STIC Investments, Inc. signed a stock purchase agreement to acquire 37.16% stake in Eusu Holdings Co., Ltd. from Choi Eun-young, Cho Yu-kyung, and Cho Yu-hong for approximately KRW 130 billion.",
    "ts": 1797244937.0,
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTUhqdTJPay05aEpSa2UwSFZDWk9kX0xYOHAwUWNpcE45RGczX3JHT3pmYm5pYXBKaGNxRGpKQURWanZXNFk2OTJ1b1IyTXNMOXFITTlQTVdoTXZMSUprMEw2VnhQdzY5ejZjdUpod3JDUHFCUkRGTlg1aHoyU0k0RGxKQmRxUlljTU4xbkp5VWRQbWl4a3ZCeWFjSnJDS0tmSVpyUEowVGRlV3ZBMGc3Nnl0VXhIVmc1LV9maWZHdnp1Q2JOQUcwUTdGUllxMTRkQ3dsNFNGMTUtV1ZCZkNGemRyVkI?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Bloomberg",
+   "t": 1797246946.368636,
+   "title": "Wall Street Eyes OpenAI IPO After US Listings Hit $258 Billion Record",
+   "ts": 1797246000.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-eyes-openai-ipo-after-us-listings-hit-258-billion-record"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "BigGo Finance",
+   "t": 1797246946.368636,
+   "title": "If the Stock Market Crashes in 2027, Foreign Media Names Microsoft and Broadcom as Top Buy-the-Dip Picks, but Says There Is No Rush to Enter Now",
+   "ts": 1797245700.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8ydElsWmpFWXFQSDVaLW1KTjFaMXlhRGJ0TWMtLWlaSnp0VHRTZXp5RGx3N0tWWS1XSzJ2aDNPQzVraU9DZHI3RnpONUtRQ3JXYWFGSC1qZ3lCRnJ2ekphM3NRNU9FYWh3ZVE4OVBKLWgzNm5UdFE?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797246946.368636,
+   "title": "Puma plunges 12% on wider loss warning (PMMAF)",
+   "ts": 1797246477.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVHFEZE9SVXZkbWpRZktuamRzaVhGTHByd19TTWJlT2lNaElfd1JNUnNvT2syenIxRDBFVGlBV1N4VGZXdkVaUlI4S1VFdDgtUHhIQ1Y0OENvb3h2QTBabDdQdzIzUHlXcmprT1EwWFZTN3JtNTZ2MGt2ZFQ3Z0FUOQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BigGo Finance",
+   "t": 1797246946.368636,
+   "title": "Taiwan's Cathay Financial Posts NT$118.35 Billion Profit in First 11 Months; Retained-Earnings Impact Hits Record NT$258.2 Billion",
+   "ts": 1797245700.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lNFBjQ28zaTB4T0lPX0M4OFREeGx5dG5JZkxwM1FQNndKdklQbTktN1p3Vnl1T2UxclJKY3otWG15MU5KblZlUlNpV1JrcE5qdWw4RTFvOGY3ek5jeW5EOU43aGNfOWZYR0xmQTlncE05V2ZBZ2c?oc=5"
   }
  ],
  "journal": [],
@@ -1011,7 +1011,6 @@
   "0003a777d10b": 1797025255.911579,
   "0048af691b2d": 1796914222.69716,
   "0086fd43a767": 1797002281.636215,
-  "0092f03ae317": 1796900700.09421,
   "009ed736f3aa": 1797239443.561615,
   "00b066855c2d": 1797230444.696553,
   "00edc8fd8681": 1796924923.724471,
@@ -1241,7 +1240,6 @@
   "51763d965ca5": 1796938311.493186,
   "51a1110cf2ba": 1796939277.191817,
   "545cb8f11de1": 1796919610.738579,
-  "54a4168afbe5": 1796900700.09421,
   "551addd235a4": 1796992718.225479,
   "55b8669c1499": 1796935043.854364,
   "57086e70129e": 1796933127.292036,
@@ -1295,7 +1293,6 @@
   "707d5f08b174": 1797006728.523109,
   "70d71ffd3283": 1796927827.704776,
   "711ccc84cf06": 1796999379.780604,
-  "721680f8e78b": 1796900700.09421,
   "72260f34cfa2": 1797000478.062952,
   "7287ad52fe5a": 1797004966.954673,
   "7295b9ac8158": 1796970119.03879,
@@ -1366,11 +1363,11 @@
   "8e9cbc705289": 1796933127.292036,
   "8f688d180e42": 1797021718.815036,
   "90763fbb9971": 1796909418.591906,
-  "90f1d107e884": 1796900700.09421,
   "910df26d4603": 1796978165.561864,
   "9139e4559cd5": 1797023846.952384,
   "914d326baa0b": 1796923875.277005,
   "9188b1c09aab": 1797005953.932264,
+  "920fb9e57b38": 1797246946.368636,
   "9287791e995a": 1797017296.936412,
   "929e8f35819e": 1797022135.80063,
   "92dc957e01c1": 1796914222.69716,
@@ -1390,7 +1387,6 @@
   "98a967b0e3be": 1796928864.932335,
   "98c4da0203f7": 1796916034.401202,
   "9a07c4383909": 1797013118.568981,
-  "9bacb92678cf": 1796900700.09421,
   "9bd8c2e7d395": 1796985127.633471,
   "9ccbf6f7fa19": 1796935043.854364,
   "9e748edc5feb": 1796970119.03879,
@@ -1438,6 +1434,7 @@
   "af4912f3d35c": 1796917178.24146,
   "afefdafb5f09": 1797004497.39046,
   "b0f3f020f8dd": 1797013118.568981,
+  "b18b3435dd5c": 1797246946.368636,
   "b2e7e14bdfa7": 1796938822.442275,
   "b3011302a358": 1796935043.854364,
   "b33435ec1a65": 1797228455.460941,
@@ -1451,7 +1448,9 @@
   "b56849fa679e": 1797008235.763645,
   "b56b14f98946": 1796991688.622074,
   "b68b6a1fc000": 1797002281.636215,
+  "b6f0074f89a5": 1797246946.368636,
   "b72d4038cddb": 1796903619.658591,
+  "b7ca547d56b0": 1797246946.368636,
   "b84c1d042846": 1796914222.69716,
   "b86752d792b0": 1797001447.839576,
   "b8ea349d1da1": 1796921339.324032,
@@ -1619,6 +1618,7 @@
   "fcab45c665ea": 1797244669.417831,
   "fcc43f38fb70": 1796988568.219816,
   "fd50a830d2e0": 1797004966.954673,
+  "fd7888daaf01": 1797246946.368636,
   "fd9190cd3b79": 1796931137.370469,
   "fdc41cb48ccf": 1796935489.478822,
   "fe2a763380dc": 1796933127.292036,
@@ -1681,23 +1681,6 @@
     "spread",
     "starting",
     "think"
-   ]
-  },
-  "0092f03ae317": {
-   "t": 1796900700.09421,
-   "tk": null,
-   "w": [
-    "12",
-    "abu",
-    "billion",
-    "dhabi",
-    "fund",
-    "huawei",
-    "ipo",
-    "server",
-    "set",
-    "spinoff",
-    "windfall"
    ]
   },
   "009ed736f3aa": {
@@ -5101,19 +5084,6 @@
     "today"
    ]
   },
-  "54a4168afbe5": {
-   "t": 1796900700.09421,
-   "tk": null,
-   "w": [
-    "35",
-    "analysts",
-    "another",
-    "anthropic",
-    "betting",
-    "rally",
-    "why"
-   ]
-  },
   "551addd235a4": {
    "t": 1796992718.225479,
    "tk": null,
@@ -5907,20 +5877,6 @@
     "price",
     "rout",
     "slides"
-   ]
-  },
-  "721680f8e78b": {
-   "t": 1796900700.09421,
-   "tk": null,
-   "w": [
-    "data",
-    "fed",
-    "focus",
-    "hike",
-    "rate",
-    "slips",
-    "sterling",
-    "turns"
    ]
   },
   "72260f34cfa2": {
@@ -7026,22 +6982,6 @@
     "nubank"
    ]
   },
-  "90f1d107e884": {
-   "t": 1796900700.09421,
-   "tk": null,
-   "w": [
-    "00",
-    "36",
-    "actual",
-    "forecast",
-    "macro",
-    "previous",
-    "rate",
-    "repo",
-    "turkish",
-    "weekly"
-   ]
-  },
   "910df26d4603": {
    "t": 1796978165.561864,
    "tk": null,
@@ -7080,6 +7020,29 @@
     "rate",
     "slide",
     "tech"
+   ]
+  },
+  "920fb9e57b38": {
+   "t": 1797246946.368636,
+   "tk": null,
+   "w": [
+    "2027",
+    "broadcom",
+    "but",
+    "buy",
+    "crashes",
+    "dip",
+    "enter",
+    "foreign",
+    "market",
+    "media",
+    "microsoft",
+    "names",
+    "now",
+    "picks",
+    "rush",
+    "there",
+    "top"
    ]
   },
   "9287791e995a": {
@@ -8231,6 +8194,19 @@
     "wait"
    ]
   },
+  "b6f0074f89a5": {
+   "t": 1797246946.368636,
+   "tk": null,
+   "w": [
+    "12",
+    "loss",
+    "plunges",
+    "pmmaf",
+    "puma",
+    "warning",
+    "wider"
+   ]
+  },
   "b72d4038cddb": {
    "t": 1796903619.658591,
    "tk": null,
@@ -8254,6 +8230,30 @@
     "veut",
     "économie",
     "économiste"
+   ]
+  },
+  "b7ca547d56b0": {
+   "t": 1797246946.368636,
+   "tk": null,
+   "w": [
+    "11",
+    "118",
+    "2",
+    "258",
+    "35",
+    "billion",
+    "cathay",
+    "earnings",
+    "financial",
+    "first",
+    "hits",
+    "impact",
+    "months",
+    "posts",
+    "profit",
+    "record",
+    "retained",
+    "taiwan"
    ]
   },
   "b84c1d042846": {
@@ -10712,6 +10712,22 @@
     "hawaii",
     "issues",
     "reserve"
+   ]
+  },
+  "fd7888daaf01": {
+   "t": 1797246946.368636,
+   "tk": null,
+   "w": [
+    "258",
+    "billion",
+    "eyes",
+    "hit",
+    "ipo",
+    "listings",
+    "openai",
+    "record",
+    "street",
+    "wall"
    ]
   },
   "fd9190cd3b79": {
