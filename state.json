@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Investor's Business Daily",
-   "t": 1797014594.73968,
-   "title": "This Shipping Stock Eyes Fresh Entry, Tests Support Amid 90% Rally",
-   "ts": 1797011160.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVWRFVFBHcmw4ejRtSXZzUk1peWhzZ3laWU4teWxwLUlqVnd0SFpsanhINUJzM2ZwWWZnUTFyYWZQTXdlS3BMTGNjV1QwY3Y0NVY5dlZnTnlRMm5VT1d3VVRJYVVxZGt3bjdEOVJvYnRfVG9WeDRnSjdXM3FlMXp1VnFzVWlfVXRiVjU3b0VOcUM3b0ppLUdrVHpRYzFsLXYyWEpweWNiRXJOcm5pNWJmVTJCbzI?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797014594.73968,
-   "title": "Senator seeks Nvidia answer on preservation hold by Dec. 18. $NVDA|FJ",
-   "ts": 1797014590.0,
-   "url": "https://t.me/FinancialJuice/152965"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "UFC Fans",
    "t": 1797014594.73968,
@@ -979,6 +961,24 @@
    "title": "Differentiated market ahead of U.S. inflation data and Oracle earnings… “Limited rebound momentum”",
    "ts": 1797235593.0,
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwbUcyMjBDREZKMXNoQURsdHlENWVrLXFQb3lfME53dzBlREZFZmIweEplcTZUdy1vempralZTWlJvcGdXWm9UaEp6dlNGRmRuMjU3SUNmOEctRTBVRURSMnRXVWlFNVF6bHVIdQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "BFM",
+   "t": 1797237455.693062,
+   "title": "Pour réduire sa dette de plus d'un milliard d'euros, Engie cède à la Caisse des dépôts 30% de sa filliale Storengy, spécialisée dans le stockage souterrain de gaz naturel",
+   "ts": 1797236919.0,
+   "url": "https://www.bfmtv.com/economie/entreprises/energie/pour-reduire-sa-dette-de-plus-d-un-milliard-d-euros-engie-cede-a-la-caisse-des-depots-30-de-sa-filliale-storengy-specialisee-dans-le-stockage-souterrain-de-gaz-naturel_AD-202612140296.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Economic Times",
+   "t": 1797237455.693062,
+   "title": "India-Canada trade deal: Mirza International, Liberty Shoes lead footwear stock rally of up to 14%",
+   "ts": 1797233961.0,
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcDVZbzNkd0V6ZkJQZmNkVzNEMU94R1NfSm54MFROMlI1a0V3M0NQV0ViWFRWN20zbTV6d2hkYXEtMThNZGxfazNyUlNnSE1INEs1Z014OTBfYnFlbURwWi1BRkgtYzFJVWNjR01PT2E4SU4wU1owRHRFeGtzcHN3WEhuSzdkd0RPc0Z1MWlJcmQ2SjRGLU95bTZvS3ZCNWNmcWNBVkJ4ZHY4cm1vZHd2ckFURnhwdUF1c3RLTjZxZUJRdWx2Q0ZGUzhocTdlN2M5aUtTdm8zN2lCRHVpMnlRMF9rX1VYU2s0b0kxTHdSVU5VNUpSMlhpQ1ZGa3IxUdIBgwJBVV95cUxQd3daSnN2WVAzLThmYlRrTlNidHZTOE55a0c1SlhwaXd0R1RfcUt4eE92dVU0M2poYWlwWWV1Tk90UkdhUDNRc2FPY1d1ck9ZNXR2TFQ0RnF2S2dGelZXYTVDLVUzbjhXdHhHN2t2VUV5dlhBeUFJY1A2TUI0dENUUUJsc1c3N3pkVWREUmM2RWg5YkN2MXBlQzNxdURzLU44bzhjNlIwdHJqSk9zbE5WRmZDNFRJbTlQaVRXS0VDTG5SQzV6RmZCNExtZ2g1TFN4SGdOSHc1MDBndElhdk1fd3VDek1oY2YwRVJzSVR3Z1RPaGJBNDNhTmk4MElaV08zN01v?oc=5"
   }
  ],
  "journal": [],
@@ -1098,7 +1098,6 @@
   "1cb95ce2ea1a": 1796907258.064424,
   "1cf17c8cb843": 1797007373.950651,
   "1d11afd0cc62": 1796905445.642337,
-  "1d64a71901b5": 1796891785.609064,
   "1dc7cbc2444a": 1796909418.591906,
   "1e96e83baf96": 1797230444.696553,
   "1eb58ef06e09": 1796921748.731177,
@@ -1188,7 +1187,6 @@
   "3b716bbd8b44": 1796991688.622074,
   "3b8e67539ca8": 1797235135.102801,
   "3badacc0fecf": 1797010163.247597,
-  "3bbc0f1a4be4": 1796891785.609064,
   "3bdfe4eac82f": 1796919610.738579,
   "3bf0bdf9158f": 1797009564.926696,
   "3c959db9c8b0": 1796929307.191961,
@@ -1212,6 +1210,7 @@
   "44f31b90d778": 1796928864.932335,
   "4637f5ac664f": 1797232115.815478,
   "465284c32b5c": 1797005953.932264,
+  "46842b66ed64": 1797237455.693062,
   "469114f01f02": 1796940996.323576,
   "46981a61debd": 1796931656.63456,
   "46a7fdabc403": 1796977395.375637,
@@ -1236,7 +1235,6 @@
   "4b2d41e70a77": 1796910076.331013,
   "4c0d9c8cebc5": 1796920884.636827,
   "4c44e8bdfe3f": 1796895295.184723,
-  "4c6cc64d164e": 1796891785.609064,
   "4cc3abf8b6ea": 1797015040.578243,
   "4d24edf4f6b8": 1796991688.622074,
   "4d3658a65ff4": 1796939277.191817,
@@ -1265,7 +1263,6 @@
   "586005c23d21": 1797017296.936412,
   "5862f1fff739": 1796910533.72042,
   "587af8ccb8db": 1796987908.602967,
-  "58886f53f3e3": 1796891785.609064,
   "58910db48391": 1796939713.95455,
   "59f98484c658": 1797019131.575156,
   "5a478929d978": 1796912427.667682,
@@ -1279,7 +1276,6 @@
   "5df7a01b3e34": 1796973487.727859,
   "5e4e410f5f9f": 1796893610.246735,
   "5ef814c8f047": 1796932116.486453,
-  "5f78668e7947": 1796891785.609064,
   "600e85de2f83": 1796917585.11023,
   "61bf26d5b9df": 1796929307.191961,
   "6337b67b86a4": 1796935923.715988,
@@ -1318,7 +1314,6 @@
   "72b1d53c69a9": 1796985680.685472,
   "7328aebe4cbb": 1796985127.633471,
   "73acabf782ed": 1796933894.093077,
-  "73ff018cd6f7": 1796891785.609064,
   "742ac7cdc644": 1796995691.39501,
   "752418f9066a": 1796915451.944164,
   "7534f1df1713": 1796917178.24146,
@@ -1373,6 +1368,7 @@
   "876bf6f59c01": 1796970119.03879,
   "8775290a065b": 1797006728.523109,
   "87a57726de3c": 1797000914.559362,
+  "87c194e1ce37": 1797237455.693062,
   "88551b43a760": 1796916600.046374,
   "895da41aa2ba": 1796904056.343537,
   "8992269e1d57": 1796929307.191961,
@@ -1383,7 +1379,6 @@
   "8c6b08eda888": 1796921748.731177,
   "8d9561e3e791": 1797002994.731481,
   "8dd26e6fb1ed": 1797016217.495535,
-  "8e0f09374198": 1796891785.609064,
   "8e9cbc705289": 1796933127.292036,
   "8eeb0403b13b": 1796899246.970814,
   "8f688d180e42": 1797021718.815036,
@@ -1414,7 +1409,6 @@
   "9a07c4383909": 1797013118.568981,
   "9bacb92678cf": 1796900700.09421,
   "9bd8c2e7d395": 1796985127.633471,
-  "9c72c45ef16b": 1796891785.609064,
   "9ccbf6f7fa19": 1796935043.854364,
   "9e748edc5feb": 1796970119.03879,
   "9eb5fc6a5d3e": 1797002281.636215,
@@ -1538,7 +1532,6 @@
   "cbe38cb51713": 1796975313.293692,
   "cc8be80380f9": 1796939277.191817,
   "cc9f30d53acf": 1797023846.952384,
-  "ccdaaac54e44": 1796891785.609064,
   "ccdc205b9266": 1797011174.445603,
   "cd0b7c62c58b": 1797010163.247597,
   "cd8b1e0947b0": 1796910076.331013,
@@ -2988,22 +2981,6 @@
     "won"
    ]
   },
-  "1d64a71901b5": {
-   "t": 1796891785.609064,
-   "tk": null,
-   "w": [
-    "far",
-    "has",
-    "increased",
-    "inflationary",
-    "medium",
-    "only",
-    "pressure",
-    "slightly",
-    "snb",
-    "term"
-   ]
-  },
   "1dc7cbc2444a": {
    "t": 1796909418.591906,
    "tk": null,
@@ -4337,24 +4314,6 @@
     "thursday"
    ]
   },
-  "3bbc0f1a4be4": {
-   "t": 1796891785.609064,
-   "tk": null,
-   "w": [
-    "0",
-    "1",
-    "2",
-    "2026",
-    "5",
-    "7",
-    "gdp",
-    "growth",
-    "previously",
-    "sees",
-    "snb",
-    "swiss"
-   ]
-  },
   "3bdfe4eac82f": {
    "t": 1796919610.738579,
    "tk": null,
@@ -4705,6 +4664,30 @@
     "traders",
     "two",
     "wagers"
+   ]
+  },
+  "46842b66ed64": {
+   "t": 1797237455.693062,
+   "tk": null,
+   "w": [
+    "30",
+    "caisse",
+    "cède",
+    "dans",
+    "dette",
+    "dépôts",
+    "engie",
+    "euros",
+    "filliale",
+    "gaz",
+    "milliard",
+    "naturel",
+    "plus",
+    "réduire",
+    "souterrain",
+    "spécialisée",
+    "stockage",
+    "storengy"
    ]
   },
   "469114f01f02": {
@@ -5106,17 +5089,6 @@
     "tokenization"
    ]
   },
-  "4c6cc64d164e": {
-   "t": 1796891785.609064,
-   "tk": null,
-   "w": [
-    "1",
-    "2029",
-    "inflation",
-    "sees",
-    "snb"
-   ]
-  },
   "4cc3abf8b6ea": {
    "t": 1797015040.578243,
    "tk": null,
@@ -5514,21 +5486,6 @@
     "overvalued"
    ]
   },
-  "58886f53f3e3": {
-   "t": 1796891785.609064,
-   "tk": null,
-   "w": [
-    "0",
-    "2026",
-    "7",
-    "forecast",
-    "inflation",
-    "previous",
-    "sees",
-    "snb",
-    "was"
-   ]
-  },
   "58910db48391": {
    "t": 1796939713.95455,
    "tk": null,
@@ -5730,18 +5687,6 @@
     "rate",
     "single",
     "ubs"
-   ]
-  },
-  "5f78668e7947": {
-   "t": 1796891785.609064,
-   "tk": null,
-   "w": [
-    "closely",
-    "developments",
-    "inflationary",
-    "monitoring",
-    "pressure",
-    "snb"
    ]
   },
   "61bf26d5b9df": {
@@ -7104,6 +7049,24 @@
     "slide"
    ]
   },
+  "87c194e1ce37": {
+   "t": 1797237455.693062,
+   "tk": null,
+   "w": [
+    "14",
+    "canada",
+    "deal",
+    "footwear",
+    "india",
+    "international",
+    "lead",
+    "liberty",
+    "mirza",
+    "rally",
+    "shoes",
+    "trade"
+   ]
+  },
   "88551b43a760": {
    "t": 1796916600.046374,
    "tk": null,
@@ -7259,19 +7222,6 @@
     "prices",
     "since",
     "surge"
-   ]
-  },
-  "8e0f09374198": {
-   "t": 1796891785.609064,
-   "tk": null,
-   "w": [
-    "coming",
-    "decline",
-    "energy",
-    "inflation",
-    "likely",
-    "quarters",
-    "snb"
    ]
   },
   "8e9cbc705289": {
@@ -7648,19 +7598,6 @@
     "trillion",
     "wall",
     "wiping"
-   ]
-  },
-  "9c72c45ef16b": {
-   "t": 1796891785.609064,
-   "tk": null,
-   "w": [
-    "broader",
-    "dynamics",
-    "inflation",
-    "initial",
-    "seeing",
-    "signs",
-    "snb"
    ]
   },
   "9ccbf6f7fa19": {
