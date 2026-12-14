@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Invezz",
-   "t": 1797257316.78288,
-   "title": "VOO inflows surge as Barclays, UBS, Goldman, Citi issue 2027 S&P 500 forecasts",
-   "ts": 1797254003.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ0J3N0t1RnIzUlFENTBCLUF2aDhxeVB4TzNPRXR1VzBUTVR2UE9YdWxJSHVvTFNZY2YxNmw4UlNyemdKa01hcUtMclhpdl96WDlHUnVqVTdsMnNnZy1fZUZiSC1zd190WDFTT19lNUJhTDBkbVA0LS0yRFZiVVpHOEpFbXBhb1dwWmJZZUN1QnpoSFU5bWpHdVJ5OEktRUJ5Y3V3S0UwV0ZJc1FfUVlib0h0Y0MxNGgtcWFZ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797257316.78288,
-   "title": "Canadian Stock Market Today: TSX Futures Edge Up As Traders Focus On CPI Data",
-   "ts": 1797253801.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPckFqVmZzdm9kMFpsajl0TVVUamhkMnNvQ05fVklUZmY1Wm9aZnhaczdWR2NoZ0xFR1JibHlzUlRxUk1TdXhJNlh3QzljQTgzcUJ1cUk4S1U5Zk1EV29OaHV2dmR5UG4yTWMzSGVKbXpsUXVibkF5czNzbmRsRDkwODdueXJmUm96cWh6cnF6RzJlYWtrNXNzUUViZzg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797257316.78288,
-   "title": "Trump accounts receive first SpaceX shares - Treasury Dept. $SPCX|FJ",
-   "ts": 1797257143.0,
-   "url": "https://t.me/FinancialJuice/153199"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "CNBC",
@@ -979,6 +952,33 @@
    "title": "Boeing Slides 5% to a New 52-Week Low as a GE Engine Fix Raises Fresh Fears of Another 777X Delay, Leaving Shares Down 30% This Year",
    "ts": 1797271371.0,
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd3BhRFpMaGdKMk01Mnh1THhFOHlWOW5VN1IwelVfRUowdUFpMVRxUlViTVgwb0tleUwzeEZELXlhRVBtRGY2Q0VrM0NsRm53MkJDNTBlX1NRbGRXcXJMSm4zZVhJR1NTd3d0bjA2MFZfamQ4cGJQam9KanJDUXgtSGpPNFl6cDVqUGVRNjZtT1lfUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797274010.689325,
+   "title": "EU Parliament agrees 'Made in EU' changes: only EU, EFTA firms auto-qualify; steel, cement, aluminium tenders need 25% EU origin, low-carbon threshold from 2029|FJ",
+   "ts": 1797273565.0,
+   "url": "https://t.me/FinancialJuice/153278"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797274010.689325,
+   "title": "Intel Is Down 4% Today and 16% Over the Past Month, Erasing Part of Its Big 2026 Rally. What Will It Take to Get INTC Stock Back to $60?",
+   "ts": 1797271369.0,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSVd6c0hvcEVKNmFBS1JzZTM3NlBXaDhaMERPV3JLNzdDUERCMHl6RXI5ZUlLdVI0Q01nQTdpNGUtWWhRelhnQXJ2Q3U5bUlvTTVwa0s2V0dVVnlnTmdxekJCemUzWGpnczMyUWVIblJwRlRNdmhIN28xd3pIemZkYW1sb1N2eGlrTUdLNlllZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "WIRED",
+   "t": 1797274010.689325,
+   "title": "Google Takes on Meta’s Muse With Gemini Agent",
+   "ts": 1797267660.0,
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HOEpjZFZQekZoeGdLZ1MzNy02MnZJak8xMEFpM1Q4LXB3VUR0Ymg1Z1VaN0xmYzFUM3pKbmRaU2o1bWRTaDFicy15UXRYQ1pEa2t2YWlnZS1MY0R0NjR5OHJtMktmV3RqdTYwWHpsNEg4RUhvLXBWdklhOFRZdw?oc=5"
   }
  ],
  "journal": [],
@@ -1114,7 +1114,6 @@
   "289de168b047": 1797270560.094476,
   "29280e42dab3": 1796934476.840327,
   "29934688b5ea": 1797004966.954673,
-  "2a2d155dad78": 1796927827.704776,
   "2b05492fca23": 1796984408.358318,
   "2c89561d3ca5": 1796996372.513144,
   "2d543ea843b1": 1796928437.565915,
@@ -1175,7 +1174,6 @@
   "438464686bae": 1797265138.193831,
   "43fb95e266a1": 1796939277.191817,
   "4495d03d82ab": 1797017296.936412,
-  "44dc64ce7ee1": 1796927827.704776,
   "44f31b90d778": 1796928864.932335,
   "4637f5ac664f": 1797232115.815478,
   "465284c32b5c": 1797005953.932264,
@@ -1254,7 +1252,6 @@
   "65413fbcb44f": 1796987908.602967,
   "65e16117a138": 1796996372.513144,
   "6660e1cd1159": 1797245926.14209,
-  "66ee4b4af83f": 1796927827.704776,
   "6725e4ec6b3f": 1796994911.835534,
   "6793bc071495": 1796930074.099285,
   "68635ca5dc93": 1797250972.787436,
@@ -1268,10 +1265,10 @@
   "6cd034b96ece": 1797004065.973597,
   "6ce0a80fd366": 1796937842.940861,
   "6d13aa0ba1ce": 1797014594.73968,
+  "6dba36437121": 1797274010.689325,
   "6ecd74a74a6d": 1797019131.575156,
   "6f0cd8240ed2": 1797252022.212932,
   "707d5f08b174": 1797006728.523109,
-  "70d71ffd3283": 1796927827.704776,
   "711ccc84cf06": 1796999379.780604,
   "71faa5a197cf": 1797266854.120751,
   "72260f34cfa2": 1797000478.062952,
@@ -1288,7 +1285,6 @@
   "7640ce9a2a84": 1796937227.68124,
   "768b6ab1c94a": 1796991688.622074,
   "76db6afc8089": 1796931656.63456,
-  "773d236e4a42": 1796927827.704776,
   "77b9bd863b01": 1797013981.615881,
   "783def2b5a04": 1797265881.224548,
   "784e018fb40f": 1797264177.984787,
@@ -1297,6 +1293,7 @@
   "791ae6025630": 1797255708.009336,
   "7951a83f405b": 1797268490.150882,
   "79740c93fa1a": 1797002281.636215,
+  "79851036622e": 1797274010.689325,
   "79fdeaf8f1a3": 1797028016.466063,
   "7a31588665fb": 1797000914.559362,
   "7aaa9e015c5e": 1796995691.39501,
@@ -1341,6 +1338,7 @@
   "8e9cbc705289": 1796933127.292036,
   "8efac45600de": 1797259527.598116,
   "8f688d180e42": 1797021718.815036,
+  "8fbcb7fb509c": 1797274010.689325,
   "910df26d4603": 1796978165.561864,
   "9119ce6034b6": 1797260014.847268,
   "9139e4559cd5": 1797023846.952384,
@@ -1418,7 +1416,6 @@
   "b3e16960bb68": 1796997659.733308,
   "b4a6ad587c68": 1797014594.73968,
   "b4ef701be0ca": 1796989513.55525,
-  "b5340b3132d0": 1796927827.704776,
   "b56849fa679e": 1797008235.763645,
   "b56b14f98946": 1796991688.622074,
   "b68b6a1fc000": 1797002281.636215,
@@ -3094,22 +3091,6 @@
     "thursday"
    ]
   },
-  "2a2d155dad78": {
-   "t": 1796927827.704776,
-   "tk": null,
-   "w": [
-    "arrives",
-    "ceo",
-    "closed",
-    "door",
-    "house",
-    "huang",
-    "jensen",
-    "nvda",
-    "nvidia",
-    "testimony"
-   ]
-  },
   "2b05492fca23": {
    "t": 1796984408.358318,
    "tk": null,
@@ -4042,18 +4023,6 @@
     "still",
     "waller",
     "where"
-   ]
-  },
-  "44dc64ce7ee1": {
-   "t": 1796927827.704776,
-   "tk": null,
-   "w": [
-    "driven",
-    "geopolitics",
-    "has",
-    "inflation",
-    "pierrakakis",
-    "risen"
    ]
   },
   "44f31b90d778": {
@@ -5329,20 +5298,6 @@
     "young"
    ]
   },
-  "66ee4b4af83f": {
-   "t": 1796927827.704776,
-   "tk": null,
-   "w": [
-    "16",
-    "62",
-    "accord",
-    "avec",
-    "grimpe",
-    "lendemain",
-    "tencent",
-    "ubisoft"
-   ]
-  },
   "6725e4ec6b3f": {
    "t": 1796994911.835534,
    "tk": null,
@@ -5531,6 +5486,30 @@
     "senator"
    ]
   },
+  "6dba36437121": {
+   "t": 1797274010.689325,
+   "tk": null,
+   "w": [
+    "16",
+    "2026",
+    "4",
+    "60",
+    "back",
+    "big",
+    "erasing",
+    "get",
+    "intc",
+    "intel",
+    "month",
+    "part",
+    "past",
+    "rally",
+    "take",
+    "today",
+    "what",
+    "will"
+   ]
+  },
   "6ecd74a74a6d": {
    "t": 1797019131.575156,
    "tk": null,
@@ -5568,23 +5547,6 @@
     "off",
     "spacex",
     "tesla"
-   ]
-  },
-  "70d71ffd3283": {
-   "t": 1796927827.704776,
-   "tk": null,
-   "w": [
-    "affirm",
-    "approval",
-    "bank",
-    "establish",
-    "fdic",
-    "fed",
-    "interest",
-    "own",
-    "raises",
-    "rates",
-    "wins"
    ]
   },
   "711ccc84cf06": {
@@ -5841,24 +5803,6 @@
     "nvidia"
    ]
   },
-  "773d236e4a42": {
-   "t": 1796927827.704776,
-   "tk": null,
-   "w": [
-    "20",
-    "battery",
-    "dispute",
-    "dry",
-    "electrode",
-    "end",
-    "international",
-    "jumps",
-    "matthews",
-    "matw",
-    "technology",
-    "tesla"
-   ]
-  },
   "77b9bd863b01": {
    "t": 1797013981.615881,
    "tk": null,
@@ -5972,6 +5916,32 @@
     "prices",
     "tensions",
     "tumble"
+   ]
+  },
+  "79851036622e": {
+   "t": 1797274010.689325,
+   "tk": null,
+   "w": [
+    "2029",
+    "25",
+    "agrees",
+    "aluminium",
+    "auto",
+    "carbon",
+    "cement",
+    "changes",
+    "efta",
+    "firms",
+    "low",
+    "made",
+    "need",
+    "only",
+    "origin",
+    "parliament",
+    "qualify",
+    "steel",
+    "tenders",
+    "threshold"
    ]
   },
   "79fdeaf8f1a3": {
@@ -6727,6 +6697,18 @@
     "wins",
     "world",
     "years"
+   ]
+  },
+  "8fbcb7fb509c": {
+   "t": 1797274010.689325,
+   "tk": null,
+   "w": [
+    "agent",
+    "gemini",
+    "google",
+    "meta",
+    "muse",
+    "takes"
    ]
   },
   "910df26d4603": {
@@ -7792,19 +7774,6 @@
     "prices",
     "slide",
     "viridien"
-   ]
-  },
-  "b5340b3132d0": {
-   "t": 1796927827.704776,
-   "tk": null,
-   "w": [
-    "fed",
-    "hikes",
-    "more",
-    "rates",
-    "signals",
-    "sink",
-    "way"
    ]
   },
   "b56849fa679e": {
