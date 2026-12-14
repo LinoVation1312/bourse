@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "CBS News",
-   "t": 1797264177.984787,
-   "title": "Meta and Microsoft hit with Instagram, Facebook, Azure outages",
-   "ts": 1797254880.0,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmpyMnJzRnJjN2pIYzc4ek9BYVZvRHRfMUZSSGRKMmRaUzl3ZHdFTV9NU1M5UVJnSDhOTk9IeUdDT2hMSnlqRU1WdGN5cHktMHJWS3NWWlNLdEZhaW9RcG1LZ0I2eVFvdW1QWWxxV0l3aUVaZGprLXduTUs4cWZGMFlFSzBMWXEz?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797265138.193831,
-   "title": "Falcon's Beyond Global rallies 16%, expending last session's gain",
-   "ts": 1797265039.0,
-   "url": "https://seekingalpha.com/news/4682182-falcons-beyond-global-rallies-16-expending-last-sessions-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797265138.193831,
-   "title": "Braveheart Bio adds 16%, extending its monthly rally (BRVE)",
-   "ts": 1797264598.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY1NaUXVvVkdaNWZ3cWNCSFhibUNUdHpUN1BMN244eXFiWUhadmEtSzMxRjlRTG4yblNTdWdMT0VPWjZveFdCSW01blhZLTNkRlRKNzFyUkRsTVBmQjZXd0VjLWdIVUlVUmtaSmZaVWtyV3hGd2tzR0V4Zzd3LXY1Z0FOV3ZXRUlXOFlRY0ZobkVpVVU2ZW4wdlcyc3M?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1797265138.193831,
@@ -979,6 +952,33 @@
    "title": "Evening digest: Microsoft, Meta report outages, AJ Bell struck with cyberattack",
    "ts": 1797282366.0,
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMWFFTm1sYVNsSzZCV05JTXRCUF9MQjduRlVWMTlOQXNYTm0tdU5BZFJqbDMwYnBfSHk0YkJDWEJXTFR2cTBGUDFDSlhPNFc4WXk4YjNsZDdVeVF5QTFKMlBHNGl2V05LaVZ6ZHd0RXhBTVp5Rkwwc0Fpcno2YkhNVzd5UGc5d2ZYX1pMZXhTeEVWUzZGUV9IMHBXRV9MZVFrNk5oRG9EVWtLOHo3Q3FuLW5R?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797284296.441264,
+   "title": "Morgan Stanley Sees Anthropic Stock Up 44% Despite an Expected $20 Billion Loss in 2027",
+   "ts": 1797282000.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVzJKYlM5THhsXzBGSEJkdDA2S0ZuZl9kLUpwWDNyNW00cWNGeEZBbTl6YVJLakxyMURjWlZMM0tCbHJLdU9KdE14ZlNsQ0VLSndoUnVqQ3duNEVOcHhiSFlOdGNJOUl0WHNXa2gtcnZQa2ZsUlE3WjRfZDJhREUwakV3RnNQeUg4QmtQX3NVekFZblN0YUkzUjdGNVRvbzNDaUE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Bloomberg",
+   "t": 1797284296.441264,
+   "title": "US Signs $500 Billion Trade Deal With India at G20",
+   "ts": 1797284089.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-14/us-signs-500-billion-trade-deal-with-india-at-g20-video"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Investor's Business Daily",
+   "t": 1797284296.441264,
+   "title": "What ARK Sees In X-Energy, Nuclear Reactor Startup With An Amazon Deal",
+   "ts": 1797283680.0,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZXdQa3NWalp5cXZmNUxmVl9CaERIYWlPVTgtMzYya0s3TTVDUUlMMXk4MzRZUjV2YjFhWWxmeWpjaXZ3Q1I2eTdNSi1EYmI0WENaWGx0d1pNNVl1RURqM1dGMGowdk1DUGpEc2hOSnBiaXpkV0JycjVMUFM5VW80SVlGckN5X3dzZFE?oc=5"
   }
  ],
  "journal": [],
@@ -1052,6 +1052,7 @@
   "0cc34131bae5": 1796973487.727859,
   "0d3a14e92358": 1797001447.839576,
   "0d84a8878812": 1797272466.321692,
+  "0d968569b348": 1797284296.441264,
   "0e26aeb16193": 1796973487.727859,
   "0e526e30791b": 1797020100.104741,
   "0f89dde9e60a": 1797001447.839576,
@@ -1085,6 +1086,7 @@
   "1c75d763fb0e": 1796938822.442275,
   "1c75ef4a1e74": 1797252800.174967,
   "1cf17c8cb843": 1797007373.950651,
+  "1e6f7c7ed1d1": 1797284296.441264,
   "1e96e83baf96": 1797230444.696553,
   "1f49982812fb": 1796986551.305922,
   "20e157543df0": 1796997659.733308,
@@ -1100,7 +1102,6 @@
   "23bc4b08a459": 1797272466.321692,
   "2481a39cf684": 1797014594.73968,
   "2496d3718398": 1797241911.885164,
-  "2542eaf13529": 1796938311.493186,
   "257db3d347af": 1796989513.55525,
   "25bacb678071": 1796982087.115172,
   "25ce256b2940": 1797010163.247597,
@@ -1137,11 +1138,9 @@
   "38271658fb5c": 1797272466.321692,
   "3863372744d3": 1797019131.575156,
   "387d937bb713": 1797009564.926696,
-  "38d4ecc900db": 1796938311.493186,
   "38f7bbb6efae": 1797262818.742231,
   "390a2f82f471": 1797265138.193831,
   "3923b289445a": 1797264177.984787,
-  "394a3208017d": 1796938311.493186,
   "39d16dc98878": 1796999379.780604,
   "3a674602afa6": 1797261394.742656,
   "3ab62dc3ea4b": 1797262156.21773,
@@ -1199,7 +1198,6 @@
   "50faef983fd2": 1797255708.009336,
   "5147bb53570f": 1797255065.701256,
   "515d5907b19f": 1796999379.780604,
-  "51763d965ca5": 1796938311.493186,
   "51a1110cf2ba": 1796939277.191817,
   "51a112273f18": 1797266854.120751,
   "52c8ff3105cb": 1797270110.145981,
@@ -1371,7 +1369,6 @@
   "ab836f249ce0": 1797000478.062952,
   "abc5392514dc": 1797240460.387053,
   "ac7bc1430353": 1796994911.835534,
-  "ad6efd3db65e": 1796938311.493186,
   "ad7318c459a7": 1797023846.952384,
   "ae0cf4111bfc": 1796939713.95455,
   "aefae292a931": 1796986551.305922,
@@ -1417,7 +1414,6 @@
   "c073a6bc3df5": 1797255708.009336,
   "c094d00efe8a": 1796974868.189159,
   "c140ef64fa98": 1796989513.55525,
-  "c1cd5cc969e6": 1796938311.493186,
   "c1f3bd1bdb39": 1797004966.954673,
   "c2d38ebd7bce": 1797001447.839576,
   "c34e2f18ea67": 1797282659.038321,
@@ -1433,7 +1429,6 @@
   "c5fe7aec302e": 1796940181.687879,
   "c6377048513f": 1796980662.395733,
   "c65229b1e15d": 1797010163.247597,
-  "c6f5f420fc76": 1796938311.493186,
   "c7c9bd23c216": 1797244669.417831,
   "c81c48172f38": 1796980662.395733,
   "c83e3652dffc": 1797255708.009336,
@@ -1454,6 +1449,7 @@
   "cdac364b3d69": 1797258160.889316,
   "cdf6e4f21265": 1797280972.594945,
   "cee18c558f2e": 1797275062.201672,
+  "cee346bf644d": 1797284296.441264,
   "d05424d6fa15": 1797273336.279095,
   "d0ac203564e8": 1797268490.150882,
   "d12ff0c37073": 1796941618.105855,
@@ -1466,7 +1462,6 @@
   "d66b81b1f04a": 1797239443.561615,
   "d6d799f382b8": 1796996372.513144,
   "d7c8f1809484": 1797278502.060062,
-  "d8d7adefe7d5": 1796938311.493186,
   "d9150e7e0f4f": 1797261394.742656,
   "d976cd50060d": 1797271618.727878,
   "d9d79ae05290": 1797254270.844932,
@@ -1485,7 +1480,6 @@
   "def76274dfb0": 1797249555.880839,
   "df78e90836ce": 1797282659.038321,
   "df968f576349": 1797020100.104741,
-  "dfb0fabcc3db": 1796938311.493186,
   "dfcdca39d250": 1797009564.926696,
   "dfd39e644adf": 1797021277.722789,
   "dfdf21caeb2b": 1797016741.326097,
@@ -2192,6 +2186,19 @@
     "whatsapp"
    ]
   },
+  "0d968569b348": {
+   "t": 1797284296.441264,
+   "tk": null,
+   "w": [
+    "500",
+    "billion",
+    "deal",
+    "g20",
+    "india",
+    "signs",
+    "trade"
+   ]
+  },
   "0e526e30791b": {
    "t": 1797020100.104741,
    "tk": null,
@@ -2676,6 +2683,21 @@
     "users"
    ]
   },
+  "1e6f7c7ed1d1": {
+   "t": 1797284296.441264,
+   "tk": null,
+   "w": [
+    "amazon",
+    "ark",
+    "deal",
+    "energy",
+    "nuclear",
+    "reactor",
+    "sees",
+    "startup",
+    "what"
+   ]
+  },
   "1e96e83baf96": {
    "t": 1797230444.696553,
    "tk": null,
@@ -2904,24 +2926,6 @@
     "rally",
     "trade",
     "why"
-   ]
-  },
-  "2542eaf13529": {
-   "t": 1796938311.493186,
-   "tk": null,
-   "w": [
-    "8",
-    "bitcoin",
-    "erases",
-    "fed",
-    "gundlach",
-    "hawkish",
-    "quantum",
-    "rally",
-    "sinks",
-    "strategy",
-    "would",
-    "zero"
    ]
   },
   "257db3d347af": {
@@ -3465,19 +3469,6 @@
     "oil",
     "prices",
     "tumble"
-   ]
-  },
-  "38d4ecc900db": {
-   "t": 1796938311.493186,
-   "tk": null,
-   "w": [
-    "3",
-    "datadog",
-    "including",
-    "interest",
-    "rates",
-    "sensitive",
-    "software"
    ]
   },
   "38f7bbb6efae": {
@@ -4442,23 +4433,6 @@
     "inflation",
     "musalem",
     "thing"
-   ]
-  },
-  "51763d965ca5": {
-   "t": 1796938311.493186,
-   "tk": null,
-   "w": [
-    "1",
-    "586",
-    "abound",
-    "dow",
-    "drops",
-    "hike",
-    "market",
-    "points",
-    "questions",
-    "rate",
-    "today"
    ]
   },
   "51a112273f18": {
@@ -7153,23 +7127,6 @@
     "will"
    ]
   },
-  "ad6efd3db65e": {
-   "t": 1796938311.493186,
-   "tk": null,
-   "w": [
-    "12",
-    "7",
-    "crypto",
-    "equity",
-    "falls",
-    "markets",
-    "november",
-    "rises",
-    "robinhood",
-    "trading",
-    "volume"
-   ]
-  },
   "ad7318c459a7": {
    "t": 1797023846.952384,
    "tk": null,
@@ -7801,24 +7758,6 @@
     "turn"
    ]
   },
-  "c1cd5cc969e6": {
-   "t": 1796938311.493186,
-   "tk": null,
-   "w": [
-    "fears",
-    "funding",
-    "market",
-    "meet",
-    "rates",
-    "rattles",
-    "rising",
-    "rout",
-    "street",
-    "tech",
-    "wall",
-    "wrap"
-   ]
-  },
   "c2d38ebd7bce": {
    "t": 1797001447.839576,
    "tk": null,
@@ -8022,33 +7961,6 @@
     "set",
     "spacex",
     "trump"
-   ]
-  },
-  "c6f5f420fc76": {
-   "t": 1796938311.493186,
-   "tk": null,
-   "w": [
-    "0",
-    "2",
-    "2026",
-    "2027",
-    "2029",
-    "25",
-    "27",
-    "28",
-    "3",
-    "30",
-    "5",
-    "australia",
-    "cpi",
-    "forecast",
-    "inflation",
-    "lifts",
-    "raises",
-    "rate",
-    "sees",
-    "through",
-    "unemployment"
    ]
   },
   "c7c9bd23c216": {
@@ -8320,6 +8232,23 @@
     "treasury"
    ]
   },
+  "cee346bf644d": {
+   "t": 1797284296.441264,
+   "tk": null,
+   "w": [
+    "20",
+    "2027",
+    "44",
+    "anthropic",
+    "billion",
+    "despite",
+    "expected",
+    "loss",
+    "morgan",
+    "sees",
+    "stanley"
+   ]
+  },
   "d05424d6fa15": {
    "t": 1797273336.279095,
    "tk": null,
@@ -8501,26 +8430,6 @@
     "lows",
     "now",
     "nvidia"
-   ]
-  },
-  "d8d7adefe7d5": {
-   "t": 1796938311.493186,
-   "tk": null,
-   "w": [
-    "457",
-    "48",
-    "490",
-    "89",
-    "azure",
-    "china",
-    "cloud",
-    "forecast",
-    "growth",
-    "hit",
-    "microsoft",
-    "msft",
-    "target",
-    "upside"
    ]
   },
   "d9150e7e0f4f": {
@@ -8721,23 +8630,6 @@
     "oracle",
     "pops",
     "revenue"
-   ]
-  },
-  "dfb0fabcc3db": {
-   "t": 1796938311.493186,
-   "tk": null,
-   "w": [
-    "5",
-    "chips",
-    "fed",
-    "financing",
-    "hawkish",
-    "hit",
-    "neoclouds",
-    "nvidia",
-    "sinks",
-    "take",
-    "worries"
    ]
   },
   "dfcdca39d250": {
