@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "financialjuice (Telegram)",
-   "t": 1797017296.936412,
-   "title": "Fed's Waller: The Fed can 'do a few' rate hikes and see if inflation falls; if it does not, the Fed may have to do more.|FJ",
-   "ts": 1797016785.0,
-   "url": "https://t.me/FinancialJuice/152979"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "financialjuice (Telegram)",
    "t": 1797017296.936412,
@@ -979,6 +970,15 @@
    "title": "UK Markets Brief: Another London Stock Market Exit, and a Crucial Week for Interest Rates",
    "ts": 1797241107.0,
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVUl0Qlc3QTlPbWNReUQ5TmlDZ00wTjM4cVVtbExtdjM5Vkc1dENPd0tEQnY4N3dnME8zWDRkc2pwWkdKUzBTNl9DRVd0Z2ZiVDNpLW9FbmlaZ0ZVVkQ1Mjlra0JjVWRXVV9JMWNKOWczc1hQMWVzV0Y0Q1BpblhnSDBlNllRdnJDOWhCNDBOMDF4anNXTGlsNVcwUW1yMmZiVVlRanV4TGV1YWRoaEpyMkdFTTdHYTJ4T01fazYtYw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Dailyhunt",
+   "t": 1797241911.885164,
+   "title": "Why did ADF Foods shares rally over 16% on Dec 14? Here's how India-Canada trade deal impacts the stock",
+   "ts": 1797239351.0,
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYUJYakVjZnlhWnZMSmp0SVhsRENlZTRtcXA2ZVBQcnl2YXU5UlFLWjA5MTdYN0FKbkF5d0owRVNXZmxCYWpoRlFVOXJ3cENHZldrOW82MllJZ2pUMjV4QXktcEpyck5ySmxWQWQwVnZ4TUU5azZpQVBBcXI5YnlBOExDb1JkRWFxdnhuMDFlOVFtdDM0eE1LZE1uUU9JbHZicEE4azU1SnJ1YU1xNUxmZnFsREdMd1hpcERXcmFJRkJuQU9jMk1TS1FaQVVfMThYNVhZS3l4RVB3RHFKcC13NURnWkI4T3JUVGM4VkU1ekkybkowaFAwcUlFbUExTHV5TGhfUHF6RFNvUWc?oc=5"
   }
  ],
  "journal": [],
@@ -1120,6 +1120,7 @@
   "2415e73b9ee7": 1796926918.180058,
   "2459f870c1de": 1796913175.46386,
   "2481a39cf684": 1797014594.73968,
+  "2496d3718398": 1797241911.885164,
   "24a38560db6e": 1796918826.061502,
   "2542eaf13529": 1796938311.493186,
   "257db3d347af": 1796989513.55525,
@@ -3306,6 +3307,27 @@
     "tafa",
     "ufc",
     "écope"
+   ]
+  },
+  "2496d3718398": {
+   "t": 1797241911.885164,
+   "tk": null,
+   "w": [
+    "14",
+    "16",
+    "adf",
+    "canada",
+    "deal",
+    "dec",
+    "did",
+    "foods",
+    "here",
+    "how",
+    "impacts",
+    "india",
+    "rally",
+    "trade",
+    "why"
    ]
   },
   "24a38560db6e": {
