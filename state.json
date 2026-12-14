@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797019131.575156,
-   "title": "Fed's Cook: Does not see inflation expectations becoming unanchored in the US so far.|FJ",
-   "ts": 1797018902.0,
-   "url": "https://t.me/FinancialJuice/153005"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797019131.575156,
-   "title": "Fed's Cook: My biggest fear is inflation expectations becoming unanchored|FJ",
-   "ts": 1797018858.0,
-   "url": "https://t.me/FinancialJuice/153004"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797020100.104741,
@@ -979,6 +961,24 @@
    "title": "India Posts Record Trade Gap as Gold Surges During Festivals",
    "ts": 1797242585.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-november-trade-deficit-hits-record-high-as-imports-surge"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Barron's",
+   "t": 1797249168.442481,
+   "title": "Oracle, Meta, Microsoft, Anthropic, BP, and More Stocks That Explain Today’s Market",
+   "ts": 1797248280.0,
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MZUlXa05lZnFkc3lucEwxemc1SXljR255LWtPa0NEUXMtaURHZVhadkJVaHZnbWJrNlVEWVo0MHBQVnl4WHlmXzg3aVFpcmZMVERaWF9VcFNiOWZWdUVjXzJyUHI?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BFM Bourse",
+   "t": 1797249168.442481,
+   "title": "Hermes intl : Après une année 2026 terrible (les deux actions plongent de 40%), Hermès chutera encore en 2027 et LVMH risque de ne pas rebondir car il devra remettre d'aplomb Louis Vuitton, anticipe Barclays",
+   "ts": 1797246630.0,
+   "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQaFNycjNHU2V3V015bUtRNExvWjUxUm03Xzl1NWEtUk9raGdmbWswT2lNanBVUjJvYUtJNExOemRka0V4Uk83ajNPOEdXYUhxSGJJY0hxRXRHWGxyTE1qcGh4OUVjSTM0QXBvSDVrNXloQ0c3Yk9pMTJaRWpvRU9maUhKOFFNM3kzNFVYTXpmbXVKbnJYa0tsS25aR051ZlhDb2E0WEZ2dlk4RmZET2FnMHN2Z1BJUkhPNmxyRGZRMFVnNDAyQVNEdUxUa2tGU0NrQ0hSRldvR09yTmcyaFotVFk1bGtvcFFuQmpUZnVBTldHYU5nUmJNYkVlam9jaC03X2tkczlXZUp2bmZtRDMwaGFPdEg4MDZvVkNDUkFBeHEtWndlWHRHbHNRTEUwcGxHMTlVaUFJNGFVRnlUZ19SSjllaDBSVFJHYVc2OVVoWGdtNnAyeF9NenJKaDlnVFAxLVh6S0psZVBQX21NVjdfMFZZX3YwT2xiM0xud2hBSS10RjZPSmxhT2pjNUY?oc=5"
   }
  ],
  "journal": [],
@@ -1337,6 +1337,7 @@
   "84a26f59a3b7": 1797010163.247597,
   "84ca15f9064a": 1796982087.115172,
   "857bd1751a90": 1796914222.69716,
+  "85847c1f5338": 1797249168.442481,
   "85c9bfd3baa4": 1796903619.658591,
   "86190fb74491": 1797001447.839576,
   "861fd9674421": 1796906487.036059,
@@ -1537,6 +1538,7 @@
   "dbe8bcb3d462": 1797004966.954673,
   "dc31592238f2": 1796997258.171237,
   "dc3a077ff95e": 1797236543.491375,
+  "dd55eeba2110": 1797249168.442481,
   "de2bca34f24f": 1797238127.261734,
   "de59c2a3fa07": 1797000914.559362,
   "de7a67c2ddeb": 1797020770.469892,
@@ -6566,6 +6568,38 @@
     "rieder"
    ]
   },
+  "85847c1f5338": {
+   "t": 1797249168.442481,
+   "tk": null,
+   "w": [
+    "2026",
+    "2027",
+    "40",
+    "actions",
+    "année",
+    "anticipe",
+    "aplomb",
+    "après",
+    "barclays",
+    "car",
+    "chutera",
+    "deux",
+    "devra",
+    "encore",
+    "hermes",
+    "hermès",
+    "intl",
+    "louis",
+    "lvmh",
+    "pas",
+    "plongent",
+    "rebondir",
+    "remettre",
+    "risque",
+    "terrible",
+    "vuitton"
+   ]
+  },
   "85c9bfd3baa4": {
    "t": 1796903619.658591,
    "tk": null,
@@ -9531,6 +9565,20 @@
     "most",
     "selloff",
     "world"
+   ]
+  },
+  "dd55eeba2110": {
+   "t": 1797249168.442481,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "explain",
+    "market",
+    "meta",
+    "microsoft",
+    "more",
+    "oracle",
+    "today"
    ]
   },
   "de2bca34f24f": {
