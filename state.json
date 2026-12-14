@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1797017296.936412,
-   "title": "Fed's Waller: Core inflation has not changed much and is still not getting where the Fed needs it to be.|FJ",
-   "ts": 1797016757.0,
-   "url": "https://t.me/FinancialJuice/152978"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1797017296.936412,
-   "title": "Meta soars in a tough week for the market. What's going right there",
-   "ts": 1797017002.0,
-   "url": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797017296.936412,
-   "title": "Fed's Waller: As long as the Fed is signalling to markets it is leaning towards higher rates, it will have the impact the Fed needs; shows communications helps.|FJ",
-   "ts": 1797016828.0,
-   "url": "https://t.me/FinancialJuice/152980"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "marketscreener.com",
@@ -979,6 +952,33 @@
    "title": "Why did ADF Foods shares rally over 16% on Dec 14? Here's how India-Canada trade deal impacts the stock",
    "ts": 1797239351.0,
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYUJYakVjZnlhWnZMSmp0SVhsRENlZTRtcXA2ZVBQcnl2YXU5UlFLWjA5MTdYN0FKbkF5d0owRVNXZmxCYWpoRlFVOXJ3cENHZldrOW82MllJZ2pUMjV4QXktcEpyck5ySmxWQWQwVnZ4TUU5azZpQVBBcXI5YnlBOExDb1JkRWFxdnhuMDFlOVFtdDM0eE1LZE1uUU9JbHZicEE4azU1SnJ1YU1xNUxmZnFsREdMd1hpcERXcmFJRkJuQU9jMk1TS1FaQVVfMThYNVhZS3l4RVB3RHFKcC13NURnWkI4T3JUVGM4VkU1ekkybkowaFAwcUlFbUExTHV5TGhfUHF6RFNvUWc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Livemint",
+   "t": 1797244669.417831,
+   "title": "108% YTD returns! Speciality retail stock under ₹50 jumps 20% despite Sensex, Nifty sell-off; hits 52-week high",
+   "ts": 1797241517.0,
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQVkd5bW9LcnFOLThUaml2Z3pvZ3NjVUlLRUxveU1GNkhEQmI1UzdtZ3p0Z1VPNlJjcFhFbGFGaEEyRDBKczdMVi1zblMweE5POWtySmR5aER6cHBzUzB4a3FaMTA1S3lzNHN3eENVckJic1B1bXo2QjlVUmY1bGh4TGdEQkxvQmlBMWVjZWtuOWptdmVhbkd4amVjZV9Hc3FhOUt6Q09sTEhVQ3o0Y3NXY2g1S1hYa1g4Y0pDdFo3WnBDZHJNaU5saVFMbHgtSVNfeEx0VWZwNkZBUkhvM2cxZThfMV9KSkdFUlRfZXpVV19wWGx0ODA4WU9UbVRWTGowRE9fQTJPQ3RBWDdvZEpV0gGPAkFVX3lxTFBWR3ltb0tycU4tOFRqaXZnem9nc2NVSUtFTG95TUY2SERCYjVTN21nenRnVU82UmNwWEVsYUZoQTJEMEpzN0xWLXNuUzB4Tk85a3JKZHloRHpwcHNTMHhrcVoxMDVLeXM0c3d4Q1VyQmJzUHVtejZCOVVSZjVsaHhMZ0RCTG9CaUExZWNla245am12ZWFuR3hqZWNlX0dzcWE5S3pDT2xMSFVDejRjc1djaDVLWFhrWDhjSkN0WjdacENkck1pTmxpUUxseC1JU194THRVZnA2RkFSSG8zZzFlOF8xX0pKR0VSVF9lelVXX3BYbHQ4MDhZT1RtVFZMajBET19BMk9DdEFYN29kSlU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Economic Times",
+   "t": 1797244669.417831,
+   "title": "Paradeep Phosphates, FACT and Rashtriya Chemicals among other stocks rally up to 14% today; check what's b",
+   "ts": 1797241745.0,
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNSXlSSjhydE9sd3BTdjNDV2kxSjFJUUpIZVZUT1pFcTFmNFdoMUlnYTR3dlFlOUNteGN0ZlJ2dnR5MmNfWDcya1lwck9TMTZKSmNjQ2pSOTZvVmt1OFFQOXpVcF91eFpCaVQxTEN2NWxjQ1ctY1V5Q1hHemI4d1E0YmhPVjRpNkRHMmE5c2N6U25HbmlZeUVvVXI4RlFUekF5MlhZeDRMdXF2NnF6NFZDV2k1N0h6cXZmSlBWWWZQWGJDVEM3ZVlkZlNUMDgxREt3cnA5ZWtBVkVsR19FVVNHWHo2TTgwVDNobm9kejFXYk5iVmhhQkQwVGdpUXhyNHcxOXI5QWpJcjJ1dFd1RnhyNFdFMFlVbDFxY25tejJNSmFXQlAybVE40gGgAkFVX3lxTE00X1ZMNkNLM0x4SXdHOWVSbkN3dlBaMTdHNGlxTEEtdWVjN1FlWmNIUlk5a3BJaW5LdHFPSkd2ZlpHRkVPbDdBaWpDUW9kanY5dUFBU1Q5V3J4Z1JWdmJNQ3lDdEhjbmYxaWphUUxDcE1ZUDlKVUFMei1ZZkVCRE1UeTJCOWxDYUtmakkzY004VzRMd3c0eUctWHkycjhYcFdhbmFSYVlsT3N5c2ZYakV2enBGQ2JkWmZFUHZQWURBYnVsNnUxRFliTThzNXRJRGc0dng3VWRjeUtGREFYanA0YkVoRHpZai1xb3VYYWxjWUJJanNZWGJJV2hJNGtGUkdTTW8yMkFwMG5ET29LZkx0ZGEzSUpRdzU0THlUWmoydQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797244669.417831,
+   "title": "Canada, India finalize landmark trade deal with tariff cuts and market access",
+   "ts": 1797244026.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0VHaHpaeHFhNW9RdjZzbkNYY3YwN2hXdzRSdXZRU04xenIyZzduNTlvOEg0TUgySHRjc1JudmdVdDZsVGI2X2gxOF9WWkhnLUY1ZV9iYmYzSE1ud1JmdjFfV2RMRDd5U2twdmlnd0U0MHJIYlg0VDVBSHJ3T0d5aVVnTVdIMkFSZFBQN0x2LUk2anBTazk1LU5samt4eDlRY3h1YU1KbHJYUWlHVGZrUVU3VVg?oc=5"
   }
  ],
  "journal": [],
@@ -1151,7 +1151,6 @@
   "3202ba462259": 1796916600.046374,
   "32ac941bf3b7": 1796932116.486453,
   "3346b4f223d6": 1796935923.715988,
-  "33764d509456": 1796898575.482465,
   "33936ef88021": 1796994911.835534,
   "3393bf44289c": 1797018295.05199,
   "33dee3c7fb10": 1796919610.738579,
@@ -1330,7 +1329,6 @@
   "7cae96fbcded": 1796919610.738579,
   "7ddad02ed93d": 1797001447.839576,
   "7ead9cb5765f": 1796909418.591906,
-  "7f0f8a79e912": 1796898575.482465,
   "7f6c628ae306": 1797017296.936412,
   "8089b2467e17": 1797009564.926696,
   "80e145a8a57c": 1797236543.491375,
@@ -1350,7 +1348,6 @@
   "85c9bfd3baa4": 1796903619.658591,
   "86190fb74491": 1797001447.839576,
   "861fd9674421": 1796906487.036059,
-  "86ea51e6e8b5": 1796898575.482465,
   "8700d5c98537": 1797004966.954673,
   "8730e8edc55c": 1796987908.602967,
   "875e6120a8e9": 1796922370.020125,
@@ -1406,7 +1403,6 @@
   "9f9e6022e4cd": 1797007849.34977,
   "a00dd73681f5": 1796910922.523479,
   "a01ad36a1cda": 1797002281.636215,
-  "a0606c5e6c5d": 1796898575.482465,
   "a08d2825307f": 1796993455.885675,
   "a0e05a696242": 1796996372.513144,
   "a11ab54170e5": 1797017882.91242,
@@ -1420,7 +1416,6 @@
   "a34dbe74f3db": 1797019131.575156,
   "a436a0a633b7": 1796925896.223186,
   "a44d1fd302d2": 1796991688.622074,
-  "a5ad9dc466fe": 1796898575.482465,
   "a7bf805c0152": 1796985680.685472,
   "a8d43f75c65d": 1796935923.715988,
   "aad5b5065a5a": 1797013118.568981,
@@ -1505,6 +1500,7 @@
   "c6377048513f": 1796980662.395733,
   "c65229b1e15d": 1797010163.247597,
   "c6f5f420fc76": 1796938311.493186,
+  "c7c9bd23c216": 1797244669.417831,
   "c81c48172f38": 1796980662.395733,
   "c841ee85c0b7": 1796939713.95455,
   "c85675c65fe5": 1796971527.811411,
@@ -1603,6 +1599,7 @@
   "f233f142c14c": 1796918162.370065,
   "f2833edce2ed": 1796940181.687879,
   "f2d980b93866": 1797238127.261734,
+  "f2df162cf24a": 1797244669.417831,
   "f38f263e9877": 1797004966.954673,
   "f5407c41c464": 1797021277.722789,
   "f6184867dc3d": 1797002281.636215,
@@ -1620,6 +1617,7 @@
   "fbeebad9e182": 1796925896.223186,
   "fc15d62e8c06": 1796925896.223186,
   "fc1f0554801a": 1796994911.835534,
+  "fcab45c665ea": 1797244669.417831,
   "fcc43f38fb70": 1796988568.219816,
   "fd50a830d2e0": 1797004966.954673,
   "fd9190cd3b79": 1796931137.370469,
@@ -3775,31 +3773,6 @@
     "research",
     "selloff",
     "sinks"
-   ]
-  },
-  "33764d509456": {
-   "t": 1796898575.482465,
-   "tk": null,
-   "w": [
-    "await",
-    "data",
-    "dow",
-    "fall",
-    "fed",
-    "fines",
-    "following",
-    "futures",
-    "hike",
-    "inflation",
-    "investors",
-    "jones",
-    "nasdaq",
-    "nvidia",
-    "potential",
-    "rate",
-    "street",
-    "wall",
-    "warns"
    ]
   },
   "33936ef88021": {
@@ -6449,23 +6422,6 @@
     "jump"
    ]
   },
-  "7f0f8a79e912": {
-   "t": 1796898575.482465,
-   "tk": null,
-   "w": [
-    "18",
-    "assassin",
-    "creed",
-    "debt",
-    "help",
-    "jumps",
-    "maker",
-    "pledges",
-    "refinance",
-    "tencent",
-    "ubisoft"
-   ]
-  },
   "7f6c628ae306": {
    "t": 1797017296.936412,
    "tk": null,
@@ -7551,16 +7507,6 @@
     "very"
    ]
   },
-  "a0606c5e6c5d": {
-   "t": 1796898575.482465,
-   "tk": null,
-   "w": [
-    "disappoints",
-    "guidance",
-    "tumbles",
-    "zeiss"
-   ]
-  },
   "a08d2825307f": {
    "t": 1796993455.885675,
    "tk": null,
@@ -7741,21 +7687,6 @@
     "rate",
     "shifts",
     "updated"
-   ]
-  },
-  "a5ad9dc466fe": {
-   "t": 1796898575.482465,
-   "tk": null,
-   "w": [
-    "december",
-    "fed",
-    "hikes",
-    "kevin",
-    "more",
-    "rate",
-    "signals",
-    "vote",
-    "warsh"
    ]
   },
   "a7bf805c0152": {
@@ -9068,6 +8999,22 @@
     "sees",
     "through",
     "unemployment"
+   ]
+  },
+  "c7c9bd23c216": {
+   "t": 1797244669.417831,
+   "tk": null,
+   "w": [
+    "access",
+    "canada",
+    "cuts",
+    "deal",
+    "finalize",
+    "india",
+    "landmark",
+    "market",
+    "tariff",
+    "trade"
    ]
   },
   "c81c48172f38": {
@@ -10463,6 +10410,30 @@
     "thursday"
    ]
   },
+  "f2df162cf24a": {
+   "t": 1797244669.417831,
+   "tk": null,
+   "w": [
+    "108",
+    "20",
+    "50",
+    "52",
+    "despite",
+    "high",
+    "hits",
+    "jumps",
+    "nifty",
+    "off",
+    "retail",
+    "returns",
+    "sell",
+    "sensex",
+    "speciality",
+    "under",
+    "week",
+    "ytd"
+   ]
+  },
   "f38f263e9877": {
    "t": 1797004966.954673,
    "tk": null,
@@ -10706,6 +10677,24 @@
     "setbacks",
     "smart",
     "threat"
+   ]
+  },
+  "fcab45c665ea": {
+   "t": 1797244669.417831,
+   "tk": null,
+   "w": [
+    "14",
+    "among",
+    "check",
+    "chemicals",
+    "fact",
+    "other",
+    "paradeep",
+    "phosphates",
+    "rally",
+    "rashtriya",
+    "today",
+    "what"
    ]
   },
   "fcc43f38fb70": {
