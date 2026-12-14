@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1797232115.815478,
-   "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-   "ts": 1797230945.0,
-   "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "FXLeaders",
-   "t": 1797232115.815478,
-   "title": "Oracle ORCL Faces High-Stakes Earnings Test Today After 60% Stock Slide",
-   "ts": 1797231741.0,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOODQtdk5wMWtha2taT1NyOGwtcXdWcVljUGg5Y3JKN2hraTFiWlNxVHlnWWhQR2FydEE1bVNvWnA2ZS1ObjR2cVpFbWtWRDg0T2xQdDRNWFgzYzNkZE9HRlFHbEdUOG9wLWg5Z2NoZmNnREh2RThSR1R2eDdPcm1FUncxV1UxU3RabWhWWmRyYUN1TDF2NmNUN1ZscEJobDFnaktmRG5MNFcwRXVtbnBkVHd3OA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "TradingKey",
-   "t": 1797234562.434384,
-   "title": "Oracle Earnings Preview: Revenue Seen Surging Over 30%, Yet Stock Remains Under Pressure",
-   "ts": 1797233491.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVJqc1BraDVSeFN3cTdDVDFZZm0wTXpYcjF0Q3hnRkRDZU5iRFlyYnVieFh6Q203cFdLbTFVMTVuZEF5M0N1YW9jM1ZvU2x2TlV2OW5kQXkzR1NzdnZlaE9yWjk3Tlk0aWF2Sm9nd05Ycksyc3NvTnVhbFMxcmFEdkIzSXhyaEFid0VieVBScy03cDBITGR5M2V4bGpnZV9rUHRV?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 9,
    "src": "The Economic Times",
    "t": 1797235135.102801,
@@ -979,6 +952,33 @@
    "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
    "ts": 1797256844.0,
    "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Investor's Business Daily",
+   "t": 1797258160.889316,
+   "title": "Bristol Myers Crashes 7% On A 'Stunning' Failure",
+   "ts": 1797257460.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVUFFcHNKRVhTTEVvUnk1TVFvNElzaXBHbkxvbnIwYktXbEZzTkwzTjc5QS1ZeUlfU2JOZlFITm1PNEdDSEpBMDRnZUxJSmlWNFl5X0t3Uk81M2luRUlnUEU2R3NUcE9YZ283N1VfUU9NV2YyYk1PWk8ySE5sbEY5eWVJX3NBUndISFplU1JUYWNfbktyQzcxMjdxVXg0QWJrSzlhLVV4dk5pYzg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Bloomberg",
+   "t": 1797258160.889316,
+   "title": "Saudi Arabia Says Crude Production Retreated 12% Last Month",
+   "ts": 1797253200.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-tell-opec-that-crude-production-retreated-12-last-month"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "24/7 Wall St.",
+   "t": 1797258160.889316,
+   "title": "'Oracle's a White Knuckle Sort of Moment,' Says Dan Ives. Oracle Stock Has Plunged 49% This Year on Fears Over Its Huge OpenAI Bet",
+   "ts": 1797257520.0,
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONGplU2dFSVlSUTkwb3NySFVfekRmWThPV1lDRk92MVhxeTFsVTFrVHJHN1pHNm9VMHhzTjB0Y1ZRSW1UVHFvY203TWNha0N1NGRVUjZFLTN0UElQMmVLNW1RUWU4M2s2eXo1Y2lDZk5paUdSbjB0T3pnYUs1V0RrRUdGQk5OSEpHeGMzeHlISE9meXAyVWpWTk41YndSRjc2V2p5T2xMbVEyRF82WjVGbjVRRDFZWWRrRHhVeGJEZ2RCQi1QR0hIV1pkamVtbmlMalZmblU3X1hxLW45NThBQkZmQXQ2MmR4NEhfTGJGYjAtNUtWZXloT0V2RjI?oc=5"
   }
  ],
  "journal": [],
@@ -1041,7 +1041,6 @@
   "08c0fc9f939f": 1796974868.189159,
   "094499acf4af": 1796986551.305922,
   "094963e22ee6": 1796983618.148315,
-  "09ab571107cf": 1796912427.667682,
   "0a44f2e6a464": 1797020100.104741,
   "0a93fd1eb9d1": 1796988568.219816,
   "0b6574a09d68": 1796985127.633471,
@@ -1112,7 +1111,6 @@
   "24a38560db6e": 1796918826.061502,
   "2542eaf13529": 1796938311.493186,
   "257db3d347af": 1796989513.55525,
-  "25ae4ef8f421": 1796912427.667682,
   "25bacb678071": 1796982087.115172,
   "25ce256b2940": 1797010163.247597,
   "275dafa7492c": 1796913175.46386,
@@ -1244,7 +1242,6 @@
   "587af8ccb8db": 1796987908.602967,
   "58910db48391": 1796939713.95455,
   "59f98484c658": 1797019131.575156,
-  "5a478929d978": 1796912427.667682,
   "5aeae73586c0": 1796992718.225479,
   "5c891279ec5e": 1797005953.932264,
   "5ccf70bcb355": 1796985680.685472,
@@ -1256,6 +1253,7 @@
   "5e627a518974": 1797252800.174967,
   "5e6e36edc55f": 1797250972.787436,
   "5ef814c8f047": 1796932116.486453,
+  "5f8e0677d9a9": 1797258160.889316,
   "5fd333757f71": 1797256576.282411,
   "600e85de2f83": 1796917585.11023,
   "61bf26d5b9df": 1796929307.191961,
@@ -1263,6 +1261,7 @@
   "6376a89fa9c1": 1796913175.46386,
   "63c45d599057": 1797239443.561615,
   "63ca800d72d0": 1796973487.727859,
+  "642fcda3d596": 1797258160.889316,
   "65413fbcb44f": 1796987908.602967,
   "65e16117a138": 1796996372.513144,
   "6660e1cd1159": 1797245926.14209,
@@ -1369,7 +1368,6 @@
   "9503b6de44ee": 1796994911.835534,
   "95807f77d008": 1797010728.478418,
   "958944ae5f73": 1797001447.839576,
-  "95b68206a2fd": 1796912427.667682,
   "95e804f84cc6": 1797014594.73968,
   "964aca07fae5": 1796933894.093077,
   "9794cb760d98": 1796928437.565915,
@@ -1461,7 +1459,6 @@
   "bf42ef851372": 1796915451.944164,
   "bf4654c8d0f8": 1796922370.020125,
   "bf9337779b24": 1796924923.724471,
-  "bff92eefc152": 1796912427.667682,
   "c00771be9001": 1796993455.885675,
   "c0110848f624": 1797234562.434384,
   "c038dd92e510": 1797017296.936412,
@@ -1504,9 +1501,9 @@
   "cc9f30d53acf": 1797023846.952384,
   "ccdc205b9266": 1797011174.445603,
   "cd0b7c62c58b": 1797010163.247597,
+  "cdac364b3d69": 1797258160.889316,
   "cdcbc6a08a06": 1796930074.099285,
   "ce0f18e8629d": 1796931137.370469,
-  "cf225faf99df": 1796912427.667682,
   "d12ff0c37073": 1796941618.105855,
   "d1f93a2571d3": 1796979616.218487,
   "d2eb82286b25": 1796979220.885123,
@@ -1552,7 +1549,6 @@
   "e29c04fa1f5a": 1797001447.839576,
   "e2ca4be7dfd4": 1796920299.856689,
   "e319733491f8": 1796979220.885123,
-  "e3aa75443066": 1796912427.667682,
   "e40a8c229fbd": 1796933894.093077,
   "e438bf9117dd": 1797232115.815478,
   "e45b4eebe931": 1797002281.636215,
@@ -2175,16 +2171,6 @@
     "surana",
     "telecom",
     "week"
-   ]
-  },
-  "09ab571107cf": {
-   "t": 1796912427.667682,
-   "tk": null,
-   "w": [
-    "disappointed",
-    "interest",
-    "rates",
-    "trump"
    ]
   },
   "0a44f2e6a464": {
@@ -3179,20 +3165,6 @@
     "oil",
     "prime",
     "selloff"
-   ]
-  },
-  "25ae4ef8f421": {
-   "t": 1796912427.667682,
-   "tk": null,
-   "w": [
-    "agility",
-    "also",
-    "banking",
-    "cryptography",
-    "ecb",
-    "elderson",
-    "industry",
-    "needs"
    ]
   },
   "25bacb678071": {
@@ -5206,27 +5178,6 @@
     "year"
    ]
   },
-  "5a478929d978": {
-   "t": 1796912427.667682,
-   "tk": null,
-   "w": [
-    "5",
-    "63",
-    "about",
-    "already",
-    "cover",
-    "forecast",
-    "jumped",
-    "monthly",
-    "months",
-    "quarterly",
-    "sales",
-    "thirds",
-    "tsmc",
-    "two",
-    "year"
-   ]
-  },
   "5aeae73586c0": {
    "t": 1796992718.225479,
    "tk": null,
@@ -5385,6 +5336,20 @@
     "outages"
    ]
   },
+  "5f8e0677d9a9": {
+   "t": 1797258160.889316,
+   "tk": null,
+   "w": [
+    "12",
+    "arabia",
+    "crude",
+    "last",
+    "month",
+    "production",
+    "retreated",
+    "saudi"
+   ]
+  },
   "5fd333757f71": {
    "t": 1797256576.282411,
    "tk": null,
@@ -5469,6 +5434,18 @@
     "estimate",
     "gdp",
     "october"
+   ]
+  },
+  "642fcda3d596": {
+   "t": 1797258160.889316,
+   "tk": null,
+   "w": [
+    "7",
+    "bristol",
+    "crashes",
+    "failure",
+    "myers",
+    "stunning"
    ]
   },
   "65413fbcb44f": {
@@ -7122,20 +7099,6 @@
     "whale"
    ]
   },
-  "95b68206a2fd": {
-   "t": 1796912427.667682,
-   "tk": null,
-   "w": [
-    "data",
-    "filing",
-    "futures",
-    "inflation",
-    "nvidia",
-    "sentiment",
-    "slide",
-    "weigh"
-   ]
-  },
   "95e804f84cc6": {
    "t": 1797014594.73968,
    "tk": null,
@@ -8472,20 +8435,6 @@
     "wall"
    ]
   },
-  "bff92eefc152": {
-   "t": 1796912427.667682,
-   "tk": null,
-   "w": [
-    "better",
-    "expected",
-    "inflation",
-    "lower",
-    "rate",
-    "should",
-    "trump",
-    "was"
-   ]
-  },
   "c0110848f624": {
    "t": 1797234562.434384,
    "tk": null,
@@ -9079,6 +9028,27 @@
     "war"
    ]
   },
+  "cdac364b3d69": {
+   "t": 1797258160.889316,
+   "tk": null,
+   "w": [
+    "49",
+    "bet",
+    "dan",
+    "fears",
+    "has",
+    "huge",
+    "ives",
+    "knuckle",
+    "moment",
+    "openai",
+    "oracle",
+    "plunged",
+    "sort",
+    "white",
+    "year"
+   ]
+  },
   "cdcbc6a08a06": {
    "t": 1796930074.099285,
    "tk": null,
@@ -9104,21 +9074,6 @@
     "points",
     "raises",
     "rates"
-   ]
-  },
-  "cf225faf99df": {
-   "t": 1796912427.667682,
-   "tk": null,
-   "w": [
-    "cryptography",
-    "ecb",
-    "elderson",
-    "move",
-    "must",
-    "possible",
-    "post",
-    "quantum",
-    "soon"
    ]
   },
   "d1f93a2571d3": {
@@ -9739,21 +9694,6 @@
     "micron",
     "rally",
     "why"
-   ]
-  },
-  "e3aa75443066": {
-   "t": 1796912427.667682,
-   "tk": null,
-   "w": [
-    "390",
-    "billion",
-    "changer",
-    "confirmed",
-    "game",
-    "just",
-    "micron",
-    "nasdaq",
-    "nvidia"
    ]
   },
   "e40a8c229fbd": {
