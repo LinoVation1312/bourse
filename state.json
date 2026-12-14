@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797261394.742656,
-   "title": "Microsoft: Majority of reports on Microsoft 365 services have been from Europe, however, scope of issue is still under investigation. $MSFT|FJ",
-   "ts": 1797260445.0,
-   "url": "https://t.me/FinancialJuice/153204"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Nvidia CEO Huang invited by White House to G20 but won't attend - Punchbowl $NVDA|FJ",
    "ts": 1797277068.0,
    "url": "https://t.me/FinancialJuice/153298"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797277669.279376,
+   "title": "Buy Anthropic Stock (ANT), Say Goldman Sachs and Morgan Stanley. Here’s Why They Are Bullish",
+   "ts": 1797275860.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjRKdDgtTVc1LWtQTHFnY0xPYlRhWGdicWNSbVBNU3BJRGtjUTI5Smk3TVBrYWJRN1JMU2E0Tjd1aFBXb2ZKNzRzZl9BVGJVdkdjU1BnR0REXzFMUm13NW9tYVBiZHRWQ19zMFJCeHNORm1RUmZ2cTZfcHMwbW0xUFVlcTJtMTB5ZjdZc1pydnJsN0hMdWNvOUp0VQ?oc=5"
   }
  ],
  "journal": [],
@@ -1054,7 +1054,6 @@
   "0d3a14e92358": 1797001447.839576,
   "0d84a8878812": 1797272466.321692,
   "0e26aeb16193": 1796973487.727859,
-  "0e333dbabbad": 1796931656.63456,
   "0e526e30791b": 1797020100.104741,
   "0f89dde9e60a": 1797001447.839576,
   "0fe002f067f9": 1796935923.715988,
@@ -1097,7 +1096,6 @@
   "2227172a6ffb": 1796994911.835534,
   "22bc54b3de03": 1797262156.21773,
   "22c7187b53bf": 1797004966.954673,
-  "231d990935bc": 1796931656.63456,
   "2361877ea1d7": 1797008982.507658,
   "23bc4b08a459": 1797272466.321692,
   "2481a39cf684": 1797014594.73968,
@@ -1173,7 +1171,6 @@
   "46842b66ed64": 1797237455.693062,
   "4689dce42adf": 1797265138.193831,
   "469114f01f02": 1796940996.323576,
-  "46981a61debd": 1796931656.63456,
   "46a7fdabc403": 1796977395.375637,
   "46b881c6a18b": 1797022135.80063,
   "471d3403bafc": 1797013981.615881,
@@ -1245,6 +1242,7 @@
   "65e16117a138": 1796996372.513144,
   "6660e1cd1159": 1797245926.14209,
   "6725e4ec6b3f": 1796994911.835534,
+  "682c2cba2cb3": 1797277669.279376,
   "68635ca5dc93": 1797250972.787436,
   "6a033f13a2db": 1796985127.633471,
   "6a2a29f96090": 1797000914.559362,
@@ -1274,7 +1272,6 @@
   "76348b537f5b": 1797261394.742656,
   "7640ce9a2a84": 1796937227.68124,
   "768b6ab1c94a": 1796991688.622074,
-  "76db6afc8089": 1796931656.63456,
   "77b9bd863b01": 1797013981.615881,
   "783def2b5a04": 1797265881.224548,
   "784e018fb40f": 1797264177.984787,
@@ -1426,7 +1423,6 @@
   "c038dd92e510": 1797017296.936412,
   "c073a6bc3df5": 1797255708.009336,
   "c094d00efe8a": 1796974868.189159,
-  "c0d91319109c": 1796931656.63456,
   "c140ef64fa98": 1796989513.55525,
   "c199e534f423": 1796932553.884551,
   "c1cd5cc969e6": 1796938311.493186,
@@ -2838,25 +2834,6 @@
     "war"
    ]
   },
-  "231d990935bc": {
-   "t": 1796931656.63456,
-   "tk": null,
-   "w": [
-    "51",
-    "53",
-    "6",
-    "80",
-    "chip",
-    "fall",
-    "fed",
-    "hike",
-    "hits",
-    "intel",
-    "rate",
-    "today",
-    "why"
-   ]
-  },
   "2361877ea1d7": {
    "t": 1797008982.507658,
    "tk": null,
@@ -4018,24 +3995,6 @@
     "trump"
    ]
   },
-  "46981a61debd": {
-   "t": 1796931656.63456,
-   "tk": null,
-   "w": [
-    "30",
-    "5",
-    "bloomberg",
-    "cash",
-    "crunch",
-    "falls",
-    "hitting",
-    "market",
-    "month",
-    "nscale",
-    "nvidia",
-    "sentiment"
-   ]
-  },
   "46a7fdabc403": {
    "t": 1796977395.375637,
    "tk": null,
@@ -5180,6 +5139,24 @@
     "wrap"
    ]
   },
+  "682c2cba2cb3": {
+   "t": 1797277669.279376,
+   "tk": null,
+   "w": [
+    "ant",
+    "anthropic",
+    "bullish",
+    "buy",
+    "goldman",
+    "here",
+    "morgan",
+    "sachs",
+    "say",
+    "stanley",
+    "they",
+    "why"
+   ]
+  },
   "68635ca5dc93": {
    "t": 1797250972.787436,
    "tk": null,
@@ -5619,20 +5596,6 @@
     "point",
     "rages",
     "trump"
-   ]
-  },
-  "76db6afc8089": {
-   "t": 1796931656.63456,
-   "tk": null,
-   "w": [
-    "also",
-    "backstop",
-    "bridge",
-    "credit",
-    "financing",
-    "mulls",
-    "nscale",
-    "nvidia"
    ]
   },
   "77b9bd863b01": {
@@ -7912,20 +7875,6 @@
     "positioned",
     "what",
     "yielding"
-   ]
-  },
-  "c0d91319109c": {
-   "t": 1796931656.63456,
-   "tk": null,
-   "w": [
-    "952",
-    "billion",
-    "briefly",
-    "erases",
-    "huang",
-    "jump",
-    "nvidia",
-    "return"
    ]
   },
   "c140ef64fa98": {
