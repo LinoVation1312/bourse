@@ -984,24 +984,24 @@
  "journal": [],
  "levels": {},
  "modes": {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "scores": {
-   "Banques": -6.5,
-   "Crypto": -24.3,
-   "Cybersécurité": 22.6,
-   "Défense & drones": 12.6,
-   "IA & semi-conducteurs": -18.7,
-   "Logiciels IA": -20.1,
-   "Nucléaire & uranium": -31.4,
-   "Obésité & biotech": 6.3,
-   "Or & métaux précieux": -6.7,
-   "Quantique": -12.7,
-   "Robotique & conduite autonome": -18.7,
-   "Solaire & hydrogène": -26.3,
-   "Spatial": -15.8,
-   "Tech chinoise": -7.9,
-   "Terres rares & lithium": -17.5,
-   "Électricité des data centers": -13.1
+   "Banques": -5.3,
+   "Crypto": -28.5,
+   "Cybersécurité": 16.3,
+   "Défense & drones": 11.3,
+   "IA & semi-conducteurs": -14.3,
+   "Logiciels IA": -21.2,
+   "Nucléaire & uranium": -29.9,
+   "Obésité & biotech": 5.8,
+   "Or & métaux précieux": -6.2,
+   "Quantique": -12.6,
+   "Robotique & conduite autonome": -17.8,
+   "Solaire & hydrogène": -22.3,
+   "Spatial": -13.3,
+   "Tech chinoise": -2.3,
+   "Terres rares & lithium": -16.5,
+   "Électricité des data centers": -11.7
   },
   "top": [
    "Défense & drones"
@@ -1168,7 +1168,6 @@
   "35ac4f51da36": 1796991688.622074,
   "35dd4cabb30d": 1796970119.03879,
   "3609019415b0": 1796913776.763364,
-  "365d862e21d0": 1796887219.207174,
   "366d756e75b6": 1796916600.046374,
   "367453c04fd7": 1796998635.526393,
   "3750b2ffeda2": 1797023139.56486,
@@ -1623,7 +1622,6 @@
   "ee1e177d0984": 1796907672.945785,
   "ee37f390291c": 1796890855.112016,
   "eeacb4c8e0af": 1796996372.513144,
-  "eeb583e52ce6": 1796887219.207174,
   "ef6c0b57de94": 1796941618.105855,
   "efbd9b6b5ebc": 1796925896.223186,
   "f1993759ab87": 1797017882.91242,
@@ -4058,21 +4056,6 @@
     "more",
     "nvidia",
     "salary"
-   ]
-  },
-  "365d862e21d0": {
-   "t": 1796887219.207174,
-   "tk": null,
-   "w": [
-    "egypt",
-    "first",
-    "impact",
-    "inflation",
-    "july",
-    "quickens",
-    "since",
-    "time",
-    "war"
    ]
   },
   "366d756e75b6": {
@@ -10724,19 +10707,6 @@
     "wood"
    ]
   },
-  "eeb583e52ce6": {
-   "t": 1796887219.207174,
-   "tk": null,
-   "w": [
-    "100",
-    "fed",
-    "flat",
-    "ftse",
-    "hike",
-    "rate",
-    "seen"
-   ]
-  },
   "ef6c0b57de94": {
    "t": 1796941618.105855,
    "tk": null,
@@ -11296,7 +11266,7 @@
  },
  "slots": {
   "matin": "2026-11-24",
-  "modes": "2026-12-11",
+  "modes": "2026-12-14",
   "ouverture": "2026-12-11",
   "soir": "2026-12-11"
  },
