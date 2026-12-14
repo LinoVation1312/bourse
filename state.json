@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797265881.224548,
-   "title": "Trump touts tariffs as he sits next to Xi at G20 session.|FJ",
-   "ts": 1797265328.0,
-   "url": "https://t.me/FinancialJuice/153222"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797265881.224548,
-   "title": "Trump on Russia: Just spoke with Putin. Russia agrees to additional ceasefire.|FJ",
-   "ts": 1797265532.0,
-   "url": "https://t.me/FinancialJuice/153225"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797265881.224548,
-   "title": "Perplexity CEO says revenue soaring, latest fundraising includes Nvidia investment (NVDA)",
-   "ts": 1797265214.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeHlfOFBBYUZwV09hWk1EYUVmbXpUeVlfYUU1NEtjLUxGLXdsRDRxMDZpLTEzeDZ2cVNBZzJrWnVMRXpRT0JuVTVfTVFoeG51TlBocEh1bGJva1VMeXRTeU5hYVlhM1JBVUZSY2Z0TXVUVUVLYjE3RUoyV3BUWTVfQU5yZHBpSzZsNGlFU1ZQMTdzUHBDMTl6OFhQX3NZWTdLV2RCbFBsRzRwZFJfWUhka2Vvbk1TSm8tNFE4?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1797265881.224548,
@@ -979,6 +952,33 @@
    "title": "Vietnam Cuts Most Tariffs in New Trade Deal With US",
    "ts": 1797284971.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-14/vietnam-cuts-most-tariffs-in-new-trade-deal-with-us-video"
+  },
+  {
+   "kind": "info",
+   "score": 10,
+   "src": "Around Prague",
+   "t": 1797286416.676483,
+   "title": "Stock Futures Rise Monday After AI Selloff: Oracle, Nvidia and Inflation Data Ahead",
+   "ts": 1797286157.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQThQZkYzbjktZ09QdDlfOWxrVjBhSHoxSERSZjJoQUhoQ0g3LXAwNF83TTJSeEs0Y2FtUDk2T2wtSDJOX0Q5eHoza2tNZVEtZmp5Nm1VdGEtQXhEMVpsZ3YzR1k0N1ozMlNOSm9kVDZjajh6WHBkNTRBbmI0MVUzQ2wwY2kxY1dHR1U1RmtPSDNNMzl5MVJrTmJPSFR1YXdmcnppRXpmS0JrWGNyR09N?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Investor's Business Daily",
+   "t": 1797286416.676483,
+   "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
+   "ts": 1797285960.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaHJlamRpcDRaRjczWllmRjJwY0dmYk9MWnFPTG9jZnZROVBqWWNhWUpHSUh5a2RkdTB3YkNXVjR0ZERFZlUyTmpnQlZsZFlkRlREVHE3c1lSX0gwMTNzanlXeWQ0TUFTbXRJcU5sWW4xNzRFbk1vQXhRTHBnSXVSdFRral9ieS1DVWZkcTNzZ25nc3M?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797286416.676483,
+   "title": "How Nuclear Energy ETFs Fit Into Year-End Tax-Loss Harvesting",
+   "ts": 1797286200.0,
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaHAtLThMeVNQUlRrb2tMM0QwNVJYOHVvN3U4azI1anlfa2t4LWFzYkhra3hOdVZpN1B4Y1pqUmxRX2VIZTNjVXVCVkZ2UmhCX3JJNjVYd3Fzb0w3VHo2TVpOSm5GOWtyUWFXbUx6blRHV0VEY2FFLWNIei03aHJFZGpfLWlVTE81alZKM1NGV3EwLUZva2l6cHpaemZweHhZWTJtMDVERkYzTTVlR1FzUFhIV3lEY3NZdFdQblZQOW5vdG1QUFpIQmhLYmJiSDBPU1ZiWm1TZmFldmVS?oc=5"
   }
  ],
  "journal": [],
@@ -1214,6 +1214,7 @@
   "5ccf70bcb355": 1796985680.685472,
   "5cd529f6fd71": 1797025702.176643,
   "5ce77206f894": 1797285521.458759,
+  "5d0b4a66266b": 1797286416.676483,
   "5dd3d34a247e": 1797000042.851609,
   "5df7a01b3e34": 1796973487.727859,
   "5e0d699521bd": 1797263261.635928,
@@ -1419,9 +1420,9 @@
   "c5430ae3e791": 1797280496.009497,
   "c5737d710588": 1797261394.742656,
   "c5fc96deb51b": 1797017296.936412,
-  "c5fe7aec302e": 1796940181.687879,
   "c6377048513f": 1796980662.395733,
   "c65229b1e15d": 1797010163.247597,
+  "c698576d7cbb": 1797286416.676483,
   "c7c9bd23c216": 1797244669.417831,
   "c81c48172f38": 1796980662.395733,
   "c83e3652dffc": 1797255708.009336,
@@ -1500,6 +1501,7 @@
   "e8eb0c3362f7": 1797004966.954673,
   "e9b1e566ce93": 1797002994.731481,
   "eac074eecb04": 1797006728.523109,
+  "eacf5208af98": 1797286416.676483,
   "ec15be54c804": 1797265881.224548,
   "eccb88045285": 1797021718.815036,
   "ecdd9f0bc8c3": 1797024824.418119,
@@ -1511,7 +1513,6 @@
   "f1993759ab87": 1797017882.91242,
   "f2389edb4712": 1797252800.174967,
   "f253bf20e4d5": 1797260014.847268,
-  "f2833edce2ed": 1796940181.687879,
   "f2d980b93866": 1797238127.261734,
   "f2df162cf24a": 1797244669.417831,
   "f326ad7cef3a": 1797252800.174967,
@@ -1527,7 +1528,6 @@
   "f716c7d84f95": 1797262156.21773,
   "f727925cb5a8": 1797018752.370087,
   "f7851eed4938": 1797006728.523109,
-  "f7b15f8d2b89": 1796940181.687879,
   "f7c55a807cca": 1796985127.633471,
   "f910a3d90dc2": 1797283184.295357,
   "f95f7ecbf0d5": 1797247702.911629,
@@ -4728,6 +4728,21 @@
     "signs"
    ]
   },
+  "5d0b4a66266b": {
+   "t": 1797286416.676483,
+   "tk": null,
+   "w": [
+    "ahead",
+    "data",
+    "futures",
+    "inflation",
+    "monday",
+    "nvidia",
+    "oracle",
+    "rise",
+    "selloff"
+   ]
+  },
   "5dd3d34a247e": {
    "t": 1797000042.851609,
    "tk": "NVDA",
@@ -7800,22 +7815,6 @@
     "when"
    ]
   },
-  "c5fe7aec302e": {
-   "t": 1796940181.687879,
-   "tk": null,
-   "w": [
-    "1",
-    "595",
-    "dow",
-    "fears",
-    "financing",
-    "inflation",
-    "jones",
-    "plunges",
-    "points",
-    "weigh"
-   ]
-  },
   "c6377048513f": {
    "t": 1796980662.395733,
    "tk": null,
@@ -7845,6 +7844,22 @@
     "set",
     "spacex",
     "trump"
+   ]
+  },
+  "c698576d7cbb": {
+   "t": 1797286416.676483,
+   "tk": null,
+   "w": [
+    "end",
+    "energy",
+    "etfs",
+    "fit",
+    "harvesting",
+    "how",
+    "loss",
+    "nuclear",
+    "tax",
+    "year"
    ]
   },
   "c7c9bd23c216": {
@@ -8952,6 +8967,28 @@
     "tries"
    ]
   },
+  "eacf5208af98": {
+   "t": 1797286416.676483,
+   "tk": null,
+   "w": [
+    "500",
+    "anthropic",
+    "but",
+    "climbs",
+    "dow",
+    "earnings",
+    "futures",
+    "jones",
+    "nasdaq",
+    "nvidia",
+    "off",
+    "oracle",
+    "rally",
+    "sell",
+    "spacex",
+    "tesla"
+   ]
+  },
   "ec15be54c804": {
    "t": 1797265881.224548,
    "tk": null,
@@ -9108,22 +9145,6 @@
     "hsbc",
     "oppenheimer",
     "optimism"
-   ]
-  },
-  "f2833edce2ed": {
-   "t": 1796940181.687879,
-   "tk": null,
-   "w": [
-    "105",
-    "aid",
-    "approves",
-    "board",
-    "executive",
-    "financial",
-    "imf",
-    "million",
-    "nepal",
-    "urgent"
    ]
   },
   "f2d980b93866": {
@@ -9341,21 +9362,6 @@
     "week",
     "weigh",
     "worries"
-   ]
-  },
-  "f7b15f8d2b89": {
-   "t": 1796940181.687879,
-   "tk": null,
-   "w": [
-    "angst",
-    "around",
-    "back",
-    "cpi",
-    "creeps",
-    "fed",
-    "path",
-    "resumes",
-    "rout"
    ]
   },
   "f7c55a807cca": {
