@@ -265,15 +265,6 @@
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797016741.326097,
-   "title": "Fed's Waller: Can't assume more supply shocks won't emerge; 'looking through' individual supply shocks assumes no further shocks will arrive, could put inflation expectations at risk.|FJ",
-   "ts": 1797016593.0,
-   "url": "https://t.me/FinancialJuice/152977"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797016741.326097,
    "title": "Fed's Waller: Need to see inflation declines sticking before cuts.|FJ",
    "ts": 1797016500.0,
    "url": "https://t.me/FinancialJuice/152973"
@@ -979,6 +970,15 @@
    "title": "Meta, Microsoft Suffer Outages Across Services",
    "ts": 1797237420.0,
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Invezz",
+   "t": 1797240460.387053,
+   "title": "Anthropic stock drops 4% overnight: will a $37 billion unlock trigger a crash?",
+   "ts": 1797239673.0,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbWxjb2xHS2EwRkhDaGRtaFBvOGlEX1A0cER1MUdxdFhHZlVIUm1DSnpFOFo1TkVTLUZtNFhkdXhVS0Z0WE40VnRRbVBOVXB4a1lkMTRTMjVnVkNJWkZuOXZnaXlNTmptQnozaDZIYUJuNWVmUDRBNmNYVFZ1T2VGN0pTTlhjQ0k?oc=5"
   }
  ],
  "journal": [],
@@ -1143,7 +1143,6 @@
   "2b05492fca23": 1796984408.358318,
   "2b62d0291b2a": 1796901503.456533,
   "2be693ada92a": 1796920299.856689,
-  "2c3558f2deaa": 1796894504.195628,
   "2c89561d3ca5": 1796996372.513144,
   "2d543ea843b1": 1796928437.565915,
   "2f01028ec238": 1796970119.03879,
@@ -1434,6 +1433,7 @@
   "ab5f928223cd": 1797018752.370087,
   "ab7cfd41e7ed": 1796926918.180058,
   "ab836f249ce0": 1797000478.062952,
+  "abc5392514dc": 1797240460.387053,
   "ac1305f497c6": 1796910076.331013,
   "ac21227a1352": 1796916034.401202,
   "ac7bc1430353": 1796994911.835534,
@@ -3636,23 +3636,6 @@
     "semiconductor",
     "top",
     "upgrade"
-   ]
-  },
-  "2c3558f2deaa": {
-   "t": 1796894504.195628,
-   "tk": null,
-   "w": [
-    "119",
-    "76",
-    "already",
-    "beats",
-    "caps",
-    "climbing",
-    "earnings",
-    "have",
-    "picked",
-    "small",
-    "these"
    ]
   },
   "2c89561d3ca5": {
@@ -7979,6 +7962,22 @@
     "stalled",
     "way",
     "wrong"
+   ]
+  },
+  "abc5392514dc": {
+   "t": 1797240460.387053,
+   "tk": null,
+   "w": [
+    "37",
+    "4",
+    "anthropic",
+    "billion",
+    "crash",
+    "drops",
+    "overnight",
+    "trigger",
+    "unlock",
+    "will"
    ]
   },
   "ac1305f497c6": {
