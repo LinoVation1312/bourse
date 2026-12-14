@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797018752.370087,
-   "title": "Nvidia Stock Hits a 2026 Low as Nearly $2.8 Trillion Vanishes Since October",
-   "ts": 1797015600.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORjIteUVTMVVVQ0ZPNnlEdFFNVEdPZTJJZGU5RDRETE9Iemw1U25uMmdsdlZUa2FEcTQ0ZUxhUXhLcldHTkxVWUVDamE4YklOOXJFT2JnUzlBMm5oWlBEd0hnenNsS1VoeDJJU3ZwVExsM3dXMk1pR0dCUGVLbFNFeUgwNmZqSDFwM3RzX3Z2MUJYMVVjdEE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "BFM",
-   "t": 1797018752.370087,
-   "title": "Même à Wall Street les diplômés des meilleures écoles ne sont plus à l’abri de l’IA: Goldman Sachs envisage de réduire de 10% ses embauches de jeunes banquiers",
-   "ts": 1797018067.0,
-   "url": "https://www.bfmtv.com/economie/emploi/fini-les-recrutements-et-les-stages-pour-les-jeunes-diplomes-goldman-sachs-pourrait-reduire-ses-embauches-face-aux-gains-de-productivite-permis-par-l-ia_AN-202612110807.html"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "CNBC",
    "t": 1797019131.575156,
@@ -979,6 +961,24 @@
    "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
    "ts": 1797247320.0,
    "url": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Vietnam.vn",
+   "t": 1797248354.569916,
+   "title": "Stock market liquidity in December decreased by more than 60% compared to the peak at the beginning of the year, MBS points to the lag in cash flow from interest rates.",
+   "ts": 1797245955.0,
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNblFvdm12RkxmaWZnNTdySTJvcWpLcHRBQXRTVjFIZWlnTG1KYi1UQVotN3RyZHVRS1pSczJwaE5vSGhyNWplOGdFY2hRc21YSE1mYXVLRDdOUjQ5WFRHQ2xVNnBEWmtqb0dUUndQYzVvMUZ5QUJnb2hrX2h5NmcyYnlGVU9GSWdOS2tfMHV3VXRYXzYzdnpadWs5ZG1JR3F4Z1FGSkVNWTlqcWRLaF9sNHBEQTFoZm1uZFVva2YxRW93X1BYSTJqT3N3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "marketscreener.com",
+   "t": 1797248354.569916,
+   "title": "US Equity Investors to Focus on Oracle, Micron Technology's Earnings, Secretary Lutnick's Testimony on Nvidia This Week",
+   "ts": 1797247635.0,
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMC1jWk5qMXRsUTZzRllqX0ltWFIzNDdsd0V2bE4wWjZ0TGx5c1JMaHZsQUpUY25aWkZZVDEySmpadjZMcmR6cmN5UUJ5M0RYTW5xd0ZVN1ljMXZ2Z04wMDNQQnlHSE5xZUM5M0t2blVGNkk3dTFfZXdVTjV6N0lYdi11Q1ZfdVNjSTRqRWtNaE5IMmtUUnF0OXJOS1FYLUZlZjFpS2kzYmJaWGNoeV8wUG9ZOXozSzhiMGxOZ2ZiSXRocjVtUkM1em8zMGJ4LWRtVEI1bF95X1M0ZkpQaGRCM2lEZWc?oc=5"
   }
  ],
  "journal": [],
@@ -1067,7 +1067,6 @@
   "110aedc037d9": 1796990368.542174,
   "11e5a70f0e66": 1796970119.03879,
   "11f1e9d93340": 1796989955.138221,
-  "12398c1b9f3a": 1796902199.170531,
   "129041708a87": 1796975313.293692,
   "13bd8ef60ad1": 1797022135.80063,
   "141bd227c2de": 1797002994.731481,
@@ -1167,7 +1166,6 @@
   "38d4ecc900db": 1796938311.493186,
   "39083ddc7d93": 1796925339.161734,
   "394a3208017d": 1796938311.493186,
-  "398508a8c140": 1796902199.170531,
   "398994c465ae": 1796926918.180058,
   "39c513f3f1a4": 1796929307.191961,
   "39d16dc98878": 1796999379.780604,
@@ -1240,6 +1238,7 @@
   "551addd235a4": 1796992718.225479,
   "55b8669c1499": 1796935043.854364,
   "57086e70129e": 1796933127.292036,
+  "5774b0076457": 1797248354.569916,
   "57b6ca8910aa": 1796977395.375637,
   "581e063a3ab0": 1796909418.591906,
   "583ab53129b8": 1796935489.478822,
@@ -1313,6 +1312,7 @@
   "7a31588665fb": 1797000914.559362,
   "7aaa9e015c5e": 1796995691.39501,
   "7b443da3b421": 1797004966.954673,
+  "7b79a510414b": 1797248354.569916,
   "7b9268091692": 1796916600.046374,
   "7b93182d7195": 1797007373.950651,
   "7be262475872": 1797004966.954673,
@@ -2503,25 +2503,6 @@
     "shifts",
     "slide",
     "war"
-   ]
-  },
-  "12398c1b9f3a": {
-   "t": 1796902199.170531,
-   "tk": null,
-   "w": [
-    "5",
-    "adobe",
-    "annual",
-    "expectations",
-    "fall",
-    "fy2027",
-    "guidance",
-    "misses",
-    "more",
-    "outlook",
-    "recurring",
-    "revenue",
-    "trails"
    ]
   },
   "129041708a87": {
@@ -3968,21 +3949,6 @@
     "nvidia"
    ]
   },
-  "398508a8c140": {
-   "t": 1796902199.170531,
-   "tk": null,
-   "w": [
-    "deepseek",
-    "inflation",
-    "ipo",
-    "know",
-    "more",
-    "need",
-    "neocloud",
-    "risks",
-    "yips"
-   ]
-  },
   "398994c465ae": {
    "t": 1796926918.180058,
    "tk": null,
@@ -5079,6 +5045,24 @@
     "math",
     "november",
     "spx"
+   ]
+  },
+  "5774b0076457": {
+   "t": 1797248354.569916,
+   "tk": null,
+   "w": [
+    "earnings",
+    "equity",
+    "focus",
+    "investors",
+    "lutnick",
+    "micron",
+    "nvidia",
+    "oracle",
+    "secretary",
+    "technology",
+    "testimony",
+    "week"
    ]
   },
   "57b6ca8910aa": {
@@ -6196,6 +6180,29 @@
     "stabilization",
     "ual",
     "united"
+   ]
+  },
+  "7b79a510414b": {
+   "t": 1797248354.569916,
+   "tk": null,
+   "w": [
+    "60",
+    "beginning",
+    "cash",
+    "compared",
+    "december",
+    "decreased",
+    "flow",
+    "interest",
+    "lag",
+    "liquidity",
+    "market",
+    "mbs",
+    "more",
+    "peak",
+    "points",
+    "rates",
+    "year"
    ]
   },
   "7b9268091692": {
