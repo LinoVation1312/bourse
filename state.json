@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "pos",
-   "score": 4,
-   "src": "Investor's Business Daily",
-   "t": 1797256576.282411,
-   "title": "Copa Holdings In Buy Zone After Airline Stocks Surge On Oil Prices",
-   "ts": 1797256200.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGZ4SEozZWgwQWk5RFFyeVctWHVHVDNUZGlMRmZraDJnblctVUt1QnNZaDJsZHgyTjBER3FEU080eG54RjZlaHZXNEpnQjVVRlZ2XzM2eGo5V2hPS3hnMWlYWFFuOWtMQlBvNGlhWm4yN012OWtSU2RYLXVpbHlvSXhOS1BRRjJpNjEwWVExTFdYdGtTQ0xabDFNbFFwaWxZSG1OaHFB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797256576.282411,
-   "title": "St. Louis Fed's Musalem says a 'few' more rate hikes are needed",
-   "ts": 1797256110.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQlBYWXM5RlBuVlNFZVRaMG1INmNBREppbXNKWHJxcTZkZE03X29ZUzRlSEFJOWY5a1JLM0lqeVNDaHFWQkVXY3prNzdHTUt5M2ZRS1BXRHlQR0xSYk1sT2tQd1dDLUhUT0JwekRDc1B4VEpFTnBZaTNVb0ozSGtkSVRqd1dMbF9jZ0VQaWZzTEwwSEFwQ3d2S3FqYnQ0QQ?oc=5"
-  },
-  {
-   "kind": "pos",
    "score": 5,
    "src": "Invezz",
    "t": 1797257316.78288,
@@ -979,6 +961,24 @@
    "title": "The CMA orders Meta to allow rival AI agents access to WhatsApp $META|FJ",
    "ts": 1797271970.0,
    "url": "https://t.me/FinancialJuice/153271"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797273336.279095,
+   "title": "Oracle Faces a Brutal Year as Shares Tumble 49%, Dan Ives Sounds the Alarm",
+   "ts": 1797271382.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY2loSUlNYW5ObnpqdTVJUnBrZVdLWng1YmlDTHNzcEJTN3UxQjBRZlp3dy1HbzNhQ2FEV1dnaUY1clZjUDhPRFlGUnY0MDBYOVozSEdaUTdaVkpPNXd5TTYtZ3VVRmRFaHB2ZE54dEc4M1FUM2tBRmkwNHNKYjllZHdrUnZubnZkZV9PdFZmTEhNcmdqM1FHZzA5MVl1TUE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797273336.279095,
+   "title": "Boeing Slides 5% to a New 52-Week Low as a GE Engine Fix Raises Fresh Fears of Another 777X Delay, Leaving Shares Down 30% This Year",
+   "ts": 1797271371.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd3BhRFpMaGdKMk01Mnh1THhFOHlWOW5VN1IwelVfRUowdUFpMVRxUlViTVgwb0tleUwzeEZELXlhRVBtRGY2Q0VrM0NsRm53MkJDNTBlX1NRbGRXcXJMSm4zZVhJR1NTd3d0bjA2MFZfamQ4cGJQam9KanJDUXgtSGpPNFl6cDVqUGVRNjZtT1lfUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1083,7 +1083,6 @@
   "1a36f3cb090c": 1797000478.062952,
   "1a6551051732": 1797265881.224548,
   "1a78897e05d7": 1797004966.954673,
-  "1a7dbb376acb": 1796926918.180058,
   "1b8c934782b0": 1796941618.105855,
   "1bca83017d19": 1796983618.148315,
   "1c75d763fb0e": 1796938822.442275,
@@ -1097,13 +1096,11 @@
   "21329d7f7a64": 1796978753.007029,
   "2176385d17b3": 1796992718.225479,
   "2227172a6ffb": 1796994911.835534,
-  "222ee70db2be": 1796926918.180058,
   "22bc54b3de03": 1797262156.21773,
   "22c7187b53bf": 1797004966.954673,
   "231d990935bc": 1796931656.63456,
   "2361877ea1d7": 1797008982.507658,
   "23bc4b08a459": 1797272466.321692,
-  "2415e73b9ee7": 1796926918.180058,
   "2481a39cf684": 1797014594.73968,
   "2496d3718398": 1797241911.885164,
   "2542eaf13529": 1796938311.493186,
@@ -1153,7 +1150,6 @@
   "390a2f82f471": 1797265138.193831,
   "3923b289445a": 1797264177.984787,
   "394a3208017d": 1796938311.493186,
-  "398994c465ae": 1796926918.180058,
   "39c513f3f1a4": 1796929307.191961,
   "39d16dc98878": 1796999379.780604,
   "3a674602afa6": 1797261394.742656,
@@ -1361,6 +1357,7 @@
   "95954a49aa91": 1797266854.120751,
   "95e804f84cc6": 1797014594.73968,
   "964aca07fae5": 1796933894.093077,
+  "96953066a39a": 1797273336.279095,
   "96ce72507f00": 1797265881.224548,
   "9794cb760d98": 1796928437.565915,
   "987bdb7d0119": 1796992718.225479,
@@ -1395,7 +1392,6 @@
   "aad5b5065a5a": 1797013118.568981,
   "aae84f03c21f": 1796983618.148315,
   "ab5f928223cd": 1797018752.370087,
-  "ab7cfd41e7ed": 1796926918.180058,
   "ab836f249ce0": 1797000478.062952,
   "abc5392514dc": 1797240460.387053,
   "ac7bc1430353": 1796994911.835534,
@@ -1486,6 +1482,7 @@
   "cdac364b3d69": 1797258160.889316,
   "cdcbc6a08a06": 1796930074.099285,
   "ce0f18e8629d": 1796931137.370469,
+  "d05424d6fa15": 1797273336.279095,
   "d0ac203564e8": 1797268490.150882,
   "d12ff0c37073": 1796941618.105855,
   "d1f93a2571d3": 1796979616.218487,
@@ -1580,7 +1577,6 @@
   "f7851eed4938": 1797006728.523109,
   "f7b15f8d2b89": 1796940181.687879,
   "f7c55a807cca": 1796985127.633471,
-  "f938759f04be": 1796926918.180058,
   "f9553b3e64db": 1796928864.932335,
   "f95f7ecbf0d5": 1797247702.911629,
   "f96f49f04ef5": 1796986138.812656,
@@ -2645,21 +2641,6 @@
     "yet"
    ]
   },
-  "1a7dbb376acb": {
-   "t": 1796926918.180058,
-   "tk": null,
-   "w": [
-    "7",
-    "broad",
-    "corning",
-    "glw",
-    "market",
-    "nyse",
-    "off",
-    "sell",
-    "slides"
-   ]
-  },
   "1b8c934782b0": {
    "t": 1796941618.105855,
    "tk": null,
@@ -2917,21 +2898,6 @@
     "orders",
     "rival",
     "whatsapp"
-   ]
-  },
-  "2415e73b9ee7": {
-   "t": 1796926918.180058,
-   "tk": null,
-   "w": [
-    "1",
-    "2027",
-    "apple",
-    "avoid",
-    "buy",
-    "nvidia",
-    "other",
-    "street",
-    "wall"
    ]
   },
   "2481a39cf684": {
@@ -3688,25 +3654,6 @@
     "meta",
     "microsoft",
     "outages"
-   ]
-  },
-  "398994c465ae": {
-   "t": 1796926918.180058,
-   "tk": null,
-   "w": [
-    "24",
-    "52",
-    "7",
-    "89",
-    "ast",
-    "fall",
-    "fed",
-    "hikes",
-    "off",
-    "rates",
-    "sell",
-    "spacemobile",
-    "tech"
    ]
   },
   "39c513f3f1a4": {
@@ -7005,6 +6952,22 @@
     "wall"
    ]
   },
+  "96953066a39a": {
+   "t": 1797273336.279095,
+   "tk": null,
+   "w": [
+    "49",
+    "alarm",
+    "brutal",
+    "dan",
+    "faces",
+    "ives",
+    "oracle",
+    "sounds",
+    "tumble",
+    "year"
+   ]
+  },
   "9794cb760d98": {
    "t": 1796928437.565915,
    "tk": null,
@@ -7482,23 +7445,6 @@
     "since",
     "trillion",
     "vanishes"
-   ]
-  },
-  "ab7cfd41e7ed": {
-   "t": 1796926918.180058,
-   "tk": null,
-   "w": [
-    "10",
-    "6",
-    "caterpillar",
-    "data",
-    "dec",
-    "falls",
-    "inflation",
-    "market",
-    "markets",
-    "midday",
-    "slide"
    ]
   },
   "ab836f249ce0": {
@@ -8786,6 +8732,29 @@
     "points",
     "raises",
     "rates"
+   ]
+  },
+  "d05424d6fa15": {
+   "t": 1797273336.279095,
+   "tk": null,
+   "w": [
+    "30",
+    "5",
+    "52",
+    "777x",
+    "another",
+    "boeing",
+    "delay",
+    "engine",
+    "fears",
+    "fix",
+    "fresh",
+    "leaving",
+    "low",
+    "raises",
+    "slides",
+    "week",
+    "year"
    ]
   },
   "d0ac203564e8": {
@@ -10148,17 +10117,6 @@
     "tumble"
    ]
   },
-  "f938759f04be": {
-   "t": 1796926918.180058,
-   "tk": null,
-   "w": [
-    "1",
-    "ciena",
-    "gold",
-    "results",
-    "tumble"
-   ]
-  },
   "f9553b3e64db": {
    "t": 1796928864.932335,
    "tk": null,
@@ -10530,7 +10488,7 @@
  "offset": 125508288,
  "positions": {},
  "sent": {
-  "flash|CSIQ": "2026-12-14T15:40:18+00:00",
+  "flash|CSIQ": "2026-12-14T18:35:36+00:00",
   "flash|GC=F": "2026-12-09T19:27:00+00:00",
   "flash|NVDA": "2026-12-10T15:39:38+00:00",
   "flash|QBTS": "2026-12-04T20:11:35+00:00",
