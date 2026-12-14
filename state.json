@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "CNBC Monde",
-   "t": 1797245103.988171,
-   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-   "ts": 1797244646.0,
-   "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1797245926.14209,
-   "title": "Cooling Inflation Key for Europe Markets, Goldman’s Bell Says",
-   "ts": 1797245689.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-14/cooling-inflation-key-for-europe-markets-goldman-s-bell-video"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "www.marketscreener.com",
-   "t": 1797245926.14209,
-   "title": "STIC Investments, Inc. signed a stock purchase agreement to acquire 37.16% stake in Eusu Holdings Co., Ltd. from Choi Eun-young, Cho Yu-kyung, and Cho Yu-hong for approximately KRW 130 billion.",
-   "ts": 1797244937.0,
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTUhqdTJPay05aEpSa2UwSFZDWk9kX0xYOHAwUWNpcE45RGczX3JHT3pmYm5pYXBKaGNxRGpKQURWanZXNFk2OTJ1b1IyTXNMOXFITTlQTVdoTXZMSUprMEw2VnhQdzY5ejZjdUpod3JDUHFCUkRGTlg1aHoyU0k0RGxKQmRxUlljTU4xbkp5VWRQbWl4a3ZCeWFjSnJDS0tmSVpyUEowVGRlV3ZBMGc3Nnl0VXhIVmc1LV9maWZHdnp1Q2JOQUcwUTdGUllxMTRkQ3dsNFNGMTUtV1ZCZkNGemRyVkI?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Bloomberg",
-   "t": 1797246946.368636,
-   "title": "Wall Street Eyes OpenAI IPO After US Listings Hit $258 Billion Record",
-   "ts": 1797246000.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-eyes-openai-ipo-after-us-listings-hit-258-billion-record"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "BigGo Finance",
    "t": 1797246946.368636,
@@ -979,6 +943,42 @@
    "title": "W. P. Carey: Fed Rate Hike Triggers Richer Upside And Income Story - Reiterate Buy (WPC)",
    "ts": 1797262208.0,
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeU93eUJoaVUwQTMxU2dBQWt0UDdIUl9pOHpYcUtNa1VCYWtsS2kwUVE5OHFDSU1va2lHS09JY2xQZmIyemlmZFRFMW9HVHltaEhwVGVCOWdQUXg4LUJyaWNJb0gtSkJUeXFFWEJtRzgzdy12YjJuSklXQmh0bmRJUHQ0N1Q3UjE1a0pNczItbC1iWXBNYmVBV05MdHdQM2JCbWs3akpvNG9QbU53azExOTFjTkNYTHo2QkE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "BBC",
+   "t": 1797263261.635928,
+   "title": "Trade wars, real wars and the economics of the G20",
+   "ts": 1797263095.0,
+   "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797263261.635928,
+   "title": "Oruka Therapeutics soars 23% on positive one-year psoriasis data (ORKA)",
+   "ts": 1797262544.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY3hWaXFSbktjaUZiSkJ4bnNIcEd6eFZ5SFhEdjk0SHYwZjQxeHc4anRsLVNTb2tGb2lwcS1nZXNJa1RaM2VZNG5zYkFyOUhFZGl0R2gtS1J2OWhiLUxIanNZVVltY2pMWGRnTHo2YVNzMG9vbF9EcUpURHRfVTZLNHRsZkNIWktwb2cxLXVDR2x6cnpfazU5WVJZLWVrcDRUUE1N?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797263261.635928,
+   "title": "Billionaire Henry Kravis’ KKR Reported a $5 Billion 13F Portfolio, Down 11.8%, With BrightSpring Health and Henry Schein on Top",
+   "ts": 1797262314.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMzVySXh5ZllidzBSbU5fYUI2UVVHY0g4S1I5emhtRVN4Njh3M0E2ZFI2aXpsdkNwQWxJNWprN0Uyc1NEOTM1eVVaTVR3X0sybUVyV2dMc1hOTUdDcHNTWHd6ZWJ2SnhaaHlJRjVhU1dRaFd4Ujl4NEtRS3dZbF9MbGVkckZjMGhzWlJDSTZLNXFSeVhqcXZSMnRmbHY3WWtiWXY3Uw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1797263261.635928,
+   "title": "Nasdaq climbs nearly 1% as tech stocks rebound from last week’s rout, led by Anthropic: Live updates",
+   "ts": 1797262042.0,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjM2tpaTFfbndoRkc0Yzk5dXp2elo2NmtDSUdPaVJLZTliOHphc25XLVRkMl9qMzduYkMtMXhkQmxORE9yd0xqRk1sLVFaN2Ryel9JN3hUNi05b2xEWFhxWXUyTS1lRzBkeGVGSnBYdHd3bHE1Ynpj0gF8QVVfeXFMUFJBdHR4aVVhZ1REZEN0WjRQUVUyMExIanU5ZUNvRFBTZVpzN1JveG5FX0xrRXJHel83OHZsNEhWY21ZSk5qcjZLOHFvWFZ1NHd0Q1poaXJOY0NCckVvZklDQnh1ZGh5OGwwczlYbks3WnA0b3ZoT3NpMDdsZg?oc=5"
   }
  ],
  "journal": [],
@@ -1028,7 +1028,6 @@
   "02de5df65b3c": 1796932116.486453,
   "02e5423f484e": 1797250972.787436,
   "02e73faa6f1a": 1797007373.950651,
-  "039fa8b28e80": 1796917585.11023,
   "0407a67bd32e": 1796977395.375637,
   "044c47e5a30c": 1796977395.375637,
   "047d08a4d852": 1797228455.460941,
@@ -1159,6 +1158,7 @@
   "3ab62dc3ea4b": 1797262156.21773,
   "3b716bbd8b44": 1796991688.622074,
   "3b8e67539ca8": 1797235135.102801,
+  "3ba2ad41c11c": 1797263261.635928,
   "3badacc0fecf": 1797010163.247597,
   "3bdfe4eac82f": 1796919610.738579,
   "3bf0bdf9158f": 1797009564.926696,
@@ -1243,12 +1243,12 @@
   "5d2f5849fa6b": 1796937227.68124,
   "5dd3d34a247e": 1797000042.851609,
   "5df7a01b3e34": 1796973487.727859,
+  "5e0d699521bd": 1797263261.635928,
   "5e627a518974": 1797252800.174967,
   "5e6e36edc55f": 1797250972.787436,
   "5ef814c8f047": 1796932116.486453,
   "5f8e0677d9a9": 1797258160.889316,
   "5fd333757f71": 1797256576.282411,
-  "600e85de2f83": 1796917585.11023,
   "6128d664e723": 1797262156.21773,
   "61bf26d5b9df": 1796929307.191961,
   "6337b67b86a4": 1796935923.715988,
@@ -1360,7 +1360,6 @@
   "95e804f84cc6": 1797014594.73968,
   "964aca07fae5": 1796933894.093077,
   "9794cb760d98": 1796928437.565915,
-  "9845a834d460": 1796917585.11023,
   "987bdb7d0119": 1796992718.225479,
   "98a967b0e3be": 1796928864.932335,
   "9a07c4383909": 1797013118.568981,
@@ -1428,6 +1427,7 @@
   "b94756e85c05": 1797000914.559362,
   "ba3088f35f88": 1797002281.636215,
   "ba50eb2d406b": 1796991688.622074,
+  "ba7d6a2c2889": 1797263261.635928,
   "babe7097b998": 1796924923.724471,
   "baf084cee9ca": 1797024824.418119,
   "bb3f6a45b0f2": 1797261394.742656,
@@ -1469,7 +1469,6 @@
   "c841ee85c0b7": 1796939713.95455,
   "c85675c65fe5": 1796971527.811411,
   "c89098b08d49": 1796978165.561864,
-  "c90c6045ab59": 1796917585.11023,
   "c91971a06096": 1796928864.932335,
   "c934a1e310a3": 1797007373.950651,
   "c9ce46a56fd0": 1796928437.565915,
@@ -1590,6 +1589,7 @@
   "fc15d62e8c06": 1796925896.223186,
   "fc1f0554801a": 1796994911.835534,
   "fcab45c665ea": 1797244669.417831,
+  "fcc06454f9c1": 1797263261.635928,
   "fcc31525bcbe": 1797248763.363413,
   "fcc43f38fb70": 1796988568.219816,
   "fd2e237dea09": 1797261394.742656,
@@ -1891,20 +1891,6 @@
     "shift",
     "supply",
     "weakened"
-   ]
-  },
-  "039fa8b28e80": {
-   "t": 1796917585.11023,
-   "tk": null,
-   "w": [
-    "11",
-    "13",
-    "bankruptcy",
-    "chapter",
-    "drops",
-    "filing",
-    "group",
-    "livewire"
    ]
   },
   "044c47e5a30c": {
@@ -3834,6 +3820,22 @@
     "world"
    ]
   },
+  "3ba2ad41c11c": {
+   "t": 1797263261.635928,
+   "tk": null,
+   "w": [
+    "23",
+    "data",
+    "one",
+    "orka",
+    "oruka",
+    "positive",
+    "psoriasis",
+    "soars",
+    "therapeutics",
+    "year"
+   ]
+  },
   "3badacc0fecf": {
    "t": 1797010163.247597,
    "tk": null,
@@ -5162,6 +5164,25 @@
     "sends",
     "surge",
     "tech"
+   ]
+  },
+  "5e0d699521bd": {
+   "t": 1797263261.635928,
+   "tk": null,
+   "w": [
+    "1",
+    "anthropic",
+    "climbs",
+    "last",
+    "led",
+    "live",
+    "nasdaq",
+    "nearly",
+    "rebound",
+    "rout",
+    "tech",
+    "updates",
+    "week"
    ]
   },
   "5e627a518974": {
@@ -6972,20 +6993,6 @@
     "valuation"
    ]
   },
-  "9845a834d460": {
-   "t": 1796917585.11023,
-   "tk": null,
-   "w": [
-    "36",
-    "extending",
-    "forge",
-    "gains",
-    "nano",
-    "previous",
-    "session",
-    "surges"
-   ]
-  },
   "987bdb7d0119": {
    "t": 1796992718.225479,
    "tk": null,
@@ -7944,6 +7951,27 @@
     "worried"
    ]
   },
+  "ba7d6a2c2889": {
+   "t": 1797263261.635928,
+   "tk": null,
+   "w": [
+    "11",
+    "13f",
+    "5",
+    "8",
+    "billion",
+    "billionaire",
+    "brightspring",
+    "health",
+    "henry",
+    "kkr",
+    "kravis",
+    "portfolio",
+    "reported",
+    "schein",
+    "top"
+   ]
+  },
   "babe7097b998": {
    "t": 1796924923.724471,
    "tk": null,
@@ -8560,22 +8588,6 @@
     "rate",
     "recession",
     "sounds"
-   ]
-  },
-  "c90c6045ab59": {
-   "t": 1796917585.11023,
-   "tk": null,
-   "w": [
-    "20",
-    "bets",
-    "cements",
-    "cpi",
-    "dollar",
-    "high",
-    "hike",
-    "month",
-    "rallies",
-    "rate"
    ]
   },
   "c91971a06096": {
@@ -10280,6 +10292,17 @@
     "rashtriya",
     "today",
     "what"
+   ]
+  },
+  "fcc06454f9c1": {
+   "t": 1797263261.635928,
+   "tk": null,
+   "w": [
+    "economics",
+    "g20",
+    "real",
+    "trade",
+    "wars"
    ]
   },
   "fcc31525bcbe": {
