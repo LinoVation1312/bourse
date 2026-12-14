@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797265881.224548,
-   "title": "Quantum eMotion advances 16%, extending its one-month gain (QNC)",
-   "ts": 1797265126.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYmR5RVFKc2V5VFJ2RC11WTFGRjUxRWtGUEZrWVo1NjZZLXhUUDlhdDNxMVJpRVZoZ1FGY1o1c3prT0NxMTg5M1V6Q1laUjJuWjlTZC1CN0FyeWpfZWVFSmpHbHdsWjZXb1FmeFFubmJLcERYX2RudjRGcllvWV9FZkZHOGNybWhNQllDZUcxbWI2bm9XYjlpNGJ3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797265881.224548,
-   "title": "SELLAS Life Sciences drops 10% as preliminary Phase 2 data show 89% response rate (SLS)",
-   "ts": 1797265171.0,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdXN5b21pR2ZSdWhWcjdhOEJTa3pvek1HZTZ0QzVVSkFRUUI3VjBpQ2o3eklTR1NNdFJVLTZVdVJpa0ozNGxzMVZ6MVl4d1RrSDlyVVhUNnNvX2EwdndUWm81N3pJTGN6Uk9Bc1pIWUppZzBETi1IZ090VlFjQTZmcXpvZF90UllpTzZ2Rkc3UXZVWlByUmZNaWpkamp5cmNvRk5iYVFiR1hZOEwyUlE3YV8wVURPa3B4SGhLZlVfTHlTOVpxNXMw?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +961,24 @@
    "title": "How Nuclear Energy ETFs Fit Into Year-End Tax-Loss Harvesting",
    "ts": 1797286200.0,
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaHAtLThMeVNQUlRrb2tMM0QwNVJYOHVvN3U4azI1anlfa2t4LWFzYkhra3hOdVZpN1B4Y1pqUmxRX2VIZTNjVXVCVkZ2UmhCX3JJNjVYd3Fzb0w3VHo2TVpOSm5GOWtyUWFXbUx6blRHV0VEY2FFLWNIei03aHJFZGpfLWlVTE81alZKM1NGV3EwLUZva2l6cHpaemZweHhZWTJtMDVERkYzTTVlR1FzUFhIV3lEY3NZdFdQblZQOW5vdG1QUFpIQmhLYmJiSDBPU1ZiWm1TZmFldmVS?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797287045.336532,
+   "title": "Trump approval steady at 32% for sixth consecutive time: source Ipsos poll|FJ",
+   "ts": 1797286428.0,
+   "url": "https://t.me/FinancialJuice/153337"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Crypto Briefing",
+   "t": 1797287045.336532,
+   "title": "Coinbase’s tokenized Nvidia stock leads DeFi deposit growth, Token Terminal data shows",
+   "ts": 1797286642.0,
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RNU1Fak9TOFpqaWpLemNINHctaklnZDlFU2FnUnJSaENKX0lQRkJvekZTTDNZYXRFTnZ3NUt6cHhwX1p3c1RLNEtmQzh5VkRBYlAzcUJ0NXQ2TW9LN0dlSTZrM0dLVm5BVnZiYWptUWMwb0E3aG11R3BCbHE?oc=5"
   }
  ],
  "journal": [],
@@ -1020,6 +1020,7 @@
   "01a6182469fc": 1797255708.009336,
   "01dbd04e2279": 1797230444.696553,
   "01dc4e4caf49": 1797015453.636529,
+  "020f02e6fb23": 1797287045.336532,
   "020f50ac9174": 1796997258.171237,
   "02538747952a": 1796998635.526393,
   "02582d00b07d": 1797272466.321692,
@@ -1167,7 +1168,6 @@
   "465284c32b5c": 1797005953.932264,
   "46842b66ed64": 1797237455.693062,
   "4689dce42adf": 1797265138.193831,
-  "469114f01f02": 1796940996.323576,
   "46a7fdabc403": 1796977395.375637,
   "46b881c6a18b": 1797022135.80063,
   "471d3403bafc": 1797013981.615881,
@@ -1329,6 +1329,7 @@
   "958944ae5f73": 1797001447.839576,
   "95954a49aa91": 1797266854.120751,
   "95e804f84cc6": 1797014594.73968,
+  "968e8de799a1": 1797287045.336532,
   "96953066a39a": 1797273336.279095,
   "96ce72507f00": 1797265881.224548,
   "987bdb7d0119": 1796992718.225479,
@@ -1704,6 +1705,22 @@
     "estimates",
     "misses",
     "national"
+   ]
+  },
+  "020f02e6fb23": {
+   "t": 1797287045.336532,
+   "tk": null,
+   "w": [
+    "32",
+    "approval",
+    "consecutive",
+    "ipsos",
+    "poll",
+    "sixth",
+    "source",
+    "steady",
+    "time",
+    "trump"
    ]
   },
   "020f50ac9174": {
@@ -3911,24 +3928,6 @@
     "routing",
     "services",
     "west"
-   ]
-  },
-  "469114f01f02": {
-   "t": 1796940996.323576,
-   "tk": null,
-   "w": [
-    "blames",
-    "calls",
-    "fed",
-    "insane",
-    "interest",
-    "market",
-    "off",
-    "policy",
-    "rate",
-    "sell",
-    "steep",
-    "trump"
    ]
   },
   "46a7fdabc403": {
@@ -6537,6 +6536,23 @@
     "spacex",
     "tesla",
     "would"
+   ]
+  },
+  "968e8de799a1": {
+   "t": 1797287045.336532,
+   "tk": null,
+   "w": [
+    "coinbase",
+    "data",
+    "defi",
+    "deposit",
+    "growth",
+    "leads",
+    "nvidia",
+    "shows",
+    "terminal",
+    "token",
+    "tokenized"
    ]
   },
   "96953066a39a": {
