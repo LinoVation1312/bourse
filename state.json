@@ -262,51 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797252022.212932,
-   "title": "AI Stocks Seek A Santa Rally, Bitcoin Tries To Stay In The Green, Anthropic Faces 303M Share Unlock: 3 Charts To Watch This Week",
-   "ts": 1797250201.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdm4yNkU4OERUX0VjYkR5Z3pLSHFEN1ppaTgwbUozRjI2dm1PMzdFU2pDblItRkZxYmNabS1OTFI3OGhRTHBRUDRoYjFyeHJXRWtMdWRqN1pJQWhFRUxkRjVmS3V6WlYxQndpYlRUVmI5WkxYeTdYQVdUQm9MX2dIandNeGZPbWl5SVd1MlppT3RFMFE5SHc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797252022.212932,
-   "title": "Prediction: This Will Be the World's Largest Company By Year-End 2027 (Hint: It's Not Apple or Nvidia)",
-   "ts": 1797249662.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTUxxWEdHMml5VFNPaFdYVmhNQzZXWk9RRTFRZ05VQjNWcXJrbW8xTXZYcnQwaXBmbVpuVlNsbG9STWJHSEpoSjJYRDJhZ0pDQXdmbm85cFFUVHh6M1VGMFc5TGJTWGlOS1FDV2xUdFpEUWxXc3ZVUVRFVmhwazdrNjZ5TGJkV2xEc0dTeDRDMEg5NV9BWGlBaGFTczVNenpYcm1CMQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797252022.212932,
-   "title": "Anthropic Stock Drops Ahead of $37 Billion Share Unlock",
-   "ts": 1797249544.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORnZGUU1fMkRndHQ0NHdsaVVCanROYl9qWC1lQzdVQjl4LU9jYnpLMm9PdENwRG10cHdJY1FwMzNwS0RGTlNOSWFXcG5za1hZREozYjR4YXFmeW5hempSYzJMalRNYmFPXzFMOFB5d3Rkb25FZ3pZR3BYcFhRWmU2cl9rV1I4QlN3bEpCR0RJZ256NEpUSjV1ZmpoYw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1797252800.174967,
-   "title": "S&P 500 Falls As Fed Hikes Interest Rates And Signals More Are Coming",
-   "ts": 1797252060.0,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYTM4ZzlTazZ0LXhNbGV4V2tQX1VMOUR3NEJKNFlieWVTbXhVamZtN3hxd0lJelZVTlFvdFh6b2NWUGZKWW50UjVnTlpHQU11ZnNiTkx6TXRHcE5xNVd4bzd1M2t2TW9TektQODdnN1E0Z0RZVVZHMVV0Mkl5MlM4T0ptckFYTm5hTEdBYWZiMldlOTl5ZncwYXV0Ymt5T3hwU3NlTFBfRk1Ea2k0VjB6SHZjOHRvYUxlWlV5bUlQQQ?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797252800.174967,
-   "title": "SciSparc jumps 60% on Israeli AI drone company acquisition plans",
-   "ts": 1797252519.0,
-   "url": "https://seekingalpha.com/news/4682080-scisparc-jumps-60-on-israeli-ai-drone-company-acquisition-plans?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Livemint",
    "t": 1797252800.174967,
@@ -979,6 +934,51 @@
    "title": "Microsoft: Confirmed an issue affecting Azure Front Door networking routing layer in West Europe, impacting multiple Microsoft 365 services. $MSFT|FJ",
    "ts": 1797264254.0,
    "url": "https://t.me/FinancialJuice/153212"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1797265881.224548,
+   "title": "Trump touts tariffs as he sits next to Xi at G20 session.|FJ",
+   "ts": 1797265328.0,
+   "url": "https://t.me/FinancialJuice/153222"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797265881.224548,
+   "title": "Trump on Russia: Just spoke with Putin. Russia agrees to additional ceasefire.|FJ",
+   "ts": 1797265532.0,
+   "url": "https://t.me/FinancialJuice/153225"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797265881.224548,
+   "title": "Perplexity CEO says revenue soaring, latest fundraising includes Nvidia investment (NVDA)",
+   "ts": 1797265214.0,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeHlfOFBBYUZwV09hWk1EYUVmbXpUeVlfYUU1NEtjLUxGLXdsRDRxMDZpLTEzeDZ2cVNBZzJrWnVMRXpRT0JuVTVfTVFoeG51TlBocEh1bGJva1VMeXRTeU5hYVlhM1JBVUZSY2Z0TXVUVUVLYjE3RUoyV3BUWTVfQU5yZHBpSzZsNGlFU1ZQMTdzUHBDMTl6OFhQX3NZWTdLV2RCbFBsRzRwZFJfWUhka2Vvbk1TSm8tNFE4?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797265881.224548,
+   "title": "Quantum eMotion advances 16%, extending its one-month gain (QNC)",
+   "ts": 1797265126.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYmR5RVFKc2V5VFJ2RC11WTFGRjUxRWtGUEZrWVo1NjZZLXhUUDlhdDNxMVJpRVZoZ1FGY1o1c3prT0NxMTg5M1V6Q1laUjJuWjlTZC1CN0FyeWpfZWVFSmpHbHdsWjZXb1FmeFFubmJLcERYX2RudjRGcllvWV9FZkZHOGNybWhNQllDZUcxbWI2bm9XYjlpNGJ3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797265881.224548,
+   "title": "SELLAS Life Sciences drops 10% as preliminary Phase 2 data show 89% response rate (SLS)",
+   "ts": 1797265171.0,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdXN5b21pR2ZSdWhWcjdhOEJTa3pvek1HZTZ0QzVVSkFRUUI3VjBpQ2o3eklTR1NNdFJVLTZVdVJpa0ozNGxzMVZ6MVl4d1RrSDlyVVhUNnNvX2EwdndUWm81N3pJTGN6Uk9Bc1pIWUppZzBETi1IZ090VlFjQTZmcXpvZF90UllpTzZ2Rkc3UXZVWlByUmZNaWpkamp5cmNvRk5iYVFiR1hZOEwyUlE3YV8wVURPa3B4SGhLZlVfTHlTOVpxNXMw?oc=5"
   }
  ],
  "journal": [],
@@ -1047,6 +1047,7 @@
   "0b0d8642d4b4": 1797264177.984787,
   "0b6574a09d68": 1796985127.633471,
   "0b850aaaa75c": 1797235135.102801,
+  "0bee0614752e": 1797265881.224548,
   "0c41972eea76": 1796974868.189159,
   "0c4d20e2615c": 1796937227.68124,
   "0c59de689f88": 1797018752.370087,
@@ -1065,6 +1066,7 @@
   "11e5a70f0e66": 1796970119.03879,
   "11f1e9d93340": 1796989955.138221,
   "129041708a87": 1796975313.293692,
+  "12f8a61d4d8f": 1797265881.224548,
   "13bd8ef60ad1": 1797022135.80063,
   "141bd227c2de": 1797002994.731481,
   "158b447a9e07": 1796930074.099285,
@@ -1078,6 +1080,7 @@
   "19d2418f4c33": 1797022135.80063,
   "19e6dc1d970c": 1797010728.478418,
   "1a36f3cb090c": 1797000478.062952,
+  "1a6551051732": 1797265881.224548,
   "1a78897e05d7": 1797004966.954673,
   "1a7dbb376acb": 1796926918.180058,
   "1ad8d22f4c3c": 1796923170.721505,
@@ -1136,7 +1139,6 @@
   "3346b4f223d6": 1796935923.715988,
   "33936ef88021": 1796994911.835534,
   "3393bf44289c": 1797018295.05199,
-  "33dee3c7fb10": 1796919610.738579,
   "35182bdda53b": 1797256576.282411,
   "35ac4f51da36": 1796991688.622074,
   "35dd4cabb30d": 1796970119.03879,
@@ -1161,7 +1163,6 @@
   "3b8e67539ca8": 1797235135.102801,
   "3ba2ad41c11c": 1797263261.635928,
   "3badacc0fecf": 1797010163.247597,
-  "3bdfe4eac82f": 1796919610.738579,
   "3bf0bdf9158f": 1797009564.926696,
   "3c959db9c8b0": 1796929307.191961,
   "3cc08d58635d": 1797230444.696553,
@@ -1174,7 +1175,6 @@
   "3f55fbfb651e": 1796931137.370469,
   "3f9dd554ecf9": 1797228455.460941,
   "4061f06eb8a1": 1797016741.326097,
-  "40ab357b2621": 1796919610.738579,
   "40f6d4edcd05": 1797258936.832249,
   "419baf74cf70": 1796920299.856689,
   "41d529b3e471": 1796991688.622074,
@@ -1227,7 +1227,6 @@
   "515d5907b19f": 1796999379.780604,
   "51763d965ca5": 1796938311.493186,
   "51a1110cf2ba": 1796939277.191817,
-  "545cb8f11de1": 1796919610.738579,
   "551addd235a4": 1796992718.225479,
   "55b8669c1499": 1796935043.854364,
   "57086e70129e": 1796933127.292036,
@@ -1253,6 +1252,7 @@
   "5f8e0677d9a9": 1797258160.889316,
   "5fd333757f71": 1797256576.282411,
   "6128d664e723": 1797262156.21773,
+  "616666fd063f": 1797265881.224548,
   "61bf26d5b9df": 1796929307.191961,
   "6337b67b86a4": 1796935923.715988,
   "63c45d599057": 1797239443.561615,
@@ -1268,7 +1268,6 @@
   "6a033f13a2db": 1796985127.633471,
   "6a2a29f96090": 1797000914.559362,
   "6a5996805f00": 1796930686.495408,
-  "6bd480d7d500": 1796919610.738579,
   "6c0b7d2d336d": 1796985127.633471,
   "6c13de6cf151": 1797026550.672262,
   "6cceb5dccaa8": 1797022135.80063,
@@ -1297,6 +1296,7 @@
   "76db6afc8089": 1796931656.63456,
   "773d236e4a42": 1796927827.704776,
   "77b9bd863b01": 1797013981.615881,
+  "783def2b5a04": 1797265881.224548,
   "784e018fb40f": 1797264177.984787,
   "78661347b119": 1797260014.847268,
   "7903444e3c1b": 1797025702.176643,
@@ -1309,9 +1309,9 @@
   "7b443da3b421": 1797004966.954673,
   "7b79a510414b": 1797248354.569916,
   "7b93182d7195": 1797007373.950651,
+  "7bc6dfa3aecb": 1797265881.224548,
   "7bd38d220f0e": 1797255708.009336,
   "7be262475872": 1797004966.954673,
-  "7cae96fbcded": 1796919610.738579,
   "7ddad02ed93d": 1797001447.839576,
   "7f66fcfcd8cc": 1797252022.212932,
   "7f6c628ae306": 1797017296.936412,
@@ -1364,6 +1364,7 @@
   "958944ae5f73": 1797001447.839576,
   "95e804f84cc6": 1797014594.73968,
   "964aca07fae5": 1796933894.093077,
+  "96ce72507f00": 1797265881.224548,
   "9794cb760d98": 1796928437.565915,
   "987bdb7d0119": 1796992718.225479,
   "98a967b0e3be": 1796928864.932335,
@@ -1444,7 +1445,6 @@
   "bd5794a7b44f": 1797256168.824923,
   "be48c82cf1e9": 1796923875.277005,
   "bebad5f00a46": 1796923170.721505,
-  "bf0011f6ecfc": 1796919610.738579,
   "bf4654c8d0f8": 1796922370.020125,
   "bf9337779b24": 1796924923.724471,
   "c00771be9001": 1796993455.885675,
@@ -1538,7 +1538,6 @@
   "e21a725a200e": 1797259527.598116,
   "e2293d9ce1de": 1797261394.742656,
   "e247d0edc8e0": 1796939713.95455,
-  "e25ac6c3cc47": 1796919610.738579,
   "e29c04fa1f5a": 1797001447.839576,
   "e2ca4be7dfd4": 1796920299.856689,
   "e319733491f8": 1796979220.885123,
@@ -1560,9 +1559,9 @@
   "e8eb0c3362f7": 1797004966.954673,
   "e9b1e566ce93": 1797002994.731481,
   "eac074eecb04": 1797006728.523109,
+  "ec15be54c804": 1797265881.224548,
   "eccb88045285": 1797021718.815036,
   "ecdd9f0bc8c3": 1797024824.418119,
-  "ecff923a05e9": 1796919610.738579,
   "ed336e86b922": 1797260014.847268,
   "ee57e88e7769": 1797257316.78288,
   "eeacb4c8e0af": 1796996372.513144,
@@ -2191,6 +2190,26 @@
     "éolien"
    ]
   },
+  "0bee0614752e": {
+   "t": 1797265881.224548,
+   "tk": null,
+   "w": [
+    "10",
+    "2",
+    "89",
+    "data",
+    "drops",
+    "life",
+    "phase",
+    "preliminary",
+    "rate",
+    "response",
+    "sciences",
+    "sellas",
+    "show",
+    "sls"
+   ]
+  },
   "0c41972eea76": {
    "t": 1796974868.189159,
    "tk": null,
@@ -2395,6 +2414,21 @@
     "mom",
     "nsa",
     "previous"
+   ]
+  },
+  "12f8a61d4d8f": {
+   "t": 1797265881.224548,
+   "tk": null,
+   "w": [
+    "16",
+    "advances",
+    "emotion",
+    "extending",
+    "gain",
+    "month",
+    "one",
+    "qnc",
+    "quantum"
    ]
   },
   "13bd8ef60ad1": {
@@ -3831,25 +3865,6 @@
     "thursday"
    ]
   },
-  "3bdfe4eac82f": {
-   "t": 1796919610.738579,
-   "tk": null,
-   "w": [
-    "55",
-    "could",
-    "face",
-    "inside",
-    "mamdani",
-    "nearly",
-    "plan",
-    "rate",
-    "tax",
-    "under",
-    "wealth",
-    "wealthy",
-    "yorkers"
-   ]
-  },
   "3bf0bdf9158f": {
    "t": 1797009564.926696,
    "tk": null,
@@ -4019,21 +4034,6 @@
     "see",
     "sticking",
     "waller"
-   ]
-  },
-  "40ab357b2621": {
-   "t": 1796919610.738579,
-   "tk": null,
-   "w": [
-    "8",
-    "broad",
-    "industries",
-    "market",
-    "nasdaq",
-    "powell",
-    "powl",
-    "pullback",
-    "retreats"
    ]
   },
   "40f6d4edcd05": {
@@ -5275,6 +5275,19 @@
     "tumbled"
    ]
   },
+  "616666fd063f": {
+   "t": 1797265881.224548,
+   "tk": null,
+   "w": [
+    "g20",
+    "next",
+    "session",
+    "sits",
+    "tariffs",
+    "touts",
+    "trump"
+   ]
+  },
   "61bf26d5b9df": {
    "t": 1796929307.191961,
    "tk": null,
@@ -5509,24 +5522,6 @@
     "reserve",
     "their",
     "trump"
-   ]
-  },
-  "6bd480d7d500": {
-   "t": 1796919610.738579,
-   "tk": null,
-   "w": [
-    "26",
-    "acknowledges",
-    "billion",
-    "covering",
-    "errors",
-    "filings",
-    "huang",
-    "jensen",
-    "nvidia",
-    "sec",
-    "strategy",
-    "tax"
    ]
   },
   "6c0b7d2d336d": {
@@ -6161,6 +6156,22 @@
     "stabilize",
     "street",
     "wall"
+   ]
+  },
+  "7bc6dfa3aecb": {
+   "t": 1797265881.224548,
+   "tk": null,
+   "w": [
+    "ceo",
+    "fundraising",
+    "includes",
+    "investment",
+    "latest",
+    "nvda",
+    "nvidia",
+    "perplexity",
+    "revenue",
+    "soaring"
    ]
   },
   "7bd38d220f0e": {
@@ -8203,20 +8214,6 @@
     "way"
    ]
   },
-  "bf0011f6ecfc": {
-   "t": 1796919610.738579,
-   "tk": "NVDA",
-   "w": [
-    "77",
-    "buy",
-    "cue",
-    "downgrades",
-    "nvidia",
-    "say",
-    "still",
-    "street"
-   ]
-  },
   "bf4654c8d0f8": {
    "t": 1796922370.020125,
    "tk": null,
@@ -9529,23 +9526,6 @@
     "step"
    ]
   },
-  "e25ac6c3cc47": {
-   "t": 1796919610.738579,
-   "tk": null,
-   "w": [
-    "9",
-    "loses",
-    "metals",
-    "nyse",
-    "off",
-    "peers",
-    "precious",
-    "sbsw",
-    "sell",
-    "sibanye",
-    "stillwater"
-   ]
-  },
   "e29c04fa1f5a": {
    "t": 1797001447.839576,
    "tk": null,
@@ -9867,6 +9847,20 @@
     "payment",
     "surges",
     "tries"
+   ]
+  },
+  "ec15be54c804": {
+   "t": 1797265881.224548,
+   "tk": null,
+   "w": [
+    "additional",
+    "agrees",
+    "ceasefire",
+    "just",
+    "putin",
+    "russia",
+    "spoke",
+    "trump"
    ]
   },
   "ecdd9f0bc8c3": {
