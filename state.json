@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "BCE",
-   "t": 1797261394.742656,
-   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-   "ts": 1797260400.0,
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
-  },
-  {
    "kind": "neg",
    "score": 8,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "Oracle Earnings Preview: AI Buildout, $20 Billion Financing and Rising Credit Stress Before 5 P.m. ET Call",
    "ts": 1797276604.0,
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTG9WNXB4MDdwZEl5dVg3S3VRVEF1TEIyN1JpdVlXd3NmZC14MXBUOVFEekl5eHJ0NlNvbUk5djdYbDB4U0NFdW80Zi10cVNSMlJldTRKNEd3TTQ5U1hHcVJkSk80UEtQYTRvNThsc3N4aXJPTG85alh0NUVhT29kR0w3TGFTcXgtTjBOdjd1VVlfUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797280496.009497,
+   "title": "Vanda Pharmaceuticals loses 10% amid FDA rejection of QUIMILZA (VNDA)",
+   "ts": 1797280079.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRjM1ck0wS1htQUd4YUYxaTJNNEh3Z1B6MmxUeFM1WGZDRHlNTkdWMUY5cE5jTDRXR0JLQk9DVGg3eFJHQlJfWFFjamNFZG5OVFgwMkY1VnZaN2VvVDdiUlJOd0NQbTk5MWVlWHg5OTZtT0M0eHIxMlhMSjktRmZPUVVJU29iRVFRVVFLU0gwajMxWFFBMklmRUZrS3Y4T0hGbVByTzY3UjhVUTA?oc=5"
   }
  ],
  "journal": [],
@@ -1091,6 +1091,7 @@
   "210cae2e8c08": 1796978753.007029,
   "211ce6e43a7c": 1797265138.193831,
   "21329d7f7a64": 1796978753.007029,
+  "214099b2f1d0": 1797280496.009497,
   "2176385d17b3": 1796992718.225479,
   "2227172a6ffb": 1796994911.835534,
   "22bc54b3de03": 1797262156.21773,
@@ -1108,7 +1109,6 @@
   "286c65f1a189": 1797264177.984787,
   "2895c0cfc985": 1796941618.105855,
   "289de168b047": 1797270560.094476,
-  "29280e42dab3": 1796934476.840327,
   "29934688b5ea": 1797004966.954673,
   "2b05492fca23": 1796984408.358318,
   "2c89561d3ca5": 1796996372.513144,
@@ -1429,6 +1429,7 @@
   "c482f61fcb96": 1796997659.733308,
   "c4cb14655a77": 1797275062.201672,
   "c4cfbc5c2a80": 1796987145.00747,
+  "c5430ae3e791": 1797280496.009497,
   "c5737d710588": 1797261394.742656,
   "c5fc96deb51b": 1797017296.936412,
   "c5fe7aec302e": 1796940181.687879,
@@ -2739,6 +2740,20 @@
     "seoul"
    ]
   },
+  "214099b2f1d0": {
+   "t": 1797280496.009497,
+   "tk": null,
+   "w": [
+    "10",
+    "fda",
+    "loses",
+    "pharmaceuticals",
+    "quimilza",
+    "rejection",
+    "vanda",
+    "vnda"
+   ]
+  },
   "2176385d17b3": {
    "t": 1796992718.225479,
    "tk": null,
@@ -3005,23 +3020,6 @@
     "trump",
     "two",
     "white"
-   ]
-  },
-  "29280e42dab3": {
-   "t": 1796934476.840327,
-   "tk": null,
-   "w": [
-    "3",
-    "almost",
-    "fears",
-    "hikes",
-    "jolt",
-    "more",
-    "rate",
-    "seen",
-    "tech",
-    "tumbles",
-    "wall"
    ]
   },
   "29934688b5ea": {
