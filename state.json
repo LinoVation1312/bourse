@@ -262,60 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797022135.80063,
-   "title": "IQM Quantum Computers advances 10%, renewing gains after a recent swoon (IQMX:NASDAQ)",
-   "ts": 1797021799.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaWd6am5pMVhYellUT0NVbnFsaTVRSUJnVzY4UE9wSk40c3pHSExCd3I2eTZIMDJ2WlpmOHJLX2pFN1ZoYk5adzVxeWRuTzBNU240Yl9sZ2RJcWxDdllFVVhaTUhtTG5IdzR2SmdBdGVGb0drdlZkdlRiOHRyWWJEeVdFbXNHSWNRSWZVTktQd3hQRUtXQ2lOTFpaQmpyZ0xMQXNJVnVjc1VEVG8?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Kriptofoni",
-   "t": 1797022135.80063,
-   "title": "Fed’s Barkin Warns of Broad Inflation Pressures, Defends Interest Rate Hike Despite Stock Market Losses",
-   "ts": 1797020580.0,
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44VnBFNFAwR1BudHYtMlp5MnhwQmYwa0t5b1hQTjJKS1lPTlc1b29PNFhKcTRoTFZfSWxoRGh4Y0xmWjQwOWZ0cXNSNlpHVUVueTJtaWZlQXYydVVtUi11cWtJZy11N1NvelhQd0hHN1RmQlJ5eEdqSg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797023139.56486,
-   "title": "Eli Lilly raises quarterly dividend by 15% to $1.99/share",
-   "ts": 1797023046.0,
-   "url": "https://seekingalpha.com/news/4681855-eli-lilly-raises-quarterly-dividend-by-15-to-199share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "neg",
-   "score": 9,
-   "src": "Yahoo Finance",
-   "t": 1797023846.952384,
-   "title": "Optimum Communications Stock Plunges as Much as 25% After Hours on a Chapter 11 Report",
-   "ts": 1797022357.0,
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX1d0Q0xGeEdXckxnN2NpRUFxSERXeDMxei1qZ0lwQlFjNXF0TG53ZU5UcE9HQzFVSmlCQktkT2tjTnVQX1AzOU1WWXdZOTJhdkpmckFVNUxWWnBScnYtU1gyakhaWjU0Uk00TDNlbFctZkVqeldjUVpQd1VfY1BjZ0k1QnMtY0h3S21rbGtYdFF3T2lyNENCRXdiS3RzY3JPdFZJMmhQaW9CQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1797023846.952384,
-   "title": "Tesla Merger Deal Made No Sense for SpaceX: Chanos",
-   "ts": 1797023333.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/tesla-merger-deal-made-no-sense-for-spacex-chanos-video"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797023846.952384,
-   "title": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
-   "ts": 1797023023.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/fintech-with-venezuelan-oil-stakes-is-in-ipo-talks-with-banks"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Bloomberg",
    "t": 1797024824.418119,
@@ -979,6 +925,60 @@
    "title": "Intelligence Artificielle : un sérieux coup de frein commercial pour OpenAI",
    "ts": 1797252300.0,
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNnBzTE5LV2VTVFV5cUZqSG1PVG80dTd0cHJjVDRMdGpPV1JsTm1tam5hSHE0ZEhUN3hTTE96MFBXRnFaTVlLOUtKU1AyX2hqXzRGX0NwNkNzSXYyOE5SRnJNOXROMmZrQ0RvaVFkUHRHWlF1OWo3dktqaVZqa0dKbUpDMHRhWmhfWmdMWTBySVMzanFKWnA5QmwzRUo5c3VDRUR5OGhfUms3OUUtV0w0NEUwNjZJSjFmNlBHc2MwV21XRzYzVnJKMWZqTmQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "WSJ",
+   "t": 1797254270.844932,
+   "title": "Exclusive | The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space",
+   "ts": 1797249600.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGFfTVNIcXotYzQwVmJzRjR6eHdTYWJLTFhxN2ZkQjVIUWNibnZIRDFsTFJZNkJUWHBLV0k1cWtFWXpVZ3cwQ3pKRTU4akNQdzNtTVdDTHNFU2pkelpqTHp4XzJOWHZlcjctRlZQaVU2cnNMdkd0MUNDRHV4WWRLbndVeVN5T3E3R3dYWjhmZlRSbG5ZUE9Jb3ppMWNGUzBLbG9Ycm1nRGJ6SDI2WkVsTUhvYklGSEthdTc3MmY4Z0xvME9C?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797254270.844932,
+   "title": "China: US is abusing export control measures.|FJ",
+   "ts": 1797253364.0,
+   "url": "https://t.me/FinancialJuice/153160"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Bloomberg",
+   "t": 1797254270.844932,
+   "title": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month",
+   "ts": 1797253200.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-tell-opec-that-crude-production-retreated-12-last-month"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Reuters",
+   "t": 1797254270.844932,
+   "title": "EU adopts sanctions against Iran over French supermarket cyber attack - Reuters",
+   "ts": 1797247879.0,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS19EMFVONXJNR1RDcU50bWdDRjJEMTdjbnBhU084SFEtUzFLbnNJcUhDaHkyMlViVXUyazNfa2U4TVNBTjJtMEhSOHpENldtX3VBTDNIYWlaMHdrcEViUk9WMkoxT1FOU25aR1pXelh1QUl1VEMwcl96OUVFT1k2TDB4ZUMtb3RBR1ZDQmJSc0h4NHhfMHNtdVhjTzZxaDNDb19NZS1ROGpZUk9GVGdsSkUxNzIyM1JpbEh0OGdSckI?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "FinanceFeeds",
+   "t": 1797254270.844932,
+   "title": "Oracle Stock $99 Before Q2 Results Tonight, Down 50% in 2026",
+   "ts": 1797254051.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUC1TNWlNbWVDYXJoRnNaVWlyUDFQR0RheFVaRlZzcXlMZlpTY3JZcWVPUWpITEppbkRCZXZmaTVKd0dtQ2dsdTF4eHZXVTgxc3Q1RE5NMGNiMzliLU1NR1JfZ3pndW1JRktENGsyczR0SEhVVGFiUEItNU9CMUlnVWlkRC1kckM3NW94MjJlUnlqX1k?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Motley Fool",
+   "t": 1797254270.844932,
+   "title": "Tesla Stock Lost $273 Billion After SpaceX Merger Talks Collapsed. Is It a Buy Now?",
+   "ts": 1797253202.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUWtKVnFJRWZPRGNNRzJVdnk0Q1JFZWt1V2hvSmd6bDZDUWYtb2NQLUtVU3BIc0JwQW9DT25qRDdVdy1PWS14aGE2YWFJd1lzcHlySkhiYm1vQ0pZVk5MakJrNTktdExMSlJVeHJKdmtjRHZWOF9oMDBBZGY2Xzkza0RTVUo5SGRlRE9oOEs3Z05uS0paSlI3SkRkYTg5SFQzNmUycDBHVWtVSjU5TlE?oc=5"
   }
  ],
  "journal": [],
@@ -1024,7 +1024,6 @@
   "02de5df65b3c": 1796932116.486453,
   "02e5423f484e": 1797250972.787436,
   "02e73faa6f1a": 1797007373.950651,
-  "0353211b8dd0": 1796907672.945785,
   "039fa8b28e80": 1796917585.11023,
   "0407a67bd32e": 1796977395.375637,
   "044c47e5a30c": 1796977395.375637,
@@ -1045,7 +1044,6 @@
   "0a93fd1eb9d1": 1796988568.219816,
   "0b6574a09d68": 1796985127.633471,
   "0b850aaaa75c": 1797235135.102801,
-  "0bb3e374c581": 1796908653.350077,
   "0c37e73e52e7": 1796910533.72042,
   "0c41972eea76": 1796974868.189159,
   "0c4d20e2615c": 1796937227.68124,
@@ -1056,7 +1054,6 @@
   "0e26aeb16193": 1796973487.727859,
   "0e333dbabbad": 1796931656.63456,
   "0e526e30791b": 1797020100.104741,
-  "0e8c0f3010c5": 1796908653.350077,
   "0eac6c16d58e": 1796925339.161734,
   "0f89dde9e60a": 1797001447.839576,
   "0fda35db6cb0": 1796913175.46386,
@@ -1105,7 +1102,6 @@
   "2227172a6ffb": 1796994911.835534,
   "222ee70db2be": 1796926918.180058,
   "225ec3dacf7d": 1796925896.223186,
-  "22a806fe8c4f": 1796908653.350077,
   "22c7187b53bf": 1797004966.954673,
   "231d990935bc": 1796931656.63456,
   "2361877ea1d7": 1797008982.507658,
@@ -1236,6 +1232,7 @@
   "551addd235a4": 1796992718.225479,
   "55b8669c1499": 1796935043.854364,
   "57086e70129e": 1796933127.292036,
+  "577143d65d95": 1797254270.844932,
   "5774b0076457": 1797248354.569916,
   "57b6ca8910aa": 1796977395.375637,
   "581e063a3ab0": 1796909418.591906,
@@ -1276,10 +1273,8 @@
   "6bd480d7d500": 1796919610.738579,
   "6c0b7d2d336d": 1796985127.633471,
   "6c13de6cf151": 1797026550.672262,
-  "6c31a0faab50": 1796907672.945785,
   "6cceb5dccaa8": 1797022135.80063,
   "6cd034b96ece": 1797004065.973597,
-  "6cd57385aa30": 1796908653.350077,
   "6ce0a80fd366": 1796937842.940861,
   "6d13aa0ba1ce": 1797014594.73968,
   "6d53a69017eb": 1796910922.523479,
@@ -1308,7 +1303,6 @@
   "7903444e3c1b": 1797025702.176643,
   "7926504bcb41": 1796910076.331013,
   "79740c93fa1a": 1797002281.636215,
-  "79853f41e305": 1796908653.350077,
   "79fdeaf8f1a3": 1797028016.466063,
   "7a31588665fb": 1797000914.559362,
   "7aaa9e015c5e": 1796995691.39501,
@@ -1354,6 +1348,7 @@
   "8c6b08eda888": 1796921748.731177,
   "8d9561e3e791": 1797002994.731481,
   "8dd26e6fb1ed": 1797016217.495535,
+  "8e06f56907eb": 1797254270.844932,
   "8e9cbc705289": 1796933127.292036,
   "8f688d180e42": 1797021718.815036,
   "90763fbb9971": 1796909418.591906,
@@ -1392,6 +1387,7 @@
   "a01ad36a1cda": 1797002281.636215,
   "a08d2825307f": 1796993455.885675,
   "a0e05a696242": 1796996372.513144,
+  "a0eb85d8f409": 1797254270.844932,
   "a11ab54170e5": 1797017882.91242,
   "a11abea65e47": 1796910076.331013,
   "a12557ebfcdc": 1796915451.944164,
@@ -1424,6 +1420,7 @@
   "aeb9b9d76746": 1796911495.355235,
   "aefae292a931": 1796986551.305922,
   "af4912f3d35c": 1796917178.24146,
+  "af8d269f9ead": 1797254270.844932,
   "afefdafb5f09": 1797004497.39046,
   "b0f3f020f8dd": 1797013118.568981,
   "b18b3435dd5c": 1797246946.368636,
@@ -1524,6 +1521,7 @@
   "d84a92b8e983": 1796909418.591906,
   "d8d7adefe7d5": 1796938311.493186,
   "d979103baa92": 1796910533.72042,
+  "d9d79ae05290": 1797254270.844932,
   "da7d8251e9f8": 1796982539.633504,
   "db7b81ac3db6": 1796913776.763364,
   "dbc6074ab36c": 1796972426.019355,
@@ -1576,8 +1574,8 @@
   "eccb88045285": 1797021718.815036,
   "ecdd9f0bc8c3": 1797024824.418119,
   "ecff923a05e9": 1796919610.738579,
-  "ee1e177d0984": 1796907672.945785,
   "eeacb4c8e0af": 1796996372.513144,
+  "eed021a00da2": 1797254270.844932,
   "ef6c0b57de94": 1796941618.105855,
   "efbd9b6b5ebc": 1796925896.223186,
   "f1993759ab87": 1797017882.91242,
@@ -1897,40 +1895,6 @@
     "weakened"
    ]
   },
-  "0353211b8dd0": {
-   "t": 1796907672.945785,
-   "tk": null,
-   "w": [
-    "21",
-    "30",
-    "6",
-    "63",
-    "approved",
-    "broadcom",
-    "center",
-    "citi",
-    "cpi",
-    "credit",
-    "data",
-    "due",
-    "guarantee",
-    "halts",
-    "names",
-    "november",
-    "nscale",
-    "nvidia",
-    "pick",
-    "preview",
-    "released",
-    "revenue",
-    "semico",
-    "semiconductor",
-    "spacex",
-    "taiwan",
-    "top",
-    "year"
-   ]
-  },
   "039fa8b28e80": {
    "t": 1796917585.11023,
    "tk": null,
@@ -2244,20 +2208,6 @@
     "éolien"
    ]
   },
-  "0bb3e374c581": {
-   "t": 1796908653.350077,
-   "tk": null,
-   "w": [
-    "ahead",
-    "cpi",
-    "fed",
-    "hike",
-    "investors",
-    "november",
-    "rate",
-    "weigh"
-   ]
-  },
   "0c37e73e52e7": {
    "t": 1796910533.72042,
    "tk": null,
@@ -2367,20 +2317,6 @@
     "fed",
     "management",
     "reserve"
-   ]
-  },
-  "0e8c0f3010c5": {
-   "t": 1796908653.350077,
-   "tk": null,
-   "w": [
-    "100",
-    "19th",
-    "btc",
-    "coinbase",
-    "expects",
-    "january",
-    "quantum",
-    "resistant"
    ]
   },
   "0f89dde9e60a": {
@@ -3048,22 +2984,6 @@
     "billion",
     "treasury",
     "yield"
-   ]
-  },
-  "22a806fe8c4f": {
-   "t": 1796908653.350077,
-   "tk": null,
-   "w": [
-    "6",
-    "blast",
-    "center",
-    "including",
-    "kills",
-    "military",
-    "nuclear",
-    "research",
-    "russian",
-    "scientists"
    ]
   },
   "22c7187b53bf": {
@@ -5031,6 +4951,22 @@
     "spx"
    ]
   },
+  "577143d65d95": {
+   "t": 1797254270.844932,
+   "tk": null,
+   "w": [
+    "bases",
+    "exclusive",
+    "military",
+    "mini",
+    "nuclear",
+    "put",
+    "racing",
+    "reactors",
+    "space",
+    "startup"
+   ]
+  },
   "5774b0076457": {
    "t": 1797248354.569916,
    "tk": null,
@@ -5651,23 +5587,6 @@
     "trump"
    ]
   },
-  "6c31a0faab50": {
-   "t": 1796907672.945785,
-   "tk": null,
-   "w": [
-    "anthropic",
-    "centre",
-    "données",
-    "manque",
-    "nscale",
-    "nvidia",
-    "raison",
-    "ses",
-    "soutenue",
-    "suspend",
-    "travaux"
-   ]
-  },
   "6cd034b96ece": {
    "t": 1797004065.973597,
    "tk": null,
@@ -5685,17 +5604,6 @@
     "tumbles",
     "weekly",
     "woes"
-   ]
-  },
-  "6cd57385aa30": {
-   "t": 1796908653.350077,
-   "tk": null,
-   "w": [
-    "banks",
-    "ecb",
-    "exposure",
-    "intensifies",
-    "probe"
    ]
   },
   "6ce0a80fd366": {
@@ -6130,20 +6038,6 @@
     "prices",
     "tensions",
     "tumble"
-   ]
-  },
-  "79853f41e305": {
-   "t": 1796908653.350077,
-   "tk": null,
-   "w": [
-    "broadcom",
-    "cpi",
-    "due",
-    "fall",
-    "focus",
-    "futures",
-    "inflation",
-    "nvidia"
    ]
   },
   "79fdeaf8f1a3": {
@@ -6875,6 +6769,21 @@
     "surge"
    ]
   },
+  "8e06f56907eb": {
+   "t": 1797254270.844932,
+   "tk": null,
+   "w": [
+    "12",
+    "crude",
+    "last",
+    "month",
+    "opec",
+    "production",
+    "retreated",
+    "saudis",
+    "tell"
+   ]
+  },
   "8e9cbc705289": {
    "t": 1796933127.292036,
    "tk": null,
@@ -7394,6 +7303,17 @@
     "previous"
    ]
   },
+  "a0eb85d8f409": {
+   "t": 1797254270.844932,
+   "tk": null,
+   "w": [
+    "abusing",
+    "china",
+    "control",
+    "export",
+    "measures"
+   ]
+  },
   "a11ab54170e5": {
    "t": 1797017882.91242,
    "tk": null,
@@ -7872,6 +7792,21 @@
     "more",
     "see",
     "there"
+   ]
+  },
+  "af8d269f9ead": {
+   "t": 1797254270.844932,
+   "tk": null,
+   "w": [
+    "adopts",
+    "against",
+    "attack",
+    "cyber",
+    "french",
+    "iran",
+    "reuters",
+    "sanctions",
+    "supermarket"
    ]
   },
   "afefdafb5f09": {
@@ -9368,6 +9303,22 @@
     "study"
    ]
   },
+  "d9d79ae05290": {
+   "t": 1797254270.844932,
+   "tk": null,
+   "w": [
+    "273",
+    "billion",
+    "buy",
+    "collapsed",
+    "lost",
+    "merger",
+    "now",
+    "spacex",
+    "talks",
+    "tesla"
+   ]
+  },
   "db7b81ac3db6": {
    "t": 1796913776.763364,
    "tk": "SPCX",
@@ -10070,23 +10021,6 @@
     "where"
    ]
   },
-  "ee1e177d0984": {
-   "t": 1796907672.945785,
-   "tk": null,
-   "w": [
-    "20",
-    "despite",
-    "drop",
-    "growth",
-    "may",
-    "revenue",
-    "semiconductor",
-    "strong",
-    "taiwan",
-    "tsmc",
-    "why"
-   ]
-  },
   "eeacb4c8e0af": {
    "t": 1796996372.513144,
    "tk": null,
@@ -10101,6 +10035,19 @@
     "palantir",
     "sells",
     "wood"
+   ]
+  },
+  "eed021a00da2": {
+   "t": 1797254270.844932,
+   "tk": null,
+   "w": [
+    "2026",
+    "50",
+    "99",
+    "before",
+    "oracle",
+    "results",
+    "tonight"
    ]
   },
   "ef6c0b57de94": {
