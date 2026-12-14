@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797263261.635928,
-   "title": "Oruka Therapeutics soars 23% on positive one-year psoriasis data (ORKA)",
-   "ts": 1797262544.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY3hWaXFSbktjaUZiSkJ4bnNIcEd6eFZ5SFhEdjk0SHYwZjQxeHc4anRsLVNTb2tGb2lwcS1nZXNJa1RaM2VZNG5zYkFyOUhFZGl0R2gtS1J2OWhiLUxIanNZVVltY2pMWGRnTHo2YVNzMG9vbF9EcUpURHRfVTZLNHRsZkNIWktwb2cxLXVDR2x6cnpfazU5WVJZLWVrcDRUUE1N?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797263261.635928,
-   "title": "Billionaire Henry Kravis’ KKR Reported a $5 Billion 13F Portfolio, Down 11.8%, With BrightSpring Health and Henry Schein on Top",
-   "ts": 1797262314.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMzVySXh5ZllidzBSbU5fYUI2UVVHY0g4S1I5emhtRVN4Njh3M0E2ZFI2aXpsdkNwQWxJNWprN0Uyc1NEOTM1eVVaTVR3X0sybUVyV2dMc1hOTUdDcHNTWHd6ZWJ2SnhaaHlJRjVhU1dRaFd4Ujl4NEtRS3dZbF9MbGVkckZjMGhzWlJDSTZLNXFSeVhqcXZSMnRmbHY3WWtiWXY3Uw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "CNBC",
@@ -979,6 +961,24 @@
    "title": "US AG Blanche on Nvidia issue: Working with commerce, will keep probing $NVDA|FJ",
    "ts": 1797281356.0,
    "url": "https://t.me/FinancialJuice/153316"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797281858.328946,
+   "title": "Trump, on chips and export controls: It's difficult to legislate|FJ",
+   "ts": 1797281555.0,
+   "url": "https://t.me/FinancialJuice/153320"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797281858.328946,
+   "title": "China Tariff Cuts Could Move Diageo Stock And Other Consumer Exporters",
+   "ts": 1797278956.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaW04enBTWHV6cUg1WlJ5eUtKOHd2eXVZUE9TTU5aaW03dVhfQlQyLVFEVHlFZ0ROeEV4R0wtbG9PeDJpUmx4RFZ1MzItNXRKamNaVURicHVmYlNkS2gtOUlCdHZmUkppV1NUaHd5Z09tdlZKZjk1TkRXcl82YnhQbzBfZGI2elNCWDctSWVrZVo3QVVRcGZDOA?oc=5"
   }
  ],
  "journal": [],
@@ -1055,10 +1055,10 @@
   "0e26aeb16193": 1796973487.727859,
   "0e526e30791b": 1797020100.104741,
   "0f89dde9e60a": 1797001447.839576,
-  "0fe002f067f9": 1796935923.715988,
   "0fefd52c2e28": 1797020100.104741,
   "110aedc037d9": 1796990368.542174,
   "1137579cf7cb": 1797252022.212932,
+  "11d3ca94dce1": 1797281858.328946,
   "11e5a70f0e66": 1796970119.03879,
   "11f1e9d93340": 1796989955.138221,
   "11f8a028e3d9": 1797267632.187382,
@@ -1125,7 +1125,6 @@
   "31d97bedb0e6": 1797241343.508171,
   "31e3b081d2ab": 1797276302.017972,
   "33223f01655e": 1797255065.701256,
-  "3346b4f223d6": 1796935923.715988,
   "33936ef88021": 1796994911.835534,
   "3393bf44289c": 1797018295.05199,
   "35182bdda53b": 1797256576.282411,
@@ -1230,7 +1229,7 @@
   "6128d664e723": 1797262156.21773,
   "616666fd063f": 1797265881.224548,
   "630c28716692": 1797268490.150882,
-  "6337b67b86a4": 1796935923.715988,
+  "63817f6acc73": 1797281858.328946,
   "63c45d599057": 1797239443.561615,
   "63ca800d72d0": 1796973487.727859,
   "642fcda3d596": 1797258160.889316,
@@ -1366,7 +1365,6 @@
   "a44d1fd302d2": 1796991688.622074,
   "a7bf805c0152": 1796985680.685472,
   "a872726b16c7": 1797272466.321692,
-  "a8d43f75c65d": 1796935923.715988,
   "aad5b5065a5a": 1797013118.568981,
   "aae84f03c21f": 1796983618.148315,
   "ab5f928223cd": 1797018752.370087,
@@ -2225,22 +2223,6 @@
     "warsh"
    ]
   },
-  "0fe002f067f9": {
-   "t": 1796935923.715988,
-   "tk": null,
-   "w": [
-    "16",
-    "35",
-    "4",
-    "authorization",
-    "becomes",
-    "billion",
-    "buyback",
-    "climb",
-    "micron",
-    "usable"
-   ]
-  },
   "0fefd52c2e28": {
    "t": 1797020100.104741,
    "tk": "META",
@@ -2302,6 +2284,21 @@
     "will",
     "world",
     "year"
+   ]
+  },
+  "11d3ca94dce1": {
+   "t": 1797281858.328946,
+   "tk": null,
+   "w": [
+    "china",
+    "consumer",
+    "could",
+    "cuts",
+    "diageo",
+    "exporters",
+    "move",
+    "other",
+    "tariff"
    ]
   },
   "11e5a70f0e66": {
@@ -3278,24 +3275,6 @@
     "musalem",
     "need",
     "rate"
-   ]
-  },
-  "3346b4f223d6": {
-   "t": 1796935923.715988,
-   "tk": null,
-   "w": [
-    "6",
-    "7",
-    "applied",
-    "chip",
-    "deepens",
-    "fed",
-    "hike",
-    "lam",
-    "materials",
-    "research",
-    "selloff",
-    "sinks"
    ]
   },
   "33936ef88021": {
@@ -4944,20 +4923,16 @@
     "starting"
    ]
   },
-  "6337b67b86a4": {
-   "t": 1796935923.715988,
+  "63817f6acc73": {
+   "t": 1797281858.328946,
    "tk": null,
    "w": [
-    "40",
-    "checks",
-    "commerce",
-    "end",
-    "have",
-    "increased",
-    "lutnick",
-    "secretary",
-    "use",
-    "year"
+    "chips",
+    "controls",
+    "difficult",
+    "export",
+    "legislate",
+    "trump"
    ]
   },
   "63c45d599057": {
@@ -7031,24 +7006,6 @@
     "stake",
     "target",
     "upside"
-   ]
-  },
-  "a8d43f75c65d": {
-   "t": 1796935923.715988,
-   "tk": null,
-   "w": [
-    "6",
-    "7",
-    "day",
-    "ibm",
-    "ionq",
-    "market",
-    "off",
-    "quantum",
-    "sell",
-    "sinks",
-    "swamps",
-    "wave"
    ]
   },
   "aad5b5065a5a": {
