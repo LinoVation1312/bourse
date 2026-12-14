@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Livemint",
-   "t": 1797252800.174967,
-   "title": "Carlsberg India seeks $2.6 billion valuation as parent offloads 15% stake",
-   "ts": 1797249682.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR2Ixb1JUOVdoTlV0RllrZ1p3QXRZQTFkQ1hQVGlnbDBMTjl5UDQ5bm8zYzJZN1ZDY3JPbFlSTFZUeFV0RW5Vbjh6T3NQUVNReVBuSXo0UG5DOU9DbEI4MGxpQ1lqV1pOelAtN3NESm1UWEN6Um1jbTRSWUZYWFROOVhQUmFxSllMejlrTndWVWJWU2k5WTdmdkpyOUdlUnVHbUNWWjhtbXJnVjZIQkR1TmRKdGFFTWNUNWZpWDNlS1ZlbUND0gHEAUFVX3lxTE5HYjFvUlQ5V2hOVXRGWWtnWndBdFlBMWRDWFBUaWdsMExOOXlQNDlubzNjMlk3VkNjck9sWVJMVlR4VXRFblVuOHpPc1BRU1F5UG5JejRQbkM5T0NsQjgwbGlDWWpXWk56UC03c0RKbVRYQ3pSbWNtNFJZRlhYVE45WFBSYXFKWUx6OWtOd1ZVYlZTaTlZN2Z2SnI5R2VSdUdtQ1ZaOG1tcmdWNkhCRHVOZEp0YUVNY1Q1ZmlYM2VLVmVtQ0M?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Barron's",
-   "t": 1797252800.174967,
-   "title": "Oracle, Micron, and the Key Hurdles Threatening a Santa Rally",
-   "ts": 1797252300.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTHFDZ2xUWlBJVDE1c2MySmZOeHVXSTU3dWxLblcxOVNydjViU3RtMGlIZDhMcVU1WXRIdmw4NUZ2XzV6Mld6eEJjbEpLR2R2N29OenI5U3JrREJ2T1lmbDZBMGlnTWh0bFNYbVlPeW9VYS02aUx2eGNIYUI0am1Baw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797252800.174967,
-   "title": "Apple Hits $4.96T at 37x Earnings—Meta’s 3.64B Users Cost Half as Much",
-   "ts": 1797250549.0,
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYW1OR1RiZVJtQzk4cVlBcEh2dTRtS2x1OFc5ZHFkbXpoWlhyYk8xSlFjdVZDdW4wcHlLOHNZLWpVZ1BkbHVoNTdSd1BpN1FOTk9VOVJyRWxGUzRxbG9qNEl6OXB4dWtuemZUSTY2OElxWHA1c1BEYkM0NzFPdlJvVndqY0gwcEN4Tmlobnl3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Le Revenu",
-   "t": 1797253204.138526,
-   "title": "Intelligence Artificielle : un sérieux coup de frein commercial pour OpenAI",
-   "ts": 1797252300.0,
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNnBzTE5LV2VTVFV5cUZqSG1PVG80dTd0cHJjVDRMdGpPV1JsTm1tam5hSHE0ZEhUN3hTTE96MFBXRnFaTVlLOUtKU1AyX2hqXzRGX0NwNkNzSXYyOE5SRnJNOXROMmZrQ0RvaVFkUHRHWlF1OWo3dktqaVZqa0dKbUpDMHRhWmhfWmdMWTBySVMzanFKWnA5QmwzRUo5c3VDRUR5OGhfUms3OUUtV0w0NEUwNjZJSjFmNlBHc2MwV21XRzYzVnJKMWZqTmQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "WSJ",
    "t": 1797254270.844932,
@@ -979,6 +943,42 @@
    "title": "SELLAS Life Sciences drops 10% as preliminary Phase 2 data show 89% response rate (SLS)",
    "ts": 1797265171.0,
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdXN5b21pR2ZSdWhWcjdhOEJTa3pvek1HZTZ0QzVVSkFRUUI3VjBpQ2o3eklTR1NNdFJVLTZVdVJpa0ozNGxzMVZ6MVl4d1RrSDlyVVhUNnNvX2EwdndUWm81N3pJTGN6Uk9Bc1pIWUppZzBETi1IZ090VlFjQTZmcXpvZF90UllpTzZ2Rkc3UXZVWlByUmZNaWpkamp5cmNvRk5iYVFiR1hZOEwyUlE3YV8wVURPa3B4SGhLZlVfTHlTOVpxNXMw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797266415.527248,
+   "title": "Midday Need to Know: Saudi oil output plunges, Boeing faces 777X setback & more",
+   "ts": 1797266172.0,
+   "url": "https://seekingalpha.com/news/4682247-midday-need-to-know-saudi-oil-output-plunges-boeing-faces-777x-setback-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797266415.527248,
+   "title": "US 3-Month Bill Auction High Yield 4.280% Sells $95 bln Bid-to-cover 2.72 Awards 48.07% of bids at high US 6-Month Bill Auction High Yield 4.435% Bid-to-cover 2.76 Sells $82 bln Awards 76.63% of bids at high|FJ",
+   "ts": 1797266052.0,
+   "url": "https://t.me/FinancialJuice/153239"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797266415.527248,
+   "title": "US 6-MONTH AWARDED HIGH ACTUAL 76.630% (FORECAST -, PREVIOUS 29.270%) $MACRO|FJ",
+   "ts": 1797265948.0,
+   "url": "https://t.me/FinancialJuice/153236"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TradingView",
+   "t": 1797266415.527248,
+   "title": "Oracle Faces Crucial Earnings Test After 50% Stock Slide",
+   "ts": 1797263689.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRVpEVndaQ2NJOV9Ea3M3bU5TWGFaT3NVSmhqdG5YaWJjWU1rMzZUaE1xZjdBWjF3YXd0d3dJdF9IcFRiWjRTNnlJWWlpd3NwY0RTSHVybmZEaFhELU9TalVTNkhyMTJJRndneWsyN0pBTXh4MmQ5VVV3RTZWbUJvRU1aeXRQaDRwdTItM211T1JNSWQ2WDVGajdzNXFIajNCTGdPS2Fyd2VBZ2p3OFRrbWtTNVVOZw?oc=5"
   }
  ],
  "journal": [],
@@ -1120,7 +1120,6 @@
   "2a2d155dad78": 1796927827.704776,
   "2a399ad98c7e": 1796921339.324032,
   "2b05492fca23": 1796984408.358318,
-  "2be693ada92a": 1796920299.856689,
   "2c89561d3ca5": 1796996372.513144,
   "2d543ea843b1": 1796928437.565915,
   "2df156d901f4": 1797257316.78288,
@@ -1176,7 +1175,6 @@
   "3f9dd554ecf9": 1797228455.460941,
   "4061f06eb8a1": 1797016741.326097,
   "40f6d4edcd05": 1797258936.832249,
-  "419baf74cf70": 1796920299.856689,
   "41d529b3e471": 1796991688.622074,
   "4259bd068938": 1797004966.954673,
   "428e94f0234d": 1797228455.460941,
@@ -1228,7 +1226,9 @@
   "51763d965ca5": 1796938311.493186,
   "51a1110cf2ba": 1796939277.191817,
   "551addd235a4": 1796992718.225479,
+  "55ab746ff770": 1797266415.527248,
   "55b8669c1499": 1796935043.854364,
+  "56f83f6bb623": 1797266415.527248,
   "57086e70129e": 1796933127.292036,
   "577143d65d95": 1797254270.844932,
   "5774b0076457": 1797248354.569916,
@@ -1380,6 +1380,7 @@
   "9fdfb9a928e9": 1797262156.21773,
   "9ff81f0844da": 1797255065.701256,
   "a01ad36a1cda": 1797002281.636215,
+  "a0757b5af5c5": 1797266415.527248,
   "a08d2825307f": 1796993455.885675,
   "a0e05a696242": 1796996372.513144,
   "a0eb85d8f409": 1797254270.844932,
@@ -1412,6 +1413,7 @@
   "afefdafb5f09": 1797004497.39046,
   "b0f3f020f8dd": 1797013118.568981,
   "b1306a1a24ab": 1797257316.78288,
+  "b142aa8e2e4d": 1797266415.527248,
   "b18b3435dd5c": 1797246946.368636,
   "b1dbb29b3085": 1797264177.984787,
   "b2039eb534b4": 1797252022.212932,
@@ -1539,7 +1541,6 @@
   "e2293d9ce1de": 1797261394.742656,
   "e247d0edc8e0": 1796939713.95455,
   "e29c04fa1f5a": 1797001447.839576,
-  "e2ca4be7dfd4": 1796920299.856689,
   "e319733491f8": 1796979220.885123,
   "e40a8c229fbd": 1796933894.093077,
   "e438bf9117dd": 1797232115.815478,
@@ -1548,7 +1549,6 @@
   "e4afd54d587d": 1797013118.568981,
   "e4dcb07be8f0": 1797010728.478418,
   "e629fa3d4f85": 1797019131.575156,
-  "e62e537b0449": 1796920299.856689,
   "e6e003551736": 1796928437.565915,
   "e6fd5225b52c": 1797005953.932264,
   "e7b613f99466": 1796937227.68124,
@@ -3198,23 +3198,6 @@
     "you"
    ]
   },
-  "2be693ada92a": {
-   "t": 1796920299.856689,
-   "tk": null,
-   "w": [
-    "avgo",
-    "broadcom",
-    "how",
-    "nasdaq",
-    "nvidia",
-    "overtook",
-    "pick",
-    "rating",
-    "semiconductor",
-    "top",
-    "upgrade"
-   ]
-  },
   "2c89561d3ca5": {
    "t": 1796996372.513144,
    "tk": null,
@@ -4054,25 +4037,6 @@
     "wall"
    ]
   },
-  "419baf74cf70": {
-   "t": 1796920299.856689,
-   "tk": null,
-   "w": [
-    "again",
-    "bitcoin",
-    "ethereum",
-    "fed",
-    "here",
-    "higher",
-    "hiked",
-    "impact",
-    "interest",
-    "just",
-    "potential",
-    "rates",
-    "solana"
-   ]
-  },
   "41d529b3e471": {
    "t": 1796991688.622074,
    "tk": null,
@@ -4888,6 +4852,19 @@
     "wipeout"
    ]
   },
+  "55ab746ff770": {
+   "t": 1797266415.527248,
+   "tk": null,
+   "w": [
+    "50",
+    "crucial",
+    "earnings",
+    "faces",
+    "oracle",
+    "slide",
+    "test"
+   ]
+  },
   "55b8669c1499": {
    "t": 1796935043.854364,
    "tk": null,
@@ -4906,6 +4883,36 @@
     "show",
     "smuggling",
     "southeast"
+   ]
+  },
+  "56f83f6bb623": {
+   "t": 1797266415.527248,
+   "tk": null,
+   "w": [
+    "07",
+    "2",
+    "280",
+    "3",
+    "4",
+    "435",
+    "48",
+    "6",
+    "63",
+    "72",
+    "76",
+    "82",
+    "95",
+    "auction",
+    "awards",
+    "bid",
+    "bids",
+    "bill",
+    "bln",
+    "cover",
+    "high",
+    "month",
+    "sells",
+    "yield"
    ]
   },
   "57086e70129e": {
@@ -7225,6 +7232,24 @@
     "very"
    ]
   },
+  "a0757b5af5c5": {
+   "t": 1797266415.527248,
+   "tk": null,
+   "w": [
+    "270",
+    "29",
+    "6",
+    "630",
+    "76",
+    "actual",
+    "awarded",
+    "forecast",
+    "high",
+    "macro",
+    "month",
+    "previous"
+   ]
+  },
   "a08d2825307f": {
    "t": 1796993455.885675,
    "tk": null,
@@ -7728,6 +7753,24 @@
     "spcx",
     "treasury",
     "trump"
+   ]
+  },
+  "b142aa8e2e4d": {
+   "t": 1797266415.527248,
+   "tk": null,
+   "w": [
+    "777x",
+    "boeing",
+    "faces",
+    "know",
+    "midday",
+    "more",
+    "need",
+    "oil",
+    "output",
+    "plunges",
+    "saudi",
+    "setback"
    ]
   },
   "b1dbb29b3085": {
@@ -9540,21 +9583,6 @@
     "wsj"
    ]
   },
-  "e2ca4be7dfd4": {
-   "t": 1796920299.856689,
-   "tk": null,
-   "w": [
-    "bond",
-    "brazil",
-    "chinese",
-    "first",
-    "interest",
-    "low",
-    "panda",
-    "rates",
-    "taps"
-   ]
-  },
   "e319733491f8": {
    "t": 1796979220.885123,
    "tk": null,
@@ -9669,21 +9697,6 @@
     "not",
     "see",
     "unanchored"
-   ]
-  },
-  "e62e537b0449": {
-   "t": 1796920299.856689,
-   "tk": null,
-   "w": [
-    "bets",
-    "cpi",
-    "fall",
-    "fed",
-    "fuels",
-    "hike",
-    "january",
-    "markets",
-    "wrap"
    ]
   },
   "e6e003551736": {
