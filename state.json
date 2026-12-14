@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "BFM",
-   "t": 1797237455.693062,
-   "title": "Pour réduire sa dette de plus d'un milliard d'euros, Engie cède à la Caisse des dépôts 30% de sa filliale Storengy, spécialisée dans le stockage souterrain de gaz naturel",
-   "ts": 1797236919.0,
-   "url": "https://www.bfmtv.com/economie/entreprises/energie/pour-reduire-sa-dette-de-plus-d-un-milliard-d-euros-engie-cede-a-la-caisse-des-depots-30-de-sa-filliale-storengy-specialisee-dans-le-stockage-souterrain-de-gaz-naturel_AD-202612140296.html"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "The Economic Times",
    "t": 1797237455.693062,
    "title": "India-Canada trade deal: Mirza International, Liberty Shoes lead footwear stock rally of up to 14%",
@@ -979,6 +970,15 @@
    "title": "Micron Earnings, Nvidia Export Scrutiny Collide as AI Chip Stock Showdown Intensifies",
    "ts": 1797258300.0,
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93dmV3NzE4V2NJdXcxZkR2R1A1eDJlSERQMm04UEdSbUt3MGFrY3BiUGVDMEdmZ0YxMDJ2MGRZNmJCbkp5TFBSQUhNUkhhdV8xNVhnMXIwdkhKZ2V0RDJOTzBnaDB4TUFhN2FUdEUzSEt1QzNSVnc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "CNBC",
+   "t": 1797260424.058269,
+   "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+   "ts": 1797258765.0,
+   "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
   }
  ],
  "journal": [],
@@ -1168,6 +1168,7 @@
   "3d3bd31019ed": 1796923170.721505,
   "3d7cd9882a13": 1797258936.832249,
   "3de94bdfcce8": 1796921748.731177,
+  "3e334820aff4": 1797260424.058269,
   "3ea9a6a82367": 1797023139.56486,
   "3f55fbfb651e": 1796931137.370469,
   "3f9dd554ecf9": 1797228455.460941,
@@ -1544,7 +1545,6 @@
   "e45b4eebe931": 1797002281.636215,
   "e4783e82b746": 1797024824.418119,
   "e4afd54d587d": 1797013118.568981,
-  "e4b0dfed838b": 1796914637.834698,
   "e4dcb07be8f0": 1797010728.478418,
   "e629fa3d4f85": 1797019131.575156,
   "e62e537b0449": 1796920299.856689,
@@ -3944,6 +3944,24 @@
     "prices",
     "rallies",
     "surge"
+   ]
+  },
+  "3e334820aff4": {
+   "t": 1797260424.058269,
+   "tk": null,
+   "w": [
+    "asml",
+    "caught",
+    "chips",
+    "company",
+    "controls",
+    "crucial",
+    "dispute",
+    "export",
+    "g20",
+    "heading",
+    "nvidia",
+    "trump"
    ]
   },
   "3ea9a6a82367": {
@@ -9583,19 +9601,6 @@
     "tough",
     "tune",
     "what"
-   ]
-  },
-  "e4b0dfed838b": {
-   "t": 1796914637.834698,
-   "tk": null,
-   "w": [
-    "fed",
-    "futures",
-    "hike",
-    "night",
-    "rate",
-    "tumbled",
-    "wednesday"
    ]
   },
   "e629fa3d4f85": {
