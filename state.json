@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797283184.295357,
-   "title": "North Korea: US-South Korea nuclear talks spurred acceleration of its nuclear activities and will revise, supplement some nuclear buildup plans - KCNA|FJ",
-   "ts": 1797282617.0,
-   "url": "https://t.me/FinancialJuice/153327"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Oracle - Investor Relations",
-   "t": 1797283184.295357,
-   "title": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
-   "ts": 1797282392.0,
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZjlLY1g3VnBfYkZJUUIzNVNTMnhHamNyeHRWSW9pX3Azd2RkRFBTdXVHd2NJMW5WeGl4a1BRWU1wcVotajk0clk4U2h5S3R4T0hGYks5QU9ibG1BWGhmeEVLOWFLMHRXVEwtR2N5aXdpR3V3MXNVa0pma1NHaldsSXN2aHNFemVCOGh0VWFkTmFxeUdBWE51S0hjNEpvWHpURWRaU3VwZm9WcllEbk9zY2lzeEV3cVhEYjBhd0FIbXpVY3JLS0VBM2tQYmFrZnN5RkIzRW9OdlFWbUdpZkN4X2VmVE4zSHM?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "StockTitan",
    "t": 1797283184.295357,
@@ -979,6 +961,24 @@
    "title": "Gold Reserve Provides Update on Responses Filed to Its Rule 60 Motion / New $12.1 Billion Bid in CITGO Sale Proceedings",
    "ts": 1797337800.0,
    "url": "http://www.businesswire.com/news/home/20261215813412/en/Gold-Reserve-Provides-Update-on-Responses-Filed-to-Its-Rule-60-Motion-New-12.1-Billion-Bid-in-CITGO-Sale-Proceedings/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Beinsure",
+   "t": 1797339531.195931,
+   "title": "Sequoia Capital raises billions for Stripe fund at a $159 bn valuation",
+   "ts": 1797339457.0,
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0QWIwcGJ0aW9uT3NrUjRZNlA0cHpmYVZVUXROQl9pT0dhcXBkRGttMVpQMGo1ZWFzTm1wUTgwMDdfZ1BzbzRMeXNCQ3JHZUdJeWpEbXZ3Y25hR2d5UXF3TXBTeXNBV2tHQlBVbktSNGdNWWVaX3g5alFmbEZwd1E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797339531.195931,
+   "title": "Oracle Just Fell 60%, Worse Than the S&P 500 Did in 2008. Retiring in 2027 Means You Can’t Wait That Out",
+   "ts": 1797338332.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ0ZZeHlDVkUzczVOUVNGWUdRZzJrV1JDQVpXbHJwY0k1MDVzTVIyeEtkdkZqQnNwOEFOWGRtempMWmo3X1FrcktEWUlQS1IxQ2lsWE94UHZoSVBydGpXdFl0NGZIMlJ0NVFPSmVDMm0yUTNsVi00aEkxTFVMVU9mOXZvS2VzLUNXNmRoZ0U5MDBaMmQ1?oc=5"
   }
  ],
  "journal": [],
@@ -1064,7 +1064,6 @@
   "1683ff56608d": 1797339126.295907,
   "16b2f1cd22ce": 1797012009.535308,
   "170fe40cbe71": 1797027371.198374,
-  "17df4ed8685c": 1796993911.903663,
   "17e8c372797b": 1797027371.198374,
   "194cc9f5e002": 1797000478.062952,
   "19d2418f4c33": 1797022135.80063,
@@ -1146,6 +1145,7 @@
   "4259bd068938": 1797004966.954673,
   "428e94f0234d": 1797228455.460941,
   "42a26af33a20": 1797316008.460261,
+  "43587eee201d": 1797339531.195931,
   "438464686bae": 1797265138.193831,
   "4495d03d82ab": 1797017296.936412,
   "44c394a63dda": 1797324932.404934,
@@ -1215,6 +1215,7 @@
   "642fcda3d596": 1797258160.889316,
   "652679e2b937": 1797327847.745558,
   "65e16117a138": 1796996372.513144,
+  "664f535303d4": 1797339531.195931,
   "6660e1cd1159": 1797245926.14209,
   "6687ec77764f": 1797322810.6373,
   "6725e4ec6b3f": 1796994911.835534,
@@ -2359,26 +2360,6 @@
     "stabilize",
     "street",
     "wall"
-   ]
-  },
-  "17df4ed8685c": {
-   "t": 1796993911.903663,
-   "tk": null,
-   "w": [
-    "35",
-    "616",
-    "fall",
-    "global",
-    "helped",
-    "how",
-    "market",
-    "minutes",
-    "off",
-    "oil",
-    "points",
-    "price",
-    "selloff",
-    "shrug"
    ]
   },
   "17e8c372797b": {
@@ -3600,6 +3581,20 @@
     "year"
    ]
   },
+  "43587eee201d": {
+   "t": 1797339531.195931,
+   "tk": null,
+   "w": [
+    "159",
+    "billions",
+    "capital",
+    "fund",
+    "raises",
+    "sequoia",
+    "stripe",
+    "valuation"
+   ]
+  },
   "438464686bae": {
    "t": 1797265138.193831,
    "tk": null,
@@ -4793,6 +4788,27 @@
     "eight",
     "market",
     "now"
+   ]
+  },
+  "664f535303d4": {
+   "t": 1797339531.195931,
+   "tk": null,
+   "w": [
+    "2008",
+    "2027",
+    "500",
+    "60",
+    "can",
+    "did",
+    "fell",
+    "just",
+    "means",
+    "oracle",
+    "out",
+    "retiring",
+    "wait",
+    "worse",
+    "you"
    ]
   },
   "6660e1cd1159": {
