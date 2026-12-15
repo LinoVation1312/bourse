@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "Yahoo Finance",
-   "t": 1797276302.017972,
-   "title": "A Small China Update Sends Tesla Stock 5% Higher After SpaceX Merger Collapse",
-   "ts": 1797273333.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMDlqMmd2REdrcUxOdlppUXV4cEpXNWY4ZElSakp2VEJIbThDOVA0TVhNdEEwVkV2dHFlWk96NVZoSnJhTV9ZbmxleXVYV2dwTTJPRVdoa1lhYVVydGtQVGJ5U3p1Q1dQa2hVWGw3d3NLQmhZbVl4c1FfWDc0Sm9qYUpUeXY0VWcxVFJFLVp0N0taMHdRNHhjRkZB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Bloomberg",
-   "t": 1797276302.017972,
-   "title": "Trump, Xi at Odds Over Tariffs as G20 Begins",
-   "ts": 1797275839.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797276302.017972,
-   "title": "S&P affirms 'AAA/A-1+' credit ratings on Canada|FJ",
-   "ts": 1797275813.0,
-   "url": "https://t.me/FinancialJuice/153285"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Bloomberg",
-   "t": 1797276302.017972,
-   "title": "RBC Sees Below-Consensus 12% Advance in Canadian Stocks in 2027",
-   "ts": 1797274763.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/rbc-sees-below-consensus-12-advance-in-canadian-stocks-in-2027"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797277235.00558,
@@ -979,6 +943,42 @@
    "title": "GAIL shares plunge 6.5% as JPMorgan downgrades stock to Neutral; ICICI Securities retains Buy",
    "ts": 1797323068.0,
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTlgzQWdPcUhvRlJ6RW0wZnVYbTdpNldXRkFZZEJUQjU4WEY5MV9zbnVSTll2THExT1k2YUhqM3ItNGdJMi1lckF4cG5WV2VtWmZCRENiWmJxWl8tejBjLTZleERmMnJBcGZvTnU1ZWpUT3g4Tm9WZjhJNjRyTTNpM1FsS2ZjTWNRcmprb1VTblRZRDFtbzNuVU5xRWVKZjZ4akZUMVdxNnlLNjNRamkyeW1UbjVKSXhaaUxHRXpUUnJmTWk4RGczLU9kdXRrZGpoSDNOWk01U2c4TzZoTk5tVENNcmlKR2tRTXV1V9IB8gFBVV95cUxNWlhELUQydk5wcVdJSE8zSlBwbFhGV0NiSWJ0cHc4bC0xay1odDFFb0pXYXFCNU1SdGlfelZ2Sk1tRXhVbTJGOEtzRWRhXzNyd24tY0dQTnhLVGpRYmU5bEQyLUJpRmMzbmRMZlVLMS1EZkpVNlJ3bEhYeklWbG1HOFVDQ2pROWdIa2hNN0Jabkk2UGhONm9YR0ptSTJEb05sVDNHUXVEcll2c3RrRjdIdG1ka0dVbU0xMVdicE1OZ3hqS2N1WENOSjdyRUZKOFhoY3ZWZlRHYzhaWUhpVGd5blkxQml3YUNnN1NZLVJMTzdCUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797327275.802808,
+   "title": "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates",
+   "ts": 1797326761.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUG5fMDhlZVVBV0NLSUVCc1dnTEJ0UWFrbXhFR2MxcGVkc2NIMS02ZGE0aVc3MTg2NHlYSi1ZWE9MeTE5NDB4b0FUSFJMWW5wdmxSeUMxR0dlVlhVa3pwOHV5Szk4NnM2YXlDRjB3Y3FJMEs2REtYSXhjOGl3VmlVRmpseEtESDBjZWtrdTM3SjJMRTFIMXc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797327275.802808,
+   "title": "Italy's general government debt grew to €3.253 trillion in October|FJ",
+   "ts": 1797327045.0,
+   "url": "https://t.me/FinancialJuice/153517"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797327275.802808,
+   "title": "Alibaba Stock and Tencent Shares as China AI Clouds Face Nvidia Chip Limits",
+   "ts": 1797325797.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRUhJNmMzSGVWR1Z0cnhDbTZJSWY4UUJtQjUwOXhPczZxS0tEb1R0NktkdlJWMzh4b1h2ZGFjU2RWRjdqdWpORmN1Q3ZwSlFBbnBEVmFWWmJMS2taZFQ4VzBhODgzVW9XZmllbjZtUHpXXy13QTFqUW15RDBUOEFEUEFZYkVUTmlUeDFyOFJZTUlTNHlDbFhkaWlqN2hFZ08z?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Jakarta Globe",
+   "t": 1797327275.802808,
+   "title": "Emerging Markets Suffer $82 Billion Capital Outflow: Prabowo at G20",
+   "ts": 1797325200.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX0F1amVzd1B5QnJkcEROSGFYWjZsTUlmSVdPVFhVdmVRYUVhSkt2dmtxRFdLMTZVODY3RTBsN3I0TC0ydHA3NXJNcWtsQ1RYTkIxSzVpVk1BQWwycE9wYTI2dFVLSEI2N3luTVpFX2J4X0V0R2x5NVJPdmhnaHZVM0ttMnZaWVlQTEFOLWVqSG9HOG01VGs2NktJaS03aVE?oc=5"
   }
  ],
  "journal": [],
@@ -1051,6 +1051,7 @@
   "0d968569b348": 1797284296.441264,
   "0d9ae0a9f60a": 1797324421.428348,
   "0e526e30791b": 1797020100.104741,
+  "0ee19e5da285": 1797327275.802808,
   "0f35bfe16f1e": 1797316008.460261,
   "0f89dde9e60a": 1797001447.839576,
   "0fefd52c2e28": 1797020100.104741,
@@ -1102,6 +1103,7 @@
   "25bacb678071": 1796982087.115172,
   "25ce256b2940": 1797010163.247597,
   "2606930ed485": 1797268490.150882,
+  "267edf7b96db": 1797327275.802808,
   "27f483767a73": 1796985680.685472,
   "286c65f1a189": 1797264177.984787,
   "289de168b047": 1797270560.094476,
@@ -1220,6 +1222,7 @@
   "5f4af8491eab": 1797269601.495244,
   "5f8e0677d9a9": 1797258160.889316,
   "5fd333757f71": 1797256576.282411,
+  "61197ccb66d3": 1797327275.802808,
   "6128d664e723": 1797262156.21773,
   "616666fd063f": 1797265881.224548,
   "630c28716692": 1797268490.150882,
@@ -1233,6 +1236,7 @@
   "6725e4ec6b3f": 1796994911.835534,
   "682c2cba2cb3": 1797277669.279376,
   "68635ca5dc93": 1797250972.787436,
+  "68b21d857b19": 1797327275.802808,
   "6a033f13a2db": 1796985127.633471,
   "6a2a29f96090": 1797000914.559362,
   "6ad263705191": 1797324932.404934,
@@ -2207,6 +2211,20 @@
     "reserve"
    ]
   },
+  "0ee19e5da285": {
+   "t": 1797327275.802808,
+   "tk": null,
+   "w": [
+    "alibaba",
+    "china",
+    "chip",
+    "clouds",
+    "face",
+    "limits",
+    "nvidia",
+    "tencent"
+   ]
+  },
   "0f35bfe16f1e": {
    "t": 1797316008.460261,
    "tk": null,
@@ -2980,6 +2998,21 @@
     "today",
     "wall",
     "year"
+   ]
+  },
+  "267edf7b96db": {
+   "t": 1797327275.802808,
+   "tk": null,
+   "w": [
+    "253",
+    "3",
+    "debt",
+    "general",
+    "government",
+    "grew",
+    "italy",
+    "october",
+    "trillion"
    ]
   },
   "289de168b047": {
@@ -4920,6 +4953,21 @@
     "zone"
    ]
   },
+  "61197ccb66d3": {
+   "t": 1797327275.802808,
+   "tk": null,
+   "w": [
+    "82",
+    "billion",
+    "capital",
+    "emerging",
+    "g20",
+    "markets",
+    "outflow",
+    "prabowo",
+    "suffer"
+   ]
+  },
   "6128d664e723": {
    "t": 1797262156.21773,
    "tk": null,
@@ -5138,6 +5186,27 @@
     "update",
     "weekly",
     "wood"
+   ]
+  },
+  "68b21d857b19": {
+   "t": 1797327275.802808,
+   "tk": null,
+   "w": [
+    "6",
+    "chair",
+    "clue",
+    "fed",
+    "future",
+    "gave",
+    "interest",
+    "just",
+    "kevin",
+    "rates",
+    "street",
+    "unmistakable",
+    "wall",
+    "warsh",
+    "word"
    ]
   },
   "6a033f13a2db": {
