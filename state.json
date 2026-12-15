@@ -263,42 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797272466.321692,
-   "title": "Nvidia CEO not included on Trump's G20 dinner guest list: report",
-   "ts": 1797272036.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUjR4WUJqNVZUTjR1cFdvcjV5TmM4R2hveERwZERXeUlmeXNLZWpZS2stVHJ2ZGNTcjBrSDVKVFc5SENkSnJibHZkbmxfUzBmRERfR3hvREpLZ25rNFRoSzczU1BWMWpQOElNRmc5ZklKUDZfN3hLd3BBU1lrQ1dwazhHQ0h4R3J2UTZKR2RvYnkwb3doem5tbnQyaWNSRjZBR0E?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797272466.321692,
-   "title": "UK'S CMA: Imposed interim measures requiring Meta to allow rival AI assistants & agents to continue operating on WhatsApp $META|FJ",
-   "ts": 1797272029.0,
-   "url": "https://t.me/FinancialJuice/153272"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797272466.321692,
-   "title": "The CMA orders Meta to allow rival AI agents access to WhatsApp $META|FJ",
-   "ts": 1797271970.0,
-   "url": "https://t.me/FinancialJuice/153271"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797273336.279095,
-   "title": "Oracle Faces a Brutal Year as Shares Tumble 49%, Dan Ives Sounds the Alarm",
-   "ts": 1797271382.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY2loSUlNYW5ObnpqdTVJUnBrZVdLWng1YmlDTHNzcEJTN3UxQjBRZlp3dy1HbzNhQ2FEV1dnaUY1clZjUDhPRFlGUnY0MDBYOVozSEdaUTdaVkpPNXd5TTYtZ3VVRmRFaHB2ZE54dEc4M1FUM2tBRmkwNHNKYjllZHdrUnZubnZkZV9PdFZmTEhNcmdqM1FHZzA5MVl1TUE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1797273336.279095,
    "title": "Boeing Slides 5% to a New 52-Week Low as a GE Engine Fix Raises Fresh Fears of Another 777X Delay, Leaving Shares Down 30% This Year",
@@ -979,6 +943,42 @@
    "title": "Micron Earnings Due Dec. 17 as Revenue Expected to Jump 353%",
    "ts": 1797318000.0,
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdnlWZWVNRXdmNkREMU13dEtjZ0NlaGxTTmZNUThaS3ZjeERERkVIaEpVSUdLRm1xWk5ORndDeU9fTkV1Q1BKWVFhMDBFZ2dKalotY05WVkdfTVJySDFicDluMnZqWWZ6c1FQZFoyd3JRbzZGSXI3Wmc4WUQ2NGhYcHFnYnhLVGFTaVBB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797322810.6373,
+   "title": "SPANISH CPI YOY FINAL ACTUAL 4% (FORECAST 4.1%, PREVIOUS 4.1%) $MACRO|FJ",
+   "ts": 1797321633.0,
+   "url": "https://t.me/FinancialJuice/153495"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797322810.6373,
+   "title": "SPANISH CPI MOM FINAL ACTUAL -0.6% (FORECAST -0.6%, PREVIOUS -0.6%) $MACRO|FJ",
+   "ts": 1797321628.0,
+   "url": "https://t.me/FinancialJuice/153494"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1797322810.6373,
+   "title": "Asia stocks hit three-week low as Nvidia, Oracle add to AI worries",
+   "ts": 1797318539.0,
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797322810.6373,
+   "title": "Korean Stocks, Won Tumble as Global Rate-Hike Concerns Mount",
+   "ts": 1797317083.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/korea-stocks-sink-as-global-rate-hike-fears-hit-banks-and-tech"
   }
  ],
  "journal": [],
@@ -1039,6 +1039,7 @@
   "094963e22ee6": 1796983618.148315,
   "0a44f2e6a464": 1797020100.104741,
   "0a6aa12b5c44": 1797264177.984787,
+  "0a8fe853a10d": 1797322810.6373,
   "0a93fd1eb9d1": 1796988568.219816,
   "0a9982765e26": 1797270560.094476,
   "0b06409a06bd": 1797282659.038321,
@@ -1227,6 +1228,7 @@
   "65413fbcb44f": 1796987908.602967,
   "65e16117a138": 1796996372.513144,
   "6660e1cd1159": 1797245926.14209,
+  "6687ec77764f": 1797322810.6373,
   "6725e4ec6b3f": 1796994911.835534,
   "682c2cba2cb3": 1797277669.279376,
   "68635ca5dc93": 1797250972.787436,
@@ -1297,7 +1299,6 @@
   "87c194e1ce37": 1797237455.693062,
   "892524dad988": 1797281434.690447,
   "89a196171ca6": 1797268490.150882,
-  "8adad557570c": 1796976293.29917,
   "8b7b60ec318a": 1797000914.559362,
   "8d9561e3e791": 1797002994.731481,
   "8dd26e6fb1ed": 1797016217.495535,
@@ -1327,6 +1328,7 @@
   "968e8de799a1": 1797287045.336532,
   "96953066a39a": 1797273336.279095,
   "96ce72507f00": 1797265881.224548,
+  "97d940da6510": 1797322810.6373,
   "97e94e927724": 1797316008.460261,
   "987bdb7d0119": 1796992718.225479,
   "99d9aa1f9e19": 1797275751.299435,
@@ -1347,6 +1349,7 @@
   "a0e05a696242": 1796996372.513144,
   "a0eb85d8f409": 1797254270.844932,
   "a11ab54170e5": 1797017882.91242,
+  "a1383bcad949": 1797322810.6373,
   "a13a0fd19e1f": 1797011174.445603,
   "a1a9a00fdf5f": 1797010728.478418,
   "a25535cbbbbd": 1797266854.120751,
@@ -1443,6 +1446,7 @@
   "d01780ddcaec": 1797317336.718658,
   "d05424d6fa15": 1797273336.279095,
   "d0ac203564e8": 1797268490.150882,
+  "d1830dbb38c1": 1797322810.6373,
   "d1f93a2571d3": 1796979616.218487,
   "d2914fc780ed": 1797270560.094476,
   "d2eb82286b25": 1796979220.885123,
@@ -2017,6 +2021,22 @@
     "jpmorgan",
     "meta",
     "ses"
+   ]
+  },
+  "0a8fe853a10d": {
+   "t": 1797322810.6373,
+   "tk": null,
+   "w": [
+    "0",
+    "6",
+    "actual",
+    "cpi",
+    "final",
+    "forecast",
+    "macro",
+    "mom",
+    "previous",
+    "spanish"
    ]
   },
   "0a93fd1eb9d1": {
@@ -4996,6 +5016,22 @@
     "young"
    ]
   },
+  "6687ec77764f": {
+   "t": 1797322810.6373,
+   "tk": null,
+   "w": [
+    "1",
+    "4",
+    "actual",
+    "cpi",
+    "final",
+    "forecast",
+    "macro",
+    "previous",
+    "spanish",
+    "yoy"
+   ]
+  },
   "6725e4ec6b3f": {
    "t": 1796994911.835534,
    "tk": null,
@@ -6113,22 +6149,6 @@
     "xndu"
    ]
   },
-  "8adad557570c": {
-   "t": 1796976293.29917,
-   "tk": null,
-   "w": [
-    "50",
-    "735",
-    "before",
-    "cpi",
-    "dow",
-    "fall",
-    "fed",
-    "futures",
-    "hike",
-    "jones"
-   ]
-  },
   "8b7b60ec318a": {
    "t": 1797000914.559362,
    "tk": null,
@@ -6525,6 +6545,21 @@
     "sounds",
     "tumble",
     "year"
+   ]
+  },
+  "97d940da6510": {
+   "t": 1797322810.6373,
+   "tk": null,
+   "w": [
+    "add",
+    "asia",
+    "hit",
+    "low",
+    "nvidia",
+    "oracle",
+    "three",
+    "week",
+    "worries"
    ]
   },
   "97e94e927724": {
@@ -8194,6 +8229,20 @@
     "lifting",
     "melts",
     "pressing"
+   ]
+  },
+  "d1830dbb38c1": {
+   "t": 1797322810.6373,
+   "tk": null,
+   "w": [
+    "concerns",
+    "global",
+    "hike",
+    "korean",
+    "mount",
+    "rate",
+    "tumble",
+    "won"
    ]
   },
   "d1f93a2571d3": {
