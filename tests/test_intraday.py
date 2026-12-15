@@ -118,6 +118,56 @@ class TestPetitCapital(unittest.TestCase):
         self.assertTrue(all(x["qte"] * x["prix_entree"] <= 1000 * 1.01 for x in t))
 
 
+def journalier(annees=4, graine=1):
+    idx = pd.bdate_range("2021-01-01", periods=252 * annees)
+    rng = np.random.default_rng(graine)
+    c = 100 * np.cumprod(1 + rng.normal(0.0005, 0.011, len(idx)))
+    o = c * (1 + rng.normal(0, 0.003, len(idx)))
+    return pd.DataFrame({"Open": o, "High": np.maximum(o, c) * 1.006, "Low": np.minimum(o, c) * 0.994, "Close": c,
+                         "Volume": rng.integers(1e6, 3e6, len(idx)).astype(float)}, index=idx)
+
+
+class TestHebdo(unittest.TestCase):
+    def test_strategies_semaine(self):
+        from bourse.intraday import hebdo
+        df = journalier()
+        r = hebdo.blocs(df, REG, {}, df.index[300].date())
+        self.assertEqual(set(r), set(hebdo.STRATS))
+        for cle, v in r.items():
+            self.assertEqual(v["courbe"][0][0], str(df.index[300].date()))
+            for t in v["trades"]:
+                self.assertGreaterEqual(t["sortie"], t["entree"])
+                self.assertLessEqual(t["qte"] * t["prix_entree"], 10000 * 1.01)
+        elan = r["sem_elan"]["trades"]
+        self.assertTrue(elan)
+        self.assertTrue(all(pd.Timestamp(t["entree"]).weekday() == 0 or t["motif_sortie"] != "fin de semaine" for t in elan[:20]))
+        self.assertTrue(all(pd.Timestamp(t["sortie"]).weekday() == 4 for t in elan if t["motif_sortie"] == "fin de semaine"))
+
+    def test_pas_de_regard_vers_le_futur(self):
+        from bourse.intraday import hebdo
+        df = journalier()
+        d0, d1 = df.index[300].date(), df.index[700].date()
+        court = hebdo.simuler(df[df.index.date <= d1], REG, d0)
+        long_ = hebdo.simuler(df, REG, d0)
+        for cle in court:
+            n = len(court[cle]["courbe"]) - 6                       # les derniers jours peuvent différer (sorties en attente)
+            self.assertEqual(court[cle]["courbe"][:n], long_[cle]["courbe"][:n], cle)
+
+    def test_paper_semaine(self):
+        df = journalier()
+        j = {"debut": str(df.index[700].date()), "symboles": {"SPY": {"jours": [], "regimes": {}, "strategies": {}, "buy_hold": None}}}
+        paper.avancer_hebdo(j, {"SPY": df}, REG, df.index[730].date())
+        h = j["symboles"]["SPY"]["hebdo"]
+        self.assertEqual(h["sem_elan"]["courbe"][-1][0], str(df.index[729].date()))
+        self.assertIn("sem_repli", paper.resume(j, REG)["symboles"]["SPY"]["strategies"])
+
+    def test_backtest_demo_avec_semaine(self):
+        from bourse.intraday import cli
+        res = backtest.lancer(REG, {"SPY": synthetique.barres(60)}, "test")
+        cli.ajouter_hebdo(res, {"SPY": synthetique.barres(60)}, REG, demo=True)
+        self.assertIn("sem_elan", res["symboles"]["SPY"]["strategies"])
+
+
 class TestMetriques(unittest.TestCase):
     def test_drawdown_et_rendement(self):
         m = metriques.calculer([("2025-01-02", 11000), ("2025-01-03", 9900), ("2025-01-06", 12000)],

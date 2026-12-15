@@ -55,6 +55,7 @@ DEFAUT = {
         {"cle": "adapt_achat", "base": "adaptative", "nom": "Adaptative, achats seulement",
          "risque": {"vente_a_decouvert": False}},
     ],
+    "hebdo": {"actif": True},            # stratégies à la semaine (barres journalières, positions gardées plusieurs nuits)
     "copie": {
         "actif": True,
         "poids_max_ligne": 0.10,         # une ligne copiée ne dépasse pas 10 % du capital

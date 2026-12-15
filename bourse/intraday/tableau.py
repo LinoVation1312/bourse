@@ -26,6 +26,10 @@ def telegram(res, titre):
         lignes += ["", f"<b>{esc(sym)}</b> · {s.get('debut')} → {s.get('fin')} ({s.get('jours')} séances)"]
         tri = sorted(s["strategies"].items(), key=lambda kv: -kv[1]["metriques"]["rendement"])
         lignes += [_ligne(v["nom"], v["metriques"]) for _, v in tri]
+    for sym, h in ((res or {}).get("hebdo_long") or {}).items():
+        lignes += ["", f"<b>{esc(sym)} · stratégies à la semaine sur 10 ans</b> ({h['debut']} → {h['fin']})"]
+        tri = sorted(h["strategies"].values(), key=lambda v: -v["metriques"]["rendement"])
+        lignes += [_ligne(v["nom"], v["metriques"]) for v in tri]
     for g, v in ((res or {}).get("copie") or {}).get("groupes", {}).items():
         a, b = v["avec_retard"]["metriques"], v["sans_retard"]["metriques"]
         lignes.append(f"• <b>Copie {esc(g)}</b> : {pct(a['rendement'])} avec le retard réel "
@@ -43,6 +47,12 @@ def telegram_jour(nouveaux, journal_resume):
             if st:
                 lignes.append(f"• {esc(st['nom'])} : {'+' if pnl >= 0 else '−'}{abs(pnl):.0f} $ aujourd'hui, "
                               f"{pct(st['metriques']['rendement'])} depuis le {journal_resume.get('debut')}")
+        for cle, st in s.get("strategies", {}).items():
+            if st.get("famille") == "semaine":
+                p = st.get("position_ouverte")
+                etat = f"en position depuis le {p['depuis']} (stop {p['stop']})" if p else "à plat"
+                lignes.append(f"• {esc(st['nom'])} : {etat}, {pct(st['metriques']['rendement'])} depuis le "
+                              f"{journal_resume.get('debut')}")
     return "\n".join(lignes)
 
 
@@ -120,7 +130,8 @@ ul.desc{margin:0;padding-left:18px}ul.desc li{margin-bottom:4px}
 <script type="application/json" id="donnees">/*DONNEES*/</script>
 <script>
 const D = JSON.parse(document.getElementById('donnees').textContent);
-const COUL = {orb:'--s1', ema:'--s2', retour_moyenne:'--s3', adaptative:'--s4', buy_hold:'--ref'};
+const COUL = {orb:'--s1', ema:'--s2', retour_moyenne:'--s3', adaptative:'--s4', sem_repli:'--s5', sem_cassure:'--s6',
+  sem_rebond:'--s7', sem_elan:'--s8', buy_hold:'--ref'};
 const COPIE_COUL = ['--s5','--s6','--s7','--s8'];
 const css = v => getComputedStyle(document.querySelector('.viz-root')).getPropertyValue(v).trim();
 const fmtPct = (x, d=1) => x==null ? 'n/a' : (x>=0?'+':'−') + Math.abs(x*100).toFixed(d).replace('.', ',') + ' %';
@@ -191,7 +202,7 @@ function dessiner(id, S, transfo, fmtY){
   const ticks = 5, gy = [];
   for(let i=0;i<=ticks;i++){ const v = y0 + (y1-y0)*i/ticks; gy.push(`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${css('--grid')}"/><text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="${css('--text-secondary')}">${fmtY(v)}</text>`); }
   const gx = []; for(let i=0;i<=5;i++){ const t = x0 + (x1-x0)*i/5, d = new Date(t); gx.push(`<text x="${X(t)}" y="${H-8}" text-anchor="middle" font-size="11" fill="${css('--text-secondary')}">${d.toLocaleDateString('fr-FR',{month:'short',year:'2-digit'})}</text>`); }
-  const lignes = pts.map(o => `<path d="${o.p.map((p,i) => (i?'L':'M')+X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join('')}" fill="none" stroke="${css(o.s.couleur)}" stroke-width="2" ${o.s.ref?'stroke-dasharray="6 4"':(o.s.variante?'stroke-dasharray="2 3"':'')} stroke-linejoin="round"/>`).join('');
+  const lignes = pts.map(o => `<path d="${o.p.map((p,i) => (i?'L':'M')+X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join('')}" fill="none" stroke="${css(o.s.couleur)}" stroke-width="2" ${o.s.ref?'stroke-dasharray="6 4"':(o.s.variante?'stroke-dasharray="2 3"':(o.s.copie?'stroke-dasharray="9 3 2 3"':''))} stroke-linejoin="round"/>`).join('');
   el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(id)}">${gy.join('')}${gx.join('')}${lignes}<line id="${id}-x" y1="${m.t}" y2="${H-m.b}" stroke="${css('--text-secondary')}" stroke-width="1" visibility="hidden"/><rect x="${m.l}" y="${m.t}" width="${W-m.l-m.r}" height="${H-m.t-m.b}" fill="transparent" id="${id}-hit"/></svg><div class="tip" id="${id}-tip"></div>`;
   const svg = el.querySelector('svg'), hit = document.getElementById(id+'-hit'), vl = document.getElementById(id+'-x'), tip = document.getElementById(id+'-tip');
   hit.addEventListener('mousemove', ev => {
@@ -245,6 +256,18 @@ function copie(){
   ${err?'<div class="small muted" style="margin-top:8px">Sources ignorées :</div><ul class="small muted">'+err+'</ul>':''}</div>`;
 }
 
+function hebdoLong(){
+  const h = vue==='backtest' && D.backtest && D.backtest.hebdo_long && D.backtest.hebdo_long[sym];
+  if(!h) return '';
+  const L = Object.entries(h.strategies).sort((a,b) => b[1].metriques.rendement - a[1].metriques.rendement);
+  const lignes = L.map(([k,v]) => { const m = v.metriques; return `<tr><td><span class="sw" style="background:var(${COUL[k]||'--ref'})"></span>${esc(v.nom)}</td>
+    <td>${fmtPct(m.rendement)}</td><td>${fmtPct(m.rendement_annuel)}</td><td>${fmtPct(m.drawdown_max)}</td><td>${fmtNum(m.sharpe)}</td>
+    <td>${m.taux_reussite==null?'n/a':Math.round(m.taux_reussite*100)+' %'}</td><td>${m.nb_trades}</td></tr>`; }).join('');
+  return `<div class="card"><h2>Stratégies à la semaine sur 10 ans (${esc(h.debut)} → ${esc(h.fin)})</h2>
+  <div class="muted small" style="margin-bottom:8px">Plus de recul que les 2 ans de l'intraday : barres journalières Yahoo, même gestion du risque.</div>
+  <table><thead><tr><th>Stratégie</th><th>Rendement</th><th>Rendement annualisé</th><th>Drawdown max</th><th>Sharpe</th><th>Trades gagnants</th><th>Nombre de trades</th></tr></thead><tbody>${lignes}</tbody></table></div>`;
+}
+
 function trades(S){
   const opts = S.filter(s => s.trades && s.trades.length).map(s => `<option value="${esc(s.cle)}">${esc(s.nom)}</option>`).join('');
   if(!opts) return '';
@@ -275,7 +298,7 @@ function rendre(){
   const c = document.getElementById('contenu');
   if(!D[vue] || !sym){ c.innerHTML = '<div class="card empty">Pas encore de résultats pour cette vue.</div>'; return; }
   const S = series();
-  c.innerHTML = tableauKPI(S) + graphe('courbe', S, null, 'Courbe de capital (base 100)') + graphe('dd', S, null, 'Drawdown (baisse depuis le plus haut, en %)') + regimes(S) + copie() + trades(S) + descriptions(S);
+  c.innerHTML = tableauKPI(S) + graphe('courbe', S, null, 'Courbe de capital (base 100)') + graphe('dd', S, null, 'Drawdown (baisse depuis le plus haut, en %)') + regimes(S) + hebdoLong() + copie() + trades(S) + descriptions(S);
   dessiner('courbe', S, base100, v => v.toFixed(0));
   dessiner('dd', S, drawdown, v => v.toFixed(1).replace('.', ',') + ' %');
   listeTrades(S);

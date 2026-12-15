@@ -74,6 +74,20 @@ def avancer(journal, barres, reg, aujourdhui=None):
     return nouveaux
 
 
+def avancer_hebdo(journal, jour, reg, aujourdhui):
+    """Stratégies à la semaine : rejouées chaque soir depuis le début du paper trading, sur les séances terminées.
+    Les règles étant causales et fixes, rejouer revient à les avoir suivies au jour le jour."""
+    from . import hebdo as HB
+    debut = dt.date.fromisoformat(journal["debut"])
+    fin = aujourdhui - dt.timedelta(days=1)
+    for sym, df in jour.items():
+        js = journal["symboles"].get(sym)
+        if js is None or df is None or df.empty:
+            continue
+        labels = {dt.date.fromisoformat(k): v for k, v in js["regimes"].items()}
+        js["hebdo"] = HB.blocs(df, reg, labels, debut, fin)
+
+
 def resume(journal, reg):
     """Même format que le backtest (pour le tableau de bord)."""
     cap = reg["capital"]
@@ -84,6 +98,7 @@ def resume(journal, reg):
         for cle, st in js["strategies"].items():
             strats[cle] = _bloc(st["nom"], st["famille"], st["courbe"], st["trades"], labels, cap)
             strats[cle]["base"] = st.get("base", cle)
+        strats.update(js.get("hebdo") or {})          # déjà au format du tableau de bord
         if js.get("buy_hold"):
             strats["buy_hold"] = _bloc("Buy & hold (référence)", "référence", js["buy_hold"]["courbe"], [], labels, cap)
         compte = {}

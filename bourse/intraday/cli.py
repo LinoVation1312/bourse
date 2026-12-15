@@ -10,7 +10,7 @@ import json
 
 import pandas as pd
 
-from . import backtest as BT, copie as CP, donnees, paper as PP, regime as RG, reglages, tableau
+from . import backtest as BT, copie as CP, donnees, hebdo as HB, paper as PP, regime as RG, reglages, tableau
 from .reglages import SORTIES
 
 RESULTATS = SORTIES / "resultats_backtest.json"
@@ -43,6 +43,8 @@ def backtest(tg, reg=None, demo=False, now=None):
         tg.send("⚠️ Bot intraday : aucune donnée de cours récupérée, backtest annulé.")
         return None
     res = BT.lancer(reg, barres, source, now=now)
+    if reg.get("hebdo", {}).get("actif", True):
+        ajouter_hebdo(res, barres, reg, demo)
     if reg["copie"].get("actif", True) and not demo:
         premier = next(iter(barres.values()))
         labels, _ = RG.etiquettes_jours(RG.preparer(premier, reg), reg)
@@ -58,6 +60,37 @@ def backtest(tg, reg=None, demo=False, now=None):
     return res
 
 
+def _journalier(barres, symboles, periode, demo):
+    """Barres journalières : Yahoo (historique long), ou reconstituées à partir des barres intraday en démo."""
+    if demo:
+        return {s: df.groupby("jour").agg(Open=("Open", "first"), High=("High", "max"), Low=("Low", "min"),
+                                          Close=("Close", "last"), Volume=("Volume", "sum"))
+                .pipe(lambda x: x.set_index(pd.to_datetime(x.index))) for s, df in barres.items()}
+    from .. import data
+    return data.daily(list(symboles), period=periode)
+
+
+def ajouter_hebdo(res, barres, reg, demo=False):
+    """Stratégies à la semaine : sur la même période que l'intraday (comparables), puis sur 10 ans (plus de recul)."""
+    jour = _journalier(barres, barres.keys(), "12y", demo)
+    res["hebdo_long"] = {}
+    for sym, blk in res["symboles"].items():
+        df = jour.get(sym)
+        if df is None or df.empty:
+            continue
+        labels = {dt.date.fromisoformat(k): v for k, v in blk["regimes"].items()}
+        debut = dt.date.fromisoformat(blk["debut"])
+        blk["strategies"].update(HB.blocs(df, reg, labels, debut))
+        if demo:
+            continue
+        d10 = max(df.index[0].date() + dt.timedelta(days=300), (pd.Timestamp(df.index[-1]) - pd.DateOffset(years=10)).date())
+        longs = {k: {"nom": v["nom"], "metriques": v["metriques"]} for k, v in HB.blocs(df, reg, {}, d10).items()}
+        bh = HB.buy_hold_bloc(df, reg, {}, d10)
+        if bh:
+            longs["buy_hold"] = {"nom": bh["nom"], "metriques": bh["metriques"]}
+        res["hebdo_long"][sym] = {"debut": str(d10), "fin": str(df.index[-1].date()), "strategies": longs}
+
+
 def _aujourdhui_ny(now):
     return pd.Timestamp(now).tz_convert(donnees.NY)
 
@@ -71,6 +104,8 @@ def paper(tg, reg=None, now=None):
     barres, _ = donnees.charger(reg, jours=59)
     journal = PP.charger_journal()
     nouveaux = PP.avancer(journal, barres, reg, aujourdhui=limite)
+    if reg.get("hebdo", {}).get("actif", True) and journal.get("debut"):
+        PP.avancer_hebdo(journal, _journalier(barres, reg["symboles"], "2y", False), reg, limite)
     PP.sauver_journal(journal)
     _ecrire_tableau(None, reg)
     if nouveaux and reg["paper"].get("notifier", True):
