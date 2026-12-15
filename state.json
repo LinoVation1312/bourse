@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 10,
-   "src": "Seeking Alpha",
-   "t": 1797328717.153958,
-   "title": "Broadcom: Up 2.5% YoY While AI Revenue Surges 245%, A Clear Path Beyond $2 Trillion",
-   "ts": 1797328398.0,
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYm9Pd3diMG5QWUVIMWpQa0UwSmVUc0ExWFlDUlRqVndnQXV2TnZsUlFKdi1qa3hBQ1dTS1pXLW1ZWW1pbVp2S2M1R3Jzbk5Cc0JQNVBkUHZpVHFNY05sNHgxMFMyWUxlOExlVjQwdC00VDJ5MUpBSWZaUVdLek9OVHo5NjFqQWRVWTJBcExPRXBYUHRoelFqdVptanZRNjZodmVNcXlkZ0o0MGpjR3l3ajFZcjJfQXVWRmhEOUlMckR1bUtxRS01bmxBa2lKUDlI?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797329725.420044,
-   "title": "Oracle’s Credit Rating to Fall Below Investment-Grade? Crypto Bettors Wager Even as ORCL Beats Wall Street Expectations in Q2",
-   "ts": 1797328212.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdHdIR2RNejYwTWcyUFNwd3BZaFExeDhWSzdTX3c2UXl1UVBwSjRlMUM2OHc0aXd6ZTk4bVlHVWI0ajU3YUdrOURyeTFuR3RNWEp4Tk5KM1NHX3UybEdyQ1BVQzRMLURXVHY4XzRGaTRKdHdlU2l2aGh5Y2tyMUdkQXRUVDllaTl3WHd4ckV6QUNwR0ZWb2lzbnQtbE4?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Nasdaq",
-   "t": 1797329725.420044,
-   "title": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here’s What History Says Happens Next.",
-   "ts": 1797328500.0,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjJ2NlRhMEQxcUhmODZGMm4xZ216OTFtbDVuZUJYX1pFVU1lcVdjV05BRGFXYXoxbFJGS0RSbUpkVHNRZTFKSElzdWdiT2JnT2dWM1doSjdwN0dDamJkand2Si1scURpQVdiRWNVcE9OeldmMXlEQTk4SXBwMmdwM205SVlJNFZ6U3pWUTFtLUJNbC02bHBWeG5PMS1hVFlSWmpoMVpXdFFxSFcyQnE1UG9YSHRFNUQ1QXdoZWt3?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "financialjuice (Telegram)",
@@ -979,6 +952,33 @@
    "title": "EXCLUSIVE: The Quality Group Acquires Kourtney Kardashian Barker’s Lemme in $1 Billion Deal",
    "ts": 1797356142.0,
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTHN1bkV0UVY4OXNBbmJocG9iUHJsLXp5OXc5ei1fTlMxVmJDc0JFbVhkbndzODAtYzRhVzBNeWdkR0ZYdjl3VlJSMU9fQmFkYmRuOXN0S3lTZnVXVWhFbE1YdHZrdk5raGhMR3hKa1NVWEpobnB0WmFVRGVDUkNDTTFDNlo4bGI3UzdoTnFQZEtaNlVKaUFjNXFLX2NkNkx2UEJ2WXd0MnZGQXpreXZVSHA5U1I?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "MarketWatch",
+   "t": 1797357221.541666,
+   "title": "Trump talks up nuclear fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+   "ts": 1797357120.0,
+   "url": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797357221.541666,
+   "title": "Is Microsoft Stock a Buy Before OpenAI's IPO?",
+   "ts": 1797356161.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSmZ3dUowTWZTU0ZLelNXM3JCSWhKdS1jNFJoTC1pQ2JjbkJLSnBuVXNmeWd6VVc4cVVXcTlqc3VmeVMtQjBGOXk2OENTY1lDeVlYVGFadDBGV1ctY1V5WktyaTk4UXNNMWE1QjM1RmNxSWxhWUlHeFVYME96dUlYTmNXRThJX0tETHhfclNMQU1CSHVkSGpMa3FieHk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797357221.541666,
+   "title": "How bitcoin is being affected as hot PPI lifts Fed hike odds",
+   "ts": 1797355800.0,
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ2otekhZaVhGbTh0VG9zYVJYSXpaWDcwSmVKRVpUOV9kYTdwRGNDTE1URUl5eDdqcGM3cm8wOVpTUDRuTFRidmJlWldzZmlMOUJqalR4Ti13bGVBWFhLelNsLWxucGhkdXRERGV1VlZyWERxMHBZSFkyZk1TcUhETVRyWQ?oc=5"
   }
  ],
  "journal": [],
@@ -1218,6 +1218,7 @@
   "68635ca5dc93": 1797250972.787436,
   "68b21d857b19": 1797327275.802808,
   "69ac9b250475": 1797329725.420044,
+  "6a97c937edc0": 1797357221.541666,
   "6ad263705191": 1797324932.404934,
   "6c13de6cf151": 1797026550.672262,
   "6c293556043d": 1797316008.460261,
@@ -1270,6 +1271,7 @@
   "8dd26e6fb1ed": 1797016217.495535,
   "8e06f56907eb": 1797254270.844932,
   "8e4abdf8426a": 1797265138.193831,
+  "8eb731c9b0fe": 1797357221.541666,
   "8efac45600de": 1797259527.598116,
   "8f48589958a2": 1797355397.791778,
   "8f688d180e42": 1797021718.815036,
@@ -1288,6 +1290,7 @@
   "949557625e69": 1797330447.7898,
   "95954a49aa91": 1797266854.120751,
   "95e804f84cc6": 1797014594.73968,
+  "966763c7c460": 1797357221.541666,
   "967ddab9886f": 1797316008.460261,
   "968e8de799a1": 1797287045.336532,
   "96953066a39a": 1797273336.279095,
@@ -1396,7 +1399,6 @@
   "d2ff5a6925f2": 1797316008.460261,
   "d38f0eb517c9": 1797239443.561615,
   "d52950778f2c": 1797018295.05199,
-  "d5b743ccf8c6": 1797011591.873438,
   "d66b81b1f04a": 1797239443.561615,
   "d6bccc2f8efe": 1797341288.098589,
   "d7b8735130f8": 1797343225.546102,
@@ -4855,6 +4857,23 @@
     "wall"
    ]
   },
+  "6a97c937edc0": {
+   "t": 1797357221.541666,
+   "tk": null,
+   "w": [
+    "company",
+    "day",
+    "fusion",
+    "media",
+    "merger",
+    "nuclear",
+    "potential",
+    "shareholders",
+    "talks",
+    "tremendous",
+    "trump"
+   ]
+  },
   "6ad263705191": {
    "t": 1797324932.404934,
    "tk": null,
@@ -5696,6 +5715,17 @@
     "will"
    ]
   },
+  "8eb731c9b0fe": {
+   "t": 1797357221.541666,
+   "tk": null,
+   "w": [
+    "before",
+    "buy",
+    "ipo",
+    "microsoft",
+    "openai"
+   ]
+  },
   "8efac45600de": {
    "t": 1797259527.598116,
    "tk": "NVDA",
@@ -5978,6 +6008,22 @@
     "spacex",
     "tesla",
     "would"
+   ]
+  },
+  "966763c7c460": {
+   "t": 1797357221.541666,
+   "tk": null,
+   "w": [
+    "affected",
+    "being",
+    "bitcoin",
+    "fed",
+    "hike",
+    "hot",
+    "how",
+    "lifts",
+    "odds",
+    "ppi"
    ]
   },
   "967ddab9886f": {
@@ -7513,29 +7559,6 @@
     "has",
     "inflation",
     "under"
-   ]
-  },
-  "d5b743ccf8c6": {
-   "t": 1797011591.873438,
-   "tk": null,
-   "w": [
-    "13",
-    "13f",
-    "2",
-    "22",
-    "8",
-    "alone",
-    "billion",
-    "billionaire",
-    "group",
-    "just",
-    "meritage",
-    "microsoft",
-    "nat",
-    "nearly",
-    "portfolio",
-    "reported",
-    "simons"
    ]
   },
   "d66b81b1f04a": {
