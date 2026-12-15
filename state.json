@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "The Motley Fool",
-   "t": 1797354791.953533,
-   "title": "Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky Despite Oracle's 10% Surge",
-   "ts": 1797353897.0,
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbWRUTXUwTGRLRVBoODI4bzg0YXBqQXJqVFlsVjVhSXZpYzlLdk9CekR4TWpiclNxM3FXZEs3bmpsWVdwd1Y3aGllODdKNmMtclB5aGR3djJCMkVEQ1FtdGFNNnpsUzdjbHdObEt1WElKQ21KX19xOHFTNDVtTlZHNkpzQjM5TXM2TmxsOUcxV2hONUlPNTNxQWstbUZUWmY4YTZCRzZoVWFTNzEwdDdITWxWQUFkTEQ3MEl5TmV0TmIxQUd0UDUxMjNTWW50M2NBR2FQWVRHM21vMTFSaExjOXRDaTFfdnhvQWc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797354791.953533,
-   "title": "Mexico leaves G20 without US trade deal as tariffs weigh on manufacturers",
-   "ts": 1797353348.0,
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jV0tzRWRWZnZ3SjVKMG8tcGRkc2NSdkQwaGF6Q2dQMnBNTnUxTDJxMmxUYXVtTG9NT2M4eDR3Ymp2cGp4NFhMb1VyM3NrU1oxUTNBVlpfNWo1MmVnMThHZnI0OVQ4dENQXzNaQmZPX0lsZzZSMWVZbjBfVTRTV2M?oc=5"
-  },
-  {
    "kind": "info",
    "score": 9,
    "src": "Livemint",
@@ -979,6 +961,24 @@
    "title": "Banco Santander Shareholders Back €1.7 Billion Brazil Buyout Plan",
    "ts": 1797369140.0,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVFoZ25TdUNid2RwNndNeV9wT1BfTFpNdTVXeWNUZ1djWVhqVW8tQm8wSUdaYTF2N1RGRU5KZk5xY2FfTHMtalU5LTRYV3czUjNGZVZfek9kZWZzd0J2ZVk3YUxZYkpSb29teUNPSDYwWnR4VVRiV041djhnVWJtb0JQbmJyRGdmbUJtMnVvdTJVYV9nOWxEc0pkR2l1S2N3c1E?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Boursorama",
+   "t": 1797372998.954999,
+   "title": "Le Michigan poursuit Meta en justice pour avoir prétendument tiré profit de publicités frauduleuses",
+   "ts": 1797369848.0,
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPeVM5UndOWnpTbV93S21KaEVidGUxOEtfUW5OcWZSaUxhdzkzeWpYS0R1LTA0N1kzdVRzcUFjX1NELTkxcGlCVDc0Z0lqQjRWM2xOUUNjVHBaRWhwdFpFZUFZT2h3T2UxVU9oVXNLcUt0RXE1enRfNjluSllSM3JfSjBMd256TVNHS19nMTUzeTJTSzVJS1V1MVpRd0pOZ1FrSjhyVEhsV2JsNG1LNDlzZG9HRllZa1MySXhrb0lLdE9md3poYWdtYWdQdk1McGNHbEJ0RzZ4YWZjRGFocmdRajBmank4c3pfTVVkcnpYUUNJeFUwWVlIeVhXYUJHNzdBNlA2Wk1lS0zSAY4CQVVfeXFMTzh2a0V1aUlZWk1KX2lnSEI3UmZGNGVQM05mS3BKOWlvRm5ERlJCX1E3YzAxR1ozOUdmdklPb0JqYUd6M2xBekFqenMxdnVtMzB5SnZ2bEdSVllEamdmLUxVdFpZQlI0cm5rUVA4eVhKN3R3eURIeXZUVUJLS3VteUl6YjVWLTVCZVFHMEZMVURLSVk0TWkyMHpPWEV0OGFZRF9hOHh1SGhxeFRLMW1sbzlMX0lua2Y3YVV2TnZkVllBbEUwUmgzQy1RTVk4QWlra09JT0JFUVZ2b3JheWhlamlWc2UzdW1DY0hRYmNHR09uRjMyR2N0M01VbzRJQnowbEJvZHVzeWhMbHkxanZn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Boursorama",
+   "t": 1797372998.954999,
+   "title": "Selon Semafor, Nvidia a fourni le financement de 15,7 milliards de dollars des équipements d'Oracle",
+   "ts": 1797370448.0,
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNanE1ZjZCUVpVSUpnZW1BSHNtR3NCLTN6MUVkRmwwQV9WcndUR2t3ZjFxaW9kcC1MUzRNNzZXZDVzWkl5Ym1EaWUxOVc5c0hNZGJhTUdPYzFjVW5WTFhCWFBVYTFmUmcyQ05EdlFZQ09ub2tKQll5U3NPU1U2VUhxLVdheXRzbGQ0UkZLUzFla3ZmZ2dKWnRUdGVzWnNpd21meW85VHpXZTJaMEFTVi1EMUdTUk5rVmR3Zkp0ZnkzRlk2OGZqY3hVOElYcXRzZHRuUEdUMG9jMTl1dXU2bkFCNGFVTXpzczB0ZkJNQmp4Sy1NRjBDTmdGd0tGOW9ZeTdmSlFzMjZEY9IBjAJBVV95cUxNaS10cUV5QU5HZnhPOXk4RzFzRjZ0bDVYOXBtY3VjWnBCNXgyZlF0QmJ4bHBORG9GZDEzRUlZT0RDREJaOHV3dGl1ZjRsUmRVbmp2a3RmN0VYOW9NR0F6YzJ6Z2xUbWtLdldMOTcxQUhMelA4cEJDNzlST1pFZW5Sb1BwVXBjeFMwMWxmcEZaWGFaaUJaZUtyZWZMUkNfNkFpQVpxLUFOYi1VTHNKd1d4UVVlVlMzX0YzOVBnOHlPa0ZRX0JLZkViTFFyd1VleEwyZGFNR1pWeGdqSmNsZWp2SXJFR01PbWxVUmFpU3d2VVVjMkRscEI3WHNHQ09OT0p4aFJoRS13ejloeTJK?oc=5"
   }
  ],
  "journal": [],
@@ -1064,8 +1064,6 @@
   "1542993531bf": 1797354791.953533,
   "157e382373dd": 1797362648.233133,
   "1683ff56608d": 1797339126.295907,
-  "170fe40cbe71": 1797027371.198374,
-  "17e8c372797b": 1797027371.198374,
   "184226628750": 1797341956.464562,
   "1a043927a52f": 1797347956.777154,
   "1a236c47a7a5": 1797346541.752583,
@@ -1091,6 +1089,7 @@
   "253d36866966": 1797346541.752583,
   "2606930ed485": 1797268490.150882,
   "267edf7b96db": 1797327275.802808,
+  "26a048278815": 1797372998.954999,
   "26f2e8b182e2": 1797328717.153958,
   "286c65f1a189": 1797264177.984787,
   "289de168b047": 1797270560.094476,
@@ -1410,6 +1409,7 @@
   "d976cd50060d": 1797271618.727878,
   "d9d79ae05290": 1797254270.844932,
   "da0f1dc73d1f": 1797365698.756834,
+  "da81663d17da": 1797372998.954999,
   "db3069417a53": 1797364401.516092,
   "dbc60b2efea1": 1797245103.988171,
   "dbe2f7ef12f7": 1797261394.742656,
@@ -2354,41 +2354,6 @@
     "update"
    ]
   },
-  "170fe40cbe71": {
-   "t": 1797027371.198374,
-   "tk": null,
-   "w": [
-    "drop",
-    "following",
-    "off",
-    "oil",
-    "prices",
-    "sell",
-    "stabilize",
-    "street",
-    "wall"
-   ]
-  },
-  "17e8c372797b": {
-   "t": 1797027371.198374,
-   "tk": null,
-   "w": [
-    "11",
-    "4",
-    "accelerate",
-    "ambitions",
-    "dec",
-    "end",
-    "jumps",
-    "launch",
-    "market",
-    "merger",
-    "spacex",
-    "talks",
-    "tesla",
-    "today"
-   ]
-  },
   "184226628750": {
    "t": 1797341956.464562,
    "tk": null,
@@ -2735,6 +2700,23 @@
     "italy",
     "october",
     "trillion"
+   ]
+  },
+  "26a048278815": {
+   "t": 1797372998.954999,
+   "tk": null,
+   "w": [
+    "15",
+    "7",
+    "dollars",
+    "financement",
+    "fourni",
+    "milliards",
+    "nvidia",
+    "oracle",
+    "selon",
+    "semafor",
+    "équipements"
    ]
   },
   "26f2e8b182e2": {
@@ -7835,6 +7817,22 @@
     "target",
     "think",
     "williams"
+   ]
+  },
+  "da81663d17da": {
+   "t": 1797372998.954999,
+   "tk": null,
+   "w": [
+    "avoir",
+    "frauduleuses",
+    "justice",
+    "meta",
+    "michigan",
+    "poursuit",
+    "profit",
+    "prétendument",
+    "publicités",
+    "tiré"
    ]
   },
   "db3069417a53": {
