@@ -262,60 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797346111.836344,
-   "title": "Nvidia Stock's New Risk? Customers Owe $81 Billion and Are Paying Slower Than Any Time Since 2022",
-   "ts": 1797342809.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVhla0FGN3ljMTV1eHVKVy1seThpZEZEc1VQZDM0ZWpTcXZCNmI0QmJKbjlBN0lvbzVRYm0xQmp3aVJiUTk1UmRUSHZla0Z2TXVSYk5ObFVPU2wyNXZ0eGZGVjJ5RlV5WDBac3NzeVFqNTNXQVBON3BUSWpZUkVwTXI2YXpmOXV5c1dlUVVVSl85c1E5U3c5ODc2N3FxZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Invezz",
-   "t": 1797346111.836344,
-   "title": "Nasdaq opens higher as Oracle jumps 10% on upbeat revenue forecast",
-   "ts": 1797346039.0,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTmhYMmxtMWRiU2NRWU9Zb21sVHRIeTZyckxwcWFIYk9JRnNqQVdZTGphcWd3S0dYV0pMczlHQnhHVEZfQ0s2WUJYeTJITzMxUnFRdTVZUmRBOEZoUHQ3SGpKR201cTA0cjllcHE4WFNfRG51dTlIdGRZOEFMZTdwVGtWQnlteFBoWFNYWHRENXJQOGVuMmpNTlduVDlwTkN2YkE5NzRJR1FLZVp4SkhnMA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Nasdaq",
-   "t": 1797346541.752583,
-   "title": "This 10.4%-Yielding Dividend Stock Trades Below Book Value -- and the Fed Just Handed It a 2027 Tailwind",
-   "ts": 1797345480.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVXpaR3cwM0RQWEpLa3JEUmR2N3hCUGN4TTNOZl9IMkgxaVI4bGhzUlBFdTc5cVktdjFsSXpSNlpqVWhvOHNEeU82U1ZmTmJMRjEza1JPWnpWaTJmamtXQkhRcG9QbjVBaUpuTVdROTJQVU82eTVETFdFNmc5Q096Uzk1R1NRbUl1dENVRS16TnBxYzhIQlhhekQ2YTNkVDU5b29TcWVfUUxxZXRPT1hVZmtnOW1SMDJFZVN0Uw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797346541.752583,
-   "title": "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January",
-   "ts": 1797345290.0,
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTjJyUGR3S3RXQ1VmaDByenVwelpMeERBQ1lEMnA5TWlzZGdqWWYybHgwX2xtUHlWa2I2ZWxnc1p5T2ZvVWJWM2xuUE9DYy1Nb0FqcTk2MjdQZlRGdkdyNUJjYWZPTDRwTmxOSHBKV3dLZ1kyT192N2pRQ25UX0dmdnUyeTAwX0FjZFFRckpXZWVTclBwWllhbFVxejgyOV9BRHBKNF8zbWtFUUhORE9Eb01Mb2RmUWNsM0U4ZzZBUWJvZHJGdTlYTHFJT1kzdWJqODROal8zVXNUWkND?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Boursorama",
-   "t": 1797346541.752583,
-   "title": "BP annonce vouloir réduire de 30 % ses coûts de fonctionnement d'ici 2030",
-   "ts": 1797344032.0,
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZWVJZE5ybzY4STRrV1pPeERIaU1DM1lhWlpwZmdDZDQxby1MeFp5MFhfVkU5YWx4LWR5aS0tbFBkRkhScm56TTVBMTZ6UXNxVi1JVjg4emxBT2MtaHBXWjc5Q2FVemxGQTRRN0ZYQW0zVThXSXVjTDBtX1o4QVhLMV9RcEpnNWFieWlCUUhvSFhDZHI3bkM0NE5peVk3X3RWV2haZmVra1ZWMXBQUWRNMnZVbkRlQ29oUW9Sc1JpSWczQVVWcXFLR3hyOWRLTmxCNVYzN3FuQ2t0Sy1SV3BjSUxZMNIB6AFBVV95cUxPYjRrLVlRSkdhaXFWRExORFlHRHVWajNhbnVsbjNMVldvbkM5MU1iR2JkVEF6WTVPcXV0dkxjZjdjVGdjYUlIZHVCSFdocV9uZy1seXRzNG9Pd1p1a3ZsQ0pmOXFyRGFycFBYYWppRGpLZWhpa2RZejgyZU9jYXI0V2RXaWJ3OGprMTNpTVY0eDZRLWFyZWNWM2Ziank5RjFlVG5uaGpjYzJCR3dRZFBwblBzRTlFRkhwWnVaejJoN2xzZ3ZWUU45VE9ablhJTDRTUnRWMUZjRVFISmZtVEZoQjF4amNkXzds?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797347089.255908,
-   "title": "Copper touches one-year low on AI spending doubts, Fed rate hike (CPER:NYSEARCA)",
-   "ts": 1797346440.0,
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPckFIXzI3bUIxWXhuTlJXNGRNSnVxUV9RbksyRFpVcm11UlpqSDM4SHpILUZZT205T21rQ1BCZGcwem5wUmdhM2dINkpLb3FZN2lnTlg1aHdBR2QwYmlaRFJadDlqV1pTaUxCc19LeWo0WEVkVTd2anVWbmd2cWtYbnVVZDlSYWtJWUEzb2Y1LTAzZVpiT0hDTWphYXAzR1hkT1hLbzBuejl2b3cwR2QxVFVTaTdCUUJvaVZvNHlQLTJhNUNvbGRhVjJrazd6OU9mSDBFVUg3MHl5akxiNDZwclhzdlFyMzNkZFd6UFpoa3hZRXFrRVNYUXF3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "The Motley Fool",
    "t": 1797347956.777154,
@@ -979,6 +925,60 @@
    "title": "How falling oil prices can take pressure off the Fed and help stocks",
    "ts": 1797364310.0,
    "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Stocks Down Under",
+   "t": 1797365698.756834,
+   "title": "Why Is US Stock Market Falling Today? Dow Jones Drops Over 600 Points Despite Oracle’s 11% Rally",
+   "ts": 1797365018.0,
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSR2dOekRlQXNaMDVGbS1ON09UdjJhSGkyUVpjYjV5bnRzdFFnT09KSHRoVEhUZGJTVUUxaG9uMmw0ZkVIbUFtNkxtZnI1MG1rZVpsRWdFWkhQM2JSdlhhRFhDRmg0dkFrTFM1VzJMMFY5b1I5dTRGdlVWYl9UQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797365698.756834,
+   "title": "BoC's Macklem: Inflation has been too high|FJ",
+   "ts": 1797365632.0,
+   "url": "https://t.me/FinancialJuice/153681"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797365698.756834,
+   "title": "BoC's Macklem: Economy has been more resilient than expected; we did get some good inflation data on Monday.|FJ",
+   "ts": 1797365606.0,
+   "url": "https://t.me/FinancialJuice/153680"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797365698.756834,
+   "title": "Microsoft's Copilot passes 80 million weekly active users; metric includes some free users $MSFT|FJ",
+   "ts": 1797365581.0,
+   "url": "https://t.me/FinancialJuice/153679"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797365698.756834,
+   "title": "Google, Zoom, and Intel take part in Melania Trump's G20 event|FJ",
+   "ts": 1797365373.0,
+   "url": "https://t.me/FinancialJuice/153677"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797365698.756834,
+   "title": "Fed's Williams: Don't think Fed is behind the curve in cooling inflation to target|FJ",
+   "ts": 1797364860.0,
+   "url": "https://t.me/FinancialJuice/153674"
   }
  ],
  "journal": [],
@@ -1055,6 +1055,7 @@
   "11d3ca94dce1": 1797281858.328946,
   "11f8a028e3d9": 1797267632.187382,
   "123d8e0b1957": 1797353950.365093,
+  "12768218fad0": 1797365698.756834,
   "12f12fc98fbf": 1797335008.96626,
   "12f8a61d4d8f": 1797265881.224548,
   "13302515fe1b": 1797275751.299435,
@@ -1132,6 +1133,7 @@
   "3ba2ad41c11c": 1797263261.635928,
   "3cc08d58635d": 1797230444.696553,
   "3d7cd9882a13": 1797258936.832249,
+  "3dd92d37b19c": 1797365698.756834,
   "3e334820aff4": 1797260424.058269,
   "3ea9a6a82367": 1797023139.56486,
   "3ee92a2c7a03": 1797281434.690447,
@@ -1183,6 +1185,7 @@
   "56f83f6bb623": 1797266415.527248,
   "577143d65d95": 1797254270.844932,
   "5774b0076457": 1797248354.569916,
+  "58a9d62fd5fb": 1797365698.756834,
   "596cd3b4d855": 1797316008.460261,
   "5b3488e80247": 1797278071.886498,
   "5cd529f6fd71": 1797025702.176643,
@@ -1277,6 +1280,7 @@
   "8f48589958a2": 1797355397.791778,
   "8f688d180e42": 1797021718.815036,
   "8fbcb7fb509c": 1797274010.689325,
+  "904712c6d87a": 1797365698.756834,
   "9119ce6034b6": 1797260014.847268,
   "9139e4559cd5": 1797023846.952384,
   "91558e74068c": 1797281434.690447,
@@ -1294,6 +1298,7 @@
   "968e8de799a1": 1797287045.336532,
   "96953066a39a": 1797273336.279095,
   "96ce72507f00": 1797265881.224548,
+  "970777142c59": 1797365698.756834,
   "97d940da6510": 1797322810.6373,
   "97e94e927724": 1797316008.460261,
   "99b3cc9a27c6": 1797358784.112149,
@@ -1407,6 +1412,7 @@
   "d9150e7e0f4f": 1797261394.742656,
   "d976cd50060d": 1797271618.727878,
   "d9d79ae05290": 1797254270.844932,
+  "da0f1dc73d1f": 1797365698.756834,
   "db3069417a53": 1797364401.516092,
   "dbc60b2efea1": 1797245103.988171,
   "dbe2f7ef12f7": 1797261394.742656,
@@ -2215,6 +2221,19 @@
     "their",
     "would",
     "year"
+   ]
+  },
+  "12768218fad0": {
+   "t": 1797365698.756834,
+   "tk": null,
+   "w": [
+    "been",
+    "boc",
+    "has",
+    "high",
+    "inflation",
+    "macklem",
+    "too"
    ]
   },
   "12f8a61d4d8f": {
@@ -3405,6 +3424,25 @@
     "was"
    ]
   },
+  "3dd92d37b19c": {
+   "t": 1797365698.756834,
+   "tk": null,
+   "w": [
+    "80",
+    "active",
+    "copilot",
+    "free",
+    "includes",
+    "metric",
+    "microsoft",
+    "million",
+    "msft",
+    "passes",
+    "some",
+    "users",
+    "weekly"
+   ]
+  },
   "3e334820aff4": {
    "t": 1797260424.058269,
    "tk": null,
@@ -4278,6 +4316,25 @@
     "technology",
     "testimony",
     "week"
+   ]
+  },
+  "58a9d62fd5fb": {
+   "t": 1797365698.756834,
+   "tk": null,
+   "w": [
+    "11",
+    "600",
+    "despite",
+    "dow",
+    "drops",
+    "falling",
+    "jones",
+    "market",
+    "oracle",
+    "points",
+    "rally",
+    "today",
+    "why"
    ]
   },
   "596cd3b4d855": {
@@ -5839,6 +5896,27 @@
     "takes"
    ]
   },
+  "904712c6d87a": {
+   "t": 1797365698.756834,
+   "tk": null,
+   "w": [
+    "been",
+    "boc",
+    "data",
+    "did",
+    "economy",
+    "expected",
+    "get",
+    "good",
+    "has",
+    "inflation",
+    "macklem",
+    "monday",
+    "more",
+    "resilient",
+    "some"
+   ]
+  },
   "9119ce6034b6": {
    "t": 1797260014.847268,
    "tk": null,
@@ -6065,6 +6143,21 @@
     "sounds",
     "tumble",
     "year"
+   ]
+  },
+  "970777142c59": {
+   "t": 1797365698.756834,
+   "tk": null,
+   "w": [
+    "event",
+    "g20",
+    "google",
+    "intel",
+    "melania",
+    "part",
+    "take",
+    "trump",
+    "zoom"
    ]
   },
   "97d940da6510": {
@@ -7730,6 +7823,21 @@
     "spacex",
     "talks",
     "tesla"
+   ]
+  },
+  "da0f1dc73d1f": {
+   "t": 1797365698.756834,
+   "tk": null,
+   "w": [
+    "behind",
+    "cooling",
+    "curve",
+    "don",
+    "fed",
+    "inflation",
+    "target",
+    "think",
+    "williams"
    ]
   },
   "db3069417a53": {
