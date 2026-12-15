@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "BusinessWire",
-   "t": 1797344231.284145,
-   "title": "Standard Solar Acquires 6.7 MW Virginia Community Solar Project from Apex Clean Energy",
-   "ts": 1797342420.0,
-   "url": "http://www.businesswire.com/news/home/20261215016090/en/Standard-Solar-Acquires-6.7-MW-Virginia-Community-Solar-Project-from-Apex-Clean-Energy/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1797344231.284145,
-   "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
-   "ts": 1797342237.0,
-   "url": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Foreign Policy Journal",
    "t": 1797344995.444314,
    "title": "Fed's Unanimous Rate Hike And Kevin Warsh's Hawkish Pivot Put Premium Stock Valuations At Risk",
@@ -979,6 +961,24 @@
    "title": "JPMorgan Sets Wall Street’s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List",
    "ts": 1797362009.0,
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNGd3bjJrWktCV2FPLVMtNmFIQ3pWRjJ2cDJPM0d0WG9fbEhaLUhZUDR0OWVlOVZvbU1rNG5ZNkt2LUZVWDlUUy12UTZfYVkwOS14bFdTRHA4cnVsYVV0ZEMxOTRRdzI0MlFuR0FyWHBpQVFvMEZmYWdWRlFZdUdTMnNLOGdZOF9zaVVVWEgxdVNGTUlNdk56N3FqNnZpaUh1TzZqakJfcUg5ZFBNcHkzd29aYmFDbzFYUnhEOURDRDEtMEVESHZ4R2x5QjlPdmRRaTRiZmJPdU9uWFhSc3haMTdB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "Nacionale",
+   "t": 1797363582.316191,
+   "title": "Is the US heading for a recession? Goldman raises its odds to 20% but does not expect one",
+   "ts": 1797363080.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMXNYbDB0UDMzT1ctNEgyRzhMX3pWb3pwRGZNbzFZUnZVSnYwU055UGs3YU1CdU94aHhEYzhuTW5xanJ0S2xpWW1ZM0tZdUFyXzNOX1R5YXBfUUxwYnY4bnplZ0RkLW1Kc3BteFREM01MNU82SlZJTm5rS2FnRFVvalFobEl5d0FidmsxbGFBNzk4TFN5dVpJeUdOMzRfS0l2U0N6RG5JaFRJbTh1ZGVN?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797363582.316191,
+   "title": "Nvidia provided Oracle's $15.7b vendor financing - Semafor $NVDA $ORCL|FJ",
+   "ts": 1797363338.0,
+   "url": "https://t.me/FinancialJuice/153666"
   }
  ],
  "journal": [],
@@ -1107,6 +1107,7 @@
   "2e96556219fc": 1797316008.460261,
   "2efb196d5691": 1797255708.009336,
   "2efe6d851139": 1797324932.404934,
+  "2f05d3c488de": 1797363582.316191,
   "2f15f664542f": 1797248763.363413,
   "2f921dcc1604": 1797357612.096725,
   "312a8892729d": 1797342388.184733,
@@ -1159,7 +1160,6 @@
   "4831574d33cd": 1797021718.815036,
   "483537ea8d79": 1797280972.594945,
   "4865a70874a1": 1797255065.701256,
-  "48a9ccad2109": 1797017882.91242,
   "49073900e392": 1797228455.460941,
   "4914c276a182": 1797232115.815478,
   "4944865f8d79": 1797257316.78288,
@@ -1316,7 +1316,6 @@
   "9ff81f0844da": 1797255065.701256,
   "a0757b5af5c5": 1797266415.527248,
   "a0eb85d8f409": 1797254270.844932,
-  "a11ab54170e5": 1797017882.91242,
   "a1383bcad949": 1797322810.6373,
   "a25535cbbbbd": 1797266854.120751,
   "a32545efd6ac": 1797228455.460941,
@@ -1455,7 +1454,6 @@
   "ee57e88e7769": 1797257316.78288,
   "eed021a00da2": 1797254270.844932,
   "f0e72ead80e5": 1797362648.233133,
-  "f1993759ab87": 1797017882.91242,
   "f203b27552c7": 1797324932.404934,
   "f224f1e37e35": 1797360429.204701,
   "f2389edb4712": 1797252800.174967,
@@ -1467,6 +1465,7 @@
   "f361c6e33fee": 1797283184.295357,
   "f3bd282c1916": 1797266854.120751,
   "f3eb4cb14926": 1797349766.614426,
+  "f4bd0b207353": 1797363582.316191,
   "f4d42d0b3536": 1797255708.009336,
   "f5407c41c464": 1797021277.722789,
   "f56ec4cad94d": 1797321126.059024,
@@ -3010,6 +3009,21 @@
     "will"
    ]
   },
+  "2f05d3c488de": {
+   "t": 1797363582.316191,
+   "tk": null,
+   "w": [
+    "15",
+    "financing",
+    "nvda",
+    "nvidia",
+    "oracle",
+    "orcl",
+    "provided",
+    "semafor",
+    "vendor"
+   ]
+  },
   "2f15f664542f": {
    "t": 1797248763.363413,
    "tk": null,
@@ -3827,32 +3841,6 @@
     "now",
     "policy",
     "right"
-   ]
-  },
-  "48a9ccad2109": {
-   "t": 1797017882.91242,
-   "tk": null,
-   "w": [
-    "affordability",
-    "automatically",
-    "buying",
-    "comes",
-    "cutting",
-    "facing",
-    "fed",
-    "high",
-    "house",
-    "households",
-    "improve",
-    "income",
-    "interest",
-    "price",
-    "rates",
-    "ratio",
-    "very",
-    "waller",
-    "when",
-    "won"
    ]
   },
   "49073900e392": {
@@ -6412,22 +6400,6 @@
     "measures"
    ]
   },
-  "a11ab54170e5": {
-   "t": 1797017882.91242,
-   "tk": null,
-   "w": [
-    "also",
-    "deck",
-    "due",
-    "earnings",
-    "giant",
-    "memory",
-    "micron",
-    "nike",
-    "oracle",
-    "rallies"
-   ]
-  },
   "a25535cbbbbd": {
    "t": 1797266854.120751,
    "tk": null,
@@ -8387,24 +8359,6 @@
     "world"
    ]
   },
-  "f1993759ab87": {
-   "t": 1797017882.91242,
-   "tk": null,
-   "w": [
-    "20",
-    "4",
-    "5",
-    "71",
-    "75",
-    "77",
-    "barrel",
-    "crude",
-    "futures",
-    "nymex",
-    "settle",
-    "wti"
-   ]
-  },
   "f224f1e37e35": {
    "t": 1797360429.204701,
    "tk": null,
@@ -8546,6 +8500,23 @@
     "monthly",
     "part",
     "tumbles"
+   ]
+  },
+  "f4bd0b207353": {
+   "t": 1797363582.316191,
+   "tk": null,
+   "w": [
+    "20",
+    "but",
+    "does",
+    "expect",
+    "goldman",
+    "heading",
+    "not",
+    "odds",
+    "one",
+    "raises",
+    "recession"
    ]
   },
   "f4d42d0b3536": {
