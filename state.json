@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797282659.038321,
-   "title": "S. KOREAN IMPORT PRICE YOY ACTUAL 6.8% (FORECAST -, PREVIOUS 13.5% ,REVISION 14.0%) $MACRO|FJ",
-   "ts": 1797282032.0,
-   "url": "https://t.me/FinancialJuice/153321"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797283184.295357,
@@ -979,6 +970,15 @@
    "title": "How UK EV Tariffs Will Impact Geely Stock Investors",
    "ts": 1797336785.0,
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQmU2N2p0MG5RUG4tTUs3QlpoQ3lMODBqY2gwS1JWVFFURHQzTDJDdG1BbVRYMTg2eWVZcHNoeXlMbTdUS3VqWjNzUUdwU0lVbGFDV1pYd0EzNE42YUltWkMtTTBJdjJzY1AwU2VIMTVWUldSbVM2cXRyc2VvNmVuU2w1cE1INGZaUmk4ajBXVTE2Z05Qc3c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "BusinessWire",
+   "t": 1797339126.295907,
+   "title": "Gold Reserve Provides Update on Responses Filed to Its Rule 60 Motion / New $12.1 Billion Bid in CITGO Sale Proceedings",
+   "ts": 1797337800.0,
+   "url": "http://www.businesswire.com/news/home/20261215813412/en/Gold-Reserve-Provides-Update-on-Responses-Filed-to-Its-Rule-60-Motion-New-12.1-Billion-Bid-in-CITGO-Sale-Proceedings/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
   }
  ],
  "journal": [],
@@ -1061,6 +1061,7 @@
   "141bd227c2de": 1797002994.731481,
   "148de8ad9f2e": 1797316008.460261,
   "14e11dd3869b": 1797268490.150882,
+  "1683ff56608d": 1797339126.295907,
   "16b2f1cd22ce": 1797012009.535308,
   "170fe40cbe71": 1797027371.198374,
   "17df4ed8685c": 1796993911.903663,
@@ -1272,7 +1273,6 @@
   "7f6c628ae306": 1797017296.936412,
   "8089b2467e17": 1797009564.926696,
   "80e145a8a57c": 1797236543.491375,
-  "81420dc6d501": 1796993455.885675,
   "819ab68a4ce3": 1796997659.733308,
   "8309f79dddf8": 1797331115.491095,
   "83329371c0f7": 1797278502.060062,
@@ -1329,7 +1329,6 @@
   "9ff81f0844da": 1797255065.701256,
   "a01ad36a1cda": 1797002281.636215,
   "a0757b5af5c5": 1797266415.527248,
-  "a08d2825307f": 1796993455.885675,
   "a0e05a696242": 1796996372.513144,
   "a0eb85d8f409": 1797254270.844932,
   "a11ab54170e5": 1797017882.91242,
@@ -1384,7 +1383,6 @@
   "bd4abeb63350": 1797327847.745558,
   "bd5794a7b44f": 1797256168.824923,
   "bfc7dd2d500a": 1797278071.886498,
-  "c00771be9001": 1796993455.885675,
   "c0110848f624": 1797234562.434384,
   "c038dd92e510": 1797017296.936412,
   "c073a6bc3df5": 1797255708.009336,
@@ -2310,6 +2308,28 @@
     "launches",
     "meta",
     "openai"
+   ]
+  },
+  "1683ff56608d": {
+   "t": 1797339126.295907,
+   "tk": null,
+   "w": [
+    "1",
+    "12",
+    "60",
+    "bid",
+    "billion",
+    "citgo",
+    "filed",
+    "gold",
+    "motion",
+    "proceedings",
+    "provides",
+    "reserve",
+    "responses",
+    "rule",
+    "sale",
+    "update"
    ]
   },
   "16b2f1cd22ce": {
@@ -5703,20 +5723,6 @@
     "year"
    ]
   },
-  "81420dc6d501": {
-   "t": 1796993455.885675,
-   "tk": null,
-   "w": [
-    "11",
-    "barron",
-    "daily",
-    "december",
-    "energy",
-    "nvidia",
-    "oil",
-    "prices"
-   ]
-  },
   "8309f79dddf8": {
    "t": 1797331115.491095,
    "tk": null,
@@ -6524,22 +6530,6 @@
     "macro",
     "month",
     "previous"
-   ]
-  },
-  "a08d2825307f": {
-   "t": 1796993455.885675,
-   "tk": null,
-   "w": [
-    "2",
-    "61",
-    "664",
-    "backlog",
-    "billion",
-    "cloud",
-    "costs",
-    "falls",
-    "funding",
-    "oracle"
    ]
   },
   "a0e05a696242": {
