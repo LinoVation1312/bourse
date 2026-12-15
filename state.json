@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797322810.6373,
-   "title": "Korean Stocks, Won Tumble as Global Rate-Hike Concerns Mount",
-   "ts": 1797317083.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/korea-stocks-sink-as-global-rate-hike-fears-hit-banks-and-tech"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "MLQ.ai",
-   "t": 1797323718.919984,
-   "title": "European stocks slip at the open as banks and tech lag before rate hikes",
-   "ts": 1797323646.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVkhteVZjc1dIQWozcHVVZGxTb1N0U0N3LVljQ2hsV2RRRlI1S29fTFF2aVE5RHJmR1c4emJ0R3NNbmlZeHFjWWQwdmZ1WjJFR2tkSnhTc3BRVm5oS3lVQzFjZkF4Rk9jdHRsZ3BzMU9RX0RsRHRXYllyVGMzMC1oUHJFWm9hUE0yaGgyMEQzQmptSkNfaXFvcQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797324421.428348,
-   "title": "Bitcoin hovers near recent lows as crypto selloff deepens",
-   "ts": 1797323795.0,
-   "url": "https://seekingalpha.com/news/4682426-bitcoin-hovers-near-recent-lows-as-crypto-selloff-deepens?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Livemint",
@@ -979,6 +952,33 @@
    "title": "US Stock Market Faces the Prospect of 4.5% Fed Interest Rates in January",
    "ts": 1797351970.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTVpwSVZFMlR1UVZUUWtGa1piQXlubnc1UXl4VlZlU1NlY3c3TTdoR3RvYzNmMFY5QnFlRDY4SEtMNXFVT0twZ3pnVUNHLU8tWkxvV3owVGlHSTFsRXVlOHhkVFZ4RG9OU1JKa084a3BoUWFIdHJmb1JINm5Ma1JXWTJMQkJFMFF6eWdsMDE4Nlk2TDU5NEE0MnhISnNwMGE5?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797353143.369594,
+   "title": "Powell Max approves 1-for-4 reverse share split",
+   "ts": 1797352917.0,
+   "url": "https://seekingalpha.com/news/4682781-powell-max-approves-1-forminus-4-reverse-share-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Daily Mail",
+   "t": 1797353143.369594,
+   "title": "Oracle delivers blockbuster earnings as AI cloud revenue rockets 146%",
+   "ts": 1797352283.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ25iTVU0WGpIVWFYNHl0UDNaWENUbkZ0OFB4QTlVQVk3NEs1Z3dLWkJ6YzZFRnlOT0dMa0dyOFpnRExtSlc1T29NRDFzMWNSRjJqcEZIZTl1b2E5R0FDZzl5M2lpTi1HaXlnVmJTZnJJNGhwdjA1d3JNRUQxVzNvUVo5NWgzUWZYbVk0SFlyck1UNVU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bourse Direct",
+   "t": 1797353143.369594,
+   "title": "Publicité en ligne : Meta écope en France d'une sanction de 275 millions d'euros",
+   "ts": 1797352260.0,
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNWS1aSmdleXg1Y3dhLXBseWJDR0ZNQkZ6TXhqTlBPbjBUZ3doOEtyS0M5VndNa0tUcGt2MVRFYjQ1WUxQYzB2MFhCcUJIaWo5MEdmWGlDcUpGemQ1OV9Kd3NkTW1UYWtJRGpZN2haOEEwdHZGeWR6SmVIbDQ5enBLUnlSQWdONTFLN1F5ZEFSR2EtRE0xNEJzV0gzUEV0c21TcWJ5V1N4dVAyRV9RZ3NIcVd0US0tQUZ4RWpPRlJya2xmYnNFcWstajdjSnFPUEV6RDZwd09tbjB2U1hRT3lYMWhJcGgwNk1UY3lDWS1OWjVVS1M3X3pxQUF6cmZMS1dQQ2RmOVZZYWY1dWl1cWdMVkZR?oc=5"
   }
  ],
  "journal": [],
@@ -1022,7 +1022,6 @@
   "02582d00b07d": 1797272466.321692,
   "028f3357bed7": 1797022135.80063,
   "02e5423f484e": 1797250972.787436,
-  "02e73faa6f1a": 1797007373.950651,
   "047d08a4d852": 1797228455.460941,
   "0647cf9b53da": 1797285521.458759,
   "064c040b6239": 1797316008.460261,
@@ -1073,7 +1072,6 @@
   "1a236c47a7a5": 1797346541.752583,
   "1a6551051732": 1797265881.224548,
   "1c75ef4a1e74": 1797252800.174967,
-  "1cf17c8cb843": 1797007373.950651,
   "1d39a188c6ea": 1797324932.404934,
   "1e2732663c2a": 1797326497.789983,
   "1e6f7c7ed1d1": 1797284296.441264,
@@ -1110,6 +1108,7 @@
   "31bef6b3c7fd": 1797262818.742231,
   "31d97bedb0e6": 1797241343.508171,
   "31e3b081d2ab": 1797276302.017972,
+  "32075cc28e45": 1797353143.369594,
   "33223f01655e": 1797255065.701256,
   "3393bf44289c": 1797018295.05199,
   "35182bdda53b": 1797256576.282411,
@@ -1179,6 +1178,7 @@
   "51db4649d358": 1797317336.718658,
   "52c8ff3105cb": 1797270110.145981,
   "53bb050d7a52": 1797282659.038321,
+  "54c648ecd330": 1797353143.369594,
   "55ab746ff770": 1797266415.527248,
   "56f83f6bb623": 1797266415.527248,
   "577143d65d95": 1797254270.844932,
@@ -1247,7 +1247,6 @@
   "79fdeaf8f1a3": 1797028016.466063,
   "7b219da7ed8f": 1797263709.294262,
   "7b79a510414b": 1797248354.569916,
-  "7b93182d7195": 1797007373.950651,
   "7bc6dfa3aecb": 1797265881.224548,
   "7bd38d220f0e": 1797255708.009336,
   "7c5721ded2f2": 1797350983.693657,
@@ -1299,6 +1298,7 @@
   "99f61c52cb2c": 1797316008.460261,
   "9a07c4383909": 1797013118.568981,
   "9abd32312b8a": 1797342388.184733,
+  "9add8454c8f3": 1797353143.369594,
   "9c135f493e6c": 1797277235.00558,
   "9cdb3147586e": 1797344995.444314,
   "9eff242b7afb": 1797228455.460941,
@@ -1379,7 +1379,6 @@
   "c7c9bd23c216": 1797244669.417831,
   "c83e3652dffc": 1797255708.009336,
   "c90977b397f6": 1797264177.984787,
-  "c934a1e310a3": 1797007373.950651,
   "c95cacf3e4d7": 1797316008.460261,
   "ca44c53a36f3": 1797346541.752583,
   "ca5cf14836a4": 1797020100.104741,
@@ -1715,23 +1714,6 @@
     "rate",
     "small",
     "spiking"
-   ]
-  },
-  "02e73faa6f1a": {
-   "t": 1797007373.950651,
-   "tk": null,
-   "w": [
-    "8",
-    "dell",
-    "falls",
-    "market",
-    "nearly",
-    "nvidia",
-    "nyse",
-    "outlook",
-    "shift",
-    "supply",
-    "weakened"
    ]
   },
   "047d08a4d852": {
@@ -3007,6 +2989,21 @@
     "ratings"
    ]
   },
+  "32075cc28e45": {
+   "t": 1797353143.369594,
+   "tk": null,
+   "w": [
+    "275",
+    "euros",
+    "france",
+    "ligne",
+    "meta",
+    "millions",
+    "publicité",
+    "sanction",
+    "écope"
+   ]
+  },
   "33223f01655e": {
    "t": 1797255065.701256,
    "tk": null,
@@ -4158,6 +4155,20 @@
     "software"
    ]
   },
+  "54c648ecd330": {
+   "t": 1797353143.369594,
+   "tk": null,
+   "w": [
+    "1",
+    "4",
+    "approves",
+    "max",
+    "powell",
+    "reverse",
+    "share",
+    "split"
+   ]
+  },
   "55ab746ff770": {
    "t": 1797266415.527248,
    "tk": null,
@@ -5270,24 +5281,6 @@
     "year"
    ]
   },
-  "7b93182d7195": {
-   "t": 1797007373.950651,
-   "tk": null,
-   "w": [
-    "ease",
-    "global",
-    "halts",
-    "least",
-    "now",
-    "off",
-    "oil",
-    "prices",
-    "sell",
-    "stabilize",
-    "street",
-    "wall"
-   ]
-  },
   "7bc6dfa3aecb": {
    "t": 1797265881.224548,
    "tk": null,
@@ -6086,6 +6079,20 @@
     "tesla",
     "valeurs",
     "wall"
+   ]
+  },
+  "9add8454c8f3": {
+   "t": 1797353143.369594,
+   "tk": null,
+   "w": [
+    "146",
+    "blockbuster",
+    "cloud",
+    "delivers",
+    "earnings",
+    "oracle",
+    "revenue",
+    "rockets"
    ]
   },
   "9c135f493e6c": {
@@ -7196,19 +7203,6 @@
     "rally",
     "sealsq",
     "soars"
-   ]
-  },
-  "c934a1e310a3": {
-   "t": 1797007373.950651,
-   "tk": null,
-   "w": [
-    "17",
-    "beating",
-    "despite",
-    "estimates",
-    "labs",
-    "planet",
-    "plunges"
    ]
   },
   "c95cacf3e4d7": {
