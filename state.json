@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Investor's Business Daily",
-   "t": 1797349300.172591,
-   "title": "Top IPO Stock Gets A Boost As Rival Sheds 30%",
-   "ts": 1797345780.0,
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObXh2RXhWM0Z4LWRRUmN4WV8xWUN6dHkyampfNXRwVlBzY3pmZXJJT1VEanZwZlp0TXptaGdmcGNCSnZpRlFrbXFIY2xLLU1MWExzX3pxNUY0ekljQ09LejdidlZXV1FBMUdYcm5aYTZYY0N0NnI3X1BtT0UyYjNVcGFR?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "CNBC",
    "t": 1797349300.172591,
@@ -979,6 +970,15 @@
    "title": "New York Fed's John Williams signals more rate hikes may be needed next year as inflation remains stubborn",
    "ts": 1797366176.0,
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObXZJN0ZiOVBRUllPLXVvaGhENVJvNFdsdDBTLTR6TnZ6bE5YazBCRlN4ZWdZZTFVWkdpWTdOWVNYVTVBREJKc194UjRob1NQUWt2ZmxVaDdUMk9XUnp2Z2hWLVRiTnJUd1pFSE4wclBmdVp6YWk1cW03Mmw3ZGtOc1ZralQ4aHdhQlc4?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797367062.982769,
+   "title": "Oracle’s Cloud Boom Meets Nvidia’s AI Jitters",
+   "ts": 1797363909.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-open-interest-12-15-2026-video"
   }
  ],
  "journal": [],
@@ -1191,6 +1191,7 @@
   "5e0d699521bd": 1797263261.635928,
   "5e627a518974": 1797252800.174967,
   "5e6e36edc55f": 1797250972.787436,
+  "5f0f71097259": 1797367062.982769,
   "5f4af8491eab": 1797269601.495244,
   "5f8e0677d9a9": 1797258160.889316,
   "5fd333757f71": 1797256576.282411,
@@ -1421,9 +1422,7 @@
   "dec5ea103b46": 1797358784.112149,
   "def76274dfb0": 1797249555.880839,
   "df78e90836ce": 1797282659.038321,
-  "dfd39e644adf": 1797021277.722789,
   "dfe9d9c1c304": 1797325498.304015,
-  "e10661626262": 1797021277.722789,
   "e14c6c3e1c83": 1797360959.83045,
   "e21a725a200e": 1797259527.598116,
   "e2293d9ce1de": 1797261394.742656,
@@ -1431,6 +1430,7 @@
   "e438bf9117dd": 1797232115.815478,
   "e475cfacb3db": 1797330447.7898,
   "e4783e82b746": 1797024824.418119,
+  "e51b8fcbc07d": 1797367062.982769,
   "e603f33b5ebf": 1797356387.851671,
   "e636a13ed6b8": 1797267230.382961,
   "e72a3bf42424": 1797326497.789983,
@@ -1461,7 +1461,6 @@
   "f3eb4cb14926": 1797349766.614426,
   "f4bd0b207353": 1797363582.316191,
   "f4d42d0b3536": 1797255708.009336,
-  "f5407c41c464": 1797021277.722789,
   "f56ec4cad94d": 1797321126.059024,
   "f5a86acce023": 1797247702.911629,
   "f5ded362ccde": 1797255708.009336,
@@ -4423,6 +4422,18 @@
     "hit",
     "meta",
     "outages"
+   ]
+  },
+  "5f0f71097259": {
+   "t": 1797367062.982769,
+   "tk": null,
+   "w": [
+    "boom",
+    "cloud",
+    "jitters",
+    "meets",
+    "nvidia",
+    "oracle"
    ]
   },
   "5f4af8491eab": {
@@ -7965,35 +7976,6 @@
     "revenue"
    ]
   },
-  "dfd39e644adf": {
-   "t": 1797021277.722789,
-   "tk": null,
-   "w": [
-    "ceasefire",
-    "holiday",
-    "proposed",
-    "supports",
-    "trump",
-    "ukraine",
-    "zelenskiy"
-   ]
-  },
-  "e10661626262": {
-   "t": 1797021277.722789,
-   "tk": null,
-   "w": [
-    "3",
-    "5",
-    "above",
-    "crude",
-    "expectations",
-    "falls",
-    "inventories",
-    "oil",
-    "overnight",
-    "rise"
-   ]
-  },
   "e14c6c3e1c83": {
    "t": 1797360959.83045,
    "tk": null,
@@ -8505,23 +8487,6 @@
     "macro",
     "previous",
     "yoy"
-   ]
-  },
-  "f5407c41c464": {
-   "t": 1797021277.722789,
-   "tk": null,
-   "w": [
-    "8",
-    "about",
-    "earnings",
-    "forward",
-    "halving",
-    "high",
-    "nearly",
-    "nvidia",
-    "record",
-    "times",
-    "trades"
    ]
   },
   "f56ec4cad94d": {
