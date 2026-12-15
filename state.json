@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797270560.094476,
-   "title": "Senator Blumenthal asks two dozen companies, including Google, Apple, Microsoft, Comcast and T-Mobile, if they made donations to Trump White House ballroom in exchange for favorable treatment - Letters. $GOOGL $AAPL $MSFT $TMUS|FJ",
-   "ts": 1797270315.0,
-   "url": "https://t.me/FinancialJuice/153265"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797270560.094476,
@@ -979,6 +970,15 @@
    "title": "UK October unemployment rate rises to 4.7%, missing 4.6% forecast",
    "ts": 1797318220.0,
    "url": "https://seekingalpha.com/news/4682417-uk-october-unemployment-rate-rises-to-47-missing-46-forecast?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TradingKey",
+   "t": 1797320002.808243,
+   "title": "Micron Earnings Preview: Q1 Revenue May Rise 350%, Profit Expected to Grow Over 700%",
+   "ts": 1797319489.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMUsydmZLeWVzcUozczNadmpsWjJkQ25nb29JTWdBcEl4WVlwdHhhczZNVXloMDJJdWJXZktfWjZzUERpRlR5azI0UkxsMDdkSFprVDlYYzktYWdsTHpBREN2WVlJNllueWZsX1RjVFdhN0NZZnBsNk5SbE5raHg0dVByLUJSdXY3VEZaQnVWbndkeDczT2U4R08wSmJCZzRULWNDMGx0QkFFVlFKMGZPc1dobFJDc28?oc=5"
   }
  ],
  "journal": [],
@@ -1160,6 +1160,7 @@
   "42a26af33a20": 1797316008.460261,
   "438464686bae": 1797265138.193831,
   "4495d03d82ab": 1797017296.936412,
+  "45e74e9a2183": 1797320002.808243,
   "4637f5ac664f": 1797232115.815478,
   "465284c32b5c": 1797005953.932264,
   "46842b66ed64": 1797237455.693062,
@@ -3833,6 +3834,23 @@
     "still",
     "waller",
     "where"
+   ]
+  },
+  "45e74e9a2183": {
+   "t": 1797320002.808243,
+   "tk": null,
+   "w": [
+    "350",
+    "700",
+    "earnings",
+    "expected",
+    "grow",
+    "may",
+    "micron",
+    "preview",
+    "profit",
+    "revenue",
+    "rise"
    ]
   },
   "4637f5ac664f": {
