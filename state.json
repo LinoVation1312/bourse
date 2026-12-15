@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797281434.690447,
-   "title": "US AG Blanche on Nvidia issue: Working with commerce, will keep probing $NVDA|FJ",
-   "ts": 1797281356.0,
-   "url": "https://t.me/FinancialJuice/153316"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797281858.328946,
-   "title": "Trump, on chips and export controls: It's difficult to legislate|FJ",
-   "ts": 1797281555.0,
-   "url": "https://t.me/FinancialJuice/153320"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797281858.328946,
-   "title": "China Tariff Cuts Could Move Diageo Stock And Other Consumer Exporters",
-   "ts": 1797278956.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaW04enBTWHV6cUg1WlJ5eUtKOHd2eXVZUE9TTU5aaW03dVhfQlQyLVFEVHlFZ0ROeEV4R0wtbG9PeDJpUmx4RFZ1MzItNXRKamNaVURicHVmYlNkS2gtOUlCdHZmUkppV1NUaHd5Z09tdlZKZjk1TkRXcl82YnhQbzBfZGI2elNCWDctSWVrZVo3QVVRcGZDOA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "financialjuice (Telegram)",
    "t": 1797282659.038321,
@@ -979,6 +952,33 @@
    "title": "Cool U.K. Jobs Market Questions Need For 2027 Rate Hikes",
    "ts": 1797333060.0,
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc1ZHbERQR1BKNWpTNVhqczZNOHFlekgzZ0o4RUhtenJjbVdiRXV1ZUFrWVItYWpidllERkZUakR4RHNRdGNaQ3V2T19zeGFHZmlXNjhsYVp0NklCbDhBUlc3RE9lMEhDVERHYUtVLWZpdXRuZHdqVmh4S1VnN1ByY2RPajJWcW1OX1pHWEhUYVZoazFKTm1ZT3VMVC1OMm1QelB1Tm9acnZXQ0ZjZmNF?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Invezz",
+   "t": 1797334549.551329,
+   "title": "Review 2026: Musk’s trillionaire year and the Tesla-SpaceX merger that wasn’t",
+   "ts": 1797331567.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObjFNTk4tWkljZkFoR1Y4Q3VkQWpLUmhJSWhleTdTT2NIS3JNd0tJWEViVC1Nd2ZPMzF5anl6UmNoS2VjUWMzdmJGa2xXRng4Zk5rd3ZrMHlpVnRJTGtWbEVoSkpoSzN3cklYWUtRbU1KeXI5ZGJSVmdTY2NjV1BNVDlhTFJjdW10enE5UnhQVXZOSm5KM2g4WG5lRkx0QTRVOFM1Wmh4X1RDaEt1ZzJObldKaw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investing.com",
+   "t": 1797334549.551329,
+   "title": "European shares fall on fresh AI headwinds from Oracle earnings; ECB awaited",
+   "ts": 1797333356.0,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS1VnSTh6SFlxdWtLMktuNlBiUzhjMkVzdUxXeWVsZFUtUVVDVVFFUmhRbnBLX1FxSDVjLVRyekZNaDhieENBN0FTQjBlUmtnRFoxLW11a21zcW5tNG42bWYyUWRtMEoxLWdqTXBLNnhuemw1ZzJNYTNOaUstX09mX1JjS01uSHJ4VUV6WDBfaVlvYlNSWEszTHIweUNMNjVEaVVZOGF6YV94QVlWeHdoZGZFYmNQaTJWenZvUA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "NPR",
+   "t": 1797334549.551329,
+   "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
+   "ts": 1797328800.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYW1sdEVQdm9LUndlQzFCRHZOZ29vNjM5SmN5YzJHcEdTdDgta0tjUHJIdGFlODdrU0NXanFDRmY2YzdKNy1PMklPOXJkLXFVeHU0RmpBc0g2U25acTFnak1ISm05cWozZDhnUnBwWlJjZEZpcDE0dkdaQlJpMEN4N3pYNUU1N3hTZ0RyeFFoNUdMOFl1RkF4NUNvVEZQcDdKQjF4UkE2cjJqbENXU052dWdnYw?oc=5"
   }
  ],
  "journal": [],
@@ -1028,13 +1028,11 @@
   "047d08a4d852": 1797228455.460941,
   "0647cf9b53da": 1797285521.458759,
   "064c040b6239": 1797316008.460261,
-  "0666d02584e3": 1796988568.219816,
   "07ec46c3d670": 1797241343.508171,
   "08a273c2ebbd": 1797245926.14209,
   "0a44f2e6a464": 1797020100.104741,
   "0a6aa12b5c44": 1797264177.984787,
   "0a8fe853a10d": 1797322810.6373,
-  "0a93fd1eb9d1": 1796988568.219816,
   "0a9982765e26": 1797270560.094476,
   "0b06409a06bd": 1797282659.038321,
   "0b0d8642d4b4": 1797264177.984787,
@@ -1046,6 +1044,7 @@
   "0d968569b348": 1797284296.441264,
   "0d9ae0a9f60a": 1797324421.428348,
   "0e526e30791b": 1797020100.104741,
+  "0e7568600b50": 1797334549.551329,
   "0ee19e5da285": 1797327275.802808,
   "0f35bfe16f1e": 1797316008.460261,
   "0f89dde9e60a": 1797001447.839576,
@@ -1177,6 +1176,7 @@
   "4ab4b1222618": 1797266854.120751,
   "4cc3abf8b6ea": 1797015040.578243,
   "4d24edf4f6b8": 1796991688.622074,
+  "4d449c587d30": 1797334549.551329,
   "4e6cca4ac7c5": 1797014594.73968,
   "4e8633d1afd5": 1797020100.104741,
   "4eb7c653f1e4": 1796996819.786494,
@@ -1250,6 +1250,7 @@
   "7287ad52fe5a": 1797004966.954673,
   "742ac7cdc644": 1796995691.39501,
   "747f3838b30f": 1797256576.282411,
+  "74c1a7dcf4fc": 1797334549.551329,
   "7548f1caae32": 1797257316.78288,
   "76348b537f5b": 1797261394.742656,
   "768b6ab1c94a": 1796991688.622074,
@@ -1312,7 +1313,6 @@
   "9287791e995a": 1797017296.936412,
   "92985cd5dae0": 1797260014.847268,
   "929e8f35819e": 1797022135.80063,
-  "937e309606c4": 1796988568.219816,
   "94239ce8e54b": 1797280972.594945,
   "949557625e69": 1797330447.7898,
   "9503b6de44ee": 1796994911.835534,
@@ -1530,7 +1530,6 @@
   "fcab45c665ea": 1797244669.417831,
   "fcc06454f9c1": 1797263261.635928,
   "fcc31525bcbe": 1797248763.363413,
-  "fcc43f38fb70": 1796988568.219816,
   "fd2e237dea09": 1797261394.742656,
   "fd317874bb4c": 1797270110.145981,
   "fd50a830d2e0": 1797004966.954673,
@@ -1865,23 +1864,6 @@
     "south"
    ]
   },
-  "0666d02584e3": {
-   "t": 1796988568.219816,
-   "tk": null,
-   "w": [
-    "acquisition",
-    "but",
-    "fields",
-    "gfi",
-    "gold",
-    "gone",
-    "limited",
-    "nyse",
-    "overhang",
-    "remains",
-    "upside"
-   ]
-  },
   "07ec46c3d670": {
    "t": 1797241343.508171,
    "tk": null,
@@ -1938,22 +1920,6 @@
     "mom",
     "previous",
     "spanish"
-   ]
-  },
-  "0a93fd1eb9d1": {
-   "t": 1796988568.219816,
-   "tk": null,
-   "w": [
-    "7",
-    "blames",
-    "ceo",
-    "cutting",
-    "drops",
-    "full",
-    "guidance",
-    "mortgage",
-    "rates",
-    "year"
    ]
   },
   "0a9982765e26": {
@@ -2114,6 +2080,21 @@
     "fed",
     "management",
     "reserve"
+   ]
+  },
+  "0e7568600b50": {
+   "t": 1797334549.551329,
+   "tk": null,
+   "w": [
+    "2026",
+    "merger",
+    "musk",
+    "review",
+    "spacex",
+    "tesla",
+    "trillionaire",
+    "wasn",
+    "year"
    ]
   },
   "0ee19e5da285": {
@@ -4162,6 +4143,20 @@
     "signed"
    ]
   },
+  "4d449c587d30": {
+   "t": 1797334549.551329,
+   "tk": null,
+   "w": [
+    "awaited",
+    "earnings",
+    "ecb",
+    "european",
+    "fall",
+    "fresh",
+    "headwinds",
+    "oracle"
+   ]
+  },
   "4e6cca4ac7c5": {
    "t": 1797014594.73968,
    "tk": null,
@@ -5386,6 +5381,22 @@
     "rate"
    ]
   },
+  "74c1a7dcf4fc": {
+   "t": 1797334549.551329,
+   "tk": null,
+   "w": [
+    "company",
+    "fusion",
+    "merging",
+    "nuclear",
+    "random",
+    "social",
+    "trump",
+    "truth",
+    "venture",
+    "very"
+   ]
+  },
   "7548f1caae32": {
    "t": 1797257316.78288,
    "tk": null,
@@ -6359,22 +6370,6 @@
     "rates",
     "rise",
     "tells"
-   ]
-  },
-  "937e309606c4": {
-   "t": 1796988568.219816,
-   "tk": null,
-   "w": [
-    "95",
-    "buyers",
-    "could",
-    "follow",
-    "history",
-    "market",
-    "rate",
-    "sliding",
-    "strike",
-    "win"
    ]
   },
   "94239ce8e54b": {
@@ -9391,20 +9386,6 @@
     "goldman",
     "inflation",
     "key"
-   ]
-  },
-  "fcc43f38fb70": {
-   "t": 1796988568.219816,
-   "tk": null,
-   "w": [
-    "bounce",
-    "dip",
-    "dollar",
-    "gold",
-    "market",
-    "prices",
-    "selloff",
-    "yields"
    ]
   },
   "fd2e237dea09": {
