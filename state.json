@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797344231.284145,
-   "title": "AMD: Everything Wrong With Nvidia, But Worse (NASDAQ:AMD)",
-   "ts": 1797343200.0,
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMUxLN01LUTJ2VTV1VVdmb0lfeXVTbmdYdjVGemxrVE1ZcUpIZHFqMVlIaUx1NG5sUlIxRWxqcGNhaExpMUZud2hOSnpnOTJmLWY5dTZfekFxRXZGc0pFMGdBSHFMWEJ4WGNvUkxhOWxTY1NJeURCNUotaVpob19yQ3hFUnBva0tUQmN3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "BusinessWire",
    "t": 1797344231.284145,
    "title": "Standard Solar Acquires 6.7 MW Virginia Community Solar Project from Apex Clean Energy",
@@ -979,6 +970,15 @@
    "title": "Oracle stock jumps 10% after earnings as analysts gain confidence on AI data centers",
    "ts": 1797362526.0,
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96bDBXeEdxODdPMnU1bUItZVdidlM1bzdYTHZfeDJjWXdqZHJjejAwaVF2cTFrZ1dYOUtCVFBPcFk2a3BWb29BQ1k4VTBlOFJUZFJETktHaHBDVkkzX3RRWVIzVnBPaXFPXy1aWURaNklSbWFTckVSRzRtMm4zS1U?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TradingView",
+   "t": 1797363028.14763,
+   "title": "JPMorgan Sets Wall Street’s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List",
+   "ts": 1797362009.0,
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNGd3bjJrWktCV2FPLVMtNmFIQ3pWRjJ2cDJPM0d0WG9fbEhaLUhZUDR0OWVlOVZvbU1rNG5ZNkt2LUZVWDlUUy12UTZfYVkwOS14bFdTRHA4cnVsYVV0ZEMxOTRRdzI0MlFuR0FyWHBpQVFvMEZmYWdWRlFZdUdTMnNLOGdZOF9zaVVVWEgxdVNGTUlNdk56N3FqNnZpaUh1TzZqakJfcUg5ZFBNcHkzd29aYmFDbzFYUnhEOURDRDEtMEVESHZ4R2x5QjlPdmRRaTRiZmJPdU9uWFhSc3haMTdB?oc=5"
   }
  ],
  "journal": [],
@@ -1146,7 +1146,6 @@
   "43587eee201d": 1797339531.195931,
   "4358a6f8a1ec": 1797359715.377354,
   "438464686bae": 1797265138.193831,
-  "4495d03d82ab": 1797017296.936412,
   "44c394a63dda": 1797324932.404934,
   "44f06b2b2a4f": 1797347089.255908,
   "45e74e9a2183": 1797320002.808243,
@@ -1188,7 +1187,6 @@
   "56f83f6bb623": 1797266415.527248,
   "577143d65d95": 1797254270.844932,
   "5774b0076457": 1797248354.569916,
-  "586005c23d21": 1797017296.936412,
   "596cd3b4d855": 1797316008.460261,
   "59f98484c658": 1797019131.575156,
   "5b3488e80247": 1797278071.886498,
@@ -1261,7 +1259,6 @@
   "7ca6ead8272c": 1797282659.038321,
   "7ef85bad0a83": 1797327847.745558,
   "7f66fcfcd8cc": 1797252022.212932,
-  "7f6c628ae306": 1797017296.936412,
   "7ff11ca4a298": 1797358784.112149,
   "805157c8c34c": 1797360429.204701,
   "80ac55538e09": 1797344231.284145,
@@ -1278,6 +1275,7 @@
   "892524dad988": 1797281434.690447,
   "89a196171ca6": 1797268490.150882,
   "89f6a27f8f78": 1797342388.184733,
+  "8b35e162961e": 1797363028.14763,
   "8e06f56907eb": 1797254270.844932,
   "8e4abdf8426a": 1797265138.193831,
   "8eb731c9b0fe": 1797357221.541666,
@@ -1290,7 +1288,6 @@
   "91558e74068c": 1797281434.690447,
   "91a80e2a4b41": 1797319194.855121,
   "920fb9e57b38": 1797246946.368636,
-  "9287791e995a": 1797017296.936412,
   "92985cd5dae0": 1797260014.847268,
   "929e8f35819e": 1797022135.80063,
   "92a9975cd4eb": 1797344231.284145,
@@ -1369,14 +1366,12 @@
   "bb3f6a45b0f2": 1797261394.742656,
   "bb4729dfa914": 1797346111.836344,
   "bc3c55c586a3": 1797280000.014984,
-  "bc70d6d2e3a2": 1797017296.936412,
   "bd37a75e8754": 1797316008.460261,
   "bd4abeb63350": 1797327847.745558,
   "bd5794a7b44f": 1797256168.824923,
   "bfa7626738ac": 1797353950.365093,
   "bfc7dd2d500a": 1797278071.886498,
   "c0110848f624": 1797234562.434384,
-  "c038dd92e510": 1797017296.936412,
   "c073a6bc3df5": 1797255708.009336,
   "c25703aa419e": 1797346111.836344,
   "c34e2f18ea67": 1797282659.038321,
@@ -1386,7 +1381,6 @@
   "c4cb14655a77": 1797275062.201672,
   "c5430ae3e791": 1797280496.009497,
   "c5737d710588": 1797261394.742656,
-  "c5fc96deb51b": 1797017296.936412,
   "c698576d7cbb": 1797286416.676483,
   "c6f7ad6b35d1": 1797337329.37045,
   "c7c9bd23c216": 1797244669.417831,
@@ -3611,24 +3605,6 @@
     "rally"
    ]
   },
-  "4495d03d82ab": {
-   "t": 1797017296.936412,
-   "tk": null,
-   "w": [
-    "changed",
-    "core",
-    "fed",
-    "getting",
-    "has",
-    "inflation",
-    "much",
-    "needs",
-    "not",
-    "still",
-    "waller",
-    "where"
-   ]
-  },
   "44c394a63dda": {
    "t": 1797324932.404934,
    "tk": null,
@@ -4364,21 +4340,6 @@
     "technology",
     "testimony",
     "week"
-   ]
-  },
-  "586005c23d21": {
-   "t": 1797017296.936412,
-   "tk": null,
-   "w": [
-    "going",
-    "market",
-    "meta",
-    "right",
-    "soars",
-    "there",
-    "tough",
-    "week",
-    "what"
    ]
   },
   "596cd3b4d855": {
@@ -5554,21 +5515,6 @@
     "week"
    ]
   },
-  "7f6c628ae306": {
-   "t": 1797017296.936412,
-   "tk": null,
-   "w": [
-    "crude",
-    "equity",
-    "indexes",
-    "oil",
-    "plunges",
-    "powers",
-    "rebound",
-    "technology",
-    "while"
-   ]
-  },
   "7ff11ca4a298": {
    "t": 1797358784.112149,
    "tk": null,
@@ -5851,6 +5797,24 @@
     "warns"
    ]
   },
+  "8b35e162961e": {
+   "t": 1797363028.14763,
+   "tk": null,
+   "w": [
+    "2027",
+    "500",
+    "adds",
+    "jpmorgan",
+    "list",
+    "lowest",
+    "microsoft",
+    "sets",
+    "street",
+    "target",
+    "top",
+    "wall"
+   ]
+  },
   "8e06f56907eb": {
    "t": 1797254270.844932,
    "tk": null,
@@ -6036,26 +6000,6 @@
     "rush",
     "there",
     "top"
-   ]
-  },
-  "9287791e995a": {
-   "t": 1797017296.936412,
-   "tk": null,
-   "w": [
-    "can",
-    "does",
-    "falls",
-    "fed",
-    "few",
-    "have",
-    "hikes",
-    "inflation",
-    "may",
-    "more",
-    "not",
-    "rate",
-    "see",
-    "waller"
    ]
   },
   "92985cd5dae0": {
@@ -7176,28 +7120,6 @@
     "stress"
    ]
   },
-  "bc70d6d2e3a2": {
-   "t": 1797017296.936412,
-   "tk": null,
-   "w": [
-    "communications",
-    "fed",
-    "have",
-    "helps",
-    "higher",
-    "impact",
-    "leaning",
-    "long",
-    "markets",
-    "needs",
-    "rates",
-    "shows",
-    "signalling",
-    "towards",
-    "waller",
-    "will"
-   ]
-  },
   "bd37a75e8754": {
    "t": 1797316008.460261,
    "tk": null,
@@ -7275,21 +7197,6 @@
     "surging",
     "under",
     "yet"
-   ]
-  },
-  "c038dd92e510": {
-   "t": 1797017296.936412,
-   "tk": null,
-   "w": [
-    "but",
-    "cpi",
-    "fed",
-    "needs",
-    "not",
-    "softer",
-    "waller",
-    "was",
-    "where"
    ]
   },
   "c25703aa419e": {
@@ -7410,18 +7317,6 @@
     "services",
     "status",
     "west"
-   ]
-  },
-  "c5fc96deb51b": {
-   "t": 1797017296.936412,
-   "tk": null,
-   "w": [
-    "comes",
-    "cyber",
-    "fed",
-    "risk",
-    "waller",
-    "when"
    ]
   },
   "c698576d7cbb": {
