@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797353950.365093,
-   "title": "QuantumScape's Stock Has Declined 74% in 2026. Here's the Price That Would Finally Make Me a Buyer.",
-   "ts": 1797353402.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQlhqamdxX21TNXNYNEFaQmJBM3ZFM0VNa3prTjFDdy1aRFFTN082elV0eDFNMTQ0ZjFPMFd0V2NHd2NzanBBczUxVjNkY3Z0Uk5tZEhaX0pYZ3lWMFZ5ZjdySV9XaHdqT0hzME01RG92NlBlZWlGWGMwV1E5QWU0OFVsSVk3QTBCZHc1NGpxclItVnpvdmhlbmpKaVVSZGFyblVF?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "TIKR.com",
-   "t": 1797353950.365093,
-   "title": "Micron Rises 4% as Oracle’s Earnings Beat Revives AI Chip Trade Ahead of Its Dec. 17 Report",
-   "ts": 1797353790.0,
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbGhKeWJ3Qldrd1FWNlpxTmpYdDAyaUE4SlpBOGxvR3BuT0NadFpJeFpMQVV4VmNHVVRwS1hScnNURzl3Vnp6dzBqbkdQTVlWaWlGMHZlb3htYnJCZnB5c1hQTWNYRjAyQkgxbVRtV3JpZ1VkNkdvT09SWDduYTAzU2ZITDNBY0xHNEpiclhRQjY2QTN4cTlERXBRUXV2M2Z0eGhRMlA1dFNVRWFvelp3SHdUcHRyblpMQUZ0UWVYUmlhSVFWQ2oyWUhpNHN3YlgtOWF4dXk2SXhGTHVKb2E0elluc09zRTdaNU9n?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "The Motley Fool",
@@ -979,6 +961,24 @@
    "title": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
    "ts": 1797371340.0,
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeDc2V3VYbk9OLWNVM2V5UXJsWnUzWkZKMWpwZ1lkblZsVG4wamMzT0ZkbHZsQjRwOTd4NFJ3ZVJ6V3RVNmNEMzNLOWFBM25naGFrUHBSTURrZ2RNN0ZZeVZrdnRWNEY3UUpYTGhmM293LUoxV0ZfMEpVazlvU3BMZjBjT0c5ZmlaQjlxYWJsZDQ1eWxfU3BYVTVGRndaVFJ4MlhFcmdtN2FhTmd6SHhWNEszVWVUeGpkaWJFZEluekxkdWhtVnZZ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797372165.652484,
+   "title": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
+   "ts": 1797369301.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbDAtY2Y2RTJ6MENhenZrZEpTMFZBZVFBV1VBWE9QUUN3d3Z5S2xRd0VqQndFaUlyblNQZm91bTQxcjU3VmpXZzVmd2wxeEFWN2Y3SEdfVXlMbkp3WjdwS0VMaFJWR1U1aERlTnFJUmxVMHlmZEFXWUdnR0hydzRtNWVQd2pFR1JxM0NiN3h0aTlrbVlwZ1lQZA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797372165.652484,
+   "title": "Banco Santander Shareholders Back €1.7 Billion Brazil Buyout Plan",
+   "ts": 1797369140.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVFoZ25TdUNid2RwNndNeV9wT1BfTFpNdTVXeWNUZ1djWVhqVW8tQm8wSUdaYTF2N1RGRU5KZk5xY2FfTHMtalU5LTRYV3czUjNGZVZfek9kZWZzd0J2ZVk3YUxZYkpSb29teUNPSDYwWnR4VVRiV041djhnVWJtb0JQbmJyRGdmbUJtMnVvdTJVYV9nOWxEc0pkR2l1S2N3c1E?oc=5"
   }
  ],
  "journal": [],
@@ -1010,6 +1010,7 @@
  "news_seen": {
   "008ad7e8fc6f": 1797256168.824923,
   "009ed736f3aa": 1797239443.561615,
+  "00a53da347df": 1797372165.652484,
   "00b066855c2d": 1797230444.696553,
   "00d4dedc96ce": 1797344231.284145,
   "00d4fdf247c1": 1797275751.299435,
@@ -1217,7 +1218,6 @@
   "69ac9b250475": 1797329725.420044,
   "6a97c937edc0": 1797357221.541666,
   "6ad263705191": 1797324932.404934,
-  "6c13de6cf151": 1797026550.672262,
   "6c293556043d": 1797316008.460261,
   "6ca7b3516e6f": 1797267230.382961,
   "6d36622fa1cf": 1797349300.172591,
@@ -1385,6 +1385,7 @@
   "ca44c53a36f3": 1797346541.752583,
   "cbc085980b12": 1797255065.701256,
   "cd7fd3474031": 1797264177.984787,
+  "cd9430918089": 1797372165.652484,
   "cdac364b3d69": 1797258160.889316,
   "cdbf4b402c13": 1797358784.112149,
   "cdf6e4f21265": 1797280972.594945,
@@ -1506,6 +1507,18 @@
     "outages",
     "services",
     "suffer"
+   ]
+  },
+  "00a53da347df": {
+   "t": 1797372165.652484,
+   "tk": null,
+   "w": [
+    "buy",
+    "failed",
+    "merger",
+    "smart",
+    "spacex",
+    "tesla"
    ]
   },
   "00b066855c2d": {
@@ -4872,21 +4885,6 @@
     "survey"
    ]
   },
-  "6c13de6cf151": {
-   "t": 1797026550.672262,
-   "tk": null,
-   "w": [
-    "action",
-    "approval",
-    "atlantic",
-    "awaits",
-    "cuba",
-    "military",
-    "plan",
-    "rubio",
-    "trump"
-   ]
-  },
   "6c293556043d": {
    "t": 1797316008.460261,
    "tk": null,
@@ -7436,6 +7434,22 @@
     "standard",
     "stdn",
     "three"
+   ]
+  },
+  "cd9430918089": {
+   "t": 1797372165.652484,
+   "tk": null,
+   "w": [
+    "1",
+    "7",
+    "back",
+    "banco",
+    "billion",
+    "brazil",
+    "buyout",
+    "plan",
+    "santander",
+    "shareholders"
    ]
   },
   "cdac364b3d69": {
