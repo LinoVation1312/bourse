@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 9,
-   "src": "Livemint",
-   "t": 1797355397.791778,
-   "title": "Oracle shares climb 11% after Q2 earnings beat estimates; cloud revenue jumps 80% to $14.3 billion",
-   "ts": 1797352671.0,
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONkVMaUhFRmNjZFlHbTZmOF9ZaGE1dlppeXphZUd4ZWNYOU8tc2d0aUozSzZMTGpHRm8zZXotMENFY1hDZEd2Z0tiSUhwT0lFd05remhrWGlDVzZfZTFONDJqTjM3X1ZSdjQzeE5kbkowTTk0ekpVdjVEU3czYW1ZMmtCSzNsTjM5cjBMaklpU3NkQnJIalcxSExyRTh6SExsN0dOVV81OVNyVTZLeVVSa29HWFlQXzlCSk04cEFPZHB3RDRYRVZPakZPaFpvQjhBYi0yVFF1eTZhM3FuUmE2T2VJczg2M0hfZURWal9Ldkp0UGxham9z?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "The Market Periodical",
    "t": 1797355397.791778,
@@ -979,6 +970,15 @@
    "title": "Selon Semafor, Nvidia a fourni le financement de 15,7 milliards de dollars des équipements d'Oracle",
    "ts": 1797370448.0,
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNanE1ZjZCUVpVSUpnZW1BSHNtR3NCLTN6MUVkRmwwQV9WcndUR2t3ZjFxaW9kcC1MUzRNNzZXZDVzWkl5Ym1EaWUxOVc5c0hNZGJhTUdPYzFjVW5WTFhCWFBVYTFmUmcyQ05EdlFZQ09ub2tKQll5U3NPU1U2VUhxLVdheXRzbGQ0UkZLUzFla3ZmZ2dKWnRUdGVzWnNpd21meW85VHpXZTJaMEFTVi1EMUdTUk5rVmR3Zkp0ZnkzRlk2OGZqY3hVOElYcXRzZHRuUEdUMG9jMTl1dXU2bkFCNGFVTXpzczB0ZkJNQmp4Sy1NRjBDTmdGd0tGOW9ZeTdmSlFzMjZEY9IBjAJBVV95cUxNaS10cUV5QU5HZnhPOXk4RzFzRjZ0bDVYOXBtY3VjWnBCNXgyZlF0QmJ4bHBORG9GZDEzRUlZT0RDREJaOHV3dGl1ZjRsUmRVbmp2a3RmN0VYOW9NR0F6YzJ6Z2xUbWtLdldMOTcxQUhMelA4cEJDNzlST1pFZW5Sb1BwVXBjeFMwMWxmcEZaWGFaaUJaZUtyZWZMUkNfNkFpQVpxLUFOYi1VTHNKd1d4UVVlVlMzX0YzOVBnOHlPa0ZRX0JLZkViTFFyd1VleEwyZGFNR1pWeGdqSmNsZWp2SXJFR01PbWxVUmFpU3d2VVVjMkRscEI3WHNHQ09OT0p4aFJoRS13ejloeTJK?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "MarketWatch",
+   "t": 1797373671.521796,
+   "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+   "ts": 1797373200.0,
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaUxSRTU3TFd0SDZ3TWs0SG1JT3paUmJJc1lVU3RuRlNzcUNrLW9XR3k4ZHo2RUltRGpnVmxTNEtUdVZTXzlHUE5Sa285WTdtdlV3OU1GTlpVRk1IMkpQSUMwemdmLVdZNVl6UkVicHpaZEhNdkFFR3h0RmlpakpxVU5aVDhpckpIa2hTZUxaTmRvOUZNdHU3SGVYdnctYVc2MG10N2tXTURTaWhIajJMOXdLNUt0eEJXdHNIbE9Ed0ZULTRub2hXdHY5VVBsYUZ0R1ltN3AzWGlocExDaHc?oc=5"
   }
  ],
  "journal": [],
@@ -1143,6 +1143,7 @@
   "43587eee201d": 1797339531.195931,
   "4358a6f8a1ec": 1797359715.377354,
   "438464686bae": 1797265138.193831,
+  "449b7586a723": 1797373671.521796,
   "44c394a63dda": 1797324932.404934,
   "44f06b2b2a4f": 1797347089.255908,
   "45e74e9a2183": 1797320002.808243,
@@ -1242,7 +1243,6 @@
   "791ae6025630": 1797255708.009336,
   "7951a83f405b": 1797268490.150882,
   "79851036622e": 1797274010.689325,
-  "79fdeaf8f1a3": 1797028016.466063,
   "7b219da7ed8f": 1797263709.294262,
   "7b28f94b85fe": 1797370383.133935,
   "7b79a510414b": 1797248354.569916,
@@ -1426,6 +1426,7 @@
   "e21a725a200e": 1797259527.598116,
   "e2293d9ce1de": 1797261394.742656,
   "e35e32c94ca2": 1797316008.460261,
+  "e375da5f6f5b": 1797373671.521796,
   "e438bf9117dd": 1797232115.815478,
   "e475cfacb3db": 1797330447.7898,
   "e51b8fcbc07d": 1797367062.982769,
@@ -5250,22 +5251,6 @@
     "threshold"
    ]
   },
-  "79fdeaf8f1a3": {
-   "t": 1797028016.466063,
-   "tk": null,
-   "w": [
-    "1",
-    "broadcom",
-    "dow",
-    "falls",
-    "jumps",
-    "market",
-    "nasdaq",
-    "nvidia",
-    "rally",
-    "today"
-   ]
-  },
   "7b219da7ed8f": {
    "t": 1797263709.294262,
    "tk": null,
@@ -8046,6 +8031,24 @@
     "next",
     "president",
     "step"
+   ]
+  },
+  "e375da5f6f5b": {
+   "t": 1797373671.521796,
+   "tk": null,
+   "w": [
+    "50",
+    "days",
+    "hard",
+    "has",
+    "less",
+    "nvidia",
+    "officially",
+    "shed",
+    "think",
+    "trading",
+    "while",
+    "will"
    ]
   },
   "e438bf9117dd": {
