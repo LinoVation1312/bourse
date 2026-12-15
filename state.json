@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "Yahoo Finance",
-   "t": 1797270560.094476,
-   "title": "Billionaire Charles Schwab’s Schwab Investment Management Reported a $774 Billion 13F Portfolio, Up 3.1%, Led by Nvidia, Apple and Microsoft",
-   "ts": 1797269545.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeERFSUNvUE96ODlENXVkdU45MVVfTWYyQjFiVUpGZHZWWnhwc2wtbXpIeHdRWnhob2JFc25jQTlMQS1wNmNrUmx4TE53eHNQbGdWRVM4ZVl0YXpMMU9Za0hsdjN1YlFXYkJNX1RQQ210My1MdWpJMzF0M2lodjBGTnJYTWFvU0cyMTVIN1Y0VTZUWGdGa2k5QWVIRmFCaXJpXzM3RUc5QVptZTRSeEE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "financialjuice (Telegram)",
    "t": 1797270560.094476,
@@ -979,6 +970,15 @@
    "title": "❗ UK UNEMPLOYMENT RATE ACTUAL 4.7% (FORECAST 4.6%, PREVIOUS 4.6%) $MACRO|FJ",
    "ts": 1797318045.0,
    "url": "https://t.me/FinancialJuice/153485"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797319194.855121,
+   "title": "UK October unemployment rate rises to 4.7%, missing 4.6% forecast",
+   "ts": 1797318220.0,
+   "url": "https://seekingalpha.com/news/4682417-uk-october-unemployment-rate-rises-to-47-missing-46-forecast?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1049,11 +1049,9 @@
   "0bee0614752e": 1797265881.224548,
   "0c41972eea76": 1796974868.189159,
   "0c59de689f88": 1797018752.370087,
-  "0cc34131bae5": 1796973487.727859,
   "0d3a14e92358": 1797001447.839576,
   "0d84a8878812": 1797272466.321692,
   "0d968569b348": 1797284296.441264,
-  "0e26aeb16193": 1796973487.727859,
   "0e526e30791b": 1797020100.104741,
   "0f35bfe16f1e": 1797316008.460261,
   "0f89dde9e60a": 1797001447.839576,
@@ -1177,6 +1175,7 @@
   "49073900e392": 1797228455.460941,
   "4914c276a182": 1797232115.815478,
   "4944865f8d79": 1797257316.78288,
+  "496ab4c1a585": 1797319194.855121,
   "49a716268a3e": 1796982971.199313,
   "49a8736de075": 1797255065.701256,
   "49a87a9d2d22": 1797018295.05199,
@@ -1189,7 +1188,6 @@
   "4e8633d1afd5": 1797020100.104741,
   "4eb7c653f1e4": 1796996819.786494,
   "4f2b826ee911": 1797235135.102801,
-  "4f6b70a8b19a": 1796973487.727859,
   "50e97eced20d": 1797236543.491375,
   "50faef983fd2": 1797255708.009336,
   "5147bb53570f": 1797255065.701256,
@@ -1216,7 +1214,6 @@
   "5ce77206f894": 1797285521.458759,
   "5d0b4a66266b": 1797286416.676483,
   "5dd3d34a247e": 1797000042.851609,
-  "5df7a01b3e34": 1796973487.727859,
   "5e0d699521bd": 1797263261.635928,
   "5e627a518974": 1797252800.174967,
   "5e6e36edc55f": 1797250972.787436,
@@ -1228,7 +1225,6 @@
   "630c28716692": 1797268490.150882,
   "63817f6acc73": 1797281858.328946,
   "63c45d599057": 1797239443.561615,
-  "63ca800d72d0": 1796973487.727859,
   "642fcda3d596": 1797258160.889316,
   "65413fbcb44f": 1796987908.602967,
   "65e16117a138": 1796996372.513144,
@@ -1317,6 +1313,7 @@
   "9139e4559cd5": 1797023846.952384,
   "91558e74068c": 1797281434.690447,
   "9188b1c09aab": 1797005953.932264,
+  "91a80e2a4b41": 1797319194.855121,
   "920fb9e57b38": 1797246946.368636,
   "9287791e995a": 1797017296.936412,
   "92985cd5dae0": 1797260014.847268,
@@ -2167,23 +2164,6 @@
     "policy",
     "rate",
     "trump"
-   ]
-  },
-  "0cc34131bae5": {
-   "t": 1796973487.727859,
-   "tk": null,
-   "w": [
-    "0",
-    "1",
-    "2",
-    "actual",
-    "breaking",
-    "estimate",
-    "forecast",
-    "gdp",
-    "macro",
-    "mom",
-    "previous"
    ]
   },
   "0d3a14e92358": {
@@ -4126,6 +4106,21 @@
     "sees"
    ]
   },
+  "496ab4c1a585": {
+   "t": 1797319194.855121,
+   "tk": null,
+   "w": [
+    "4",
+    "6",
+    "7",
+    "forecast",
+    "missing",
+    "october",
+    "rate",
+    "rises",
+    "unemployment"
+   ]
+  },
   "49a716268a3e": {
    "t": 1796982971.199313,
    "tk": null,
@@ -4318,21 +4313,6 @@
     "these",
     "they",
     "two"
-   ]
-  },
-  "4f6b70a8b19a": {
-   "t": 1796973487.727859,
-   "tk": null,
-   "w": [
-    "0",
-    "6",
-    "7",
-    "actual",
-    "estimate",
-    "forecast",
-    "gdp",
-    "macro",
-    "previous"
    ]
   },
   "50e97eced20d": {
@@ -4805,21 +4785,6 @@
     "week"
    ]
   },
-  "5df7a01b3e34": {
-   "t": 1796973487.727859,
-   "tk": null,
-   "w": [
-    "bonds",
-    "financing",
-    "fleeing",
-    "global",
-    "investors",
-    "rout",
-    "sends",
-    "surge",
-    "tech"
-   ]
-  },
   "5e0d699521bd": {
    "t": 1797263261.635928,
    "tk": null,
@@ -4991,16 +4956,6 @@
     "see",
     "street",
     "wall"
-   ]
-  },
-  "63ca800d72d0": {
-   "t": 1796973487.727859,
-   "tk": null,
-   "w": [
-    "2026",
-    "estimate",
-    "gdp",
-    "october"
    ]
   },
   "642fcda3d596": {
