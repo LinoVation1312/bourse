@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Foreign Policy Journal",
-   "t": 1797344995.444314,
-   "title": "Fed's Unanimous Rate Hike And Kevin Warsh's Hawkish Pivot Put Premium Stock Valuations At Risk",
-   "ts": 1797344340.0,
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOGlmUlRCNUwxeXlNd0pQRExHSmFTa3VJX1dPanlyYk9XUmVSVVdTd1ZfZFBnSGNKMmNiUjJzZ0FBYVB0MEdvaDQ5OU0tQXBFMGxrNGotWl9aX1FpdHVOQklxOG5BVlBVU2pCM3hhNHdsM2RrWEJpNHdVYXdQUjVaUXk5WkRhTzhXbGRQTGJYRi1XUnFQdG0xY3V0dnJzci11bjlaS09QUFV4M2E4RnBpWGhXNnotUHNXaVVvRnNFSTFRbVh5VHJiNnJIbnQ5bUNNcGU1MndmNkU?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 10,
    "src": "The Wealth Advisor",
    "t": 1797346111.836344,
@@ -979,6 +970,15 @@
    "title": "Nvidia provided Oracle's $15.7b vendor financing - Semafor $NVDA $ORCL|FJ",
    "ts": 1797363338.0,
    "url": "https://t.me/FinancialJuice/153666"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "qz.com",
+   "t": 1797364018.483273,
+   "title": "Oracle stock rises 10% after revenue forecast, U.S. stocks mixed",
+   "ts": 1797362020.0,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdWtCYlM5b0pTbjgtNzNWUzJreHdWSXl6b1BDeFFwNzNsT01vZTBFMDN4aldISDJsQjNkekFPTUk2emFQdXlUdnJqSXFoUmFUcGNFVlE4azk3cFJJczVDSUZYZ2lJWUxjZURxRlRENnMydGltYzNiRmxQS1NpdUxHSkQyWjYyV0ZfOVA0YzAzU0kzY2dZMHpKMnM4bkk2Tm5PazRCaVJ2cmllbVJZY2NyWU5yelRsMWc3T0t6YTFlb1FXVVVvcFhCUWlaYTBqOHc?oc=5"
   }
  ],
  "journal": [],
@@ -1116,7 +1116,6 @@
   "31e3b081d2ab": 1797276302.017972,
   "32075cc28e45": 1797353143.369594,
   "33223f01655e": 1797255065.701256,
-  "3393bf44289c": 1797018295.05199,
   "3475c6bdb73c": 1797360959.83045,
   "35182bdda53b": 1797256576.282411,
   "3750b2ffeda2": 1797023139.56486,
@@ -1166,7 +1165,6 @@
   "496ab4c1a585": 1797319194.855121,
   "4998ab5f90a6": 1797352542.444362,
   "49a8736de075": 1797255065.701256,
-  "49a87a9d2d22": 1797018295.05199,
   "49f7a168a71c": 1797022135.80063,
   "4ab4b1222618": 1797266854.120751,
   "4c32006004e0": 1797362115.777812,
@@ -1332,6 +1330,7 @@
   "acb2f782d39e": 1797362648.233133,
   "ad7318c459a7": 1797023846.952384,
   "adba817800fc": 1797338386.042256,
+  "af5cfadbf1a0": 1797364018.483273,
   "af8d269f9ead": 1797254270.844932,
   "b01678c153d1": 1797361502.34868,
   "b0b0c7b3d372": 1797348695.880286,
@@ -1407,7 +1406,6 @@
   "d2914fc780ed": 1797270560.094476,
   "d2ff5a6925f2": 1797316008.460261,
   "d38f0eb517c9": 1797239443.561615,
-  "d52950778f2c": 1797018295.05199,
   "d66b81b1f04a": 1797239443.561615,
   "d6bccc2f8efe": 1797341288.098589,
   "d7b8735130f8": 1797343225.546102,
@@ -3148,20 +3146,6 @@
     "rate"
    ]
   },
-  "3393bf44289c": {
-   "t": 1797018295.05199,
-   "tk": null,
-   "w": [
-    "cook",
-    "decision",
-    "drove",
-    "fed",
-    "focus",
-    "inflation",
-    "main",
-    "rates"
-   ]
-  },
   "3475c6bdb73c": {
    "t": 1797360959.83045,
    "tk": null,
@@ -3943,20 +3927,6 @@
     "musalem",
     "near",
     "strong"
-   ]
-  },
-  "49a87a9d2d22": {
-   "t": 1797018295.05199,
-   "tk": null,
-   "w": [
-    "based",
-    "become",
-    "broad",
-    "cook",
-    "fed",
-    "has",
-    "inflation",
-    "more"
    ]
   },
   "49f7a168a71c": {
@@ -6627,6 +6597,18 @@
     "will"
    ]
   },
+  "af5cfadbf1a0": {
+   "t": 1797364018.483273,
+   "tk": null,
+   "w": [
+    "10",
+    "forecast",
+    "mixed",
+    "oracle",
+    "revenue",
+    "rises"
+   ]
+  },
   "af8d269f9ead": {
    "t": 1797254270.844932,
    "tk": null,
@@ -7707,19 +7689,6 @@
     "side",
     "spending",
     "year"
-   ]
-  },
-  "d52950778f2c": {
-   "t": 1797018295.05199,
-   "tk": null,
-   "w": [
-    "control",
-    "cook",
-    "fed",
-    "get",
-    "has",
-    "inflation",
-    "under"
    ]
   },
   "d66b81b1f04a": {
