@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "Investor's Business Daily",
-   "t": 1797284296.441264,
-   "title": "What ARK Sees In X-Energy, Nuclear Reactor Startup With An Amazon Deal",
-   "ts": 1797283680.0,
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZXdQa3NWalp5cXZmNUxmVl9CaERIYWlPVTgtMzYya0s3TTVDUUlMMXk4MzRZUjV2YjFhWWxmeWpjaXZ3Q1I2eTdNSi1EYmI0WENaWGx0d1pNNVl1RURqM1dGMGowdk1DUGpEc2hOSnBiaXpkV0JycjVMUFM5VW80SVlGckN5X3dzZFE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "MarketWatch",
    "t": 1797285521.458759,
    "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
@@ -979,6 +970,15 @@
    "title": "The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes",
    "ts": 1797339842.0,
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRzhwMjF6d3o5WWkzdnQ1aWRESUNKLUlzSTJ5eGRwdUVmSGZpSWlJVjF0czhLb1lqOXJnbk14TDhIQ25PMkZCbU1iVlFIY0dOd0dkMFZtVVFGd2VIbkhhcjNiMUl5c0FfOWVEdUZfWjVTeXdEVWpIR1p1V0luVUNrUkNRX0FUNy1uVE5oLTR4Vk0wUzlZdWVaVXY2aVd2ZFhkUVFFalJIcFZQRTRRc0E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797341956.464562,
+   "title": "‼ BREAKING: US PPI YOY ACTUAL 5.7% (FORECAST 5.9%, PREVIOUS 6.5%) $MACRO|FJ",
+   "ts": 1797341434.0,
+   "url": "https://t.me/FinancialJuice/153552"
   }
  ],
  "journal": [],
@@ -1066,6 +1066,7 @@
   "16b2f1cd22ce": 1797012009.535308,
   "170fe40cbe71": 1797027371.198374,
   "17e8c372797b": 1797027371.198374,
+  "184226628750": 1797341956.464562,
   "194cc9f5e002": 1797000478.062952,
   "19d2418f4c33": 1797022135.80063,
   "19e6dc1d970c": 1797010728.478418,
@@ -1241,7 +1242,6 @@
   "71faa5a197cf": 1797266854.120751,
   "72260f34cfa2": 1797000478.062952,
   "7287ad52fe5a": 1797004966.954673,
-  "742ac7cdc644": 1796995691.39501,
   "747f3838b30f": 1797256576.282411,
   "74c1a7dcf4fc": 1797334549.551329,
   "7548f1caae32": 1797257316.78288,
@@ -1257,7 +1257,6 @@
   "79851036622e": 1797274010.689325,
   "79fdeaf8f1a3": 1797028016.466063,
   "7a31588665fb": 1797000914.559362,
-  "7aaa9e015c5e": 1796995691.39501,
   "7b219da7ed8f": 1797263709.294262,
   "7b443da3b421": 1797004966.954673,
   "7b79a510414b": 1797248354.569916,
@@ -2390,6 +2389,23 @@
     "talks",
     "tesla",
     "today"
+   ]
+  },
+  "184226628750": {
+   "t": 1797341956.464562,
+   "tk": null,
+   "w": [
+    "5",
+    "6",
+    "7",
+    "9",
+    "actual",
+    "breaking",
+    "forecast",
+    "macro",
+    "ppi",
+    "previous",
+    "yoy"
    ]
   },
   "194cc9f5e002": {
@@ -5184,22 +5200,6 @@
     "rating"
    ]
   },
-  "742ac7cdc644": {
-   "t": 1796995691.39501,
-   "tk": null,
-   "w": [
-    "august",
-    "falls",
-    "hopes",
-    "iran",
-    "lowest",
-    "oil",
-    "peace",
-    "price",
-    "since",
-    "war"
-   ]
-  },
   "747f3838b30f": {
    "t": 1797256576.282411,
    "tk": null,
@@ -5428,27 +5428,6 @@
     "goolsbee",
     "late",
     "possible"
-   ]
-  },
-  "7aaa9e015c5e": {
-   "t": 1796995691.39501,
-   "tk": null,
-   "w": [
-    "4",
-    "40",
-    "6",
-    "but",
-    "gdp",
-    "market",
-    "morgan",
-    "only",
-    "per",
-    "roughly",
-    "sarah",
-    "stanley",
-    "tech",
-    "value",
-    "wolfe"
    ]
   },
   "7b219da7ed8f": {
