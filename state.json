@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Bourse Direct",
-   "t": 1797353143.369594,
-   "title": "Publicité en ligne : Meta écope en France d'une sanction de 275 millions d'euros",
-   "ts": 1797352260.0,
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNWS1aSmdleXg1Y3dhLXBseWJDR0ZNQkZ6TXhqTlBPbjBUZ3doOEtyS0M5VndNa0tUcGt2MVRFYjQ1WUxQYzB2MFhCcUJIaWo5MEdmWGlDcUpGemQ1OV9Kd3NkTW1UYWtJRGpZN2haOEEwdHZGeWR6SmVIbDQ5enBLUnlSQWdONTFLN1F5ZEFSR2EtRE0xNEJzV0gzUEV0c21TcWJ5V1N4dVAyRV9RZ3NIcVd0US0tQUZ4RWpPRlJya2xmYnNFcWstajdjSnFPUEV6RDZwd09tbjB2U1hRT3lYMWhJcGgwNk1UY3lDWS1OWjVVS1M3X3pxQUF6cmZMS1dQQ2RmOVZZYWY1dWl1cWdMVkZR?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Yahoo Finance",
    "t": 1797353950.365093,
@@ -979,6 +970,15 @@
    "title": "Dow Jones falls 780 points as Nvidia slides, Oracle jumps 10%",
    "ts": 1797370509.0,
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSkw5N1hielV1NFVaMHBFc1Z6dXFWZ2ZGcUJUMmE0RGcwTEhVdWE5NU9iXzJLcmVldjFtMWMyR09nNE13S0owWWI0QzFsX2piSlhuMGVqRGR2U2M0ck9tMkdZYnc2TzF4VGtKTWk4dnhCaXVrRVhZOUFFQl9OSktTREZVY2ZYSlBwUWJib2VyRHZBSzVESEIzUUg2ZTBLYUFpYjBXOTZ2QXU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 10,
+   "src": "StreetInsider",
+   "t": 1797371312.56425,
+   "title": "Nvidia has lost $2.9 trillion in market value as shares fall 50% from record",
+   "ts": 1797370556.0,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLURWS3htNHBIN2lmUXdSZ1BSci1xTW5uV0RHQ2E5eWJjSHZ3NE03WEI5Z2VTNkNiM1I2RVBldV9JNGN5SHV4WFBmaXNlV044WVdCWFFoVFNIcERicFpzdUdlSE5XV3BpWlVjVDVoUkxxU2QxQkFqajM0Vms0MmlxT1ZsbEZ0S0xOVDFwbUZtTGE0V0hYX1JSTVBPYk5YNUdqb1k1UjB3VFZtblNNaVJUSl81ajFjRkFadDItNlh6cEFzbUUtOEI4alZ1c05QRWswaEY0?oc=5"
   }
  ],
  "journal": [],
@@ -1181,7 +1181,6 @@
   "58a9d62fd5fb": 1797365698.756834,
   "596cd3b4d855": 1797316008.460261,
   "5b3488e80247": 1797278071.886498,
-  "5cd529f6fd71": 1797025702.176643,
   "5ce77206f894": 1797285521.458759,
   "5d0b4a66266b": 1797286416.676483,
   "5dcd28a95678": 1797329725.420044,
@@ -1239,7 +1238,6 @@
   "783def2b5a04": 1797265881.224548,
   "784e018fb40f": 1797264177.984787,
   "78661347b119": 1797260014.847268,
-  "7903444e3c1b": 1797025702.176643,
   "791ae6025630": 1797255708.009336,
   "7951a83f405b": 1797268490.150882,
   "79851036622e": 1797274010.689325,
@@ -1374,6 +1372,7 @@
   "c4cb14655a77": 1797275062.201672,
   "c5430ae3e791": 1797280496.009497,
   "c5737d710588": 1797261394.742656,
+  "c68eae3aca9a": 1797371312.56425,
   "c698576d7cbb": 1797286416.676483,
   "c6f7ad6b35d1": 1797337329.37045,
   "c7c9bd23c216": 1797244669.417831,
@@ -4270,19 +4269,6 @@
     "was"
    ]
   },
-  "5cd529f6fd71": {
-   "t": 1797025702.176643,
-   "tk": null,
-   "w": [
-    "critical",
-    "microsoft",
-    "msft",
-    "patches",
-    "released",
-    "two",
-    "vulnerabilities"
-   ]
-  },
   "5ce77206f894": {
    "t": 1797285521.458759,
    "tk": null,
@@ -5185,20 +5171,6 @@
     "price",
     "rally",
     "year"
-   ]
-  },
-  "7903444e3c1b": {
-   "t": 1797025702.176643,
-   "tk": null,
-   "w": [
-    "active",
-    "critical",
-    "exploit",
-    "microsoft",
-    "msft",
-    "tracks",
-    "two",
-    "vulnerabilities"
    ]
   },
   "791ae6025630": {
@@ -7258,6 +7230,23 @@
     "services",
     "status",
     "west"
+   ]
+  },
+  "c68eae3aca9a": {
+   "t": 1797371312.56425,
+   "tk": null,
+   "w": [
+    "2",
+    "50",
+    "9",
+    "fall",
+    "has",
+    "lost",
+    "market",
+    "nvidia",
+    "record",
+    "trillion",
+    "value"
    ]
   },
   "c698576d7cbb": {
