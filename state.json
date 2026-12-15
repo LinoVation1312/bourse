@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797316008.460261,
-   "title": "Nvidia gives Amazon up to a year to pay for AI chips - report (NVDA:NASDAQ)",
-   "ts": 1797315332.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTTVOakdnN2dVcVZSc3ZHRlpUREtPeWpuNjFnVW5fajk5aVN3SlJBSV84RmQwN3N6TG5VT1c4N1NJRG9NbFdtZWhkVWhoVXZaMGpncEpqdmdtZ0RleFUtYXBsblhtWk9nTm9FSEwwVlBBWktPYXl5TWM3UnZCUTVlVmJHRFVFVjdubFZUM1BXTnVlU0ZzbWY5WmcyTXpMdU5s?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Zonebourse Suisse",
    "t": 1797316008.460261,
    "title": "Le repli de Nvidia en Chine assombrit l’optimisme d’Oracle sur l’IA",
@@ -979,6 +970,15 @@
    "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
    "ts": 1797342237.0,
    "url": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Foreign Policy Journal",
+   "t": 1797344995.444314,
+   "title": "Fed's Unanimous Rate Hike And Kevin Warsh's Hawkish Pivot Put Premium Stock Valuations At Risk",
+   "ts": 1797344340.0,
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOGlmUlRCNUwxeXlNd0pQRExHSmFTa3VJX1dPanlyYk9XUmVSVVdTd1ZfZFBnSGNKMmNiUjJzZ0FBYVB0MEdvaDQ5OU0tQXBFMGxrNGotWl9aX1FpdHVOQklxOG5BVlBVU2pCM3hhNHdsM2RrWEJpNHdVYXdQUjVaUXk5WkRhTzhXbGRQTGJYRi1XUnFQdG0xY3V0dnJzci11bjlaS09QUFV4M2E4RnBpWGhXNnotUHNXaVVvRnNFSTFRbVh5VHJiNnJIbnQ5bUNNcGU1MndmNkU?oc=5"
   }
  ],
  "journal": [],
@@ -1020,7 +1020,6 @@
   "01dbd04e2279": 1797230444.696553,
   "01dc4e4caf49": 1797015453.636529,
   "020f02e6fb23": 1797287045.336532,
-  "02538747952a": 1796998635.526393,
   "02582d00b07d": 1797272466.321692,
   "028f3357bed7": 1797022135.80063,
   "02e5423f484e": 1797250972.787436,
@@ -1041,6 +1040,7 @@
   "0bee0614752e": 1797265881.224548,
   "0c59de689f88": 1797018752.370087,
   "0d3a14e92358": 1797001447.839576,
+  "0d48d432a2e8": 1797344995.444314,
   "0d84a8878812": 1797272466.321692,
   "0d968569b348": 1797284296.441264,
   "0d9ae0a9f60a": 1797324421.428348,
@@ -1114,7 +1114,6 @@
   "33223f01655e": 1797255065.701256,
   "3393bf44289c": 1797018295.05199,
   "35182bdda53b": 1797256576.282411,
-  "367453c04fd7": 1796998635.526393,
   "3750b2ffeda2": 1797023139.56486,
   "37d31305c6d4": 1797005953.932264,
   "38271658fb5c": 1797272466.321692,
@@ -1124,7 +1123,6 @@
   "38f7bbb6efae": 1797262818.742231,
   "390a2f82f471": 1797265138.193831,
   "3923b289445a": 1797264177.984787,
-  "39d16dc98878": 1796999379.780604,
   "39fd6cdec045": 1797343225.546102,
   "3a674602afa6": 1797261394.742656,
   "3ab62dc3ea4b": 1797262156.21773,
@@ -1179,7 +1177,6 @@
   "50e97eced20d": 1797236543.491375,
   "50faef983fd2": 1797255708.009336,
   "5147bb53570f": 1797255065.701256,
-  "515d5907b19f": 1796999379.780604,
   "51a112273f18": 1797266854.120751,
   "51db4649d358": 1797317336.718658,
   "52c8ff3105cb": 1797270110.145981,
@@ -1237,7 +1234,6 @@
   "6ecd74a74a6d": 1797019131.575156,
   "6f0cd8240ed2": 1797252022.212932,
   "707d5f08b174": 1797006728.523109,
-  "711ccc84cf06": 1796999379.780604,
   "71faa5a197cf": 1797266854.120751,
   "72260f34cfa2": 1797000478.062952,
   "7287ad52fe5a": 1797004966.954673,
@@ -1321,6 +1317,7 @@
   "9a07c4383909": 1797013118.568981,
   "9abd32312b8a": 1797342388.184733,
   "9c135f493e6c": 1797277235.00558,
+  "9cdb3147586e": 1797344995.444314,
   "9eb5fc6a5d3e": 1797002281.636215,
   "9eff242b7afb": 1797228455.460941,
   "9f70d903403c": 1797238127.261734,
@@ -1450,7 +1447,6 @@
   "dfdf21caeb2b": 1797016741.326097,
   "dfe9d9c1c304": 1797325498.304015,
   "e0035847b008": 1797006728.523109,
-  "e045605936ef": 1796999379.780604,
   "e10661626262": 1797021277.722789,
   "e125a2819119": 1797020100.104741,
   "e18ec386dd54": 1797012009.535308,
@@ -1721,20 +1717,6 @@
     "steady",
     "time",
     "trump"
-   ]
-  },
-  "02538747952a": {
-   "t": 1796998635.526393,
-   "tk": null,
-   "w": [
-    "consumers",
-    "goldman",
-    "headwinds",
-    "holiday",
-    "inflation",
-    "overcome",
-    "resilient",
-    "sachs"
    ]
   },
   "02582d00b07d": {
@@ -2015,6 +1997,24 @@
     "oil",
     "raises",
     "rates"
+   ]
+  },
+  "0d48d432a2e8": {
+   "t": 1797344995.444314,
+   "tk": null,
+   "w": [
+    "fed",
+    "hawkish",
+    "hike",
+    "kevin",
+    "pivot",
+    "premium",
+    "put",
+    "rate",
+    "risk",
+    "unanimous",
+    "valuations",
+    "warsh"
    ]
   },
   "0d84a8878812": {
@@ -3117,27 +3117,6 @@
     "risks"
    ]
   },
-  "367453c04fd7": {
-   "t": 1796998635.526393,
-   "tk": null,
-   "w": [
-    "bets",
-    "eisenkot",
-    "end",
-    "gadi",
-    "hedge",
-    "iran",
-    "israel",
-    "oil",
-    "power",
-    "prices",
-    "rise",
-    "sending",
-    "traders",
-    "tumbling",
-    "war"
-   ]
-  },
   "37d31305c6d4": {
    "t": 1797005953.932264,
    "tk": null,
@@ -3253,18 +3232,6 @@
     "meta",
     "microsoft",
     "outages"
-   ]
-  },
-  "39d16dc98878": {
-   "t": 1796999379.780604,
-   "tk": null,
-   "w": [
-    "fed",
-    "inflation",
-    "interest",
-    "persists",
-    "raises",
-    "rates"
    ]
   },
   "39fd6cdec045": {
@@ -5127,20 +5094,6 @@
     "tesla"
    ]
   },
-  "711ccc84cf06": {
-   "t": 1796999379.780604,
-   "tk": null,
-   "w": [
-    "000",
-    "47",
-    "below",
-    "bitcoin",
-    "market",
-    "price",
-    "rout",
-    "slides"
-   ]
-  },
   "71faa5a197cf": {
    "t": 1797266854.120751,
    "tk": null,
@@ -6424,6 +6377,35 @@
     "punchbowl",
     "white",
     "won"
+   ]
+  },
+  "9cdb3147586e": {
+   "t": 1797344995.444314,
+   "tk": "NVDA",
+   "w": [
+    "000",
+    "200",
+    "24",
+    "65",
+    "aside",
+    "ceo",
+    "cramer",
+    "has",
+    "here",
+    "huang",
+    "jensen",
+    "jim",
+    "means",
+    "month",
+    "nvidia",
+    "old",
+    "soar",
+    "steps",
+    "think",
+    "tumbled",
+    "what",
+    "would",
+    "year"
    ]
   },
   "9eb5fc6a5d3e": {
@@ -8239,21 +8221,6 @@
     "still",
     "updates",
     "week"
-   ]
-  },
-  "e045605936ef": {
-   "t": 1796999379.780604,
-   "tk": null,
-   "w": [
-    "5",
-    "changes",
-    "dell",
-    "fall",
-    "infrastructure",
-    "model",
-    "nvidia",
-    "plans",
-    "supply"
    ]
   },
   "e10661626262": {
