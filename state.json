@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797280972.594945,
-   "title": "US AG Blanche on whether Alice Huang is a spy: Certainly I'm not saying that $NVDA|FJ",
-   "ts": 1797280776.0,
-   "url": "https://t.me/FinancialJuice/153306"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797281434.690447,
@@ -979,6 +970,15 @@
    "title": "US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&P, Nasdaq, Wall Street",
    "ts": 1797328935.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcjNqTUV6SlZKV2lrVVlvdUszSjJpTzdCVkRjUUdNZTF0cERPek5aZS0wUkEwVWR1Rkd6YlpBVVdfcEdIX0FwQXlCQ0dlOE9nMVo1WjRxTEZNWEdkVURJZktRcng1U3lMSEx5cS14N1N5aDB5d0lEdFFsNmhYWlhkTUxUMGVFd3M3LW9SWVVFc1Nwa1JPWDlNdQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797331973.116458,
+   "title": "Alibaba executive’s firm was a customer of alleged Nvidia smuggler: report (BABA)",
+   "ts": 1797331830.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYXJxcmNIa1pUNl9IZGNpMWlkTWwwY056ZjFib3hrZl9tc2g3TGp6LTAyUTliclY1U1ZQaVFBYUJjSUNMRk5xSjJxd2RzTXVGYWJ6QTh3SUZxamk2bW1mRFlpR2NrLVphUklFeG0wNEVFRjZQYlBBUzlKUWF3TU5aNG51RmlZVVpCb0hqU0dnN0RjZk5mRXFXLTRQZDJGcXlNSGc1THQ1cXNxSkc2LVgw?oc=5"
   }
  ],
  "journal": [],
@@ -1080,6 +1080,7 @@
   "1e2732663c2a": 1797326497.789983,
   "1e6f7c7ed1d1": 1797284296.441264,
   "1e96e83baf96": 1797230444.696553,
+  "1ec8038c8b5b": 1797331973.116458,
   "1f49982812fb": 1796986551.305922,
   "20e157543df0": 1796997659.733308,
   "211ce6e43a7c": 1797265138.193831,
@@ -1355,6 +1356,7 @@
   "a282da78c097": 1796987908.602967,
   "a32545efd6ac": 1797228455.460941,
   "a34dbe74f3db": 1797019131.575156,
+  "a3f8ba5e2e51": 1797331973.116458,
   "a44d1fd302d2": 1796991688.622074,
   "a872726b16c7": 1797272466.321692,
   "aad5b5065a5a": 1797013118.568981,
@@ -1527,7 +1529,6 @@
   "f7851eed4938": 1797006728.523109,
   "f910a3d90dc2": 1797283184.295357,
   "f95f7ecbf0d5": 1797247702.911629,
-  "f96f49f04ef5": 1796986138.812656,
   "f990af0848e2": 1797013981.615881,
   "f9ba1f554e53": 1797008982.507658,
   "fa70efbbbdb6": 1797276302.017972,
@@ -6965,6 +6966,21 @@
     "nvidia",
     "sector",
     "should"
+   ]
+  },
+  "a3f8ba5e2e51": {
+   "t": 1797331973.116458,
+   "tk": null,
+   "w": [
+    "alibaba",
+    "alleged",
+    "baba",
+    "customer",
+    "executive",
+    "firm",
+    "nvidia",
+    "smuggler",
+    "was"
    ]
   },
   "a44d1fd302d2": {
