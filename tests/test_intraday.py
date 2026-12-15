@@ -88,6 +88,22 @@ class TestMoteur(unittest.TestCase):
                     self.assertLessEqual(pd.Timestamp(t["sortie"]).time(), dt.time(15, 55))
 
 
+class TestAdaptative(unittest.TestCase):
+    def test_attend_trois_barres_en_60_min(self):
+        df = synthetique.barres(40, minutes=60, graine=2)
+        d = regime.preparer(df, REG)
+        _, jours = regime.etiquettes_jours(d, REG)
+        j = sorted(set(d.jour))[-1]
+        bj = d[d.jour == j]
+        a = ST.Adaptative(REG, 60)
+        a.debut_jour(j, jours.loc[j])
+        for i in range(2):
+            self.assertIsNone(a.decision(i, bj, None, jours.loc[j]))
+        self.assertIsNone(a.regime_jour)
+        a.decision(2, bj, None, jours.loc[j])
+        self.assertIsNotNone(a.regime_jour)
+
+
 class TestMetriques(unittest.TestCase):
     def test_drawdown_et_rendement(self):
         m = metriques.calculer([("2025-01-02", 11000), ("2025-01-03", 9900), ("2025-01-06", 12000)],

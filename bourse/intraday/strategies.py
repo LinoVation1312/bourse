@@ -8,6 +8,8 @@ from typing import Optional
 
 from .regime import regime_en_cours
 
+MIN_BARRES_DETECTION = 3
+
 
 @dataclass
 class Ordre:
@@ -99,7 +101,7 @@ class RetourMoyenne(Strategie):
 
 class Adaptative(Strategie):
     cle, nom, famille = "adaptative", "Adaptative (selon le régime)", "adaptative"
-    description = ("Attend 60 min, détecte le régime avec les barres déjà connues, puis : tendance = suit la tendance "
+    description = ("Attend 60 min (et au moins 3 barres), détecte le régime avec les barres déjà connues, puis : tendance = suit la tendance "
                    "(au-dessus/au-dessous de la VWAP, EMA dans le même sens) ; oscillation = retour à la moyenne ; calme = ne trade pas.")
 
     def __init__(self, reg, mb):
@@ -112,7 +114,8 @@ class Adaptative(Strategie):
         self.mr.debut_jour(jour, info)
 
     def decision(self, i, bj, pos, info):
-        if (i + 1) * self.mb < self.reg["regime"]["minutes_detection"]:
+        # au moins 60 min ET 3 barres : avec des barres de 60 min, une seule barre ne suffit pas à juger la journée
+        if (i + 1) * self.mb < self.reg["regime"]["minutes_detection"] or i + 1 < MIN_BARRES_DETECTION:
             return None
         if self.regime_jour is None:
             self.regime_jour = regime_en_cours(bj.iloc[:i + 1], info, self.mb, self.reg)
