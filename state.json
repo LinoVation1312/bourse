@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797275751.299435,
-   "title": "She’s 74 When Stocks Fall 30% and Her Required IRA Withdrawal Comes Due. All 15 Crashes Since 1929 Recovered, and She Doesn’t Have to Sell to Wait for This One",
-   "ts": 1797274922.0,
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcVJ0MDlBNVl6QURaSGIxdmQ5ekhmNFhMWHd4ZWdORnVxNElFOHIxN2FGYlI2UzBFZmxlbURUUTJjNWRic0tKclNhS1dGZ19HaWVoYWw3dXd0UFhtSThxeE9jVkZSTG01em9pZVN6UnUxYnZCRXoxTzhnOWdtVWd4aDk1ekFtZHc3ZjlQQWpONA?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797275751.299435,
-   "title": "Datadog Soars 8%, Snowflake Up 5% as Software Stocks Rebound Without Company News",
-   "ts": 1797272663.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYkNmeDhva0hsNDJ6NDhUMnhnd0VkTElQYTl6dW84WXNQaDlaekZILVNka1JadjIyRlNqeHZvSjdDa1lBb1pybjVpbmtpTFVtanktVEl6X3FTSnQ4cUhwTVhiRnJ2QjNhNl81dGVhdEQyNlFZeEQ0RjdDMFl6VkRIVHlHWVJEY3hJN2RxS2pBSTJvQ1E2SThZ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "Yahoo Finance",
    "t": 1797276302.017972,
@@ -979,6 +961,24 @@
    "title": "Europe indexes slip as investors brace for central bank interest rate decisions (EUR:USD)",
    "ts": 1797324353.0,
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYmNBdDR0TDdwMDdLR2NFb2lWd2R3SlhqeV9LTEpCckd2UWJuODlPYjRUVm1lOW15M1lKWGo3eUFaOU96ZjBDX3RJeG9zSldKY1psYWpSOFVaT2lpT2l3TjhRbE9UNHNmSGYtOWpsc1pKczhLZ0FXUXdXdmNqTFIwSW5kQ19PdFZlaEJhWThWbFkxbERZR1EtYzVSX0JYYkUxV0t0U1NsLVlzTlNaRk1ydlNXNENURHg4?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "www.marketscreener.com",
+   "t": 1797326497.789983,
+   "title": "Hong Kong Stocks Fall as Tech Weakness, China Data Weigh; Zhaoke Ophthalmology Plummets 40%",
+   "ts": 1797326087.0,
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeE8zTUF1Y3FHbU5SX0oyQjZSUWptWXdXM1hOb21RNXJJVzh0U2o1d0VDbjN6WktaaFhQYnNweHMtM3dHU1VvZURrMWNra0ZzWWV4Rk1scTFwNXZFeE9iNWRoWndsVzZXbFFVbktac0g2UUpURFlkOVJ3SFNZQ0ZNeTY3bWtnakV2NUZ0c1V3dDBmV1V5MktjNGdQVEZFRHA1bjJjQTNyV1djaVUyUHFBckJWLXF2TVpQYlNzMXhReXJaeVEwdzdGWTFvbU9sODVrTi1NSW56RTM?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Moneycontrol.com",
+   "t": 1797326497.789983,
+   "title": "GAIL shares plunge 6.5% as JPMorgan downgrades stock to Neutral; ICICI Securities retains Buy",
+   "ts": 1797323068.0,
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTlgzQWdPcUhvRlJ6RW0wZnVYbTdpNldXRkFZZEJUQjU4WEY5MV9zbnVSTll2THExT1k2YUhqM3ItNGdJMi1lckF4cG5WV2VtWmZCRENiWmJxWl8tejBjLTZleERmMnJBcGZvTnU1ZWpUT3g4Tm9WZjhJNjRyTTNpM1FsS2ZjTWNRcmprb1VTblRZRDFtbzNuVU5xRWVKZjZ4akZUMVdxNnlLNjNRamkyeW1UbjVKSXhaaUxHRXpUUnJmTWk4RGczLU9kdXRrZGpoSDNOWk01U2c4TzZoTk5tVENNcmlKR2tRTXV1V9IB8gFBVV95cUxNWlhELUQydk5wcVdJSE8zSlBwbFhGV0NiSWJ0cHc4bC0xay1odDFFb0pXYXFCNU1SdGlfelZ2Sk1tRXhVbTJGOEtzRWRhXzNyd24tY0dQTnhLVGpRYmU5bEQyLUJpRmMzbmRMZlVLMS1EZkpVNlJ3bEhYeklWbG1HOFVDQ2pROWdIa2hNN0Jabkk2UGhONm9YR0ptSTJEb05sVDNHUXVEcll2c3RrRjdIdG1ka0dVbU0xMVdicE1OZ3hqS2N1WENOSjdyRUZKOFhoY3ZWZlRHYzhaWUhpVGd5blkxQml3YUNnN1NZLVJMTzdCUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1081,6 +1081,7 @@
   "1c75ef4a1e74": 1797252800.174967,
   "1cf17c8cb843": 1797007373.950651,
   "1d39a188c6ea": 1797324932.404934,
+  "1e2732663c2a": 1797326497.789983,
   "1e6f7c7ed1d1": 1797284296.441264,
   "1e96e83baf96": 1797230444.696553,
   "1f49982812fb": 1796986551.305922,
@@ -1421,11 +1422,9 @@
   "c5430ae3e791": 1797280496.009497,
   "c5737d710588": 1797261394.742656,
   "c5fc96deb51b": 1797017296.936412,
-  "c6377048513f": 1796980662.395733,
   "c65229b1e15d": 1797010163.247597,
   "c698576d7cbb": 1797286416.676483,
   "c7c9bd23c216": 1797244669.417831,
-  "c81c48172f38": 1796980662.395733,
   "c83e3652dffc": 1797255708.009336,
   "c90977b397f6": 1797264177.984787,
   "c934a1e310a3": 1797007373.950651,
@@ -1492,6 +1491,7 @@
   "e629fa3d4f85": 1797019131.575156,
   "e636a13ed6b8": 1797267230.382961,
   "e6fd5225b52c": 1797005953.932264,
+  "e72a3bf42424": 1797326497.789983,
   "e867c873fe27": 1797263709.294262,
   "e874d8190372": 1797281434.690447,
   "e88818a8817c": 1796989513.55525,
@@ -2647,6 +2647,23 @@
     "see",
     "soft",
     "survey"
+   ]
+  },
+  "1e2732663c2a": {
+   "t": 1797326497.789983,
+   "tk": null,
+   "w": [
+    "5",
+    "6",
+    "buy",
+    "downgrades",
+    "gail",
+    "icici",
+    "jpmorgan",
+    "neutral",
+    "plunge",
+    "retains",
+    "securities"
    ]
   },
   "1e6f7c7ed1d1": {
@@ -7895,22 +7912,6 @@
     "when"
    ]
   },
-  "c6377048513f": {
-   "t": 1796980662.395733,
-   "tk": null,
-   "w": [
-    "5",
-    "brent",
-    "crude",
-    "falls",
-    "inflation",
-    "sends",
-    "sink",
-    "tumbling",
-    "while",
-    "world"
-   ]
-  },
   "c65229b1e15d": {
    "t": 1797010163.247597,
    "tk": null,
@@ -7956,23 +7957,6 @@
     "market",
     "tariff",
     "trade"
-   ]
-  },
-  "c81c48172f38": {
-   "t": 1796980662.395733,
-   "tk": null,
-   "w": [
-    "5",
-    "curb",
-    "falls",
-    "house",
-    "iran",
-    "netanyahu",
-    "oil",
-    "ouster",
-    "reuters",
-    "vote",
-    "war"
    ]
   },
   "c90977b397f6": {
@@ -8889,6 +8873,24 @@
     "strengthens",
     "tumbles",
     "wall"
+   ]
+  },
+  "e72a3bf42424": {
+   "t": 1797326497.789983,
+   "tk": null,
+   "w": [
+    "40",
+    "china",
+    "data",
+    "fall",
+    "hong",
+    "kong",
+    "ophthalmology",
+    "plummets",
+    "tech",
+    "weakness",
+    "weigh",
+    "zhaoke"
    ]
   },
   "e867c873fe27": {
