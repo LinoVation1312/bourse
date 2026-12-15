@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 9,
-   "src": "ThinkAdvisor",
-   "t": 1797278071.886498,
-   "title": "Harry Dent: 50% Stock Crash Coming; Nvidia Was 'Disaster Waiting to Happen'",
-   "ts": 1797277924.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdzVGQS1MVGNzNmNOY0pKLVBJMW1ja2Nia1U0YWVES2xIc1RZWlFpVDEwMnE0cUJGckY4NnhmWmUydGc4ZXJENF9nUUU3OTVTSkVaNHBSYzE5eklXYlp4R193UTdfblZqakFldkE0VHJNeC0wT1pIeDc2MDdfbUlLek1OT0hNeXBFblpUanZKOXZxUFlMY0k1enBOSUx0Vzg5aUxKMXBQTl9ablU?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797278071.886498,
@@ -979,6 +970,15 @@
    "title": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors",
    "ts": 1797326522.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXdQWGFBZnYyN0dqWTBreVVscWp5T2M5S0FQNndSdncyUkZvb0tGWk1GZ2xuQ25xeDlyakl0T2drVDY4RkFvZjh1RW9lY2YyYzdfNi1CTzNtUldnMWc4VWozdEJaMVZvRGdiV0tNanNoMGFtN2s2NUFPNlA0d1dmYlVZMUZHSjgxb043bU53SVBlOXN4RzlDMXFlaFE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "TradingKey",
+   "t": 1797328339.144921,
+   "title": "Oracle Earnings Beat Boosts Stock Over 3% as Technicals Show Rally Could Reach $120",
+   "ts": 1797328237.0,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSUozMGU1anF6S2xKb3lIeTB1SmprQmkwM09TMjlYbnV5RUFmNnlTeFBYS0pQTlB6RmlteFVUUEUtbFhYSldFdnJ5dFg5clFZWkJHWExsTDFYUzh1YWpVcTZqeUpQeVJ5dmh1QS0xejJ2bVdlYkF1SVEyRjZLM25zaUZYWnBBZ3FlZVM4WXBKZ0pkaU5LeDRqYmhmQkFuOHZQTjJhQ0NsejdjSUZHWC0taA?oc=5"
   }
  ],
  "journal": [],
@@ -1133,6 +1133,7 @@
   "38271658fb5c": 1797272466.321692,
   "3863372744d3": 1797019131.575156,
   "387d937bb713": 1797009564.926696,
+  "38ea90ed825e": 1797328339.144921,
   "38f7bbb6efae": 1797262818.742231,
   "390a2f82f471": 1797265138.193831,
   "3923b289445a": 1797264177.984787,
@@ -1459,7 +1460,6 @@
   "d9150e7e0f4f": 1797261394.742656,
   "d976cd50060d": 1797271618.727878,
   "d9d79ae05290": 1797254270.844932,
-  "da7d8251e9f8": 1796982539.633504,
   "dbc60b2efea1": 1797245103.988171,
   "dbe2f7ef12f7": 1797261394.742656,
   "dbe8bcb3d462": 1797004966.954673,
@@ -3452,6 +3452,23 @@
     "oil",
     "prices",
     "tumble"
+   ]
+  },
+  "38ea90ed825e": {
+   "t": 1797328339.144921,
+   "tk": null,
+   "w": [
+    "120",
+    "3",
+    "beat",
+    "boosts",
+    "could",
+    "earnings",
+    "oracle",
+    "rally",
+    "reach",
+    "show",
+    "technicals"
    ]
   },
   "38f7bbb6efae": {
