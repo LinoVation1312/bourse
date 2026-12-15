@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Gotrade",
-   "t": 1797316008.460261,
-   "title": "Anthropic Shares Unlock Today After Oracle's Earnings Beat",
-   "ts": 1797312600.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlNhOXZ4NkZTaXZoMnBxQ2l1WW1oVE9pQUdQTjJ2QkJycVpvOVFFQjFCUFl1VUVYNDgzaXFxRnpWaEJ1NFFrb09oWGJXc1pTdWpxX1U1aWNpT0FiU0dWQlV6ZDdaWEVXbVRoSTI5Ukt3dG5ZSlp4XzFzYUxxc09uQWQxS1p0QnV2bUE4T0dCM3Nra1RLNUFaeg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1797316008.460261,
-   "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-   "ts": 1797311034.0,
-   "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797317336.718658,
@@ -979,6 +961,24 @@
    "title": "Copper touches one-year low on AI spending doubts, Fed rate hike (CPER:NYSEARCA)",
    "ts": 1797346440.0,
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPckFIXzI3bUIxWXhuTlJXNGRNSnVxUV9RbksyRFpVcm11UlpqSDM4SHpILUZZT205T21rQ1BCZGcwem5wUmdhM2dINkpLb3FZN2lnTlg1aHdBR2QwYmlaRFJadDlqV1pTaUxCc19LeWo0WEVkVTd2anVWbmd2cWtYbnVVZDlSYWtJWUEzb2Y1LTAzZVpiT0hDTWphYXAzR1hkT1hLbzBuejl2b3cwR2QxVFVTaTdCUUJvaVZvNHlQLTJhNUNvbGRhVjJrazd6OU9mSDBFVUg3MHl5akxiNDZwclhzdlFyMzNkZFd6UFpoa3hZRXFrRVNYUXF3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Motley Fool",
+   "t": 1797347956.777154,
+   "title": "Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving.",
+   "ts": 1797346802.0,
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOHJOMlBzbEdpNkVIWHpHbFZwUWNPZjAwenc3ejVlaExIRTQ2Y1JfY1MzckgzdWI5bE95REpLcElHT1pQY2xDZzUwcGQzMXJST2VLVFU1UG9udWllWG9uaHQycXA4RzdkalBDMFVfNlVHNHVjdUdfeFFQaWluUmxjZ1VMdjJUM1pFdHhtWXd6RzZVZDBDQUpBekItYndZblByTHVjYVdXcWY4NDVfUnlQQnNra2Ntby15RDFwN2ZpRk5LU2djRW9FOE95Zm0yWTRleUtwU0xualFHTkk3bC1CcmhyVjNIaEI5R0taQzBHSlZjUzlscEww?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797347956.777154,
+   "title": "Oracle Just Delivered Great News for Nvidia",
+   "ts": 1797346202.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeDVrdWhvZEFmTmMyd1BjY0xfZ3ZZZ1MzcFczeTdlMUViRERSbFZPVmZSNW9ULVQ0TGNZRWk0bUM5bW5IVGVXWHdNRW9LNVVIRnB4aFRTbWlJcm5vYm5wRXlNX01uWmlPYzU3TDdhWEJLZkVLeUFwN3RjWWtjSk1XZDJhR1owQUVaRjdxVEkycnVrZElndlllcFZ4VWJVQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1009,7 +1009,6 @@
  },
  "news_seen": {
   "0003a777d10b": 1797025255.911579,
-  "0086fd43a767": 1797002281.636215,
   "008ad7e8fc6f": 1797256168.824923,
   "009ed736f3aa": 1797239443.561615,
   "00b066855c2d": 1797230444.696553,
@@ -1069,6 +1068,7 @@
   "184226628750": 1797341956.464562,
   "19d2418f4c33": 1797022135.80063,
   "19e6dc1d970c": 1797010728.478418,
+  "1a043927a52f": 1797347956.777154,
   "1a236c47a7a5": 1797346541.752583,
   "1a6551051732": 1797265881.224548,
   "1a78897e05d7": 1797004966.954673,
@@ -1107,7 +1107,6 @@
   "2efb196d5691": 1797255708.009336,
   "2efe6d851139": 1797324932.404934,
   "2f15f664542f": 1797248763.363413,
-  "2f9985298f24": 1797002281.636215,
   "312a8892729d": 1797342388.184733,
   "31bef6b3c7fd": 1797262818.742231,
   "31d97bedb0e6": 1797241343.508171,
@@ -1248,7 +1247,6 @@
   "7903444e3c1b": 1797025702.176643,
   "791ae6025630": 1797255708.009336,
   "7951a83f405b": 1797268490.150882,
-  "79740c93fa1a": 1797002281.636215,
   "79851036622e": 1797274010.689325,
   "79fdeaf8f1a3": 1797028016.466063,
   "7b219da7ed8f": 1797263709.294262,
@@ -1310,13 +1308,11 @@
   "9abd32312b8a": 1797342388.184733,
   "9c135f493e6c": 1797277235.00558,
   "9cdb3147586e": 1797344995.444314,
-  "9eb5fc6a5d3e": 1797002281.636215,
   "9eff242b7afb": 1797228455.460941,
   "9f70d903403c": 1797238127.261734,
   "9f9e6022e4cd": 1797007849.34977,
   "9fdfb9a928e9": 1797262156.21773,
   "9ff81f0844da": 1797255065.701256,
-  "a01ad36a1cda": 1797002281.636215,
   "a0757b5af5c5": 1797266415.527248,
   "a0eb85d8f409": 1797254270.844932,
   "a11ab54170e5": 1797017882.91242,
@@ -1353,15 +1349,14 @@
   "b52c3185b0da": 1797318125.251687,
   "b56849fa679e": 1797008235.763645,
   "b6475269c185": 1797344231.284145,
-  "b68b6a1fc000": 1797002281.636215,
   "b6f0074f89a5": 1797246946.368636,
   "b77b984a85cc": 1797255708.009336,
   "b7ca547d56b0": 1797246946.368636,
   "b7f750f9df28": 1797346111.836344,
   "b8bdf5a0f905": 1797333996.408545,
+  "b8fc17727fad": 1797347956.777154,
   "b9c547c7b785": 1797263709.294262,
   "b9fb69b5a412": 1797343225.546102,
-  "ba3088f35f88": 1797002281.636215,
   "ba7d6a2c2889": 1797263261.635928,
   "baf084cee9ca": 1797024824.418119,
   "bb3f6a45b0f2": 1797261394.742656,
@@ -1378,7 +1373,6 @@
   "c1f3bd1bdb39": 1797004966.954673,
   "c25703aa419e": 1797346111.836344,
   "c34e2f18ea67": 1797282659.038321,
-  "c374e95a54a7": 1797002281.636215,
   "c404067762e9": 1797321126.059024,
   "c42334dc06e0": 1797228455.460941,
   "c4cb14655a77": 1797275062.201672,
@@ -1444,7 +1438,6 @@
   "e2293d9ce1de": 1797261394.742656,
   "e35e32c94ca2": 1797316008.460261,
   "e438bf9117dd": 1797232115.815478,
-  "e45b4eebe931": 1797002281.636215,
   "e475cfacb3db": 1797330447.7898,
   "e4783e82b746": 1797024824.418119,
   "e4afd54d587d": 1797013118.568981,
@@ -1484,7 +1477,6 @@
   "f5a86acce023": 1797247702.911629,
   "f5ded362ccde": 1797255708.009336,
   "f60e53a78521": 1797255065.701256,
-  "f6184867dc3d": 1797002281.636215,
   "f716c7d84f95": 1797262156.21773,
   "f727925cb5a8": 1797018752.370087,
   "f7851eed4938": 1797006728.523109,
@@ -1520,21 +1512,6 @@
     "newer",
     "nvda",
     "nvidia"
-   ]
-  },
-  "0086fd43a767": {
-   "t": 1797002281.636215,
-   "tk": null,
-   "w": [
-    "center",
-    "data",
-    "fed",
-    "goolsbee",
-    "inflation",
-    "out",
-    "spread",
-    "starting",
-    "think"
    ]
   },
   "008ad7e8fc6f": {
@@ -2427,6 +2404,18 @@
     "vote"
    ]
   },
+  "1a043927a52f": {
+   "t": 1797347956.777154,
+   "tk": null,
+   "w": [
+    "delivered",
+    "great",
+    "just",
+    "news",
+    "nvidia",
+    "oracle"
+   ]
+  },
   "1a236c47a7a5": {
    "t": 1797346541.752583,
    "tk": null,
@@ -3009,25 +2998,6 @@
     "record",
     "surges",
     "trade"
-   ]
-  },
-  "2f9985298f24": {
-   "t": 1797002281.636215,
-   "tk": null,
-   "w": [
-    "6",
-    "can",
-    "enterprise",
-    "fed",
-    "getting",
-    "hiking",
-    "keep",
-    "keeps",
-    "paid",
-    "partners",
-    "products",
-    "tollbooth",
-    "yielding"
    ]
   },
   "312a8892729d": {
@@ -5298,26 +5268,6 @@
     "xovr"
    ]
   },
-  "79740c93fa1a": {
-   "t": 1797002281.636215,
-   "tk": null,
-   "w": [
-    "9",
-    "airlines",
-    "carriers",
-    "easing",
-    "east",
-    "frontier",
-    "jumps",
-    "lifting",
-    "middle",
-    "oil",
-    "parent",
-    "prices",
-    "tensions",
-    "tumble"
-   ]
-  },
   "79851036622e": {
    "t": 1797274010.689325,
    "tk": null,
@@ -6293,18 +6243,6 @@
     "year"
    ]
   },
-  "9eb5fc6a5d3e": {
-   "t": 1797002281.636215,
-   "tk": null,
-   "w": [
-    "act",
-    "credibility",
-    "fed",
-    "goolsbee",
-    "has",
-    "reestablish"
-   ]
-  },
   "9eff242b7afb": {
    "t": 1797228455.460941,
    "tk": null,
@@ -6370,22 +6308,6 @@
     "through",
     "towards",
     "work"
-   ]
-  },
-  "a01ad36a1cda": {
-   "t": 1797002281.636215,
-   "tk": null,
-   "w": [
-    "cpi",
-    "fed",
-    "goolsbee",
-    "high",
-    "improving",
-    "inflation",
-    "not",
-    "services",
-    "still",
-    "very"
    ]
   },
   "a0757b5af5c5": {
@@ -6876,25 +6798,6 @@
     "trade"
    ]
   },
-  "b68b6a1fc000": {
-   "t": 1797002281.636215,
-   "tk": null,
-   "w": [
-    "assets",
-    "before",
-    "bofa",
-    "buying",
-    "crisis",
-    "cuts",
-    "debt",
-    "fed",
-    "flags",
-    "hartnett",
-    "rate",
-    "risk",
-    "wait"
-   ]
-  },
   "b6f0074f89a5": {
    "t": 1797246946.368636,
    "tk": null,
@@ -6964,6 +6867,26 @@
     "rate"
    ]
   },
+  "b8fc17727fad": {
+   "t": 1797347956.777154,
+   "tk": null,
+   "w": [
+    "1",
+    "163",
+    "alphabet",
+    "amazon",
+    "arriving",
+    "bill",
+    "billion",
+    "capex",
+    "depreciation",
+    "just",
+    "meta",
+    "platforms",
+    "quarter",
+    "spent"
+   ]
+  },
   "b9c547c7b785": {
    "t": 1797263709.294262,
    "tk": null,
@@ -6989,20 +6912,6 @@
     "looks",
     "openai",
     "separate"
-   ]
-  },
-  "ba3088f35f88": {
-   "t": 1797002281.636215,
-   "tk": null,
-   "w": [
-    "10",
-    "cut",
-    "goldman",
-    "hires",
-    "junior",
-    "plans",
-    "push",
-    "sachs"
    ]
   },
   "ba7d6a2c2889": {
@@ -7231,25 +7140,6 @@
     "price",
     "revision",
     "yoy"
-   ]
-  },
-  "c374e95a54a7": {
-   "t": 1797002281.636215,
-   "tk": null,
-   "w": [
-    "7",
-    "change",
-    "chip",
-    "dell",
-    "early",
-    "falls",
-    "market",
-    "model",
-    "movements",
-    "nearly",
-    "nvidia",
-    "supply",
-    "trading"
    ]
   },
   "c404067762e9": {
@@ -8172,22 +8062,6 @@
     "slash"
    ]
   },
-  "e45b4eebe931": {
-   "t": 1797002281.636215,
-   "tk": null,
-   "w": [
-    "house",
-    "jeffries",
-    "leader",
-    "learn",
-    "lot",
-    "minority",
-    "need",
-    "nvda",
-    "nvidia",
-    "still"
-   ]
-  },
   "e475cfacb3db": {
    "t": 1797330447.7898,
    "tk": null,
@@ -8732,28 +8606,6 @@
     "shocks",
     "strong",
     "supply"
-   ]
-  },
-  "f6184867dc3d": {
-   "t": 1797002281.636215,
-   "tk": null,
-   "w": [
-    "6",
-    "acted",
-    "ago",
-    "come",
-    "differently",
-    "fed",
-    "goolsbee",
-    "had",
-    "have",
-    "inflation",
-    "known",
-    "months",
-    "persistent",
-    "starting",
-    "wasn",
-    "would"
    ]
   },
   "f727925cb5a8": {
