@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797274010.689325,
-   "title": "EU Parliament agrees 'Made in EU' changes: only EU, EFTA firms auto-qualify; steel, cement, aluminium tenders need 25% EU origin, low-carbon threshold from 2029|FJ",
-   "ts": 1797273565.0,
-   "url": "https://t.me/FinancialJuice/153278"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1797274010.689325,
    "title": "Intel Is Down 4% Today and 16% Over the Past Month, Erasing Part of Its Big 2026 Rally. What Will It Take to Get INTC Stock Back to $60?",
@@ -979,6 +970,15 @@
    "title": "European stocks slip at the open as banks and tech lag before rate hikes",
    "ts": 1797323646.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVkhteVZjc1dIQWozcHVVZGxTb1N0U0N3LVljQ2hsV2RRRlI1S29fTFF2aVE5RHJmR1c4emJ0R3NNbmlZeHFjWWQwdmZ1WjJFR2tkSnhTc3BRVm5oS3lVQzFjZkF4Rk9jdHRsZ3BzMU9RX0RsRHRXYllyVGMzMC1oUHJFWm9hUE0yaGgyMEQzQmptSkNfaXFvcQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797324421.428348,
+   "title": "Bitcoin hovers near recent lows as crypto selloff deepens",
+   "ts": 1797323795.0,
+   "url": "https://seekingalpha.com/news/4682426-bitcoin-hovers-near-recent-lows-as-crypto-selloff-deepens?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1049,6 +1049,7 @@
   "0d3a14e92358": 1797001447.839576,
   "0d84a8878812": 1797272466.321692,
   "0d968569b348": 1797284296.441264,
+  "0d9ae0a9f60a": 1797324421.428348,
   "0e526e30791b": 1797020100.104741,
   "0f35bfe16f1e": 1797316008.460261,
   "0f89dde9e60a": 1797001447.839576,
@@ -1083,9 +1084,7 @@
   "1e96e83baf96": 1797230444.696553,
   "1f49982812fb": 1796986551.305922,
   "20e157543df0": 1796997659.733308,
-  "210cae2e8c08": 1796978753.007029,
   "211ce6e43a7c": 1797265138.193831,
-  "21329d7f7a64": 1796978753.007029,
   "214099b2f1d0": 1797280496.009497,
   "2176385d17b3": 1796992718.225479,
   "2227172a6ffb": 1796994911.835534,
@@ -1176,7 +1175,6 @@
   "49a716268a3e": 1796982971.199313,
   "49a8736de075": 1797255065.701256,
   "49a87a9d2d22": 1797018295.05199,
-  "49d175fe8382": 1796978165.561864,
   "49f7a168a71c": 1797022135.80063,
   "4ab4b1222618": 1797266854.120751,
   "4cc3abf8b6ea": 1797015040.578243,
@@ -1304,7 +1302,6 @@
   "8efac45600de": 1797259527.598116,
   "8f688d180e42": 1797021718.815036,
   "8fbcb7fb509c": 1797274010.689325,
-  "910df26d4603": 1796978165.561864,
   "9119ce6034b6": 1797260014.847268,
   "9139e4559cd5": 1797023846.952384,
   "91558e74068c": 1797281434.690447,
@@ -1397,7 +1394,6 @@
   "baf084cee9ca": 1797024824.418119,
   "bb3f6a45b0f2": 1797261394.742656,
   "bc3c55c586a3": 1797280000.014984,
-  "bc4fe28a151a": 1796978753.007029,
   "bc70d6d2e3a2": 1797017296.936412,
   "bd37a75e8754": 1797316008.460261,
   "bd5794a7b44f": 1797256168.824923,
@@ -1425,7 +1421,6 @@
   "c7c9bd23c216": 1797244669.417831,
   "c81c48172f38": 1796980662.395733,
   "c83e3652dffc": 1797255708.009336,
-  "c89098b08d49": 1796978165.561864,
   "c90977b397f6": 1797264177.984787,
   "c934a1e310a3": 1797007373.950651,
   "c95cacf3e4d7": 1797316008.460261,
@@ -1496,7 +1491,6 @@
   "e867c873fe27": 1797263709.294262,
   "e874d8190372": 1797281434.690447,
   "e88818a8817c": 1796989513.55525,
-  "e8a60c9a8e1e": 1796978165.561864,
   "e8e63df0d056": 1797255065.701256,
   "e8eb0c3362f7": 1797004966.954673,
   "e9b1e566ce93": 1797002994.731481,
@@ -2181,6 +2175,20 @@
     "trade"
    ]
   },
+  "0d9ae0a9f60a": {
+   "t": 1797324421.428348,
+   "tk": null,
+   "w": [
+    "bitcoin",
+    "crypto",
+    "deepens",
+    "hovers",
+    "lows",
+    "near",
+    "recent",
+    "selloff"
+   ]
+  },
   "0e526e30791b": {
    "t": 1797020100.104741,
    "tk": null,
@@ -2689,19 +2697,6 @@
     "monthly",
     "opus",
     "rallies"
-   ]
-  },
-  "21329d7f7a64": {
-   "t": 1796978753.007029,
-   "tk": null,
-   "w": [
-    "5",
-    "crash",
-    "fears",
-    "fed",
-    "funding",
-    "rates",
-    "seoul"
    ]
   },
   "214099b2f1d0": {
@@ -4132,19 +4127,6 @@
     "has",
     "inflation",
     "more"
-   ]
-  },
-  "49d175fe8382": {
-   "t": 1796978165.561864,
-   "tk": "NVDA",
-   "w": [
-    "export",
-    "faces",
-    "funding",
-    "nvidia",
-    "probe",
-    "project",
-    "risks"
    ]
   },
   "49f7a168a71c": {
@@ -6245,20 +6227,6 @@
     "takes"
    ]
   },
-  "910df26d4603": {
-   "t": 1796978165.561864,
-   "tk": null,
-   "w": [
-    "asia",
-    "fears",
-    "interest",
-    "investors",
-    "markets",
-    "plunge",
-    "rate",
-    "rattle"
-   ]
-  },
   "9119ce6034b6": {
    "t": 1797260014.847268,
    "tk": null,
@@ -7534,18 +7502,6 @@
     "stress"
    ]
   },
-  "bc4fe28a151a": {
-   "t": 1796978753.007029,
-   "tk": null,
-   "w": [
-    "alerte",
-    "anthropic",
-    "critique",
-    "meta",
-    "nvidia",
-    "risques"
-   ]
-  },
   "bc70d6d2e3a2": {
    "t": 1797017296.936412,
    "tk": null,
@@ -7899,25 +7855,6 @@
     "reuters",
     "vote",
     "war"
-   ]
-  },
-  "c89098b08d49": {
-   "t": 1796978165.561864,
-   "tk": null,
-   "w": [
-    "ackman",
-    "alarm",
-    "bill",
-    "could",
-    "economy",
-    "edge",
-    "fed",
-    "hike",
-    "latest",
-    "push",
-    "rate",
-    "recession",
-    "sounds"
    ]
   },
   "c90977b397f6": {
@@ -8926,25 +8863,6 @@
     "khc",
     "kraft",
     "undervalued"
-   ]
-  },
-  "e8a60c9a8e1e": {
-   "t": 1796978165.561864,
-   "tk": null,
-   "w": [
-    "4",
-    "8",
-    "data",
-    "did",
-    "drop",
-    "fed",
-    "gold",
-    "hike",
-    "inflation",
-    "nearly",
-    "selloff",
-    "silver",
-    "why"
    ]
   },
   "e8e63df0d056": {
