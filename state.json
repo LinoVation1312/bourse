@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797273336.279095,
-   "title": "Boeing Slides 5% to a New 52-Week Low as a GE Engine Fix Raises Fresh Fears of Another 777X Delay, Leaving Shares Down 30% This Year",
-   "ts": 1797271371.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd3BhRFpMaGdKMk01Mnh1THhFOHlWOW5VN1IwelVfRUowdUFpMVRxUlViTVgwb0tleUwzeEZELXlhRVBtRGY2Q0VrM0NsRm53MkJDNTBlX1NRbGRXcXJMSm4zZVhJR1NTd3d0bjA2MFZfamQ4cGJQam9KanJDUXgtSGpPNFl6cDVqUGVRNjZtT1lfUQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797274010.689325,
    "title": "EU Parliament agrees 'Made in EU' changes: only EU, EFTA firms auto-qualify; steel, cement, aluminium tenders need 25% EU origin, low-carbon threshold from 2029|FJ",
@@ -979,6 +970,15 @@
    "title": "Korean Stocks, Won Tumble as Global Rate-Hike Concerns Mount",
    "ts": 1797317083.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-15/korea-stocks-sink-as-global-rate-hike-fears-hit-banks-and-tech"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "MLQ.ai",
+   "t": 1797323718.919984,
+   "title": "European stocks slip at the open as banks and tech lag before rate hikes",
+   "ts": 1797323646.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVkhteVZjc1dIQWozcHVVZGxTb1N0U0N3LVljQ2hsV2RRRlI1S29fTFF2aVE5RHJmR1c4emJ0R3NNbmlZeHFjWWQwdmZ1WjJFR2tkSnhTc3BRVm5oS3lVQzFjZkF4Rk9jdHRsZ3BzMU9RX0RsRHRXYllyVGMzMC1oUHJFWm9hUE0yaGgyMEQzQmptSkNfaXFvcQ?oc=5"
   }
  ],
  "journal": [],
@@ -1025,8 +1025,6 @@
   "028f3357bed7": 1797022135.80063,
   "02e5423f484e": 1797250972.787436,
   "02e73faa6f1a": 1797007373.950651,
-  "0407a67bd32e": 1796977395.375637,
-  "044c47e5a30c": 1796977395.375637,
   "047d08a4d852": 1797228455.460941,
   "0647cf9b53da": 1797285521.458759,
   "064c040b6239": 1797316008.460261,
@@ -1094,6 +1092,7 @@
   "22bc54b3de03": 1797262156.21773,
   "22c7187b53bf": 1797004966.954673,
   "22d5df39d039": 1797285521.458759,
+  "23248f44fafa": 1797323718.919984,
   "2361877ea1d7": 1797008982.507658,
   "23bc4b08a459": 1797272466.321692,
   "2481a39cf684": 1797014594.73968,
@@ -1163,7 +1162,6 @@
   "465284c32b5c": 1797005953.932264,
   "46842b66ed64": 1797237455.693062,
   "4689dce42adf": 1797265138.193831,
-  "46a7fdabc403": 1796977395.375637,
   "46b881c6a18b": 1797022135.80063,
   "471d3403bafc": 1797013981.615881,
   "47a7e7ec5dd5": 1797278071.886498,
@@ -1200,7 +1198,6 @@
   "56f83f6bb623": 1797266415.527248,
   "577143d65d95": 1797254270.844932,
   "5774b0076457": 1797248354.569916,
-  "57b6ca8910aa": 1796977395.375637,
   "586005c23d21": 1797017296.936412,
   "587af8ccb8db": 1796987908.602967,
   "596cd3b4d855": 1797316008.460261,
@@ -1833,24 +1830,6 @@
     "shift",
     "supply",
     "weakened"
-   ]
-  },
-  "044c47e5a30c": {
-   "t": 1796977395.375637,
-   "tk": null,
-   "w": [
-    "dow",
-    "fall",
-    "fears",
-    "fed",
-    "futures",
-    "jones",
-    "outlook",
-    "rate",
-    "selloff",
-    "sustainability",
-    "tech",
-    "trigger"
    ]
   },
   "047d08a4d852": {
@@ -2822,6 +2801,21 @@
     "tariffs",
     "trade",
     "vietnam"
+   ]
+  },
+  "23248f44fafa": {
+   "t": 1797323718.919984,
+   "tk": null,
+   "w": [
+    "banks",
+    "before",
+    "european",
+    "hikes",
+    "lag",
+    "open",
+    "rate",
+    "slip",
+    "tech"
    ]
   },
   "2361877ea1d7": {
@@ -3901,24 +3895,6 @@
     "west"
    ]
   },
-  "46a7fdabc403": {
-   "t": 1796977395.375637,
-   "tk": null,
-   "w": [
-    "45",
-    "anthropic",
-    "billion",
-    "caterpillar",
-    "connection",
-    "crash",
-    "dow",
-    "fears",
-    "funding",
-    "heavyweight",
-    "hit",
-    "how"
-   ]
-  },
   "46b881c6a18b": {
    "t": 1797022135.80063,
    "tk": null,
@@ -4545,25 +4521,6 @@
     "technology",
     "testimony",
     "week"
-   ]
-  },
-  "57b6ca8910aa": {
-   "t": 1796977395.375637,
-   "tk": null,
-   "w": [
-    "000",
-    "2028",
-    "47",
-    "5",
-    "high",
-    "history",
-    "investment",
-    "much",
-    "now",
-    "nvidia",
-    "suggests",
-    "will",
-    "worth"
    ]
   },
   "586005c23d21": {
