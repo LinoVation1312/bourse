@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797280972.594945,
-   "title": "US AG Blanche on Nvidia scandal: Multiple investigations underway $NVDA|FJ",
-   "ts": 1797280759.0,
-   "url": "https://t.me/FinancialJuice/153305"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "30.8% of Berkshire Hathaway's $342 Billion Portfolio Is Parked in 2 Artificial Intelligence (AI) Stocks",
    "ts": 1797329942.0,
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOajV1NFNrNnZuUWpMOEN6bjB3RmF0Rndjd1Bvd3dRT2FrSnpsUUtFaExBc2tvb0dKa1pMaGFobEtKUFhUTWtzY29FaGdFVTRCUzFRbm54RDhHYkxITTcwUHAtdTdJZmc2MzJiTUlCN0s1eXVuNk1IZ3ZCb3FVX3lwRUpuZjJDOUw3Z2Z2UkR4UjBDZEFsNlBWQkZFT01vQjhRODhqSmJINWk5d1FiMldTbUx5c1NtZjItUjQ0anRTYlBiWVNsVVBrVnAwNmpySTBJdnc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Motley Fool",
+   "t": 1797331115.491095,
+   "title": "Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed.",
+   "ts": 1797330602.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFhRcGMyVnpVdlI4NTRmTEZJdjUwSGxHX05lVlpBUDE4RzJraDlVcU9EZUlDR2V5YVJmTDhyamQ3ZXlPU3VpUGVMRk95LXVHTWFlXy1DMVNLQjMtMEJPM2ZMeHFEU0ExamFqMzVDZ2I0a25fRmV1eHJoa2NmVE1ZSmhuMmJhaldfN094WW1fOUFtbkpjMnlwT3U5SFd5bjJzSm9tOUxxUkdvSFZyRlE?oc=5"
   }
  ],
  "journal": [],
@@ -1040,7 +1040,6 @@
   "0a9982765e26": 1797270560.094476,
   "0b06409a06bd": 1797282659.038321,
   "0b0d8642d4b4": 1797264177.984787,
-  "0b6574a09d68": 1796985127.633471,
   "0b850aaaa75c": 1797235135.102801,
   "0bee0614752e": 1797265881.224548,
   "0c59de689f88": 1797018752.370087,
@@ -1237,10 +1236,8 @@
   "68635ca5dc93": 1797250972.787436,
   "68b21d857b19": 1797327275.802808,
   "69ac9b250475": 1797329725.420044,
-  "6a033f13a2db": 1796985127.633471,
   "6a2a29f96090": 1797000914.559362,
   "6ad263705191": 1797324932.404934,
-  "6c0b7d2d336d": 1796985127.633471,
   "6c13de6cf151": 1797026550.672262,
   "6c293556043d": 1797316008.460261,
   "6ca7b3516e6f": 1797267230.382961,
@@ -1257,7 +1254,6 @@
   "72260f34cfa2": 1797000478.062952,
   "7287ad52fe5a": 1797004966.954673,
   "72b1d53c69a9": 1796985680.685472,
-  "7328aebe4cbb": 1796985127.633471,
   "742ac7cdc644": 1796995691.39501,
   "747f3838b30f": 1797256576.282411,
   "7548f1caae32": 1797257316.78288,
@@ -1291,6 +1287,7 @@
   "80e145a8a57c": 1797236543.491375,
   "81420dc6d501": 1796993455.885675,
   "819ab68a4ce3": 1796997659.733308,
+  "8309f79dddf8": 1797331115.491095,
   "83329371c0f7": 1797278502.060062,
   "83aaf20e8295": 1797000478.062952,
   "8402b9900e64": 1796991688.622074,
@@ -1340,7 +1337,6 @@
   "99d9aa1f9e19": 1797275751.299435,
   "99f61c52cb2c": 1797316008.460261,
   "9a07c4383909": 1797013118.568981,
-  "9bd8c2e7d395": 1796985127.633471,
   "9c135f493e6c": 1797277235.00558,
   "9eb5fc6a5d3e": 1797002281.636215,
   "9eff242b7afb": 1797228455.460941,
@@ -1533,7 +1529,6 @@
   "f716c7d84f95": 1797262156.21773,
   "f727925cb5a8": 1797018752.370087,
   "f7851eed4938": 1797006728.523109,
-  "f7c55a807cca": 1796985127.633471,
   "f910a3d90dc2": 1797283184.295357,
   "f95f7ecbf0d5": 1797247702.911629,
   "f96f49f04ef5": 1796986138.812656,
@@ -2043,20 +2038,6 @@
     "recent",
     "reverse",
     "tumbles"
-   ]
-  },
-  "0b6574a09d68": {
-   "t": 1796985127.633471,
-   "tk": null,
-   "w": [
-    "boj",
-    "conditions",
-    "december",
-    "hikes",
-    "more",
-    "move",
-    "see",
-    "sources"
    ]
   },
   "0b850aaaa75c": {
@@ -5205,22 +5186,6 @@
     "wall"
    ]
   },
-  "6a033f13a2db": {
-   "t": 1796985127.633471,
-   "tk": null,
-   "w": [
-    "124",
-    "2026",
-    "50",
-    "can",
-    "defend",
-    "low",
-    "nears",
-    "nvda",
-    "nvidia",
-    "selloff"
-   ]
-  },
   "6a2a29f96090": {
    "t": 1797000914.559362,
    "tk": null,
@@ -5250,23 +5215,6 @@
     "july",
     "say",
     "survey"
-   ]
-  },
-  "6c0b7d2d336d": {
-   "t": 1796985127.633471,
-   "tk": null,
-   "w": [
-    "august",
-    "drop",
-    "escalation",
-    "hopes",
-    "iran",
-    "level",
-    "lowest",
-    "oil",
-    "prices",
-    "since",
-    "war"
    ]
   },
   "6c13de6cf151": {
@@ -5503,21 +5451,6 @@
     "take",
     "underlying",
     "will"
-   ]
-  },
-  "7328aebe4cbb": {
-   "t": 1796985127.633471,
-   "tk": null,
-   "w": [
-    "anthropic",
-    "center",
-    "crisis",
-    "data",
-    "debt",
-    "halts",
-    "hits",
-    "nscale",
-    "nvidia"
    ]
   },
   "742ac7cdc644": {
@@ -6044,6 +5977,20 @@
     "nvidia",
     "oil",
     "prices"
+   ]
+  },
+  "8309f79dddf8": {
+   "t": 1797331115.491095,
+   "tk": null,
+   "w": [
+    "beyond",
+    "bitcoin",
+    "buy",
+    "fed",
+    "hike",
+    "history",
+    "look",
+    "rate"
    ]
   },
   "83329371c0f7": {
@@ -6768,23 +6715,6 @@
     "offre",
     "oracle",
     "repli"
-   ]
-  },
-  "9bd8c2e7d395": {
-   "t": 1796985127.633471,
-   "tk": null,
-   "w": [
-    "1",
-    "9",
-    "leads",
-    "market",
-    "nvidia",
-    "off",
-    "sell",
-    "street",
-    "trillion",
-    "wall",
-    "wiping"
    ]
   },
   "9c135f493e6c": {
@@ -9486,20 +9416,6 @@
     "week",
     "weigh",
     "worries"
-   ]
-  },
-  "f7c55a807cca": {
-   "t": 1796985127.633471,
-   "tk": null,
-   "w": [
-    "amd",
-    "growth",
-    "micron",
-    "nvidia",
-    "openai",
-    "revenue",
-    "stalls",
-    "tumble"
    ]
   },
   "f910a3d90dc2": {
