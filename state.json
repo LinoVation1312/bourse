@@ -263,42 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Bloomberg",
-   "t": 1797350204.562104,
-   "title": "Direct Lending Stress Seen Growing as Fed Hikes Rates, ZCG Says",
-   "ts": 1797348885.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/direct-lending-stress-seen-growing-as-fed-hikes-rates-zcg-says"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "Reuters",
-   "t": 1797350983.693657,
-   "title": "Gold pares gains as inflation fears keep Fed hike bets alive - Reuters",
-   "ts": 1797344979.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "BFM",
-   "t": 1797350983.693657,
-   "title": "C'est pire qu'en Afrique du Sud, au Royaume-Uni ou au Kenya: face à une inflation toujours supérieure à 30%, les Turcs ont vu leur pouvoir d'achat alimentaire chuter de 45% en cinq ans selon Greenpeace",
-   "ts": 1797350682.0,
-   "url": "https://www.bfmtv.com/economie/c-est-pire-qu-en-afrique-du-sud-au-royaume-uni-ou-au-kenya-face-a-une-inflation-toujours-superieure-a-30-les-turcs-ont-vu-leur-pouvoir-d-achat-alimentaire-chuter-de-45-en-cinq-ans-selon-greenpeace_AD-202612150623.html"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797350983.693657,
-   "title": "Quantinuum jumps 11% after $40M strategic investment in Monarch Quantum (QNT)",
-   "ts": 1797350589.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWjhhaW5VTW9vUmlsZHRlbjgxV09YYmVyb3BaWHlzanhiOFQ3RXlMcmlhUW4ycEp0eEpIMk9VZEVkUmNDU1VhcUk0SXdQRGNvOEQ1QWwzOXdJVlZKZnUyTUYtMVpkSWhQREU0YkxjWWdhcmxyNTNnTTlSak9GNzlTdVU0OThjeG1DN0pRSUhuYUtzcWJIUndYelg1MzlwMGxJSEJTRTA1cUtiM00?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "The Economic Times",
    "t": 1797350983.693657,
    "title": "The government cleared the way for crypto in 401(k)s amid a Bitcoin (BTC USD) market crash: What to check",
@@ -979,6 +943,42 @@
    "title": "Nvidia extends favorable payment terms to Amazon - Semafor $NVDA $AMZN|FJ",
    "ts": 1797368031.0,
    "url": "https://t.me/FinancialJuice/153694"
+  },
+  {
+   "kind": "info",
+   "score": 11,
+   "src": "financialjuice (Telegram)",
+   "t": 1797369222.953473,
+   "title": "Nvidia drops 50% from record, erasing $2.9 trillion in value $NVDA|FJ",
+   "ts": 1797368604.0,
+   "url": "https://t.me/FinancialJuice/153701"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797369222.953473,
+   "title": "US Stocks Extend Losses as Persistent Inflation Fuels Fed Rate-Hike Concerns - US Market Wrap|FJ",
+   "ts": 1797369016.0,
+   "url": "https://t.me/FinancialJuice/153703"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797369222.953473,
+   "title": "BoC's Governor Macklem: There is a build-up of price pressures, and they will keep some upward pressure on inflation.|FJ",
+   "ts": 1797369095.0,
+   "url": "https://t.me/FinancialJuice/153704"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Zonebourse Suisse",
+   "t": 1797369222.953473,
+   "title": "Wall Street : les bonnes nouvelles d'Oracle éclipsées par l'inflation",
+   "ts": 1797368899.0,
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTXlUU2k1aEhsY3BEMzVGWGt3R0dRdE9nWnhnYXhaa29fNndXazNXMkdYZ181WkJhTHh6RS0wRFpiTjNqQ24wY2VQV2VmRklvM2FnbEl6cTJLQ2VuVFRXcDVDNkZZd2V6c0pCX0wzX3dxMUtZempZUnJ0c2VyVmtCVzllSkI4RGdqcF9YZWtScnhraXRtUTlVTGhCMExLVVRhM1BBY1Nfd2kwYlhZUklVMGMtbzVEWmN6NVdkVk9wNGRTaG5WeEE?oc=5"
   }
  ],
  "journal": [],
@@ -1109,10 +1109,11 @@
   "31d97bedb0e6": 1797241343.508171,
   "31e3b081d2ab": 1797276302.017972,
   "32075cc28e45": 1797353143.369594,
+  "32a501866a39": 1797369222.953473,
   "33223f01655e": 1797255065.701256,
+  "338772560479": 1797369222.953473,
   "3475c6bdb73c": 1797360959.83045,
   "35182bdda53b": 1797256576.282411,
-  "3750b2ffeda2": 1797023139.56486,
   "38271658fb5c": 1797272466.321692,
   "38ea90ed825e": 1797328339.144921,
   "38f7bbb6efae": 1797262818.742231,
@@ -1130,7 +1131,6 @@
   "3dd92d37b19c": 1797365698.756834,
   "3e334820aff4": 1797260424.058269,
   "3e7cbc411fc5": 1797368324.426027,
-  "3ea9a6a82367": 1797023139.56486,
   "3ee92a2c7a03": 1797281434.690447,
   "3f28b16c3cd5": 1797324932.404934,
   "3f2e79a9c0d0": 1797360959.83045,
@@ -1162,6 +1162,7 @@
   "4c32006004e0": 1797362115.777812,
   "4d449c587d30": 1797334549.551329,
   "4f2b826ee911": 1797235135.102801,
+  "4f5d4dd9deec": 1797369222.953473,
   "4f67be0ac6f2": 1797324932.404934,
   "4f84c7a9b190": 1797362115.777812,
   "50e97eced20d": 1797236543.491375,
@@ -1275,6 +1276,7 @@
   "9119ce6034b6": 1797260014.847268,
   "9139e4559cd5": 1797023846.952384,
   "91558e74068c": 1797281434.690447,
+  "918630644f00": 1797369222.953473,
   "91a80e2a4b41": 1797319194.855121,
   "920fb9e57b38": 1797246946.368636,
   "92985cd5dae0": 1797260014.847268,
@@ -3036,6 +3038,19 @@
     "écope"
    ]
   },
+  "32a501866a39": {
+   "t": 1797369222.953473,
+   "tk": null,
+   "w": [
+    "bonnes",
+    "inflation",
+    "nouvelles",
+    "oracle",
+    "street",
+    "wall",
+    "éclipsées"
+   ]
+  },
   "33223f01655e": {
    "t": 1797255065.701256,
    "tk": null,
@@ -3049,6 +3064,22 @@
     "musalem",
     "need",
     "rate"
+   ]
+  },
+  "338772560479": {
+   "t": 1797369222.953473,
+   "tk": null,
+   "w": [
+    "2",
+    "50",
+    "9",
+    "drops",
+    "erasing",
+    "nvda",
+    "nvidia",
+    "record",
+    "trillion",
+    "value"
    ]
   },
   "3475c6bdb73c": {
@@ -3366,21 +3397,6 @@
     "payment",
     "semafor",
     "terms"
-   ]
-  },
-  "3ea9a6a82367": {
-   "t": 1797023139.56486,
-   "tk": null,
-   "w": [
-    "1",
-    "15",
-    "99",
-    "dividend",
-    "eli",
-    "lilly",
-    "quarterly",
-    "raises",
-    "share"
    ]
   },
   "3ee92a2c7a03": {
@@ -3881,6 +3897,26 @@
     "these",
     "they",
     "two"
+   ]
+  },
+  "4f5d4dd9deec": {
+   "t": 1797369222.953473,
+   "tk": null,
+   "w": [
+    "boc",
+    "build",
+    "governor",
+    "inflation",
+    "keep",
+    "macklem",
+    "pressure",
+    "pressures",
+    "price",
+    "some",
+    "there",
+    "they",
+    "upward",
+    "will"
    ]
   },
   "4f67be0ac6f2": {
@@ -5795,6 +5831,23 @@
     "permanent",
     "see",
     "trump"
+   ]
+  },
+  "918630644f00": {
+   "t": 1797369222.953473,
+   "tk": null,
+   "w": [
+    "concerns",
+    "extend",
+    "fed",
+    "fuels",
+    "hike",
+    "inflation",
+    "losses",
+    "market",
+    "persistent",
+    "rate",
+    "wrap"
    ]
   },
   "920fb9e57b38": {
