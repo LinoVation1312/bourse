@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797278071.886498,
-   "title": "Nvidia CEO Huang to attend G20 dinner at Trump's resort - Person Familiar $NVDA|FJ",
-   "ts": 1797277973.0,
-   "url": "https://t.me/FinancialJuice/153301"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Axios",
    "t": 1797278071.886498,
@@ -979,6 +970,15 @@
    "title": "Oracle Earnings Beat Boosts Stock Over 3% as Technicals Show Rally Could Reach $120",
    "ts": 1797328237.0,
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSUozMGU1anF6S2xKb3lIeTB1SmprQmkwM09TMjlYbnV5RUFmNnlTeFBYS0pQTlB6RmlteFVUUEUtbFhYSldFdnJ5dFg5clFZWkJHWExsTDFYUzh1YWpVcTZqeUpQeVJ5dmh1QS0xejJ2bVdlYkF1SVEyRjZLM25zaUZYWnBBZ3FlZVM4WXBKZ0pkaU5LeDRqYmhmQkFuOHZQTjJhQ0NsejdjSUZHWC0taA?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 10,
+   "src": "Seeking Alpha",
+   "t": 1797328717.153958,
+   "title": "Broadcom: Up 2.5% YoY While AI Revenue Surges 245%, A Clear Path Beyond $2 Trillion",
+   "ts": 1797328398.0,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYm9Pd3diMG5QWUVIMWpQa0UwSmVUc0ExWFlDUlRqVndnQXV2TnZsUlFKdi1qa3hBQ1dTS1pXLW1ZWW1pbVp2S2M1R3Jzbk5Cc0JQNVBkUHZpVHFNY05sNHgxMFMyWUxlOExlVjQwdC00VDJ5MUpBSWZaUVdLek9OVHo5NjFqQWRVWTJBcExPRXBYUHRoelFqdVptanZRNjZodmVNcXlkZ0o0MGpjR3l3ajFZcjJfQXVWRmhEOUlMckR1bUtxRS01bmxBa2lKUDlI?oc=5"
   }
  ],
  "journal": [],
@@ -1102,6 +1102,7 @@
   "25ce256b2940": 1797010163.247597,
   "2606930ed485": 1797268490.150882,
   "267edf7b96db": 1797327275.802808,
+  "26f2e8b182e2": 1797328717.153958,
   "27f483767a73": 1796985680.685472,
   "286c65f1a189": 1797264177.984787,
   "289de168b047": 1797270560.094476,
@@ -1178,7 +1179,6 @@
   "4914c276a182": 1797232115.815478,
   "4944865f8d79": 1797257316.78288,
   "496ab4c1a585": 1797319194.855121,
-  "49a716268a3e": 1796982971.199313,
   "49a8736de075": 1797255065.701256,
   "49a87a9d2d22": 1797018295.05199,
   "49f7a168a71c": 1797022135.80063,
@@ -1234,6 +1234,7 @@
   "6660e1cd1159": 1797245926.14209,
   "6687ec77764f": 1797322810.6373,
   "6725e4ec6b3f": 1796994911.835534,
+  "6743c2514d45": 1797328717.153958,
   "682c2cba2cb3": 1797277669.279376,
   "68635ca5dc93": 1797250972.787436,
   "68b21d857b19": 1797327275.802808,
@@ -2977,6 +2978,24 @@
     "trillion"
    ]
   },
+  "26f2e8b182e2": {
+   "t": 1797328717.153958,
+   "tk": null,
+   "w": [
+    "2",
+    "245",
+    "5",
+    "beyond",
+    "broadcom",
+    "clear",
+    "path",
+    "revenue",
+    "surges",
+    "trillion",
+    "while",
+    "yoy"
+   ]
+  },
   "289de168b047": {
    "t": 1797270560.094476,
    "tk": null,
@@ -4181,21 +4200,6 @@
     "rate",
     "rises",
     "unemployment"
-   ]
-  },
-  "49a716268a3e": {
-   "t": 1796982971.199313,
-   "tk": null,
-   "w": [
-    "23",
-    "birkenstock",
-    "burry",
-    "buy",
-    "crash",
-    "michael",
-    "more",
-    "wants",
-    "why"
    ]
   },
   "49a8736de075": {
