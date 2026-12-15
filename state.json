@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1797349766.614426,
-   "title": "Bgin Blockchain tumbles 20%, giving back part of its monthly gain",
-   "ts": 1797349380.0,
-   "url": "https://seekingalpha.com/news/4682731-bgin-blockchain-tumbles-20-percent-giving-back-part-of-its-monthly-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Bloomberg",
@@ -979,6 +970,15 @@
    "title": "History Suggests This Is What Happens to Nvidia Stock After a 47% Plunge",
    "ts": 1797366781.0,
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUFdrTDl3UjlkbmItVU1Yb1NfelVvaDhPMlZXdGkzdmNYQTZ0b2gwT3ZaVXQ3TldpYlhKVUtoNkhVbFpVMTI5NE04anNhSEY1a091eURsbzk5eUNfYXk5Ync1emFGTl95bDY0cGJxdURMSFVLY2JLMUlIWnlJdVF1QkVxclNWZEV2VlBtc195NXo1Wk04MGNBUm1HbXYxTDBaR0NN?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797368324.426027,
+   "title": "Nvidia extends favorable payment terms to Amazon - Semafor $NVDA $AMZN|FJ",
+   "ts": 1797368031.0,
+   "url": "https://t.me/FinancialJuice/153694"
   }
  ],
  "journal": [],
@@ -1129,6 +1129,7 @@
   "3d7cd9882a13": 1797258936.832249,
   "3dd92d37b19c": 1797365698.756834,
   "3e334820aff4": 1797260424.058269,
+  "3e7cbc411fc5": 1797368324.426027,
   "3ea9a6a82367": 1797023139.56486,
   "3ee92a2c7a03": 1797281434.690447,
   "3f28b16c3cd5": 1797324932.404934,
@@ -1219,6 +1220,7 @@
   "6dba36437121": 1797274010.689325,
   "6e27e72cf614": 1797337329.37045,
   "6e49d6d08b5e": 1797276302.017972,
+  "6eb42f9b3cdd": 1797368324.426027,
   "6f0cd8240ed2": 1797252022.212932,
   "6f38251aa886": 1797362115.777812,
   "711d606adb06": 1797358784.112149,
@@ -3349,6 +3351,21 @@
     "heading",
     "nvidia",
     "trump"
+   ]
+  },
+  "3e7cbc411fc5": {
+   "t": 1797368324.426027,
+   "tk": null,
+   "w": [
+    "amazon",
+    "amzn",
+    "extends",
+    "favorable",
+    "nvda",
+    "nvidia",
+    "payment",
+    "semafor",
+    "terms"
    ]
   },
   "3ea9a6a82367": {
