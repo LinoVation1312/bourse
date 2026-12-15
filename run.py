@@ -6,6 +6,7 @@
   python run.py ouverture|matin|watch|cours|soir|modes|flash|commands|test|backtest
   python run.py daemon          boucle permanente (Raspberry Pi, VPS…) : cours temps réel, flash toutes les 30 s, commandes en quelques secondes
   (commands : ne traite que les messages Telegram, sans rien analyser ; lancé par le webhook, voir README)
+  python run.py intraday-backtest|intraday-demo|intraday-paper|intraday-seance   bot de trading intraday (simulation, voir README)
   Option --dry : rien n'est envoyé, les messages s'affichent dans le terminal (pas besoin de token Telegram)
 """
 import os
@@ -126,6 +127,19 @@ def main(mode, dry, poll=0):
             ST.save(state)
 
 
+def intraday(mode, dry):
+    """Bot de trading intraday : simulation et paper trading uniquement, aucun ordre réel."""
+    from bourse.intraday import cli
+    from bourse.telegram import Telegram
+    token, chat = os.environ.get("TG_TOKEN"), os.environ.get("TG_CHAT")
+    tg = Telegram(token or "", chat or "", dry or not (token and chat))
+    actions = {"intraday-backtest": lambda: cli.backtest(tg), "intraday-demo": lambda: cli.backtest(tg, demo=True),
+               "intraday-paper": lambda: cli.paper(tg), "intraday-seance": lambda: cli.seance(tg)}
+    if mode not in actions:
+        sys.exit(f"Mode inconnu : {mode}")
+    actions[mode]()
+
+
 def next_mode(mode, last, now_s, every_flash=30, every_watch=300, every_cours=None):
     """Mode du prochain tour de la boucle permanente : un briefing dû passe avant tout ; sinon watch / cours / flash à
     leur rythme ; sinon on écoute seulement Telegram (long polling : réponse aux commandes en quelques secondes)."""
@@ -175,6 +189,8 @@ if __name__ == "__main__":
     mode = args[0] if args else "auto"
     if mode == "gate":
         gate()
+    elif mode.startswith("intraday-"):
+        intraday(mode, "--dry" in sys.argv)
     elif mode == "daemon":
         daemon("--dry" in sys.argv)
     else:
