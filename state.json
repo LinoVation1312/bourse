@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1797272466.321692,
-   "title": "UK's CMA: CMA’s investigation on whether Meta has broken UK competition law is ongoing $META|FJ",
-   "ts": 1797272065.0,
-   "url": "https://t.me/FinancialJuice/153273"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "TradingNEWS",
-   "t": 1797272466.321692,
-   "title": "Amazon Stock Price Forecast — AMZN ($253.81) $270 Upside Target on 39% AWS Growth and $225B Anthropic Stake",
-   "ts": 1797272226.0,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQclNfd2wxcFJSbmUtQWVWZ2ZNdGI2NzFhY2RCVHQ3dllnZGpMdktJWDhBVkFmenZlTlhONnRraF9QbUJrNlpCeWI4NHJLSFdXOFRqSzdFSWpfdU03Z3V6Mmo5aTc1N1FFSFNKRGZ5WmFfZENfVEN2c1hTYVBHVWVfbnNVSVZKYVpjWGJzNkJFTkZHRE95ZEpralFPZnJuYnJuYjVSU1BwZE4yWlBQbFRfOQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +961,24 @@
    "title": "Oracle rassure sur le financement de ses investissements, une nouvelle mesure de l'inflation à suivre aux Etats-Unis",
    "ts": 1797320401.0,
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQN01yVkpmbDd2enU0TnF0QlhiU1JRVHV0SV9lR3VMTjZsVmgwYjRhX09hMlFIZjRrSE43VzBHRk92cWM0NlFWWTQzZGNXcVdpODdKVG45Mmx3enQ0SlIwYVRkTzNlVXhrajVRZ0xTOVdydWdEYnFiRDFETkNzQ1ZvaGpfdURZUG53SjRmWUY3WUJJQmRya3dzdzZTa0IwVFlRTFBJOVBfZzJQMzdfSk9TbEFKN21kM19zRXhLcTdMUGd4VVhuZFFtYUxJYVpuaTRuV0NmWC1sM3RGTWdMMzBSSkJfM3h0NEJxM1k1X2RIenhSTFJMX25YcEFxcEJ3enNzaFB0YlZHdUJuSFVlbDd5Ty1SYw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797321126.059024,
+   "title": "UK Pound Faces Test as Slowing Wage Growth Complicates BOE Rate Outlook",
+   "ts": 1797320677.0,
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/uk-pound-faces-test-as-slowing-wage-growth-complicates-boe-rate-outlook"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Gotrade",
+   "t": 1797321126.059024,
+   "title": "Micron Earnings Due Dec. 17 as Revenue Expected to Jump 353%",
+   "ts": 1797318000.0,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdnlWZWVNRXdmNkREMU13dEtjZ0NlaGxTTmZNUThaS3ZjeERERkVIaEpVSUdLRm1xWk5ORndDeU9fTkV1Q1BKWVFhMDBFZ2dKalotY05WVkdfTVJySDFicDluMnZqWWZ6c1FQZFoyd3JRbzZGSXI3Wmc4WUQ2NGhYcHFnYnhLVGFTaVBB?oc=5"
   }
  ],
  "journal": [],
@@ -1061,7 +1061,6 @@
   "11d3ca94dce1": 1797281858.328946,
   "11f1e9d93340": 1796989955.138221,
   "11f8a028e3d9": 1797267632.187382,
-  "129041708a87": 1796975313.293692,
   "12f8a61d4d8f": 1797265881.224548,
   "13302515fe1b": 1797275751.299435,
   "13bd8ef60ad1": 1797022135.80063,
@@ -1413,6 +1412,7 @@
   "c34e2f18ea67": 1797282659.038321,
   "c374e95a54a7": 1797002281.636215,
   "c3b541bafa7a": 1796975725.599757,
+  "c404067762e9": 1797321126.059024,
   "c42334dc06e0": 1797228455.460941,
   "c482f61fcb96": 1796997659.733308,
   "c4cb14655a77": 1797275062.201672,
@@ -1433,7 +1433,6 @@
   "ca1ad263fa8d": 1797000478.062952,
   "ca5cf14836a4": 1797020100.104741,
   "cbc085980b12": 1797255065.701256,
-  "cbe38cb51713": 1796975313.293692,
   "cc9f30d53acf": 1797023846.952384,
   "ccdc205b9266": 1797011174.445603,
   "cd0b7c62c58b": 1797010163.247597,
@@ -1521,6 +1520,7 @@
   "f3bd282c1916": 1797266854.120751,
   "f4d42d0b3536": 1797255708.009336,
   "f5407c41c464": 1797021277.722789,
+  "f56ec4cad94d": 1797321126.059024,
   "f5a86acce023": 1797247702.911629,
   "f5ded362ccde": 1797255708.009336,
   "f60e53a78521": 1797255065.701256,
@@ -2343,22 +2343,6 @@
     "russia",
     "shouldn",
     "war"
-   ]
-  },
-  "129041708a87": {
-   "t": 1796975313.293692,
-   "tk": null,
-   "w": [
-    "0",
-    "7",
-    "actual",
-    "cpi",
-    "forecast",
-    "french",
-    "macro",
-    "mom",
-    "nsa",
-    "previous"
    ]
   },
   "12f8a61d4d8f": {
@@ -7752,6 +7736,22 @@
     "tumble"
    ]
   },
+  "c404067762e9": {
+   "t": 1797321126.059024,
+   "tk": null,
+   "w": [
+    "boe",
+    "complicates",
+    "faces",
+    "growth",
+    "outlook",
+    "pound",
+    "rate",
+    "slowing",
+    "test",
+    "wage"
+   ]
+  },
   "c42334dc06e0": {
    "t": 1797228455.460941,
    "tk": null,
@@ -9294,6 +9294,21 @@
     "record",
     "times",
     "trades"
+   ]
+  },
+  "f56ec4cad94d": {
+   "t": 1797321126.059024,
+   "tk": null,
+   "w": [
+    "17",
+    "353",
+    "dec",
+    "due",
+    "earnings",
+    "expected",
+    "jump",
+    "micron",
+    "revenue"
    ]
   },
   "f5a86acce023": {
