@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797270560.094476,
-   "title": "Nvidia's Jensen Huang and Nvidia reps are not on the G20 dinner guest list - Fox. $NVDA|FJ",
-   "ts": 1797270082.0,
-   "url": "https://t.me/FinancialJuice/153264"
-  },
-  {
    "kind": "neg",
    "score": 7,
    "src": "financialjuice (Telegram)",
@@ -979,6 +970,15 @@
    "title": "Micron Earnings Preview: Q1 Revenue May Rise 350%, Profit Expected to Grow Over 700%",
    "ts": 1797319489.0,
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMUsydmZLeWVzcUozczNadmpsWjJkQ25nb29JTWdBcEl4WVlwdHhhczZNVXloMDJJdWJXZktfWjZzUERpRlR5azI0UkxsMDdkSFprVDlYYzktYWdsTHpBREN2WVlJNllueWZsX1RjVFdhN0NZZnBsNk5SbE5raHg0dVByLUJSdXY3VEZaQnVWbndkeDczT2U4R08wSmJCZzRULWNDMGx0QkFFVlFKMGZPc1dobFJDc28?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Les Echos",
+   "t": 1797320644.331153,
+   "title": "Oracle rassure sur le financement de ses investissements, une nouvelle mesure de l'inflation à suivre aux Etats-Unis",
+   "ts": 1797320401.0,
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQN01yVkpmbDd2enU0TnF0QlhiU1JRVHV0SV9lR3VMTjZsVmgwYjRhX09hMlFIZjRrSE43VzBHRk92cWM0NlFWWTQzZGNXcVdpODdKVG45Mmx3enQ0SlIwYVRkTzNlVXhrajVRZ0xTOVdydWdEYnFiRDFETkNzQ1ZvaGpfdURZUG53SjRmWUY3WUJJQmRya3dzdzZTa0IwVFlRTFBJOVBfZzJQMzdfSk9TbEFKN21kM19zRXhLcTdMUGd4VVhuZFFtYUxJYVpuaTRuV0NmWC1sM3RGTWdMMzBSSkJfM3h0NEJxM1k1X2RIenhSTFJMX25YcEFxcEJ3enNzaFB0YlZHdUJuSFVlbDd5Ty1SYw?oc=5"
   }
  ],
  "journal": [],
@@ -1035,7 +1035,6 @@
   "07bb1fa7341d": 1796985680.685472,
   "07ec46c3d670": 1797241343.508171,
   "08a273c2ebbd": 1797245926.14209,
-  "08c0fc9f939f": 1796974868.189159,
   "094499acf4af": 1796986551.305922,
   "094963e22ee6": 1796983618.148315,
   "0a44f2e6a464": 1797020100.104741,
@@ -1047,7 +1046,6 @@
   "0b6574a09d68": 1796985127.633471,
   "0b850aaaa75c": 1797235135.102801,
   "0bee0614752e": 1797265881.224548,
-  "0c41972eea76": 1796974868.189159,
   "0c59de689f88": 1797018752.370087,
   "0d3a14e92358": 1797001447.839576,
   "0d84a8878812": 1797272466.321692,
@@ -1377,6 +1375,7 @@
   "b1dbb29b3085": 1797264177.984787,
   "b2039eb534b4": 1797252022.212932,
   "b2812c5e0450": 1797264177.984787,
+  "b2c0855f251d": 1797320644.331153,
   "b2f51eb2273e": 1797266854.120751,
   "b33435ec1a65": 1797228455.460941,
   "b39450de38f1": 1796990368.542174,
@@ -1408,7 +1407,6 @@
   "c0110848f624": 1797234562.434384,
   "c038dd92e510": 1797017296.936412,
   "c073a6bc3df5": 1797255708.009336,
-  "c094d00efe8a": 1796974868.189159,
   "c140ef64fa98": 1796989513.55525,
   "c1f3bd1bdb39": 1797004966.954673,
   "c2d38ebd7bce": 1797001447.839576,
@@ -1976,24 +1974,6 @@
     "markets"
    ]
   },
-  "08c0fc9f939f": {
-   "t": 1796974868.189159,
-   "tk": null,
-   "w": [
-    "30",
-    "92",
-    "nasdaq",
-    "nio",
-    "nyse",
-    "overnight",
-    "suncar",
-    "surge",
-    "technology",
-    "tesla",
-    "trading",
-    "tsla"
-   ]
-  },
   "094499acf4af": {
    "t": 1796986551.305922,
    "tk": null,
@@ -2153,18 +2133,6 @@
     "sellas",
     "show",
     "sls"
-   ]
-  },
-  "0c41972eea76": {
-   "t": 1796974868.189159,
-   "tk": null,
-   "w": [
-    "blames",
-    "fed",
-    "plunge",
-    "policy",
-    "rate",
-    "trump"
    ]
   },
   "0d3a14e92358": {
@@ -7251,6 +7219,23 @@
     "substantial"
    ]
   },
+  "b2c0855f251d": {
+   "t": 1797320644.331153,
+   "tk": null,
+   "w": [
+    "etats",
+    "financement",
+    "inflation",
+    "investissements",
+    "mesure",
+    "nouvelle",
+    "oracle",
+    "rassure",
+    "ses",
+    "suivre",
+    "unis"
+   ]
+  },
   "b33435ec1a65": {
    "t": 1797228455.460941,
    "tk": null,
@@ -7684,27 +7669,6 @@
     "waller",
     "was",
     "where"
-   ]
-  },
-  "c094d00efe8a": {
-   "t": 1796974868.189159,
-   "tk": null,
-   "w": [
-    "5",
-    "8",
-    "again",
-    "already",
-    "bond",
-    "but",
-    "comes",
-    "etf",
-    "fed",
-    "flxr",
-    "hiked",
-    "next",
-    "positioned",
-    "what",
-    "yielding"
    ]
   },
   "c140ef64fa98": {
