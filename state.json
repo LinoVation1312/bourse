@@ -262,51 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Coinpedia",
-   "t": 1797316008.460261,
-   "title": "Stock Selloff Breaking Point as South Korea Stocks Fall 3% on AI Fears",
-   "ts": 1797314400.0,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUFBhMlhiNHRwMFN4WXVSckVHa3M1NlZVdW5JZGlqLTE2Y01WYWtPN09mWjM0dnhRVmFHTWp1dXhaWHNLakdiNU5PYkhqMkVoNGdqT1RPN1dNQkZ0UFBxZFN4a1hZb3dxVHVVNDY4VXgzb1FLY0JlQVRJdzMxbTZtejBaNnlVSTU1VG1YOGdzV3V4YWRpTmJoeEZyTGM5d3J3akljbEJObHhIbEJCYTJ4al9ZZ9IBswFBVV95cUxQUFBhMlhiNHRwMFN4WXVSckVHa3M1NlZVdW5JZGlqLTE2Y01WYWtPN09mWjM0dnhRVmFHTWp1dXhaWHNLakdiNU5PYkhqMkVoNGdqT1RPN1dNQkZ0UFBxZFN4a1hZb3dxVHVVNDY4VXgzb1FLY0JlQVRJdzMxbTZtejBaNnlVSTU1VG1YOGdzV3V4YWRpTmJoeEZyTGM5d3J3akljbEJObHhIbEJCYTJ4al9ZZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797316008.460261,
-   "title": "Asia stocks slip as China macro data disappoints; markets eye G20 summit and major rate decisions",
-   "ts": 1797314166.0,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUkY1QVJDNi1VV0lTZWF3T3NXakRfYTY5OEdWVlczNko1SGhybjJZdG5tTU1mb0tjMFZJOUllMUNHUnpuUEE1LW1ZR3hRSTdwZUItbjNPZTBOMFpjSm9Ud2lUbUpETE5Ic29saUhBNHpINHl5YXRacWtVVHNGMFY2TDJ1RlFHU2dWMU1JZWNDdUFWM0VJbGRPZkxYUWhmbkV3dDdoLTVoZHo0dzBNY2UwQUFlNU9remYzVmppNnlQaDUzaFpqcGxaTXk2Q1dyZlk?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Livemint",
-   "t": 1797316008.460261,
-   "title": "Stock split: Navin Fluorine announces sub-division of shares after 98% rally in 2026; check ratio",
-   "ts": 1797313055.0,
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOd2Y4Yk54VFhVa3Nab05aWUFkdksza1owdGY1UWVsVFRXaVA5dWJsLWZhT3htWFdKTERMd0UxcGswWW9fdFVSTXF1eFhYWUFjNHFCN0tlTHpaSG9HWkNSbU9teENGRDM5bjN4UEpGMzNRd29EWnlRNVhIWEtQaVNJQ3IzU1U4Skd1V05OMUdESDJvckUweGZBZzl0ZWlCckd3M1JEd2xnU2dsQk8tdHNJQllQQ1NVUW93RE5XbUFKc1BVQkd2bVZ1OEtTWGtYY20zMGJHUWcwTE5rYWxlYkhSVFFzaWEwLW1Qb19NX2RBSV9SVU41V2FZTEJkbThwZjFPUTRNNmRNY9IBjAJBVV95cUxNS1lvakFlX3dNc2JYeVVILUNxc2c0eDdqWXBwd0hCUDFxNUx1TXhFZ2ZrMzJsNFlucDcwemcxdHo2SE9fRWhiQzRuM0NNaEJVMDZ5NTMxbEhKNC1UcTRCZTVEc3NBZ1V6SnJCYnZiVVFmRy1wYm9rYURrcHhxNUJ6WG9zOHdGZXBVcE5Ub1h6NDNLQmpQXzdJYTlhckxHZThlVUR3RWVRY3ZicFhMSF90SzJncHlobDc2dnQ2N0FCR1BfbDFnenN5aGw2bjRfMlJRVXh1UjZnTGl5Z1ltRG5xeXhiby1YZ2UxMHVxSWZ0Umdkb3NOTzlFOEFZNUJyTVo3SVNfeG1ZUjNCTjMz?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797316008.460261,
-   "title": "In separate deal, Meta given 90 days to settle payment for Nvidia GPUs: FT|FJ",
-   "ts": 1797311044.0,
-   "url": "https://t.me/FinancialJuice/153468"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797316008.460261,
-   "title": "Nvidia tells Amazon it can postpone chip payments for up to a year: FT|FJ",
-   "ts": 1797310949.0,
-   "url": "https://t.me/FinancialJuice/153467"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797316008.460261,
@@ -979,6 +934,51 @@
    "title": "NYSE taps Chainlink to distribute $30 trillion in stock data onchain",
    "ts": 1797342000.0,
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iOW9iZWxnOUtORGZRR1BTdGdLdUFtNU5qejMyTUtCUEV6N2otSGowR2xaWUxrUlJBdXYwVGlaZUp3dGJIUjhhdmhCWXNTNmo5eHlCbjdpOE9RZ1U4Qzc3RFMtVTF5SVlLMVFqcEZJZVJVYzQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "The Dark Side Of The Boom",
+   "t": 1797344231.284145,
+   "title": "Goldman’s Mueller-Glissmann Takes Stock of an $18 Trillion Year-End Vanishing Act",
+   "ts": 1797343302.0,
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTE5EOGdOTlE0WHEyMGU5ME9jTjdPci1GU1ZobUlmOHBtTVltZjlSUnRfWFo4bEFhY2k0YjY5ZmFLZWJpLWFLY2F2cjhzaWxlWXdPN0R4akI0N25Da1NrbTR6LVJPRWJtSUhmelkzNHhOcGxRWEdvby04WlhxZUVZamxn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797344231.284145,
+   "title": "Procter & Gamble's 11% annualized return since 1972 now outpaces Nvidia as the AI trade struggles",
+   "ts": 1797343200.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1BTS01fT1JqTFl4TGFQdFRuM3Q2OG5EZUgwdHNzaEZCUUoxLW1OMUxMc3paV0Rwbk1obTRTcExtS0hQN1pOMklvR3VDVktJUTZyTWhwSDlRdEtfa1NLZTZZb0UyVGNzVndsRWZEU19jQmx5b1VhX3B1MXg1WWFQOXNra241VlBQQ0gzODRFMnlkWnF1Qjc0MWU0YkFRWTlIQ3VN?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797344231.284145,
+   "title": "AMD: Everything Wrong With Nvidia, But Worse (NASDAQ:AMD)",
+   "ts": 1797343200.0,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMUxLN01LUTJ2VTV1VVdmb0lfeXVTbmdYdjVGemxrVE1ZcUpIZHFqMVlIaUx1NG5sUlIxRWxqcGNhaExpMUZud2hOSnpnOTJmLWY5dTZfekFxRXZGc0pFMGdBSHFMWEJ4WGNvUkxhOWxTY1NJeURCNUotaVpob19yQ3hFUnBva0tUQmN3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BusinessWire",
+   "t": 1797344231.284145,
+   "title": "Standard Solar Acquires 6.7 MW Virginia Community Solar Project from Apex Clean Energy",
+   "ts": 1797342420.0,
+   "url": "http://www.businesswire.com/news/home/20261215016090/en/Standard-Solar-Acquires-6.7-MW-Virginia-Community-Solar-Project-from-Apex-Clean-Energy/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1797344231.284145,
+   "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
+   "ts": 1797342237.0,
+   "url": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html"
   }
  ],
  "journal": [],
@@ -1013,6 +1013,7 @@
   "008ad7e8fc6f": 1797256168.824923,
   "009ed736f3aa": 1797239443.561615,
   "00b066855c2d": 1797230444.696553,
+  "00d4dedc96ce": 1797344231.284145,
   "00d4fdf247c1": 1797275751.299435,
   "015f361793b2": 1797316008.460261,
   "01a6182469fc": 1797255708.009336,
@@ -1029,6 +1030,7 @@
   "064c040b6239": 1797316008.460261,
   "07ec46c3d670": 1797241343.508171,
   "08a273c2ebbd": 1797245926.14209,
+  "0a3237926d32": 1797344231.284145,
   "0a44f2e6a464": 1797020100.104741,
   "0a6aa12b5c44": 1797264177.984787,
   "0a8fe853a10d": 1797322810.6373,
@@ -1079,7 +1081,6 @@
   "1e6f7c7ed1d1": 1797284296.441264,
   "1e96e83baf96": 1797230444.696553,
   "1ec8038c8b5b": 1797331973.116458,
-  "20e157543df0": 1796997659.733308,
   "211ce6e43a7c": 1797265138.193831,
   "214099b2f1d0": 1797280496.009497,
   "22bc54b3de03": 1797262156.21773,
@@ -1269,8 +1270,8 @@
   "7f66fcfcd8cc": 1797252022.212932,
   "7f6c628ae306": 1797017296.936412,
   "8089b2467e17": 1797009564.926696,
+  "80ac55538e09": 1797344231.284145,
   "80e145a8a57c": 1797236543.491375,
-  "819ab68a4ce3": 1796997659.733308,
   "8309f79dddf8": 1797331115.491095,
   "83329371c0f7": 1797278502.060062,
   "83aaf20e8295": 1797000478.062952,
@@ -1302,6 +1303,7 @@
   "9287791e995a": 1797017296.936412,
   "92985cd5dae0": 1797260014.847268,
   "929e8f35819e": 1797022135.80063,
+  "92a9975cd4eb": 1797344231.284145,
   "94239ce8e54b": 1797280972.594945,
   "949557625e69": 1797330447.7898,
   "95807f77d008": 1797010728.478418,
@@ -1354,14 +1356,15 @@
   "b1dbb29b3085": 1797264177.984787,
   "b1e47cf972ba": 1797337329.37045,
   "b2039eb534b4": 1797252022.212932,
+  "b21a8b32b7d8": 1797344231.284145,
   "b2812c5e0450": 1797264177.984787,
   "b2c0855f251d": 1797320644.331153,
   "b2f51eb2273e": 1797266854.120751,
   "b33435ec1a65": 1797228455.460941,
-  "b3e16960bb68": 1796997659.733308,
   "b4a6ad587c68": 1797014594.73968,
   "b52c3185b0da": 1797318125.251687,
   "b56849fa679e": 1797008235.763645,
+  "b6475269c185": 1797344231.284145,
   "b68b6a1fc000": 1797002281.636215,
   "b6f0074f89a5": 1797246946.368636,
   "b77b984a85cc": 1797255708.009336,
@@ -1390,7 +1393,6 @@
   "c374e95a54a7": 1797002281.636215,
   "c404067762e9": 1797321126.059024,
   "c42334dc06e0": 1797228455.460941,
-  "c482f61fcb96": 1796997659.733308,
   "c4cb14655a77": 1797275062.201672,
   "c5430ae3e791": 1797280496.009497,
   "c5737d710588": 1797261394.742656,
@@ -1597,6 +1599,23 @@
     "pointing",
     "price",
     "rare"
+   ]
+  },
+  "00d4dedc96ce": {
+   "t": 1797344231.284145,
+   "tk": null,
+   "w": [
+    "2",
+    "4",
+    "boosting",
+    "canada",
+    "cools",
+    "hike",
+    "inflation",
+    "now",
+    "odds",
+    "pause",
+    "rate"
    ]
   },
   "00d4fdf247c1": {
@@ -1853,6 +1872,19 @@
     "inflation",
     "key",
     "markets"
+   ]
+  },
+  "0a3237926d32": {
+   "t": 1797344231.284145,
+   "tk": null,
+   "w": [
+    "amd",
+    "but",
+    "everything",
+    "nasdaq",
+    "nvidia",
+    "worse",
+    "wrong"
    ]
   },
   "0a44f2e6a464": {
@@ -2551,21 +2583,6 @@
     "lockup",
     "model",
     "openai"
-   ]
-  },
-  "20e157543df0": {
-   "t": 1796997659.733308,
-   "tk": null,
-   "w": [
-    "higher",
-    "israel",
-    "markets",
-    "oil",
-    "point",
-    "power",
-    "prices",
-    "shift",
-    "tumble"
    ]
   },
   "211ce6e43a7c": {
@@ -5643,6 +5660,22 @@
     "strategy"
    ]
   },
+  "80ac55538e09": {
+   "t": 1797344231.284145,
+   "tk": null,
+   "w": [
+    "18",
+    "act",
+    "end",
+    "glissmann",
+    "goldman",
+    "mueller",
+    "takes",
+    "trillion",
+    "vanishing",
+    "year"
+   ]
+  },
   "80e145a8a57c": {
    "t": 1797236543.491375,
    "tk": "NVDA",
@@ -6147,6 +6180,20 @@
     "rates",
     "rise",
     "tells"
+   ]
+  },
+  "92a9975cd4eb": {
+   "t": 1797344231.284145,
+   "tk": "NVDA",
+   "w": [
+    "48",
+    "bold",
+    "cathie",
+    "makes",
+    "move",
+    "nvidia",
+    "plunge",
+    "wood"
    ]
   },
   "94239ce8e54b": {
@@ -6849,6 +6896,23 @@
     "watchdog"
    ]
   },
+  "b21a8b32b7d8": {
+   "t": 1797344231.284145,
+   "tk": null,
+   "w": [
+    "6",
+    "7",
+    "acquires",
+    "apex",
+    "clean",
+    "community",
+    "energy",
+    "project",
+    "solar",
+    "standard",
+    "virginia"
+   ]
+  },
   "b2812c5e0450": {
    "t": 1797264177.984787,
    "tk": null,
@@ -6902,19 +6966,6 @@
     "vms"
    ]
   },
-  "b3e16960bb68": {
-   "t": 1796997659.733308,
-   "tk": null,
-   "w": [
-    "brutal",
-    "fed",
-    "inflation",
-    "off",
-    "persist",
-    "sell",
-    "uncertainties"
-   ]
-  },
   "b4a6ad587c68": {
    "t": 1797014594.73968,
    "tk": null,
@@ -6955,6 +7006,24 @@
     "peers",
     "rally",
     "travel"
+   ]
+  },
+  "b6475269c185": {
+   "t": 1797344231.284145,
+   "tk": null,
+   "w": [
+    "11",
+    "1972",
+    "annualized",
+    "gamble",
+    "now",
+    "nvidia",
+    "outpaces",
+    "procter",
+    "return",
+    "since",
+    "struggles",
+    "trade"
    ]
   },
   "b68b6a1fc000": {
@@ -7362,21 +7431,6 @@
     "péages",
     "qui",
     "vinci"
-   ]
-  },
-  "c482f61fcb96": {
-   "t": 1796997659.733308,
-   "tk": null,
-   "w": [
-    "avert",
-    "bill",
-    "government",
-    "pass",
-    "poised",
-    "reuters",
-    "senate",
-    "shutdown",
-    "spending"
    ]
   },
   "c4cb14655a77": {
