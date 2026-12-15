@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Daily Mail",
-   "t": 1797353143.369594,
-   "title": "Oracle delivers blockbuster earnings as AI cloud revenue rockets 146%",
-   "ts": 1797352283.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ25iTVU0WGpIVWFYNHl0UDNaWENUbkZ0OFB4QTlVQVk3NEs1Z3dLWkJ6YzZFRnlOT0dMa0dyOFpnRExtSlc1T29NRDFzMWNSRjJqcEZIZTl1b2E5R0FDZzl5M2lpTi1HaXlnVmJTZnJJNGhwdjA1d3JNRUQxVzNvUVo5NWgzUWZYbVk0SFlyck1UNVU?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Bourse Direct",
    "t": 1797353143.369594,
    "title": "Publicité en ligne : Meta écope en France d'une sanction de 275 millions d'euros",
@@ -979,6 +970,15 @@
    "title": "BoC Governor Macklem: Focused on headline inflation 6-12 months ahead.|FJ",
    "ts": 1797370164.0,
    "url": "https://t.me/FinancialJuice/153707"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Invezz",
+   "t": 1797370871.892781,
+   "title": "Dow Jones falls 780 points as Nvidia slides, Oracle jumps 10%",
+   "ts": 1797370509.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSkw5N1hielV1NFVaMHBFc1Z6dXFWZ2ZGcUJUMmE0RGcwTEhVdWE5NU9iXzJLcmVldjFtMWMyR09nNE13S0owWWI0QzFsX2piSlhuMGVqRGR2U2M0ck9tMkdZYnc2TzF4VGtKTWk4dnhCaXVrRVhZOUFFQl9OSktTREZVY2ZYSlBwUWJib2VyRHZBSzVESEIzUUg2ZTBLYUFpYjBXOTZ2QXU?oc=5"
   }
  ],
  "journal": [],
@@ -1008,7 +1008,6 @@
   ]
  },
  "news_seen": {
-  "0003a777d10b": 1797025255.911579,
   "008ad7e8fc6f": 1797256168.824923,
   "009ed736f3aa": 1797239443.561615,
   "00b066855c2d": 1797230444.696553,
@@ -1228,6 +1227,7 @@
   "6f0cd8240ed2": 1797252022.212932,
   "6f38251aa886": 1797362115.777812,
   "711d606adb06": 1797358784.112149,
+  "71c29ad6745a": 1797370871.892781,
   "71faa5a197cf": 1797266854.120751,
   "741e435f5465": 1797352542.444362,
   "747f3838b30f": 1797256576.282411,
@@ -1356,7 +1356,6 @@
   "b9c547c7b785": 1797263709.294262,
   "b9fb69b5a412": 1797343225.546102,
   "ba7d6a2c2889": 1797263261.635928,
-  "baf084cee9ca": 1797024824.418119,
   "bb3f6a45b0f2": 1797261394.742656,
   "bb4729dfa914": 1797346111.836344,
   "bc3c55c586a3": 1797280000.014984,
@@ -1427,7 +1426,6 @@
   "e35e32c94ca2": 1797316008.460261,
   "e438bf9117dd": 1797232115.815478,
   "e475cfacb3db": 1797330447.7898,
-  "e4783e82b746": 1797024824.418119,
   "e51b8fcbc07d": 1797367062.982769,
   "e603f33b5ebf": 1797356387.851671,
   "e636a13ed6b8": 1797267230.382961,
@@ -1440,7 +1438,6 @@
   "eacf5208af98": 1797286416.676483,
   "eb413bffb95b": 1797340542.105903,
   "ec15be54c804": 1797265881.224548,
-  "ecdd9f0bc8c3": 1797024824.418119,
   "ed336e86b922": 1797260014.847268,
   "ee57e88e7769": 1797257316.78288,
   "eed021a00da2": 1797254270.844932,
@@ -1479,20 +1476,6 @@
   "ff5c9c0dad92": 1797283184.295357
  },
  "news_sigs": {
-  "0003a777d10b": {
-   "t": 1797025255.911579,
-   "tk": null,
-   "w": [
-    "business",
-    "extra",
-    "giving",
-    "hires",
-    "insider",
-    "newer",
-    "nvda",
-    "nvidia"
-   ]
-  },
   "008ad7e8fc6f": {
    "t": 1797256168.824923,
    "tk": null,
@@ -5027,6 +5010,22 @@
     "year"
    ]
   },
+  "71c29ad6745a": {
+   "t": 1797370871.892781,
+   "tk": null,
+   "w": [
+    "10",
+    "780",
+    "dow",
+    "falls",
+    "jones",
+    "jumps",
+    "nvidia",
+    "oracle",
+    "points",
+    "slides"
+   ]
+  },
   "71faa5a197cf": {
    "t": 1797266854.120751,
    "tk": null,
@@ -7008,24 +7007,6 @@
     "top"
    ]
   },
-  "baf084cee9ca": {
-   "t": 1797024824.418119,
-   "tk": null,
-   "w": [
-    "4",
-    "bell",
-    "billion",
-    "broadcast",
-    "closing",
-    "cup",
-    "deal",
-    "netflix",
-    "rallies",
-    "reported",
-    "rights",
-    "world"
-   ]
-  },
   "bb3f6a45b0f2": {
    "t": 1797261394.742656,
    "tk": null,
@@ -8058,21 +8039,6 @@
     "regulator"
    ]
   },
-  "e4783e82b746": {
-   "t": 1797024824.418119,
-   "tk": null,
-   "w": [
-    "17",
-    "83",
-    "acquire",
-    "county",
-    "gas",
-    "kaixin",
-    "natural",
-    "shizong",
-    "yida"
-   ]
-  },
   "e603f33b5ebf": {
    "t": 1797356387.851671,
    "tk": null,
@@ -8237,21 +8203,6 @@
     "russia",
     "spoke",
     "trump"
-   ]
-  },
-  "ecdd9f0bc8c3": {
-   "t": 1797024824.418119,
-   "tk": null,
-   "w": [
-    "000",
-    "1",
-    "anthropic",
-    "here",
-    "now",
-    "put",
-    "right",
-    "spacex",
-    "where"
    ]
   },
   "ed336e86b922": {
