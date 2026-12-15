@@ -329,5 +329,30 @@
       "pari": 0.3
     }
   },
-  "alertes_univers": true
+  "alertes_univers": true,
+  "intraday": {
+    "symboles": [
+      "SPY",
+      "QQQ"
+    ],
+    "capital": 1000,
+    "risque": {
+      "risque_par_trade": 0.005,
+      "perte_max_jour": 0.02,
+      "frais_ordre": 1.0,
+      "glissement_bps": 2.0
+    },
+    "copie": {
+      "sec_user_agent": "",
+      "elus": {
+        "url": "",
+        "fichier": "",
+        "qui": []
+      }
+    },
+    "paper": {
+      "debut": "2026-12-15",
+      "bilan_apres_seances": 21
+    }
+  }
 }

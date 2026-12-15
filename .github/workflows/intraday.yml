@@ -1,0 +1,61 @@
+name: intraday
+
+# Bot de trading intraday : SIMULATION et PAPER TRADING uniquement, aucun ordre réel.
+on:
+  schedule:
+    # Chaque soir de semaine après la clôture de Wall Street (21h15 UTC = 16h15 à New York l'hiver, 17h15 l'été) :
+    # les stratégies jouent la séance du jour en paper trading.
+    - cron: "15 21 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Que lancer ?"
+        type: choice
+        default: intraday-paper
+        options: [intraday-paper, intraday-backtest, intraday-seance, intraday-demo]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bourse
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Lancer
+        run: python run.py ${{ inputs.mode || 'intraday-paper' }}
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+          ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
+          ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
+          OPENFIGI_KEY: ${{ secrets.OPENFIGI_KEY }}
+      - name: Tableau de bord (à télécharger dans les Artifacts du run)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tableau-de-bord-intraday
+          path: intraday/tableau_de_bord*.html
+          if-no-files-found: ignore
+      - name: Sauvegarder les résultats
+        if: always()
+        run: |
+          git config user.name "bourse-bot"
+          git config user.email "bot@users.noreply.github.com"
+          for f in intraday/paper.json intraday/resultats_backtest.json intraday/tableau_de_bord.html intraday/cache_cusip.json; do [ -f "$f" ] && git add "$f"; done
+          for i in 1 2 3; do
+            git diff --cached --quiet && break
+            git commit -q -m "intraday $(date -u +%F-%H%M)" 2>/dev/null || true
+            git pull --rebase -q -X theirs && git push -q && break
+            sleep 3
+          done

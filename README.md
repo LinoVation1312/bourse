@@ -101,6 +101,42 @@ Un changement n'est signalé que s'il est confirmé par 2 clôtures. C'est un fi
 - **Tendance** : compare 3 règles à « garder » (rendement par an, baisse maximale, temps investi, par catégorie). Il dit si la règle limite les chutes et à quel prix. Lis le message reçu avant de t'y fier.
 - Limites : valeurs choisies avec le recul (biais de survie), période surtout haussière, passé ≠ futur.
 
+## 🤖 Bot de trading intraday (simulation et paper trading, aucun ordre réel)
+Un second module, `bourse/intraday/`, compare plusieurs stratégies intraday sur l'historique, puis les fait jouer chaque soir en **paper trading** (capital virtuel). Il ne passe **jamais** d'ordre réel : rien dans le code ne parle à un courtier.
+
+**Ce qu'il fait**
+1. **Détection du régime du jour** : tendance haussière, tendance baissière, journée qui oscille ou marché calme, à partir de l'ATR journalier, de l'écart-type des rendements 5 min (comparé à sa médiane sur 20 jours), de l'ADX intrajournalier et de la pente de la VWAP.
+2. **Stratégies comparées**, toutes sur SPY et QQQ par défaut :
+   - cassure du range d'ouverture (30 premières minutes, stop de l'autre côté, objectif 2 R) ;
+   - croisement EMA 9/21 (stop 1,5 ATR, sortie au croisement inverse) ;
+   - retour à la moyenne Bollinger/RSI autour de la VWAP (objectif : retour à la VWAP) ;
+   - **adaptative** : attend 60 min, détecte le régime avec les seules barres déjà connues, puis suit la tendance, joue le retour à la moyenne ou ne fait rien si le marché est calme ;
+   - **copy-trading** (voir plus bas) ;
+   - référence : **buy & hold** de l'indice.
+3. **Gestion du risque commune** : 0,5 % du capital risqué par trade (taille = risque / distance au stop), stop-loss obligatoire, perte max de 2 % par jour (tout est fermé, plus de trade ce jour-là), tout est clôturé 5 min avant la fin de séance, frais (1 $/ordre) et glissement (2 pb par exécution) inclus. Décision à la clôture d'une barre, exécution à l'ouverture de la suivante ; si stop et objectif sont touchés dans la même barre, on compte le stop.
+4. **Tableau de bord** (`intraday/tableau_de_bord.html`, un seul fichier à ouvrir dans le navigateur) : comparatif côte à côte (rendement, rendement annualisé, drawdown max, Sharpe, % de trades gagnants, nombre de trades, profit factor), courbes de capital et de drawdown, détail par régime de marché, effet du retard en copy-trading, derniers trades avec leur raison, en backtest et en paper trading.
+
+**Lancer**
+- `python run.py intraday-demo --dry` : tout le circuit sur des données **synthétiques**, hors ligne, pour voir le tableau de bord (`intraday/tableau_de_bord_demo.html`). Ces chiffres ne disent rien du vrai marché.
+- `python run.py intraday-backtest` : backtest sur 2 ans + copy-trading, résumé Telegram, tableau de bord.
+- `python run.py intraday-paper` : après la clôture US, joue la séance du jour et met à jour `intraday/paper.json`. Lancé automatiquement chaque soir de semaine par `.github/workflows/intraday.yml` (onglet Actions → *intraday* → *Run workflow* pour choisir un autre mode). Le tableau de bord est aussi joint au run (Artifacts).
+- `python run.py intraday-seance` : pendant la séance, les positions virtuelles ouvertes à l'instant.
+
+**Données** : sans clé, Yahoo ne donne que 60 jours en 5 min ; pour 2 ans, le backtest passe donc en barres de **60 min** (le tableau de bord l'indique). Pour 2 ans en 5 min, crée un compte gratuit [Alpaca](https://alpaca.markets) (données IEX) et ajoute les secrets `ALPACA_KEY` et `ALPACA_SECRET` : il est utilisé automatiquement. Le paper trading utilise toujours des barres de 5 min. On peut aussi déposer ses fichiers dans `intraday/donnees/<SYMBOLE>.csv` avec `"intraday": {"donnees": {"source": "csv"}}`.
+
+**Copy-trading** : chaque source est simulée deux fois, « avec retard » (achat à l'ouverture qui suit la publication, ce qui est réellement faisable) et « sans retard » (le lendemain de l'opération, théorique). L'écart = ce que coûte le retard. Une ligne ne dépasse pas 10 % du capital, stop de −15 % par ligne, durée max 120 jours pour une transaction copiée. Portefeuilles quotidiens (ce n'est pas de l'intraday).
+- **Fonds (déclarations 13F de la SEC)** : Berkshire Hathaway, Pershing Square, Scion par défaut (`"copie": {"fonds_13f": [{"nom": "...", "cik": "..."}]}`). Publiés jusqu'à 45 jours après la fin du trimestre. La SEC exige un contact : renseigne `"intraday": {"copie": {"sec_user_agent": "Prénom Nom ton@email"}}`, sinon cette source est ignorée. CUSIP → ticker via OpenFIGI (gratuit ; secret `OPENFIGI_KEY` facultatif pour aller plus vite).
+- **Élus US (STOCK Act)** : pas de source officielle gratuite en JSON (les anciens fichiers House/Senate Stock Watcher ne sont plus accessibles). Donne un fichier ou une URL au format `transaction_date, disclosure_date, ticker, type, representative` : `"elus": {"fichier": "intraday/elus.csv", "qui": ["Pelosi"]}` (`qui` vide = tous les élus ensemble).
+- **Traders eToro et autres** : l'API eToro demande une clé ; copie à la main les opérations d'un portefeuille public dans `intraday/portefeuilles/<nom>.csv` (modèle : `modele.csv.exemple`), un fichier par trader.
+
+**Stratégies à la semaine** (barres journalières, positions gardées quelques nuits, même gestion du risque) : elles reprennent les setups swing de l'app (`bourse/setups.py` : repli en tendance haussière, cassure 20 jours avec volume, rebond après chute brutale) et ajoutent l'**élan de la semaine** (achat le lundi si la semaine précédente a monté et que le cours est au-dessus de sa moyenne 50 j, revente le vendredi). Le backtest les compare à l'intraday sur la même période, puis sur 10 ans. En paper trading, elles sont rejouées chaque soir depuis la date de départ. Variantes testées en plus : élan et rebond à 2 % de risque, et élan et rebond avec **levier 2** (position de 2 fois le capital, intérêts d'emprunt de 6 %/an comptés chaque nuit). `"hebdo": {"actif": false}` pour les couper.
+
+**Variantes et test d'un mois** : en plus des 4 stratégies, 5 variantes sont simulées chaque jour (cassure 15 min et 60 min, EMA 20/50, retour à la moyenne avec stop large, adaptative sans vente à découvert). Ajoute les tiennes dans `"intraday": {"variantes": [...]}` (voir `reglages.py`). Le paper trading démarre à la séance `"paper": {"debut": "AAAA-MM-JJ"}` (il rattrape les séances manquées tant qu'elles datent de moins de 59 jours) et envoie un **bilan classé** au bout de `"bilan_apres_seances": 21` séances (≈ 1 mois). Avec un petit capital (1 000), les fractions d'action sont utilisées et les frais fixes pèsent lourd : 1 $ par ordre = 0,2 % par aller-retour.
+
+**Réglages** : clé `"intraday"` de `config.json` (symboles, capital, risque, régime, stratégies, copie). Toutes les valeurs par défaut sont dans `bourse/intraday/reglages.py`.
+
+**Limites** : le passé ne garantit rien ; le glissement réel peut être plus fort que 2 pb à l'ouverture ou lors des news ; la vente à découvert est simulée sans coût d'emprunt ; les régimes sont des règles simples, à vérifier sur le tableau de bord avant de s'y fier.
+
 ## Tests
 `python -m unittest discover -s tests` (données synthétiques, aucun accès réseau).
 
