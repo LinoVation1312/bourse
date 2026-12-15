@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "Bloomberg",
-   "t": 1797284296.441264,
-   "title": "US Signs $500 Billion Trade Deal With India at G20",
-   "ts": 1797284089.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-14/us-signs-500-billion-trade-deal-with-india-at-g20-video"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "Investor's Business Daily",
    "t": 1797284296.441264,
    "title": "What ARK Sees In X-Energy, Nuclear Reactor Startup With An Amazon Deal",
@@ -979,6 +970,15 @@
    "title": "Cloud AI Update - Quantum AI Market Soars with Cloud Integration Momentum",
    "ts": 1797338254.0,
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQXA1UVJmWm1GUEt2azVxMUFLQTdKSk8zQ1lxUWV6WVdIeXU2eWt1bHVXaG93aXZYNmp5cGtPN3VoV2QxcGFyM2o3aVA2X2tWc2N6dGJiSFRfLWZCbDI3bkhyQVZZd3NzaTRubXlCZG5wS2tYN25FenhBbXNNR3dUZ1g5aTRYS2JUM1hlbHJYQ0tWWlB0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797341288.098589,
+   "title": "The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes",
+   "ts": 1797339842.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRzhwMjF6d3o5WWkzdnQ1aWRESUNKLUlzSTJ5eGRwdUVmSGZpSWlJVjF0czhLb1lqOXJnbk14TDhIQ25PMkZCbU1iVlFIY0dOd0dkMFZtVVFGd2VIbkhhcjNiMUl5c0FfOWVEdUZfWjVTeXdEVWpIR1p1V0luVUNrUkNRX0FUNy1uVE5oLTR4Vk0wUzlZdWVaVXY2aVd2ZFhkUVFFalJIcFZQRTRRc0E?oc=5"
   }
  ],
  "journal": [],
@@ -1424,6 +1424,7 @@
   "d52950778f2c": 1797018295.05199,
   "d5b743ccf8c6": 1797011591.873438,
   "d66b81b1f04a": 1797239443.561615,
+  "d6bccc2f8efe": 1797341288.098589,
   "d6d799f382b8": 1796996372.513144,
   "d7c8f1809484": 1797278502.060062,
   "d9150e7e0f4f": 1797261394.742656,
@@ -7863,6 +7864,21 @@
     "oracle",
     "publication",
     "semaine"
+   ]
+  },
+  "d6bccc2f8efe": {
+   "t": 1797341288.098589,
+   "tk": null,
+   "w": [
+    "bitcoin",
+    "case",
+    "contrarian",
+    "fed",
+    "further",
+    "hikes",
+    "investing",
+    "rate",
+    "regardless"
    ]
   },
   "d6d799f382b8": {
