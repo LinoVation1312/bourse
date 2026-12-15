@@ -55,7 +55,19 @@ DEFAUT = {
         {"cle": "adapt_achat", "base": "adaptative", "nom": "Adaptative, achats seulement",
          "risque": {"vente_a_decouvert": False}},
     ],
-    "hebdo": {"actif": True},            # stratégies à la semaine (barres journalières, positions gardées plusieurs nuits)
+    # stratégies à la semaine (barres journalières, positions gardées plusieurs nuits) et leurs variantes ;
+    # interet_annuel = coût de l'emprunt quand la position dépasse le capital (levier)
+    "hebdo": {"actif": True, "variantes": [
+        {"cle": "sem_elan_levier2", "base": "sem_elan", "nom": "Semaine : élan, levier 2 (intérêts 6 %/an)",
+         "risque": {"risque_par_trade": 1.0, "levier_max": 2.0}, "interet_annuel": 0.06,
+         "description": "Élan de la semaine avec une position de 2 fois le capital ; la moitié empruntée coûte 6 % par an."},
+        {"cle": "sem_elan_2pct", "base": "sem_elan", "nom": "Semaine : élan, 2 % de risque",
+         "risque": {"risque_par_trade": 0.02}},
+        {"cle": "sem_rebond_2pct", "base": "sem_rebond", "nom": "Semaine : rebond, 2 % de risque",
+         "risque": {"risque_par_trade": 0.02}},
+        {"cle": "sem_rebond_levier2", "base": "sem_rebond", "nom": "Semaine : rebond, levier 2 (intérêts 6 %/an)",
+         "risque": {"risque_par_trade": 1.0, "levier_max": 2.0}, "interet_annuel": 0.06},
+    ]},
     "copie": {
         "actif": True,
         "poids_max_ligne": 0.10,         # une ligne copiée ne dépasse pas 10 % du capital

@@ -132,16 +132,30 @@ class TestHebdo(unittest.TestCase):
         from bourse.intraday import hebdo
         df = journalier()
         r = hebdo.blocs(df, REG, {}, df.index[300].date())
-        self.assertEqual(set(r), set(hebdo.STRATS))
+        self.assertEqual(set(r), {v["cle"] for v in hebdo.liste(REG)})
         for cle, v in r.items():
             self.assertEqual(v["courbe"][0][0], str(df.index[300].date()))
             for t in v["trades"]:
                 self.assertGreaterEqual(t["sortie"], t["entree"])
-                self.assertLessEqual(t["qte"] * t["prix_entree"], 10000 * 1.01)
+                plus_haut = max(10000, max(e for _, e in v["courbe"]))
+                self.assertLessEqual(t["qte"] * t["prix_entree"], plus_haut * (2.01 if "levier" in cle else 1.01))
         elan = r["sem_elan"]["trades"]
         self.assertTrue(elan)
         self.assertTrue(all(pd.Timestamp(t["entree"]).weekday() == 0 or t["motif_sortie"] != "fin de semaine" for t in elan[:20]))
         self.assertTrue(all(pd.Timestamp(t["sortie"]).weekday() == 4 for t in elan if t["motif_sortie"] == "fin de semaine"))
+
+    def test_levier_2_avec_interets(self):
+        from bourse.intraday import hebdo
+        df = journalier()
+        d0 = df.index[300].date()
+        avec = hebdo.simuler(df, REG, d0, cles=["sem_elan_levier2"])["sem_elan_levier2"]
+        sans_reg = reglages.fusion(REG, {})
+        sans_reg["hebdo"]["variantes"] = [dict(v, interet_annuel=0.0) for v in REG["hebdo"]["variantes"]]
+        sans = hebdo.simuler(df, sans_reg, d0, cles=["sem_elan_levier2"])["sem_elan_levier2"]
+        t = avec["trades"][0]
+        self.assertAlmostEqual(t["qte"] * t["prix_entree"], 2 * 10000, delta=50)      # position de 2 x le capital
+        self.assertLess(avec["courbe"][-1][1], sans["courbe"][-1][1])                   # les intérêts coûtent
+        self.assertEqual(len(avec["trades"]), len(sans["trades"]))
 
     def test_pas_de_regard_vers_le_futur(self):
         from bourse.intraday import hebdo

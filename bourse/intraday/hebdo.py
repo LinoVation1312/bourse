@@ -30,6 +30,20 @@ STRATS = {
 }
 
 
+def liste(reg):
+    """Stratégies à simuler : les 4 de base puis les variantes (réglage hebdo.variantes)."""
+    from .reglages import fusion
+    out = [{"cle": k, "base": k, "nom": v["nom"], "description": v["description"], "reg": reg, "interet": 0.0}
+           for k, v in STRATS.items()]
+    for v in reg.get("hebdo", {}).get("variantes", []):
+        if v.get("base") not in STRATS or not v.get("actif", True):
+            continue
+        out.append({"cle": v["cle"], "base": v["base"], "nom": v["nom"],
+                    "description": v.get("description") or STRATS[v["base"]]["description"],
+                    "reg": fusion(reg, {"risque": v.get("risque", {})}), "interet": float(v.get("interet_annuel", 0.0))})
+    return out
+
+
 def _signaux(ind):
     sig = SU.signals(ind).fillna(False).astype(bool)
     c = ind.Close.astype(float)
@@ -48,7 +62,6 @@ def _signaux(ind):
 def simuler(df, reg, debut=None, fin=None, capital=None, cles=None):
     """{clé: {courbe, trades}} sur barres journalières. df = OHLCV journalier (index = dates), avec de l'historique avant
     `debut` pour les moyennes 200 j."""
-    r = reg["risque"]
     capital = capital or reg["capital"]
     ind = compute(df)
     sig = _signaux(ind)
@@ -59,9 +72,10 @@ def simuler(df, reg, debut=None, fin=None, capital=None, cles=None):
     i1 = ind.index.get_loc(dates[-1])
     O, H, L, C = (ind[x].to_numpy(float) for x in ("Open", "High", "Low", "Close"))
     ATR, SMA5 = ind.atr.to_numpy(float), ind.sma5.to_numpy(float)
-    glis = r["glissement_bps"] / 1e4
     out = {}
-    for cle, sdef in STRATS.items():
+    for v in liste(reg):
+        cle, sdef, r, taux = v["cle"], STRATS[v["base"]], v["reg"]["risque"], v["interet"]
+        glis = r["glissement_bps"] / 1e4
         if cles and cle not in cles:
             continue
         p = SU.params(sdef["setup"]) if sdef["setup"] else {"hold": 5, "rr": None, "sma5_exit": False, "k": 2.0}
@@ -77,7 +91,7 @@ def simuler(df, reg, debut=None, fin=None, capital=None, cles=None):
             frais = r["frais_ordre"] + px * pos["qte"] * r["frais_bps"] / 1e4
             brut = (px - pos["prix"]) * pos["qte"]
             cpt.equity += brut - frais
-            net = brut - frais - r["frais_ordre"] - pos["prix"] * pos["qte"] * r["frais_bps"] / 1e4
+            net = brut - frais - r["frais_ordre"] - pos["prix"] * pos["qte"] * r["frais_bps"] / 1e4 - pos["interets"]
             cpt.trades.append({"jour": str(ind.index[i].date()), "entree": str(pos["date"]), "sortie": str(ind.index[i].date()),
                                "sens": 1, "qte": pos["qte"], "prix_entree": round(float(pos["prix"]), 4), "prix_sortie": round(float(px), 4),
                                "pnl": round(float(net), 2), "r": round(float(net / pos["risque"]), 2) if pos["risque"] else 0.0,
@@ -97,7 +111,8 @@ def simuler(df, reg, debut=None, fin=None, capital=None, cles=None):
                 if q > 0 and q * px >= r.get("ordre_min", 1.0):
                     cpt.equity -= r["frais_ordre"] + px * q * r["frais_bps"] / 1e4
                     pos = {"qte": q, "prix": px, "stop": stop, "obj": px + p["rr"] * rps if p["rr"] else None,
-                           "date": ind.index[i].date(), "i": i, "risque": rps * q}
+                           "date": ind.index[i].date(), "i": i, "risque": rps * q, "interets": 0.0,
+                           "emprunt": max(0.0, q * px - cpt.equity)}
             attente = False
             # 2) stop / objectif pendant la séance
             if pos is not None:
@@ -116,7 +131,13 @@ def simuler(df, reg, debut=None, fin=None, capital=None, cles=None):
                     sortie_attente = "durée max"
             if pos is None and i < i1 and S[i]:
                 attente = True
-            # 4) valeur en fin de séance
+            # 4) intérêts sur la part empruntée (levier), jours calendaires jusqu'à la séance suivante
+            if pos is not None and taux and pos["emprunt"] > 0:
+                nuits = (ind.index[i + 1] - ind.index[i]).days if i + 1 < len(ind.index) else 1
+                cout = pos["emprunt"] * taux / 360 * nuits
+                cpt.equity -= cout
+                pos["interets"] += cout
+            # 5) valeur en fin de séance
             val = cpt.equity + ((C[i] - pos["prix"]) * pos["qte"] if pos is not None else 0.0)
             cpt.courbe.append((str(ind.index[i].date()), round(float(val), 2)))
         out[cle] = {"courbe": cpt.courbe, "trades": cpt.trades, "position_ouverte": None if pos is None else
@@ -128,12 +149,14 @@ def blocs(df, reg, labels, debut=None, fin=None, capital=None):
     """Même format que le backtest intraday (pour le tableau de bord)."""
     capital = capital or reg["capital"]
     res = {}
+    noms = {v["cle"]: v for v in liste(reg)}
     for cle, x in simuler(df, reg, debut, fin, capital).items():
         eq = [capital] + [e for _, e in x["courbe"]]
         pnl_jours = {dt.date.fromisoformat(d): eq[k + 1] - eq[k] for k, (d, _) in enumerate(x["courbe"])}
         for t in x["trades"]:
             t["regime"] = labels.get(dt.date.fromisoformat(t["entree"]), "inconnu")
-        res[cle] = {"nom": STRATS[cle]["nom"], "famille": "semaine", "description": STRATS[cle]["description"], "base": cle,
+        v = noms[cle]
+        res[cle] = {"nom": v["nom"], "famille": "semaine", "description": v["description"], "base": v["base"],
                     "metriques": metriques.calculer(x["courbe"], x["trades"], capital),
                     "par_regime": metriques.par_regime(pnl_jours, labels, x["trades"], capital),
                     "courbe": x["courbe"], "trades": x["trades"][-400:], "nb_trades_total": len(x["trades"]),

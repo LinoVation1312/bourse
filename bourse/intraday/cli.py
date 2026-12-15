@@ -84,7 +84,7 @@ def ajouter_hebdo(res, barres, reg, demo=False):
         if demo:
             continue
         d10 = max(df.index[0].date() + dt.timedelta(days=300), (pd.Timestamp(df.index[-1]) - pd.DateOffset(years=10)).date())
-        longs = {k: {"nom": v["nom"], "metriques": v["metriques"]} for k, v in HB.blocs(df, reg, {}, d10).items()}
+        longs = {k: {"nom": v["nom"], "base": v["base"], "metriques": v["metriques"]} for k, v in HB.blocs(df, reg, {}, d10).items()}
         bh = HB.buy_hold_bloc(df, reg, {}, d10)
         if bh:
             longs["buy_hold"] = {"nom": bh["nom"], "metriques": bh["metriques"]}

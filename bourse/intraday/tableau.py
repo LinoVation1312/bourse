@@ -260,7 +260,7 @@ function hebdoLong(){
   const h = vue==='backtest' && D.backtest && D.backtest.hebdo_long && D.backtest.hebdo_long[sym];
   if(!h) return '';
   const L = Object.entries(h.strategies).sort((a,b) => b[1].metriques.rendement - a[1].metriques.rendement);
-  const lignes = L.map(([k,v]) => { const m = v.metriques; return `<tr><td><span class="sw" style="background:var(${COUL[k]||'--ref'})"></span>${esc(v.nom)}</td>
+  const lignes = L.map(([k,v]) => { const m = v.metriques; return `<tr><td><span class="sw" style="background:var(${COUL[v.base||k]||'--ref'})"></span>${esc(v.nom)}</td>
     <td>${fmtPct(m.rendement)}</td><td>${fmtPct(m.rendement_annuel)}</td><td>${fmtPct(m.drawdown_max)}</td><td>${fmtNum(m.sharpe)}</td>
     <td>${m.taux_reussite==null?'n/a':Math.round(m.taux_reussite*100)+' %'}</td><td>${m.nb_trades}</td></tr>`; }).join('');
   return `<div class="card"><h2>Stratégies à la semaine sur 10 ans (${esc(h.debut)} → ${esc(h.fin)})</h2>
