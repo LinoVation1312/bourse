@@ -24,6 +24,8 @@ DEFAUT = {
         "frais_bps": 0.0,                # frais proportionnels (points de base)
         "glissement_bps": 2.0,           # slippage à chaque exécution (points de base)
         "vente_a_decouvert": True,       # autorise les positions vendeuses (simulation uniquement)
+        "fractions": True,               # fractions d'action (indispensable avec un petit capital : SPY vaut plus de 600 $)
+        "ordre_min": 10.0,               # pas d'ordre de moins de 10 $
     },
     "regime": {
         "seuil_adx": 25.0,
@@ -40,6 +42,19 @@ DEFAUT = {
         "adaptative": {"actif": True},
         "buy_hold": {"actif": True},
     },
+    # Variantes testées chaque jour en plus des stratégies de base : "strategie" / "risque" / "regime" remplacent
+    # les réglages correspondants pour cette variante seulement.
+    "variantes": [
+        {"cle": "orb_15", "base": "orb", "nom": "Cassure du range, 15 min", "strategie": {"minutes_range": 15}},
+        {"cle": "orb_60", "base": "orb", "nom": "Cassure du range, 60 min, objectif 3 R",
+         "strategie": {"minutes_range": 60, "objectif_r": 3.0}},
+        {"cle": "ema_20_50", "base": "ema", "nom": "Croisement EMA 20/50, 1 trade par jour",
+         "strategie": {"rapide": 20, "lente": 50, "max_trades_jour": 1}},
+        {"cle": "rm_large", "base": "retour_moyenne", "nom": "Retour à la moyenne, stop large (RSI 25/75, stop 2,5 ATR)",
+         "strategie": {"rsi_bas": 25, "rsi_haut": 75, "stop_atr": 2.5, "max_trades_jour": 2}},
+        {"cle": "adapt_achat", "base": "adaptative", "nom": "Adaptative, achats seulement",
+         "risque": {"vente_a_decouvert": False}},
+    ],
     "copie": {
         "actif": True,
         "poids_max_ligne": 0.10,         # une ligne copiée ne dépasse pas 10 % du capital
@@ -55,7 +70,9 @@ DEFAUT = {
         "elus": {"url": "", "fichier": "", "qui": []},   # transactions déclarées des élus US (JSON ou CSV), voir README
         "portefeuilles_manuels": "intraday/portefeuilles",  # CSV copiés à la main (ex. portefeuille public eToro)
     },
-    "paper": {"actif": True, "notifier": True},
+    "paper": {"actif": True, "notifier": True,
+              "debut": None,                 # première séance jouée (AAAA-MM-JJ) ; vide = la dernière séance terminée
+              "bilan_apres_seances": 21},    # bilan complet envoyé au bout de 21 séances (≈ 1 mois)
 }
 
 

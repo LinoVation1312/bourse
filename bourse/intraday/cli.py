@@ -75,7 +75,20 @@ def paper(tg, reg=None, now=None):
     _ecrire_tableau(None, reg)
     if nouveaux and reg["paper"].get("notifier", True):
         tg.send(tableau.telegram_jour(nouveaux, PP.resume(journal, reg)))
+    bilan = bilan_si_du(journal, reg)
+    if bilan:
+        PP.sauver_journal(journal)
+        tg.send(bilan)
     return nouveaux
+
+
+def bilan_si_du(journal, reg):
+    """Bilan complet une seule fois, quand le paper trading atteint `bilan_apres_seances` séances."""
+    n = max((len(s["jours"]) for s in journal.get("symboles", {}).values()), default=0)
+    if n < reg["paper"].get("bilan_apres_seances", 21) or journal.get("bilan_envoye"):
+        return None
+    journal["bilan_envoye"] = n
+    return tableau.telegram_bilan(PP.resume(journal, reg), n)
 
 
 def seance(tg, reg=None, now=None):

@@ -46,6 +46,27 @@ def telegram_jour(nouveaux, journal_resume):
     return "\n".join(lignes)
 
 
+def telegram_bilan(res, n):
+    """Bilan au bout d'un mois de paper trading : classement et comparaison au buy & hold."""
+    lignes = [f"🏁 <b>Bilan du paper trading : {n} séances depuis le {esc(res.get('debut'))}</b>",
+              f"<i>Capital virtuel de {res.get('capital', 0):.0f} par stratégie et par indice, aucun ordre réel.</i>"]
+    for sym, s in res.get("symboles", {}).items():
+        st = s["strategies"]
+        bh = st.get("buy_hold", {}).get("metriques", {}).get("rendement")
+        tri = sorted(((k, v) for k, v in st.items() if k != "buy_hold"), key=lambda kv: -kv[1]["metriques"]["rendement"])
+        lignes += ["", f"<b>{esc(sym)}</b>" + (f" · buy & hold : {pct(bh)}" if bh is not None else "")]
+        for rang, (_, v) in enumerate(tri, 1):
+            lignes.append(f"{rang}. " + _ligne(v["nom"], v["metriques"])[2:])
+        if tri:
+            meilleur = tri[0][1]
+            bat = bh is not None and meilleur["metriques"]["rendement"] > bh
+            lignes.append(f"→ Meilleure : {esc(meilleur['nom'])}, " + ("devant" if bat else "derrière") + " le buy & hold.")
+    lignes += ["", "⚠️ Un mois, c'est une vingtaine de séances : un écart de quelques % peut venir du hasard. "
+               "Garde la stratégie qui reste devant le buy & hold avec une baisse max limitée, et prolonge le test "
+               "avant d'engager de l'argent réel."]
+    return "\n".join(lignes)
+
+
 GABARIT = r"""<!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -109,7 +130,8 @@ let vue = D.backtest ? 'backtest' : 'paper', sym = null, masques = new Set();
 
 function series(){
   const src = D[vue]; if(!src || !src.symboles[sym]) return [];
-  const out = Object.entries(src.symboles[sym].strategies).map(([k,v]) => ({cle:k, ...v, couleur: COUL[k] || '--s8', ref: k==='buy_hold'}));
+  const out = Object.entries(src.symboles[sym].strategies).map(([k,v]) => ({cle:k, ...v, couleur: COUL[v.base || k] || '--s8',
+    ref: k==='buy_hold', variante: !!(v.base && v.base !== k)}));
   if(vue==='backtest' && src.copie){
     Object.entries(src.copie.groupes).slice(0,4).forEach(([g,v],i) => {
       out.push({cle:'copie:'+g, ...v.avec_retard, couleur: COPIE_COUL[i], copie:true});
@@ -138,16 +160,16 @@ function sousTitre(){
 }
 
 function tableauKPI(S){
-  const lignes = S.map(s => {
+  const lignes = [...S].sort((a,b) => b.metriques.rendement - a.metriques.rendement).map(s => {
     const m = s.metriques;
     return `<tr><td><span class="sw" style="background:var(${s.couleur})"></span>${esc(s.nom)}${s.copie?' <span class="muted small">(quotidien)</span>':''}</td>
       <td>${fmtPct(m.rendement)}</td><td>${fmtPct(m.rendement_annuel)}</td><td>${fmtPct(m.drawdown_max)}</td>
       <td>${fmtNum(m.sharpe)}</td><td>${m.taux_reussite==null?'n/a':Math.round(m.taux_reussite*100)+' %'}</td>
       <td>${s.nb_trades_total ?? m.nb_trades}</td><td>${fmtNum(m.profit_factor)}</td></tr>`;
   }).join('');
-  return `<div class="card"><h2>Comparatif côte à côte</h2><table><thead><tr><th>Stratégie</th><th>Rendement</th><th>Rendement annualisé</th>
+  return `<div class="card"><h2>Comparatif côte à côte (du meilleur au moins bon)</h2><table><thead><tr><th>Stratégie</th><th>Rendement</th><th>Rendement annualisé</th>
   <th>Drawdown max</th><th>Sharpe</th><th>Trades gagnants</th><th>Nombre de trades</th><th>Profit factor</th></tr></thead><tbody>${lignes}</tbody></table>
-  <div class="muted small" style="margin-top:8px">Sharpe calculé sur les rendements quotidiens, annualisé (√252). Profit factor = gains bruts / pertes brutes.</div></div>`;
+  <div class="muted small" style="margin-top:8px">Sharpe calculé sur les rendements quotidiens, annualisé (√252). Profit factor = gains bruts / pertes brutes. Les variantes ont la couleur de leur stratégie de base, en pointillés.</div></div>`;
 }
 
 function graphe(id, S, valeurs, titre, fmtY){
@@ -169,7 +191,7 @@ function dessiner(id, S, transfo, fmtY){
   const ticks = 5, gy = [];
   for(let i=0;i<=ticks;i++){ const v = y0 + (y1-y0)*i/ticks; gy.push(`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${css('--grid')}"/><text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="${css('--text-secondary')}">${fmtY(v)}</text>`); }
   const gx = []; for(let i=0;i<=5;i++){ const t = x0 + (x1-x0)*i/5, d = new Date(t); gx.push(`<text x="${X(t)}" y="${H-8}" text-anchor="middle" font-size="11" fill="${css('--text-secondary')}">${d.toLocaleDateString('fr-FR',{month:'short',year:'2-digit'})}</text>`); }
-  const lignes = pts.map(o => `<path d="${o.p.map((p,i) => (i?'L':'M')+X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join('')}" fill="none" stroke="${css(o.s.couleur)}" stroke-width="2" ${o.s.ref?'stroke-dasharray="6 4"':''} stroke-linejoin="round"/>`).join('');
+  const lignes = pts.map(o => `<path d="${o.p.map((p,i) => (i?'L':'M')+X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join('')}" fill="none" stroke="${css(o.s.couleur)}" stroke-width="2" ${o.s.ref?'stroke-dasharray="6 4"':(o.s.variante?'stroke-dasharray="2 3"':'')} stroke-linejoin="round"/>`).join('');
   el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(id)}">${gy.join('')}${gx.join('')}${lignes}<line id="${id}-x" y1="${m.t}" y2="${H-m.b}" stroke="${css('--text-secondary')}" stroke-width="1" visibility="hidden"/><rect x="${m.l}" y="${m.t}" width="${W-m.l-m.r}" height="${H-m.t-m.b}" fill="transparent" id="${id}-hit"/></svg><div class="tip" id="${id}-tip"></div>`;
   const svg = el.querySelector('svg'), hit = document.getElementById(id+'-hit'), vl = document.getElementById(id+'-x'), tip = document.getElementById(id+'-tip');
   hit.addEventListener('mousemove', ev => {

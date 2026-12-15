@@ -35,19 +35,34 @@ def adx(h, l, c, n=14):
     return _wilder(dx.fillna(0), n)
 
 
-def preparer(df, reg):
-    """Ajoute les indicateurs (tous causaux : à la barre i, seules les barres <= i sont utilisées)."""
-    s = reg["strategies"]
+def col_ema(n):
+    return f"ema_{n}"
+
+
+def col_bb(n, k):
+    return f"bb_{n}_{k}"
+
+
+def preparer(df, reg, regs_variantes=()):
+    """Ajoute les indicateurs (tous causaux : à la barre i, seules les barres <= i sont utilisées).
+    regs_variantes : réglages des variantes, pour calculer aussi leurs moyennes, bandes et RSI."""
     d = df.copy()
     d.attrs = {}
     c, h, l, v = d.Close, d.High, d.Low, d.Volume
-    d["ema_r"] = c.ewm(span=s["ema"]["rapide"], adjust=False).mean()
-    d["ema_l"] = c.ewm(span=s["ema"]["lente"], adjust=False).mean()
-    mr = s["retour_moyenne"]
-    mid = c.rolling(mr["periode_bb"]).mean()
-    sd = c.rolling(mr["periode_bb"]).std()
-    d["bb_mid"], d["bb_haut"], d["bb_bas"] = mid, mid + mr["ecarts_bb"] * sd, mid - mr["ecarts_bb"] * sd
-    d["rsi"] = rsi(c, mr["periode_rsi"])
+    spans, bbs, rsis = set(), set(), set()
+    for r in [reg, *regs_variantes]:
+        s = r["strategies"]
+        spans |= {s["ema"]["rapide"], s["ema"]["lente"]}
+        mr = s["retour_moyenne"]
+        bbs.add((mr["periode_bb"], mr["ecarts_bb"]))
+        rsis.add(mr["periode_rsi"])
+    for n in spans:
+        d[col_ema(n)] = c.ewm(span=n, adjust=False).mean()
+    for n, k in bbs:
+        mid, sd = c.rolling(n).mean(), c.rolling(n).std()
+        d[col_bb(n, k) + "_mid"], d[col_bb(n, k) + "_haut"], d[col_bb(n, k) + "_bas"] = mid, mid + k * sd, mid - k * sd
+    for n in rsis:
+        d[f"rsi_{n}"] = rsi(c, n)
     d["atr"] = atr_wilder(h, l, c, 14)
     d["adx"] = adx(h, l, c, 14)
     typ = (h + l + c) / 3

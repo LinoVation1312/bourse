@@ -6,6 +6,7 @@ import datetime as dt
 import json
 
 from . import metriques, regime as RG, strategies as ST
+from . import moteur as M
 from .moteur import Compte, Moteur
 from .donnees import minutes_par_barre
 from .reglages import SORTIES
@@ -32,20 +33,23 @@ def avancer(journal, barres, reg, aujourdhui=None):
     nouveaux = {}
     for sym, df in barres.items():
         mb = minutes_par_barre(df)
-        d = RG.preparer(df, reg)
+        d = RG.preparer(df, reg, [v.reg for v in ST.actives(reg)])
         labels, jours = RG.etiquettes_jours(d, reg)
         js = journal["symboles"].setdefault(sym, {"jours": [], "regimes": {}, "strategies": {}, "buy_hold": None})
         deja = set(js["jours"])
         a_jouer = [j for j in sorted(set(d.jour)) if str(j) not in deja and (aujourdhui is None or j < aujourdhui)]
+        if not journal.get("debut") and reg["paper"].get("debut"):
+            journal["debut"] = reg["paper"]["debut"]
         if journal.get("debut"):
             a_jouer = [j for j in a_jouer if str(j) >= journal["debut"]]
         elif a_jouer:
             a_jouer = a_jouer[-1:]                         # première exécution : on commence par la dernière séance
             journal["debut"] = str(a_jouer[0])
-        moteur = Moteur(reg, mb)
         for S in ST.actives(reg):
-            st = js["strategies"].setdefault(S.cle, {"nom": S.nom, "famille": S.famille, "equity": cap, "courbe": [], "trades": []})
-            cpt, strat = Compte(cap, equity=st["equity"]), S(reg, mb)
+            moteur = Moteur(S.reg, mb)
+            st = js["strategies"].setdefault(S.cle, {"nom": S.nom, "famille": S.famille, "base": S.base, "equity": cap,
+                                                     "courbe": [], "trades": []})
+            cpt, strat = Compte(cap, equity=st["equity"]), S.creer(mb)
             for j in a_jouer:
                 bj = d[d.jour == j]
                 pnl, _ = moteur.jour(cpt, strat, bj, jours.loc[j], {"jour": str(j), "regime": labels.get(j, "inconnu")})
@@ -57,7 +61,7 @@ def avancer(journal, barres, reg, aujourdhui=None):
             bh = js["buy_hold"]
             if bh is None:
                 px = float(jours.loc[a_jouer[0]].open)
-                qte = int((cap - reg["risque"]["frais_ordre"]) / px)
+                qte = M.taille((cap - reg["risque"]["frais_ordre"]) / px, reg["risque"])
                 bh = js["buy_hold"] = {"qte": qte, "cash": cap - qte * px - reg["risque"]["frais_ordre"], "courbe": []}
             for j in a_jouer:
                 v = round(bh["cash"] + bh["qte"] * float(jours.loc[j].close), 2)
@@ -79,6 +83,7 @@ def resume(journal, reg):
         strats = {}
         for cle, st in js["strategies"].items():
             strats[cle] = _bloc(st["nom"], st["famille"], st["courbe"], st["trades"], labels, cap)
+            strats[cle]["base"] = st.get("base", cle)
         if js.get("buy_hold"):
             strats["buy_hold"] = _bloc("Buy & hold (référence)", "référence", js["buy_hold"]["courbe"], [], labels, cap)
         compte = {}
@@ -102,14 +107,14 @@ def seance_en_cours(barres, reg, aujourdhui):
     out = {}
     for sym, df in barres.items():
         mb = minutes_par_barre(df)
-        d = RG.preparer(df, reg)
+        d = RG.preparer(df, reg, [v.reg for v in ST.actives(reg)])
         _, jours = RG.etiquettes_jours(d, reg)
         bj = d[d.jour == aujourdhui]
         if len(bj) < 2:
             continue
-        moteur = Moteur(reg, mb)
         for S in ST.actives(reg):
-            cpt, strat = Compte(reg["capital"]), S(reg, mb)
+            moteur = Moteur(S.reg, mb)
+            cpt, strat = Compte(reg["capital"]), S.creer(mb)
             moteur.jour(cpt, strat, bj.iloc[:-1], jours.loc[aujourdhui], {"jour": str(aujourdhui)}, partiel=True)
             p = moteur.position_ouverte
             out.setdefault(sym, {})[S.nom] = {

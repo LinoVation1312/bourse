@@ -12,13 +12,13 @@ def simuler_symbole(df, reg, capital=None):
     """Toutes les stratégies sur un symbole. df = barres de séance (donnees.seance)."""
     capital = capital or reg["capital"]
     mb = minutes_par_barre(df)
-    d = RG.preparer(df, reg)
+    d = RG.preparer(df, reg, [v.reg for v in ST.actives(reg)])
     labels, jours = RG.etiquettes_jours(d, reg)
     groupes = {j: g for j, g in d.groupby("jour", sort=True)}
-    moteur = Moteur(reg, mb)
     res = {}
     for S in ST.actives(reg):
-        strat, cpt, pnl_jours = S(reg, mb), Compte(capital), {}
+        moteur = Moteur(S.reg, mb)
+        strat, cpt, pnl_jours = S.creer(mb), Compte(capital), {}
         for jour, bj in groupes.items():
             if len(bj) < 2:
                 continue
@@ -27,6 +27,7 @@ def simuler_symbole(df, reg, capital=None):
             pnl_jours[jour] = pnl
         res[S.cle] = _bloc(S.nom, S.famille, S.description, cpt, pnl_jours, labels, capital)
         res[S.cle]["minutes_barre"] = mb
+        res[S.cle]["base"] = S.base
     if reg["strategies"].get("buy_hold", {}).get("actif", True):
         cpt = buy_hold(jours, capital, reg)
         eq = [capital] + [e for _, e in cpt.courbe]

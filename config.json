@@ -335,7 +335,7 @@
       "SPY",
       "QQQ"
     ],
-    "capital": 10000,
+    "capital": 1000,
     "risque": {
       "risque_par_trade": 0.005,
       "perte_max_jour": 0.02,
@@ -349,6 +349,10 @@
         "fichier": "",
         "qui": []
       }
+    },
+    "paper": {
+      "debut": "2026-12-15",
+      "bilan_apres_seances": 21
     }
   }
 }

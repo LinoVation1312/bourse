@@ -48,6 +48,13 @@ def index_fin(bj, mb, minutes_avant):
     return len(bj) - 1
 
 
+def taille(x, r):
+    """Nombre d'actions : entier, ou fraction à 4 décimales si `fractions` (Trade Republic le permet sur les ETF)."""
+    if not math.isfinite(x) or x <= 0:
+        return 0
+    return math.floor(x * 1e4) / 1e4 if r.get("fractions") else int(x)
+
+
 class Moteur:
     def __init__(self, reg, minutes_barre):
         self.r, self.mb = reg["risque"], minutes_barre
@@ -63,8 +70,8 @@ class Moteur:
         rps = (prix - o.stop) * o.sens
         if not (rps > 0) or not math.isfinite(rps):
             return None                                   # l'ouverture a déjà franchi le stop : on n'entre pas
-        qte = int(min(cpt.equity * self.r["risque_par_trade"] / rps, cpt.equity * self.r["levier_max"] / prix))
-        if qte < 1:
+        qte = taille(min(cpt.equity * self.r["risque_par_trade"] / rps, cpt.equity * self.r["levier_max"] / prix), self.r)
+        if qte <= 0 or qte * prix < self.r.get("ordre_min", 1.0):
             return None
         obj = o.objectif
         if obj is None and o.objectif_r:
@@ -149,7 +156,7 @@ def buy_hold(jours, capital, reg):
     if jours.empty:
         return Compte(capital)
     px = jours.open.iloc[0] * (1 + r["glissement_bps"] / 1e4)
-    qte = int((capital - r["frais_ordre"]) / px)
+    qte = taille((capital - r["frais_ordre"]) / px, r)
     cash = capital - qte * px - r["frais_ordre"] - px * qte * r["frais_bps"] / 1e4
     cpt = Compte(capital)
     for jour, x in jours.iterrows():

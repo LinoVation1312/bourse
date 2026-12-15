@@ -129,6 +129,8 @@ Un second module, `bourse/intraday/`, compare plusieurs stratégies intraday sur
 - **Élus US (STOCK Act)** : pas de source officielle gratuite en JSON (les anciens fichiers House/Senate Stock Watcher ne sont plus accessibles). Donne un fichier ou une URL au format `transaction_date, disclosure_date, ticker, type, representative` : `"elus": {"fichier": "intraday/elus.csv", "qui": ["Pelosi"]}` (`qui` vide = tous les élus ensemble).
 - **Traders eToro et autres** : l'API eToro demande une clé ; copie à la main les opérations d'un portefeuille public dans `intraday/portefeuilles/<nom>.csv` (modèle : `modele.csv.exemple`), un fichier par trader.
 
+**Variantes et test d'un mois** : en plus des 4 stratégies, 5 variantes sont simulées chaque jour (cassure 15 min et 60 min, EMA 20/50, retour à la moyenne avec stop large, adaptative sans vente à découvert). Ajoute les tiennes dans `"intraday": {"variantes": [...]}` (voir `reglages.py`). Le paper trading démarre à la séance `"paper": {"debut": "AAAA-MM-JJ"}` (il rattrape les séances manquées tant qu'elles datent de moins de 59 jours) et envoie un **bilan classé** au bout de `"bilan_apres_seances": 21` séances (≈ 1 mois). Avec un petit capital (1 000), les fractions d'action sont utilisées et les frais fixes pèsent lourd : 1 $ par ordre = 0,2 % par aller-retour.
+
 **Réglages** : clé `"intraday"` de `config.json` (symboles, capital, risque, régime, stratégies, copie). Toutes les valeurs par défaut sont dans `bourse/intraday/reglages.py`.
 
 **Limites** : le passé ne garantit rien ; le glissement réel peut être plus fort que 2 pb à l'ouverture ou lors des news ; la vente à découvert est simulée sans coût d'emprunt ; les régimes sont des règles simples, à vérifier sur le tableau de bord avant de s'y fier.

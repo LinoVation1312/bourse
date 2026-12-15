@@ -80,7 +80,11 @@ class TestMoteur(unittest.TestCase):
 
     def test_backtest_complet(self):
         r = backtest.simuler_symbole(synthetique.barres(60), REG)
-        self.assertEqual(set(r["strategies"]), {"orb", "ema", "retour_moyenne", "adaptative", "buy_hold"})
+        self.assertEqual(set(r["strategies"]), {"orb", "ema", "retour_moyenne", "adaptative", "buy_hold", "orb_15", "orb_60",
+                                                "ema_20_50", "rm_large", "adapt_achat"})
+        self.assertEqual(r["strategies"]["orb_15"]["base"], "orb")
+        self.assertNotEqual(r["strategies"]["orb_15"]["metriques"]["rendement"], r["strategies"]["orb"]["metriques"]["rendement"])
+        self.assertTrue(all(t["sens"] > 0 for t in r["strategies"]["adapt_achat"]["trades"]))
         for cle, s in r["strategies"].items():
             self.assertEqual(len(s["courbe"]), 60, cle)
             for t in s["trades"]:
@@ -102,6 +106,16 @@ class TestAdaptative(unittest.TestCase):
         self.assertIsNone(a.regime_jour)
         a.decision(2, bj, None, jours.loc[j])
         self.assertIsNotNone(a.regime_jour)
+
+
+class TestPetitCapital(unittest.TestCase):
+    def test_fractions_d_action_avec_1000(self):
+        reg = reglages.fusion(REG, {"capital": 1000})
+        r = backtest.simuler_symbole(synthetique.barres(40), reg)
+        t = r["strategies"]["orb"]["trades"]
+        self.assertTrue(t)
+        self.assertTrue(any(x["qte"] != int(x["qte"]) for x in t))
+        self.assertTrue(all(x["qte"] * x["prix_entree"] <= 1000 * 1.01 for x in t))
 
 
 class TestMetriques(unittest.TestCase):
@@ -165,6 +179,19 @@ class TestPaper(unittest.TestCase):
         self.assertEqual(paper.avancer(j, {"SPY": df}, REG, aujourdhui=jours[-1]), {})
         r = paper.resume(j, REG)
         self.assertEqual(len(r["symboles"]["SPY"]["strategies"]["orb"]["courbe"]), 9)
+
+    def test_date_de_depart_et_bilan(self):
+        from bourse.intraday import cli
+        df = synthetique.barres(40)
+        jours = sorted(set(df.jour))
+        reg = reglages.fusion(REG, {"capital": 1000, "paper": {"debut": str(jours[25]), "bilan_apres_seances": 10}})
+        j = paper.charger_journal(pathlib.Path("/inexistant"))
+        paper.avancer(j, {"SPY": df}, reg, aujourdhui=jours[-1] + dt.timedelta(days=1))
+        self.assertEqual(j["symboles"]["SPY"]["jours"][0], str(jours[25]))
+        self.assertEqual(len(j["symboles"]["SPY"]["jours"]), 15)
+        txt = cli.bilan_si_du(j, reg)
+        self.assertIn("Bilan", txt)
+        self.assertIsNone(cli.bilan_si_du(j, reg))                         # envoyé une seule fois
 
 
 class TestTableau(unittest.TestCase):

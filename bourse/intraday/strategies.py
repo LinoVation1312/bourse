@@ -6,7 +6,7 @@ Les stops et objectifs sont surveillés par le moteur à l'intérieur de chaque 
 from dataclasses import dataclass
 from typing import Optional
 
-from .regime import regime_en_cours
+from .regime import col_bb, col_ema, regime_en_cours
 
 MIN_BARRES_DETECTION = 3
 
@@ -64,8 +64,9 @@ class CroisementEMA(Strategie):
         if i < 1:
             return None
         b, p = bj.iloc[i], bj.iloc[i - 1]
-        haut = b.ema_r > b.ema_l and p.ema_r <= p.ema_l
-        bas = b.ema_r < b.ema_l and p.ema_r >= p.ema_l
+        r, l = col_ema(self.p["rapide"]), col_ema(self.p["lente"])
+        haut = b[r] > b[l] and p[r] <= p[l]
+        bas = b[r] < b[l] and p[r] >= p[l]
         if not (haut or bas):
             return None
         sens = 1 if haut else -1
@@ -90,10 +91,11 @@ class RetourMoyenne(Strategie):
             return None
         if self.trades_jour >= self.p["max_trades_jour"] or i < 2:
             return None
-        if b.Close < b.bb_bas and b.rsi < self.p["rsi_bas"] and b.Close < b.vwap:
+        bb, rs = col_bb(self.p["periode_bb"], self.p["ecarts_bb"]), b[f"rsi_{self.p['periode_rsi']}"]
+        if b.Close < b[bb + "_bas"] and rs < self.p["rsi_bas"] and b.Close < b.vwap:
             self.trades_jour += 1
             return Ordre(1, b.Close - self.p["stop_atr"] * b.atr, objectif=b.vwap, motif="excès baissier")
-        if b.Close > b.bb_haut and b.rsi > self.p["rsi_haut"] and b.Close > b.vwap and self.reg["risque"]["vente_a_decouvert"]:
+        if b.Close > b[bb + "_haut"] and rs > self.p["rsi_haut"] and b.Close > b.vwap and self.reg["risque"]["vente_a_decouvert"]:
             self.trades_jour += 1
             return Ordre(-1, b.Close + self.p["stop_atr"] * b.atr, objectif=b.vwap, motif="excès haussier")
         return None
@@ -127,11 +129,12 @@ class Adaptative(Strategie):
         sens = 1 if r == "hausse" else -1
         if sens < 0 and not self.reg["risque"]["vente_a_decouvert"]:
             return None
+        cr, cl = col_ema(self.ema_p["rapide"]), col_ema(self.ema_p["lente"])
         if pos is not None:
-            return "sortie" if sens * (b.Close - b.ema_l) < 0 else None      # la tendance casse : on sort
+            return "sortie" if sens * (b.Close - b[cl]) < 0 else None         # la tendance casse : on sort
         if self.trades_jour >= self.ema_p["max_trades_jour"]:
             return None
-        if sens * (b.Close - b.vwap) > 0 and sens * (b.ema_r - b.ema_l) > 0:
+        if sens * (b.Close - b.vwap) > 0 and sens * (b[cr] - b[cl]) > 0:
             self.trades_jour += 1
             return Ordre(sens, b.Close - sens * self.ema_p["stop_atr"] * b.atr, motif=f"suivi de tendance ({r})")
         return None
@@ -140,5 +143,28 @@ class Adaptative(Strategie):
 TOUTES = [CassureRange, CroisementEMA, RetourMoyenne, Adaptative]
 
 
+class Variante:
+    """Une stratégie à simuler : une stratégie de base avec, éventuellement, d'autres réglages."""
+
+    def __init__(self, cls, reg, cle=None, nom=None, description=None):
+        self.cls, self.reg, self.base = cls, reg, cls.cle
+        self.cle, self.nom = cle or cls.cle, nom or cls.nom
+        self.famille, self.description = cls.famille, description or cls.description
+
+    def creer(self, minutes_barre):
+        return self.cls(self.reg, minutes_barre)
+
+
 def actives(reg):
-    return [S for S in TOUTES if reg["strategies"].get(S.cle, {}).get("actif", True)]
+    """Stratégies de base actives, puis leurs variantes (réglage "variantes")."""
+    from .reglages import fusion
+    par_cle = {S.cle: S for S in TOUTES}
+    out = [Variante(S, reg) for S in TOUTES if reg["strategies"].get(S.cle, {}).get("actif", True)]
+    for v in reg.get("variantes", []):
+        S = par_cle.get(v.get("base"))
+        if S is None or not v.get("actif", True):
+            continue
+        r = fusion(reg, {"strategies": {S.cle: v.get("strategie", {})}, "risque": v.get("risque", {}),
+                         "regime": v.get("regime", {})})
+        out.append(Variante(S, r, v["cle"], v["nom"], v.get("description")))
+    return out
