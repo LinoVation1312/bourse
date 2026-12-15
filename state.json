@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797318125.251687,
-   "title": "❗ UK UNEMPLOYMENT RATE ACTUAL 4.7% (FORECAST 4.6%, PREVIOUS 4.6%) $MACRO|FJ",
-   "ts": 1797318045.0,
-   "url": "https://t.me/FinancialJuice/153485"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797319194.855121,
@@ -979,6 +970,15 @@
    "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
    "ts": 1797346801.0,
    "url": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797349766.614426,
+   "title": "Bgin Blockchain tumbles 20%, giving back part of its monthly gain",
+   "ts": 1797349380.0,
+   "url": "https://seekingalpha.com/news/4682731-bgin-blockchain-tumbles-20-percent-giving-back-part-of-its-monthly-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1224,7 +1224,6 @@
   "6c293556043d": 1797316008.460261,
   "6ca7b3516e6f": 1797267230.382961,
   "6cceb5dccaa8": 1797022135.80063,
-  "6cd034b96ece": 1797004065.973597,
   "6d13aa0ba1ce": 1797014594.73968,
   "6d36622fa1cf": 1797349300.172591,
   "6dba36437121": 1797274010.689325,
@@ -1471,6 +1470,7 @@
   "f361c6e33fee": 1797283184.295357,
   "f38f263e9877": 1797004966.954673,
   "f3bd282c1916": 1797266854.120751,
+  "f3eb4cb14926": 1797349766.614426,
   "f4d42d0b3536": 1797255708.009336,
   "f5407c41c464": 1797021277.722789,
   "f56ec4cad94d": 1797321126.059024,
@@ -4913,25 +4913,6 @@
     "services",
     "signs",
     "west"
-   ]
-  },
-  "6cd034b96ece": {
-   "t": 1797004065.973597,
-   "tk": null,
-   "w": [
-    "dives",
-    "end",
-    "fed",
-    "hawkish",
-    "market",
-    "nvidia",
-    "review",
-    "spacex",
-    "talks",
-    "tesla",
-    "tumbles",
-    "weekly",
-    "woes"
    ]
   },
   "6d13aa0ba1ce": {
@@ -8500,6 +8481,21 @@
     "quantum",
     "rebounding",
     "stretch"
+   ]
+  },
+  "f3eb4cb14926": {
+   "t": 1797349766.614426,
+   "tk": null,
+   "w": [
+    "20",
+    "back",
+    "bgin",
+    "blockchain",
+    "gain",
+    "giving",
+    "monthly",
+    "part",
+    "tumbles"
    ]
   },
   "f4d42d0b3536": {
