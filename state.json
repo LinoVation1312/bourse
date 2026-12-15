@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797270110.145981,
-   "title": "Microsoft: Confirmed that the issue affecting multiple Microsoft 365 services due to an Azure DNS networking issue in West Europe has been resolved. $MSFT|FJ",
-   "ts": 1797269936.0,
-   "url": "https://t.me/FinancialJuice/153262"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "Yahoo Finance",
    "t": 1797270560.094476,
@@ -979,6 +970,15 @@
    "title": "INFQ Stock Heads For Best Month Since August: Rosenblatt Sees 88% Upside For Infleqtion As Quantum Roadmap Drives Growth",
    "ts": 1797315180.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWtZMVIxeE05SzBDdmd3dXN5N01RWHZJMnlIcVBpQXJ5RGJYZjNWb0U3SWpjbUU3SlQ4bGNVYVFzVEpwMGFHVGFIREI5TkxxSnBtMzIya1ZnU05TejQwMF9KT01mSFZPbDhTbHVzNHpmaEx4RTZfenYydkhVLW4tbUZSa3ZBQmFYR21ZWlNsTmZhakRrMFlz?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797318125.251687,
+   "title": "❗ UK UNEMPLOYMENT RATE ACTUAL 4.7% (FORECAST 4.6%, PREVIOUS 4.6%) $MACRO|FJ",
+   "ts": 1797318045.0,
+   "url": "https://t.me/FinancialJuice/153485"
   }
  ],
  "journal": [],
@@ -1305,7 +1305,6 @@
   "89a196171ca6": 1797268490.150882,
   "8adad557570c": 1796976293.29917,
   "8b7b60ec318a": 1797000914.559362,
-  "8b9102799894": 1796972426.019355,
   "8d9561e3e791": 1797002994.731481,
   "8dd26e6fb1ed": 1797016217.495535,
   "8e06f56907eb": 1797254270.844932,
@@ -1386,6 +1385,7 @@
   "b3e16960bb68": 1796997659.733308,
   "b4a6ad587c68": 1797014594.73968,
   "b4ef701be0ca": 1796989513.55525,
+  "b52c3185b0da": 1797318125.251687,
   "b56849fa679e": 1797008235.763645,
   "b56b14f98946": 1796991688.622074,
   "b68b6a1fc000": 1797002281.636215,
@@ -1463,7 +1463,6 @@
   "d976cd50060d": 1797271618.727878,
   "d9d79ae05290": 1797254270.844932,
   "da7d8251e9f8": 1796982539.633504,
-  "dbc6074ab36c": 1796972426.019355,
   "dbc60b2efea1": 1797245103.988171,
   "dbe2f7ef12f7": 1797261394.742656,
   "dbe8bcb3d462": 1797004966.954673,
@@ -1556,7 +1555,6 @@
   "ff48090982aa": 1797250972.787436,
   "ff5c9c0dad92": 1797283184.295357,
   "ffbef8f0046b": 1796975725.599757,
-  "ffcbcf4ba688": 1796972426.019355,
   "fff4da9c33df": 1797006728.523109
  },
  "news_sigs": {
@@ -6224,23 +6222,6 @@
     "take"
    ]
   },
-  "8b9102799894": {
-   "t": 1796972426.019355,
-   "tk": null,
-   "w": [
-    "20",
-    "770",
-    "9",
-    "listing",
-    "nearly",
-    "nse",
-    "powers",
-    "premium",
-    "rally",
-    "tmc",
-    "transformers"
-   ]
-  },
   "8d9561e3e791": {
    "t": 1797002994.731481,
    "tk": null,
@@ -7370,6 +7351,21 @@
     "viridien"
    ]
   },
+  "b52c3185b0da": {
+   "t": 1797318125.251687,
+   "tk": null,
+   "w": [
+    "4",
+    "6",
+    "7",
+    "actual",
+    "forecast",
+    "macro",
+    "previous",
+    "rate",
+    "unemployment"
+   ]
+  },
   "b56849fa679e": {
    "t": 1797008235.763645,
    "tk": null,
@@ -8479,22 +8475,6 @@
     "spacex",
     "talks",
     "tesla"
-   ]
-  },
-  "dbc6074ab36c": {
-   "t": 1796972426.019355,
-   "tk": null,
-   "w": [
-    "37",
-    "alpha",
-    "amr",
-    "cash",
-    "could",
-    "flow",
-    "metallurgical",
-    "outlook",
-    "overvalued",
-    "resources"
    ]
   },
   "dbc60b2efea1": {
@@ -9788,20 +9768,6 @@
     "three",
     "volume",
     "zooms"
-   ]
-  },
-  "ffcbcf4ba688": {
-   "t": 1796972426.019355,
-   "tk": null,
-   "w": [
-    "46",
-    "48",
-    "50",
-    "cpi",
-    "healthcare",
-    "hold",
-    "picks",
-    "slide"
    ]
   },
   "fff4da9c33df": {
