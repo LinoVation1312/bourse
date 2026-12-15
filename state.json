@@ -265,15 +265,6 @@
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797282659.038321,
-   "title": "S. KOREAN EXPORT PRICE YOY ACTUAL 30.7% (FORECAST -, PREVIOUS 36.7% ,REVISION 37.3%) $MACRO|FJ",
-   "ts": 1797282034.0,
-   "url": "https://t.me/FinancialJuice/153322"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797282659.038321,
    "title": "S. KOREAN IMPORT PRICE YOY ACTUAL 6.8% (FORECAST -, PREVIOUS 13.5% ,REVISION 14.0%) $MACRO|FJ",
    "ts": 1797282032.0,
    "url": "https://t.me/FinancialJuice/153321"
@@ -979,6 +970,15 @@
    "title": "Partners Group chute après un coup de griffe de Grizzly Research",
    "ts": 1797334260.0,
    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxONWNYNHFlT1c4eEpFa1REUHVsOXQ4MXBRWHZCbUNJZktYRDBXX3VXR2lZdTVWRGNPU21iWXpKSXEyLTB6UTJVVWlBcmpPX1ZETzdDVnc0MDIxMzZtU0M3MUJfNmN3bkJoMldmeVZhdEZPZXdqQmtPQkE4a3owS1FzMG1YbUViVDhmMWhfZmZMbFgtTkdubU9ka3RnREJOSXp6V2NnWG1RaFBVak0xNVhvMGRISGlBQk9IWHJiUDhDZTR4MFpKVFJzRWJfYndNc1JGb1Q4NTFjQTZSNDRhY1FrSVpJWmNYdUFicmNMZUVlWjdmaGZoVlhDbHJCamYzU3Mzb2JtVHZVNHZPek83MDd5STJyZ2djMXhlZHJoXw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797338386.042256,
+   "title": "How UK EV Tariffs Will Impact Geely Stock Investors",
+   "ts": 1797336785.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQmU2N2p0MG5RUG4tTUs3QlpoQ3lMODBqY2gwS1JWVFFURHQzTDJDdG1BbVRYMTg2eWVZcHNoeXlMbTdUS3VqWjNzUUdwU0lVbGFDV1pYd0EzNE42YUltWkMtTTBJdjJzY1AwU2VIMTVWUldSbVM2cXRyc2VvNmVuU2w1cE1INGZaUmk4ajBXVTE2Z05Qc3c?oc=5"
   }
  ],
  "journal": [],
@@ -1081,7 +1081,6 @@
   "20e157543df0": 1796997659.733308,
   "211ce6e43a7c": 1797265138.193831,
   "214099b2f1d0": 1797280496.009497,
-  "2176385d17b3": 1796992718.225479,
   "2227172a6ffb": 1796994911.835534,
   "22bc54b3de03": 1797262156.21773,
   "22c7187b53bf": 1797004966.954673,
@@ -1184,7 +1183,6 @@
   "51db4649d358": 1797317336.718658,
   "52c8ff3105cb": 1797270110.145981,
   "53bb050d7a52": 1797282659.038321,
-  "551addd235a4": 1796992718.225479,
   "55ab746ff770": 1797266415.527248,
   "56f83f6bb623": 1797266415.527248,
   "577143d65d95": 1797254270.844932,
@@ -1192,7 +1190,6 @@
   "586005c23d21": 1797017296.936412,
   "596cd3b4d855": 1797316008.460261,
   "59f98484c658": 1797019131.575156,
-  "5aeae73586c0": 1796992718.225479,
   "5b3488e80247": 1797278071.886498,
   "5c891279ec5e": 1797005953.932264,
   "5cd529f6fd71": 1797025702.176643,
@@ -1320,7 +1317,6 @@
   "96ce72507f00": 1797265881.224548,
   "97d940da6510": 1797322810.6373,
   "97e94e927724": 1797316008.460261,
-  "987bdb7d0119": 1796992718.225479,
   "99d9aa1f9e19": 1797275751.299435,
   "99f61c52cb2c": 1797316008.460261,
   "9a07c4383909": 1797013118.568981,
@@ -1351,6 +1347,7 @@
   "abc5392514dc": 1797240460.387053,
   "ac7bc1430353": 1796994911.835534,
   "ad7318c459a7": 1797023846.952384,
+  "adba817800fc": 1797338386.042256,
   "af8d269f9ead": 1797254270.844932,
   "afefdafb5f09": 1797004497.39046,
   "b0f3f020f8dd": 1797013118.568981,
@@ -2588,24 +2585,6 @@
     "rejection",
     "vanda",
     "vnda"
-   ]
-  },
-  "2176385d17b3": {
-   "t": 1796992718.225479,
-   "tk": null,
-   "w": [
-    "2026",
-    "40",
-    "augmente",
-    "directeur",
-    "européen",
-    "fabricant",
-    "général",
-    "mbda",
-    "missiles",
-    "production",
-    "selon",
-    "son"
    ]
   },
   "2227172a6ffb": {
@@ -4271,28 +4250,6 @@
     "software"
    ]
   },
-  "551addd235a4": {
-   "t": 1796992718.225479,
-   "tk": null,
-   "w": [
-    "1",
-    "2",
-    "3",
-    "586",
-    "blames",
-    "calls",
-    "dow",
-    "fed",
-    "insane",
-    "plunges",
-    "points",
-    "policy",
-    "rate",
-    "trillion",
-    "trump",
-    "wipeout"
-   ]
-  },
   "55ab746ff770": {
    "t": 1797266415.527248,
    "tk": null,
@@ -4416,30 +4373,6 @@
     "next",
     "rally",
     "week",
-    "year"
-   ]
-  },
-  "5aeae73586c0": {
-   "t": 1796992718.225479,
-   "tk": null,
-   "w": [
-    "02",
-    "2026",
-    "2027",
-    "2028",
-    "25",
-    "30",
-    "40",
-    "43",
-    "6",
-    "62",
-    "63",
-    "7",
-    "average",
-    "mortgage",
-    "poll",
-    "rate",
-    "respectively",
     "year"
    ]
   },
@@ -6431,20 +6364,6 @@
     "ricard"
    ]
   },
-  "987bdb7d0119": {
-   "t": 1796992718.225479,
-   "tk": null,
-   "w": [
-    "behind",
-    "blackrock",
-    "buyers",
-    "not",
-    "panic",
-    "sees",
-    "selloff",
-    "strike"
-   ]
-  },
   "99d9aa1f9e19": {
    "t": 1797275751.299435,
    "tk": null,
@@ -6838,6 +6757,18 @@
     "stakes",
     "talks",
     "venezuelan"
+   ]
+  },
+  "adba817800fc": {
+   "t": 1797338386.042256,
+   "tk": null,
+   "w": [
+    "geely",
+    "how",
+    "impact",
+    "investors",
+    "tariffs",
+    "will"
    ]
   },
   "af8d269f9ead": {
