@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Beinsure",
-   "t": 1797339531.195931,
-   "title": "Sequoia Capital raises billions for Stripe fund at a $159 bn valuation",
-   "ts": 1797339457.0,
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0QWIwcGJ0aW9uT3NrUjRZNlA0cHpmYVZVUXROQl9pT0dhcXBkRGttMVpQMGo1ZWFzTm1wUTgwMDdfZ1BzbzRMeXNCQ3JHZUdJeWpEbXZ3Y25hR2d5UXF3TXBTeXNBV2tHQlBVbktSNGdNWWVaX3g5alFmbEZwd1E?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797339531.195931,
-   "title": "Oracle Just Fell 60%, Worse Than the S&P 500 Did in 2008. Retiring in 2027 Means You Can’t Wait That Out",
-   "ts": 1797338332.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ0ZZeHlDVkUzczVOUVNGWUdRZzJrV1JDQVpXbHJwY0k1MDVzTVIyeEtkdkZqQnNwOEFOWGRtempMWmo3X1FrcktEWUlQS1IxQ2lsWE94UHZoSVBydGpXdFl0NGZIMlJ0NVFPSmVDMm0yUTNsVi00aEkxTFVMVU9mOXZvS2VzLUNXNmRoZ0U5MDBaMmQ1?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Reuters",
    "t": 1797340542.105903,
@@ -979,6 +961,24 @@
    "title": "Oracle pops 10% as analysts applaud earnings momentum",
    "ts": 1797359416.0,
    "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html"
+  },
+  {
+   "kind": "pos",
+   "score": 7,
+   "src": "Stocks Down Under",
+   "t": 1797360429.204701,
+   "title": "Cloudflare (NYSE:NET) Stock Surges 11.5% After Securing $8.6 Billion AI Infrastructure Deal",
+   "ts": 1797359528.0,
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9COC16d0k5aE1NZVhKbmtPOUY2MWUxSUsxS3d2VTNHN3VsMjV5OG55bFdFbDU0Rm5JS0FoaUhxM2p6bVNZek1KUkdGWW5KSWhvbGhzMHh3R0JJUHNIZ29wU1ZZMWRjX0FsVExSUTdVZ0tack0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Coinpaper",
+   "t": 1797360429.204701,
+   "title": "Microsoft Stock Trades at 21x Forward Earnings: Why JPMorgan Thinks MSFT Is Cheap",
+   "ts": 1797359800.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdWtyUDRYaXZzU2ZyaG9aNlN5emMzWUZPVjBaQW1ZWjFINnNRZ1ptQnZ0VHFwV25EbDM2OW5PSlJRVFVSNENmXzJScXU1U1BkamVBRm5EVC1Hem1Rbmh1MHlMQzVtSkdpZmFFM0VKb19CODY0UzBwMWNnZzVDM2swUUdfaEdlYXZYREtYeUxFTGJpeTVCWTdKNXlCSU1RQnpsampXa1dFU0RHRVhuOUE?oc=5"
   }
  ],
  "journal": [],
@@ -1090,7 +1090,6 @@
   "23248f44fafa": 1797323718.919984,
   "23aa6fce0134": 1797353950.365093,
   "23bc4b08a459": 1797272466.321692,
-  "2481a39cf684": 1797014594.73968,
   "2496d3718398": 1797241911.885164,
   "253d36866966": 1797346541.752583,
   "2606930ed485": 1797268490.150882,
@@ -1169,7 +1168,6 @@
   "4ab4b1222618": 1797266854.120751,
   "4cc3abf8b6ea": 1797015040.578243,
   "4d449c587d30": 1797334549.551329,
-  "4e6cca4ac7c5": 1797014594.73968,
   "4e8633d1afd5": 1797020100.104741,
   "4f2b826ee911": 1797235135.102801,
   "4f67be0ac6f2": 1797324932.404934,
@@ -1226,7 +1224,6 @@
   "6c293556043d": 1797316008.460261,
   "6ca7b3516e6f": 1797267230.382961,
   "6cceb5dccaa8": 1797022135.80063,
-  "6d13aa0ba1ce": 1797014594.73968,
   "6d36622fa1cf": 1797349300.172591,
   "6dba36437121": 1797274010.689325,
   "6e27e72cf614": 1797337329.37045,
@@ -1260,6 +1257,7 @@
   "7f66fcfcd8cc": 1797252022.212932,
   "7f6c628ae306": 1797017296.936412,
   "7ff11ca4a298": 1797358784.112149,
+  "805157c8c34c": 1797360429.204701,
   "80ac55538e09": 1797344231.284145,
   "80e145a8a57c": 1797236543.491375,
   "8309f79dddf8": 1797331115.491095,
@@ -1294,7 +1292,6 @@
   "94239ce8e54b": 1797280972.594945,
   "949557625e69": 1797330447.7898,
   "95954a49aa91": 1797266854.120751,
-  "95e804f84cc6": 1797014594.73968,
   "966763c7c460": 1797357221.541666,
   "967ddab9886f": 1797316008.460261,
   "968e8de799a1": 1797287045.336532,
@@ -1348,7 +1345,6 @@
   "b2f51eb2273e": 1797266854.120751,
   "b33435ec1a65": 1797228455.460941,
   "b39da67de53a": 1797359715.377354,
-  "b4a6ad587c68": 1797014594.73968,
   "b52c3185b0da": 1797318125.251687,
   "b6475269c185": 1797344231.284145,
   "b6f0074f89a5": 1797246946.368636,
@@ -1455,6 +1451,7 @@
   "eed021a00da2": 1797254270.844932,
   "f1993759ab87": 1797017882.91242,
   "f203b27552c7": 1797324932.404934,
+  "f224f1e37e35": 1797360429.204701,
   "f2389edb4712": 1797252800.174967,
   "f253bf20e4d5": 1797260014.847268,
   "f2d980b93866": 1797238127.261734,
@@ -2722,24 +2719,6 @@
     "whatsapp"
    ]
   },
-  "2481a39cf684": {
-   "t": 1797014594.73968,
-   "tk": null,
-   "w": [
-    "335",
-    "40",
-    "amende",
-    "bourse",
-    "junior",
-    "largement",
-    "lourde",
-    "pesée",
-    "rate",
-    "tafa",
-    "ufc",
-    "écope"
-   ]
-  },
   "2496d3718398": {
    "t": 1797241911.885164,
    "tk": null,
@@ -4003,22 +3982,6 @@
     "oracle"
    ]
   },
-  "4e6cca4ac7c5": {
-   "t": 1797014594.73968,
-   "tk": null,
-   "w": [
-    "11",
-    "20",
-    "38",
-    "broadcom",
-    "cfo",
-    "day",
-    "guides",
-    "nvidia",
-    "pays",
-    "stint"
-   ]
-  },
   "4e8633d1afd5": {
    "t": 1797020100.104741,
    "tk": null,
@@ -4977,21 +4940,6 @@
     "west"
    ]
   },
-  "6d13aa0ba1ce": {
-   "t": 1797014594.73968,
-   "tk": null,
-   "w": [
-    "18",
-    "answer",
-    "dec",
-    "hold",
-    "nvda",
-    "nvidia",
-    "preservation",
-    "seeks",
-    "senator"
-   ]
-  },
   "6d36622fa1cf": {
    "t": 1797349300.172591,
    "tk": null,
@@ -5532,6 +5480,24 @@
     "run",
     "warrants",
     "year"
+   ]
+  },
+  "805157c8c34c": {
+   "t": 1797360429.204701,
+   "tk": null,
+   "w": [
+    "11",
+    "5",
+    "6",
+    "8",
+    "billion",
+    "cloudflare",
+    "deal",
+    "infrastructure",
+    "net",
+    "nyse",
+    "securing",
+    "surges"
    ]
   },
   "80ac55538e09": {
@@ -6079,25 +6045,6 @@
     "publicité",
     "sanctionne",
     "écope"
-   ]
-  },
-  "95e804f84cc6": {
-   "t": 1797014594.73968,
-   "tk": null,
-   "w": [
-    "1",
-    "2027",
-    "artificial",
-    "buy",
-    "could",
-    "elon",
-    "intelligence",
-    "musk",
-    "one",
-    "only",
-    "spacex",
-    "tesla",
-    "would"
    ]
   },
   "966763c7c460": {
@@ -6825,20 +6772,6 @@
     "nears",
     "rally",
     "ulcerative"
-   ]
-  },
-  "b4a6ad587c68": {
-   "t": 1797014594.73968,
-   "tk": null,
-   "w": [
-    "90",
-    "entry",
-    "eyes",
-    "fresh",
-    "rally",
-    "shipping",
-    "support",
-    "tests"
    ]
   },
   "b52c3185b0da": {
@@ -8379,6 +8312,22 @@
     "nymex",
     "settle",
     "wti"
+   ]
+  },
+  "f224f1e37e35": {
+   "t": 1797360429.204701,
+   "tk": null,
+   "w": [
+    "21x",
+    "cheap",
+    "earnings",
+    "forward",
+    "jpmorgan",
+    "microsoft",
+    "msft",
+    "thinks",
+    "trades",
+    "why"
    ]
   },
   "f2389edb4712": {
