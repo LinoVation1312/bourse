@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797353950.365093,
-   "title": "The Fed’s Next Rate Hikes Could Hit These 3 Financial Stocks Especially Hard",
-   "ts": 1797353100.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbmY0aVk5c2MzNEpGZGx3aFdoT2RNWGhTeUhUdWkzaXkzQ3lfTlhIUklkX3pxSUI4aWFCTnBueUdVbjl1RHFWNkd6dnlyVUxoTlY4dG1yYWhreFRVeVc1Rm9aR0N4cS1vZHpQVkMtb0lyOW5QUDRYMDJ6b0pyQnlSUWZoam9JLWl4T1ZWaHVFN2dsdFhQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797353950.365093,
-   "title": "Buying Tesla “Would’ve Cut Their Earnings per Share Next Year by 60%,” per Jim Chanos. SpaceX Holders Got Lucky",
-   "ts": 1797352893.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEgzZzIzMFZRRkxsakVhXzZmRnVKVzEySEJ3N0lyd1UzTG9wV0lrcXhSSG15eDZFR0ZXNllGcHU3T1J2eGl5ay02TFl6b0FSbjdSX2pvb3k2ZUEycHBQYVdQUXRvR19RZ29VZjdlN0g3TktUeXdhclFySHZ3UnFGdFNpcTJscUFqNHFURERQYk9EMFdsWC1IVg?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1797353950.365093,
@@ -979,6 +961,24 @@
    "title": "Nvidia has lost $2.9 trillion in market value as shares fall 50% from record",
    "ts": 1797370556.0,
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLURWS3htNHBIN2lmUXdSZ1BSci1xTW5uV0RHQ2E5eWJjSHZ3NE03WEI5Z2VTNkNiM1I2RVBldV9JNGN5SHV4WFBmaXNlV044WVdCWFFoVFNIcERicFpzdUdlSE5XV3BpWlVjVDVoUkxxU2QxQkFqajM0Vms0MmlxT1ZsbEZ0S0xOVDFwbUZtTGE0V0hYX1JSTVBPYk5YNUdqb1k1UjB3VFZtblNNaVJUSl81ajFjRkFadDItNlh6cEFzbUUtOEI4alZ1c05QRWswaEY0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "BusinessWire",
+   "t": 1797371708.297382,
+   "title": "HomeTrust Bancshares, Inc. and Blue Ridge Bankshares, Inc. Announce Receipt of Shareholder and Regulatory Approvals for Proposed Merger and Appointment of Two New Directors",
+   "ts": 1797370200.0,
+   "url": "http://www.businesswire.com/news/home/20261215137893/en/HomeTrust-Bancshares-Inc.-and-Blue-Ridge-Bankshares-Inc.-Announce-Receipt-of-Shareholder-and-Regulatory-Approvals-for-Proposed-Merger-and-Appointment-of-Two-New-Directors/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investor's Business Daily",
+   "t": 1797371708.297382,
+   "title": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
+   "ts": 1797371340.0,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeDc2V3VYbk9OLWNVM2V5UXJsWnUzWkZKMWpwZ1lkblZsVG4wamMzT0ZkbHZsQjRwOTd4NFJ3ZVJ6V3RVNmNEMzNLOWFBM25naGFrUHBSTURrZ2RNN0ZZeVZrdnRWNEY3UUpYTGhmM293LUoxV0ZfMEpVazlvU3BMZjBjT0c5ZmlaQjlxYWJsZDQ1eWxfU3BYVTVGRndaVFJ4MlhFcmdtN2FhTmd6SHhWNEszVWVUeGpkaWJFZEluekxkdWhtVnZZ?oc=5"
   }
  ],
  "journal": [],
@@ -1013,6 +1013,7 @@
   "00b066855c2d": 1797230444.696553,
   "00d4dedc96ce": 1797344231.284145,
   "00d4fdf247c1": 1797275751.299435,
+  "0121cd9b6230": 1797371708.297382,
   "015f361793b2": 1797316008.460261,
   "01a6182469fc": 1797255708.009336,
   "01dbd04e2279": 1797230444.696553,
@@ -1034,6 +1035,7 @@
   "0b663a33deef": 1797354791.953533,
   "0b850aaaa75c": 1797235135.102801,
   "0bee0614752e": 1797265881.224548,
+  "0c5406b5b9ea": 1797371708.297382,
   "0d48d432a2e8": 1797344995.444314,
   "0d84a8878812": 1797272466.321692,
   "0d968569b348": 1797284296.441264,
@@ -1569,6 +1571,22 @@
     "withdrawal"
    ]
   },
+  "0121cd9b6230": {
+   "t": 1797371708.297382,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "cloudflare",
+    "dow",
+    "futures",
+    "hit",
+    "jones",
+    "lows",
+    "nvidia",
+    "rise",
+    "spacex"
+   ]
+  },
   "015f361793b2": {
    "t": 1797316008.460261,
    "tk": null,
@@ -1876,6 +1894,27 @@
     "sellas",
     "show",
     "sls"
+   ]
+  },
+  "0c5406b5b9ea": {
+   "t": 1797371708.297382,
+   "tk": null,
+   "w": [
+    "announce",
+    "appointment",
+    "approvals",
+    "bancshares",
+    "bankshares",
+    "blue",
+    "directors",
+    "hometrust",
+    "merger",
+    "proposed",
+    "receipt",
+    "regulatory",
+    "ridge",
+    "shareholder",
+    "two"
    ]
   },
   "0d48d432a2e8": {
