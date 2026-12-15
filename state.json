@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "The Motley Fool",
-   "t": 1797347956.777154,
-   "title": "Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving.",
-   "ts": 1797346802.0,
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOHJOMlBzbEdpNkVIWHpHbFZwUWNPZjAwenc3ejVlaExIRTQ2Y1JfY1MzckgzdWI5bE95REpLcElHT1pQY2xDZzUwcGQzMXJST2VLVFU1UG9udWllWG9uaHQycXA4RzdkalBDMFVfNlVHNHVjdUdfeFFQaWluUmxjZ1VMdjJUM1pFdHhtWXd6RzZVZDBDQUpBekItYndZblByTHVjYVdXcWY4NDVfUnlQQnNra2Ntby15RDFwN2ZpRk5LU2djRW9FOE95Zm0yWTRleUtwU0xualFHTkk3bC1CcmhyVjNIaEI5R0taQzBHSlZjUzlscEww?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797347956.777154,
-   "title": "Oracle Just Delivered Great News for Nvidia",
-   "ts": 1797346202.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeDVrdWhvZEFmTmMyd1BjY0xfZ3ZZZ1MzcFczeTdlMUViRERSbFZPVmZSNW9ULVQ0TGNZRWk0bUM5bW5IVGVXWHdNRW9LNVVIRnB4aFRTbWlJcm5vYm5wRXlNX01uWmlPYzU3TDdhWEJLZkVLeUFwN3RjWWtjSk1XZDJhR1owQUVaRjdxVEkycnVrZElndlllcFZ4VWJVQQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Investor's Business Daily",
    "t": 1797349300.172591,
@@ -979,6 +961,24 @@
    "title": "Fed's Williams: Don't think Fed is behind the curve in cooling inflation to target|FJ",
    "ts": 1797364860.0,
    "url": "https://t.me/FinancialJuice/153674"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1797366428.26299,
+   "title": "BoC's Gov. Macklem: Falling oil prices take some risk out of inflation|FJ",
+   "ts": 1797365836.0,
+   "url": "https://t.me/FinancialJuice/153686"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "International Business Times",
+   "t": 1797366428.26299,
+   "title": "New York Fed's John Williams signals more rate hikes may be needed next year as inflation remains stubborn",
+   "ts": 1797366176.0,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObXZJN0ZiOVBRUllPLXVvaGhENVJvNFdsdDBTLTR6TnZ6bE5YazBCRlN4ZWdZZTFVWkdpWTdOWVNYVTVBREJKc194UjRob1NQUWt2ZmxVaDdUMk9XUnp2Z2hWLVRiTnJUd1pFSE4wclBmdVp6YWk1cW03Mmw3ZGtOc1ZralQ4aHdhQlc4?oc=5"
   }
  ],
  "journal": [],
@@ -1028,7 +1028,6 @@
   "07ec46c3d670": 1797241343.508171,
   "08a273c2ebbd": 1797245926.14209,
   "0a3237926d32": 1797344231.284145,
-  "0a44f2e6a464": 1797020100.104741,
   "0a6aa12b5c44": 1797264177.984787,
   "0a8fe853a10d": 1797322810.6373,
   "0a9982765e26": 1797270560.094476,
@@ -1041,11 +1040,9 @@
   "0d84a8878812": 1797272466.321692,
   "0d968569b348": 1797284296.441264,
   "0d9ae0a9f60a": 1797324421.428348,
-  "0e526e30791b": 1797020100.104741,
   "0e7568600b50": 1797334549.551329,
   "0ee19e5da285": 1797327275.802808,
   "0f35bfe16f1e": 1797316008.460261,
-  "0fefd52c2e28": 1797020100.104741,
   "0ff74bb1679a": 1797283184.295357,
   "10958d514d83": 1797350204.562104,
   "1137579cf7cb": 1797252022.212932,
@@ -1169,7 +1166,6 @@
   "4ab4b1222618": 1797266854.120751,
   "4c32006004e0": 1797362115.777812,
   "4d449c587d30": 1797334549.551329,
-  "4e8633d1afd5": 1797020100.104741,
   "4f2b826ee911": 1797235135.102801,
   "4f67be0ac6f2": 1797324932.404934,
   "4f84c7a9b190": 1797362115.777812,
@@ -1326,6 +1322,7 @@
   "aac9bfa6f91b": 1797359715.377354,
   "ab17df2d1ccf": 1797359715.377354,
   "abc5392514dc": 1797240460.387053,
+  "ac75ed9d86ac": 1797366428.26299,
   "acb2f782d39e": 1797362648.233133,
   "ad7318c459a7": 1797023846.952384,
   "adba817800fc": 1797338386.042256,
@@ -1386,7 +1383,6 @@
   "c90977b397f6": 1797264177.984787,
   "c95cacf3e4d7": 1797316008.460261,
   "ca44c53a36f3": 1797346541.752583,
-  "ca5cf14836a4": 1797020100.104741,
   "cbc085980b12": 1797255065.701256,
   "cc9f30d53acf": 1797023846.952384,
   "cd7fd3474031": 1797264177.984787,
@@ -1405,6 +1401,7 @@
   "d2914fc780ed": 1797270560.094476,
   "d2ff5a6925f2": 1797316008.460261,
   "d38f0eb517c9": 1797239443.561615,
+  "d4f0b4a3f382": 1797366428.26299,
   "d66b81b1f04a": 1797239443.561615,
   "d6bccc2f8efe": 1797341288.098589,
   "d7b8735130f8": 1797343225.546102,
@@ -1421,15 +1418,12 @@
   "dd55eeba2110": 1797249168.442481,
   "dd8467033a7f": 1797355397.791778,
   "de2bca34f24f": 1797238127.261734,
-  "de7a67c2ddeb": 1797020770.469892,
   "dec5ea103b46": 1797358784.112149,
   "def76274dfb0": 1797249555.880839,
   "df78e90836ce": 1797282659.038321,
-  "df968f576349": 1797020100.104741,
   "dfd39e644adf": 1797021277.722789,
   "dfe9d9c1c304": 1797325498.304015,
   "e10661626262": 1797021277.722789,
-  "e125a2819119": 1797020100.104741,
   "e14c6c3e1c83": 1797360959.83045,
   "e21a725a200e": 1797259527.598116,
   "e2293d9ce1de": 1797261394.742656,
@@ -1441,6 +1435,7 @@
   "e636a13ed6b8": 1797267230.382961,
   "e72a3bf42424": 1797326497.789983,
   "e7899dc50c83": 1797364401.516092,
+  "e839ae4cceaf": 1797366428.26299,
   "e867c873fe27": 1797263709.294262,
   "e874d8190372": 1797281434.690447,
   "e8e63df0d056": 1797255065.701256,
@@ -1808,19 +1803,6 @@
     "wrong"
    ]
   },
-  "0a44f2e6a464": {
-   "t": 1797020100.104741,
-   "tk": null,
-   "w": [
-    "2027",
-    "bondit",
-    "fait",
-    "favoris",
-    "jpmorgan",
-    "meta",
-    "ses"
-   ]
-  },
   "0a8fe853a10d": {
    "t": 1797322810.6373,
    "tk": null,
@@ -2000,19 +1982,6 @@
     "selloff"
    ]
   },
-  "0e526e30791b": {
-   "t": 1797020100.104741,
-   "tk": null,
-   "w": [
-    "10",
-    "billion",
-    "bills",
-    "buy",
-    "fed",
-    "management",
-    "reserve"
-   ]
-  },
   "0e7568600b50": {
    "t": 1797334549.551329,
    "tk": null,
@@ -2052,24 +2021,6 @@
     "oracle",
     "today",
     "unlock"
-   ]
-  },
-  "0fefd52c2e28": {
-   "t": 1797020100.104741,
-   "tk": "META",
-   "w": [
-    "2027",
-    "5",
-    "analyst",
-    "burn",
-    "expects",
-    "jpmorgan",
-    "mark",
-    "meta",
-    "peak",
-    "pick",
-    "soars",
-    "top"
    ]
   },
   "0ff74bb1679a": {
@@ -4002,21 +3953,6 @@
     "fresh",
     "headwinds",
     "oracle"
-   ]
-  },
-  "4e8633d1afd5": {
-   "t": 1797020100.104741,
-   "tk": null,
-   "w": [
-    "been",
-    "cook",
-    "enough",
-    "far",
-    "fed",
-    "have",
-    "hikes",
-    "not",
-    "rate"
    ]
   },
   "4f2b826ee911": {
@@ -6574,6 +6510,23 @@
     "will"
    ]
   },
+  "ac75ed9d86ac": {
+   "t": 1797366428.26299,
+   "tk": null,
+   "w": [
+    "boc",
+    "falling",
+    "gov",
+    "inflation",
+    "macklem",
+    "oil",
+    "out",
+    "prices",
+    "risk",
+    "some",
+    "take"
+   ]
+  },
   "acb2f782d39e": {
    "t": 1797362648.233133,
    "tk": null,
@@ -7414,22 +7367,6 @@
     "yielding"
    ]
   },
-  "ca5cf14836a4": {
-   "t": 1797020100.104741,
-   "tk": null,
-   "w": [
-    "11",
-    "bitdeer",
-    "btdr",
-    "crypto",
-    "group",
-    "nasdaq",
-    "sheds",
-    "soft",
-    "technologies",
-    "trading"
-   ]
-  },
   "cbc085980b12": {
    "t": 1797255065.701256,
    "tk": null,
@@ -7712,6 +7649,27 @@
     "side",
     "spending",
     "year"
+   ]
+  },
+  "d4f0b4a3f382": {
+   "t": 1797366428.26299,
+   "tk": null,
+   "w": [
+    "fed",
+    "hikes",
+    "inflation",
+    "john",
+    "may",
+    "more",
+    "needed",
+    "next",
+    "rate",
+    "remains",
+    "signals",
+    "stubborn",
+    "williams",
+    "year",
+    "york"
    ]
   },
   "d66b81b1f04a": {
@@ -8034,18 +7992,6 @@
     "oil",
     "overnight",
     "rise"
-   ]
-  },
-  "e125a2819119": {
-   "t": 1797020100.104741,
-   "tk": null,
-   "w": [
-    "20",
-    "2022",
-    "bitcoin",
-    "correction",
-    "repeat",
-    "threatens"
    ]
   },
   "e14c6c3e1c83": {
@@ -8811,7 +8757,7 @@
  "offset": 125508288,
  "positions": {},
  "sent": {
-  "flash|CSIQ": "2026-12-14T18:35:36+00:00",
+  "flash|CSIQ": "2026-12-15T20:27:08+00:00",
   "flash|GC=F": "2026-12-09T19:27:00+00:00",
   "flash|NVDA": "2026-12-10T15:39:38+00:00",
   "flash|QNC": "2026-12-15T16:09:43+00:00",
