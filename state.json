@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797324932.404934,
-   "title": "BofA Survey: Investor expectations of 'soft landing' rise to 59% from 50%; 4% see 'hard landing'|FJ",
-   "ts": 1797324791.0,
-   "url": "https://t.me/FinancialJuice/153504"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797324932.404934,
-   "title": "Europe indexes slip as investors brace for central bank interest rate decisions (EUR:USD)",
-   "ts": 1797324353.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYmNBdDR0TDdwMDdLR2NFb2lWd2R3SlhqeV9LTEpCckd2UWJuODlPYjRUVm1lOW15M1lKWGo3eUFaOU96ZjBDX3RJeG9zSldKY1psYWpSOFVaT2lpT2l3TjhRbE9UNHNmSGYtOWpsc1pKczhLZ0FXUXdXdmNqTFIwSW5kQ19PdFZlaEJhWThWbFkxbERZR1EtYzVSX0JYYkUxV0t0U1NsLVlzTlNaRk1ydlNXNENURHg4?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "www.marketscreener.com",
    "t": 1797326497.789983,
@@ -979,6 +961,24 @@
    "title": "Micron Rises 4% as Oracle’s Earnings Beat Revives AI Chip Trade Ahead of Its Dec. 17 Report",
    "ts": 1797353790.0,
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbGhKeWJ3Qldrd1FWNlpxTmpYdDAyaUE4SlpBOGxvR3BuT0NadFpJeFpMQVV4VmNHVVRwS1hScnNURzl3Vnp6dzBqbkdQTVlWaWlGMHZlb3htYnJCZnB5c1hQTWNYRjAyQkgxbVRtV3JpZ1VkNkdvT09SWDduYTAzU2ZITDNBY0xHNEpiclhRQjY2QTN4cTlERXBRUXV2M2Z0eGhRMlA1dFNVRWFvelp3SHdUcHRyblpMQUZ0UWVYUmlhSVFWQ2oyWUhpNHN3YlgtOWF4dXk2SXhGTHVKb2E0elluc09zRTdaNU9n?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "The Motley Fool",
+   "t": 1797354791.953533,
+   "title": "Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky Despite Oracle's 10% Surge",
+   "ts": 1797353897.0,
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbWRUTXUwTGRLRVBoODI4bzg0YXBqQXJqVFlsVjVhSXZpYzlLdk9CekR4TWpiclNxM3FXZEs3bmpsWVdwd1Y3aGllODdKNmMtclB5aGR3djJCMkVEQ1FtdGFNNnpsUzdjbHdObEt1WElKQ21KX19xOHFTNDVtTlZHNkpzQjM5TXM2TmxsOUcxV2hONUlPNTNxQWstbUZUWmY4YTZCRzZoVWFTNzEwdDdITWxWQUFkTEQ3MEl5TmV0TmIxQUd0UDUxMjNTWW50M2NBR2FQWVRHM21vMTFSaExjOXRDaTFfdnhvQWc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797354791.953533,
+   "title": "Mexico leaves G20 without US trade deal as tariffs weigh on manufacturers",
+   "ts": 1797353348.0,
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jV0tzRWRWZnZ3SjVKMG8tcGRkc2NSdkQwaGF6Q2dQMnBNTnUxTDJxMmxUYXVtTG9NT2M4eDR3Ymp2cGp4NFhMb1VyM3NrU1oxUTNBVlpfNWo1MmVnMThHZnI0OVQ4dENQXzNaQmZPX0lsZzZSMWVZbjBfVTRTV2M?oc=5"
   }
  ],
  "journal": [],
@@ -1034,6 +1034,7 @@
   "0a9982765e26": 1797270560.094476,
   "0b06409a06bd": 1797282659.038321,
   "0b0d8642d4b4": 1797264177.984787,
+  "0b663a33deef": 1797354791.953533,
   "0b850aaaa75c": 1797235135.102801,
   "0bee0614752e": 1797265881.224548,
   "0c59de689f88": 1797018752.370087,
@@ -1062,6 +1063,7 @@
   "148de8ad9f2e": 1797316008.460261,
   "149ff0a3cc9c": 1797345655.596579,
   "14e11dd3869b": 1797268490.150882,
+  "1542993531bf": 1797354791.953533,
   "1683ff56608d": 1797339126.295907,
   "16b2f1cd22ce": 1797012009.535308,
   "170fe40cbe71": 1797027371.198374,
@@ -1085,7 +1087,6 @@
   "22bc54b3de03": 1797262156.21773,
   "22d5df39d039": 1797285521.458759,
   "23248f44fafa": 1797323718.919984,
-  "2361877ea1d7": 1797008982.507658,
   "23aa6fce0134": 1797353950.365093,
   "23bc4b08a459": 1797272466.321692,
   "2481a39cf684": 1797014594.73968,
@@ -1130,7 +1131,6 @@
   "3badacc0fecf": 1797010163.247597,
   "3bf0bdf9158f": 1797009564.926696,
   "3cc08d58635d": 1797230444.696553,
-  "3d29ea1ca158": 1797008982.507658,
   "3d7cd9882a13": 1797258936.832249,
   "3e334820aff4": 1797260424.058269,
   "3ea9a6a82367": 1797023139.56486,
@@ -1471,7 +1471,6 @@
   "f910a3d90dc2": 1797283184.295357,
   "f95f7ecbf0d5": 1797247702.911629,
   "f990af0848e2": 1797013981.615881,
-  "f9ba1f554e53": 1797008982.507658,
   "fa70efbbbdb6": 1797276302.017972,
   "fb176395eb74": 1797275062.201672,
   "fcab45c665ea": 1797244669.417831,
@@ -1876,6 +1875,21 @@
     "recent",
     "reverse",
     "tumbles"
+   ]
+  },
+  "0b663a33deef": {
+   "t": 1797354791.953533,
+   "tk": null,
+   "w": [
+    "deal",
+    "g20",
+    "leaves",
+    "manufacturers",
+    "mexico",
+    "tariffs",
+    "trade",
+    "weigh",
+    "without"
    ]
   },
   "0b850aaaa75c": {
@@ -2296,6 +2310,24 @@
     "openai"
    ]
   },
+  "1542993531bf": {
+   "t": 1797354791.953533,
+   "tk": null,
+   "w": [
+    "10",
+    "15",
+    "dec",
+    "despite",
+    "inflation",
+    "market",
+    "midday",
+    "oracle",
+    "remains",
+    "slide",
+    "sticky",
+    "surge"
+   ]
+  },
   "1683ff56608d": {
    "t": 1797339126.295907,
    "tk": null,
@@ -2616,25 +2648,6 @@
     "rate",
     "slip",
     "tech"
-   ]
-  },
-  "2361877ea1d7": {
-   "t": 1797008982.507658,
-   "tk": null,
-   "w": [
-    "24th",
-    "25th",
-    "26th",
-    "additionally",
-    "asked",
-    "being",
-    "both",
-    "ceasefires",
-    "considered",
-    "december",
-    "have",
-    "sides",
-    "trump"
    ]
   },
   "23aa6fce0134": {
@@ -3326,17 +3339,6 @@
     "trade",
     "trump",
     "war"
-   ]
-  },
-  "3d29ea1ca158": {
-   "t": 1797008982.507658,
-   "tk": null,
-   "w": [
-    "decision",
-    "indian",
-    "market",
-    "preview",
-    "rate"
    ]
   },
   "3d7cd9882a13": {
@@ -8540,21 +8542,6 @@
     "signal",
     "upside",
     "wainwright"
-   ]
-  },
-  "f9ba1f554e53": {
-   "t": 1797008982.507658,
-   "tk": null,
-   "w": [
-    "2nd",
-    "31",
-    "agreed",
-    "ceasefire",
-    "december",
-    "holiday",
-    "january",
-    "putin",
-    "trump"
    ]
   },
   "fa70efbbbdb6": {
