@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797327275.802808,
-   "title": "Alibaba Stock and Tencent Shares as China AI Clouds Face Nvidia Chip Limits",
-   "ts": 1797325797.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRUhJNmMzSGVWR1Z0cnhDbTZJSWY4UUJtQjUwOXhPczZxS0tEb1R0NktkdlJWMzh4b1h2ZGFjU2RWRjdqdWpORmN1Q3ZwSlFBbnBEVmFWWmJMS2taZFQ4VzBhODgzVW9XZmllbjZtUHpXXy13QTFqUW15RDBUOEFEUEFZYkVUTmlUeDFyOFJZTUlTNHlDbFhkaWlqN2hFZ08z?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Jakarta Globe",
-   "t": 1797327275.802808,
-   "title": "Emerging Markets Suffer $82 Billion Capital Outflow: Prabowo at G20",
-   "ts": 1797325200.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX0F1amVzd1B5QnJkcEROSGFYWjZsTUlmSVdPVFhVdmVRYUVhSkt2dmtxRFdLMTZVODY3RTBsN3I0TC0ydHA3NXJNcWtsQ1RYTkIxSzVpVk1BQWwycE9wYTI2dFVLSEI2N3luTVpFX2J4X0V0R2x5NVJPdmhnaHZVM0ttMnZaWVlQTEFOLWVqSG9HOG01VGs2NktJaS03aVE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "www.tmgm.com",
    "t": 1797327847.745558,
@@ -979,6 +961,24 @@
    "title": "Anthropic, OpenAI and Meta each disrupted Russia-linked operations.|FJ",
    "ts": 1797354997.0,
    "url": "https://t.me/FinancialJuice/153589"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BFM",
+   "t": 1797356387.851671,
+   "title": "Les renouvelables ne sont pas assez rentables: le géant britannique BP annonce vouloir réduire ses coûts de fonctionnement de 30% d'ici 2030 en se rencentrant sur le pétrole et le gaz",
+   "ts": 1797356101.0,
+   "url": "https://www.bfmtv.com/economie/entreprises/energie/les-renouvelables-ne-sont-pas-assez-rentables-le-geant-britannique-bp-annonce-vouloir-reduire-ses-couts-de-fonctionnement-de-30-d-ici-2030-en-se-rencentrant-sur-le-petrole-et-le-gaz_AD-202612150718.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TradingNEWS",
+   "t": 1797356387.851671,
+   "title": "Oracle Stock Price Forecast — ORCL ($101.24) $116 Upside Target on $42B Contracts and 146% Cloud Growth",
+   "ts": 1797355846.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeV9aUGVOajVKWTFMOHkwNWRmUEo0eEJtQkZwQ0ZUV1RfdVBLcFFseVpEd0ExVENLbWpfeDBPaVB5alVpdEV3aGFOem9XekVsbUktSFc2WXUwalRzTk5hQnF2UmRybzBNbWtQWHFtX1lTQjI3VEtBWjhOSzNaa21vQ0FFbmgtdjdyWVdmTWE4SktxUEUxZDNUTzR0aU9abExNQXBhd2ZIUzJZRVpkSXAwYXN4RGZCa1U?oc=5"
   }
  ],
  "journal": [],
@@ -1070,11 +1070,11 @@
   "17e8c372797b": 1797027371.198374,
   "184226628750": 1797341956.464562,
   "19d2418f4c33": 1797022135.80063,
-  "19e6dc1d970c": 1797010728.478418,
   "1a043927a52f": 1797347956.777154,
   "1a236c47a7a5": 1797346541.752583,
   "1a6551051732": 1797265881.224548,
   "1c75ef4a1e74": 1797252800.174967,
+  "1d0302a6ec4d": 1797356387.851671,
   "1d39a188c6ea": 1797324932.404934,
   "1e2732663c2a": 1797326497.789983,
   "1e6f7c7ed1d1": 1797284296.441264,
@@ -1283,7 +1283,6 @@
   "93fde0651b20": 1797350983.693657,
   "94239ce8e54b": 1797280972.594945,
   "949557625e69": 1797330447.7898,
-  "95807f77d008": 1797010728.478418,
   "95954a49aa91": 1797266854.120751,
   "95e804f84cc6": 1797014594.73968,
   "967ddab9886f": 1797316008.460261,
@@ -1309,7 +1308,6 @@
   "a11ab54170e5": 1797017882.91242,
   "a1383bcad949": 1797322810.6373,
   "a13a0fd19e1f": 1797011174.445603,
-  "a1a9a00fdf5f": 1797010728.478418,
   "a25535cbbbbd": 1797266854.120751,
   "a32545efd6ac": 1797228455.460941,
   "a34dbe74f3db": 1797019131.575156,
@@ -1429,7 +1427,7 @@
   "e475cfacb3db": 1797330447.7898,
   "e4783e82b746": 1797024824.418119,
   "e4afd54d587d": 1797013118.568981,
-  "e4dcb07be8f0": 1797010728.478418,
+  "e603f33b5ebf": 1797356387.851671,
   "e629fa3d4f85": 1797019131.575156,
   "e636a13ed6b8": 1797267230.382961,
   "e72a3bf42424": 1797326497.789983,
@@ -2428,18 +2426,6 @@
     "turning"
    ]
   },
-  "19e6dc1d970c": {
-   "t": 1797010728.478418,
-   "tk": null,
-   "w": [
-    "government",
-    "lightens",
-    "risk",
-    "senate",
-    "shutdown",
-    "vote"
-   ]
-  },
   "1a043927a52f": {
    "t": 1797347956.777154,
    "tk": null,
@@ -2484,6 +2470,31 @@
     "meta",
     "much",
     "users"
+   ]
+  },
+  "1d0302a6ec4d": {
+   "t": 1797356387.851671,
+   "tk": null,
+   "w": [
+    "2030",
+    "30",
+    "annonce",
+    "assez",
+    "britannique",
+    "coûts",
+    "fonctionnement",
+    "gaz",
+    "géant",
+    "ici",
+    "pas",
+    "pétrole",
+    "rencentrant",
+    "renouvelables",
+    "rentables",
+    "réduire",
+    "ses",
+    "sont",
+    "vouloir"
    ]
   },
   "1d39a188c6ea": {
@@ -5895,20 +5906,6 @@
     "écope"
    ]
   },
-  "95807f77d008": {
-   "t": 1797010728.478418,
-   "tk": null,
-   "w": [
-    "adding",
-    "falling",
-    "fed",
-    "keeps",
-    "latest",
-    "move",
-    "palantir",
-    "pressure"
-   ]
-  },
   "95e804f84cc6": {
    "t": 1797014594.73968,
    "tk": null,
@@ -6239,22 +6236,6 @@
     "senate",
     "shutdown",
     "vote"
-   ]
-  },
-  "a1a9a00fdf5f": {
-   "t": 1797010728.478418,
-   "tk": null,
-   "w": [
-    "2027",
-    "asset",
-    "bank",
-    "focus",
-    "interest",
-    "nysearca",
-    "outlook",
-    "quality",
-    "rates",
-    "spy"
    ]
   },
   "a25535cbbbbd": {
@@ -7960,6 +7941,26 @@
     "tough",
     "tune",
     "what"
+   ]
+  },
+  "e603f33b5ebf": {
+   "t": 1797356387.851671,
+   "tk": null,
+   "w": [
+    "101",
+    "116",
+    "146",
+    "24",
+    "42b",
+    "cloud",
+    "contracts",
+    "forecast",
+    "growth",
+    "oracle",
+    "orcl",
+    "price",
+    "target",
+    "upside"
    ]
   },
   "e629fa3d4f85": {
