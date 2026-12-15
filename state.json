@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1797349300.172591,
-   "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
-   "ts": 1797346801.0,
-   "url": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "Oracle’s Cloud Boom Meets Nvidia’s AI Jitters",
    "ts": 1797363909.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-open-interest-12-15-2026-video"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "The Motley Fool",
+   "t": 1797367494.494622,
+   "title": "History Suggests This Is What Happens to Nvidia Stock After a 47% Plunge",
+   "ts": 1797366781.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUFdrTDl3UjlkbmItVU1Yb1NfelVvaDhPMlZXdGkzdmNYQTZ0b2gwT3ZaVXQ3TldpYlhKVUtoNkhVbFpVMTI5NE04anNhSEY1a091eURsbzk5eUNfYXk5Ync1emFGTl95bDY0cGJxdURMSFVLY2JLMUlIWnlJdVF1QkVxclNWZEV2VlBtc195NXo1Wk04MGNBUm1HbXYxTDBaR0NN?oc=5"
   }
  ],
  "journal": [],
@@ -1153,7 +1153,6 @@
   "47a3f5f723c6": 1797356815.360648,
   "47a7e7ec5dd5": 1797278071.886498,
   "4820ecb88b70": 1797340542.105903,
-  "4831574d33cd": 1797021718.815036,
   "483537ea8d79": 1797280972.594945,
   "4865a70874a1": 1797255065.701256,
   "49073900e392": 1797228455.460941,
@@ -1275,7 +1274,6 @@
   "8eb731c9b0fe": 1797357221.541666,
   "8efac45600de": 1797259527.598116,
   "8f48589958a2": 1797355397.791778,
-  "8f688d180e42": 1797021718.815036,
   "8fbcb7fb509c": 1797274010.689325,
   "904712c6d87a": 1797365698.756834,
   "9119ce6034b6": 1797260014.847268,
@@ -1442,7 +1440,6 @@
   "eacf5208af98": 1797286416.676483,
   "eb413bffb95b": 1797340542.105903,
   "ec15be54c804": 1797265881.224548,
-  "eccb88045285": 1797021718.815036,
   "ecdd9f0bc8c3": 1797024824.418119,
   "ed336e86b922": 1797260014.847268,
   "ee57e88e7769": 1797257316.78288,
@@ -1467,6 +1464,7 @@
   "f60e53a78521": 1797255065.701256,
   "f716c7d84f95": 1797262156.21773,
   "f910a3d90dc2": 1797283184.295357,
+  "f948d40e0e4a": 1797367494.494622,
   "f95f7ecbf0d5": 1797247702.911629,
   "fa70efbbbdb6": 1797276302.017972,
   "fb176395eb74": 1797275062.201672,
@@ -3750,22 +3748,6 @@
     "yields"
    ]
   },
-  "4831574d33cd": {
-   "t": 1797021718.815036,
-   "tk": null,
-   "w": [
-    "10",
-    "also",
-    "cleanspark",
-    "clsk",
-    "crypto",
-    "decline",
-    "drops",
-    "linked",
-    "nasdaq",
-    "peers"
-   ]
-  },
   "483537ea8d79": {
    "t": 1797280972.594945,
    "tk": null,
@@ -5808,27 +5790,6 @@
     "now",
     "nvidia",
     "starting"
-   ]
-  },
-  "8f688d180e42": {
-   "t": 1797021718.815036,
-   "tk": null,
-   "w": [
-    "4",
-    "amazon",
-    "cup",
-    "fifa",
-    "fox",
-    "jumps",
-    "netflix",
-    "nflx",
-    "outbidding",
-    "rights",
-    "streaming",
-    "two",
-    "wins",
-    "world",
-    "years"
    ]
   },
   "8fbcb7fb509c": {
@@ -8548,6 +8509,19 @@
     "oracle",
     "rose",
     "sales"
+   ]
+  },
+  "f948d40e0e4a": {
+   "t": 1797367494.494622,
+   "tk": null,
+   "w": [
+    "47",
+    "happens",
+    "history",
+    "nvidia",
+    "plunge",
+    "suggests",
+    "what"
    ]
   },
   "f95f7ecbf0d5": {
