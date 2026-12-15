@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797322810.6373,
-   "title": "SPANISH CPI YOY FINAL ACTUAL 4% (FORECAST 4.1%, PREVIOUS 4.1%) $MACRO|FJ",
-   "ts": 1797321633.0,
-   "url": "https://t.me/FinancialJuice/153495"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797322810.6373,
-   "title": "SPANISH CPI MOM FINAL ACTUAL -0.6% (FORECAST -0.6%, PREVIOUS -0.6%) $MACRO|FJ",
-   "ts": 1797321628.0,
-   "url": "https://t.me/FinancialJuice/153494"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1797322810.6373,
-   "title": "Asia stocks hit three-week low as Nvidia, Oracle add to AI worries",
-   "ts": 1797318539.0,
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 4,
    "src": "Bloomberg",
@@ -979,6 +952,33 @@
    "title": "The government cleared the way for crypto in 401(k)s amid a Bitcoin (BTC USD) market crash: What to check",
    "ts": 1797347760.0,
    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOMEpQZGVsNE83NExLY3Z1UGRGSnIwNVZDaGlWeW1WUVdKMEwtcUEzemx1bWZVUkpJTTg5Q0xha0RaN3RCekprd1dQYS1EV1ZuSldUcE1aRnJWdGkwNmpKa2ZXSDJXNkNJYlFtR3pPbFNkeEl6ZkJ0OFI1NktEREdsckdmZDRibjBsZ3JjdTJwektneFFUWGdVMHlDWDRpTUFOZkVtQThiOVo4THFaLW5TWHFFZkFUTmxtTldrZldPRXE3TkwxTXFWZEFTNWFvNWxiNU5WSU03QUxocmI2Y0xTR1Y1REtHRkVPcnNURlhLazBSRGduUTM2WDNFbWhNMy0wMnd6bU9tcmU4QkxBWk81dXByZHVUVDBtbGMtNXBPRUY4MVHSAagCQVVfeXFMUC1XNFJwYWxvLTJDMzNyTjVxRFJUdGN2OTdVMUxZTVpNNldCbDB1Z1dydTFhaXlQZnBpOUU5ZTRPLTdQYVRPcWtXN3hzOFBDdm9McWZDWTZJNUR0dnNNenMtY3ZQSzJtd2d2cmhvcEFqb2VJXzZURmVTekI1ZFAwamVSYVVtbXJMOE5YNVpPXzFweGl3eUhMcHIyWlZkS3dORnBNT1RJbUdGWGFKcG9DS3gtd0JTT1FzOWZOM19rVzJGcXh4bW9Sc0cxSG96eERYTXIzTGFKcVR6eHBiNWVpWWRKcV8zdWhJNXJwU3E3aDFJcm1IWkk2a2dqd1k5UUNwczlzb21ocVctMndEMDY3SjlRT1RDTXI5WEdIcktIRnlhcVE4MDRlUTU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Seeking Alpha",
+   "t": 1797352542.444362,
+   "title": "Broadcom: The $50 Billion Footnote And The 47.4% Cash Flow Hurdle (AVGO)",
+   "ts": 1797351646.0,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYlVQNHZkZGQ3UF82Y3lJVHY1aXRXdDZIb2hoLXhtdE1lT05WaU40a2NkMDlMQTV3SGVINGpQZ2JuSmpPTUhPYUI2cEk3MURxR0lNTy1WRmxsbFZCNkhYd0JibmNYOXVXMjljT1A5SFF0Q3U1X1F0VTBXWlctb19hY0ExMlN2MHZKQ0x3Z1VCdWxlMWp5UnlQdmhGMzh0NUpmdmlQTTVMZjJfNi1seHV1Mw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Coinpaper",
+   "t": 1797352542.444362,
+   "title": "S&P 500 Prediction 2027: JPMorgan Cuts Its Target to 7,700, Warns of a Potential 20% Market Fall",
+   "ts": 1797352270.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc1RZSEJaNUJESlVCTGRRZ2oySDhYT25ITTJ6VC1WUGJwWGFfZ29Ecmg2ZWRXMDdWWlNoeWtMWWlRV0NMQ0otN3Nkb1RzSFd3MHhTbnc4aHFvM0xCNmVLYUFESEdDWTJVSTJ0VTE1bzlBN0g4XzB0Snl6VmpBQm9QQk5xOHN0REZZQWF2WTROQTdjOEIwZ0hnbWFjSEI3LUFRU0pfNnY4UUhnTzlKYkhfTXpMdzVtck1iUjI2dkRkVHZ1MTdD?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Coinpaper",
+   "t": 1797352542.444362,
+   "title": "US Stock Market Faces the Prospect of 4.5% Fed Interest Rates in January",
+   "ts": 1797351970.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTVpwSVZFMlR1UVZUUWtGa1piQXlubnc1UXl4VlZlU1NlY3c3TTdoR3RvYzNmMFY5QnFlRDY4SEtMNXFVT0twZ3pnVUNHLU8tWkxvV3owVGlHSTFsRXVlOHhkVFZ4RG9OU1JKa084a3BoUWFIdHJmb1JINm5Ma1JXWTJMQkJFMFF6eWdsMDE4Nlk2TDU5NEE0MnhISnNwMGE5?oc=5"
   }
  ],
  "journal": [],
@@ -1161,6 +1161,7 @@
   "4914c276a182": 1797232115.815478,
   "4944865f8d79": 1797257316.78288,
   "496ab4c1a585": 1797319194.855121,
+  "4998ab5f90a6": 1797352542.444362,
   "49a8736de075": 1797255065.701256,
   "49a87a9d2d22": 1797018295.05199,
   "49f7a168a71c": 1797022135.80063,
@@ -1228,8 +1229,8 @@
   "6e49d6d08b5e": 1797276302.017972,
   "6ecd74a74a6d": 1797019131.575156,
   "6f0cd8240ed2": 1797252022.212932,
-  "707d5f08b174": 1797006728.523109,
   "71faa5a197cf": 1797266854.120751,
+  "741e435f5465": 1797352542.444362,
   "747f3838b30f": 1797256576.282411,
   "74c1a7dcf4fc": 1797334549.551329,
   "7548f1caae32": 1797257316.78288,
@@ -1259,10 +1260,10 @@
   "80e145a8a57c": 1797236543.491375,
   "8309f79dddf8": 1797331115.491095,
   "83329371c0f7": 1797278502.060062,
+  "833b22e1bcd9": 1797352542.444362,
   "84a26f59a3b7": 1797010163.247597,
   "84c9e3a411b7": 1797316008.460261,
   "85847c1f5338": 1797249168.442481,
-  "8775290a065b": 1797006728.523109,
   "87c194e1ce37": 1797237455.693062,
   "892524dad988": 1797281434.690447,
   "89a196171ca6": 1797268490.150882,
@@ -1422,7 +1423,6 @@
   "dfd39e644adf": 1797021277.722789,
   "dfdf21caeb2b": 1797016741.326097,
   "dfe9d9c1c304": 1797325498.304015,
-  "e0035847b008": 1797006728.523109,
   "e10661626262": 1797021277.722789,
   "e125a2819119": 1797020100.104741,
   "e18ec386dd54": 1797012009.535308,
@@ -1440,7 +1440,6 @@
   "e867c873fe27": 1797263709.294262,
   "e874d8190372": 1797281434.690447,
   "e8e63df0d056": 1797255065.701256,
-  "eac074eecb04": 1797006728.523109,
   "eacf5208af98": 1797286416.676483,
   "eb413bffb95b": 1797340542.105903,
   "ec15be54c804": 1797265881.224548,
@@ -1468,7 +1467,6 @@
   "f60e53a78521": 1797255065.701256,
   "f716c7d84f95": 1797262156.21773,
   "f727925cb5a8": 1797018752.370087,
-  "f7851eed4938": 1797006728.523109,
   "f910a3d90dc2": 1797283184.295357,
   "f95f7ecbf0d5": 1797247702.911629,
   "f990af0848e2": 1797013981.615881,
@@ -1484,8 +1482,7 @@
   "fecee9c52c16": 1797013118.568981,
   "ff0966a09108": 1797236543.491375,
   "ff48090982aa": 1797250972.787436,
-  "ff5c9c0dad92": 1797283184.295357,
-  "fff4da9c33df": 1797006728.523109
+  "ff5c9c0dad92": 1797283184.295357
  },
  "news_sigs": {
   "0003a777d10b": {
@@ -3825,6 +3822,22 @@
     "unemployment"
    ]
   },
+  "4998ab5f90a6": {
+   "t": 1797352542.444362,
+   "tk": null,
+   "w": [
+    "4",
+    "47",
+    "50",
+    "avgo",
+    "billion",
+    "broadcom",
+    "cash",
+    "flow",
+    "footnote",
+    "hurdle"
+   ]
+  },
   "49a8736de075": {
    "t": 1797255065.701256,
    "tk": null,
@@ -4966,16 +4979,6 @@
     "unlock"
    ]
   },
-  "707d5f08b174": {
-   "t": 1797006728.523109,
-   "tk": null,
-   "w": [
-    "merger",
-    "off",
-    "spacex",
-    "tesla"
-   ]
-  },
   "71faa5a197cf": {
    "t": 1797266854.120751,
    "tk": null,
@@ -4985,6 +4988,21 @@
     "ecb",
     "euro",
     "selects"
+   ]
+  },
+  "741e435f5465": {
+   "t": 1797352542.444362,
+   "tk": null,
+   "w": [
+    "4",
+    "5",
+    "faces",
+    "fed",
+    "interest",
+    "january",
+    "market",
+    "prospect",
+    "rates"
    ]
   },
   "747f3838b30f": {
@@ -5484,6 +5502,25 @@
     "trade"
    ]
   },
+  "833b22e1bcd9": {
+   "t": 1797352542.444362,
+   "tk": null,
+   "w": [
+    "20",
+    "2027",
+    "500",
+    "7",
+    "700",
+    "cuts",
+    "fall",
+    "jpmorgan",
+    "market",
+    "potential",
+    "prediction",
+    "target",
+    "warns"
+   ]
+  },
   "84a26f59a3b7": {
    "t": 1797010163.247597,
    "tk": null,
@@ -5551,25 +5588,6 @@
     "risque",
     "terrible",
     "vuitton"
-   ]
-  },
-  "8775290a065b": {
-   "t": 1797006728.523109,
-   "tk": null,
-   "w": [
-    "22e",
-    "adopte",
-    "ans",
-    "celles",
-    "contre",
-    "européenne",
-    "existantes",
-    "paquet",
-    "prolonge",
-    "russie",
-    "sanctions",
-    "trois",
-    "union"
    ]
   },
   "87c194e1ce37": {
@@ -7828,25 +7846,6 @@
     "won"
    ]
   },
-  "e0035847b008": {
-   "t": 1797006728.523109,
-   "tk": null,
-   "w": [
-    "1",
-    "brutal",
-    "but",
-    "head",
-    "live",
-    "losing",
-    "nasdaq",
-    "off",
-    "rallies",
-    "sell",
-    "still",
-    "updates",
-    "week"
-   ]
-  },
   "e10661626262": {
    "t": 1797021277.722789,
    "tk": null,
@@ -8086,21 +8085,6 @@
     "there",
     "today",
     "where"
-   ]
-  },
-  "eac074eecb04": {
-   "t": 1797006728.523109,
-   "tk": null,
-   "w": [
-    "10m",
-    "avert",
-    "cable",
-    "default",
-    "interest",
-    "one",
-    "payment",
-    "surges",
-    "tries"
    ]
   },
   "eacf5208af98": {
@@ -8468,27 +8452,6 @@
     "écoles"
    ]
   },
-  "f7851eed4938": {
-   "t": 1797006728.523109,
-   "tk": null,
-   "w": [
-    "1",
-    "32",
-    "6",
-    "applied",
-    "billion",
-    "center",
-    "data",
-    "debt",
-    "despite",
-    "digital",
-    "lease",
-    "slides",
-    "week",
-    "weigh",
-    "worries"
-   ]
-  },
   "f910a3d90dc2": {
    "t": 1797283184.295357,
    "tk": null,
@@ -8719,23 +8682,6 @@
     "results",
     "revenue",
     "strong"
-   ]
-  },
-  "fff4da9c33df": {
-   "t": 1797006728.523109,
-   "tk": null,
-   "w": [
-    "dividend",
-    "fed",
-    "funds",
-    "giving",
-    "hike",
-    "latest",
-    "market",
-    "money",
-    "rate",
-    "run",
-    "their"
    ]
   }
  },
