@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 10,
-   "src": "The Wealth Advisor",
-   "t": 1797346111.836344,
-   "title": "JPMorgan Warns The Fed Could Turn The Stock Market Correction Into A 20% Rout",
-   "ts": 1797345548.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSF9INDkteThZYVJuMnlDdVcxckRFZW1GVjBFb0dRamJtd09UdDRidzlQTnY3WENrNFdkTnNkTTJOX1B5bHYzemlCOFhZRFVja0xHMkg4MW5SVXVYLUtoU184WWhabWJ5UEZwN2hwZlhSaGlSSWdZYk9FVm1jRG1rRW9fd0VTdnRaYTJEcENqNUpaUllieHF4RkdjTTE1WFZaSlJVVQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "Yahoo Finance",
-   "t": 1797346111.836344,
-   "title": "Billionaire Jim Coulter’s TPG Reported a $4.1 Billion 13F Portfolio, Down Nearly 18%, With LifeStance, Jackson Financial and SpaceX on Top",
-   "ts": 1797344790.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUFJLS2s4Uk9vNHJrZ1BqcTZtUjhTZDJEcnc0RnVyc2k1MDQ1cXZ3cm9RT0NneUVxZk9xUGpXc1U5d09qTGNDRXVwTHU2TENWQ3pSYnR0NDBqT01xTzdua3pNYjBWWmJwRk92QTc4SkhFRHBqTnV3NnBPS3BsVDltUlVLdUFOUkVmT2luRnR3TFhrMzJUVnJWX2Zacl9IbWZ5VXkw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
    "t": 1797346111.836344,
@@ -979,6 +961,24 @@
    "title": "Oracle stock rises 10% after revenue forecast, U.S. stocks mixed",
    "ts": 1797362020.0,
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdWtCYlM5b0pTbjgtNzNWUzJreHdWSXl6b1BDeFFwNzNsT01vZTBFMDN4aldISDJsQjNkekFPTUk2emFQdXlUdnJqSXFoUmFUcGNFVlE4azk3cFJJczVDSUZYZ2lJWUxjZURxRlRENnMydGltYzNiRmxQS1NpdUxHSkQyWjYyV0ZfOVA0YzAzU0kzY2dZMHpKMnM4bkk2Tm5PazRCaVJ2cmllbVJZY2NyWU5yelRsMWc3T0t6YTFlb1FXVVVvcFhCUWlaYTBqOHc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797364401.516092,
+   "title": "Nvidia Dips Below $120 as Polymarket’s ‘AI Bubble Burst’ Odds Hit 86%",
+   "ts": 1797363007.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbDQxaVZGMnA5Q1dnUktlc1l2TVFOeFdxaXZwV2Y0NGE4dk9Ec0ViU0s2T0RCbW95SUpfNnpZaGtZQjBkSWVQd1VpUnR0OGNzMnA5UnlhQ3ZiTjlQb2dBTWV3c3BSQUZsMTdwbTZjZmw0VjJVaTZYVnZNVHRpUHhfNXd1Nm5IUkN0WFBmQXZlTi1sb3RuSnJPRG9qTzJ3dw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1797364401.516092,
+   "title": "How falling oil prices can take pressure off the Fed and help stocks",
+   "ts": 1797364310.0,
+   "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html"
   }
  ],
  "journal": [],
@@ -1037,7 +1037,6 @@
   "0b663a33deef": 1797354791.953533,
   "0b850aaaa75c": 1797235135.102801,
   "0bee0614752e": 1797265881.224548,
-  "0c59de689f88": 1797018752.370087,
   "0d48d432a2e8": 1797344995.444314,
   "0d84a8878812": 1797272466.321692,
   "0d968569b348": 1797284296.441264,
@@ -1325,7 +1324,6 @@
   "a9ead301fe92": 1797350983.693657,
   "aac9bfa6f91b": 1797359715.377354,
   "ab17df2d1ccf": 1797359715.377354,
-  "ab5f928223cd": 1797018752.370087,
   "abc5392514dc": 1797240460.387053,
   "acb2f782d39e": 1797362648.233133,
   "ad7318c459a7": 1797023846.952384,
@@ -1413,6 +1411,7 @@
   "d9150e7e0f4f": 1797261394.742656,
   "d976cd50060d": 1797271618.727878,
   "d9d79ae05290": 1797254270.844932,
+  "db3069417a53": 1797364401.516092,
   "dbc60b2efea1": 1797245103.988171,
   "dbe2f7ef12f7": 1797261394.742656,
   "dc3a077ff95e": 1797236543.491375,
@@ -1440,6 +1439,7 @@
   "e629fa3d4f85": 1797019131.575156,
   "e636a13ed6b8": 1797267230.382961,
   "e72a3bf42424": 1797326497.789983,
+  "e7899dc50c83": 1797364401.516092,
   "e867c873fe27": 1797263709.294262,
   "e874d8190372": 1797281434.690447,
   "e8e63df0d056": 1797255065.701256,
@@ -1471,7 +1471,6 @@
   "f5ded362ccde": 1797255708.009336,
   "f60e53a78521": 1797255065.701256,
   "f716c7d84f95": 1797262156.21773,
-  "f727925cb5a8": 1797018752.370087,
   "f910a3d90dc2": 1797283184.295357,
   "f95f7ecbf0d5": 1797247702.911629,
   "fa70efbbbdb6": 1797276302.017972,
@@ -6518,23 +6517,6 @@
     "pops"
    ]
   },
-  "ab5f928223cd": {
-   "t": 1797018752.370087,
-   "tk": null,
-   "w": [
-    "2",
-    "2026",
-    "8",
-    "hits",
-    "low",
-    "nearly",
-    "nvidia",
-    "october",
-    "since",
-    "trillion",
-    "vanishes"
-   ]
-  },
   "abc5392514dc": {
    "t": 1797240460.387053,
    "tk": null,
@@ -7802,6 +7784,22 @@
     "tesla"
    ]
   },
+  "db3069417a53": {
+   "t": 1797364401.516092,
+   "tk": null,
+   "w": [
+    "120",
+    "86",
+    "below",
+    "bubble",
+    "burst",
+    "dips",
+    "hit",
+    "nvidia",
+    "odds",
+    "polymarket"
+   ]
+  },
   "dbc60b2efea1": {
    "t": 1797245103.988171,
    "tk": null,
@@ -8155,6 +8153,22 @@
     "weakness",
     "weigh",
     "zhaoke"
+   ]
+  },
+  "e7899dc50c83": {
+   "t": 1797364401.516092,
+   "tk": null,
+   "w": [
+    "can",
+    "falling",
+    "fed",
+    "help",
+    "how",
+    "off",
+    "oil",
+    "pressure",
+    "prices",
+    "take"
    ]
   },
   "e867c873fe27": {
@@ -8571,30 +8585,6 @@
     "shocks",
     "strong",
     "supply"
-   ]
-  },
-  "f727925cb5a8": {
-   "t": 1797018752.370087,
-   "tk": null,
-   "w": [
-    "10",
-    "abri",
-    "banquiers",
-    "diplômés",
-    "embauches",
-    "envisage",
-    "goldman",
-    "jeunes",
-    "meilleures",
-    "même",
-    "plus",
-    "réduire",
-    "sachs",
-    "ses",
-    "sont",
-    "street",
-    "wall",
-    "écoles"
    ]
   },
   "f910a3d90dc2": {
