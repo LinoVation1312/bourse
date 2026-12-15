@@ -265,15 +265,6 @@
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797281434.690447,
-   "title": "Trump: We'd like to see if holiday ceasefire could be permanent|FJ",
-   "ts": 1797280995.0,
-   "url": "https://t.me/FinancialJuice/153310"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797281434.690447,
    "title": "Trump: Spoke to Putin yesterday about holiday ceasefire|FJ",
    "ts": 1797280980.0,
    "url": "https://t.me/FinancialJuice/153309"
@@ -979,6 +970,15 @@
    "title": "Alibaba executive’s firm was a customer of alleged Nvidia smuggler: report (BABA)",
    "ts": 1797331830.0,
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYXJxcmNIa1pUNl9IZGNpMWlkTWwwY056ZjFib3hrZl9tc2g3TGp6LTAyUTliclY1U1ZQaVFBYUJjSUNMRk5xSjJxd2RzTXVGYWJ6QTh3SUZxamk2bW1mRFlpR2NrLVphUklFeG0wNEVFRjZQYlBBUzlKUWF3TU5aNG51RmlZVVpCb0hqU0dnN0RjZk5mRXFXLTRQZDJGcXlNSGc1THQ1cXNxSkc2LVgw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "scanx.trade",
+   "t": 1797333299.871759,
+   "title": "Oracle Corp Q2FY26 Results: Revenue rises 38% YoY to $22.09 billion",
+   "ts": 1797330674.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLU1CWWE0dU5xNGVDSEVJOVFFU3liLWtJSWRQYWE0OFM2eDU2OWk1TFk5VEdsckNfMzg0OWRHVUptZE1fLUEzeWFEcU5mUzl0dmhUemEwcGZhVHBzSUZfRXdPMDhFS2xwQU94MVVKeVRONjlZWXNfQ24yZzd1WnJFUFZtTjB3bVNabzRLd2FwcldIdmdaMTVJQjlmZFNTU01yNmdRd0YxZXlpakc4aEVXV3h4c3FXUUhZYXc?oc=5"
   }
  ],
  "journal": [],
@@ -1229,6 +1229,7 @@
   "6687ec77764f": 1797322810.6373,
   "6725e4ec6b3f": 1796994911.835534,
   "6743c2514d45": 1797328717.153958,
+  "6785787befa0": 1797333299.871759,
   "682c2cba2cb3": 1797277669.279376,
   "68635ca5dc93": 1797250972.787436,
   "68b21d857b19": 1797327275.802808,
@@ -1414,7 +1415,6 @@
   "c42334dc06e0": 1797228455.460941,
   "c482f61fcb96": 1796997659.733308,
   "c4cb14655a77": 1797275062.201672,
-  "c4cfbc5c2a80": 1796987145.00747,
   "c5430ae3e791": 1797280496.009497,
   "c5737d710588": 1797261394.742656,
   "c5fc96deb51b": 1797017296.936412,
@@ -1540,7 +1540,6 @@
   "fd50a830d2e0": 1797004966.954673,
   "fd7888daaf01": 1797246946.368636,
   "fecee9c52c16": 1797013118.568981,
-  "fedbb233ab4c": 1796987145.00747,
   "ff0966a09108": 1797236543.491375,
   "ff48090982aa": 1797250972.787436,
   "ff5c9c0dad92": 1797283184.295357,
@@ -5066,6 +5065,22 @@
     "wrap"
    ]
   },
+  "6785787befa0": {
+   "t": 1797333299.871759,
+   "tk": null,
+   "w": [
+    "09",
+    "22",
+    "38",
+    "billion",
+    "oracle",
+    "q2fy26",
+    "results",
+    "revenue",
+    "rises",
+    "yoy"
+   ]
+  },
   "682c2cba2cb3": {
    "t": 1797277669.279376,
    "tk": null,
@@ -7774,18 +7789,6 @@
     "trump"
    ]
   },
-  "c4cfbc5c2a80": {
-   "t": 1796987145.00747,
-   "tk": null,
-   "w": [
-    "energy",
-    "european",
-    "fall",
-    "oil",
-    "prices",
-    "tumble"
-   ]
-  },
   "c5737d710588": {
    "t": 1797261394.742656,
    "tk": null,
@@ -9560,22 +9563,6 @@
     "surge",
     "today",
     "yesterday"
-   ]
-  },
-  "fedbb233ab4c": {
-   "t": 1796987145.00747,
-   "tk": null,
-   "w": [
-    "000",
-    "380",
-    "amendes",
-    "amf",
-    "cabinet",
-    "conseil",
-    "euros",
-    "financiers",
-    "investissements",
-    "sanctionne"
    ]
   },
   "ff0966a09108": {
