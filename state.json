@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Investor's Business Daily",
-   "t": 1797278502.060062,
-   "title": "Nvidia Stock Hits New Lows Amid 30% Drop In 2026; Is Nvidia A Buy Now?",
-   "ts": 1797277920.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY0E1S0FhYlM1WHVGb2dWNTdFcVNkbDhHdjIzZzIxeC1wNnpvQ284TG5kOE1JRXhFN3REVDc1WXYzSU5taktqRHhCMDU5Sld6cTFEa1Mza0RqeHAyUGRVNE5oMXRqTExDSVpWbE15UFA4RG9zTEk2VlE2SktqVVQ4eg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Briefs Finance",
-   "t": 1797280000.014984,
-   "title": "Oracle Earnings Preview: AI Buildout, $20 Billion Financing and Rising Credit Stress Before 5 P.m. ET Call",
-   "ts": 1797276604.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTG9WNXB4MDdwZEl5dVg3S3VRVEF1TEIyN1JpdVlXd3NmZC14MXBUOVFEekl5eHJ0NlNvbUk5djdYbDB4U0NFdW80Zi10cVNSMlJldTRKNEd3TTQ5U1hHcVJkSk80UEtQYTRvNThsc3N4aXJPTG85alh0NUVhT29kR0w3TGFTcXgtTjBOdjd1VVlfUQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797280496.009497,
-   "title": "Vanda Pharmaceuticals loses 10% amid FDA rejection of QUIMILZA (VNDA)",
-   "ts": 1797280079.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRjM1ck0wS1htQUd4YUYxaTJNNEh3Z1B6MmxUeFM1WGZDRHlNTkdWMUY5cE5jTDRXR0JLQk9DVGg3eFJHQlJfWFFjamNFZG5OVFgwMkY1VnZaN2VvVDdiUlJOd0NQbTk5MWVlWHg5OTZtT0M0eHIxMlhMSjktRmZPUVVJU29iRVFRVVFLU0gwajMxWFFBMklmRUZrS3Y4T0hGbVByTzY3UjhVUTA?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "financialjuice (Telegram)",
@@ -979,6 +952,33 @@
    "title": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here’s What History Says Happens Next.",
    "ts": 1797328500.0,
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjJ2NlRhMEQxcUhmODZGMm4xZ216OTFtbDVuZUJYX1pFVU1lcVdjV05BRGFXYXoxbFJGS0RSbUpkVHNRZTFKSElzdWdiT2JnT2dWM1doSjdwN0dDamJkand2Si1scURpQVdiRWNVcE9OeldmMXlEQTk4SXBwMmdwM205SVlJNFZ6U3pWUTFtLUJNbC02bHBWeG5PMS1hVFlSWmpoMVpXdFFxSFcyQnE1UG9YSHRFNUQ1QXdoZWt3?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1797330447.7898,
+   "title": "French Regulator: Probe into Nvidia making good progress.|FJ",
+   "ts": 1797330258.0,
+   "url": "https://t.me/FinancialJuice/153526"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BFM",
+   "t": 1797330447.7898,
+   "title": "Meta écope d'une amende de 275 millions d'euros: l'Autorité de la concurrence sanctionne lourdement le géant américain pour abus de position dominante dans la publicité en ligne",
+   "ts": 1797330139.0,
+   "url": "https://www.bfmtv.com/economie/entreprises/meta-ecope-d-une-amende-de-275-millions-d-euros-l-autorite-de-la-concurrence-sanctionne-lourdement-le-geant-americain-pour-abus-de-position-dominante-dans-la-publicite-en-ligne_AD-202612150388.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Motley Fool",
+   "t": 1797330447.7898,
+   "title": "30.8% of Berkshire Hathaway's $342 Billion Portfolio Is Parked in 2 Artificial Intelligence (AI) Stocks",
+   "ts": 1797329942.0,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOajV1NFNrNnZuUWpMOEN6bjB3RmF0Rndjd1Bvd3dRT2FrSnpsUUtFaExBc2tvb0dKa1pMaGFobEtKUFhUTWtzY29FaGdFVTRCUzFRbm54RDhHYkxITTcwUHAtdTdJZmc2MzJiTUlCN0s1eXVuNk1IZ3ZCb3FVX3lwRUpuZjJDOUw3Z2Z2UkR4UjBDZEFsNlBWQkZFT01vQjhRODhqSmJINWk5d1FiMldTbUx5c1NtZjItUjQ0anRTYlBiWVNsVVBrVnAwNmpySTBJdnc?oc=5"
   }
  ],
  "journal": [],
@@ -1106,7 +1106,6 @@
   "289de168b047": 1797270560.094476,
   "28a1d4cb8b99": 1797283184.295357,
   "29934688b5ea": 1797004966.954673,
-  "2b05492fca23": 1796984408.358318,
   "2c89561d3ca5": 1796996372.513144,
   "2df156d901f4": 1797257316.78288,
   "2e240cf0f14c": 1797253204.138526,
@@ -1325,6 +1324,7 @@
   "929e8f35819e": 1797022135.80063,
   "937e309606c4": 1796988568.219816,
   "94239ce8e54b": 1797280972.594945,
+  "949557625e69": 1797330447.7898,
   "9503b6de44ee": 1796994911.835534,
   "95807f77d008": 1797010728.478418,
   "958944ae5f73": 1797001447.839576,
@@ -1443,6 +1443,7 @@
   "cd7fd3474031": 1797264177.984787,
   "cdac364b3d69": 1797258160.889316,
   "cdf6e4f21265": 1797280972.594945,
+  "ce67f81f69df": 1797330447.7898,
   "cee18c558f2e": 1797275062.201672,
   "cee346bf644d": 1797284296.441264,
   "d01780ddcaec": 1797317336.718658,
@@ -1489,6 +1490,7 @@
   "e35e32c94ca2": 1797316008.460261,
   "e438bf9117dd": 1797232115.815478,
   "e45b4eebe931": 1797002281.636215,
+  "e475cfacb3db": 1797330447.7898,
   "e4783e82b746": 1797024824.418119,
   "e4afd54d587d": 1797013118.568981,
   "e4dcb07be8f0": 1797010728.478418,
@@ -3030,24 +3032,6 @@
     "quantum",
     "space",
     "thursday"
-   ]
-  },
-  "2b05492fca23": {
-   "t": 1796984408.358318,
-   "tk": null,
-   "w": [
-    "answer",
-    "call",
-    "merger",
-    "might",
-    "now",
-    "off",
-    "own",
-    "spacex",
-    "surprise",
-    "tesla",
-    "want",
-    "you"
    ]
   },
   "2c89561d3ca5": {
@@ -6574,6 +6558,30 @@
     "whether"
    ]
   },
+  "949557625e69": {
+   "t": 1797330447.7898,
+   "tk": null,
+   "w": [
+    "275",
+    "abus",
+    "amende",
+    "américain",
+    "autorité",
+    "concurrence",
+    "dans",
+    "dominante",
+    "euros",
+    "géant",
+    "ligne",
+    "lourdement",
+    "meta",
+    "millions",
+    "position",
+    "publicité",
+    "sanctionne",
+    "écope"
+   ]
+  },
   "9503b6de44ee": {
    "t": 1796994911.835534,
    "tk": null,
@@ -8195,6 +8203,23 @@
     "solar"
    ]
   },
+  "ce67f81f69df": {
+   "t": 1797330447.7898,
+   "tk": null,
+   "w": [
+    "2",
+    "30",
+    "342",
+    "8",
+    "artificial",
+    "berkshire",
+    "billion",
+    "hathaway",
+    "intelligence",
+    "parked",
+    "portfolio"
+   ]
+  },
   "cee18c558f2e": {
    "t": 1797275062.201672,
    "tk": null,
@@ -8847,6 +8872,19 @@
     "nvda",
     "nvidia",
     "still"
+   ]
+  },
+  "e475cfacb3db": {
+   "t": 1797330447.7898,
+   "tk": null,
+   "w": [
+    "french",
+    "good",
+    "making",
+    "nvidia",
+    "probe",
+    "progress",
+    "regulator"
    ]
   },
   "e4783e82b746": {
