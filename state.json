@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797319194.855121,
-   "title": "UK October unemployment rate rises to 4.7%, missing 4.6% forecast",
-   "ts": 1797318220.0,
-   "url": "https://seekingalpha.com/news/4682417-uk-october-unemployment-rate-rises-to-47-missing-46-forecast?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "TradingKey",
    "t": 1797320002.808243,
    "title": "Micron Earnings Preview: Q1 Revenue May Rise 350%, Profit Expected to Grow Over 700%",
@@ -979,6 +970,15 @@
    "title": "Bgin Blockchain tumbles 20%, giving back part of its monthly gain",
    "ts": 1797349380.0,
    "url": "https://seekingalpha.com/news/4682731-bgin-blockchain-tumbles-20-percent-giving-back-part-of-its-monthly-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797350204.562104,
+   "title": "Direct Lending Stress Seen Growing as Fed Hikes Rates, ZCG Says",
+   "ts": 1797348885.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/direct-lending-stress-seen-growing-as-fed-hikes-rates-zcg-says"
   }
  ],
  "journal": [],
@@ -1048,6 +1048,7 @@
   "0f35bfe16f1e": 1797316008.460261,
   "0fefd52c2e28": 1797020100.104741,
   "0ff74bb1679a": 1797283184.295357,
+  "10958d514d83": 1797350204.562104,
   "1137579cf7cb": 1797252022.212932,
   "116a51afed7b": 1797316008.460261,
   "11b66cd39218": 1797340542.105903,
@@ -1329,7 +1330,6 @@
   "ad7318c459a7": 1797023846.952384,
   "adba817800fc": 1797338386.042256,
   "af8d269f9ead": 1797254270.844932,
-  "afefdafb5f09": 1797004497.39046,
   "b0b0c7b3d372": 1797348695.880286,
   "b0f3f020f8dd": 1797013118.568981,
   "b1306a1a24ab": 1797257316.78288,
@@ -2097,6 +2097,21 @@
     "sachs",
     "slump",
     "today"
+   ]
+  },
+  "10958d514d83": {
+   "t": 1797350204.562104,
+   "tk": null,
+   "w": [
+    "direct",
+    "fed",
+    "growing",
+    "hikes",
+    "lending",
+    "rates",
+    "seen",
+    "stress",
+    "zcg"
    ]
   },
   "1137579cf7cb": {
@@ -6509,26 +6524,6 @@
     "reuters",
     "sanctions",
     "supermarket"
-   ]
-  },
-  "afefdafb5f09": {
-   "t": 1797004497.39046,
-   "tk": null,
-   "w": [
-    "avert",
-    "battles",
-    "budget",
-    "but",
-    "congress",
-    "get",
-    "government",
-    "looks",
-    "more",
-    "next",
-    "poised",
-    "ready",
-    "shutdown",
-    "year"
    ]
   },
   "b0f3f020f8dd": {
