@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797401403.621182,
-   "title": "EU and UK near steel tariff agreement: Brussels trade negotiator|FJ",
-   "ts": 1797397398.0,
-   "url": "https://t.me/FinancialJuice/153805"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Invezz",
-   "t": 1797401403.621182,
-   "title": "Samsung, SK Hynix recover to help Kospi rebound after sharp early selloff",
-   "ts": 1797399483.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSk9WT3M0cFFVOE5fUVZQQmN1aDgwR1FNem1UV2tQNEstNlpKa3dFX0RjWmdfdUQyS0N1R05QYXZDVmxJVVNLWE5DTVpBVS1qVmx4TU1RNVBhOGN6V3hXOGVLTVpVbHRCZ0JHNTlmeDVZb1NFNzJSeWlJR2toX0NxaDljRW9qVDRvT2M3b3BHVzY1dTdDUThiTEw4Q1FYbTQ0Y0xLMmkwNkE4SVJX?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1797401403.621182,
@@ -979,6 +961,24 @@
    "title": "Alphabet, Meta Drag Communication Services to Worst Year Since 2022",
    "ts": 1797427194.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-16/alphabet-meta-drag-communication-services-to-worst-year-since-2022"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Reuters",
+   "t": 1797428213.370813,
+   "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts - Reuters",
+   "ts": 1797419087.0,
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797428213.370813,
+   "title": "Meta's Andy Stone on data centers: Before the end of the year we've now met '26 capacity and are already building '27 capacity $META|FJ",
+   "ts": 1797428195.0,
+   "url": "https://t.me/FinancialJuice/153869"
   }
  ],
  "journal": [],
@@ -1312,6 +1312,7 @@
   "87c194e1ce37": 1797237455.693062,
   "87ca2a894c79": 1797415620.321406,
   "884373dfc6ae": 1797358784.112149,
+  "88e162108261": 1797428213.370813,
   "892524dad988": 1797281434.690447,
   "89a196171ca6": 1797268490.150882,
   "89f6a27f8f78": 1797342388.184733,
@@ -1563,6 +1564,7 @@
   "f5a86acce023": 1797247702.911629,
   "f5ded362ccde": 1797255708.009336,
   "f60e53a78521": 1797255065.701256,
+  "f688679ea6f3": 1797428213.370813,
   "f716c7d84f95": 1797262156.21773,
   "f86c4c1a3631": 1797401403.621182,
   "f910a3d90dc2": 1797283184.295357,
@@ -6513,6 +6515,24 @@
     "williams"
    ]
   },
+  "88e162108261": {
+   "t": 1797428213.370813,
+   "tk": null,
+   "w": [
+    "2026",
+    "boosted",
+    "canadian",
+    "crude",
+    "gas",
+    "high",
+    "oil",
+    "policy",
+    "prices",
+    "reuters",
+    "shifts",
+    "surges"
+   ]
+  },
   "89a196171ca6": {
    "t": 1797268490.150882,
    "tk": null,
@@ -10094,6 +10114,27 @@
     "shocks",
     "strong",
     "supply"
+   ]
+  },
+  "f688679ea6f3": {
+   "t": 1797428213.370813,
+   "tk": null,
+   "w": [
+    "26",
+    "27",
+    "already",
+    "andy",
+    "before",
+    "building",
+    "capacity",
+    "centers",
+    "data",
+    "end",
+    "met",
+    "meta",
+    "now",
+    "stone",
+    "year"
    ]
   },
   "f86c4c1a3631": {
