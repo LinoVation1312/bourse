@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Nasdaq",
-   "t": 1797430607.152815,
-   "title": "Jabil Boosts FY27 Outlook; Stock Surges 13.3% - Update",
-   "ts": 1797427080.0,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZXUtQ3ZYU21YMmRVMWhNRWg5MXM0VW0xbXVQTV9iQkFQUlMzX3BYYzJuM3dMVThKOTdpcUMxZ2lKLXJsOHdfQ253YVY4TDV3dEZZUU1ycV9Bd0J0Mm1qaXBuSVVaZ1JXSzNXbXc4LTFZZDl2Vm9VNDUyWUZYSTN5b3V5eXdqdi13?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
@@ -979,6 +970,15 @@
    "title": "Taiwan Stock Market Plunges Over 1,000 Points Before Reversing to Green: Analyst Zhou Daiyun Says Chip Supply Chain Leading the Way, Signals of Year-End Recovery Rally Emerging",
    "ts": 1797438900.0,
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRUFJoaWxqUjlDdGNHb3lzUDF3WGMycWlDR1lISENjVHpGeTBZWXlPMjhKZVJWRC1maHNFOHc2N3ZjWXNPbHJFQWlMVU1EeWREeDJ3N0VEVjBheVdJUHJaaGZvOWpKRlJ1cTl0N0s2TDdPdlVKWUE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797442426.437743,
+   "title": "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock",
+   "ts": 1797441996.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb2E5UkhxTDRIOWVyemJmamh2cldyakRVZGpJOFBSSmVCdEJwR1RrNTd5SVExaENTc19velEzeVhXdklyc1ltUExlUnQtTWVDS0dyT2RmcDA4M1RNY3dyYS1BWlhvMHdER2RDdkgwcEtadUVVSGd2WEhmTWlXYTVvdks0TFZfemNmSlVXWUlYUU4tU0dNS2xvMG1NWFdsZDhXb3BpWWdyOXZ3Y0I2Y3BJX19yTEZ4SWxydVlyREd6WUo3SG9C?oc=5"
   }
  ],
  "journal": [],
@@ -1632,6 +1632,7 @@
   "e98717bb25fd": 1797434557.365696,
   "e9ee519dce5d": 1797421035.894734,
   "ea227025526f": 1797401403.621182,
+  "eac33dc35464": 1797442426.437743,
   "eacf5208af98": 1797286416.676483,
   "ead8f84df1ed": 1797404903.112835,
   "eb413bffb95b": 1797340542.105903,
@@ -11164,6 +11165,22 @@
     "market",
     "surge",
     "veritas"
+   ]
+  },
+  "eac33dc35464": {
+   "t": 1797442426.437743,
+   "tk": null,
+   "w": [
+    "3",
+    "5",
+    "8",
+    "apple",
+    "billion",
+    "deal",
+    "great",
+    "micron",
+    "news",
+    "reasons"
    ]
   },
   "eacf5208af98": {
