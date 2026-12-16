@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Investor's Business Daily",
-   "t": 1797437639.177751,
-   "title": "Stock Market Today: Dow Falls As Salesforce, UnitedHealth Slide; Anthropic, Nvidia Shares Rally (Live Coverage)",
-   "ts": 1797432240.0,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzZ0c19mdy1RLU1kZ1NVUV9fUUFnN2xuMzlzRjVmcDVNT3EwUHNmN1hnRzZKejZxa0ozelZDbVl2Nzl5YnJtaWxMMmoxX3JGV002Q0hrVHZ5RU56QXJ3aWhMMEw3cDBDZ3k1QUhYb2dKdTVHeFBWMFd2UkVELXVGVjl1d09NQkVSb21MTVVhQWc5UjNXSDIwZnV2Z29WZHkzcEwtamx6Z2lGWVZLN2tkeQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797437639.177751,
@@ -979,6 +970,15 @@
    "title": "Bloom Energy climbs 8% alongside broad market rally",
    "ts": 1797453634.0,
    "url": "https://seekingalpha.com/news/4683547-bloom-energy-climbs-8-percent-alongside-broad-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797454222.344208,
+   "title": "MaxLinear climbs 11% alongside tech rally (MXL)",
+   "ts": 1797453868.0,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaTBDOXE0X0dHMDFZWnVUMmhNc0xJMndTcXQ5LWxOMjRZaThqdWh3XzZXQ1Q2REhidHVESjJ5c0lNbXRZYkZYZGFncVNEWTJrUC1rYXI4b3U1VGpRXzZ0YnVMWmZnbXJGUzQyMlNFaEtyTDRYemwtUjlGNENLR2NUM1huZ3Y?oc=5"
   }
  ],
  "journal": [],
@@ -1670,6 +1670,7 @@
   "e2293d9ce1de": 1797261394.742656,
   "e35e32c94ca2": 1797316008.460261,
   "e375da5f6f5b": 1797373671.521796,
+  "e38d1b52a9c4": 1797454222.344208,
   "e42a74bddf21": 1797452194.273849,
   "e438bf9117dd": 1797232115.815478,
   "e475cfacb3db": 1797330447.7898,
@@ -11587,6 +11588,19 @@
     "trading",
     "while",
     "will"
+   ]
+  },
+  "e38d1b52a9c4": {
+   "t": 1797454222.344208,
+   "tk": null,
+   "w": [
+    "11",
+    "alongside",
+    "climbs",
+    "maxlinear",
+    "mxl",
+    "rally",
+    "tech"
    ]
   },
   "e42a74bddf21": {
