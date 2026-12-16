@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "BBC",
-   "t": 1797432673.775268,
-   "title": "Meta launches changes for teens in US following $18bn settlement",
-   "ts": 1797427915.0,
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KanlVdUdESnhtWHNMOFpoZURWc0NtclR4VjNBT0dHc2hxVjk0WDJ2UXEyX3FLS3Q2NW1XTTNrWFprTFo4ZlhZampCc0tKd3Y0bFg1U3hLVVJadzg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797432673.775268,
-   "title": "Fed's Bowman: Fed rate hikes are tightening financial conditions.|FJ",
-   "ts": 1797431865.0,
-   "url": "https://t.me/FinancialJuice/153921"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797432673.775268,
-   "title": "Apple Stock Faces a New Test as Its $123 Billion Services Business Comes Under Pressure",
-   "ts": 1797431700.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRTEtbGVzZURhTlBtRk1TUUpGcy1UN0hJSnJ6U0J3YlNGNjdzQXZrSjBjdkI4R05oZi1HRkxlbjExU3pTYjBwTGEwUDVBRWFfQlBHaTVkazZHMEpWVHFZeE93Sk9XTmNPc0NieGVRLXZSYm1pMl90SURHLWpUaW84VXhvbE14aG1BQ3RMYWxnTF9VMU5vZEE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797432673.775268,
@@ -979,6 +952,33 @@
    "title": "Stocks hit by growth worry ahead of Bank of England rate call",
    "ts": 1797443049.0,
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBha0h1cTFIOG1HRGlCRlNkUzRlM0R0S1hxTzJxMi1RNzVHbFY2anNhbWIyLVRSWEdZOUNyVDJrdkFmV3JSczZTWG5lVmYwUlhMS2hfbjY3X1E2UVZYZ0dtaFgwUjVVMEJqZldNMi1Mc2lnQXBpMEpSbktMQ3Zhdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797445666.529895,
+   "title": "Fitch Ratings: US default activity eases in November, but credit risk builds for 2027|FJ",
+   "ts": 1797445311.0,
+   "url": "https://t.me/FinancialJuice/153992"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797445666.529895,
+   "title": "Apple Vision Pro fades away; unavailable at 99% of its US retail locations: report",
+   "ts": 1797445452.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR3N3ZTUxcm5HRDA5UkhyM0d0a3puNVpqdDI5WnR0UWxSeXBQR0M4RjlLcVFKNU5GR2d4UmI0ZF9BS1gzTUV6ZnJxSlRZNVNrUllwelFDV2JRemxDdGRlWmpDRGVYNDdUZDB6Zk5oci0zM0tZRjVnQW4zMHVRWnpUUmpHTDBaUWFZdTJWZW5YNFRqa19wY1h5SmFGWnNlVjZDa1ZVQkk3dXVQN3RWbjlzWVd6Y2k4d2xD?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797445666.529895,
+   "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
+   "ts": 1797444412.0,
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUFpDZVJ1NkIzaEduR3lReUpxWndLZXQwNi01NWlGRHJSZkJZNHFaQlhUdFBwRUYtVlFNSm8zV3RRNktBSmFoLS0wR1lpRWpfU3JpOUl3MFVFTFlWSzZ6RlpwNy1pT3NOM3dxdXRCZ3pLdnFhNDFMbHotMHNYSTRSdXdmcS1HQlpkcm5vS1dvRHMyU1NrX043akdWdEdSeVhmb3FpMXJrZk5VRDFKS09laWpSNC1tVUdudU4wRVJYOXR0azlTMklBQXN2Tm9VU1puLUFqNDhWcjlFNHNfRmhZRkFn?oc=5"
   }
  ],
  "journal": [],
@@ -1454,6 +1454,7 @@
   "a49bc90df9b2": 1797401403.621182,
   "a4a8de7ab785": 1797404903.112835,
   "a4b9484db027": 1797422985.008737,
+  "a4c92f692623": 1797445666.529895,
   "a4e312c2c4c6": 1797416186.240937,
   "a580ca190fd9": 1797359715.377354,
   "a6876734aa4d": 1797440807.252949,
@@ -1516,6 +1517,7 @@
   "b9fb69b5a412": 1797343225.546102,
   "ba58ad7dc54c": 1797427412.79746,
   "ba7d6a2c2889": 1797263261.635928,
+  "baf5d373b6d1": 1797445666.529895,
   "bb3f6a45b0f2": 1797261394.742656,
   "bb4729dfa914": 1797346111.836344,
   "bb5e8a2cc6ca": 1797436193.431795,
@@ -1660,6 +1662,7 @@
   "ef1586d5e11e": 1797433759.448086,
   "ef52a6abddf7": 1797402213.170679,
   "f00dce86c929": 1797407811.335409,
+  "f064c9fe9ba2": 1797445666.529895,
   "f0e72ead80e5": 1797362648.233133,
   "f203b27552c7": 1797324932.404934,
   "f224f1e37e35": 1797360429.204701,
@@ -8693,6 +8696,23 @@
     "rate"
    ]
   },
+  "a4c92f692623": {
+   "t": 1797445666.529895,
+   "tk": null,
+   "w": [
+    "2027",
+    "activity",
+    "builds",
+    "but",
+    "credit",
+    "default",
+    "eases",
+    "fitch",
+    "november",
+    "ratings",
+    "risk"
+   ]
+  },
   "a4e312c2c4c6": {
    "t": 1797416186.240937,
    "tk": null,
@@ -9546,6 +9566,21 @@
     "reported",
     "schein",
     "top"
+   ]
+  },
+  "baf5d373b6d1": {
+   "t": 1797445666.529895,
+   "tk": null,
+   "w": [
+    "ahead",
+    "anticipated",
+    "apple",
+    "deal",
+    "earnings",
+    "expanded",
+    "highly",
+    "micron",
+    "surges"
    ]
   },
   "bb3f6a45b0f2": {
@@ -11586,6 +11621,21 @@
     "refinery",
     "richest",
     "southern"
+   ]
+  },
+  "f064c9fe9ba2": {
+   "t": 1797445666.529895,
+   "tk": null,
+   "w": [
+    "99",
+    "apple",
+    "away",
+    "fades",
+    "locations",
+    "pro",
+    "retail",
+    "unavailable",
+    "vision"
    ]
   },
   "f0e72ead80e5": {
