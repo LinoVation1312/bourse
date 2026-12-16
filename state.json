@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797440807.252949,
-   "title": "Lutnick's Senate testimony to reportedly focus on his AI oversight, Nvidia chip controls (OPENAI)",
-   "ts": 1797439918.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX2trTDNWMVJGMFNXWkloWF9SYTdscHVSTFhwVG9hQXZNZ3BXNS1fcTVRSFA0SHo1VHczMzRNaFpYRnphWkFNd1ZRdUNRUXRMVG1yYzdGYkdMLWNOTkFKTzRhZE9SYnRaSEI0clE1aldUaGxjU0JESUU4elpDTEVNWEhuUDFIRHlMVGpkSC1WQjRKWnhzLTJtQlJhc2hVMEZtLWtoVzhUc2NaZUpxUURxUVlxLU1tN3JlNkNVV241am0yQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1797441193.640012,
    "title": "Nvidia Stocks Rise 1.68% After Beijing Says Trump Is Willing to Export More Chips",
@@ -979,6 +970,15 @@
    "title": "NEW ZEALAND GDP YOY ACTUAL 1.7% (FORECAST 2.1%, PREVIOUS 2.6%) $MACRO|FJ",
    "ts": 1797457537.0,
    "url": "https://t.me/FinancialJuice/154047"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797458878.651957,
+   "title": "Lennar stock tumbles as soft housing market leads to weak Q4 earnings and guidance (LEN)",
+   "ts": 1797458043.0,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdVJjQkUwV1VjbXpCbDdmcHZ2U0pwTGtGZWpObFA4Z1Z0UFBiakI4SENHUmJyY1oxOE55aXhHY3ppd2s3SmxSb0kxXzI2cHZrZEFFd0piTTJXaFJJLWV0OEVrelVKcWpOV0FQUTYxM2pKWWNKbUVKUlNjbnBmWXBGTGVhS1lCNlFLNDZHUTFlMk5hOUxTcGZGejlMdEZBWUVGeElPanoxY2ZyVGh0czJxajhVaHRKRm1sSkhZdg?oc=5"
   }
  ],
  "journal": [],
@@ -1274,6 +1274,7 @@
   "52c8ff3105cb": 1797270110.145981,
   "53216a98b475": 1797446549.340145,
   "53bb050d7a52": 1797282659.038321,
+  "53e65849cd80": 1797458878.651957,
   "54c648ecd330": 1797353143.369594,
   "55ab746ff770": 1797266415.527248,
   "55e3c08444f1": 1797449376.772018,
@@ -1429,6 +1430,7 @@
   "8b35e162961e": 1797363028.14763,
   "8ce369fc45e0": 1797437639.177751,
   "8d2280db6f02": 1797423627.497683,
+  "8d2cd012c9fc": 1797458878.651957,
   "8d319d276568": 1797433759.448086,
   "8d60b0773321": 1797426581.72295,
   "8dadd7f9ff49": 1797423627.497683,
@@ -5858,6 +5860,22 @@
     "revenue",
     "saas",
     "software"
+   ]
+  },
+  "53e65849cd80": {
+   "t": 1797458878.651957,
+   "tk": null,
+   "w": [
+    "earnings",
+    "guidance",
+    "housing",
+    "leads",
+    "len",
+    "lennar",
+    "market",
+    "soft",
+    "tumbles",
+    "weak"
    ]
   },
   "54c648ecd330": {
