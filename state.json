@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1797360959.83045,
-   "title": "Icahn Enterprises' stock tumbles after Moody's cuts credit rating; outlook shifts to negative (IEP)",
-   "ts": 1797360365.0,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbGhzUnZnX1NFZ2dBcGxBM3V0akx3eXI1blRYSkZucTZkS1BNWDBnb0FtQURYdkNRQkpvZ2d1SEo3N3FMRHlaT2ZNSXNnd2xESU1NVTVkSkhiNWY1a2t3a0FTMjZ1WUEzek5SRDNDZm4yYXhkd2x0ZUZpRGNWWTR1b2hyWHJWdC1uZDBfcC13UnVNZ1NiSDQ1QmRTdUc0ZUtSakVONHNWMVFQSW0ydmJqOUFkS3lHdWQwVHhSS1pTdE1nN0E3U21V?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797360959.83045,
-   "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One.",
-   "ts": 1797359701.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMDRkVk1PWlR0Znp0LTJWcmY2Q1BhSUFHUF9GZHlCdDNjM2U2aklhaE5RWW5IbWFnbnhjSzNYV09pcW1TcjBNS2ZNNjFNSmpRQUxwTmhPZ2dVcFlfWFl1bWdlSFpMaHNIM2xxaG93cHpWeUNPa0FGUU00NzR4blpCa0JXUEpYc0ViTUdIb2JpSDlRT3F3c0dRYw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Investopedia",
-   "t": 1797360959.83045,
-   "title": "Stock Market Today: Dow Drops 600 Points as Major Indexes Give Up Early Gains; Nvidia Extends Slump, Oracle Jumps After Earnings",
-   "ts": 1797359623.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT1BKYXRaS0hIcklVZHZ2RVFWa0s0OUhxZDdaSmYzQk1FblFrOC1JMHdyRTVNRUNKc2ZfU0NTZnBTVFVnOHRCdkhpNU9qZlFSQ0gwcjRBaFd4N3pPeDNhMlZxUnVfNTBWRFk4cWZhTVVEQW5DNzE5VWFUaUFpX2JOc1d3Tk1EMHNfSDZJV0VETXVxekZXcFpTMDBR?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Investor's Business Daily",
@@ -979,6 +952,33 @@
    "title": "Africa’s richest man expands his $20 billion refinery’s reach into Southern Africa after record-breaking IPO",
    "ts": 1797407452.0,
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN2hzQ1I1NHBxRmR5Sl8xdmIwajN3RXIzeWhRdVotZVk1SXViamd1ZDFyVzF0aHdhYVRLZE5jUmRiWWhUNWVvNFZXUzdHWkxEc3FadFNJc00zZTJQVThaZGlKMDN6UlJjdDFsS0xfYklaMktvakNFeWJVVVFjalllbnNPUkgxTXNLUnB0b2ItZ0dTQzA5b3hUcTg5aUpnMTYtaG1uVF9GMUN6eGR1S0NBbWZmR3lEcl9UeENkWWtZQzRjWG1KSHFUOUdZVDJjMjlubFdIR2JYTEd2dw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 11,
+   "src": "South China Morning Post",
+   "t": 1797408626.014591,
+   "title": "Investors reassess Nvidia valuation after shares tumble 50% from all-time high",
+   "ts": 1797407622.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdVQ1TDhxQkVXWF9OeDk4Smc1YWhCaXN0aDNsSHVDZ051SnQxZElzSnVkQmljaGxZTk5jY3cwSngyN0cxb044V0ozODNYcGUxMC1sUDNfY1pUZzNvU3d5VmtkNTBEVENWQllSdWRBSWZfU3JUR1FSWmx4cnVSVlVYUGVUdE5TVEZ4NUtjU005Tm53b0JyZ3E0MWpZT0FTRTJZVHZiXzdxa3R6cGgtZEljS1dZYXo1WVhmeUJUbUlSelpWLWpI?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "www.marketscreener.com",
+   "t": 1797408626.014591,
+   "title": "Japanese Stocks Slip on AI Doubts, Rate Caution Ahead of BOJ Decision; Crude Rallies",
+   "ts": 1797408150.0,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcVg5NTlYd2F6WERqUlZTaVVVN2NkLXJheWJvbXRTTlBualZCRlU1RUc1NXJrYXhhOUpBcWN6TG9oY1JYSHV2STJOcHhNT0VmTmdTNEhuLTJqaGlKNm0xTkxfb1VJeGlJRjQyY2d2R2IxcHprMlR3M2tzb29TZjhjTGJuOGhvT3NCa01YZnFwaHVsenNISVZUcldUaWpHeE5BWTZ6OHNRWk1pNjZ6Z01CWmxiTkxyYXVHSFQ2RnBMS1A3TnBQcFlxdDFWaXZBUVJV?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Les Echos",
+   "t": 1797408626.014591,
+   "title": "Bourse : Nvidia a perdu la moitié de sa valeur en deux mois, l'IA et l'inflation continuent de miner les marchés",
+   "ts": 1797407052.0,
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQeFFmTmlnY2xRUmN6VlFPMnFZbWE4TEJoRUtta1NOU0JrVXlIZW9FNFVYQzJwUUZPZTZXbWF6cVJVMFktUkd0NmhjbndHMUJIV3VEWWdENEVLaV9QZW9QVHN5UkdSSjBxT0pFNGVmMXRxRzhDdFlxWFE4cDdSdV9TTThSVUdvSk1VWUZQLUZmYkh2Rm5tWWREQWRpWlpfS3ZjMHlxS1JacVktSDBvWmdMaU9Rc1RNb2dYd2hoWHBZcVBUMG9YZXhwcUEyRVk3WVA2UGFnbThrRGpMYkZjUWdpSkZDa1ljdDhTY2pnaWhZUkh6TjJXbkxnSXBZNF9QWnAzTXUtYw?oc=5"
   }
  ],
  "journal": [],
@@ -1023,6 +1023,7 @@
   "02582d00b07d": 1797272466.321692,
   "028ea7444070": 1797358784.112149,
   "02e5423f484e": 1797250972.787436,
+  "0440a59dd6b9": 1797408626.014591,
   "047d08a4d852": 1797228455.460941,
   "0647cf9b53da": 1797285521.458759,
   "064c040b6239": 1797316008.460261,
@@ -1126,6 +1127,7 @@
   "3923b289445a": 1797264177.984787,
   "39704c1d6308": 1797358784.112149,
   "3981ae022e4e": 1797360959.83045,
+  "39c32b61c76a": 1797408626.014591,
   "39fd6cdec045": 1797343225.546102,
   "3a674602afa6": 1797261394.742656,
   "3ab62dc3ea4b": 1797262156.21773,
@@ -1174,6 +1176,7 @@
   "4ab4b1222618": 1797266854.120751,
   "4c32006004e0": 1797362115.777812,
   "4d449c587d30": 1797334549.551329,
+  "4ee9db40dcaa": 1797408626.014591,
   "4f2b826ee911": 1797235135.102801,
   "4f5d4dd9deec": 1797369222.953473,
   "4f67be0ac6f2": 1797324932.404934,
@@ -1192,6 +1195,7 @@
   "577143d65d95": 1797254270.844932,
   "5774b0076457": 1797248354.569916,
   "58a9d62fd5fb": 1797365698.756834,
+  "591c6ecd73e4": 1797408626.014591,
   "596cd3b4d855": 1797316008.460261,
   "5b3488e80247": 1797278071.886498,
   "5ce77206f894": 1797285521.458759,
@@ -1300,6 +1304,7 @@
   "93fde0651b20": 1797350983.693657,
   "94239ce8e54b": 1797280972.594945,
   "949557625e69": 1797330447.7898,
+  "94a66d3a49a2": 1797408626.014591,
   "95954a49aa91": 1797266854.120751,
   "966763c7c460": 1797357221.541666,
   "967ddab9886f": 1797316008.460261,
@@ -1759,6 +1764,21 @@
     "rate",
     "small",
     "spiking"
+   ]
+  },
+  "0440a59dd6b9": {
+   "t": 1797408626.014591,
+   "tk": null,
+   "w": [
+    "50",
+    "all",
+    "high",
+    "investors",
+    "nvidia",
+    "reassess",
+    "time",
+    "tumble",
+    "valuation"
    ]
   },
   "047d08a4d852": {
@@ -3357,6 +3377,25 @@
     "today"
    ]
   },
+  "39c32b61c76a": {
+   "t": 1797408626.014591,
+   "tk": "NVDA",
+   "w": [
+    "board",
+    "controls",
+    "defends",
+    "export",
+    "faces",
+    "fresh",
+    "huang",
+    "lutnick",
+    "nvidia",
+    "oversight",
+    "probes",
+    "scrutiny",
+    "york"
+   ]
+  },
   "39fd6cdec045": {
    "t": 1797343225.546102,
    "tk": null,
@@ -4121,6 +4160,23 @@
     "oracle"
    ]
   },
+  "4ee9db40dcaa": {
+   "t": 1797408626.014591,
+   "tk": null,
+   "w": [
+    "bourse",
+    "continuent",
+    "deux",
+    "inflation",
+    "marchés",
+    "miner",
+    "mois",
+    "moitié",
+    "nvidia",
+    "perdu",
+    "valeur"
+   ]
+  },
   "4f2b826ee911": {
    "t": 1797235135.102801,
    "tk": null,
@@ -4473,6 +4529,28 @@
     "rally",
     "today",
     "why"
+   ]
+  },
+  "591c6ecd73e4": {
+   "t": 1797408626.014591,
+   "tk": "NVDA",
+   "w": [
+    "500",
+    "ant",
+    "climb",
+    "dow",
+    "focus",
+    "futures",
+    "loss",
+    "market",
+    "nasdaq",
+    "nvda",
+    "oil",
+    "overnight",
+    "plunge",
+    "qqq",
+    "spy",
+    "steep"
    ]
   },
   "596cd3b4d855": {
@@ -6258,6 +6336,22 @@
     "publicité",
     "sanctionne",
     "écope"
+   ]
+  },
+  "94a66d3a49a2": {
+   "t": 1797408626.014591,
+   "tk": null,
+   "w": [
+    "ahead",
+    "boj",
+    "caution",
+    "crude",
+    "decision",
+    "doubts",
+    "japanese",
+    "rallies",
+    "rate",
+    "slip"
    ]
   },
   "966763c7c460": {
