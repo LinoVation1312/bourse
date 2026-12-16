@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797362648.233133,
-   "title": "BoC's Gov. Macklem: Big tech taking on high debt, including Canada bonds; tech-driven selloff could have domino effect|FJ",
-   "ts": 1797362536.0,
-   "url": "https://t.me/FinancialJuice/153652"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Quartz",
    "t": 1797362648.233133,
    "title": "Oracle stock jumps 10% after earnings as analysts gain confidence on AI data centers",
@@ -979,6 +970,15 @@
    "title": "Tom Lee Says Wall Street Is ‘Over-Correcting’ On Fed Rate Hike Fears — He Is Still ‘Buying The AI Dip’",
    "ts": 1797412022.0,
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYWJ2dVlTX0ZtVnpkeVVvZHJGUUU4NU1LbnpYQ29Wc29oODRVX29FSmluQ3g0aWZhLTZfSlR0YnJ6N2ZPYmw5TUF4eWg2Zk9SQW5Jd2IzLTU1SXQ5RW9lOTBOOXl3NVlQck1UeGFJQ09SUlVRd0ZoNF91cEhVSGNIQ2tOWFQ4Q0ZvbmMzMFBLTjQzaWM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797414630.730859,
+   "title": "TotalEnergies (ENXTPA:TTE) Stock Still Looks Cheap Despite Its 120% Run",
+   "ts": 1797412182.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX1ZkTXV2QjdhaHVRNENQMmp4d2gxTlRBSFl2Zl9lNUFLeG94a0NKMW54UlRNd0lWcHFieDJ5RHFTaVI0WlpOTTMwUld1cGdiOGwtX0pvXzhqYUpfVHBqRFpMX0JWR0Rmd1NaeHZscXBZR1BySkZYakVyWHlCZG5JUUVoWC1hdjdpWE9HNHJRWlYyYjczZmpRVUljT29IbjNGb0RR?oc=5"
   }
  ],
  "journal": [],
@@ -1122,6 +1122,7 @@
   "35182bdda53b": 1797256576.282411,
   "358e1ab925b9": 1797413353.51002,
   "359a5669709b": 1797401403.621182,
+  "3709e32beb63": 1797414630.730859,
   "38271658fb5c": 1797272466.321692,
   "38ea90ed825e": 1797328339.144921,
   "38f7bbb6efae": 1797262818.742231,
@@ -3302,6 +3303,21 @@
     "infq",
     "rating",
     "surges"
+   ]
+  },
+  "3709e32beb63": {
+   "t": 1797414630.730859,
+   "tk": null,
+   "w": [
+    "120",
+    "cheap",
+    "despite",
+    "enxtpa",
+    "looks",
+    "run",
+    "still",
+    "totalenergies",
+    "tte"
    ]
   },
   "38271658fb5c": {
