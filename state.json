@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797433759.448086,
-   "title": "OpenAI faces resistance from some banks on an expanded credit line; some banks are wary about exposure to AI firms with a long path to profit - Sources.|FJ",
-   "ts": 1797433509.0,
-   "url": "https://t.me/FinancialJuice/153936"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Seeking Alpha",
    "t": 1797433759.448086,
    "title": "China, US agree to cooperate in semiconductor sector, Xinhua reports; chip stocks rally (NVDA)",
@@ -979,6 +970,15 @@
    "title": "Micron Technology climbs 6% alongside expanded Apple memory deal",
    "ts": 1797446179.0,
    "url": "https://seekingalpha.com/news/4683484-micron-technology-climbs-6-percent-alongside-expanded-apple-memory-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Seeking Alpha",
+   "t": 1797446946.405097,
+   "title": "Nvidia: Nearly $3 Trillion Eviscerated And Counting (NASDAQ:NVDA)",
+   "ts": 1797446565.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa29tMUZaMW1jRVp3c2RETmJFYUNpSFhpZXFKMlRzQmN3ZVF6dko1Sk1IMGxtU3N3S2t1bVBhaHd1a0pFeV8wVWJUdFFLZkY4RkJYZDkxOGlkeUlYUFJWNUxtSFU3QWRXVUhhVlE2cjRrOWdEUmtNUk5qbV9fa1BoMENMWldhWHZqSjEzWnpNN0stV0w3?oc=5"
   }
  ],
  "journal": [],
@@ -1037,6 +1037,7 @@
   "08a5c276552d": 1797404903.112835,
   "0971dc31f43e": 1797430607.152815,
   "09edb143f0f5": 1797433759.448086,
+  "0a020efbb859": 1797446946.405097,
   "0a3237926d32": 1797344231.284145,
   "0a6aa12b5c44": 1797264177.984787,
   "0a71b4f3a58b": 1797438168.057946,
@@ -1331,6 +1332,7 @@
   "705675c77474": 1797431912.788903,
   "711d606adb06": 1797358784.112149,
   "714229ab8162": 1797439824.171475,
+  "718296009ea6": 1797446946.405097,
   "71c29ad6745a": 1797370871.892781,
   "71faa5a197cf": 1797266854.120751,
   "7322461f9e85": 1797446151.101807,
@@ -6830,6 +6832,20 @@
     "ipo",
     "openai",
     "springtime"
+   ]
+  },
+  "718296009ea6": {
+   "t": 1797446946.405097,
+   "tk": null,
+   "w": [
+    "3",
+    "counting",
+    "eviscerated",
+    "nasdaq",
+    "nearly",
+    "nvda",
+    "nvidia",
+    "trillion"
    ]
   },
   "71c29ad6745a": {
