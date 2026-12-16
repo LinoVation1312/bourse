@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "neg",
-   "score": 6,
-   "src": "CNBC",
-   "t": 1797370383.133935,
-   "title": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates",
-   "ts": 1797369660.0,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YdEpCT1U1YzFIa01CNkcyNXROQkVkV21tb2lxMTBOUkM0a3JBUWlzMHhxazZaYjRpREhWSnJKdWtzcEVEcFVyZ2VNckI5NEhxXzVwU2JGY09tVWtuMEZKZ0k2UTg5cVVJQ0szeEFoc3dkZzhBVmVz0gF8QVVfeXFMTkp5emMyQmpXaHdqemxBY1FRNjFnNmlsT0JVaDUyWWVQWWRySE5jTTJWb1E1RkI4WmZxX2h0VWVtYm4zRmxsemtKTWFzbkhXbTQzMTNxZ3AzT0NHZ3hldXl3azB5RTZ5bmVNaGg1LXg3NTNCd3hyTHNFYy1sZQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797370383.133935,
-   "title": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak",
-   "ts": 1797369090.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5"
-  },
-  {
-   "kind": "neg",
    "score": 5,
    "src": "Stocks Down Under",
    "t": 1797370383.133935,
@@ -979,6 +961,24 @@
    "title": "D-Wave Quantum Sells First Gate-Model System Since Acquisition",
    "ts": 1797423120.0,
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN01ET082eXlyNVFrYU9zYXhnclNIWEhJUHBMRmt2eENSaGlIQlgxd0xKcm5tN2NkSnpyc3RfaVF4Wmdoemx4WnV6SnFITjVuMUprMFpfd2tXRU96RENXWVZmUUppUTFFaWlyemZ0UllMaDVfMHJOQ0drZGQycm8yMTgwSnhnQVlyTEVhRHprMGJvQlJpOHFOWnNSLWhKc2pNOU5NalN3RGJCMU5QUWlBTEh2TlJuZmY0?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 9,
+   "src": "Bloomberg",
+   "t": 1797424272.863088,
+   "title": "Nvidia Plunges 50% From High, China Says Trump Vowed to ‘Cooperate’ on Chips",
+   "ts": 1797421034.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-16/the-opening-trade-12-16-2026-video"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797424272.863088,
+   "title": "Sen. Tillis: The idea that Huang is irreplaceable is a problem for Nvidia|FJ",
+   "ts": 1797423632.0,
+   "url": "https://t.me/FinancialJuice/153849"
   }
  ],
  "journal": [],
@@ -1094,6 +1094,7 @@
   "23bc4b08a459": 1797272466.321692,
   "2405b139baa0": 1797423627.497683,
   "240ede304d6d": 1797362648.233133,
+  "24235e34806b": 1797424272.863088,
   "2496d3718398": 1797241911.885164,
   "253d36866966": 1797346541.752583,
   "2606930ed485": 1797268490.150882,
@@ -1350,6 +1351,7 @@
   "9ea0ad8e90a6": 1797410359.116668,
   "9eff242b7afb": 1797228455.460941,
   "9f70d903403c": 1797238127.261734,
+  "9fd27ab50f29": 1797424272.863088,
   "9fdfb9a928e9": 1797262156.21773,
   "9ff81f0844da": 1797255065.701256,
   "a0757b5af5c5": 1797266415.527248,
@@ -1529,6 +1531,7 @@
   "f2df162cf24a": 1797244669.417831,
   "f2fc1e7fe7a3": 1797340542.105903,
   "f326ad7cef3a": 1797252800.174967,
+  "f35d9c7409e2": 1797424272.863088,
   "f361c6e33fee": 1797283184.295357,
   "f3bd282c1916": 1797266854.120751,
   "f3be394764d3": 1797417027.127613,
@@ -2875,6 +2878,21 @@
     "records",
     "show",
     "strength"
+   ]
+  },
+  "24235e34806b": {
+   "t": 1797424272.863088,
+   "tk": "META",
+   "w": [
+    "2027",
+    "cloud",
+    "deals",
+    "google",
+    "meta",
+    "oracle",
+    "set",
+    "surge",
+    "why"
    ]
   },
   "2496d3718398": {
@@ -7043,6 +7061,19 @@
     "union"
    ]
   },
+  "9fd27ab50f29": {
+   "t": 1797424272.863088,
+   "tk": null,
+   "w": [
+    "huang",
+    "idea",
+    "irreplaceable",
+    "nvidia",
+    "problem",
+    "sen",
+    "tillis"
+   ]
+  },
   "9ff81f0844da": {
    "t": 1797255065.701256,
    "tk": null,
@@ -9618,6 +9649,21 @@
     "more",
     "rates",
     "signals"
+   ]
+  },
+  "f35d9c7409e2": {
+   "t": 1797424272.863088,
+   "tk": null,
+   "w": [
+    "50",
+    "china",
+    "chips",
+    "cooperate",
+    "high",
+    "nvidia",
+    "plunges",
+    "trump",
+    "vowed"
    ]
   },
   "f361c6e33fee": {
