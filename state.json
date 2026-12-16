@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797370383.133935,
-   "title": "BoC Governor Macklem: Focused on headline inflation 6-12 months ahead.|FJ",
-   "ts": 1797370164.0,
-   "url": "https://t.me/FinancialJuice/153707"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Invezz",
-   "t": 1797370871.892781,
-   "title": "Dow Jones falls 780 points as Nvidia slides, Oracle jumps 10%",
-   "ts": 1797370509.0,
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSkw5N1hielV1NFVaMHBFc1Z6dXFWZ2ZGcUJUMmE0RGcwTEhVdWE5NU9iXzJLcmVldjFtMWMyR09nNE13S0owWWI0QzFsX2piSlhuMGVqRGR2U2M0ck9tMkdZYnc2TzF4VGtKTWk4dnhCaXVrRVhZOUFFQl9OSktTREZVY2ZYSlBwUWJib2VyRHZBSzVESEIzUUg2ZTBLYUFpYjBXOTZ2QXU?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 10,
-   "src": "StreetInsider",
-   "t": 1797371312.56425,
-   "title": "Nvidia has lost $2.9 trillion in market value as shares fall 50% from record",
-   "ts": 1797370556.0,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLURWS3htNHBIN2lmUXdSZ1BSci1xTW5uV0RHQ2E5eWJjSHZ3NE03WEI5Z2VTNkNiM1I2RVBldV9JNGN5SHV4WFBmaXNlV044WVdCWFFoVFNIcERicFpzdUdlSE5XV3BpWlVjVDVoUkxxU2QxQkFqajM0Vms0MmlxT1ZsbEZ0S0xOVDFwbUZtTGE0V0hYX1JSTVBPYk5YNUdqb1k1UjB3VFZtblNNaVJUSl81ajFjRkFadDItNlh6cEFzbUUtOEI4alZ1c05QRWswaEY0?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "BusinessWire",
    "t": 1797371708.297382,
@@ -979,6 +952,33 @@
    "title": "Nvidia Down 50% From Peak",
    "ts": 1797424234.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdy1ONFUwNUpwbFNYMFBQX2xSY29VVXdsR0UyWl9uNDRqSWFRU1RDRF8ydHFMQldyQS1aVDZLd1pfZzZ2OUdzdENGSll3ZS1INHVtSXI1Qk0wNF9ibWZYektaN1B1a0haVVJreVRycmROTl93VFFGNXEwQTdUejFPcUFiWTBFXzdlY2NIRnVBeU1uUWpEcndr?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797425108.304888,
+   "title": "Bets on Jensen Huang leaving Nvidia surge after fresh Congressional testimony (NVDA)",
+   "ts": 1797424710.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcXBrWTJudmdqdnhjTDNtc0JHQTBoUzRodjdEQWFNaV81eGdtSzZySjIzZGVJY3RlOW53NUNTdE14Rmo3QmxaMWtFTUNJNnpXT3JrcldXN3cwUk9vZFk1WWFXUWZOLUEzNWlqQzUybTItYXlSY2xUMlNNWGE1N00tLTNXQ0FSYzNFRzhkOVIxWmIzRGtQd19XSkpoSm44RWdiczFPV05zcXdDLVNIVU9wZEoyUDNSZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1797425108.304888,
+   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+   "ts": 1797424920.0,
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Barron's",
+   "t": 1797425108.304888,
+   "title": "Nvidia, Anthropic, S&P 500, STMicroelectronics | December 16 Barron’s Daily",
+   "ts": 1797424860.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeXI4bEpnWGFmUUIzUnBDUFNHNm5PYnJoYTl6UUE2UWdYVFNwOUFnNXVGZC1sYnc4bFFuQVRONDZfVFg4a0JNMTFnYm1MMG5BWGotUHdkR1ptSXZ0Ym1LRmluZTByRlppTkxwc0tKSkJlbWh6bVI2anIydWhSQ3U4dQ?oc=5"
   }
  ],
  "journal": [],
@@ -1158,6 +1158,7 @@
   "409bdd6a3312": 1797416614.950006,
   "40f6d4edcd05": 1797258936.832249,
   "4145b62b6a9d": 1797404903.112835,
+  "4230f991af50": 1797425108.304888,
   "428e94f0234d": 1797228455.460941,
   "42a26af33a20": 1797316008.460261,
   "42abd388dee6": 1797370383.133935,
@@ -1177,6 +1178,7 @@
   "47a3f5f723c6": 1797356815.360648,
   "47a7e7ec5dd5": 1797278071.886498,
   "47aec626944e": 1797369879.404192,
+  "47b62fbdf8fd": 1797425108.304888,
   "4820ecb88b70": 1797340542.105903,
   "483537ea8d79": 1797280972.594945,
   "4865a70874a1": 1797255065.701256,
@@ -1248,6 +1250,7 @@
   "69ac9b250475": 1797329725.420044,
   "6a97c937edc0": 1797357221.541666,
   "6ad263705191": 1797324932.404934,
+  "6b3b7269fe67": 1797425108.304888,
   "6c293556043d": 1797316008.460261,
   "6ca7b3516e6f": 1797267230.382961,
   "6d36622fa1cf": 1797349300.172591,
@@ -1437,6 +1440,7 @@
   "c644759180a0": 1797405438.253407,
   "c68eae3aca9a": 1797371312.56425,
   "c698576d7cbb": 1797286416.676483,
+  "c6a0aca21c28": 1797425108.304888,
   "c6f7ad6b35d1": 1797337329.37045,
   "c7c9bd23c216": 1797244669.417831,
   "c7d0b5c02bff": 1797412405.909535,
@@ -3910,6 +3914,22 @@
     "trade"
    ]
   },
+  "4230f991af50": {
+   "t": 1797425108.304888,
+   "tk": null,
+   "w": [
+    "bets",
+    "congressional",
+    "fresh",
+    "huang",
+    "jensen",
+    "leaving",
+    "nvda",
+    "nvidia",
+    "surge",
+    "testimony"
+   ]
+  },
   "428e94f0234d": {
    "t": 1797228455.460941,
    "tk": null,
@@ -4223,6 +4243,20 @@
     "slow",
     "upgrade",
     "woes"
+   ]
+  },
+  "47b62fbdf8fd": {
+   "t": 1797425108.304888,
+   "tk": null,
+   "w": [
+    "16",
+    "500",
+    "anthropic",
+    "barron",
+    "daily",
+    "december",
+    "nvidia",
+    "stmicroelectronics"
    ]
   },
   "4820ecb88b70": {
@@ -5449,6 +5483,22 @@
     "july",
     "say",
     "survey"
+   ]
+  },
+  "6b3b7269fe67": {
+   "t": 1797425108.304888,
+   "tk": null,
+   "w": [
+    "alphabet",
+    "anthropic",
+    "concerns",
+    "four",
+    "meta",
+    "openai",
+    "safety",
+    "spacex",
+    "states",
+    "sued"
    ]
   },
   "6c293556043d": {
