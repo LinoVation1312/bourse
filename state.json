@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797434557.365696,
-   "title": "Can Alphabet Topple Apple's $5 Trillion Market Value by 2030?",
-   "ts": 1797432602.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc1laZVI5M29KY0FXVkx1Qm5FS0xSemRDZy00V1FzbWFGME9sYUFUM2RrOUZ6emNMbC1TZ1YwOVFhTnhheHVjLU1MT293ek9VdWUyay0zdFBQSEswa3Y2ZnhrOUFtREd4U1UyMzVJWFJBWFVkUG5Qa000MXg5TThQTEZKdFkwb2dXaUJHcC1zM0lsTENkamZIRm14Y295RTA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "financialjuice (Telegram)",
    "t": 1797434951.986977,
@@ -979,10 +970,21 @@
    "title": "Default Rates Up As 2028 ‘Maturity Wall’ Nears: Yoseloff",
    "ts": 1797448931.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-16/default-rates-up-as-2028-maturity-wall-nears-yoseloff-video"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797450258.431375,
+   "title": "Will Nvidia Be a $5 Trillion Stock Again in 2027?",
+   "ts": 1797449101.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPczZjUGRRa3R1ajNfVTVZeTFieHF2T0ZTZk1Za2dvbU5jR0lWaV80UUJKRzJlVlo1c01sM0VqSXBfS2Vxa3ZaS19BUi1KSDhGMGdjWmxSR1dzcWtQUjY3WENxZlhpZFhrV3Q3aFBHZVJYcGNpSkFPV3N0c0NMZ1pXOEJWbFZobEswdHAydWhPUXhyNTNjUXEtREF3?oc=5"
   }
  ],
  "journal": [],
- "levels": {},
+ "levels": {
+  "day|2026-12-16|CSIQ|+": 1
+ },
  "modes": {
   "date": "2026-12-16",
   "scores": {
@@ -1028,6 +1030,7 @@
   "028ea7444070": 1797358784.112149,
   "02e5423f484e": 1797250972.787436,
   "02e88eaf23bf": 1797422985.008737,
+  "03fb3a45b2f1": 1797450258.431375,
   "0440a59dd6b9": 1797408626.014591,
   "047d08a4d852": 1797228455.460941,
   "0647cf9b53da": 1797285521.458759,
@@ -2064,6 +2067,18 @@
     "perps",
     "through",
     "traders"
+   ]
+  },
+  "03fb3a45b2f1": {
+   "t": 1797450258.431375,
+   "tk": null,
+   "w": [
+    "2027",
+    "5",
+    "again",
+    "nvidia",
+    "trillion",
+    "will"
    ]
   },
   "0440a59dd6b9": {
