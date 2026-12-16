@@ -261,78 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797401403.621182,
-   "title": "Infleqtion (INFQ) Surges 7.3% After This Bullish Rating",
-   "ts": 1797399120.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQlNQb1FUTEE4WTVuQ00wakNpNXdUMG1vV1hwaUJsdzZuOFVIaWFhZ0prenhNMmZaRER3WDNseHQ0bW8wWDczQXRlZWM3WWU3Z3ZKbTJSaUZ1bGxyU1VRWkhRclVUa3dpdDd3cWV2UmpMN2VSM0ZfckFCelcxMjVfYXlBQjVPX3VSYVAybUR6Smg5amxxSXc?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797401403.621182,
-   "title": "Cerebras Systems (CBRS) Soars 7%. This Tech Giant May Hold The Reason",
-   "ts": 1797398640.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLU1nbmhwUGFOY0ZZUzdzLXJTTXhVQXhMbENpSi1FQkVVWGxrYk85UVI4bjdkZk5LbldzZS1KT2JSckJyMVZlYTRKVVU3TFVrdVI3aUQ0SXU3eUJXTFhJdEJ1MlZjSGwwYjJYbFVFNUFyUFVPQzdSWXFLMU1TV0lRSHpUN1hlZWxqb0cwNWJHUWZaUEVoY3VjVw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Mahoning Matters",
-   "t": 1797401403.621182,
-   "title": "Asian stocks struggle as worries over AI trade, US rate hikes weigh",
-   "ts": 1797398319.0,
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWEprc2NFN09wVTJ1bFhkdlZQbmxTdWNDcXBYU2xsSm5jNlNOTDdoSGhOYjZuTFlYM3MweGVqelF5WW42M0JfU04wX3ZYNERlclZpUmdmdjE2dUpNU2NYNzEwSVVRcWF5S29hUlFjQjR4R2ttQ055WFBhSFl3S0drYlM5M0ZFY1k?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Financial Times",
-   "t": 1797401403.621182,
-   "title": "EU and UK close to steel tariffs deal, says Brussels trade negotiator",
-   "ts": 1797397215.0,
-   "url": "https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Financial Times",
-   "t": 1797401403.621182,
-   "title": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
-   "ts": 1797397214.0,
-   "url": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797401403.621182,
-   "title": "AI-Fueled Deals Drive Wall Street to Brink of $5 Trillion Year",
-   "ts": 1797397200.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797401403.621182,
-   "title": "Fireworks approaches $32 billion valuation in funding round led by Atreides, Valor - The Information|FJ",
-   "ts": 1797394363.0,
-   "url": "https://t.me/FinancialJuice/153800"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1797401403.621182,
-   "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
-   "ts": 1797394327.0,
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
@@ -979,6 +907,78 @@
    "title": "Jabil Stock Surges 19% as It Expects AI Revenue to Grow 92%",
    "ts": 1797428400.0,
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90bS1HYVJFb1RsSndITHhEZVpaQ1p0dUtvRGRvX2lKZE9wZmg4S1JuNGJ0bWVNTVoyc05xQjZiUkRzSGh3RGRPakZkVVAyTnN3V1FNVF9JTDJwam4wOUZZbDNhemh1eGlROEVsRVRlblBfcW9xVGNCRzFJQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797430064.81327,
+   "title": "Fed's Bowman: Unemployment rate overstates health of labor market|FJ",
+   "ts": 1797429971.0,
+   "url": "https://t.me/FinancialJuice/153893"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797430064.81327,
+   "title": "Jet.AI shares plunge as it announces $520M critical mineral deal with Green Bridge Metals",
+   "ts": 1797429677.0,
+   "url": "https://seekingalpha.com/news/4683310-jetai-shares-plunge-as-it-announces-520m-critical-mineral-deal-with-green-bridge-metals?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797430064.81327,
+   "title": "Bel Fuse Completes Acquisition of Remaining 20% Stake in Enercon",
+   "ts": 1797429000.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZzctRHJZR3U3NmVONm9tc2YtZEtacHlhWGlTcmp3N18wYlB0aThBWG40cUw5OFgyV254X3E1RTdNNXM4QUl1a19FZDBjSGh2S1owOE9ZeDVjdmZIZEdYdGg2NkVCNjQwRUdyT2VsSXpaWWFnRWpmY3kwMTg3ZUxrUXl6TWVhU1VvektZek1PVS1keHZtRjFadl9LWFA4eTNISll4VndSMlo?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797430064.81327,
+   "title": "Fed's Bowman: Possible inflation pressures unwind quickly in 2027|FJ",
+   "ts": 1797430012.0,
+   "url": "https://t.me/FinancialJuice/153896"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797430064.81327,
+   "title": "Fed's Bowman: Lowering inflation remains my top priority|FJ",
+   "ts": 1797429989.0,
+   "url": "https://t.me/FinancialJuice/153894"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797430064.81327,
+   "title": "Fed's Bowman: Expect AI adoption to raise productivity, lower inflation pressures✎|FJ",
+   "ts": 1797429841.0,
+   "url": "https://t.me/FinancialJuice/153889"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797430064.81327,
+   "title": "Fed's Bowman: Inflation pressures from tech buildout seem to persist despite early signs of slowing|FJ",
+   "ts": 1797429685.0,
+   "url": "https://t.me/FinancialJuice/153880"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797430064.81327,
+   "title": "Boeing board to meet with 737 MAX crash victims’ families under DOJ agreement (BA)",
+   "ts": 1797429181.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS1pfYWdYcTFYQ3BuZXpOWWNMLU9waTB1X3BuMzNCUHN4Y05KVmhtVFhzUTMtcEMtV2t6TmZQaU9kX29BYTJMLVlmQVNCdFhfVnBzTG1ma3FBeV9xSDF6cnVwZUloVk5Mb19yMllKbXY5YnpVNk1kTm53bmtSYWdaM1c4ZnZ6bFBNN0JLSFFucFI1Tm1FYUNvR2NidWhseEVtSDBzZTZfYWZNTGwxTGpVeXN5RUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1010,6 +1010,7 @@
  "news_seen": {
   "0083bf25a1b2": 1797405438.253407,
   "008ad7e8fc6f": 1797256168.824923,
+  "009873ff6148": 1797430064.81327,
   "009ed736f3aa": 1797239443.561615,
   "00a53da347df": 1797372165.652484,
   "00b066855c2d": 1797230444.696553,
@@ -1037,6 +1038,7 @@
   "0a9982765e26": 1797270560.094476,
   "0b06409a06bd": 1797282659.038321,
   "0b0d8642d4b4": 1797264177.984787,
+  "0b57dc094c81": 1797430064.81327,
   "0b663a33deef": 1797354791.953533,
   "0b850aaaa75c": 1797235135.102801,
   "0bee0614752e": 1797265881.224548,
@@ -1182,6 +1184,7 @@
   "47a7e7ec5dd5": 1797278071.886498,
   "47aec626944e": 1797369879.404192,
   "47b62fbdf8fd": 1797425108.304888,
+  "47bd99308295": 1797430064.81327,
   "4820ecb88b70": 1797340542.105903,
   "483537ea8d79": 1797280972.594945,
   "4865a70874a1": 1797255065.701256,
@@ -1229,6 +1232,7 @@
   "5f4af8491eab": 1797269601.495244,
   "5f8e0677d9a9": 1797258160.889316,
   "5fd333757f71": 1797256576.282411,
+  "607e1374ceea": 1797430064.81327,
   "60e388a28dd6": 1797331545.786528,
   "61197ccb66d3": 1797327275.802808,
   "6128d664e723": 1797262156.21773,
@@ -1254,6 +1258,7 @@
   "68635ca5dc93": 1797250972.787436,
   "68b21d857b19": 1797327275.802808,
   "69ac9b250475": 1797329725.420044,
+  "69f272489392": 1797430064.81327,
   "6a97c937edc0": 1797357221.541666,
   "6ad263705191": 1797324932.404934,
   "6b3b7269fe67": 1797425108.304888,
@@ -1369,8 +1374,10 @@
   "9ff81f0844da": 1797255065.701256,
   "a0757b5af5c5": 1797266415.527248,
   "a0eb85d8f409": 1797254270.844932,
+  "a0fac91467d3": 1797430064.81327,
   "a12980510dc9": 1797420175.236928,
   "a1383bcad949": 1797322810.6373,
+  "a1b21e82700b": 1797430064.81327,
   "a25535cbbbbd": 1797266854.120751,
   "a2d220ca3f6a": 1797401403.621182,
   "a32545efd6ac": 1797228455.460941,
@@ -1433,6 +1440,7 @@
   "bb3f6a45b0f2": 1797261394.742656,
   "bb4729dfa914": 1797346111.836344,
   "bc3c55c586a3": 1797280000.014984,
+  "bcb3bcd9c0fe": 1797430064.81327,
   "bd37a75e8754": 1797316008.460261,
   "bd4abeb63350": 1797327847.745558,
   "bd511ec4ac04": 1797404903.112835,
@@ -1487,6 +1495,7 @@
   "d41626d20e83": 1797418221.778212,
   "d4f0b4a3f382": 1797366428.26299,
   "d4f6a56c7912": 1797401403.621182,
+  "d5f6479c8f23": 1797430064.81327,
   "d623535e5e1f": 1797412405.909535,
   "d66b81b1f04a": 1797239443.561615,
   "d6bccc2f8efe": 1797341288.098589,
@@ -1623,6 +1632,22 @@
     "puts",
     "swing",
     "week"
+   ]
+  },
+  "009873ff6148": {
+   "t": 1797430064.81327,
+   "tk": null,
+   "w": [
+    "520m",
+    "announces",
+    "bridge",
+    "critical",
+    "deal",
+    "green",
+    "jet",
+    "metals",
+    "mineral",
+    "plunge"
    ]
   },
   "009ed736f3aa": {
@@ -4331,6 +4356,20 @@
     "stmicroelectronics"
    ]
   },
+  "47bd99308295": {
+   "t": 1797430064.81327,
+   "tk": null,
+   "w": [
+    "20",
+    "acquisition",
+    "bel",
+    "completes",
+    "enercon",
+    "fuse",
+    "remaining",
+    "stake"
+   ]
+  },
   "4820ecb88b70": {
    "t": 1797340542.105903,
    "tk": null,
@@ -5149,6 +5188,21 @@
     "zone"
    ]
   },
+  "607e1374ceea": {
+   "t": 1797430064.81327,
+   "tk": null,
+   "w": [
+    "adoption",
+    "bowman",
+    "expect",
+    "fed",
+    "inflation",
+    "lower",
+    "pressures",
+    "productivity",
+    "raise"
+   ]
+  },
   "60e388a28dd6": {
    "t": 1797331545.786528,
    "tk": null,
@@ -5565,6 +5619,24 @@
     "street",
     "wager",
     "wall"
+   ]
+  },
+  "69f272489392": {
+   "t": 1797430064.81327,
+   "tk": null,
+   "w": [
+    "bowman",
+    "buildout",
+    "despite",
+    "early",
+    "fed",
+    "inflation",
+    "persist",
+    "pressures",
+    "seem",
+    "signs",
+    "slowing",
+    "tech"
    ]
   },
   "6a97c937edc0": {
@@ -7355,6 +7427,20 @@
     "measures"
    ]
   },
+  "a0fac91467d3": {
+   "t": 1797430064.81327,
+   "tk": null,
+   "w": [
+    "2027",
+    "bowman",
+    "fed",
+    "inflation",
+    "possible",
+    "pressures",
+    "quickly",
+    "unwind"
+   ]
+  },
   "a12980510dc9": {
    "t": 1797420175.236928,
    "tk": null,
@@ -7368,6 +7454,20 @@
     "pension",
     "reach",
     "trillion"
+   ]
+  },
+  "a1b21e82700b": {
+   "t": 1797430064.81327,
+   "tk": null,
+   "w": [
+    "bowman",
+    "fed",
+    "health",
+    "labor",
+    "market",
+    "overstates",
+    "rate",
+    "unemployment"
    ]
   },
   "a25535cbbbbd": {
@@ -8261,6 +8361,23 @@
     "stress"
    ]
   },
+  "bcb3bcd9c0fe": {
+   "t": 1797430064.81327,
+   "tk": null,
+   "w": [
+    "737",
+    "agreement",
+    "board",
+    "boeing",
+    "crash",
+    "doj",
+    "families",
+    "max",
+    "meet",
+    "under",
+    "victims"
+   ]
+  },
   "bd37a75e8754": {
    "t": 1797316008.460261,
    "tk": null,
@@ -9046,6 +9163,19 @@
     "relations",
     "sparking",
     "women"
+   ]
+  },
+  "d5f6479c8f23": {
+   "t": 1797430064.81327,
+   "tk": null,
+   "w": [
+    "bowman",
+    "fed",
+    "inflation",
+    "lowering",
+    "priority",
+    "remains",
+    "top"
    ]
   },
   "d66b81b1f04a": {
