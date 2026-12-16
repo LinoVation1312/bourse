@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "MarketWatch",
-   "t": 1797436193.431795,
-   "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
-   "ts": 1797435660.0,
-   "url": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797436707.015211,
-   "title": "Texas approves Chevron power plant permit for data center; plant would power Microsoft data center. $CVX $MSFT|FJ",
-   "ts": 1797436658.0,
-   "url": "https://t.me/FinancialJuice/153962"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "MarketWatch",
-   "t": 1797436707.015211,
-   "title": "Nvidia’s stock rallies, but the company’s challenges are mounting",
-   "ts": 1797436500.0,
-   "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797436707.015211,
-   "title": "Arm Holdings: Arm and Anthropic join forces to connect AI agents to the physical world $ANT|FJ",
-   "ts": 1797436345.0,
-   "url": "https://t.me/FinancialJuice/153960"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797436707.015211,
@@ -979,6 +943,42 @@
    "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as tech leads, Nvidia and Micron stocks gain",
    "ts": 1797449672.0,
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnNkWTl3M1B1elZVUU43d0lPSjE1YkJxNHJna2NpZjBoeDNqYk9VZmx0bFRSaU8xdy1BTExMWWpjY2RHUWJVSDgwVDRzTzZEdExLdnhpZlE1VUdvWDFBS1RFTVdCQUJWd3pnY21VaU5rbVJob0ZHRnhObENNYUFha0hlR2JVVUpYTnFzOXhST2Z4aVhiemtXbm9tTldpVzFRc0N5YmZVakpWQ29GUkdHcWpvYlI0c3NGZXMtZzBkYzg1LS03ZGp4VmFseGRSeUFCVms3aw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797452661.209399,
+   "title": "Bloom Energy Soars 7%, GE Vernova Up 8% as AI Power Stocks Rebound From Selloff",
+   "ts": 1797450179.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjNLR2Npbl94OG1Fdk1pSnppd2xfcDByX1EzQjZXakR5elpxeDVfbnN3MlhFWTlrTk9PdGJhdm42TTRHSFhKblc2OWRnVjBVVE9SajZFeWRLakJlYXdLc3ZXeUdwcjZzMWdWUkRBb1FFcjBMT25ObnozLUx4MXQ2bzhBVUtQOHdqcUZCeWZNcUIzQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797452661.209399,
+   "title": "US Air Force releases new plan for the Sentinel ICBM program, rollout may be delayed 5-years, and cost $185 billion.|FJ",
+   "ts": 1797452526.0,
+   "url": "https://t.me/FinancialJuice/154034"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797452661.209399,
+   "title": "TTM Technologies advances 11% as tech shares rally (TTMI)",
+   "ts": 1797452121.0,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTjRocDk2Rzk5eGI4THF6RTdaY2ItMzZ3REE3MWlBWmd3ZTJhS0xNc0VSY1RzcmZFMGhyVnFXWWo0ZUJoZkd1bG05OWY4SjJDNTRzanJRMkZQWGpDbEwzMnd2bTR3dzFuem1vX3hGTFNBMkFvRmRsdUNaUzk2bzg3NElvQ1lJZ3ptR2M4ckdRWHM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797452661.209399,
+   "title": "Tech rally sends Fabrinet higher by 9% (FN)",
+   "ts": 1797452274.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON2dHYmFfTkE1V3VMQzJJZ2J3WlREM2JzVlZQN0tBb2ViN0MzQ1l1SGJCUXBYWlZtNnViV0FGNlVmY1d5TWpNV2RpNlhlMDFhYXhfWHY3d052SGRFQ1MzS1hJOTZZWEYyS2RGa1EwYnhfQ0stZ09lR3c5VXBkenlHSw?oc=5"
   }
  ],
  "journal": [],
@@ -1172,6 +1172,7 @@
   "359a5669709b": 1797401403.621182,
   "35fa63b3d822": 1797436193.431795,
   "368c964aa959": 1797416186.240937,
+  "36fb084a110b": 1797452661.209399,
   "3709e32beb63": 1797414630.730859,
   "38271658fb5c": 1797272466.321692,
   "38ea90ed825e": 1797328339.144921,
@@ -1203,6 +1204,7 @@
   "40cb1af5b9d8": 1797446151.101807,
   "40f6d4edcd05": 1797258936.832249,
   "4145b62b6a9d": 1797404903.112835,
+  "4222eb44fb11": 1797452661.209399,
   "4230f991af50": 1797425108.304888,
   "428e94f0234d": 1797228455.460941,
   "42a26af33a20": 1797316008.460261,
@@ -1277,6 +1279,7 @@
   "5bec0c915695": 1797434951.986977,
   "5c475d97d38c": 1797438546.017283,
   "5ce77206f894": 1797285521.458759,
+  "5cf4174fe65d": 1797452661.209399,
   "5d0b4a66266b": 1797286416.676483,
   "5dcd28a95678": 1797329725.420044,
   "5dfcc40d8538": 1797433759.448086,
@@ -1347,6 +1350,7 @@
   "718296009ea6": 1797446946.405097,
   "71c29ad6745a": 1797370871.892781,
   "71faa5a197cf": 1797266854.120751,
+  "72fd338dddaa": 1797452661.209399,
   "7322461f9e85": 1797446151.101807,
   "741e435f5465": 1797352542.444362,
   "747f3838b30f": 1797256576.282411,
@@ -1378,6 +1382,7 @@
   "80ac55538e09": 1797344231.284145,
   "80d68b23cea0": 1797423627.497683,
   "80e145a8a57c": 1797236543.491375,
+  "81f27084e337": 1797452661.209399,
   "82f290165fcb": 1797362648.233133,
   "8309f79dddf8": 1797331115.491095,
   "83329371c0f7": 1797278502.060062,
@@ -1541,6 +1546,7 @@
   "b8fc17727fad": 1797347956.777154,
   "b9c547c7b785": 1797263709.294262,
   "b9fb69b5a412": 1797343225.546102,
+  "ba291729308c": 1797452661.209399,
   "ba58ad7dc54c": 1797427412.79746,
   "ba7d6a2c2889": 1797263261.635928,
   "baf5d373b6d1": 1797445666.529895,
@@ -1571,6 +1577,7 @@
   "c404067762e9": 1797321126.059024,
   "c42334dc06e0": 1797228455.460941,
   "c4cb14655a77": 1797275062.201672,
+  "c51d514f0398": 1797452661.209399,
   "c5430ae3e791": 1797280496.009497,
   "c5737d710588": 1797261394.742656,
   "c60ec1ad3880": 1797412405.909535,
@@ -4209,6 +4216,19 @@
     "year"
    ]
   },
+  "36fb084a110b": {
+   "t": 1797452661.209399,
+   "tk": null,
+   "w": [
+    "11",
+    "advances",
+    "rally",
+    "tech",
+    "technologies",
+    "ttm",
+    "ttmi"
+   ]
+  },
   "3709e32beb63": {
    "t": 1797414630.730859,
    "tk": null,
@@ -4687,6 +4707,27 @@
     "recovery",
     "rupee",
     "trade"
+   ]
+  },
+  "4222eb44fb11": {
+   "t": 1797452661.209399,
+   "tk": null,
+   "w": [
+    "185",
+    "5",
+    "air",
+    "billion",
+    "cost",
+    "delayed",
+    "force",
+    "icbm",
+    "may",
+    "plan",
+    "program",
+    "releases",
+    "rollout",
+    "sentinel",
+    "years"
    ]
   },
   "4230f991af50": {
@@ -5938,6 +5979,21 @@
     "signs"
    ]
   },
+  "5cf4174fe65d": {
+   "t": 1797452661.209399,
+   "tk": null,
+   "w": [
+    "7",
+    "8",
+    "bloom",
+    "energy",
+    "power",
+    "rebound",
+    "selloff",
+    "soars",
+    "vernova"
+   ]
+  },
   "5d0b4a66266b": {
    "t": 1797286416.676483,
    "tk": null,
@@ -7020,6 +7076,18 @@
     "ecb",
     "euro",
     "selects"
+   ]
+  },
+  "72fd338dddaa": {
+   "t": 1797452661.209399,
+   "tk": null,
+   "w": [
+    "9",
+    "fabrinet",
+    "higher",
+    "rally",
+    "sends",
+    "tech"
    ]
   },
   "7322461f9e85": {
