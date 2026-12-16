@@ -261,78 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1797438546.017283,
-   "title": "Rocket Lab drops 10% alongside FCC approval of Iridium acquisition",
-   "ts": 1797438369.0,
-   "url": "https://seekingalpha.com/news/4683438-rocket-lab-drops-10-percent-alongside-fcc-approval-of-iridium-acquisition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "pos",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797438546.017283,
-   "title": "MU Stock Soars on New Apple Deal, but Options Price 8% Micron Earnings Swing",
-   "ts": 1797435446.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPalM1VUNud3RuaEswc2YyS3J5WThxczU2ZXVidlBWZEZMb2pEWDlLbXJrVkZnMGhSREVfbEVJMVVVOXA5dzlHWER1QnVYN3BodHQyNFkxOTRoREpCQ01VT3BTZWRkLV8zekY1RTJNcHA2TEo0Y29SRDZyRHJ0VXh1cHVkTzRlVk1xR3NsTm94M0ZhMUFWS1E?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797438546.017283,
-   "title": "OpenAI seeing resistance from banks for expanded credit ahead of IPO - Reuters",
-   "ts": 1797438425.0,
-   "url": "https://seekingalpha.com/news/4683427-openai-seeing-resistance-from-banks-for-expanded-credit-ahea-of-ipo-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "The New York Times",
-   "t": 1797439010.779327,
-   "title": "New York’s Attorney General Opens Investigation Into Nvidia",
-   "ts": 1797434350.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUTJGZHR6MXUyS1hINEo1b0ZwREpmSncybldKbjB1LTczMm9iSElaOTB5cVo0SXRhTTFsTEVWczBoNnVQeGFza0xLNDAtdlVsanczUXN0a0M5QzVUQWVHSUx0ZjVGUFVlMzJGTGdOaEJHY3ZwR1BiaWQzdGhNUXhrbWNTdlVrdS16d3NIblNRMGxUblZpaGpDelBZdTJGaTVDbnJQOA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797439389.935439,
-   "title": "Goldman Sachs, Apollo mull $17B chip debt deal for Anthropic - report",
-   "ts": 1797439068.0,
-   "url": "https://seekingalpha.com/news/4683447-goldman-sachs-apollo-mull-17b-chip-debt-deal-for-anthropic-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1797439824.171475,
-   "title": "Goldman sued over program allowing retail shareholders to vote with board by default - report",
-   "ts": 1797439530.0,
-   "url": "https://seekingalpha.com/news/4683444-goldman-sued-over-program-allowing-retail-shareholders-to-vote-with-board-by-default---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Stocks Down Under",
-   "t": 1797439824.171475,
-   "title": "US Stock Market Today: Nasdaq Rebounds as AI Chip Stocks Rally After Dow’s 786-Point Sell-Off",
-   "ts": 1797439390.0,
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4bk8ydjhTTWdOM0lOcElrcFZjRFpRTmlDLXJ5WDg3Tjd1NzU2Z29wdFhoWWdHUGNDRjQzWUEtTTV0NXBvcHJiY1lRNXRjYTdkQTJMTGUxUi1zd2JQREFvSDNyb3Y0NFo3NnJDV252ZXV6cnJrQ1hQeEZJM1VPZjA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797439824.171475,
-   "title": "OpenAI executives have discussed making its IPO filing public as early as late February - The Information|FJ",
-   "ts": 1797439764.0,
-   "url": "https://t.me/FinancialJuice/153974"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
@@ -979,6 +907,78 @@
    "title": "Selon certaines sources, SpaceX développe sa propre puce d'IA avec Broadcom",
    "ts": 1797454986.0,
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWUdZVmJ2WTB6ZjJCcTEyRUJZLXhldjdyZ3hEWnBITU5sSmpJdVV0S3V4RXNwanltSzU4LTFWRkxnbEhkN1RyNk1mV1JiVmNlT1hvbGIxdUpGZjJOQ1lhUExIMkk0M2ktX0NKRkxaV3h1dGZJNEE1cVVrdnFUQ25mMWRWSlYtanRkMmNFSkVwTWpGeWJ4VGNlWXlUNFJkUVJ3Wk0teDNlUUFoSlFNdGR4UHZoMnRoRExXUjhORGdVcTVFVURmSG5GZE9UOGZqSV9SQmpOM3NoeTBuZ2JJV3FkTmFPczdMWm_SAewBQVVfeXFMUGV4b0JWWS1ZTlJjelR3dVJyMkJJai1vQUg2eW9WRDVlcmRVYktRQTQwd2xMTEFzNUlHdS13NWNpRzJXU1ZxdE1jeTgyVzM2QXFxWjQ0ZVVOamRZaFQxM2xOa2FvMXZMSE1mN0FtVGtSb2lHcmdFZ2hNTmc2enhiTlI2S0Z0b1VfYTloOFMwZkU3ck9vR3A3TjZuRDNEMU5aNXhMLWtLZnNBam55Ml90bkJ2WGc3ZndUcVNwY284V0NzUnZoS3MyWEM1ckZBTHdkNjlWdFRVbHJsZTl6bkRVOURudXdXc25HTm1Gc3I?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 9,
+   "src": "Yahoo Finance",
+   "t": 1797456563.328783,
+   "title": "Sandisk Surges 12% Alongside Micron’s Rally on an $8.5 Billion Apple Memory Deal, Even as the Stock Sits 17% Below Where It Was a Month Ago",
+   "ts": 1797454609.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa2tmTVlrN3JFQmM3dXpWVnM4MjUtYUQzTTl4SnlQWVJVSlBQdnFweDVxYXBVejJNVHdNY0pmY0JhbEtIS2s0LWdtSUZnVWM4djc5R1lQaDZLYl90M0Q3dlFlWTlkYlhvT2NHNXZXQVpWNkJ2b2l6dm9BeFRrQVprXzBxRXQ3QWFqS2kzdjhiX2d2UnBjLXRrUVpuNUx5Y3Mw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 8,
+   "src": "Bloomberg",
+   "t": 1797456563.328783,
+   "title": "Micron Surges 8% on $8.5 Billion Apple Partnership as Chip Stocks Rally | Closing Bell",
+   "ts": 1797456264.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-16/micron-jumps-on-8-5b-apple-deal-closing-bell-video"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Financial Times",
+   "t": 1797456563.328783,
+   "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
+   "ts": 1797448000.0,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUFlT3oxZnJRS0lXc1pwdEcybm5kZ203a2ktODJTWWJzNzB1ZjlfQS1IM0ZVcngyeXdtN3dYdElOYl9zYkdEX1dLdnVDVE5McGJMSGx5OWNPQUVYZ25fZXYwS0Jlc2FuZ3VYZ1lSaW5QdjR3ZkJSQXJIbzAtN3NGWE8xVW4?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797456563.328783,
+   "title": "‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally",
+   "ts": 1797454651.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORFV1NmRocDhxU010bmg1SnU5S1p2dC1laUduNzQ4Y0tjN241bDFCSVFsVEF1b2dwRVkyckJSWnloRXJFZ1FDYTh5VVIxM1dnU1ViNmhHQWRaTkRfT21ySGFrbTdlRkhaYlVKcFQ4ZlY5bjFWUHE1RjIzUkktbU5RUTZxZVZjbGVoUW8yNENoUWwxRDljZTdYbUlXcFM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Investing.com Nigeria",
+   "t": 1797456563.328783,
+   "title": "MillerKnoll stock sinks 17% on weak guidance and earnings miss By Investing.com",
+   "ts": 1797456529.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYmR4RUdycWUwQzczdFBUOENJaDE0RXZwREdwVHNyenExb3hrelQ1cWVWcHRzQlhyc19TTXVEUjd0TFYwTXZKVWNNeDY5dnppOXJ0SWFCS3BUT1A1SHp1eFpWTEVBNmJIeU9PVldfeTg0cnBRV1RGUzllQ0tiYkhQVEptaUd6WmJDN0dURUVZTWlMbGVra3FlaTRPZmcxdXJ6MWtQXzJyWVBjSUVl?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797456563.328783,
+   "title": "Arqit Quantum slumps 14% as recent retreat resumes",
+   "ts": 1797456496.0,
+   "url": "https://seekingalpha.com/news/4683505-arqit-quantum-slumps-14-as-recent-retreat-resumes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Invezz",
+   "t": 1797456563.328783,
+   "title": "Nasdaq closes 1.4% higher as chipmakers rally, Micron jumps on Apple deal",
+   "ts": 1797456504.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONTJkX0JXOVlPdUdwZkZkSHc5QjVqNFJzUnp3WktBT3ZheC1BWlRic0gxVXAyc2tBWFhISU5md0RoTUlua0FzZ0hEcTNGM0NTTnFtWjdaakYzdERoS1hobHBxbnZGajBnVWEyaGRrdURQSHBfaXJ0bEJrMUtzdXZ6cWJSS1FBcUJ1YnNCR1FtMXVodWd4eXZNRzZUeHBJUEE2bHlkNXk5WXNWOWM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1797456563.328783,
+   "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+   "ts": 1797455931.0,
+   "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html"
   }
  ],
  "journal": [],
@@ -1210,6 +1210,7 @@
   "409bdd6a3312": 1797416614.950006,
   "40cb1af5b9d8": 1797446151.101807,
   "40f6d4edcd05": 1797258936.832249,
+  "413bbcbcd33f": 1797456563.328783,
   "4145b62b6a9d": 1797404903.112835,
   "4222eb44fb11": 1797452661.209399,
   "4230f991af50": 1797425108.304888,
@@ -1223,6 +1224,7 @@
   "44c394a63dda": 1797324932.404934,
   "44f06b2b2a4f": 1797347089.255908,
   "458d6498f40d": 1797439824.171475,
+  "45d2f8b1dd30": 1797456563.328783,
   "45e74e9a2183": 1797320002.808243,
   "4629a8dcb213": 1797401403.621182,
   "4637f5ac664f": 1797232115.815478,
@@ -1340,6 +1342,7 @@
   "69f272489392": 1797430064.81327,
   "6a97c937edc0": 1797357221.541666,
   "6ad263705191": 1797324932.404934,
+  "6ae5c7a85161": 1797456563.328783,
   "6b3b7269fe67": 1797425108.304888,
   "6bc0997c13d1": 1797435374.132803,
   "6c293556043d": 1797316008.460261,
@@ -1395,6 +1398,7 @@
   "80ac55538e09": 1797344231.284145,
   "80d68b23cea0": 1797423627.497683,
   "80e145a8a57c": 1797236543.491375,
+  "81ca8229d821": 1797456563.328783,
   "81f27084e337": 1797452661.209399,
   "82f290165fcb": 1797362648.233133,
   "8309f79dddf8": 1797331115.491095,
@@ -1419,6 +1423,7 @@
   "89f6a27f8f78": 1797342388.184733,
   "8a9b78775bc2": 1797437639.177751,
   "8ade0e918ff6": 1797432294.96778,
+  "8af5873193f1": 1797456563.328783,
   "8b35e162961e": 1797363028.14763,
   "8ce369fc45e0": 1797437639.177751,
   "8d2280db6f02": 1797423627.497683,
@@ -1584,6 +1589,7 @@
   "c06c4e513c9d": 1797430607.152815,
   "c073a6bc3df5": 1797255708.009336,
   "c0faee47e584": 1797418616.369913,
+  "c12fa176f765": 1797456563.328783,
   "c173edce1238": 1797435786.80402,
   "c1c081a0b1ed": 1797429404.225743,
   "c25703aa419e": 1797346111.836344,
@@ -1723,6 +1729,7 @@
   "ef52a6abddf7": 1797402213.170679,
   "f00dce86c929": 1797407811.335409,
   "f064c9fe9ba2": 1797445666.529895,
+  "f0a99516ca71": 1797456563.328783,
   "f0e72ead80e5": 1797362648.233133,
   "f203b27552c7": 1797324932.404934,
   "f224f1e37e35": 1797360429.204701,
@@ -1743,6 +1750,7 @@
   "f4b2c5e43c0f": 1797448213.987107,
   "f4bd0b207353": 1797363582.316191,
   "f4d42d0b3536": 1797255708.009336,
+  "f4ee09b02bea": 1797456563.328783,
   "f52e3dd331ad": 1797426989.868895,
   "f56ec4cad94d": 1797321126.059024,
   "f57abf386a8b": 1797441619.719549,
@@ -1754,6 +1762,7 @@
   "f688679ea6f3": 1797428213.370813,
   "f716c7d84f95": 1797262156.21773,
   "f86c4c1a3631": 1797401403.621182,
+  "f8aff79213c0": 1797456563.328783,
   "f8b48c714727": 1797431524.807011,
   "f910a3d90dc2": 1797283184.295357,
   "f948d40e0e4a": 1797367494.494622,
@@ -4978,6 +4987,22 @@
     "today"
    ]
   },
+  "45d2f8b1dd30": {
+   "t": 1797456563.328783,
+   "tk": null,
+   "w": [
+    "17bn",
+    "anthropic",
+    "chip",
+    "deal",
+    "financing",
+    "nears",
+    "nvidia",
+    "sale",
+    "street",
+    "wall"
+   ]
+  },
   "45e74e9a2183": {
    "t": 1797320002.808243,
    "tk": null,
@@ -6891,6 +6916,21 @@
     "survey"
    ]
   },
+  "6ae5c7a85161": {
+   "t": 1797456563.328783,
+   "tk": null,
+   "w": [
+    "17",
+    "com",
+    "earnings",
+    "guidance",
+    "investing",
+    "millerknoll",
+    "miss",
+    "sinks",
+    "weak"
+   ]
+  },
   "6b3b7269fe67": {
    "t": 1797425108.304888,
    "tk": null,
@@ -7763,6 +7803,32 @@
     "year"
    ]
   },
+  "81ca8229d821": {
+   "t": 1797456563.328783,
+   "tk": null,
+   "w": [
+    "12",
+    "17",
+    "5",
+    "8",
+    "ago",
+    "alongside",
+    "apple",
+    "below",
+    "billion",
+    "deal",
+    "even",
+    "memory",
+    "micron",
+    "month",
+    "rally",
+    "sandisk",
+    "sits",
+    "surges",
+    "was",
+    "where"
+   ]
+  },
   "82f290165fcb": {
    "t": 1797362648.233133,
    "tk": null,
@@ -8112,6 +8178,19 @@
     "usar",
     "week",
     "why"
+   ]
+  },
+  "8af5873193f1": {
+   "t": 1797456563.328783,
+   "tk": null,
+   "w": [
+    "14",
+    "arqit",
+    "quantum",
+    "recent",
+    "resumes",
+    "retreat",
+    "slumps"
    ]
   },
   "8b35e162961e": {
@@ -10390,6 +10469,24 @@
     "trillion"
    ]
   },
+  "c12fa176f765": {
+   "t": 1797456563.328783,
+   "tk": null,
+   "w": [
+    "000",
+    "100",
+    "25",
+    "50",
+    "before",
+    "bitcoin",
+    "give",
+    "hits",
+    "kalshi",
+    "nearly",
+    "odds",
+    "traders"
+   ]
+  },
   "c173edce1238": {
    "t": 1797435786.80402,
    "tk": null,
@@ -12331,6 +12428,23 @@
     "vision"
    ]
   },
+  "f0a99516ca71": {
+   "t": 1797456563.328783,
+   "tk": null,
+   "w": [
+    "5",
+    "8",
+    "apple",
+    "bell",
+    "billion",
+    "chip",
+    "closing",
+    "micron",
+    "partnership",
+    "rally",
+    "surges"
+   ]
+  },
   "f0e72ead80e5": {
    "t": 1797362648.233133,
    "tk": null,
@@ -12607,6 +12721,23 @@
     "yoy"
    ]
   },
+  "f4ee09b02bea": {
+   "t": 1797456563.328783,
+   "tk": null,
+   "w": [
+    "1",
+    "4",
+    "apple",
+    "chipmakers",
+    "closes",
+    "deal",
+    "higher",
+    "jumps",
+    "micron",
+    "nasdaq",
+    "rally"
+   ]
+  },
   "f52e3dd331ad": {
    "t": 1797426989.868895,
    "tk": null,
@@ -12750,6 +12881,28 @@
     "trillion",
     "wall",
     "year"
+   ]
+  },
+  "f8aff79213c0": {
+   "t": 1797456563.328783,
+   "tk": null,
+   "w": [
+    "17",
+    "2027",
+    "4",
+    "broadcom",
+    "ceo",
+    "continues",
+    "extending",
+    "growth",
+    "hock",
+    "just",
+    "one",
+    "rally",
+    "robust",
+    "rose",
+    "tan",
+    "week"
    ]
   },
   "f8b48c714727": {
