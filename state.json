@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1797364401.516092,
-   "title": "How falling oil prices can take pressure off the Fed and help stocks",
-   "ts": 1797364310.0,
-   "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Stocks Down Under",
-   "t": 1797365698.756834,
-   "title": "Why Is US Stock Market Falling Today? Dow Jones Drops Over 600 Points Despite Oracle’s 11% Rally",
-   "ts": 1797365018.0,
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSR2dOekRlQXNaMDVGbS1ON09UdjJhSGkyUVpjYjV5bnRzdFFnT09KSHRoVEhUZGJTVUUxaG9uMmw0ZkVIbUFtNkxtZnI1MG1rZVpsRWdFWkhQM2JSdlhhRFhDRmg0dkFrTFM1VzJMMFY5b1I5dTRGdlVWYl9UQQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797365698.756834,
@@ -979,6 +961,24 @@
    "title": "Trump-Xi meeting, rate hikes weigh on markets",
    "ts": 1797413160.0,
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcFJmRUdxT0w4WVVoLU5iRjRUN0NJTTFVLVhNVlhiZlNoWFF0SXFYem9LdE5PRW84SnhUdXpIdzQ0cHJSRzd4U2hKd0h2czVOR3VOMGwxNGx3MmRVQ0hfWjVFa0loOUc4Sk1wa1VwTzBVTXZWd3JJTW9laVpWMUk3ZUhBZjdwbFE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797417027.127613,
+   "title": "Nvidia's $3 trillion wipeout in just 49 sessions is one for the history books",
+   "ts": 1797416662.0,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQclBHbW54SVRhekVRdV92VTBTUkYtUWNYeTNNdGJFdkxPVjlyaDk2TlYyeFR1N01ITkdOdEg5cDB4RmpadzNENmFUY3dQcXdGbFc0ekpHQ0pYWVViXzltTEJPRV9FRGhXSVZyWWtPSGxfSENyWjB0dHJoU3Z1XzZsR2Y3X3FHcFhsaUpCNkF3eTBUVFNYbHducC0tUjBTUFJVbTBLNk5MakpHSW9LcmE0TWpCOGQxR2xUa1lvWVp0YXRYU29hOWdxaWhhUlM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "MarketWatch",
+   "t": 1797417027.127613,
+   "title": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
+   "ts": 1797416880.0,
+   "url": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories"
   }
  ],
  "journal": [],
@@ -1512,6 +1512,7 @@
   "f326ad7cef3a": 1797252800.174967,
   "f361c6e33fee": 1797283184.295357,
   "f3bd282c1916": 1797266854.120751,
+  "f3be394764d3": 1797417027.127613,
   "f3eb4cb14926": 1797349766.614426,
   "f4bd0b207353": 1797363582.316191,
   "f4d42d0b3536": 1797255708.009336,
@@ -1533,6 +1534,7 @@
   "fd2e237dea09": 1797261394.742656,
   "fd317874bb4c": 1797270110.145981,
   "fd7888daaf01": 1797246946.368636,
+  "fdc4ef719285": 1797417027.127613,
   "ff0966a09108": 1797236543.491375,
   "ff48090982aa": 1797250972.787436,
   "ff5c9c0dad92": 1797283184.295357
@@ -9353,6 +9355,22 @@
     "struck"
    ]
   },
+  "f3be394764d3": {
+   "t": 1797417027.127613,
+   "tk": null,
+   "w": [
+    "3",
+    "49",
+    "books",
+    "history",
+    "just",
+    "nvidia",
+    "one",
+    "sessions",
+    "trillion",
+    "wipeout"
+   ]
+  },
   "f3eb4cb14926": {
    "t": 1797349766.614426,
    "tk": null,
@@ -9644,6 +9662,26 @@
     "record",
     "street",
     "wall"
+   ]
+  },
+  "fdc4ef719285": {
+   "t": 1797417027.127613,
+   "tk": null,
+   "w": [
+    "11",
+    "500",
+    "according",
+    "claus",
+    "despite",
+    "pullback",
+    "rally",
+    "santa",
+    "still",
+    "strategist",
+    "there",
+    "time",
+    "veteran",
+    "why"
    ]
   },
   "ff0966a09108": {
