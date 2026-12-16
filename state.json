@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "BusinessWire",
-   "t": 1797371708.297382,
-   "title": "HomeTrust Bancshares, Inc. and Blue Ridge Bankshares, Inc. Announce Receipt of Shareholder and Regulatory Approvals for Proposed Merger and Appointment of Two New Directors",
-   "ts": 1797370200.0,
-   "url": "http://www.businesswire.com/news/home/20261215137893/en/HomeTrust-Bancshares-Inc.-and-Blue-Ridge-Bankshares-Inc.-Announce-Receipt-of-Shareholder-and-Regulatory-Approvals-for-Proposed-Merger-and-Appointment-of-Two-New-Directors/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Investor's Business Daily",
    "t": 1797371708.297382,
@@ -979,6 +970,15 @@
    "title": "Nvidia, Anthropic, S&P 500, STMicroelectronics | December 16 Barron’s Daily",
    "ts": 1797424860.0,
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeXI4bEpnWGFmUUIzUnBDUFNHNm5PYnJoYTl6UUE2UWdYVFNwOUFnNXVGZC1sYnc4bFFuQVRONDZfVFg4a0JNMTFnYm1MMG5BWGotUHdkR1ptSXZ0Ym1LRmluZTByRlppTkxwc0tKSkJlbWh6bVI2anIydWhSQ3U4dQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797425473.244474,
+   "title": "Oracle: The $63 Billion Reinvestment Test Behind Its Earnings Beat (NYSE:ORCL)",
+   "ts": 1797425044.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbFhnLUJIQVUtTzRReDA2clJibUdXZXI5cFl0eWxnQ3BNSnRFdFRoNFQtbFBkQlRGNVRkSDEyVjNlYm4wclgzaGNaaWJQekRpN3dsakV5ME95cFVOTXgzS20tVXRUWHJnUWxlQjRlV2VFdzRmS0xVM1F4alRlX0hCVHVOb19IX3RvZ2ozOGlDa0pVeVdQcmVRd1RGdkItMS1MbW9OYmRnbGw?oc=5"
   }
  ],
  "journal": [],
@@ -1448,6 +1448,7 @@
   "c83e3652dffc": 1797255708.009336,
   "c90977b397f6": 1797264177.984787,
   "c95cacf3e4d7": 1797316008.460261,
+  "ca02e831cf93": 1797425473.244474,
   "ca44c53a36f3": 1797346541.752583,
   "ca821b57f377": 1797409377.961243,
   "cbc085980b12": 1797255065.701256,
@@ -8423,6 +8424,22 @@
     "touts",
     "trade",
     "trump"
+   ]
+  },
+  "ca02e831cf93": {
+   "t": 1797425473.244474,
+   "tk": null,
+   "w": [
+    "63",
+    "beat",
+    "behind",
+    "billion",
+    "earnings",
+    "nyse",
+    "oracle",
+    "orcl",
+    "reinvestment",
+    "test"
    ]
   },
   "ca44c53a36f3": {
