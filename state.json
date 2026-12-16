@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797368324.426027,
-   "title": "Nvidia extends favorable payment terms to Amazon - Semafor $NVDA $AMZN|FJ",
-   "ts": 1797368031.0,
-   "url": "https://t.me/FinancialJuice/153694"
-  },
-  {
-   "kind": "info",
-   "score": 11,
-   "src": "financialjuice (Telegram)",
-   "t": 1797369222.953473,
-   "title": "Nvidia drops 50% from record, erasing $2.9 trillion in value $NVDA|FJ",
-   "ts": 1797368604.0,
-   "url": "https://t.me/FinancialJuice/153701"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797369222.953473,
-   "title": "US Stocks Extend Losses as Persistent Inflation Fuels Fed Rate-Hike Concerns - US Market Wrap|FJ",
-   "ts": 1797369016.0,
-   "url": "https://t.me/FinancialJuice/153703"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797369222.953473,
@@ -979,6 +952,33 @@
    "title": "Crude oil remains under pressure as stock market rout weighs on demand outlook",
    "ts": 1797419614.0,
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaXJweU9yd3BUdGk5elVDUE5CTHZGTVVoQWhnZE9Kb0luS29pUmc3VVkxZWRZYWRXVmQ4V2t0STR6Q0J6QWxmNFNWOTVZX3lVeXFYdWVjbGwwcV9Ia2xaVHluQ21aa2ota285blN6OTAwSkE0LTZsSEJwZE9Pd0lUb19NZmNvM3JfR3RDZm9lYTFhTFNlM2swZzZTTDVTOHRKV2h6YTVRUms3MVByRkRrdjZTTzNnZGJj?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Financial Times",
+   "t": 1797422985.008737,
+   "title": "Pound sinks after inflation data casts doubt on UK rate rises",
+   "ts": 1797422532.0,
+   "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797422985.008737,
+   "title": "US MBA 30-YR MORTGAGE RATE ACTUAL 7.32% (FORECAST -, PREVIOUS 7.35%) $MACRO|FJ",
+   "ts": 1797422437.0,
+   "url": "https://t.me/FinancialJuice/153847"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797422985.008737,
+   "title": "US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps",
+   "ts": 1797421558.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNk5CbEJud1BHMFNtcjUxM25PUzVNRzJNbkEyMnFjdGdQbjBWWkxqcmlDUWx3TzVGVkJidHRoQWxobDBueUpjTmx6UENRb3Y1QU82YUpyOWw3MzUwZWdyUm1TaGVHY1VadjJRZG12ZVpLZTlySll5WWNTc0ZCRGpEaEJQYTRnb1lXUFpsTWhBZkNEWnFj?oc=5"
   }
  ],
  "journal": [],
@@ -1023,6 +1023,7 @@
   "02582d00b07d": 1797272466.321692,
   "028ea7444070": 1797358784.112149,
   "02e5423f484e": 1797250972.787436,
+  "02e88eaf23bf": 1797422985.008737,
   "0440a59dd6b9": 1797408626.014591,
   "047d08a4d852": 1797228455.460941,
   "0647cf9b53da": 1797285521.458759,
@@ -1178,6 +1179,7 @@
   "4865a70874a1": 1797255065.701256,
   "49073900e392": 1797228455.460941,
   "4914c276a182": 1797232115.815478,
+  "4924229de262": 1797422985.008737,
   "4944865f8d79": 1797257316.78288,
   "496ab4c1a585": 1797319194.855121,
   "4998ab5f90a6": 1797352542.444362,
@@ -1311,6 +1313,7 @@
   "8f48589958a2": 1797355397.791778,
   "8fbcb7fb509c": 1797274010.689325,
   "904712c6d87a": 1797365698.756834,
+  "90fbcb1d4555": 1797422985.008737,
   "9119ce6034b6": 1797260014.847268,
   "91558e74068c": 1797281434.690447,
   "918630644f00": 1797369222.953473,
@@ -1355,6 +1358,7 @@
   "a3f8ba5e2e51": 1797331973.116458,
   "a49bc90df9b2": 1797401403.621182,
   "a4a8de7ab785": 1797404903.112835,
+  "a4b9484db027": 1797422985.008737,
   "a4e312c2c4c6": 1797416186.240937,
   "a580ca190fd9": 1797359715.377354,
   "a81657e46da4": 1797349300.172591,
@@ -1459,6 +1463,7 @@
   "d623535e5e1f": 1797412405.909535,
   "d66b81b1f04a": 1797239443.561615,
   "d6bccc2f8efe": 1797341288.098589,
+  "d6c2002fddff": 1797422985.008737,
   "d7b8735130f8": 1797343225.546102,
   "d7c8f1809484": 1797278502.060062,
   "d9150e7e0f4f": 1797261394.742656,
@@ -1797,6 +1802,24 @@
     "rate",
     "small",
     "spiking"
+   ]
+  },
+  "02e88eaf23bf": {
+   "t": 1797422985.008737,
+   "tk": null,
+   "w": [
+    "55",
+    "apple",
+    "bet",
+    "can",
+    "coinbase",
+    "etfs",
+    "more",
+    "now",
+    "nvidia",
+    "perps",
+    "through",
+    "traders"
    ]
   },
   "0440a59dd6b9": {
@@ -4231,6 +4254,20 @@
     "orcl",
     "record",
     "stakes"
+   ]
+  },
+  "4924229de262": {
+   "t": 1797422985.008737,
+   "tk": null,
+   "w": [
+    "casts",
+    "data",
+    "doubt",
+    "inflation",
+    "pound",
+    "rate",
+    "rises",
+    "sinks"
    ]
   },
   "4944865f8d79": {
@@ -7079,6 +7116,23 @@
     "lawsuit",
     "loses",
     "sri"
+   ]
+  },
+  "a4b9484db027": {
+   "t": 1797422985.008737,
+   "tk": null,
+   "w": [
+    "30",
+    "32",
+    "35",
+    "7",
+    "actual",
+    "forecast",
+    "macro",
+    "mba",
+    "mortgage",
+    "previous",
+    "rate"
    ]
   },
   "a4e312c2c4c6": {
