@@ -262,51 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1797401403.621182,
-   "title": "Missile strike on industrial site in Russia's Perm injures five, governor says|FJ",
-   "ts": 1797392603.0,
-   "url": "https://t.me/FinancialJuice/153789"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "BFM",
-   "t": 1797401403.621182,
-   "title": "Une perte équivalente au PIB italien: l'action de Nvidia a perdu 50% de sa valeur depuis son record, Trump dit avoir défendu son patron pour éviter une crise financière",
-   "ts": 1797399365.0,
-   "url": "https://www.bfmtv.com/economie/entreprises/une-perte-equivalente-au-pib-italien-l-action-de-nvidia-perdu-50-de-sa-valeur-depuis-son-record-trump-dit-avoir-defendu-son-patron-pour-eviter-une-crise-financiere_AD-202612160096.html"
-  },
-  {
-   "kind": "pos",
-   "score": 6,
-   "src": "NDTV Profit",
-   "t": 1797401403.621182,
-   "title": "Veritas IPO: Shares Make Disappointing Market Debut, But Surge 6% After Listing",
-   "ts": 1797398815.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYlB4SVFNbmtLV3psTU1LSWlMZWhKbnQwX2dWekxydFpKQjlORFZVanl3TERyWEtTWUVaSW1WTUtYQjVha2tfSXBiMjRsLVdBWTBqY0JXYUZEcjlhbl9hcXVTRXBrRXBwUlROYkFDNWJqV3VyRFlrRjlKZXdEWVljeEFFN2xsUG5nNzRvTVZSb3UwQkdGSmJyQ2RrMzJ2aHJDX0hKWjVhY3V6LTZHNF8wcFZOXzJrRWR6THfSAcIBQVVfeXFMTk41ZnZWZE56WjhaRW83X1RmQmF1NGNVcDNBVUtKUkM2VFdCa0xuRWRvclkzaEl6VHNhUV91bUpkby14Z290MFZUa3hNMndwQVphZDItZm9YQnZHS1k4Y2o1R1gta19RVUpVUUVaXzE1Ymo1b3hpZ25sLURYaHRQai1ZRXk1Z3JKc2NQcWdNM1JuSTRkWmNSQWRuM0V6dVJoTGl6anVJekEwS2pjUElyOE50Z1dkY2FpQnQ2MVZYcm9Qd0E?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1797401403.621182,
-   "title": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default",
-   "ts": 1797392023.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/sri-lanka-loses-lawsuit-bondholder-filed-over-2022-debt-default"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Financial Times",
-   "t": 1797401403.621182,
-   "title": "Nvidia stock halves from October’s record high",
-   "ts": 1797400237.0,
-   "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797401403.621182,
@@ -979,6 +934,51 @@
    "title": "Why is Praxis stock crashing 17% in premarket trading today?",
    "ts": 1797424813.0,
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS0RDUzdkay1Pb0p4Um04YWp2ajljZGIydExKSWRvdlI0S2FoT0EzSlB0YzlDR0RDRDF6RjlaWm15a2xKWElDZkNRWnZXY0ViaGpucTJ2SXNRUmlXTFViQ2tHdVVVaXh0bDdaUnN0ZmRJY2lYTWJPNXI3Ql9iVndrX0JGQzVPQmRH?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Yahoo Finance",
+   "t": 1797427781.918091,
+   "title": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
+   "ts": 1797426145.0,
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUUZJa3VOdV9OSllNRkVnUTg1ZThPTS1ieFdlSGYwSVVvMDl6QVh5dmtXR3ZIM3IyY0hUNTNOSXc3V1FGR3ozSDBNRTFBQVJ5TE5RclNoQ0dsZzdJRlE2cHVqMWFxZmFrel9Hb29RR1U5Y0tNRUlYV0NRRFdwOGdGQXF1bGg5NGtIS055aVhmSWxkOXBVa2FPYXNMa2VMQlFNb2tlQVhEWnlRM0JFQ29WV1N3eEZfdm95MzlJckQ4Vy11TExMbGR0bzVtWjlwNEJrQzRCTGRiSXB4c3JF?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797427781.918091,
+   "title": "Oracle’s Mystery $15.7 Billion Lender Might Be Nvidia",
+   "ts": 1797426465.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb0c4M09ka2hfV01xdi1HeTBxOVRFblIwRmc0ZDJKQV83S3lWQW1vZk1vRWdHdkFpb1ZaeHZWcnBHcWJFUWUzSlF1RTlBemxXQUdVSThqaUt3QS1EckVtUWVLV3pvWWQxU2M2YTIxbFdjQ29TOGJQWnNYRmM0NDRDQmdoTkNWaU44cFlCNUVhb1JaQ2Yta1NJ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797427781.918091,
+   "title": "Wall Street Breakfast Podcast: Nvidia Shares Fall 51% From Peak",
+   "ts": 1797427500.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUl9UcVlRZE1pRHl6cVB6U256bUhlYkttYWdjSVdxUkhiRXBqcEhRRTRTdGhiNGlRVnBUNjFtZ3ZIeHNPRkxVcDBFVUFVMEF4UkdtNGdSWlJSNlIyQ3Z5U0k1aHNzcmhzODBTUThieVpCVHJ0eVNXNjI4TGVEUkRNMjZlaW5SX0loS1FDaTBjc0FxNU93MUZhWHFYVGF6aFZ2eUpyajVySzBVODNiRDVN?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797427781.918091,
+   "title": "Instagram and Facebook add new safety features for teens - ABC News $META|FJ",
+   "ts": 1797427521.0,
+   "url": "https://t.me/FinancialJuice/153864"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797427781.918091,
+   "title": "Alphabet, Meta Drag Communication Services to Worst Year Since 2022",
+   "ts": 1797427194.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/alphabet-meta-drag-communication-services-to-worst-year-since-2022"
   }
  ],
  "journal": [],
@@ -1194,6 +1194,7 @@
   "4998ab5f90a6": 1797352542.444362,
   "49a8736de075": 1797255065.701256,
   "4ab4b1222618": 1797266854.120751,
+  "4beeed3b5f67": 1797427781.918091,
   "4c32006004e0": 1797362115.777812,
   "4d449c587d30": 1797334549.551329,
   "4ee9db40dcaa": 1797408626.014591,
@@ -1359,6 +1360,7 @@
   "9cdb3147586e": 1797344995.444314,
   "9d640ae5c5ef": 1797353950.365093,
   "9ea0ad8e90a6": 1797410359.116668,
+  "9ecbbd78e701": 1797427781.918091,
   "9eff242b7afb": 1797228455.460941,
   "9f70d903403c": 1797238127.261734,
   "9fd27ab50f29": 1797424272.863088,
@@ -1388,10 +1390,12 @@
   "ac75ed9d86ac": 1797366428.26299,
   "acb2f782d39e": 1797362648.233133,
   "adba817800fc": 1797338386.042256,
+  "add7499a4c9d": 1797427781.918091,
   "aec79386a8b3": 1797401403.621182,
   "aed2b665effe": 1797401403.621182,
   "aef70ae175e2": 1797401403.621182,
   "af2d10ab946a": 1797370383.133935,
+  "af429286f687": 1797427781.918091,
   "af5cfadbf1a0": 1797364018.483273,
   "af8d269f9ead": 1797254270.844932,
   "b01678c153d1": 1797361502.34868,
@@ -1517,6 +1521,7 @@
   "e603f33b5ebf": 1797356387.851671,
   "e636a13ed6b8": 1797267230.382961,
   "e63cc8eed050": 1797401403.621182,
+  "e70e37008050": 1797427781.918091,
   "e72a3bf42424": 1797326497.789983,
   "e7899dc50c83": 1797364401.516092,
   "e839ae4cceaf": 1797366428.26299,
@@ -4511,6 +4516,20 @@
     "trulieve"
    ]
   },
+  "4beeed3b5f67": {
+   "t": 1797427781.918091,
+   "tk": null,
+   "w": [
+    "15",
+    "7",
+    "billion",
+    "lender",
+    "might",
+    "mystery",
+    "nvidia",
+    "oracle"
+   ]
+  },
   "4c32006004e0": {
    "t": 1797362115.777812,
    "tk": null,
@@ -7205,6 +7224,21 @@
     "wins"
    ]
   },
+  "9ecbbd78e701": {
+   "t": 1797427781.918091,
+   "tk": null,
+   "w": [
+    "2022",
+    "alphabet",
+    "communication",
+    "drag",
+    "meta",
+    "services",
+    "since",
+    "worst",
+    "year"
+   ]
+  },
   "9eff242b7afb": {
    "t": 1797228455.460941,
    "tk": null,
@@ -7615,6 +7649,24 @@
     "will"
    ]
   },
+  "add7499a4c9d": {
+   "t": 1797427781.918091,
+   "tk": null,
+   "w": [
+    "4",
+    "back",
+    "bid",
+    "chart",
+    "claw",
+    "day",
+    "december",
+    "lead",
+    "micron",
+    "nvidia",
+    "trillion",
+    "wipeout"
+   ]
+  },
   "aec79386a8b3": {
    "t": 1797401403.621182,
    "tk": null,
@@ -7682,6 +7734,21 @@
     "peak",
     "since",
     "value"
+   ]
+  },
+  "af429286f687": {
+   "t": 1797427781.918091,
+   "tk": null,
+   "w": [
+    "abc",
+    "add",
+    "facebook",
+    "features",
+    "instagram",
+    "meta",
+    "news",
+    "safety",
+    "teens"
    ]
   },
   "af5cfadbf1a0": {
@@ -9428,6 +9495,20 @@
     "steel",
     "tariff",
     "trade"
+   ]
+  },
+  "e70e37008050": {
+   "t": 1797427781.918091,
+   "tk": null,
+   "w": [
+    "51",
+    "breakfast",
+    "fall",
+    "nvidia",
+    "peak",
+    "podcast",
+    "street",
+    "wall"
    ]
   },
   "e72a3bf42424": {
