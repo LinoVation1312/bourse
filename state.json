@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797438168.057946,
-   "title": "Iran's President: Working to open trade routes via neighbors; 75%-80% of the country's trade was by sea|FJ",
-   "ts": 1797437813.0,
-   "url": "https://t.me/FinancialJuice/153969"
-  },
-  {
    "kind": "pos",
    "score": 6,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "SpaceX developing AI chip with Broadcom: report",
    "ts": 1797454723.0,
    "url": "https://seekingalpha.com/news/4683561-spacex-developing-ai-chip-with-broadcom-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Boursorama",
+   "t": 1797455702.952868,
+   "title": "Selon certaines sources, SpaceX développe sa propre puce d'IA avec Broadcom",
+   "ts": 1797454986.0,
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWUdZVmJ2WTB6ZjJCcTEyRUJZLXhldjdyZ3hEWnBITU5sSmpJdVV0S3V4RXNwanltSzU4LTFWRkxnbEhkN1RyNk1mV1JiVmNlT1hvbGIxdUpGZjJOQ1lhUExIMkk0M2ktX0NKRkxaV3h1dGZJNEE1cVVrdnFUQ25mMWRWSlYtanRkMmNFSkVwTWpGeWJ4VGNlWXlUNFJkUVJ3Wk0teDNlUUFoSlFNdGR4UHZoMnRoRExXUjhORGdVcTVFVURmSG5GZE9UOGZqSV9SQmpOM3NoeTBuZ2JJV3FkTmFPczdMWm_SAewBQVVfeXFMUGV4b0JWWS1ZTlJjelR3dVJyMkJJai1vQUg2eW9WRDVlcmRVYktRQTQwd2xMTEFzNUlHdS13NWNpRzJXU1ZxdE1jeTgyVzM2QXFxWjQ0ZVVOamRZaFQxM2xOa2FvMXZMSE1mN0FtVGtSb2lHcmdFZ2hNTmc2enhiTlI2S0Z0b1VfYTloOFMwZkU3ck9vR3A3TjZuRDNEMU5aNXhMLWtLZnNBam55Ml90bkJ2WGc3ZndUcVNwY284V0NzUnZoS3MyWEM1ckZBTHdkNjlWdFRVbHJsZTl6bkRVOURudXdXc25HTm1Gc3I?oc=5"
   }
  ],
  "journal": [],
@@ -1140,6 +1140,7 @@
   "290e7fb1c830": 1797448213.987107,
   "2956efbee289": 1797360959.83045,
   "2b096f501bf9": 1797426581.72295,
+  "2b0fe4f5dfff": 1797455702.952868,
   "2b48e0c95c06": 1797418616.369913,
   "2b518c6effa1": 1797347089.255908,
   "2bbc1261b7b7": 1797452194.273849,
@@ -1235,6 +1236,7 @@
   "47aec626944e": 1797369879.404192,
   "47b62fbdf8fd": 1797425108.304888,
   "47bd99308295": 1797430064.81327,
+  "47e428dee3d4": 1797455702.952868,
   "4820ecb88b70": 1797340542.105903,
   "483537ea8d79": 1797280972.594945,
   "4865a70874a1": 1797255065.701256,
@@ -5199,6 +5201,21 @@
     "fuse",
     "remaining",
     "stake"
+   ]
+  },
+  "47e428dee3d4": {
+   "t": 1797455702.952868,
+   "tk": null,
+   "w": [
+    "avec",
+    "broadcom",
+    "certaines",
+    "développe",
+    "propre",
+    "puce",
+    "selon",
+    "sources",
+    "spacex"
    ]
   },
   "4820ecb88b70": {
