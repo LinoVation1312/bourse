@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797434126.258562,
-   "title": "Micron, Apple Strike $8.5B US-Made Memory Deal, With Production Set For 2028 — MU Stock Surges",
-   "ts": 1797432944.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc3hxM2Q5bS01cGRyOF82VGNqZXR2eFpZcU5ic1E0RUlkYW1ibHVMYk1jRS1SVkEyX2l0TTN0Q3ZzVmRvRUdfSXhMLWlwOGd3RjFMRGlwVVdUdFBNbGl2N21tT1kzS2ZwS3RSN2R3dXp0bHJCMlZPbVQ4STV6MWd4M0toNGlaQTNJR0hUX1dkZ053NXc?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797434557.365696,
-   "title": "Seagate Soars 8% as AI Chip Stocks Rebound Ahead of Micron Earnings",
-   "ts": 1797433125.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObzBFS1FlNmU0bXVQS3hDSk5xX2NDVkFMWkd5MG1pa2t3ZnVuM01ZdE9mRVdkTk1mRHloMXEzUGpzOGN3NU5OdkxxaVRuNmZsaERIZzVqQTNvSVlGcXVZaXoxRFBBMVpKWXhGR1lnS04xNVdiMUdfeWNWc3pMdkhpWHlQcmxEUXZWMEt6RHgzS3JTZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797434557.365696,
-   "title": "SEALSQ Sinks 23% on $150 Million Registered Direct Offering After 18% Rally",
-   "ts": 1797432294.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaDVXal9WeEctbWt3WUxZTWswVlkzNjdmSXFJRjI2THBxRnJJMExUekFUTlpmXzFvT3JvcEg3UzJSa1VsQkxsOTN4VVV1ZzdlSFlEaEo5V1FQbWZEa21xWkdkMjZYWFhZUlpMSXhlZUk3VllnSnVXei1NcHJWSE4wY3dpTng2VGlPS24tWl9tMlJES3hKSzFN?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "The Washington Post",
@@ -979,6 +952,33 @@
    "title": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled",
    "ts": 1797440412.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-16/dollar-inches-closer-to-erasing-losses-from-2025-trump-tariffs"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797448213.987107,
+   "title": "Oracle Stocks Climb 5.39% Even as Filing Reveals $13.3 Billion Customer Refunds",
+   "ts": 1797447121.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbVlvOUdEZll2RGdoWmw2b0JwMkFNRHV2N2NadG9CNXpsNVJDRzJsT0NMNWt0RnB6emdWbmhhZS1udERrWWVGSC1KaTVfNW03al9QVFhGTTQycmpfU19sMlh5bW5HclMwbHFQaHR4M3RFX1JITER6bWVqc3NwNVNjb1JRdEhFNmJWdGx6c1RWN3k3NjQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797448213.987107,
+   "title": "Canada's PM Carney: There are no zero-tariff US trade deals with other nations.|FJ",
+   "ts": 1797447850.0,
+   "url": "https://t.me/FinancialJuice/154002"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797448213.987107,
+   "title": "Marvell Technology climbs 6% amid broad chip-stock rally (MRVL)",
+   "ts": 1797447783.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTMtWENNQldPWi1sYVNjb3M0UXZQOHF5cFR3ODJ2djJYSVNwTzNYUERPVHQxWnc5MjltUjQ0Q1h4eEtvbUZOTjU2VlJyN0lsZ2RGcWc0NGdGU21ON1JnZC0tdFBaaFdCMHhmWU5UOWMzblBKMWQtZzdHQmJOMUNvTnJHczA2YkpSaWJqYkE3RUxGX0gzZ2VSQTZuYWNvSzd4Yk5N?oc=5"
   }
  ],
  "journal": [],
@@ -1131,6 +1131,7 @@
   "289d0f084cee": 1797433759.448086,
   "289de168b047": 1797270560.094476,
   "28a1d4cb8b99": 1797283184.295357,
+  "290e7fb1c830": 1797448213.987107,
   "2956efbee289": 1797360959.83045,
   "2b096f501bf9": 1797426581.72295,
   "2b48e0c95c06": 1797418616.369913,
@@ -1439,6 +1440,7 @@
   "9c97a70d92d4": 1797438168.057946,
   "9cdb3147586e": 1797344995.444314,
   "9d640ae5c5ef": 1797353950.365093,
+  "9def86ed6636": 1797448213.987107,
   "9ea0ad8e90a6": 1797410359.116668,
   "9ecbbd78e701": 1797427781.918091,
   "9eff242b7afb": 1797228455.460941,
@@ -1624,6 +1626,7 @@
   "dd4dbb0ebd88": 1797252800.174967,
   "dd55eeba2110": 1797249168.442481,
   "dd8467033a7f": 1797355397.791778,
+  "ddd43b2880ea": 1797448213.987107,
   "de2bca34f24f": 1797238127.261734,
   "dec5ea103b46": 1797358784.112149,
   "def76274dfb0": 1797249555.880839,
@@ -1690,6 +1693,7 @@
   "f3dec64e2d88": 1797438168.057946,
   "f3eb4cb14926": 1797349766.614426,
   "f43b6d03372d": 1797431524.807011,
+  "f4b2c5e43c0f": 1797448213.987107,
   "f4bd0b207353": 1797363582.316191,
   "f4d42d0b3536": 1797255708.009336,
   "f52e3dd331ad": 1797426989.868895,
@@ -3545,6 +3549,21 @@
     "supplement",
     "talks",
     "will"
+   ]
+  },
+  "290e7fb1c830": {
+   "t": 1797448213.987107,
+   "tk": null,
+   "w": [
+    "canada",
+    "carney",
+    "deals",
+    "nations",
+    "other",
+    "tariff",
+    "there",
+    "trade",
+    "zero"
    ]
   },
   "2956efbee289": {
@@ -8508,6 +8527,20 @@
     "these"
    ]
   },
+  "9def86ed6636": {
+   "t": 1797448213.987107,
+   "tk": null,
+   "w": [
+    "6",
+    "broad",
+    "chip",
+    "climbs",
+    "marvell",
+    "mrvl",
+    "rally",
+    "technology"
+   ]
+  },
   "9ea0ad8e90a6": {
    "t": 1797410359.116668,
    "tk": null,
@@ -11999,6 +12032,24 @@
     "target",
     "too",
     "well"
+   ]
+  },
+  "f4b2c5e43c0f": {
+   "t": 1797448213.987107,
+   "tk": null,
+   "w": [
+    "13",
+    "3",
+    "39",
+    "5",
+    "billion",
+    "climb",
+    "customer",
+    "even",
+    "filing",
+    "oracle",
+    "refunds",
+    "reveals"
    ]
   },
   "f4bd0b207353": {
