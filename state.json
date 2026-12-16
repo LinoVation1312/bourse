@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 8,
-   "src": "financialjuice (Telegram)",
-   "t": 1797360959.83045,
-   "title": "Fed's Williams: Tariffs drove up US inflation, not inflation in other countries|FJ",
-   "ts": 1797360781.0,
-   "url": "https://t.me/FinancialJuice/153633"
-  },
-  {
    "kind": "neg",
    "score": 7,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "UK Stock Market Today: FTSE 100 Futures Weaken As Traders Focus On CPI And BOE",
    "ts": 1797405000.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSEJfclJoQUF6Qk1iQWhZaGhFOGNFNzBhVkhtLUxmQlV1TVBSTlJPcXFDLXpfMThUVjZ4OWVGQm9xUFhXM0ZNMGhPVXNRSkN4Ujhfa0ZLcWxnYTNVTS13cVBvREhLS19sNDYySTlpcGs5WnNBQjJqVU8zcVFCTERPbm9YNU1xWmhUYmc0azFfTFhGODRkV1Qta3hRNmlVbU0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Business Insider Africa",
+   "t": 1797407811.335409,
+   "title": "Africa’s richest man expands his $20 billion refinery’s reach into Southern Africa after record-breaking IPO",
+   "ts": 1797407452.0,
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN2hzQ1I1NHBxRmR5Sl8xdmIwajN3RXIzeWhRdVotZVk1SXViamd1ZDFyVzF0aHdhYVRLZE5jUmRiWWhUNWVvNFZXUzdHWkxEc3FadFNJc00zZTJQVThaZGlKMDN6UlJjdDFsS0xfYklaMktvakNFeWJVVVFjalllbnNPUkgxTXNLUnB0b2ItZ0dTQzA5b3hUcTg5aUpnMTYtaG1uVF9GMUN6eGR1S0NBbWZmR3lEcl9UeENkWWtZQzRjWG1KSHFUOUdZVDJjMjlubFdIR2JYTEd2dw?oc=5"
   }
  ],
  "journal": [],
@@ -1474,6 +1474,7 @@
   "ee57e88e7769": 1797257316.78288,
   "eed021a00da2": 1797254270.844932,
   "ef52a6abddf7": 1797402213.170679,
+  "f00dce86c929": 1797407811.335409,
   "f0e72ead80e5": 1797362648.233133,
   "f203b27552c7": 1797324932.404934,
   "f224f1e37e35": 1797360429.204701,
@@ -8765,6 +8766,25 @@
     "nearly",
     "off",
     "sell"
+   ]
+  },
+  "f00dce86c929": {
+   "t": 1797407811.335409,
+   "tk": null,
+   "w": [
+    "20",
+    "africa",
+    "billion",
+    "breaking",
+    "expands",
+    "his",
+    "ipo",
+    "man",
+    "reach",
+    "record",
+    "refinery",
+    "richest",
+    "southern"
    ]
   },
   "f0e72ead80e5": {
