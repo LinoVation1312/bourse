@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "NPR",
-   "t": 1797430607.152815,
-   "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
-   "ts": 1797426003.0,
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797431524.807011,
@@ -979,6 +970,15 @@
    "title": "Nvidia and Oracle among large-cap tech stocks with weakest momentum grades",
    "ts": 1797442842.0,
    "url": "https://seekingalpha.com/news/4683337-nvidia-and-oracle-among-large-cap-tech-stocks-with-weakest-momentum-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Timothy Sykes",
+   "t": 1797443990.692264,
+   "title": "GoPro Rises 8% Alongside Jabil Earnings Rally",
+   "ts": 1797442200.0,
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtSExvVXBjMjVRZ0JEZ25NY2UxdWNVcmhSbE1SV2EzbFd3NGRGUTVhMm92LXJzd1R6cDZ5aV9fSWFSQUJlTUR2OW1nNEwwemUyanJyaWF0LUUzcy13TjFSYXhXS0FGUVdiMFcwQUVINTlyVGs?oc=5"
   }
  ],
  "journal": [],
@@ -1568,6 +1568,7 @@
   "d01780ddcaec": 1797317336.718658,
   "d05424d6fa15": 1797273336.279095,
   "d0ac203564e8": 1797268490.150882,
+  "d0d93538ee5c": 1797443990.692264,
   "d1830dbb38c1": 1797322810.6373,
   "d1f14b6f3d53": 1797358784.112149,
   "d2435783838d": 1797443209.66559,
@@ -10289,6 +10290,19 @@
     "pressing"
    ]
   },
+  "d0d93538ee5c": {
+   "t": 1797443990.692264,
+   "tk": null,
+   "w": [
+    "8",
+    "alongside",
+    "earnings",
+    "gopro",
+    "jabil",
+    "rally",
+    "rises"
+   ]
+  },
   "d1830dbb38c1": {
    "t": 1797322810.6373,
    "tk": null,
@@ -12058,7 +12072,7 @@
  "offset": 125508288,
  "positions": {},
  "sent": {
-  "flash|CSIQ": "2026-12-15T20:27:08+00:00",
+  "flash|CSIQ": "2026-12-16T17:59:50+00:00",
   "flash|GC=F": "2026-12-09T19:27:00+00:00",
   "flash|NVDA": "2026-12-10T15:39:38+00:00",
   "flash|QNC": "2026-12-15T16:09:43+00:00",
