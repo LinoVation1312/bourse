@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797436707.015211,
-   "title": "Trump sought 15% stake in Samsung in 2025: report",
-   "ts": 1797436190.0,
-   "url": "https://seekingalpha.com/news/4683368-trump-sought-15-stake-in-samsung-in-2025-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797437114.130183,
-   "title": "Endeavour Silver gains 14% alongside First Majestic's $2.6B acquisition deal (EXK)",
-   "ts": 1797436876.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmtHRlRxYmhDdlZBUlIwRFAtUEJOZDBtRHBZS19kYUF0c2dvYXJyYUhvM0FSU0NfWmZqSlByMy1ZMUMtajIzLVZwdGhhVVcyek5BdTFoLUtBOS13UVpCMVludDVWVlZocm1nalliUU9xR09OVjMwWVBFbEE5TFZWeGFWejNNaGpaVHR2Z0Q0TkFjTnFZOWZuNUpZSGJNWmJ0ajhmd3RINElmQzFSLXJaMEd0TGpNdVJtVzIw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1797437114.130183,
@@ -979,6 +961,24 @@
    "title": "Tech rally sends Fabrinet higher by 9% (FN)",
    "ts": 1797452274.0,
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON2dHYmFfTkE1V3VMQzJJZ2J3WlREM2JzVlZQN0tBb2ViN0MzQ1l1SGJCUXBYWlZtNnViV0FGNlVmY1d5TWpNV2RpNlhlMDFhYXhfWHY3d052SGRFQ1MzS1hJOTZZWEYyS2RGa1EwYnhfQ0stZ09lR3c5VXBkenlHSw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1797453465.234558,
+   "title": "US Sentinel Nuclear Missile Program Delayed By Five Years",
+   "ts": 1797452607.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-sentinel-nuclear-missile-program-delayed-by-five-years"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797453465.234558,
+   "title": "NN, Inc. gains 13% amid broad rally, humanoid robotics business wins",
+   "ts": 1797453194.0,
+   "url": "https://seekingalpha.com/news/4683518-nn-inc-gains-13-amid-broad-rally-humanoid-robotics-business-wins?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1690,6 +1690,7 @@
   "eac33dc35464": 1797442426.437743,
   "eacf5208af98": 1797286416.676483,
   "ead8f84df1ed": 1797404903.112835,
+  "eae4271730d0": 1797453465.234558,
   "eb413bffb95b": 1797340542.105903,
   "eb83a1b97ef6": 1797440223.162726,
   "ebdbf43e5828": 1797401403.621182,
@@ -1729,6 +1730,7 @@
   "f56ec4cad94d": 1797321126.059024,
   "f57abf386a8b": 1797441619.719549,
   "f5a86acce023": 1797247702.911629,
+  "f5ad5d9f710e": 1797453465.234558,
   "f5ded362ccde": 1797255708.009336,
   "f604a96ddc11": 1797437639.177751,
   "f60e53a78521": 1797255065.701256,
@@ -11876,6 +11878,20 @@
     "tesla"
    ]
   },
+  "eae4271730d0": {
+   "t": 1797453465.234558,
+   "tk": null,
+   "w": [
+    "13",
+    "broad",
+    "business",
+    "gains",
+    "humanoid",
+    "rally",
+    "robotics",
+    "wins"
+   ]
+  },
   "eb413bffb95b": {
    "t": 1797340542.105903,
    "tk": null,
@@ -12452,6 +12468,19 @@
     "rate",
     "rising",
     "stoke"
+   ]
+  },
+  "f5ad5d9f710e": {
+   "t": 1797453465.234558,
+   "tk": null,
+   "w": [
+    "delayed",
+    "five",
+    "missile",
+    "nuclear",
+    "program",
+    "sentinel",
+    "years"
    ]
   },
   "f604a96ddc11": {
