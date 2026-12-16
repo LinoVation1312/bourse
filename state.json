@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "The Washington Post",
-   "t": 1797434557.365696,
-   "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
-   "ts": 1797428231.0,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWnNoVnlTQ3ZMU1VNTV9aQXBreG9NRVdSNlhMd1hWOFowaDZKUXdWM3BjX09NSEZSMlg2ZEtqUW9WODExYW1nbjEzQUVMcEw5MF9CN0N0QV9jTlhkb1BjbGNYamlLOVpzN1p6X2lYTUtlODVBaDJsTGxWOGdkaWt6NkRwb2pIcGN3cDhTajdxcVZNQm81bUlGSTVHQXlPb2dadXpMcFFsb3AxU2duVko3cHBnZGZvZzVKZG1QWDl3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797434557.365696,
@@ -979,6 +970,15 @@
    "title": "Marvell Technology climbs 6% amid broad chip-stock rally (MRVL)",
    "ts": 1797447783.0,
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTMtWENNQldPWi1sYVNjb3M0UXZQOHF5cFR3ODJ2djJYSVNwTzNYUERPVHQxWnc5MjltUjQ0Q1h4eEtvbUZOTjU2VlJyN0lsZ2RGcWc0NGdGU21ON1JnZC0tdFBaaFdCMHhmWU5UOWMzblBKMWQtZzdHQmJOMUNvTnJHczA2YkpSaWJqYkE3RUxGX0gzZ2VSQTZuYWNvSzd4Yk5N?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797448995.621585,
+   "title": "Lumentum climbs 7% alongside broad technology-sector rally (LITE)",
+   "ts": 1797448622.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdkJLZm9oMlpvdzY1MnVpeWI1eVZSZ3JFSGtlME93Q2hHdmtDa1RwREJCQVRJeWFuM01DT3psQXl5UjlZS0JzUlIyQU15Tmtza2xUSlo5X3otZ3FQdGlzS09nM3Q3c3pfcVNzVV8yVFZ1Y21tbTJGRlRwNW1LMTdKNVdISkVLMVp0Sk9sQnFwNFhqajR0Q3BiY3FQTFhKcmNDOTJwX05B?oc=5"
   }
  ],
  "journal": [],
@@ -1520,6 +1520,7 @@
   "b77b984a85cc": 1797255708.009336,
   "b7ca547d56b0": 1797246946.368636,
   "b7f750f9df28": 1797346111.836344,
+  "b873fd815a4d": 1797448995.621585,
   "b8bdf5a0f905": 1797333996.408545,
   "b8c97e73fc6b": 1797361502.34868,
   "b8f760701b4e": 1797433076.362167,
@@ -1561,6 +1562,7 @@
   "c60ec1ad3880": 1797412405.909535,
   "c644759180a0": 1797405438.253407,
   "c68eae3aca9a": 1797371312.56425,
+  "c697d63733de": 1797448995.621585,
   "c698576d7cbb": 1797286416.676483,
   "c6a0aca21c28": 1797425108.304888,
   "c6f7ad6b35d1": 1797337329.37045,
@@ -9616,6 +9618,21 @@
     "since",
     "slower",
     "time"
+   ]
+  },
+  "b873fd815a4d": {
+   "t": 1797448995.621585,
+   "tk": null,
+   "w": [
+    "7",
+    "alongside",
+    "broad",
+    "climbs",
+    "lite",
+    "lumentum",
+    "rally",
+    "sector",
+    "technology"
    ]
   },
   "b8bdf5a0f905": {
