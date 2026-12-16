@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797426989.868895,
-   "title": "Brazil's Lula considering restricting rare earth exports to US tech in retaliation to Trump's tariffs - CNN Brasil|FJ",
-   "ts": 1797426926.0,
-   "url": "https://t.me/FinancialJuice/153860"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797426989.868895,
-   "title": "AEye shares surge over 100% after announcing five-year agreement with Anduril Industries",
-   "ts": 1797426584.0,
-   "url": "https://seekingalpha.com/news/4683289-aeye-shares-surge-over-100-after-announcing-five-year-agreement-with-anduril-industries?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797426989.868895,
-   "title": "Brazil Commodity Traders Get New Tool to Fend Off Farm Defaults",
-   "ts": 1797426000.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/brazil-commodity-traders-get-new-tool-to-fend-off-farm-defaults"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Invezz",
    "t": 1797427412.79746,
@@ -979,6 +952,33 @@
    "title": "Iran's President: Working to open trade routes via neighbors; 75%-80% of the country's trade was by sea|FJ",
    "ts": 1797437813.0,
    "url": "https://t.me/FinancialJuice/153969"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797438546.017283,
+   "title": "Rocket Lab drops 10% alongside FCC approval of Iridium acquisition",
+   "ts": 1797438369.0,
+   "url": "https://seekingalpha.com/news/4683438-rocket-lab-drops-10-percent-alongside-fcc-approval-of-iridium-acquisition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797438546.017283,
+   "title": "MU Stock Soars on New Apple Deal, but Options Price 8% Micron Earnings Swing",
+   "ts": 1797435446.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPalM1VUNud3RuaEswc2YyS3J5WThxczU2ZXVidlBWZEZMb2pEWDlLbXJrVkZnMGhSREVfbEVJMVVVOXA5dzlHWER1QnVYN3BodHQyNFkxOTRoREpCQ01VT3BTZWRkLV8zekY1RTJNcHA2TEo0Y29SRDZyRHJ0VXh1cHVkTzRlVk1xR3NsTm94M0ZhMUFWS1E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797438546.017283,
+   "title": "OpenAI seeing resistance from banks for expanded credit ahead of IPO - Reuters",
+   "ts": 1797438425.0,
+   "url": "https://seekingalpha.com/news/4683427-openai-seeing-resistance-from-banks-for-expanded-credit-ahea-of-ipo-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1248,6 +1248,7 @@
   "59ec3719a3ba": 1797432673.775268,
   "5b3488e80247": 1797278071.886498,
   "5bec0c915695": 1797434951.986977,
+  "5c475d97d38c": 1797438546.017283,
   "5ce77206f894": 1797285521.458759,
   "5d0b4a66266b": 1797286416.676483,
   "5dcd28a95678": 1797329725.420044,
@@ -1531,6 +1532,7 @@
   "c83e3652dffc": 1797255708.009336,
   "c90977b397f6": 1797264177.984787,
   "c95cacf3e4d7": 1797316008.460261,
+  "c97d4a5025a9": 1797438546.017283,
   "ca02e831cf93": 1797425473.244474,
   "ca44c53a36f3": 1797346541.752583,
   "ca821b57f377": 1797409377.961243,
@@ -1553,6 +1555,7 @@
   "d2ff5a6925f2": 1797316008.460261,
   "d38f0eb517c9": 1797239443.561615,
   "d41626d20e83": 1797418221.778212,
+  "d4535b41d9f0": 1797438546.017283,
   "d4f0b4a3f382": 1797366428.26299,
   "d4f6a56c7912": 1797401403.621182,
   "d4fe1e3a2618": 1797435786.80402,
@@ -5475,6 +5478,21 @@
     "three",
     "ups",
     "will"
+   ]
+  },
+  "5c475d97d38c": {
+   "t": 1797438546.017283,
+   "tk": null,
+   "w": [
+    "ahead",
+    "banks",
+    "credit",
+    "expanded",
+    "ipo",
+    "openai",
+    "resistance",
+    "reuters",
+    "seeing"
    ]
   },
   "5ce77206f894": {
@@ -9701,6 +9719,21 @@
     "trump"
    ]
   },
+  "c97d4a5025a9": {
+   "t": 1797438546.017283,
+   "tk": null,
+   "w": [
+    "10",
+    "acquisition",
+    "alongside",
+    "approval",
+    "drops",
+    "fcc",
+    "iridium",
+    "lab",
+    "rocket"
+   ]
+  },
   "ca02e831cf93": {
    "t": 1797425473.244474,
    "tk": null,
@@ -10050,6 +10083,22 @@
     "opportunity",
     "sign",
     "warning"
+   ]
+  },
+  "d4535b41d9f0": {
+   "t": 1797438546.017283,
+   "tk": null,
+   "w": [
+    "8",
+    "apple",
+    "but",
+    "deal",
+    "earnings",
+    "micron",
+    "options",
+    "price",
+    "soars",
+    "swing"
    ]
   },
   "d4f0b4a3f382": {
