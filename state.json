@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797433759.448086,
-   "title": "Cerebras Soars 12% as Susquehanna Starts Coverage With $150 Target on Low-Latency Demand",
-   "ts": 1797431825.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZWhXYmpicFl4ZWRkd0VZT3BINnhzei1qWEtIT1NTbVNTMHd4TkFLYWZlWkRGSFdIVkhUejZwSEJFd2g3UlJfQVRRN1N6MnFqQVhGaTJ2dXlMVVFPeV9pMkwwT1d2dzA0aERUVlRxcFdROTloSzZYUTFHbDRPT1pTSXBJM2JmNkVja3RsbldpalMtR2JRNml6Sm51RW9CUlhhMDZn?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
@@ -979,6 +970,15 @@
    "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today’s Market",
    "ts": 1797443520.0,
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UNmllMVNsZHdWMkRPNlp3MGVKeHNVRVM2Tk41Y0JVdWJ5Y1UzSU9XcS1PclhNRU54WHVRaV9xRTBMSW5zc3dhd1J1RlBNaHl4aDlkS1o3ZXZMUl8zeU1RTlNkX1A?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797446549.340145,
+   "title": "Micron Technology climbs 6% alongside expanded Apple memory deal",
+   "ts": 1797446179.0,
+   "url": "https://seekingalpha.com/news/4683484-micron-technology-climbs-6-percent-alongside-expanded-apple-memory-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1249,6 +1249,7 @@
   "51db4649d358": 1797317336.718658,
   "5211d4ea0f0f": 1797440223.162726,
   "52c8ff3105cb": 1797270110.145981,
+  "53216a98b475": 1797446549.340145,
   "53bb050d7a52": 1797282659.038321,
   "54c648ecd330": 1797353143.369594,
   "55ab746ff770": 1797266415.527248,
@@ -5489,6 +5490,21 @@
     "outlook",
     "setting",
     "spx"
+   ]
+  },
+  "53216a98b475": {
+   "t": 1797446549.340145,
+   "tk": null,
+   "w": [
+    "6",
+    "alongside",
+    "apple",
+    "climbs",
+    "deal",
+    "expanded",
+    "memory",
+    "micron",
+    "technology"
    ]
   },
   "53bb050d7a52": {
