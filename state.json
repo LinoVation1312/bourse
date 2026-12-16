@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Barron's",
-   "t": 1797361502.34868,
-   "title": "Nvidia Stock Erased Its Huang Rally. He Has a Plan to Revive It.",
-   "ts": 1797358740.0,
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pY3NiZFNBSTJ4X1FaRmNIX0RWakxwck1vdER5akZOMnJaVGdwNTlOQVFfVnJVM0V4QjFwUVU0ZnZsUmtUMm1NY1l3TFRpM3hzWHdqTmhVT0VnYjVBR0ZVOVRhejJsNENNeGlPeURPVDBtbHlzV1dJOXNpak8?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797361502.34868,
@@ -979,6 +970,15 @@
    "title": "What Went Wrong? FirstCry parent’s stock falls 80% from record high levels",
    "ts": 1797406642.0,
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ0M1RFJzOVJucjI4elNUNVdlSE1ScjgyWTJyZ1NGOWl0Vm02TFNYMi1hSnBnOWdWSmNRRzdRVGI4TEVBMElNdXE3eWhzRWFyTWhSRGRqaEJ5SjQtYnRsM0J1YVJfN2U0QzVxbGR4eFFpVzRmZ2tQT2QyODREUzltclBvbDBEc0VZcDNzNUxCV25CRVBEUzVHanktUW1ON3pHNkw0OURqNlItWlpQdHM3a2gwNy1LTDJlXzBKSkZEeHNSdXFuX1RIeVpvV3NKS2pmRjQ3akZPUkpGNlgwMlFqeExR0gHnAUFVX3lxTFBkUmNhbExNd0MwNUQyaEpDbTItXy16OFBmc18wNXBxNlV6eGdpVzRvR3BRMjNuZzNmaDZPaWF4QXlMNmxEMUpVdGZzZTcxT3hJX3k2UDg5ZndpOENyWjNxYVlERmwyOWNYYzNwUHhnQmtwODNOYUNtMGloQUw0VjVDXzc0Z3ZjVnBwZE83emNvTExwNFI3UjNlb1NTc09kOUVHQi1fV0Job2w5NzN1RXozQU1QMllZZnBZSVB3TzVxak9pZzlUOGl1Nnc3dHYzVDFfYjlfY2dJclNtY2RETDIyWVRFbG5sQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "marketscreener.com",
+   "t": 1797409951.234985,
+   "title": "European shares slip as defence stocks drag; eyes on ECB rate decision, key data",
+   "ts": 1797409489.0,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU3VFZ0p0aFE0a2hWRmFWS2VRMFpEbjFUNVJCbEVmd2RETmd1Wjg0ODRsQVVBYUQwQmMyS2lVcTVMUkcxNWpDTmNSbmlBU2NjcjZFakpFcVozVU5vcVRiYnZvdlJNR0ptUjREQThJZktMQXkwY1pVZ09ZcWhmdGdIS1RqRkIxelBfaVp3dDN4Y1hybXM1RHRwZm9Qc0JXcUozMU1JZU5sWXJqWThtWHh4eTZldVg0TXhFTGhRZC1YOTBZUS1HY1dhbjlEcw?oc=5"
   }
  ],
  "journal": [],
@@ -1243,6 +1243,7 @@
   "6f0cd8240ed2": 1797252022.212932,
   "6f38251aa886": 1797362115.777812,
   "6fc1ee5db888": 1797401403.621182,
+  "6fe1b73a9af5": 1797409951.234985,
   "711d606adb06": 1797358784.112149,
   "71c29ad6745a": 1797370871.892781,
   "71faa5a197cf": 1797266854.120751,
@@ -5303,6 +5304,22 @@
     "steel",
     "tariffs",
     "trade"
+   ]
+  },
+  "6fe1b73a9af5": {
+   "t": 1797409951.234985,
+   "tk": null,
+   "w": [
+    "data",
+    "decision",
+    "defence",
+    "drag",
+    "ecb",
+    "european",
+    "eyes",
+    "key",
+    "rate",
+    "slip"
    ]
   },
   "711d606adb06": {
