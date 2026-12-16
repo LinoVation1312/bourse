@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797428213.370813,
-   "title": "Meta's Andy Stone on data centers: Before the end of the year we've now met '26 capacity and are already building '27 capacity $META|FJ",
-   "ts": 1797428195.0,
-   "url": "https://t.me/FinancialJuice/153869"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Barron's",
-   "t": 1797429039.433468,
-   "title": "Jabil Stock Surges 19% as It Expects AI Revenue to Grow 92%",
-   "ts": 1797428400.0,
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90bS1HYVJFb1RsSndITHhEZVpaQ1p0dUtvRGRvX2lKZE9wZmg4S1JuNGJ0bWVNTVoyc05xQjZiUkRzSGh3RGRPakZkVVAyTnN3V1FNVF9JTDJwam4wOUZZbDNhemh1eGlROEVsRVRlblBfcW9xVGNCRzFJQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797430064.81327,
-   "title": "Fed's Bowman: Unemployment rate overstates health of labor market|FJ",
-   "ts": 1797429971.0,
-   "url": "https://t.me/FinancialJuice/153893"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +952,33 @@
    "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
    "ts": 1797439320.0,
    "url": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797440223.162726,
+   "title": "Both companies to part in lending for 2 semiconductor plants in New York State under $550 bln in US investments that Japan pledged under tariff deal- Nikkei|FJ",
+   "ts": 1797440161.0,
+   "url": "https://t.me/FinancialJuice/153978"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797440223.162726,
+   "title": "JPMorgan and BofA to finance $21bn Japan-backed chip fabs in New York - Nikkei $BAC $JPM|FJ",
+   "ts": 1797440125.0,
+   "url": "https://t.me/FinancialJuice/153977"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Boursorama",
+   "t": 1797440223.162726,
+   "title": "Goldman et Apollo seraient en pourparlers concernant le financement de 17 milliards de dollars d'Anthropic pou",
+   "ts": 1797439256.0,
+   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPVC1PZlNRbURzcENYTy1ZQmtVdzIxb1JWaTc0QnJKUmRHeFN5NEI0WVgzSTUwZmdIc2tTd1ZpdkcwcHhuTk91cmIxMVplaEU3ZUdwdm92SFpCSU16dkhXS1lnRU1QTXppNk1jVGxZUXN3Z2YwNkJrVC1sOUVPdm9PYk5tTEFsYnJVRjUxRXlzRG5ZYVc3dFFsb0p4VV9OVE5ENURHeXZlS0MtZFNFMTVGbUhydmVBYnQ0TW5PVVpoak5KaThXeVA5cTRIY0N4d3NwQzRVWTdzUUZBRmZlcEsza2tqT3pXa1lxU0hzRC1kYUNCN01FckhJWm9xcldsbFJ1eWd4UVpXWE1DRjNBdlU4dnpWdmNySFc2QThuSlpaNTVON1hXMy0yTVFnY1h2VW5FYS1ieWZNejNIbWJJazhTY01QSE8wa3BxZGJn0gHQAkFVX3lxTFBoMFNtUXJHU280MFJQWEc3QjVHUkpyOC1RS2NhWDRDTXdyeHVBOVpQR1FxdlBMUlZmeDhtcWYyR04wWHBRSTB2c1NIQWpodjBxYUN2R0dMM1g0b0R6eXVyS3I1VENRZXdrZmdFRUE0OFR1NW03YmlHcVZhd1dndVNYZVNNUlhEOVdMTW1GY1o4aDhPU09jODlERHZySk5yZV9jYXZHaUE1N2hxUERtQ19oOTZMVnhPX1BBQnV0bzMtRXF4aVVRcXNJa0Nnd0N2aWJyVndhTHB2MlM4Qmk2OF9WSUthYVJPTWxyM2FKTGJta2dobG5CZFNVc2w5aFRxUXFKZlR2RFpsNVVhXzlHV2Y3WEpreThXV0wzWVBIWUI5YS1sMmtPbjI3ZkFlQnFVYkZoVmZBMUhIeEpBV2h1QU9TR2drOVo5dFVLUnVBMkItNw?oc=5"
   }
  ],
  "journal": [],
@@ -1202,6 +1202,7 @@
   "46842b66ed64": 1797237455.693062,
   "4689dce42adf": 1797265138.193831,
   "46d8600b160f": 1797401403.621182,
+  "474c410c5002": 1797440223.162726,
   "47675dc67780": 1797401403.621182,
   "47a3f5f723c6": 1797356815.360648,
   "47a7e7ec5dd5": 1797278071.886498,
@@ -1237,6 +1238,7 @@
   "5147bb53570f": 1797255065.701256,
   "51a112273f18": 1797266854.120751,
   "51db4649d358": 1797317336.718658,
+  "5211d4ea0f0f": 1797440223.162726,
   "52c8ff3105cb": 1797270110.145981,
   "53bb050d7a52": 1797282659.038321,
   "54c648ecd330": 1797353143.369594,
@@ -1263,6 +1265,7 @@
   "5f4af8491eab": 1797269601.495244,
   "5f8e0677d9a9": 1797258160.889316,
   "5fd333757f71": 1797256576.282411,
+  "5ff1a0ddd839": 1797440223.162726,
   "607e1374ceea": 1797430064.81327,
   "60e388a28dd6": 1797331545.786528,
   "61197ccb66d3": 1797327275.802808,
@@ -1624,6 +1627,7 @@
   "eacf5208af98": 1797286416.676483,
   "ead8f84df1ed": 1797404903.112835,
   "eb413bffb95b": 1797340542.105903,
+  "eb83a1b97ef6": 1797440223.162726,
   "ebdbf43e5828": 1797401403.621182,
   "ec15be54c804": 1797265881.224548,
   "ecf7229d5e67": 1797436707.015211,
@@ -4683,6 +4687,24 @@
     "worries"
    ]
   },
+  "474c410c5002": {
+   "t": 1797440223.162726,
+   "tk": null,
+   "w": [
+    "21bn",
+    "bac",
+    "backed",
+    "bofa",
+    "chip",
+    "fabs",
+    "finance",
+    "japan",
+    "jpm",
+    "jpmorgan",
+    "nikkei",
+    "york"
+   ]
+  },
   "47675dc67780": {
    "t": 1797401403.621182,
    "tk": null,
@@ -5256,6 +5278,30 @@
     "nvda",
     "nvidia",
     "pay"
+   ]
+  },
+  "5211d4ea0f0f": {
+   "t": 1797440223.162726,
+   "tk": null,
+   "w": [
+    "2",
+    "550",
+    "bln",
+    "both",
+    "companies",
+    "deal",
+    "investments",
+    "japan",
+    "lending",
+    "nikkei",
+    "part",
+    "plants",
+    "pledged",
+    "semiconductor",
+    "state",
+    "tariff",
+    "under",
+    "york"
    ]
   },
   "52c8ff3105cb": {
@@ -11038,6 +11084,23 @@
     "microsoft",
     "msft",
     "rises"
+   ]
+  },
+  "eb83a1b97ef6": {
+   "t": 1797440223.162726,
+   "tk": null,
+   "w": [
+    "17",
+    "anthropic",
+    "apollo",
+    "concernant",
+    "dollars",
+    "financement",
+    "goldman",
+    "milliards",
+    "pou",
+    "pourparlers",
+    "seraient"
    ]
   },
   "ebdbf43e5828": {
