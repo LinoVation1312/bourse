@@ -265,24 +265,6 @@
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797365698.756834,
-   "title": "BoC's Macklem: Inflation has been too high|FJ",
-   "ts": 1797365632.0,
-   "url": "https://t.me/FinancialJuice/153681"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797365698.756834,
-   "title": "BoC's Macklem: Economy has been more resilient than expected; we did get some good inflation data on Monday.|FJ",
-   "ts": 1797365606.0,
-   "url": "https://t.me/FinancialJuice/153680"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797365698.756834,
    "title": "Microsoft's Copilot passes 80 million weekly active users; metric includes some free users $MSFT|FJ",
    "ts": 1797365581.0,
    "url": "https://t.me/FinancialJuice/153679"
@@ -979,6 +961,24 @@
    "title": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
    "ts": 1797416880.0,
    "url": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Invezz",
+   "t": 1797418221.778212,
+   "title": "Nvidia stock forecast: is the 50% decline a buying opportunity or a warning sign?",
+   "ts": 1797418029.0,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcFJhT1VvTE9iWWU2UkNZOVM5US15c0dNYmE1aU5nODJ6MFFRNk1tM1NiUUYzXzQ2Z1FwNWtmUFNYNFhWc3g1OEU2UW4yRU5HLTVlWXVENTlMSGczVXZNYjRhcUVLSGVuR1lqRHVxUHZxQS0tejIxTlJhWDB4bmRNZ2Rfa1huVWR0aFVfMUh6Qkg1bEhOZ3IxQ0V2Q1ZXdkttY0NDRFRmRjRRaklQUGU4enBfRUo1VVdUY2JSWXNZS2NZUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CoinDesk",
+   "t": 1797418221.778212,
+   "title": "A 100-year old Wall Street signal just flashed red as Fed weighs higher interest rates",
+   "ts": 1797417946.0,
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObGRpa21KYXR5VFdZVkg0QWZWYUFLQUJZYjExSDFDRFNvWTJJMDB5SXhMLXMwWkRlelJSWFpZRXVhTWlpRnhtdnVvZUZGS2Z1LVRLRkI1cUctZEdOWlBCdVNlQkRDNk9UMU8wVENFZm5hVnJDSTlIanE2N3RKRkhvMXVZUnRFdHRlUHZsdGJrdktQeHBwMDBjaG1wdjJTWjRQNTZlMEFVR3dBVi1iNGtsblFBX0gyS0NrZzNKLXp2a2NZaUhxV3JLeFg5dWtwUDNuVWNGT1JfVQ?oc=5"
   }
  ],
  "journal": [],
@@ -1220,6 +1220,7 @@
   "6128d664e723": 1797262156.21773,
   "616666fd063f": 1797265881.224548,
   "625d4879e0cb": 1797337329.37045,
+  "62b1ca0318f0": 1797418221.778212,
   "630c28716692": 1797268490.150882,
   "633a000fd6c9": 1797356815.360648,
   "63817f6acc73": 1797281858.328946,
@@ -1445,6 +1446,7 @@
   "d2914fc780ed": 1797270560.094476,
   "d2ff5a6925f2": 1797316008.460261,
   "d38f0eb517c9": 1797239443.561615,
+  "d41626d20e83": 1797418221.778212,
   "d4f0b4a3f382": 1797366428.26299,
   "d4f6a56c7912": 1797401403.621182,
   "d623535e5e1f": 1797412405.909535,
@@ -4965,6 +4967,26 @@
     "wipeout"
    ]
   },
+  "62b1ca0318f0": {
+   "t": 1797418221.778212,
+   "tk": null,
+   "w": [
+    "100",
+    "fed",
+    "flashed",
+    "higher",
+    "interest",
+    "just",
+    "old",
+    "rates",
+    "red",
+    "signal",
+    "street",
+    "wall",
+    "weighs",
+    "year"
+   ]
+  },
   "630c28716692": {
    "t": 1797268490.150882,
    "tk": null,
@@ -8404,6 +8426,20 @@
     "side",
     "spending",
     "year"
+   ]
+  },
+  "d41626d20e83": {
+   "t": 1797418221.778212,
+   "tk": null,
+   "w": [
+    "50",
+    "buying",
+    "decline",
+    "forecast",
+    "nvidia",
+    "opportunity",
+    "sign",
+    "warning"
    ]
   },
   "d4f0b4a3f382": {
