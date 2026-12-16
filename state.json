@@ -265,24 +265,6 @@
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797365698.756834,
-   "title": "Microsoft's Copilot passes 80 million weekly active users; metric includes some free users $MSFT|FJ",
-   "ts": 1797365581.0,
-   "url": "https://t.me/FinancialJuice/153679"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797365698.756834,
-   "title": "Google, Zoom, and Intel take part in Melania Trump's G20 event|FJ",
-   "ts": 1797365373.0,
-   "url": "https://t.me/FinancialJuice/153677"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797365698.756834,
    "title": "Fed's Williams: Don't think Fed is behind the curve in cooling inflation to target|FJ",
    "ts": 1797364860.0,
    "url": "https://t.me/FinancialJuice/153674"
@@ -979,6 +961,24 @@
    "title": "A 100-year old Wall Street signal just flashed red as Fed weighs higher interest rates",
    "ts": 1797417946.0,
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObGRpa21KYXR5VFdZVkg0QWZWYUFLQUJZYjExSDFDRFNvWTJJMDB5SXhMLXMwWkRlelJSWFpZRXVhTWlpRnhtdnVvZUZGS2Z1LVRLRkI1cUctZEdOWlBCdVNlQkRDNk9UMU8wVENFZm5hVnJDSTlIanE2N3RKRkhvMXVZUnRFdHRlUHZsdGJrdktQeHBwMDBjaG1wdjJTWjRQNTZlMEFVR3dBVi1iNGtsblFBX0gyS0NrZzNKLXp2a2NZaUhxV3JLeFg5dWtwUDNuVWNGT1JfVQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1797418616.369913,
+   "title": "The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
+   "ts": 1797418140.0,
+   "url": "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797418616.369913,
+   "title": "Excess Liquidity Falls Below €2 Trillion, First Time Since 2020",
+   "ts": 1797417825.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/excess-liquidity-falls-below-2-trillion-first-time-since-2020"
   }
  ],
  "journal": [],
@@ -1101,6 +1101,7 @@
   "289de168b047": 1797270560.094476,
   "28a1d4cb8b99": 1797283184.295357,
   "2956efbee289": 1797360959.83045,
+  "2b48e0c95c06": 1797418616.369913,
   "2b518c6effa1": 1797347089.255908,
   "2df156d901f4": 1797257316.78288,
   "2e240cf0f14c": 1797253204.138526,
@@ -1407,6 +1408,7 @@
   "bfc7dd2d500a": 1797278071.886498,
   "c0110848f624": 1797234562.434384,
   "c073a6bc3df5": 1797255708.009336,
+  "c0faee47e584": 1797418616.369913,
   "c25703aa419e": 1797346111.836344,
   "c34e2f18ea67": 1797282659.038321,
   "c3e4c0d915c0": 1797362115.777812,
@@ -2968,6 +2970,27 @@
     "rating",
     "shifts",
     "tumbles"
+   ]
+  },
+  "2b48e0c95c06": {
+   "t": 1797418616.369913,
+   "tk": null,
+   "w": [
+    "according",
+    "berkshire",
+    "buffett",
+    "combs",
+    "core",
+    "his",
+    "insider",
+    "longtime",
+    "nvidia",
+    "passed",
+    "scandal",
+    "shook",
+    "todd",
+    "warren",
+    "why"
    ]
   },
   "2b518c6effa1": {
@@ -7820,6 +7843,22 @@
     "surging",
     "under",
     "yet"
+   ]
+  },
+  "c0faee47e584": {
+   "t": 1797418616.369913,
+   "tk": null,
+   "w": [
+    "2",
+    "2020",
+    "below",
+    "excess",
+    "falls",
+    "first",
+    "liquidity",
+    "since",
+    "time",
+    "trillion"
    ]
   },
   "c25703aa419e": {
