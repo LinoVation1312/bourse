@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "MarketWatch",
-   "t": 1797417027.127613,
-   "title": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
-   "ts": 1797416880.0,
-   "url": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Invezz",
    "t": 1797418221.778212,
@@ -979,6 +970,15 @@
    "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
    "ts": 1797434425.0,
    "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Coinpaper",
+   "t": 1797435374.132803,
+   "title": "Micron Stock Rallies 7% After Announcing $8.5 Billion Partnership With Apple",
+   "ts": 1797435115.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZi15RW9pZkNzdmlZV1NDTDdFS0VzMEhMZmcyTTlSbUZGWDlwQ09QSC05ZE9uUXBCbm9GYVY2cjJzcTdDbEZUQmN2NjhuRHd6VFZiTlBPV1UxOUxQdlJhVUNEaGttUHV5cmVydm1sazJEaEJpa1NuLWQ0dV9wWDVjbHpTMW1MYjI2THd4VVJoLVA1TnM4clRNOEdxUHpkcU5kRG80bg?oc=5"
   }
  ],
  "journal": [],
@@ -1284,6 +1284,7 @@
   "6a97c937edc0": 1797357221.541666,
   "6ad263705191": 1797324932.404934,
   "6b3b7269fe67": 1797425108.304888,
+  "6bc0997c13d1": 1797435374.132803,
   "6c293556043d": 1797316008.460261,
   "6ca7b3516e6f": 1797267230.382961,
   "6d36622fa1cf": 1797349300.172591,
@@ -6074,6 +6075,21 @@
     "spacex",
     "states",
     "sued"
+   ]
+  },
+  "6bc0997c13d1": {
+   "t": 1797435374.132803,
+   "tk": null,
+   "w": [
+    "5",
+    "7",
+    "8",
+    "announcing",
+    "apple",
+    "billion",
+    "micron",
+    "partnership",
+    "rallies"
    ]
   },
   "6c293556043d": {
