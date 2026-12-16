@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "CNBC",
-   "t": 1797359715.377354,
-   "title": "Oracle pops 10% as analysts applaud earnings momentum",
-   "ts": 1797359416.0,
-   "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html"
-  },
-  {
-   "kind": "pos",
-   "score": 7,
-   "src": "Stocks Down Under",
-   "t": 1797360429.204701,
-   "title": "Cloudflare (NYSE:NET) Stock Surges 11.5% After Securing $8.6 Billion AI Infrastructure Deal",
-   "ts": 1797359528.0,
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9COC16d0k5aE1NZVhKbmtPOUY2MWUxSUsxS3d2VTNHN3VsMjV5OG55bFdFbDU0Rm5JS0FoaUhxM2p6bVNZek1KUkdGWW5KSWhvbGhzMHh3R0JJUHNIZ29wU1ZZMWRjX0FsVExSUTdVZ0tack0?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Coinpaper",
    "t": 1797360429.204701,
    "title": "Microsoft Stock Trades at 21x Forward Earnings: Why JPMorgan Thinks MSFT Is Cheap",
@@ -979,6 +961,24 @@
    "title": "Trade Deal, Rupee Recovery and Gold Rally: Kotak Neo Experts Decode India’s Market Outlook for 2027",
    "ts": 1797402057.0,
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMTFYMjY3VHhZZTFKYXF5UE91eWtPR0QtSEpuZFg0RjR4cldYWU9JRFp0dUNhVFJvUVpGZzNKMHhuM0Z6cXI5MGVHOFl5UDZnWWpkYTAzSFZZVzc4THlEREF1UG1BbzJXVTB1OHI5YkFIZ0dBOTBqLW5ham9kWm5zNUZ1N2g5blNYWTdETThiQVJfWlhXXzBJUm1rUUJCOVA0Q2dDdkdMZ2hrYWNqT2hCTE85dzlzLWU3Wjg1VEN3U2pRWE4xcEhGaUx5eG43ck1pX29F0gHYAUFVX3lxTE1Ic29OQXBtSGx1OERpNnJyWjN1OWJZSmJxUWk3a0RNRlR0UmVqV1hRYzhEekxnTWtvMlA3ZzlWS2NlVW9La0hnczMzbXBLZFJrektjODBQOFlEWHBEMTkwWDhzTzhDdTFaOFRHVkVfampkZ1RwekRPaHQ0X0x1eEk2cktMeDN1SU1QS3RkdFNmVUszN19RVDlsVUZ3bldYdWFmOXRXN1A4Wm0zZVZ5LV9DV0xtT1pxZkdJRmRDaHNCWmZyMUZxV3JDY3BkSUVpV3JHVGFjblg4OQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CaptainAltcoin",
+   "t": 1797405438.253407,
+   "title": "Benjamin Cowen Warns Bitcoin Price Could Crash More Before 2026 Ends: Here’s Why",
+   "ts": 1797405327.0,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMl9DWkV1YWlyWDIyNWtKTnkwOVJEdVJmcHJVXzgwdlBMMHpqSVFET3BqUVdUUkF4bTB3VkpJajZuVm5GTmlaVXZNZXBPdWd3TEVXZmRPSkViRDBzWG1RRWhIYVF0bTBsSU8yT3hLS002dUtBb3VaNnpyVFItU0lsekdvZTIxcmNmeXVON2lxZVgtYldyT3E4TUwzMmMzQUFrQi15Nl9YcC1zQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BBC",
+   "t": 1797405438.253407,
+   "title": "UK inflation rate remains at 3.6%",
+   "ts": 1797405113.0,
+   "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "journal": [],
@@ -1008,6 +1008,7 @@
   ]
  },
  "news_seen": {
+  "0083bf25a1b2": 1797405438.253407,
   "008ad7e8fc6f": 1797256168.824923,
   "009ed736f3aa": 1797239443.561615,
   "00a53da347df": 1797372165.652484,
@@ -1393,6 +1394,7 @@
   "c4cb14655a77": 1797275062.201672,
   "c5430ae3e791": 1797280496.009497,
   "c5737d710588": 1797261394.742656,
+  "c644759180a0": 1797405438.253407,
   "c68eae3aca9a": 1797371312.56425,
   "c698576d7cbb": 1797286416.676483,
   "c6f7ad6b35d1": 1797337329.37045,
@@ -1508,6 +1510,25 @@
   "ff5c9c0dad92": 1797283184.295357
  },
  "news_sigs": {
+  "0083bf25a1b2": {
+   "t": 1797405438.253407,
+   "tk": null,
+   "w": [
+    "2026",
+    "before",
+    "benjamin",
+    "bitcoin",
+    "could",
+    "cowen",
+    "crash",
+    "ends",
+    "here",
+    "more",
+    "price",
+    "warns",
+    "why"
+   ]
+  },
   "008ad7e8fc6f": {
    "t": 1797256168.824923,
    "tk": null,
@@ -7554,6 +7575,17 @@
     "services",
     "status",
     "west"
+   ]
+  },
+  "c644759180a0": {
+   "t": 1797405438.253407,
+   "tk": null,
+   "w": [
+    "3",
+    "6",
+    "inflation",
+    "rate",
+    "remains"
    ]
   },
   "c68eae3aca9a": {
