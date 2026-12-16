@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797401403.621182,
-   "title": "Oracle (ORCL) Gets 10% Boost. What Fueled The Rally?",
-   "ts": 1797399360.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVElTZy02UnVhTG80Y3lOMkwzM3M5enROWl8tc0pISkdzcnRMSm91OU5iVkpVUkp3Smh1dXJEU2Fxd1MyN09YZ2dOcGZmdDN1VThJbUNuMkFENnpSOE9oYXdPOUdGY2NxN1hhREE0UjhES1ktZlJfeEJvWHF4MWpfTXlqUTRRN1F3cFlTcGxvUV9ndzZH?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Meta's Andy Stone on data centers: Before the end of the year we've now met '26 capacity and are already building '27 capacity $META|FJ",
    "ts": 1797428195.0,
    "url": "https://t.me/FinancialJuice/153869"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Barron's",
+   "t": 1797429039.433468,
+   "title": "Jabil Stock Surges 19% as It Expects AI Revenue to Grow 92%",
+   "ts": 1797428400.0,
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90bS1HYVJFb1RsSndITHhEZVpaQ1p0dUtvRGRvX2lKZE9wZmg4S1JuNGJ0bWVNTVoyc05xQjZiUkRzSGh3RGRPakZkVVAyTnN3V1FNVF9JTDJwam4wOUZZbDNhemh1eGlROEVsRVRlblBfcW9xVGNCRzFJQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1401,6 +1401,7 @@
   "af8d269f9ead": 1797254270.844932,
   "b01678c153d1": 1797361502.34868,
   "b0b0c7b3d372": 1797348695.880286,
+  "b0ba610c63c2": 1797429039.433468,
   "b1306a1a24ab": 1797257316.78288,
   "b1395e613198": 1797276302.017972,
   "b142aa8e2e4d": 1797266415.527248,
@@ -7814,6 +7815,19 @@
     "time",
     "will",
     "williams"
+   ]
+  },
+  "b0ba610c63c2": {
+   "t": 1797429039.433468,
+   "tk": null,
+   "w": [
+    "19",
+    "92",
+    "expects",
+    "grow",
+    "jabil",
+    "revenue",
+    "surges"
    ]
   },
   "b1306a1a24ab": {
