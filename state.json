@@ -261,51 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1797358784.112149,
-   "title": "Oracle Keeps Delivering Results Despite Stock Price Plunge, UBS Says",
-   "ts": 1797357573.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYjV2SDBvRS05dmtpcjhUZ1RBYXVzaExiTk5xdk1zRlJoM3kycEhGb0V4dHZDeDJvZV90OU9qVW1VUmlsdWNSb0FfWHNPSk03cnR0d2lqS2VnUldqSEtWZWRiSk5wSml4bmUxWk1ubGd2cm9WZ3F1LVBaZHFaZ3N3MmQtWXB6TFh3cGlDRWxPVEVUSW9vY0lJcnpoZVpoSk1sYjBQMHRiR1kxRWZscEhPbUtKYWtrMV90MDRmZg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797359715.377354,
-   "title": "“You Make Most of Your Money in a Bear Market”: How a 38-Year-Old Regulator Turned $50,000 Into Nearly $900 Million After Surviving a 60% Crash",
-   "ts": 1797357819.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUnlrUXVPaV93eWJvNGpad0d5Y0dRSmxTZDl4VUNKZjdkNW1qdmdHdnlmcVVsZFpfWlNrM0NkWE9uQmpPeDBKRWFpNGJTQkNXT1MxMmxkZkZOQ1Znc3BrWFFlekVLSGt0MGdGQlA4RjdOYm5zZ1I0VEl6cGV2eERmNThRSDFNVG1hcjVNQ3k3bWt3YXYy?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797359715.377354,
-   "title": "USTR Greer: Export controls are not part of China negotiations|FJ",
-   "ts": 1797359225.0,
-   "url": "https://t.me/FinancialJuice/153612"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797359715.377354,
-   "title": "Expro's $3.5 Billion Subsea Deal Would Give Baker Hughes A 47% Stake (NYSE:XPRO)",
-   "ts": 1797358649.0,
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPblUyMU1iRU50dnhUVWVheTdacndoT2dERWFCM0Z1dWtWdXU4bFlUeURNeEkyZjAwaXdfZXczQkJIUUtzN2RxSXBTTElacG0wWFRIVWdzYldaaG5ia3NOZ1liT2l0YUJDNzJpRWFSUWpGeGw2VUZxamZLbm81TjZaMzBXVDNKT0t3bzJXd295R2lpanFJYWg0VTlHVFc4bDFpemJvbnl3V0pWSExiZXFIejlhODlEVDZib2RlNzhVQS1PeEJ0UHE1dFVyRkw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797359715.377354,
-   "title": "Abivax shares rally 14% as ulcerative colitis filing nears",
-   "ts": 1797358020.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR0l2Z3EtaEtIdEdKQ0hIVWdiN1ppNG8zbFpyYjVYTTN0bXZodU95WTJxR0hCQU5YZjFlQTNkM21DOTBjLVNPWU1uN1I3UkpDdXZuQmoyVTZ6amd2aTVQODJpamlpcmpsMzdJak52amhHam9RcVlqejZKQzJVdXZiOEtHTmJZOU8za3JEeGhKY0NTZ3VXcWY3SEdn?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "CNBC",
@@ -979,6 +934,51 @@
    "title": "2 Monster AI Stocks Down Nearly 40% to Buy in the Market Sell-Off Before 2027",
    "ts": 1797400740.0,
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWnNNTXF1U3hBS3pldEVVdUdwM24xeDBOZDZ6NlVmRzhHMlktamNmMGhVZ0MwUU5OS1VlVi1ZdW16a1cxbHpZMW1LYk9KT2dldlkzZ3haOUJIM3ZvcW01eFFmSEhWM2sxSW5iVnNoUGs0THh0NGVUSDI5SlEzT0gzZmVRaXBIMjlIZkVHdGdYcno1SWc?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Livemint",
+   "t": 1797404903.112835,
+   "title": "Small-cap stock Bajaj Healthcare share price soars 13% after ace investor Vijay Kedia picks 3% stake; up 30% in 1 week",
+   "ts": 1797404428.0,
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbmlEUDc3b1lYMlhtTkwtRzYxZUdoa3hJdXZ3em5WckJlbXFyTkNxV3B6b2tLNnRMOGJSaHU3M1A0bFBpWXU4djY2WC0yRnhtWEdUYVRVbThqZDBzRXVBaVNYZW5kdk9mMUs3aW12d1lGSWlOdl94S1lCLWJJZ2FIUUtOSG1OVnh3NHJYam1Gb1dKTUlMNFBuN0Fxc2lxdjNCRWEtcElvTXIzY3hhRHBIdkNOMS1mOUMyTVZaS2EwOWJRTkJNd0w1VzN3T0FfOEFjMkt4NTZjTXZ3cGlIdDNGd3VrckxCLU80N01XdG1aOVZ5M2NYVWlaNHhJek1jaFp0c0RmcVVCcU04ZURLWUFSbtIBlgJBVV95cUxNYXpXY0NfTlNTNURxRG1wbFd3amtwUVZWVVl4YVl0V0dmM25sNGE0bjdkSy1yS3lTbVZYd1RvOWRQYnYwczZoU1FYTkdXOEZrcU1JUWppR1AzbW94M1phZkZYeS1XTHc4eWpnMElMTWNZS0ZkQ0xONE9sX3laWk5mVFJhdTZQQUp6d0VYYVZONnBRTk9WeUJqcHJiMm9CTXFjZVRjTFhIQ0wxdE1Yd2xsNlRTcDY3ZnJhbFlVZm9uOVVzQlI4X2JydlpWRTB5RTRpWm5ndGpJOG12SGVxNHZPTk5oWERNXzc3SHZPaDJlN01pVVVHLW9zdjQ2b3JqazNwVGVZaFhyQ1RCVVlBdHh1b2FWRmNXUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797404903.112835,
+   "title": "UK SERVICES CPI YOY ACTUAL 3.7% (FORECAST 3.8%, PREVIOUS 3.7%) $MACRO|FJ",
+   "ts": 1797404464.0,
+   "url": "https://t.me/FinancialJuice/153816"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797404903.112835,
+   "title": "UK PPI INPUT PRICES YOY ACTUAL 10% (FORECAST 9.9%, PREVIOUS 10.8%) $MACRO|FJ",
+   "ts": 1797404453.0,
+   "url": "https://t.me/FinancialJuice/153813"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797404903.112835,
+   "title": "❗ UK CORE CPI YOY ACTUAL 2.8% (FORECAST 2.9%, PREVIOUS 2.8%) $MACRO|FJ",
+   "ts": 1797404443.0,
+   "url": "https://t.me/FinancialJuice/153810"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Free Press Journal",
+   "t": 1797404903.112835,
+   "title": "Trade Deal, Rupee Recovery and Gold Rally: Kotak Neo Experts Decode India’s Market Outlook for 2027",
+   "ts": 1797402057.0,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMTFYMjY3VHhZZTFKYXF5UE91eWtPR0QtSEpuZFg0RjR4cldYWU9JRFp0dUNhVFJvUVpGZzNKMHhuM0Z6cXI5MGVHOFl5UDZnWWpkYTAzSFZZVzc4THlEREF1UG1BbzJXVTB1OHI5YkFIZ0dBOTBqLW5ham9kWm5zNUZ1N2g5blNYWTdETThiQVJfWlhXXzBJUm1rUUJCOVA0Q2dDdkdMZ2hrYWNqT2hCTE85dzlzLWU3Wjg1VEN3U2pRWE4xcEhGaUx5eG43ck1pX29F0gHYAUFVX3lxTE1Ic29OQXBtSGx1OERpNnJyWjN1OWJZSmJxUWk3a0RNRlR0UmVqV1hRYzhEekxnTWtvMlA3ZzlWS2NlVW9La0hnczMzbXBLZFJrektjODBQOFlEWHBEMTkwWDhzTzhDdTFaOFRHVkVfampkZ1RwekRPaHQ0X0x1eEk2cktMeDN1SU1QS3RkdFNmVUszN19RVDlsVUZ3bldYdWFmOXRXN1A4Wm0zZVZ5LV9DV0xtT1pxZkdJRmRDaHNCWmZyMUZxV3JDY3BkSUVpV3JHVGFjblg4OQ?oc=5"
   }
  ],
  "journal": [],
@@ -1027,6 +1027,7 @@
   "064c040b6239": 1797316008.460261,
   "07ec46c3d670": 1797241343.508171,
   "08a273c2ebbd": 1797245926.14209,
+  "08a5c276552d": 1797404903.112835,
   "0a3237926d32": 1797344231.284145,
   "0a6aa12b5c44": 1797264177.984787,
   "0a8fe853a10d": 1797322810.6373,
@@ -1140,6 +1141,7 @@
   "3f2e79a9c0d0": 1797360959.83045,
   "3f9dd554ecf9": 1797228455.460941,
   "40f6d4edcd05": 1797258936.832249,
+  "4145b62b6a9d": 1797404903.112835,
   "428e94f0234d": 1797228455.460941,
   "42a26af33a20": 1797316008.460261,
   "42abd388dee6": 1797370383.133935,
@@ -1175,6 +1177,7 @@
   "4f5d4dd9deec": 1797369222.953473,
   "4f67be0ac6f2": 1797324932.404934,
   "4f84c7a9b190": 1797362115.777812,
+  "50958681cc84": 1797404903.112835,
   "50e97eced20d": 1797236543.491375,
   "50faef983fd2": 1797255708.009336,
   "5147bb53570f": 1797255065.701256,
@@ -1325,6 +1328,7 @@
   "a32545efd6ac": 1797228455.460941,
   "a3f8ba5e2e51": 1797331973.116458,
   "a49bc90df9b2": 1797401403.621182,
+  "a4a8de7ab785": 1797404903.112835,
   "a580ca190fd9": 1797359715.377354,
   "a81657e46da4": 1797349300.172591,
   "a872726b16c7": 1797272466.321692,
@@ -1375,6 +1379,7 @@
   "bc3c55c586a3": 1797280000.014984,
   "bd37a75e8754": 1797316008.460261,
   "bd4abeb63350": 1797327847.745558,
+  "bd511ec4ac04": 1797404903.112835,
   "bd5794a7b44f": 1797256168.824923,
   "bfa7626738ac": 1797353950.365093,
   "bfc7dd2d500a": 1797278071.886498,
@@ -1457,10 +1462,12 @@
   "e8e63df0d056": 1797255065.701256,
   "ea227025526f": 1797401403.621182,
   "eacf5208af98": 1797286416.676483,
+  "ead8f84df1ed": 1797404903.112835,
   "eb413bffb95b": 1797340542.105903,
   "ebdbf43e5828": 1797401403.621182,
   "ec15be54c804": 1797265881.224548,
   "ed336e86b922": 1797260014.847268,
+  "ee1532bffa37": 1797404903.112835,
   "ee57e88e7769": 1797257316.78288,
   "eed021a00da2": 1797254270.844932,
   "ef52a6abddf7": 1797402213.170679,
@@ -1487,6 +1494,7 @@
   "f910a3d90dc2": 1797283184.295357,
   "f948d40e0e4a": 1797367494.494622,
   "f95f7ecbf0d5": 1797247702.911629,
+  "f9dfd5683acd": 1797404903.112835,
   "fa70efbbbdb6": 1797276302.017972,
   "fb176395eb74": 1797275062.201672,
   "fcab45c665ea": 1797244669.417831,
@@ -1801,6 +1809,23 @@
     "inflation",
     "key",
     "markets"
+   ]
+  },
+  "08a5c276552d": {
+   "t": 1797404903.112835,
+   "tk": null,
+   "w": [
+    "10",
+    "8",
+    "9",
+    "actual",
+    "forecast",
+    "input",
+    "macro",
+    "ppi",
+    "previous",
+    "prices",
+    "yoy"
    ]
   },
   "0a3237926d32": {
@@ -3550,6 +3575,26 @@
     "wall"
    ]
   },
+  "4145b62b6a9d": {
+   "t": 1797404903.112835,
+   "tk": null,
+   "w": [
+    "2027",
+    "deal",
+    "decode",
+    "experts",
+    "gold",
+    "india",
+    "kotak",
+    "market",
+    "neo",
+    "outlook",
+    "rally",
+    "recovery",
+    "rupee",
+    "trade"
+   ]
+  },
   "428e94f0234d": {
    "t": 1797228455.460941,
    "tk": null,
@@ -4134,6 +4179,22 @@
     "payment",
     "terms",
     "year"
+   ]
+  },
+  "50958681cc84": {
+   "t": 1797404903.112835,
+   "tk": null,
+   "w": [
+    "2",
+    "8",
+    "9",
+    "actual",
+    "core",
+    "cpi",
+    "forecast",
+    "macro",
+    "previous",
+    "yoy"
    ]
   },
   "50e97eced20d": {
@@ -8586,6 +8647,30 @@
     "showdown"
    ]
   },
+  "ee1532bffa37": {
+   "t": 1797404903.112835,
+   "tk": null,
+   "w": [
+    "1",
+    "13",
+    "3",
+    "30",
+    "ace",
+    "bajaj",
+    "cap",
+    "healthcare",
+    "investor",
+    "kedia",
+    "picks",
+    "price",
+    "share",
+    "small",
+    "soars",
+    "stake",
+    "vijay",
+    "week"
+   ]
+  },
   "ee57e88e7769": {
    "t": 1797257316.78288,
    "tk": "META",
@@ -8931,6 +9016,22 @@
     "options",
     "record",
     "trillion"
+   ]
+  },
+  "f9dfd5683acd": {
+   "t": 1797404903.112835,
+   "tk": null,
+   "w": [
+    "3",
+    "7",
+    "8",
+    "actual",
+    "cpi",
+    "forecast",
+    "macro",
+    "previous",
+    "services",
+    "yoy"
    ]
   },
   "fa70efbbbdb6": {
