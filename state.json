@@ -262,60 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797407437.470287,
-   "title": "UK Stock Market Today: FTSE 100 Futures Weaken As Traders Focus On CPI And BOE",
-   "ts": 1797405000.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSEJfclJoQUF6Qk1iQWhZaGhFOGNFNzBhVkhtLUxmQlV1TVBSTlJPcXFDLXpfMThUVjZ4OWVGQm9xUFhXM0ZNMGhPVXNRSkN4Ujhfa0ZLcWxnYTNVTS13cVBvREhLS19sNDYySTlpcGs5WnNBQjJqVU8zcVFCTERPbm9YNU1xWmhUYmc0azFfTFhGODRkV1Qta3hRNmlVbU0?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Business Insider Africa",
-   "t": 1797407811.335409,
-   "title": "Africa’s richest man expands his $20 billion refinery’s reach into Southern Africa after record-breaking IPO",
-   "ts": 1797407452.0,
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN2hzQ1I1NHBxRmR5Sl8xdmIwajN3RXIzeWhRdVotZVk1SXViamd1ZDFyVzF0aHdhYVRLZE5jUmRiWWhUNWVvNFZXUzdHWkxEc3FadFNJc00zZTJQVThaZGlKMDN6UlJjdDFsS0xfYklaMktvakNFeWJVVVFjalllbnNPUkgxTXNLUnB0b2ItZ0dTQzA5b3hUcTg5aUpnMTYtaG1uVF9GMUN6eGR1S0NBbWZmR3lEcl9UeENkWWtZQzRjWG1KSHFUOUdZVDJjMjlubFdIR2JYTEd2dw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 11,
-   "src": "South China Morning Post",
-   "t": 1797408626.014591,
-   "title": "Investors reassess Nvidia valuation after shares tumble 50% from all-time high",
-   "ts": 1797407622.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdVQ1TDhxQkVXWF9OeDk4Smc1YWhCaXN0aDNsSHVDZ051SnQxZElzSnVkQmljaGxZTk5jY3cwSngyN0cxb044V0ozODNYcGUxMC1sUDNfY1pUZzNvU3d5VmtkNTBEVENWQllSdWRBSWZfU3JUR1FSWmx4cnVSVlVYUGVUdE5TVEZ4NUtjU005Tm53b0JyZ3E0MWpZT0FTRTJZVHZiXzdxa3R6cGgtZEljS1dZYXo1WVhmeUJUbUlSelpWLWpI?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "www.marketscreener.com",
-   "t": 1797408626.014591,
-   "title": "Japanese Stocks Slip on AI Doubts, Rate Caution Ahead of BOJ Decision; Crude Rallies",
-   "ts": 1797408150.0,
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcVg5NTlYd2F6WERqUlZTaVVVN2NkLXJheWJvbXRTTlBualZCRlU1RUc1NXJrYXhhOUpBcWN6TG9oY1JYSHV2STJOcHhNT0VmTmdTNEhuLTJqaGlKNm0xTkxfb1VJeGlJRjQyY2d2R2IxcHprMlR3M2tzb29TZjhjTGJuOGhvT3NCa01YZnFwaHVsenNISVZUcldUaWpHeE5BWTZ6OHNRWk1pNjZ6Z01CWmxiTkxyYXVHSFQ2RnBMS1A3TnBQcFlxdDFWaXZBUVJV?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Les Echos",
-   "t": 1797408626.014591,
-   "title": "Bourse : Nvidia a perdu la moitié de sa valeur en deux mois, l'IA et l'inflation continuent de miner les marchés",
-   "ts": 1797407052.0,
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQeFFmTmlnY2xRUmN6VlFPMnFZbWE4TEJoRUtta1NOU0JrVXlIZW9FNFVYQzJwUUZPZTZXbWF6cVJVMFktUkd0NmhjbndHMUJIV3VEWWdENEVLaV9QZW9QVHN5UkdSSjBxT0pFNGVmMXRxRzhDdFlxWFE4cDdSdV9TTThSVUdvSk1VWUZQLUZmYkh2Rm5tWWREQWRpWlpfS3ZjMHlxS1JacVktSDBvWmdMaU9Rc1RNb2dYd2hoWHBZcVBUMG9YZXhwcUEyRVk3WVA2UGFnbThrRGpMYkZjUWdpSkZDa1ljdDhTY2pnaWhZUkh6TjJXbkxnSXBZNF9QWnAzTXUtYw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "CNBC TV18",
-   "t": 1797409377.961243,
-   "title": "What Went Wrong? FirstCry parent’s stock falls 80% from record high levels",
-   "ts": 1797406642.0,
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ0M1RFJzOVJucjI4elNUNVdlSE1ScjgyWTJyZ1NGOWl0Vm02TFNYMi1hSnBnOWdWSmNRRzdRVGI4TEVBMElNdXE3eWhzRWFyTWhSRGRqaEJ5SjQtYnRsM0J1YVJfN2U0QzVxbGR4eFFpVzRmZ2tQT2QyODREUzltclBvbDBEc0VZcDNzNUxCV25CRVBEUzVHanktUW1ON3pHNkw0OURqNlItWlpQdHM3a2gwNy1LTDJlXzBKSkZEeHNSdXFuX1RIeVpvV3NKS2pmRjQ3akZPUkpGNlgwMlFqeExR0gHnAUFVX3lxTFBkUmNhbExNd0MwNUQyaEpDbTItXy16OFBmc18wNXBxNlV6eGdpVzRvR3BRMjNuZzNmaDZPaWF4QXlMNmxEMUpVdGZzZTcxT3hJX3k2UDg5ZndpOENyWjNxYVlERmwyOWNYYzNwUHhnQmtwODNOYUNtMGloQUw0VjVDXzc0Z3ZjVnBwZE83emNvTExwNFI3UjNlb1NTc09kOUVHQi1fV0Job2w5NzN1RXozQU1QMllZZnBZSVB3TzVxak9pZzlUOGl1Nnc3dHYzVDFfYjlfY2dJclNtY2RETDIyWVRFbG5sQQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "marketscreener.com",
    "t": 1797409951.234985,
@@ -979,6 +925,60 @@
    "title": "Pfizer's $5 Billion Patent Cliff Bites As 2027 Guidance Disappoints (NYSE:PFE)",
    "ts": 1797431545.0,
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdERSdEpoTnUtQTgwYmlSc1FGcTUwbEw0a3E1cDJqcVF2akRyOTdGSDBEQ0ZCQmJNemRrSE9icHZCQkw1cUlmb2tTOTRJaHk5ZE52VWxpNWlva1hLYTh1a25WYlN1ckM5RzJxY1U5YjBORk12WWJKeGpqRUV1WVdFZ2ppa3lraTJxS3dWRkZ6OHFDTVg5N2NEZGpUd2tKSnFuWHZGdzJzSTQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797432673.775268,
+   "title": "Nvidia Stock Gave Back Its 31% Huang Jump. It Now Waits 64 Days To Get Paid",
+   "ts": 1797430493.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHRUVVpEUGJhS0RiX09DVXJYWVJzUUQ0M0ZqS0RHYnhJSktsV1d0bmtvOXBRaElPSUZKT3V6UzZ1NjFEbEl6c3BxNUZGX1U3ZjRlc3JjSjgxakNqSUhkU3Z6dTZVbjFnTmIta0NNYngxNG1ZMzc4LUg2OFFEczVtVVV3bkpNRTVUTENQNXpZTS1HUXlD?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "BBC",
+   "t": 1797432673.775268,
+   "title": "Meta launches changes for teens in US following $18bn settlement",
+   "ts": 1797427915.0,
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KanlVdUdESnhtWHNMOFpoZURWc0NtclR4VjNBT0dHc2hxVjk0WDJ2UXEyX3FLS3Q2NW1XTTNrWFprTFo4ZlhZampCc0tKd3Y0bFg1U3hLVVJadzg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797432673.775268,
+   "title": "Fed's Bowman: Fed rate hikes are tightening financial conditions.|FJ",
+   "ts": 1797431865.0,
+   "url": "https://t.me/FinancialJuice/153921"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797432673.775268,
+   "title": "Apple Stock Faces a New Test as Its $123 Billion Services Business Comes Under Pressure",
+   "ts": 1797431700.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRTEtbGVzZURhTlBtRk1TUUpGcy1UN0hJSnJ6U0J3YlNGNjdzQXZrSjBjdkI4R05oZi1HRkxlbjExU3pTYjBwTGEwUDVBRWFfQlBHaTVkazZHMEpWVHFZeE93Sk9XTmNPc0NieGVRLXZSYm1pMl90SURHLWpUaW84VXhvbE14aG1BQ3RMYWxnTF9VMU5vZEE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797432673.775268,
+   "title": "Fed's Bowman: Expect to see inflation relax as energy prices ebb|FJ",
+   "ts": 1797432306.0,
+   "url": "https://t.me/FinancialJuice/153925"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1797432673.775268,
+   "title": "Micron’s stock zooms higher as the company reveals an $8.5 billion chip deal with Apple",
+   "ts": 1797432180.0,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMnhZb1VYeXFQeUFRdjdnN3h5SEFSa3NuNU1hZGI3STZtY3hyc1ZvLVFmVm14SG53MmpyN2JEMDVuSzZLNFNkNVp0ZDA1WGJrLUpncVBfREh6dDd0V1ItSUNSQjVRSjFzcWM5QnBTUXhSOTJaM1lPUlBNUENWcE9lZnA4blAwWWNQS29YNU5DTXdxSWhkQy0tWXJtbVBsUDdZdlQyNHU2Smg3R2N0bXZ4cFJWNTB5MG41c1VNVDhHcFJ6Y2VCUmFV?oc=5"
   }
  ],
  "journal": [],
@@ -1018,6 +1018,7 @@
   "00d4fdf247c1": 1797275751.299435,
   "0121cd9b6230": 1797371708.297382,
   "015f361793b2": 1797316008.460261,
+  "018e47bf38fe": 1797432673.775268,
   "01a6182469fc": 1797255708.009336,
   "01dbd04e2279": 1797230444.696553,
   "020f02e6fb23": 1797287045.336532,
@@ -1066,6 +1067,7 @@
   "13302515fe1b": 1797275751.299435,
   "1428c6598c95": 1797351821.710339,
   "14508eeebacb": 1797416186.240937,
+  "147fd742bafd": 1797432673.775268,
   "148de8ad9f2e": 1797316008.460261,
   "149ff0a3cc9c": 1797345655.596579,
   "14e11dd3869b": 1797268490.150882,
@@ -1075,6 +1077,7 @@
   "1695f6d7c5f0": 1797424723.931028,
   "16f47a85e161": 1797431524.807011,
   "17a9296c9faf": 1797413353.51002,
+  "1830701d6ee8": 1797432673.775268,
   "184226628750": 1797341956.464562,
   "1a043927a52f": 1797347956.777154,
   "1a236c47a7a5": 1797346541.752583,
@@ -1226,6 +1229,7 @@
   "58a9d62fd5fb": 1797365698.756834,
   "591c6ecd73e4": 1797408626.014591,
   "596cd3b4d855": 1797316008.460261,
+  "59ec3719a3ba": 1797432673.775268,
   "5b3488e80247": 1797278071.886498,
   "5ce77206f894": 1797285521.458759,
   "5d0b4a66266b": 1797286416.676483,
@@ -1262,6 +1266,7 @@
   "682c2cba2cb3": 1797277669.279376,
   "68635ca5dc93": 1797250972.787436,
   "68b21d857b19": 1797327275.802808,
+  "68c1fc719259": 1797432673.775268,
   "69ac9b250475": 1797329725.420044,
   "69f272489392": 1797430064.81327,
   "6a97c937edc0": 1797357221.541666,
@@ -1428,6 +1433,7 @@
   "b1e47cf972ba": 1797337329.37045,
   "b2039eb534b4": 1797252022.212932,
   "b21a8b32b7d8": 1797344231.284145,
+  "b26c94ef3844": 1797432673.775268,
   "b2812c5e0450": 1797264177.984787,
   "b2c0855f251d": 1797320644.331153,
   "b2f51eb2273e": 1797266854.120751,
@@ -1517,6 +1523,7 @@
   "d7c8f1809484": 1797278502.060062,
   "d9150e7e0f4f": 1797261394.742656,
   "d976cd50060d": 1797271618.727878,
+  "d9cd037d8fb7": 1797432673.775268,
   "d9d79ae05290": 1797254270.844932,
   "da0f1dc73d1f": 1797365698.756834,
   "da525465520e": 1797410359.116668,
@@ -1781,6 +1788,24 @@
     "payment",
     "separate",
     "settle"
+   ]
+  },
+  "018e47bf38fe": {
+   "t": 1797432673.775268,
+   "tk": null,
+   "w": [
+    "31",
+    "64",
+    "back",
+    "days",
+    "gave",
+    "get",
+    "huang",
+    "jump",
+    "now",
+    "nvidia",
+    "paid",
+    "waits"
    ]
   },
   "01a6182469fc": {
@@ -2500,6 +2525,23 @@
     "volatility"
    ]
   },
+  "147fd742bafd": {
+   "t": 1797432673.775268,
+   "tk": null,
+   "w": [
+    "5",
+    "8",
+    "apple",
+    "billion",
+    "chip",
+    "company",
+    "deal",
+    "higher",
+    "micron",
+    "reveals",
+    "zooms"
+   ]
+  },
   "148de8ad9f2e": {
    "t": 1797316008.460261,
    "tk": null,
@@ -2635,6 +2677,22 @@
     "davita",
     "enough",
     "isn"
+   ]
+  },
+  "1830701d6ee8": {
+   "t": 1797432673.775268,
+   "tk": null,
+   "w": [
+    "123",
+    "apple",
+    "billion",
+    "business",
+    "comes",
+    "faces",
+    "pressure",
+    "services",
+    "test",
+    "under"
    ]
   },
   "184226628750": {
@@ -5107,6 +5165,19 @@
     "sub"
    ]
   },
+  "59ec3719a3ba": {
+   "t": 1797432673.775268,
+   "tk": null,
+   "w": [
+    "bowman",
+    "conditions",
+    "fed",
+    "financial",
+    "hikes",
+    "rate",
+    "tightening"
+   ]
+  },
   "5b3488e80247": {
    "t": 1797278071.886498,
    "tk": null,
@@ -5693,6 +5764,19 @@
     "wall",
     "warsh",
     "word"
+   ]
+  },
+  "68c1fc719259": {
+   "t": 1797432673.775268,
+   "tk": null,
+   "w": [
+    "18bn",
+    "changes",
+    "following",
+    "launches",
+    "meta",
+    "settlement",
+    "teens"
    ]
   },
   "69ac9b250475": {
@@ -9490,6 +9574,21 @@
     "faces",
     "forecasts",
     "nvidia"
+   ]
+  },
+  "d9cd037d8fb7": {
+   "t": 1797432673.775268,
+   "tk": null,
+   "w": [
+    "bowman",
+    "ebb",
+    "energy",
+    "expect",
+    "fed",
+    "inflation",
+    "prices",
+    "relax",
+    "see"
    ]
   },
   "d9d79ae05290": {
