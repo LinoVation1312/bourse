@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797431524.807011,
-   "title": "Fed's Bowman: I supported last week's rate hike.|FJ",
-   "ts": 1797431102.0,
-   "url": "https://t.me/FinancialJuice/153909"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1797431524.807011,
-   "title": "Apple announces $8.5 billion deal with Micron for memory",
-   "ts": 1797431476.0,
-   "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797431524.807011,
-   "title": "Fed's Bowman: Conditions could change materially to the upside or downside in 2027; the Fed must be responsive|FJ",
-   "ts": 1797431281.0,
-   "url": "https://t.me/FinancialJuice/153914"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797431524.807011,
-   "title": "Fed's Bowman: Inflation is too high and price pressures are well above target.|FJ",
-   "ts": 1797431155.0,
-   "url": "https://t.me/FinancialJuice/153913"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Le Revenu",
    "t": 1797431524.807011,
@@ -979,6 +943,42 @@
    "title": "GoPro Rises 8% Alongside Jabil Earnings Rally",
    "ts": 1797442200.0,
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtSExvVXBjMjVRZ0JEZ25NY2UxdWNVcmhSbE1SV2EzbFd3NGRGUTVhMm92LXJzd1R6cDZ5aV9fSWFSQUJlTUR2OW1nNEwwemUyanJyaWF0LUUzcy13TjFSYXhXS0FGUVdiMFcwQUVINTlyVGs?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797444806.44236,
+   "title": "Nvidia: -50% In 50 Days, Now At Major Support - A Complete Look At The Technicals (NVDA)",
+   "ts": 1797444335.0,
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcnVydVZMeGZWUnNwdW5hTGhzVWFueGNwMUVLYUxBc3ZrT3pCeGM1c0Z3Tkh1NENDTkxEeVFka290UWt3V2R0LXkza1o2WkV0dXJuRTBXVzV5b2U3ek96b0JGbTVtUE1BWHY1MlBnQWNNdkU1OWExWDZLU2pBODdDejY1czFHWDNOWlRwdjBGV1NCQWNzaUw1bk01ZTRaVWxUVDVUQmVsUW1OWTRNcUFkUWFPU28zcDZwbXhuU0xRd25SaER6YU4xMThR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797444806.44236,
+   "title": "Chevron wins approval from Texas regulator for Microsoft data center power plant (CVX:NYSE)",
+   "ts": 1797444624.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb21JOVVRSWJWWUxnYWd5T1o1T0FmS3N5TTZYZTFJcTRuMmxsQWJMSk5aZzVQbVF0dXVwaW1nZlEyTi1lbFE5VnlHSG5aZXdqZVNiM3lEdm5mX25jRG1Rc3h6Rkk4ZmhsSnJLUUdUMWtSU2JyNklRV2JWdDhYaUhqZDRrS25HNGQyZ2dJRGZULVpWQUF3N2VJU2dfYXpablNrVmlRNFdZRGpxSmN5TE5xRGlWWHNrVl9CRmc?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797444806.44236,
+   "title": "GRAIL advances 13% on FDA approval of Galleri test (GRAL)",
+   "ts": 1797444569.0,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc3QxSWZPWlNFQkNIWmZ3Y0xhbFJoVGFLdnBwWUM2dkpmUVFKWHZxWmtaRTRNX1BZcEZoeURsaGtXUDdyN1lHZHB5ZHQ2Ynk2QmREZUktUHphTWdiTnJ6WFB5SzhqTDVwd1oyTXItRVpidjZPaHZ3RElnS3M5UGRZSk9XZHY2c0pWRkhlNTZ4cXo?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797444806.44236,
+   "title": "Le Pen would beat Lisnard 51%-49% in the French vote runoff -IFOP Poll|FJ",
+   "ts": 1797444064.0,
+   "url": "https://t.me/FinancialJuice/153990"
   }
  ],
  "journal": [],
@@ -1095,6 +1095,7 @@
   "1a236c47a7a5": 1797346541.752583,
   "1a3032a890f1": 1797421035.894734,
   "1a6551051732": 1797265881.224548,
+  "1ae11c32632c": 1797444806.44236,
   "1c75ef4a1e74": 1797252800.174967,
   "1d0302a6ec4d": 1797356387.851671,
   "1d39a188c6ea": 1797324932.404934,
@@ -1522,6 +1523,7 @@
   "bd4abeb63350": 1797327847.745558,
   "bd511ec4ac04": 1797404903.112835,
   "bd5794a7b44f": 1797256168.824923,
+  "bea9119c5406": 1797444806.44236,
   "bf8d9952cc49": 1797431524.807011,
   "bfa7626738ac": 1797353950.365093,
   "bfc7dd2d500a": 1797278071.886498,
@@ -1533,6 +1535,7 @@
   "c1c081a0b1ed": 1797429404.225743,
   "c25703aa419e": 1797346111.836344,
   "c34e2f18ea67": 1797282659.038321,
+  "c35e579f698a": 1797444806.44236,
   "c3e4c0d915c0": 1797362115.777812,
   "c404067762e9": 1797321126.059024,
   "c42334dc06e0": 1797228455.460941,
@@ -1589,6 +1592,8 @@
   "d71601c5060e": 1797426581.72295,
   "d7b8735130f8": 1797343225.546102,
   "d7c8f1809484": 1797278502.060062,
+  "d812c2f2c6c7": 1797444806.44236,
+  "d89d54305c5a": 1797444806.44236,
   "d9150e7e0f4f": 1797261394.742656,
   "d976cd50060d": 1797271618.727878,
   "d98938b24c74": 1797440807.252949,
@@ -1686,6 +1691,7 @@
   "f9dfd5683acd": 1797404903.112835,
   "fa70efbbbdb6": 1797276302.017972,
   "fb176395eb74": 1797275062.201672,
+  "fb2eab717223": 1797444806.44236,
   "fcab45c665ea": 1797244669.417831,
   "fcc06454f9c1": 1797263261.635928,
   "fcc31525bcbe": 1797248763.363413,
@@ -2990,6 +2996,23 @@
     "tariffs",
     "vehicles",
     "warns"
+   ]
+  },
+  "1ae11c32632c": {
+   "t": 1797444806.44236,
+   "tk": null,
+   "w": [
+    "49",
+    "51",
+    "beat",
+    "french",
+    "ifop",
+    "lisnard",
+    "pen",
+    "poll",
+    "runoff",
+    "vote",
+    "would"
    ]
   },
   "1c75ef4a1e74": {
@@ -9591,6 +9614,24 @@
     "wall"
    ]
   },
+  "bea9119c5406": {
+   "t": 1797444806.44236,
+   "tk": null,
+   "w": [
+    "approval",
+    "center",
+    "chevron",
+    "cvx",
+    "data",
+    "microsoft",
+    "nyse",
+    "plant",
+    "power",
+    "regulator",
+    "texas",
+    "wins"
+   ]
+  },
   "bf8d9952cc49": {
    "t": 1797431524.807011,
    "tk": null,
@@ -10573,6 +10614,36 @@
     "lows",
     "now",
     "nvidia"
+   ]
+  },
+  "d812c2f2c6c7": {
+   "t": 1797444806.44236,
+   "tk": null,
+   "w": [
+    "50",
+    "complete",
+    "days",
+    "look",
+    "major",
+    "now",
+    "nvda",
+    "nvidia",
+    "support",
+    "technicals"
+   ]
+  },
+  "d89d54305c5a": {
+   "t": 1797444806.44236,
+   "tk": null,
+   "w": [
+    "13",
+    "advances",
+    "approval",
+    "fda",
+    "galleri",
+    "grail",
+    "gral",
+    "test"
    ]
   },
   "d9150e7e0f4f": {
