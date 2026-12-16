@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 7,
-   "src": "BigGo Finance",
-   "t": 1797401403.621182,
-   "title": "Nvidia's Market Value Drops $2.9 Trillion in Two Months as AI Capital Shifts From \"Compute Imagination\" to \"Cash Flow Verification\"",
-   "ts": 1797398700.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nZlJJY2JnMFFsZGV2OFBTZjR3MXJOc09sY3kwQ2RsYktfbG1yYkZweUhqSDF1QV9sMmN3VHdYQ3B6bWNpMEZsal9Ca1JTMV9ZRWVkV2Z4aVhKNkFLNTFqNlN4M1p0VWxYNDB3QVV3TE9VRHMzV0E?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
    "src": "financialjuice (Telegram)",
    "t": 1797401403.621182,
    "title": "Missile strike on industrial site in Russia's Perm injures five, governor says|FJ",
@@ -979,6 +970,15 @@
    "title": "Brazil Commodity Traders Get New Tool to Fend Off Farm Defaults",
    "ts": 1797426000.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-16/brazil-commodity-traders-get-new-tool-to-fend-off-farm-defaults"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Invezz",
+   "t": 1797427412.79746,
+   "title": "Why is Praxis stock crashing 17% in premarket trading today?",
+   "ts": 1797424813.0,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS0RDUzdkay1Pb0p4Um04YWp2ajljZGIydExKSWRvdlI0S2FoT0EzSlB0YzlDR0RDRDF6RjlaWm15a2xKWElDZkNRWnZXY0ViaGpucTJ2SXNRUmlXTFViQ2tHdVVVaXh0bDdaUnN0ZmRJY2lYTWJPNXI3Ql9iVndrX0JGQzVPQmRH?oc=5"
   }
  ],
  "journal": [],
@@ -1139,6 +1139,7 @@
   "38f7bbb6efae": 1797262818.742231,
   "390a2f82f471": 1797265138.193831,
   "3923b289445a": 1797264177.984787,
+  "395c2f5ae2e2": 1797427412.79746,
   "39704c1d6308": 1797358784.112149,
   "3981ae022e4e": 1797360959.83045,
   "39c32b61c76a": 1797408626.014591,
@@ -1421,6 +1422,7 @@
   "b8fc17727fad": 1797347956.777154,
   "b9c547c7b785": 1797263709.294262,
   "b9fb69b5a412": 1797343225.546102,
+  "ba58ad7dc54c": 1797427412.79746,
   "ba7d6a2c2889": 1797263261.635928,
   "bb3f6a45b0f2": 1797261394.742656,
   "bb4729dfa914": 1797346111.836344,
@@ -3632,6 +3634,19 @@
     "meta",
     "microsoft",
     "outages"
+   ]
+  },
+  "395c2f5ae2e2": {
+   "t": 1797427412.79746,
+   "tk": null,
+   "w": [
+    "17",
+    "crashing",
+    "praxis",
+    "premarket",
+    "today",
+    "trading",
+    "why"
    ]
   },
   "39704c1d6308": {
