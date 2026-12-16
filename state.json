@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797432673.775268,
-   "title": "Fed's Bowman: Expect to see inflation relax as energy prices ebb|FJ",
-   "ts": 1797432306.0,
-   "url": "https://t.me/FinancialJuice/153925"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "MarketWatch",
-   "t": 1797432673.775268,
-   "title": "Micron’s stock zooms higher as the company reveals an $8.5 billion chip deal with Apple",
-   "ts": 1797432180.0,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMnhZb1VYeXFQeUFRdjdnN3h5SEFSa3NuNU1hZGI3STZtY3hyc1ZvLVFmVm14SG53MmpyN2JEMDVuSzZLNFNkNVp0ZDA1WGJrLUpncVBfREh6dDd0V1ItSUNSQjVRSjFzcWM5QnBTUXhSOTJaM1lPUlBNUENWcE9lZnA4blAwWWNQS29YNU5DTXdxSWhkQy0tWXJtbVBsUDdZdlQyNHU2Smg3R2N0bXZ4cFJWNTB5MG41c1VNVDhHcFJ6Y2VCUmFV?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 7,
-   "src": "Investing.com",
-   "t": 1797433076.362167,
-   "title": "Worthington Q2 FY27 slides: earnings beat drives 11% stock surge",
-   "ts": 1797432780.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPclVOaXF2Q19hWnlpSGp0d0U2TFNYbnJqM3lyQ2VkZTZxUmlIVUhpTFM1NThBb2I4dGYxLVU3dGVKcmJIZC1CTHc2LW9DclJCcWJPVTEwWkV4YW5vZDEwaE9yckxra192LWJQNXV0VkJ1U2REdWFzZXhMWWFaU2poLTQtd0NNVmttR01hbGhoM25CZ3pORFJOZ015eHRxb0xkREFoeUwtbVRLQlBCMGRXaGxzUlFLTlJBaTRR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "The Cryptonomist",
-   "t": 1797433076.362167,
-   "title": "Jabil stock jumps 13.46% after earnings beat, but stays below its 200-session EMA",
-   "ts": 1797432612.0,
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mVXRMU29qR1FucThXSU5lQUkydVZaQWtfSHoxeVFrbUV3N0NMT3ZrbFl6N1hNTVVONXBxN0pnOEZsTHBROE4tVFd6eFZkOW5uQ0V2R2JaQVI2MDYtck9QUUlvUFBRVkUtTWlaR21xY0FxbTlGM3AxVnRjaEI?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +943,42 @@
    "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
    "ts": 1797444412.0,
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUFpDZVJ1NkIzaEduR3lReUpxWndLZXQwNi01NWlGRHJSZkJZNHFaQlhUdFBwRUYtVlFNSm8zV3RRNktBSmFoLS0wR1lpRWpfU3JpOUl3MFVFTFlWSzZ6RlpwNy1pT3NOM3dxdXRCZ3pLdnFhNDFMbHotMHNYSTRSdXdmcS1HQlpkcm5vS1dvRHMyU1NrX043akdWdEdSeVhmb3FpMXJrZk5VRDFKS09laWpSNC1tVUdudU4wRVJYOXR0azlTMklBQXN2Tm9VU1puLUFqNDhWcjlFNHNfRmhZRkFn?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797446151.101807,
+   "title": "Nvidia Shares Fall 40% as Export Rules and Federal Probes Mount",
+   "ts": 1797444232.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX0Q0SVFTbjJGdkRHaEFSVnJzRjctbENyYm55LWIyS0tIdnc1WDdXMUlBcUZUMEFzNl9acF9tTzQ5TEVsS3BYaEhVY3AyMG53eS1FMFNiQ2hKMzhGNTVHeEczQ2FwYjVzMkU0RGgyR0RNYjNzeWRkZHJVd1BCa01jd0h1ZXdTaXVDWGh1M1B6YmJsbkk?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797446151.101807,
+   "title": "AG Letitia James launches state probe of Nvidia board, Huang",
+   "ts": 1797444960.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc3EwRy14dC0zZ0lHM0NpN1pCLTNZZmdyNVNxZldKQV9ZR1dFLTNDUnotWUJrUmVOSlo4SWdiYmo1Z2pmUnJxX2taMzJiZTl4T2RXOHljRXZ1NW1qendLQXBLa3dKYkpZV05YaE5adWNRRkE3YlJCOXp1N2hfdmxVUW5sUjdPMDg5WlhDMThqN3Vnd2NCTTNBVjNRa0M?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1797446151.101807,
+   "title": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
+   "ts": 1797445800.0,
+   "url": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Barron's",
+   "t": 1797446151.101807,
+   "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today’s Market",
+   "ts": 1797443520.0,
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UNmllMVNsZHdWMkRPNlp3MGVKeHNVRVM2Tk41Y0JVdWJ5Y1UzSU9XcS1PclhNRU54WHVRaV9xRTBMSW5zc3dhd1J1RlBNaHl4aDlkS1o3ZXZMUl8zeU1RTlNkX1A?oc=5"
   }
  ],
  "journal": [],
@@ -1191,6 +1191,7 @@
   "3f2e79a9c0d0": 1797360959.83045,
   "3f9dd554ecf9": 1797228455.460941,
   "409bdd6a3312": 1797416614.950006,
+  "40cb1af5b9d8": 1797446151.101807,
   "40f6d4edcd05": 1797258936.832249,
   "4145b62b6a9d": 1797404903.112835,
   "4230f991af50": 1797425108.304888,
@@ -1291,6 +1292,7 @@
   "63c45d599057": 1797239443.561615,
   "63e0c30f290e": 1797370383.133935,
   "642fcda3d596": 1797258160.889316,
+  "64f96267c84c": 1797446151.101807,
   "652679e2b937": 1797327847.745558,
   "658dbc39b7ae": 1797401403.621182,
   "664f535303d4": 1797339531.195931,
@@ -1330,6 +1332,7 @@
   "714229ab8162": 1797439824.171475,
   "71c29ad6745a": 1797370871.892781,
   "71faa5a197cf": 1797266854.120751,
+  "7322461f9e85": 1797446151.101807,
   "741e435f5465": 1797352542.444362,
   "747f3838b30f": 1797256576.282411,
   "74c1a7dcf4fc": 1797334549.551329,
@@ -1696,6 +1699,7 @@
   "f948d40e0e4a": 1797367494.494622,
   "f95f7ecbf0d5": 1797247702.911629,
   "f9dfd5683acd": 1797404903.112835,
+  "fa6a7f6b85b5": 1797446151.101807,
   "fa70efbbbdb6": 1797276302.017972,
   "fb176395eb74": 1797275062.201672,
   "fb2eab717223": 1797444806.44236,
@@ -1707,6 +1711,7 @@
   "fd7888daaf01": 1797246946.368636,
   "fdc4ef719285": 1797417027.127613,
   "fe99e46a8195": 1797437114.130183,
+  "fec9d251b49b": 1797446151.101807,
   "ff0966a09108": 1797236543.491375,
   "ff48090982aa": 1797250972.787436,
   "ff5c9c0dad92": 1797283184.295357
@@ -4527,6 +4532,20 @@
     "weigh"
    ]
   },
+  "40cb1af5b9d8": {
+   "t": 1797446151.101807,
+   "tk": null,
+   "w": [
+    "40",
+    "export",
+    "fall",
+    "federal",
+    "mount",
+    "nvidia",
+    "probes",
+    "rules"
+   ]
+  },
   "40f6d4edcd05": {
    "t": 1797258936.832249,
    "tk": null,
@@ -6822,6 +6841,25 @@
     "ecb",
     "euro",
     "selects"
+   ]
+  },
+  "7322461f9e85": {
+   "t": 1797446151.101807,
+   "tk": null,
+   "w": [
+    "31",
+    "below",
+    "bitcoin",
+    "buying",
+    "contrarian",
+    "estimate",
+    "fair",
+    "investors",
+    "opportunity",
+    "see",
+    "trading",
+    "value",
+    "why"
    ]
   },
   "741e435f5465": {
@@ -12083,6 +12121,23 @@
     "yoy"
    ]
   },
+  "fa6a7f6b85b5": {
+   "t": 1797446151.101807,
+   "tk": null,
+   "w": [
+    "caterpillar",
+    "explain",
+    "jabil",
+    "lab",
+    "market",
+    "micron",
+    "more",
+    "nvidia",
+    "rocket",
+    "today",
+    "vernova"
+   ]
+  },
   "fa70efbbbdb6": {
    "t": 1797276302.017972,
    "tk": null,
@@ -12221,6 +12276,20 @@
     "time",
     "veteran",
     "why"
+   ]
+  },
+  "fec9d251b49b": {
+   "t": 1797446151.101807,
+   "tk": null,
+   "w": [
+    "board",
+    "huang",
+    "james",
+    "launches",
+    "letitia",
+    "nvidia",
+    "probe",
+    "state"
    ]
   },
   "ff0966a09108": {
