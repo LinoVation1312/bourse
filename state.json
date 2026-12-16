@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "FF News",
-   "t": 1797358784.112149,
-   "title": "Chainlink Brings NYSE Real-Time Data Onchain for $30 Trillion in U.S. Equities",
-   "ts": 1797358198.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa29SWmVmblgycWxRU3FhWDU3U0M1OGM2cXgwMkdnVW10Vnl1cXRwX1RZQlg2NWs4QmhGbnZEcDdqeTBmaERQM0J6T2dBNV9MM3ZkVVo5Ymo3X2t6ejdjOVJmS2RpLW1oVGhBRlB4ZDljdjNWc3p2Ym9OY0dJUVIweEF2YVFkNjRvSDZjaHdGR0o1OFFkVWkzQjBEeXlwcnBNbnc?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 4,
    "src": "marketscreener.com",
@@ -979,6 +970,15 @@
    "title": "New York attorney general investigates Nvidia over Huang’s interests, Megaspeed transactions - WSJ|FJ",
    "ts": 1797393507.0,
    "url": "https://t.me/FinancialJuice/153790"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797402213.170679,
+   "title": "2 Monster AI Stocks Down Nearly 40% to Buy in the Market Sell-Off Before 2027",
+   "ts": 1797400740.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWnNNTXF1U3hBS3pldEVVdUdwM24xeDBOZDZ6NlVmRzhHMlktamNmMGhVZ0MwUU5OS1VlVi1ZdW16a1cxbHpZMW1LYk9KT2dldlkzZ3haOUJIM3ZvcW01eFFmSEhWM2sxSW5iVnNoUGs0THh0NGVUSDI5SlEzT0gzZmVRaXBIMjlIZkVHdGdYcno1SWc?oc=5"
   }
  ],
  "journal": [],
@@ -1463,6 +1463,7 @@
   "ed336e86b922": 1797260014.847268,
   "ee57e88e7769": 1797257316.78288,
   "eed021a00da2": 1797254270.844932,
+  "ef52a6abddf7": 1797402213.170679,
   "f0e72ead80e5": 1797362648.233133,
   "f203b27552c7": 1797324932.404934,
   "f224f1e37e35": 1797360429.204701,
@@ -8614,6 +8615,22 @@
     "oracle",
     "results",
     "tonight"
+   ]
+  },
+  "ef52a6abddf7": {
+   "t": 1797402213.170679,
+   "tk": null,
+   "w": [
+    "2",
+    "2027",
+    "40",
+    "before",
+    "buy",
+    "market",
+    "monster",
+    "nearly",
+    "off",
+    "sell"
    ]
   },
   "f0e72ead80e5": {
