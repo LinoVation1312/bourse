@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "Stocks Down Under",
-   "t": 1797370383.133935,
-   "title": "Coinbase (NASDAQ:COIN) Stock Tumbles as Bitcoin Falls Below $45,000, Deepening Crypto Sell-Off",
-   "ts": 1797369416.0,
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1naHpWeXBSNk8zZENYMEJPcmtNdV96d1BiT0M5Vlo4UHhJelF2Q0QyTUJyeXd5bEphWi1KRkFiY0JYQ04xcEdLOVdxTWZUdllSRHB3TmItYlZrWW1vS3FkOGpGemloVmhDcVNISzNKNEdpeDR4c0dLczlxSQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
@@ -979,6 +970,15 @@
    "title": "Sen. Tillis: The idea that Huang is irreplaceable is a problem for Nvidia|FJ",
    "ts": 1797423632.0,
    "url": "https://t.me/FinancialJuice/153849"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797424723.931028,
+   "title": "Nvidia Down 50% From Peak",
+   "ts": 1797424234.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdy1ONFUwNUpwbFNYMFBQX2xSY29VVXdsR0UyWl9uNDRqSWFRU1RDRF8ydHFMQldyQS1aVDZLd1pfZzZ2OUdzdENGSll3ZS1INHVtSXI1Qk0wNF9ibWZYektaN1B1a0haVVJreVRycmROTl93VFFGNXEwQTdUejFPcUFiWTBFXzdlY2NIRnVBeU1uUWpEcndr?oc=5"
   }
  ],
  "journal": [],
@@ -1069,6 +1069,7 @@
   "1542993531bf": 1797354791.953533,
   "157e382373dd": 1797362648.233133,
   "1683ff56608d": 1797339126.295907,
+  "1695f6d7c5f0": 1797424723.931028,
   "17a9296c9faf": 1797413353.51002,
   "184226628750": 1797341956.464562,
   "1a043927a52f": 1797347956.777154,
@@ -2520,6 +2521,15 @@
     "rule",
     "sale",
     "update"
+   ]
+  },
+  "1695f6d7c5f0": {
+   "t": 1797424723.931028,
+   "tk": null,
+   "w": [
+    "50",
+    "nvidia",
+    "peak"
    ]
   },
   "17a9296c9faf": {
