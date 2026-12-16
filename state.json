@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "BBC",
-   "t": 1797405438.253407,
-   "title": "UK inflation rate remains at 3.6%",
-   "ts": 1797405113.0,
-   "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
    "t": 1797407437.470287,
@@ -979,6 +970,15 @@
    "title": "Airbus agrandit de 73 % son usine A350 de Kinston, aux États-Unis",
    "ts": 1797431040.0,
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMUhOeERMeXRmTk1XWEJ4WXJKQWxaYlFlWVdZX1VGdWJXWm85aWtjYTRQbEsxd0JxZ1ZpMVp1YWhUbmpOQkIyR0VreEpRQ0x2ei1pTzc1V1pVNjFDdFBFSERvemFQU3dIaTlRT0I1Vmp4c3p3SjhuMmZ1RjdIek9PSVY5VnZBZGp0blg1Sm1KeXk0S0pCb1NJZDAzVkRSV2JZcXJGLVdlQnRPSUcybERvOGxxOF9wYzdzZnNUeW1hejBXSWJpNndYN3pR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797431912.788903,
+   "title": "Pfizer's $5 Billion Patent Cliff Bites As 2027 Guidance Disappoints (NYSE:PFE)",
+   "ts": 1797431545.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdERSdEpoTnUtQTgwYmlSc1FGcTUwbEw0a3E1cDJqcVF2akRyOTdGSDBEQ0ZCQmJNemRrSE9icHZCQkw1cUlmb2tTOTRJaHk5ZE52VWxpNWlva1hLYTh1a25WYlN1ckM5RzJxY1U5YjBORk12WWJKeGpqRUV1WVdFZ2ppa3lraTJxS3dWRkZ6OHFDTVg5N2NEZGpUd2tKSnFuWHZGdzJzSTQ?oc=5"
   }
  ],
  "journal": [],
@@ -1135,6 +1135,7 @@
   "338772560479": 1797369222.953473,
   "3475c6bdb73c": 1797360959.83045,
   "35182bdda53b": 1797256576.282411,
+  "35451d760dae": 1797431912.788903,
   "358e1ab925b9": 1797413353.51002,
   "359a5669709b": 1797401403.621182,
   "368c964aa959": 1797416186.240937,
@@ -1277,6 +1278,7 @@
   "6f38251aa886": 1797362115.777812,
   "6fc1ee5db888": 1797401403.621182,
   "6fe1b73a9af5": 1797409951.234985,
+  "705675c77474": 1797431912.788903,
   "711d606adb06": 1797358784.112149,
   "71c29ad6745a": 1797370871.892781,
   "71faa5a197cf": 1797266854.120751,
@@ -3572,6 +3574,23 @@
     "overtakes",
     "rally",
     "risks"
+   ]
+  },
+  "35451d760dae": {
+   "t": 1797431912.788903,
+   "tk": null,
+   "w": [
+    "2027",
+    "5",
+    "billion",
+    "bites",
+    "cliff",
+    "disappoints",
+    "guidance",
+    "nyse",
+    "patent",
+    "pfe",
+    "pfizer"
    ]
   },
   "358e1ab925b9": {
@@ -5912,6 +5931,25 @@
     "key",
     "rate",
     "slip"
+   ]
+  },
+  "705675c77474": {
+   "t": 1797431912.788903,
+   "tk": "SPCX",
+   "w": [
+    "anyway",
+    "climbing",
+    "conduct",
+    "dem",
+    "freeze",
+    "funding",
+    "govt",
+    "lawmakers",
+    "probe",
+    "spacex",
+    "starlink",
+    "ukraine",
+    "want"
    ]
   },
   "711d606adb06": {
