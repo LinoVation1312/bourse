@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797430064.81327,
-   "title": "Jet.AI shares plunge as it announces $520M critical mineral deal with Green Bridge Metals",
-   "ts": 1797429677.0,
-   "url": "https://seekingalpha.com/news/4683310-jetai-shares-plunge-as-it-announces-520m-critical-mineral-deal-with-green-bridge-metals?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Goldman et Apollo seraient en pourparlers concernant le financement de 17 milliards de dollars d'Anthropic pou",
    "ts": 1797439256.0,
    "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPVC1PZlNRbURzcENYTy1ZQmtVdzIxb1JWaTc0QnJKUmRHeFN5NEI0WVgzSTUwZmdIc2tTd1ZpdkcwcHhuTk91cmIxMVplaEU3ZUdwdm92SFpCSU16dkhXS1lnRU1QTXppNk1jVGxZUXN3Z2YwNkJrVC1sOUVPdm9PYk5tTEFsYnJVRjUxRXlzRG5ZYVc3dFFsb0p4VV9OVE5ENURHeXZlS0MtZFNFMTVGbUhydmVBYnQ0TW5PVVpoak5KaThXeVA5cTRIY0N4d3NwQzRVWTdzUUZBRmZlcEsza2tqT3pXa1lxU0hzRC1kYUNCN01FckhJWm9xcldsbFJ1eWd4UVpXWE1DRjNBdlU4dnpWdmNySFc2QThuSlpaNTVON1hXMy0yTVFnY1h2VW5FYS1ieWZNejNIbWJJazhTY01QSE8wa3BxZGJn0gHQAkFVX3lxTFBoMFNtUXJHU280MFJQWEc3QjVHUkpyOC1RS2NhWDRDTXdyeHVBOVpQR1FxdlBMUlZmeDhtcWYyR04wWHBRSTB2c1NIQWpodjBxYUN2R0dMM1g0b0R6eXVyS3I1VENRZXdrZmdFRUE0OFR1NW03YmlHcVZhd1dndVNYZVNNUlhEOVdMTW1GY1o4aDhPU09jODlERHZySk5yZV9jYXZHaUE1N2hxUERtQ19oOTZMVnhPX1BBQnV0bzMtRXF4aVVRcXNJa0Nnd0N2aWJyVndhTHB2MlM4Qmk2OF9WSUthYVJPTWxyM2FKTGJta2dobG5CZFNVc2w5aFRxUXFKZlR2RFpsNVVhXzlHV2Y3WEpreThXV0wzWVBIWUI5YS1sMmtPbjI3ZkFlQnFVYkZoVmZBMUhIeEpBV2h1QU9TR2drOVo5dFVLUnVBMkItNw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797440807.252949,
+   "title": "Lutnick's Senate testimony to reportedly focus on his AI oversight, Nvidia chip controls (OPENAI)",
+   "ts": 1797439918.0,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX2trTDNWMVJGMFNXWkloWF9SYTdscHVSTFhwVG9hQXZNZ3BXNS1fcTVRSFA0SHo1VHczMzRNaFpYRnphWkFNd1ZRdUNRUXRMVG1yYzdGYkdMLWNOTkFKTzRhZE9SYnRaSEI0clE1aldUaGxjU0JESUU4elpDTEVNWEhuUDFIRHlMVGpkSC1WQjRKWnhzLTJtQlJhc2hVMEZtLWtoVzhUc2NaZUpxUURxUVlxLU1tN3JlNkNVV241am0yQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1446,6 +1446,7 @@
   "a4b9484db027": 1797422985.008737,
   "a4e312c2c4c6": 1797416186.240937,
   "a580ca190fd9": 1797359715.377354,
+  "a6876734aa4d": 1797440807.252949,
   "a70aa029dda8": 1797436707.015211,
   "a81657e46da4": 1797349300.172591,
   "a872726b16c7": 1797272466.321692,
@@ -1580,6 +1581,7 @@
   "d7c8f1809484": 1797278502.060062,
   "d9150e7e0f4f": 1797261394.742656,
   "d976cd50060d": 1797271618.727878,
+  "d98938b24c74": 1797440807.252949,
   "d9cd037d8fb7": 1797432673.775268,
   "d9d79ae05290": 1797254270.844932,
   "da0f1dc73d1f": 1797365698.756834,
@@ -10450,6 +10452,22 @@
     "faces",
     "forecasts",
     "nvidia"
+   ]
+  },
+  "d98938b24c74": {
+   "t": 1797440807.252949,
+   "tk": null,
+   "w": [
+    "chip",
+    "controls",
+    "focus",
+    "his",
+    "lutnick",
+    "nvidia",
+    "openai",
+    "oversight",
+    "senate",
+    "testimony"
    ]
   },
   "d9cd037d8fb7": {
