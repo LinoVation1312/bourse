@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "International Business Times",
-   "t": 1797366428.26299,
-   "title": "New York Fed's John Williams signals more rate hikes may be needed next year as inflation remains stubborn",
-   "ts": 1797366176.0,
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObXZJN0ZiOVBRUllPLXVvaGhENVJvNFdsdDBTLTR6TnZ6bE5YazBCRlN4ZWdZZTFVWkdpWTdOWVNYVTVBREJKc194UjRob1NQUWt2ZmxVaDdUMk9XUnp2Z2hWLVRiTnJUd1pFSE4wclBmdVp6YWk1cW03Mmw3ZGtOc1ZralQ4aHdhQlc4?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Bloomberg",
    "t": 1797367062.982769,
    "title": "Oracle’s Cloud Boom Meets Nvidia’s AI Jitters",
@@ -979,6 +970,15 @@
    "title": "German Pension Fund May Reach €2.6 Trillion, Bundesbank Says",
    "ts": 1797418800.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-16/german-pension-fund-may-reach-2-6-trillion-bundesbank-says"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg.com",
+   "t": 1797420564.321884,
+   "title": "Tech’s $318 Billion US Share Sale Record Sets High Bar for 2027",
+   "ts": 1797418800.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS2RYU0RYYTJGVmNRVW1LbWwxR1N4NzhkRlJrdmJ1eTlhVGpBbDNMTzRLckk2aHhINzdJZ21hR29jZEtBZUZkTC1FWnRDeTFBT0haUkJCbkVQNlg1TjRYQW05ekVaMGZWVldUR2VVeTY3V3RtQV9ucTVkS0dZUnAtQWpySC1JaF8td2FDODJETXUwUVNLanM2S0NKSUdPWHJCRURvNDlCVzRmTGhJSzVCdXZLOA?oc=5"
   }
  ],
  "journal": [],
@@ -1390,6 +1390,7 @@
   "b52c3185b0da": 1797318125.251687,
   "b6475269c185": 1797344231.284145,
   "b6f0074f89a5": 1797246946.368636,
+  "b70777572d8e": 1797420564.321884,
   "b77b984a85cc": 1797255708.009336,
   "b7ca547d56b0": 1797246946.368636,
   "b7f750f9df28": 1797346111.836344,
@@ -7607,6 +7608,22 @@
     "puma",
     "warning",
     "wider"
+   ]
+  },
+  "b70777572d8e": {
+   "t": 1797420564.321884,
+   "tk": null,
+   "w": [
+    "2027",
+    "318",
+    "bar",
+    "billion",
+    "high",
+    "record",
+    "sale",
+    "sets",
+    "share",
+    "tech"
    ]
   },
   "b7ca547d56b0": {
