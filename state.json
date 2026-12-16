@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797421035.894734,
-   "title": "BYD warns of potential impact from higher UK tariffs on Chinese electric vehicles",
-   "ts": 1797420974.0,
-   "url": "https://seekingalpha.com/news/4683184-byd-warns-of-potential-impact-from-higher-uk-tariffs-on-chinese-electric-vehicles?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "investingLive",
-   "t": 1797421035.894734,
-   "title": "Crude oil remains under pressure as stock market rout weighs on demand outlook",
-   "ts": 1797419614.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaXJweU9yd3BUdGk5elVDUE5CTHZGTVVoQWhnZE9Kb0luS29pUmc3VVkxZWRZYWRXVmQ4V2t0STR6Q0J6QWxmNFNWOTVZX3lVeXFYdWVjbGwwcV9Ia2xaVHluQ21aa2ota285blN6OTAwSkE0LTZsSEJwZE9Pd0lUb19NZmNvM3JfR3RDZm9lYTFhTFNlM2swZzZTTDVTOHRKV2h6YTVRUms3MVByRkRrdjZTTzNnZGJj?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Financial Times",
    "t": 1797422985.008737,
@@ -979,6 +961,24 @@
    "title": "Berkshire Hathaway Stock Hit Record Highs During the AI Sell-Off. Is It a Buy for 2027?",
    "ts": 1797435300.0,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRTN1MEhsMnE0RU50bjVyaXIyanZ1c3NUeGc4SHFWcXlzejRCemVZQVhvYVRhMFdYUHZ1TFVCX2xfMUFEV19oZnRoLXptLXFfQWRuR013RE1TR3JWbEtFaGhaTDVRblIzNWNtUkJKQXllenQxc2ZyYTVmYk84dWRCTTV5eG5PeUQ5OFN3Mno1YnczMUdzd0k1OG5oYWM1VVVPcHc?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 8,
+   "src": "Seeking Alpha",
+   "t": 1797436193.431795,
+   "title": "SEALSQ tumbles 26%, reversing a sharp rally (LAES)",
+   "ts": 1797436035.0,
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZlBkQ180ZnFqaHgzZDZQQWdIVldFamFuRF9EQ3JDQkJPUVRvTlNtYmttZVJSenJ6TXFKa1FxU3JnLWdPeHY1N0N4VkgwLWpNNDZabUsyYnRjYmJTM0gyVHJINDdfODE1dFY4REJfRlM2ei1lM1gyNU43RWtHdHNOLVBVeWs3Zw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "MarketWatch",
+   "t": 1797436193.431795,
+   "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
+   "ts": 1797435660.0,
+   "url": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories"
   }
  ],
  "journal": [],
@@ -1149,6 +1149,7 @@
   "35451d760dae": 1797431912.788903,
   "358e1ab925b9": 1797413353.51002,
   "359a5669709b": 1797401403.621182,
+  "35fa63b3d822": 1797436193.431795,
   "368c964aa959": 1797416186.240937,
   "3709e32beb63": 1797414630.730859,
   "38271658fb5c": 1797272466.321692,
@@ -1478,6 +1479,8 @@
   "ba7d6a2c2889": 1797263261.635928,
   "bb3f6a45b0f2": 1797261394.742656,
   "bb4729dfa914": 1797346111.836344,
+  "bb5e8a2cc6ca": 1797436193.431795,
+  "bc3afc735371": 1797436193.431795,
   "bc3c55c586a3": 1797280000.014984,
   "bcb3bcd9c0fe": 1797430064.81327,
   "bd37a75e8754": 1797316008.460261,
@@ -3811,6 +3814,25 @@
     "infq",
     "rating",
     "surges"
+   ]
+  },
+  "35fa63b3d822": {
+   "t": 1797436193.431795,
+   "tk": null,
+   "w": [
+    "banks",
+    "central",
+    "expect",
+    "global",
+    "here",
+    "hikes",
+    "markets",
+    "poised",
+    "rare",
+    "rate",
+    "synchronized",
+    "wave",
+    "what"
    ]
   },
   "368c964aa959": {
@@ -8958,6 +8980,19 @@
     "oracle",
     "revenue",
     "upbeat"
+   ]
+  },
+  "bc3afc735371": {
+   "t": 1797436193.431795,
+   "tk": null,
+   "w": [
+    "26",
+    "laes",
+    "rally",
+    "reversing",
+    "sealsq",
+    "sharp",
+    "tumbles"
    ]
   },
   "bc3c55c586a3": {
