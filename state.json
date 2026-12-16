@@ -262,60 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Stocktwits",
-   "t": 1797410359.116668,
-   "title": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
-   "ts": 1797409232.0,
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcGpLOW1xX1NrUGNLTzE1WVZNY2dRamVwck1jUFlNMEQ2ZUJHWDR3RkhYMmpFMHBKWjVkWkxiV0ZuWUs1ck9XLTB6Tm5NdW5iLW9sZGRWWDY1MTUzZzlBTjNkdGxlRTBhWUk2LUtTQ3Q2UTNLelJEZGVKeEJlTGdrOUF0cVRNd0FFcUZZRWE3ME1tUmlkWkVnZGRBMjNUZXp0NmdHbktXWGR3cE5MN3dycWlhMmRzZEQ5ZGljcmduZnRqU1l0dFpXYTJSZXhlOEJVTW01S3llMzRRcFlObnBTN0xMM3RBam5rdXRTS1VDc3hpOW92UlI4SWdZUGU5bGM?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "marketscreener.com",
-   "t": 1797412405.909535,
-   "title": "European stocks fall, weighed down by defense, focus on ECB rate decision and key data",
-   "ts": 1797410689.0,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRXBMTmxiVTJEU1RIeEVrM3AtMG5aVWxBNlM1MHRpYnp2REpsc2xIaEZ2OEx6aUdrWjJoeUFLak05SWhLWHBkUXpfV0lhT1BvRVdqY2ZhVVhRNXBTdzhuZk1jbEQwNmE3UTYtbXZZY0g4bW5HWU56SnAyVWFUcFNTMTdra3RjMF82Z3VjeXNZd0lqcUFHMDljWFJ5MXQwOU53VE5pOXpQc1hHNjJjbVJSYmE2VUZPekJILUlMZUdvX3I4SHBWR2lxb0QxSkJzN0VfNEdR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "TradingView",
-   "t": 1797412405.909535,
-   "title": "Doug Kass Turns Buyer Amid SPY And QQQ Selloff — Here’s Why Wall Street Hasn’t Given Up On A Santa Claus Rally",
-   "ts": 1797410734.0,
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdVB2UHBiWVlQZ2ZIcmFlUUR1dDVWcDlabDlLRDYwWUtqREdac0NxdXE1bHpjTXBWNDVYa3p5dlZDWl9sQTRwNXM3QTRoZHJ0a1ZPd2ZOVVVlYkJZX015YUplWlNaQXRPa0M3QnZQMHpmVWgtN1hJT01KUjAtYVgtcjZCekwxMnhMVThNTEpqdmVCaHJNRVExX2d1TVc2RUVCLUl3QVVRUkdZNXZzYWlzTGVLUEczZGxPWGZtdGdhcHN0ZTYybE9jN1pKNUJHTjh4MkZabTNYNV81czRMb25KZWk5c2ZVZ2NEdFlENml1dDI2a2RRQ01kYzJlbHBHUQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1797413353.51002,
-   "title": "DaVita: A 35% Crash Isn't Enough",
-   "ts": 1797412200.0,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVlYZENWcjAyQ3dFLVNOZjN5ZkdLbXdjY082eHlmX2JkTE44S3M0a3F6WWVOSmYwck5qT2NHLW1LZS1UVF9JUDRjR192T3hoLUktZ3c5Rm5XNmwwc1lVSWVNVXJER2w3blVGRk56MFRRb2I0b2Rtc3F6WWVvaUpFTDQwLV9NTjlX?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "www.marketscreener.com",
-   "t": 1797413353.51002,
-   "title": "World stocks wobble as Santa rally hopes fade",
-   "ts": 1797413138.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObTlyam1OUXhnRExSdDVNeF9nbDdoSXRUMFFVc2FrNUJjVDBhUmNWTWFhcG5jWlI2MGJPWVZoa3FQRVE3bFZMNnVBR1NrZmNEYjh6c1c0X0VoRG4yWXJmdHc1b2F3MllCbTJYaDZUWFZTWEVhVktNLXZFd1J0Zm1KZnE0UVNMTWJRbldPNGVETDM4MXJTSHZGOGNIWTd3c0E?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "WE News English",
-   "t": 1797413353.51002,
-   "title": "Asian Stocks Slide As AI And US Rate Hike Fears Hit Global Markets",
-   "ts": 1797412950.0,
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhOVhYZVo5ZTlMdHlVVmxJQVVtWTF6LUt6Um5pQVB4RmFkaHlBdGJjZnNfSjlDWGlLcTB5NEpFelE3a21YRHFyOXczWlpDZ252VjB4LTBrUUllall2TjVnMDdibTM1QzVCb0wyUlREc0JEVnJxaUNrSFdCdGRoaFk?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1797413353.51002,
@@ -979,6 +925,60 @@
    "title": "Jabil stock jumps 13.46% after earnings beat, but stays below its 200-session EMA",
    "ts": 1797432612.0,
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mVXRMU29qR1FucThXSU5lQUkydVZaQWtfSHoxeVFrbUV3N0NMT3ZrbFl6N1hNTVVONXBxN0pnOEZsTHBROE4tVFd6eFZkOW5uQ0V2R2JaQVI2MDYtck9QUUlvUFBRVkUtTWlaR21xY0FxbTlGM3AxVnRjaEI?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797433759.448086,
+   "title": "Cerebras Soars 12% as Susquehanna Starts Coverage With $150 Target on Low-Latency Demand",
+   "ts": 1797431825.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZWhXYmpicFl4ZWRkd0VZT3BINnhzei1qWEtIT1NTbVNTMHd4TkFLYWZlWkRGSFdIVkhUejZwSEJFd2g3UlJfQVRRN1N6MnFqQVhGaTJ2dXlMVVFPeV9pMkwwT1d2dzA0aERUVlRxcFdROTloSzZYUTFHbDRPT1pTSXBJM2JmNkVja3RsbldpalMtR2JRNml6Sm51RW9CUlhhMDZn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797433759.448086,
+   "title": "OpenAI faces resistance from some banks on an expanded credit line; some banks are wary about exposure to AI firms with a long path to profit - Sources.|FJ",
+   "ts": 1797433509.0,
+   "url": "https://t.me/FinancialJuice/153936"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797433759.448086,
+   "title": "China, US agree to cooperate in semiconductor sector, Xinhua reports; chip stocks rally (NVDA)",
+   "ts": 1797433375.0,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaWFvbU5QRmNLaENjLWw1ZFdNb1VFRHhDb0w0TVJHLWUyZElxV3RyTGpWRXdwUklLRzR3U01IZ1dnMWpkcmFJZ0Z5MmRxeWlBZk9SSWw3M3A3RHJXNTF4SnFyX0RNZlo4b2ZXLXJjczBYdWhMby16Wnh2ODZUZGx6X0ExV1BQbXdOVmRHem5HdW5PenpfQ1hFN1hHVW8zZkJ6RXBwSVE4MzYwdC1FY2VuRFZWMHVEUXBUX3J5d1dxNA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1797433759.448086,
+   "title": "Two battered silver miners are joining forces in a $2.6 billion deal. Here’s what it means for the beaten-down metal.",
+   "ts": 1797433140.0,
+   "url": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Invezz",
+   "t": 1797433759.448086,
+   "title": "Nasdaq opens higher as Nvidia, Micron lead tech stock recovery on Wall Street",
+   "ts": 1797432381.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbjlfaFBVbURIeVM1S0QtaHUtMEUybjlPOTJxN2RrcmJ3d0x0NHVkZjlvdzBBSDRhdGpHbjRaS2YxcG1hX0loUEFWTHQxREdiaXdWU2hnTGxwTzVpTVBXcDNxZ3VZQVpsRWRzbUJMeWNuSGR2Q0pHRHJlbE92X0EzdU40ZnFSa19ITGNzV0c2R2ttUFcxVFR1SGtmRVpXR0hzcGVzX09YdFBIcEJrTHVGZTNjdGJ1Zw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797433759.448086,
+   "title": "Wall Street Futures Point Higher as Investors Assess Inflation and Interest Rate Outlook: Dow Jones, S&P, Nasdaq",
+   "ts": 1797430355.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVhLM0haZFBscUdrOVJoMUJqeE5xYzFMQ2JPUXJ1d1hrZmJnWlNRaEpadWh6azdiSnN1TXYwVU5pMFh6MkpOaTVNMS02YjBERmRGcXhCVTdMMVczQUtFb00tZkNFejVHQWZOT1hWNExjTWMwV3EweUdFaTRpMXRRVllWN3VIWUJudE1FZGdfMWpmQnFGblB0Z0tPMURaZw?oc=5"
   }
  ],
  "journal": [],
@@ -1034,6 +1034,7 @@
   "08a273c2ebbd": 1797245926.14209,
   "08a5c276552d": 1797404903.112835,
   "0971dc31f43e": 1797430607.152815,
+  "09edb143f0f5": 1797433759.448086,
   "0a3237926d32": 1797344231.284145,
   "0a6aa12b5c44": 1797264177.984787,
   "0a8fe853a10d": 1797322810.6373,
@@ -1113,6 +1114,7 @@
   "26f2e8b182e2": 1797328717.153958,
   "27e20b89000a": 1797430607.152815,
   "286c65f1a189": 1797264177.984787,
+  "289d0f084cee": 1797433759.448086,
   "289de168b047": 1797270560.094476,
   "28a1d4cb8b99": 1797283184.295357,
   "2956efbee289": 1797360959.83045,
@@ -1235,6 +1237,7 @@
   "5ce77206f894": 1797285521.458759,
   "5d0b4a66266b": 1797286416.676483,
   "5dcd28a95678": 1797329725.420044,
+  "5dfcc40d8538": 1797433759.448086,
   "5e0d699521bd": 1797263261.635928,
   "5e627a518974": 1797252800.174967,
   "5e6e36edc55f": 1797250972.787436,
@@ -1264,6 +1267,7 @@
   "6785787befa0": 1797333299.871759,
   "67c5a42b394a": 1797426581.72295,
   "67f98343a110": 1797350983.693657,
+  "680d33b7c5ca": 1797433759.448086,
   "682c2cba2cb3": 1797277669.279376,
   "68635ca5dc93": 1797250972.787436,
   "68b21d857b19": 1797327275.802808,
@@ -1338,6 +1342,7 @@
   "8ade0e918ff6": 1797432294.96778,
   "8b35e162961e": 1797363028.14763,
   "8d2280db6f02": 1797423627.497683,
+  "8d319d276568": 1797433759.448086,
   "8d60b0773321": 1797426581.72295,
   "8dadd7f9ff49": 1797423627.497683,
   "8dec9f6ab037": 1797413353.51002,
@@ -1554,6 +1559,7 @@
   "e603f33b5ebf": 1797356387.851671,
   "e636a13ed6b8": 1797267230.382961,
   "e63cc8eed050": 1797401403.621182,
+  "e6b2820526a0": 1797433759.448086,
   "e70e37008050": 1797427781.918091,
   "e72a3bf42424": 1797326497.789983,
   "e7899dc50c83": 1797364401.516092,
@@ -1573,6 +1579,7 @@
   "ee1532bffa37": 1797404903.112835,
   "ee57e88e7769": 1797257316.78288,
   "eed021a00da2": 1797254270.844932,
+  "ef1586d5e11e": 1797433759.448086,
   "ef52a6abddf7": 1797402213.170679,
   "f00dce86c929": 1797407811.335409,
   "f0e72ead80e5": 1797362648.233133,
@@ -2039,6 +2046,21 @@
     "macro",
     "previous",
     "utilization"
+   ]
+  },
+  "09edb143f0f5": {
+   "t": 1797433759.448086,
+   "tk": null,
+   "w": [
+    "agree",
+    "china",
+    "chip",
+    "cooperate",
+    "nvda",
+    "rally",
+    "sector",
+    "semiconductor",
+    "xinhua"
    ]
   },
   "0a3237926d32": {
@@ -5272,6 +5294,27 @@
     "what"
    ]
   },
+  "5dfcc40d8538": {
+   "t": 1797433759.448086,
+   "tk": null,
+   "w": [
+    "2",
+    "6",
+    "battered",
+    "beaten",
+    "billion",
+    "deal",
+    "forces",
+    "here",
+    "joining",
+    "means",
+    "metal",
+    "miners",
+    "silver",
+    "two",
+    "what"
+   ]
+  },
   "5e0d699521bd": {
    "t": 1797263261.635928,
    "tk": null,
@@ -5727,6 +5770,26 @@
     "usd",
     "way",
     "what"
+   ]
+  },
+  "680d33b7c5ca": {
+   "t": 1797433759.448086,
+   "tk": null,
+   "w": [
+    "assess",
+    "dow",
+    "futures",
+    "higher",
+    "inflation",
+    "interest",
+    "investors",
+    "jones",
+    "nasdaq",
+    "outlook",
+    "point",
+    "rate",
+    "street",
+    "wall"
    ]
   },
   "682c2cba2cb3": {
@@ -6934,6 +6997,22 @@
     "review",
     "rules",
     "run"
+   ]
+  },
+  "8d319d276568": {
+   "t": 1797433759.448086,
+   "tk": null,
+   "w": [
+    "higher",
+    "lead",
+    "micron",
+    "nasdaq",
+    "nvidia",
+    "opens",
+    "recovery",
+    "street",
+    "tech",
+    "wall"
    ]
   },
   "8d60b0773321": {
@@ -10017,6 +10096,28 @@
     "trade"
    ]
   },
+  "e6b2820526a0": {
+   "t": 1797433759.448086,
+   "tk": null,
+   "w": [
+    "about",
+    "banks",
+    "credit",
+    "expanded",
+    "exposure",
+    "faces",
+    "firms",
+    "line",
+    "long",
+    "openai",
+    "path",
+    "profit",
+    "resistance",
+    "some",
+    "sources",
+    "wary"
+   ]
+  },
   "e70e37008050": {
    "t": 1797427781.918091,
    "tk": null,
@@ -10290,6 +10391,23 @@
     "oracle",
     "results",
     "tonight"
+   ]
+  },
+  "ef1586d5e11e": {
+   "t": 1797433759.448086,
+   "tk": null,
+   "w": [
+    "12",
+    "150",
+    "cerebras",
+    "coverage",
+    "demand",
+    "latency",
+    "low",
+    "soars",
+    "starts",
+    "susquehanna",
+    "target"
    ]
   },
   "ef52a6abddf7": {
