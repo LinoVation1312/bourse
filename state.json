@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797434557.365696,
-   "title": "Senator Warren: Lutnick to be asked about China getting Nvidia chips $NVDA|FJ",
-   "ts": 1797434457.0,
-   "url": "https://t.me/FinancialJuice/153947"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1797434557.365696,
    "title": "Can Alphabet Topple Apple's $5 Trillion Market Value by 2030?",
@@ -979,6 +970,15 @@
    "title": "Lumentum climbs 7% alongside broad technology-sector rally (LITE)",
    "ts": 1797448622.0,
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdkJLZm9oMlpvdzY1MnVpeWI1eVZSZ3JFSGtlME93Q2hHdmtDa1RwREJCQVRJeWFuM01DT3psQXl5UjlZS0JzUlIyQU15Tmtza2xUSlo5X3otZ3FQdGlzS09nM3Q3c3pfcVNzVV8yVFZ1Y21tbTJGRlRwNW1LMTdKNVdISkVLMVp0Sk9sQnFwNFhqajR0Q3BiY3FQTFhKcmNDOTJwX05B?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Bloomberg",
+   "t": 1797449376.772018,
+   "title": "Default Rates Up As 2028 ‘Maturity Wall’ Nears: Yoseloff",
+   "ts": 1797448931.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-16/default-rates-up-as-2028-maturity-wall-nears-yoseloff-video"
   }
  ],
  "journal": [],
@@ -1257,6 +1257,7 @@
   "53bb050d7a52": 1797282659.038321,
   "54c648ecd330": 1797353143.369594,
   "55ab746ff770": 1797266415.527248,
+  "55e3c08444f1": 1797449376.772018,
   "56f83f6bb623": 1797266415.527248,
   "577143d65d95": 1797254270.844932,
   "5774b0076457": 1797248354.569916,
@@ -5643,6 +5644,19 @@
     "oracle",
     "slide",
     "test"
+   ]
+  },
+  "55e3c08444f1": {
+   "t": 1797449376.772018,
+   "tk": null,
+   "w": [
+    "2028",
+    "default",
+    "maturity",
+    "nears",
+    "rates",
+    "wall",
+    "yoseloff"
    ]
   },
   "56f83f6bb623": {
