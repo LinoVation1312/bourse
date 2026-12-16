@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Coinpaper",
-   "t": 1797360429.204701,
-   "title": "Microsoft Stock Trades at 21x Forward Earnings: Why JPMorgan Thinks MSFT Is Cheap",
-   "ts": 1797359800.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdWtyUDRYaXZzU2ZyaG9aNlN5emMzWUZPVjBaQW1ZWjFINnNRZ1ptQnZ0VHFwV25EbDM2OW5PSlJRVFVSNENmXzJScXU1U1BkamVBRm5EVC1Hem1Rbmh1MHlMQzVtSkdpZmFFM0VKb19CODY0UzBwMWNnZzVDM2swUUdfaEdlYXZYREtYeUxFTGJpeTVCWTdKNXlCSU1RQnpsampXa1dFU0RHRVhuOUE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "financialjuice (Telegram)",
    "t": 1797360959.83045,
@@ -979,6 +970,15 @@
    "title": "UK inflation rate remains at 3.6%",
    "ts": 1797405113.0,
    "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797407437.470287,
+   "title": "UK Stock Market Today: FTSE 100 Futures Weaken As Traders Focus On CPI And BOE",
+   "ts": 1797405000.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSEJfclJoQUF6Qk1iQWhZaGhFOGNFNzBhVkhtLUxmQlV1TVBSTlJPcXFDLXpfMThUVjZ4OWVGQm9xUFhXM0ZNMGhPVXNRSkN4Ujhfa0ZLcWxnYTNVTS13cVBvREhLS19sNDYySTlpcGs5WnNBQjJqVU8zcVFCTERPbm9YNU1xWmhUYmc0azFfTFhGODRkV1Qta3hRNmlVbU0?oc=5"
   }
  ],
  "journal": [],
@@ -1437,6 +1437,7 @@
   "dbc60b2efea1": 1797245103.988171,
   "dbe2f7ef12f7": 1797261394.742656,
   "dc3a077ff95e": 1797236543.491375,
+  "dc8ecbf3e17d": 1797407437.470287,
   "dd4dbb0ebd88": 1797252800.174967,
   "dd55eeba2110": 1797249168.442481,
   "dd8467033a7f": 1797355397.791778,
@@ -8253,6 +8254,22 @@
     "most",
     "selloff",
     "world"
+   ]
+  },
+  "dc8ecbf3e17d": {
+   "t": 1797407437.470287,
+   "tk": null,
+   "w": [
+    "100",
+    "boe",
+    "cpi",
+    "focus",
+    "ftse",
+    "futures",
+    "market",
+    "today",
+    "traders",
+    "weaken"
    ]
   },
   "dd4dbb0ebd88": {
