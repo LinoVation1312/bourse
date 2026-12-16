@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797361502.34868,
-   "title": "Fed's Williams: This is not the time for forward guidance on rates, policy will need to respond to data|FJ",
-   "ts": 1797361016.0,
-   "url": "https://t.me/FinancialJuice/153639"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797362115.777812,
-   "title": "Fed's Williams: Inflation-targeting central banks have had better experiences with inflation expectations|FJ",
-   "ts": 1797361638.0,
-   "url": "https://t.me/FinancialJuice/153647"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +961,24 @@
    "title": "European shares slip as defence stocks drag; eyes on ECB rate decision, key data",
    "ts": 1797409489.0,
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU3VFZ0p0aFE0a2hWRmFWS2VRMFpEbjFUNVJCbEVmd2RETmd1Wjg0ODRsQVVBYUQwQmMyS2lVcTVMUkcxNWpDTmNSbmlBU2NjcjZFakpFcVozVU5vcVRiYnZvdlJNR0ptUjREQThJZktMQXkwY1pVZ09ZcWhmdGdIS1RqRkIxelBfaVp3dDN4Y1hybXM1RHRwZm9Qc0JXcUozMU1JZU5sWXJqWThtWHh4eTZldVg0TXhFTGhRZC1YOTBZUS1HY1dhbjlEcw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1797410359.116668,
+   "title": "NVIDIA wins court fight against EU antitrust scrutiny of Run:AI deal.|FJ",
+   "ts": 1797410055.0,
+   "url": "https://t.me/FinancialJuice/153826"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Stocktwits",
+   "t": 1797410359.116668,
+   "title": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
+   "ts": 1797409232.0,
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcGpLOW1xX1NrUGNLTzE1WVZNY2dRamVwck1jUFlNMEQ2ZUJHWDR3RkhYMmpFMHBKWjVkWkxiV0ZuWUs1ck9XLTB6Tm5NdW5iLW9sZGRWWDY1MTUzZzlBTjNkdGxlRTBhWUk2LUtTQ3Q2UTNLelJEZGVKeEJlTGdrOUF0cVRNd0FFcUZZRWE3ME1tUmlkWkVnZGRBMjNUZXp0NmdHbktXWGR3cE5MN3dycWlhMmRzZEQ5ZGljcmduZnRqU1l0dFpXYTJSZXhlOEJVTW01S3llMzRRcFlObnBTN0xMM3RBam5rdXRTS1VDc3hpOW92UlI4SWdZUGU5bGM?oc=5"
   }
  ],
  "journal": [],
@@ -1323,6 +1323,7 @@
   "9c135f493e6c": 1797277235.00558,
   "9cdb3147586e": 1797344995.444314,
   "9d640ae5c5ef": 1797353950.365093,
+  "9ea0ad8e90a6": 1797410359.116668,
   "9eff242b7afb": 1797228455.460941,
   "9f70d903403c": 1797238127.261734,
   "9fdfb9a928e9": 1797262156.21773,
@@ -1439,6 +1440,7 @@
   "d976cd50060d": 1797271618.727878,
   "d9d79ae05290": 1797254270.844932,
   "da0f1dc73d1f": 1797365698.756834,
+  "da525465520e": 1797410359.116668,
   "da81663d17da": 1797372998.954999,
   "db3069417a53": 1797364401.516092,
   "dbc60b2efea1": 1797245103.988171,
@@ -6619,6 +6621,21 @@
     "these"
    ]
   },
+  "9ea0ad8e90a6": {
+   "t": 1797410359.116668,
+   "tk": null,
+   "w": [
+    "against",
+    "antitrust",
+    "court",
+    "deal",
+    "fight",
+    "nvidia",
+    "run",
+    "scrutiny",
+    "wins"
+   ]
+  },
   "9eff242b7afb": {
    "t": 1797228455.460941,
    "tk": null,
@@ -8302,6 +8319,23 @@
     "target",
     "think",
     "williams"
+   ]
+  },
+  "da525465520e": {
+   "t": 1797410359.116668,
+   "tk": null,
+   "w": [
+    "buy",
+    "china",
+    "chip",
+    "cooperation",
+    "goldman",
+    "hopes",
+    "rally",
+    "sachs",
+    "selloff",
+    "stronger",
+    "tsmc"
    ]
   },
   "da81663d17da": {
