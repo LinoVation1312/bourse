@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "marketscreener.com",
-   "t": 1797409951.234985,
-   "title": "European shares slip as defence stocks drag; eyes on ECB rate decision, key data",
-   "ts": 1797409489.0,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU3VFZ0p0aFE0a2hWRmFWS2VRMFpEbjFUNVJCbEVmd2RETmd1Wjg0ODRsQVVBYUQwQmMyS2lVcTVMUkcxNWpDTmNSbmlBU2NjcjZFakpFcVozVU5vcVRiYnZvdlJNR0ptUjREQThJZktMQXkwY1pVZ09ZcWhmdGdIS1RqRkIxelBfaVp3dDN4Y1hybXM1RHRwZm9Qc0JXcUozMU1JZU5sWXJqWThtWHh4eTZldVg0TXhFTGhRZC1YOTBZUS1HY1dhbjlEcw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797410359.116668,
-   "title": "NVIDIA wins court fight against EU antitrust scrutiny of Run:AI deal.|FJ",
-   "ts": 1797410055.0,
-   "url": "https://t.me/FinancialJuice/153826"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Stocktwits",
    "t": 1797410359.116668,
@@ -979,6 +961,24 @@
    "title": "Micron’s stock zooms higher as the company reveals an $8.5 billion chip deal with Apple",
    "ts": 1797432180.0,
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMnhZb1VYeXFQeUFRdjdnN3h5SEFSa3NuNU1hZGI3STZtY3hyc1ZvLVFmVm14SG53MmpyN2JEMDVuSzZLNFNkNVp0ZDA1WGJrLUpncVBfREh6dDd0V1ItSUNSQjVRSjFzcWM5QnBTUXhSOTJaM1lPUlBNUENWcE9lZnA4blAwWWNQS29YNU5DTXdxSWhkQy0tWXJtbVBsUDdZdlQyNHU2Smg3R2N0bXZ4cFJWNTB5MG41c1VNVDhHcFJ6Y2VCUmFV?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 7,
+   "src": "Investing.com",
+   "t": 1797433076.362167,
+   "title": "Worthington Q2 FY27 slides: earnings beat drives 11% stock surge",
+   "ts": 1797432780.0,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPclVOaXF2Q19hWnlpSGp0d0U2TFNYbnJqM3lyQ2VkZTZxUmlIVUhpTFM1NThBb2I4dGYxLVU3dGVKcmJIZC1CTHc2LW9DclJCcWJPVTEwWkV4YW5vZDEwaE9yckxra192LWJQNXV0VkJ1U2REdWFzZXhMWWFaU2poLTQtd0NNVmttR01hbGhoM25CZ3pORFJOZ015eHRxb0xkREFoeUwtbVRLQlBCMGRXaGxzUlFLTlJBaTRR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Cryptonomist",
+   "t": 1797433076.362167,
+   "title": "Jabil stock jumps 13.46% after earnings beat, but stays below its 200-session EMA",
+   "ts": 1797432612.0,
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mVXRMU29qR1FucThXSU5lQUkydVZaQWtfSHoxeVFrbUV3N0NMT3ZrbFl6N1hNTVVONXBxN0pnOEZsTHBROE4tVFd6eFZkOW5uQ0V2R2JaQVI2MDYtck9QUUlvUFBRVkUtTWlaR21xY0FxbTlGM3AxVnRjaEI?oc=5"
   }
  ],
  "journal": [],
@@ -1096,6 +1096,7 @@
   "211ce6e43a7c": 1797265138.193831,
   "214099b2f1d0": 1797280496.009497,
   "22bc54b3de03": 1797262156.21773,
+  "22bd725daa82": 1797433076.362167,
   "22d5df39d039": 1797285521.458759,
   "23248f44fafa": 1797323718.919984,
   "2394ac3ec232": 1797426989.868895,
@@ -1448,6 +1449,7 @@
   "b7f750f9df28": 1797346111.836344,
   "b8bdf5a0f905": 1797333996.408545,
   "b8c97e73fc6b": 1797361502.34868,
+  "b8f760701b4e": 1797433076.362167,
   "b8fc17727fad": 1797347956.777154,
   "b9c547c7b785": 1797263709.294262,
   "b9fb69b5a412": 1797343225.546102,
@@ -2949,6 +2951,24 @@
     "sees",
     "wave",
     "week"
+   ]
+  },
+  "22bd725daa82": {
+   "t": 1797433076.362167,
+   "tk": null,
+   "w": [
+    "13",
+    "200",
+    "46",
+    "beat",
+    "below",
+    "but",
+    "earnings",
+    "ema",
+    "jabil",
+    "jumps",
+    "session",
+    "stays"
    ]
   },
   "22d5df39d039": {
@@ -8494,6 +8514,20 @@
     "plan",
     "rally",
     "revive"
+   ]
+  },
+  "b8f760701b4e": {
+   "t": 1797433076.362167,
+   "tk": null,
+   "w": [
+    "11",
+    "beat",
+    "drives",
+    "earnings",
+    "fy27",
+    "slides",
+    "surge",
+    "worthington"
    ]
   },
   "b8fc17727fad": {
