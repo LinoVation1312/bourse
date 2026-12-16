@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797430064.81327,
-   "title": "Boeing board to meet with 737 MAX crash victims’ families under DOJ agreement (BA)",
-   "ts": 1797429181.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS1pfYWdYcTFYQ3BuZXpOWWNMLU9waTB1X3BuMzNCUHN4Y05KVmhtVFhzUTMtcEMtV2t6TmZQaU9kX29BYTJMLVlmQVNCdFhfVnBzTG1ma3FBeV9xSDF6cnVwZUloVk5Mb19yMllKbXY5YnpVNk1kTm53bmtSYWdaM1c4ZnZ6bFBNN0JLSFFucFI1Tm1FYUNvR2NidWhseEVtSDBzZTZfYWZNTGwxTGpVeXN5RUQ?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Nasdaq",
@@ -979,6 +970,15 @@
    "title": "Stockholm Stock Exchange fell - banks and Saab weighed on index - Absolent surged",
    "ts": 1797439348.0,
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbUhILTVZdXNKZ0RjTTZPWmZBZjQ2M3V6QzJHYWdxam9yNFVMUm1QeHNXbWw2U2U2R3UyVTg1YjNSdmVVbDNEYVF4SUpkNTFRRXI4eHdEOGhrRjF6b2ctT0ZUSGFDOF9nZXFhc0lvdVRiMXN4TmNLLUs2M1g5NTlhcWZOX2s0Y1FnUVRybk1MNzJYWVA2MnpTT0ZsakpLUnZPZmwzVHdVdlp0T3c3ODRnMG5SWmdEc2R6bXZJVmRHSm44ZlBfQWxYN2FR?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "finance.biggo.com",
+   "t": 1797441994.832885,
+   "title": "Taiwan Stock Market Plunges Over 1,000 Points Before Reversing to Green: Analyst Zhou Daiyun Says Chip Supply Chain Leading the Way, Signals of Year-End Recovery Rally Emerging",
+   "ts": 1797438900.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRUFJoaWxqUjlDdGNHb3lzUDF3WGMycWlDR1lISENjVHpGeTBZWXlPMjhKZVJWRC1maHNFOHc2N3ZjWXNPbHJFQWlMVU1EeWREeDJ3N0VEVjBheVdJUHJaaGZvOWpKRlJ1cTl0N0s2TDdPdlVKWUE?oc=5"
   }
  ],
  "journal": [],
@@ -1079,6 +1079,7 @@
   "148de8ad9f2e": 1797316008.460261,
   "149ff0a3cc9c": 1797345655.596579,
   "14e11dd3869b": 1797268490.150882,
+  "14e8164454a0": 1797441994.832885,
   "1542993531bf": 1797354791.953533,
   "157193953d95": 1797435786.80402,
   "157e382373dd": 1797362648.233133,
@@ -2757,6 +2758,35 @@
     "launches",
     "meta",
     "openai"
+   ]
+  },
+  "14e8164454a0": {
+   "t": 1797441994.832885,
+   "tk": null,
+   "w": [
+    "000",
+    "1",
+    "analyst",
+    "before",
+    "chain",
+    "chip",
+    "daiyun",
+    "emerging",
+    "end",
+    "green",
+    "leading",
+    "market",
+    "plunges",
+    "points",
+    "rally",
+    "recovery",
+    "reversing",
+    "signals",
+    "supply",
+    "taiwan",
+    "way",
+    "year",
+    "zhou"
    ]
   },
   "1542993531bf": {
