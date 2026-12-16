@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797430607.152815,
-   "title": "Fed's Bowman says closely watching inflation for clues for next rate move",
-   "ts": 1797429861.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcXRldWtXMExpWHU5RHlsaUpGT2drc25teTRmMGRfeDNLRGswUmVMVWtzZGU3T0M5Vy1kdzVLRjVucjZBQXNZcm9STXhmSmR3ODVmclR3VG9LWlR6NmFZRnNpekhraEVMZWEzZzVUZURLeXFYSGs1NWdicl9DdWpseWh3SC15WjEwV1BRSWlwY2ZXZU4ySkpoMlRvam9JM1k?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "NPR",
    "t": 1797430607.152815,
    "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
@@ -979,6 +970,15 @@
    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
    "ts": 1797442656.0,
    "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797443209.66559,
+   "title": "Nvidia and Oracle among large-cap tech stocks with weakest momentum grades",
+   "ts": 1797442842.0,
+   "url": "https://seekingalpha.com/news/4683337-nvidia-and-oracle-among-large-cap-tech-stocks-with-weakest-momentum-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1570,6 +1570,7 @@
   "d0ac203564e8": 1797268490.150882,
   "d1830dbb38c1": 1797322810.6373,
   "d1f14b6f3d53": 1797358784.112149,
+  "d2435783838d": 1797443209.66559,
   "d2914fc780ed": 1797270560.094476,
   "d2ff5a6925f2": 1797316008.460261,
   "d38f0eb517c9": 1797239443.561615,
@@ -10312,6 +10313,21 @@
     "inflation",
     "well",
     "williams"
+   ]
+  },
+  "d2435783838d": {
+   "t": 1797443209.66559,
+   "tk": null,
+   "w": [
+    "among",
+    "cap",
+    "grades",
+    "large",
+    "momentum",
+    "nvidia",
+    "oracle",
+    "tech",
+    "weakest"
    ]
   },
   "d2914fc780ed": {
