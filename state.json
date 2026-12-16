@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797365698.756834,
-   "title": "Fed's Williams: Don't think Fed is behind the curve in cooling inflation to target|FJ",
-   "ts": 1797364860.0,
-   "url": "https://t.me/FinancialJuice/153674"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "financialjuice (Telegram)",
    "t": 1797366428.26299,
@@ -979,6 +970,15 @@
    "title": "Excess Liquidity Falls Below €2 Trillion, First Time Since 2020",
    "ts": 1797417825.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-16/excess-liquidity-falls-below-2-trillion-first-time-since-2020"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BBC",
+   "t": 1797419765.464006,
+   "title": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
+   "ts": 1797412290.0,
+   "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "journal": [],
@@ -1290,6 +1290,7 @@
   "84c9e3a411b7": 1797316008.460261,
   "84e108496673": 1797401403.621182,
   "85847c1f5338": 1797249168.442481,
+  "85fe4d70dfc9": 1797419765.464006,
   "8766704d6212": 1797355397.791778,
   "87c194e1ce37": 1797237455.693062,
   "87ca2a894c79": 1797415620.321406,
@@ -6143,6 +6144,23 @@
     "risque",
     "terrible",
     "vuitton"
+   ]
+  },
+  "85fe4d70dfc9": {
+   "t": 1797419765.464006,
+   "tk": null,
+   "w": [
+    "3",
+    "6",
+    "cheaper",
+    "costs",
+    "food",
+    "fuel",
+    "higher",
+    "inflation",
+    "offsets",
+    "rate",
+    "remains"
    ]
   },
   "8766704d6212": {
