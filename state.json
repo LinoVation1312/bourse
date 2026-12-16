@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797367062.982769,
-   "title": "Oracle’s Cloud Boom Meets Nvidia’s AI Jitters",
-   "ts": 1797363909.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-open-interest-12-15-2026-video"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "The Motley Fool",
-   "t": 1797367494.494622,
-   "title": "History Suggests This Is What Happens to Nvidia Stock After a 47% Plunge",
-   "ts": 1797366781.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUFdrTDl3UjlkbmItVU1Yb1NfelVvaDhPMlZXdGkzdmNYQTZ0b2gwT3ZaVXQ3TldpYlhKVUtoNkhVbFpVMTI5NE04anNhSEY1a091eURsbzk5eUNfYXk5Ync1emFGTl95bDY0cGJxdURMSFVLY2JLMUlIWnlJdVF1QkVxclNWZEV2VlBtc195NXo1Wk04MGNBUm1HbXYxTDBaR0NN?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797368324.426027,
@@ -979,6 +961,24 @@
    "title": "Tech’s $318 Billion US Share Sale Record Sets High Bar for 2027",
    "ts": 1797418800.0,
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS2RYU0RYYTJGVmNRVW1LbWwxR1N4NzhkRlJrdmJ1eTlhVGpBbDNMTzRLckk2aHhINzdJZ21hR29jZEtBZUZkTC1FWnRDeTFBT0haUkJCbkVQNlg1TjRYQW05ekVaMGZWVldUR2VVeTY3V3RtQV9ucTVkS0dZUnAtQWpySC1JaF8td2FDODJETXUwUVNLanM2S0NKSUdPWHJCRURvNDlCVzRmTGhJSzVCdXZLOA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797421035.894734,
+   "title": "BYD warns of potential impact from higher UK tariffs on Chinese electric vehicles",
+   "ts": 1797420974.0,
+   "url": "https://seekingalpha.com/news/4683184-byd-warns-of-potential-impact-from-higher-uk-tariffs-on-chinese-electric-vehicles?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "investingLive",
+   "t": 1797421035.894734,
+   "title": "Crude oil remains under pressure as stock market rout weighs on demand outlook",
+   "ts": 1797419614.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaXJweU9yd3BUdGk5elVDUE5CTHZGTVVoQWhnZE9Kb0luS29pUmc3VVkxZWRZYWRXVmQ4V2t0STR6Q0J6QWxmNFNWOTVZX3lVeXFYdWVjbGwwcV9Ia2xaVHluQ21aa2ota285blN6OTAwSkE0LTZsSEJwZE9Pd0lUb19NZmNvM3JfR3RDZm9lYTFhTFNlM2swZzZTTDVTOHRKV2h6YTVRUms3MVByRkRrdjZTTzNnZGJj?oc=5"
   }
  ],
  "journal": [],
@@ -1072,6 +1072,7 @@
   "184226628750": 1797341956.464562,
   "1a043927a52f": 1797347956.777154,
   "1a236c47a7a5": 1797346541.752583,
+  "1a3032a890f1": 1797421035.894734,
   "1a6551051732": 1797265881.224548,
   "1c75ef4a1e74": 1797252800.174967,
   "1d0302a6ec4d": 1797356387.851671,
@@ -1496,6 +1497,7 @@
   "e874d8190372": 1797281434.690447,
   "e8a53b7e9771": 1797414994.512883,
   "e8e63df0d056": 1797255065.701256,
+  "e9ee519dce5d": 1797421035.894734,
   "ea227025526f": 1797401403.621182,
   "eacf5208af98": 1797286416.676483,
   "ead8f84df1ed": 1797404903.112835,
@@ -2542,6 +2544,21 @@
     "réduire",
     "ses",
     "vouloir"
+   ]
+  },
+  "1a3032a890f1": {
+   "t": 1797421035.894734,
+   "tk": null,
+   "w": [
+    "byd",
+    "chinese",
+    "electric",
+    "higher",
+    "impact",
+    "potential",
+    "tariffs",
+    "vehicles",
+    "warns"
    ]
   },
   "1c75ef4a1e74": {
@@ -9148,6 +9165,22 @@
     "there",
     "today",
     "where"
+   ]
+  },
+  "e9ee519dce5d": {
+   "t": 1797421035.894734,
+   "tk": null,
+   "w": [
+    "crude",
+    "demand",
+    "market",
+    "oil",
+    "outlook",
+    "pressure",
+    "remains",
+    "rout",
+    "under",
+    "weighs"
    ]
   },
   "ea227025526f": {
