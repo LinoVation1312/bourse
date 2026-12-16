@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Investor's Business Daily",
-   "t": 1797361502.34868,
-   "title": "Stock Market Today: Dow Drops On Hot Inflation; Nvidia Hits New Lows (Live Coverage)",
-   "ts": 1797360060.0,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1lYVEQ0S2k5anVQTXpvMG54RGpRNmVQOW9WOVI0b3pBZ1ZjZjI2X0NIUm9XeDFhTnUwRWdRWWFMTkhnTW0zOEtHWFBkQzY3QjZYeEVDSDloZHZaQ2R0a21PQXFHLXVyYlV5VWsxb0J3XzF3U1Y3dERXdUVXakNHZUtjenctTmkwcFlyc0lZTDhZWXJ0dzMyTlFuMHd0cnpZZnFUMFliU0tsN3d5YS1Tc2QtbngySnlYV3YyN0xFcU1VTzV2Y1BCLQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Barron's",
    "t": 1797361502.34868,
@@ -979,6 +970,15 @@
    "title": "Bourse : Nvidia a perdu la moitié de sa valeur en deux mois, l'IA et l'inflation continuent de miner les marchés",
    "ts": 1797407052.0,
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQeFFmTmlnY2xRUmN6VlFPMnFZbWE4TEJoRUtta1NOU0JrVXlIZW9FNFVYQzJwUUZPZTZXbWF6cVJVMFktUkd0NmhjbndHMUJIV3VEWWdENEVLaV9QZW9QVHN5UkdSSjBxT0pFNGVmMXRxRzhDdFlxWFE4cDdSdV9TTThSVUdvSk1VWUZQLUZmYkh2Rm5tWWREQWRpWlpfS3ZjMHlxS1JacVktSDBvWmdMaU9Rc1RNb2dYd2hoWHBZcVBUMG9YZXhwcUEyRVk3WVA2UGFnbThrRGpMYkZjUWdpSkZDa1ljdDhTY2pnaWhZUkh6TjJXbkxnSXBZNF9QWnAzTXUtYw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC TV18",
+   "t": 1797409377.961243,
+   "title": "What Went Wrong? FirstCry parent’s stock falls 80% from record high levels",
+   "ts": 1797406642.0,
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ0M1RFJzOVJucjI4elNUNVdlSE1ScjgyWTJyZ1NGOWl0Vm02TFNYMi1hSnBnOWdWSmNRRzdRVGI4TEVBMElNdXE3eWhzRWFyTWhSRGRqaEJ5SjQtYnRsM0J1YVJfN2U0QzVxbGR4eFFpVzRmZ2tQT2QyODREUzltclBvbDBEc0VZcDNzNUxCV25CRVBEUzVHanktUW1ON3pHNkw0OURqNlItWlpQdHM3a2gwNy1LTDJlXzBKSkZEeHNSdXFuX1RIeVpvV3NKS2pmRjQ3akZPUkpGNlgwMlFqeExR0gHnAUFVX3lxTFBkUmNhbExNd0MwNUQyaEpDbTItXy16OFBmc18wNXBxNlV6eGdpVzRvR3BRMjNuZzNmaDZPaWF4QXlMNmxEMUpVdGZzZTcxT3hJX3k2UDg5ZndpOENyWjNxYVlERmwyOWNYYzNwUHhnQmtwODNOYUNtMGloQUw0VjVDXzc0Z3ZjVnBwZE83emNvTExwNFI3UjNlb1NTc09kOUVHQi1fV0Job2w5NzN1RXozQU1QMllZZnBZSVB3TzVxak9pZzlUOGl1Nnc3dHYzVDFfYjlfY2dJclNtY2RETDIyWVRFbG5sQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1409,6 +1409,7 @@
   "c90977b397f6": 1797264177.984787,
   "c95cacf3e4d7": 1797316008.460261,
   "ca44c53a36f3": 1797346541.752583,
+  "ca821b57f377": 1797409377.961243,
   "cbc085980b12": 1797255065.701256,
   "cd7fd3474031": 1797264177.984787,
   "cd9430918089": 1797372165.652484,
@@ -7817,6 +7818,22 @@
     "trades",
     "value",
     "yielding"
+   ]
+  },
+  "ca821b57f377": {
+   "t": 1797409377.961243,
+   "tk": null,
+   "w": [
+    "80",
+    "falls",
+    "firstcry",
+    "high",
+    "levels",
+    "parent",
+    "record",
+    "went",
+    "what",
+    "wrong"
    ]
   },
   "cbc085980b12": {
