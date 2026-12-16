@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "香港電台新聞網",
-   "t": 1797416614.950006,
-   "title": "Trump-Xi meeting, rate hikes weigh on markets",
-   "ts": 1797413160.0,
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcFJmRUdxT0w4WVVoLU5iRjRUN0NJTTFVLVhNVlhiZlNoWFF0SXFYem9LdE5PRW84SnhUdXpIdzQ0cHJSRzd4U2hKd0h2czVOR3VOMGwxNGx3MmRVQ0hfWjVFa0loOUc4Sk1wa1VwTzBVTXZWd3JJTW9laVpWMUk3ZUhBZjdwbFE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797417027.127613,
-   "title": "Nvidia's $3 trillion wipeout in just 49 sessions is one for the history books",
-   "ts": 1797416662.0,
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQclBHbW54SVRhekVRdV92VTBTUkYtUWNYeTNNdGJFdkxPVjlyaDk2TlYyeFR1N01ITkdOdEg5cDB4RmpadzNENmFUY3dQcXdGbFc0ekpHQ0pYWVViXzltTEJPRV9FRGhXSVZyWWtPSGxfSENyWjB0dHJoU3Z1XzZsR2Y3X3FHcFhsaUpCNkF3eTBUVFNYbHducC0tUjBTUFJVbTBLNk5MakpHSW9LcmE0TWpCOGQxR2xUa1lvWVp0YXRYU29hOWdxaWhhUlM?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "MarketWatch",
    "t": 1797417027.127613,
@@ -979,6 +961,24 @@
    "title": "Can Alphabet Topple Apple's $5 Trillion Market Value by 2030?",
    "ts": 1797432602.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc1laZVI5M29KY0FXVkx1Qm5FS0xSemRDZy00V1FzbWFGME9sYUFUM2RrOUZ6emNMbC1TZ1YwOVFhTnhheHVjLU1MT293ek9VdWUyay0zdFBQSEswa3Y2ZnhrOUFtREd4U1UyMzVJWFJBWFVkUG5Qa000MXg5TThQTEZKdFkwb2dXaUJHcC1zM0lsTENkamZIRm14Y295RTA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1797434951.986977,
+   "title": "Senator Warren: Nvidia chips potentially went to Chinese military $NVDA|FJ",
+   "ts": 1797434538.0,
+   "url": "https://t.me/FinancialJuice/153949"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1797434951.986977,
+   "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+   "ts": 1797434425.0,
+   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
   }
  ],
  "journal": [],
@@ -1209,6 +1209,7 @@
   "4998ab5f90a6": 1797352542.444362,
   "49a8736de075": 1797255065.701256,
   "4ab4b1222618": 1797266854.120751,
+  "4abc7bc3ca2f": 1797434951.986977,
   "4beeed3b5f67": 1797427781.918091,
   "4c32006004e0": 1797362115.777812,
   "4d449c587d30": 1797334549.551329,
@@ -1237,6 +1238,7 @@
   "596cd3b4d855": 1797316008.460261,
   "59ec3719a3ba": 1797432673.775268,
   "5b3488e80247": 1797278071.886498,
+  "5bec0c915695": 1797434951.986977,
   "5ce77206f894": 1797285521.458759,
   "5d0b4a66266b": 1797286416.676483,
   "5dcd28a95678": 1797329725.420044,
@@ -4779,6 +4781,21 @@
     "trulieve"
    ]
   },
+  "4abc7bc3ca2f": {
+   "t": 1797434951.986977,
+   "tk": null,
+   "w": [
+    "chinese",
+    "chips",
+    "military",
+    "nvda",
+    "nvidia",
+    "potentially",
+    "senator",
+    "warren",
+    "went"
+   ]
+  },
   "4beeed3b5f67": {
    "t": 1797427781.918091,
    "tk": null,
@@ -5293,6 +5310,24 @@
     "nvidia",
     "waiting",
     "was"
+   ]
+  },
+  "5bec0c915695": {
+   "t": 1797434951.986977,
+   "tk": null,
+   "w": [
+    "133",
+    "billion",
+    "build",
+    "chip",
+    "fabs",
+    "investment",
+    "more",
+    "samsung",
+    "texas",
+    "three",
+    "ups",
+    "will"
    ]
   },
   "5ce77206f894": {
