@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797434951.986977,
-   "title": "Senator Warren: Nvidia chips potentially went to Chinese military $NVDA|FJ",
-   "ts": 1797434538.0,
-   "url": "https://t.me/FinancialJuice/153949"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1797434951.986977,
-   "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-   "ts": 1797434425.0,
-   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "Coinpaper",
-   "t": 1797435374.132803,
-   "title": "Micron Stock Rallies 7% After Announcing $8.5 Billion Partnership With Apple",
-   "ts": 1797435115.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZi15RW9pZkNzdmlZV1NDTDdFS0VzMEhMZmcyTTlSbUZGWDlwQ09QSC05ZE9uUXBCbm9GYVY2cjJzcTdDbEZUQmN2NjhuRHd6VFZiTlBPV1UxOUxQdlJhVUNEaGttUHV5cmVydm1sazJEaEJpa1NuLWQ0dV9wWDVjbHpTMW1MYjI2THd4VVJoLVA1TnM4clRNOEdxUHpkcU5kRG80bg?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Seeking Alpha",
    "t": 1797435786.80402,
@@ -979,6 +952,33 @@
    "title": "Will Nvidia Be a $5 Trillion Stock Again in 2027?",
    "ts": 1797449101.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPczZjUGRRa3R1ajNfVTVZeTFieHF2T0ZTZk1Za2dvbU5jR0lWaV80UUJKRzJlVlo1c01sM0VqSXBfS2Vxa3ZaS19BUi1KSDhGMGdjWmxSR1dzcWtQUjY3WENxZlhpZFhrV3Q3aFBHZVJYcGNpSkFPV3N0c0NMZ1pXOEJWbFZobEswdHAydWhPUXhyNTNjUXEtREF3?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797450660.845189,
+   "title": "10x Genomics Soars 15% as Life Science Tools Stocks Rally",
+   "ts": 1797449140.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZFhHbldfX3hJd3JFdlUwdEtmdERjQnpsWXh6ZUdmY0lfdlpiX29xMlhLTkk4YnBidl9KS1Fxek92OHUzMDg0c3h3aUhHNlZZdHVoa1pUaGNvMmNXSTBZSUFoYkpjRHM0dk10NHR3SDlsdlR6RXBoRjRKa0Vpa1dBajdpY0pSaFhNYVp6WHh2VVRFT0VFSGc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797450660.845189,
+   "title": "US Treasury Secretary Bessent: 97% of top chips being made in Taiwan is a vulnerability.|FJ",
+   "ts": 1797450375.0,
+   "url": "https://t.me/FinancialJuice/154024"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797450660.845189,
+   "title": "Nebius Soars 8%, ASE Technology Holding Co. Up 8% as AI Stocks Rebound, Shrugging Off Baird’s Target Cut",
+   "ts": 1797449938.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSVFFTmVyZnlOMmhfSTVycHNndlRpbExWVS14Y3F6U1EtZm1Well1MzhqcWJsSEpCYnBvZFRWQURmbFZ3TWxBZFJnbk00dTgyMXdyeE15TGZxU1NfeXdLblduQjlnS1NQZ0hlMXVOM1hMc29nWVR5VGJPbzgwU21pNHl6c09vdkhpaEw4dWV1WTFua29GOGdHNUJ3?oc=5"
   }
  ],
  "journal": [],
@@ -1386,6 +1386,7 @@
   "8766704d6212": 1797355397.791778,
   "87c194e1ce37": 1797237455.693062,
   "87ca2a894c79": 1797415620.321406,
+  "883c5334eb65": 1797450660.845189,
   "884373dfc6ae": 1797358784.112149,
   "88e162108261": 1797428213.370813,
   "892524dad988": 1797281434.690447,
@@ -1448,6 +1449,7 @@
   "9ea0ad8e90a6": 1797410359.116668,
   "9ecbbd78e701": 1797427781.918091,
   "9eff242b7afb": 1797228455.460941,
+  "9f7077552dc1": 1797450660.845189,
   "9f70d903403c": 1797238127.261734,
   "9fd27ab50f29": 1797424272.863088,
   "9fd93ea79f0c": 1797437114.130183,
@@ -1679,6 +1681,7 @@
   "ee1532bffa37": 1797404903.112835,
   "ee57e88e7769": 1797257316.78288,
   "eed021a00da2": 1797254270.844932,
+  "eef99e30fb14": 1797450660.845189,
   "ef1586d5e11e": 1797433759.448086,
   "ef52a6abddf7": 1797402213.170679,
   "f00dce86c929": 1797407811.335409,
@@ -7689,6 +7692,20 @@
     "run"
    ]
   },
+  "883c5334eb65": {
+   "t": 1797450660.845189,
+   "tk": null,
+   "w": [
+    "10x",
+    "15",
+    "genomics",
+    "life",
+    "rally",
+    "science",
+    "soars",
+    "tools"
+   ]
+  },
   "884373dfc6ae": {
    "t": 1797358784.112149,
    "tk": null,
@@ -8614,6 +8631,24 @@
     "problems",
     "service",
     "status"
+   ]
+  },
+  "9f7077552dc1": {
+   "t": 1797450660.845189,
+   "tk": null,
+   "w": [
+    "8",
+    "ase",
+    "baird",
+    "cut",
+    "holding",
+    "nebius",
+    "off",
+    "rebound",
+    "shrugging",
+    "soars",
+    "target",
+    "technology"
    ]
   },
   "9f70d903403c": {
@@ -11806,6 +11841,22 @@
     "oracle",
     "results",
     "tonight"
+   ]
+  },
+  "eef99e30fb14": {
+   "t": 1797450660.845189,
+   "tk": null,
+   "w": [
+    "97",
+    "being",
+    "bessent",
+    "chips",
+    "made",
+    "secretary",
+    "taiwan",
+    "top",
+    "treasury",
+    "vulnerability"
    ]
   },
   "ef1586d5e11e": {
