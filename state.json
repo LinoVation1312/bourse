@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797366428.26299,
-   "title": "BoC's Gov. Macklem: Falling oil prices take some risk out of inflation|FJ",
-   "ts": 1797365836.0,
-   "url": "https://t.me/FinancialJuice/153686"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "International Business Times",
    "t": 1797366428.26299,
@@ -979,6 +970,15 @@
    "title": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
    "ts": 1797412290.0,
    "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797420175.236928,
+   "title": "German Pension Fund May Reach €2.6 Trillion, Bundesbank Says",
+   "ts": 1797418800.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/german-pension-fund-may-reach-2-6-trillion-bundesbank-says"
   }
  ],
  "journal": [],
@@ -1345,6 +1345,7 @@
   "9ff81f0844da": 1797255065.701256,
   "a0757b5af5c5": 1797266415.527248,
   "a0eb85d8f409": 1797254270.844932,
+  "a12980510dc9": 1797420175.236928,
   "a1383bcad949": 1797322810.6373,
   "a25535cbbbbd": 1797266854.120751,
   "a2d220ca3f6a": 1797401403.621182,
@@ -6970,6 +6971,21 @@
     "control",
     "export",
     "measures"
+   ]
+  },
+  "a12980510dc9": {
+   "t": 1797420175.236928,
+   "tk": null,
+   "w": [
+    "2",
+    "6",
+    "bundesbank",
+    "fund",
+    "german",
+    "may",
+    "pension",
+    "reach",
+    "trillion"
    ]
   },
   "a25535cbbbbd": {
