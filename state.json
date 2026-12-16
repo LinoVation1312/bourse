@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Financial Times",
-   "t": 1797422985.008737,
-   "title": "Pound sinks after inflation data casts doubt on UK rate rises",
-   "ts": 1797422532.0,
-   "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797422985.008737,
-   "title": "US MBA 30-YR MORTGAGE RATE ACTUAL 7.32% (FORECAST -, PREVIOUS 7.35%) $MACRO|FJ",
-   "ts": 1797422437.0,
-   "url": "https://t.me/FinancialJuice/153847"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797422985.008737,
-   "title": "US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps",
-   "ts": 1797421558.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNk5CbEJud1BHMFNtcjUxM25PUzVNRzJNbkEyMnFjdGdQbjBWWkxqcmlDUWx3TzVGVkJidHRoQWxobDBueUpjTmx6UENRb3Y1QU82YUpyOWw3MzUwZWdyUm1TaGVHY1VadjJRZG12ZVpLZTlySll5WWNTc0ZCRGpEaEJQYTRnb1lXUFpsTWhBZkNEWnFj?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 9,
-   "src": "Bloomberg",
-   "t": 1797423627.497683,
-   "title": "Fresh Jensen Huang Revelations Deepen Nvidia Scrutiny As Stock Plunges 50% from High",
-   "ts": 1797421476.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-16/the-pulse-with-francine-lacqua-12-16-2026-video"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "IPO Watch",
    "t": 1797423627.497683,
@@ -979,6 +943,42 @@
    "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
    "ts": 1797435660.0,
    "url": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797436707.015211,
+   "title": "Texas approves Chevron power plant permit for data center; plant would power Microsoft data center. $CVX $MSFT|FJ",
+   "ts": 1797436658.0,
+   "url": "https://t.me/FinancialJuice/153962"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "MarketWatch",
+   "t": 1797436707.015211,
+   "title": "Nvidia’s stock rallies, but the company’s challenges are mounting",
+   "ts": 1797436500.0,
+   "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797436707.015211,
+   "title": "Arm Holdings: Arm and Anthropic join forces to connect AI agents to the physical world $ANT|FJ",
+   "ts": 1797436345.0,
+   "url": "https://t.me/FinancialJuice/153960"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797436707.015211,
+   "title": "Trump sought 15% stake in Samsung in 2025: report",
+   "ts": 1797436190.0,
+   "url": "https://seekingalpha.com/news/4683368-trump-sought-15-stake-in-samsung-in-2025-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1022,6 +1022,7 @@
   "01a6182469fc": 1797255708.009336,
   "01dbd04e2279": 1797230444.696553,
   "020f02e6fb23": 1797287045.336532,
+  "024f83c54ac6": 1797436707.015211,
   "02582d00b07d": 1797272466.321692,
   "028ea7444070": 1797358784.112149,
   "02e5423f484e": 1797250972.787436,
@@ -1424,8 +1425,10 @@
   "a4b9484db027": 1797422985.008737,
   "a4e312c2c4c6": 1797416186.240937,
   "a580ca190fd9": 1797359715.377354,
+  "a70aa029dda8": 1797436707.015211,
   "a81657e46da4": 1797349300.172591,
   "a872726b16c7": 1797272466.321692,
+  "a98ce69154fb": 1797436707.015211,
   "a9ead301fe92": 1797350983.693657,
   "aac9bfa6f91b": 1797359715.377354,
   "ab17df2d1ccf": 1797359715.377354,
@@ -1597,6 +1600,7 @@
   "eb413bffb95b": 1797340542.105903,
   "ebdbf43e5828": 1797401403.621182,
   "ec15be54c804": 1797265881.224548,
+  "ecf7229d5e67": 1797436707.015211,
   "ed336e86b922": 1797260014.847268,
   "ee1532bffa37": 1797404903.112835,
   "ee57e88e7769": 1797257316.78288,
@@ -1885,6 +1889,24 @@
     "steady",
     "time",
     "trump"
+   ]
+  },
+  "024f83c54ac6": {
+   "t": 1797436707.015211,
+   "tk": null,
+   "w": [
+    "approves",
+    "center",
+    "chevron",
+    "cvx",
+    "data",
+    "microsoft",
+    "msft",
+    "permit",
+    "plant",
+    "power",
+    "texas",
+    "would"
    ]
   },
   "02582d00b07d": {
@@ -8207,6 +8229,22 @@
     "ustr"
    ]
   },
+  "a70aa029dda8": {
+   "t": 1797436707.015211,
+   "tk": null,
+   "w": [
+    "agents",
+    "ant",
+    "anthropic",
+    "arm",
+    "connect",
+    "forces",
+    "holdings",
+    "join",
+    "physical",
+    "world"
+   ]
+  },
   "a81657e46da4": {
    "t": 1797349300.172591,
    "tk": null,
@@ -8239,6 +8277,18 @@
     "stake",
     "target",
     "upside"
+   ]
+  },
+  "a98ce69154fb": {
+   "t": 1797436707.015211,
+   "tk": null,
+   "w": [
+    "15",
+    "2025",
+    "samsung",
+    "sought",
+    "stake",
+    "trump"
    ]
   },
   "a9ead301fe92": {
@@ -10648,6 +10698,18 @@
     "russia",
     "spoke",
     "trump"
+   ]
+  },
+  "ecf7229d5e67": {
+   "t": 1797436707.015211,
+   "tk": null,
+   "w": [
+    "but",
+    "challenges",
+    "company",
+    "mounting",
+    "nvidia",
+    "rallies"
    ]
   },
   "ed336e86b922": {
