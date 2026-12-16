@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797362115.777812,
-   "title": "Wolfspeed extends winning streak with 10% surge (WOLF)",
-   "ts": 1797361421.0,
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbkFUQXdaTnRMLXJHNGZQZ2dpVDB0QjdxWkE4V1htRlBRdno0R2R2Vi1ZN3Y3QklITXpGVmVGeUtDX19Td01iSUR4aUx1NGVXV0d3dVBENmpUNmgxcFlGWDk5XzhyVWVhejJYV1U3RTVTX3h1MVBXaWFTQVotbEthMEppVHJGOTl1dVphaw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bourse Direct",
-   "t": 1797362115.777812,
-   "title": "Apple Inc. : Vente du warrant PUT Vontobel XV68V (+27.47%) (XV68V)",
-   "ts": 1797361380.0,
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcFFyd1dJbllmRkpORXdKWk9yNTFBZ2F2Xy1RYjJGdVNsNXFFQy0tZXNsSFpxdzU1ZExmTXAzNWUzM3FNY3pkU1pFNTczLWgxMnhBNkNlQm1zaVdvVDgxM1ZBRTFPVFJqbVpFdkE0Z21VR2wyTXNHWVRxWFl3X001b0xBQk5sNXg1X3FtaVZILTNna2RyMmhoNFZiZ095WmJTNlpFSTdoSmdscUdCcklfbHR5d3Z0c2twa29ucTJBYTdIa0hLMml6ZXk0RmNLZFZnR3JWbmtmcTExOEpyS1c4Zk0wOEtpOGh3eEdwR3NSdUk3ODZ5Nlp4ZlY2NnJydw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,6 +961,24 @@
    "title": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
    "ts": 1797409232.0,
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcGpLOW1xX1NrUGNLTzE1WVZNY2dRamVwck1jUFlNMEQ2ZUJHWDR3RkhYMmpFMHBKWjVkWkxiV0ZuWUs1ck9XLTB6Tm5NdW5iLW9sZGRWWDY1MTUzZzlBTjNkdGxlRTBhWUk2LUtTQ3Q2UTNLelJEZGVKeEJlTGdrOUF0cVRNd0FFcUZZRWE3ME1tUmlkWkVnZGRBMjNUZXp0NmdHbktXWGR3cE5MN3dycWlhMmRzZEQ5ZGljcmduZnRqU1l0dFpXYTJSZXhlOEJVTW01S3llMzRRcFlObnBTN0xMM3RBam5rdXRTS1VDc3hpOW92UlI4SWdZUGU5bGM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "marketscreener.com",
+   "t": 1797412405.909535,
+   "title": "European stocks fall, weighed down by defense, focus on ECB rate decision and key data",
+   "ts": 1797410689.0,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRXBMTmxiVTJEU1RIeEVrM3AtMG5aVWxBNlM1MHRpYnp2REpsc2xIaEZ2OEx6aUdrWjJoeUFLak05SWhLWHBkUXpfV0lhT1BvRVdqY2ZhVVhRNXBTdzhuZk1jbEQwNmE3UTYtbXZZY0g4bW5HWU56SnAyVWFUcFNTMTdra3RjMF82Z3VjeXNZd0lqcUFHMDljWFJ5MXQwOU53VE5pOXpQc1hHNjJjbVJSYmE2VUZPekJILUlMZUdvX3I4SHBWR2lxb0QxSkJzN0VfNEdR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "TradingView",
+   "t": 1797412405.909535,
+   "title": "Doug Kass Turns Buyer Amid SPY And QQQ Selloff — Here’s Why Wall Street Hasn’t Given Up On A Santa Claus Rally",
+   "ts": 1797410734.0,
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdVB2UHBiWVlQZ2ZIcmFlUUR1dDVWcDlabDlLRDYwWUtqREdac0NxdXE1bHpjTXBWNDVYa3p5dlZDWl9sQTRwNXM3QTRoZHJ0a1ZPd2ZOVVVlYkJZX015YUplWlNaQXRPa0M3QnZQMHpmVWgtN1hJT01KUjAtYVgtcjZCekwxMnhMVThNTEpqdmVCaHJNRVExX2d1TVc2RUVCLUl3QVVRUkdZNXZzYWlzTGVLUEczZGxPWGZtdGdhcHN0ZTYybE9jN1pKNUJHTjh4MkZabTNYNV81czRMb25KZWk5c2ZVZ2NEdFlENml1dDI2a2RRQ01kYzJlbHBHUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1307,6 +1307,7 @@
   "949557625e69": 1797330447.7898,
   "94a66d3a49a2": 1797408626.014591,
   "95954a49aa91": 1797266854.120751,
+  "961cafc89bf0": 1797412405.909535,
   "966763c7c460": 1797357221.541666,
   "967ddab9886f": 1797316008.460261,
   "968e8de799a1": 1797287045.336532,
@@ -1401,11 +1402,13 @@
   "c4cb14655a77": 1797275062.201672,
   "c5430ae3e791": 1797280496.009497,
   "c5737d710588": 1797261394.742656,
+  "c60ec1ad3880": 1797412405.909535,
   "c644759180a0": 1797405438.253407,
   "c68eae3aca9a": 1797371312.56425,
   "c698576d7cbb": 1797286416.676483,
   "c6f7ad6b35d1": 1797337329.37045,
   "c7c9bd23c216": 1797244669.417831,
+  "c7d0b5c02bff": 1797412405.909535,
   "c81e8f8c2d55": 1797355397.791778,
   "c83e3652dffc": 1797255708.009336,
   "c90977b397f6": 1797264177.984787,
@@ -1432,6 +1435,7 @@
   "d38f0eb517c9": 1797239443.561615,
   "d4f0b4a3f382": 1797366428.26299,
   "d4f6a56c7912": 1797401403.621182,
+  "d623535e5e1f": 1797412405.909535,
   "d66b81b1f04a": 1797239443.561615,
   "d6bccc2f8efe": 1797341288.098589,
   "d7b8735130f8": 1797343225.546102,
@@ -7708,6 +7712,28 @@
     "west"
    ]
   },
+  "c60ec1ad3880": {
+   "t": 1797412405.909535,
+   "tk": null,
+   "w": [
+    "buyer",
+    "claus",
+    "doug",
+    "given",
+    "hasn",
+    "here",
+    "kass",
+    "qqq",
+    "rally",
+    "santa",
+    "selloff",
+    "spy",
+    "street",
+    "turns",
+    "wall",
+    "why"
+   ]
+  },
   "c644759180a0": {
    "t": 1797405438.253407,
    "tk": null,
@@ -7780,6 +7806,22 @@
     "market",
     "tariff",
     "trade"
+   ]
+  },
+  "c7d0b5c02bff": {
+   "t": 1797412405.909535,
+   "tk": null,
+   "w": [
+    "data",
+    "decision",
+    "defense",
+    "ecb",
+    "european",
+    "fall",
+    "focus",
+    "key",
+    "rate",
+    "weighed"
    ]
   },
   "c81e8f8c2d55": {
