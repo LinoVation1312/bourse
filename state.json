@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797369222.953473,
-   "title": "BoC's Governor Macklem: There is a build-up of price pressures, and they will keep some upward pressure on inflation.|FJ",
-   "ts": 1797369095.0,
-   "url": "https://t.me/FinancialJuice/153704"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Zonebourse Suisse",
-   "t": 1797369222.953473,
-   "title": "Wall Street : les bonnes nouvelles d'Oracle éclipsées par l'inflation",
-   "ts": 1797368899.0,
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTXlUU2k1aEhsY3BEMzVGWGt3R0dRdE9nWnhnYXhaa29fNndXazNXMkdYZ181WkJhTHh6RS0wRFpiTjNqQ24wY2VQV2VmRklvM2FnbEl6cTJLQ2VuVFRXcDVDNkZZd2V6c0pCX0wzX3dxMUtZempZUnJ0c2VyVmtCVzllSkI4RGdqcF9YZWtScnhraXRtUTlVTGhCMExLVVRhM1BBY1Nfd2kwYlhZUklVMGMtbzVEWmN6NVdkVk9wNGRTaG5WeEE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Les Affaires",
-   "t": 1797370383.133935,
-   "title": "Nvidia perd 50% de sa valeur et voit des milliers de milliards de dollars s’envoler",
-   "ts": 1797369954.0,
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeGRvZXNoVVg0ZTRHdWZDSzZwbDY4eVVpU3VtQkVyN3M5MXF3V1E2TkMyZGt4V1N4NlpSbEs5aDA4QTE4UU5mTWVlQ3pGakFiTm9QU0I4QlpOejdSZG1LTDg0dDdHZFU5NHZzSm95c2RkTUk3UWhZWkxjTlE2TktsNUZOalFHREM2T0p5QnY4Ul9mM2t6dm1aclNleGYtT0JZWVhRX2gtQmNYMGxuSk1hLUFXdWxMb0dmdkNSWUZCa05weFBVTTJHVFNnU21PRUp1RXRIRldB?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "CNBC",
@@ -979,6 +952,33 @@
    "title": "US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps",
    "ts": 1797421558.0,
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNk5CbEJud1BHMFNtcjUxM25PUzVNRzJNbkEyMnFjdGdQbjBWWkxqcmlDUWx3TzVGVkJidHRoQWxobDBueUpjTmx6UENRb3Y1QU82YUpyOWw3MzUwZWdyUm1TaGVHY1VadjJRZG12ZVpLZTlySll5WWNTc0ZCRGpEaEJQYTRnb1lXUFpsTWhBZkNEWnFj?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 9,
+   "src": "Bloomberg",
+   "t": 1797423627.497683,
+   "title": "Fresh Jensen Huang Revelations Deepen Nvidia Scrutiny As Stock Plunges 50% from High",
+   "ts": 1797421476.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-16/the-pulse-with-francine-lacqua-12-16-2026-video"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "IPO Watch",
+   "t": 1797423627.497683,
+   "title": "Meta Tech Ventures IPO GMP, Grey Market Premium Today",
+   "ts": 1797421204.0,
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kZ21MbVcwOHRucm11WjZsRHhFVEdqZkJIR3E1YnNGc1ZtcThPUTZkVmF1MWpTeDdIazNPUmpvazdmOEYtVFR4ZERybWpNSUZUbUhiQTd5SExpTUE?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Investor's Business Daily",
+   "t": 1797423627.497683,
+   "title": "D-Wave Quantum Sells First Gate-Model System Since Acquisition",
+   "ts": 1797423120.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN01ET082eXlyNVFrYU9zYXhnclNIWEhJUHBMRmt2eENSaGlIQlgxd0xKcm5tN2NkSnpyc3RfaVF4Wmdoemx4WnV6SnFITjVuMUprMFpfd2tXRU96RENXWVZmUUppUTFFaWlyemZ0UllMaDVfMHJOQ0drZGQycm8yMTgwSnhnQVlyTEVhRHprMGJvQlJpOHFOWnNSLWhKc2pNOU5NalN3RGJCMU5QUWlBTEh2TlJuZmY0?oc=5"
   }
  ],
  "journal": [],
@@ -1092,6 +1092,7 @@
   "23248f44fafa": 1797323718.919984,
   "23aa6fce0134": 1797353950.365093,
   "23bc4b08a459": 1797272466.321692,
+  "2405b139baa0": 1797423627.497683,
   "240ede304d6d": 1797362648.233133,
   "2496d3718398": 1797241911.885164,
   "253d36866966": 1797346541.752583,
@@ -1285,6 +1286,7 @@
   "7ff11ca4a298": 1797358784.112149,
   "805157c8c34c": 1797360429.204701,
   "80ac55538e09": 1797344231.284145,
+  "80d68b23cea0": 1797423627.497683,
   "80e145a8a57c": 1797236543.491375,
   "82f290165fcb": 1797362648.233133,
   "8309f79dddf8": 1797331115.491095,
@@ -1303,6 +1305,8 @@
   "89a196171ca6": 1797268490.150882,
   "89f6a27f8f78": 1797342388.184733,
   "8b35e162961e": 1797363028.14763,
+  "8d2280db6f02": 1797423627.497683,
+  "8dadd7f9ff49": 1797423627.497683,
   "8dec9f6ab037": 1797413353.51002,
   "8e06f56907eb": 1797254270.844932,
   "8e4abdf8426a": 1797265138.193831,
@@ -2839,6 +2843,21 @@
     "orders",
     "rival",
     "whatsapp"
+   ]
+  },
+  "2405b139baa0": {
+   "t": 1797423627.497683,
+   "tk": null,
+   "w": [
+    "acquisition",
+    "first",
+    "gate",
+    "model",
+    "quantum",
+    "sells",
+    "since",
+    "system",
+    "wave"
    ]
   },
   "240ede304d6d": {
@@ -6040,6 +6059,22 @@
     "year"
    ]
   },
+  "80d68b23cea0": {
+   "t": 1797423627.497683,
+   "tk": null,
+   "w": [
+    "50",
+    "deepen",
+    "fresh",
+    "high",
+    "huang",
+    "jensen",
+    "nvidia",
+    "plunges",
+    "revelations",
+    "scrutiny"
+   ]
+  },
   "80e145a8a57c": {
    "t": 1797236543.491375,
    "tk": "NVDA",
@@ -6337,6 +6372,36 @@
     "target",
     "top",
     "wall"
+   ]
+  },
+  "8d2280db6f02": {
+   "t": 1797423627.497683,
+   "tk": "NVDA",
+   "w": [
+    "acquisition",
+    "antitrust",
+    "court",
+    "favour",
+    "general",
+    "nvidia",
+    "review",
+    "rules",
+    "run"
+   ]
+  },
+  "8dadd7f9ff49": {
+   "t": 1797423627.497683,
+   "tk": null,
+   "w": [
+    "gmp",
+    "grey",
+    "ipo",
+    "market",
+    "meta",
+    "premium",
+    "tech",
+    "today",
+    "ventures"
    ]
   },
   "8dec9f6ab037": {
