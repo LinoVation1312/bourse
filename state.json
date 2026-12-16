@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Invezz",
-   "t": 1797427412.79746,
-   "title": "Why is Praxis stock crashing 17% in premarket trading today?",
-   "ts": 1797424813.0,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS0RDUzdkay1Pb0p4Um04YWp2ajljZGIydExKSWRvdlI0S2FoT0EzSlB0YzlDR0RDRDF6RjlaWm15a2xKWElDZkNRWnZXY0ViaGpucTJ2SXNRUmlXTFViQ2tHdVVVaXh0bDdaUnN0ZmRJY2lYTWJPNXI3Ql9iVndrX0JGQzVPQmRH?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "Yahoo Finance",
    "t": 1797427781.918091,
@@ -979,6 +970,15 @@
    "title": "OpenAI seeing resistance from banks for expanded credit ahead of IPO - Reuters",
    "ts": 1797438425.0,
    "url": "https://seekingalpha.com/news/4683427-openai-seeing-resistance-from-banks-for-expanded-credit-ahea-of-ipo-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "The New York Times",
+   "t": 1797439010.779327,
+   "title": "New York’s Attorney General Opens Investigation Into Nvidia",
+   "ts": 1797434350.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUTJGZHR6MXUyS1hINEo1b0ZwREpmSncybldKbjB1LTczMm9iSElaOTB5cVo0SXRhTTFsTEVWczBoNnVQeGFza0xLNDAtdlVsanczUXN0a0M5QzVUQWVHSUx0ZjVGUFVlMzJGTGdOaEJHY3ZwR1BiaWQzdGhNUXhrbWNTdlVrdS16d3NIblNRMGxUblZpaGpDelBZdTJGaTVDbnJQOA?oc=5"
   }
  ],
  "journal": [],
@@ -1058,6 +1058,7 @@
   "0f35bfe16f1e": 1797316008.460261,
   "0ff74bb1679a": 1797283184.295357,
   "10958d514d83": 1797350204.562104,
+  "10e361b6332f": 1797439010.779327,
   "1137579cf7cb": 1797252022.212932,
   "116a51afed7b": 1797316008.460261,
   "11b66cd39218": 1797340542.105903,
@@ -2428,6 +2429,18 @@
     "seen",
     "stress",
     "zcg"
+   ]
+  },
+  "10e361b6332f": {
+   "t": 1797439010.779327,
+   "tk": null,
+   "w": [
+    "attorney",
+    "general",
+    "investigation",
+    "nvidia",
+    "opens",
+    "york"
    ]
   },
   "1137579cf7cb": {
