@@ -262,51 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Bloomberg",
-   "t": 1797414994.512883,
-   "title": "BYD Warns of Hit From Higher UK Tariffs on Chinese EVs",
-   "ts": 1797414460.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/byd-warns-of-hit-from-higher-uk-tariffs-on-chinese-evs"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "24/7 Wall St.",
-   "t": 1797416186.240937,
-   "title": "Carl Icahn Lost About $9 Billion Before Admitting 'Don't Fight the Fed.' The Fed Is Raising Rates Again. Here's the Rule for a 68-Year-Old With $1 Million",
-   "ts": 1797415920.0,
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNeHc5UmlHNG9CR2RVZlJabVUwM1B3ZVd6Nnl3QTUwSUNtRWpiN3pHWFZUaUpiUnd1b0hpaXFCZGNJcXBuZXc4cElYWl93eVNGQlhXVUxOaGtfZHlqT28yejl5QUtQTmMzQzF4ZVdYd2xyeUpuUXBMQ1dMWlV5Wjl1ZmM3Rnk1WDNYcnU2Q0VCX0U0UXhaT3ExSDRvMWo5T3hlbnJaNXFaeWNnSXE5QTlaSFhiSjRVZkhZVHNqZDZBSmRSU0h5V0dvcHlnbW1laXJBTTR3UFpQdEpvS3AwLUg4WXpJcTlQVV9yZXcwdkZEaG5WZHlOZU1VUXlkVzlMYWUxSWZRdHZhblZUU0RIeDdFYmozeXEzOXRFSlE?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "www.marketscreener.com",
-   "t": 1797416186.240937,
-   "title": "Milan Stock Exchange, Cucinelli halted in volatility auction after 6.8% drop",
-   "ts": 1797413989.0,
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSGotSGl3ZEFVVXlpbGQ0ODJLUHFVci1MVFNBU1prSzlXcHVCVGJ5QWJ6Um5KS01udlJnRDVndFJFQTlISHJ0TnBEc2habnYtMmNTYkZJSWY3WmhkMVJxeXdDYW1yVlBhWUVvWW1sYmtjMXlYaEVROHBNR085Zmt4RUR5TGZEMDVBY2c3OVp1LUxtQjNQNEJIVHVXYUVObmtjV2xGVHdOblc0QnZ6TDlrdlJJQ0tuXzY0a3JtMFlWQ3drRmZubUE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797416186.240937,
-   "title": "Tesla Chair’s TSLA Stake Hits $49M With Zero Shares Sold — Morningstar Sees 30% Upside After EU FSD Win",
-   "ts": 1797413839.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbVZPM2sxa2Vna0Q4RGppWVZvUklBX0wyV2lDcmtxNmlNMngtYk04TklZT2lhWVctVUlacVVoZEZVTVFIS2Q0YWlGRlZaQnhXNjB5NGJha1oxOWhBM0ZNWFRoVHRIWGNrZDJmYVFPd1VWQ05OT2NzaXdkQ0ZMN1NkS3lRVWtGc1lUUXZIdGxRS0p1N3ZFRzJ3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Demócrata",
-   "t": 1797416614.950006,
-   "title": "Nvidia loses almost 3 trillion dollars on the stock market since its October high",
-   "ts": 1797415601.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUzVOTWk0UEh4cTBkcFR4c09ibDZSN21LbVNNVU1FNUZjRG8xYmhERXZkTkZzQ0JacTFfYzFOUktQOVJRTGNzaDVNUGpXQ0FQZHYxcXBmZVZQaEl5eExpaXpYVExRU3U4cmJPNXFkNXpVU0o4d1h4NXJ5cGh3LWVWR01NOWJYc1hMYmNjRm5wOVg0R0g4WGc4MHNiOVJEbUdHWGJOM0lZbWZLRkxzeEVGamUyUHNXUmFQT3fSAb8BQVVfeXFMTmhraEtzNUhILTdhUTI1Y3lYWWtqUUt4czdwMzJlTUtlYW9sZjZlaXdrS05aQ1dQeXVYbUk1aVFzZ0ZlNkxCbnlmTXNzdnRJS2FFNU9iMHgtdWRrc2V5aVIwREE3TWV0QWFYb1FzNUEyN3VqY3gtelBhczJaeUNnZFhWcTFlMkxfLWpEU2luREtRcmgwbFdHdlhqdk5PcUdjUHpCYzRlaDh5Q3lURnNnUnJsNHc0SUJORnIwZTRfdDA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "香港電台新聞網",
    "t": 1797416614.950006,
@@ -979,6 +934,51 @@
    "title": "Micron, Apple Strike $8.5B US-Made Memory Deal, With Production Set For 2028 — MU Stock Surges",
    "ts": 1797432944.0,
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc3hxM2Q5bS01cGRyOF82VGNqZXR2eFpZcU5ic1E0RUlkYW1ibHVMYk1jRS1SVkEyX2l0TTN0Q3ZzVmRvRUdfSXhMLWlwOGd3RjFMRGlwVVdUdFBNbGl2N21tT1kzS2ZwS3RSN2R3dXp0bHJCMlZPbVQ4STV6MWd4M0toNGlaQTNJR0hUX1dkZ053NXc?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797434557.365696,
+   "title": "Seagate Soars 8% as AI Chip Stocks Rebound Ahead of Micron Earnings",
+   "ts": 1797433125.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObzBFS1FlNmU0bXVQS3hDSk5xX2NDVkFMWkd5MG1pa2t3ZnVuM01ZdE9mRVdkTk1mRHloMXEzUGpzOGN3NU5OdkxxaVRuNmZsaERIZzVqQTNvSVlGcXVZaXoxRFBBMVpKWXhGR1lnS04xNVdiMUdfeWNWc3pMdkhpWHlQcmxEUXZWMEt6RHgzS3JTZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797434557.365696,
+   "title": "SEALSQ Sinks 23% on $150 Million Registered Direct Offering After 18% Rally",
+   "ts": 1797432294.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaDVXal9WeEctbWt3WUxZTWswVlkzNjdmSXFJRjI2THBxRnJJMExUekFUTlpmXzFvT3JvcEg3UzJSa1VsQkxsOTN4VVV1ZzdlSFlEaEo5V1FQbWZEa21xWkdkMjZYWFhZUlpMSXhlZUk3VllnSnVXei1NcHJWSE4wY3dpTng2VGlPS24tWl9tMlJES3hKSzFN?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Washington Post",
+   "t": 1797434557.365696,
+   "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
+   "ts": 1797428231.0,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWnNoVnlTQ3ZMU1VNTV9aQXBreG9NRVdSNlhMd1hWOFowaDZKUXdWM3BjX09NSEZSMlg2ZEtqUW9WODExYW1nbjEzQUVMcEw5MF9CN0N0QV9jTlhkb1BjbGNYamlLOVpzN1p6X2lYTUtlODVBaDJsTGxWOGdkaWt6NkRwb2pIcGN3cDhTajdxcVZNQm81bUlGSTVHQXlPb2dadXpMcFFsb3AxU2duVko3cHBnZGZvZzVKZG1QWDl3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797434557.365696,
+   "title": "Senator Warren: Lutnick to be asked about China getting Nvidia chips $NVDA|FJ",
+   "ts": 1797434457.0,
+   "url": "https://t.me/FinancialJuice/153947"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797434557.365696,
+   "title": "Can Alphabet Topple Apple's $5 Trillion Market Value by 2030?",
+   "ts": 1797432602.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc1laZVI5M29KY0FXVkx1Qm5FS0xSemRDZy00V1FzbWFGME9sYUFUM2RrOUZ6emNMbC1TZ1YwOVFhTnhheHVjLU1MT293ek9VdWUyay0zdFBQSEswa3Y2ZnhrOUFtREd4U1UyMzVJWFJBWFVkUG5Qa000MXg5TThQTEZKdFkwb2dXaUJHcC1zM0lsTENkamZIRm14Y295RTA?oc=5"
   }
  ],
  "journal": [],
@@ -1232,6 +1232,7 @@
   "577143d65d95": 1797254270.844932,
   "5774b0076457": 1797248354.569916,
   "58a9d62fd5fb": 1797365698.756834,
+  "58ba74bed394": 1797434557.365696,
   "591c6ecd73e4": 1797408626.014591,
   "596cd3b4d855": 1797316008.460261,
   "59ec3719a3ba": 1797432673.775268,
@@ -1252,8 +1253,10 @@
   "61197ccb66d3": 1797327275.802808,
   "6128d664e723": 1797262156.21773,
   "616666fd063f": 1797265881.224548,
+  "6204146488da": 1797434557.365696,
   "625d4879e0cb": 1797337329.37045,
   "62b1ca0318f0": 1797418221.778212,
+  "62b690956cbe": 1797434557.365696,
   "630c28716692": 1797268490.150882,
   "633a000fd6c9": 1797356815.360648,
   "63817f6acc73": 1797281858.328946,
@@ -1291,6 +1294,7 @@
   "6f38251aa886": 1797362115.777812,
   "6fc1ee5db888": 1797401403.621182,
   "6fe1b73a9af5": 1797409951.234985,
+  "703c0e9d93f7": 1797434557.365696,
   "705675c77474": 1797431912.788903,
   "711d606adb06": 1797358784.112149,
   "71c29ad6745a": 1797370871.892781,
@@ -1570,6 +1574,7 @@
   "e874d8190372": 1797281434.690447,
   "e8a53b7e9771": 1797414994.512883,
   "e8e63df0d056": 1797255065.701256,
+  "e98717bb25fd": 1797434557.365696,
   "e9ee519dce5d": 1797421035.894734,
   "ea227025526f": 1797401403.621182,
   "eacf5208af98": 1797286416.676483,
@@ -5206,6 +5211,22 @@
     "why"
    ]
   },
+  "58ba74bed394": {
+   "t": 1797434557.365696,
+   "tk": null,
+   "w": [
+    "150",
+    "18",
+    "23",
+    "direct",
+    "million",
+    "offering",
+    "rally",
+    "registered",
+    "sealsq",
+    "sinks"
+   ]
+  },
   "591c6ecd73e4": {
    "t": 1797408626.014591,
    "tk": "NVDA",
@@ -5538,6 +5559,20 @@
     "trump"
    ]
   },
+  "6204146488da": {
+   "t": 1797434557.365696,
+   "tk": null,
+   "w": [
+    "8",
+    "ahead",
+    "chip",
+    "earnings",
+    "micron",
+    "rebound",
+    "seagate",
+    "soars"
+   ]
+  },
   "625d4879e0cb": {
    "t": 1797337329.37045,
    "tk": null,
@@ -5570,6 +5605,21 @@
     "wall",
     "weighs",
     "year"
+   ]
+  },
+  "62b690956cbe": {
+   "t": 1797434557.365696,
+   "tk": null,
+   "w": [
+    "2030",
+    "5",
+    "alphabet",
+    "apple",
+    "can",
+    "market",
+    "topple",
+    "trillion",
+    "value"
    ]
   },
   "630c28716692": {
@@ -6158,6 +6208,23 @@
     "key",
     "rate",
     "slip"
+   ]
+  },
+  "703c0e9d93f7": {
+   "t": 1797434557.365696,
+   "tk": null,
+   "w": [
+    "air",
+    "banned",
+    "base",
+    "china",
+    "chips",
+    "military",
+    "nvidia",
+    "records",
+    "shadowy",
+    "show",
+    "sought"
    ]
   },
   "705675c77474": {
@@ -10260,6 +10327,22 @@
     "there",
     "today",
     "where"
+   ]
+  },
+  "e98717bb25fd": {
+   "t": 1797434557.365696,
+   "tk": null,
+   "w": [
+    "about",
+    "asked",
+    "china",
+    "chips",
+    "getting",
+    "lutnick",
+    "nvda",
+    "nvidia",
+    "senator",
+    "warren"
    ]
   },
   "e9ee519dce5d": {
