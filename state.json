@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797430064.81327,
-   "title": "Bel Fuse Completes Acquisition of Remaining 20% Stake in Enercon",
-   "ts": 1797429000.0,
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZzctRHJZR3U3NmVONm9tc2YtZEtacHlhWGlTcmp3N18wYlB0aThBWG40cUw5OFgyV254X3E1RTdNNXM4QUl1a19FZDBjSGh2S1owOE9ZeDVjdmZIZEdYdGg2NkVCNjQwRUdyT2VsSXpaWWFnRWpmY3kwMTg3ZUxrUXl6TWVhU1VvektZek1PVS1keHZtRjFadl9LWFA4eTNISll4VndSMlo?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
@@ -979,6 +970,15 @@
    "title": "Lutnick's Senate testimony to reportedly focus on his AI oversight, Nvidia chip controls (OPENAI)",
    "ts": 1797439918.0,
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX2trTDNWMVJGMFNXWkloWF9SYTdscHVSTFhwVG9hQXZNZ3BXNS1fcTVRSFA0SHo1VHczMzRNaFpYRnphWkFNd1ZRdUNRUXRMVG1yYzdGYkdMLWNOTkFKTzRhZE9SYnRaSEI0clE1aldUaGxjU0JESUU4elpDTEVNWEhuUDFIRHlMVGpkSC1WQjRKWnhzLTJtQlJhc2hVMEZtLWtoVzhUc2NaZUpxUURxUVlxLU1tN3JlNkNVV241am0yQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797441193.640012,
+   "title": "Nvidia Stocks Rise 1.68% After Beijing Says Trump Is Willing to Export More Chips",
+   "ts": 1797440426.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNmVhMTNCcFZLTUo0Y1NUOVdacFVUbWdFc1F2Mkw4RE5SZWltXzA5N2tKVTF6SlZJSU9xbnFtbWxxakkwV016UHRtMFNNS1BfR0k0SmhIbWIyNnMxSlh6UVNlMmVKUU13LWotRl9vU3ZVOFI2cmNROHRKVUtVd2lIRlVoVU45dU5xWjBYcDJfcUJHQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1050,6 +1050,7 @@
   "0b850aaaa75c": 1797235135.102801,
   "0bee0614752e": 1797265881.224548,
   "0c5406b5b9ea": 1797371708.297382,
+  "0d0766d6b7d3": 1797441193.640012,
   "0d48d432a2e8": 1797344995.444314,
   "0d84a8878812": 1797272466.321692,
   "0d968569b348": 1797284296.441264,
@@ -1450,6 +1451,7 @@
   "a70aa029dda8": 1797436707.015211,
   "a81657e46da4": 1797349300.172591,
   "a872726b16c7": 1797272466.321692,
+  "a8b8f9581b50": 1797441193.640012,
   "a98ce69154fb": 1797436707.015211,
   "a9ead301fe92": 1797350983.693657,
   "aac9bfa6f91b": 1797359715.377354,
@@ -8598,6 +8600,22 @@
     "stake",
     "target",
     "upside"
+   ]
+  },
+  "a8b8f9581b50": {
+   "t": 1797441193.640012,
+   "tk": null,
+   "w": [
+    "1",
+    "68",
+    "beijing",
+    "chips",
+    "export",
+    "more",
+    "nvidia",
+    "rise",
+    "trump",
+    "willing"
    ]
   },
   "a98ce69154fb": {
