@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Quartz",
-   "t": 1797362648.233133,
-   "title": "Oracle stock jumps 10% after earnings as analysts gain confidence on AI data centers",
-   "ts": 1797362526.0,
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96bDBXeEdxODdPMnU1bUItZVdidlM1bzdYTHZfeDJjWXdqZHJjejAwaVF2cTFrZ1dYOUtCVFBPcFk2a3BWb29BQ1k4VTBlOFJUZFJETktHaHBDVkkzX3RRWVIzVnBPaXFPXy1aWURaNklSbWFTckVSRzRtMm4zS1U?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "TradingView",
    "t": 1797363028.14763,
    "title": "JPMorgan Sets Wall Street’s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List",
@@ -979,6 +970,15 @@
    "title": "TotalEnergies (ENXTPA:TTE) Stock Still Looks Cheap Despite Its 120% Run",
    "ts": 1797412182.0,
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX1ZkTXV2QjdhaHVRNENQMmp4d2gxTlRBSFl2Zl9lNUFLeG94a0NKMW54UlRNd0lWcHFieDJ5RHFTaVI0WlpOTTMwUld1cGdiOGwtX0pvXzhqYUpfVHBqRFpMX0JWR0Rmd1NaeHZscXBZR1BySkZYakVyWHlCZG5JUUVoWC1hdjdpWE9HNHJRWlYyYjczZmpRVUljT29IbjNGb0RR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Bloomberg",
+   "t": 1797414994.512883,
+   "title": "BYD Warns of Hit From Higher UK Tariffs on Chinese EVs",
+   "ts": 1797414460.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/byd-warns-of-hit-from-higher-uk-tariffs-on-chinese-evs"
   }
  ],
  "journal": [],
@@ -1480,6 +1480,7 @@
   "e839ae4cceaf": 1797366428.26299,
   "e867c873fe27": 1797263709.294262,
   "e874d8190372": 1797281434.690447,
+  "e8a53b7e9771": 1797414994.512883,
   "e8e63df0d056": 1797255065.701256,
   "ea227025526f": 1797401403.621182,
   "eacf5208af98": 1797286416.676483,
@@ -8858,6 +8859,19 @@
     "spoke",
     "trump",
     "yesterday"
+   ]
+  },
+  "e8a53b7e9771": {
+   "t": 1797414994.512883,
+   "tk": null,
+   "w": [
+    "byd",
+    "chinese",
+    "evs",
+    "higher",
+    "hit",
+    "tariffs",
+    "warns"
    ]
   },
   "e8e63df0d056": {
