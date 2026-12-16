@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "Yahoo Finance",
-   "t": 1797427781.918091,
-   "title": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
-   "ts": 1797426145.0,
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUUZJa3VOdV9OSllNRkVnUTg1ZThPTS1ieFdlSGYwSVVvMDl6QVh5dmtXR3ZIM3IyY0hUNTNOSXc3V1FGR3ozSDBNRTFBQVJ5TE5RclNoQ0dsZzdJRlE2cHVqMWFxZmFrel9Hb29RR1U5Y0tNRUlYV0NRRFdwOGdGQXF1bGg5NGtIS055aVhmSWxkOXBVa2FPYXNMa2VMQlFNb2tlQVhEWnlRM0JFQ29WV1N3eEZfdm95MzlJckQ4Vy11TExMbGR0bzVtWjlwNEJrQzRCTGRiSXB4c3JF?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Yahoo Finance",
    "t": 1797427781.918091,
@@ -979,6 +970,15 @@
    "title": "New York’s Attorney General Opens Investigation Into Nvidia",
    "ts": 1797434350.0,
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUTJGZHR6MXUyS1hINEo1b0ZwREpmSncybldKbjB1LTczMm9iSElaOTB5cVo0SXRhTTFsTEVWczBoNnVQeGFza0xLNDAtdlVsanczUXN0a0M5QzVUQWVHSUx0ZjVGUFVlMzJGTGdOaEJHY3ZwR1BiaWQzdGhNUXhrbWNTdlVrdS16d3NIblNRMGxUblZpaGpDelBZdTJGaTVDbnJQOA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797439389.935439,
+   "title": "Goldman Sachs, Apollo mull $17B chip debt deal for Anthropic - report",
+   "ts": 1797439068.0,
+   "url": "https://seekingalpha.com/news/4683447-goldman-sachs-apollo-mull-17b-chip-debt-deal-for-anthropic-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1272,6 +1272,7 @@
   "62b690956cbe": 1797434557.365696,
   "630c28716692": 1797268490.150882,
   "633a000fd6c9": 1797356815.360648,
+  "63491f781522": 1797439389.935439,
   "63817f6acc73": 1797281858.328946,
   "63c45d599057": 1797239443.561615,
   "63e0c30f290e": 1797370383.133935,
@@ -5867,6 +5868,21 @@
     "oracle",
     "rises",
     "trade"
+   ]
+  },
+  "63491f781522": {
+   "t": 1797439389.935439,
+   "tk": null,
+   "w": [
+    "17b",
+    "anthropic",
+    "apollo",
+    "chip",
+    "deal",
+    "debt",
+    "goldman",
+    "mull",
+    "sachs"
    ]
   },
   "63817f6acc73": {
