@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "qz.com",
-   "t": 1797364018.483273,
-   "title": "Oracle stock rises 10% after revenue forecast, U.S. stocks mixed",
-   "ts": 1797362020.0,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdWtCYlM5b0pTbjgtNzNWUzJreHdWSXl6b1BDeFFwNzNsT01vZTBFMDN4aldISDJsQjNkekFPTUk2emFQdXlUdnJqSXFoUmFUcGNFVlE4azk3cFJJczVDSUZYZ2lJWUxjZURxRlRENnMydGltYzNiRmxQS1NpdUxHSkQyWjYyV0ZfOVA0YzAzU0kzY2dZMHpKMnM4bkk2Tm5PazRCaVJ2cmllbVJZY2NyWU5yelRsMWc3T0t6YTFlb1FXVVVvcFhCUWlaYTBqOHc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797364401.516092,
-   "title": "Nvidia Dips Below $120 as Polymarket’s ‘AI Bubble Burst’ Odds Hit 86%",
-   "ts": 1797363007.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbDQxaVZGMnA5Q1dnUktlc1l2TVFOeFdxaXZwV2Y0NGE4dk9Ec0ViU0s2T0RCbW95SUpfNnpZaGtZQjBkSWVQd1VpUnR0OGNzMnA5UnlhQ3ZiTjlQb2dBTWV3c3BSQUZsMTdwbTZjZmw0VjJVaTZYVnZNVHRpUHhfNXd1Nm5IUkN0WFBmQXZlTi1sb3RuSnJPRG9qTzJ3dw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "CNBC",
    "t": 1797364401.516092,
@@ -979,6 +961,24 @@
    "title": "Tesla Chair’s TSLA Stake Hits $49M With Zero Shares Sold — Morningstar Sees 30% Upside After EU FSD Win",
    "ts": 1797413839.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbVZPM2sxa2Vna0Q4RGppWVZvUklBX0wyV2lDcmtxNmlNMngtYk04TklZT2lhWVctVUlacVVoZEZVTVFIS2Q0YWlGRlZaQnhXNjB5NGJha1oxOWhBM0ZNWFRoVHRIWGNrZDJmYVFPd1VWQ05OT2NzaXdkQ0ZMN1NkS3lRVWtGc1lUUXZIdGxRS0p1N3ZFRzJ3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Demócrata",
+   "t": 1797416614.950006,
+   "title": "Nvidia loses almost 3 trillion dollars on the stock market since its October high",
+   "ts": 1797415601.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUzVOTWk0UEh4cTBkcFR4c09ibDZSN21LbVNNVU1FNUZjRG8xYmhERXZkTkZzQ0JacTFfYzFOUktQOVJRTGNzaDVNUGpXQ0FQZHYxcXBmZVZQaEl5eExpaXpYVExRU3U4cmJPNXFkNXpVU0o4d1h4NXJ5cGh3LWVWR01NOWJYc1hMYmNjRm5wOVg0R0g4WGc4MHNiOVJEbUdHWGJOM0lZbWZLRkxzeEVGamUyUHNXUmFQT3fSAb8BQVVfeXFMTmhraEtzNUhILTdhUTI1Y3lYWWtqUUt4czdwMzJlTUtlYW9sZjZlaXdrS05aQ1dQeXVYbUk1aVFzZ0ZlNkxCbnlmTXNzdnRJS2FFNU9iMHgtdWRrc2V5aVIwREE3TWV0QWFYb1FzNUEyN3VqY3gtelBhczJaeUNnZFhWcTFlMkxfLWpEU2luREtRcmgwbFdHdlhqdk5PcUdjUHpCYzRlaDh5Q3lURnNnUnJsNHc0SUJORnIwZTRfdDA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "香港電台新聞網",
+   "t": 1797416614.950006,
+   "title": "Trump-Xi meeting, rate hikes weigh on markets",
+   "ts": 1797413160.0,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcFJmRUdxT0w4WVVoLU5iRjRUN0NJTTFVLVhNVlhiZlNoWFF0SXFYem9LdE5PRW84SnhUdXpIdzQ0cHJSRzd4U2hKd0h2czVOR3VOMGwxNGx3MmRVQ0hfWjVFa0loOUc4Sk1wa1VwTzBVTXZWd3JJTW9laVpWMUk3ZUhBZjdwbFE?oc=5"
   }
  ],
  "journal": [],
@@ -1112,6 +1112,7 @@
   "2f15f664542f": 1797248763.363413,
   "2f921dcc1604": 1797357612.096725,
   "312a8892729d": 1797342388.184733,
+  "3159fda70c61": 1797416614.950006,
   "31bef6b3c7fd": 1797262818.742231,
   "31d97bedb0e6": 1797241343.508171,
   "31e3b081d2ab": 1797276302.017972,
@@ -1148,6 +1149,7 @@
   "3f28b16c3cd5": 1797324932.404934,
   "3f2e79a9c0d0": 1797360959.83045,
   "3f9dd554ecf9": 1797228455.460941,
+  "409bdd6a3312": 1797416614.950006,
   "40f6d4edcd05": 1797258936.832249,
   "4145b62b6a9d": 1797404903.112835,
   "428e94f0234d": 1797228455.460941,
@@ -1300,6 +1302,7 @@
   "8ead8fd37305": 1797413353.51002,
   "8eb731c9b0fe": 1797357221.541666,
   "8efac45600de": 1797259527.598116,
+  "8f481792199c": 1797416614.950006,
   "8f48589958a2": 1797355397.791778,
   "8fbcb7fb509c": 1797274010.689325,
   "904712c6d87a": 1797365698.756834,
@@ -3149,6 +3152,22 @@
     "thinking"
    ]
   },
+  "3159fda70c61": {
+   "t": 1797416614.950006,
+   "tk": null,
+   "w": [
+    "3",
+    "almost",
+    "dollars",
+    "high",
+    "loses",
+    "market",
+    "nvidia",
+    "october",
+    "since",
+    "trillion"
+   ]
+  },
   "31bef6b3c7fd": {
    "t": 1797262818.742231,
    "tk": null,
@@ -3721,6 +3740,18 @@
     "rate",
     "reuters",
     "slips"
+   ]
+  },
+  "409bdd6a3312": {
+   "t": 1797416614.950006,
+   "tk": null,
+   "w": [
+    "hikes",
+    "markets",
+    "meeting",
+    "rate",
+    "trump",
+    "weigh"
    ]
   },
   "40f6d4edcd05": {
@@ -6277,6 +6308,23 @@
     "what",
     "why",
     "year"
+   ]
+  },
+  "8f481792199c": {
+   "t": 1797416614.950006,
+   "tk": "NVDA",
+   "w": [
+    "business",
+    "chatter",
+    "dealings",
+    "faces",
+    "huang",
+    "market",
+    "megaspeed",
+    "nvidia",
+    "probe",
+    "relationships",
+    "york"
    ]
   },
   "8f48589958a2": {
