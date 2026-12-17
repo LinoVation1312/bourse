@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797454610.79348,
-   "title": "Ultra Clean Holdings advances 12% amid broad rally in chip-related stocks (UCTT)",
-   "ts": 1797454124.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdUxSamMxTU9HcW5IMVk4NXQ4LUQxV2FRS3l0b3Axd0hLcWJoN2x0bmxJWWJyMFNWMnVPUG1MSC16bFZSOXdoclpuRkMwQWxESFpPYzJyM21fcVFSWEJmTC1XMXEzdEQtczFseDVmb1lHaWZ6UWxNVHRkcUpvSWZ3TGtiME0zUWNJdHNnLUdCVjlodjYwVjFNNUtlaElRdFR6ZkhvZXVHMklzcGVyMjk4ZzgzUTVYby1lWGc?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 6,
    "src": "Nasdaq",
@@ -979,6 +970,15 @@
    "title": "Micron Q1 Earnings: AI Memory Fears vs. $35 Billion Buyback",
    "ts": 1797506100.0,
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM1RrRWZlaThLQ0w4RTJFWWF6NWh0aEV6VEkyR3JuOTcyZlNXUzd2Vnd5dFpKMFU1WWJvV3JyZnY2TUluRl9mWWp6dzNmUktraU5RZlhxVnVLNkFLSEVuY1RkWmFvd1hlWnZtekU3OEhjVkhNdWNSSTJxRERid0EtR0dtRVM3cDA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797506847.166112,
+   "title": "Wells Fargo cuts NVIDIA target price to $200 from $250.|FJ",
+   "ts": 1797506505.0,
+   "url": "https://t.me/FinancialJuice/154146"
   }
  ],
  "journal": [],
@@ -1115,6 +1115,7 @@
   "1d0302a6ec4d": 1797356387.851671,
   "1d0dd36e0266": 1797496167.20799,
   "1d39a188c6ea": 1797324932.404934,
+  "1df9a84e9781": 1797506847.166112,
   "1e2732663c2a": 1797326497.789983,
   "1e6f7c7ed1d1": 1797284296.441264,
   "1e96e83baf96": 1797230444.696553,
@@ -1253,6 +1254,7 @@
   "46d8600b160f": 1797401403.621182,
   "474c410c5002": 1797440223.162726,
   "47675dc67780": 1797401403.621182,
+  "478459b7a93a": 1797506847.166112,
   "47a3f5f723c6": 1797356815.360648,
   "47a7e7ec5dd5": 1797278071.886498,
   "47aec626944e": 1797369879.404192,
@@ -5519,6 +5521,20 @@
     "two",
     "value",
     "verification"
+   ]
+  },
+  "478459b7a93a": {
+   "t": 1797506847.166112,
+   "tk": null,
+   "w": [
+    "200",
+    "250",
+    "cuts",
+    "fargo",
+    "nvidia",
+    "price",
+    "target",
+    "wells"
    ]
   },
   "47a3f5f723c6": {
