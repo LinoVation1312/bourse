@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Crain's Chicago Business",
-   "t": 1797528830.471398,
-   "title": "Chicago Fed’s Goolsbee says interest rate path depends on disinflation pace",
-   "ts": 1797527486.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdDkzbllmbjRxZm5TR0pFX2dGYnpIdVBFMTBHNUVpQ0I0bVV2ZW94ZUZHWWJiOUQ0WmNpend3dE9kak9DN1duSUFEYU9QdlhCT2Z3dXlRZU5uaE5LX29oY255OUliTXh0U3V3Z1F2YUhSM0tSRzlCQWdmTzlUS1o2TTd6a2g3QXJkeDk0UFZxSTlONTNvZHJQTUZGZw?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 8,
-   "src": "Stocks Down Under",
-   "t": 1797529225.689436,
-   "title": "Why Is Nvidia Stock Rising Today? Shares Surge 10%",
-   "ts": 1797527220.0,
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WUDAxSFVyMVFzc3ZFNGJEcHBzZlIyU1gzMV9xNjhpUGFJa0dCTllkd3FXUnRnUnZjRjB4TmNTb2U4dlNETmJRdER4RkppQmQwTkFSM3FoMXEtS3M0ODV5a2Z4MTZNMG01c3dDSkptM3puT1BNcHczWnI2TQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "www.stl.news",
-   "t": 1797529225.689436,
-   "title": "Stock Market Today: Nvidia Leads Broad Rally | Dec 17",
-   "ts": 1797528743.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNGczMS1OUXRDWmNFTWMxMXhSQVh0d1RnbEJRckxVSnNXZl9xNjc3Y0hTNGxxMmVIWWgwV0kwM1hPbjNhRTRpWWVCZHJyODVHQnJFVDN5NmNRaEIzMWU3NlNTWUhXWnU5RXV5UkxMUThYeUQwTGhqWEotcWMtM0Uxag?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Reuters",
    "t": 1797529614.786186,
    "title": "Micron deepens US chipmaking push with $25 billion New York investment",
@@ -979,6 +952,33 @@
    "title": "$NKE Nike Q2 2027 Earnings EPS $0.37, saw $0.53 y/y Inventory $7.5B, est. $7.43B Gross margin 40.8%, saw 40.6% y/y|FJ",
    "ts": 1797542175.0,
    "url": "https://t.me/FinancialJuice/154469"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797543348.193902,
+   "title": "Micron Q1 revenue surges 366%, while margins strengthen",
+   "ts": 1797542791.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQktDR0ZKYnZxd29wSlMyWElfaUhJRWk3UDYtb3JrVHpVNTZnZWtZODRyVnM4Y1ZsSWhoR190YmxRRHJyM1QxaFZfaWlYdm1zZmhmUFpVMS01U2gtOHRKOEQ0dXVLUlk0UGN1blJFTUJSbm44a2xWU1l5OUhJZ18yT0ZLMXVFZlVjOVIwWHlXdThCRklYT2c?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797543348.193902,
+   "title": "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback",
+   "ts": 1797542013.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWIzdTJJOGhtUmdVYzdINnM5RkFrbTNhV0VDODRRRTZwY1ZSVUhScU1MamNTTzJ5T3pEOF9XclFTdkZMYmNHMF9FZW1pd0QxalowQmlHTXdQbmpkOWhUZndxWEpKb3JUMXNpNkRZWC1EMTJpdGFWYWtBZHBMS25KXzZzemtqOW9EQlFXbnF4dEFRMnU3bzdVcg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Stocks Down Under",
+   "t": 1797543348.193902,
+   "title": "Amazon Stock Rises as CEO Eyes $1 Trillion in AWS Revenue",
+   "ts": 1797542695.0,
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZaWxrVlE2aU5abDcwaVlVWVlrQ2ZNc3VFdFVsaEdFaV9FNVFhVFp6Q3FtV3RydWVEN0t1N1RVVmpwa0NVNFc4Mnc4d1JhYUdpQUdNYzJMUzNDUHphblFUd1hMR2V2UDVXV2w5MElELVAwTHZfS21qc0xtWnZjVTg?oc=5"
   }
  ],
  "journal": [],
@@ -1173,6 +1173,7 @@
   "1f0b915f42f4": 1797515474.867247,
   "1f24816e1a92": 1797350983.693657,
   "1f56106286e9": 1797346111.836344,
+  "1f7778b3513b": 1797543348.193902,
   "1f798d833666": 1797534997.124618,
   "1fbb3c24b68c": 1797518248.429952,
   "20b118c9ff77": 1797528388.219677,
@@ -1449,6 +1450,7 @@
   "596cd3b4d855": 1797316008.460261,
   "59b35cba0869": 1797518248.429952,
   "59b84ba4eb44": 1797517834.194193,
+  "59c322149835": 1797543348.193902,
   "59ec3719a3ba": 1797432673.775268,
   "5b082450b3d5": 1797506448.064996,
   "5b3488e80247": 1797278071.886498,
@@ -1813,6 +1815,7 @@
   "a81657e46da4": 1797349300.172591,
   "a872726b16c7": 1797272466.321692,
   "a8b8f9581b50": 1797441193.640012,
+  "a9827208c5fe": 1797543348.193902,
   "a9863f5f07be": 1797513798.984179,
   "a98ce69154fb": 1797436707.015211,
   "a9a20eca195c": 1797502611.821007,
@@ -2065,6 +2068,7 @@
   "dbe2f7ef12f7": 1797261394.742656,
   "dc3a077ff95e": 1797236543.491375,
   "dc3af97ea4e4": 1797515824.344645,
+  "dc500cd75b01": 1797543348.193902,
   "dc52f426ac8c": 1797513798.984179,
   "dc8ecbf3e17d": 1797407437.470287,
   "dcea33673720": 1797522565.891181,
@@ -2204,6 +2208,7 @@
   "f60e53a78521": 1797255065.701256,
   "f65539a485a5": 1797491255.28852,
   "f688679ea6f3": 1797428213.370813,
+  "f7099a7530f7": 1797543348.193902,
   "f716c7d84f95": 1797262156.21773,
   "f7621366d683": 1797496982.562715,
   "f7cf645f4861": 1797515824.344645,
@@ -4524,6 +4529,21 @@
     "spacex",
     "top",
     "tpg"
+   ]
+  },
+  "1f7778b3513b": {
+   "t": 1797543348.193902,
+   "tk": null,
+   "w": [
+    "36",
+    "5",
+    "billion",
+    "buyback",
+    "despite",
+    "falls",
+    "micron",
+    "quarter",
+    "record"
    ]
   },
   "1f798d833666": {
@@ -17596,6 +17616,19 @@
     "should"
    ]
   },
+  "dc500cd75b01": {
+   "t": 1797543348.193902,
+   "tk": null,
+   "w": [
+    "366",
+    "margins",
+    "micron",
+    "revenue",
+    "strengthen",
+    "surges",
+    "while"
+   ]
+  },
   "dc52f426ac8c": {
    "t": 1797513798.984179,
    "tk": null,
@@ -19551,6 +19584,20 @@
     "now",
     "stone",
     "year"
+   ]
+  },
+  "f7099a7530f7": {
+   "t": 1797543348.193902,
+   "tk": null,
+   "w": [
+    "1",
+    "amazon",
+    "aws",
+    "ceo",
+    "eyes",
+    "revenue",
+    "rises",
+    "trillion"
    ]
   },
   "f7621366d683": {
