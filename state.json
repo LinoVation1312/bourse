@@ -262,60 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797517834.194193,
-   "title": "ECB's President Lagarde: Cutoff date for projections was November 2027|FJ",
-   "ts": 1797517620.0,
-   "url": "https://t.me/FinancialJuice/154284"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797517834.194193,
-   "title": "US Senator Scott: Will ask Commerce's Kessler, Nvidia's Teter to come before committee $NVDA|FJ",
-   "ts": 1797517556.0,
-   "url": "https://t.me/FinancialJuice/154283"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797517834.194193,
-   "title": "ECB's President Lagarde: Economic growth may well be close to potential|FJ",
-   "ts": 1797517495.0,
-   "url": "https://t.me/FinancialJuice/154280"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797517834.194193,
-   "title": "US Commerce Secretary Lutnick: Grew export enforcement staffing by 50%|FJ",
-   "ts": 1797517470.0,
-   "url": "https://t.me/FinancialJuice/154278"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797517834.194193,
-   "title": "Why Costco Stock Beat McDonald's, 289% To 69%",
-   "ts": 1797515823.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV2dWcktrbkkyOWprbTc1d2ZoeW1SMWJja0tCNUw4ZlVWWHlDVE9mNjlianQ0dk5XeHA5SThTWVRucFEzMndBZWVZREhVX1VBbEVGclNOLVk4S2pDclVZSkVYV2M1OWwwSjh5Vy0yTnI3SDlBemtiVEF4cHNDeVJHNHdBN0ZtcEMtRXVLRkhNZG1pNDlwQVluNkdFUGo?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1797517834.194193,
-   "title": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets",
-   "ts": 1797512886.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQXZGM0doT3hEc1JNSWIzTGxmNFlxUkV4Ty0tSjB1WVZtbXE1U0JrTlV3X1hDNXY4bGlYYVFXSzVKWWRMN1VyaEJGVEhSTWFEWmM0TmE2NkZGRHdlaWVrVU9idmlfeURwYzBxQmpFQm1BVDlTNmJGODQxYUlDVGRPeTdSVlpzM0g0Z2gwRWFyNEphX0tCaHhEcE1md3UxcUhaZ1NhakNPLWZabGI3MmFQTFlXRVc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "financialjuice (Telegram)",
    "t": 1797518248.429952,
@@ -979,6 +925,60 @@
    "title": "Infleqtion advances 8% alongside broad market rally (INFQ)",
    "ts": 1797522951.0,
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzlYekszRVdmLXF2Q3NxZUp0NjJkNmlTUTV0MHlEdnJGTVdqMDZEa2lmeDl4cnNhWHNPQTRxX1hjYmlheDhTVjAxdDdBZTRsREpPSzBNOHgxakpkWjRkZjM0S2oyS21MdmtIcFdwekFoR3pPenpUbDdza081c2NpU2gyd0ZDNnNrYm91UzVSYkVMZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797524129.424028,
+   "title": "Bitmine Immersion Technologies climbs 11% as crypto-linked stocks rally (BMNR)",
+   "ts": 1797523833.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWFRkck81UV9vYm9ZRVZqVFJ2TWRLZ2hlRlp3T1hXXzFvenMxV2t3RlBUR0JJbjFUbnFiczNrcDl0NUllVFJYWVgzS1ROcVNDbGVRUEtaeDQ0QUZaS3YzSmhybEpfU2xTbE5fU0RpeVd2S3pxc1pMdmpJb1dyWU8ybDJZVEhHcExpZTFEUTMwOGVmMDgwcUs3RHNJaktEcmtqRDh2eUd6ZE9nWEUwZEI4RWFYN0VYUjQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797524129.424028,
+   "title": "Magic Empire Global tumbles 16% as 100-for-1 share consolidation takes effect (MEGL)",
+   "ts": 1797523410.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLURPdWtSM2VqcFk2dE5tY05QQVVQSzcyOFJDUEdaZkp1WV9OSTM1Yzk2aE9HR21kUVhORkpzc0pHQVYtb0QzUmhVcU44WTRYX3ZnaEFfQXRUbmlkQ1dtRG1KRkFUZFdHbzMwQXVsSlNQaUhqSEtaVDUyX0FzZUgtVU5vdnIwYjVrdTNJZ3ZpRkVTZjNkOFRzSHlPQ1hLUmNYNUZIcDlUZzVsZkZmUlRFRmN2WVM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797524129.424028,
+   "title": "Louisiana regulator approves Entergy's $15B plan to power Meta’s data center",
+   "ts": 1797523909.0,
+   "url": "https://seekingalpha.com/news/4683943-louisiana-regulator-approves-entergys-15b-plan-to-power-meta-s-data-center?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797524129.424028,
+   "title": "Enlight Renewable Energy climbs 8% amid agreement to acquire German developer (ENLT)",
+   "ts": 1797523907.0,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRFdIUlN4OTF5U2FBNTVFTHdpd1RIWG1reTZ1NXVnODRvZURUb21UT0xBQXpFSVdWa2RJdllmdkx3YUc5eHVhdEU1NnlQU0xHWmRxbVR1cFJORXQ3elJDb2h3YmNPeFJqVGlNa2EtTHhzT01KU09BY0VjX1N0ZzVOb040SzY1WFNkcmVEbnFzTHpUekVWT2IxbWl5c2JPZEgzdXloV0EzRURMS3dLQjg2bEhoOVNlRzVIdGt3c2w3Yw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1797524129.424028,
+   "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+   "ts": 1797523478.0,
+   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Nasdaq",
+   "t": 1797524129.424028,
+   "title": "SEALSQ’s $150 Million Stock Offering Exposes the Risks Behind Its Quantum Rally",
+   "ts": 1797523200.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbVQ1WFNlWEMyLV90ajJod0dXbjUtZUt4NV8tT0xMbktEY3RFcDgxaEtsdGtWYUVYa2twX2tzOGZmdWh3dWw0UG5RV2ZpQkJtRXBiVTgyWWpNaXF5VE5LX3lUNExhbUdGb3JaYzVHdG9SQ3EyaEk5bGZRa1pORy1nQWRBWjdVWnZENmtndmNaN1RTRXQ4WTBNMkR6MHd1NTl2V2pneXotMkg?oc=5"
   }
  ],
  "journal": [],
@@ -1076,6 +1076,7 @@
   "0bee0614752e": 1797265881.224548,
   "0c4818ba64f5": 1797509687.696927,
   "0c5406b5b9ea": 1797371708.297382,
+  "0cb99785451f": 1797524129.424028,
   "0d0766d6b7d3": 1797441193.640012,
   "0d42755a5bfa": 1797509687.696927,
   "0d48d432a2e8": 1797344995.444314,
@@ -1386,6 +1387,7 @@
   "577143d65d95": 1797254270.844932,
   "5774b0076457": 1797248354.569916,
   "57cf1ab1e3c4": 1797452194.273849,
+  "58772e64d890": 1797524129.424028,
   "5881a3bab3d7": 1797518248.429952,
   "58a9d62fd5fb": 1797365698.756834,
   "58ba74bed394": 1797434557.365696,
@@ -1691,6 +1693,7 @@
   "a2d220ca3f6a": 1797401403.621182,
   "a32545efd6ac": 1797228455.460941,
   "a34b93f3966a": 1797439824.171475,
+  "a3b8af88cb03": 1797524129.424028,
   "a3f8ba5e2e51": 1797331973.116458,
   "a49bc90df9b2": 1797401403.621182,
   "a4a8de7ab785": 1797404903.112835,
@@ -1702,6 +1705,7 @@
   "a6bc11de92d9": 1797519427.000485,
   "a6cf22c64cc3": 1797523487.585471,
   "a70aa029dda8": 1797436707.015211,
+  "a7842b7a8cc6": 1797524129.424028,
   "a81657e46da4": 1797349300.172591,
   "a872726b16c7": 1797272466.321692,
   "a8b8f9581b50": 1797441193.640012,
@@ -1852,6 +1856,7 @@
   "c97d4a5025a9": 1797438546.017283,
   "c981be565cb9": 1797510332.258902,
   "c988a37d41dc": 1797513798.984179,
+  "c98be5706def": 1797524129.424028,
   "c9a41f480791": 1797491255.28852,
   "ca02e831cf93": 1797425473.244474,
   "ca44c53a36f3": 1797346541.752583,
@@ -1859,6 +1864,7 @@
   "cbc085980b12": 1797255065.701256,
   "cbc7c79005e0": 1797496167.20799,
   "cbf7e99ccad4": 1797520003.558196,
+  "cc57974bdbbf": 1797524129.424028,
   "cd7ad43f7649": 1797520514.479544,
   "cd7fd3474031": 1797264177.984787,
   "cd9430918089": 1797372165.652484,
@@ -2065,6 +2071,7 @@
   "f86c4c1a3631": 1797401403.621182,
   "f8aff79213c0": 1797456563.328783,
   "f8b48c714727": 1797431524.807011,
+  "f8fbaa2a53d0": 1797524129.424028,
   "f910a3d90dc2": 1797283184.295357,
   "f948d40e0e4a": 1797367494.494622,
   "f951071414e9": 1797518248.429952,
@@ -2077,6 +2084,7 @@
   "fa70efbbbdb6": 1797276302.017972,
   "fb176395eb74": 1797275062.201672,
   "fb2eab717223": 1797444806.44236,
+  "fc3f3b4aebe4": 1797524129.424028,
   "fc6a938d4f3e": 1797505517.769285,
   "fc9724a573e9": 1797453851.384838,
   "fc9b31ac6c03": 1797521431.722812,
@@ -3025,6 +3033,22 @@
     "ridge",
     "shareholder",
     "two"
+   ]
+  },
+  "0cb99785451f": {
+   "t": 1797524129.424028,
+   "tk": null,
+   "w": [
+    "15b",
+    "approves",
+    "center",
+    "data",
+    "entergy",
+    "louisiana",
+    "meta",
+    "plan",
+    "power",
+    "regulator"
    ]
   },
   "0d42755a5bfa": {
@@ -7723,6 +7747,21 @@
     "week"
    ]
   },
+  "58772e64d890": {
+   "t": 1797524129.424028,
+   "tk": null,
+   "w": [
+    "11",
+    "bitmine",
+    "bmnr",
+    "climbs",
+    "crypto",
+    "immersion",
+    "linked",
+    "rally",
+    "technologies"
+   ]
+  },
   "5881a3bab3d7": {
    "t": 1797518248.429952,
    "tk": null,
@@ -12269,6 +12308,24 @@
     "vote"
    ]
   },
+  "a3b8af88cb03": {
+   "t": 1797524129.424028,
+   "tk": null,
+   "w": [
+    "1",
+    "100",
+    "16",
+    "consolidation",
+    "effect",
+    "empire",
+    "global",
+    "magic",
+    "megl",
+    "share",
+    "takes",
+    "tumbles"
+   ]
+  },
   "a3f8ba5e2e51": {
    "t": 1797331973.116458,
    "tk": null,
@@ -12381,6 +12438,22 @@
     "join",
     "physical",
     "world"
+   ]
+  },
+  "a7842b7a8cc6": {
+   "t": 1797524129.424028,
+   "tk": null,
+   "w": [
+    "3",
+    "attacks",
+    "east",
+    "escalates",
+    "iran",
+    "middle",
+    "oil",
+    "prices",
+    "surge",
+    "tankers"
    ]
   },
   "a81657e46da4": {
@@ -14413,6 +14486,21 @@
     "will"
    ]
   },
+  "c98be5706def": {
+   "t": 1797524129.424028,
+   "tk": null,
+   "w": [
+    "150",
+    "behind",
+    "exposes",
+    "million",
+    "offering",
+    "quantum",
+    "rally",
+    "risks",
+    "sealsq"
+   ]
+  },
   "c9a41f480791": {
    "t": 1797491255.28852,
    "tk": null,
@@ -14533,6 +14621,22 @@
     "there",
     "weight",
     "which"
+   ]
+  },
+  "cc57974bdbbf": {
+   "t": 1797524129.424028,
+   "tk": null,
+   "w": [
+    "8",
+    "acquire",
+    "agreement",
+    "climbs",
+    "developer",
+    "energy",
+    "enlight",
+    "enlt",
+    "german",
+    "renewable"
    ]
   },
   "cd7fd3474031": {
