@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797450258.431375,
-   "title": "Will Nvidia Be a $5 Trillion Stock Again in 2027?",
-   "ts": 1797449101.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPczZjUGRRa3R1ajNfVTVZeTFieHF2T0ZTZk1Za2dvbU5jR0lWaV80UUJKRzJlVlo1c01sM0VqSXBfS2Vxa3ZaS19BUi1KSDhGMGdjWmxSR1dzcWtQUjY3WENxZlhpZFhrV3Q3aFBHZVJYcGNpSkFPV3N0c0NMZ1pXOEJWbFZobEswdHAydWhPUXhyNTNjUXEtREF3?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Stocks rise ahead of BoE and ECB rate decisions",
    "ts": 1797499172.0,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYnp4TGdmSThSQnhCVFNkNHVlbk5JUE1YUGUzVEdzNnZBMGxuMlRlcGdFZU53MzBLS29lRnAzVWVFY1pfQ1l5MnhGbmJ5eXFPTHpEdmgwRFp3WlBfeDN3YVotTHVNdTNaYWxCeGU2djFaeVNZVHNjckdTRjNMZjZRN3hrVEptdWNMQ2hlTGtWVWEwU2NqMlZKTWZfalhSQzJ3d0E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Bloomberg.com",
+   "t": 1797499915.10279,
+   "title": "Taiwan Defies Stock Selloff With First Rate Hike Since 2024",
+   "ts": 1797498005.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkN2ZllMcXpZX0JJeEtsVGRrYlpoS0pIU0FHaXg4b1J1YmNnVWlxb0VyUG9UN0hHVU81NEYySVBxMGZvWXRiZzRzM3h0X2JvQlY5MHA3QXJSUDFoQkRtaEs4dm9QSG00Nng4N2FBUlc1VUdscm4yMGVUeEJBZjhxbUlzTEc1M2VuX0xyX0dqaVZmYkhLbjZUTThKVF8zUXdVaXZxUDJlcWRad05wXzVIMnBWdXhWUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1040,6 +1040,7 @@
   "08a273c2ebbd": 1797245926.14209,
   "08a5c276552d": 1797404903.112835,
   "0971dc31f43e": 1797430607.152815,
+  "09d793c9b649": 1797499915.10279,
   "09edb143f0f5": 1797433759.448086,
   "0a020efbb859": 1797446946.405097,
   "0a3237926d32": 1797344231.284145,
@@ -2327,6 +2328,20 @@
     "macro",
     "previous",
     "utilization"
+   ]
+  },
+  "09d793c9b649": {
+   "t": 1797499915.10279,
+   "tk": null,
+   "w": [
+    "2024",
+    "defies",
+    "first",
+    "hike",
+    "rate",
+    "selloff",
+    "since",
+    "taiwan"
    ]
   },
   "09edb143f0f5": {
