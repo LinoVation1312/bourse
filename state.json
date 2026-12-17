@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Barron's",
-   "t": 1797531152.50783,
-   "title": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market",
-   "ts": 1797528540.0,
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TMXVHMVdjVXg3MDYwNHUwN1k3UmhjTnY0MFVKZzBueDRPbG9JMTRFYl9Nd1hhYzdjY2FLd20wNWwwYXpNSFJPSk02NF9oTGpGNVF3WDM4SEhFcFVRR0RKX2ptbW8?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "The Economic Times",
-   "t": 1797531152.50783,
-   "title": "Lennar plans 10% fewer home deliveries in 2027 as US mortgage rates hold above 7%: Why homebuyers may face",
-   "ts": 1797528020.0,
-   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQR3gyV3c0ZEM2REJtbVBsY1hwUW5iNlJMU25leEx1MmpQZ0dBeEJiTG9pQ0pQQmlzLWZJRV9BZDN6VHNnWllPZjFONC0yLVBLenE0X19wV2xtMkVRbWVuSnhBTUJtaFFCSUJJZkJRdnRXQUYzdUs3VVBfdWlUY2RpVlVzQ3ZoOFh0R3p4dF9Tb05oODRYN1hFSlZNVjdxY3BrQVJNcFBKR2VTbVZDeU1YVmFzT1BMaXl6QVI5eXRlaG1wdU8xLVZwbTBlTVJFTXY4YURGdllBR2dGNUc3UmYzeXoxeDRudzdhcWdXZGV3dDliaWpMeEJHYUt1LVdYb0ZBQjViTEo2N1kzb2RHNlVVTEhtYlE0SkJ6ZmdzWVdkNXNhbXlQbl92TE9oeFBIRVlIb3gzTVhDelVJNEhWT2ZtcVFkYVDSAcoCQVVfeXFMTjF2b3FKT09ieWhsMkFhLWNKcVV6eFVWdmc3WmhGa044X1huemp4NlJIV05PTGNndkVQSWFKZ2RoaDJ2eUFORGFYcDJNdF83UmpZY0w4MTNSMDRndm5Vb0JkQlI3OFR2aW1YZXczRF94ZzhGaGdES2s0NlBnbE5Gb2p5RmhiOVp2SjA5eHpCX2dRbVR3ZTNuUmhiS0RNMHRjNmt1OElyRWcwLUJId1AzLWctU0M4eUptS0JTakJzdDB3S1MzQjNtT3ZnR1NMdXg1dzRNVXRjU3FfRFV0bk5zU0tJc0ZTZjhiNDVLVE43dTJidlU2Y1REdDQwNFdLZTFCWjd5bHYxcEpEOE44VURMQmZCS0wtYmpBMTM0VkxlbE45cTJJUGxmYzhXVUNJZDVCci12amx3cXRORlBEdzV5a0R2VFhfNUF2QUJR?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Nacionale",
    "t": 1797531571.050701,
@@ -979,6 +961,24 @@
    "title": "The AI Trade is Gaining Steam Again as Lutnick Stands by Nvidia. Stocks Soared.",
    "ts": 1797541534.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR3hhZHhLam4tUjlEeHBRcTZyeHllY0JyZ0FBeWZKVWRSS3FldmZKVlRQNTNBWXQ3WWJKS0FncU51dVZFSzY4OGFHOXBHeGx3UHBlUUJlczdodWZaWXpoMzFpVVFzcGU5Y2pkRC1sSmF1OEFIVGQ4aG9LdWV6OUJNeDNBaDFILUkyVzR6TjNPZ0JDZHFqQlcwVQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797544984.371415,
+   "title": "CarMax Surged 14% After an Earnings Beat. The Stock Makes Up About 1% of the SPDR S&P Retail ETF",
+   "ts": 1797543836.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNzB6ZnU4Uk5uWW8xcldfWWhDVVhHMVVwR0ZVV25kaENISXVFNXJmcDlWMHJXYkctZ0N5WnZ3YUYxOUM1UFZJdFpaYmozYWtTTm1NUGZjUk51dE4yTXBXTDRMZjV2T0o3TVVBaGFlTmJleUxaS2FfTlFxMmc1VXB6ZmJpN2JiWFEtSk42UzlJSHNkMlE5SWNrUzBCRQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1797544984.371415,
+   "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+   "ts": 1797543631.0,
+   "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html"
   }
  ],
  "journal": [],
@@ -1583,6 +1583,7 @@
   "7442e6851f32": 1797531571.050701,
   "747f3838b30f": 1797256576.282411,
   "74c1a7dcf4fc": 1797334549.551329,
+  "750c210e3fbf": 1797544984.371415,
   "7548f1caae32": 1797257316.78288,
   "75798a34a19a": 1797493483.834635,
   "7579d50fae78": 1797513798.984179,
@@ -1592,6 +1593,7 @@
   "7640396fef7b": 1797401403.621182,
   "766b4c782b54": 1797524638.577984,
   "7749522b5bc3": 1797430607.152815,
+  "77504ef9b8e1": 1797544984.371415,
   "77b5f231988e": 1797358784.112149,
   "77dba4ce05d7": 1797503030.988158,
   "77e074663f4b": 1797343225.546102,
@@ -2145,6 +2147,7 @@
   "ea227025526f": 1797401403.621182,
   "ea2832c040c0": 1797531152.50783,
   "ea60d11ff56b": 1797495675.168964,
+  "ea8b7289e881": 1797544984.371415,
   "ea99d7734687": 1797457403.768436,
   "eac33dc35464": 1797442426.437743,
   "eacf5208af98": 1797286416.676483,
@@ -10917,6 +10920,23 @@
     "update"
    ]
   },
+  "77504ef9b8e1": {
+   "t": 1797544984.371415,
+   "tk": null,
+   "w": [
+    "1",
+    "14",
+    "about",
+    "beat",
+    "carmax",
+    "earnings",
+    "etf",
+    "makes",
+    "retail",
+    "spdr",
+    "surged"
+   ]
+  },
   "77b5f231988e": {
    "t": 1797358784.112149,
    "tk": null,
@@ -18671,6 +18691,23 @@
     "trillion",
     "war",
     "year"
+   ]
+  },
+  "ea8b7289e881": {
+   "t": 1797544984.371415,
+   "tk": null,
+   "w": [
+    "chairman",
+    "entire",
+    "gop",
+    "military",
+    "mounts",
+    "musk",
+    "oversight",
+    "scrutiny",
+    "sold",
+    "spacex",
+    "stake"
    ]
   },
   "eac33dc35464": {
