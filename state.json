@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797452194.273849,
-   "title": "Cohu climbs 8% as chip stocks rally broadly",
-   "ts": 1797451714.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdzRwS1hZcnpqRW9Sb0VPa01MVWhrUmlaR0FyMHFhNXEtbXZUV0ZfT3pzSFd4OTNGOFdtSXJOdVJOMEdJc2RaZ2xBVDVpY1JoeEd1ZFdVa2tVYnY4ODZ5dDNlLXF0STJudi1sQ21FcmxDQ250WFBoQWZUM0p1Ukw0OHViSTUyamtyYjNJTWhUVFNiQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1797452194.273849,
    "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as tech leads, Nvidia and Micron stocks gain",
@@ -979,6 +970,15 @@
    "title": "Nvidia’s stock plunge: How the Jensen Huang scandal unfolded",
    "ts": 1797499365.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNVZGNEZ09QNkdXTnhhM0hWRmlpUWFSNEJVWmZzejU0bzNpVW1JV3ZpV0lCNGRjTHUtQlBuYTVROTlEVXE4LU9hXzI0YXRhOXJhbXdLN1VXSUtOelBSNGRpcnJoZ2RzX25Xc1NYcnVZc2RJSlNqRVdmTktkaS1NNHBld0JaSTZmYXozclI3dTFHRHA2X2tES3EzQUU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797503030.988158,
+   "title": "Taiwan studies expand export control on high-end chips, servers.|FJ",
+   "ts": 1797502867.0,
+   "url": "https://t.me/FinancialJuice/154142"
   }
  ],
  "journal": [],
@@ -1401,6 +1401,7 @@
   "7640396fef7b": 1797401403.621182,
   "7749522b5bc3": 1797430607.152815,
   "77b5f231988e": 1797358784.112149,
+  "77dba4ce05d7": 1797503030.988158,
   "77e074663f4b": 1797343225.546102,
   "783def2b5a04": 1797265881.224548,
   "784e018fb40f": 1797264177.984787,
@@ -7811,6 +7812,21 @@
     "future",
     "inflation",
     "williams"
+   ]
+  },
+  "77dba4ce05d7": {
+   "t": 1797503030.988158,
+   "tk": null,
+   "w": [
+    "chips",
+    "control",
+    "end",
+    "expand",
+    "export",
+    "high",
+    "servers",
+    "studies",
+    "taiwan"
    ]
   },
   "77e074663f4b": {
