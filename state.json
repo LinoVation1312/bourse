@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797446151.101807,
-   "title": "AG Letitia James launches state probe of Nvidia board, Huang",
-   "ts": 1797444960.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc3EwRy14dC0zZ0lHM0NpN1pCLTNZZmdyNVNxZldKQV9ZR1dFLTNDUnotWUJrUmVOSlo4SWdiYmo1Z2pmUnJxX2taMzJiZTl4T2RXOHljRXZ1NW1qendLQXBLa3dKYkpZV05YaE5adWNRRkE3YlJCOXp1N2hfdmxVUW5sUjdPMDg5WlhDMThqN3Vnd2NCTTNBVjNRa0M?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "MarketWatch",
-   "t": 1797446151.101807,
-   "title": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
-   "ts": 1797445800.0,
-   "url": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Barron's",
@@ -979,6 +961,24 @@
    "title": "Anthropic Seeks $17B Financing Deal for Nvidia Chips",
    "ts": 1797489025.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-17/the-asia-trade-12-17-2026-video"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Bloomberg",
+   "t": 1797493090.614418,
+   "title": "UK Gilts in Focus Ahead of Bank of England Rate Decision",
+   "ts": 1797492649.0,
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/uk-gilts-in-focus-ahead-of-bank-of-england-rate-decision"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Free Press Journal",
+   "t": 1797493090.614418,
+   "title": "Kwality Wall’s Shares Surge Over 4% After ₹429.75 Crore Go Zero Acquisition Deal",
+   "ts": 1797490098.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbXRDb00xd0JfQ2tVckp1MnVvcEJiMy1vcl9ORmFqSGpFSUhTNmFTbm1vaG5iSlI3UlM2Ny1rZlg5Z3Bvdlo3a0d1VTIxVEJxcTFtSWJ3OGxwWHRBRUwyaDkzSWxkRlZJSFdNbDMySEh1eTJvSUdoYXZxRFprUEVmQU9hMlZwel9Mel9yOE11Q2V6alZvaTZLWEhLVVhBQkJxMFFpbUpiblBZYlQyc1hPMl9ObVUtQU5z0gG-AUFVX3lxTE5JbnNuYkdOWnBqUXRVa21BMWhUVFZ4d1c3MDVpWmpRSU1weldEN1JQNlVvakRXSHJyQ2YtU0Q3UVEwLUlOeFBzdUQtY0ozVDdaOHhONmZfTzh5RkRkdS1QeEp3NVZvajl6ZE4zellrMmZES2V0MGlIZldva1ViMGV5MXZiMGVYNHhhNjBKVVpDY05hNXVJUnY1cmgwYUItc1pPUzBYUlBRaEZVMkhCM2NXQzZKZXg4ekdCYm85OHc?oc=5"
   }
  ],
  "journal": [],
@@ -1078,6 +1078,7 @@
   "12f12fc98fbf": 1797335008.96626,
   "12f8a61d4d8f": 1797265881.224548,
   "13302515fe1b": 1797275751.299435,
+  "134fa3a70865": 1797493090.614418,
   "1428c6598c95": 1797351821.710339,
   "14508eeebacb": 1797416186.240937,
   "147fd742bafd": 1797432673.775268,
@@ -1535,6 +1536,7 @@
   "aac9bfa6f91b": 1797359715.377354,
   "ab01c0298c6d": 1797452194.273849,
   "ab17df2d1ccf": 1797359715.377354,
+  "ab65d47f84bf": 1797493090.614418,
   "abc5392514dc": 1797240460.387053,
   "abe6c211bfe2": 1797426989.868895,
   "ac4767ca832a": 1797370383.133935,
@@ -1721,6 +1723,7 @@
   "e603f33b5ebf": 1797356387.851671,
   "e636a13ed6b8": 1797267230.382961,
   "e63cc8eed050": 1797401403.621182,
+  "e69ace2fb739": 1797493090.614418,
   "e6b2820526a0": 1797433759.448086,
   "e70e37008050": 1797427781.918091,
   "e72a3bf42424": 1797326497.789983,
@@ -2822,6 +2825,19 @@
     "number",
     "projection",
     "quantum"
+   ]
+  },
+  "134fa3a70865": {
+   "t": 1797493090.614418,
+   "tk": null,
+   "w": [
+    "ahead",
+    "bank",
+    "decision",
+    "england",
+    "focus",
+    "gilts",
+    "rate"
    ]
   },
   "1428c6598c95": {
@@ -12268,6 +12284,22 @@
     "steel",
     "tariff",
     "trade"
+   ]
+  },
+  "e69ace2fb739": {
+   "t": 1797493090.614418,
+   "tk": null,
+   "w": [
+    "4",
+    "429",
+    "75",
+    "acquisition",
+    "crore",
+    "deal",
+    "kwality",
+    "surge",
+    "wall",
+    "zero"
    ]
   },
   "e6b2820526a0": {
