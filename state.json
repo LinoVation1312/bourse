@@ -265,15 +265,6 @@
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797452194.273849,
-   "title": "Power Integrations gains 8% as semiconductor stocks rally (POWI)",
-   "ts": 1797451784.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMThqQzVzdENFaWRNR0NxY0hpenpZNG5YNHpuMXh2THNVWjJfc1BCWEFPcFYxZkxVUGlJNVRhTFlqWTVTNjl5TjNfc2UwQkEyVkd3T0g0cEpCQmpvdGlWb3k0cHBELUNzQnFMWWhZWEg5WVZLMGhMWHliOFE4d1M0bkdxLVgwN2xSaU9sTW5UdjU2VmNYSFBBNndB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797452194.273849,
    "title": "Cohu climbs 8% as chip stocks rally broadly",
    "ts": 1797451714.0,
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdzRwS1hZcnpqRW9Sb0VPa01MVWhrUmlaR0FyMHFhNXEtbXZUV0ZfT3pzSFd4OTNGOFdtSXJOdVJOMEdJc2RaZ2xBVDVpY1JoeEd1ZFdVa2tVYnY4ODZ5dDNlLXF0STJudi1sQ21FcmxDQ250WFBoQWZUM0p1Ukw0OHViSTUyamtyYjNJTWhUVFNiQQ?oc=5"
@@ -979,6 +970,15 @@
    "title": "The CAC 40 Boosted by STMicroelectronics, Soaring Over 6% by Mid-Morning",
    "ts": 1797501060.0,
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT2NhM3I3ZklWbnZ4X1pqaW1LeU9jM0lnU3dOWEtiNGhOcV9UTnNPQVpuNE4yeko0SWEya25qWEFoNG5BeWZ4N1BRSTR4R3FXdnhQemV6RU1HNjhDZW5ZN2h5bm9WanZvWWFmTndKTnNIZk9CMy1XbllUTTVGQTd5WS1TUGRYaFc4S2Z6Qjk2MUNzWUhsQVZYVHpDWUNVRnNMOEFNaVdrM0Z4VFdISDA3MU9mbENobFJqSmlSTV92bWRVTGptNWpYNlBPTGZ5TDIyYVNTVjZ5TXBDZw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "CNN",
+   "t": 1797502611.821007,
+   "title": "Nvidia’s stock plunge: How the Jensen Huang scandal unfolded",
+   "ts": 1797499365.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNVZGNEZ09QNkdXTnhhM0hWRmlpUWFSNEJVWmZzejU0bzNpVW1JV3ZpV0lCNGRjTHUtQlBuYTVROTlEVXE4LU9hXzI0YXRhOXJhbXdLN1VXSUtOelBSNGRpcnJoZ2RzX25Xc1NYcnVZc2RJSlNqRVdmTktkaS1NNHBld0JaSTZmYXozclI3dTFHRHA2X2tES3EzQUU?oc=5"
   }
  ],
  "journal": [],
@@ -1547,6 +1547,7 @@
   "a872726b16c7": 1797272466.321692,
   "a8b8f9581b50": 1797441193.640012,
   "a98ce69154fb": 1797436707.015211,
+  "a9a20eca195c": 1797502611.821007,
   "a9ead301fe92": 1797350983.693657,
   "aac9bfa6f91b": 1797359715.377354,
   "ab01c0298c6d": 1797452194.273849,
@@ -9949,6 +9950,19 @@
     "sought",
     "stake",
     "trump"
+   ]
+  },
+  "a9a20eca195c": {
+   "t": 1797502611.821007,
+   "tk": null,
+   "w": [
+    "how",
+    "huang",
+    "jensen",
+    "nvidia",
+    "plunge",
+    "scandal",
+    "unfolded"
    ]
   },
   "a9ead301fe92": {
