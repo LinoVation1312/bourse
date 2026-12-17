@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797447785.14723,
-   "title": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled",
-   "ts": 1797440412.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/dollar-inches-closer-to-erasing-losses-from-2025-trump-tariffs"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
    "t": 1797448213.987107,
@@ -979,6 +970,15 @@
    "title": "Rupiah Weakened to Rp18,417, JCI Pressured in the Middle of Oil Price Surge",
    "ts": 1797492571.0,
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0zcFd1UjYtbm1WTVpfNUpHNm9NVzhhVlpqcXB4NE9kNUl0RTJueFJnVjZaSExsTVktUlg5WmU4MTJQMS1qb29r?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Idéal Investisseur",
+   "t": 1797496167.20799,
+   "title": "L'Oréal to acquire 10% of Giorgio Armani's share capital and obtain a seat on the board of directors",
+   "ts": 1797495120.0,
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVEduSmZJLVNvMXNsQ2dmUFhyOTNHNjNDVGhDQVJnZ1h0aTY3VFVLM2FHd0toNF9HdWR1MHhkVDRud3hyeGJwQnowcUVnS1pFZFZqMU9WSDRwSk9nYllxZXdvTE9ub0U1SVVBVGpEU3V1NEVIR1A1U1gyYnlJUXBGMlBnZUFLQnppbFhJSWRQVUpaMVB4LUJ4ajkxbUI2dnNuQjFEaGVRd1VzS1VtdXRsR2s1YU5PalIwUWFaVXJoX2ZKWG9ObW93cm5YWWVuRXhxZWRtdDRnSUxITHEtaVhiOFFaLVhTdG1zY3Q5TVlQWQ?oc=5"
   }
  ],
  "journal": [],
@@ -1106,6 +1106,7 @@
   "1ae11c32632c": 1797444806.44236,
   "1c75ef4a1e74": 1797252800.174967,
   "1d0302a6ec4d": 1797356387.851671,
+  "1d0dd36e0266": 1797496167.20799,
   "1d39a188c6ea": 1797324932.404934,
   "1e2732663c2a": 1797326497.789983,
   "1e6f7c7ed1d1": 1797284296.441264,
@@ -1650,6 +1651,7 @@
   "ca44c53a36f3": 1797346541.752583,
   "ca821b57f377": 1797409377.961243,
   "cbc085980b12": 1797255065.701256,
+  "cbc7c79005e0": 1797496167.20799,
   "cd7fd3474031": 1797264177.984787,
   "cd9430918089": 1797372165.652484,
   "cdac364b3d69": 1797258160.889316,
@@ -11296,6 +11298,23 @@
     "power",
     "purchasing",
     "would"
+   ]
+  },
+  "cbc7c79005e0": {
+   "t": 1797496167.20799,
+   "tk": null,
+   "w": [
+    "10",
+    "acquire",
+    "armani",
+    "board",
+    "capital",
+    "directors",
+    "giorgio",
+    "obtain",
+    "oréal",
+    "seat",
+    "share"
    ]
   },
   "cd7fd3474031": {
