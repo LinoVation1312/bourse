@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797455201.545141,
-   "title": "SpaceX developing AI chip with Broadcom: report",
-   "ts": 1797454723.0,
-   "url": "https://seekingalpha.com/news/4683561-spacex-developing-ai-chip-with-broadcom-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Boursorama",
    "t": 1797455702.952868,
    "title": "Selon certaines sources, SpaceX développe sa propre puce d'IA avec Broadcom",
@@ -979,6 +970,15 @@
    "title": "Gold ticks higher amid softer dollar, equity-market rally",
    "ts": 1797506775.0,
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2RRdG9HMVZtd0FTRThybWVhNzFWaEl1QzgzYXFjbzZiUWV5MGtEaVBwRFlpQzl6WUxQQ2hJYmtLemZHeU9LYlVNSWNpbGt5X2JRc0RZd29RVVVXdDVuWGNxNlJjSXJISDRSZXRhd2FJeWl1TDd3bUlYYUs4endla0lqYmRuN1pxalNqN0MybEFyWFp0RW52Zi1wQVpiVzNod3VoN3QwVDduNWlLaHZqVEU3aGtPTFExVDVBekwyRHJhdw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797507701.234849,
+   "title": "Stellantis loses market value lead over Renault as shares plunge 75% (STLA)",
+   "ts": 1797507241.0,
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMnNTMmI4X1FTcFRrb25aUEdzbjMzWElXdzhxUUVCSnNQcDlBQUcwVTVpdlFrb0JCT2E3WVhydkFiR05sZ0ZBaTVRTXJZeGFPUGRndG1nSEczcVlmS2ttT0ViNHA2VVJUR0xKbDdXanZsTUg4cDdmSThOYmt1LUVZSWxfQWRLSjF1eElvNlk3Z21MbWR2YWlES0VoU0JNRW44UDU0Q2Z5aUN4YTRkcmRVaktIVUJvSE1xeWZrZmdYRXBDajRCQ3N0Q1VHVWxmRFg4aEVvV1ZEUDU1bWJILVU0TnIyUEI1TGNfMHF3SFQyTDJBa0ZlNlk5WlFYLVB4bVk?oc=5"
   }
  ],
  "journal": [],
@@ -1594,6 +1594,7 @@
   "b18b3435dd5c": 1797246946.368636,
   "b198e0cfb535": 1797438168.057946,
   "b1b1be353e26": 1797342388.184733,
+  "b1c0c3b91117": 1797507701.234849,
   "b1dbb29b3085": 1797264177.984787,
   "b1e47cf972ba": 1797337329.37045,
   "b2039eb534b4": 1797252022.212932,
@@ -1743,6 +1744,7 @@
   "de2bca34f24f": 1797238127.261734,
   "dec5ea103b46": 1797358784.112149,
   "def76274dfb0": 1797249555.880839,
+  "df0ff9da2aed": 1797507701.234849,
   "df78e90836ce": 1797282659.038321,
   "dfe9d9c1c304": 1797325498.304015,
   "e05fd6af3d07": 1797437639.177751,
@@ -12660,6 +12662,21 @@
     "nvidia",
     "upgrades",
     "using"
+   ]
+  },
+  "df0ff9da2aed": {
+   "t": 1797507701.234849,
+   "tk": null,
+   "w": [
+    "75",
+    "lead",
+    "loses",
+    "market",
+    "plunge",
+    "renault",
+    "stellantis",
+    "stla",
+    "value"
    ]
   },
   "df78e90836ce": {
