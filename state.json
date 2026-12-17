@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Corsicana Daily Sun",
-   "t": 1797521034.538008,
-   "title": "S&P 500 rallies 2% as Nvidia and other AI stocks lead Wall Street higher again",
-   "ts": 1797520035.0,
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcmw2emZ2VkRrYnJwazYxMjV4YUZGSUN1eEtFZ0RZT2pmajQ0emV4ZnVoa0lPVWtpdkhiQWhOaG9XeEg2MEJieVoxOFQyVmpGSTZyX0VrTzB4a0lzZzNMZUZDTU9qa0NBNDBwRDdpYWNmTnlSOGRvZGF4ZzJWV05GVWIxYzF4YWJXZDRkMjF0eDJrcmR3UGZUUmxhZVN1WHFQcHhYczVzUUluZTRJd3MxVWtQVDktZFE3b2ZmbXFkcUxOSDhEYWpwUmtKSnYxN3p4MXc2SW0xTE9nNFpwS2tmTkhlODZ4aDdmSFVwSE4ybmNOZnZoc0Nz?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797521034.538008,
-   "title": "Jim Cramer: Make Jensen Huang Chief Scientist, Name a New CEO, and Nvidia Stock “Would Soar”",
-   "ts": 1797519579.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaU42TjRCZHV5bkZOQzZ3VU96UzhGM3ZEczJkSFpubEJ3bnlOUkZrMXF6Z2czY3k4cl9ySThEZW1xdDRSdnlIVTEtQzdhVVNyYlFTMmgwQjVCYWdSODk3R3R1T0VuSHJOT09KZTg0V1dlQWlRbGF4cnA2UVRtS1hZanFIa0Vsejk0X3dxZTk4cXVFSjlUS2JySXF3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1797521034.538008,
@@ -979,6 +961,24 @@
    "title": "Chicago Fed’s Goolsbee says interest rate path depends on disinflation pace",
    "ts": 1797527486.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdDkzbllmbjRxZm5TR0pFX2dGYnpIdVBFMTBHNUVpQ0I0bVV2ZW94ZUZHWWJiOUQ0WmNpend3dE9kak9DN1duSUFEYU9QdlhCT2Z3dXlRZU5uaE5LX29oY255OUliTXh0U3V3Z1F2YUhSM0tSRzlCQWdmTzlUS1o2TTd6a2g3QXJkeDk0UFZxSTlONTNvZHJQTUZGZw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 8,
+   "src": "Stocks Down Under",
+   "t": 1797529225.689436,
+   "title": "Why Is Nvidia Stock Rising Today? Shares Surge 10%",
+   "ts": 1797527220.0,
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WUDAxSFVyMVFzc3ZFNGJEcHBzZlIyU1gzMV9xNjhpUGFJa0dCTllkd3FXUnRnUnZjRjB4TmNTb2U4dlNETmJRdER4RkppQmQwTkFSM3FoMXEtS3M0ODV5a2Z4MTZNMG01c3dDSkptM3puT1BNcHczWnI2TQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "www.stl.news",
+   "t": 1797529225.689436,
+   "title": "Stock Market Today: Nvidia Leads Broad Rally | Dec 17",
+   "ts": 1797528743.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNGczMS1OUXRDWmNFTWMxMXhSQVh0d1RnbEJRckxVSnNXZl9xNjc3Y0hTNGxxMmVIWWgwV0kwM1hPbjNhRTRpWWVCZHJyODVHQnJFVDN5NmNRaEIzMWU3NlNTWUhXWnU5RXV5UkxMUThYeUQwTGhqWEotcWMtM0Uxag?oc=5"
   }
  ],
  "journal": [],
@@ -1101,6 +1101,7 @@
   "11b66cd39218": 1797340542.105903,
   "11cbc62c1897": 1797356815.360648,
   "11d3ca94dce1": 1797281858.328946,
+  "11db5b03315f": 1797529225.689436,
   "11f8a028e3d9": 1797267632.187382,
   "123d8e0b1957": 1797353950.365093,
   "12768218fad0": 1797365698.756834,
@@ -1525,6 +1526,7 @@
   "72fd338dddaa": 1797452661.209399,
   "7322461f9e85": 1797446151.101807,
   "73468e9349cc": 1797507313.083727,
+  "73f09b26a03c": 1797529225.689436,
   "741e435f5465": 1797352542.444362,
   "747f3838b30f": 1797256576.282411,
   "74c1a7dcf4fc": 1797334549.551329,
@@ -3434,6 +3436,18 @@
     "move",
     "other",
     "tariff"
+   ]
+  },
+  "11db5b03315f": {
+   "t": 1797529225.689436,
+   "tk": null,
+   "w": [
+    "10",
+    "nvidia",
+    "rising",
+    "surge",
+    "today",
+    "why"
    ]
   },
   "11f8a028e3d9": {
@@ -9867,6 +9881,20 @@
     "teter",
     "three",
     "tim"
+   ]
+  },
+  "73f09b26a03c": {
+   "t": 1797529225.689436,
+   "tk": null,
+   "w": [
+    "17",
+    "broad",
+    "dec",
+    "leads",
+    "market",
+    "nvidia",
+    "rally",
+    "today"
    ]
   },
   "741e435f5465": {
