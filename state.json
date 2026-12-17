@@ -262,51 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797516956.773808,
-   "title": "ECB's President Lagarde: We're really under a cloud of uncertainty|FJ",
-   "ts": 1797516458.0,
-   "url": "https://t.me/FinancialJuice/154257"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797517457.478227,
-   "title": "ECB's Lagarde: Deepening dialogue with banks on cybersecurity|FJ",
-   "ts": 1797516994.0,
-   "url": "https://t.me/FinancialJuice/154271"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797517457.478227,
-   "title": "ECB's President Lagarde: Burden of proof shouldn't depend on the neutral rate|FJ",
-   "ts": 1797517386.0,
-   "url": "https://t.me/FinancialJuice/154276"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797517457.478227,
-   "title": "Micron to invest $25 billion in Marcy, New York, for first US HBM advanced packaging site, production from 2031; pilot line at Wolfspeed facility by 2028 $MU|FJ",
-   "ts": 1797517271.0,
-   "url": "https://t.me/FinancialJuice/154272"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "AOL.com",
-   "t": 1797517834.194193,
-   "title": "Jim Cramer’s Trust Added Micron Shares Days Before He Said ‘Get Out of Micron.’ The Stock Has Still Soared 184% This Year",
-   "ts": 1797517039.0,
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoZDNVMS1oNzRjWExjQ0lpVDBYQUUtcnc1WmFtVlBDcm9CTkp0S0k0RVdxOUwzLW5QREJwZTlscEdiMkZHb01KU2F0X29TeTkweDNyQmxYZFlGZzFCOGdJejVTUkpKaXZOR2FZcDlHQ1JNbGhUMFdMbnVkRzVmZw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797517834.194193,
@@ -979,6 +934,51 @@
    "title": "Cramer's 'Goldilocks' Market: No Room for Costco, Apple, Nvidia or Micron as Investors Demand Fair-Priced Stories",
    "ts": 1797521700.0,
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZd2xfS3NlOXRDcGx0MktlVHZYUUJDa2lQd0w5SzVSVnlTaDZDVTBfeUU4RmFGallySlFDeVBsMjVSV19HRGgxSDg1T05NNU5ZdHFnbVJEdTR1cENEU1hKZ2tSc3RZY0t3TGZaTVlmOU9vUWY2ZXc?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797522955.590287,
+   "title": "US Commerce Secretary Lutnick: Don't think Jensen Huang should be indicted. $NVDA|FJ",
+   "ts": 1797522775.0,
+   "url": "https://t.me/FinancialJuice/154378"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797522955.590287,
+   "title": "Innio N.V. gains almost 12% as major indexes rally",
+   "ts": 1797522547.0,
+   "url": "https://seekingalpha.com/news/4683935-innio-nv-gains-almost-12-as-major-indexes-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797522955.590287,
+   "title": "Pershing Square gains 9% as broad market rally lifts indexes",
+   "ts": 1797522754.0,
+   "url": "https://seekingalpha.com/news/4683936-pershing-square-gains-9-as-broad-market-rally-lifts-indexes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797522955.590287,
+   "title": "Binance: to complete post-quantum system upgrades by January 31st, 2027|FJ",
+   "ts": 1797522716.0,
+   "url": "https://t.me/FinancialJuice/154375"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797522955.590287,
+   "title": "Foreign Demand for Canadian Government Bonds Sets Record High",
+   "ts": 1797522031.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/foreign-demand-for-canadian-government-bonds-sets-record-high"
   }
  ],
  "journal": [],
@@ -1126,6 +1126,7 @@
   "17a9296c9faf": 1797413353.51002,
   "1830701d6ee8": 1797432673.775268,
   "184226628750": 1797341956.464562,
+  "196b43fec796": 1797522955.590287,
   "1970c875e2de": 1797502222.965433,
   "197ede26a8bb": 1797521825.881648,
   "1a043927a52f": 1797347956.777154,
@@ -1173,6 +1174,7 @@
   "240ede304d6d": 1797362648.233133,
   "241bab811bf1": 1797435786.80402,
   "24235e34806b": 1797424272.863088,
+  "2458dde2f1c4": 1797522955.590287,
   "2496d3718398": 1797241911.885164,
   "253d36866966": 1797346541.752583,
   "25694bb7b0f2": 1797504621.421444,
@@ -1443,6 +1445,7 @@
   "664f535303d4": 1797339531.195931,
   "66595fa98558": 1797516457.13188,
   "6660e1cd1159": 1797245926.14209,
+  "666940800450": 1797522955.590287,
   "6687ec77764f": 1797322810.6373,
   "66ff76ca3b53": 1797502222.965433,
   "6743c2514d45": 1797328717.153958,
@@ -1806,6 +1809,7 @@
   "c0faee47e584": 1797418616.369913,
   "c1097d52a2d3": 1797520003.558196,
   "c12fa176f765": 1797456563.328783,
+  "c148cc145b7b": 1797522955.590287,
   "c173edce1238": 1797435786.80402,
   "c1c081a0b1ed": 1797429404.225743,
   "c23e6a439932": 1797506012.287947,
@@ -1958,6 +1962,7 @@
   "e63cc8eed050": 1797401403.621182,
   "e69ace2fb739": 1797493090.614418,
   "e6b2820526a0": 1797433759.448086,
+  "e6b3f89f0444": 1797522955.590287,
   "e6bd5d541b7a": 1797511222.185451,
   "e70e37008050": 1797427781.918091,
   "e72a3bf42424": 1797326497.789983,
@@ -1993,6 +1998,7 @@
   "ed33add2ca11": 1797522565.891181,
   "ee007269336a": 1797522197.731604,
   "ee1532bffa37": 1797404903.112835,
+  "ee4df8cf381b": 1797522955.590287,
   "ee57e88e7769": 1797257316.78288,
   "eed021a00da2": 1797254270.844932,
   "eef99e30fb14": 1797450660.845189,
@@ -3790,6 +3796,19 @@
     "yoy"
    ]
   },
+  "196b43fec796": {
+   "t": 1797522955.590287,
+   "tk": null,
+   "w": [
+    "12",
+    "almost",
+    "gains",
+    "indexes",
+    "innio",
+    "major",
+    "rally"
+   ]
+  },
   "1970c875e2de": {
    "t": 1797502222.965433,
    "tk": null,
@@ -4441,6 +4460,22 @@
     "set",
     "surge",
     "why"
+   ]
+  },
+  "2458dde2f1c4": {
+   "t": 1797522955.590287,
+   "tk": null,
+   "w": [
+    "commerce",
+    "don",
+    "huang",
+    "indicted",
+    "jensen",
+    "lutnick",
+    "nvda",
+    "secretary",
+    "should",
+    "think"
    ]
   },
   "2496d3718398": {
@@ -8571,6 +8606,21 @@
     "stake",
     "stic",
     "young"
+   ]
+  },
+  "666940800450": {
+   "t": 1797522955.590287,
+   "tk": null,
+   "w": [
+    "9",
+    "broad",
+    "gains",
+    "indexes",
+    "lifts",
+    "market",
+    "pershing",
+    "rally",
+    "square"
    ]
   },
   "6687ec77764f": {
@@ -13792,6 +13842,20 @@
     "traders"
    ]
   },
+  "c148cc145b7b": {
+   "t": 1797522955.590287,
+   "tk": null,
+   "w": [
+    "bonds",
+    "canadian",
+    "demand",
+    "foreign",
+    "government",
+    "high",
+    "record",
+    "sets"
+   ]
+  },
   "c173edce1238": {
    "t": 1797435786.80402,
    "tk": null,
@@ -16445,6 +16509,21 @@
     "stake",
     "vijay",
     "week"
+   ]
+  },
+  "ee4df8cf381b": {
+   "t": 1797522955.590287,
+   "tk": null,
+   "w": [
+    "2027",
+    "31st",
+    "binance",
+    "complete",
+    "january",
+    "post",
+    "quantum",
+    "system",
+    "upgrades"
    ]
   },
   "ee57e88e7769": {
