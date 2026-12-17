@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1797524129.424028,
-   "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-   "ts": 1797523478.0,
-   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "Nasdaq",
-   "t": 1797524129.424028,
-   "title": "SEALSQ’s $150 Million Stock Offering Exposes the Risks Behind Its Quantum Rally",
-   "ts": 1797523200.0,
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbVQ1WFNlWEMyLV90ajJod0dXbjUtZUt4NV8tT0xMbktEY3RFcDgxaEtsdGtWYUVYa2twX2tzOGZmdWh3dWw0UG5RV2ZpQkJtRXBiVTgyWWpNaXF5VE5LX3lUNExhbUdGb3JaYzVHdG9SQ3EyaEk5bGZRa1pORy1nQWRBWjdVWnZENmtndmNaN1RTRXQ4WTBNMkR6MHd1NTl2V2pneXotMkg?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +961,24 @@
    "title": "Meta plans enterprise version of Muse in 1H 2027 - The Information. $META|FJ",
    "ts": 1797535958.0,
    "url": "https://t.me/FinancialJuice/154437"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "marketscreener.com",
+   "t": 1797536596.54067,
+   "title": "Stocks rally with AI-linked shares, euro up after ECB hike",
+   "ts": 1797533479.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa1gzNWZNdEFQYjV4RFJONGJ6Rzc5WTdLTGpFREZPZHZ6SEprZklidURDaWtEZGR4eXdWWnFFT2ZhQWtUaEF2WjQ2TDhCQVg0QmRSNDJxakkxeUtxd3JFYVBsYnE5QXZuLXQ4bVJFWmR1WXAwLVBzME9fYkFlZllZSFdtdl9PcV84WFF0R1NMdU5OQ3ZQZl9HU3dtRVBYbDJTaXBnekZMZks?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797536596.54067,
+   "title": "Array Technologies raised ahead of Shoals merger, Solar Edge cut at Morgan Stanley (ARRY:NASDAQ)",
+   "ts": 1797536386.0,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZTlvMmo1al9qSjN6OUVHVjRHS05DVWhZUGo5YXBkTVlUS2xLMUpwRWJ4OGhQVEY4YUJKcll5NTY2cEFqUmxpaEpTdE5ZN0F3Z0x1eEhBcFpTTTE4aTVWMFVRM2JIX0gwMjZzakxUbl96TVBMV3BubUQ2RWVRLTlEbXlpYkFHNEJ4MWFJSFF1TDN2ek5ySVlHUjRUbENkU0xsdThXakZ6MjItNUFMVFJ0ZDRGSHBUd3JVa2I0?oc=5"
   }
  ],
  "journal": [],
@@ -1796,8 +1796,10 @@
   "abe6c211bfe2": 1797426989.868895,
   "ac372a94e084": 1797521431.722812,
   "ac4767ca832a": 1797370383.133935,
+  "ac5545cbe4e9": 1797536596.54067,
   "ac75ed9d86ac": 1797366428.26299,
   "acb2f782d39e": 1797362648.233133,
+  "acbcd653b107": 1797536596.54067,
   "ad86c95a8cd6": 1797516457.13188,
   "adaa324b17ec": 1797521825.881648,
   "adba817800fc": 1797338386.042256,
@@ -1838,6 +1840,7 @@
   "b2c0855f251d": 1797320644.331153,
   "b2e3ab8a341a": 1797509687.696927,
   "b2f51eb2273e": 1797266854.120751,
+  "b311918a23cf": 1797536596.54067,
   "b33435ec1a65": 1797228455.460941,
   "b35bee754f89": 1797524638.577984,
   "b3769c41dad4": 1797516956.773808,
@@ -13769,6 +13772,25 @@
     "year"
    ]
   },
+  "acbcd653b107": {
+   "t": 1797536596.54067,
+   "tk": null,
+   "w": [
+    "ahead",
+    "array",
+    "arry",
+    "cut",
+    "edge",
+    "merger",
+    "morgan",
+    "nasdaq",
+    "raised",
+    "shoals",
+    "solar",
+    "stanley",
+    "technologies"
+   ]
+  },
   "ad86c95a8cd6": {
    "t": 1797516457.13188,
    "tk": null,
@@ -14304,6 +14326,17 @@
     "saudi",
     "trump",
     "win"
+   ]
+  },
+  "b311918a23cf": {
+   "t": 1797536596.54067,
+   "tk": null,
+   "w": [
+    "ecb",
+    "euro",
+    "hike",
+    "linked",
+    "rally"
    ]
   },
   "b33435ec1a65": {
