@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797503412.564127,
-   "title": "Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs",
-   "ts": 1797502273.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVHJrSllXejQ5b1VyQmJ4MkV5YjBhZ0NCaFpqTEdVaXZSNWl4SHlpcjcwb2x5MjJSWjlNVTR1cmZUVUF1dVVNOElVTElkQ0dIeWNYcG9YT2xSR3NOX2IyR0NhYVlKU25rZlFlWEdNSzduT2tvcWwzb1RDVExCMlR1UlZkUURMNmljcDRMNFh1ZUloU3M?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797504240.773282,
-   "title": "Temasek-Backed UST Global Said to Weigh $1 Billion IPO in India",
-   "ts": 1797503642.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/temasek-backed-ust-global-said-to-weigh-1-billion-ipo-in-india"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1797504621.421444,
-   "title": "First Hydrogen acquires initial 15% stake in robotics technology company",
-   "ts": 1797504130.0,
-   "url": "https://seekingalpha.com/news/4683741-first-hydrogen-acquires-initial-15-percent-stake-in-robotics-technology-company?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "STL.News",
    "t": 1797504621.421444,
    "title": "Stock Market Today: Chip Rally and Higher Oil Prices",
@@ -979,6 +952,33 @@
    "title": "Netflix: Down 46% And I'm Buying (NASDAQ:NFLX)",
    "ts": 1797513283.0,
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWXJYdnp0eEtmdEFPMGVVWnBTRE0yWnpfM0gwbGtMbGRteVNkVUQzd0xueHdCSmtrdnYyTlA0NDJhQ3p0bXhBUWlwODZpOERnWGN6cU5sV0NFeVVtdGhqeFE4TkU4QkZJdks2anF3WEsxeUV3TmFlcjFrVlZXS250Qk1iX3E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "StockMarket.et",
+   "t": 1797514680.024883,
+   "title": "Ethiopia Inflation Climbs to 14.7% in November 2026",
+   "ts": 1797511269.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZmxhRVhpRGNfdVN3NjlYMUVzRmFYeFpPYlgzS1RQSW5MTkhFN241Si1fWTRfNm1pNlpMLWZBMVpoVGIwcXZCWGNoNEpTQ0dZc2pvWGtKYU9PSUFubGRwc2lyY1BockxwSzBVTDdxRm42TTlVWXVDOUtfZ19lV1NxN05oZmhVUV81QTBfTFVDNmlJY1d6TXc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797514680.024883,
+   "title": "Live - ECB Governing Council Press Conference - 17 December 2026 \" title=\"YouTube video player\"|FJ",
+   "ts": 1797514603.0,
+   "url": "https://t.me/FinancialJuice/154210"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797514680.024883,
+   "title": "Microsoft: Determined service functionality is fully restored $MSFT|FJ",
+   "ts": 1797514498.0,
+   "url": "https://t.me/FinancialJuice/154209"
   }
  ],
  "journal": [],
@@ -1018,6 +1018,7 @@
   "00d4dedc96ce": 1797344231.284145,
   "00d4fdf247c1": 1797275751.299435,
   "0121cd9b6230": 1797371708.297382,
+  "014dc3e701d5": 1797514680.024883,
   "015f361793b2": 1797316008.460261,
   "018e47bf38fe": 1797432673.775268,
   "019f3f5cfa9a": 1797455201.545141,
@@ -1572,6 +1573,7 @@
   "9ea0ad8e90a6": 1797410359.116668,
   "9ecbbd78e701": 1797427781.918091,
   "9eff242b7afb": 1797228455.460941,
+  "9f22135f865a": 1797514680.024883,
   "9f7077552dc1": 1797450660.845189,
   "9f70d903403c": 1797238127.261734,
   "9fd27ab50f29": 1797424272.863088,
@@ -1674,6 +1676,7 @@
   "b9c547c7b785": 1797263709.294262,
   "b9fb69b5a412": 1797343225.546102,
   "ba291729308c": 1797452661.209399,
+  "ba4f42bf4daf": 1797514680.024883,
   "ba58ad7dc54c": 1797427412.79746,
   "ba7d6a2c2889": 1797263261.635928,
   "baf5d373b6d1": 1797445666.529895,
@@ -2107,6 +2110,19 @@
     "nvidia",
     "rise",
     "spacex"
+   ]
+  },
+  "014dc3e701d5": {
+   "t": 1797514680.024883,
+   "tk": null,
+   "w": [
+    "14",
+    "2026",
+    "7",
+    "climbs",
+    "ethiopia",
+    "inflation",
+    "november"
    ]
   },
   "015f361793b2": {
@@ -10445,6 +10461,19 @@
     "status"
    ]
   },
+  "9f22135f865a": {
+   "t": 1797514680.024883,
+   "tk": null,
+   "w": [
+    "determined",
+    "fully",
+    "functionality",
+    "microsoft",
+    "msft",
+    "restored",
+    "service"
+   ]
+  },
   "9f7077552dc1": {
    "t": 1797450660.845189,
    "tk": null,
@@ -11806,6 +11835,25 @@
     "looks",
     "openai",
     "separate"
+   ]
+  },
+  "ba4f42bf4daf": {
+   "t": 1797514680.024883,
+   "tk": null,
+   "w": [
+    "17",
+    "2026",
+    "conference",
+    "council",
+    "december",
+    "ecb",
+    "governing",
+    "live",
+    "player",
+    "press",
+    "title",
+    "video",
+    "youtube"
    ]
   },
   "ba7d6a2c2889": {
