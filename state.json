@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Bloomberg",
-   "t": 1797493090.614418,
-   "title": "UK Gilts in Focus Ahead of Bank of England Rate Decision",
-   "ts": 1797492649.0,
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/uk-gilts-in-focus-ahead-of-bank-of-england-rate-decision"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Free Press Journal",
-   "t": 1797493090.614418,
-   "title": "Kwality Wall’s Shares Surge Over 4% After ₹429.75 Crore Go Zero Acquisition Deal",
-   "ts": 1797490098.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbXRDb00xd0JfQ2tVckp1MnVvcEJiMy1vcl9ORmFqSGpFSUhTNmFTbm1vaG5iSlI3UlM2Ny1rZlg5Z3Bvdlo3a0d1VTIxVEJxcTFtSWJ3OGxwWHRBRUwyaDkzSWxkRlZJSFdNbDMySEh1eTJvSUdoYXZxRFprUEVmQU9hMlZwel9Mel9yOE11Q2V6alZvaTZLWEhLVVhBQkJxMFFpbUpiblBZYlQyc1hPMl9ObVUtQU5z0gG-AUFVX3lxTE5JbnNuYkdOWnBqUXRVa21BMWhUVFZ4d1c3MDVpWmpRSU1weldEN1JQNlVvakRXSHJyQ2YtU0Q3UVEwLUlOeFBzdUQtY0ozVDdaOHhONmZfTzh5RkRkdS1QeEp3NVZvajl6ZE4zellrMmZES2V0MGlIZldva1ViMGV5MXZiMGVYNHhhNjBKVVpDY05hNXVJUnY1cmgwYUItc1pPUzBYUlBRaEZVMkhCM2NXQzZKZXg4ekdCYm85OHc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Bloomberg",
    "t": 1797493483.834635,
@@ -979,6 +961,24 @@
    "title": "BOE Keeps Rates on Hold in Surprise 5-4 Decision",
    "ts": 1797510540.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-17/boe-keeps-rates-on-hold-in-surprise-5-4-decision-video"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Eurasia Business News",
+   "t": 1797512009.548152,
+   "title": "U.S. Stock Futures Surge as Chip Rally Resumes Amid Rate Hikes",
+   "ts": 1797511236.0,
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeGliVVY5NFNoZVpBNXZGS3dIckpGUkhTcXRlVkxCVkM0X2ZsMmtPd2lVVXdiaGp0djd5QlBOX3pLQXgtRlJMRTFtY2JKM28xLW5IRDVrY1V0dVN3ZmdxX1ZwV1lJbXNxN0NUcDZWUEpYT2dBNnpsS1Q3MnJibmNkRVhoVllTUV9oWXpvOWJqRVNGZFNnNXZKUG5QSGtEanFYVl9IbHVQR1RVbmdIMlkyajdWMWw3bkJoTHhsa0hFU1lGMkhjQ3lkRkwxVWdzblV0OUxGZTNOMk9Hbm1QMjNtNFZ5RU0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Barron's",
+   "t": 1797512009.548152,
+   "title": "Nvidia and Anthropic: The Unlikely Dream Team Saving the Stock Market",
+   "ts": 1797511560.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY2VTaU9sMEZqSW4tTTBkdmJtYmtoc0xxMmtXQVVoX2xNT2tJTjhFRUZuLU12LUttMnN3aFZHVlZ5dnNLekZ3UDRCU1dhT0xkRk5jdzJSVHg2dEFFNEp2Rm9yTTNURUNrY2NwckphWlVTWkM0d2h1Q0Y1R01MM1pKNw?oc=5"
   }
  ],
  "journal": [],
@@ -1241,6 +1241,7 @@
   "4145b62b6a9d": 1797404903.112835,
   "4222eb44fb11": 1797452661.209399,
   "4230f991af50": 1797425108.304888,
+  "4278a2f8be27": 1797512009.548152,
   "428e94f0234d": 1797228455.460941,
   "42a26af33a20": 1797316008.460261,
   "42abd388dee6": 1797370383.133935,
@@ -1488,6 +1489,7 @@
   "8ade0e918ff6": 1797432294.96778,
   "8af5873193f1": 1797456563.328783,
   "8b35e162961e": 1797363028.14763,
+  "8c5023e985a3": 1797512009.548152,
   "8ce369fc45e0": 1797437639.177751,
   "8d2280db6f02": 1797423627.497683,
   "8d2cd012c9fc": 1797458878.651957,
@@ -5320,6 +5322,19 @@
     "nvidia",
     "surge",
     "testimony"
+   ]
+  },
+  "4278a2f8be27": {
+   "t": 1797512009.548152,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "dream",
+    "market",
+    "nvidia",
+    "saving",
+    "team",
+    "unlikely"
    ]
   },
   "428e94f0234d": {
@@ -9187,6 +9202,19 @@
     "target",
     "top",
     "wall"
+   ]
+  },
+  "8c5023e985a3": {
+   "t": 1797512009.548152,
+   "tk": null,
+   "w": [
+    "chip",
+    "futures",
+    "hikes",
+    "rally",
+    "rate",
+    "resumes",
+    "surge"
    ]
   },
   "8ce369fc45e0": {
