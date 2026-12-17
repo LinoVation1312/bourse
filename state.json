@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Beinsure",
-   "t": 1797526604.23818,
-   "title": "Moderna (MRNA) stock surges 24% on promising bladder cancer vaccine results",
-   "ts": 1797526382.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaE5QUzdFc0FzS2prNjc1cGcyWFA3RkxrRDVOcXlOOWNsaXlLdy1NSXMyUV82dE50Q2pxRThkOFc1Ym1JdlRGeUIwZXlBNVBGRGI4ZFhIeEEtNFpxTk1NTTZCWG9UbXoycExsVUFFdlRZazkwVGZ3Z3k5c1piTGNJeUs1OEJNd2ZEYkFyaXRYZU1mMTNoQWc?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "South Korea personal bankruptcy — Stock market crash drives young adults to ruin",
    "ts": 1797538225.0,
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDelRDa1J2T3pVS3Y5TEVJNnZ0TzhTX2QwT2FpS2QzUTV4YjlpTTRkT2hVVEhRSnlaejFQRlNWUHQ4SnlLN2pZUEQxclhoVzR0RjY5R1dKd2lrRXdwYjU2N3doSHhkNkJjd1E?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Stocks Down Under",
+   "t": 1797539296.912428,
+   "title": "Moderna (NASDAQ:MRNA) Stock Surges 15% as Promising Cancer Vaccine Trial Results Fuel Investor Optimism",
+   "ts": 1797538561.0,
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JdzNuWWZhTnJ3aHlVWlVNaENPM0g1Mk5sNlJDbzdBbmVXdVU0dEpRUWdWWmVIOURjdk91S0RJWWRPNDhKZlRNMFRCbHhDSFloWDZZNXBCUjdLN05WTjZBR0taMlNSYWd4VVVrQUxROTVsZlJVZGdxWGVB?oc=5"
   }
  ],
  "journal": [],
@@ -1404,6 +1404,7 @@
   "4f84c7a9b190": 1797362115.777812,
   "4fbe07d4dc3e": 1797487579.92637,
   "4fdf740f5bea": 1797455201.545141,
+  "508fa4d1d5c5": 1797539296.912428,
   "50958681cc84": 1797404903.112835,
   "50dcb122355a": 1797520003.558196,
   "50e97eced20d": 1797236543.491375,
@@ -7971,6 +7972,25 @@
     "out",
     "roll",
     "token"
+   ]
+  },
+  "508fa4d1d5c5": {
+   "t": 1797539296.912428,
+   "tk": null,
+   "w": [
+    "15",
+    "cancer",
+    "fuel",
+    "investor",
+    "moderna",
+    "mrna",
+    "nasdaq",
+    "optimism",
+    "promising",
+    "results",
+    "surges",
+    "trial",
+    "vaccine"
    ]
   },
   "50958681cc84": {
