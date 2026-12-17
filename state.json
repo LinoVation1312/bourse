@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797452194.273849,
-   "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as tech leads, Nvidia and Micron stocks gain",
-   "ts": 1797449672.0,
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnNkWTl3M1B1elZVUU43d0lPSjE1YkJxNHJna2NpZjBoeDNqYk9VZmx0bFRSaU8xdy1BTExMWWpjY2RHUWJVSDgwVDRzTzZEdExLdnhpZlE1VUdvWDFBS1RFTVdCQUJWd3pnY21VaU5rbVJob0ZHRnhObENNYUFha0hlR2JVVUpYTnFzOXhST2Z4aVhiemtXbm9tTldpVzFRc0N5YmZVakpWQ29GUkdHcWpvYlI0c3NGZXMtZzBkYzg1LS03ZGp4VmFseGRSeUFCVms3aw?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 7,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Taiwan studies expand export control on high-end chips, servers.|FJ",
    "ts": 1797502867.0,
    "url": "https://t.me/FinancialJuice/154142"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797503412.564127,
+   "title": "Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs",
+   "ts": 1797502273.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVHJrSllXejQ5b1VyQmJ4MkV5YjBhZ0NCaFpqTEdVaXZSNWl4SHlpcjcwb2x5MjJSWjlNVTR1cmZUVUF1dVVNOElVTElkQ0dIeWNYcG9YT2xSR3NOX2IyR0NhYVlKU25rZlFlWEdNSzduT2tvcWwzb1RDVExCMlR1UlZkUURMNmljcDRMNFh1ZUloU3M?oc=5"
   }
  ],
  "journal": [],
@@ -1646,6 +1646,7 @@
   "c5430ae3e791": 1797280496.009497,
   "c5737d710588": 1797261394.742656,
   "c60ec1ad3880": 1797412405.909535,
+  "c644660cb56e": 1797503412.564127,
   "c644759180a0": 1797405438.253407,
   "c68eae3aca9a": 1797371312.56425,
   "c697d63733de": 1797448995.621585,
@@ -11247,6 +11248,25 @@
     "turns",
     "wall",
     "why"
+   ]
+  },
+  "c644660cb56e": {
+   "t": 1797503412.564127,
+   "tk": null,
+   "w": [
+    "11",
+    "500",
+    "base",
+    "bitcoin",
+    "coinbase",
+    "etf",
+    "etfs",
+    "exposure",
+    "gold",
+    "ishares",
+    "puts",
+    "tied",
+    "tokens"
    ]
   },
   "c644759180a0": {
