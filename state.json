@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797448995.621585,
-   "title": "Lumentum climbs 7% alongside broad technology-sector rally (LITE)",
-   "ts": 1797448622.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdkJLZm9oMlpvdzY1MnVpeWI1eVZSZ3JFSGtlME93Q2hHdmtDa1RwREJCQVRJeWFuM01DT3psQXl5UjlZS0JzUlIyQU15Tmtza2xUSlo5X3otZ3FQdGlzS09nM3Q3c3pfcVNzVV8yVFZ1Y21tbTJGRlRwNW1LMTdKNVdISkVLMVp0Sk9sQnFwNFhqajR0Q3BiY3FQTFhKcmNDOTJwX05B?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Bloomberg",
    "t": 1797449376.772018,
@@ -979,6 +970,15 @@
    "title": "European stock market open: Stocks rally as risk sentiment picks up ahead of the BOE and ECB",
    "ts": 1797497358.0,
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdktwanNQYUk5WkxCTXc4UlIyNUIzY2tzdTNhdWxjaW9paTctaUtnbTBTYXI4SkhLZzF4LTQ3MkJscnJtZlU2UnNDY1JkbVhGdVpoVlBFeDYyOWh6ZGFJSXl4bEk1eEpBTm8xd1d2X1VFZEVfbXhuV2o4TzNDaUxVV0NQLWhsWjhUSHNXY1JnUXhvdE8wSlJrYlhqWEJqYjh2Tm1vUnRFaWF1QzZpYlN5aXRFOTZObVFxRGNERmt1MU80djg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1797498357.728144,
+   "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+   "ts": 1797497783.0,
+   "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
   }
  ],
  "journal": [],
@@ -1104,6 +1104,7 @@
   "1a3032a890f1": 1797421035.894734,
   "1a6551051732": 1797265881.224548,
   "1ae11c32632c": 1797444806.44236,
+  "1c60f272d60b": 1797498357.728144,
   "1c75ef4a1e74": 1797252800.174967,
   "1d0302a6ec4d": 1797356387.851671,
   "1d0dd36e0266": 1797496167.20799,
@@ -3227,6 +3228,23 @@
     "runoff",
     "vote",
     "would"
+   ]
+  },
+  "1c60f272d60b": {
+   "t": 1797498357.728144,
+   "tk": null,
+   "w": [
+    "2",
+    "could",
+    "deals",
+    "export",
+    "india",
+    "mega",
+    "modi",
+    "powerhouse",
+    "trade",
+    "trillion",
+    "turn"
    ]
   },
   "1c75ef4a1e74": {
