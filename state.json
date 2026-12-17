@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797520514.479544,
-   "title": "TeraWulf Jumps 9% After Anthropic Agreed to Help Pay the Interest on Its $5.3 Billion Data Center Bond. Here’s Why That Matters",
-   "ts": 1797518894.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc09pZUkxWVBMSl9ZMmJrRUtaZ19TWFpvc25pbTVjWnpMaG9vdkdFVl9uSlFmUG15RjBib0ZfRmh4RGdwZFBfMkJVSmM1SS1OY1Z0UDNLT0NrLTgyVEQ4ZjV6RXY2QUhvSno2VTZsbzk2TGNrbnE1T3VoODUyYlZzbzVqYlI5MHQtbnNqWjUwR0IxXzNOQjZXcHF1TGdoLWM?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797520514.479544,
-   "title": "US Commerce Secretary Lutnick: some NVIDIA chip licenses approved over objections $NVDA|FJ",
-   "ts": 1797520174.0,
-   "url": "https://t.me/FinancialJuice/154337"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "Corsicana Daily Sun",
    "t": 1797521034.538008,
    "title": "S&P 500 rallies 2% as Nvidia and other AI stocks lead Wall Street higher again",
@@ -979,6 +961,24 @@
    "title": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply - The Information|FJ",
    "ts": 1797528249.0,
    "url": "https://t.me/FinancialJuice/154422"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Invezz",
+   "t": 1797528830.471398,
+   "title": "Nvidia stock jumps 10% as Lutnick faces Senate grilling over Megaspeed",
+   "ts": 1797528386.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN0M1M2NuaVdlZm9VQjBTOEV3bnM3ekRoazhlVkJOQTZfTHN0WVVVNEdWSkREc2hLVnhJN0VONGJHdllzc04tZFpYQnpHeUdNcmNnNEtJbC1aSE15ODZGd0NWNjRLdWpaUTlvZW9KVlJHZ1hTVzhNMll0c1BqNnhIYVJJWTF1MmtramxiaVJNUUVIcE8wUWFKOHkwR3N3VHBnMTZVVlU1WUMwNjRtcXdNaFpwcmNLQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Crain's Chicago Business",
+   "t": 1797528830.471398,
+   "title": "Chicago Fed’s Goolsbee says interest rate path depends on disinflation pace",
+   "ts": 1797527486.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdDkzbllmbjRxZm5TR0pFX2dGYnpIdVBFMTBHNUVpQ0I0bVV2ZW94ZUZHWWJiOUQ0WmNpend3dE9kak9DN1duSUFEYU9QdlhCT2Z3dXlRZU5uaE5LX29oY255OUliTXh0U3V3Z1F2YUhSM0tSRzlCQWdmTzlUS1o2TTd6a2g3QXJkeDk0UFZxSTlONTNvZHJQTUZGZw?oc=5"
   }
  ],
  "journal": [],
@@ -1204,6 +1204,7 @@
   "2b48e0c95c06": 1797418616.369913,
   "2b518c6effa1": 1797347089.255908,
   "2bbc1261b7b7": 1797452194.273849,
+  "2ca687b6d2c8": 1797528830.471398,
   "2cf1495ca0b6": 1797447785.14723,
   "2deec7faabb3": 1797445294.958692,
   "2df156d901f4": 1797257316.78288,
@@ -1462,6 +1463,7 @@
   "64f96267c84c": 1797446151.101807,
   "64fd6c054659": 1797453851.384838,
   "652679e2b937": 1797327847.745558,
+  "655393b32562": 1797528830.471398,
   "655b7208867c": 1797516956.773808,
   "658dbc39b7ae": 1797401403.621182,
   "664f535303d4": 1797339531.195931,
@@ -4911,6 +4913,21 @@
     "spending",
     "touches",
     "year"
+   ]
+  },
+  "2ca687b6d2c8": {
+   "t": 1797528830.471398,
+   "tk": null,
+   "w": [
+    "chicago",
+    "depends",
+    "disinflation",
+    "fed",
+    "goolsbee",
+    "interest",
+    "pace",
+    "path",
+    "rate"
    ]
   },
   "2cf1495ca0b6": {
@@ -8911,6 +8928,20 @@
     "securities",
     "selloff",
     "two"
+   ]
+  },
+  "655393b32562": {
+   "t": 1797528830.471398,
+   "tk": null,
+   "w": [
+    "10",
+    "faces",
+    "grilling",
+    "jumps",
+    "lutnick",
+    "megaspeed",
+    "nvidia",
+    "senate"
    ]
   },
   "658dbc39b7ae": {
