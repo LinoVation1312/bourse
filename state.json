@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Boursorama",
-   "t": 1797455702.952868,
-   "title": "Selon certaines sources, SpaceX développe sa propre puce d'IA avec Broadcom",
-   "ts": 1797454986.0,
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWUdZVmJ2WTB6ZjJCcTEyRUJZLXhldjdyZ3hEWnBITU5sSmpJdVV0S3V4RXNwanltSzU4LTFWRkxnbEhkN1RyNk1mV1JiVmNlT1hvbGIxdUpGZjJOQ1lhUExIMkk0M2ktX0NKRkxaV3h1dGZJNEE1cVVrdnFUQ25mMWRWSlYtanRkMmNFSkVwTWpGeWJ4VGNlWXlUNFJkUVJ3Wk0teDNlUUFoSlFNdGR4UHZoMnRoRExXUjhORGdVcTVFVURmSG5GZE9UOGZqSV9SQmpOM3NoeTBuZ2JJV3FkTmFPczdMWm_SAewBQVVfeXFMUGV4b0JWWS1ZTlJjelR3dVJyMkJJai1vQUg2eW9WRDVlcmRVYktRQTQwd2xMTEFzNUlHdS13NWNpRzJXU1ZxdE1jeTgyVzM2QXFxWjQ0ZVVOamRZaFQxM2xOa2FvMXZMSE1mN0FtVGtSb2lHcmdFZ2hNTmc2enhiTlI2S0Z0b1VfYTloOFMwZkU3ck9vR3A3TjZuRDNEMU5aNXhMLWtLZnNBam55Ml90bkJ2WGc3ZndUcVNwY284V0NzUnZoS3MyWEM1ckZBTHdkNjlWdFRVbHJsZTl6bkRVOURudXdXc25HTm1Gc3I?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 9,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Stellantis loses market value lead over Renault as shares plunge 75% (STLA)",
    "ts": 1797507241.0,
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMnNTMmI4X1FTcFRrb25aUEdzbjMzWElXdzhxUUVCSnNQcDlBQUcwVTVpdlFrb0JCT2E3WVhydkFiR05sZ0ZBaTVRTXJZeGFPUGRndG1nSEczcVlmS2ttT0ViNHA2VVJUR0xKbDdXanZsTUg4cDdmSThOYmt1LUVZSWxfQWRLSjF1eElvNlk3Z21MbWR2YWlES0VoU0JNRW44UDU0Q2Z5aUN4YTRkcmRVaktIVUJvSE1xeWZrZmdYRXBDajRCQ3N0Q1VHVWxmRFg4aEVvV1ZEUDU1bWJILVU0TnIyUEI1TGNfMHF3SFQyTDJBa0ZlNlk5WlFYLVB4bVk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Barron's",
+   "t": 1797508810.132793,
+   "title": "Micron, Nvidia, Lennar and More Stocks That Explain Today’s Market",
+   "ts": 1797508320.0,
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TMXVHMVdjVXg3MDYwNHUwN1k3UmhjTnY0MFVKZzBueDRPbG9JMTRFYl9Nd1hhYzdjY2FLd20wNWwwYXpNSFJPSk02NF9oTGpGNVF3WDM4SEhFcFVRR0RKX2ptbW8?oc=5"
   }
  ],
  "journal": [],
@@ -1479,6 +1479,7 @@
   "8dec9f6ab037": 1797413353.51002,
   "8e06f56907eb": 1797254270.844932,
   "8e4abdf8426a": 1797265138.193831,
+  "8e94eb9aa28c": 1797508810.132793,
   "8ead8fd37305": 1797413353.51002,
   "8eb731c9b0fe": 1797357221.541666,
   "8efac45600de": 1797259527.598116,
@@ -9009,6 +9010,19 @@
     "trump",
     "war",
     "will"
+   ]
+  },
+  "8e94eb9aa28c": {
+   "t": 1797508810.132793,
+   "tk": null,
+   "w": [
+    "explain",
+    "lennar",
+    "market",
+    "micron",
+    "more",
+    "nvidia",
+    "today"
    ]
   },
   "8ead8fd37305": {
