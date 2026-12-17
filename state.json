@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "Crypto Briefing",
-   "t": 1797520514.479544,
-   "title": "Nvidia stock rises more than 8% in early trading",
-   "ts": 1797518901.0,
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TeDQ0VmUwQzhZUkl0dEVlYXVZMzJ1bjZmWGM2Qms3QmtvaG5RTWI1RWxGc0UxMDk5S0tYc0FIYWs3Vml5U0Y1VUh3Y1NJQ08xZUxzUVBTbDRlajd1eEZQNGllU09kekpzc2Ztb0Zyejkzc2I5cF9ieTRn?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "Yahoo Finance",
    "t": 1797520514.479544,
    "title": "TeraWulf Jumps 9% After Anthropic Agreed to Help Pay the Interest on Its $5.3 Billion Data Center Bond. Here’s Why That Matters",
@@ -979,6 +970,15 @@
    "title": "US Commerce Secretary Lutnick: Trump, Bessent, and Greer lead China export controls.|FJ",
    "ts": 1797527371.0,
    "url": "https://t.me/FinancialJuice/154415"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797528388.219677,
+   "title": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply - The Information|FJ",
+   "ts": 1797528249.0,
+   "url": "https://t.me/FinancialJuice/154422"
   }
  ],
  "journal": [],
@@ -1162,9 +1162,11 @@
   "1f24816e1a92": 1797350983.693657,
   "1f56106286e9": 1797346111.836344,
   "1fbb3c24b68c": 1797518248.429952,
+  "20b118c9ff77": 1797528388.219677,
   "2117dac1a447": 1797518635.640593,
   "211ce6e43a7c": 1797265138.193831,
   "214099b2f1d0": 1797280496.009497,
+  "21b6a08b0577": 1797528388.219677,
   "22bc54b3de03": 1797262156.21773,
   "22bd725daa82": 1797433076.362167,
   "22d5df39d039": 1797285521.458759,
@@ -4350,6 +4352,21 @@
     "rejection",
     "vanda",
     "vnda"
+   ]
+  },
+  "21b6a08b0577": {
+   "t": 1797528388.219677,
+   "tk": null,
+   "w": [
+    "copilot",
+    "figure",
+    "growth",
+    "information",
+    "microsoft",
+    "seat",
+    "sharply",
+    "slowed",
+    "withheld"
    ]
   },
   "22bc54b3de03": {
