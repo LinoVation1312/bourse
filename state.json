@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Zonebourse Suisse",
-   "t": 1797527182.653321,
-   "title": "Les traders se préparent à de nouvelles hausses de taux, la BCE et la BoE signalant des risques inflationnistes",
-   "ts": 1797526303.0,
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaGxEejdxQVFsdlZlX1ZtQnpZTk03NGt0QmZiand1azVUWHBibm5TSTROS3BrQV9uNkxKYk9WZlZwNm1zRURTQ2tabmtNVWstU09TWDB1Rm4zX2RBVl9rXy1PVWp3eGpQbVRhOC03NlF6SmtvTGtGaTNCbHVaUEZYU0hwTVZoeEVBVU5iY0RFYVFlYldUbmVMZDNhN0E1R0QzckMzRHpzLU1ocklaYU90Vm1UTk9ydVpOc2RGX3dKTDVxRktjUWVEMmxucDM2TmdiaTBwRTNwVGxJT3RBVFNyU3JPNVUtT1ZBQzFMQWl1ME4?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797527182.653321,
@@ -979,6 +970,15 @@
    "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
    "ts": 1797540180.0,
    "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797540987.207893,
+   "title": "Nvidia or Anthropic? Here's Which Stock Analysts Expect to Perform Better by the End of 2027.",
+   "ts": 1797539761.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaWpnYkJSQ2JWUTZ1SndVMUFzeFF0dC1ZVzREYXdiTXJnbVVvNzFhRlBWcmVLc3NxYUVWMnFIcnJEMEh3SWZzVWpEVXZ2S0F6ZUZDMGxGXzQ4czk4SlUwbVk2UXQ3R1JfUnJRdG9HaUJUU2poZ3FUUnFPbEJMRk04Z0RFbWE3eFBOM3haa1NMaFNMZmhmSHN6ZmdLdmhybWdMVUU5Vw?oc=5"
   }
  ],
  "journal": [],
@@ -1419,6 +1419,7 @@
   "51ef52595b79": 1797497774.685346,
   "5211d4ea0f0f": 1797440223.162726,
   "52c8ff3105cb": 1797270110.145981,
+  "52e2ec2b6b72": 1797540987.207893,
   "53216a98b475": 1797446549.340145,
   "532b5fb9d765": 1797519035.543137,
   "53bb050d7a52": 1797282659.038321,
@@ -8215,6 +8216,22 @@
     "outlook",
     "setting",
     "spx"
+   ]
+  },
+  "52e2ec2b6b72": {
+   "t": 1797540987.207893,
+   "tk": null,
+   "w": [
+    "2027",
+    "analysts",
+    "anthropic",
+    "better",
+    "end",
+    "expect",
+    "here",
+    "nvidia",
+    "perform",
+    "which"
    ]
   },
   "53216a98b475": {
