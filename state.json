@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797452661.209399,
-   "title": "Bloom Energy Soars 7%, GE Vernova Up 8% as AI Power Stocks Rebound From Selloff",
-   "ts": 1797450179.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjNLR2Npbl94OG1Fdk1pSnppd2xfcDByX1EzQjZXakR5elpxeDVfbnN3MlhFWTlrTk9PdGJhdm42TTRHSFhKblc2OWRnVjBVVE9SajZFeWRLakJlYXdLc3ZXeUdwcjZzMWdWUkRBb1FFcjBMT25ObnozLUx4MXQ2bzhBVUtQOHdqcUZCeWZNcUIzQQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
@@ -979,6 +970,15 @@
    "title": "Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs",
    "ts": 1797502273.0,
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVHJrSllXejQ5b1VyQmJ4MkV5YjBhZ0NCaFpqTEdVaXZSNWl4SHlpcjcwb2x5MjJSWjlNVTR1cmZUVUF1dVVNOElVTElkQ0dIeWNYcG9YT2xSR3NOX2IyR0NhYVlKU25rZlFlWEdNSzduT2tvcWwzb1RDVExCMlR1UlZkUURMNmljcDRMNFh1ZUloU3M?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797504240.773282,
+   "title": "Temasek-Backed UST Global Said to Weigh $1 Billion IPO in India",
+   "ts": 1797503642.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/temasek-backed-ust-global-said-to-weigh-1-billion-ipo-in-india"
   }
  ],
  "journal": [],
@@ -1441,6 +1441,7 @@
   "85847c1f5338": 1797249168.442481,
   "85a0aa130208": 1797452194.273849,
   "85fe4d70dfc9": 1797419765.464006,
+  "860c590ec8e3": 1797504240.773282,
   "8766704d6212": 1797355397.791778,
   "87c194e1ce37": 1797237455.693062,
   "87ca2a894c79": 1797415620.321406,
@@ -8435,6 +8436,21 @@
     "offsets",
     "rate",
     "remains"
+   ]
+  },
+  "860c590ec8e3": {
+   "t": 1797504240.773282,
+   "tk": null,
+   "w": [
+    "1",
+    "backed",
+    "billion",
+    "global",
+    "india",
+    "ipo",
+    "temasek",
+    "ust",
+    "weigh"
    ]
   },
   "8766704d6212": {
