@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 4,
-   "src": "Réserve fédérale",
-   "t": 1797523487.585471,
-   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "ts": 1797523200.0,
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797523487.585471,
-   "title": "US Commerce Secretary Lutnick denies son sold Nvidia stock after smuggling briefing $NVDA|FJ",
-   "ts": 1797523060.0,
-   "url": "https://t.me/FinancialJuice/154383"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797523487.585471,
-   "title": "FERC approves pipe for Oracle-OpenAI data center in New Mexico $ORCL|FJ",
-   "ts": 1797523030.0,
-   "url": "https://t.me/FinancialJuice/154382"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797523487.585471,
-   "title": "Infleqtion advances 8% alongside broad market rally (INFQ)",
-   "ts": 1797522951.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzlYekszRVdmLXF2Q3NxZUp0NjJkNmlTUTV0MHlEdnJGTVdqMDZEa2lmeDl4cnNhWHNPQTRxX1hjYmlheDhTVjAxdDdBZTRsREpPSzBNOHgxakpkWjRkZjM0S2oyS21MdmtIcFdwekFoR3pPenpUbDdza081c2NpU2gyd0ZDNnNrYm91UzVSYkVMZw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Seeking Alpha",
@@ -979,6 +943,42 @@
    "title": "Synopsys climbs 5% amid broader market rally (SNPS)",
    "ts": 1797533940.0,
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVml0dzVPN0FneG1YdTFfQUxNWTF3c3RMaFhqRkNxM1NyQ0JuSWVWczQxbU9pV3JieU80OWJDRnh3QzRuY1lFMlZEZnJHM21DSjFXR1ZzWjhVX1pvanNsUDVtbjRoWUM3V3F1VnBOVDVhVG1lNEx2M2dvOUdpR0Q1TkNhOG5vRlNp?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797534997.124618,
+   "title": "SpaceX: A Potential $10 Billion Trump Account Giveaway Changes Little (NASDAQ:SPCX)",
+   "ts": 1797534462.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNjdjcVUwbnlWbldfWFZhTjJILXhES2U1RXdWamEtQTdIaU5PRXFKQXR1YlZLMlJTNE54NmdpeUVZd0h1aDRYa3MwR3JzcUNlaVE1Ylhjb0hfUHRjSXhYazNCYkJPeEdnUUNRQWJONkJaR0t1TDFmdXVGZzRfMk9UeGJ5endleFIxZm5veXpTdFpfYlM0d2x0cmJnemNQWWlUQ1MwaVFfb2pZQlpX?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Bloomberg.com",
+   "t": 1797534997.124618,
+   "title": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar",
+   "ts": 1797531925.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWFLb29EOEcwMGN4V3ZBRzlaZEJpamRSZE9qcTJ6eG1HeGN4bWlPb194QmNiNUJua0NLbFdDRHpUYVdmdmZZWjltUHZNZHBxV0I0bW5MZm15d0ZBRTJqMFBickNJSndnajUtR1EwNXpLNHVkTTBSeXlqV2h5bkM4a2NWWElKTVViRzZnS3hTYnZDbkRfTWIyVWtsbzgzcklnVHlZcEx2aDJrdjgyOVdUcjFn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797534997.124618,
+   "title": "Comfort Systems USA adds 5%, joining peer gains and broader market rally (FIX)",
+   "ts": 1797534633.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRUJseVRpeWVucWVSSEN6ampHa0FoVC0zMXk5bF82ZzB2Q1Z6Y2lzWmdXRjcyZUZLWUsyeU9FMEZKZXRQSlJRQklyZU9mV2ptWllJbTJBTHZDanA3ZUE0TlZMd2dPcElpSXQ3TXdRZ01OV1FJaXBQR0M1SDJSV0hjY21IOXg2c2FXNWhjbk40Vlo3TlpPMWRQRU1nMlRoLW1IdXVlbmlrdHhHNks1LThuSVpQbDctWms?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797534997.124618,
+   "title": "‘Has Got Room to Go,’ Says Citizens Analyst Pat Walravens of Oracle Stock. Shares Just Climbed 7% but Are Still Down 37% This Year",
+   "ts": 1797534248.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTUxZbElaMGp1RnRZZXhFZTJ4bk5pVDAxMzZUUmgxblRfYlB2RWV1Zkl4Y1I5YWNudmVyY1pwRnMwOWEydnVqeWlvVXFTOUdXUXp6TzM3akxOSXhDMjJBSjh2MEtMOFA5Mi1lcFRHNXZtTldLeEJUYnd5ODNRdFpKNGg3bkVjT1FQcDVueVZhMTRMTEZydGpiUzZaNA?oc=5"
   }
  ],
  "journal": [],
@@ -1119,6 +1119,7 @@
   "149ff0a3cc9c": 1797345655.596579,
   "14e11dd3869b": 1797268490.150882,
   "14e8164454a0": 1797441994.832885,
+  "14f543a65b48": 1797534997.124618,
   "1536473c301c": 1797513798.984179,
   "153734c2c119": 1797453851.384838,
   "1542993531bf": 1797354791.953533,
@@ -1161,9 +1162,11 @@
   "1e96e83baf96": 1797230444.696553,
   "1ec8038c8b5b": 1797331973.116458,
   "1ec8b5dd3e30": 1797401403.621182,
+  "1ee292d79c93": 1797534997.124618,
   "1f0b915f42f4": 1797515474.867247,
   "1f24816e1a92": 1797350983.693657,
   "1f56106286e9": 1797346111.836344,
+  "1f798d833666": 1797534997.124618,
   "1fbb3c24b68c": 1797518248.429952,
   "20b118c9ff77": 1797528388.219677,
   "2117dac1a447": 1797518635.640593,
@@ -1188,6 +1191,7 @@
   "2496d3718398": 1797241911.885164,
   "253d36866966": 1797346541.752583,
   "25694bb7b0f2": 1797504621.421444,
+  "259f0a298354": 1797534997.124618,
   "25bf3024ae7f": 1797521034.538008,
   "2606930ed485": 1797268490.150882,
   "267edf7b96db": 1797327275.802808,
@@ -1813,6 +1817,7 @@
   "b142aa8e2e4d": 1797266415.527248,
   "b1763e50f534": 1797447785.14723,
   "b177464389c0": 1797510332.258902,
+  "b17eb3bba79d": 1797534997.124618,
   "b18b3435dd5c": 1797246946.368636,
   "b198e0cfb535": 1797438168.057946,
   "b1b1be353e26": 1797342388.184733,
@@ -3768,6 +3773,23 @@
     "zhou"
    ]
   },
+  "14f543a65b48": {
+   "t": 1797534997.124618,
+   "tk": null,
+   "w": [
+    "10",
+    "account",
+    "billion",
+    "changes",
+    "giveaway",
+    "little",
+    "nasdaq",
+    "potential",
+    "spacex",
+    "spcx",
+    "trump"
+   ]
+  },
   "1536473c301c": {
    "t": 1797513798.984179,
    "tk": null,
@@ -4375,6 +4397,18 @@
     "tpg"
    ]
   },
+  "1f798d833666": {
+   "t": 1797534997.124618,
+   "tk": null,
+   "w": [
+    "nvidia",
+    "optimism",
+    "returns",
+    "soar",
+    "surge",
+    "tech"
+   ]
+  },
   "1fbb3c24b68c": {
    "t": 1797518248.429952,
    "tk": null,
@@ -4741,6 +4775,24 @@
     "prices",
     "rally",
     "today"
+   ]
+  },
+  "259f0a298354": {
+   "t": 1797534997.124618,
+   "tk": null,
+   "w": [
+    "5",
+    "adds",
+    "broader",
+    "comfort",
+    "fix",
+    "gains",
+    "joining",
+    "market",
+    "peer",
+    "rally",
+    "systems",
+    "usa"
    ]
   },
   "25bf3024ae7f": {
@@ -14012,6 +14064,27 @@
     "sells",
     "stake",
     "steep"
+   ]
+  },
+  "b17eb3bba79d": {
+   "t": 1797534997.124618,
+   "tk": null,
+   "w": [
+    "37",
+    "7",
+    "analyst",
+    "but",
+    "citizens",
+    "climbed",
+    "got",
+    "has",
+    "just",
+    "oracle",
+    "pat",
+    "room",
+    "still",
+    "walravens",
+    "year"
    ]
   },
   "b198e0cfb535": {
