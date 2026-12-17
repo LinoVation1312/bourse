@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1797524129.424028,
-   "title": "Bitmine Immersion Technologies climbs 11% as crypto-linked stocks rally (BMNR)",
-   "ts": 1797523833.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWFRkck81UV9vYm9ZRVZqVFJ2TWRLZ2hlRlp3T1hXXzFvenMxV2t3RlBUR0JJbjFUbnFiczNrcDl0NUllVFJYWVgzS1ROcVNDbGVRUEtaeDQ0QUZaS3YzSmhybEpfU2xTbE5fU0RpeVd2S3pxc1pMdmpJb1dyWU8ybDJZVEhHcExpZTFEUTMwOGVmMDgwcUs3RHNJaktEcmtqRDh2eUd6ZE9nWEUwZEI4RWFYN0VYUjQ?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1797524129.424028,
-   "title": "Magic Empire Global tumbles 16% as 100-for-1 share consolidation takes effect (MEGL)",
-   "ts": 1797523410.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLURPdWtSM2VqcFk2dE5tY05QQVVQSzcyOFJDUEdaZkp1WV9OSTM1Yzk2aE9HR21kUVhORkpzc0pHQVYtb0QzUmhVcU44WTRYX3ZnaEFfQXRUbmlkQ1dtRG1KRkFUZFdHbzMwQXVsSlNQaUhqSEtaVDUyX0FzZUgtVU5vdnIwYjVrdTNJZ3ZpRkVTZjNkOFRzSHlPQ1hLUmNYNUZIcDlUZzVsZkZmUlRFRmN2WVM?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797524129.424028,
@@ -979,6 +961,24 @@
    "title": "‘Has Got Room to Go,’ Says Citizens Analyst Pat Walravens of Oracle Stock. Shares Just Climbed 7% but Are Still Down 37% This Year",
    "ts": 1797534248.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTUxZbElaMGp1RnRZZXhFZTJ4bk5pVDAxMzZUUmgxblRfYlB2RWV1Zkl4Y1I5YWNudmVyY1pwRnMwOWEydnVqeWlvVXFTOUdXUXp6TzM3akxOSXhDMjJBSjh2MEtMOFA5Mi1lcFRHNXZtTldLeEJUYnd5ODNRdFpKNGg3bkVjT1FQcDVueVZhMTRMTEZydGpiUzZaNA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797535442.527846,
+   "title": "Moderna Stocks Soar 12.25% as Bladder Cancer Vaccine Data Lifts Oncology Hopes",
+   "ts": 1797533933.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMjl3U1ZOR3RJNE1nRTNjZFFoVnQ3WUVaaW1jSGRlZGlCS0pDTUtNYklKUTFiWVUwT3RkTk83VUFmQl9mTUVPWHJrMFpzbjZzcGtZVHFlbnFnem5wWjJRZUd0eENyWEFnaEFUbHNuM2NaaUx2S0IxMEljNlMzYklUMTl3MkVrR0taMXZHUzJjcXNUdUxi?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797535442.527846,
+   "title": "Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon",
+   "ts": 1797534000.0,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOVNfVndnb3R0QUMwajlYTzhDUUJadlE0ZmV2SWVENXdQanJ2ZmU1SmljVE55TXBNczVJVVFYSFcyVGdaNGg2Z2g4Q2U1VHc0ZXlUQkRMQmZULUN6MTlHWmRMTGJuVzZ1VDIwb0dXTFFPcVdkMUhfTUZ0SnpzdVpJM1hvc2sxeFpzM1BHSWVOdl8?oc=5"
   }
  ],
  "journal": [],
@@ -1086,6 +1086,7 @@
   "0d84a8878812": 1797272466.321692,
   "0d968569b348": 1797284296.441264,
   "0d9ae0a9f60a": 1797324421.428348,
+  "0da3a972dcda": 1797535442.527846,
   "0e6c2f42023a": 1797519035.543137,
   "0e7568600b50": 1797334549.551329,
   "0ee19e5da285": 1797327275.802808,
@@ -1652,6 +1653,7 @@
   "8d2280db6f02": 1797423627.497683,
   "8d2cd012c9fc": 1797458878.651957,
   "8d319d276568": 1797433759.448086,
+  "8d3e0e6c8643": 1797535442.527846,
   "8d60b0773321": 1797426581.72295,
   "8d69058abb49": 1797509687.696927,
   "8d6be5ef17d0": 1797487579.92637,
@@ -1725,6 +1727,7 @@
   "9c6e945ef4f1": 1797520514.479544,
   "9c97a70d92d4": 1797438168.057946,
   "9cac1ad5a306": 1797527585.027532,
+  "9cc9c9f974f8": 1797535442.527846,
   "9cdb3147586e": 1797344995.444314,
   "9cf1aa689ba7": 1797527182.653321,
   "9d640ae5c5ef": 1797353950.365093,
@@ -1977,6 +1980,7 @@
   "d41626d20e83": 1797418221.778212,
   "d43c5c38ea9f": 1797531152.50783,
   "d4535b41d9f0": 1797438546.017283,
+  "d4de854bdcf5": 1797535442.527846,
   "d4f0b4a3f382": 1797366428.26299,
   "d4f6a56c7912": 1797401403.621182,
   "d4fd1f71da1f": 1797521431.722812,
@@ -3265,6 +3269,23 @@
     "near",
     "recent",
     "selloff"
+   ]
+  },
+  "0da3a972dcda": {
+   "t": 1797535442.527846,
+   "tk": null,
+   "w": [
+    "12",
+    "25",
+    "bladder",
+    "cancer",
+    "data",
+    "hopes",
+    "lifts",
+    "moderna",
+    "oncology",
+    "soar",
+    "vaccine"
    ]
   },
   "0e6c2f42023a": {
@@ -11739,6 +11760,22 @@
     "wall"
    ]
   },
+  "8d3e0e6c8643": {
+   "t": 1797535442.527846,
+   "tk": "SPCX",
+   "w": [
+    "7",
+    "broadcom",
+    "calls",
+    "chip",
+    "musk",
+    "not",
+    "rally",
+    "soars",
+    "spacex",
+    "true"
+   ]
+  },
   "8d60b0773321": {
    "t": 1797426581.72295,
    "tk": null,
@@ -16250,6 +16287,21 @@
     "price",
     "soars",
     "swing"
+   ]
+  },
+  "d4de854bdcf5": {
+   "t": 1797535442.527846,
+   "tk": null,
+   "w": [
+    "1",
+    "amazon",
+    "cathie",
+    "meta",
+    "nvidia",
+    "palantir",
+    "sells",
+    "trims",
+    "wood"
    ]
   },
   "d4f0b4a3f382": {
