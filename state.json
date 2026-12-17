@@ -262,60 +262,6 @@
  "flash_log": [
   {
    "kind": "pos",
-   "score": 6,
-   "src": "Investing.com India",
-   "t": 1797505517.769285,
-   "title": "CarMax stock surges 6% on strong Q3 earnings beat By Investing.com",
-   "ts": 1797505425.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXZyVVZXZmJKOTRpQWJrN2FxTzBMVWFZeFVmcFB2eWFUYUN3UDRnTGxWcGNwMVpKajVKUXA1cFJKVXFkWjdXYXVqVjhsODJQc1ZRQVhFc29DeW1aR0ZmR2NibXNQWktFcnliVkNrTWlZdGhkQnprUHVqWWR0bmo5VTV2M19ReVpaUDIyMDdxYWVaNlhsWlBiYWpDMFpPblBfZ0hkRjY4dzZMRW9SMFE?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797505517.769285,
-   "title": "Nordson: Backlog Surges 36% As AI Packaging Demand Builds, Upgrading To Buy",
-   "ts": 1797505120.0,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTTdibWtLeElpclRKN0lBTEVBRXNIWGJuSEEyem55NFFPbzUyTUN0Z1hiNmNMMHNaRlR2SW00VFBDV2ZRcjZCbHB4Yi1ZMUhVUzJzdVdOb1Y4MjNaMEM0WnotOGxBbXlpSkpNLVhBekIxVk1QNjR1cVVSbndoeU96QXY5V3BzQ2ZUcXp1Vm13dUljM1lKQmR0M2RLS2pGbllUSERrekpHT3M2amc1MHE5LU94cjFRTS1LT3pyTEt3?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "finance.biggo.com",
-   "t": 1797506012.287947,
-   "title": "Taiwan Stock Market Warning Thresholds Eased Again: Alert Stocks Estimated to Fall 49%, Weighted Stocks' Disposition Counts to Plunge 90%",
-   "ts": 1797505500.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKOVZENHkxZGprMWVLanF2SlR4TnZyVHpTOXNVbldWLWZpZmxvZ2lSMC1taVZvR3JvN0hDX3V6dlBvT3NuODdYR0FkQmJDNll6SEQ2aEM4WDg4SWlHR2tleDlJQWNTUmd4a0VqcnpDX0xnUVZsLXc?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Nasdaq",
-   "t": 1797506012.287947,
-   "title": "German Tech Stocks Surge; DAX Rises 1.25% Ahead Of ECB Decision",
-   "ts": 1797505260.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUnE3NGZmaFhPaTczc2tiYUozaWEtd3ZFa3l3VWRSV0QzZ0dWQTNSdURqR2x0eGs3bG1oLWZlWm5NMDNmNWVXaExnUWh5RmZBUm5Yc1VqdUFHbE1CbXJ5ZmNFLUhQV0MzeV9Vd3U3Tnc3SmhKUG9CWFk4UGV1bHJfY245bzRPTWRMRnplSEdCemtZdUE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797506012.287947,
-   "title": "Oracle Vs. Meta: The Funding Question Just Changed Hands - Oracle Is The One To Own",
-   "ts": 1797505904.0,
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWnZvdVkwSWVJZGMzNFh3ZGZtYkxPUnB1b3NLeEk1NTNiUGxXZlk1X1FZMkFDTkFGMzV1S2pueENSa19VbTEtUGxWM3dFNjVnUmZ3cEFiMmRmc3dKTTFoOFRYUWR1OWxHMkI3d2sxMnFMNnJTd0FOQ3hlY3VCaU1Ha1FibWNrNDdYWUJjRjIyZ0hxT21Yd3VZVC1WSEQ1Q2hGMFNYbFVTRWZfQ213NmNTSTJWT1l2THZ5MDRmNzExd0hhd25WR1ozTXNyZ0JLcllFRUtmRmVuNUJVQ1JJY0RkOUZR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Barron's",
-   "t": 1797506012.287947,
-   "title": "Broadcom, Cisco, and Microsoft Are Among This AI Analyst’s Top Stock Picks",
-   "ts": 1797504300.0,
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlVzOWFETnRleDVMWm1hVEQ4MVV6YWFveG5xczdhYkZGT3k0UWlYR2gyUkJUOWRpclE4WElTSmMwcnVVdGJrR0RJUjBxUlpRVDVXZVlEUS05cjc5eThheXBqcVA5TmlLMGdCYjgxRGN4NE5MdGpuM21BdlZzVXd4UWFEWnlPNHlGbUY4cDZqbw?oc=5"
-  },
-  {
-   "kind": "pos",
    "score": 4,
    "src": "Barron's",
    "t": 1797506448.064996,
@@ -979,6 +925,60 @@
    "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings",
    "ts": 1797514606.0,
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOVlpMVFHbno1eVZDRGRfU09PRmpwTjItOVlQQW8xSTdHU1hyYU5BMzJJd1F6d0g4bHFmdnBUSExHei0xTkFhclBtVTBTT0xnWjNVRml3VVRNUy02NnJhdEloLUFxUUlDQWdmb3MyOGZwQkQzLUQwMG1IbmVacUkzc25yTWEwdUdsSmdhSmhrWVBucTQxRXRfWnRtRExsNlRfOHJJZk03dHY5eHJZUU9jcjlXMVZUU0RyLXA1a2NQQXpkNFVSQVl6cEx3ZzRLZDZPWUgwTG5Md0JPTGVW?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797515474.867247,
+   "title": "Fed's Goolsbee: One of the 'most optimistic' on the Fed about the longer-run future of low rates|FJ",
+   "ts": 1797515437.0,
+   "url": "https://t.me/FinancialJuice/154226"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797515474.867247,
+   "title": "Fed's Goolsbee: Steepness of rate hike path will be driven by inflation factors|FJ",
+   "ts": 1797515217.0,
+   "url": "https://t.me/FinancialJuice/154223"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797515474.867247,
+   "title": "ECB's President Lagarde repeats ECB policy decision|FJ",
+   "ts": 1797515310.0,
+   "url": "https://t.me/FinancialJuice/154225"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797515474.867247,
+   "title": "Fed's Goolsbee: Demand-driven inflation tends to be more persistent|FJ",
+   "ts": 1797515208.0,
+   "url": "https://t.me/FinancialJuice/154222"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797515474.867247,
+   "title": "Fed's Goolsbee: Concerned inflation drivers are moving from supply shocks to demand overheating|FJ",
+   "ts": 1797515185.0,
+   "url": "https://t.me/FinancialJuice/154221"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797515474.867247,
+   "title": "Trump family crypto holdings lose nearly $4B in paper wealth, plunging 88% this year",
+   "ts": 1797515094.0,
+   "url": "https://seekingalpha.com/news/4683830-trump-family-crypto-holdings-lose-nearly-4b-in-paper-wealth-plunging-88-this-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1134,6 +1134,7 @@
   "1e96e83baf96": 1797230444.696553,
   "1ec8038c8b5b": 1797331973.116458,
   "1ec8b5dd3e30": 1797401403.621182,
+  "1f0b915f42f4": 1797515474.867247,
   "1f24816e1a92": 1797350983.693657,
   "1f56106286e9": 1797346111.836344,
   "211ce6e43a7c": 1797265138.193831,
@@ -1158,6 +1159,7 @@
   "26a048278815": 1797372998.954999,
   "26f2e8b182e2": 1797328717.153958,
   "27e20b89000a": 1797430607.152815,
+  "28531ab4651c": 1797515474.867247,
   "286c65f1a189": 1797264177.984787,
   "289d0f084cee": 1797433759.448086,
   "289de168b047": 1797270560.094476,
@@ -1410,6 +1412,7 @@
   "6bde15845b02": 1797457861.028708,
   "6c293556043d": 1797316008.460261,
   "6ca7b3516e6f": 1797267230.382961,
+  "6cbd2ab233f9": 1797515474.867247,
   "6d36622fa1cf": 1797349300.172591,
   "6d8481a9b05c": 1797431524.807011,
   "6dba36437121": 1797274010.689325,
@@ -1770,6 +1773,7 @@
   "d4f0b4a3f382": 1797366428.26299,
   "d4f6a56c7912": 1797401403.621182,
   "d4fe1e3a2618": 1797435786.80402,
+  "d5bcc117aa0b": 1797515474.867247,
   "d5f6479c8f23": 1797430064.81327,
   "d623535e5e1f": 1797412405.909535,
   "d62a52bdbb9b": 1797515069.61369,
@@ -1804,6 +1808,7 @@
   "dd55eeba2110": 1797249168.442481,
   "dd5974666228": 1797513798.984179,
   "dd8467033a7f": 1797355397.791778,
+  "ddbe61fe7f43": 1797515474.867247,
   "ddd43b2880ea": 1797448213.987107,
   "de2bca34f24f": 1797238127.261734,
   "de3b51295f0d": 1797510831.702401,
@@ -1923,6 +1928,7 @@
   "f910a3d90dc2": 1797283184.295357,
   "f948d40e0e4a": 1797367494.494622,
   "f95f7ecbf0d5": 1797247702.911629,
+  "f9c278bc5ff9": 1797515474.867247,
   "f9dfd5683acd": 1797404903.112835,
   "fa6a7f6b85b5": 1797446151.101807,
   "fa70efbbbdb6": 1797276302.017972,
@@ -3772,6 +3778,18 @@
     "years"
    ]
   },
+  "1f0b915f42f4": {
+   "t": 1797515474.867247,
+   "tk": null,
+   "w": [
+    "decision",
+    "ecb",
+    "lagarde",
+    "policy",
+    "president",
+    "repeats"
+   ]
+  },
   "1f56106286e9": {
    "t": 1797346111.836344,
    "tk": null,
@@ -4127,6 +4145,20 @@
     "next",
     "rate",
     "watching"
+   ]
+  },
+  "28531ab4651c": {
+   "t": 1797515474.867247,
+   "tk": null,
+   "w": [
+    "demand",
+    "driven",
+    "fed",
+    "goolsbee",
+    "inflation",
+    "more",
+    "persistent",
+    "tends"
    ]
   },
   "289de168b047": {
@@ -7966,6 +7998,23 @@
     "services",
     "signs",
     "west"
+   ]
+  },
+  "6cbd2ab233f9": {
+   "t": 1797515474.867247,
+   "tk": null,
+   "w": [
+    "about",
+    "fed",
+    "future",
+    "goolsbee",
+    "longer",
+    "low",
+    "most",
+    "one",
+    "optimistic",
+    "rates",
+    "run"
    ]
   },
   "6d36622fa1cf": {
@@ -13168,6 +13217,22 @@
     "surpasses"
    ]
   },
+  "d5bcc117aa0b": {
+   "t": 1797515474.867247,
+   "tk": null,
+   "w": [
+    "driven",
+    "factors",
+    "fed",
+    "goolsbee",
+    "hike",
+    "inflation",
+    "path",
+    "rate",
+    "steepness",
+    "will"
+   ]
+  },
   "d5f6479c8f23": {
    "t": 1797430064.81327,
    "tk": null,
@@ -13654,6 +13719,23 @@
     "openai",
     "operations",
     "russia"
+   ]
+  },
+  "ddbe61fe7f43": {
+   "t": 1797515474.867247,
+   "tk": null,
+   "w": [
+    "88",
+    "crypto",
+    "family",
+    "holdings",
+    "lose",
+    "nearly",
+    "paper",
+    "plunging",
+    "trump",
+    "wealth",
+    "year"
    ]
   },
   "de2bca34f24f": {
@@ -15345,6 +15427,22 @@
     "options",
     "record",
     "trillion"
+   ]
+  },
+  "f9c278bc5ff9": {
+   "t": 1797515474.867247,
+   "tk": null,
+   "w": [
+    "concerned",
+    "demand",
+    "drivers",
+    "fed",
+    "goolsbee",
+    "inflation",
+    "moving",
+    "overheating",
+    "shocks",
+    "supply"
    ]
   },
   "f9dfd5683acd": {
