@@ -264,15 +264,6 @@
    "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
-   "t": 1797448213.987107,
-   "title": "Marvell Technology climbs 6% amid broad chip-stock rally (MRVL)",
-   "ts": 1797447783.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTMtWENNQldPWi1sYVNjb3M0UXZQOHF5cFR3ODJ2djJYSVNwTzNYUERPVHQxWnc5MjltUjQ0Q1h4eEtvbUZOTjU2VlJyN0lsZ2RGcWc0NGdGU21ON1JnZC0tdFBaaFdCMHhmWU5UOWMzblBKMWQtZzdHQmJOMUNvTnJHczA2YkpSaWJqYkE3RUxGX0gzZ2VSQTZuYWNvSzd4Yk5N?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
    "t": 1797448995.621585,
    "title": "Lumentum climbs 7% alongside broad technology-sector rally (LITE)",
    "ts": 1797448622.0,
@@ -979,6 +970,15 @@
    "title": "xStocks Launches 88 Tokenized Hong Kong Stocks, Including Tencent, Xiaomi",
    "ts": 1797496752.0,
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10SDdlaHpCNEpGOTZWRGJiQzVwV1VwV2VCaHI2NHFaYXZiUFpjTVFzZG4xUmFwOEVWUGMyMkdSSm5Zd0RaYTd3c1d1elNGLXBraVkwYg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "investingLive",
+   "t": 1797497774.685346,
+   "title": "European stock market open: Stocks rally as risk sentiment picks up ahead of the BOE and ECB",
+   "ts": 1797497358.0,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdktwanNQYUk5WkxCTXc4UlIyNUIzY2tzdTNhdWxjaW9paTctaUtnbTBTYXI4SkhLZzF4LTQ3MkJscnJtZlU2UnNDY1JkbVhGdVpoVlBFeDYyOWh6ZGFJSXl4bEk1eEpBTm8xd1d2X1VFZEVfbXhuV2o4TzNDaUxVV0NQLWhsWjhUSHNXY1JnUXhvdE8wSlJrYlhqWEJqYjh2Tm1vUnRFaWF1QzZpYlN5aXRFOTZObVFxRGNERmt1MU80djg?oc=5"
   }
  ],
  "journal": [],
@@ -1280,6 +1280,7 @@
   "5147bb53570f": 1797255065.701256,
   "51a112273f18": 1797266854.120751,
   "51db4649d358": 1797317336.718658,
+  "51ef52595b79": 1797497774.685346,
   "5211d4ea0f0f": 1797440223.162726,
   "52c8ff3105cb": 1797270110.145981,
   "53216a98b475": 1797446549.340145,
@@ -5916,6 +5917,22 @@
     "nvda",
     "nvidia",
     "pay"
+   ]
+  },
+  "51ef52595b79": {
+   "t": 1797497774.685346,
+   "tk": null,
+   "w": [
+    "ahead",
+    "boe",
+    "ecb",
+    "european",
+    "market",
+    "open",
+    "picks",
+    "rally",
+    "risk",
+    "sentiment"
    ]
   },
   "5211d4ea0f0f": {
