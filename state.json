@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797521034.538008,
-   "title": "Micron stock gains after unveiling $25 billion investment in New York manufacturing",
-   "ts": 1797520759.0,
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQnU0NG9CanI3UGVNOGxhTDZ0RDFXUEM5NUoyd0tWaURVYzlLMG5uRXgzM0RaT2JJS1dYTGpMYjAzSWJKSzU3MTQwWldhUzNMaVc1QWVfY0FyV0hKRllua3V3a3lUUmV0bGxnd09xOG03V3BwcDcyZkpLaUpuUjJEY2tzUFkxUVhObDhqU01tRVN3QnBLTmRVOWJmNGR6SXRNZXFHR3JQU0JJbXpLSDlPbzF0Nm5DSEdERlh2RG1WTlhpLUJzdFhYVUF5VU5Kdml3SUVXQnFVcTFFMC1DWm44?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Timothy Sykes",
    "t": 1797521034.538008,
    "title": "Recursion Pharmaceuticals Rises 9% As Biotech Stocks Rally",
@@ -979,6 +970,15 @@
    "title": "Stock Market Today: Nvidia Leads Broad Rally | Dec 17",
    "ts": 1797528743.0,
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNGczMS1OUXRDWmNFTWMxMXhSQVh0d1RnbEJRckxVSnNXZl9xNjc3Y0hTNGxxMmVIWWgwV0kwM1hPbjNhRTRpWWVCZHJyODVHQnJFVDN5NmNRaEIzMWU3NlNTWUhXWnU5RXV5UkxMUThYeUQwTGhqWEotcWMtM0Uxag?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1797529614.786186,
+   "title": "Micron deepens US chipmaking push with $25 billion New York investment",
+   "ts": 1797525586.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDRKNG1HVmZYeWRQLU5oN2U2MGEzNDhxbTgxVk9pa1ZtTWc4YmJZTnkzWnZfSE1LZjFxV2VPQmRYd3M3VlhweDdXQ0xTc045UnJDTTZudHd2RmNVN3F6WGNJek9jSDVBcnRtTnVCZWp2VnhrZmt2RVZQVTZia0dteVZ2eURDbjFPYllLTkFGdm9OenNOSEtKMjhreGY1bzF3YVZpTQ?oc=5"
   }
  ],
  "journal": [],
@@ -1564,6 +1564,7 @@
   "7d7098f69cea": 1797435786.80402,
   "7ef85bad0a83": 1797327847.745558,
   "7f24b4b66428": 1797509687.696927,
+  "7f2e4ee38bb8": 1797529614.786186,
   "7f66fcfcd8cc": 1797252022.212932,
   "7f6b6ef52faf": 1797517834.194193,
   "7fc8e7af622a": 1797511222.185451,
@@ -10462,6 +10463,20 @@
     "november",
     "rate",
     "since"
+   ]
+  },
+  "7f2e4ee38bb8": {
+   "t": 1797529614.786186,
+   "tk": null,
+   "w": [
+    "25",
+    "billion",
+    "chipmaking",
+    "deepens",
+    "investment",
+    "micron",
+    "push",
+    "york"
    ]
   },
   "7f66fcfcd8cc": {
