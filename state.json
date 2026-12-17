@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797448213.987107,
-   "title": "Canada's PM Carney: There are no zero-tariff US trade deals with other nations.|FJ",
-   "ts": 1797447850.0,
-   "url": "https://t.me/FinancialJuice/154002"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797448213.987107,
@@ -979,6 +970,15 @@
    "title": "Banco Comercial Português co-opts Henda N'Zinga Teixeira to its board following ECB approval",
    "ts": 1797494340.0,
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMkNhMDBlbnptNk1PQS1TM01WcnA3UGo5Q3dtdjd1Y3B4MGNTbVhWdmRwbjU5eW44MmhGVEJia1dzN1ppWFMwbjVpQXhGLWdvQjJOcmo2enBYWTFuOWd6OFo4MG14Qk5nYWtFWFJWZ2NiaTVmM1hBdWwtM3lqQjkwZTNpVDdsbE5sMGJsanhGQVJlQlpjWkJSa2FNUzRMMi1SVDc2bzZsMEltZUFWV3I3eHRFQUJiVXlNOWF5THJRQ0s3SUFRNXRCdW91cmFOTVdSXzRLSkM3WlpibnhyMEFXY2ZWM0t1Zw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "bloomingbit",
+   "t": 1797497380.668483,
+   "title": "xStocks Launches 88 Tokenized Hong Kong Stocks, Including Tencent, Xiaomi",
+   "ts": 1797496752.0,
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10SDdlaHpCNEpGOTZWRGJiQzVwV1VwV2VCaHI2NHFaYXZiUFpjTVFzZG4xUmFwOEVWUGMyMkdSSm5Zd0RaYTd3c1d1elNGLXBraVkwYg?oc=5"
   }
  ],
  "journal": [],
@@ -1665,6 +1665,7 @@
   "d05424d6fa15": 1797273336.279095,
   "d0ac203564e8": 1797268490.150882,
   "d0d93538ee5c": 1797443990.692264,
+  "d1484558c310": 1797497380.668483,
   "d1830dbb38c1": 1797322810.6373,
   "d1f14b6f3d53": 1797358784.112149,
   "d2435783838d": 1797443209.66559,
@@ -11533,6 +11534,21 @@
     "jabil",
     "rally",
     "rises"
+   ]
+  },
+  "d1484558c310": {
+   "t": 1797497380.668483,
+   "tk": null,
+   "w": [
+    "88",
+    "hong",
+    "including",
+    "kong",
+    "launches",
+    "tencent",
+    "tokenized",
+    "xiaomi",
+    "xstocks"
    ]
   },
   "d1830dbb38c1": {
