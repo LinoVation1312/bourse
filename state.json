@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797448213.987107,
-   "title": "Oracle Stocks Climb 5.39% Even as Filing Reveals $13.3 Billion Customer Refunds",
-   "ts": 1797447121.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbVlvOUdEZll2RGdoWmw2b0JwMkFNRHV2N2NadG9CNXpsNVJDRzJsT0NMNWt0RnB6emdWbmhhZS1udERrWWVGSC1KaTVfNW03al9QVFhGTTQycmpfU19sMlh5bW5HclMwbHFQaHR4M3RFX1JITER6bWVqc3NwNVNjb1JRdEhFNmJWdGx6c1RWN3k3NjQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797448213.987107,
@@ -979,6 +970,15 @@
    "title": "L'Oréal to acquire 10% of Giorgio Armani's share capital and obtain a seat on the board of directors",
    "ts": 1797495120.0,
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVEduSmZJLVNvMXNsQ2dmUFhyOTNHNjNDVGhDQVJnZ1h0aTY3VFVLM2FHd0toNF9HdWR1MHhkVDRud3hyeGJwQnowcUVnS1pFZFZqMU9WSDRwSk9nYllxZXdvTE9ub0U1SVVBVGpEU3V1NEVIR1A1U1gyYnlJUXBGMlBnZUFLQnppbFhJSWRQVUpaMVB4LUJ4ajkxbUI2dnNuQjFEaGVRd1VzS1VtdXRsR2s1YU5PalIwUWFaVXJoX2ZKWG9ObW93cm5YWWVuRXhxZWRtdDRnSUxITHEtaVhiOFFaLVhTdG1zY3Q5TVlQWQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Idéal Investisseur",
+   "t": 1797496982.562715,
+   "title": "Banco Comercial Português co-opts Henda N'Zinga Teixeira to its board following ECB approval",
+   "ts": 1797494340.0,
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMkNhMDBlbnptNk1PQS1TM01WcnA3UGo5Q3dtdjd1Y3B4MGNTbVhWdmRwbjU5eW44MmhGVEJia1dzN1ppWFMwbjVpQXhGLWdvQjJOcmo2enBYWTFuOWd6OFo4MG14Qk5nYWtFWFJWZ2NiaTVmM1hBdWwtM3lqQjkwZTNpVDdsbE5sMGJsanhGQVJlQlpjWkJSa2FNUzRMMi1SVDc2bzZsMEltZUFWV3I3eHRFQUJiVXlNOWF5THJRQ0s3SUFRNXRCdW91cmFOTVdSXzRLSkM3WlpibnhyMEFXY2ZWM0t1Zw?oc=5"
   }
  ],
  "journal": [],
@@ -1806,6 +1806,7 @@
   "f65539a485a5": 1797491255.28852,
   "f688679ea6f3": 1797428213.370813,
   "f716c7d84f95": 1797262156.21773,
+  "f7621366d683": 1797496982.562715,
   "f85c08f0a396": 1797487579.92637,
   "f86c4c1a3631": 1797401403.621182,
   "f8aff79213c0": 1797456563.328783,
@@ -13510,6 +13511,23 @@
     "now",
     "stone",
     "year"
+   ]
+  },
+  "f7621366d683": {
+   "t": 1797496982.562715,
+   "tk": null,
+   "w": [
+    "approval",
+    "banco",
+    "board",
+    "comercial",
+    "ecb",
+    "following",
+    "henda",
+    "opts",
+    "português",
+    "teixeira",
+    "zinga"
    ]
   },
   "f85c08f0a396": {
