@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797454610.79348,
-   "title": "SpaceX is developing in-house AI chip with Broadcom. Plans to use TSMC to manufacture the chip - Sources. $SPCX $AVGO $TSM|FJ",
-   "ts": 1797454417.0,
-   "url": "https://t.me/FinancialJuice/154037"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "Seeking Alpha",
    "t": 1797454610.79348,
    "title": "Ultra Clean Holdings advances 12% amid broad rally in chip-related stocks (UCTT)",
@@ -979,6 +970,15 @@
    "title": "Broadcom, Cisco, and Microsoft Are Among This AI Analyst’s Top Stock Picks",
    "ts": 1797504300.0,
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlVzOWFETnRleDVMWm1hVEQ4MVV6YWFveG5xczdhYkZGT3k0UWlYR2gyUkJUOWRpclE4WElTSmMwcnVVdGJrR0RJUjBxUlpRVDVXZVlEUS05cjc5eThheXBqcVA5TmlLMGdCYjgxRGN4NE5MdGpuM21BdlZzVXd4UWFEWnlPNHlGbUY4cDZqbw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Barron's",
+   "t": 1797506448.064996,
+   "title": "Micron Q1 Earnings: AI Memory Fears vs. $35 Billion Buyback",
+   "ts": 1797506100.0,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM1RrRWZlaThLQ0w4RTJFWWF6NWh0aEV6VEkyR3JuOTcyZlNXUzd2Vnd5dFpKMFU1WWJvV3JyZnY2TUluRl9mWWp6dzNmUktraU5RZlhxVnVLNkFLSEVuY1RkWmFvd1hlWnZtekU3OEhjVkhNdWNSSTJxRERid0EtR0dtRVM3cDA?oc=5"
   }
  ],
  "journal": [],
@@ -1312,6 +1312,7 @@
   "591c6ecd73e4": 1797408626.014591,
   "596cd3b4d855": 1797316008.460261,
   "59ec3719a3ba": 1797432673.775268,
+  "5b082450b3d5": 1797506448.064996,
   "5b3488e80247": 1797278071.886498,
   "5bec0c915695": 1797434951.986977,
   "5c475d97d38c": 1797438546.017283,
@@ -6474,6 +6475,19 @@
     "hikes",
     "rate",
     "tightening"
+   ]
+  },
+  "5b082450b3d5": {
+   "t": 1797506448.064996,
+   "tk": null,
+   "w": [
+    "35",
+    "billion",
+    "buyback",
+    "earnings",
+    "fears",
+    "memory",
+    "micron"
    ]
   },
   "5b3488e80247": {
