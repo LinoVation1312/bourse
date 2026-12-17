@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797522955.590287,
-   "title": "Foreign Demand for Canadian Government Bonds Sets Record High",
-   "ts": 1797522031.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/foreign-demand-for-canadian-government-bonds-sets-record-high"
-  },
-  {
    "kind": "neg",
    "score": 4,
    "src": "Réserve fédérale",
@@ -979,6 +970,15 @@
    "title": "World Imported Record Crude Last Month as Gulf Oil Gushed",
    "ts": 1797524532.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/world-imported-record-crude-last-month-as-gulf-oil-gushed"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797534603.74279,
+   "title": "Synopsys climbs 5% amid broader market rally (SNPS)",
+   "ts": 1797533940.0,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVml0dzVPN0FneG1YdTFfQUxNWTF3c3RMaFhqRkNxM1NyQ0JuSWVWczQxbU9pV3JieU80OWJDRnh3QzRuY1lFMlZEZnJHM21DSjFXR1ZzWjhVX1pvanNsUDVtbjRoWUM3V3F1VnBOVDVhVG1lNEx2M2dvOUdpR0Q1TkNhOG5vRlNp?oc=5"
   }
  ],
  "journal": [],
@@ -1074,6 +1074,7 @@
   "0b663a33deef": 1797354791.953533,
   "0b6db9e58fd0": 1797439824.171475,
   "0b850aaaa75c": 1797235135.102801,
+  "0bb16a49e093": 1797534603.74279,
   "0bee0614752e": 1797265881.224548,
   "0c4818ba64f5": 1797509687.696927,
   "0c5406b5b9ea": 1797371708.297382,
@@ -3074,6 +3075,19 @@
     "totalenergies",
     "ventos",
     "éolien"
+   ]
+  },
+  "0bb16a49e093": {
+   "t": 1797534603.74279,
+   "tk": null,
+   "w": [
+    "5",
+    "broader",
+    "climbs",
+    "market",
+    "rally",
+    "snps",
+    "synopsys"
    ]
   },
   "0bee0614752e": {
