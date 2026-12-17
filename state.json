@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1797446946.405097,
-   "title": "Nvidia: Nearly $3 Trillion Eviscerated And Counting (NASDAQ:NVDA)",
-   "ts": 1797446565.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa29tMUZaMW1jRVp3c2RETmJFYUNpSFhpZXFKMlRzQmN3ZVF6dko1Sk1IMGxtU3N3S2t1bVBhaHd1a0pFeV8wVWJUdFFLZkY4RkJYZDkxOGlkeUlYUFJWNUxtSFU3QWRXVUhhVlE2cjRrOWdEUmtNUk5qbV9fa1BoMENMWldhWHZqSjEzWnpNN0stV0w3?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 6,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "Asian stocks rally as AI trades roar back, central banks loom",
    "ts": 1797491277.0,
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797495095.208159,
+   "title": "Swiss Government sees 2026 GDP (sport event adj) growth at 1.7% (previous forecast was 1.7%).|FJ",
+   "ts": 1797494452.0,
+   "url": "https://t.me/FinancialJuice/154126"
   }
  ],
  "journal": [],
@@ -1638,6 +1638,7 @@
   "c795afc40dfd": 1797451759.866389,
   "c7c9bd23c216": 1797244669.417831,
   "c7d0b5c02bff": 1797412405.909535,
+  "c7d6b59b5063": 1797495095.208159,
   "c81e8f8c2d55": 1797355397.791778,
   "c83e3652dffc": 1797255708.009336,
   "c90977b397f6": 1797264177.984787,
@@ -11105,6 +11106,26 @@
     "key",
     "rate",
     "weighed"
+   ]
+  },
+  "c7d6b59b5063": {
+   "t": 1797495095.208159,
+   "tk": null,
+   "w": [
+    "1",
+    "2026",
+    "7",
+    "adj",
+    "event",
+    "forecast",
+    "gdp",
+    "government",
+    "growth",
+    "previous",
+    "sees",
+    "sport",
+    "swiss",
+    "was"
    ]
   },
   "c81e8f8c2d55": {
