@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1797491255.28852,
-   "title": "Protara Therapeutics plunges 21% premarket after pricing ~$75M public offering",
-   "ts": 1797490549.0,
-   "url": "https://seekingalpha.com/news/4683639-protara-therapeutics-plunges-21-premarket-after-pricing-75m-public-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Invezz",
-   "t": 1797491255.28852,
-   "title": "Why is SoftBank stock soaring 10% despite OpenAI’s funding troubles?",
-   "ts": 1797490579.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ3JWZDhkMERELV9pSWZ6UVJ6eHFpMkFVX29SRWwzWmdwb3RIMGFpOVVFWldhaFUyanhqX1FXQk5famhkSmlvRV9YTUtwc1MyYWdXckRESUE2c3RidHM2N0pvMDFzS213b2dBWTJKV1RMb0c5RlZPMU56WlI5Q0ZMQjBPQ0ZseEhabU1fMk9xWm8wWHh4ajVpelBjZHZrQUZOUFVoZXhMTGFFSTFXWHhXeU90RDI?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Business Standard",
@@ -979,6 +961,24 @@
    "title": "Stocks rise as BoE unexpectedly holds rates",
    "ts": 1797509745.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdmJYX3pjRWc2dVpvbUVNdTNJbXd0VjgtNmlIYW5VaURfUkdQbjhIMDVVQ05QUVJrTHczSWd1QVBkci1CSWhvTnphRWs5N25aMWVLbWY3bjhjczcxY0RYbjhPeTJ5RG9JSUN0aU40d2lvV2prLVZQbU9nNVpWV2pja2dpQng0TFl6LTlSY0ViNmN6d1htcnRyMV9kOEo?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Reuters",
+   "t": 1797510831.702401,
+   "title": "Bank of England set to raise rates even as slowdown signs gather - Reuters",
+   "ts": 1797509313.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMkRiTDNZWG5zX3BGVm9TTmh0MVRDVmdTZjR0LTQ5YVVVRjdaWF8wOE5EZjlBYnlBUW1EZURVenpZal9RTmk2YzlTMVpOWGZrRi12Sk5IOXZPOXhIYlBwdVVZX29lTTV6YmRKSkx4Vnc2WGVudlJEZndwd3MwNDY5UG9aRkVEeG5oZThndjVwOW9aQlNRcGdNeHhtUWdOei1ObUE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CoinCodex",
+   "t": 1797510831.702401,
+   "title": "MU Stock Jumps 8% as Micron Bags $8.5B Chip Deal With Apple",
+   "ts": 1797510180.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQanRpRmNtV2tiMmkxMGJKcjV1NFpfUVRRYjdfenZ2em1NOUtrM1p3QXVfWDNLZWNMNmFEdmpkZWhncldjNUFxMV9wT3lOOWdvT1N5aDB2a3c2YlBFckgyZWVKdDliOW93S2F1MWluNC1QY3RPTE44T2stUGR0QmNnQlhFMkw3ZVRzV2JHNXhLWUl3RnpkSG8xdw?oc=5"
   }
  ],
  "journal": [],
@@ -1116,6 +1116,7 @@
   "1a3032a890f1": 1797421035.894734,
   "1a6551051732": 1797265881.224548,
   "1ae11c32632c": 1797444806.44236,
+  "1b52eb64b871": 1797510831.702401,
   "1c60f272d60b": 1797498357.728144,
   "1c75ef4a1e74": 1797252800.174967,
   "1d0302a6ec4d": 1797356387.851671,
@@ -1768,6 +1769,7 @@
   "dd8467033a7f": 1797355397.791778,
   "ddd43b2880ea": 1797448213.987107,
   "de2bca34f24f": 1797238127.261734,
+  "de3b51295f0d": 1797510831.702401,
   "dec5ea103b46": 1797358784.112149,
   "def76274dfb0": 1797249555.880839,
   "df0ff9da2aed": 1797507701.234849,
@@ -3474,6 +3476,19 @@
     "runoff",
     "vote",
     "would"
+   ]
+  },
+  "1b52eb64b871": {
+   "t": 1797510831.702401,
+   "tk": null,
+   "w": [
+    "8",
+    "apple",
+    "bags",
+    "chip",
+    "deal",
+    "jumps",
+    "micron"
    ]
   },
   "1c60f272d60b": {
@@ -13039,6 +13054,22 @@
     "ticks",
     "tightens",
     "tsmc"
+   ]
+  },
+  "de3b51295f0d": {
+   "t": 1797510831.702401,
+   "tk": null,
+   "w": [
+    "bank",
+    "england",
+    "even",
+    "gather",
+    "raise",
+    "rates",
+    "reuters",
+    "set",
+    "signs",
+    "slowdown"
    ]
   },
   "dec5ea103b46": {
