@@ -262,105 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797511222.185451,
-   "title": "Fed's Hammack: Inflation has been broad-based, persistently elevated.|FJ",
-   "ts": 1797511032.0,
-   "url": "https://t.me/FinancialJuice/154177"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797511222.185451,
-   "title": "Fed's Hammack: Every day inflation stays elevated, risks to pricing mindset rises.|FJ",
-   "ts": 1797510863.0,
-   "url": "https://t.me/FinancialJuice/154176"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797511222.185451,
-   "title": "BOE Keeps Rates on Hold in Surprise 5-4 Decision",
-   "ts": 1797510540.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/boe-keeps-rates-on-hold-in-surprise-5-4-decision-video"
-  },
-  {
-   "kind": "pos",
-   "score": 6,
-   "src": "Eurasia Business News",
-   "t": 1797512009.548152,
-   "title": "U.S. Stock Futures Surge as Chip Rally Resumes Amid Rate Hikes",
-   "ts": 1797511236.0,
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeGliVVY5NFNoZVpBNXZGS3dIckpGUkhTcXRlVkxCVkM0X2ZsMmtPd2lVVXdiaGp0djd5QlBOX3pLQXgtRlJMRTFtY2JKM28xLW5IRDVrY1V0dVN3ZmdxX1ZwV1lJbXNxN0NUcDZWUEpYT2dBNnpsS1Q3MnJibmNkRVhoVllTUV9oWXpvOWJqRVNGZFNnNXZKUG5QSGtEanFYVl9IbHVQR1RVbmdIMlkyajdWMWw3bkJoTHhsa0hFU1lGMkhjQ3lkRkwxVWdzblV0OUxGZTNOMk9Hbm1QMjNtNFZ5RU0?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Barron's",
-   "t": 1797512009.548152,
-   "title": "Nvidia and Anthropic: The Unlikely Dream Team Saving the Stock Market",
-   "ts": 1797511560.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY2VTaU9sMEZqSW4tTTBkdmJtYmtoc0xxMmtXQVVoX2xNT2tJTjhFRUZuLU12LUttMnN3aFZHVlZ5dnNLekZ3UDRCU1dhT0xkRk5jdzJSVHg2dEFFNEp2Rm9yTTNURUNrY2NwckphWlVTWkM0d2h1Q0Y1R01MM1pKNw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg.com",
-   "t": 1797512372.48763,
-   "title": "Watch Tech Leads Stock Gains Ahead of Micron Earnings; Lutnick to Testify; BOE, ECB Decisions",
-   "ts": 1797512091.0,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdy1EcnFNeU9KVXBrMmxBYkpDOFlWXzB4MXlrdWhEdk5xbzZLU1dGLXJDN05mMUJud1F2QnFfN2EzdW83RzkwMnJsNFRtdFVYb0t1R1JyNnl3OGt2MkVrd2FXd1BJVkdxbW9DamZVcDJHLVpnUWxTYkJsdDFDbF9zNmk4d3pJNldY?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "BFM",
-   "t": 1797513167.836141,
-   "title": "Un PIB qui se contracte de 10,8% en 6 mois, une inflation à 80% et une monnaie en chute de 60%: la guerre avec les États-Unis plonge l'Iran dans le chaos économique",
-   "ts": 1797512778.0,
-   "url": "https://www.bfmtv.com/economie/un-pib-qui-se-contracte-de-10-8-en-6-mois-une-inflation-a-80-et-une-monnaie-en-chute-de-60-la-guerre-avec-les-etats-unis-plonge-l-iran-dans-le-chaos-economique_AV-202612170501.html"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "The Financial Express",
-   "t": 1797513167.836141,
-   "title": "Nvidia share price falls 50% in 49 days. What next for investors? Experts weigh in",
-   "ts": 1797509583.0,
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONi1zOEFIYUFLT05McW10X1MyRG1wV0RRTG1OQU56dURic0RsNnhkTlNEenl6ZGE4cFV6b0RVWU5xcFJwclhYY2FBM2w0a2dkX0psNXFNdm9hZlNiUmh0QkxndVBYTWZCNTVKRlc3Y2RLOUszM3YwMFI0ejZMckpTYTFfYnJLR3hnTFl1TDhKYmh0UEdocFQySmtTNktBbEF4MzgwWXR0Qm9oOGhSdTlSdTRCdHF0U1VEcTVhVWlFU3FvenNjMktkV1FZQ2RTbHktTENPRzQ1WmM0eE3SAeIBQVVfeXFMUGtlcklLaFRNbElUakVneFF0SDhZeE00bk90dWZsYm5fNTdQdnAxaU5CZkJMQXJZcklLRXFPN2dsdE9LU2dwX1dlWEZZUW5QVWZZTGdteV9YajNoakpMb1pfWjN0RDNOSzNpXzFRSEYwRDVqOE9qWlZSMWVHVHNSTmV5MEstSFRldzZKVzRnM0k3OUNfek1sWF8zTzJiM1E3cGV1RUdpdncxWC1aWlF0ODVYN3RsZG1MS245eUlhc2prRkxRMkptSk1ISlVJYTV0dFFNVGx0NzJTVGZqSXprcGo0UQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797513167.836141,
-   "title": "Brazil Central Bank Halves 2027 GDP Forecast as Rates Bite",
-   "ts": 1797508102.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-central-bank-halves-2027-growth-forecast-as-rates-bite"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "financialjuice (Telegram)",
-   "t": 1797513798.984179,
-   "title": "ECB: In particular, ECB’S interest rate decisions will be based on its assessment of inflation outlook and risks surrounding it, in light of incoming economic and financial data, as well as dynamics of underlying inflation.|FJ",
-   "ts": 1797513383.0,
-   "url": "https://t.me/FinancialJuice/154188"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "financialjuice (Telegram)",
-   "t": 1797513798.984179,
-   "title": "❗ ECB INTEREST RATE ACTUAL 2.9% (FORECAST 2.9%, PREVIOUS 2.65%) $MACRO|FJ",
-   "ts": 1797513330.0,
-   "url": "https://t.me/FinancialJuice/154181"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "financialjuice (Telegram)",
    "t": 1797513798.984179,
@@ -979,10 +880,111 @@
    "title": "Micron to invest $25 billion in Marcy, New York, for first US HBM advanced packaging site, production from 2031; pilot line at Wolfspeed facility by 2028 $MU|FJ",
    "ts": 1797517271.0,
    "url": "https://t.me/FinancialJuice/154272"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "AOL.com",
+   "t": 1797517834.194193,
+   "title": "Jim Cramer’s Trust Added Micron Shares Days Before He Said ‘Get Out of Micron.’ The Stock Has Still Soared 184% This Year",
+   "ts": 1797517039.0,
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoZDNVMS1oNzRjWExjQ0lpVDBYQUUtcnc1WmFtVlBDcm9CTkp0S0k0RVdxOUwzLW5QREJwZTlscEdiMkZHb01KU2F0X29TeTkweDNyQmxYZFlGZzFCOGdJejVTUkpKaXZOR2FZcDlHQ1JNbGhUMFdMbnVkRzVmZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797517834.194193,
+   "title": "ECB's President Lagarde: The neutral rate is elusive.|FJ",
+   "ts": 1797517461.0,
+   "url": "https://t.me/FinancialJuice/154277"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797517834.194193,
+   "title": "US Commerce Secretary Lutnick: Nvidia only sold 130,000 controlled chips. $NVDA|FJ",
+   "ts": 1797517776.0,
+   "url": "https://t.me/FinancialJuice/154288"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797517834.194193,
+   "title": "US Commerce Secretary Lutnick: We will make all communications with Nvidia and Huang available to the committee. $NVDA|FJ",
+   "ts": 1797517747.0,
+   "url": "https://t.me/FinancialJuice/154287"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797517834.194193,
+   "title": "Oklo, Lightbridge rise after extending MoU to explore nuclear fuel supply, recycling",
+   "ts": 1797517640.0,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOazNoU0tsVlBRTFBYOXpPa3FIcGRoQVNNVVRPVERYcExCNzh3NThnUGlkZ1FRWVRvV2Jjbk0waG9QU1Bjc2RZYi1QMUpXR1dqd0VlSXBBbmVPZ0QxdlRaRks2T1U2ZFY3eWhhUXRMejc1SWlVclNDMGtGdkZlZ0JNRmNtYXU4UjJjNEVGdUtqODVKNV9MbEg4c2dMV0xGcjZxZTQxY05USWlDdmVCUmp1MDlrVkJONG5VRVN6MQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797517834.194193,
+   "title": "ECB's President Lagarde: Cutoff date for projections was November 2027|FJ",
+   "ts": 1797517620.0,
+   "url": "https://t.me/FinancialJuice/154284"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797517834.194193,
+   "title": "US Senator Scott: Will ask Commerce's Kessler, Nvidia's Teter to come before committee $NVDA|FJ",
+   "ts": 1797517556.0,
+   "url": "https://t.me/FinancialJuice/154283"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797517834.194193,
+   "title": "ECB's President Lagarde: Economic growth may well be close to potential|FJ",
+   "ts": 1797517495.0,
+   "url": "https://t.me/FinancialJuice/154280"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797517834.194193,
+   "title": "US Commerce Secretary Lutnick: Grew export enforcement staffing by 50%|FJ",
+   "ts": 1797517470.0,
+   "url": "https://t.me/FinancialJuice/154278"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797517834.194193,
+   "title": "Why Costco Stock Beat McDonald's, 289% To 69%",
+   "ts": 1797515823.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV2dWcktrbkkyOWprbTc1d2ZoeW1SMWJja0tCNUw4ZlVWWHlDVE9mNjlianQ0dk5XeHA5SThTWVRucFEzMndBZWVZREhVX1VBbEVGclNOLVk4S2pDclVZSkVYV2M1OWwwSjh5Vy0yTnI3SDlBemtiVEF4cHNDeVJHNHdBN0ZtcEMtRXVLRkhNZG1pNDlwQVluNkdFUGo?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1797517834.194193,
+   "title": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets",
+   "ts": 1797512886.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQXZGM0doT3hEc1JNSWIzTGxmNFlxUkV4Ty0tSjB1WVZtbXE1U0JrTlV3X1hDNXY4bGlYYVFXSzVKWWRMN1VyaEJGVEhSTWFEWmM0TmE2NkZGRHdlaWVrVU9idmlfeURwYzBxQmpFQm1BVDlTNmJGODQxYUlDVGRPeTdSVlpzM0g0Z2gwRWFyNEphX0tCaHhEcE1md3UxcUhaZ1NhakNPLWZabGI3MmFQTFlXRVc?oc=5"
   }
  ],
  "journal": [],
- "levels": {},
+ "levels": {
+  "day|2026-12-17|NVDA|+": 1
+ },
  "modes": {
   "date": "2026-12-16",
   "scores": {
@@ -1037,6 +1039,7 @@
   "03fb3a45b2f1": 1797450258.431375,
   "0440a59dd6b9": 1797408626.014591,
   "047d08a4d852": 1797228455.460941,
+  "057df4756185": 1797517834.194193,
   "0647cf9b53da": 1797285521.458759,
   "064c040b6239": 1797316008.460261,
   "06642c4cd99f": 1797504986.267015,
@@ -1152,6 +1155,7 @@
   "23aa6fce0134": 1797353950.365093,
   "23b6f0ffe85b": 1797504621.421444,
   "23bc4b08a459": 1797272466.321692,
+  "2401c94c656d": 1797517834.194193,
   "2405b139baa0": 1797423627.497683,
   "240ede304d6d": 1797362648.233133,
   "241bab811bf1": 1797435786.80402,
@@ -1252,6 +1256,7 @@
   "3dd92d37b19c": 1797365698.756834,
   "3e334820aff4": 1797260424.058269,
   "3e525c757a64": 1797513798.984179,
+  "3e5563acdd5d": 1797517834.194193,
   "3e7cbc411fc5": 1797368324.426027,
   "3ee92a2c7a03": 1797281434.690447,
   "3f28b16c3cd5": 1797324932.404934,
@@ -1355,6 +1360,7 @@
   "58ba74bed394": 1797434557.365696,
   "591c6ecd73e4": 1797408626.014591,
   "596cd3b4d855": 1797316008.460261,
+  "59b84ba4eb44": 1797517834.194193,
   "59ec3719a3ba": 1797432673.775268,
   "5b082450b3d5": 1797506448.064996,
   "5b3488e80247": 1797278071.886498,
@@ -1447,6 +1453,7 @@
   "703181bc1da8": 1797513798.984179,
   "703c0e9d93f7": 1797434557.365696,
   "705675c77474": 1797431912.788903,
+  "71012b33c419": 1797517834.194193,
   "711d606adb06": 1797358784.112149,
   "714229ab8162": 1797439824.171475,
   "717d708fea2d": 1797451759.866389,
@@ -1489,6 +1496,7 @@
   "7ef85bad0a83": 1797327847.745558,
   "7f24b4b66428": 1797509687.696927,
   "7f66fcfcd8cc": 1797252022.212932,
+  "7f6b6ef52faf": 1797517834.194193,
   "7fc8e7af622a": 1797511222.185451,
   "7ff11ca4a298": 1797358784.112149,
   "805157c8c34c": 1797360429.204701,
@@ -1515,6 +1523,7 @@
   "85fe4d70dfc9": 1797419765.464006,
   "860c590ec8e3": 1797504240.773282,
   "8766704d6212": 1797355397.791778,
+  "876a4679f05c": 1797517834.194193,
   "87c194e1ce37": 1797237455.693062,
   "87ca2a894c79": 1797415620.321406,
   "883c5334eb65": 1797450660.845189,
@@ -1581,6 +1590,7 @@
   "96953066a39a": 1797273336.279095,
   "96a173b4c01c": 1797513798.984179,
   "96ce72507f00": 1797265881.224548,
+  "96d2761adce4": 1797517834.194193,
   "970777142c59": 1797365698.756834,
   "97d940da6510": 1797322810.6373,
   "97e94e927724": 1797316008.460261,
@@ -1747,6 +1757,7 @@
   "c3e4c0d915c0": 1797362115.777812,
   "c404067762e9": 1797321126.059024,
   "c42334dc06e0": 1797228455.460941,
+  "c495ade5e271": 1797517834.194193,
   "c4cb14655a77": 1797275062.201672,
   "c51d514f0398": 1797452661.209399,
   "c5430ae3e791": 1797280496.009497,
@@ -1784,6 +1795,7 @@
   "ce67f81f69df": 1797330447.7898,
   "cee18c558f2e": 1797275062.201672,
   "cee346bf644d": 1797284296.441264,
+  "cef355ee0796": 1797517834.194193,
   "cffd8c2754cd": 1797361502.34868,
   "d01780ddcaec": 1797317336.718658,
   "d05424d6fa15": 1797273336.279095,
@@ -1859,6 +1871,7 @@
   "e21a725a200e": 1797259527.598116,
   "e2293d9ce1de": 1797261394.742656,
   "e24a5365ca06": 1797516956.773808,
+  "e2b0e429f678": 1797517834.194193,
   "e35e32c94ca2": 1797316008.460261,
   "e375da5f6f5b": 1797373671.521796,
   "e38d1b52a9c4": 1797454222.344208,
@@ -2440,6 +2453,18 @@
     "services",
     "some",
     "storage"
+   ]
+  },
+  "057df4756185": {
+   "t": 1797517834.194193,
+   "tk": null,
+   "w": [
+    "289",
+    "69",
+    "beat",
+    "costco",
+    "mcdonald",
+    "why"
    ]
   },
   "0647cf9b53da": {
@@ -4085,6 +4110,24 @@
     "whatsapp"
    ]
   },
+  "2401c94c656d": {
+   "t": 1797517834.194193,
+   "tk": null,
+   "w": [
+    "all",
+    "available",
+    "commerce",
+    "committee",
+    "communications",
+    "huang",
+    "lutnick",
+    "make",
+    "nvda",
+    "nvidia",
+    "secretary",
+    "will"
+   ]
+  },
   "2405b139baa0": {
    "t": 1797423627.497683,
    "tk": null,
@@ -5566,6 +5609,21 @@
     "risks",
     "still",
     "term"
+   ]
+  },
+  "3e5563acdd5d": {
+   "t": 1797517834.194193,
+   "tk": null,
+   "w": [
+    "close",
+    "ecb",
+    "economic",
+    "growth",
+    "lagarde",
+    "may",
+    "potential",
+    "president",
+    "well"
    ]
   },
   "3e7cbc411fc5": {
@@ -7198,6 +7256,26 @@
     "sub"
    ]
   },
+  "59b84ba4eb44": {
+   "t": 1797517834.194193,
+   "tk": null,
+   "w": [
+    "184",
+    "added",
+    "before",
+    "cramer",
+    "days",
+    "get",
+    "has",
+    "jim",
+    "micron",
+    "out",
+    "soared",
+    "still",
+    "trust",
+    "year"
+   ]
+  },
   "59ec3719a3ba": {
    "t": 1797432673.775268,
    "tk": null,
@@ -8558,6 +8636,21 @@
     "want"
    ]
   },
+  "71012b33c419": {
+   "t": 1797517834.194193,
+   "tk": null,
+   "w": [
+    "aggressive",
+    "backed",
+    "bets",
+    "bitcoin",
+    "crash",
+    "crypto",
+    "firms",
+    "punishes",
+    "trump"
+   ]
+  },
   "711d606adb06": {
    "t": 1797358784.112149,
    "tk": null,
@@ -9248,6 +9341,23 @@
     "week"
    ]
   },
+  "7f6b6ef52faf": {
+   "t": 1797517834.194193,
+   "tk": null,
+   "w": [
+    "000",
+    "130",
+    "chips",
+    "commerce",
+    "controlled",
+    "lutnick",
+    "nvda",
+    "nvidia",
+    "only",
+    "secretary",
+    "sold"
+   ]
+  },
   "7fc8e7af622a": {
    "t": 1797511222.185451,
    "tk": null,
@@ -9620,6 +9730,20 @@
     "peak",
     "reasons",
     "top"
+   ]
+  },
+  "876a4679f05c": {
+   "t": 1797517834.194193,
+   "tk": null,
+   "w": [
+    "50",
+    "commerce",
+    "enforcement",
+    "export",
+    "grew",
+    "lutnick",
+    "secretary",
+    "staffing"
    ]
   },
   "87c194e1ce37": {
@@ -10593,6 +10717,22 @@
     "underlying",
     "well",
     "will"
+   ]
+  },
+  "96d2761adce4": {
+   "t": 1797517834.194193,
+   "tk": null,
+   "w": [
+    "explore",
+    "extending",
+    "fuel",
+    "lightbridge",
+    "mou",
+    "nuclear",
+    "oklo",
+    "recycling",
+    "rise",
+    "supply"
    ]
   },
   "970777142c59": {
@@ -12873,6 +13013,24 @@
     "vinci"
    ]
   },
+  "c495ade5e271": {
+   "t": 1797517834.194193,
+   "tk": null,
+   "w": [
+    "ask",
+    "before",
+    "come",
+    "commerce",
+    "committee",
+    "kessler",
+    "nvda",
+    "nvidia",
+    "scott",
+    "senator",
+    "teter",
+    "will"
+   ]
+  },
   "c4cb14655a77": {
    "t": 1797275062.201672,
    "tk": null,
@@ -13408,6 +13566,18 @@
     "morgan",
     "sees",
     "stanley"
+   ]
+  },
+  "cef355ee0796": {
+   "t": 1797517834.194193,
+   "tk": null,
+   "w": [
+    "ecb",
+    "elusive",
+    "lagarde",
+    "neutral",
+    "president",
+    "rate"
    ]
   },
   "cffd8c2754cd": {
@@ -14448,6 +14618,21 @@
     "estate",
     "newmark",
     "real"
+   ]
+  },
+  "e2b0e429f678": {
+   "t": 1797517834.194193,
+   "tk": null,
+   "w": [
+    "2027",
+    "cutoff",
+    "date",
+    "ecb",
+    "lagarde",
+    "november",
+    "president",
+    "projections",
+    "was"
    ]
   },
   "e375da5f6f5b": {
