@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 9,
-   "src": "financialjuice (Telegram)",
-   "t": 1797519035.543137,
-   "title": "Standard Chartered expects the BoE to deliver a 25 bp rate hike in February 2027.|FJ",
-   "ts": 1797518545.0,
-   "url": "https://t.me/FinancialJuice/154305"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1797519035.543137,
-   "title": "ECB's adverse scenario sees 2027 inflation at 3.7%|FJ",
-   "ts": 1797519002.0,
-   "url": "https://t.me/FinancialJuice/154320"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Invezz",
    "t": 1797519035.543137,
@@ -979,6 +961,24 @@
    "title": "Harsh: Memory Stocks Are “Not Fundamentally Sound,” per Brian Belski. Micron’s 75% Sold-Out 2027 Argues Otherwise",
    "ts": 1797522685.0,
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZHY5RnZXZTU1LV9KZ0I1RkpoaU9qQ3JrYUZnRDBmWHpZT0gzLWtsQll3b2ViZmxxenlCQ200SEl2c1FFVWdSVFd1M2JEbnhVVHFYcjhLbWhXX0hzOUdkQ0J0Zjk1RnlTeGRyczU1QXhVOUxmMVVqTDFmeTVWVTJ4QnZvclo0S2NidWRTNFROYVlGNm1telBTdnBjVWZ5UGgyNkh5dQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797525858.488975,
+   "title": "Twenty One Capital gains 11% amid broad market rally (XXI)",
+   "ts": 1797525472.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRUpnZ0NyZXNWdlJ3WXl0aTE0MVpSNndKWlRUWnN5TkFYRVFwcERNSEpOVWJybElxQy1TbDFETEpQZW9xY2hVQnNOb1hFMmFNV1BFd2pKM1NiSDFxMVgtUDM2Q0RwUUJDVFhVYmdjdE16cDlReWVhOXRCb3o4bm1KX3kwaWVXdGtoalp5UkNQbHZ6am9pOE5Rb21aYXprdw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797525858.488975,
+   "title": "Barron’s Says Netflix’s 55% Plunge Is a Buying Opportunity. Is It Right?",
+   "ts": 1797524409.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYzFfTVVQZ0NIaWc0RkhPbi1GbzJFSHEtWGgwX2x4bzdFUzNFWHFuR3RvR1E5bmo4TjJxQ1ZRdzg1TkhFS0RHUjRYNlVYaHR3TkM1Y0FITzhtNWxnTUNHcVUweWJXMDR1UlV3M0YwSlBUR01RRWdId0JPbUJpazUtVmZOcG9zV1o4bklUMmtBRDhLMF8tTTRMbnV3?oc=5"
   }
  ],
  "journal": [],
@@ -1024,6 +1024,7 @@
   "00b066855c2d": 1797230444.696553,
   "00d4dedc96ce": 1797344231.284145,
   "00d4fdf247c1": 1797275751.299435,
+  "00fec8164bc5": 1797525858.488975,
   "0121cd9b6230": 1797371708.297382,
   "014dc3e701d5": 1797514680.024883,
   "015f361793b2": 1797316008.460261,
@@ -1092,6 +1093,7 @@
   "0ff74bb1679a": 1797283184.295357,
   "10958d514d83": 1797350204.562104,
   "10e361b6332f": 1797439010.779327,
+  "1118880671ed": 1797525858.488975,
   "1137579cf7cb": 1797252022.212932,
   "116a51afed7b": 1797316008.460261,
   "11b66cd39218": 1797340542.105903,
@@ -1782,6 +1784,7 @@
   "b4bb7e295d6c": 1797455201.545141,
   "b4f3ada37179": 1797516956.773808,
   "b52c3185b0da": 1797318125.251687,
+  "b5fbeafc11d0": 1797525858.488975,
   "b6475269c185": 1797344231.284145,
   "b6912436f8a3": 1797493483.834635,
   "b6a37d7145c2": 1797519035.543137,
@@ -2322,6 +2325,21 @@
     "wait",
     "when",
     "withdrawal"
+   ]
+  },
+  "00fec8164bc5": {
+   "t": 1797525858.488975,
+   "tk": null,
+   "w": [
+    "11",
+    "broad",
+    "capital",
+    "gains",
+    "market",
+    "one",
+    "rally",
+    "twenty",
+    "xxi"
    ]
   },
   "0121cd9b6230": {
@@ -3274,6 +3292,19 @@
     "nvidia",
     "opens",
     "york"
+   ]
+  },
+  "1118880671ed": {
+   "t": 1797525858.488975,
+   "tk": null,
+   "w": [
+    "55",
+    "barron",
+    "buying",
+    "netflix",
+    "opportunity",
+    "plunge",
+    "right"
    ]
   },
   "1137579cf7cb": {
