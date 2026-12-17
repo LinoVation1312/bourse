@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797525858.488975,
-   "title": "Twenty One Capital gains 11% amid broad market rally (XXI)",
-   "ts": 1797525472.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRUpnZ0NyZXNWdlJ3WXl0aTE0MVpSNndKWlRUWnN5TkFYRVFwcERNSEpOVWJybElxQy1TbDFETEpQZW9xY2hVQnNOb1hFMmFNV1BFd2pKM1NiSDFxMVgtUDM2Q0RwUUJDVFhVYmdjdE16cDlReWVhOXRCb3o4bm1KX3kwaWVXdGtoalp5UkNQbHZ6am9pOE5Rb21aYXprdw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797525858.488975,
-   "title": "Barron’s Says Netflix’s 55% Plunge Is a Buying Opportunity. Is It Right?",
-   "ts": 1797524409.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYzFfTVVQZ0NIaWc0RkhPbi1GbzJFSHEtWGgwX2x4bzdFUzNFWHFuR3RvR1E5bmo4TjJxQ1ZRdzg1TkhFS0RHUjRYNlVYaHR3TkM1Y0FITzhtNWxnTUNHcVUweWJXMDR1UlV3M0YwSlBUR01RRWdId0JPbUJpazUtVmZOcG9zV1o4bklUMmtBRDhLMF8tTTRMbnV3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Syracuse.com",
    "t": 1797526244.138182,
@@ -979,6 +961,24 @@
    "title": "FTSE 100 snaps five-day losing streak as BoE holds rates steady - Reuters",
    "ts": 1797531476.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQnpOci1teE9mdXRWc3I4eUxtUXFEeXJlNUpZZzg5SERkQzJNc2YzZWN2Nk9NaHFKcWlvaVlzREFOZnBlSmJYREl3d2NrNHlVWkNGTEF6a3NtZWhSNVRBdkg1ZlRCZ05DQ1JabTdzRFU4Ym4zbzRpd2JKWDRiaEZkanVqSzRucW14dHI0dWxhRjBwcTFGYXNFSGdB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797538418.141615,
+   "title": "US money-market fund assets fall to $8.07 trillion at ICI.|FJ",
+   "ts": 1797538295.0,
+   "url": "https://t.me/FinancialJuice/154458"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Howl.Link",
+   "t": 1797538418.141615,
+   "title": "Micron Earnings LIVE: MU Stock Nvidia on Edge After Lutnick’s Senate Hearing | Martyn Lucas Investor - YouTube",
+   "ts": 1797536101.0,
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1HLW5lbVVpel94VV9MTmJpb29tdHBhU2V5Tm4zeEl0QXJORmhUMmtkbW1PbkdjUHVhR0pN?oc=5"
   }
  ],
  "journal": [],
@@ -1446,6 +1446,7 @@
   "5bc5e96c62b3": 1797515824.344645,
   "5bec0c915695": 1797434951.986977,
   "5c475d97d38c": 1797438546.017283,
+  "5c759c7322d0": 1797538418.141615,
   "5ca31e47e6f0": 1797491255.28852,
   "5ca3f1a3a360": 1797519427.000485,
   "5cd2f446e4c2": 1797525456.524697,
@@ -1457,6 +1458,7 @@
   "5dcd28a95678": 1797329725.420044,
   "5dfcc40d8538": 1797433759.448086,
   "5e0d699521bd": 1797263261.635928,
+  "5e4c8884496b": 1797538418.141615,
   "5e627a518974": 1797252800.174967,
   "5e6e36edc55f": 1797250972.787436,
   "5f0f71097259": 1797367062.982769,
@@ -8659,6 +8661,21 @@
     "seeing"
    ]
   },
+  "5c759c7322d0": {
+   "t": 1797538418.141615,
+   "tk": null,
+   "w": [
+    "07",
+    "8",
+    "assets",
+    "fall",
+    "fund",
+    "ici",
+    "market",
+    "money",
+    "trillion"
+   ]
+  },
   "5ca31e47e6f0": {
    "t": 1797491255.28852,
    "tk": null,
@@ -8851,6 +8868,24 @@
     "tech",
     "updates",
     "week"
+   ]
+  },
+  "5e4c8884496b": {
+   "t": 1797538418.141615,
+   "tk": null,
+   "w": [
+    "earnings",
+    "edge",
+    "hearing",
+    "investor",
+    "live",
+    "lucas",
+    "lutnick",
+    "martyn",
+    "micron",
+    "nvidia",
+    "senate",
+    "youtube"
    ]
   },
   "5e627a518974": {
