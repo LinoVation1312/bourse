@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 7,
-   "src": "Nacionale",
-   "t": 1797531571.050701,
-   "title": "Is Anthropic buying $17 billion of Nvidia chips? Not yet. How the reported loan would work",
-   "ts": 1797529130.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONnl2YTJaWnhoMnBoenVVOWlTbVVfZzFNdnpuOWlobHpGU1JCdkNDeVd0Y2piUUlVWmRHU2xOYVRoYmVVRGZHT2stZHptQVFxQnhYV08wdENqLVpJSjFjZFlndmpYWTRjNS1RWm40TTRKS2JYMWozakdEX1M5OUp0SzFQaFM0bHBpUU0xNC1FYmM0TXVSQjM5aHRIUWRIcy1Y?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
    "src": "Demócrata",
    "t": 1797531571.050701,
    "title": "Nvidia rises 10% on the stock market between Lutnick’s appearance and talks with Anthropic",
@@ -979,6 +970,15 @@
    "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
    "ts": 1797543631.0,
    "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797545888.993525,
+   "title": "Trading Day: Nvidia supercharges Wall Street surge",
+   "ts": 1797545050.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeldsOHBrdmhxUjZQdWNqY1N1ZkdpeWlHNW1SUXdpU1lMOEtsdUxuendCRERyRU1SbXZHUDZ2ZzdjUTkyNHI2NG9HbDhfTjZBVG84YVNKZkIweXlyT2Y4RXppVFJKQjVzMmdxZ1FuMXZ1ajZPWlZfWlh5b1NFbEMybHhkWDZtdFQyTEU1QlZHTl9lbWZZM045OUppUm52YmotMWpv?oc=5"
   }
  ],
  "journal": [],
@@ -1782,6 +1782,7 @@
   "9f2fdd8c1a0f": 1797515824.344645,
   "9f7077552dc1": 1797450660.845189,
   "9f70d903403c": 1797238127.261734,
+  "9fc0b78b1ffb": 1797545888.993525,
   "9fd27ab50f29": 1797424272.863088,
   "9fd93ea79f0c": 1797437114.130183,
   "9fdfb9a928e9": 1797262156.21773,
@@ -13700,6 +13701,19 @@
     "rally",
     "tax",
     "union"
+   ]
+  },
+  "9fc0b78b1ffb": {
+   "t": 1797545888.993525,
+   "tk": null,
+   "w": [
+    "day",
+    "nvidia",
+    "street",
+    "supercharges",
+    "surge",
+    "trading",
+    "wall"
    ]
   },
   "9fd27ab50f29": {
