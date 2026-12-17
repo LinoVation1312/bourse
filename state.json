@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797450660.845189,
-   "title": "10x Genomics Soars 15% as Life Science Tools Stocks Rally",
-   "ts": 1797449140.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZFhHbldfX3hJd3JFdlUwdEtmdERjQnpsWXh6ZUdmY0lfdlpiX29xMlhLTkk4YnBidl9KS1Fxek92OHUzMDg0c3h3aUhHNlZZdHVoa1pUaGNvMmNXSTBZSUFoYkpjRHM0dk10NHR3SDlsdlR6RXBoRjRKa0Vpa1dBajdpY0pSaFhNYVp6WHh2VVRFT0VFSGc?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
@@ -979,6 +970,15 @@
    "title": "Taiwan Defies Stock Selloff With First Rate Hike Since 2024",
    "ts": 1797498005.0,
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkN2ZllMcXpZX0JJeEtsVGRrYlpoS0pIU0FHaXg4b1J1YmNnVWlxb0VyUG9UN0hHVU81NEYySVBxMGZvWXRiZzRzM3h0X2JvQlY5MHA3QXJSUDFoQkRtaEs4dm9QSG00Nng4N2FBUlc1VUdscm4yMGVUeEJBZjhxbUlzTEc1M2VuX0xyX0dqaVZmYkhLbjZUTThKVF8zUXdVaXZxUDJlcWRad05wXzVIMnBWdXhWUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "AOL.com",
+   "t": 1797500305.275658,
+   "title": "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
+   "ts": 1797499321.0,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYnlqalNYNXBLc29vLXBmWkgtUE9PWndLd1JodUZiOWNpU0xRNXhTT1l4amFUdllCdnJVTW1CTnlYOGR3R3JkSXdWc0ZiWHNoemsxWnZYMFJNa1dsbU1qY0ZlQnJBNU9sWjQ4ZkZCS2tKM0o1b3lrRzlYc1pLbzFqeHRhWjZ4NnQ2?oc=5"
   }
  ],
  "journal": [],
@@ -1232,6 +1232,7 @@
   "449b7586a723": 1797373671.521796,
   "44c394a63dda": 1797324932.404934,
   "44f06b2b2a4f": 1797347089.255908,
+  "4514ce47b371": 1797500305.275658,
   "458d6498f40d": 1797439824.171475,
   "45d2f8b1dd30": 1797456563.328783,
   "45e74e9a2183": 1797320002.808243,
@@ -5136,6 +5137,21 @@
     "quantum",
     "reshape",
     "wave"
+   ]
+  },
+  "4514ce47b371": {
+   "t": 1797500305.275658,
+   "tk": null,
+   "w": [
+    "december",
+    "double",
+    "edged",
+    "fed",
+    "inflation",
+    "latest",
+    "market",
+    "sword",
+    "update"
    ]
   },
   "458d6498f40d": {
