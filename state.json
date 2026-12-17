@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797524129.424028,
-   "title": "Louisiana regulator approves Entergy's $15B plan to power Meta’s data center",
-   "ts": 1797523909.0,
-   "url": "https://seekingalpha.com/news/4683943-louisiana-regulator-approves-entergys-15b-plan-to-power-meta-s-data-center?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797524129.424028,
-   "title": "Enlight Renewable Energy climbs 8% amid agreement to acquire German developer (ENLT)",
-   "ts": 1797523907.0,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRFdIUlN4OTF5U2FBNTVFTHdpd1RIWG1reTZ1NXVnODRvZURUb21UT0xBQXpFSVdWa2RJdllmdkx3YUc5eHVhdEU1NnlQU0xHWmRxbVR1cFJORXQ3elJDb2h3YmNPeFJqVGlNa2EtTHhzT01KU09BY0VjX1N0ZzVOb040SzY1WFNkcmVEbnFzTHpUekVWT2IxbWl5c2JPZEgzdXloV0EzRURMS3dLQjg2bEhoOVNlRzVIdGt3c2w3Yw?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "CNBC",
@@ -979,6 +961,24 @@
    "title": "Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon",
    "ts": 1797534000.0,
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOVNfVndnb3R0QUMwajlYTzhDUUJadlE0ZmV2SWVENXdQanJ2ZmU1SmljVE55TXBNczVJVVFYSFcyVGdaNGg2Z2g4Q2U1VHc0ZXlUQkRMQmZULUN6MTlHWmRMTGJuVzZ1VDIwb0dXTFFPcVdkMUhfTUZ0SnpzdVpJM1hvc2sxeFpzM1BHSWVOdl8?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797536194.364899,
+   "title": "Meta plans to grow WhatsApp offerings - The Information. $META|FJ",
+   "ts": 1797535998.0,
+   "url": "https://t.me/FinancialJuice/154438"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797536194.364899,
+   "title": "Meta plans enterprise version of Muse in 1H 2027 - The Information. $META|FJ",
+   "ts": 1797535958.0,
+   "url": "https://t.me/FinancialJuice/154437"
   }
  ],
  "journal": [],
@@ -1146,12 +1146,14 @@
   "1a6551051732": 1797265881.224548,
   "1ae11c32632c": 1797444806.44236,
   "1b10f0c3e0e0": 1797521034.538008,
+  "1b4379ae19f3": 1797536194.364899,
   "1b52eb64b871": 1797510831.702401,
   "1baeb5dec19a": 1797515824.344645,
   "1bd03909583e": 1797519035.543137,
   "1c52c92c4fdc": 1797516457.13188,
   "1c60f272d60b": 1797498357.728144,
   "1c75ef4a1e74": 1797252800.174967,
+  "1cc60b590186": 1797536194.364899,
   "1ce60a4d4453": 1797519427.000485,
   "1d0302a6ec4d": 1797356387.851671,
   "1d0dd36e0266": 1797496167.20799,
@@ -1621,6 +1623,7 @@
   "84e108496673": 1797401403.621182,
   "84e2db0e8c97": 1797519035.543137,
   "852f317dfd1c": 1797521034.538008,
+  "856b7f9eb9b1": 1797536194.364899,
   "85847c1f5338": 1797249168.442481,
   "85a0aa130208": 1797452194.273849,
   "85fe4d70dfc9": 1797419765.464006,
@@ -4149,6 +4152,18 @@
     "rally",
     "recursion",
     "rises"
+   ]
+  },
+  "1b4379ae19f3": {
+   "t": 1797536194.364899,
+   "tk": null,
+   "w": [
+    "grow",
+    "information",
+    "meta",
+    "offerings",
+    "plans",
+    "whatsapp"
    ]
   },
   "1b52eb64b871": {
@@ -11285,6 +11300,19 @@
     "rallies",
     "street",
     "wall"
+   ]
+  },
+  "856b7f9eb9b1": {
+   "t": 1797536194.364899,
+   "tk": null,
+   "w": [
+    "2027",
+    "enterprise",
+    "information",
+    "meta",
+    "muse",
+    "plans",
+    "version"
    ]
   },
   "85847c1f5338": {
