@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "STL.News",
-   "t": 1797504621.421444,
-   "title": "Stock Market Today: Chip Rally and Higher Oil Prices",
-   "ts": 1797504149.0,
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zOGt1MDZZa3Z4WmJBemhQQ2VySUxQM3llNnpEbTJKdnZQbzV2Rm1yLV9HLWt1aTRuNnplZGV6NWZaWURlVGt4WldEWFhmSml2LVBEdFh3bmRrdkxxZ2x5eTRHT2IxNS11Qm15cGx3NU9vaU1yYUZnWElFd3M1S3c?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797504986.267015,
-   "title": "New York A.G. Letitia James opens probe of NVIDIA - WAPO.|FJ",
-   "ts": 1797504792.0,
-   "url": "https://t.me/FinancialJuice/154144"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "marketscreener.com",
-   "t": 1797505517.769285,
-   "title": "Tech bounce lifts stocks ahead of ECB, BoE rate decisions",
-   "ts": 1797504900.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcnBjZFd0NWtqYUxXQndtdjFiOExJQWZEVmdxRHRLRV8zTmtEeWlkYlR3NU1ma25XelNBdmp4b2lKSDNOM0FXUTBZNFM5bTNaenhxQlI0TGlkenFDUFR4ZWdoSG1MOFR0UHFBNTFoT092LXh5RDBwTElpclhiSmJPeDh4NGdYSW51VkJIaXI1MFdqOF95WEtuSXlYUUpPWmJhWlJEbmg3U0hRNmlBMnc?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 6,
    "src": "Investing.com India",
@@ -979,6 +952,33 @@
    "title": "Microsoft: Determined service functionality is fully restored $MSFT|FJ",
    "ts": 1797514498.0,
    "url": "https://t.me/FinancialJuice/154209"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797515069.61369,
+   "title": "Microsoft Has 55 Buy Ratings and No Sells. JPMorgan Says the Selloff Is a Buying Opportunity",
+   "ts": 1797513457.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbnUyTTdKTjY4bnRjaUdvZ3g0NnFMel93ZDFGVGtJQWdfVU1XcDZaTGZQaFUxblBMQ254UV9ETmI5RjJySDVqbmtsM01fSzk5Wk43ZlR0R0RYdDJ2cHNVcnU4M19YNWlHSlNwQk83a3g3NXZvdUZudTF2eXEwbTNMMkhoOVUwMHJGYlYzS2U4bjAxN3FLekIw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797515069.61369,
+   "title": "Fed's Goolsbee: Inflation situation is not great|FJ",
+   "ts": 1797514989.0,
+   "url": "https://t.me/FinancialJuice/154216"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797515069.61369,
+   "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings",
+   "ts": 1797514606.0,
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOVlpMVFHbno1eVZDRGRfU09PRmpwTjItOVlQQW8xSTdHU1hyYU5BMzJJd1F6d0g4bHFmdnBUSExHei0xTkFhclBtVTBTT0xnWjNVRml3VVRNUy02NnJhdEloLUFxUUlDQWdmb3MyOGZwQkQzLUQwMG1IbmVacUkzc25yTWEwdUdsSmdhSmhrWVBucTQxRXRfWnRtRExsNlRfOHJJZk03dHY5eHJZUU9jcjlXMVZUU0RyLXA1a2NQQXpkNFVSQVl6cEx3ZzRLZDZPWUgwTG5Md0JPTGVW?oc=5"
   }
  ],
  "journal": [],
@@ -1175,6 +1175,7 @@
   "2df156d901f4": 1797257316.78288,
   "2e240cf0f14c": 1797253204.138526,
   "2e3d5834a319": 1797437114.130183,
+  "2e71700e4efe": 1797515069.61369,
   "2e8c631f57d4": 1797272466.321692,
   "2e96556219fc": 1797316008.460261,
   "2efb196d5691": 1797255708.009336,
@@ -1243,6 +1244,7 @@
   "3f2e79a9c0d0": 1797360959.83045,
   "3f9dd554ecf9": 1797228455.460941,
   "3fb60adda241": 1797487579.92637,
+  "4085063672eb": 1797515069.61369,
   "409bdd6a3312": 1797416614.950006,
   "40cb1af5b9d8": 1797446151.101807,
   "40f6d4edcd05": 1797258936.832249,
@@ -1456,6 +1458,7 @@
   "7a04ddd067aa": 1797487579.92637,
   "7b219da7ed8f": 1797263709.294262,
   "7b28f94b85fe": 1797370383.133935,
+  "7b37f8c79067": 1797515069.61369,
   "7b79a510414b": 1797248354.569916,
   "7bc6dfa3aecb": 1797265881.224548,
   "7bd38d220f0e": 1797255708.009336,
@@ -1769,6 +1772,7 @@
   "d4fe1e3a2618": 1797435786.80402,
   "d5f6479c8f23": 1797430064.81327,
   "d623535e5e1f": 1797412405.909535,
+  "d62a52bdbb9b": 1797515069.61369,
   "d65cce572925": 1797437639.177751,
   "d66b81b1f04a": 1797239443.561615,
   "d6bccc2f8efe": 1797341288.098589,
@@ -5393,6 +5397,18 @@
     "stake"
    ]
   },
+  "4085063672eb": {
+   "t": 1797515069.61369,
+   "tk": null,
+   "w": [
+    "fed",
+    "goolsbee",
+    "great",
+    "inflation",
+    "not",
+    "situation"
+   ]
+  },
   "409bdd6a3312": {
    "t": 1797416614.950006,
    "tk": null,
@@ -8708,6 +8724,22 @@
     "inflation",
     "macklem",
     "months"
+   ]
+  },
+  "7b37f8c79067": {
+   "t": 1797515069.61369,
+   "tk": null,
+   "w": [
+    "chipmaker",
+    "earnings",
+    "eye",
+    "gain",
+    "hearing",
+    "investors",
+    "lutnick",
+    "micron",
+    "nvidia",
+    "other"
    ]
   },
   "7b79a510414b": {
@@ -13147,6 +13179,22 @@
     "priority",
     "remains",
     "top"
+   ]
+  },
+  "d62a52bdbb9b": {
+   "t": 1797515069.61369,
+   "tk": null,
+   "w": [
+    "55",
+    "buy",
+    "buying",
+    "has",
+    "jpmorgan",
+    "microsoft",
+    "opportunity",
+    "ratings",
+    "selloff",
+    "sells"
    ]
   },
   "d65cce572925": {
