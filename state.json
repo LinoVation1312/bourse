@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1797529614.786186,
-   "title": "Micron deepens US chipmaking push with $25 billion New York investment",
-   "ts": 1797525586.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDRKNG1HVmZYeWRQLU5oN2U2MGEzNDhxbTgxVk9pa1ZtTWc4YmJZTnkzWnZfSE1LZjFxV2VPQmRYd3M3VlhweDdXQ0xTc045UnJDTTZudHd2RmNVN3F6WGNJek9jSDVBcnRtTnVCZWp2VnhrZmt2RVZQVTZia0dteVZ2eURDbjFPYllLTkFGdm9OenNOSEtKMjhreGY1bzF3YVZpTQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797530382.189884,
-   "title": "NANO Nuclear reports $563M cash position, eyes 2027 NRC construction approval (NNE:NASDAQ)",
-   "ts": 1797529941.0,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWDlGSnNab1lLakRxckQxanV5NlNQLWJzdGNOSkd2Z1JxeG80clRxY1Mwby0wV3huSFRRdExTdW1KSGthSnp6UE1pWGVzMGptSWFvY0MyTmNRZnVFbm5KenZHbjFEUkViQldrMnFORkRmbUo1VnhrcVRJOU1KRVQzX3d4RVQ5WllhY0pFUFUzZDBaSFNOVENaS0RRQkdQT201ck1Ud2U5TFBXYWZoUHFEdVBXWQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo! Finance Canada",
-   "t": 1797530382.189884,
-   "title": "S&P 500 leaps toward one of its best days of the year as Nvidia and other AI stocks rally again",
-   "ts": 1797527395.0,
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaGJUelctd2dTbWJJMzVtME9wUVZQSmwwVkptV2UyQlJueGdCMUhSREpjaTlvdVpSVGIxVFM2c1RleFpoNTFtWkE2a0JpRllPNngxRDM5WEFPeUhVOXJwYV9iS3dmVUM2QlRpNkhOeE0yMW9aRENMd3FNX3BSMDVQV1I4NmQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Crypto Briefing",
    "t": 1797531152.50783,
@@ -979,6 +952,33 @@
    "title": "Amazon Stock Rises as CEO Eyes $1 Trillion in AWS Revenue",
    "ts": 1797542695.0,
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZaWxrVlE2aU5abDcwaVlVWVlrQ2ZNc3VFdFVsaEdFaV9FNVFhVFp6Q3FtV3RydWVEN0t1N1RVVmpwa0NVNFc4Mnc4d1JhYUdpQUdNYzJMUzNDUHphblFUd1hMR2V2UDVXV2w5MElELVAwTHZfS21qc0xtWnZjVTg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Seeking Alpha",
+   "t": 1797543749.024432,
+   "title": "Quantum Computing climbs 12% amid broad tech rally",
+   "ts": 1797543458.0,
+   "url": "https://seekingalpha.com/news/4684094-quantum-computing-climbs-12-percent-amid-broad-tech-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Nasdaq",
+   "t": 1797543749.024432,
+   "title": "Stock Market Sell-Off: 3 Space, EV, and Air Taxi Stocks Down 60% or More That I'd Buy Right Now",
+   "ts": 1797542400.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSmV6VndqZnJnZHgxV3dPdml1VDI2NVFaOThDSmoySDZ5N3R0Y0hvVVZCenVXcExMWW83R1pfYjFnVVZidFlXNVBmMnhrMGlOZFhYcWJwLWJlM3JPaXBpVjREWkFjclAwUnVpUmlZUmFSb0RJZjB6UUVfXzBhdjIzOTBGZHpEMDJiTVlJcHItalk1NE9tWW9xMWc5TDVuU094QXNiVGpCOXR6NVVwUnhhdGJKSQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Nacionale",
+   "t": 1797543749.024432,
+   "title": "Did Micron beat earnings? Yes: record $63.6 billion quarter, but shares slipped after hours",
+   "ts": 1797543230.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGZhNnN1aGZrRExvWER5ZHVIbHRwNjhvUFlHbXpld1hNOFJvUm5YZzE3SkdEQ1lYWVN3RDMwdkdGX2NTcFN2UVozekdpa24zM1E0QWZPUVNHNXFQQkNLUTJGbU5kRVFNUU9OYW11aDRheDNBeVRPZ1JOWE5UcXh1Sm5jMHd1a1dlVXgzcW91a0t6V3ZGX1lIWGY3XzBlakFvTTdETWhHV3Z2ajMxLWVjQktCcw?oc=5"
   }
  ],
  "journal": [],
@@ -1124,6 +1124,7 @@
   "14e11dd3869b": 1797268490.150882,
   "14e8164454a0": 1797441994.832885,
   "14f543a65b48": 1797534997.124618,
+  "1511af21628c": 1797543749.024432,
   "1536473c301c": 1797513798.984179,
   "153734c2c119": 1797453851.384838,
   "1542993531bf": 1797354791.953533,
@@ -1966,6 +1967,7 @@
   "c697d63733de": 1797448995.621585,
   "c698576d7cbb": 1797286416.676483,
   "c6a0aca21c28": 1797425108.304888,
+  "c6a8f27305b5": 1797543749.024432,
   "c6f7ad6b35d1": 1797337329.37045,
   "c795afc40dfd": 1797451759.866389,
   "c7c9bd23c216": 1797244669.417831,
@@ -2029,6 +2031,7 @@
   "d4fe1e3a2618": 1797435786.80402,
   "d5bcc117aa0b": 1797515474.867247,
   "d5f6479c8f23": 1797430064.81327,
+  "d600ca0004b4": 1797543749.024432,
   "d623535e5e1f": 1797412405.909535,
   "d62a52bdbb9b": 1797515069.61369,
   "d65cce572925": 1797437639.177751,
@@ -3910,6 +3913,19 @@
     "spacex",
     "spcx",
     "trump"
+   ]
+  },
+  "1511af21628c": {
+   "t": 1797543749.024432,
+   "tk": null,
+   "w": [
+    "12",
+    "broad",
+    "climbs",
+    "computing",
+    "quantum",
+    "rally",
+    "tech"
    ]
   },
   "1536473c301c": {
@@ -16086,6 +16102,25 @@
     "year"
    ]
   },
+  "c6a8f27305b5": {
+   "t": 1797543749.024432,
+   "tk": null,
+   "w": [
+    "6",
+    "63",
+    "beat",
+    "billion",
+    "but",
+    "did",
+    "earnings",
+    "hours",
+    "micron",
+    "quarter",
+    "record",
+    "slipped",
+    "yes"
+   ]
+  },
   "c6f7ad6b35d1": {
    "t": 1797337329.37045,
    "tk": null,
@@ -17064,6 +17099,24 @@
     "priority",
     "remains",
     "top"
+   ]
+  },
+  "d600ca0004b4": {
+   "t": 1797543749.024432,
+   "tk": null,
+   "w": [
+    "3",
+    "60",
+    "air",
+    "buy",
+    "market",
+    "more",
+    "now",
+    "off",
+    "right",
+    "sell",
+    "space",
+    "taxi"
    ]
   },
   "d62a52bdbb9b": {
