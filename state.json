@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797452661.209399,
-   "title": "US Air Force releases new plan for the Sentinel ICBM program, rollout may be delayed 5-years, and cost $185 billion.|FJ",
-   "ts": 1797452526.0,
-   "url": "https://t.me/FinancialJuice/154034"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797452661.209399,
-   "title": "TTM Technologies advances 11% as tech shares rally (TTMI)",
-   "ts": 1797452121.0,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTjRocDk2Rzk5eGI4THF6RTdaY2ItMzZ3REE3MWlBWmd3ZTJhS0xNc0VSY1RzcmZFMGhyVnFXWWo0ZUJoZkd1bG05OWY4SjJDNTRzanJRMkZQWGpDbEwzMnd2bTR3dzFuem1vX3hGTFNBMkFvRmRsdUNaUzk2bzg3NElvQ1lJZ3ptR2M4ckdRWHM?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797452661.209399,
@@ -979,6 +961,24 @@
    "title": "Temasek-Backed UST Global Said to Weigh $1 Billion IPO in India",
    "ts": 1797503642.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/temasek-backed-ust-global-said-to-weigh-1-billion-ipo-in-india"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Seeking Alpha",
+   "t": 1797504621.421444,
+   "title": "First Hydrogen acquires initial 15% stake in robotics technology company",
+   "ts": 1797504130.0,
+   "url": "https://seekingalpha.com/news/4683741-first-hydrogen-acquires-initial-15-percent-stake-in-robotics-technology-company?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "STL.News",
+   "t": 1797504621.421444,
+   "title": "Stock Market Today: Chip Rally and Higher Oil Prices",
+   "ts": 1797504149.0,
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zOGt1MDZZa3Z4WmJBemhQQ2VySUxQM3llNnpEbTJKdnZQbzV2Rm1yLV9HLWt1aTRuNnplZGV6NWZaWURlVGt4WldEWFhmSml2LVBEdFh3bmRrdkxxZ2x5eTRHT2IxNS11Qm15cGx3NU9vaU1yYUZnWElFd3M1S3c?oc=5"
   }
  ],
  "journal": [],
@@ -1128,6 +1128,7 @@
   "23248f44fafa": 1797323718.919984,
   "2394ac3ec232": 1797426989.868895,
   "23aa6fce0134": 1797353950.365093,
+  "23b6f0ffe85b": 1797504621.421444,
   "23bc4b08a459": 1797272466.321692,
   "2405b139baa0": 1797423627.497683,
   "240ede304d6d": 1797362648.233133,
@@ -1135,6 +1136,7 @@
   "24235e34806b": 1797424272.863088,
   "2496d3718398": 1797241911.885164,
   "253d36866966": 1797346541.752583,
+  "25694bb7b0f2": 1797504621.421444,
   "2606930ed485": 1797268490.150882,
   "267edf7b96db": 1797327275.802808,
   "26a048278815": 1797372998.954999,
@@ -3611,6 +3613,21 @@
     "trade"
    ]
   },
+  "23b6f0ffe85b": {
+   "t": 1797504621.421444,
+   "tk": null,
+   "w": [
+    "15",
+    "acquires",
+    "company",
+    "first",
+    "hydrogen",
+    "initial",
+    "robotics",
+    "stake",
+    "technology"
+   ]
+  },
   "23bc4b08a459": {
    "t": 1797272466.321692,
    "tk": null,
@@ -3722,6 +3739,19 @@
     "play",
     "rate",
     "wholesale"
+   ]
+  },
+  "25694bb7b0f2": {
+   "t": 1797504621.421444,
+   "tk": null,
+   "w": [
+    "chip",
+    "higher",
+    "market",
+    "oil",
+    "prices",
+    "rally",
+    "today"
    ]
   },
   "267edf7b96db": {
