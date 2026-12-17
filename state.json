@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Timothy Sykes",
-   "t": 1797443990.692264,
-   "title": "GoPro Rises 8% Alongside Jabil Earnings Rally",
-   "ts": 1797442200.0,
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtSExvVXBjMjVRZ0JEZ25NY2UxdWNVcmhSbE1SV2EzbFd3NGRGUTVhMm92LXJzd1R6cDZ5aV9fSWFSQUJlTUR2OW1nNEwwemUyanJyaWF0LUUzcy13TjFSYXhXS0FGUVdiMFcwQUVINTlyVGs?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Seeking Alpha",
    "t": 1797444806.44236,
@@ -979,6 +970,15 @@
    "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
    "ts": 1797478081.0,
    "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Livemint",
+   "t": 1797488598.882132,
+   "title": "Gold rates fluctuations impact: IIFL Finance vs Muthoot vs Manappuram shares - JPMorgan warns of worst quarter in 20 yrs",
+   "ts": 1797487582.0,
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOYmVtTHNJZWJ3djd3eVFOSHBzVjBFY2NCd0ZnWjFpbzkydHh0U3ZvRlBuVDNGWEZKbUcwNXJKUXEwakVqeWw0RE1RUEtPbjR5SzZtM040bHpnSVYtYkczZXBZVWY2Qm41S1owWkNDajNYd0hZM1pXS01qUUxhMmVObzh2VklHa2FMMWxQNm9HX0Fwc1hPSnk4VjQ0bTdYSGhSeldoWjlTX0xFZDZRQlk2d01yWGktWUNWTzYzVmk4Sy1pOUg4WE1CV2N4d3NjNC1rQWI0eEtUbWpPMnFST2d6dWR4VVlJNDV5NnZmSW8zOHROS2JQUll6UUpvOEllZDVra1BsWkx2dVMwSHFkcXJsbXhLTXBvZ9IBmwJBVV95cUxNVHZEYW81Uk5SZFBOMFB5S3JGN00teUxZYWlncmZ3bUQ1T1lKNnBLWVlYdTRKUG0tMllLMW9xcnlIaVVoMDRSYVdwZGRQZnhGOVdCdnNCTVJBM2tNUGdsX1BIX2pRbVpzWXdsQXVOTDFxakcxSkJMSEJLT292MEE5d0VzTklDY1JNRlJTanVpVFctT2xid2UyaWs4NUZYQURYTjRkazhJTXBXYXp3aWl1Sy1YQlotZFc1OTVULV9razU0d3loOUxUT3pIaTZSbjlScWNxVWo5SUlxa242WlVrT1kzY2xtZ0FoaDk3aEZyMGlKczdJTF96bXFQYmVkZDRKemFVU3JuclA4bHlDczFMRTNzVU5XWHJvNl9Z?oc=5"
   }
  ],
  "journal": [],
@@ -1027,6 +1027,7 @@
   "024f83c54ac6": 1797436707.015211,
   "02582d00b07d": 1797272466.321692,
   "028ea7444070": 1797358784.112149,
+  "029cc3f5482b": 1797488598.882132,
   "02e5423f484e": 1797250972.787436,
   "02e88eaf23bf": 1797422985.008737,
   "03fb3a45b2f1": 1797450258.431375,
@@ -1482,6 +1483,7 @@
   "99b3cc9a27c6": 1797358784.112149,
   "99cdbb51d0fc": 1797451759.866389,
   "99d9aa1f9e19": 1797275751.299435,
+  "99db3a423da5": 1797488598.882132,
   "99f61c52cb2c": 1797316008.460261,
   "9abd32312b8a": 1797342388.184733,
   "9add8454c8f3": 1797353143.369594,
@@ -9024,6 +9026,26 @@
     "soars",
     "software",
     "without"
+   ]
+  },
+  "99db3a423da5": {
+   "t": 1797488598.882132,
+   "tk": null,
+   "w": [
+    "20",
+    "finance",
+    "fluctuations",
+    "gold",
+    "iifl",
+    "impact",
+    "jpmorgan",
+    "manappuram",
+    "muthoot",
+    "quarter",
+    "rates",
+    "warns",
+    "worst",
+    "yrs"
    ]
   },
   "99f61c52cb2c": {
