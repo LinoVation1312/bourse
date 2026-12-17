@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "Bloomberg",
-   "t": 1797449376.772018,
-   "title": "Default Rates Up As 2028 ‘Maturity Wall’ Nears: Yoseloff",
-   "ts": 1797448931.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-16/default-rates-up-as-2028-maturity-wall-nears-yoseloff-video"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "Yahoo Finance",
    "t": 1797450258.431375,
    "title": "Will Nvidia Be a $5 Trillion Stock Again in 2027?",
@@ -979,6 +970,15 @@
    "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
    "ts": 1797497783.0,
    "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "marketscreener.com",
+   "t": 1797499510.667024,
+   "title": "Stocks rise ahead of BoE and ECB rate decisions",
+   "ts": 1797499172.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYnp4TGdmSThSQnhCVFNkNHVlbk5JUE1YUGUzVEdzNnZBMGxuMlRlcGdFZU53MzBLS29lRnAzVWVFY1pfQ1l5MnhGbmJ5eXFPTHpEdmgwRFp3WlBfeDN3YVotTHVNdTNaYWxCeGU2djFaeVNZVHNjckdTRjNMZjZRN3hrVEptdWNMQ2hlTGtWVWEwU2NqMlZKTWZfalhSQzJ3d0E?oc=5"
   }
  ],
  "journal": [],
@@ -1142,6 +1142,7 @@
   "28a1d4cb8b99": 1797283184.295357,
   "290e7fb1c830": 1797448213.987107,
   "2956efbee289": 1797360959.83045,
+  "2a0c42d167ef": 1797499510.667024,
   "2b096f501bf9": 1797426581.72295,
   "2b0fe4f5dfff": 1797455702.952868,
   "2b48e0c95c06": 1797418616.369913,
@@ -3788,6 +3789,18 @@
     "rating",
     "shifts",
     "tumbles"
+   ]
+  },
+  "2a0c42d167ef": {
+   "t": 1797499510.667024,
+   "tk": null,
+   "w": [
+    "ahead",
+    "boe",
+    "decisions",
+    "ecb",
+    "rate",
+    "rise"
    ]
   },
   "2b096f501bf9": {
