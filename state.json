@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797450660.845189,
-   "title": "US Treasury Secretary Bessent: 97% of top chips being made in Taiwan is a vulnerability.|FJ",
-   "ts": 1797450375.0,
-   "url": "https://t.me/FinancialJuice/154024"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797450660.845189,
-   "title": "Nebius Soars 8%, ASE Technology Holding Co. Up 8% as AI Stocks Rebound, Shrugging Off Baird’s Target Cut",
-   "ts": 1797449938.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSVFFTmVyZnlOMmhfSTVycHNndlRpbExWVS14Y3F6U1EtZm1Well1MzhqcWJsSEpCYnBvZFRWQURmbFZ3TWxBZFJnbk00dTgyMXdyeE15TGZxU1NfeXdLblduQjlnS1NQZ0hlMXVOM1hMc29nWVR5VGJPbzgwU21pNHl6c09vdkhpaEw4dWV1WTFua29GOGdHNUJ3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "BFM",
-   "t": 1797451759.866389,
-   "title": "Nvidia : l'action chute de 50 % depuis son record – 16/12",
-   "ts": 1797451371.0,
-   "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/nvidia-l-action-chute-de-50-depuis-son-record-16-12_EN-202612160823.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Seeking Alpha",
    "t": 1797451759.866389,
    "title": "Rambus climbs 7% as semiconductor shares rally",
@@ -979,6 +952,33 @@
    "title": "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
    "ts": 1797499321.0,
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYnlqalNYNXBLc29vLXBmWkgtUE9PWndLd1JodUZiOWNpU0xRNXhTT1l4amFUdllCdnJVTW1CTnlYOGR3R3JkSXdWc0ZiWHNoemsxWnZYMFJNa1dsbU1qY0ZlQnJBNU9sWjQ4ZkZCS2tKM0o1b3lrRzlYc1pLbzFqeHRhWjZ4NnQ2?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "BusinessWire",
+   "t": 1797501103.094702,
+   "title": "Umios Acquires 45% Interest in Canadian Microalgae Grower Mara Renewables, Securing Precision Fermentation Technology for Microalgae-Derived DHA",
+   "ts": 1797500220.0,
+   "url": "http://www.businesswire.com/news/home/20261216114364/en/Umios-Acquires-45-Interest-in-Canadian-Microalgae-Grower-Mara-Renewables-Securing-Precision-Fermentation-Technology-for-Microalgae-Derived-DHA/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1797501103.094702,
+   "title": "NVIDIA fallout prompts probe of FBI, DoJ by key House Democrat|FJ",
+   "ts": 1797500755.0,
+   "url": "https://t.me/FinancialJuice/154135"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Nasdaq",
+   "t": 1797501103.094702,
+   "title": "Nvidia Trades for Less Than 8 Times Forward Earnings While Growing Revenue 103%. Is It the Bargain of the Decade?",
+   "ts": 1797499560.0,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRUVubnlSNjZZaVlKN1VBX0NUdXY0ajVYZFN2S0lZeTJVcGJqUWU0UEFROUZSNVZpV0VnNmE4VXFxQ0MyVGFGaFJ4by10RndHRzZGbVFpWkVJclozc2ZXN3RoMEdFUWdpWXpibF9keWhta0syRGJRbmxsMG9fRUZKemtHMGhPYlN6YWR1WnkwZHdEWkpJSndTd05UYnNva3Zydm1UNHl1UjJEamJPSXV0eHBTRWVReGtOUktJ?oc=5"
   }
  ],
  "journal": [],
@@ -1043,6 +1043,7 @@
   "09d793c9b649": 1797499915.10279,
   "09edb143f0f5": 1797433759.448086,
   "0a020efbb859": 1797446946.405097,
+  "0a052c075253": 1797501103.094702,
   "0a3237926d32": 1797344231.284145,
   "0a6aa12b5c44": 1797264177.984787,
   "0a71b4f3a58b": 1797438168.057946,
@@ -1065,6 +1066,7 @@
   "0e7568600b50": 1797334549.551329,
   "0ee19e5da285": 1797327275.802808,
   "0f35bfe16f1e": 1797316008.460261,
+  "0f9e3eadcab6": 1797501103.094702,
   "0ff74bb1679a": 1797283184.295357,
   "10958d514d83": 1797350204.562104,
   "10e361b6332f": 1797439010.779327,
@@ -1582,6 +1584,7 @@
   "b33435ec1a65": 1797228455.460941,
   "b378603aec40": 1797435786.80402,
   "b39da67de53a": 1797359715.377354,
+  "b3cf459ff7fc": 1797501103.094702,
   "b4262fbddc4a": 1797437639.177751,
   "b4bb7e295d6c": 1797455201.545141,
   "b52c3185b0da": 1797318125.251687,
@@ -2360,6 +2363,27 @@
     "xinhua"
    ]
   },
+  "0a052c075253": {
+   "t": 1797501103.094702,
+   "tk": null,
+   "w": [
+    "45",
+    "acquires",
+    "canadian",
+    "derived",
+    "dha",
+    "fermentation",
+    "grower",
+    "interest",
+    "mara",
+    "microalgae",
+    "precision",
+    "renewables",
+    "securing",
+    "technology",
+    "umios"
+   ]
+  },
   "0a3237926d32": {
    "t": 1797344231.284145,
    "tk": null,
@@ -2647,6 +2671,25 @@
     "oracle",
     "today",
     "unlock"
+   ]
+  },
+  "0f9e3eadcab6": {
+   "t": 1797501103.094702,
+   "tk": null,
+   "w": [
+    "103",
+    "8",
+    "bargain",
+    "decade",
+    "earnings",
+    "forward",
+    "growing",
+    "less",
+    "nvidia",
+    "revenue",
+    "times",
+    "trades",
+    "while"
    ]
   },
   "0ff74bb1679a": {
@@ -10396,6 +10439,21 @@
     "nears",
     "rally",
     "ulcerative"
+   ]
+  },
+  "b3cf459ff7fc": {
+   "t": 1797501103.094702,
+   "tk": null,
+   "w": [
+    "democrat",
+    "doj",
+    "fallout",
+    "fbi",
+    "house",
+    "key",
+    "nvidia",
+    "probe",
+    "prompts"
    ]
   },
   "b4262fbddc4a": {
