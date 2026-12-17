@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Syracuse.com",
-   "t": 1797526244.138182,
-   "title": "Micron plans $25 billion expansion at 2nd site in Central New York, creating 3,000 jobs",
-   "ts": 1797518280.0,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVRmbWp5bEM4MUllQmZqQkdyTlJrM3dIV0xzUFAwV2hOckFHZjhqZUZFX1ZhZnRVVVZvTm1lSmdQMWpwYUZnY1N4LVUzNTRDLTlMM2lLdDliUFNKeWZ1YUFEOEpvaWRsc1hOOVBXTUZFeU1mamFyOUxkaDBPX05ad1hGMXNDU3RuRUNzX0NOXzNSTS1LUzFBdEcwWEFPSWNJd1dNVXZ5TVVOc1l1TlI1NXFHSGdIcDBQd1MyWExtWVhpRVJYVlQ0ZA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797526604.23818,
-   "title": "Kopin Corporation gains 11% as shares rebound alongside broad market rally (KOPN)",
-   "ts": 1797526426.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNazhKT2doVHFvNmVsS1RZTExYNHdHSzluQkxCN0QyTGRJZmcyY2hUelA4RFdxUFktQWFFNTl3c3loVmlrdXZLRHNmQXpQZmZ2X20tSFBsZ2V0T0FqclZZVGNnRGRpLUY0S2lnUFdraFJJajlzanJKRExuUDlQSERSbFBNUFR3Y0dpSzBNZUg2MG55LUVaTVdCM2hiSXdUWmEyZ0dLYUNjLVo0UEdzMk9NbDlXY3pxbjNyMEl3?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Beinsure",
@@ -979,6 +961,24 @@
    "title": "Micron Earnings LIVE: MU Stock Nvidia on Edge After Lutnick’s Senate Hearing | Martyn Lucas Investor - YouTube",
    "ts": 1797536101.0,
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1HLW5lbVVpel94VV9MTmJpb29tdHBhU2V5Tm4zeEl0QXJORmhUMmtkbW1PbkdjUHVhR0pN?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "NBC News",
+   "t": 1797538880.456025,
+   "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
+   "ts": 1797533411.0,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "The Korea Daily",
+   "t": 1797538880.456025,
+   "title": "South Korea personal bankruptcy — Stock market crash drives young adults to ruin",
+   "ts": 1797538225.0,
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDelRDa1J2T3pVS3Y5TEVJNnZ0TzhTX2QwT2FpS2QzUTV4YjlpTTRkT2hVVEhRSnlaejFQRlNWUHQ4SnlLN2pZUEQxclhoVzR0RjY5R1dKd2lrRXdwYjU2N3doSHhkNkJjd1E?oc=5"
   }
  ],
  "journal": [],
@@ -1051,6 +1051,7 @@
   "06642c4cd99f": 1797504986.267015,
   "069450750b71": 1797491255.28852,
   "06dbe810380b": 1797537807.844494,
+  "0739cc0e4515": 1797538880.456025,
   "07d54c29623b": 1797509687.696927,
   "07ec46c3d670": 1797241343.508171,
   "081565b7654e": 1797515824.344645,
@@ -1529,6 +1530,7 @@
   "6b3b7269fe67": 1797425108.304888,
   "6bc0997c13d1": 1797435374.132803,
   "6bde15845b02": 1797457861.028708,
+  "6bf5a4ba3b19": 1797538880.456025,
   "6c293556043d": 1797316008.460261,
   "6ca7b3516e6f": 1797267230.382961,
   "6cbd2ab233f9": 1797515474.867247,
@@ -2818,6 +2820,25 @@
     "surges",
     "tech",
     "wall"
+   ]
+  },
+  "0739cc0e4515": {
+   "t": 1797538880.456025,
+   "tk": null,
+   "w": [
+    "1",
+    "5",
+    "china",
+    "chips",
+    "directly",
+    "gain",
+    "lutnick",
+    "nvidia",
+    "tech",
+    "trillion",
+    "unlikely",
+    "value",
+    "went"
    ]
   },
   "07d54c29623b": {
@@ -9892,6 +9913,22 @@
     "micron",
     "partnership",
     "rallies"
+   ]
+  },
+  "6bf5a4ba3b19": {
+   "t": 1797538880.456025,
+   "tk": null,
+   "w": [
+    "adults",
+    "bankruptcy",
+    "crash",
+    "drives",
+    "korea",
+    "market",
+    "personal",
+    "ruin",
+    "south",
+    "young"
    ]
   },
   "6c293556043d": {
