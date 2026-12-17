@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797526604.23818,
-   "title": "Hudson Pacific Properties advances 13% with Google lease expansion at Rincon Center",
-   "ts": 1797526380.0,
-   "url": "https://seekingalpha.com/news/4683979-hudson-pacific-properties-advances-13-percent-with-google-lease-expansion-at-rincon-center?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797527182.653321,
-   "title": "Nvidia stock jumps 10% as investors eye Lutnick hearing, Micron earnings",
-   "ts": 1797526172.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Zonebourse Suisse",
    "t": 1797527182.653321,
@@ -979,6 +961,24 @@
    "title": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt",
    "ts": 1797539269.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUlZheklrc0QxQkVyODlLYUtIdlhsa2NJMzhfN2djWFEycFM0YlhfUVFFSHVqWGpSejE2Z1RRVU9SNl9hdEtMSEJNU0xfaHVuTDFfNmFTYjBjUlVaRVp2THJZS2VfVjBYXzh4aS1pQWY2LVVDWjR1ZWZIcW9SNXAtX2s1VTYzLVhFUzZmOFJZdVY0aGZUNUE4NjZGVWRYVzg?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1797540597.819772,
+   "title": "US Senators probe 'favored' SpaceX treatment in broadband program. $SPCX|FJ",
+   "ts": 1797540540.0,
+   "url": "https://t.me/FinancialJuice/154460"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "MarketWatch",
+   "t": 1797540597.819772,
+   "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
+   "ts": 1797540180.0,
+   "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories"
   }
  ],
  "journal": [],
@@ -1682,6 +1682,7 @@
   "8e06f56907eb": 1797254270.844932,
   "8e4abdf8426a": 1797265138.193831,
   "8e66c31e1013": 1797516457.13188,
+  "8e753b4d74bc": 1797540597.819772,
   "8e94eb9aa28c": 1797508810.132793,
   "8ead8fd37305": 1797413353.51002,
   "8eb731c9b0fe": 1797357221.541666,
@@ -1764,6 +1765,7 @@
   "9fe6abed5414": 1797520003.558196,
   "9ff81f0844da": 1797255065.701256,
   "a018335cb604": 1797511222.185451,
+  "a04d0fb9c9d1": 1797540597.819772,
   "a0757b5af5c5": 1797266415.527248,
   "a09836341a95": 1797509687.696927,
   "a0b3d7ecedcf": 1797522197.731604,
@@ -2097,6 +2099,7 @@
   "e76da47c9efc": 1797509687.696927,
   "e7899dc50c83": 1797364401.516092,
   "e7e8c2de63d4": 1797437639.177751,
+  "e80f7c6b3639": 1797540597.819772,
   "e81690a40a17": 1797495675.168964,
   "e828b18c4e9a": 1797447785.14723,
   "e837bf4c625a": 1797519035.543137,
@@ -12176,6 +12179,20 @@
     "term"
    ]
   },
+  "8e753b4d74bc": {
+   "t": 1797540597.819772,
+   "tk": null,
+   "w": [
+    "broadband",
+    "favored",
+    "probe",
+    "program",
+    "senators",
+    "spacex",
+    "spcx",
+    "treatment"
+   ]
+  },
   "8e94eb9aa28c": {
    "t": 1797508810.132793,
    "tk": null,
@@ -13348,6 +13365,26 @@
     "inflation",
     "priority",
     "top"
+   ]
+  },
+  "a04d0fb9c9d1": {
+   "t": 1797540597.819772,
+   "tk": null,
+   "w": [
+    "9",
+    "clear",
+    "could",
+    "end",
+    "friday",
+    "how",
+    "monster",
+    "path",
+    "rally",
+    "record",
+    "trillion",
+    "triple",
+    "witching",
+    "year"
    ]
   },
   "a0757b5af5c5": {
