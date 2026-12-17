@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797518248.429952,
-   "title": "ECB's Lagarde: Seeing a few more banks coming to the MRO and LTRO|FJ",
-   "ts": 1797517933.0,
-   "url": "https://t.me/FinancialJuice/154292"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797518248.429952,
-   "title": "US Commerce Secretary Lutnick: Bessent was wrong to say he refused to put Megaspeed on the export control blacklist.|FJ",
-   "ts": 1797518170.0,
-   "url": "https://t.me/FinancialJuice/154298"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "CoinCodex",
-   "t": 1797518248.429952,
-   "title": "Micron Stock Surges 8% Ahead of Earnings Report as AI Memory Demand Soars",
-   "ts": 1797517680.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV0E4aV9CV3h1X2ZfQkRkdkRGODhFQkszbFBMWTFSMFZ1WC15RG9oSEVPREpJUlZnZ2pVQm9wMEpkcGMwaHIxV3FWRXBXRExORTFvdmoxcWI5YUx5MC05RDBBaVlwSmlvSEk3V1k5QlVWWURRQjhwRW9Fa0ZGQnlBd0N4Y2drTkxnYzgyWGNoZjF3ZnBmZmNEZUNtZjFXNHRCVmEzSHptaHkzLURnc0E?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797518248.429952,
@@ -979,12 +952,39 @@
    "title": "SEALSQ’s $150 Million Stock Offering Exposes the Risks Behind Its Quantum Rally",
    "ts": 1797523200.0,
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbVQ1WFNlWEMyLV90ajJod0dXbjUtZUt4NV8tT0xMbktEY3RFcDgxaEtsdGtWYUVYa2twX2tzOGZmdWh3dWw0UG5RV2ZpQkJtRXBiVTgyWWpNaXF5VE5LX3lUNExhbUdGb3JaYzVHdG9SQ3EyaEk5bGZRa1pORy1nQWRBWjdVWnZENmtndmNaN1RTRXQ4WTBNMkR6MHd1NTl2V2pneXotMkg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797524638.577984,
+   "title": "Gold X2 Mining advances 14% on $50M royalty financing agreement (AUXX)",
+   "ts": 1797524367.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRER1ZzZLbndVUDlWSDlRODdYTmpzVW1XMm9vS3hoTlVFcTRBU3I0a1V5R01lWG9pdEg1ZEgwYnB0bEJaY1BRcXM1SzUxbkFpdGgtbzhUSG1zblpFckZKUHdTTDdQM28yNGFRLU8zSmJZX1I3bU1oT0owT0d1RTRHc3NPZHJxU0xmRWtndkl1SDNPekRDdmtmYV9QMGNXZ3g1?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797524638.577984,
+   "title": "SharonAI Holdings gains 16% as broader market rallies",
+   "ts": 1797524166.0,
+   "url": "https://seekingalpha.com/news/4683923-sharonai-holdings-gains-16-as-broader-market-rallies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Timothy Sykes",
+   "t": 1797524638.577984,
+   "title": "SoFi Technologies Rises 6% as Broad Market Rallies",
+   "ts": 1797522300.0,
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYUZ6dUhySHFIejRMNTRqTmhBWk1DOHBNcnEzazI1TEhhZWh4bXpFWXg1RnJZaGpLLTQ3YXdaWG9Iak1TVWFYallvWU9RYlF5cF81UlBaUHd4TzVDYVBDTU5YVkRDSlZ0MlpEZEJZTGo1SmtMNk0xeU9Ra1Q1M3BibmNSWQ?oc=5"
   }
  ],
  "journal": [],
  "levels": {
   "day|2026-12-17|CSIQ|+": 1,
-  "day|2026-12-17|NVDA|+": 1,
+  "day|2026-12-17|NVDA|+": 2,
   "day|2026-12-17|PAEEM.PA|+": 1
  },
  "modes": {
@@ -1407,6 +1407,7 @@
   "5cf4174fe65d": 1797452661.209399,
   "5d0b4a66266b": 1797286416.676483,
   "5d43b0513973": 1797523487.585471,
+  "5d77b118889f": 1797524638.577984,
   "5dcd28a95678": 1797329725.420044,
   "5dfcc40d8538": 1797433759.448086,
   "5e0d699521bd": 1797263261.635928,
@@ -1416,6 +1417,7 @@
   "5f4af8491eab": 1797269601.495244,
   "5f8e0677d9a9": 1797258160.889316,
   "5fd333757f71": 1797256576.282411,
+  "5fd9411da51a": 1797524638.577984,
   "5ff1a0ddd839": 1797440223.162726,
   "60536bb4c648": 1797519035.543137,
   "607e1374ceea": 1797430064.81327,
@@ -1514,6 +1516,7 @@
   "76144ad4006c": 1797519427.000485,
   "76348b537f5b": 1797261394.742656,
   "7640396fef7b": 1797401403.621182,
+  "766b4c782b54": 1797524638.577984,
   "7749522b5bc3": 1797430607.152815,
   "77b5f231988e": 1797358784.112149,
   "77dba4ce05d7": 1797503030.988158,
@@ -1550,6 +1553,7 @@
   "81ca8229d821": 1797456563.328783,
   "81cc866c5c8a": 1797487579.92637,
   "81f27084e337": 1797452661.209399,
+  "8230dc7f07e2": 1797524638.577984,
   "82b1196367ac": 1797517457.478227,
   "82f290165fcb": 1797362648.233133,
   "82f9fa6376b9": 1797522565.891181,
@@ -1584,6 +1588,7 @@
   "89a196171ca6": 1797268490.150882,
   "89f6a27f8f78": 1797342388.184733,
   "8a0253cff562": 1797522565.891181,
+  "8a43a4d222a0": 1797524638.577984,
   "8a79943b5e62": 1797509687.696927,
   "8a9b78775bc2": 1797437639.177751,
   "8ade0e918ff6": 1797432294.96778,
@@ -1764,6 +1769,7 @@
   "b2e3ab8a341a": 1797509687.696927,
   "b2f51eb2273e": 1797266854.120751,
   "b33435ec1a65": 1797228455.460941,
+  "b35bee754f89": 1797524638.577984,
   "b3769c41dad4": 1797516956.773808,
   "b378603aec40": 1797435786.80402,
   "b39da67de53a": 1797359715.377354,
@@ -8073,6 +8079,23 @@
     "rally"
    ]
   },
+  "5d77b118889f": {
+   "t": 1797524638.577984,
+   "tk": "NVDA",
+   "w": [
+    "10",
+    "17",
+    "9",
+    "anthropic",
+    "billion",
+    "chip",
+    "coreweave",
+    "hunt",
+    "nebius",
+    "nvidia",
+    "soars"
+   ]
+  },
   "5dcd28a95678": {
    "t": 1797329725.420044,
    "tk": null,
@@ -8219,6 +8242,23 @@
     "prices",
     "surge",
     "zone"
+   ]
+  },
+  "5fd9411da51a": {
+   "t": 1797524638.577984,
+   "tk": "NVDA",
+   "w": [
+    "17",
+    "7",
+    "anthropic",
+    "billion",
+    "chips",
+    "dell",
+    "eyes",
+    "micro",
+    "nvidia",
+    "soars",
+    "super"
    ]
   },
   "60536bb4c648": {
@@ -9676,6 +9716,19 @@
     "tech"
    ]
   },
+  "766b4c782b54": {
+   "t": 1797524638.577984,
+   "tk": null,
+   "w": [
+    "6",
+    "broad",
+    "market",
+    "rallies",
+    "rises",
+    "sofi",
+    "technologies"
+   ]
+  },
   "7749522b5bc3": {
    "t": 1797430607.152815,
    "tk": null,
@@ -10224,6 +10277,19 @@
     "surges",
     "was",
     "where"
+   ]
+  },
+  "8230dc7f07e2": {
+   "t": 1797524638.577984,
+   "tk": null,
+   "w": [
+    "16",
+    "broader",
+    "gains",
+    "holdings",
+    "market",
+    "rallies",
+    "sharonai"
    ]
   },
   "82b1196367ac": {
@@ -13250,6 +13316,21 @@
     "restored",
     "storage",
     "vms"
+   ]
+  },
+  "b35bee754f89": {
+   "t": 1797524638.577984,
+   "tk": null,
+   "w": [
+    "14",
+    "50m",
+    "advances",
+    "agreement",
+    "auxx",
+    "financing",
+    "gold",
+    "mining",
+    "royalty"
    ]
   },
   "b3769c41dad4": {
