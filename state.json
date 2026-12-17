@@ -261,213 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 9,
-   "src": "Yahoo Finance",
-   "t": 1797456563.328783,
-   "title": "Sandisk Surges 12% Alongside Micron’s Rally on an $8.5 Billion Apple Memory Deal, Even as the Stock Sits 17% Below Where It Was a Month Ago",
-   "ts": 1797454609.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa2tmTVlrN3JFQmM3dXpWVnM4MjUtYUQzTTl4SnlQWVJVSlBQdnFweDVxYXBVejJNVHdNY0pmY0JhbEtIS2s0LWdtSUZnVWM4djc5R1lQaDZLYl90M0Q3dlFlWTlkYlhvT2NHNXZXQVpWNkJ2b2l6dm9BeFRrQVprXzBxRXQ3QWFqS2kzdjhiX2d2UnBjLXRrUVpuNUx5Y3Mw?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 8,
-   "src": "Bloomberg",
-   "t": 1797456563.328783,
-   "title": "Micron Surges 8% on $8.5 Billion Apple Partnership as Chip Stocks Rally | Closing Bell",
-   "ts": 1797456264.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-16/micron-jumps-on-8-5b-apple-deal-closing-bell-video"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Financial Times",
-   "t": 1797456563.328783,
-   "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
-   "ts": 1797448000.0,
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUFlT3oxZnJRS0lXc1pwdEcybm5kZ203a2ktODJTWWJzNzB1ZjlfQS1IM0ZVcngyeXdtN3dYdElOYl9zYkdEX1dLdnVDVE5McGJMSGx5OWNPQUVYZ25fZXYwS0Jlc2FuZ3VYZ1lSaW5QdjR3ZkJSQXJIbzAtN3NGWE8xVW4?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797456563.328783,
-   "title": "‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally",
-   "ts": 1797454651.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORFV1NmRocDhxU010bmg1SnU5S1p2dC1laUduNzQ4Y0tjN241bDFCSVFsVEF1b2dwRVkyckJSWnloRXJFZ1FDYTh5VVIxM1dnU1ViNmhHQWRaTkRfT21ySGFrbTdlRkhaYlVKcFQ4ZlY5bjFWUHE1RjIzUkktbU5RUTZxZVZjbGVoUW8yNENoUWwxRDljZTdYbUlXcFM?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Investing.com Nigeria",
-   "t": 1797456563.328783,
-   "title": "MillerKnoll stock sinks 17% on weak guidance and earnings miss By Investing.com",
-   "ts": 1797456529.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYmR4RUdycWUwQzczdFBUOENJaDE0RXZwREdwVHNyenExb3hrelQ1cWVWcHRzQlhyc19TTXVEUjd0TFYwTXZKVWNNeDY5dnppOXJ0SWFCS3BUT1A1SHp1eFpWTEVBNmJIeU9PVldfeTg0cnBRV1RGUzllQ0tiYkhQVEptaUd6WmJDN0dURUVZTWlMbGVra3FlaTRPZmcxdXJ6MWtQXzJyWVBjSUVl?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797456563.328783,
-   "title": "Arqit Quantum slumps 14% as recent retreat resumes",
-   "ts": 1797456496.0,
-   "url": "https://seekingalpha.com/news/4683505-arqit-quantum-slumps-14-as-recent-retreat-resumes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Invezz",
-   "t": 1797456563.328783,
-   "title": "Nasdaq closes 1.4% higher as chipmakers rally, Micron jumps on Apple deal",
-   "ts": 1797456504.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONTJkX0JXOVlPdUdwZkZkSHc5QjVqNFJzUnp3WktBT3ZheC1BWlRic0gxVXAyc2tBWFhISU5md0RoTUlua0FzZ0hEcTNGM0NTTnFtWjdaakYzdERoS1hobHBxbnZGajBnVWEyaGRrdURQSHBfaXJ0bEJrMUtzdXZ6cWJSS1FBcUJ1YnNCR1FtMXVodWd4eXZNRzZUeHBJUEE2bHlkNXk5WXNWOWM?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1797456563.328783,
-   "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
-   "ts": 1797455931.0,
-   "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797457861.028708,
-   "title": "‼ BREAKING: NEW ZEALAND GDP QOQ ACTUAL 0.3% (FORECAST 0.5%, PREVIOUS 0.2%) $MACRO|FJ",
-   "ts": 1797457526.0,
-   "url": "https://t.me/FinancialJuice/154046"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797457861.028708,
-   "title": "New Zealand GDP Q2 Report|FJ",
-   "ts": 1797457682.0,
-   "url": "https://t.me/FinancialJuice/154050"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797457861.028708,
-   "title": "Lennar declines 8% after hours on Q4 earnings miss (LEN)",
-   "ts": 1797457634.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc01qRkVOSEN4MmhRUUVBY2Y2WVRCRGpxUkZNVU9tTnJINmtPZEJUTXlud015Sk1oZ05vdHhkMmN6Sk5lVEp0dWstZmFtdThfUUVyTHpVVDNSU2Q3YmllTEdDeTBtenJlWkxUcXFRYklETDUybWRVVnBNUmpjVjU3MVExWmlRRDg0bjlPOVJ1bXlfdkFrTUN6d0NUdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797457861.028708,
-   "title": "❗ NEW ZEALAND EXPENDITURE GDP QOQ ACTUAL 0.6% (FORECAST -, PREVIOUS 0.4%) $MACRO|FJ",
-   "ts": 1797457538.0,
-   "url": "https://t.me/FinancialJuice/154048"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797457861.028708,
-   "title": "NEW ZEALAND GDP YOY ACTUAL 1.7% (FORECAST 2.1%, PREVIOUS 2.6%) $MACRO|FJ",
-   "ts": 1797457537.0,
-   "url": "https://t.me/FinancialJuice/154047"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797458878.651957,
-   "title": "Lennar stock tumbles as soft housing market leads to weak Q4 earnings and guidance (LEN)",
-   "ts": 1797458043.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdVJjQkUwV1VjbXpCbDdmcHZ2U0pwTGtGZWpObFA4Z1Z0UFBiakI4SENHUmJyY1oxOE55aXhHY3ppd2s3SmxSb0kxXzI2cHZrZEFFd0piTTJXaFJJLWV0OEVrelVKcWpOV0FQUTYxM2pKWWNKbUVKUlNjbnBmWXBGTGVhS1lCNlFLNDZHUTFlMk5hOUxTcGZGejlMdEZBWUVGeElPanoxY2ZyVGh0czJxajhVaHRKRm1sSkhZdg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "Seeking Alpha",
-   "t": 1797487579.92637,
-   "title": "Falling Oil, Metals And Yields After A Fed Hike Suggest Growth Fears, Not Inflation",
-   "ts": 1797484320.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPelBrRUQ1ZmxER20zdF9CSDk5ZjJTRTJIX05sT0h5WUh2NEZXXzAwM2l2VXNyVV9hcUlJNlRXNFpETC1maTVhd3pOdzlkbm91aTd0NmFIdjBfdnp4MjZ4ZGpPc1QxTWN1eUVyeUNTemdGRnl6TWY4UG9JUE9GU2xuWEtyREtORWlxX3FyMEwteUNBREVqQk9PLVlOaHdtb1B0RFU5cFh6VVlLdGtrdG5J?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Financial Times",
-   "t": 1797487579.92637,
-   "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
-   "ts": 1797483616.0,
-   "url": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797487579.92637,
-   "title": "Dutch November unemployment rate at 4.2%: CBS|FJ",
-   "ts": 1797485570.0,
-   "url": "https://t.me/FinancialJuice/154113"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797487579.92637,
-   "title": "DUTCH UNEMPLOYMENT RATE SA ACTUAL 4.2% (FORECAST -, PREVIOUS 4.0%) $MACRO|FJ",
-   "ts": 1797485445.0,
-   "url": "https://t.me/FinancialJuice/154112"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797487579.92637,
-   "title": "Musk calls report of SpaceX-Broadcom AI chip 'not true' (SPCX)",
-   "ts": 1797487126.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUUpUSmhUVWpYMm9PaDJuT0MtU0ViZW8tZ09iSExjd0w5N1AzM3lJNTFCZlVnZ2NiUFRlYXpTTHU3U0RIUVROUDg4V2F3VWRJdmJ0SGFfNjBlYlQwN1dFMUZTWUs2SFNockxZYzZuSXJ6YXRmekxPVUVkemw4YmZib09YVERONHFnZFlSQ3lJdnE5ZFFmdnc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797487579.92637,
-   "title": "Australia’s November unemployment rate dips to 4.8%, below forecasts",
-   "ts": 1797486704.0,
-   "url": "https://seekingalpha.com/news/4683638-australias-november-unemployment-rate-dips-to-48-below-forecasts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797487579.92637,
-   "title": "Lutnick and Seoul reject claims of 15% Samsung stake request (SSNLF)",
-   "ts": 1797485909.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdE9MOVVISmR0ZUlLN000N3RUSmFpeUFFVTM4NjF0UHFZRG9XM0NmVHZMdV82T3IyeXR2eEE0VGhvZDVVQ25iN3BrZkNiZzQtV3ZnVTdSRVVSZGZBWGFpZVFIMGF3dlN1YlluUndmYWlmM0p0dk93UWVSTEZUalRHaHRKSktJd05CcTFkRnZJdExhTmpVMWxUZzdzMGJlZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "BFM",
-   "t": 1797487579.92637,
-   "title": "Ils redoutent le \"coup de grâce\": les commerçants inquiets des manifestations pour le dernier weekend de shopping avant Noël",
-   "ts": 1797484852.0,
-   "url": "https://www.bfmtv.com/economie/entreprises/ils-redoutent-le-coup-de-grace-les-commercants-inquiets-des-manifestations-pour-le-dernier-weekend-de-shopping-avant-noel_AD-202612170065.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "BBC",
-   "t": 1797487579.92637,
-   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-   "ts": 1797478081.0,
-   "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Livemint",
@@ -979,6 +772,213 @@
    "title": "Micron, Nvidia, Lennar and More Stocks That Explain Today’s Market",
    "ts": 1797508320.0,
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TMXVHMVdjVXg3MDYwNHUwN1k3UmhjTnY0MFVKZzBueDRPbG9JMTRFYl9Nd1hhYzdjY2FLd20wNWwwYXpNSFJPSk02NF9oTGpGNVF3WDM4SEhFcFVRR0RKX2ptbW8?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "financialjuice (Telegram)",
+   "t": 1797509687.696927,
+   "title": "❗ Traders boost bets on BoE rate hike in February, price 21bps|FJ",
+   "ts": 1797509115.0,
+   "url": "https://t.me/FinancialJuice/154167"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "financialjuice (Telegram)",
+   "t": 1797509687.696927,
+   "title": "BoE MPC: Evidence since November did not justify back-to-back rate hike this month|FJ",
+   "ts": 1797508874.0,
+   "url": "https://t.me/FinancialJuice/154154"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "CNBC",
+   "t": 1797509687.696927,
+   "title": "Bank of England holds interest rates at 4%, against expectations",
+   "ts": 1797509399.0,
+   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Seeking Alpha",
+   "t": 1797509687.696927,
+   "title": "Bank of England ditches expected December interest rate hike",
+   "ts": 1797509058.0,
+   "url": "https://seekingalpha.com/news/4683753-bank-of-england-ditches-rate-hike-holds-interest-rates-at-4?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1797509687.696927,
+   "title": "BoE's Taylor: CPI overshoot overwhelmingly down to energy|FJ",
+   "ts": 1797509002.0,
+   "url": "https://t.me/FinancialJuice/154164"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1797509687.696927,
+   "title": "BoE's Mann: Research on central bank credibility shows high risk of breaching threshold for de-anchoring of inflation|FJ",
+   "ts": 1797508983.0,
+   "url": "https://t.me/FinancialJuice/154162"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1797509687.696927,
+   "title": "BoE's Greene: 4% CPI would still affect inflation expectations|FJ",
+   "ts": 1797508894.0,
+   "url": "https://t.me/FinancialJuice/154156"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "CNBC",
+   "t": 1797509687.696927,
+   "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+   "ts": 1797508801.0,
+   "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Reuters",
+   "t": 1797509687.696927,
+   "title": "Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters",
+   "ts": 1797502978.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797509687.696927,
+   "title": "BoE Rate Statement - Read Here|FJ",
+   "ts": 1797509330.0,
+   "url": "https://t.me/FinancialJuice/154169"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797509687.696927,
+   "title": "BoE's Ramsden: At least one more increase in Bank Rate probably needed, possibly as soon as February|FJ",
+   "ts": 1797508954.0,
+   "url": "https://t.me/FinancialJuice/154160"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797509687.696927,
+   "title": "MillerKnoll Shares Fall 16% as Second-Quarter Results Miss Estimates and Full-Year Guidance Is Reduced",
+   "ts": 1797506162.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVUtDUkdNMGc5WnZYY0ZXQks2aGdrLUhURWQzMmxhU0VZMldpclZoaXlQT3NmaTl1b0RHMndSYVV1YVhuaUxOWEx2LUpCc295WjhjUjJnVWZROUFFQm5VSkxRRlpjQ3NUczRxcXRJWjNOQ3RZemItY2I5ZzJoV1VuX0JRdnJuV3ZhRjVxc19vY2JDTGJsaVd2M1pTWFhnVjg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BBC",
+   "t": 1797509687.696927,
+   "title": "Interest rates held at 4% in knife-edge vote but February rise 'possible'",
+   "ts": 1797509566.0,
+   "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797509687.696927,
+   "title": "❗ BoE's Taylor: No case for further hike given current evidence|FJ",
+   "ts": 1797509026.0,
+   "url": "https://t.me/FinancialJuice/154166"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797509687.696927,
+   "title": "BoE's Ramsden: Agents' pay survey is encouraging but preliminary|FJ",
+   "ts": 1797509016.0,
+   "url": "https://t.me/FinancialJuice/154165"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797509687.696927,
+   "title": "BoE's Mann: Small comfort in energy prices as conflict continues|FJ",
+   "ts": 1797508994.0,
+   "url": "https://t.me/FinancialJuice/154163"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797509687.696927,
+   "title": "BoE: Limited evidence of knock-on effects from energy shock; for some, lack of second-round effects gives scope to wait|FJ",
+   "ts": 1797508968.0,
+   "url": "https://t.me/FinancialJuice/154161"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797509687.696927,
+   "title": "BoE's Bailey: February MPR is a good chance to consider the decision in more depth.|FJ",
+   "ts": 1797508937.0,
+   "url": "https://t.me/FinancialJuice/154159"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797509687.696927,
+   "title": "BoE's Breeden: I judge that slack remains in the jobs market|FJ",
+   "ts": 1797508917.0,
+   "url": "https://t.me/FinancialJuice/154158"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797509687.696927,
+   "title": "BoE's Pill: Complicates shift to conditional approach in 2027|FJ",
+   "ts": 1797508909.0,
+   "url": "https://t.me/FinancialJuice/154157"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797509687.696927,
+   "title": "BoE's Breeden: An increase as soon as February is possible|FJ",
+   "ts": 1797508888.0,
+   "url": "https://t.me/FinancialJuice/154155"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797509687.696927,
+   "title": "BOE MPC VOTE CUT ACTUAL 0 (FORECAST 0, PREVIOUS 0) $MACRO|FJ",
+   "ts": 1797508844.0,
+   "url": "https://t.me/FinancialJuice/154153"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1797509687.696927,
+   "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm - Reuters",
+   "ts": 1797503770.0,
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5"
   }
  ],
  "journal": [],
@@ -1008,6 +1008,7 @@
   ]
  },
  "news_seen": {
+  "0070d4fb35c2": 1797509687.696927,
   "0083bf25a1b2": 1797405438.253407,
   "008ad7e8fc6f": 1797256168.824923,
   "009873ff6148": 1797430064.81327,
@@ -1038,6 +1039,7 @@
   "064c040b6239": 1797316008.460261,
   "06642c4cd99f": 1797504986.267015,
   "069450750b71": 1797491255.28852,
+  "07d54c29623b": 1797509687.696927,
   "07ec46c3d670": 1797241343.508171,
   "08a273c2ebbd": 1797245926.14209,
   "08a5c276552d": 1797404903.112835,
@@ -1051,6 +1053,7 @@
   "0a71b4f3a58b": 1797438168.057946,
   "0a8fe853a10d": 1797322810.6373,
   "0a9982765e26": 1797270560.094476,
+  "0ab1772c03fc": 1797509687.696927,
   "0aba1fd92a71": 1797434126.258562,
   "0b06409a06bd": 1797282659.038321,
   "0b0d8642d4b4": 1797264177.984787,
@@ -1059,14 +1062,17 @@
   "0b6db9e58fd0": 1797439824.171475,
   "0b850aaaa75c": 1797235135.102801,
   "0bee0614752e": 1797265881.224548,
+  "0c4818ba64f5": 1797509687.696927,
   "0c5406b5b9ea": 1797371708.297382,
   "0d0766d6b7d3": 1797441193.640012,
+  "0d42755a5bfa": 1797509687.696927,
   "0d48d432a2e8": 1797344995.444314,
   "0d84a8878812": 1797272466.321692,
   "0d968569b348": 1797284296.441264,
   "0d9ae0a9f60a": 1797324421.428348,
   "0e7568600b50": 1797334549.551329,
   "0ee19e5da285": 1797327275.802808,
+  "0f1b3518e595": 1797509687.696927,
   "0f35bfe16f1e": 1797316008.460261,
   "0f9e3eadcab6": 1797501103.094702,
   "0ff74bb1679a": 1797283184.295357,
@@ -1117,6 +1123,7 @@
   "1d39a188c6ea": 1797324932.404934,
   "1df9a84e9781": 1797506847.166112,
   "1e2732663c2a": 1797326497.789983,
+  "1e53a5799ea8": 1797509687.696927,
   "1e6f7c7ed1d1": 1797284296.441264,
   "1e96e83baf96": 1797230444.696553,
   "1ec8038c8b5b": 1797331973.116458,
@@ -1175,6 +1182,7 @@
   "312d67ed8b81": 1797442807.666571,
   "3159fda70c61": 1797416614.950006,
   "31bef6b3c7fd": 1797262818.742231,
+  "31c6920b320e": 1797509687.696927,
   "31d97bedb0e6": 1797241343.508171,
   "31e3b081d2ab": 1797276302.017972,
   "32075cc28e45": 1797353143.369594,
@@ -1295,6 +1303,7 @@
   "50e97eced20d": 1797236543.491375,
   "50faef983fd2": 1797255708.009336,
   "512c8ec60690": 1797487579.92637,
+  "513950185b94": 1797509687.696927,
   "5147bb53570f": 1797255065.701256,
   "51a112273f18": 1797266854.120751,
   "51db4649d358": 1797317336.718658,
@@ -1350,6 +1359,7 @@
   "63817f6acc73": 1797281858.328946,
   "63c45d599057": 1797239443.561615,
   "63e0c30f290e": 1797370383.133935,
+  "63e98eb1a97e": 1797509687.696927,
   "642fcda3d596": 1797258160.889316,
   "64f96267c84c": 1797446151.101807,
   "64fd6c054659": 1797453851.384838,
@@ -1391,6 +1401,7 @@
   "6f0aafd01822": 1797487579.92637,
   "6f0cd8240ed2": 1797252022.212932,
   "6f38251aa886": 1797362115.777812,
+  "6fbe7253d950": 1797509687.696927,
   "6fc1ee5db888": 1797401403.621182,
   "6fe1b73a9af5": 1797409951.234985,
   "703c0e9d93f7": 1797434557.365696,
@@ -1401,6 +1412,7 @@
   "718296009ea6": 1797446946.405097,
   "71c29ad6745a": 1797370871.892781,
   "71faa5a197cf": 1797266854.120751,
+  "726f82005267": 1797509687.696927,
   "72fd338dddaa": 1797452661.209399,
   "7322461f9e85": 1797446151.101807,
   "73468e9349cc": 1797507313.083727,
@@ -1431,6 +1443,7 @@
   "7ca6ead8272c": 1797282659.038321,
   "7d7098f69cea": 1797435786.80402,
   "7ef85bad0a83": 1797327847.745558,
+  "7f24b4b66428": 1797509687.696927,
   "7f66fcfcd8cc": 1797252022.212932,
   "7ff11ca4a298": 1797358784.112149,
   "805157c8c34c": 1797360429.204701,
@@ -1465,6 +1478,7 @@
   "8977402d146b": 1797455201.545141,
   "89a196171ca6": 1797268490.150882,
   "89f6a27f8f78": 1797342388.184733,
+  "8a79943b5e62": 1797509687.696927,
   "8a9b78775bc2": 1797437639.177751,
   "8ade0e918ff6": 1797432294.96778,
   "8af5873193f1": 1797456563.328783,
@@ -1474,6 +1488,7 @@
   "8d2cd012c9fc": 1797458878.651957,
   "8d319d276568": 1797433759.448086,
   "8d60b0773321": 1797426581.72295,
+  "8d69058abb49": 1797509687.696927,
   "8d6be5ef17d0": 1797487579.92637,
   "8dadd7f9ff49": 1797423627.497683,
   "8dec9f6ab037": 1797413353.51002,
@@ -1522,6 +1537,7 @@
   "99f61c52cb2c": 1797316008.460261,
   "9abd32312b8a": 1797342388.184733,
   "9add8454c8f3": 1797353143.369594,
+  "9b0d42041393": 1797509687.696927,
   "9b460819d78c": 1797457861.028708,
   "9c135f493e6c": 1797277235.00558,
   "9c3a6da32225": 1797455201.545141,
@@ -1539,11 +1555,13 @@
   "9fdfb9a928e9": 1797262156.21773,
   "9ff81f0844da": 1797255065.701256,
   "a0757b5af5c5": 1797266415.527248,
+  "a09836341a95": 1797509687.696927,
   "a0eb85d8f409": 1797254270.844932,
   "a0fac91467d3": 1797430064.81327,
   "a12980510dc9": 1797420175.236928,
   "a1383bcad949": 1797322810.6373,
   "a1b21e82700b": 1797430064.81327,
+  "a1e0a5d79901": 1797509687.696927,
   "a1fd74c6fea2": 1797435786.80402,
   "a25535cbbbbd": 1797266854.120751,
   "a28ef7793b35": 1797506012.287947,
@@ -1603,6 +1621,7 @@
   "b26c94ef3844": 1797432673.775268,
   "b2812c5e0450": 1797264177.984787,
   "b2c0855f251d": 1797320644.331153,
+  "b2e3ab8a341a": 1797509687.696927,
   "b2f51eb2273e": 1797266854.120751,
   "b33435ec1a65": 1797228455.460941,
   "b378603aec40": 1797435786.80402,
@@ -1653,6 +1672,7 @@
   "c1c081a0b1ed": 1797429404.225743,
   "c23e6a439932": 1797506012.287947,
   "c25703aa419e": 1797346111.836344,
+  "c2dab2096e66": 1797509687.696927,
   "c34e2f18ea67": 1797282659.038321,
   "c35e579f698a": 1797444806.44236,
   "c3e4c0d915c0": 1797362115.777812,
@@ -1725,6 +1745,7 @@
   "d89d54305c5a": 1797444806.44236,
   "d9150e7e0f4f": 1797261394.742656,
   "d918e850dd40": 1797495675.168964,
+  "d9643ae4fcb6": 1797509687.696927,
   "d976cd50060d": 1797271618.727878,
   "d98938b24c74": 1797440807.252949,
   "d9cd037d8fb7": 1797432673.775268,
@@ -1760,6 +1781,7 @@
   "e42a74bddf21": 1797452194.273849,
   "e438bf9117dd": 1797232115.815478,
   "e44a78d60419": 1797491255.28852,
+  "e44d3c01e4ec": 1797509687.696927,
   "e475cfacb3db": 1797330447.7898,
   "e4c8fb4d05e6": 1797502222.965433,
   "e51b8fcbc07d": 1797367062.982769,
@@ -1771,6 +1793,7 @@
   "e6b2820526a0": 1797433759.448086,
   "e70e37008050": 1797427781.918091,
   "e72a3bf42424": 1797326497.789983,
+  "e76da47c9efc": 1797509687.696927,
   "e7899dc50c83": 1797364401.516092,
   "e7e8c2de63d4": 1797437639.177751,
   "e81690a40a17": 1797495675.168964,
@@ -1827,6 +1850,7 @@
   "f3eb4cb14926": 1797349766.614426,
   "f43b6d03372d": 1797431524.807011,
   "f47ab7f94bfb": 1797457861.028708,
+  "f47ca1f285fe": 1797509687.696927,
   "f4b2c5e43c0f": 1797448213.987107,
   "f4bd0b207353": 1797363582.316191,
   "f4d42d0b3536": 1797255708.009336,
@@ -1874,6 +1898,20 @@
   "ff5c9c0dad92": 1797283184.295357
  },
  "news_sigs": {
+  "0070d4fb35c2": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "boe",
+    "comfort",
+    "conflict",
+    "continues",
+    "energy",
+    "mann",
+    "prices",
+    "small"
+   ]
+  },
   "0083bf25a1b2": {
    "t": 1797405438.253407,
    "tk": null,
@@ -2336,6 +2374,21 @@
     "why"
    ]
   },
+  "07d54c29623b": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "4",
+    "affect",
+    "boe",
+    "cpi",
+    "expectations",
+    "greene",
+    "inflation",
+    "still",
+    "would"
+   ]
+  },
   "07ec46c3d670": {
    "t": 1797241343.508171,
    "tk": null,
@@ -2611,6 +2664,25 @@
     "sls"
    ]
   },
+  "0c4818ba64f5": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "5",
+    "been",
+    "day",
+    "fears",
+    "fed",
+    "hacked",
+    "has",
+    "never",
+    "payment",
+    "peterson",
+    "raising",
+    "system",
+    "trillion"
+   ]
+  },
   "0c5406b5b9ea": {
    "t": 1797371708.297382,
    "tk": null,
@@ -2630,6 +2702,24 @@
     "ridge",
     "shareholder",
     "two"
+   ]
+  },
+  "0d42755a5bfa": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "16",
+    "estimates",
+    "fall",
+    "full",
+    "guidance",
+    "millerknoll",
+    "miss",
+    "quarter",
+    "reduced",
+    "results",
+    "second",
+    "year"
    ]
   },
   "0d48d432a2e8": {
@@ -2723,6 +2813,20 @@
     "limits",
     "nvidia",
     "tencent"
+   ]
+  },
+  "0f1b3518e595": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "boe",
+    "case",
+    "current",
+    "evidence",
+    "further",
+    "given",
+    "hike",
+    "taylor"
    ]
   },
   "0f35bfe16f1e": {
@@ -3462,6 +3566,20 @@
     "plunge",
     "retains",
     "securities"
+   ]
+  },
+  "1e53a5799ea8": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "4",
+    "against",
+    "bank",
+    "england",
+    "expectations",
+    "holds",
+    "interest",
+    "rates"
    ]
   },
   "1e6f7c7ed1d1": {
@@ -4322,6 +4440,18 @@
     "triggers",
     "upside",
     "wpc"
+   ]
+  },
+  "31c6920b320e": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "boe",
+    "breeden",
+    "february",
+    "increase",
+    "possible",
+    "soon"
    ]
   },
   "31d97bedb0e6": {
@@ -6161,6 +6291,20 @@
     "rise"
    ]
   },
+  "513950185b94": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "bank",
+    "december",
+    "ditches",
+    "england",
+    "expected",
+    "hike",
+    "interest",
+    "rate"
+   ]
+  },
   "5147bb53570f": {
    "t": 1797255065.701256,
    "tk": null,
@@ -7065,6 +7209,18 @@
     "voit"
    ]
   },
+  "63e98eb1a97e": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "boe",
+    "cpi",
+    "energy",
+    "overshoot",
+    "overwhelmingly",
+    "taylor"
+   ]
+  },
   "642fcda3d596": {
    "t": 1797258160.889316,
    "tk": null,
@@ -7665,6 +7821,25 @@
     "wolfspeed"
    ]
   },
+  "6fbe7253d950": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "anchoring",
+    "bank",
+    "boe",
+    "breaching",
+    "central",
+    "credibility",
+    "high",
+    "inflation",
+    "mann",
+    "research",
+    "risk",
+    "shows",
+    "threshold"
+   ]
+  },
   "6fc1ee5db888": {
    "t": 1797401403.621182,
    "tk": null,
@@ -7817,6 +7992,19 @@
     "ecb",
     "euro",
     "selects"
+   ]
+  },
+  "726f82005267": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "boe",
+    "breeden",
+    "jobs",
+    "judge",
+    "market",
+    "remains",
+    "slack"
    ]
   },
   "72fd338dddaa": {
@@ -8313,6 +8501,24 @@
     "more",
     "nvidia",
     "piled"
+   ]
+  },
+  "7f24b4b66428": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "back",
+    "boe",
+    "did",
+    "evidence",
+    "hike",
+    "justify",
+    "month",
+    "mpc",
+    "not",
+    "november",
+    "rate",
+    "since"
    ]
   },
   "7f66fcfcd8cc": {
@@ -8815,6 +9021,23 @@
     "warns"
    ]
   },
+  "8a79943b5e62": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "crude",
+    "end",
+    "fed",
+    "flat",
+    "higher",
+    "hike",
+    "indian",
+    "rate",
+    "reuters",
+    "weigh",
+    "worries"
+   ]
+  },
   "8a9b78775bc2": {
    "t": 1797437639.177751,
    "tk": null,
@@ -8940,6 +9163,17 @@
     "safety",
     "states",
     "sue"
+   ]
+  },
+  "8d69058abb49": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "boe",
+    "here",
+    "rate",
+    "read",
+    "statement"
    ]
   },
   "8d6be5ef17d0": {
@@ -9644,6 +9878,23 @@
     "rockets"
    ]
   },
+  "9b0d42041393": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "4",
+    "but",
+    "edge",
+    "february",
+    "held",
+    "interest",
+    "knife",
+    "possible",
+    "rates",
+    "rise",
+    "vote"
+   ]
+  },
   "9c135f493e6c": {
    "t": 1797277235.00558,
    "tk": null,
@@ -9885,6 +10136,21 @@
     "previous"
    ]
   },
+  "a09836341a95": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "21bps",
+    "bets",
+    "boe",
+    "boost",
+    "february",
+    "hike",
+    "price",
+    "rate",
+    "traders"
+   ]
+  },
   "a0eb85d8f409": {
    "t": 1797254270.844932,
    "tk": null,
@@ -9937,6 +10203,19 @@
     "overstates",
     "rate",
     "unemployment"
+   ]
+  },
+  "a1e0a5d79901": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "2027",
+    "approach",
+    "boe",
+    "complicates",
+    "conditional",
+    "pill",
+    "shift"
    ]
   },
   "a1fd74c6fea2": {
@@ -10724,6 +11003,24 @@
     "unis"
    ]
   },
+  "b2e3ab8a341a": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "deal",
+    "firm",
+    "gambles",
+    "holds",
+    "israel",
+    "nuclear",
+    "recognition",
+    "reuters",
+    "riyadh",
+    "saudi",
+    "trump",
+    "win"
+   ]
+  },
   "b33435ec1a65": {
    "t": 1797228455.460941,
    "tk": null,
@@ -11377,6 +11674,22 @@
     "rout",
     "turn",
     "warns"
+   ]
+  },
+  "c2dab2096e66": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "bailey",
+    "boe",
+    "chance",
+    "consider",
+    "decision",
+    "depth",
+    "february",
+    "good",
+    "more",
+    "mpr"
    ]
   },
   "c34e2f18ea67": {
@@ -12389,6 +12702,21 @@
     "stupid"
    ]
   },
+  "d9643ae4fcb6": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "0",
+    "actual",
+    "boe",
+    "cut",
+    "forecast",
+    "macro",
+    "mpc",
+    "previous",
+    "vote"
+   ]
+  },
   "d976cd50060d": {
    "t": 1797271618.727878,
    "tk": "NVDA",
@@ -12860,6 +13188,25 @@
     "week"
    ]
   },
+  "e44d3c01e4ec": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "bank",
+    "boe",
+    "february",
+    "increase",
+    "least",
+    "more",
+    "needed",
+    "one",
+    "possibly",
+    "probably",
+    "ramsden",
+    "rate",
+    "soon"
+   ]
+  },
   "e475cfacb3db": {
    "t": 1797330447.7898,
    "tk": null,
@@ -13007,6 +13354,20 @@
     "weakness",
     "weigh",
     "zhaoke"
+   ]
+  },
+  "e76da47c9efc": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "agents",
+    "boe",
+    "but",
+    "encouraging",
+    "pay",
+    "preliminary",
+    "ramsden",
+    "survey"
    ]
   },
   "e7899dc50c83": {
@@ -13818,6 +14179,26 @@
     "previous",
     "qoq",
     "zealand"
+   ]
+  },
+  "f47ca1f285fe": {
+   "t": 1797509687.696927,
+   "tk": null,
+   "w": [
+    "boe",
+    "effects",
+    "energy",
+    "evidence",
+    "gives",
+    "knock",
+    "lack",
+    "limited",
+    "round",
+    "scope",
+    "second",
+    "shock",
+    "some",
+    "wait"
    ]
   },
   "f4b2c5e43c0f": {
