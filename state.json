@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797514680.024883,
-   "title": "Microsoft: Determined service functionality is fully restored $MSFT|FJ",
-   "ts": 1797514498.0,
-   "url": "https://t.me/FinancialJuice/154209"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797515069.61369,
-   "title": "Microsoft Has 55 Buy Ratings and No Sells. JPMorgan Says the Selloff Is a Buying Opportunity",
-   "ts": 1797513457.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbnUyTTdKTjY4bnRjaUdvZ3g0NnFMel93ZDFGVGtJQWdfVU1XcDZaTGZQaFUxblBMQ254UV9ETmI5RjJySDVqbmtsM01fSzk5Wk43ZlR0R0RYdDJ2cHNVcnU4M19YNWlHSlNwQk83a3g3NXZvdUZudTF2eXEwbTNMMkhoOVUwMHJGYlYzS2U4bjAxN3FLekIw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797515069.61369,
-   "title": "Fed's Goolsbee: Inflation situation is not great|FJ",
-   "ts": 1797514989.0,
-   "url": "https://t.me/FinancialJuice/154216"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1797515069.61369,
    "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings",
@@ -979,6 +952,33 @@
    "title": "Musk Denies SpaceX, Broadcom Chip News; Pledges Shares To Trump Accounts",
    "ts": 1797517440.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUE5wNW82MDI4bkpBSG9CT19Ed2thMm5iTlc0Sm1fcG1ueWdhVk9DbEFIMUZyTnZDN21Gb1lPeE9sX3dENENKUHFsdEY5akVrN1RUdWFjbUNpcVdpeXFMc25xQVM1d01ULU1PeG0tQVUzcl9MLU5oeHlFYk80UklRSGVzYU5FTXl6N2dLdk13UVhaVWdaaUhrTW1R?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1797519427.000485,
+   "title": "ECB forecasts see inflation back at 2% in Q2 2029|FJ",
+   "ts": 1797519120.0,
+   "url": "https://t.me/FinancialJuice/154326"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1797519427.000485,
+   "title": "ECB forecasts see inflation peaking at 3.9% in Q1 2027|FJ",
+   "ts": 1797519092.0,
+   "url": "https://t.me/FinancialJuice/154324"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1797519427.000485,
+   "title": "ECB's milder scenario sees 2027 inflation at 2.5%|FJ",
+   "ts": 1797519030.0,
+   "url": "https://t.me/FinancialJuice/154323"
   }
  ],
  "journal": [],
@@ -1137,6 +1137,7 @@
   "1c52c92c4fdc": 1797516457.13188,
   "1c60f272d60b": 1797498357.728144,
   "1c75ef4a1e74": 1797252800.174967,
+  "1ce60a4d4453": 1797519427.000485,
   "1d0302a6ec4d": 1797356387.851671,
   "1d0dd36e0266": 1797496167.20799,
   "1d39a188c6ea": 1797324932.404934,
@@ -1379,6 +1380,7 @@
   "5bec0c915695": 1797434951.986977,
   "5c475d97d38c": 1797438546.017283,
   "5ca31e47e6f0": 1797491255.28852,
+  "5ca3f1a3a360": 1797519427.000485,
   "5ce77206f894": 1797285521.458759,
   "5cf4174fe65d": 1797452661.209399,
   "5d0b4a66266b": 1797286416.676483,
@@ -1483,6 +1485,7 @@
   "75798a34a19a": 1797493483.834635,
   "7579d50fae78": 1797513798.984179,
   "75936dda3522": 1797510332.258902,
+  "76144ad4006c": 1797519427.000485,
   "76348b537f5b": 1797261394.742656,
   "7640396fef7b": 1797401403.621182,
   "7749522b5bc3": 1797430607.152815,
@@ -1661,6 +1664,7 @@
   "a4e312c2c4c6": 1797416186.240937,
   "a580ca190fd9": 1797359715.377354,
   "a6876734aa4d": 1797440807.252949,
+  "a6bc11de92d9": 1797519427.000485,
   "a70aa029dda8": 1797436707.015211,
   "a81657e46da4": 1797349300.172591,
   "a872726b16c7": 1797272466.321692,
@@ -3887,6 +3891,20 @@
     "meta",
     "much",
     "users"
+   ]
+  },
+  "1ce60a4d4453": {
+   "t": 1797519427.000485,
+   "tk": null,
+   "w": [
+    "2027",
+    "3",
+    "9",
+    "ecb",
+    "forecasts",
+    "inflation",
+    "peaking",
+    "see"
    ]
   },
   "1d0302a6ec4d": {
@@ -7578,6 +7596,20 @@
     "soars"
    ]
   },
+  "5ca3f1a3a360": {
+   "t": 1797519427.000485,
+   "tk": null,
+   "w": [
+    "2",
+    "2027",
+    "5",
+    "ecb",
+    "inflation",
+    "milder",
+    "scenario",
+    "sees"
+   ]
+  },
   "5ce77206f894": {
    "t": 1797285521.458759,
    "tk": null,
@@ -9137,6 +9169,19 @@
     "regulator",
     "spanish",
     "takeover"
+   ]
+  },
+  "76144ad4006c": {
+   "t": 1797519427.000485,
+   "tk": null,
+   "w": [
+    "2",
+    "2029",
+    "back",
+    "ecb",
+    "forecasts",
+    "inflation",
+    "see"
    ]
   },
   "76348b537f5b": {
