@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Bloomberg",
-   "t": 1797493483.834635,
-   "title": "UBS Funds Arm Wins £70 Billion Mandate From Scottish Widows",
-   "ts": 1797492966.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/ubs-funds-arm-wins-70-billion-mandate-from-scottish-widows"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Reuters",
    "t": 1797493483.834635,
    "title": "Asian stocks rally as AI trades roar back, central banks loom",
@@ -979,6 +970,15 @@
    "title": "Nvidia and Anthropic: The Unlikely Dream Team Saving the Stock Market",
    "ts": 1797511560.0,
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY2VTaU9sMEZqSW4tTTBkdmJtYmtoc0xxMmtXQVVoX2xNT2tJTjhFRUZuLU12LUttMnN3aFZHVlZ5dnNLekZ3UDRCU1dhT0xkRk5jdzJSVHg2dEFFNEp2Rm9yTTNURUNrY2NwckphWlVTWkM0d2h1Q0Y1R01MM1pKNw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg.com",
+   "t": 1797512372.48763,
+   "title": "Watch Tech Leads Stock Gains Ahead of Micron Earnings; Lutnick to Testify; BOE, ECB Decisions",
+   "ts": 1797512091.0,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdy1EcnFNeU9KVXBrMmxBYkpDOFlWXzB4MXlrdWhEdk5xbzZLU1dGLXJDN05mMUJud1F2QnFfN2EzdW83RzkwMnJsNFRtdFVYb0t1R1JyNnl3OGt2MkVrd2FXd1BJVkdxbW9DamZVcDJHLVpnUWxTYkJsdDFDbF9zNmk4d3pJNldY?oc=5"
   }
  ],
  "journal": [],
@@ -1782,6 +1782,7 @@
   "df78e90836ce": 1797282659.038321,
   "dfe9d9c1c304": 1797325498.304015,
   "e05fd6af3d07": 1797437639.177751,
+  "e09a84697993": 1797512372.48763,
   "e0b9af1778cd": 1797437639.177751,
   "e14c6c3e1c83": 1797360959.83045,
   "e21a725a200e": 1797259527.598116,
@@ -13221,6 +13222,24 @@
     "oracle",
     "pops",
     "revenue"
+   ]
+  },
+  "e09a84697993": {
+   "t": 1797512372.48763,
+   "tk": null,
+   "w": [
+    "ahead",
+    "boe",
+    "decisions",
+    "earnings",
+    "ecb",
+    "gains",
+    "leads",
+    "lutnick",
+    "micron",
+    "tech",
+    "testify",
+    "watch"
    ]
   },
   "e14c6c3e1c83": {
