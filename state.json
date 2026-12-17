@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "Bloomberg",
-   "t": 1797453851.384838,
-   "title": "New York AG James Launches Probe of Nvidia and Huang Scandal",
-   "ts": 1797452952.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/new-york-ag-james-launches-probe-of-nvidia-and-huang-scandal"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797453851.384838,
-   "title": "Tech rally sparks 8% gain in MACOM Technology Solutions Holdings (MTSI)",
-   "ts": 1797453747.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR1ptenAyNWVwRGM0OTdWV0VPalUyR3BOal9zaEhVREt3bzFvRkRhUkZPNDhsRXAwSncwWTllSFZMdm1iSzZaeWpHMURMdlMydlVKcHZRU3kyNTdkcGw4a0ZzamQzN1JkMEgtbzhkSEVXOEQ4UDM0Nk9nUDMzZDlnV25oYW9TQURyWkRrbkE4OUxnVkhRaHFURWVsWDF0WDh4QzBN?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797453851.384838,
-   "title": "Bloom Energy climbs 8% alongside broad market rally",
-   "ts": 1797453634.0,
-   "url": "https://seekingalpha.com/news/4683547-bloom-energy-climbs-8-percent-alongside-broad-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797454222.344208,
-   "title": "MaxLinear climbs 11% alongside tech rally (MXL)",
-   "ts": 1797453868.0,
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaTBDOXE0X0dHMDFZWnVUMmhNc0xJMndTcXQ5LWxOMjRZaThqdWh3XzZXQ1Q2REhidHVESjJ5c0lNbXRZYkZYZGFncVNEWTJrUC1rYXI4b3U1VGpRXzZ0YnVMWmZnbXJGUzQyMlNFaEtyTDRYemwtUjlGNENLR2NUM1huZ3Y?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
@@ -979,6 +943,42 @@
    "title": "Nordson: Backlog Surges 36% As AI Packaging Demand Builds, Upgrading To Buy",
    "ts": 1797505120.0,
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTTdibWtLeElpclRKN0lBTEVBRXNIWGJuSEEyem55NFFPbzUyTUN0Z1hiNmNMMHNaRlR2SW00VFBDV2ZRcjZCbHB4Yi1ZMUhVUzJzdVdOb1Y4MjNaMEM0WnotOGxBbXlpSkpNLVhBekIxVk1QNjR1cVVSbndoeU96QXY5V3BzQ2ZUcXp1Vm13dUljM1lKQmR0M2RLS2pGbllUSERrekpHT3M2amc1MHE5LU94cjFRTS1LT3pyTEt3?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "finance.biggo.com",
+   "t": 1797506012.287947,
+   "title": "Taiwan Stock Market Warning Thresholds Eased Again: Alert Stocks Estimated to Fall 49%, Weighted Stocks' Disposition Counts to Plunge 90%",
+   "ts": 1797505500.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKOVZENHkxZGprMWVLanF2SlR4TnZyVHpTOXNVbldWLWZpZmxvZ2lSMC1taVZvR3JvN0hDX3V6dlBvT3NuODdYR0FkQmJDNll6SEQ2aEM4WDg4SWlHR2tleDlJQWNTUmd4a0VqcnpDX0xnUVZsLXc?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Nasdaq",
+   "t": 1797506012.287947,
+   "title": "German Tech Stocks Surge; DAX Rises 1.25% Ahead Of ECB Decision",
+   "ts": 1797505260.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUnE3NGZmaFhPaTczc2tiYUozaWEtd3ZFa3l3VWRSV0QzZ0dWQTNSdURqR2x0eGs3bG1oLWZlWm5NMDNmNWVXaExnUWh5RmZBUm5Yc1VqdUFHbE1CbXJ5ZmNFLUhQV0MzeV9Vd3U3Tnc3SmhKUG9CWFk4UGV1bHJfY245bzRPTWRMRnplSEdCemtZdUE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797506012.287947,
+   "title": "Oracle Vs. Meta: The Funding Question Just Changed Hands - Oracle Is The One To Own",
+   "ts": 1797505904.0,
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWnZvdVkwSWVJZGMzNFh3ZGZtYkxPUnB1b3NLeEk1NTNiUGxXZlk1X1FZMkFDTkFGMzV1S2pueENSa19VbTEtUGxWM3dFNjVnUmZ3cEFiMmRmc3dKTTFoOFRYUWR1OWxHMkI3d2sxMnFMNnJTd0FOQ3hlY3VCaU1Ha1FibWNrNDdYWUJjRjIyZ0hxT21Yd3VZVC1WSEQ1Q2hGMFNYbFVTRWZfQ213NmNTSTJWT1l2THZ5MDRmNzExd0hhd25WR1ozTXNyZ0JLcllFRUtmRmVuNUJVQ1JJY0RkOUZR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Barron's",
+   "t": 1797506012.287947,
+   "title": "Broadcom, Cisco, and Microsoft Are Among This AI Analyst’s Top Stock Picks",
+   "ts": 1797504300.0,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlVzOWFETnRleDVMWm1hVEQ4MVV6YWFveG5xczdhYkZGT3k0UWlYR2gyUkJUOWRpclE4WElTSmMwcnVVdGJrR0RJUjBxUlpRVDVXZVlEUS05cjc5eThheXBqcVA5TmlLMGdCYjgxRGN4NE5MdGpuM21BdlZzVXd4UWFEWnlPNHlGbUY4cDZqbw?oc=5"
   }
  ],
  "journal": [],
@@ -1026,6 +1026,7 @@
   "020f02e6fb23": 1797287045.336532,
   "024f83c54ac6": 1797436707.015211,
   "02582d00b07d": 1797272466.321692,
+  "025e8b49326f": 1797506012.287947,
   "028ea7444070": 1797358784.112149,
   "029cc3f5482b": 1797488598.882132,
   "02e5423f484e": 1797250972.787436,
@@ -1538,6 +1539,7 @@
   "a1b21e82700b": 1797430064.81327,
   "a1fd74c6fea2": 1797435786.80402,
   "a25535cbbbbd": 1797266854.120751,
+  "a28ef7793b35": 1797506012.287947,
   "a2d220ca3f6a": 1797401403.621182,
   "a32545efd6ac": 1797228455.460941,
   "a34b93f3966a": 1797439824.171475,
@@ -1641,6 +1643,7 @@
   "c12fa176f765": 1797456563.328783,
   "c173edce1238": 1797435786.80402,
   "c1c081a0b1ed": 1797429404.225743,
+  "c23e6a439932": 1797506012.287947,
   "c25703aa419e": 1797346111.836344,
   "c34e2f18ea67": 1797282659.038321,
   "c35e579f698a": 1797444806.44236,
@@ -1826,6 +1829,7 @@
   "f5a86acce023": 1797247702.911629,
   "f5ad5d9f710e": 1797453465.234558,
   "f5ded362ccde": 1797255708.009336,
+  "f5e0ac2d4228": 1797506012.287947,
   "f604a96ddc11": 1797437639.177751,
   "f60e53a78521": 1797255065.701256,
   "f65539a485a5": 1797491255.28852,
@@ -2155,6 +2159,27 @@
     "not",
     "nvidia",
     "trump"
+   ]
+  },
+  "025e8b49326f": {
+   "t": 1797506012.287947,
+   "tk": null,
+   "w": [
+    "49",
+    "90",
+    "again",
+    "alert",
+    "counts",
+    "disposition",
+    "eased",
+    "estimated",
+    "fall",
+    "market",
+    "plunge",
+    "taiwan",
+    "thresholds",
+    "warning",
+    "weighted"
    ]
   },
   "028ea7444070": {
@@ -9838,6 +9863,22 @@
     "revenue"
    ]
   },
+  "a28ef7793b35": {
+   "t": 1797506012.287947,
+   "tk": null,
+   "w": [
+    "1",
+    "25",
+    "ahead",
+    "dax",
+    "decision",
+    "ecb",
+    "german",
+    "rises",
+    "surge",
+    "tech"
+   ]
+  },
   "a2d220ca3f6a": {
    "t": 1797401403.621182,
    "tk": null,
@@ -11198,6 +11239,19 @@
     "ray",
     "surge",
     "tech"
+   ]
+  },
+  "c23e6a439932": {
+   "t": 1797506012.287947,
+   "tk": null,
+   "w": [
+    "among",
+    "analyst",
+    "broadcom",
+    "cisco",
+    "microsoft",
+    "picks",
+    "top"
    ]
   },
   "c25703aa419e": {
@@ -13801,6 +13855,21 @@
     "program",
     "sentinel",
     "years"
+   ]
+  },
+  "f5e0ac2d4228": {
+   "t": 1797506012.287947,
+   "tk": null,
+   "w": [
+    "changed",
+    "funding",
+    "hands",
+    "just",
+    "meta",
+    "one",
+    "oracle",
+    "own",
+    "question"
    ]
   },
   "f604a96ddc11": {
