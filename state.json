@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797517834.194193,
-   "title": "ECB's President Lagarde: The neutral rate is elusive.|FJ",
-   "ts": 1797517461.0,
-   "url": "https://t.me/FinancialJuice/154277"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797517834.194193,
-   "title": "US Commerce Secretary Lutnick: Nvidia only sold 130,000 controlled chips. $NVDA|FJ",
-   "ts": 1797517776.0,
-   "url": "https://t.me/FinancialJuice/154288"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797517834.194193,
-   "title": "US Commerce Secretary Lutnick: We will make all communications with Nvidia and Huang available to the committee. $NVDA|FJ",
-   "ts": 1797517747.0,
-   "url": "https://t.me/FinancialJuice/154287"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797517834.194193,
-   "title": "Oklo, Lightbridge rise after extending MoU to explore nuclear fuel supply, recycling",
-   "ts": 1797517640.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOazNoU0tsVlBRTFBYOXpPa3FIcGRoQVNNVVRPVERYcExCNzh3NThnUGlkZ1FRWVRvV2Jjbk0waG9QU1Bjc2RZYi1QMUpXR1dqd0VlSXBBbmVPZ0QxdlRaRks2T1U2ZFY3eWhhUXRMejc1SWlVclNDMGtGdkZlZ0JNRmNtYXU4UjJjNEVGdUtqODVKNV9MbEg4c2dMV0xGcjZxZTQxY05USWlDdmVCUmp1MDlrVkJONG5VRVN6MQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797517834.194193,
@@ -979,6 +943,42 @@
    "title": "Foreign Demand for Canadian Government Bonds Sets Record High",
    "ts": 1797522031.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/foreign-demand-for-canadian-government-bonds-sets-record-high"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Réserve fédérale",
+   "t": 1797523487.585471,
+   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "ts": 1797523200.0,
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797523487.585471,
+   "title": "US Commerce Secretary Lutnick denies son sold Nvidia stock after smuggling briefing $NVDA|FJ",
+   "ts": 1797523060.0,
+   "url": "https://t.me/FinancialJuice/154383"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797523487.585471,
+   "title": "FERC approves pipe for Oracle-OpenAI data center in New Mexico $ORCL|FJ",
+   "ts": 1797523030.0,
+   "url": "https://t.me/FinancialJuice/154382"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797523487.585471,
+   "title": "Infleqtion advances 8% alongside broad market rally (INFQ)",
+   "ts": 1797522951.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzlYekszRVdmLXF2Q3NxZUp0NjJkNmlTUTV0MHlEdnJGTVdqMDZEa2lmeDl4cnNhWHNPQTRxX1hjYmlheDhTVjAxdDdBZTRsREpPSzBNOHgxakpkWjRkZjM0S2oyS21MdmtIcFdwekFoR3pPenpUbDdza081c2NpU2gyd0ZDNnNrYm91UzVSYkVMZw?oc=5"
   }
  ],
  "journal": [],
@@ -1378,6 +1378,7 @@
   "549a987ecfa2": 1797522197.731604,
   "54c648ecd330": 1797353143.369594,
   "54f71f591777": 1797517457.478227,
+  "5515674ff314": 1797523487.585471,
   "55ab746ff770": 1797266415.527248,
   "55bfd664e5e4": 1797521825.881648,
   "55e3c08444f1": 1797449376.772018,
@@ -1403,6 +1404,7 @@
   "5ce77206f894": 1797285521.458759,
   "5cf4174fe65d": 1797452661.209399,
   "5d0b4a66266b": 1797286416.676483,
+  "5d43b0513973": 1797523487.585471,
   "5dcd28a95678": 1797329725.420044,
   "5dfcc40d8538": 1797433759.448086,
   "5e0d699521bd": 1797263261.635928,
@@ -1522,6 +1524,7 @@
   "7951a83f405b": 1797268490.150882,
   "79851036622e": 1797274010.689325,
   "7a04ddd067aa": 1797487579.92637,
+  "7b0325e71523": 1797523487.585471,
   "7b219da7ed8f": 1797263709.294262,
   "7b28f94b85fe": 1797370383.133935,
   "7b37f8c79067": 1797515069.61369,
@@ -1697,6 +1700,7 @@
   "a580ca190fd9": 1797359715.377354,
   "a6876734aa4d": 1797440807.252949,
   "a6bc11de92d9": 1797519427.000485,
+  "a6cf22c64cc3": 1797523487.585471,
   "a70aa029dda8": 1797436707.015211,
   "a81657e46da4": 1797349300.172591,
   "a872726b16c7": 1797272466.321692,
@@ -1797,6 +1801,7 @@
   "bd5794a7b44f": 1797256168.824923,
   "bdd66e192c6c": 1797513798.984179,
   "be07bf42a038": 1797513798.984179,
+  "be12427fa0e3": 1797523487.585471,
   "bea9119c5406": 1797444806.44236,
   "bf8d9952cc49": 1797431524.807011,
   "bfa7626738ac": 1797353950.365093,
@@ -1814,6 +1819,7 @@
   "c1c081a0b1ed": 1797429404.225743,
   "c23e6a439932": 1797506012.287947,
   "c25703aa419e": 1797346111.836344,
+  "c27d89aaede1": 1797523487.585471,
   "c2a2bbcbe299": 1797519035.543137,
   "c2dab2096e66": 1797509687.696927,
   "c34e2f18ea67": 1797282659.038321,
@@ -2054,6 +2060,7 @@
   "f716c7d84f95": 1797262156.21773,
   "f7621366d683": 1797496982.562715,
   "f7cf645f4861": 1797515824.344645,
+  "f7f18d32ccaf": 1797523487.585471,
   "f85c08f0a396": 1797487579.92637,
   "f86c4c1a3631": 1797401403.621182,
   "f8aff79213c0": 1797456563.328783,
@@ -7596,6 +7603,21 @@
     "surges"
    ]
   },
+  "5515674ff314": {
+   "t": 1797523487.585471,
+   "tk": null,
+   "w": [
+    "approves",
+    "center",
+    "data",
+    "ferc",
+    "mexico",
+    "openai",
+    "oracle",
+    "orcl",
+    "pipe"
+   ]
+  },
   "55ab746ff770": {
    "t": 1797266415.527248,
    "tk": null,
@@ -7996,6 +8018,20 @@
     "oracle",
     "rise",
     "selloff"
+   ]
+  },
+  "5d43b0513973": {
+   "t": 1797523487.585471,
+   "tk": null,
+   "w": [
+    "8",
+    "advances",
+    "alongside",
+    "broad",
+    "infleqtion",
+    "infq",
+    "market",
+    "rally"
    ]
   },
   "5dcd28a95678": {
@@ -13914,6 +13950,23 @@
     "warns"
    ]
   },
+  "c27d89aaede1": {
+   "t": 1797523487.585471,
+   "tk": null,
+   "w": [
+    "action",
+    "bank",
+    "board",
+    "employee",
+    "enforcement",
+    "federal",
+    "former",
+    "heritage",
+    "issues",
+    "reserve",
+    "state"
+   ]
+  },
   "c2a2bbcbe299": {
    "t": 1797519035.543137,
    "tk": null,
@@ -17331,6 +17384,22 @@
     "prices",
     "should",
     "term"
+   ]
+  },
+  "f7f18d32ccaf": {
+   "t": 1797523487.585471,
+   "tk": null,
+   "w": [
+    "briefing",
+    "commerce",
+    "denies",
+    "lutnick",
+    "nvda",
+    "nvidia",
+    "secretary",
+    "smuggling",
+    "sold",
+    "son"
    ]
   },
   "f85c08f0a396": {
