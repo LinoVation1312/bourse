@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1797453465.234558,
-   "title": "US Sentinel Nuclear Missile Program Delayed By Five Years",
-   "ts": 1797452607.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-sentinel-nuclear-missile-program-delayed-by-five-years"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797453465.234558,
-   "title": "NN, Inc. gains 13% amid broad rally, humanoid robotics business wins",
-   "ts": 1797453194.0,
-   "url": "https://seekingalpha.com/news/4683518-nn-inc-gains-13-amid-broad-rally-humanoid-robotics-business-wins?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797453851.384838,
-   "title": "Astera Labs gains 12% amid tech rally, Piper Sandler coverage initiation (ALAB)",
-   "ts": 1797453579.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUotdXFTaU13TDFzY1RCSDAzb2dlUm1nTjYyMkdQVUxkQUtWcVFOc1ZlcTRDcXY0aEZBQU5KeldwNDBTcnFnMjA5dHRJRjl1N2E0d2ZRblJ0QjhHT0ZwRlBjeUp1Qjl1bnFhSGhPTkNFS1I1Ym56bEZxT3BJUWJHS2ktMmRyV2pCQjUxN0Y3Y3lqeTdjSUlxeEdJS0xiMURVd0dhY01PREFPWEQx?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "Bloomberg",
@@ -979,6 +952,33 @@
    "title": "New York A.G. Letitia James opens probe of NVIDIA - WAPO.|FJ",
    "ts": 1797504792.0,
    "url": "https://t.me/FinancialJuice/154144"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "marketscreener.com",
+   "t": 1797505517.769285,
+   "title": "Tech bounce lifts stocks ahead of ECB, BoE rate decisions",
+   "ts": 1797504900.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcnBjZFd0NWtqYUxXQndtdjFiOExJQWZEVmdxRHRLRV8zTmtEeWlkYlR3NU1ma25XelNBdmp4b2lKSDNOM0FXUTBZNFM5bTNaenhxQlI0TGlkenFDUFR4ZWdoSG1MOFR0UHFBNTFoT092LXh5RDBwTElpclhiSmJPeDh4NGdYSW51VkJIaXI1MFdqOF95WEtuSXlYUUpPWmJhWlJEbmg3U0hRNmlBMnc?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Investing.com India",
+   "t": 1797505517.769285,
+   "title": "CarMax stock surges 6% on strong Q3 earnings beat By Investing.com",
+   "ts": 1797505425.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXZyVVZXZmJKOTRpQWJrN2FxTzBMVWFZeFVmcFB2eWFUYUN3UDRnTGxWcGNwMVpKajVKUXA1cFJKVXFkWjdXYXVqVjhsODJQc1ZRQVhFc29DeW1aR0ZmR2NibXNQWktFcnliVkNrTWlZdGhkQnprUHVqWWR0bmo5VTV2M19ReVpaUDIyMDdxYWVaNlhsWlBiYWpDMFpPblBfZ0hkRjY4dzZMRW9SMFE?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797505517.769285,
+   "title": "Nordson: Backlog Surges 36% As AI Packaging Demand Builds, Upgrading To Buy",
+   "ts": 1797505120.0,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTTdibWtLeElpclRKN0lBTEVBRXNIWGJuSEEyem55NFFPbzUyTUN0Z1hiNmNMMHNaRlR2SW00VFBDV2ZRcjZCbHB4Yi1ZMUhVUzJzdVdOb1Y4MjNaMEM0WnotOGxBbXlpSkpNLVhBekIxVk1QNjR1cVVSbndoeU96QXY5V3BzQ2ZUcXp1Vm13dUljM1lKQmR0M2RLS2pGbllUSERrekpHT3M2amc1MHE5LU94cjFRTS1LT3pyTEt3?oc=5"
   }
  ],
  "journal": [],
@@ -1196,6 +1196,7 @@
   "3709e32beb63": 1797414630.730859,
   "37c6040cd939": 1797487579.92637,
   "38271658fb5c": 1797272466.321692,
+  "388103285954": 1797505517.769285,
   "38ea90ed825e": 1797328339.144921,
   "38f7bbb6efae": 1797262818.742231,
   "390a2f82f471": 1797265138.193831,
@@ -1245,6 +1246,7 @@
   "4629a8dcb213": 1797401403.621182,
   "4637f5ac664f": 1797232115.815478,
   "46842b66ed64": 1797237455.693062,
+  "4684daf3a75a": 1797505517.769285,
   "4689dce42adf": 1797265138.193831,
   "46b2296d2f52": 1797495675.168964,
   "46d8600b160f": 1797401403.621182,
@@ -1842,6 +1844,7 @@
   "fa70efbbbdb6": 1797276302.017972,
   "fb176395eb74": 1797275062.201672,
   "fb2eab717223": 1797444806.44236,
+  "fc6a938d4f3e": 1797505517.769285,
   "fc9724a573e9": 1797453851.384838,
   "fcab45c665ea": 1797244669.417831,
   "fcc06454f9c1": 1797263261.635928,
@@ -4613,6 +4616,21 @@
     "whether"
    ]
   },
+  "388103285954": {
+   "t": 1797505517.769285,
+   "tk": null,
+   "w": [
+    "36",
+    "backlog",
+    "builds",
+    "buy",
+    "demand",
+    "nordson",
+    "packaging",
+    "surges",
+    "upgrading"
+   ]
+  },
   "38ea90ed825e": {
    "t": 1797328339.144921,
    "tk": null,
@@ -5368,6 +5386,20 @@
     "spécialisée",
     "stockage",
     "storengy"
+   ]
+  },
+  "4684daf3a75a": {
+   "t": 1797505517.769285,
+   "tk": null,
+   "w": [
+    "ahead",
+    "boe",
+    "bounce",
+    "decisions",
+    "ecb",
+    "lifts",
+    "rate",
+    "tech"
    ]
   },
   "4689dce42adf": {
@@ -14027,6 +14059,20 @@
     "when",
     "world",
     "your"
+   ]
+  },
+  "fc6a938d4f3e": {
+   "t": 1797505517.769285,
+   "tk": null,
+   "w": [
+    "6",
+    "beat",
+    "carmax",
+    "com",
+    "earnings",
+    "investing",
+    "strong",
+    "surges"
    ]
   },
   "fcab45c665ea": {
