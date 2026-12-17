@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797526604.23818,
-   "title": "VNET Group gains 14% amid broad market and peer rally",
-   "ts": 1797526340.0,
-   "url": "https://seekingalpha.com/news/4683971-vnet-group-gains-14-percent-amid-broad-market-and-peer-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797526604.23818,
-   "title": "Applied Optoelectronics gains 10% amid broad technology rally",
-   "ts": 1797526297.0,
-   "url": "https://seekingalpha.com/news/4683980-applied-optoelectronics-gains-10-percent-amid-broad-technology-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797526604.23818,
@@ -979,6 +961,24 @@
    "title": "Moderna (NASDAQ:MRNA) Stock Surges 15% as Promising Cancer Vaccine Trial Results Fuel Investor Optimism",
    "ts": 1797538561.0,
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JdzNuWWZhTnJ3aHlVWlVNaENPM0g1Mk5sNlJDbzdBbmVXdVU0dEpRUWdWWmVIOURjdk91S0RJWWRPNDhKZlRNMFRCbHhDSFloWDZZNXBCUjdLN05WTjZBR0taMlNSYWd4VVVrQUxROTVsZlJVZGdxWGVB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Réserve fédérale",
+   "t": 1797539832.039968,
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "ts": 1797539400.0,
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797539832.039968,
+   "title": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt",
+   "ts": 1797539269.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUlZheklrc0QxQkVyODlLYUtIdlhsa2NJMzhfN2djWFEycFM0YlhfUVFFSHVqWGpSejE2Z1RRVU9SNl9hdEtMSEJNU0xfaHVuTDFfNmFTYjBjUlVaRVp2THJZS2VfVjBYXzh4aS1pQWY2LVVDWjR1ZWZIcW9SNXAtX2s1VTYzLVhFUzZmOFJZdVY0aGZUNUE4NjZGVWRYVzg?oc=5"
   }
  ],
  "journal": [],
@@ -1046,6 +1046,7 @@
   "0440a59dd6b9": 1797408626.014591,
   "047d08a4d852": 1797228455.460941,
   "057df4756185": 1797517834.194193,
+  "0631607f0d81": 1797539832.039968,
   "0647cf9b53da": 1797285521.458759,
   "064c040b6239": 1797316008.460261,
   "06642c4cd99f": 1797504986.267015,
@@ -1354,6 +1355,7 @@
   "4689dce42adf": 1797265138.193831,
   "46b2296d2f52": 1797495675.168964,
   "46d8600b160f": 1797401403.621182,
+  "471a5b6e2f1b": 1797539832.039968,
   "474c410c5002": 1797440223.162726,
   "47675dc67780": 1797401403.621182,
   "478459b7a93a": 1797506847.166112,
@@ -2752,6 +2754,23 @@
     "costco",
     "mcdonald",
     "why"
+   ]
+  },
+  "0631607f0d81": {
+   "t": 1797539832.039968,
+   "tk": null,
+   "w": [
+    "could",
+    "cuts",
+    "debt",
+    "disappointed",
+    "far",
+    "fed",
+    "help",
+    "pay",
+    "rate",
+    "trump",
+    "warsh"
    ]
   },
   "0647cf9b53da": {
@@ -7175,6 +7194,30 @@
     "swirl",
     "trade",
     "worries"
+   ]
+  },
+  "471a5b6e2f1b": {
+   "t": 1797539832.039968,
+   "tk": null,
+   "w": [
+    "20",
+    "across",
+    "banking",
+    "board",
+    "changes",
+    "comment",
+    "dollar",
+    "economy",
+    "federal",
+    "fixed",
+    "invites",
+    "more",
+    "proposal",
+    "reflect",
+    "regulations",
+    "reserve",
+    "thresholds",
+    "update"
    ]
   },
   "474c410c5002": {
