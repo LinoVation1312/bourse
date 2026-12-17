@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797452661.209399,
-   "title": "Tech rally sends Fabrinet higher by 9% (FN)",
-   "ts": 1797452274.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON2dHYmFfTkE1V3VMQzJJZ2J3WlREM2JzVlZQN0tBb2ViN0MzQ1l1SGJCUXBYWlZtNnViV0FGNlVmY1d5TWpNV2RpNlhlMDFhYXhfWHY3d052SGRFQ1MzS1hJOTZZWEYyS2RGa1EwYnhfQ0stZ09lR3c5VXBkenlHSw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Bloomberg",
    "t": 1797453465.234558,
@@ -979,6 +970,15 @@
    "title": "Stock Market Today: Chip Rally and Higher Oil Prices",
    "ts": 1797504149.0,
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zOGt1MDZZa3Z4WmJBemhQQ2VySUxQM3llNnpEbTJKdnZQbzV2Rm1yLV9HLWt1aTRuNnplZGV6NWZaWURlVGt4WldEWFhmSml2LVBEdFh3bmRrdkxxZ2x5eTRHT2IxNS11Qm15cGx3NU9vaU1yYUZnWElFd3M1S3c?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1797504986.267015,
+   "title": "New York A.G. Letitia James opens probe of NVIDIA - WAPO.|FJ",
+   "ts": 1797504792.0,
+   "url": "https://t.me/FinancialJuice/154144"
   }
  ],
  "journal": [],
@@ -1035,6 +1035,7 @@
   "047d08a4d852": 1797228455.460941,
   "0647cf9b53da": 1797285521.458759,
   "064c040b6239": 1797316008.460261,
+  "06642c4cd99f": 1797504986.267015,
   "069450750b71": 1797491255.28852,
   "07ec46c3d670": 1797241343.508171,
   "08a273c2ebbd": 1797245926.14209,
@@ -2269,6 +2270,19 @@
     "point",
     "selloff",
     "south"
+   ]
+  },
+  "06642c4cd99f": {
+   "t": 1797504986.267015,
+   "tk": null,
+   "w": [
+    "james",
+    "letitia",
+    "nvidia",
+    "opens",
+    "probe",
+    "wapo",
+    "york"
    ]
   },
   "069450750b71": {
