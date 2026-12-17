@@ -263,78 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797515069.61369,
-   "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings",
-   "ts": 1797514606.0,
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOVlpMVFHbno1eVZDRGRfU09PRmpwTjItOVlQQW8xSTdHU1hyYU5BMzJJd1F6d0g4bHFmdnBUSExHei0xTkFhclBtVTBTT0xnWjNVRml3VVRNUy02NnJhdEloLUFxUUlDQWdmb3MyOGZwQkQzLUQwMG1IbmVacUkzc25yTWEwdUdsSmdhSmhrWVBucTQxRXRfWnRtRExsNlRfOHJJZk03dHY5eHJZUU9jcjlXMVZUU0RyLXA1a2NQQXpkNFVSQVl6cEx3ZzRLZDZPWUgwTG5Md0JPTGVW?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797515474.867247,
-   "title": "Fed's Goolsbee: One of the 'most optimistic' on the Fed about the longer-run future of low rates|FJ",
-   "ts": 1797515437.0,
-   "url": "https://t.me/FinancialJuice/154226"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797515474.867247,
-   "title": "Fed's Goolsbee: Steepness of rate hike path will be driven by inflation factors|FJ",
-   "ts": 1797515217.0,
-   "url": "https://t.me/FinancialJuice/154223"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797515474.867247,
-   "title": "ECB's President Lagarde repeats ECB policy decision|FJ",
-   "ts": 1797515310.0,
-   "url": "https://t.me/FinancialJuice/154225"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797515474.867247,
-   "title": "Fed's Goolsbee: Demand-driven inflation tends to be more persistent|FJ",
-   "ts": 1797515208.0,
-   "url": "https://t.me/FinancialJuice/154222"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797515474.867247,
-   "title": "Fed's Goolsbee: Concerned inflation drivers are moving from supply shocks to demand overheating|FJ",
-   "ts": 1797515185.0,
-   "url": "https://t.me/FinancialJuice/154221"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797515474.867247,
-   "title": "Trump family crypto holdings lose nearly $4B in paper wealth, plunging 88% this year",
-   "ts": 1797515094.0,
-   "url": "https://seekingalpha.com/news/4683830-trump-family-crypto-holdings-lose-nearly-4b-in-paper-wealth-plunging-88-this-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "CNBC",
-   "t": 1797515824.344645,
-   "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-   "ts": 1797515601.0,
-   "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797515824.344645,
    "title": "ECB's Lagarde: ECB ready to move ahead with digital euro preparations|FJ",
@@ -979,12 +907,85 @@
    "title": "ECB's milder scenario sees 2027 inflation at 2.5%|FJ",
    "ts": 1797519030.0,
    "url": "https://t.me/FinancialJuice/154323"
+  },
+  {
+   "kind": "neg",
+   "score": 8,
+   "src": "marketscreener.com",
+   "t": 1797520003.558196,
+   "title": "EU lifts sanctions on Georgian oil refinery after it halted Russian imports",
+   "ts": 1797517108.0,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ0R5QW5CRzhXc3JzMmNBTkM3TUxOWmRvVXhyRk0zTDJtcDRUc0hTekNNT3JPYWNpQUxzWFJHRGtrZlVBejFkYnJ3VDdVV2QxUTFZUE1mb3hOczdUUU1mUUxtWjM0S3pTRG9xbWVoSXZUOVY0bHNZTnIzQ2RNYVg1VnRPRkV1TTFBU0xETGJmb3FVdGN3M21YTnJzdFlkVUlkdVY0UWk4UjJJdVNnRzFCLVE3SmRUc0V3enFjV2FydTJxLTIyOTEw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Reuters",
+   "t": 1797520003.558196,
+   "title": "Exxon, TotalEnergies, Santos approve $14 billion investment for Papua LNG project - Reuters",
+   "ts": 1797518350.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnJLeTczSGowN2hBZW9aSHFiMmpxRWcwVm5hMXg4TW1wYjRMbHd1bFZEbmxYbVpCb0l0ZTJqejkxSlU2V1hVcUd1aDJoWXVtTEhjOGR5UzNjQThENkJ4eTZmZ2dhbEJ2elZld1U4U3dNU1JfcFQxR0hRUjJidkc0UEs4eUxZalVodU1XSWZUb3N0czBmdDZJX29lcEU3UGhNa2dDVm1ES2JjRjV0ME00RVNWZktIOTNI?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797520003.558196,
+   "title": "Semafor Reporter: There is, in fact, a massive difference between Nvidia’s private no-sell list and the BIS’s entity list, which carries the weight of law. $NVDA|FJ",
+   "ts": 1797519944.0,
+   "url": "https://t.me/FinancialJuice/154335"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "FXEmpire",
+   "t": 1797520003.558196,
+   "title": "Nasdaq 100 and S&P500: Nvidia and AMD Gains Fuel Stock Market Rebound",
+   "ts": 1797519822.0,
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMW1qa3VIZU91blFQOWtyRFdUTHJoX1U5MWZFVjdqc1BkallEMVQ4R0hYVlhGWllZcDh3VTZxb3YtZVVvN0xfcTlGdXMyZ2U3WXJVdGY3OHBVdFZGTHB4RTN5Y2ZsTk4wak5kamhvVUJhZDBUeHFXWUlFV0ZMZ3VLYXBzU092ZDJUOEFncFRMMVFQaDhabERlaGNxbDhockpGeUdMX1hjQVNybkkwYlljc3lpSUE3ckRfVnRQTmJ6OVpaQm8yRzYzMVZkeUF6UEtHbE1wWVhXMGJ3Q3dsMEtGUkVRM0dXS0tUQWc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797520003.558196,
+   "title": "BoE's Gov. Bailey: I can understand why people are nervous about cyber risks, BoE's working on defences|FJ",
+   "ts": 1797519765.0,
+   "url": "https://t.me/FinancialJuice/154334"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797520003.558196,
+   "title": "BoE's Bailey: UK PM Burnham is right to say that cyber risks could cause disruption to the UK|FJ",
+   "ts": 1797519684.0,
+   "url": "https://t.me/FinancialJuice/154333"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bourse Direct",
+   "t": 1797520003.558196,
+   "title": "Coup de jus boursier pour Currys",
+   "ts": 1797518520.0,
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOd3U5RVBzUGJuakdVYlo3RVhXWGJranNibmxMU2tNYWVvcHJHLWpmSlhsdzROQlpqZjZWdmdZWHh6d2N1YV9NVDlaQnN0NzVnVVRNUlpUZ0VpMDlDQ3Bsdkp0VjF5VmRnREtPRkhvWHR4cnk1clo4VVAtOWVSaV9GN3NfTVJ0WnZZUGthUmNRZXZwWDBjNVFmME1fVnd6YkM4dEFFRlJ2eWkzSl9La0V1d1prR1I5UV9JXzZpYTNtLXdJNm9EVl8yRm1ZUVF3eG8tWEkzQ2dBaFd6S3RONmhJQVc5OWY0aGJ2OGNpQ0UzcjJEVl9RTzFQVkgyVHVBZmxGcUJOajVwWFdNNXY4ZkpjUDFxWDhuekoycnd4elFqay1fczA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Boursorama",
+   "t": 1797520003.558196,
+   "title": "Trainline dévisse de 16% à Londres, Jefferies juge la sanction excessive",
+   "ts": 1797516900.0,
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdkJrVjBCZlpjU0JVbV9fNU1SY25WcEdhOHp2NTk0MDYtZWZtNWVxX0pGcEo0U0dabERHQnpfMTRzbGlvZjZHOEgtX3YtLTJsTXRENHJVdTl2Q0hUQUlJWm04QnVGWG1xWmhVMTVBT2Q0Z2xvWksySzlyWFhRX3UyS0lLbXNLRUc3Z3JpVXVGZnZoeE5lZVVrQ0duYXFJcWlWQ1E1QlBOejBTQjVHNlQyazhmemhqdXhoTHVlS1NDZm1fZ2VJMnpGOS1FWElEc2RUeUxwNjh6U2dJQUpLN0JISmpB0gHnAUFVX3lxTE43OGdTQm4xNFZHdVFfZlpqT2F1MVlsVUxMdXE2ODRUN0xxRVZsdFJSd0kyQnE0YThscE9MVU8wR3BBVmlQTmN6X1c3WThDeFh6UnZvOFNnUmNfUkhWRHIyZ1FNalA3N0h6MS1BSlQ2R0ktQ0E1NFkweFJtaEpzTkhEVjM5WkJxYXJrY3Y0ZTdkaHNjT2ZvTERQYmZ6SWNSMDlWUXZrei1qaERwTHJfNjNKVTczZ2JDWk1LeWxNS1Y0MkxiTWJIcFJ3YVotNXZmYjZ3WmZFSUcyMG9PclhxVThKNTJaMldrMA?oc=5"
   }
  ],
  "journal": [],
  "levels": {
   "day|2026-12-17|CSIQ|+": 1,
-  "day|2026-12-17|NVDA|+": 1
+  "day|2026-12-17|NVDA|+": 1,
+  "day|2026-12-17|PAEEM.PA|+": 1
  },
  "modes": {
   "date": "2026-12-16",
@@ -1315,6 +1316,7 @@
   "4812ce448362": 1797491255.28852,
   "4820ecb88b70": 1797340542.105903,
   "483537ea8d79": 1797280972.594945,
+  "4859db658032": 1797520003.558196,
   "4865a70874a1": 1797255065.701256,
   "48e3fd9ed6cd": 1797426989.868895,
   "49073900e392": 1797228455.460941,
@@ -1344,6 +1346,7 @@
   "4fbe07d4dc3e": 1797487579.92637,
   "4fdf740f5bea": 1797455201.545141,
   "50958681cc84": 1797404903.112835,
+  "50dcb122355a": 1797520003.558196,
   "50e97eced20d": 1797236543.491375,
   "50faef983fd2": 1797255708.009336,
   "512c8ec60690": 1797487579.92637,
@@ -1640,6 +1643,7 @@
   "9fd27ab50f29": 1797424272.863088,
   "9fd93ea79f0c": 1797437114.130183,
   "9fdfb9a928e9": 1797262156.21773,
+  "9fe6abed5414": 1797520003.558196,
   "9ff81f0844da": 1797255065.701256,
   "a018335cb604": 1797511222.185451,
   "a0757b5af5c5": 1797266415.527248,
@@ -1699,6 +1703,7 @@
   "af5cfadbf1a0": 1797364018.483273,
   "af8d269f9ead": 1797254270.844932,
   "b01678c153d1": 1797361502.34868,
+  "b096835ad359": 1797520003.558196,
   "b0b0c7b3d372": 1797348695.880286,
   "b0ba610c63c2": 1797429039.433468,
   "b1306a1a24ab": 1797257316.78288,
@@ -1740,6 +1745,7 @@
   "b8bdf5a0f905": 1797333996.408545,
   "b8c97e73fc6b": 1797361502.34868,
   "b8f760701b4e": 1797433076.362167,
+  "b8f934354a90": 1797520003.558196,
   "b8fc17727fad": 1797347956.777154,
   "b9c547c7b785": 1797263709.294262,
   "b9fb69b5a412": 1797343225.546102,
@@ -1769,6 +1775,7 @@
   "c06c4e513c9d": 1797430607.152815,
   "c073a6bc3df5": 1797255708.009336,
   "c0faee47e584": 1797418616.369913,
+  "c1097d52a2d3": 1797520003.558196,
   "c12fa176f765": 1797456563.328783,
   "c173edce1238": 1797435786.80402,
   "c1c081a0b1ed": 1797429404.225743,
@@ -1812,6 +1819,7 @@
   "ca821b57f377": 1797409377.961243,
   "cbc085980b12": 1797255065.701256,
   "cbc7c79005e0": 1797496167.20799,
+  "cbf7e99ccad4": 1797520003.558196,
   "cd7fd3474031": 1797264177.984787,
   "cd9430918089": 1797372165.652484,
   "cdac364b3d69": 1797258160.889316,
@@ -1957,11 +1965,13 @@
   "efc6e0939825": 1797457861.028708,
   "f00dce86c929": 1797407811.335409,
   "f064c9fe9ba2": 1797445666.529895,
+  "f09209a182b9": 1797520003.558196,
   "f0a99516ca71": 1797456563.328783,
   "f0e72ead80e5": 1797362648.233133,
   "f18ac58db0e5": 1797489860.401122,
   "f1c51b1231c0": 1797511222.185451,
   "f1cf5af0c0e7": 1797513798.984179,
+  "f1d0f59823c3": 1797520003.558196,
   "f203b27552c7": 1797324932.404934,
   "f224f1e37e35": 1797360429.204701,
   "f2389edb4712": 1797252800.174967,
@@ -6537,6 +6547,21 @@
     "underway"
    ]
   },
+  "4859db658032": {
+   "t": 1797520003.558196,
+   "tk": null,
+   "w": [
+    "100",
+    "amd",
+    "fuel",
+    "gains",
+    "market",
+    "nasdaq",
+    "nvidia",
+    "p500",
+    "rebound"
+   ]
+  },
   "4865a70874a1": {
    "t": 1797255065.701256,
    "tk": null,
@@ -6992,6 +7017,20 @@
     "macro",
     "previous",
     "yoy"
+   ]
+  },
+  "50dcb122355a": {
+   "t": 1797520003.558196,
+   "tk": null,
+   "w": [
+    "16",
+    "dévisse",
+    "excessive",
+    "jefferies",
+    "juge",
+    "londres",
+    "sanction",
+    "trainline"
    ]
   },
   "50e97eced20d": {
@@ -11485,6 +11524,20 @@
     "tillis"
    ]
   },
+  "9fe6abed5414": {
+   "t": 1797520003.558196,
+   "tk": null,
+   "w": [
+    "georgian",
+    "halted",
+    "imports",
+    "lifts",
+    "oil",
+    "refinery",
+    "russian",
+    "sanctions"
+   ]
+  },
   "9ff81f0844da": {
    "t": 1797255065.701256,
    "tk": null,
@@ -12313,6 +12366,23 @@
     "williams"
    ]
   },
+  "b096835ad359": {
+   "t": 1797520003.558196,
+   "tk": null,
+   "w": [
+    "14",
+    "approve",
+    "billion",
+    "exxon",
+    "investment",
+    "lng",
+    "papua",
+    "project",
+    "reuters",
+    "santos",
+    "totalenergies"
+   ]
+  },
   "b0ba610c63c2": {
    "t": 1797429039.433468,
    "tk": null,
@@ -12822,6 +12892,25 @@
     "worthington"
    ]
   },
+  "b8f934354a90": {
+   "t": 1797520003.558196,
+   "tk": null,
+   "w": [
+    "about",
+    "bailey",
+    "boe",
+    "can",
+    "cyber",
+    "defences",
+    "gov",
+    "nervous",
+    "people",
+    "risks",
+    "understand",
+    "why",
+    "working"
+   ]
+  },
   "b8fc17727fad": {
    "t": 1797347956.777154,
    "tk": null,
@@ -13196,6 +13285,16 @@
     "since",
     "time",
     "trillion"
+   ]
+  },
+  "c1097d52a2d3": {
+   "t": 1797520003.558196,
+   "tk": null,
+   "w": [
+    "boursier",
+    "coup",
+    "currys",
+    "jus"
    ]
   },
   "c12fa176f765": {
@@ -13816,6 +13915,30 @@
     "oréal",
     "seat",
     "share"
+   ]
+  },
+  "cbf7e99ccad4": {
+   "t": 1797520003.558196,
+   "tk": null,
+   "w": [
+    "between",
+    "bis",
+    "carries",
+    "difference",
+    "entity",
+    "fact",
+    "law",
+    "list",
+    "massive",
+    "nvda",
+    "nvidia",
+    "private",
+    "reporter",
+    "sell",
+    "semafor",
+    "there",
+    "weight",
+    "which"
    ]
   },
   "cd7fd3474031": {
@@ -15904,6 +16027,22 @@
     "vision"
    ]
   },
+  "f09209a182b9": {
+   "t": 1797520003.558196,
+   "tk": null,
+   "w": [
+    "bailey",
+    "boe",
+    "burnham",
+    "cause",
+    "could",
+    "cyber",
+    "disruption",
+    "right",
+    "risks",
+    "say"
+   ]
+  },
   "f0a99516ca71": {
    "t": 1797456563.328783,
    "tk": null,
@@ -15973,6 +16112,25 @@
     "ecb",
     "rate",
     "statement"
+   ]
+  },
+  "f1d0f59823c3": {
+   "t": 1797520003.558196,
+   "tk": "NVDA",
+   "w": [
+    "17",
+    "9",
+    "anthropic",
+    "astera",
+    "billion",
+    "chip",
+    "debt",
+    "extends",
+    "labs",
+    "nvidia",
+    "rally",
+    "soars",
+    "talks"
    ]
   },
   "f224f1e37e35": {
