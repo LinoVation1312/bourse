@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797522955.590287,
-   "title": "Innio N.V. gains almost 12% as major indexes rally",
-   "ts": 1797522547.0,
-   "url": "https://seekingalpha.com/news/4683935-innio-nv-gains-almost-12-as-major-indexes-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797522955.590287,
-   "title": "Pershing Square gains 9% as broad market rally lifts indexes",
-   "ts": 1797522754.0,
-   "url": "https://seekingalpha.com/news/4683936-pershing-square-gains-9-as-broad-market-rally-lifts-indexes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797522955.590287,
-   "title": "Binance: to complete post-quantum system upgrades by January 31st, 2027|FJ",
-   "ts": 1797522716.0,
-   "url": "https://t.me/FinancialJuice/154375"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Bloomberg",
    "t": 1797522955.590287,
@@ -979,6 +952,33 @@
    "title": "Quanta Services climbs 7% amid broad market rally (PWR)",
    "ts": 1797532887.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRHFzQl9lTVJYUEZmZTdHTGVpbjRsb0RuZ19QYl8xMmV2cVBSVFpFNk45djhISmtSdGlFSVFwdTNRZHk1Y3BzdVZjVE5fam52MjIzY2NaNDdOVUxMVzdOa1NOcy1jMHR1TkI5YmlwU1RRN3dQdW5OUFNHU2gwa1pYdHp3WnZTWVcwX0UtM2wzam85bDJBSGYwRVFR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "qz.com",
+   "t": 1797533630.436645,
+   "title": "The AI chip rally lifted Nvidia, Asian stocks, and Anthropic shares",
+   "ts": 1797533493.0,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeWotMzRQVmVNbmhpeDN3TDN2STNfWWZwWWNoQktlRkRaQjl3Q2M4a1h4ekx5bEdEZU1PSE5ZaTlPTUJPcGJwdkw0M1M4alI1b0hqNVAyUi1zUWdpWHZxY0hzdjF1MUZKY09UYVR6MnU3QzloWkRSVlNfbVVtVzBYS3l5MndnZVZFX2c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797533630.436645,
+   "title": "Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings",
+   "ts": 1797532418.0,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMk51Zmx5M2U1YU5MNWtjMTJpS25EOXNEZFNXTV8zSVVmeVEwRGJHQ0ZVSVJxTEJzb2d6SzFCdkh0blltZWRZdGtmWm9FQ3QxTEtfZTY4SlFKSUYtdnhpZDJ0UzlieXVCeGh2c3JtSTd0c1hZNlFTbUVWZ09FYm9UdzNwbDBTVmpHZlFZcUxUZU4?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797533630.436645,
+   "title": "World Imported Record Crude Last Month as Gulf Oil Gushed",
+   "ts": 1797524532.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/world-imported-record-crude-last-month-as-gulf-oil-gushed"
   }
  ],
  "journal": [],
@@ -1132,6 +1132,7 @@
   "17a9296c9faf": 1797413353.51002,
   "1830701d6ee8": 1797432673.775268,
   "184226628750": 1797341956.464562,
+  "18c5ae35e17a": 1797533630.436645,
   "196b43fec796": 1797522955.590287,
   "1970c875e2de": 1797502222.965433,
   "197ede26a8bb": 1797521825.881648,
@@ -1303,6 +1304,7 @@
   "406516c4647c": 1797515824.344645,
   "4085063672eb": 1797515069.61369,
   "409bdd6a3312": 1797416614.950006,
+  "40c4b19cec22": 1797533630.436645,
   "40cb1af5b9d8": 1797446151.101807,
   "40f6d4edcd05": 1797258936.832249,
   "411171ffe5e2": 1797527182.653321,
@@ -1372,6 +1374,7 @@
   "4b0289eba7f6": 1797502222.965433,
   "4beeed3b5f67": 1797427781.918091,
   "4bffc27d98d5": 1797533224.620242,
+  "4c00c94d9fcb": 1797533630.436645,
   "4c32006004e0": 1797362115.777812,
   "4d0b6a40574a": 1797521431.722812,
   "4d3b8665abb5": 1797437114.130183,
@@ -3964,6 +3967,21 @@
     "yoy"
    ]
   },
+  "18c5ae35e17a": {
+   "t": 1797533630.436645,
+   "tk": null,
+   "w": [
+    "crude",
+    "gulf",
+    "gushed",
+    "imported",
+    "last",
+    "month",
+    "oil",
+    "record",
+    "world"
+   ]
+  },
   "196b43fec796": {
    "t": 1797522955.590287,
    "tk": null,
@@ -6412,6 +6430,21 @@
     "weigh"
    ]
   },
+  "40c4b19cec22": {
+   "t": 1797533630.436645,
+   "tk": null,
+   "w": [
+    "4",
+    "ahead",
+    "earnings",
+    "lifts",
+    "micron",
+    "nasdaq",
+    "rally",
+    "rises",
+    "tesla"
+   ]
+  },
   "40cb1af5b9d8": {
    "t": 1797446151.101807,
    "tk": null,
@@ -7477,6 +7510,18 @@
     "sales",
     "significantly",
     "soars"
+   ]
+  },
+  "4c00c94d9fcb": {
+   "t": 1797533630.436645,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "asian",
+    "chip",
+    "lifted",
+    "nvidia",
+    "rally"
    ]
   },
   "4c32006004e0": {
