@@ -261,78 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797444806.44236,
-   "title": "Chevron wins approval from Texas regulator for Microsoft data center power plant (CVX:NYSE)",
-   "ts": 1797444624.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb21JOVVRSWJWWUxnYWd5T1o1T0FmS3N5TTZYZTFJcTRuMmxsQWJMSk5aZzVQbVF0dXVwaW1nZlEyTi1lbFE5VnlHSG5aZXdqZVNiM3lEdm5mX25jRG1Rc3h6Rkk4ZmhsSnJLUUdUMWtSU2JyNklRV2JWdDhYaUhqZDRrS25HNGQyZ2dJRGZULVpWQUF3N2VJU2dfYXpablNrVmlRNFdZRGpxSmN5TE5xRGlWWHNrVl9CRmc?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797444806.44236,
-   "title": "GRAIL advances 13% on FDA approval of Galleri test (GRAL)",
-   "ts": 1797444569.0,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc3QxSWZPWlNFQkNIWmZ3Y0xhbFJoVGFLdnBwWUM2dkpmUVFKWHZxWmtaRTRNX1BZcEZoeURsaGtXUDdyN1lHZHB5ZHQ2Ynk2QmREZUktUHphTWdiTnJ6WFB5SzhqTDVwd1oyTXItRVpidjZPaHZ3RElnS3M5UGRZSk9XZHY2c0pWRkhlNTZ4cXo?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797444806.44236,
-   "title": "Le Pen would beat Lisnard 51%-49% in the French vote runoff -IFOP Poll|FJ",
-   "ts": 1797444064.0,
-   "url": "https://t.me/FinancialJuice/153990"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "financialjuice (Telegram)",
-   "t": 1797445294.958692,
-   "title": "Fitch Ratings: US private credit default rate declined to 5.8% in November 2026|FJ",
-   "ts": 1797445156.0,
-   "url": "https://t.me/FinancialJuice/153991"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bourse Direct",
-   "t": 1797445294.958692,
-   "title": "Anthropic prépare un emprunt géant pour s'offrir des puces Nvidia",
-   "ts": 1797443760.0,
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQMElkRlZoaW5rcF9KLTNudEcxRTBoSGNoeE1ZVE1oQjdMbERPZVdzTndkRlRQWEZrM0JzNHBQakZqelRIeEFMY1Brd2FLR3RpQ2RaQ1NudWE1MGlqdS1XYmJtUUY1RWNsRll3MlZGeFkyOHZQNEpNNmwwNVRNUl9kdl9oZ2hncWMxbkw1SEEyTnBicUI1QWRaU1RrSVNIeXJMci1wMk5BTjdjTzYtdzZQNnJFckUzX21PRllBYXA4c04tQWZNZ0xNTVlIZjIzMzJyaDZQMFFBYzE5bzdrQnRXdnVhdmFBQl9WSjA5amJfYlFySnZjVWRSRUU2OUc4SFJ6ZlJGcUNyWmVEV21sQi1qMndBUU1UQ0puRThoU0Zn?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "www.lbc.co.uk",
-   "t": 1797445294.958692,
-   "title": "Stocks hit by growth worry ahead of Bank of England rate call",
-   "ts": 1797443049.0,
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBha0h1cTFIOG1HRGlCRlNkUzRlM0R0S1hxTzJxMi1RNzVHbFY2anNhbWIyLVRSWEdZOUNyVDJrdkFmV3JSczZTWG5lVmYwUlhMS2hfbjY3X1E2UVZYZ0dtaFgwUjVVMEJqZldNMi1Mc2lnQXBpMEpSbktMQ3Zhdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797445666.529895,
-   "title": "Fitch Ratings: US default activity eases in November, but credit risk builds for 2027|FJ",
-   "ts": 1797445311.0,
-   "url": "https://t.me/FinancialJuice/153992"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797445666.529895,
-   "title": "Apple Vision Pro fades away; unavailable at 99% of its US retail locations: report",
-   "ts": 1797445452.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR3N3ZTUxcm5HRDA5UkhyM0d0a3puNVpqdDI5WnR0UWxSeXBQR0M4RjlLcVFKNU5GR2d4UmI0ZF9BS1gzTUV6ZnJxSlRZNVNrUllwelFDV2JRemxDdGRlWmpDRGVYNDdUZDB6Zk5oci0zM0tZRjVnQW4zMHVRWnpUUmpHTDBaUWFZdTJWZW5YNFRqa19wY1h5SmFGWnNlVjZDa1ZVQkk3dXVQN3RWbjlzWVd6Y2k4d2xD?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,6 +907,78 @@
    "title": "Stock markets: Asia up following the tech rally on Wall Street. Oil prices rise",
    "ts": 1797489553.0,
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeDFTbjdUalV1YnhpNjh5VHM2NkRlSVJxUkpZZ000bXBTbGNfZHdLc0dPMC1ncXFldUZyOGl6UDlhTlVOS3FyRmdiSjRsMFd1UGlON3QySFJJcmlrbVpUZHNwaW9ZQXREZW5leVhNYzlINlI1dUlQYzRKYmdjTllRSWVreFZ3SFR4Nno3eF9xUDFzeGlhckEyYzh0TGdDVkJLMU55WjN6TQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 10,
+   "src": "financialjuice (Telegram)",
+   "t": 1797491255.28852,
+   "title": "Goldman Sachs sees 35% chance of Australia recession in next 12 months.|FJ",
+   "ts": 1797490775.0,
+   "url": "https://t.me/FinancialJuice/154118"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1797491255.28852,
+   "title": "Goldman Sachs sees 17% peak-to-trough drop in Australia house prices.|FJ",
+   "ts": 1797490782.0,
+   "url": "https://t.me/FinancialJuice/154119"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797491255.28852,
+   "title": "Protara Therapeutics plunges 21% premarket after pricing ~$75M public offering",
+   "ts": 1797490549.0,
+   "url": "https://seekingalpha.com/news/4683639-protara-therapeutics-plunges-21-premarket-after-pricing-75m-public-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Invezz",
+   "t": 1797491255.28852,
+   "title": "Why is SoftBank stock soaring 10% despite OpenAI’s funding troubles?",
+   "ts": 1797490579.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ3JWZDhkMERELV9pSWZ6UVJ6eHFpMkFVX29SRWwzWmdwb3RIMGFpOVVFWldhaFUyanhqX1FXQk5famhkSmlvRV9YTUtwc1MyYWdXckRESUE2c3RidHM2N0pvMDFzS213b2dBWTJKV1RMb0c5RlZPMU56WlI5Q0ZMQjBPQ0ZseEhabU1fMk9xWm8wWHh4ajVpelBjZHZrQUZOUFVoZXhMTGFFSTFXWHhXeU90RDI?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Business Standard",
+   "t": 1797491255.28852,
+   "title": "INOX India soars 12%, stock hits new high on healthy business outlook",
+   "ts": 1797488869.0,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVXo0aE9kdDIxRHpZZC1aSk1fbDRha05LUG02LS1CYXpPdm1iTFlrbHZMYW03QjB6Y3YxSkZ6dV9semRXQ1FwQzJFOFJndTVLMk1ZY3NTX2dBVVJaeW5RX2MyVHh1dE5hbERFWDlVdzk3a2ZFTEkzbExHUVZhRWhoX3FJei1nVDJKS2RITERjWlFhc2RpcHo0Tjc1YUY5NThBVjREVUFEclJnOER2amsycFlXVjZVTmtmNVZCQ3psaEJBRGozdElRY0VUSDFtSkHSAdQBQVVfeXFMTTc1TDhwckJTa0R0eEJhdG5ENW5YN0JUWl9kX1ZCdnhNT3RCdHkzNU9Fd3hUSl85R0I2eHNhbFdvS3FTQjgtWjZtNXZOc2pwOVg5YU92Mmo4cGRrNndkMXpjQzlzYkN6NUozN09hS0pGN2ZfbEpIXzdIaXlLT1ByZ252LVYxeTk1aHQxdF9NQnFvdnMyM205RjVQdGxkaFRVS1pDOGJYckN3QkpZZFVNWVBRbzdkdWtscVhmbms3NGhvRlhVVlVtSVZTa0FEVlQ4ekVTNHI?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Business Standard",
+   "t": 1797491255.28852,
+   "title": "Patanjali shares tumble 9% to 52-week low despite ₹965-crore buyback plan",
+   "ts": 1797488317.0,
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbDY4Zmk5dHZUZ2NKTjhyVExRVkhJSWcxaDM0N1Z6eWUtRUk5SmdzZGZGelE3dE5qdllDTXNWZjZIcS1pQ25ub0dRSkZMYzJUVmhWc28yVlpVc1BZMVhmc25zVUZmdnBmRTQtQUZrZDZWRlFOQ0FrMjA0Qktac1F3YWVvcHdPRFNPczRxX2pnT3QxNkNpNS1JRW02bzBlU1Y2V0k1ZUpfa2M0Vldic1N2MjY0dG1FT3FRX1kzdHFyQlRKSl9SR3lrcFZLRFRWQzRjZXpwQdIB2gFBVV95cUxOaFRCSHE3UTRSS0R1SVJ4dFhyV0tEQUlCbG0zSTdyUHFGZUZ4b1piRXVYMXFHNnI1dEhuWE1JVGdwRDlBc3hoUDlSTUdLVG5iS29CREt0VmZqUUlBQW1pRm5KcjY5OUNWc21lV2RFM2N1alhUZWhEOFF5ME5hS1IwMFdBdU1mblZQQzJoc1hILUUzZF8xb0dETUprOXgwSUU1V3JQMXZHWjZzaWlPVUZkeS1LbzkxYl9JcWoyeTQ3aTlWQzM5SXduZmpGUjVmWHZGT2VqOXoyTUpaZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797491255.28852,
+   "title": "Charles Schwab: Take Advantage Of The New Interest Rate Environment With This Stock",
+   "ts": 1797490968.0,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0tib3UzMV9rbFRMS1FOS3NvSXJhdVZKOUFLa2VaZndhSUE4akdaRmV3ZzRkUTVnRm5jMlhWTk9oZjdkZWZjQjZxSEc0MHVtV1AzOHhTUUx6N3BCTVNaY2Uwa01mYk9GRks4ZTZsbVhrTzQ0Q2dJYnpfZlRPMVl6QVEyT0FKZlU2UFFLTC1RTzBPOGxwWnZrblVubGZZNEprTTBDVWFuU2tXNEhsMl9iYmRyUkxKYlJHTjZ2by1YV2E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797491255.28852,
+   "title": "Eurozone Flash PMI Slips To 6-Month Low In December As Higher Interest Rates Take A Growing Toll",
+   "ts": 1797490200.0,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR3FrTGhfYTBmVWMwYkhtZkpmMFpiTDQ3d09EX1VFejNmdmp1OG1RX2s4d0dycVg2bDFmSkUxUnlYdE8za093NWt3bHJuN3RZNUplbTlLY0pmVUx5N3gxWG5tbHBlMzJ2TWc3OUtKdlFxbFVXbHhvRms4QTJzekQxcFo2bUo4TGtnUW45STZzQWJiOVZ2VFcxSWZvbVI5RUVzaGZaVUd4cGlsTUkwSnpaQ1NHUHRHQXpiNk1XZ1Y1NGFtRmdIMThTdHE1WnlTZEdW?oc=5"
   }
  ],
  "journal": [],
@@ -1035,6 +1035,7 @@
   "047d08a4d852": 1797228455.460941,
   "0647cf9b53da": 1797285521.458759,
   "064c040b6239": 1797316008.460261,
+  "069450750b71": 1797491255.28852,
   "07ec46c3d670": 1797241343.508171,
   "08a273c2ebbd": 1797245926.14209,
   "08a5c276552d": 1797404903.112835,
@@ -1242,6 +1243,7 @@
   "47b62fbdf8fd": 1797425108.304888,
   "47bd99308295": 1797430064.81327,
   "47e428dee3d4": 1797455702.952868,
+  "4812ce448362": 1797491255.28852,
   "4820ecb88b70": 1797340542.105903,
   "483537ea8d79": 1797280972.594945,
   "4865a70874a1": 1797255065.701256,
@@ -1295,6 +1297,7 @@
   "5b3488e80247": 1797278071.886498,
   "5bec0c915695": 1797434951.986977,
   "5c475d97d38c": 1797438546.017283,
+  "5ca31e47e6f0": 1797491255.28852,
   "5ce77206f894": 1797285521.458759,
   "5cf4174fe65d": 1797452661.209399,
   "5d0b4a66266b": 1797286416.676483,
@@ -1415,6 +1418,7 @@
   "83329371c0f7": 1797278502.060062,
   "833b22e1bcd9": 1797352542.444362,
   "844013c9ea7c": 1797435786.80402,
+  "84c031f5c16b": 1797491255.28852,
   "84c9e3a411b7": 1797316008.460261,
   "84dcee2e1440": 1797421425.478101,
   "84e108496673": 1797401403.621182,
@@ -1634,6 +1638,7 @@
   "c90977b397f6": 1797264177.984787,
   "c95cacf3e4d7": 1797316008.460261,
   "c97d4a5025a9": 1797438546.017283,
+  "c9a41f480791": 1797491255.28852,
   "ca02e831cf93": 1797425473.244474,
   "ca44c53a36f3": 1797346541.752583,
   "ca821b57f377": 1797409377.961243,
@@ -1708,6 +1713,7 @@
   "e38d1b52a9c4": 1797454222.344208,
   "e42a74bddf21": 1797452194.273849,
   "e438bf9117dd": 1797232115.815478,
+  "e44a78d60419": 1797491255.28852,
   "e475cfacb3db": 1797330447.7898,
   "e51b8fcbc07d": 1797367062.982769,
   "e603f33b5ebf": 1797356387.851671,
@@ -1774,6 +1780,7 @@
   "f4d42d0b3536": 1797255708.009336,
   "f4ee09b02bea": 1797456563.328783,
   "f52e3dd331ad": 1797426989.868895,
+  "f53ec275f9cb": 1797491255.28852,
   "f56ec4cad94d": 1797321126.059024,
   "f57abf386a8b": 1797441619.719549,
   "f5a86acce023": 1797247702.911629,
@@ -1781,6 +1788,7 @@
   "f5ded362ccde": 1797255708.009336,
   "f604a96ddc11": 1797437639.177751,
   "f60e53a78521": 1797255065.701256,
+  "f65539a485a5": 1797491255.28852,
   "f688679ea6f3": 1797428213.370813,
   "f716c7d84f95": 1797262156.21773,
   "f85c08f0a396": 1797487579.92637,
@@ -2223,6 +2231,20 @@
     "point",
     "selloff",
     "south"
+   ]
+  },
+  "069450750b71": {
+   "t": 1797491255.28852,
+   "tk": null,
+   "w": [
+    "10",
+    "despite",
+    "funding",
+    "openai",
+    "soaring",
+    "softbank",
+    "troubles",
+    "why"
    ]
   },
   "07ec46c3d670": {
@@ -5312,6 +5334,22 @@
     "spacex"
    ]
   },
+  "4812ce448362": {
+   "t": 1797491255.28852,
+   "tk": null,
+   "w": [
+    "17",
+    "australia",
+    "drop",
+    "goldman",
+    "house",
+    "peak",
+    "prices",
+    "sachs",
+    "sees",
+    "trough"
+   ]
+  },
   "4820ecb88b70": {
    "t": 1797340542.105903,
    "tk": null,
@@ -6191,6 +6229,21 @@
     "resistance",
     "reuters",
     "seeing"
+   ]
+  },
+  "5ca31e47e6f0": {
+   "t": 1797491255.28852,
+   "tk": null,
+   "w": [
+    "12",
+    "business",
+    "healthy",
+    "high",
+    "hits",
+    "india",
+    "inox",
+    "outlook",
+    "soars"
    ]
   },
   "5ce77206f894": {
@@ -8037,6 +8090,22 @@
     "prediction",
     "target",
     "warns"
+   ]
+  },
+  "84c031f5c16b": {
+   "t": 1797491255.28852,
+   "tk": null,
+   "w": [
+    "12",
+    "35",
+    "australia",
+    "chance",
+    "goldman",
+    "months",
+    "next",
+    "recession",
+    "sachs",
+    "sees"
    ]
   },
   "84c9e3a411b7": {
@@ -11044,6 +11113,19 @@
     "rocket"
    ]
   },
+  "c9a41f480791": {
+   "t": 1797491255.28852,
+   "tk": null,
+   "w": [
+    "advantage",
+    "charles",
+    "environment",
+    "interest",
+    "rate",
+    "schwab",
+    "take"
+   ]
+  },
   "ca02e831cf93": {
    "t": 1797425473.244474,
    "tk": null,
@@ -12065,6 +12147,23 @@
     "slash"
    ]
   },
+  "e44a78d60419": {
+   "t": 1797491255.28852,
+   "tk": null,
+   "w": [
+    "52",
+    "9",
+    "965",
+    "buyback",
+    "crore",
+    "despite",
+    "low",
+    "patanjali",
+    "plan",
+    "tumble",
+    "week"
+   ]
+  },
   "e475cfacb3db": {
    "t": 1797330447.7898,
    "tk": null,
@@ -13023,6 +13122,26 @@
     "traders"
    ]
   },
+  "f53ec275f9cb": {
+   "t": 1797491255.28852,
+   "tk": null,
+   "w": [
+    "6",
+    "december",
+    "eurozone",
+    "flash",
+    "growing",
+    "higher",
+    "interest",
+    "low",
+    "month",
+    "pmi",
+    "rates",
+    "slips",
+    "take",
+    "toll"
+   ]
+  },
   "f56ec4cad94d": {
    "t": 1797321126.059024,
    "tk": null,
@@ -13115,6 +13234,21 @@
     "shocks",
     "strong",
     "supply"
+   ]
+  },
+  "f65539a485a5": {
+   "t": 1797491255.28852,
+   "tk": null,
+   "w": [
+    "21",
+    "75m",
+    "offering",
+    "plunges",
+    "premarket",
+    "pricing",
+    "protara",
+    "public",
+    "therapeutics"
    ]
   },
   "f688679ea6f3": {
