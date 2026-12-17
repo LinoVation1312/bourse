@@ -262,51 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1797525456.524697,
-   "title": "ECB officials leave door open to further rate hikes - report",
-   "ts": 1797525040.0,
-   "url": "https://seekingalpha.com/news/4683950-ecb-officials-leave-door-open-to-further-rate-hikes---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "WSJ",
-   "t": 1797525456.524697,
-   "title": "Why Europe’s Central Banks Are Cooling on Rate Hikes",
-   "ts": 1797519120.0,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORmc1RlRtSnUxNTF5WTdQdk5aNnR3ekNzb050bThoWEpsc2hGSGdZaHpoQkhOZGxsS3dlOGNRS3NuWkZtZVBUdGVsV1VBcXVOaWNtZUpWV2JDU3p0U05uZjhDRkxQakQ4VjE3QlhwYnloZGlwckYxNUpVNzZvRW53U2V6a3JtY1IxMTJFdHlFTkc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797525456.524697,
-   "title": "Traders add to BoE rate bets; favor three 25bps hikes next year.|FJ",
-   "ts": 1797525195.0,
-   "url": "https://t.me/FinancialJuice/154401"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797525456.524697,
-   "title": "US 4-Week Bill Auction High Yield 4.135% Bid-to-cover 2.94 Sells $100 bln Awards 11.97% of bids at high|FJ",
-   "ts": 1797525201.0,
-   "url": "https://t.me/FinancialJuice/154402"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797525456.524697,
-   "title": "Harsh: Memory Stocks Are “Not Fundamentally Sound,” per Brian Belski. Micron’s 75% Sold-Out 2027 Argues Otherwise",
-   "ts": 1797522685.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZHY5RnZXZTU1LV9KZ0I1RkpoaU9qQ3JrYUZnRDBmWHpZT0gzLWtsQll3b2ViZmxxenlCQ200SEl2c1FFVWdSVFd1M2JEbnhVVHFYcjhLbWhXX0hzOUdkQ0J0Zjk1RnlTeGRyczU1QXhVOUxmMVVqTDFmeTVWVTJ4QnZvclo0S2NidWRTNFROYVlGNm1telBTdnBjVWZ5UGgyNkh5dQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1797525858.488975,
@@ -979,6 +934,51 @@
    "title": "Wave Life Sciences advances 13% as biotech peers rally (WVE)",
    "ts": 1797536491.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWm1oc2FSQkVYcUtBZTFvSjFBY1poVmxVRU9ZTnhtaC04eUNVMWZqeGtZU0J5TEZ0NGtXTE9HeUhhZ05sZU1QUUh6LUdsQnJOQThaQUVERWp5SkV0UU1aRjZiYURuV3FncTFkX0JaWkx0cHNHbG9SaFc5eWRiZ3ktbEpncXM2UmdaYjZnNDlsRlhSdjNGb2g4VTFmY20tbXpm?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797537807.844494,
+   "title": "MapLight Therapeutics gains 16%, as biotech stocks surge (MPLT)",
+   "ts": 1797537269.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOXZMdVU1Qzh0R0xfVmhEMzRKZTlyRW5pRzJxNFZfOXNab09icVJMV2NTT08wQjU4RlhXLXI3SnBMaTZSSm1pRTRsYWJSakZlSjVRZ1FJd205WjFvNFFCcDdFRlo4Ym9JTnA2Z2ZpblVYOXB0dWIxVzdLSmJBY1JPaGoxc203R3dPWE9VdmE3MzN4QXNHeVFv?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Eurasia Business News",
+   "t": 1797537807.844494,
+   "title": "Wall Street Tech Rally Surges as Nvidia Leads Chip Stocks",
+   "ts": 1797537049.0,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSzNfczFfcEZJcXlRU0g0YjAyaTFObUZmRzR1X203ZWZ3cjl4RUIyVDhGRDhyN0JFdTYya2pwU1RMcnBzVlBhdWJGeU5XbGdPT1hVbDZiVzN5WEZHYWNid2FSN1owRUtnclhYVUt2c29YU1hRUlo4azl0YXB0ZWlsNVhUdXhvWnUyRkcwSFpQUUt0MHFhRTVSbHFPaWQ3ZDhNVGhaczFGWlB2WnA1QnlTeG5iQVNGa1BGbzkyUHBXNzBLc3UyT0dWX0tmSk5ib1E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797537807.844494,
+   "title": "Musk: SpaceX shares to be distributed a few days before Christmas. $SPCX|FJ",
+   "ts": 1797537731.0,
+   "url": "https://t.me/FinancialJuice/154452"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "NBC News",
+   "t": 1797537807.844494,
+   "title": "Check your bread: Dave’s Killer Bread, Nature’s Own and more recalled over possible metal pieces",
+   "ts": 1797531954.0,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTzVaUXJaVS1KTmh1cmRfUUVaWlhCZnk3SnczZEU3d0lRUExEOURxV19DMnJXb2E2NHdLMndYM2hEY2VUUGpTTGl0TDR2el9tZ0p0a3RHajZyakVUc2xEZEwxcVRiM29RWjItMWo3TTFLZGlROUF0c3NtQVRXNXIxRzAxb0phZnBubHc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1797537807.844494,
+   "title": "FTSE 100 snaps five-day losing streak as BoE holds rates steady - Reuters",
+   "ts": 1797531476.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQnpOci1teE9mdXRWc3I4eUxtUXFEeXJlNUpZZzg5SERkQzJNc2YzZWN2Nk9NaHFKcWlvaVlzREFOZnBlSmJYREl3d2NrNHlVWkNGTEF6a3NtZWhSNVRBdkg1ZlRCZ05DQ1JabTdzRFU4Ym4zbzRpd2JKWDRiaEZkanVqSzRucW14dHI0dWxhRjBwcTFGYXNFSGdB?oc=5"
   }
  ],
  "journal": [],
@@ -1050,6 +1050,7 @@
   "064c040b6239": 1797316008.460261,
   "06642c4cd99f": 1797504986.267015,
   "069450750b71": 1797491255.28852,
+  "06dbe810380b": 1797537807.844494,
   "07d54c29623b": 1797509687.696927,
   "07ec46c3d670": 1797241343.508171,
   "081565b7654e": 1797515824.344645,
@@ -1297,6 +1298,7 @@
   "3b8e67539ca8": 1797235135.102801,
   "3ba2ad41c11c": 1797263261.635928,
   "3beb27c08b55": 1797441619.719549,
+  "3c896165b4e3": 1797537807.844494,
   "3cc08d58635d": 1797230444.696553,
   "3ccb83988c06": 1797513798.984179,
   "3d7cd9882a13": 1797258936.832249,
@@ -1391,6 +1393,7 @@
   "4d449c587d30": 1797334549.551329,
   "4e6b9a8108f1": 1797447340.277394,
   "4e955253ac2d": 1797432294.96778,
+  "4ed7a9aebbfd": 1797537807.844494,
   "4ee85d605b67": 1797507313.083727,
   "4ee9db40dcaa": 1797408626.014591,
   "4f2b826ee911": 1797235135.102801,
@@ -1593,6 +1596,7 @@
   "7bd38d220f0e": 1797255708.009336,
   "7bf0a98f9359": 1797526604.23818,
   "7c5721ded2f2": 1797350983.693657,
+  "7c8e13dcd1c7": 1797537807.844494,
   "7ca6ead8272c": 1797282659.038321,
   "7d7098f69cea": 1797435786.80402,
   "7ef85bad0a83": 1797327847.745558,
@@ -1628,6 +1632,7 @@
   "84e2db0e8c97": 1797519035.543137,
   "852f317dfd1c": 1797521034.538008,
   "856b7f9eb9b1": 1797536194.364899,
+  "8578affecffa": 1797537807.844494,
   "85847c1f5338": 1797249168.442481,
   "85a0aa130208": 1797452194.273849,
   "85fe4d70dfc9": 1797419765.464006,
@@ -2002,6 +2007,7 @@
   "d62a52bdbb9b": 1797515069.61369,
   "d65cce572925": 1797437639.177751,
   "d66b81b1f04a": 1797239443.561615,
+  "d66fce69344e": 1797537807.844494,
   "d6bccc2f8efe": 1797341288.098589,
   "d6c2002fddff": 1797422985.008737,
   "d6c431b976b6": 1797533224.620242,
@@ -2796,6 +2802,20 @@
     "softbank",
     "troubles",
     "why"
+   ]
+  },
+  "06dbe810380b": {
+   "t": 1797537807.844494,
+   "tk": null,
+   "w": [
+    "chip",
+    "leads",
+    "nvidia",
+    "rally",
+    "street",
+    "surges",
+    "tech",
+    "wall"
    ]
   },
   "07d54c29623b": {
@@ -6316,6 +6336,20 @@
     "weighed"
    ]
   },
+  "3c896165b4e3": {
+   "t": 1797537807.844494,
+   "tk": null,
+   "w": [
+    "before",
+    "christmas",
+    "days",
+    "distributed",
+    "few",
+    "musk",
+    "spacex",
+    "spcx"
+   ]
+  },
   "3cc08d58635d": {
    "t": 1797230444.696553,
    "tk": null,
@@ -7744,6 +7778,19 @@
     "semiconductor",
     "today",
     "why"
+   ]
+  },
+  "4ed7a9aebbfd": {
+   "t": 1797537807.844494,
+   "tk": null,
+   "w": [
+    "16",
+    "biotech",
+    "gains",
+    "maplight",
+    "mplt",
+    "surge",
+    "therapeutics"
    ]
   },
   "4ee85d605b67": {
@@ -11367,6 +11414,24 @@
     "muse",
     "plans",
     "version"
+   ]
+  },
+  "8578affecffa": {
+   "t": 1797537807.844494,
+   "tk": null,
+   "w": [
+    "100",
+    "boe",
+    "day",
+    "five",
+    "ftse",
+    "holds",
+    "losing",
+    "rates",
+    "reuters",
+    "snaps",
+    "steady",
+    "streak"
    ]
   },
   "85847c1f5338": {
@@ -16565,6 +16630,24 @@
     "oracle",
     "publication",
     "semaine"
+   ]
+  },
+  "d66fce69344e": {
+   "t": 1797537807.844494,
+   "tk": null,
+   "w": [
+    "bread",
+    "check",
+    "dave",
+    "killer",
+    "metal",
+    "more",
+    "nature",
+    "own",
+    "pieces",
+    "possible",
+    "recalled",
+    "your"
    ]
   },
   "d6bccc2f8efe": {
