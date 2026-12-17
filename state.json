@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "Nasdaq",
-   "t": 1797455201.545141,
-   "title": "Not Micron. Not Sandisk. This Artificial Intelligence (AI) Stock Will Surge 120% in 2027 Thanks to a Major Shortage",
-   "ts": 1797453300.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdzdWWXNUV3FXUzhZRVl2N2xPdFlySkl0ZjJvN1NfSS12bzYycERpbTlpT0ZzZXpJbmljZk5YT3hQM3BvbEhHQnVaMlFfdWNHdVVmWVlsZk51U19OdXI3dUluSk1YQ0ZoM1htU0xKR0l0RTZkc2RTMTdCaTBZblU4X2dFZWlOZFU1VXBzcUdZTUZsbGY3TTV6R0hIbmt0UU5faWpTNlJCMnZvNDQ2UGZfZzRyT0RkcjVlNkRjdQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797455201.545141,
-   "title": "Powell Industries climbs 7% as peers advance (POWL)",
-   "ts": 1797452001.0,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVF84MFFRR0hsNExNSFVNeC1TZkVJRUxVLXByWUt5ZkVCdHZYUDk0RWltaERTWEhEa3o4cXJSV05fWWFpQjN4Y255akMwdlhSX2R5cHUtV0VQTC1uS0hRNjJxOW1Bandod05SSng1NnZLSTBsUk1XMUFPdThGY19pckEwSVlRTWQ4?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797455201.545141,
-   "title": "Meta to roll out AI token budgets in January - The Information. $META|FJ",
-   "ts": 1797454860.0,
-   "url": "https://t.me/FinancialJuice/154040"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +952,33 @@
    "title": "Wells Fargo cuts NVIDIA target price to $200 from $250.|FJ",
    "ts": 1797506505.0,
    "url": "https://t.me/FinancialJuice/154146"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "financialjuice (Telegram)",
+   "t": 1797507313.083727,
+   "title": "US Senate Panel to Seek Public Testimony From Three Nvidia Directors Overseeing National Security, Export Controls, Nvidia General Counsel Tim Teter, Commerce's Jeffrey Kessler - Committee Aide|FJ",
+   "ts": 1797507057.0,
+   "url": "https://t.me/FinancialJuice/154148"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "MarketWatch",
+   "t": 1797507313.083727,
+   "title": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
+   "ts": 1797506760.0,
+   "url": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investing.com",
+   "t": 1797507313.083727,
+   "title": "Gold ticks higher amid softer dollar, equity-market rally",
+   "ts": 1797506775.0,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2RRdG9HMVZtd0FTRThybWVhNzFWaEl1QzgzYXFjbzZiUWV5MGtEaVBwRFlpQzl6WUxQQ2hJYmtLemZHeU9LYlVNSWNpbGt5X2JRc0RZd29RVVVXdDVuWGNxNlJjSXJISDRSZXRhd2FJeWl1TDd3bUlYYUs4endla0lqYmRuN1pxalNqN0MybEFyWFp0RW52Zi1wQVpiVzNod3VoN3QwVDduNWlLaHZqVEU3aGtPTFExVDVBekwyRHJhdw?oc=5"
   }
  ],
  "journal": [],
@@ -1238,6 +1238,7 @@
   "43587eee201d": 1797339531.195931,
   "4358a6f8a1ec": 1797359715.377354,
   "438464686bae": 1797265138.193831,
+  "4393cfd89a9c": 1797507313.083727,
   "449b7586a723": 1797373671.521796,
   "44c394a63dda": 1797324932.404934,
   "44f06b2b2a4f": 1797347089.255908,
@@ -1282,6 +1283,7 @@
   "4d449c587d30": 1797334549.551329,
   "4e6b9a8108f1": 1797447340.277394,
   "4e955253ac2d": 1797432294.96778,
+  "4ee85d605b67": 1797507313.083727,
   "4ee9db40dcaa": 1797408626.014591,
   "4f2b826ee911": 1797235135.102801,
   "4f5d4dd9deec": 1797369222.953473,
@@ -1401,6 +1403,7 @@
   "71faa5a197cf": 1797266854.120751,
   "72fd338dddaa": 1797452661.209399,
   "7322461f9e85": 1797446151.101807,
+  "73468e9349cc": 1797507313.083727,
   "741e435f5465": 1797352542.444362,
   "747f3838b30f": 1797256576.282411,
   "74c1a7dcf4fc": 1797334549.551329,
@@ -5264,6 +5267,25 @@
     "rally"
    ]
   },
+  "4393cfd89a9c": {
+   "t": 1797507313.083727,
+   "tk": null,
+   "w": [
+    "1",
+    "220",
+    "amazon",
+    "aws",
+    "become",
+    "bill",
+    "billion",
+    "business",
+    "can",
+    "ceo",
+    "first",
+    "stomach",
+    "trillion"
+   ]
+  },
   "44c394a63dda": {
    "t": 1797324932.404934,
    "tk": null,
@@ -5939,6 +5961,20 @@
     "semiconductor",
     "today",
     "why"
+   ]
+  },
+  "4ee85d605b67": {
+   "t": 1797507313.083727,
+   "tk": null,
+   "w": [
+    "dollar",
+    "equity",
+    "gold",
+    "higher",
+    "market",
+    "rally",
+    "softer",
+    "ticks"
    ]
   },
   "4ee9db40dcaa": {
@@ -7809,6 +7845,34 @@
     "trading",
     "value",
     "why"
+   ]
+  },
+  "73468e9349cc": {
+   "t": 1797507313.083727,
+   "tk": null,
+   "w": [
+    "aide",
+    "commerce",
+    "committee",
+    "controls",
+    "counsel",
+    "directors",
+    "export",
+    "general",
+    "jeffrey",
+    "kessler",
+    "national",
+    "nvidia",
+    "overseeing",
+    "panel",
+    "public",
+    "security",
+    "seek",
+    "senate",
+    "testimony",
+    "teter",
+    "three",
+    "tim"
    ]
   },
   "741e435f5465": {
