@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1797444806.44236,
-   "title": "Nvidia: -50% In 50 Days, Now At Major Support - A Complete Look At The Technicals (NVDA)",
-   "ts": 1797444335.0,
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcnVydVZMeGZWUnNwdW5hTGhzVWFueGNwMUVLYUxBc3ZrT3pCeGM1c0Z3Tkh1NENDTkxEeVFka290UWt3V2R0LXkza1o2WkV0dXJuRTBXVzV5b2U3ek96b0JGbTVtUE1BWHY1MlBnQWNNdkU1OWExWDZLU2pBODdDejY1czFHWDNOWlRwdjBGV1NCQWNzaUw1bk01ZTRaVWxUVDVUQmVsUW1OWTRNcUFkUWFPU28zcDZwbXhuU0xRd25SaER6YU4xMThR?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797444806.44236,
@@ -979,6 +970,15 @@
    "title": "Gold rates fluctuations impact: IIFL Finance vs Muthoot vs Manappuram shares - JPMorgan warns of worst quarter in 20 yrs",
    "ts": 1797487582.0,
    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOYmVtTHNJZWJ3djd3eVFOSHBzVjBFY2NCd0ZnWjFpbzkydHh0U3ZvRlBuVDNGWEZKbUcwNXJKUXEwakVqeWw0RE1RUEtPbjR5SzZtM040bHpnSVYtYkczZXBZVWY2Qm41S1owWkNDajNYd0hZM1pXS01qUUxhMmVObzh2VklHa2FMMWxQNm9HX0Fwc1hPSnk4VjQ0bTdYSGhSeldoWjlTX0xFZDZRQlk2d01yWGktWUNWTzYzVmk4Sy1pOUg4WE1CV2N4d3NjNC1rQWI0eEtUbWpPMnFST2d6dWR4VVlJNDV5NnZmSW8zOHROS2JQUll6UUpvOEllZDVra1BsWkx2dVMwSHFkcXJsbXhLTXBvZ9IBmwJBVV95cUxNVHZEYW81Uk5SZFBOMFB5S3JGN00teUxZYWlncmZ3bUQ1T1lKNnBLWVlYdTRKUG0tMllLMW9xcnlIaVVoMDRSYVdwZGRQZnhGOVdCdnNCTVJBM2tNUGdsX1BIX2pRbVpzWXdsQXVOTDFxakcxSkJMSEJLT292MEE5d0VzTklDY1JNRlJTanVpVFctT2xid2UyaWs4NUZYQURYTjRkazhJTXBXYXp3aWl1Sy1YQlotZFc1OTVULV9razU0d3loOUxUT3pIaTZSbjlScWNxVWo5SUlxa242WlVrT1kzY2xtZ0FoaDk3aEZyMGlKczdJTF96bXFQYmVkZDRKemFVU3JuclA4bHlDczFMRTNzVU5XWHJvNl9Z?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Il Sole 24 ORE",
+   "t": 1797489860.401122,
+   "title": "Stock markets: Asia up following the tech rally on Wall Street. Oil prices rise",
+   "ts": 1797489553.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeDFTbjdUalV1YnhpNjh5VHM2NkRlSVJxUkpZZ000bXBTbGNfZHdLc0dPMC1ncXFldUZyOGl6UDlhTlVOS3FyRmdiSjRsMFd1UGlON3QySFJJcmlrbVpUZHNwaW9ZQXREZW5leVhNYzlINlI1dUlQYzRKYmdjTllRSWVreFZ3SFR4Nno3eF9xUDFzeGlhckEyYzh0TGdDVkJLMU55WjN6TQ?oc=5"
   }
  ],
  "journal": [],
@@ -1751,6 +1751,7 @@
   "f064c9fe9ba2": 1797445666.529895,
   "f0a99516ca71": 1797456563.328783,
   "f0e72ead80e5": 1797362648.233133,
+  "f18ac58db0e5": 1797489860.401122,
   "f203b27552c7": 1797324932.404934,
   "f224f1e37e35": 1797360429.204701,
   "f2389edb4712": 1797252800.174967,
@@ -12694,6 +12695,22 @@
     "richest",
     "rises",
     "world"
+   ]
+  },
+  "f18ac58db0e5": {
+   "t": 1797489860.401122,
+   "tk": null,
+   "w": [
+    "asia",
+    "following",
+    "markets",
+    "oil",
+    "prices",
+    "rally",
+    "rise",
+    "street",
+    "tech",
+    "wall"
    ]
   },
   "f224f1e37e35": {
