@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Barron's",
-   "t": 1797446151.101807,
-   "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today’s Market",
-   "ts": 1797443520.0,
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UNmllMVNsZHdWMkRPNlp3MGVKeHNVRVM2Tk41Y0JVdWJ5Y1UzSU9XcS1PclhNRU54WHVRaV9xRTBMSW5zc3dhd1J1RlBNaHl4aDlkS1o3ZXZMUl8zeU1RTlNkX1A?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797446549.340145,
-   "title": "Micron Technology climbs 6% alongside expanded Apple memory deal",
-   "ts": 1797446179.0,
-   "url": "https://seekingalpha.com/news/4683484-micron-technology-climbs-6-percent-alongside-expanded-apple-memory-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Seeking Alpha",
    "t": 1797446946.405097,
@@ -979,6 +961,24 @@
    "title": "Kwality Wall’s Shares Surge Over 4% After ₹429.75 Crore Go Zero Acquisition Deal",
    "ts": 1797490098.0,
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbXRDb00xd0JfQ2tVckp1MnVvcEJiMy1vcl9ORmFqSGpFSUhTNmFTbm1vaG5iSlI3UlM2Ny1rZlg5Z3Bvdlo3a0d1VTIxVEJxcTFtSWJ3OGxwWHRBRUwyaDkzSWxkRlZJSFdNbDMySEh1eTJvSUdoYXZxRFprUEVmQU9hMlZwel9Mel9yOE11Q2V6alZvaTZLWEhLVVhBQkJxMFFpbUpiblBZYlQyc1hPMl9ObVUtQU5z0gG-AUFVX3lxTE5JbnNuYkdOWnBqUXRVa21BMWhUVFZ4d1c3MDVpWmpRSU1weldEN1JQNlVvakRXSHJyQ2YtU0Q3UVEwLUlOeFBzdUQtY0ozVDdaOHhONmZfTzh5RkRkdS1QeEp3NVZvajl6ZE4zellrMmZES2V0MGlIZldva1ViMGV5MXZiMGVYNHhhNjBKVVpDY05hNXVJUnY1cmgwYUItc1pPUzBYUlBRaEZVMkhCM2NXQzZKZXg4ekdCYm85OHc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797493483.834635,
+   "title": "UBS Funds Arm Wins £70 Billion Mandate From Scottish Widows",
+   "ts": 1797492966.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/ubs-funds-arm-wins-70-billion-mandate-from-scottish-widows"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1797493483.834635,
+   "title": "Asian stocks rally as AI trades roar back, central banks loom",
+   "ts": 1797491277.0,
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1384,6 +1384,7 @@
   "747f3838b30f": 1797256576.282411,
   "74c1a7dcf4fc": 1797334549.551329,
   "7548f1caae32": 1797257316.78288,
+  "75798a34a19a": 1797493483.834635,
   "76348b537f5b": 1797261394.742656,
   "7640396fef7b": 1797401403.621182,
   "7749522b5bc3": 1797430607.152815,
@@ -1578,6 +1579,7 @@
   "b4bb7e295d6c": 1797455201.545141,
   "b52c3185b0da": 1797318125.251687,
   "b6475269c185": 1797344231.284145,
+  "b6912436f8a3": 1797493483.834635,
   "b6f0074f89a5": 1797246946.368636,
   "b70777572d8e": 1797420564.321884,
   "b77b984a85cc": 1797255708.009336,
@@ -7553,6 +7555,20 @@
     "tsx"
    ]
   },
+  "75798a34a19a": {
+   "t": 1797493483.834635,
+   "tk": null,
+   "w": [
+    "asian",
+    "back",
+    "banks",
+    "central",
+    "loom",
+    "rally",
+    "roar",
+    "trades"
+   ]
+  },
   "76348b537f5b": {
    "t": 1797261394.742656,
    "tk": null,
@@ -10326,6 +10342,21 @@
     "since",
     "struggles",
     "trade"
+   ]
+  },
+  "b6912436f8a3": {
+   "t": 1797493483.834635,
+   "tk": null,
+   "w": [
+    "70",
+    "arm",
+    "billion",
+    "funds",
+    "mandate",
+    "scottish",
+    "ubs",
+    "widows",
+    "wins"
    ]
   },
   "b6f0074f89a5": {
