@@ -262,51 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797544516.492581,
-   "title": "The AI Trade is Gaining Steam Again as Lutnick Stands by Nvidia. Stocks Soared.",
-   "ts": 1797541534.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR3hhZHhLam4tUjlEeHBRcTZyeHllY0JyZ0FBeWZKVWRSS3FldmZKVlRQNTNBWXQ3WWJKS0FncU51dVZFSzY4OGFHOXBHeGx3UHBlUUJlczdodWZaWXpoMzFpVVFzcGU5Y2pkRC1sSmF1OEFIVGQ4aG9LdWV6OUJNeDNBaDFILUkyVzR6TjNPZ0JDZHFqQlcwVQ?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797544984.371415,
-   "title": "CarMax Surged 14% After an Earnings Beat. The Stock Makes Up About 1% of the SPDR S&P Retail ETF",
-   "ts": 1797543836.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNzB6ZnU4Uk5uWW8xcldfWWhDVVhHMVVwR0ZVV25kaENISXVFNXJmcDlWMHJXYkctZ0N5WnZ3YUYxOUM1UFZJdFpaYmozYWtTTm1NUGZjUk51dE4yTXBXTDRMZjV2T0o3TVVBaGFlTmJleUxaS2FfTlFxMmc1VXB6ZmJpN2JiWFEtSk42UzlJSHNkMlE5SWNrUzBCRQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1797544984.371415,
-   "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
-   "ts": 1797543631.0,
-   "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797545888.993525,
-   "title": "Trading Day: Nvidia supercharges Wall Street surge",
-   "ts": 1797545050.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeldsOHBrdmhxUjZQdWNqY1N1ZkdpeWlHNW1SUXdpU1lMOEtsdUxuendCRERyRU1SbXZHUDZ2ZzdjUTkyNHI2NG9HbDhfTjZBVG84YVNKZkIweXlyT2Y4RXppVFJKQjVzMmdxZ1FuMXZ1ajZPWlZfWlh5b1NFbEMybHhkWDZtdFQyTEU1QlZHTl9lbWZZM045OUppUm52YmotMWpv?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "Financial Times",
-   "t": 1797573874.133626,
-   "title": "Chinese IPO applications plummet 94% in second half",
-   "ts": 1797566562.0,
-   "url": "https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Invezz",
    "t": 1797573874.133626,
@@ -979,6 +934,51 @@
    "title": "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&P, Nasdaq, Wall Street",
    "ts": 1797587979.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWEZyMm9kaHNocXg2Ym9vT1BxeFRSUVRnRHU1VDlZUS1GVHpRSEpTWl9QMUJsUmZCNGlNOFpSMzViRlFHU1ZnUEpzX01kLXNfR2JPeEpnWmM1bFpObkRDQ1hqUkNfenhJc1RHMXVJaWtlZjlKV2t0RHlvQUpXUnYwU2ZQZTB3MmVndzJKYkZtQW5MVUpOZWo4UkFxWC0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "financialjuice (Telegram)",
+   "t": 1797590225.02996,
+   "title": "RUSSIAN INTEREST RATE DECISION ACTUAL 14.00% (FORECAST 14%, PREVIOUS 14.00%) $MACRO|FJ",
+   "ts": 1797589835.0,
+   "url": "https://t.me/FinancialJuice/154612"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1797590225.02996,
+   "title": "ECB's Kazaks: Weaker euro adds to medium-term inflation story.|FJ",
+   "ts": 1797589846.0,
+   "url": "https://t.me/FinancialJuice/154614"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "CoinCodex",
+   "t": 1797590225.02996,
+   "title": "Stock Market Update: Asian Stocks Rally as Bank of Japan Raises Rates to 1.5%",
+   "ts": 1797589440.0,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbGdmUE9FUzFmcDdnanJVdGs1NU9RdHpBRGlhS2d5OUFvNWNXTTFiNzB6dU9EclB3TFNRRDMxNUxlQ3RjQWFjTnBnQkFiZjdrN1BVSGNITUpkU2tuUlZLdUhJYkxRZVZwVmtqbkVlUnhDX0Fnanc4NXFIeDdsdXFvWjZDMENlQ0NOUjdxdHBfbE1aS0RKSHZnMXlNSWpKcEJMdENJck01ZXI4d3BlcHlIaw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797590225.02996,
+   "title": "ECB's Kazaks: Second-round wage effects remain a risk.|FJ",
+   "ts": 1797589841.0,
+   "url": "https://t.me/FinancialJuice/154613"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797590225.02996,
+   "title": "Warren Buffett's Successor, Greg Abel, Is Set to Enter 2027 With 47% of Berkshire Hathaway's $338 Billion Portfolio Invested in Just 3 Stocks",
+   "ts": 1797589441.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMTh0aDNvSU5pLUg3VG1LRzBSTzhSdk8yT2Nlb2hLb19QSUNVNGNZNnBaaC0wOXB0VWVRSGxvdjlBR1AwcWNIVWJTTjg0a2R5WXdZMHhyWE91MVdYcThSbGRzSHFvTlhtZXA3Uk1pM3AxMnFmVHhHYWFkVER3MTJSTUJfejZoNmFGaUN2YTlkUEhsbUdFb1FKMmRRTXZTZHl6d0E?oc=5"
   }
  ],
  "journal": [],
@@ -1085,6 +1085,7 @@
   "0d968569b348": 1797284296.441264,
   "0d9ae0a9f60a": 1797324421.428348,
   "0da3a972dcda": 1797535442.527846,
+  "0df45cf1f858": 1797590225.02996,
   "0e6c2f42023a": 1797519035.543137,
   "0e7568600b50": 1797334549.551329,
   "0ee19e5da285": 1797327275.802808,
@@ -1983,6 +1984,7 @@
   "c27d89aaede1": 1797523487.585471,
   "c2a2bbcbe299": 1797519035.543137,
   "c2dab2096e66": 1797509687.696927,
+  "c2deb6518f6d": 1797590225.02996,
   "c34e2f18ea67": 1797282659.038321,
   "c35e579f698a": 1797444806.44236,
   "c3e4c0d915c0": 1797362115.777812,
@@ -2055,11 +2057,13 @@
   "d24e76844f12": 1797516457.13188,
   "d2914fc780ed": 1797270560.094476,
   "d2ff5a6925f2": 1797316008.460261,
+  "d35379da7913": 1797590225.02996,
   "d3a7c39bdd84": 1797451759.866389,
   "d41626d20e83": 1797418221.778212,
   "d43c2c344934": 1797582232.400487,
   "d43c5c38ea9f": 1797531152.50783,
   "d4535b41d9f0": 1797438546.017283,
+  "d4b65486334c": 1797590225.02996,
   "d4de854bdcf5": 1797535442.527846,
   "d4f0b4a3f382": 1797366428.26299,
   "d4f6a56c7912": 1797401403.621182,
@@ -2292,6 +2296,7 @@
   "fc6a938d4f3e": 1797505517.769285,
   "fc9724a573e9": 1797453851.384838,
   "fc9b31ac6c03": 1797521431.722812,
+  "fc9e09778a9f": 1797590225.02996,
   "fcab45c665ea": 1797244669.417831,
   "fcc06454f9c1": 1797263261.635928,
   "fcc31525bcbe": 1797248763.363413,
@@ -3409,6 +3414,20 @@
     "oncology",
     "soar",
     "vaccine"
+   ]
+  },
+  "0df45cf1f858": {
+   "t": 1797590225.02996,
+   "tk": null,
+   "w": [
+    "ecb",
+    "effects",
+    "kazaks",
+    "remain",
+    "risk",
+    "round",
+    "second",
+    "wage"
    ]
   },
   "0e6c2f42023a": {
@@ -16410,6 +16429,21 @@
     "mpr"
    ]
   },
+  "c2deb6518f6d": {
+   "t": 1797590225.02996,
+   "tk": null,
+   "w": [
+    "adds",
+    "ecb",
+    "euro",
+    "inflation",
+    "kazaks",
+    "medium",
+    "story",
+    "term",
+    "weaker"
+   ]
+  },
   "c34e2f18ea67": {
    "t": 1797282659.038321,
    "tk": null,
@@ -17504,6 +17538,29 @@
     "year"
    ]
   },
+  "d35379da7913": {
+   "t": 1797590225.02996,
+   "tk": null,
+   "w": [
+    "2027",
+    "3",
+    "338",
+    "47",
+    "abel",
+    "berkshire",
+    "billion",
+    "buffett",
+    "enter",
+    "greg",
+    "hathaway",
+    "invested",
+    "just",
+    "portfolio",
+    "set",
+    "successor",
+    "warren"
+   ]
+  },
   "d41626d20e83": {
    "t": 1797418221.778212,
    "tk": null,
@@ -17561,6 +17618,22 @@
     "price",
     "soars",
     "swing"
+   ]
+  },
+  "d4b65486334c": {
+   "t": 1797590225.02996,
+   "tk": null,
+   "w": [
+    "00",
+    "14",
+    "actual",
+    "decision",
+    "forecast",
+    "interest",
+    "macro",
+    "previous",
+    "rate",
+    "russian"
    ]
   },
   "d4de854bdcf5": {
@@ -20880,6 +20953,22 @@
     "surge",
     "today",
     "trillion"
+   ]
+  },
+  "fc9e09778a9f": {
+   "t": 1797590225.02996,
+   "tk": null,
+   "w": [
+    "1",
+    "5",
+    "asian",
+    "bank",
+    "japan",
+    "market",
+    "raises",
+    "rally",
+    "rates",
+    "update"
    ]
   },
   "fcab45c665ea": {
