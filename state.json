@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797608911.731331,
-   "title": "Rigetti Computing gains 12% as quantum-computing peers advance (RGTI)",
-   "ts": 1797608577.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbUdGZmx3QkFBU2tXTFlXS29wY1ptOVVlMmVLS0RIQWRScnpTdFNnOGlVczczM1VuUGxKU1E4OUV5ak0tZ0QzbEFHWHFmUHU2Ri1TSDJYQW5mbnlxX1kyNGtjbW9FTC1xb2ZfNmJMY3I2WDV3aG14aVo3WUlfNGR4TkFuanNFSlZDdFNUVVptSGM5WTNnTVNqSFZOOG1hTGVqT3J6VllEc19PRlE?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1797609306.282002,
-   "title": "Perella Weinberg Partners plunges 23% to new 52-week low",
-   "ts": 1797609134.0,
-   "url": "https://seekingalpha.com/news/4684451-perella-weinberg-partners-plunges-23-to-new-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797609306.282002,
-   "title": "Braveheart Bio drops over 11%, its first decline after a solid rally",
-   "ts": 1797609167.0,
-   "url": "https://seekingalpha.com/news/4684510-braveheart-bio-drops-over-11-its-first-decline-after-a-solid-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797609306.282002,
@@ -979,6 +952,33 @@
    "title": "SolarEdge Technologies accelerates recent gains, rises 10% (SEDG)",
    "ts": 1797630541.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLW9YWlRyTVBkWnhTdFV6cVlxYVJkcFhlNVNDWGdVM2twdmcwdWpaMlZHc2RzaTRQWkN4cVhKYWJiX3FBX0V1VEtoVGRDeU8tdlk0WGwyTXlIVGRrbFRGZDljUUJmZ3NpWG5leDMwMHZsZ1kteUtiRmNJSlNMNV9BNnpaOENPM0p0V2pUNDlsQ0xINVlyamxVUVdR?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797632159.804895,
+   "title": "Anthropic market cap tops $2 trillion as stock soars to record high",
+   "ts": 1797631809.0,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNkM0M1ZsQUVVanRybHpXR2ZHckMyOEtRVDVfZFBxRGFQY0pMMnVjUUh0OVZMMldhQU95QU5fXzVNMUxzdTJRcEhpaVUtbElqUjdWLTRkS3ZqUHBIWkJIbEhTSjBrV09WZFozQkkxRUNXRm9oN0RwM2t0MVZ4YTRWSU1NdHdlcm1yb2trTU1iZkZxcld1alhBY2VqTERPUk9Qdmd6YS1MV0FPWHpFa05yY0E1bjNEVGRYcWM4UzQtTUE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797632159.804895,
+   "title": "ChargePoint extends recent rally with another 14% advance (CHPT)",
+   "ts": 1797631755.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT1VSYkVBZXFGOVRDajBvRWFyY21aT2VyUjhJUThVenNVRVJBNzN0Smt5ZDdjX1RxcFRaZFlRRlAwbWVUWUJHd0pldTV3aElTM2FQNlh6clZ2cF9sUEg1NElFNTJ3U1B3QVVsUUZUd1UwRnhySU5nNzh0bDh5cVJoRDVzSzdpblhtalBfa3paanNpenc4LUVrcExR?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Nasdaq",
+   "t": 1797632159.804895,
+   "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results",
+   "ts": 1797631560.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNnlWb2VVVHprTm91UVVOZUJnWUxvemJyeFgzb25VU012QlNLa0ZtUmtfX2FGNENPUVR0RVMtRnlIa2M2MUxacXZVYk1zUGZpaWFGZnJ2QjRFYjBlbXF5MDlnVkRHbC1xaXJYamJ3R1hmcGdVX2YyWjZmeDl1VUREY1FvbmRfME1jM01iZUxNSlQydVRERk1FUDExZmhpbmF5OTBtUVJJaGIyVkg4bVQ4eXRseWg4QQ?oc=5"
   }
  ],
  "journal": [],
@@ -1104,6 +1104,7 @@
   "10c98b5a1841": 1797615543.490417,
   "10e361b6332f": 1797439010.779327,
   "1118880671ed": 1797525858.488975,
+  "115c5e1b95a8": 1797632159.804895,
   "116a51afed7b": 1797316008.460261,
   "11b66cd39218": 1797340542.105903,
   "11cbc62c1897": 1797356815.360648,
@@ -1144,6 +1145,7 @@
   "1830701d6ee8": 1797432673.775268,
   "184226628750": 1797341956.464562,
   "18c5ae35e17a": 1797533630.436645,
+  "18d37ac20e87": 1797632159.804895,
   "196b43fec796": 1797522955.590287,
   "1970c875e2de": 1797502222.965433,
   "197ede26a8bb": 1797521825.881648,
@@ -1487,7 +1489,6 @@
   "5cc5c526c084": 1797613320.490782,
   "5cd2f446e4c2": 1797525456.524697,
   "5cf4174fe65d": 1797452661.209399,
-  "5d0b4a66266b": 1797286416.676483,
   "5d43b0513973": 1797523487.585471,
   "5d77b118889f": 1797524638.577984,
   "5dcd28a95678": 1797329725.420044,
@@ -1533,6 +1534,7 @@
   "655393b32562": 1797528830.471398,
   "655b7208867c": 1797516956.773808,
   "658dbc39b7ae": 1797401403.621182,
+  "65b94702c3ca": 1797632159.804895,
   "664f535303d4": 1797339531.195931,
   "66595fa98558": 1797516457.13188,
   "666940800450": 1797522955.590287,
@@ -1998,7 +2000,6 @@
   "c689ba454d6b": 1797594470.331714,
   "c68eae3aca9a": 1797371312.56425,
   "c697d63733de": 1797448995.621585,
-  "c698576d7cbb": 1797286416.676483,
   "c6a0aca21c28": 1797425108.304888,
   "c6a8f27305b5": 1797543749.024432,
   "c6f7ad6b35d1": 1797337329.37045,
@@ -2120,6 +2121,7 @@
   "dd8467033a7f": 1797355397.791778,
   "dd968002a83b": 1797604632.644017,
   "ddbe61fe7f43": 1797515474.867247,
+  "ddc55078868f": 1797632159.804895,
   "ddd43b2880ea": 1797448213.987107,
   "de3b51295f0d": 1797510831.702401,
   "dec5ea103b46": 1797358784.112149,
@@ -2193,7 +2195,6 @@
   "ea8b7289e881": 1797544984.371415,
   "ea99d7734687": 1797457403.768436,
   "eac33dc35464": 1797442426.437743,
-  "eacf5208af98": 1797286416.676483,
   "ead8f84df1ed": 1797404903.112835,
   "eae4271730d0": 1797453465.234558,
   "eb3f44be83fd": 1797593223.137797,
@@ -2205,6 +2206,7 @@
   "ec54a1cb4f03": 1797527182.653321,
   "ecf7229d5e67": 1797436707.015211,
   "ed11b46aa1a1": 1797445294.958692,
+  "ed1edf8ecbc0": 1797632159.804895,
   "ed33add2ca11": 1797522565.891181,
   "ed6b6c9a5a96": 1797608528.815026,
   "ee007269336a": 1797522197.731604,
@@ -3643,6 +3645,25 @@
     "opportunity",
     "plunge",
     "right"
+   ]
+  },
+  "115c5e1b95a8": {
+   "t": 1797632159.804895,
+   "tk": null,
+   "w": [
+    "18",
+    "dec",
+    "despite",
+    "earnings",
+    "finds",
+    "footing",
+    "market",
+    "micron",
+    "plunge",
+    "post",
+    "record",
+    "results",
+    "today"
    ]
   },
   "116a51afed7b": {
@@ -9224,21 +9245,6 @@
     "vernova"
    ]
   },
-  "5d0b4a66266b": {
-   "t": 1797286416.676483,
-   "tk": null,
-   "w": [
-    "ahead",
-    "data",
-    "futures",
-    "inflation",
-    "monday",
-    "nvidia",
-    "oracle",
-    "rise",
-    "selloff"
-   ]
-  },
   "5d43b0513973": {
    "t": 1797523487.585471,
    "tk": null,
@@ -9879,6 +9885,21 @@
     "orcl",
     "rally",
     "what"
+   ]
+  },
+  "65b94702c3ca": {
+   "t": 1797632159.804895,
+   "tk": null,
+   "w": [
+    "2",
+    "anthropic",
+    "cap",
+    "high",
+    "market",
+    "record",
+    "soars",
+    "tops",
+    "trillion"
    ]
   },
   "664f535303d4": {
@@ -16355,22 +16376,6 @@
     "value"
    ]
   },
-  "c698576d7cbb": {
-   "t": 1797286416.676483,
-   "tk": null,
-   "w": [
-    "end",
-    "energy",
-    "etfs",
-    "fit",
-    "harvesting",
-    "how",
-    "loss",
-    "nuclear",
-    "tax",
-    "year"
-   ]
-  },
   "c6a8f27305b5": {
    "t": 1797543749.024432,
    "tk": null,
@@ -19138,28 +19143,6 @@
     "reasons"
    ]
   },
-  "eacf5208af98": {
-   "t": 1797286416.676483,
-   "tk": null,
-   "w": [
-    "500",
-    "anthropic",
-    "but",
-    "climbs",
-    "dow",
-    "earnings",
-    "futures",
-    "jones",
-    "nasdaq",
-    "nvidia",
-    "off",
-    "oracle",
-    "rally",
-    "sell",
-    "spacex",
-    "tesla"
-   ]
-  },
   "eae4271730d0": {
    "t": 1797453465.234558,
    "tk": null,
@@ -19324,6 +19307,20 @@
     "probe",
     "sell",
     "today"
+   ]
+  },
+  "ed1edf8ecbc0": {
+   "t": 1797632159.804895,
+   "tk": null,
+   "w": [
+    "14",
+    "advance",
+    "another",
+    "chargepoint",
+    "chpt",
+    "extends",
+    "rally",
+    "recent"
    ]
   },
   "ed6b6c9a5a96": {
