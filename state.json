@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797575710.580369,
-   "title": "BoJ's Governor Ueda: We need to keep paying attention to impact of middle east situation, AI development, Forex moves on Japan's economy, prices.|FJ",
-   "ts": 1797575678.0,
-   "url": "https://t.me/FinancialJuice/154567"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "financialjuice (Telegram)",
-   "t": 1797576269.104032,
-   "title": "BoJ's Governor Ueda: No specific pace of rate hike in mind.|FJ",
-   "ts": 1797576026.0,
-   "url": "https://t.me/FinancialJuice/154571"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
    "t": 1797576269.104032,
@@ -979,6 +961,24 @@
    "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount",
    "ts": 1797585463.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "The Cryptonomist",
+   "t": 1797594059.844079,
+   "title": "US Stock Market Rally Led by Nvidia Surge & AI Gains",
+   "ts": 1797593563.0,
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oZk9ISER4TjZ0Tk1Va3Noa3JUUXRBUzFabmdoN1hHZmRUTWYzSG9VM19ZM2o4bDlCaEdnU1ItVDNHVkhSRFdEZ0lkU1hKbV9ObGt1TEVCQ1hNbnc0bmthVjFXeEZGMU5IaUVXeQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Les Echos",
+   "t": 1797594059.844079,
+   "title": "Plus sûrement que les autres banques centrales, la BoJ au Japon continuera d'augmenter son taux d'intérêt directeur l'an prochain, tout en veillant à rester accomodante",
+   "ts": 1797591377.0,
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQNzBHX0RjdEZhT2k0ZUhHcTdKbEJyWTdSMlh4RUdMSXQ3cmJ4aWJMSkdvUWxOR24zRGxHXzd1ZXFsY3hienM2NTY1YUs2cDgxWnFfZnFmdzgtZUlIWkdkMHl1SDUxNlN3SG1lNE5EdjBrR2ZoeFZyOEpPUmRnOU45YXN4MG55eGZrWlJKUms5V1QwOGpVVGNrcW1HXzV6dS01MG5fR05zRmYxTThkT0RCMW8xby1CamMtZUlvMzE1NHJ6bGV4a1dGTy0tY1pwS0piZjlMOVFLeEZPYW9hbUUxWVR0UFNkZWxjWnk3SFZKRS1RbDVFbmlNdDVBQ3pQREppR3FVVk1YdVQyX0ZBWkEyVWF3dmM?oc=5"
   }
  ],
  "journal": [],
@@ -1184,6 +1184,7 @@
   "211ce6e43a7c": 1797265138.193831,
   "214099b2f1d0": 1797280496.009497,
   "2163c5d93048": 1797578289.191432,
+  "216ab8dce969": 1797594059.844079,
   "21b6a08b0577": 1797528388.219677,
   "22bc54b3de03": 1797262156.21773,
   "22bd725daa82": 1797433076.362167,
@@ -1458,7 +1459,6 @@
   "55e3c08444f1": 1797449376.772018,
   "56f83f6bb623": 1797266415.527248,
   "577143d65d95": 1797254270.844932,
-  "5774b0076457": 1797248354.569916,
   "57cf1ab1e3c4": 1797452194.273849,
   "57d49749add7": 1797542855.996111,
   "584f3eaf466f": 1797574898.029377,
@@ -1642,7 +1642,6 @@
   "7b219da7ed8f": 1797263709.294262,
   "7b28f94b85fe": 1797370383.133935,
   "7b37f8c79067": 1797515069.61369,
-  "7b79a510414b": 1797248354.569916,
   "7bc6dfa3aecb": 1797265881.224548,
   "7bd38d220f0e": 1797255708.009336,
   "7bd735e88328": 1797574898.029377,
@@ -2181,6 +2180,7 @@
   "e828b18c4e9a": 1797447785.14723,
   "e837bf4c625a": 1797519035.543137,
   "e839ae4cceaf": 1797366428.26299,
+  "e84af104d8a4": 1797594059.844079,
   "e867c873fe27": 1797263709.294262,
   "e874d8190372": 1797281434.690447,
   "e87f85ccdce1": 1797502222.965433,
@@ -4794,6 +4794,31 @@
     "rate",
     "stifle",
     "unlikely"
+   ]
+  },
+  "216ab8dce969": {
+   "t": 1797594059.844079,
+   "tk": null,
+   "w": [
+    "accomodante",
+    "augmenter",
+    "autres",
+    "banques",
+    "boj",
+    "centrales",
+    "continuera",
+    "directeur",
+    "intérêt",
+    "japon",
+    "plus",
+    "prochain",
+    "que",
+    "rester",
+    "son",
+    "sûrement",
+    "taux",
+    "tout",
+    "veillant"
    ]
   },
   "21b6a08b0577": {
@@ -8992,24 +9017,6 @@
     "startup"
    ]
   },
-  "5774b0076457": {
-   "t": 1797248354.569916,
-   "tk": null,
-   "w": [
-    "earnings",
-    "equity",
-    "focus",
-    "investors",
-    "lutnick",
-    "micron",
-    "nvidia",
-    "oracle",
-    "secretary",
-    "technology",
-    "testimony",
-    "week"
-   ]
-  },
   "57d49749add7": {
    "t": 1797542855.996111,
    "tk": null,
@@ -11688,29 +11695,6 @@
     "micron",
     "nvidia",
     "other"
-   ]
-  },
-  "7b79a510414b": {
-   "t": 1797248354.569916,
-   "tk": null,
-   "w": [
-    "60",
-    "beginning",
-    "cash",
-    "compared",
-    "december",
-    "decreased",
-    "flow",
-    "interest",
-    "lag",
-    "liquidity",
-    "market",
-    "mbs",
-    "more",
-    "peak",
-    "points",
-    "rates",
-    "year"
    ]
   },
   "7bc6dfa3aecb": {
@@ -19273,6 +19257,18 @@
     "forecasts",
     "oil",
     "price"
+   ]
+  },
+  "e84af104d8a4": {
+   "t": 1797594059.844079,
+   "tk": null,
+   "w": [
+    "gains",
+    "led",
+    "market",
+    "nvidia",
+    "rally",
+    "surge"
    ]
   },
   "e867c873fe27": {
