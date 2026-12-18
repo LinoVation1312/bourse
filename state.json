@@ -261,60 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "SSBCrack",
-   "t": 1797592817.764939,
-   "title": "Micron Shares Fall Despite Earnings Beat, Strong Outlook and $36 Billion Buyback",
-   "ts": 1797589227.0,
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNndkQkY4eVRwdFZYYUxxREpOaGxlSm5JZi1oSVludW53eDJ3UEFSTFNwR0V4UzE4b1JlWVNubmtHaDBiM09vMXNCV2Z2TVpjZzc4aVY4RmJPa3NHd3lQUXJ3VGZuM2V1TmlMVVFZSnNUVjFRZVE3TmUxb3Jsc21URDdOV1cyU1l0OHFpTTIyejdSUTFpLXhXWnl5U3c4eEotcEZWSUFXX0g?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797592817.764939,
-   "title": "ECB’s Makhlouf: Risks around medium-term outlook are two-sided.|FJ",
-   "ts": 1797592700.0,
-   "url": "https://t.me/FinancialJuice/154623"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797592817.764939,
-   "title": "Citigroup cuts Microsoft target price to $650 from $680.|FJ",
-   "ts": 1797592564.0,
-   "url": "https://t.me/FinancialJuice/154622"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797592817.764939,
-   "title": "ECB’s Makhlouf: Stable energy prices could weaken case for tightening.|FJ",
-   "ts": 1797592503.0,
-   "url": "https://t.me/FinancialJuice/154620"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797593223.137797,
-   "title": "“Not That I Know Of”: Trump’s Commerce Chief Clears Jensen Huang, and Nvidia Adds $300 Billion. Is Washington’s Discount Gone?",
-   "ts": 1797591875.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFNvY1pXSm1ZblhfRXlrZ1h4aTZKbGhqbXNGUWdDREdULWJyZXJDbnpYRWxvc0tOeHYxU1VibUJ0ZGFMSlA2Y1B2R3FrQjIxSHJyZW9Pd2JxZGVwLXp0OXo2M0FhU2RRcmZXUEZRRUxzcXdYMlNWTXB4eEJOSlplS1E0T1Z3a2M5TjFVelQzSnpTaHJtYzZzSHJ3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797593670.795516,
-   "title": "ECB's Zigman: Energy prices must fall faster to avoid 2027 hike.|FJ",
-   "ts": 1797593365.0,
-   "url": "https://t.me/FinancialJuice/154624"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Reuters",
@@ -979,6 +925,60 @@
    "title": "The EU and the UK expected to agree a two-year delay to the post-Brexit EV trade deal to avoid tariffs - Sources|FJ",
    "ts": 1797609416.0,
    "url": "https://t.me/FinancialJuice/154674"
+  },
+  {
+   "kind": "neg",
+   "score": 8,
+   "src": "Seeking Alpha",
+   "t": 1797610429.18818,
+   "title": "Xtend AI Robotics tumbles 20%, giving back gains from its monthly rally (XTND)",
+   "ts": 1797609893.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT2tUS2VyMzYxMW5tNk1ON1pTVUQya3pobXJsR0JmVE56YXVfYkdtc2tGZDE3TTNzSWtseG1xcHpLbTl1MGtaZVh5WlE4T3RINVRQZUYyMkVSd194OHZJTVd4TS05b01ROFlTWExDd3BuZXZubUdMQnk0eTBhaE9BcTJoZDhpZ05GN1VGaS1yOFhFUnR2SGZKbnRudU9LaDMxZVJieVdQNUwwZWZoNHQ0VW9BcjU3QQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797610429.18818,
+   "title": "Radware advances 10% as cybersecurity peers gain, breaking 52-week high (RDWR)",
+   "ts": 1797609819.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGw0dkJ0eGFlTHlrSHRjcjFJLV8yWnptdkwtdTFXQTNvRlh6QmdvNVpfUm52dGhLWmJrTFJ6WndXcUQ2QzhRNFk4Y2xhb19laGdwamh1WmlIalp5RzhmTlFkbUZFRmp0OUNlSVozVUwwVFJsbU41T0laN2dSS2dMTzliWnlrRUczRGk2blBOa2dERUJqMjJ2T3ZvUG8ta0FPeDFKem5PRGtfOGpPYnoyb1N2bW5YZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797610429.18818,
+   "title": "IonQ Is Down 20% in 2026 Despite Today’s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?",
+   "ts": 1797609015.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSHdvYktRcHk2N3V1SjZ6LUxiU1lObGFwLTRiY0c1RFRjQThTV2dRT0d0dC1VRVlRMXg3bVJIR1hnTUExcnllcGs0NkxicEh5QnJDXzlRVlowU3dPVDZqSW5HWjdJQkgyUXdmZXRnUDVsb285VGpST1JUMUdSMTNWX2JCa1VZV2twR2FGbmtLXzhyXzFz?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797610429.18818,
+   "title": "Fortinet climbs 8% as cybersecurity peers gain, extending one-month rally (FTNT)",
+   "ts": 1797609863.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ0F2S1JkUzJOdlYwZDdZdWh2NkVodDBHeVlGeVhuZjFsYU81TGlST2dOT2NGNlBXOW5QUUYzMXZBMGpLVjZhVEJ3aXlqekdnWUZ3Wjd2MmxzVWFpNDczSGZxc0tUX25BTkVDMk9rU244V0wwRVRvbFZwSlVpdlRFN1VoMjBaYzJUc1lmbjFPd1FlSkNUSnFVM2xMYVFRRFZlR2czTEtpRWVkR0xOLVZnWDVrdm9QWmRa?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797610429.18818,
+   "title": "Upbound Group slides 7% after a three-day gain and one-month rally (UPBD)",
+   "ts": 1797609691.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS2hBdkZ0VUs3Si1NekRNd3ZSaVliYjVhdHBHdVJCNVg0RmFMUXlQWEJmNU43RHljZ0ZKd2JyQmpBYlZ1MHBNOGZCTENjWm5xUDl0cTZKOE1VWVdjSGVHVGFOeTZrenZIZmp5ZUYzb1pMVEJFODBXMGZXbDNFRUVZcmRzRG11aXJ3OXZIUWhzQkpJYlA2RXlGRWVEdUc0a20wYlg2V2tB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Schaeffer's Investment Research",
+   "t": 1797610429.18818,
+   "title": "Sandisk Stock Sinks as Micron Sparks Memory Sell-Off",
+   "ts": 1797609595.0,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYl9fNnQyMkZNMENGQzdjQk83cDQ0d0JtZHJBbGphMXJDanhYTWZXcnE5ZXliZkFTS1F2R2Y3NXVDR05XNTEySWhlMXpYZzBGZWRPRjJrOUw0YXA5a1pNSFhkVkNEVnQ5REFMVTdZNEE2UDVNUUFCcDBhaUh1Sk5lSk0yMTlpNzRERDNtakhnZndrYmNoVTRUT2RodGRlc0VmSmsxdTUwQ193Z1hLcDB6Sg?oc=5"
   }
  ],
  "journal": [],
@@ -1065,14 +1065,12 @@
   "0a052c075253": 1797501103.094702,
   "0a3237926d32": 1797344231.284145,
   "0a6797ba9e4e": 1797515824.344645,
-  "0a6aa12b5c44": 1797264177.984787,
   "0a71b4f3a58b": 1797438168.057946,
   "0a8fe853a10d": 1797322810.6373,
   "0a9982765e26": 1797270560.094476,
   "0ab1772c03fc": 1797509687.696927,
   "0aba1fd92a71": 1797434126.258562,
   "0b06409a06bd": 1797282659.038321,
-  "0b0d8642d4b4": 1797264177.984787,
   "0b57dc094c81": 1797430064.81327,
   "0b663a33deef": 1797354791.953533,
   "0b6db9e58fd0": 1797439824.171475,
@@ -1202,6 +1200,7 @@
   "231358dac56f": 1797588537.762443,
   "23248f44fafa": 1797323718.919984,
   "2350a4942ebe": 1797606842.27014,
+  "23734871e981": 1797610429.18818,
   "23818645fb15": 1797578960.014264,
   "2394ac3ec232": 1797426989.868895,
   "239ecc01fbfc": 1797542855.996111,
@@ -1226,7 +1225,6 @@
   "277c298db277": 1797580726.945944,
   "27e20b89000a": 1797430607.152815,
   "28531ab4651c": 1797515474.867247,
-  "286c65f1a189": 1797264177.984787,
   "289d0f084cee": 1797433759.448086,
   "289de168b047": 1797270560.094476,
   "28a1d4cb8b99": 1797283184.295357,
@@ -1307,7 +1305,6 @@
   "38cc8b031b22": 1797516956.773808,
   "38ea90ed825e": 1797328339.144921,
   "390a2f82f471": 1797265138.193831,
-  "3923b289445a": 1797264177.984787,
   "394ff36dfc26": 1797516956.773808,
   "395c2f5ae2e2": 1797427412.79746,
   "396831ad6cf5": 1797520514.479544,
@@ -1321,6 +1318,8 @@
   "3a7c0b4f77f9": 1797584226.540563,
   "3ab8b2f77231": 1797516956.773808,
   "3aca8c5ccc2a": 1797401403.621182,
+  "3afb5637cf5c": 1797610429.18818,
+  "3b16303d7d6a": 1797610429.18818,
   "3beb27c08b55": 1797441619.719549,
   "3c896165b4e3": 1797537807.844494,
   "3ccb83988c06": 1797513798.984179,
@@ -1435,6 +1434,7 @@
   "4fbe07d4dc3e": 1797487579.92637,
   "4fc1e7ae6b18": 1797577759.502859,
   "4fdf740f5bea": 1797455201.545141,
+  "5010d47467cd": 1797610429.18818,
   "508c46a078b7": 1797588997.696543,
   "508fa4d1d5c5": 1797539296.912428,
   "50958681cc84": 1797404903.112835,
@@ -1456,6 +1456,7 @@
   "53e65849cd80": 1797458878.651957,
   "545510f92cf1": 1797525456.524697,
   "5489f49ef913": 1797521825.881648,
+  "5494de928f05": 1797610429.18818,
   "549a987ecfa2": 1797522197.731604,
   "54c648ecd330": 1797353143.369594,
   "54f71f591777": 1797517457.478227,
@@ -1468,6 +1469,7 @@
   "57d49749add7": 1797542855.996111,
   "584f3eaf466f": 1797574898.029377,
   "58772e64d890": 1797524129.424028,
+  "58789aa214a4": 1797610429.18818,
   "5881a3bab3d7": 1797518248.429952,
   "58a9d62fd5fb": 1797365698.756834,
   "58ba74bed394": 1797434557.365696,
@@ -1629,7 +1631,6 @@
   "77e074663f4b": 1797343225.546102,
   "78007305e926": 1797519035.543137,
   "783def2b5a04": 1797265881.224548,
-  "784e018fb40f": 1797264177.984787,
   "7951a83f405b": 1797268490.150882,
   "7970d36ad7d9": 1797607289.352136,
   "79851036622e": 1797274010.689325,
@@ -1728,6 +1729,7 @@
   "8d60b0773321": 1797426581.72295,
   "8d69058abb49": 1797509687.696927,
   "8d6be5ef17d0": 1797487579.92637,
+  "8d8fb06746ab": 1797610429.18818,
   "8dadd7f9ff49": 1797423627.497683,
   "8dba16cbc4e1": 1797522197.731604,
   "8dec9f6ab037": 1797413353.51002,
@@ -1827,6 +1829,7 @@
   "a09836341a95": 1797509687.696927,
   "a0b3d7ecedcf": 1797522197.731604,
   "a0fac91467d3": 1797430064.81327,
+  "a0fe1a99d322": 1797610429.18818,
   "a12980510dc9": 1797420175.236928,
   "a1383bcad949": 1797322810.6373,
   "a1a542d8b0c9": 1797591873.031557,
@@ -1907,12 +1910,10 @@
   "b198e0cfb535": 1797438168.057946,
   "b1b1be353e26": 1797342388.184733,
   "b1c0c3b91117": 1797507701.234849,
-  "b1dbb29b3085": 1797264177.984787,
   "b1e47cf972ba": 1797337329.37045,
   "b20bd7a742be": 1797601401.667405,
   "b21a8b32b7d8": 1797344231.284145,
   "b26c94ef3844": 1797432673.775268,
-  "b2812c5e0450": 1797264177.984787,
   "b2bb75d954df": 1797533224.620242,
   "b2c0855f251d": 1797320644.331153,
   "b2e3ab8a341a": 1797509687.696927,
@@ -1997,6 +1998,7 @@
   "c4cb14655a77": 1797275062.201672,
   "c51d514f0398": 1797452661.209399,
   "c5430ae3e791": 1797280496.009497,
+  "c558c82250f0": 1797610429.18818,
   "c5bfd7615a2c": 1797600139.988715,
   "c60ec1ad3880": 1797412405.909535,
   "c644660cb56e": 1797503412.564127,
@@ -2016,7 +2018,6 @@
   "c81e8f8c2d55": 1797355397.791778,
   "c870b1206fcb": 1797519035.543137,
   "c8917fbac5d0": 1797592817.764939,
-  "c90977b397f6": 1797264177.984787,
   "c9131a37e3d7": 1797544516.492581,
   "c95cacf3e4d7": 1797316008.460261,
   "c97d4a5025a9": 1797438546.017283,
@@ -2037,7 +2038,6 @@
   "cc57974bdbbf": 1797524129.424028,
   "ccbf9ae911ac": 1797526604.23818,
   "cd7ad43f7649": 1797520514.479544,
-  "cd7fd3474031": 1797264177.984787,
   "cd9430918089": 1797372165.652484,
   "cd9b6c483a71": 1797531152.50783,
   "cdb8cf50dbfb": 1797576269.104032,
@@ -2136,6 +2136,7 @@
   "dec5ea103b46": 1797358784.112149,
   "deedaa576dae": 1797585387.896302,
   "df0ff9da2aed": 1797507701.234849,
+  "df51e22961ec": 1797610429.18818,
   "df78e90836ce": 1797282659.038321,
   "dfe9d9c1c304": 1797325498.304015,
   "e05fd6af3d07": 1797437639.177751,
@@ -2304,6 +2305,7 @@
   "fc9b31ac6c03": 1797521431.722812,
   "fc9e09778a9f": 1797590225.02996,
   "fd317874bb4c": 1797270110.145981,
+  "fd5dbf7c9857": 1797610429.18818,
   "fd8e6d4c09ad": 1797606290.353572,
   "fdba6015688c": 1797541531.091564,
   "fdc4ef719285": 1797417027.127613,
@@ -3206,20 +3208,6 @@
     "signs",
     "vietnam",
     "white"
-   ]
-  },
-  "0b0d8642d4b4": {
-   "t": 1797264177.984787,
-   "tk": null,
-   "w": [
-    "25",
-    "deep",
-    "fisn",
-    "fission",
-    "gains",
-    "recent",
-    "reverse",
-    "tumbles"
    ]
   },
   "0b663a33deef": {
@@ -6558,19 +6546,6 @@
     "session"
    ]
   },
-  "3923b289445a": {
-   "t": 1797264177.984787,
-   "tk": null,
-   "w": [
-    "azure",
-    "facebook",
-    "hit",
-    "instagram",
-    "meta",
-    "microsoft",
-    "outages"
-   ]
-  },
   "394ff36dfc26": {
    "t": 1797516956.773808,
    "tk": null,
@@ -6779,6 +6754,23 @@
     "samsung",
     "selloff",
     "sharp"
+   ]
+  },
+  "3b16303d7d6a": {
+   "t": 1797610429.18818,
+   "tk": null,
+   "w": [
+    "10",
+    "52",
+    "advances",
+    "breaking",
+    "cybersecurity",
+    "gain",
+    "high",
+    "peers",
+    "radware",
+    "rdwr",
+    "week"
    ]
   },
   "3beb27c08b55": {
@@ -8883,6 +8875,23 @@
     "was"
    ]
   },
+  "5494de928f05": {
+   "t": 1797610429.18818,
+   "tk": null,
+   "w": [
+    "8",
+    "climbs",
+    "cybersecurity",
+    "extending",
+    "fortinet",
+    "ftnt",
+    "gain",
+    "month",
+    "one",
+    "peers",
+    "rally"
+   ]
+  },
   "549a987ecfa2": {
    "t": 1797522197.731604,
    "tk": null,
@@ -9057,6 +9066,23 @@
     "linked",
     "rally",
     "technologies"
+   ]
+  },
+  "58789aa214a4": {
+   "t": 1797610429.18818,
+   "tk": null,
+   "w": [
+    "7",
+    "day",
+    "gain",
+    "group",
+    "month",
+    "one",
+    "rally",
+    "slides",
+    "three",
+    "upbd",
+    "upbound"
    ]
   },
   "5881a3bab3d7": {
@@ -11461,21 +11487,6 @@
     "forecasts",
     "rate",
     "usd"
-   ]
-  },
-  "784e018fb40f": {
-   "t": 1797264177.984787,
-   "tk": null,
-   "w": [
-    "10",
-    "friday",
-    "lime",
-    "minerals",
-    "plunge",
-    "rebound",
-    "states",
-    "united",
-    "uslm"
    ]
   },
   "7951a83f405b": {
@@ -14247,6 +14258,19 @@
     "unwind"
    ]
   },
+  "a0fe1a99d322": {
+   "t": 1797610429.18818,
+   "tk": null,
+   "w": [
+    "memory",
+    "micron",
+    "off",
+    "sandisk",
+    "sell",
+    "sinks",
+    "sparks"
+   ]
+  },
   "a12980510dc9": {
    "t": 1797420175.236928,
    "tk": null,
@@ -15352,19 +15376,6 @@
     "veritone"
    ]
   },
-  "b1dbb29b3085": {
-   "t": 1797264177.984787,
-   "tk": null,
-   "w": [
-    "12",
-    "6",
-    "cix",
-    "compx",
-    "international",
-    "sheds",
-    "tumbles"
-   ]
-  },
   "b1e47cf972ba": {
    "t": 1797337329.37045,
    "tk": "META",
@@ -15411,23 +15422,6 @@
     "solar",
     "standard",
     "virginia"
-   ]
-  },
-  "b2812c5e0450": {
-   "t": 1797264177.984787,
-   "tk": null,
-   "w": [
-    "35",
-    "backing",
-    "bln",
-    "ceo",
-    "closed",
-    "last",
-    "nvda",
-    "nvidia",
-    "perplexity",
-    "round",
-    "substantial"
    ]
   },
   "b2bb75d954df": {
@@ -16755,20 +16749,6 @@
     "target"
    ]
   },
-  "c90977b397f6": {
-   "t": 1797264177.984787,
-   "tk": null,
-   "w": [
-    "23",
-    "continues",
-    "laes",
-    "month",
-    "one",
-    "rally",
-    "sealsq",
-    "soars"
-   ]
-  },
   "c9131a37e3d7": {
    "t": 1797544516.492581,
    "tk": null,
@@ -17077,21 +17057,6 @@
     "results",
     "surges",
     "vaccine"
-   ]
-  },
-  "cd7fd3474031": {
-   "t": 1797264177.984787,
-   "tk": null,
-   "w": [
-    "13",
-    "day",
-    "gains",
-    "nuclear",
-    "rebounding",
-    "slide",
-    "standard",
-    "stdn",
-    "three"
    ]
   },
   "cd9430918089": {
@@ -18585,6 +18550,27 @@
     "stellantis",
     "stla",
     "value"
+   ]
+  },
+  "df51e22961ec": {
+   "t": 1797610429.18818,
+   "tk": null,
+   "w": [
+    "20",
+    "2026",
+    "45",
+    "8",
+    "back",
+    "despite",
+    "get",
+    "ionq",
+    "jump",
+    "quantum",
+    "rally",
+    "take",
+    "today",
+    "what",
+    "will"
    ]
   },
   "df78e90836ce": {
@@ -20994,6 +20980,22 @@
     "resolved",
     "services",
     "west"
+   ]
+  },
+  "fd5dbf7c9857": {
+   "t": 1797610429.18818,
+   "tk": null,
+   "w": [
+    "20",
+    "back",
+    "gains",
+    "giving",
+    "monthly",
+    "rally",
+    "robotics",
+    "tumbles",
+    "xtend",
+    "xtnd"
    ]
   },
   "fd8e6d4c09ad": {
