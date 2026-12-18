@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "Yahoo Finance",
-   "t": 1797542032.255156,
-   "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
-   "ts": 1797541623.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "financialjuice (Telegram)",
    "t": 1797542032.255156,
@@ -979,6 +970,15 @@
    "title": "Qualcomm confirms global job cuts, expects 5% layoff at Alphawave unit",
    "ts": 1797581760.0,
    "url": "https://seekingalpha.com/news/4684219-qualcomm-confirms-global-job-cuts-expects-5-layoff-at-alphawave-unit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797583081.416257,
+   "title": "European shares steady as investors digest ECB decision; Novo Nordisk gains",
+   "ts": 1797582462.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOakwtdWlILWJDNWthVk9OenZiOTIzX3kzempkU19kSzhpcHBpemtSWnQ2RzhaUEx4QjJ4Q0g1cXd6YXhxRzYwc3NZbUI5c0RRWHpVdm85cWlBVEJJS084b1h3WGJldGYtaU1oM3VZbGRYUjNvM2J6NzM5aWVZVFBtWHh4VktIN0k0dVMweUlPeWNqWlF5endPVWFpRW9SajQ2bGFodTdiVQ?oc=5"
   }
  ],
  "journal": [],
@@ -1187,6 +1187,7 @@
   "22bc54b3de03": 1797262156.21773,
   "22bd725daa82": 1797433076.362167,
   "22d5df39d039": 1797285521.458759,
+  "22fba85e46b2": 1797583081.416257,
   "23248f44fafa": 1797323718.919984,
   "23818645fb15": 1797578960.014264,
   "2394ac3ec232": 1797426989.868895,
@@ -1360,7 +1361,6 @@
   "4629a8dcb213": 1797401403.621182,
   "4651e86f4d2b": 1797521825.881648,
   "46769e1f9656": 1797530382.189884,
-  "46842b66ed64": 1797237455.693062,
   "4684daf3a75a": 1797505517.769285,
   "4689dce42adf": 1797265138.193831,
   "46b2296d2f52": 1797495675.168964,
@@ -1676,7 +1676,6 @@
   "860c590ec8e3": 1797504240.773282,
   "8766704d6212": 1797355397.791778,
   "876a4679f05c": 1797517834.194193,
-  "87c194e1ce37": 1797237455.693062,
   "87ca2a894c79": 1797415620.321406,
   "881d6a7a28ce": 1797522565.891181,
   "883c5334eb65": 1797450660.845189,
@@ -4793,6 +4792,21 @@
     "vietnam"
    ]
   },
+  "22fba85e46b2": {
+   "t": 1797583081.416257,
+   "tk": null,
+   "w": [
+    "decision",
+    "digest",
+    "ecb",
+    "european",
+    "gains",
+    "investors",
+    "nordisk",
+    "novo",
+    "steady"
+   ]
+  },
   "23248f44fafa": {
    "t": 1797323718.919984,
    "tk": null,
@@ -7338,30 +7352,6 @@
     "rally",
     "toward",
     "year"
-   ]
-  },
-  "46842b66ed64": {
-   "t": 1797237455.693062,
-   "tk": null,
-   "w": [
-    "30",
-    "caisse",
-    "cède",
-    "dans",
-    "dette",
-    "dépôts",
-    "engie",
-    "euros",
-    "filliale",
-    "gaz",
-    "milliard",
-    "naturel",
-    "plus",
-    "réduire",
-    "souterrain",
-    "spécialisée",
-    "stockage",
-    "storengy"
    ]
   },
   "4684daf3a75a": {
@@ -12194,24 +12184,6 @@
     "lutnick",
     "secretary",
     "staffing"
-   ]
-  },
-  "87c194e1ce37": {
-   "t": 1797237455.693062,
-   "tk": null,
-   "w": [
-    "14",
-    "canada",
-    "deal",
-    "footwear",
-    "india",
-    "international",
-    "lead",
-    "liberty",
-    "mirza",
-    "rally",
-    "shoes",
-    "trade"
    ]
   },
   "87ca2a894c79": {
