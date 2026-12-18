@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797606842.27014,
-   "title": "A Congressman Who Oversees the Military Dumped All His SpaceX Stock",
-   "ts": 1797605525.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMkxGVEQxLXRBRDZSdDZvNjhfTFJ0b3dPWnVjZHc5SmJ3a1I2N24tZG5WVWplT3hsY2lraTVkNl9HR3hqeTZZRmRWSFRvYnhCWmlseXA4WFI3MnFSeWV4UEx6Yms2VkhTYWxpSE9za25DS1FlaGdIbjhUQzdoS1h2MnVLYzVwSFJ1NDdCNXRkZ1RGOGlmdENCWVB0NF9XekMxekw2SGxwQkRRWUN1?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "TIKR.com",
    "t": 1797606842.27014,
@@ -979,6 +970,15 @@
    "title": "Micron’s Sequential Growth Went 74%, 31%, 17%, Then a 7% Guide. The Slowdown, Not Demand, Sank the Stock",
    "ts": 1797622770.0,
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa1IxdW96ZWNPZDFnMGtCSk5TQUJZMzc5VnRDd1dNMFRZUUI5MWprckpoSW9RYmtiUS1nRktBWDQ0d2hzNzdvbjl3ZjhFMGZCeF9lbndKZjVSWVpTbVlKMDk1NXdmWkFyZjZGX3ZYMWtpaEdzNVFoSEp0NUhIQWFXcHRBUjY1c2xLQy0xVGxsY3BVbHA2ZElXV0JVWDFkUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Stocks Down Under",
+   "t": 1797626294.146141,
+   "title": "US Stock Market Today: Dow Jones and Nasdaq Rally Despite Micron’s Earnings Sell-Off",
+   "ts": 1797626036.0,
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XUGNNbGYzM194U2dqLVZ2QlV4ZDg4emVaVnZrXy1QQmVGT09HNTRDNHVqUkJEbW9LQ2EzUF8tTUtNQkYxYVZQUzBfUV9pSFRPNWxfblIzU0lHalZzLU5pTHdxTm5mWUJfSXltNEZLa3dpQlBCVV9fT0MwbE53QQ?oc=5"
   }
  ],
  "journal": [],
@@ -1050,6 +1050,7 @@
   "06dbe810380b": 1797537807.844494,
   "0739cc0e4515": 1797538880.456025,
   "075de7ae333b": 1797592817.764939,
+  "07adb922066a": 1797626294.146141,
   "07d54c29623b": 1797509687.696927,
   "081565b7654e": 1797515824.344645,
   "087d7a740cb1": 1797596191.447771,
@@ -1188,7 +1189,6 @@
   "1ffad75c02b7": 1797622024.015206,
   "20b118c9ff77": 1797528388.219677,
   "2117dac1a447": 1797518635.640593,
-  "214099b2f1d0": 1797280496.009497,
   "2163c5d93048": 1797578289.191432,
   "216ab8dce969": 1797594059.844079,
   "21b6a08b0577": 1797528388.219677,
@@ -1995,7 +1995,6 @@
   "c495ade5e271": 1797517834.194193,
   "c51d514f0398": 1797452661.209399,
   "c53e894727ce": 1797623663.209498,
-  "c5430ae3e791": 1797280496.009497,
   "c558c82250f0": 1797610429.18818,
   "c5bfd7615a2c": 1797600139.988715,
   "c60ec1ad3880": 1797412405.909535,
@@ -2911,6 +2910,23 @@
     "sell",
     "still",
     "why"
+   ]
+  },
+  "07adb922066a": {
+   "t": 1797626294.146141,
+   "tk": null,
+   "w": [
+    "despite",
+    "dow",
+    "earnings",
+    "jones",
+    "market",
+    "micron",
+    "nasdaq",
+    "off",
+    "rally",
+    "sell",
+    "today"
    ]
   },
   "07d54c29623b": {
@@ -4798,20 +4814,6 @@
     "projected",
     "regulators",
     "reported"
-   ]
-  },
-  "214099b2f1d0": {
-   "t": 1797280496.009497,
-   "tk": null,
-   "w": [
-    "10",
-    "fda",
-    "loses",
-    "pharmaceuticals",
-    "quimilza",
-    "rejection",
-    "vanda",
-    "vnda"
    ]
   },
   "2163c5d93048": {
