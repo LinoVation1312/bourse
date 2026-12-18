@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1797608118.806136,
-   "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
-   "ts": 1797607949.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-kaplan-says-fed-must-face-inflation-before-ai-pays-off"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797608528.815026,
-   "title": "D-Wave Quantum climbs 9% alongside quantum-computing peers (QBTS)",
-   "ts": 1797608321.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR1ZfdzN1TVIyUmstR19rNjFUSGZIamhlS0t6am9qQ29KV0c0WF9CbnpBYjJ3YjVUVkZRQkxxRHgyNy1OZzc1VTJha3g2cUlkTmQ2cG1sTU5SWWZzaWNQVGlEdm5PUWllRTZEQlhRZlNHRXZadlBaQjNpcFh5YkdoQ3BIblBuYmV2WnN1T1pDbUF1dDBKUXNxUXVFMlg5emIzSWRFRHhn?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797608528.815026,
-   "title": "Defense Startup Anduril Is Raising at Over $105 Billion",
-   "ts": 1797607384.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZlSTdIWV9HNF9sazBTcHhrM0k2cFhTQUdqU1NlOVhXWlREOHl1dE1oTklDd0dMYnJMMk05Zkx4Wll2cUVvVE5rTEFJelZhd3M1ZHhGWTZGMGREenhoMjNCVUZTblZia1czX3E0eEF4OFQyMGdaaW9CTW5rNkNtbTAyUklTQl9HZXRKZVpYaGl1bHVvdmx6dWYycVYxcHFsaS1j?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,6 +952,33 @@
    "title": "Joby Aviation gains 13% as peers rally (JOBY)",
    "ts": 1797629496.0,
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaUpOYjlCeTRlcUdfMnpHdWhfaGktRWJZNTZkWmhlemFXaTk2emNjUm5ja2xNSlRackJ1anNJMEZqaHA4MjB2X1ZDZC14Z0g5VkRhU1I4ZE53YkxwQ3JzclFmejR2OXBDby1pN3JlVjd2RlhuVTlCS0I1c21lQlV1Wg?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 10,
+   "src": "CNBC",
+   "t": 1797630424.220813,
+   "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "ts": 1797630261.0,
+   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797630424.220813,
+   "title": "Nasdaq jumps ~6% for the week as tech stocks lead rally (PDD)",
+   "ts": 1797630085.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeHFrdUVId1RIZi1VRTlVVktMeWEzMmtPOHlZcFVkSS1reEtiRWk5WWxRZU1iTDZoUV9QdFZ3NzM5cHdCRTM1X005ckc2VXAyMXBCTGVoNDBLaWxoWkFMdDFOZTNEcUFGOTlxYlZIbXZNZG1vLVVUM2xhdEQxb3lpdnZPa0ZGdXF3TGxNcWI1akhObUVrVlE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Nasdaq",
+   "t": 1797630424.220813,
+   "title": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
+   "ts": 1797629520.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPajhiLXdJempZMWJKTWtIRnhELWk0aVVnbG4tZ0tzel9rbEk1RHF1MWhhWHl5WGhXeUNtQXQxemM0QXRzRjZ1WlNURlB5b2JMRUJOUmV2ZHVFZHAxTnBid1VGbWVrZjMyUUw4bmVqNkh1VTBhRnFydjhXOFE3NW1uUjZTdHZaMGpzRDFvN1RqbHNBVHVEbGpVWkROZnNYWFhCSVpHOUtGQnpsQW8zME9kM1FmZ193QQ?oc=5"
   }
  ],
  "journal": [],
@@ -1100,6 +1100,7 @@
   "0f9e3eadcab6": 1797501103.094702,
   "101bf5a137f4": 1797585387.896302,
   "102cd978e137": 1797526604.23818,
+  "1060b769b6a5": 1797630424.220813,
   "10958d514d83": 1797350204.562104,
   "10c98b5a1841": 1797615543.490417,
   "10e361b6332f": 1797439010.779327,
@@ -1791,6 +1792,7 @@
   "9bc24af4d944": 1797611299.843108,
   "9c01949ed222": 1797510332.258902,
   "9c3a6da32225": 1797455201.545141,
+  "9c588a5242bf": 1797630424.220813,
   "9c6e945ef4f1": 1797520514.479544,
   "9c97a70d92d4": 1797438168.057946,
   "9cac1ad5a306": 1797527585.027532,
@@ -1832,6 +1834,7 @@
   "a34b93f3966a": 1797439824.171475,
   "a36d810aab2b": 1797590974.273308,
   "a3b8af88cb03": 1797524129.424028,
+  "a3f6455ce386": 1797630424.220813,
   "a3f8ba5e2e51": 1797331973.116458,
   "a49bc90df9b2": 1797401403.621182,
   "a4a8de7ab785": 1797404903.112835,
@@ -2161,6 +2164,7 @@
   "e6bd5d541b7a": 1797511222.185451,
   "e70e37008050": 1797427781.918091,
   "e72a3bf42424": 1797326497.789983,
+  "e733312ddadc": 1797630424.220813,
   "e76da47c9efc": 1797509687.696927,
   "e7899dc50c83": 1797364401.516092,
   "e7e8c2de63d4": 1797437639.177751,
@@ -3578,6 +3582,23 @@
     "tankers",
     "under",
     "wti"
+   ]
+  },
+  "1060b769b6a5": {
+   "t": 1797630424.220813,
+   "tk": null,
+   "w": [
+    "12",
+    "2",
+    "above",
+    "anthropic",
+    "cap",
+    "close",
+    "first",
+    "market",
+    "soars",
+    "time",
+    "trillion"
    ]
   },
   "10958d514d83": {
@@ -13586,6 +13607,21 @@
     "powl"
    ]
   },
+  "9c588a5242bf": {
+   "t": 1797630424.220813,
+   "tk": null,
+   "w": [
+    "apple",
+    "how",
+    "much",
+    "nvidia",
+    "same",
+    "traded",
+    "valuation",
+    "worth",
+    "would"
+   ]
+  },
   "9c6e945ef4f1": {
    "t": 1797520514.479544,
    "tk": null,
@@ -18721,6 +18757,20 @@
     "weakness",
     "weigh",
     "zhaoke"
+   ]
+  },
+  "e733312ddadc": {
+   "t": 1797630424.220813,
+   "tk": null,
+   "w": [
+    "6",
+    "jumps",
+    "lead",
+    "nasdaq",
+    "pdd",
+    "rally",
+    "tech",
+    "week"
    ]
   },
   "e76da47c9efc": {
