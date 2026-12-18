@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "Idéal Investisseur",
-   "t": 1797591873.031557,
-   "title": "Nanobiotix shares plunge 29% after announced delay to its phase 3 head and neck cancer trial",
-   "ts": 1797590940.0,
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdWlJZ2lHZGRCZldfbmZmcDhobGpnaVZhdkktQVdaTVE0LVpUTU1jOEprWm9yVlhIYUhWMGdzczlPM3VSVHRaV0ZNMEhkaEFZc1pPcWN1bFVubjdIaTBSNl9RWDk0VkRJalFpZUk4UmUzV3cxYTNqTVlhMkNrMTVUWk81S29Tdl8waFRYYmU5bmV4TmhucDIxRkJ1a2ZTcTRYZF9GWUtxY1k5YXI2bGY5R18ySERYdDBfdDJnN1JyaUxYRW1hR2VqSEpQZVhSMjNHQkJhM2k0cFY4bDQ4RXdOTFNCVU4?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Idéal Investisseur",
-   "t": 1797591873.031557,
-   "title": "Carbios shares soar 38% after European green light for its enzyme",
-   "ts": 1797589560.0,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORnFCeFI5NHA5OWV5d244VjRYOUszTVYwR2hYc1F0TDNQQV9RNzhWZ2FjQlBTY3o4NjFqUURpQ05TRi1MQ3pmY2ZEWjNNVzkyQmpfSUJXYmpVZmZfcmhRM0RqSWVaX3AzdGZSWFRrSHVQS01fbUNlY3ZYbkozMS1NdEtWNU82TW9GQm5NSjhaOFYxd096aFprdGxXcU9ieEZZMWU1eVlPWC1rOHRLUWpSV1o5MkI0Y0FuZmQ4VUIzMDU?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1797592817.764939,
-   "title": "ECB's Makhlouf: Would back hike if inflation expectations rise.|FJ",
-   "ts": 1797592546.0,
-   "url": "https://t.me/FinancialJuice/154621"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Financial Times",
-   "t": 1797592817.764939,
-   "title": "Bank of Japan raises rates amid inflation pressure and yen weakness",
-   "ts": 1797586715.0,
-   "url": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Nasdaq",
@@ -979,6 +943,42 @@
    "title": "Rigetti Computing gains 12% as quantum-computing peers advance (RGTI)",
    "ts": 1797608577.0,
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbUdGZmx3QkFBU2tXTFlXS29wY1ptOVVlMmVLS0RIQWRScnpTdFNnOGlVczczM1VuUGxKU1E4OUV5ak0tZ0QzbEFHWHFmUHU2Ri1TSDJYQW5mbnlxX1kyNGtjbW9FTC1xb2ZfNmJMY3I2WDV3aG14aVo3WUlfNGR4TkFuanNFSlZDdFNUVVptSGM5WTNnTVNqSFZOOG1hTGVqT3J6VllEc19PRlE?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797609306.282002,
+   "title": "Perella Weinberg Partners plunges 23% to new 52-week low",
+   "ts": 1797609134.0,
+   "url": "https://seekingalpha.com/news/4684451-perella-weinberg-partners-plunges-23-to-new-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797609306.282002,
+   "title": "Braveheart Bio drops over 11%, its first decline after a solid rally",
+   "ts": 1797609167.0,
+   "url": "https://seekingalpha.com/news/4684510-braveheart-bio-drops-over-11-its-first-decline-after-a-solid-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797609306.282002,
+   "title": "Arqit Quantum climbs nearly 9% alongside fiscal-year results and growth outlook",
+   "ts": 1797608790.0,
+   "url": "https://seekingalpha.com/news/4684484-arqit-quantum-climbs-nearly-9-alongside-fiscal-year-results-and-growth-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Barron's",
+   "t": 1797609306.282002,
+   "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
+   "ts": 1797606720.0,
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5"
   }
  ],
  "journal": [],
@@ -1295,6 +1295,7 @@
   "358e1ab925b9": 1797413353.51002,
   "359a5669709b": 1797401403.621182,
   "35fa63b3d822": 1797436193.431795,
+  "36107a7c0339": 1797609306.282002,
   "36382498838f": 1797453851.384838,
   "363abbdbdc7e": 1797487579.92637,
   "368c964aa959": 1797416186.240937,
@@ -1568,6 +1569,7 @@
   "6bc0997c13d1": 1797435374.132803,
   "6bd4c6b54130": 1797596191.447771,
   "6bde15845b02": 1797457861.028708,
+  "6bebd50f12ec": 1797609306.282002,
   "6bf5a4ba3b19": 1797538880.456025,
   "6c0c2b2c0bdd": 1797581675.913972,
   "6c293556043d": 1797316008.460261,
@@ -1923,6 +1925,7 @@
   "b39da67de53a": 1797359715.377354,
   "b3cf459ff7fc": 1797501103.094702,
   "b3eeb396dadc": 1797527182.653321,
+  "b4124a34e926": 1797609306.282002,
   "b4262fbddc4a": 1797437639.177751,
   "b4bb7e295d6c": 1797455201.545141,
   "b4e25f6a4b6c": 1797593223.137797,
@@ -2296,6 +2299,7 @@
   "fb176395eb74": 1797275062.201672,
   "fb2eab717223": 1797444806.44236,
   "fbcd26978c1c": 1797601015.771959,
+  "fc26dbbc2a08": 1797609306.282002,
   "fc3f3b4aebe4": 1797524129.424028,
   "fc6a938d4f3e": 1797505517.769285,
   "fc9724a573e9": 1797453851.384838,
@@ -6391,6 +6395,20 @@
     "synchronized",
     "wave",
     "what"
+   ]
+  },
+  "36107a7c0339": {
+   "t": 1797609306.282002,
+   "tk": null,
+   "w": [
+    "11",
+    "bio",
+    "braveheart",
+    "decline",
+    "drops",
+    "first",
+    "rally",
+    "solid"
    ]
   },
   "363abbdbdc7e": {
@@ -10526,6 +10544,23 @@
     "revenue",
     "sees",
     "upside"
+   ]
+  },
+  "6bebd50f12ec": {
+   "t": 1797609306.282002,
+   "tk": null,
+   "w": [
+    "9",
+    "alongside",
+    "arqit",
+    "climbs",
+    "fiscal",
+    "growth",
+    "nearly",
+    "outlook",
+    "quantum",
+    "results",
+    "year"
    ]
   },
   "6bf5a4ba3b19": {
@@ -15565,6 +15600,18 @@
     "privacy",
     "queried",
     "threat"
+   ]
+  },
+  "b4124a34e926": {
+   "t": 1797609306.282002,
+   "tk": null,
+   "w": [
+    "crash",
+    "cybercab",
+    "dollar",
+    "issue",
+    "tesla",
+    "trillion"
    ]
   },
   "b4262fbddc4a": {
@@ -20892,6 +20939,20 @@
     "msft",
     "safety",
     "states"
+   ]
+  },
+  "fc26dbbc2a08": {
+   "t": 1797609306.282002,
+   "tk": null,
+   "w": [
+    "23",
+    "52",
+    "low",
+    "partners",
+    "perella",
+    "plunges",
+    "week",
+    "weinberg"
    ]
   },
   "fc6a938d4f3e": {
