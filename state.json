@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1797577759.502859,
-   "title": "SWEDISH UNEMPLOYMENT RATE SA ACTUAL 8.6% (FORECAST 8.5%, PREVIOUS 8.2%) $MACRO|FJ",
-   "ts": 1797577257.0,
-   "url": "https://t.me/FinancialJuice/154584"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797577759.502859,
-   "title": "ECB's Moulin: Policy rate still at a \"very moderate\" level|FJ",
-   "ts": 1797577386.0,
-   "url": "https://t.me/FinancialJuice/154589"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797577759.502859,
-   "title": "Bank of France cuts 2026 GDP growth forecast to 0.2% from 0.4%, cuts 2027 view to 0.5% from 0.9%|FJ",
-   "ts": 1797577341.0,
-   "url": "https://t.me/FinancialJuice/154588"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797577759.502859,
@@ -979,6 +952,33 @@
    "title": "Rupiah and JCI Strengthen, Optimism for AI Stocks in the Middle of Global Interest Rate Increases",
    "ts": 1797592961.0,
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9hMFZBTXJfZTAxcTVkc2VVLXA4NF83Q0xCb3VBVDByWUhTX0tGYk5SUG5KZ2lZeC1yS2hzWEFLcURQZ2lNd01B?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "MLQ.ai",
+   "t": 1797596880.548274,
+   "title": "Fan maker Atomberg lists at 31% premium after 132x-subscribed IPO",
+   "ts": 1797593775.0,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNFgxNlY0elFwby1tUkdQaWJpOVFUNDFWcVBMMDVidTBUeTFFNTZRbVljenhSd0ZLS1ZOZjN5LXhDa3BRd2xOQXBGWHZqdDlmMGJvWGhfejNtcjRhaUYtUFEzWVg0RG5sRkw4QXJnZkt4cXdESXFQTGlSLWlnMGgxWFZkV1BsMmVmZUNTWHlR?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797596880.548274,
+   "title": "Micron Tumbles Despite Record Earnings and Strong AI Demand as Long-Term Fears Remain",
+   "ts": 1797595783.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMmZUM255ZHN0VUc5aGVabHFwTlduRXlVZnpqZlQxMEZKWVpVTEhSVFpITTgxa2dtbGl4WjRiX3kyZEU2THJ2Z1QtRUFTQkM3V2NQRVVHS1A3OUNpN2Ewd29lMUYxUjFfSUVacUVaTlgyVjRSRXd3OWFtdVBtazZzaDF4TkJ3UjdEX0VLdl9TaDlUYW1CN0F5V0pXWEkzRGQ4RXdybQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797596880.548274,
+   "title": "Nike’s Q2 Results Don’t Change The Thesis, Citi Says — China Reset, Shipping Delays, Tariffs Test The Turnaround",
+   "ts": 1797594481.0,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcFRoVHdLWTNvTlZtSGhfcTBMZFE5clVRcDB6eUE4MnJPZTdaUVZ6aHlDZFg0VEVuY2NvbDhNakF3aEhsaFh2SEhzQ3BuUFQ5MlVUWVNFUkM2c1RROEJLMGhyQ1hhZlZIc1hPSUo1UC15S0VlSVRPYmtKTl9GaWswQ2RLd3dEMEFjc01qeXBNTQ?oc=5"
   }
  ],
  "journal": [],
@@ -1036,7 +1036,6 @@
   "025e8b49326f": 1797506012.287947,
   "028ea7444070": 1797358784.112149,
   "029cc3f5482b": 1797488598.882132,
-  "02e5423f484e": 1797250972.787436,
   "02e88eaf23bf": 1797422985.008737,
   "0323618ba8e8": 1797513798.984179,
   "03fb3a45b2f1": 1797450258.431375,
@@ -1080,6 +1079,7 @@
   "0cb99785451f": 1797524129.424028,
   "0ce1e218e34b": 1797527182.653321,
   "0d0766d6b7d3": 1797441193.640012,
+  "0d3a1e459df8": 1797596880.548274,
   "0d42755a5bfa": 1797509687.696927,
   "0d48d432a2e8": 1797344995.444314,
   "0d84a8878812": 1797272466.321692,
@@ -1278,6 +1278,7 @@
   "334d5370e294": 1797487579.92637,
   "33730bfc14b9": 1797526604.23818,
   "338772560479": 1797369222.953473,
+  "33f4be42debb": 1797596880.548274,
   "3475c6bdb73c": 1797360959.83045,
   "34879ecd64fd": 1797577064.681809,
   "348c8f0d57b5": 1797531152.50783,
@@ -1309,6 +1310,7 @@
   "39704c1d6308": 1797358784.112149,
   "3981ae022e4e": 1797360959.83045,
   "39c32b61c76a": 1797408626.014591,
+  "39ce73b5e3ea": 1797596880.548274,
   "39cfe255a130": 1797452194.273849,
   "39fd6cdec045": 1797343225.546102,
   "3a674602afa6": 1797261394.742656,
@@ -1321,6 +1323,7 @@
   "3c896165b4e3": 1797537807.844494,
   "3ccb83988c06": 1797513798.984179,
   "3d7cd9882a13": 1797258936.832249,
+  "3dae828a4c45": 1797596880.548274,
   "3dd92d37b19c": 1797365698.756834,
   "3dfa6a65b8ce": 1797574898.029377,
   "3e334820aff4": 1797260424.058269,
@@ -1496,7 +1499,6 @@
   "5e0d699521bd": 1797263261.635928,
   "5e4c8884496b": 1797538418.141615,
   "5e627a518974": 1797252800.174967,
-  "5e6e36edc55f": 1797250972.787436,
   "5ec02da897a5": 1797582232.400487,
   "5f047684c383": 1797581675.913972,
   "5f0f71097259": 1797367062.982769,
@@ -1554,7 +1556,6 @@
   "682651f8eacf": 1797453851.384838,
   "682c2cba2cb3": 1797277669.279376,
   "6843d728df8e": 1797525456.524697,
-  "68635ca5dc93": 1797250972.787436,
   "68b21d857b19": 1797327275.802808,
   "68c1fc719259": 1797432673.775268,
   "69a85652dc3b": 1797454610.79348,
@@ -2322,7 +2323,6 @@
   "fec9d251b49b": 1797446151.101807,
   "fedc8a19b202": 1797516457.13188,
   "ff2b58042b47": 1797447785.14723,
-  "ff48090982aa": 1797250972.787436,
   "ff5c9c0dad92": 1797283184.295357
  },
  "news_sigs": {
@@ -2749,19 +2749,6 @@
     "real",
     "time",
     "trillion"
-   ]
-  },
-  "02e5423f484e": {
-   "t": 1797250972.787436,
-   "tk": null,
-   "w": [
-    "borrowers",
-    "credit",
-    "default",
-    "private",
-    "rate",
-    "small",
-    "spiking"
    ]
   },
   "02e88eaf23bf": {
@@ -3346,6 +3333,21 @@
     "market",
     "rally",
     "therapeutics"
+   ]
+  },
+  "0d3a1e459df8": {
+   "t": 1797596880.548274,
+   "tk": null,
+   "w": [
+    "132x",
+    "31",
+    "atomberg",
+    "fan",
+    "ipo",
+    "lists",
+    "maker",
+    "premium",
+    "subscribed"
    ]
   },
   "0d42755a5bfa": {
@@ -6661,6 +6663,25 @@
     "york"
    ]
   },
+  "39ce73b5e3ea": {
+   "t": 1797596880.548274,
+   "tk": null,
+   "w": [
+    "change",
+    "china",
+    "citi",
+    "delays",
+    "don",
+    "nike",
+    "reset",
+    "results",
+    "shipping",
+    "tariffs",
+    "test",
+    "thesis",
+    "turnaround"
+   ]
+  },
   "39cfe255a130": {
    "t": 1797452194.273849,
    "tk": null,
@@ -6852,6 +6873,23 @@
     "neither",
     "outages",
     "was"
+   ]
+  },
+  "3dae828a4c45": {
+   "t": 1797596880.548274,
+   "tk": null,
+   "w": [
+    "demand",
+    "despite",
+    "earnings",
+    "fears",
+    "long",
+    "micron",
+    "record",
+    "remain",
+    "strong",
+    "term",
+    "tumbles"
    ]
   },
   "3dd92d37b19c": {
@@ -9601,18 +9639,6 @@
     "valuation"
    ]
   },
-  "5e6e36edc55f": {
-   "t": 1797250972.787436,
-   "tk": null,
-   "w": [
-    "begins",
-    "diplomacy",
-    "g20",
-    "hit",
-    "meta",
-    "outages"
-   ]
-  },
   "5f047684c383": {
    "t": 1797581675.913972,
    "tk": null,
@@ -10403,24 +10429,6 @@
     "hikes",
     "rate",
     "why"
-   ]
-  },
-  "68635ca5dc93": {
-   "t": 1797250972.787436,
-   "tk": null,
-   "w": [
-    "adds",
-    "aerospace",
-    "amd",
-    "arkk",
-    "bats",
-    "cathie",
-    "meta",
-    "shopify",
-    "trims",
-    "update",
-    "weekly",
-    "wood"
    ]
   },
   "68b21d857b19": {
