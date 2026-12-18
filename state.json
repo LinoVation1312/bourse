@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "BFM",
-   "t": 1797603328.46257,
-   "title": "L'ancien chancelier allemand Gerhard Schröder forcé de quitter ses fonctions dans une entreprise russe après les nouvelles sanctions de l'UE",
-   "ts": 1797602973.0,
-   "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/l-ancien-chancelier-allemand-gerhard-schroder-force-de-quitter-ses-fonctions-dans-une-entreprise-russe-apres-les-nouvelles-sanctions-de-l-ue_AD-202612180529.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797603328.46257,
-   "title": "Nuclear Buildout to Slow as Projects Face Delays, BNEF Says",
-   "ts": 1797602400.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/nuclear-buildout-to-slow-as-projects-face-delays-bnef-says"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "BigGo Finance",
-   "t": 1797603837.847979,
-   "title": "Hong Kong Stocks: Southbound Funds Post HK$11.4 Billion Weekly Net Inflow; Tencent, China Construction Bank Draw Buying While BeiGene Sees HK$457 Million Net Selloff",
-   "ts": 1797600300.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92YkhGcVBrdHFVRXRhdVg2RTI1dUhEQUl2cFNIRmI5d0NIalJtZFE2MDhrTE5GQXZnN3k3bThpbklXUkJzWmJSLWVUel85cFl5NDllY0ZvUGJtMWpUX0V6Qk9zLXR3RFBsWHdsZkpfRjBnSWpGeFE?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 8,
    "src": "Yahoo Finance",
@@ -979,6 +952,33 @@
    "title": "Tilray Brands declines 3% as it agrees to acquire Carlsberg’s Canadian business (TLRY)",
    "ts": 1797620705.0,
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZUIxSnFtTGItc2dOMTVTTTVPZHAtX2hsbnBPSnp0aUJ6NVg3SWQ2WTM5cVMwakVOMzEta2NDc1p3eFp1Q2hiWnQ5UWpBOU9IM1N3aS1laWF2NE5nZmVmZ1pWQXR3ZkJGUDVTclZ6dE5FQTh2aUtZb29Ebk5rRDNwRW8yZGs0Yzhjb25GZkZadkJxYWRDd1g1c2ppb0xVTHpOV2N4VkVwOEl4LTdKYjNlam9mTzVJQQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797621615.985819,
+   "title": "Indaptus Therapeutics plunges 23%, giving up recent gains amid Blue Lake investment disclosure",
+   "ts": 1797621423.0,
+   "url": "https://seekingalpha.com/news/4684646-indaptus-therapeutics-plunges-23-giving-up-recent-gains-amid-blue-lake-investment-disclosure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797621615.985819,
+   "title": "York Space Systems adds 15% amid broader market rally (YSS)",
+   "ts": 1797621305.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSi0xeG0ySTJSR2l6U3FlN0N6UFZGUkExOGhuUS1IMWFuU0NocEJNU21rY0NjM0xVT1J3bjhXQ09wcGktX1JCUWxYd2llN1NxNHloUkJnTklrWXBjdDVodmdnRHZyUzUwTVlVRGVydGhPVlZkVmxXTHZhQzI2dm5iQU5PRHhYYWRCeUgxTURJMG5TbjR2?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797621615.985819,
+   "title": "TOP Financial Group sheds 14% despite broader market rally (TOP)",
+   "ts": 1797621090.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXhvcTJVUnlHQXhQOUZBZUlWRW1aVGw3WHg3VzFTWC00ZTZ3QmJ1QnJjNFBkeWpDN1h5bWFKRzFpUEJZVXUyZE9pWWZDdjgxemRpZU1ic1NTMGJtNjZJbEdqcHllcVlFOG9QTzRDRmpIVXBNdl9wQ2FucFdZMzlvdTJITFpxQ1QzQ2RFLXp6ZkVjNV9MSkl5MTZoaw?oc=5"
   }
  ],
  "journal": [],
@@ -1020,7 +1020,6 @@
   "00a089ebdc6d": 1797519035.543137,
   "00a53da347df": 1797372165.652484,
   "00d4dedc96ce": 1797344231.284145,
-  "00d4fdf247c1": 1797275751.299435,
   "00fec8164bc5": 1797525858.488975,
   "01096ede72b0": 1797617600.526983,
   "010a340ae69e": 1797576269.104032,
@@ -1057,6 +1056,7 @@
   "0881ca2f9389": 1797602779.94194,
   "08a5c276552d": 1797404903.112835,
   "08ea740b2736": 1797601798.614839,
+  "095bc7f66c80": 1797621615.985819,
   "0971dc31f43e": 1797430607.152815,
   "097fb3d3389c": 1797601798.614839,
   "09d793c9b649": 1797499915.10279,
@@ -1116,7 +1116,6 @@
   "12768218fad0": 1797365698.756834,
   "12af27c1f4eb": 1797573874.133626,
   "12f12fc98fbf": 1797335008.96626,
-  "13302515fe1b": 1797275751.299435,
   "134fa3a70865": 1797493090.614418,
   "140f68f480ba": 1797513167.836141,
   "1428c6598c95": 1797351821.710339,
@@ -1229,6 +1228,7 @@
   "2929397cde25": 1797532004.871163,
   "294d20d58855": 1797577759.502859,
   "2956efbee289": 1797360959.83045,
+  "296c87ac1cd1": 1797621615.985819,
   "29bea10f5214": 1797621186.393956,
   "2a0c42d167ef": 1797499510.667024,
   "2ae5d2a22eb0": 1797532461.212096,
@@ -1764,6 +1764,7 @@
   "954529f2ddd8": 1797542032.255156,
   "95541061a355": 1797531571.050701,
   "95b246ac2e16": 1797445294.958692,
+  "95d2bde8b31f": 1797621615.985819,
   "95e9b416e691": 1797541531.091564,
   "95fa63e023c7": 1797527182.653321,
   "961cafc89bf0": 1797412405.909535,
@@ -1785,7 +1786,6 @@
   "99b3cc9a27c6": 1797358784.112149,
   "99c6b0088df1": 1797585892.646491,
   "99cdbb51d0fc": 1797451759.866389,
-  "99d9aa1f9e19": 1797275751.299435,
   "99db3a423da5": 1797488598.882132,
   "99f61c52cb2c": 1797316008.460261,
   "9a301967a799": 1797591873.031557,
@@ -1866,6 +1866,7 @@
   "aab5ebed3ca5": 1797513798.984179,
   "aac9bfa6f91b": 1797359715.377354,
   "ab01c0298c6d": 1797452194.273849,
+  "ab15fc1f085d": 1797621615.985819,
   "ab17df2d1ccf": 1797359715.377354,
   "ab3972b5f362": 1797518635.640593,
   "ab65d47f84bf": 1797493090.614418,
@@ -1971,6 +1972,7 @@
   "bf8d9952cc49": 1797431524.807011,
   "bfa7626738ac": 1797353950.365093,
   "bfc7dd2d500a": 1797278071.886498,
+  "bfe1bd634e76": 1797621615.985819,
   "c02beff8a64c": 1797521825.881648,
   "c06bbccf7fe3": 1797492324.020726,
   "c06c4e513c9d": 1797430607.152815,
@@ -2442,34 +2444,6 @@
     "odds",
     "pause",
     "rate"
-   ]
-  },
-  "00d4fdf247c1": {
-   "t": 1797275751.299435,
-   "tk": null,
-   "w": [
-    "15",
-    "1929",
-    "30",
-    "74",
-    "all",
-    "comes",
-    "crashes",
-    "doesn",
-    "due",
-    "fall",
-    "have",
-    "her",
-    "ira",
-    "one",
-    "recovered",
-    "required",
-    "sell",
-    "she",
-    "since",
-    "wait",
-    "when",
-    "withdrawal"
    ]
   },
   "00fec8164bc5": {
@@ -3847,24 +3821,6 @@
     "raises",
     "rates",
     "since"
-   ]
-  },
-  "13302515fe1b": {
-   "t": 1797275751.299435,
-   "tk": null,
-   "w": [
-    "11",
-    "30",
-    "billion",
-    "calls",
-    "ceo",
-    "conservative",
-    "ibm",
-    "likely",
-    "month",
-    "number",
-    "projection",
-    "quantum"
    ]
   },
   "134fa3a70865": {
@@ -5459,6 +5415,23 @@
     "rating",
     "shifts",
     "tumbles"
+   ]
+  },
+  "296c87ac1cd1": {
+   "t": 1797621615.985819,
+   "tk": null,
+   "w": [
+    "23",
+    "blue",
+    "disclosure",
+    "gains",
+    "giving",
+    "indaptus",
+    "investment",
+    "lake",
+    "plunges",
+    "recent",
+    "therapeutics"
    ]
   },
   "2a0c42d167ef": {
@@ -13272,6 +13245,21 @@
     "puces"
    ]
   },
+  "95d2bde8b31f": {
+   "t": 1797621615.985819,
+   "tk": null,
+   "w": [
+    "15",
+    "adds",
+    "broader",
+    "market",
+    "rally",
+    "space",
+    "systems",
+    "york",
+    "yss"
+   ]
+  },
   "95e9b416e691": {
    "t": 1797541531.091564,
    "tk": null,
@@ -13586,22 +13574,6 @@
     "networks",
     "rally",
     "tech"
-   ]
-  },
-  "99d9aa1f9e19": {
-   "t": 1797275751.299435,
-   "tk": null,
-   "w": [
-    "5",
-    "8",
-    "company",
-    "datadog",
-    "news",
-    "rebound",
-    "snowflake",
-    "soars",
-    "software",
-    "without"
    ]
   },
   "99db3a423da5": {
@@ -14724,6 +14696,21 @@
     "year",
     "you",
     "your"
+   ]
+  },
+  "ab15fc1f085d": {
+   "t": 1797621615.985819,
+   "tk": null,
+   "w": [
+    "14",
+    "broader",
+    "despite",
+    "financial",
+    "group",
+    "market",
+    "rally",
+    "sheds",
+    "top"
    ]
   },
   "ab17df2d1ccf": {
