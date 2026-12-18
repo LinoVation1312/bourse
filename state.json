@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Investor's Business Daily",
-   "t": 1797600139.988715,
-   "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
-   "ts": 1797599040.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTl1ZTMtcFY4ak90aER5aXpoaWJnMVp3dnVqUV9KOFAzdnotMDZXeEx3R19DcjhtakRSazNETWdSaldiQzVNX1dyWXI5ejA2bjFEckE3OXJSV0lFb1JDWlJhcGdWdkxIcG51Tm5CRTFyNmFNUmdfbzFhdnlMUEszZ0FoSUZiazJ3dDYyT1FoWXZMdjQ2UHIyWEg4aUZKNmUwYlhWNW1ZLU5yejFJbE9UZUtLOXpNQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797600139.988715,
-   "title": "US Senator McCormick: Hearing shows China chip export controls failed|FJ",
-   "ts": 1797599931.0,
-   "url": "https://t.me/FinancialJuice/154634"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797600139.988715,
-   "title": "White House NEC Director Hassett: Trailing 6-month top-line CPI was only 1.9%|FJ",
-   "ts": 1797599896.0,
-   "url": "https://t.me/FinancialJuice/154633"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797600139.988715,
@@ -979,6 +952,33 @@
    "title": "Fed’s Williams says the AI boom will likely push interest rates higher",
    "ts": 1797611191.0,
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTRLZGNVcW1mT3VSSVZhSC0ybUJIU0tBR2hPX2JmMHZNVGNxTkpxMFAtRVN6NGcyd0ZfeGhlRGE0d09MQzk4cXlObkl0TWhrOFBJRVliaDRZNXVVbm82XzFmZ2h1b3g4cTVPRzFJaGM1YUtDblQ4bUhZTE5tQlQzX05zeFVjcjBFclNvMzVVZDBmbmhpcnQ1UXg4ZFZ0VGJ4MGxYYUY2SmV3YW1yaEs3Tmd3VXB3Wmx4NDBfMXdrZHJUUkVZ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 10,
+   "src": "Forex.com",
+   "t": 1797615149.088533,
+   "title": "Gold Forecast: Gold Loses $3500 as Tariff Fears and Inflation Revive Rate Concerns",
+   "ts": 1797612168.0,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVFdBVkloTkx2NDlieklpZzZJSGs2c0lWZHo1Unl1cDZGUE1SRTlkMEh3RmJ4T2lFX3Via29nOFFZUUpTNW03YjJlaTN5Q1NnVkg4SUlMUklhVnFyaUo3QWM0dWlVTmpTdjhrSlhwYmZUOEdBNm1pSFQtdENqd21iSlE5andPdGpGR2RYMW1xQXlOM0xHTVlMeC1uR0NVWHloQktfMVZuUWlMbGljR1pycVZyNnJFUHE1V0ZGOVgwQ01RQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797615149.088533,
+   "title": "Progress Software Stock Crashes 18% After Hours on a Revenue Miss",
+   "ts": 1797614010.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVDZpQzJ1OVN4dV9mR1JoaC1rVnNmeldpUmV6dVhwdlV5TXk4ajBQWEFWWGg1ZW5LZjBqWW95Q1lXUlkzNlJ6S1UtR2Rta3JJYWE3djBmS1BnUjRtMC16eE8xMWZIX2RFaWYyWnBLS0NRMVZaNDhzdDk0VDh3dVFVdlpZelVhRXZ1dFVybWFZZ0w1eHdSUnZLV2NaMlJDbzBN?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797615149.088533,
+   "title": "Quebec Asks Banks to Review Processes After Alphabet, Amazon Bond Deals",
+   "ts": 1797614109.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/quebec-asks-banks-to-review-processes-after-alphabet-amazon-bond-deals"
   }
  ],
  "journal": [],
@@ -1080,6 +1080,7 @@
   "0c4818ba64f5": 1797509687.696927,
   "0c5406b5b9ea": 1797371708.297382,
   "0cb99785451f": 1797524129.424028,
+  "0cbe795372d2": 1797615149.088533,
   "0ce1e218e34b": 1797527182.653321,
   "0d0766d6b7d3": 1797441193.640012,
   "0d3a1e459df8": 1797596880.548274,
@@ -1310,6 +1311,7 @@
   "39704c1d6308": 1797358784.112149,
   "3981ae022e4e": 1797360959.83045,
   "39c32b61c76a": 1797408626.014591,
+  "39cd00c54c6d": 1797615149.088533,
   "39cdccb22012": 1797608528.815026,
   "39ce73b5e3ea": 1797596880.548274,
   "39cfe255a130": 1797452194.273849,
@@ -2079,6 +2081,7 @@
   "d62a52bdbb9b": 1797515069.61369,
   "d63e68a9efd0": 1797605777.714736,
   "d65cce572925": 1797437639.177751,
+  "d65fd2b6c4ef": 1797615149.088533,
   "d66fce69344e": 1797537807.844494,
   "d6bccc2f8efe": 1797341288.098589,
   "d6c2002fddff": 1797422985.008737,
@@ -3331,6 +3334,19 @@
     "plan",
     "power",
     "regulator"
+   ]
+  },
+  "0cbe795372d2": {
+   "t": 1797615149.088533,
+   "tk": null,
+   "w": [
+    "18",
+    "crashes",
+    "hours",
+    "miss",
+    "progress",
+    "revenue",
+    "software"
    ]
   },
   "0ce1e218e34b": {
@@ -6647,6 +6663,21 @@
     "probes",
     "scrutiny",
     "york"
+   ]
+  },
+  "39cd00c54c6d": {
+   "t": 1797615149.088533,
+   "tk": null,
+   "w": [
+    "alphabet",
+    "amazon",
+    "asks",
+    "banks",
+    "bond",
+    "deals",
+    "processes",
+    "quebec",
+    "review"
    ]
   },
   "39cdccb22012": {
@@ -17806,6 +17837,22 @@
     "results",
     "study",
     "vitiligo"
+   ]
+  },
+  "d65fd2b6c4ef": {
+   "t": 1797615149.088533,
+   "tk": null,
+   "w": [
+    "3500",
+    "concerns",
+    "fears",
+    "forecast",
+    "gold",
+    "inflation",
+    "loses",
+    "rate",
+    "revive",
+    "tariff"
    ]
   },
   "d66fce69344e": {
