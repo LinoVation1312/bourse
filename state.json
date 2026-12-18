@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Nasdaq",
-   "t": 1797586713.886788,
-   "title": "Not Nvidia. Not Alphabet. This Is the AI Stock I'd Buy With $5,000 Before 2027.",
-   "ts": 1797585960.0,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV0J1cVBaMmh5VGVSRE9fMTh3cTZfYWNpZ2xtVkV0bW1XMEpfMmVFXzgxLURIaUIwZElhZlgyeDlIa21QV1JWMnY1ZllVQnhqWmZmYjVRTmlXcWFSUDJzQllhTW9TN2hDTGdGUXlxTWFQdlRaM0ZYNm5mTUc5UFh4N0sxTnhwWk5F?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "BBC",
    "t": 1797586713.886788,
    "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
@@ -979,6 +970,15 @@
    "title": "Rising Crude Oil Prices and Geopolitical Uncertainty Fuel Rally in Chevron Corp. (CVX)",
    "ts": 1797602762.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEI5dTgxSUtvbFJRMXNNaDZPZXhab2ZCcHFwdFZwZ2gzMkZJeHdUT20tZkpzNlUtSFV2VFdxT3laT3duVkNwaWhsN0M4amc1OF9SMU5aelpMZW85RFptbzBTNTUyTU5YTWpHWGwwME9QTnQ5d2dhemJ0QjBGdkZUR3VzcFlQazVvYS0ybi1ZZEFPYzZsWE01Zg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1797605401.425916,
+   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "ts": 1797605296.0,
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
   }
  ],
  "journal": [],
@@ -1732,7 +1732,6 @@
   "8ead8fd37305": 1797413353.51002,
   "8eb27d0c4dba": 1797580726.945944,
   "8eb731c9b0fe": 1797357221.541666,
-  "8efac45600de": 1797259527.598116,
   "8f2293f96380": 1797516457.13188,
   "8f481792199c": 1797416614.950006,
   "8f48589958a2": 1797355397.791778,
@@ -2030,6 +2029,7 @@
   "cb9d92b8aad7": 1797595218.832253,
   "cbc7c79005e0": 1797496167.20799,
   "cbf7e99ccad4": 1797520003.558196,
+  "cc371a329bf3": 1797605401.425916,
   "cc57974bdbbf": 1797524129.424028,
   "ccbf9ae911ac": 1797526604.23818,
   "cd7ad43f7649": 1797520514.479544,
@@ -2138,7 +2138,6 @@
   "e0b9af1778cd": 1797437639.177751,
   "e0d129b2c2b0": 1797578289.191432,
   "e14c6c3e1c83": 1797360959.83045,
-  "e21a725a200e": 1797259527.598116,
   "e2293d9ce1de": 1797261394.742656,
   "e24a5365ca06": 1797516956.773808,
   "e2b0e429f678": 1797517834.194193,
@@ -12930,34 +12929,6 @@
     "openai"
    ]
   },
-  "8efac45600de": {
-   "t": 1797259527.598116,
-   "tk": "NVDA",
-   "w": [
-    "000",
-    "150",
-    "26",
-    "65",
-    "cramer",
-    "cuts",
-    "estimate",
-    "has",
-    "here",
-    "jim",
-    "keeps",
-    "means",
-    "month",
-    "multiple",
-    "nvda",
-    "nvidia",
-    "old",
-    "shrinking",
-    "tumbled",
-    "what",
-    "why",
-    "year"
-   ]
-  },
   "8f2293f96380": {
    "t": 1797516457.13188,
    "tk": null,
@@ -17122,6 +17093,24 @@
     "which"
    ]
   },
+  "cc371a329bf3": {
+   "t": 1797605401.425916,
+   "tk": null,
+   "w": [
+    "driven",
+    "fed",
+    "higher",
+    "inflation",
+    "interest",
+    "likely",
+    "president",
+    "rates",
+    "require",
+    "will",
+    "williams",
+    "york"
+   ]
+  },
   "cc57974bdbbf": {
    "t": 1797524129.424028,
    "tk": null,
@@ -18698,21 +18687,6 @@
     "other",
     "tariffs",
     "williams"
-   ]
-  },
-  "e21a725a200e": {
-   "t": 1797259527.598116,
-   "tk": "NVDA",
-   "w": [
-    "call",
-    "despite",
-    "doubling",
-    "gets",
-    "huang",
-    "jensen",
-    "nvidia",
-    "open",
-    "probes"
    ]
   },
   "e2293d9ce1de": {
