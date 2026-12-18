@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1797590225.02996,
-   "title": "ECB's Kazaks: Weaker euro adds to medium-term inflation story.|FJ",
-   "ts": 1797589846.0,
-   "url": "https://t.me/FinancialJuice/154614"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "CoinCodex",
-   "t": 1797590225.02996,
-   "title": "Stock Market Update: Asian Stocks Rally as Bank of Japan Raises Rates to 1.5%",
-   "ts": 1797589440.0,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbGdmUE9FUzFmcDdnanJVdGs1NU9RdHpBRGlhS2d5OUFvNWNXTTFiNzB6dU9EclB3TFNRRDMxNUxlQ3RjQWFjTnBnQkFiZjdrN1BVSGNITUpkU2tuUlZLdUhJYkxRZVZwVmtqbkVlUnhDX0Fnanc4NXFIeDdsdXFvWjZDMENlQ0NOUjdxdHBfbE1aS0RKSHZnMXlNSWpKcEJMdENJck01ZXI4d3BlcHlIaw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797590225.02996,
@@ -979,6 +961,24 @@
    "title": "4 Elite Dividend Stocks That Pay You Every Quarter Through Recessions and Rate Shocks",
    "ts": 1797605872.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWJEOW11Y015dW5QMVZyM2N4NlQzVXMwWC13eTRtVHNHMUZMeXVNOGlVMDMxU3hvVXpTSmlWaFpaMXNfMW5zWGxNYW5ZcFA3cEpZVC02a1dDWVl4dU94LXVRYVpCcVh2WEJ1R0gxZmQ2VDRUWUNGY19zc0lERGQ4NnVLdHRiUkVIY19rT0w1WTdDUTluRHRv?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797607679.741344,
+   "title": "Methode Electronics climbs 12%, continuing post-investor day rally (MEI)",
+   "ts": 1797607462.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUi1rVVBXYWNMMC1JdEJmTkpzUjAwUXM4bGdDcHJjX1BIZHl2MWJra2FlSllVZmFKbm9EX1JmbnhSQmxwZHJVN1prVkhtUmJ6NGlNc2hIVmhRWlJTMXcyWlVZTU5oS1NsbmxtM2lNWkhzTFRhaldiWDRTTWRqVDc5MmZSTlQyeUVBSjQ5UXBuNTVOMFhYRy1ETVEtaEZxWjBlSTE5dQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1797607679.741344,
+   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+   "ts": 1797600803.0,
+   "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
   }
  ],
  "journal": [],
@@ -1037,6 +1037,7 @@
   "028ea7444070": 1797358784.112149,
   "029cc3f5482b": 1797488598.882132,
   "02e88eaf23bf": 1797422985.008737,
+  "02fd4295ab41": 1797607679.741344,
   "0323618ba8e8": 1797513798.984179,
   "03fb3a45b2f1": 1797450258.431375,
   "0440a59dd6b9": 1797408626.014591,
@@ -1413,6 +1414,7 @@
   "4bffc27d98d5": 1797533224.620242,
   "4c00c94d9fcb": 1797533630.436645,
   "4c32006004e0": 1797362115.777812,
+  "4c7487d752fe": 1797607679.741344,
   "4cf5af79cfe7": 1797591873.031557,
   "4d0b6a40574a": 1797521431.722812,
   "4d3b8665abb5": 1797437114.130183,
@@ -2024,6 +2026,7 @@
   "c98be5706def": 1797524129.424028,
   "c9a41f480791": 1797491255.28852,
   "c9d3100f648b": 1797591873.031557,
+  "c9dff01bec9e": 1797607679.741344,
   "ca02e831cf93": 1797425473.244474,
   "ca44c53a36f3": 1797346541.752583,
   "ca79145b05a5": 1797527182.653321,
@@ -2718,6 +2721,28 @@
     "perps",
     "through",
     "traders"
+   ]
+  },
+  "02fd4295ab41": {
+   "t": 1797607679.741344,
+   "tk": null,
+   "w": [
+    "100",
+    "auto",
+    "beer",
+    "belt",
+    "bet",
+    "billion",
+    "chip",
+    "chocolate",
+    "comes",
+    "corner",
+    "fueled",
+    "micron",
+    "now",
+    "once",
+    "parts",
+    "rust"
    ]
   },
   "0323618ba8e8": {
@@ -8179,6 +8204,22 @@
     "vontobel",
     "warrant",
     "xv68v"
+   ]
+  },
+  "4c7487d752fe": {
+   "t": 1797607679.741344,
+   "tk": null,
+   "w": [
+    "12",
+    "climbs",
+    "continuing",
+    "day",
+    "electronics",
+    "investor",
+    "mei",
+    "methode",
+    "post",
+    "rally"
    ]
   },
   "4cf5af79cfe7": {
