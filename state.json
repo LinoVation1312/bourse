@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "financialjuice (Telegram)",
-   "t": 1797600505.022053,
-   "title": "Nvidia asks neoclouds to report export control violations - CNBC $NVDA|FJ",
-   "ts": 1797600335.0,
-   "url": "https://t.me/FinancialJuice/154638"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "financialjuice (Telegram)",
    "t": 1797600505.022053,
@@ -979,6 +970,15 @@
    "title": "Indaptus Therapeutics (INDP) Stock Plunges 21.5% Today as Market Rallies",
    "ts": 1797615320.0,
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWxlSnJ4V0FHNWlNeU5feFgxaW9HVVZnSUxBUHRVYnZENTNiazBSYWhtNGdlM1NlaGpVU0RLbmJNdTZlWFJRb1o2X1p3YTAzWjk4Mmd3U0M0cDdrQi16RVdnZl90LUJzQXdSRm5Wa2lXN1p1YlRQQ3BxVW12U0MyZzU2bG9VWmtLcm9qT0U1bUdpNm81SFhwUnNLcXprYVpkQWd6cDBxdEJMWTQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797615951.395909,
+   "title": "‘The Fed is fighting a boom it mistakes for inflation,’ says Wellington-Altus’s James E. Thorne",
+   "ts": 1797615669.0,
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLXo5WFVzbThkcFNua3d0S1RHRHB6Q1ZYbzdLdTJhRFE4NjM0dDdsay1IMjdzY0ZWanZvZjQzMzhMMnA3WUN1M2hJbW9GcW5Ld0NhNGFGSGVVUE1KTC1xN2tUWEh3alViY0loaENUeFBZdDdwU2hKVGswQXgyZnViZlpMZlB6TkpOMTBMUHZ5Q090dHlXWWhlaDNpSC1veVZiYXlTZmNPUW5weW9yUkhraHVnSnJUa2FvUXp1a1pkMjhma0o2Mk5kTw?oc=5"
   }
  ],
  "journal": [],
@@ -1362,6 +1362,7 @@
   "42abd388dee6": 1797370383.133935,
   "433fa9466ea9": 1797526604.23818,
   "4346ff5bf480": 1797578289.191432,
+  "43530d261e01": 1797615951.395909,
   "43587eee201d": 1797339531.195931,
   "4358a6f8a1ec": 1797359715.377354,
   "4393cfd89a9c": 1797507313.083727,
@@ -1449,7 +1450,6 @@
   "51ef52595b79": 1797497774.685346,
   "5211d4ea0f0f": 1797440223.162726,
   "5298294cd563": 1797600139.988715,
-  "52c8ff3105cb": 1797270110.145981,
   "52e2ec2b6b72": 1797540987.207893,
   "531117faf37f": 1797606290.353572,
   "53216a98b475": 1797446549.340145,
@@ -2300,7 +2300,6 @@
   "fc9724a573e9": 1797453851.384838,
   "fc9b31ac6c03": 1797521431.722812,
   "fc9e09778a9f": 1797590225.02996,
-  "fd317874bb4c": 1797270110.145981,
   "fd5dbf7c9857": 1797610429.18818,
   "fd8e6d4c09ad": 1797606290.353572,
   "fdba6015688c": 1797541531.091564,
@@ -7415,6 +7414,21 @@
     "rates"
    ]
   },
+  "43530d261e01": {
+   "t": 1797615951.395909,
+   "tk": null,
+   "w": [
+    "altus",
+    "boom",
+    "fed",
+    "fighting",
+    "inflation",
+    "james",
+    "mistakes",
+    "thorne",
+    "wellington"
+   ]
+  },
   "43587eee201d": {
    "t": 1797339531.195931,
    "tk": null,
@@ -8766,19 +8780,6 @@
     "nec",
     "news",
     "white"
-   ]
-  },
-  "52c8ff3105cb": {
-   "t": 1797270110.145981,
-   "tk": null,
-   "w": [
-    "2027",
-    "500",
-    "crash",
-    "fed",
-    "outlook",
-    "setting",
-    "spx"
    ]
   },
   "52e2ec2b6b72": {
@@ -21001,29 +21002,6 @@
     "rally",
     "rates",
     "update"
-   ]
-  },
-  "fd317874bb4c": {
-   "t": 1797270110.145981,
-   "tk": null,
-   "w": [
-    "365",
-    "affecting",
-    "azure",
-    "been",
-    "confirmed",
-    "dns",
-    "due",
-    "europe",
-    "has",
-    "issue",
-    "microsoft",
-    "msft",
-    "multiple",
-    "networking",
-    "resolved",
-    "services",
-    "west"
    ]
   },
   "fd5dbf7c9857": {
