@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "pos",
-   "score": 7,
-   "src": "Fortune India",
-   "t": 1797573874.133626,
-   "title": "Atomberg Technologies IPO: Shares surge 49% on debut, market cap crosses ₹10,000 cr",
-   "ts": 1797572485.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM1dYSFB4QnZZc0pnN21PemlUVWtHSm5lcU9ieC1vaVQxZkZocTlkSEFpbGhmOUFWZktRaXJzMG0xRXBVRnFJQlRpaElSOUdXVFQ0VlBmZnR2VEVxdFVzQkQySWEycV95bWNrX1pYeFE0Z1VteW9NM25CWGtaZU16dFhGTVlxREVxQkdnUm9kaXJTREJkSGZXdFNsaEhzSHhuMFZfRFRmQjlCUTFQdTlFaXZLVlFEbGdneXd0MWxiTTNLeTRM0gHSAUFVX3lxTE9mSVZiOEx4V3NHX09IclV5b2pSeVA1VlFqWGlJN1RaRFhHWFFTUU1TcGpzVFlJOV8xOU9jd2NrTzlSVWtYMXpfV0NOeFNiRmRLUTlNYUZPQnRDQTJlZzlLdDhjNS1WU2Jxc19ET3NKRVZoVGpENmhKTXQ2dUwtMHh3ZjM5dXZ0YUg2cjNpNXplZ3VUTFhSY3J3aWIxeTJXdnd4MEE0STJvX0tPWnplc29tbUdlRUVZWUowTV9mS1JKREVVTGRvRXBzLVV3UmFZQk1lUQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1797573874.133626,
-   "title": "BoJ: underlying CPI inflation likely to stay near 2% as central bank tweaks monetary easing|FJ",
-   "ts": 1797563128.0,
-   "url": "https://t.me/FinancialJuice/154556"
-  },
-  {
-   "kind": "pos",
    "score": 6,
    "src": "CNBC",
    "t": 1797573874.133626,
@@ -979,6 +961,24 @@
    "title": "Micron Is Up 281% in a Year. Wells Fargo Says That’s Enough",
    "ts": 1797588661.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYk9JellJemdMTFdYR19kODd5UDRtRUJTOUNMS3lRdkJ5WTY4Z3BVY3JBZFU4S1BvN2hoTXBPTjZpb0tJSzZSWVZDVFV6UVNuX2VnVTlCUUoyMzBtUGF3U2ZyNlN6SDg4WVlQOGtKMVcxU2dJdFZSZzVQd2s3RDZ6VGpPRkpJWkJoNWdsM3M3TGthRHk5TmNz?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Gotrade",
+   "t": 1797591371.654285,
+   "title": "Stock Market Rally as Nvidia Jumps 12%, Lifting Nasdaq 4.1%",
+   "ts": 1797588000.0,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObGc0dXZaWThqM09lX2pxVWJxVTVRQlRtMk9IUk1NRnZZWXRrMWVfMUNGdFVMdk1WYUV2WGRWei1vU3J0UG81MXY1M1I1WVVwRjZXWWxaVzA3ZFcxRERUYmJITmQxYVhIbEprbDZ4OVZaM1dEZzBvbEhoUnVkYllVRVZOMVAyRkE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Opening Bell Daily",
+   "t": 1797591371.654285,
+   "title": "Micron just quadrupled revenue the same quarter the stock dropped 20%",
+   "ts": 1797591282.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeTBBUWRMdEFDeUI3WUxkczdDd3FnMkRaTnZKVEpNU0tteFBrMGkzTVROMWxQZUZmNUFXY0xaTWJPektzcTIybFpLcDdPX3JSX1RWeS1XMkVOTFh1X2hGenFycHRIbk9hT0FTWlQ3eUc2YUxLMWlGcWtaU01nRDNtTENRQ3dwMlNuYUsxcUdqMzJHMUhDbDRV?oc=5"
   }
  ],
  "journal": [],
@@ -1494,6 +1494,7 @@
   "5f0f71097259": 1797367062.982769,
   "5f4af8491eab": 1797269601.495244,
   "5f5911935128": 1797533224.620242,
+  "5f76aa490353": 1797591371.654285,
   "5f8e0677d9a9": 1797258160.889316,
   "5fd333757f71": 1797256576.282411,
   "5fd9411da51a": 1797524638.577984,
@@ -1671,6 +1672,7 @@
   "83329371c0f7": 1797278502.060062,
   "833b22e1bcd9": 1797352542.444362,
   "838dd6cc94d0": 1797520514.479544,
+  "842d333340c0": 1797591371.654285,
   "844013c9ea7c": 1797435786.80402,
   "84b4aa5d8b93": 1797517457.478227,
   "84c031f5c16b": 1797491255.28852,
@@ -9513,6 +9515,20 @@
     "shift"
    ]
   },
+  "5f76aa490353": {
+   "t": 1797591371.654285,
+   "tk": null,
+   "w": [
+    "20",
+    "dropped",
+    "just",
+    "micron",
+    "quadrupled",
+    "quarter",
+    "revenue",
+    "same"
+   ]
+  },
   "5f8e0677d9a9": {
    "t": 1797258160.889316,
    "tk": null,
@@ -12150,6 +12166,21 @@
     "nvidia",
     "rally",
     "semiconductor"
+   ]
+  },
+  "842d333340c0": {
+   "t": 1797591371.654285,
+   "tk": null,
+   "w": [
+    "1",
+    "12",
+    "4",
+    "jumps",
+    "lifting",
+    "market",
+    "nasdaq",
+    "nvidia",
+    "rally"
    ]
   },
   "84b4aa5d8b93": {
