@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797598216.977019,
-   "title": "Okta vs. Fortinet: One AI Gatekeeper Surged 142% While the Other Faces a Valuation Ceiling",
-   "ts": 1797596859.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNnBnNllLQTh4Rmc2NXVQRXNSS0tuLUdMWm9EeklMdHFTQXpFSEZQUnFibWI3RmEwNWNLVlVxd1o3V05za2dGY3pST1MtemdyVFBfUEdHMmRlMkhjUXdUVWNnLTZCb25vQmpZcnFmNGZ1cVp2UE10NWdQNkV3OGljV1hfeGI3QjZCS1puWnBVLVFjQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "The Economic Times",
-   "t": 1797599216.489253,
-   "title": "Micron's sales jumped 366% and beat forecasts, yet the stock fell about 6%. What 'Sell the News' means for",
-   "ts": 1797598537.0,
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNQTRrRmlnd2NvVEFJZ3ExNlRLYWN2dG0wQ0t1UktncWljbDNmMWJsTjJuTWJJSDZkZ3YtU2RTU0EzUW9iTy04V3Q5eVcxYWxTRk5HSDgtUEV5VjB0ZFZKZFoweVZNWjRUd2VMMVRGZFljQWVNeFFrRUoxWV9kUUc3alBEMW9MWWZJYXpjM3o1NGNDY1diZ1NqOENaSWZmZDlSWmx1QmtBTWJzY3ktZnRjN2tNMzJBTUZ2S19LUUduTEF4dUViU195LTA4QWhJaHJPNjRfV0xfcXhCakp1Q2N5VkpXNUpyZmJxWElKTmo3SGx6bU5tRVRVR0kwMmpWQ0NyRkJhZDBLVGRRZ0VmM1E4V3JSTzJaZm_SAZwCQVVfeXFMUFdnQUNZeFJpNE5xNkFZajdyRlZpX3VNT3cwWXZ5ZUFjMmF6YnF2OUZFLWpzSlRybU5TbVpNQi10U0QxbVpfeUp2MzBzMnNtMTh5b2FsSTJWZHBOak1VZUpjb3JTXzFkVkQ1ekRzQzNScXI1REc4RXJOOHgzZkZkSVZnN2pZU0pCU3l6Wk1FOWUwb1ZHaWU0bXUzVzJncEtjbWFMVDZoS2EyOG1XdkZPSGV2eTVfc3JVZzdFVjVkY2IxVFZNYzNQLWpRRC0tUUJ6VVZXNVpTczM0bGhtTzdjYU1mT0FHckw0S09rQ1hhNlVNdGdlWVVBWlY3TEJDbF9Wamt2eHhEeFl2MjUydHBGam81aTVuMGVjNmt4Yjg?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Investor's Business Daily",
@@ -979,6 +961,24 @@
    "title": "Why Micron Stock’s Post-Earnings Tumble Is a Good Sign for AI",
    "ts": 1797614160.0,
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlRTbTBPaUZramZKZjRJS2ZBVlFWS3A4QVU0OWdkWEZndU5vT0o4N25RcWdDblR4bk1KTTZUWDNWOFNlUFVpNm5CbnhaZEtPZWFCS2kxalpwWFdmSTVLWHJUX2d2bGVUT1ctRUZWdW8tSnR0MHE2MUNPWGZXWFJ5S21xQUxjU28?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "The Motley Fool Canada",
+   "t": 1797614746.086162,
+   "title": "TSX Today: BlackBerry Stock Soars 13% as Canadian Stocks Shake Off Gold Sell-off",
+   "ts": 1797611400.0,
+   "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOemxOWTlHd3l6cklyZkVaRzcyT3F1cGR4NU9RaUU0NEp3MmFkSDVGbkFwTWtrSldybWp2d3FVd1ZIdDVYRGxCWW94a1BpRlp1WnB2eW9yVXJYLWJzVjNXamtJR0hxYjE0T1NoSGhCek1kQTloSkNtZk5SY1lSd0cyazVWRjYwd1VTOHV1a0RnNmlpSTVXc3hVV05VUFE2bF8xdV9wOG0zS3RGYlM0XzFJUllpT01Yd2pKSEE4V3pkSEE5ZkFSYlVpSVVObXc0bm5NcjJuQWFnNDdWdkZMZ0ROSmF6MG1famoxbGpsZzJmNFB4TlM0N3J6ZVlSSFhQRTNWc3Q4bUxzdnhxX3JCMkpGdHdQY2plRkZRMWx6dGZqOS1fUEZaOTF1UDAxaUt4djNhNVBUTTQ5RTFHaTRVVFBIUnVMTFFHZUYtWWRDRzkzVF9paG51VFQ5RVdTWGRiR3N2bVQ3MmI2aTV2UlIzQng1YnFzY29EMUhBSWc1OUdLWGNrZ0Y2bVhlb3Q1S3ZOTXNoY0NtQ240eWRCNDE5LVZn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "StreetInsider",
+   "t": 1797614746.086162,
+   "title": "Fed’s Williams says the AI boom will likely push interest rates higher",
+   "ts": 1797611191.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTRLZGNVcW1mT3VSSVZhSC0ybUJIU0tBR2hPX2JmMHZNVGNxTkpxMFAtRVN6NGcyd0ZfeGhlRGE0d09MQzk4cXlObkl0TWhrOFBJRVliaDRZNXVVbm82XzFmZ2h1b3g4cTVPRzFJaGM1YUtDblQ4bUhZTE5tQlQzX05zeFVjcjBFclNvMzVVZDBmbmhpcnQ1UXg4ZFZ0VGJ4MGxYYUY2SmV3YW1yaEs3Tmd3VXB3Wmx4NDBfMXdrZHJUUkVZ?oc=5"
   }
  ],
  "journal": [],
@@ -1041,6 +1041,7 @@
   "0323618ba8e8": 1797513798.984179,
   "03fb3a45b2f1": 1797450258.431375,
   "0440a59dd6b9": 1797408626.014591,
+  "04883a27742d": 1797614746.086162,
   "057df4756185": 1797517834.194193,
   "0631607f0d81": 1797539832.039968,
   "0647cf9b53da": 1797285521.458759,
@@ -1148,6 +1149,7 @@
   "196b43fec796": 1797522955.590287,
   "1970c875e2de": 1797502222.965433,
   "197ede26a8bb": 1797521825.881648,
+  "1a006041edc0": 1797614746.086162,
   "1a043927a52f": 1797347956.777154,
   "1a234f283891": 1797435786.80402,
   "1a236c47a7a5": 1797346541.752583,
@@ -1783,6 +1785,7 @@
   "99db3a423da5": 1797488598.882132,
   "99f61c52cb2c": 1797316008.460261,
   "9a301967a799": 1797591873.031557,
+  "9a67e2f0de67": 1797614746.086162,
   "9a9a404bd55a": 1797516457.13188,
   "9abd32312b8a": 1797342388.184733,
   "9add8454c8f3": 1797353143.369594,
@@ -2778,6 +2781,21 @@
     "time",
     "tumble",
     "valuation"
+   ]
+  },
+  "04883a27742d": {
+   "t": 1797614746.086162,
+   "tk": null,
+   "w": [
+    "boom",
+    "fed",
+    "higher",
+    "interest",
+    "likely",
+    "push",
+    "rates",
+    "will",
+    "williams"
    ]
   },
   "057df4756185": {
@@ -13671,6 +13689,22 @@
     "price",
     "reverse",
     "sharp"
+   ]
+  },
+  "9a67e2f0de67": {
+   "t": 1797614746.086162,
+   "tk": null,
+   "w": [
+    "13",
+    "blackberry",
+    "canadian",
+    "gold",
+    "off",
+    "sell",
+    "shake",
+    "soars",
+    "today",
+    "tsx"
    ]
   },
   "9a9a404bd55a": {
