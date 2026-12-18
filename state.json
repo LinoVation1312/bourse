@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1797607679.741344,
-   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-   "ts": 1797600803.0,
-   "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "BigGo Finance",
-   "t": 1797608118.806136,
-   "title": "Anthropic Joins Nasdaq 100 One Month After IPO; JPMorgan Sees approximately $18.7 Billion in Buying Demand",
-   "ts": 1797607500.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CVDUybkdMZXRvaW1ndTRWSWk1eG5fNG5MTEV2MlE2UFQ3LXR4dUt6NVVrRXh2WmtYMWRBOEJkNS1wS2taellOWVp1MlNDdnRaU0dueWd6QmNyeEYycDV4RFJTQkVZVzM2SmxGVVo3b1BEa3NzcGc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Bloomberg",
    "t": 1797608118.806136,
@@ -979,6 +961,24 @@
    "title": "Weekly earnings results: Jabil surges on guidance while Micron, Nike and Accenture disappoint",
    "ts": 1797627477.0,
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX196MjRqdVJsckhFaFVldDdiS2hPR1ZDNFVLM3lWNHhfdnhWeHlCQm9iRkc5ejdDV2sybU9aVFo2YkxwYjB6QnYtT053ZlVsOGQ5QmZHWTRwUk1PZmdXcGF6eXZpUElTX3FEcEVOeFRxVGhtWlJ4UGJoS090cmFkQ3hlTVE3NjZHd0hzS3VDeGtYT3dPSFBDUHAxcW92ZlFzUTZKcDFsZGlDaXZkY0F1eGRWWW9fckxNTk92UENmX2ljel8xSnJYemU0d01lcjNveWJkT2s0M01GN3I4Ty1RR3gwRHFReGM?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 8,
+   "src": "Yahoo Finance",
+   "t": 1797630025.659327,
+   "title": "Joby Aviation Soars 13%, Archer Up 9% as Air-Taxi Stocks Rebound From Selloff",
+   "ts": 1797627528.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSzFsRlhyU3E0eUxEZGhKMjRzcXJQWW9HTlpjOFVhcmVxMlBQVmc5MWIydDR2V2ZNWjh3Wmg0MFYxTXBVNTh3ZXRWa1BpZEdXWkwxUkxQVUs3S3FEdG1UaUNJT09Id3BQaXVMT1dqaEdVNFNfMC1SVmNaYzdmNndqT2kzZ1pxZTNsdjMzQXVaRzRON1R1NXR1QV9B?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797630025.659327,
+   "title": "Joby Aviation gains 13% as peers rally (JOBY)",
+   "ts": 1797629496.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaUpOYjlCeTRlcUdfMnpHdWhfaGktRWJZNTZkWmhlemFXaTk2emNjUm5ja2xNSlRackJ1anNJMEZqaHA4MjB2X1ZDZC14Z0g5VkRhU1I4ZE53YkxwQ3JzclFmejR2OXBDby1pN3JlVjd2RlhuVTlCS0I1c21lQlV1Wg?oc=5"
   }
  ],
  "journal": [],
@@ -1015,6 +1015,7 @@
   "004f063056bf": 1797521825.881648,
   "0070d4fb35c2": 1797509687.696927,
   "007a4b794e8b": 1797518248.429952,
+  "007ea9b11c66": 1797630025.659327,
   "0083bf25a1b2": 1797405438.253407,
   "009873ff6148": 1797430064.81327,
   "00a089ebdc6d": 1797519035.543137,
@@ -1085,7 +1086,6 @@
   "0d3a1e459df8": 1797596880.548274,
   "0d42755a5bfa": 1797509687.696927,
   "0d48d432a2e8": 1797344995.444314,
-  "0d968569b348": 1797284296.441264,
   "0d9ae0a9f60a": 1797324421.428348,
   "0da3a972dcda": 1797535442.527846,
   "0df45cf1f858": 1797590225.02996,
@@ -1172,7 +1172,6 @@
   "1df9a84e9781": 1797506847.166112,
   "1e2732663c2a": 1797326497.789983,
   "1e53a5799ea8": 1797509687.696927,
-  "1e6f7c7ed1d1": 1797284296.441264,
   "1ec8038c8b5b": 1797331973.116458,
   "1ec8b5dd3e30": 1797401403.621182,
   "1ee292d79c93": 1797534997.124618,
@@ -1604,6 +1603,7 @@
   "7322461f9e85": 1797446151.101807,
   "733799bd7e80": 1797584897.933832,
   "7345e3fd2ef0": 1797600505.022053,
+  "7345f4c5f775": 1797630025.659327,
   "73468e9349cc": 1797507313.083727,
   "734909439007": 1797626673.360807,
   "73c87fd9b53d": 1797578960.014264,
@@ -1657,6 +1657,7 @@
   "81ca8229d821": 1797456563.328783,
   "81cc866c5c8a": 1797487579.92637,
   "81e4c89344ca": 1797596191.447771,
+  "81f1d3ac3ef9": 1797630025.659327,
   "81f27084e337": 1797452661.209399,
   "8230dc7f07e2": 1797524638.577984,
   "82b1196367ac": 1797517457.478227,
@@ -2036,7 +2037,6 @@
   "cdbf4b402c13": 1797358784.112149,
   "ce67f81f69df": 1797330447.7898,
   "ceb93fdaa2eb": 1797623255.67956,
-  "cee346bf644d": 1797284296.441264,
   "cef355ee0796": 1797517834.194193,
   "cfb9891b14a4": 1797518248.429952,
   "cffd8c2754cd": 1797361502.34868,
@@ -3365,19 +3365,6 @@
     "warsh"
    ]
   },
-  "0d968569b348": {
-   "t": 1797284296.441264,
-   "tk": null,
-   "w": [
-    "500",
-    "billion",
-    "deal",
-    "g20",
-    "india",
-    "signs",
-    "trade"
-   ]
-  },
   "0d9ae0a9f60a": {
    "t": 1797324421.428348,
    "tk": null,
@@ -4591,21 +4578,6 @@
     "holds",
     "interest",
     "rates"
-   ]
-  },
-  "1e6f7c7ed1d1": {
-   "t": 1797284296.441264,
-   "tk": null,
-   "w": [
-    "amazon",
-    "ark",
-    "deal",
-    "energy",
-    "nuclear",
-    "reactor",
-    "sees",
-    "startup",
-    "what"
    ]
   },
   "1ec8b5dd3e30": {
@@ -10918,6 +10890,22 @@
     "threat"
    ]
   },
+  "7345f4c5f775": {
+   "t": 1797630025.659327,
+   "tk": null,
+   "w": [
+    "13",
+    "9",
+    "air",
+    "archer",
+    "aviation",
+    "joby",
+    "rebound",
+    "selloff",
+    "soars",
+    "taxi"
+   ]
+  },
   "73468e9349cc": {
    "t": 1797507313.083727,
    "tk": null,
@@ -11697,6 +11685,18 @@
     "remain",
     "urban",
     "what"
+   ]
+  },
+  "81f1d3ac3ef9": {
+   "t": 1797630025.659327,
+   "tk": null,
+   "w": [
+    "13",
+    "aviation",
+    "gains",
+    "joby",
+    "peers",
+    "rally"
    ]
   },
   "8230dc7f07e2": {
@@ -16955,23 +16955,6 @@
     "lutnick",
     "nvidia",
     "rally"
-   ]
-  },
-  "cee346bf644d": {
-   "t": 1797284296.441264,
-   "tk": null,
-   "w": [
-    "20",
-    "2027",
-    "44",
-    "anthropic",
-    "billion",
-    "despite",
-    "expected",
-    "loss",
-    "morgan",
-    "sees",
-    "stanley"
    ]
   },
   "cef355ee0796": {
