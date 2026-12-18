@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797579942.513795,
-   "title": "ECB's Rehn: Too much uncertainty to comment on hikes next year.|FJ",
-   "ts": 1797579442.0,
-   "url": "https://t.me/FinancialJuice/154595"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "The Economic Times",
-   "t": 1797580726.945944,
-   "title": "Atomberg Technologies shares surge 14% after stellar stock market debut",
-   "ts": 1797577497.0,
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSXR4VkpKWmtVd3FCR1Y2UEVSMEVWVVEtT2JDZ0tKQmNhVGxmTDh3MW5MZTlyTElpc3ZxZk51VGtCZlVWWndUX2lndkMzdFhVcHgxVTdyckVLNTk1OVVCakFhMWJUSHJ0ZXJCYnpUV29MWWt0V0xodTBYX1ZQZGtOZkVFblRGTlUzLWlNWEgyOEhFVXhLNkMwT1VxMGdsTzZtQi05U2xSdnhNNENMWTlQVHhjSndSY3VFbVd6Nk0wMDVweGxBU0tkbU1GTEtFMk1rckd4MjNtSnVOVno4bXh3U2VXTTdtazFj?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Bloomberg",
    "t": 1797580726.945944,
    "title": "UK Gilts Get Little Relief From Surprise BOE Rate Hold",
@@ -979,6 +961,24 @@
    "title": "WH Sr. Adviser Hassett: China 2025 rare-earths threat risked us 20% GDP drop|FJ",
    "ts": 1797600200.0,
    "url": "https://t.me/FinancialJuice/154637"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Crédit News",
+   "t": 1797601015.771959,
+   "title": "BCE : Christine Lagarde défend une nouvelle hausse des taux à 2,75 % face au retour des tensions inflationnistes",
+   "ts": 1797600532.0,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNclZ0enoyWl92NTY4bGRDaXlHM19WSWtpTnBSTU9RMWMxbFpzV2tGUXRyWGE3STBvMTJpWUNUUzdxZGFkNWd6UTBCb1JjZlBncWsxQ3o1WnRvTi1fWUhxdm0tYU9FM2Z4dHptNzV3MnF4Umo1OWt6U25ydjNwOEljRmU0RHRHWWZma2ZtNlNON3hlZWg2M3dwVkpKZEpza0gyc1Z3YnZqd0RDNElHTElmY05HT2NVTS1ST0FIaGZmNW1jRU1TNEk1WDBCNDcwa1U?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797601015.771959,
+   "title": "Fed's Williams: We are seeing more demand factors hitting inflation; seeing a persistent demand shock - CNBC|FJ",
+   "ts": 1797600949.0,
+   "url": "https://t.me/FinancialJuice/154645"
   }
  ],
  "journal": [],
@@ -1272,7 +1272,6 @@
   "327df3a3acf9": 1797454610.79348,
   "32a501866a39": 1797369222.953473,
   "331809cfabfa": 1797522565.891181,
-  "33223f01655e": 1797255065.701256,
   "334d5370e294": 1797487579.92637,
   "33730bfc14b9": 1797526604.23818,
   "338772560479": 1797369222.953473,
@@ -1392,7 +1391,6 @@
   "483537ea8d79": 1797280972.594945,
   "483562f4ecff": 1797527585.027532,
   "4859db658032": 1797520003.558196,
-  "4865a70874a1": 1797255065.701256,
   "48e3fd9ed6cd": 1797426989.868895,
   "4924229de262": 1797422985.008737,
   "493ea052639b": 1797588537.762443,
@@ -1400,7 +1398,6 @@
   "496ab4c1a585": 1797319194.855121,
   "4988aaac3ca9": 1797520514.479544,
   "4998ab5f90a6": 1797352542.444362,
-  "49a8736de075": 1797255065.701256,
   "49fce5154818": 1797511222.185451,
   "4a06d96f9627": 1797586713.886788,
   "4a9af06c7f4e": 1797522197.731604,
@@ -1442,7 +1439,6 @@
   "50faef983fd2": 1797255708.009336,
   "512c8ec60690": 1797487579.92637,
   "513950185b94": 1797509687.696927,
-  "5147bb53570f": 1797255065.701256,
   "51a112273f18": 1797266854.120751,
   "51db4649d358": 1797317336.718658,
   "51ef52595b79": 1797497774.685346,
@@ -1532,6 +1528,7 @@
   "63e98eb1a97e": 1797509687.696927,
   "64166f3f5e84": 1797513798.984179,
   "642fcda3d596": 1797258160.889316,
+  "6489e579227a": 1797601015.771959,
   "64c34d3dccea": 1797536964.668353,
   "64e0414e659b": 1797513798.984179,
   "64f96267c84c": 1797446151.101807,
@@ -1823,7 +1820,6 @@
   "9fd93ea79f0c": 1797437114.130183,
   "9fdfb9a928e9": 1797262156.21773,
   "9fe6abed5414": 1797520003.558196,
-  "9ff81f0844da": 1797255065.701256,
   "a018335cb604": 1797511222.185451,
   "a04d0fb9c9d1": 1797540597.819772,
   "a0757b5af5c5": 1797266415.527248,
@@ -2035,7 +2031,6 @@
   "ca79145b05a5": 1797527182.653321,
   "ca821b57f377": 1797409377.961243,
   "cb9d92b8aad7": 1797595218.832253,
-  "cbc085980b12": 1797255065.701256,
   "cbc7c79005e0": 1797496167.20799,
   "cbf7e99ccad4": 1797520003.558196,
   "cc57974bdbbf": 1797524129.424028,
@@ -2191,7 +2186,6 @@
   "e886c59ccbe3": 1797573874.133626,
   "e8973082d38c": 1797531571.050701,
   "e8a53b7e9771": 1797414994.512883,
-  "e8e63df0d056": 1797255065.701256,
   "e95e17159fc6": 1797531152.50783,
   "e98717bb25fd": 1797434557.365696,
   "e988a67dc0ee": 1797574898.029377,
@@ -2277,7 +2271,6 @@
   "f5e0ac2d4228": 1797506012.287947,
   "f5f1402c13f7": 1797596191.447771,
   "f604a96ddc11": 1797437639.177751,
-  "f60e53a78521": 1797255065.701256,
   "f623f26434b8": 1797598216.977019,
   "f65539a485a5": 1797491255.28852,
   "f688679ea6f3": 1797428213.370813,
@@ -2294,6 +2287,7 @@
   "f910a3d90dc2": 1797283184.295357,
   "f948d40e0e4a": 1797367494.494622,
   "f951071414e9": 1797518248.429952,
+  "f954c1a7d1c1": 1797601015.771959,
   "f95cd8cae015": 1797518635.640593,
   "f98e0980d157": 1797596191.447771,
   "f9c278bc5ff9": 1797515474.867247,
@@ -2304,6 +2298,7 @@
   "fa91f93f4506": 1797600505.022053,
   "fb176395eb74": 1797275062.201672,
   "fb2eab717223": 1797444806.44236,
+  "fbcd26978c1c": 1797601015.771959,
   "fc3f3b4aebe4": 1797524129.424028,
   "fc6a938d4f3e": 1797505517.769285,
   "fc9724a573e9": 1797453851.384838,
@@ -6088,21 +6083,6 @@
     "testimony"
    ]
   },
-  "33223f01655e": {
-   "t": 1797255065.701256,
-   "tk": null,
-   "w": [
-    "2",
-    "bring",
-    "fed",
-    "few",
-    "increases",
-    "inflation",
-    "musalem",
-    "need",
-    "rate"
-   ]
-  },
   "334d5370e294": {
    "t": 1797487579.92637,
    "tk": null,
@@ -7920,22 +7900,6 @@
     "rebound"
    ]
   },
-  "4865a70874a1": {
-   "t": 1797255065.701256,
-   "tk": null,
-   "w": [
-    "accommodative",
-    "also",
-    "contributing",
-    "fed",
-    "inflation",
-    "monetary",
-    "musalem",
-    "now",
-    "policy",
-    "right"
-   ]
-  },
   "48e3fd9ed6cd": {
    "t": 1797426989.868895,
    "tk": null,
@@ -8048,26 +8012,6 @@
     "flow",
     "footnote",
     "hurdle"
-   ]
-  },
-  "49a8736de075": {
-   "t": 1797255065.701256,
-   "tk": null,
-   "w": [
-    "3",
-    "5",
-    "balance",
-    "based",
-    "broad",
-    "core",
-    "economy",
-    "fed",
-    "inflation",
-    "labor",
-    "market",
-    "musalem",
-    "near",
-    "strong"
    ]
   },
   "49fce5154818": {
@@ -8694,19 +8638,6 @@
     "hike",
     "interest",
     "rate"
-   ]
-  },
-  "5147bb53570f": {
-   "t": 1797255065.701256,
-   "tk": null,
-   "w": [
-    "best",
-    "bring",
-    "economy",
-    "fed",
-    "inflation",
-    "musalem",
-    "thing"
    ]
   },
   "51a112273f18": {
@@ -10093,6 +10024,25 @@
     "failure",
     "myers",
     "stunning"
+   ]
+  },
+  "6489e579227a": {
+   "t": 1797601015.771959,
+   "tk": null,
+   "w": [
+    "2",
+    "75",
+    "bce",
+    "christine",
+    "défend",
+    "face",
+    "hausse",
+    "inflationnistes",
+    "lagarde",
+    "nouvelle",
+    "retour",
+    "taux",
+    "tensions"
    ]
   },
   "64c34d3dccea": {
@@ -14326,28 +14276,6 @@
     "sanctions"
    ]
   },
-  "9ff81f0844da": {
-   "t": 1797255065.701256,
-   "tk": null,
-   "w": [
-    "2",
-    "2028",
-    "bring",
-    "fed",
-    "few",
-    "first",
-    "half",
-    "increases",
-    "inflation",
-    "more",
-    "musalem",
-    "needs",
-    "spring",
-    "through",
-    "towards",
-    "work"
-   ]
-  },
   "a018335cb604": {
    "t": 1797511222.185451,
    "tk": null,
@@ -17172,23 +17100,6 @@
     "since"
    ]
   },
-  "cbc085980b12": {
-   "t": 1797255065.701256,
-   "tk": null,
-   "w": [
-    "credibility",
-    "detract",
-    "erode",
-    "fed",
-    "goalpost",
-    "inflation",
-    "moving",
-    "musalem",
-    "power",
-    "purchasing",
-    "would"
-   ]
-  },
   "cbc7c79005e0": {
    "t": 1797496167.20799,
    "tk": null,
@@ -19429,24 +19340,6 @@
     "warns"
    ]
   },
-  "e8e63df0d056": {
-   "t": 1797255065.701256,
-   "tk": null,
-   "w": [
-    "2",
-    "big",
-    "committed",
-    "core",
-    "distance",
-    "fed",
-    "inflation",
-    "musalem",
-    "reaching",
-    "there",
-    "today",
-    "where"
-   ]
-  },
   "e95e17159fc6": {
    "t": 1797531152.50783,
    "tk": null,
@@ -20743,25 +20636,6 @@
     "why"
    ]
   },
-  "f60e53a78521": {
-   "t": 1797255065.701256,
-   "tk": null,
-   "w": [
-    "both",
-    "buildout",
-    "caused",
-    "demand",
-    "fed",
-    "inflation",
-    "musalem",
-    "now",
-    "recent",
-    "right",
-    "shocks",
-    "strong",
-    "supply"
-   ]
-  },
   "f623f26434b8": {
    "t": 1797598216.977019,
    "tk": null,
@@ -20990,6 +20864,23 @@
     "wrong"
    ]
   },
+  "f954c1a7d1c1": {
+   "t": 1797601015.771959,
+   "tk": null,
+   "w": [
+    "cnbc",
+    "demand",
+    "factors",
+    "fed",
+    "hitting",
+    "inflation",
+    "more",
+    "persistent",
+    "seeing",
+    "shock",
+    "williams"
+   ]
+  },
   "f95cd8cae015": {
    "t": 1797518635.640593,
    "tk": "NVDA",
@@ -21118,6 +21009,19 @@
     "when",
     "world",
     "your"
+   ]
+  },
+  "fbcd26978c1c": {
+   "t": 1797601015.771959,
+   "tk": "MSFT",
+   "w": [
+    "faces",
+    "four",
+    "lawsuit",
+    "microsoft",
+    "msft",
+    "safety",
+    "states"
    ]
   },
   "fc6a938d4f3e": {
