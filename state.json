@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797608528.815026,
-   "title": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock?",
-   "ts": 1797607202.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMkxjMjJmUS1CdXhZeUlJR3haTUItS20wcmEwTTd2MnhDVm9kTUdCMkctSkxiUk1lejU0SzA0Zlg3WGRvTGpIMl9OajFoSU5CbzYtR1JUMFJEOWp4WmtxaWNlY3VUTS1xUGZwVnlQWEQ2emY1WUtwYlMyRWlsYzhVazFlMmhjRXJ3dHFzX01ka25YWTh1blZjVUxzdEpMaUk?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Invezz",
-   "t": 1797608528.815026,
-   "title": "Nasdaq slips as Micron forecast disappoints and Fed warns on AI inflation",
-   "ts": 1797605368.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcTZUb0pJaHl1MnVfQy1NX21wWjhzcld5YmYtNHJFdEV4THJkZ201ODZLM2YwU1RTaEJ0YnUxanFEVFJReElFa0hsS0g3Wm05ZE1qaTZaN2t1SXo5Zkp1SjE0WWJnb1JQY29HM01EMGZzWEFPRnRKcmlVNDY0V1V1TzdFTkI0WndlenpMNnF6dWZsRzRBdFZPNXU5UHJvTWpLb24tV0xOVWhrMnpfOWJrWU5B?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +961,24 @@
    "title": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
    "ts": 1797629520.0,
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPajhiLXdJempZMWJKTWtIRnhELWk0aVVnbG4tZ0tzel9rbEk1RHF1MWhhWHl5WGhXeUNtQXQxemM0QXRzRjZ1WlNURlB5b2JMRUJOUmV2ZHVFZHAxTnBid1VGbWVrZjMyUUw4bmVqNkh1VTBhRnFydjhXOFE3NW1uUjZTdHZaMGpzRDFvN1RqbHNBVHVEbGpVWkROZnNYWFhCSVpHOUtGQnpsQW8zME9kM1FmZ193QQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1797630798.750759,
+   "title": "Anthropic Surges 13% to Record High as Wall Street Extends Three-Day Rally | Closing Bell",
+   "ts": 1797630163.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-18/anthropic-surges-13-to-record-high-closing-bell-video"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797630798.750759,
+   "title": "SolarEdge Technologies accelerates recent gains, rises 10% (SEDG)",
+   "ts": 1797630541.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLW9YWlRyTVBkWnhTdFV6cVlxYVJkcFhlNVNDWGdVM2twdmcwdWpaMlZHc2RzaTRQWkN4cVhKYWJiX3FBX0V1VEtoVGRDeU8tdlk0WGwyTXlIVGRrbFRGZDljUUJmZ3NpWG5leDMwMHZsZ1kteUtiRmNJSlNMNV9BNnpaOENPM0p0V2pUNDlsQ0xINVlyamxVUVdR?oc=5"
   }
  ],
  "journal": [],
@@ -1334,6 +1334,7 @@
   "3e5563acdd5d": 1797517834.194193,
   "3e5d04661234": 1797588537.762443,
   "3e7cbc411fc5": 1797368324.426027,
+  "3f238804a5d4": 1797630798.750759,
   "3f28b16c3cd5": 1797324932.404934,
   "3f2e79a9c0d0": 1797360959.83045,
   "3fb60adda241": 1797487579.92637,
@@ -2082,6 +2083,7 @@
   "d6bccc2f8efe": 1797341288.098589,
   "d6c2002fddff": 1797422985.008737,
   "d6c431b976b6": 1797533224.620242,
+  "d707dcd9e6ce": 1797630798.750759,
   "d71601c5060e": 1797426581.72295,
   "d71e8adb5e2c": 1797606290.353572,
   "d7519e451de2": 1797587082.653915,
@@ -2179,6 +2181,7 @@
   "e8973082d38c": 1797531571.050701,
   "e8a53b7e9771": 1797414994.512883,
   "e8ef374d93e5": 1797603328.46257,
+  "e92701245eb0": 1797630798.750759,
   "e95e17159fc6": 1797531152.50783,
   "e98717bb25fd": 1797434557.365696,
   "e988a67dc0ee": 1797574898.029377,
@@ -6920,6 +6923,20 @@
     "payment",
     "semafor",
     "terms"
+   ]
+  },
+  "3f238804a5d4": {
+   "t": 1797630798.750759,
+   "tk": null,
+   "w": [
+    "10",
+    "accelerates",
+    "gains",
+    "recent",
+    "rises",
+    "sedg",
+    "solaredge",
+    "technologies"
    ]
   },
   "3f28b16c3cd5": {
@@ -17622,6 +17639,25 @@
     "quanta",
     "rally",
     "services"
+   ]
+  },
+  "d707dcd9e6ce": {
+   "t": 1797630798.750759,
+   "tk": null,
+   "w": [
+    "13",
+    "anthropic",
+    "bell",
+    "closing",
+    "day",
+    "extends",
+    "high",
+    "rally",
+    "record",
+    "street",
+    "surges",
+    "three",
+    "wall"
    ]
   },
   "d71601c5060e": {
