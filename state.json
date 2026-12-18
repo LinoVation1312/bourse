@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Crédit News",
-   "t": 1797601015.771959,
-   "title": "BCE : Christine Lagarde défend une nouvelle hausse des taux à 2,75 % face au retour des tensions inflationnistes",
-   "ts": 1797600532.0,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNclZ0enoyWl92NTY4bGRDaXlHM19WSWtpTnBSTU9RMWMxbFpzV2tGUXRyWGE3STBvMTJpWUNUUzdxZGFkNWd6UTBCb1JjZlBncWsxQ3o1WnRvTi1fWUhxdm0tYU9FM2Z4dHptNzV3MnF4Umo1OWt6U25ydjNwOEljRmU0RHRHWWZma2ZtNlNON3hlZWg2M3dwVkpKZEpza0gyc1Z3YnZqd0RDNElHTElmY05HT2NVTS1ST0FIaGZmNW1jRU1TNEk1WDBCNDcwa1U?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797601015.771959,
-   "title": "Fed's Williams: We are seeing more demand factors hitting inflation; seeing a persistent demand shock - CNBC|FJ",
-   "ts": 1797600949.0,
-   "url": "https://t.me/FinancialJuice/154645"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797601401.667405,
-   "title": "Tilray to acquire Carlsberg’s Canadian business for over $500M",
-   "ts": 1797601136.0,
-   "url": "https://seekingalpha.com/news/4684394-tilray-acquire-carlsbergs-canadian-business?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797601401.667405,
@@ -979,6 +952,33 @@
    "title": "Micron’s $800 Billion Fantasy: Apple Deal And Q1 Earnings Won't Stop The Plunge (MU)",
    "ts": 1797616236.0,
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMGdXdWMtNlFCMl9sNk5LNmRmMnMxT1NVRTd0UDMzeWhFX1hndURud01FMndpS01QR2xSZHBxOWVrSldIWE94bmx4OE9TOEZFcXd0YU1CM3hsWVp3bDhIVGFrTXNPdTJ5OXZIVnhSX29rbnVwRng1cklGQ3VXenRWUnQ3R3hBcDhtOGxnZFItX1l6Wjk3OHJJRVM2ZXh2U05tZzNlbTRCQVZTVVRpUU5Pbg?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "TradingNEWS",
+   "t": 1797617600.526983,
+   "title": "Broadcom Stock Forecast: AVGO Holds $384 After 7.87% Surge on $125B AI Guide; $389.64 Break Opens $440",
+   "ts": 1797617129.0,
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbHREbTJobm5IdmxVUlhpRHFWXzA1X3drRHp0WlR3OFFlX3RfMUptY1M4Wi1NTlpoRURndWh0c1Rtck5pVG1uMmZadGh2QU95czFtSnFLS3I1QThmVThOZjRMN3BkMnNLVGlrM3VZcVdzWmNKeHVhZEdveGt5azFZSFhmUXJhV3JFZTVVUFdBbHpCdTVIZnRSYUsyaU40WE9TdmtkbnllUFJlb2xERmdCWjYtNl82aUUwbXhyUkEwa3FTUUdveGstV3pTSnBvdlIwcGdFYWtn?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Nasdaq",
+   "t": 1797617600.526983,
+   "title": "Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14%",
+   "ts": 1797616260.0,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGVRMVR6QjBtQ09YdVhmUGRCZjJRTmVTUXlLUC1lQ1dMY29UUW42RVk4V0RxTzhSbHI3MnA3VTV5UUhoN2E4REFuRXE1TlZjb1phTkoyUzlBSDVoZUt4UU9xbDZmUVpFSk0zZHc1UEVkem8yWW4wQTdGX1g5MFV3VWtEUE9ablM3eEs3OXNMN0VSX19jN0NlMTN2UEFPOUhSWjNjNmxlT2ZQV3lyNUE2ZnNOREt2ZWkxeWhJVTJKYw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TheStreet",
+   "t": 1797617600.526983,
+   "title": "Michael Burry sees new risk for Nvidia and Oracle stock",
+   "ts": 1797617239.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN1g0bGVPS1BLTmdJNFhvekhPSG5EVVNYeVNZS2RUZkFWVmxmZ1FlZE9hd0wtSUV5U3RpWW9CeFg2OUN6aXdOOHFYV3AxdjNlUmJ3LXZ0M0VKVzdHYVVVcDNLb05vT0hsUDdHQzZtRUU5emJrRXpvZTFuOXdfbkNtN0dJNjdzcHpUNjhYeXFEaW1YNFBfVWpIYUJJcjYyb2M?oc=5"
   }
  ],
  "journal": [],
@@ -1022,6 +1022,7 @@
   "00d4dedc96ce": 1797344231.284145,
   "00d4fdf247c1": 1797275751.299435,
   "00fec8164bc5": 1797525858.488975,
+  "01096ede72b0": 1797617600.526983,
   "010a340ae69e": 1797576269.104032,
   "0121cd9b6230": 1797371708.297382,
   "014dc3e701d5": 1797514680.024883,
@@ -1701,6 +1702,7 @@
   "892524dad988": 1797281434.690447,
   "8977402d146b": 1797455201.545141,
   "89ccefb1673e": 1797545468.129435,
+  "89d4897535c5": 1797617600.526983,
   "89f6a27f8f78": 1797342388.184733,
   "8a0253cff562": 1797522565.891181,
   "8a43a4d222a0": 1797524638.577984,
@@ -2033,6 +2035,7 @@
   "cc371a329bf3": 1797605401.425916,
   "cc57974bdbbf": 1797524129.424028,
   "ccbf9ae911ac": 1797526604.23818,
+  "cccefe9a7ff8": 1797617600.526983,
   "cd7ad43f7649": 1797520514.479544,
   "cd9430918089": 1797372165.652484,
   "cd9b6c483a71": 1797531152.50783,
@@ -2100,7 +2103,6 @@
   "d8ea817f2625": 1797575710.580369,
   "d918e850dd40": 1797495675.168964,
   "d9643ae4fcb6": 1797509687.696927,
-  "d976cd50060d": 1797271618.727878,
   "d979b88c1885": 1797516457.13188,
   "d97de007ca4f": 1797516956.773808,
   "d98938b24c74": 1797440807.252949,
@@ -2484,6 +2486,25 @@
     "rally",
     "twenty",
     "xxi"
+   ]
+  },
+  "01096ede72b0": {
+   "t": 1797617600.526983,
+   "tk": null,
+   "w": [
+    "14",
+    "18",
+    "blackberry",
+    "dec",
+    "makes",
+    "market",
+    "midday",
+    "possible",
+    "rally",
+    "rise",
+    "santa",
+    "seem",
+    "soars"
    ]
   },
   "010a340ae69e": {
@@ -12470,6 +12491,27 @@
     "will"
    ]
   },
+  "89d4897535c5": {
+   "t": 1797617600.526983,
+   "tk": null,
+   "w": [
+    "125b",
+    "384",
+    "389",
+    "440",
+    "64",
+    "7",
+    "87",
+    "avgo",
+    "break",
+    "broadcom",
+    "forecast",
+    "guide",
+    "holds",
+    "opens",
+    "surge"
+   ]
+  },
   "89f6a27f8f78": {
    "t": 1797342388.184733,
    "tk": null,
@@ -17072,6 +17114,18 @@
     "vaccine"
    ]
   },
+  "cccefe9a7ff8": {
+   "t": 1797617600.526983,
+   "tk": null,
+   "w": [
+    "burry",
+    "michael",
+    "nvidia",
+    "oracle",
+    "risk",
+    "sees"
+   ]
+  },
   "cd9430918089": {
    "t": 1797372165.652484,
    "tk": null,
@@ -18091,20 +18145,6 @@
     "mpc",
     "previous",
     "vote"
-   ]
-  },
-  "d976cd50060d": {
-   "t": 1797271618.727878,
-   "tk": "NVDA",
-   "w": [
-    "bofa",
-    "chip",
-    "competition",
-    "custom",
-    "cuts",
-    "faces",
-    "forecasts",
-    "nvidia"
    ]
   },
   "d979b88c1885": {
