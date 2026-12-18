@@ -264,24 +264,6 @@
    "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
-   "t": 1797601401.667405,
-   "title": "Fed's Williams: The 'new thing' for inflation is demand factors|FJ",
-   "ts": 1797601038.0,
-   "url": "https://t.me/FinancialJuice/154646"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797601401.667405,
-   "title": "Anthropic looking to borrow $17B for Nvidia chips a sign AI spending continues: Wedbush (ANT)",
-   "ts": 1797600943.0,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMmpCUGNnejNHb296TUJLeFJYcjd4UmZvaXQ0bnVTTlAwbjZxNUhNZnVwdUNiOHVYQ3hsWDNuNHNYNUY3cDVPenl5MmZzQW1fV013TlNjSlI3TGwyM2VNbW1HNFQ0VEo3X3hGMmZDb1RtWmJxZTVjUmJ6Q3Y2QWZjZGZKU3l4Tl95bUpTX3EwZjEyWVVyeHllb1NIUk01dGtyMFZqNG5YUUt4VWxGVDl4QzFUZnctT2dINENKSHhKTzI?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
    "t": 1797601798.614839,
    "title": "Fed's Williams: Do not think markets are signaling recession fears|FJ",
    "ts": 1797601427.0,
@@ -979,6 +961,24 @@
    "title": "Michael Burry sees new risk for Nvidia and Oracle stock",
    "ts": 1797617239.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN1g0bGVPS1BLTmdJNFhvekhPSG5EVVNYeVNZS2RUZkFWVmxmZ1FlZE9hd0wtSUV5U3RpWW9CeFg2OUN6aXdOOHFYV3AxdjNlUmJ3LXZ0M0VKVzdHYVVVcDNLb05vT0hsUDdHQzZtRUU5emJrRXpvZTFuOXdfbkNtN0dJNjdzcHpUNjhYeXFEaW1YNFBfVWpIYUJJcjYyb2M?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797618163.696203,
+   "title": "Anthropic Climbs 4% to a Record High as Index Funds Get Ready to Buy Ahead of Its Nasdaq-100 Debut. It’s Up 48% in a Month",
+   "ts": 1797616984.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlZuZldYVU5FdlVLZ0JWLTRwMWRYakVKMFZBTHI1amprSVgxR3F3V3pkZE9IbEZYRUYzX1pXOFYtUTlTakZzTjNZdDZ2TEZGY3VoenFoNDNKZ09fbmo1OXNtTTdNaEtXUTg1WHlTVnhoMFR0YWFYTng0UDRMcjNtbjBsZTg5c29WNWdaaERTNk9VLTYzV1JKZE5ycw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797618163.696203,
+   "title": "Exxon Stock Rises on a $14.5 Billion LNG Bet",
+   "ts": 1797616930.0,
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU3hiLTJISk84S0VrOTdwRXNRaUxpZ0ZSN3RMUHVseUItME9sQkxLSlRPOXJyUExlaVByUnJ1UjlmRDBzZGZLUWItQWV1ZnJmLUdLSHpKSFRQay1jbWxaa3U2bElPRzVFZ0lXVjhaX1o2bGpZLW1rTmYwWi00c3ZCUHBsVXlTUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1033,7 +1033,6 @@
   "01ab0ae78390": 1797441619.719549,
   "020f02e6fb23": 1797287045.336532,
   "024f83c54ac6": 1797436707.015211,
-  "02582d00b07d": 1797272466.321692,
   "025e8b49326f": 1797506012.287947,
   "028ea7444070": 1797358784.112149,
   "029cc3f5482b": 1797488598.882132,
@@ -1086,7 +1085,6 @@
   "0d3a1e459df8": 1797596880.548274,
   "0d42755a5bfa": 1797509687.696927,
   "0d48d432a2e8": 1797344995.444314,
-  "0d84a8878812": 1797272466.321692,
   "0d968569b348": 1797284296.441264,
   "0d9ae0a9f60a": 1797324421.428348,
   "0da3a972dcda": 1797535442.527846,
@@ -1206,7 +1204,6 @@
   "239ecc01fbfc": 1797542855.996111,
   "23aa6fce0134": 1797353950.365093,
   "23b6f0ffe85b": 1797504621.421444,
-  "23bc4b08a459": 1797272466.321692,
   "23c12676d310": 1797521825.881648,
   "2401c94c656d": 1797517834.194193,
   "2405b139baa0": 1797423627.497683,
@@ -1246,7 +1243,6 @@
   "2df97d6efb5d": 1797592817.764939,
   "2e3d5834a319": 1797437114.130183,
   "2e71700e4efe": 1797515069.61369,
-  "2e8c631f57d4": 1797272466.321692,
   "2e96556219fc": 1797316008.460261,
   "2efe6d851139": 1797324932.404934,
   "2f05d3c488de": 1797363582.316191,
@@ -1302,7 +1298,6 @@
   "36fb084a110b": 1797452661.209399,
   "3709e32beb63": 1797414630.730859,
   "37c6040cd939": 1797487579.92637,
-  "38271658fb5c": 1797272466.321692,
   "388103285954": 1797505517.769285,
   "38cc8b031b22": 1797516956.773808,
   "38ea90ed825e": 1797328339.144921,
@@ -1673,6 +1668,7 @@
   "83329371c0f7": 1797278502.060062,
   "833b22e1bcd9": 1797352542.444362,
   "838dd6cc94d0": 1797520514.479544,
+  "83fa7da923bc": 1797618163.696203,
   "840a05a6cabf": 1797604632.644017,
   "842d333340c0": 1797591371.654285,
   "844013c9ea7c": 1797435786.80402,
@@ -1829,6 +1825,7 @@
   "a0fe1a99d322": 1797610429.18818,
   "a12980510dc9": 1797420175.236928,
   "a1383bcad949": 1797322810.6373,
+  "a183d1f4b892": 1797618163.696203,
   "a1a542d8b0c9": 1797591873.031557,
   "a1b21e82700b": 1797430064.81327,
   "a1e0a5d79901": 1797509687.696927,
@@ -1855,7 +1852,6 @@
   "a70aa029dda8": 1797436707.015211,
   "a7842b7a8cc6": 1797524129.424028,
   "a81657e46da4": 1797349300.172591,
-  "a872726b16c7": 1797272466.321692,
   "a8b8f9581b50": 1797441193.640012,
   "a9827208c5fe": 1797543348.193902,
   "a9863f5f07be": 1797513798.984179,
@@ -1956,6 +1952,7 @@
   "bb5e8a2cc6ca": 1797436193.431795,
   "bc3afc735371": 1797436193.431795,
   "bc3c55c586a3": 1797280000.014984,
+  "bca0a207c5f8": 1797618163.696203,
   "bcb3bcd9c0fe": 1797430064.81327,
   "bd17b54420fe": 1797577759.502859,
   "bd37a75e8754": 1797316008.460261,
@@ -2668,21 +2665,6 @@
     "power",
     "texas",
     "would"
-   ]
-  },
-  "02582d00b07d": {
-   "t": 1797272466.321692,
-   "tk": null,
-   "w": [
-    "ceo",
-    "dinner",
-    "g20",
-    "guest",
-    "included",
-    "list",
-    "not",
-    "nvidia",
-    "trump"
    ]
   },
   "025e8b49326f": {
@@ -3414,25 +3396,6 @@
     "unanimous",
     "valuations",
     "warsh"
-   ]
-  },
-  "0d84a8878812": {
-   "t": 1797272466.321692,
-   "tk": null,
-   "w": [
-    "agents",
-    "allow",
-    "assistants",
-    "cma",
-    "continue",
-    "imposed",
-    "interim",
-    "measures",
-    "meta",
-    "operating",
-    "requiring",
-    "rival",
-    "whatsapp"
    ]
   },
   "0d968569b348": {
@@ -5133,20 +5096,6 @@
     "technology"
    ]
   },
-  "23bc4b08a459": {
-   "t": 1797272466.321692,
-   "tk": null,
-   "w": [
-    "access",
-    "agents",
-    "allow",
-    "cma",
-    "meta",
-    "orders",
-    "rival",
-    "whatsapp"
-   ]
-  },
   "23c12676d310": {
    "t": 1797521825.881648,
    "tk": null,
@@ -5687,29 +5636,6 @@
     "gains",
     "majestic",
     "silver"
-   ]
-  },
-  "2e8c631f57d4": {
-   "t": 1797272466.321692,
-   "tk": "NVDA",
-   "w": [
-    "28",
-    "big",
-    "bottom",
-    "can",
-    "eisman",
-    "faces",
-    "has",
-    "huang",
-    "month",
-    "nvidia",
-    "plunged",
-    "predicted",
-    "scrutiny",
-    "short",
-    "steve",
-    "washington",
-    "yet"
    ]
   },
   "2e96556219fc": {
@@ -6507,21 +6433,6 @@
     "still",
     "totalenergies",
     "tte"
-   ]
-  },
-  "38271658fb5c": {
-   "t": 1797272466.321692,
-   "tk": null,
-   "w": [
-    "broken",
-    "cma",
-    "competition",
-    "has",
-    "investigation",
-    "law",
-    "meta",
-    "ongoing",
-    "whether"
    ]
   },
   "388103285954": {
@@ -12107,6 +12018,19 @@
     "semiconductor"
    ]
   },
+  "83fa7da923bc": {
+   "t": 1797618163.696203,
+   "tk": null,
+   "w": [
+    "14",
+    "5",
+    "bet",
+    "billion",
+    "exxon",
+    "lng",
+    "rises"
+   ]
+  },
   "840a05a6cabf": {
    "t": 1797604632.644017,
    "tk": null,
@@ -14296,6 +14220,28 @@
     "trillion"
    ]
   },
+  "a183d1f4b892": {
+   "t": 1797618163.696203,
+   "tk": null,
+   "w": [
+    "100",
+    "4",
+    "48",
+    "ahead",
+    "anthropic",
+    "buy",
+    "climbs",
+    "debut",
+    "funds",
+    "get",
+    "high",
+    "index",
+    "month",
+    "nasdaq",
+    "ready",
+    "record"
+   ]
+  },
   "a1a542d8b0c9": {
    "t": 1797591873.031557,
    "tk": null,
@@ -14644,27 +14590,6 @@
     "rival",
     "sheds",
     "top"
-   ]
-  },
-  "a872726b16c7": {
-   "t": 1797272466.321692,
-   "tk": null,
-   "w": [
-    "225b",
-    "253",
-    "270",
-    "39",
-    "81",
-    "amazon",
-    "amzn",
-    "anthropic",
-    "aws",
-    "forecast",
-    "growth",
-    "price",
-    "stake",
-    "target",
-    "upside"
    ]
   },
   "a8b8f9581b50": {
