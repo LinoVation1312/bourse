@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797542855.996111,
-   "title": "Onto Innovation advances 11% as chip stocks rally",
-   "ts": 1797542756.0,
-   "url": "https://seekingalpha.com/news/4684087-onto-innovation-advances-11-as-chip-stocks-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797542855.996111,
-   "title": "Aehr Test Systems advances 13% as chip stocks rally",
-   "ts": 1797542562.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNlY4TnV1dTBBdGNKSmJQeDlfNzRJclFqaDRQdW45M0FMTGhNWTlWRmV4ajgxSjhvVzF2R0hOMFJyaWM2RXVuMlF1aFJ6aUo5SW9nLXhiVU0tbkYwd0RNbC1zYjdmN2dKMHMwTnZTUnA3NjcyMWJnWjNvamNXUl9YdnFVc3NoWVhEdk9qSDNMUFpicG5jNHlfLWRpbVY?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Kiplinger",
@@ -979,6 +961,24 @@
    "title": "Tesla Cybercab crash: Police say robotaxi took 'evasive action'",
    "ts": 1797584293.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQanNza2prcGNWUGtvMmVQZm0xVXJrTFAwa2NvcTh3N1doVEtFSGUwQUlPYkhMNF82SUJQb2dNd2ZHMkxKRWdmMXFzZDdMUS1wTFVvbENmeHBOUG9KU3FnMi0tWFg5SHV5Q1ZvLURIUFJZVlU5V2FweTVPdUJqV3NJR2pDU3pjdkJzOUNiSDFsTWRDMmNpeWNwU3Fmc0xKNW8?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "financialjuice (Telegram)",
+   "t": 1797585387.896302,
+   "title": "UBS global research expects BoE to hike rates by 25 bps in February 2027 vs prior forecast of rates on hold.|FJ",
+   "ts": 1797585018.0,
+   "url": "https://t.me/FinancialJuice/154605"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "富途牛牛",
+   "t": 1797585387.896302,
+   "title": "Futu Futures Daily Report | U.S. stock short covering sent the Nasdaq up 4% in a single day; oil tankers in the Middle East came under repeated attacks, with WTI crude oil futures briefly breaking above $80; the Bank of Japan raised interest rates by 25 basis p",
+   "ts": 1797584820.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmVHS2xVSHliYzk2ZDktSEprTXpsamNTMmdEM2RrTEFjWDNsUkJlVFNtRDQtOWx4T0JVS3FLc1BZRm1YZExkeWZRVjdtMmxSWlhZYzZEYmpRVzF3RVllQndSU245OUdGX21jczJvSnNqMUFWSkx0Yk13OFg0U3lIZVNkN1YzRWJESHZDeHlYdW5GeDdrb1dfd2I2SGVzc0RldGlz?oc=5"
   }
  ],
  "journal": [],
@@ -1016,7 +1016,6 @@
   "0083bf25a1b2": 1797405438.253407,
   "008ad7e8fc6f": 1797256168.824923,
   "009873ff6148": 1797430064.81327,
-  "009ed736f3aa": 1797239443.561615,
   "00a089ebdc6d": 1797519035.543137,
   "00a53da347df": 1797372165.652484,
   "00d4dedc96ce": 1797344231.284145,
@@ -1094,6 +1093,7 @@
   "0f35bfe16f1e": 1797316008.460261,
   "0f9e3eadcab6": 1797501103.094702,
   "0ff74bb1679a": 1797283184.295357,
+  "101bf5a137f4": 1797585387.896302,
   "102cd978e137": 1797526604.23818,
   "10958d514d83": 1797350204.562104,
   "10e361b6332f": 1797439010.779327,
@@ -1511,7 +1511,6 @@
   "633a000fd6c9": 1797356815.360648,
   "63491f781522": 1797439389.935439,
   "63817f6acc73": 1797281858.328946,
-  "63c45d599057": 1797239443.561615,
   "63e0c30f290e": 1797370383.133935,
   "63e98eb1a97e": 1797509687.696927,
   "64166f3f5e84": 1797513798.984179,
@@ -2048,7 +2047,6 @@
   "d24e76844f12": 1797516457.13188,
   "d2914fc780ed": 1797270560.094476,
   "d2ff5a6925f2": 1797316008.460261,
-  "d38f0eb517c9": 1797239443.561615,
   "d3a7c39bdd84": 1797451759.866389,
   "d41626d20e83": 1797418221.778212,
   "d43c2c344934": 1797582232.400487,
@@ -2066,7 +2064,6 @@
   "d623535e5e1f": 1797412405.909535,
   "d62a52bdbb9b": 1797515069.61369,
   "d65cce572925": 1797437639.177751,
-  "d66b81b1f04a": 1797239443.561615,
   "d66fce69344e": 1797537807.844494,
   "d6bccc2f8efe": 1797341288.098589,
   "d6c2002fddff": 1797422985.008737,
@@ -2116,6 +2113,7 @@
   "ddd43b2880ea": 1797448213.987107,
   "de3b51295f0d": 1797510831.702401,
   "dec5ea103b46": 1797358784.112149,
+  "deedaa576dae": 1797585387.896302,
   "def76274dfb0": 1797249555.880839,
   "df0ff9da2aed": 1797507701.234849,
   "df78e90836ce": 1797282659.038321,
@@ -2295,6 +2293,7 @@
   "fdc4ef719285": 1797417027.127613,
   "fe5db56db523": 1797521034.538008,
   "fe99e46a8195": 1797437114.130183,
+  "fec6014e467f": 1797585387.896302,
   "fec9d251b49b": 1797446151.101807,
   "fedc8a19b202": 1797516457.13188,
   "ff2b58042b47": 1797447785.14723,
@@ -2406,18 +2405,6 @@
     "metals",
     "mineral",
     "plunge"
-   ]
-  },
-  "009ed736f3aa": {
-   "t": 1797239443.561615,
-   "tk": null,
-   "w": [
-    "across",
-    "meta",
-    "microsoft",
-    "outages",
-    "services",
-    "suffer"
    ]
   },
   "00a089ebdc6d": {
@@ -3534,6 +3521,43 @@
     "sachs",
     "slump",
     "today"
+   ]
+  },
+  "101bf5a137f4": {
+   "t": 1797585387.896302,
+   "tk": null,
+   "w": [
+    "25",
+    "4",
+    "80",
+    "above",
+    "attacks",
+    "bank",
+    "basis",
+    "breaking",
+    "briefly",
+    "came",
+    "covering",
+    "crude",
+    "daily",
+    "day",
+    "east",
+    "futu",
+    "futures",
+    "interest",
+    "japan",
+    "middle",
+    "nasdaq",
+    "oil",
+    "raised",
+    "rates",
+    "repeated",
+    "sent",
+    "short",
+    "single",
+    "tankers",
+    "under",
+    "wti"
    ]
   },
   "10958d514d83": {
@@ -9739,26 +9763,6 @@
     "export",
     "legislate",
     "trump"
-   ]
-  },
-  "63c45d599057": {
-   "t": 1797239443.561615,
-   "tk": null,
-   "w": [
-    "20",
-    "2027",
-    "500",
-    "8",
-    "above",
-    "banks",
-    "current",
-    "end",
-    "higher",
-    "levels",
-    "nine",
-    "see",
-    "street",
-    "wall"
    ]
   },
   "63e0c30f290e": {
@@ -17610,26 +17614,6 @@
     "vitiligo"
    ]
   },
-  "d66b81b1f04a": {
-   "t": 1797239443.561615,
-   "tk": null,
-   "w": [
-    "12",
-    "14",
-    "avec",
-    "banques",
-    "bce",
-    "boe",
-    "boj",
-    "centrales",
-    "charnière",
-    "meeting",
-    "morning",
-    "oracle",
-    "publication",
-    "semaine"
-   ]
-  },
   "d66fce69344e": {
    "t": 1797537807.844494,
    "tk": null,
@@ -18324,6 +18308,26 @@
     "persistent",
     "pressures",
     "williams"
+   ]
+  },
+  "deedaa576dae": {
+   "t": 1797585387.896302,
+   "tk": null,
+   "w": [
+    "2027",
+    "25",
+    "boe",
+    "bps",
+    "expects",
+    "february",
+    "forecast",
+    "global",
+    "hike",
+    "hold",
+    "prior",
+    "rates",
+    "research",
+    "ubs"
    ]
   },
   "def76274dfb0": {
