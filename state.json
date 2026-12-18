@@ -265,24 +265,6 @@
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797576269.104032,
-   "title": "BoJ's Governor Ueda: Need to be mindful of various upside price risks.|FJ",
-   "ts": 1797575951.0,
-   "url": "https://t.me/FinancialJuice/154570"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797576269.104032,
-   "title": "BoJ's Governor Ueda: BoJ will consider adjustment timing, pace while looking at likelihood of achieving economic, price outlook baseline scenario as well as risks to those outlook.|FJ",
-   "ts": 1797575802.0,
-   "url": "https://t.me/FinancialJuice/154569"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797576269.104032,
    "title": "BoJ's Governor Ueda: Japan's financial conditions have been accommodative.|FJ",
    "ts": 1797575727.0,
    "url": "https://t.me/FinancialJuice/154568"
@@ -979,6 +961,24 @@
    "title": "Nvidia cools off after Lutnick's congressional testimony fuels rally (NVDA)",
    "ts": 1797593946.0,
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcFZHVlRQZ1lvM2s0YUYyOHBIbVZhV2lTNTRzYTQtWkM3cFdPNHR4ZmNSeHVqZW1HNVAxQmlzT2hYLUNoS0J0VENUcXdKbmVoWW5rcUJoaklHWE1UZlh5M2E5eTdZazZFNEVZWTRpOHpJbVNWbEt0M3VWMDlPOXcxWFJTRkVIQlVlajJSMXR2dnV4aW1SZWg4SmpRaTVzRzVqbmJaOFVpOA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797595218.832253,
+   "title": "Oracle Has Disappointed for a Year: Why DBS Still Sees 50% Upside After a Target Cut",
+   "ts": 1797592691.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUkxPbDN0MGZlTEdtWnBEbFRtaGxwUFVNWVRIWWQ3WkhBRlAyOXZINnBsY3hWX21PQWI5NC1uQ0dBeWl0OHlFb0E3Zk1ZMlNqYjVrLTh3T19mN2s5eU5oeFc1aWFqNnpRNTUwMlc2c2M1eEtMRzdISVZzZC1zQy1mUXNiRTJkalhHemZXNEdZTmVYdlVKSDB4T1JSZHFLOU0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "WSJ",
+   "t": 1797595218.832253,
+   "title": "Bank of Japan Raises Rates to Highest Since 1995",
+   "ts": 1797589800.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaGV2N1hHX1VjOGRWaS1hTzVrTjFFcVphUkFXdF9YTlhsbE02UlBUTTRPNHVFcnZUdnhuSExiQ1JWNTAtM2Rqd25nWVRHMXJGMWprYl9nTGhDRWFWc2VJRkZXal9NZUs1aHllWEdUbW90ZmxaZ243WnNzQWZ2LTZtWDJpYy1LeUxjMUk5bnNyVFRrM1YyZTFzaTRJLV94dw?oc=5"
   }
  ],
  "journal": [],
@@ -1120,6 +1120,7 @@
   "147fd742bafd": 1797432673.775268,
   "148de8ad9f2e": 1797316008.460261,
   "149ff0a3cc9c": 1797345655.596579,
+  "14c4856e3ea5": 1797595218.832253,
   "14e11dd3869b": 1797268490.150882,
   "14e8164454a0": 1797441994.832885,
   "14f543a65b48": 1797534997.124618,
@@ -2029,6 +2030,7 @@
   "ca44c53a36f3": 1797346541.752583,
   "ca79145b05a5": 1797527182.653321,
   "ca821b57f377": 1797409377.961243,
+  "cb9d92b8aad7": 1797595218.832253,
   "cbc085980b12": 1797255065.701256,
   "cbc7c79005e0": 1797496167.20799,
   "cbf7e99ccad4": 1797520003.558196,
@@ -2132,7 +2134,6 @@
   "de3b51295f0d": 1797510831.702401,
   "dec5ea103b46": 1797358784.112149,
   "deedaa576dae": 1797585387.896302,
-  "def76274dfb0": 1797249555.880839,
   "df0ff9da2aed": 1797507701.234849,
   "df78e90836ce": 1797282659.038321,
   "dfe9d9c1c304": 1797325498.304015,
@@ -3969,6 +3970,24 @@
     "rival",
     "update",
     "whatsapp"
+   ]
+  },
+  "14c4856e3ea5": {
+   "t": 1797595218.832253,
+   "tk": null,
+   "w": [
+    "50",
+    "cut",
+    "dbs",
+    "disappointed",
+    "has",
+    "oracle",
+    "sees",
+    "still",
+    "target",
+    "upside",
+    "why",
+    "year"
    ]
   },
   "14e11dd3869b": {
@@ -17053,6 +17072,19 @@
     "wrong"
    ]
   },
+  "cb9d92b8aad7": {
+   "t": 1797595218.832253,
+   "tk": null,
+   "w": [
+    "1995",
+    "bank",
+    "highest",
+    "japan",
+    "raises",
+    "rates",
+    "since"
+   ]
+  },
   "cbc085980b12": {
    "t": 1797255065.701256,
    "tk": null,
@@ -18608,21 +18640,6 @@
     "rates",
     "research",
     "ubs"
-   ]
-  },
-  "def76274dfb0": {
-   "t": 1797249555.880839,
-   "tk": null,
-   "w": [
-    "chips",
-    "deepseek",
-    "flash",
-    "huawei",
-    "model",
-    "nvda",
-    "nvidia",
-    "upgrades",
-    "using"
    ]
   },
   "df0ff9da2aed": {
