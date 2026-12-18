@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "BBC",
-   "t": 1797586713.886788,
-   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-   "ts": 1797581532.0,
-   "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1797587082.653915,
@@ -979,6 +970,15 @@
    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
    "ts": 1797605296.0,
    "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "BusinessWire",
+   "t": 1797605777.714736,
+   "title": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment",
+   "ts": 1797603300.0,
+   "url": "http://www.businesswire.com/news/home/20261218112081/en/LTC-Reaches-1-Billion-in-SHOP-Acquisitions-for-2026-with-a-48-Million-Investment/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
   }
  ],
  "journal": [],
@@ -1624,7 +1624,6 @@
   "78007305e926": 1797519035.543137,
   "783def2b5a04": 1797265881.224548,
   "784e018fb40f": 1797264177.984787,
-  "78661347b119": 1797260014.847268,
   "7951a83f405b": 1797268490.150882,
   "79851036622e": 1797274010.689325,
   "7a04ddd067aa": 1797487579.92637,
@@ -1740,7 +1739,6 @@
   "904eb28ea318": 1797445294.958692,
   "90c5d8d69703": 1797533224.620242,
   "90fbcb1d4555": 1797422985.008737,
-  "9119ce6034b6": 1797260014.847268,
   "91558e74068c": 1797281434.690447,
   "918630644f00": 1797369222.953473,
   "91a80e2a4b41": 1797319194.855121,
@@ -1748,7 +1746,6 @@
   "924f3c1ebbae": 1797516956.773808,
   "925500b32ca6": 1797438168.057946,
   "92956757bd68": 1797541531.091564,
-  "92985cd5dae0": 1797260014.847268,
   "92a9975cd4eb": 1797344231.284145,
   "9378786e8a10": 1797502222.965433,
   "93de2d6d9a33": 1797527182.653321,
@@ -2079,6 +2076,7 @@
   "d600ca0004b4": 1797543749.024432,
   "d623535e5e1f": 1797412405.909535,
   "d62a52bdbb9b": 1797515069.61369,
+  "d63e68a9efd0": 1797605777.714736,
   "d65cce572925": 1797437639.177751,
   "d66fce69344e": 1797537807.844494,
   "d6bccc2f8efe": 1797341288.098589,
@@ -2209,7 +2207,6 @@
   "ec54a1cb4f03": 1797527182.653321,
   "ecf7229d5e67": 1797436707.015211,
   "ed11b46aa1a1": 1797445294.958692,
-  "ed336e86b922": 1797260014.847268,
   "ed33add2ca11": 1797522565.891181,
   "ee007269336a": 1797522197.731604,
   "ee1532bffa37": 1797404903.112835,
@@ -2233,7 +2230,6 @@
   "f1d0f59823c3": 1797520003.558196,
   "f203b27552c7": 1797324932.404934,
   "f224f1e37e35": 1797360429.204701,
-  "f253bf20e4d5": 1797260014.847268,
   "f290fe9fe025": 1797573874.133626,
   "f29513f44c76": 1797542032.255156,
   "f2fc1e7fe7a3": 1797340542.105903,
@@ -11441,25 +11437,6 @@
     "uslm"
    ]
   },
-  "78661347b119": {
-   "t": 1797260014.847268,
-   "tk": null,
-   "w": [
-    "10",
-    "5",
-    "below",
-    "borrowing",
-    "costs",
-    "drop",
-    "fall",
-    "fuels",
-    "gilt",
-    "oil",
-    "price",
-    "rally",
-    "year"
-   ]
-  },
   "7951a83f405b": {
    "t": 1797268490.150882,
    "tk": null,
@@ -13038,25 +13015,6 @@
     "systems"
    ]
   },
-  "9119ce6034b6": {
-   "t": 1797260014.847268,
-   "tk": null,
-   "w": [
-    "04",
-    "14",
-    "85",
-    "96",
-    "compute",
-    "holds",
-    "larsen",
-    "ltn",
-    "nvda",
-    "nvidia",
-    "shareholding",
-    "toubro",
-    "vyoma"
-   ]
-  },
   "91558e74068c": {
    "t": 1797281434.690447,
    "tk": null,
@@ -13200,20 +13158,6 @@
     "operating",
     "operations",
     "revenue"
-   ]
-  },
-  "92985cd5dae0": {
-   "t": 1797260014.847268,
-   "tk": null,
-   "w": [
-    "cnbc",
-    "fed",
-    "interest",
-    "musalem",
-    "need",
-    "rates",
-    "rise",
-    "tells"
    ]
   },
   "92a9975cd4eb": {
@@ -17876,6 +17820,22 @@
     "sells"
    ]
   },
+  "d63e68a9efd0": {
+   "t": 1797605777.714736,
+   "tk": null,
+   "w": [
+    "1",
+    "2026",
+    "48",
+    "acquisitions",
+    "billion",
+    "investment",
+    "ltc",
+    "million",
+    "reaches",
+    "shop"
+   ]
+  },
   "d65cce572925": {
    "t": 1797437639.177751,
    "tk": null,
@@ -19688,21 +19648,6 @@
     "today"
    ]
   },
-  "ed336e86b922": {
-   "t": 1797260014.847268,
-   "tk": null,
-   "w": [
-    "chip",
-    "collide",
-    "earnings",
-    "export",
-    "intensifies",
-    "micron",
-    "nvidia",
-    "scrutiny",
-    "showdown"
-   ]
-  },
   "ee007269336a": {
    "t": 1797522197.731604,
    "tk": null,
@@ -20061,22 +20006,6 @@
     "thinks",
     "trades",
     "why"
-   ]
-  },
-  "f253bf20e4d5": {
-   "t": 1797260014.847268,
-   "tk": null,
-   "w": [
-    "20",
-    "2027",
-    "500",
-    "earnings",
-    "end",
-    "expect",
-    "gain",
-    "hsbc",
-    "oppenheimer",
-    "optimism"
    ]
   },
   "f290fe9fe025": {
