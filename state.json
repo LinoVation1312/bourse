@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797595218.832253,
-   "title": "Oracle Has Disappointed for a Year: Why DBS Still Sees 50% Upside After a Target Cut",
-   "ts": 1797592691.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUkxPbDN0MGZlTEdtWnBEbFRtaGxwUFVNWVRIWWQ3WkhBRlAyOXZINnBsY3hWX21PQWI5NC1uQ0dBeWl0OHlFb0E3Zk1ZMlNqYjVrLTh3T19mN2s5eU5oeFc1aWFqNnpRNTUwMlc2c2M1eEtMRzdISVZzZC1zQy1mUXNiRTJkalhHemZXNEdZTmVYdlVKSDB4T1JSZHFLOU0?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "WSJ",
-   "t": 1797595218.832253,
-   "title": "Bank of Japan Raises Rates to Highest Since 1995",
-   "ts": 1797589800.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaGV2N1hHX1VjOGRWaS1hTzVrTjFFcVphUkFXdF9YTlhsbE02UlBUTTRPNHVFcnZUdnhuSExiQ1JWNTAtM2Rqd25nWVRHMXJGMWprYl9nTGhDRWFWc2VJRkZXal9NZUs1aHllWEdUbW90ZmxaZ243WnNzQWZ2LTZtWDJpYy1LeUxjMUk5bnNyVFRrM1YyZTFzaTRJLV94dw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Livemint",
    "t": 1797596191.447771,
@@ -979,6 +961,24 @@
    "title": "Why Oracle Stock Surged Over 20% This Week",
    "ts": 1797609024.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX3ZtQVB4NTZWdnlXQldnNkxkYTEwRmw1Ymx6YktPUkwzdTAyU19aYTFaTFhDUWliQWY3dTV1QVFpblBvbVdJNTkxbkM1YnlWaFEzR0c4UXpqNEZmM3ROdUVRcHJGazFMbzc3dmhZWWJiV1RneUJyNG41MFhxLUFsanUtUE1PcFJaRTlhWGNOTXQ4eFo0THVPSg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797611782.805028,
+   "title": "Canada working toward expansion of steel, aluminum tariffs.|FJ",
+   "ts": 1797611618.0,
+   "url": "https://t.me/FinancialJuice/154679"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797611782.805028,
+   "title": "Galaxy Digital Stock Soars 16% After Texas Confirms 1.63 GW of Power",
+   "ts": 1797610321.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdkRuQ0REcGxwSDBLelpTLXg5enpDTnkxUUw3TVMwSUxBMmpfUTRoVlJDVE5abkM4dVZfR2pQd2wxZmY1MlFGaFhQa3Azc1MwRkhVS0lTUTdYY255cU9VY3dwU2JGdHJ6RE1rcjhmZzc4U045WmV4aHhDTlpWV0hxNVdiM2I2R093OUxVbDlBekdVZG02U0tvSHN3?oc=5"
   }
  ],
  "journal": [],
@@ -1075,7 +1075,6 @@
   "0b663a33deef": 1797354791.953533,
   "0b6db9e58fd0": 1797439824.171475,
   "0bb16a49e093": 1797534603.74279,
-  "0bee0614752e": 1797265881.224548,
   "0bf0eee02081": 1797606842.27014,
   "0c4818ba64f5": 1797509687.696927,
   "0c5406b5b9ea": 1797371708.297382,
@@ -1116,7 +1115,6 @@
   "12768218fad0": 1797365698.756834,
   "12af27c1f4eb": 1797573874.133626,
   "12f12fc98fbf": 1797335008.96626,
-  "12f8a61d4d8f": 1797265881.224548,
   "13302515fe1b": 1797275751.299435,
   "134fa3a70865": 1797493090.614418,
   "140f68f480ba": 1797513167.836141,
@@ -1156,7 +1154,6 @@
   "1a234f283891": 1797435786.80402,
   "1a236c47a7a5": 1797346541.752583,
   "1a3032a890f1": 1797421035.894734,
-  "1a6551051732": 1797265881.224548,
   "1abc57e1edc2": 1797578960.014264,
   "1ad5850d177b": 1797599216.489253,
   "1ae11c32632c": 1797444806.44236,
@@ -1462,6 +1459,7 @@
   "55ab746ff770": 1797266415.527248,
   "55bfd664e5e4": 1797521825.881648,
   "55e3c08444f1": 1797449376.772018,
+  "55f628e8f8a2": 1797611782.805028,
   "56f83f6bb623": 1797266415.527248,
   "57cf1ab1e3c4": 1797452194.273849,
   "57d49749add7": 1797542855.996111,
@@ -1512,7 +1510,6 @@
   "61197ccb66d3": 1797327275.802808,
   "6123a2eae1ea": 1797513798.984179,
   "613e2c68136e": 1797439824.171475,
-  "616666fd063f": 1797265881.224548,
   "61a7f35c11d8": 1797542032.255156,
   "6204146488da": 1797434557.365696,
   "623d98a7fd93": 1797513798.984179,
@@ -1628,7 +1625,6 @@
   "77dba4ce05d7": 1797503030.988158,
   "77e074663f4b": 1797343225.546102,
   "78007305e926": 1797519035.543137,
-  "783def2b5a04": 1797265881.224548,
   "7951a83f405b": 1797268490.150882,
   "7970d36ad7d9": 1797607289.352136,
   "79851036622e": 1797274010.689325,
@@ -1641,7 +1637,6 @@
   "7b0325e71523": 1797523487.585471,
   "7b28f94b85fe": 1797370383.133935,
   "7b37f8c79067": 1797515069.61369,
-  "7bc6dfa3aecb": 1797265881.224548,
   "7bd735e88328": 1797574898.029377,
   "7bf0a98f9359": 1797526604.23818,
   "7c5721ded2f2": 1797350983.693657,
@@ -1775,7 +1770,6 @@
   "968e8de799a1": 1797287045.336532,
   "96953066a39a": 1797273336.279095,
   "96a173b4c01c": 1797513798.984179,
-  "96ce72507f00": 1797265881.224548,
   "96d2761adce4": 1797517834.194193,
   "970777142c59": 1797365698.756834,
   "97647384f47d": 1797527182.653321,
@@ -1887,6 +1881,7 @@
   "adba817800fc": 1797338386.042256,
   "add6cb864e0a": 1797487579.92637,
   "add7499a4c9d": 1797427781.918091,
+  "ae7c6bf2580c": 1797611782.805028,
   "aec79386a8b3": 1797401403.621182,
   "aed17446fb38": 1797519035.543137,
   "aed2b665effe": 1797401403.621182,
@@ -2211,7 +2206,6 @@
   "eb83a1b97ef6": 1797440223.162726,
   "ebdbf43e5828": 1797401403.621182,
   "ebdd9c3fa15a": 1797573874.133626,
-  "ec15be54c804": 1797265881.224548,
   "ec54a1cb4f03": 1797527182.653321,
   "ecf7229d5e67": 1797436707.015211,
   "ed11b46aa1a1": 1797445294.958692,
@@ -3256,26 +3250,6 @@
     "synopsys"
    ]
   },
-  "0bee0614752e": {
-   "t": 1797265881.224548,
-   "tk": null,
-   "w": [
-    "10",
-    "2",
-    "89",
-    "data",
-    "drops",
-    "life",
-    "phase",
-    "preliminary",
-    "rate",
-    "response",
-    "sciences",
-    "sellas",
-    "show",
-    "sls"
-   ]
-  },
   "0bf0eee02081": {
    "t": 1797606842.27014,
    "tk": null,
@@ -3873,21 +3847,6 @@
     "raises",
     "rates",
     "since"
-   ]
-  },
-  "12f8a61d4d8f": {
-   "t": 1797265881.224548,
-   "tk": null,
-   "w": [
-    "16",
-    "advances",
-    "emotion",
-    "extending",
-    "gain",
-    "month",
-    "one",
-    "qnc",
-    "quantum"
    ]
   },
   "13302515fe1b": {
@@ -8978,6 +8937,19 @@
     "yoseloff"
    ]
   },
+  "55f628e8f8a2": {
+   "t": 1797611782.805028,
+   "tk": null,
+   "w": [
+    "aluminum",
+    "canada",
+    "expansion",
+    "steel",
+    "tariffs",
+    "toward",
+    "working"
+   ]
+  },
   "56f83f6bb623": {
    "t": 1797266415.527248,
    "tk": null,
@@ -9720,19 +9692,6 @@
     "making",
     "openai",
     "public"
-   ]
-  },
-  "616666fd063f": {
-   "t": 1797265881.224548,
-   "tk": null,
-   "w": [
-    "g20",
-    "next",
-    "session",
-    "sits",
-    "tariffs",
-    "touts",
-    "trump"
    ]
   },
   "61a7f35c11d8": {
@@ -11612,22 +11571,6 @@
     "micron",
     "nvidia",
     "other"
-   ]
-  },
-  "7bc6dfa3aecb": {
-   "t": 1797265881.224548,
-   "tk": null,
-   "w": [
-    "ceo",
-    "fundraising",
-    "includes",
-    "investment",
-    "latest",
-    "nvda",
-    "nvidia",
-    "perplexity",
-    "revenue",
-    "soaring"
    ]
   },
   "7bd735e88328": {
@@ -15068,6 +15011,21 @@
     "nvidia",
     "trillion",
     "wipeout"
+   ]
+  },
+  "ae7c6bf2580c": {
+   "t": 1797611782.805028,
+   "tk": null,
+   "w": [
+    "1",
+    "16",
+    "63",
+    "confirms",
+    "digital",
+    "galaxy",
+    "power",
+    "soars",
+    "texas"
    ]
   },
   "aec79386a8b3": {
@@ -19581,20 +19539,6 @@
     "rates",
     "surges",
     "year"
-   ]
-  },
-  "ec15be54c804": {
-   "t": 1797265881.224548,
-   "tk": null,
-   "w": [
-    "additional",
-    "agrees",
-    "ceasefire",
-    "just",
-    "putin",
-    "russia",
-    "spoke",
-    "trump"
    ]
   },
   "ec54a1cb4f03": {
