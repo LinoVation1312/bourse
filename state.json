@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797600139.988715,
-   "title": "White House NEC Director Hassett: Lots of good news on forward-looking inflation|FJ",
-   "ts": 1797599855.0,
-   "url": "https://t.me/FinancialJuice/154632"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797600139.988715,
-   "title": "WH Sr. Adviser Hassett: There's an argument for the Fed holding, cutting or hiking|FJ",
-   "ts": 1797599758.0,
-   "url": "https://t.me/FinancialJuice/154631"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "financialjuice (Telegram)",
    "t": 1797600505.022053,
@@ -979,6 +961,24 @@
    "title": "Quebec Asks Banks to Review Processes After Alphabet, Amazon Bond Deals",
    "ts": 1797614109.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-18/quebec-asks-banks-to-review-processes-after-alphabet-amazon-bond-deals"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Truth About Mortgage",
+   "t": 1797615543.490417,
+   "title": "Mortgage Rates Back Near 7.375% and a Stock Market Rally with Legs Could Make It Worse",
+   "ts": 1797615131.0,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNamNxeEpoc09aMjJ0TDd2T1kxamZEYldpNUhJU3VBM1NkU1pXSWNXSWliYzNaX1o1WFEtY2lpMUFiQndJUHg2NElDVmxwYy1YdGk5Ym8zUmY4dXdVSDgzNWFDa2M4dUtjSlFENWhYTUR6UnhLZ3A3aElBMnRndEhFdWd6Qk5fM3N1VlJTQjJnNkd1MGx2TzJqMG1WZXpnaVFxNUdmNEhsS2VKYzZQcERkR1NZM3FQVlFJSHN0RUFEVmpfdw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "GuruFocus",
+   "t": 1797615543.490417,
+   "title": "Indaptus Therapeutics (INDP) Stock Plunges 21.5% Today as Market Rallies",
+   "ts": 1797615320.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWxlSnJ4V0FHNWlNeU5feFgxaW9HVVZnSUxBUHRVYnZENTNiazBSYWhtNGdlM1NlaGpVU0RLbmJNdTZlWFJRb1o2X1p3YTAzWjk4Mmd3U0M0cDdrQi16RVdnZl90LUJzQXdSRm5Wa2lXN1p1YlRQQ3BxVW12U0MyZzU2bG9VWmtLcm9qT0U1bUdpNm81SFhwUnNLcXprYVpkQWd6cDBxdEJMWTQ?oc=5"
   }
  ],
  "journal": [],
@@ -1104,6 +1104,7 @@
   "101bf5a137f4": 1797585387.896302,
   "102cd978e137": 1797526604.23818,
   "10958d514d83": 1797350204.562104,
+  "10c98b5a1841": 1797615543.490417,
   "10e361b6332f": 1797439010.779327,
   "1118880671ed": 1797525858.488975,
   "116a51afed7b": 1797316008.460261,
@@ -1297,6 +1298,7 @@
   "36107a7c0339": 1797609306.282002,
   "36382498838f": 1797453851.384838,
   "363abbdbdc7e": 1797487579.92637,
+  "368adea03cea": 1797615543.490417,
   "368c964aa959": 1797416186.240937,
   "36fb084a110b": 1797452661.209399,
   "3709e32beb63": 1797414630.730859,
@@ -1502,7 +1504,6 @@
   "5ec02da897a5": 1797582232.400487,
   "5f047684c383": 1797581675.913972,
   "5f0f71097259": 1797367062.982769,
-  "5f4af8491eab": 1797269601.495244,
   "5f5911935128": 1797533224.620242,
   "5f76aa490353": 1797591371.654285,
   "5fd9411da51a": 1797524638.577984,
@@ -3689,6 +3690,24 @@
     "seen",
     "stress",
     "zcg"
+   ]
+  },
+  "10c98b5a1841": {
+   "t": 1797615543.490417,
+   "tk": null,
+   "w": [
+    "375",
+    "7",
+    "back",
+    "could",
+    "legs",
+    "make",
+    "market",
+    "mortgage",
+    "near",
+    "rally",
+    "rates",
+    "worse"
    ]
   },
   "10e361b6332f": {
@@ -6450,6 +6469,21 @@
     "tech",
     "trump",
     "warns"
+   ]
+  },
+  "368adea03cea": {
+   "t": 1797615543.490417,
+   "tk": null,
+   "w": [
+    "21",
+    "5",
+    "indaptus",
+    "indp",
+    "market",
+    "plunges",
+    "rallies",
+    "therapeutics",
+    "today"
    ]
   },
   "368c964aa959": {
@@ -9603,21 +9637,6 @@
     "meets",
     "nvidia",
     "oracle"
-   ]
-  },
-  "5f4af8491eab": {
-   "t": 1797269601.495244,
-   "tk": null,
-   "w": [
-    "2027",
-    "2028",
-    "accelerate",
-    "amazon",
-    "capex",
-    "google",
-    "meta",
-    "moderate",
-    "spacex"
    ]
   },
   "5f5911935128": {
