@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "MarketWatch",
-   "t": 1797542032.255156,
-   "title": "Stock Market Today: Dow surges 1,000 points, S&P 500 and Nasdaq post big gains as chip stocks soar after Lutnick testimony over Nvidia scandal; Micron results on tap — live updates",
-   "ts": 1797535260.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbl9sakp0OWdYZHZWNDlCTjY1azJHQ1Iwa1kwSzM3a3VTRlZhejFGTnlVWU5PeFhDNnZRNlM2Um9wS0p4ODdpSVFNZW0zTVJfZmpNRC1yRzA0bTZWMmcteFJxSGZRMFFqQUxZaFI1LW5kQVRfRmRLRkF1azdHSE9XWHY1S3JBcmRjOGtKNEdqTVZoV0dMRHlpWVBEZVRxcllCZUlHOXowVll6RnVVc2Nr?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "TheStreet",
@@ -979,6 +970,15 @@
    "title": "‘As Serious as Four Heart Attacks’: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA’s Next Move",
    "ts": 1797581515.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0hEbmg3WDJtUVhIYjJTSjlxWG9BNENmZzA0dUdHZ3Y4dm0yM3Y4elJyenQzM0lLWV9oYUJPclZnTkN5dFl3dkJGVGJWNldyQ2JUTXBiZE1aZGVvaXRqZ0s3YklBaGE3TjdiRXpSSkVEVWV5T0FpU3V0Rm9tQm4yNHNaRkQtWVM1cWsxbFhncXNIaFl3RlllazNVTzc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Livemint",
+   "t": 1797584226.540563,
+   "title": "PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up to 4%; buy, sell, hold? Advice",
+   "ts": 1797580672.0,
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPbnZBNUxnc21Ba2pjT3B2cjY4MWdEQVQ0VUtvc19Ka0xQXzhINzFvY0RUS0RxVUxzTkdSeGNsWVlBQ0VRNEs3NGpIcjhFYUZOVXhkSGw3MnRxRHJqSkkzVHJRQjR0eDgyNXRhdlFoYTlSNG12Q2QtN0NoOEFRb182ajQxZUNIS2FDdFlHMW5ZVGI4ZWQtN3lvek1jbFhDaC0xcVI4bnVPUlZNQUFLWDlTQm4zRHBUUmhwd29idWZDU2YycVpqSDRrVVhoQXpBVU9xOXNuVjV1Q28xLVk3Z0dsYXJER3VZYzNXbHRWUGNaMEtHRkdhcHl0dHluU0dtVWM4Nkl3aWI2QmVUUFFyRW1YVnp3alRidU3SAZwCQVVfeXFMUEROQ0dxaFVzNGwtSGlHNXZ2aWdMQUhNWGM0VDI4bzh0emRsWFFCRjRtOGJJQkdMVUZMRm1icG00Y3E4emNrdWVRRUpIaF8zd1JYbFVFVDBOUWNsTTljZHJ6MGZWemNZY0huYmFJX29WT0tSb0NnUklSM1dBd1ZNS2lkVE0xZl9zUVdyYjJZMzRhMDNFUklFM3RkaHUxX1NRQzl1T0hJTzNGbWJfbzMyWXRpdmJhYU5reG1NZXhXUzhteHBTRUczbnVYdnp3b2dSREd4V3FjNU5VVGVMLWJfNzZ4REtiek5DR0YxZEpEdEVlUTY1VGJuRzBEekctdUhOR3F4WUU0ZUlweDdSVWFRVlJ0U0c4LVJBU2wzX2w?oc=5"
   }
  ],
  "journal": [],
@@ -1306,6 +1306,7 @@
   "39cfe255a130": 1797452194.273849,
   "39fd6cdec045": 1797343225.546102,
   "3a674602afa6": 1797261394.742656,
+  "3a7c0b4f77f9": 1797584226.540563,
   "3ab62dc3ea4b": 1797262156.21773,
   "3ab8b2f77231": 1797516956.773808,
   "3aca8c5ccc2a": 1797401403.621182,
@@ -6543,6 +6544,29 @@
     "price",
     "rate",
     "traders"
+   ]
+  },
+  "3a7c0b4f77f9": {
+   "t": 1797584226.540563,
+   "tk": null,
+   "w": [
+    "4",
+    "49",
+    "advice",
+    "bank",
+    "buy",
+    "fdi",
+    "gain",
+    "hike",
+    "hold",
+    "india",
+    "limit",
+    "pnb",
+    "proposed",
+    "psu",
+    "rally",
+    "sbi",
+    "sell"
    ]
   },
   "3ab62dc3ea4b": {
