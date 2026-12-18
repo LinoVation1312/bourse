@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Livemint",
-   "t": 1797596191.447771,
-   "title": "Urban Company shares jump 8% to record high, remain above listing price; what's behind rally? Stock up 54% in 2026",
-   "ts": 1797592846.0,
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxON3k4b0FrdnZxTjRHSVhWOW9UMUpRSFNKNlhsaDJiTXVyYWptRHlUUFI3LWZtYkNTODB5MEVBamk4WVAwU3BCSHMxZjlRVTh1X3FEQlM1cVJfd3ZxSkJCdWdqN19RMHR4UzA3eE1XbEFtRHJUbFI0Vk1WTnpwYnc5VXZrMUEyMzZMVDZKZlp6ZnRudmY1WXJZNHZOSWFKaHU3Z2RiNGRJN2R4Zngwd25iMFQ1TmlBUHdVWVc3bTdpYnBZNjNfQ01jbnE3RDZNb0k3SUhTcV9BWWFkMDAyTjlpM0ZzVGJpdXp4blU4UDVVTDZwWEtIWVVaRUxBZlRfYVpTVmhUdDRQWU1od9IBjwJBVV95cUxQdkF3UEE4UURKVXk5YVA4WjJtcGRWdkFJTF9VdUdwUC1GQ3lQS29icmNNMDBiRkVPcThpc0tZbUNxZTEzSEx2N3g3R2lpSl9zRWcxMTFQeHAyWDJaU0NjXzhFZG9sRUlvVjl5OUdHUGJBM1V1WWZXcDlmOEFtc2lDS3UtVl9uM1RDemZKdnFRVGlxdlhjRW0zeWFzbXBpSVZoS3podTZxR1pwWHZQaDRRRlloTFF5OGVFZXpjWWZRdDhmbUowU05PXzJ2aVBDbVkwNmpEQWdfY3JkVXMzb21ETTAyRmZaT0w3aHdsNjJrRzBoNVpDSmxTZ3h5RFJBeHY2aUFuLTNLRzU4YlNabm1J?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797596191.447771,
-   "title": "ECB’s Wunsch: More tightening may be needed to hit 2% goal.|FJ",
-   "ts": 1797595284.0,
-   "url": "https://t.me/FinancialJuice/154627"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797596191.447771,
@@ -979,6 +961,24 @@
    "title": "Galaxy Digital Stock Soars 16% After Texas Confirms 1.63 GW of Power",
    "ts": 1797610321.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdkRuQ0REcGxwSDBLelpTLXg5enpDTnkxUUw3TVMwSUxBMmpfUTRoVlJDVE5abkM4dVZfR2pQd2wxZmY1MlFGaFhQa3Azc1MwRkhVS0lTUTdYY255cU9VY3dwU2JGdHJ6RE1rcjhmZzc4U045WmV4aHhDTlpWV0hxNVdiM2I2R093OUxVbDlBekdVZG02U0tvSHN3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797612153.645546,
+   "title": "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He’s Already Having Second Thoughts.",
+   "ts": 1797610461.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWg2ekpRcXkxdEVLeGJLRDB6ZHNEWVk2c0liN3RlZFNSNlFSenhTcXFiX2w3dGlCLWxhS0tkSjgxUG5oMmpVOHNQNnllRmZ2OUxiaXc1T3NWaFdUXzd6ZUw1SHFvRll0TnhGUFBPRmp1Skt5NXNMdEJwdUpjNHgxcmdlanlwMGJlam9MVnd0bnIxeVJ4THZBeFlOcWI0UQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797612153.645546,
+   "title": "AI deflation, rate pressures cloud 2027 macro risks - Goldman",
+   "ts": 1797611938.0,
+   "url": "https://seekingalpha.com/news/4684524-ai-deflation-rate-pressures-cloud-2027-macro-risks-goldman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1162,6 +1162,7 @@
   "1b52eb64b871": 1797510831.702401,
   "1baeb5dec19a": 1797515824.344645,
   "1bd03909583e": 1797519035.543137,
+  "1c3a95c651a8": 1797612153.645546,
   "1c52c92c4fdc": 1797516457.13188,
   "1c60f272d60b": 1797498357.728144,
   "1cc60b590186": 1797536194.364899,
@@ -1456,11 +1457,9 @@
   "54c648ecd330": 1797353143.369594,
   "54f71f591777": 1797517457.478227,
   "5515674ff314": 1797523487.585471,
-  "55ab746ff770": 1797266415.527248,
   "55bfd664e5e4": 1797521825.881648,
   "55e3c08444f1": 1797449376.772018,
   "55f628e8f8a2": 1797611782.805028,
-  "56f83f6bb623": 1797266415.527248,
   "57cf1ab1e3c4": 1797452194.273849,
   "57d49749add7": 1797542855.996111,
   "584f3eaf466f": 1797574898.029377,
@@ -1818,7 +1817,6 @@
   "a018335cb604": 1797511222.185451,
   "a04317c94838": 1797602779.94194,
   "a04d0fb9c9d1": 1797540597.819772,
-  "a0757b5af5c5": 1797266415.527248,
   "a09836341a95": 1797509687.696927,
   "a0b3d7ecedcf": 1797522197.731604,
   "a0fac91467d3": 1797430064.81327,
@@ -1897,7 +1895,6 @@
   "b0b0c7b3d372": 1797348695.880286,
   "b0ba610c63c2": 1797429039.433468,
   "b1395e613198": 1797276302.017972,
-  "b142aa8e2e4d": 1797266415.527248,
   "b1763e50f534": 1797447785.14723,
   "b177464389c0": 1797510332.258902,
   "b17eb3bba79d": 1797534997.124618,
@@ -2131,6 +2128,7 @@
   "dec5ea103b46": 1797358784.112149,
   "deedaa576dae": 1797585387.896302,
   "df0ff9da2aed": 1797507701.234849,
+  "df42b0797cbe": 1797612153.645546,
   "df51e22961ec": 1797610429.18818,
   "df78e90836ce": 1797282659.038321,
   "dfe9d9c1c304": 1797325498.304015,
@@ -4544,6 +4542,27 @@
     "pledges",
     "spacex",
     "trump"
+   ]
+  },
+  "1c3a95c651a8": {
+   "t": 1797612153.645546,
+   "tk": null,
+   "w": [
+    "2",
+    "already",
+    "fed",
+    "handpicked",
+    "having",
+    "hikes",
+    "interest",
+    "kevin",
+    "later",
+    "rate",
+    "run",
+    "second",
+    "thoughts",
+    "trump",
+    "warsh"
    ]
   },
   "1c52c92c4fdc": {
@@ -8896,19 +8915,6 @@
     "pipe"
    ]
   },
-  "55ab746ff770": {
-   "t": 1797266415.527248,
-   "tk": null,
-   "w": [
-    "50",
-    "crucial",
-    "earnings",
-    "faces",
-    "oracle",
-    "slide",
-    "test"
-   ]
-  },
   "55bfd664e5e4": {
    "t": 1797521825.881648,
    "tk": null,
@@ -8948,36 +8954,6 @@
     "tariffs",
     "toward",
     "working"
-   ]
-  },
-  "56f83f6bb623": {
-   "t": 1797266415.527248,
-   "tk": null,
-   "w": [
-    "07",
-    "2",
-    "280",
-    "3",
-    "4",
-    "435",
-    "48",
-    "6",
-    "63",
-    "72",
-    "76",
-    "82",
-    "95",
-    "auction",
-    "awards",
-    "bid",
-    "bids",
-    "bill",
-    "bln",
-    "cover",
-    "high",
-    "month",
-    "sells",
-    "yield"
    ]
   },
   "57d49749add7": {
@@ -14156,24 +14132,6 @@
     "year"
    ]
   },
-  "a0757b5af5c5": {
-   "t": 1797266415.527248,
-   "tk": null,
-   "w": [
-    "270",
-    "29",
-    "6",
-    "630",
-    "76",
-    "actual",
-    "awarded",
-    "forecast",
-    "high",
-    "macro",
-    "month",
-    "previous"
-   ]
-  },
   "a09836341a95": {
    "t": 1797509687.696927,
    "tk": null,
@@ -15228,24 +15186,6 @@
     "spacex",
     "tesla",
     "update"
-   ]
-  },
-  "b142aa8e2e4d": {
-   "t": 1797266415.527248,
-   "tk": null,
-   "w": [
-    "777x",
-    "boeing",
-    "faces",
-    "know",
-    "midday",
-    "more",
-    "need",
-    "oil",
-    "output",
-    "plunges",
-    "saudi",
-    "setback"
    ]
   },
   "b1763e50f534": {
@@ -18522,6 +18462,20 @@
     "stellantis",
     "stla",
     "value"
+   ]
+  },
+  "df42b0797cbe": {
+   "t": 1797612153.645546,
+   "tk": null,
+   "w": [
+    "2027",
+    "cloud",
+    "deflation",
+    "goldman",
+    "macro",
+    "pressures",
+    "rate",
+    "risks"
    ]
   },
   "df51e22961ec": {
