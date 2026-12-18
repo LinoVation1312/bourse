@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "TheStreet",
-   "t": 1797542032.255156,
-   "title": "Jim Cramer sends strong signal to Nvidia, SpaceX stock investors",
-   "ts": 1797541200.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRjZZZGpnSVBGODdmZFBpN1kxOEJBQ3owbTRwQXA0SnFjTEhIeGxyNnB6X1FjUXZwT2lKdVZOY1ZTa09qYUQ0cW43T3FEdzczWTA3YjF6SGtBLWpmdmJWdU1jM21oMEFuYjIzYUI5alpHS3BXSkhKX29HQ1RuSkFKalgwZ3pfdDFVa1pyUXV3U0FFTmk3bnQwTA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797542855.996111,
-   "title": "Micron: Remaining performance obligations, or RPO, total about $172 billion at the end of fiscal Q1 $MU|FJ",
-   "ts": 1797542401.0,
-   "url": "https://t.me/FinancialJuice/154471"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797542855.996111,
-   "title": "$NKE Nike Q2 2027 Earnings Revenue $11.02B, est. $11.11B EPS $0.37 vs. $0.53 Y/Y Total Nike Brand Revenue $10.82B, est. $10.85B Gross Margin 40.8% vs. 40.6% Y/Y Inventory $7.5B, est. $7.43B Reaffirms FY2027 Guidance|FJ",
-   "ts": 1797542311.0,
-   "url": "https://t.me/FinancialJuice/154470"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1797542855.996111,
@@ -979,6 +952,33 @@
    "title": "PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up to 4%; buy, sell, hold? Advice",
    "ts": 1797580672.0,
    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPbnZBNUxnc21Ba2pjT3B2cjY4MWdEQVQ0VUtvc19Ka0xQXzhINzFvY0RUS0RxVUxzTkdSeGNsWVlBQ0VRNEs3NGpIcjhFYUZOVXhkSGw3MnRxRHJqSkkzVHJRQjR0eDgyNXRhdlFoYTlSNG12Q2QtN0NoOEFRb182ajQxZUNIS2FDdFlHMW5ZVGI4ZWQtN3lvek1jbFhDaC0xcVI4bnVPUlZNQUFLWDlTQm4zRHBUUmhwd29idWZDU2YycVpqSDRrVVhoQXpBVU9xOXNuVjV1Q28xLVk3Z0dsYXJER3VZYzNXbHRWUGNaMEtHRkdhcHl0dHluU0dtVWM4Nkl3aWI2QmVUUFFyRW1YVnp3alRidU3SAZwCQVVfeXFMUEROQ0dxaFVzNGwtSGlHNXZ2aWdMQUhNWGM0VDI4bzh0emRsWFFCRjRtOGJJQkdMVUZMRm1icG00Y3E4emNrdWVRRUpIaF8zd1JYbFVFVDBOUWNsTTljZHJ6MGZWemNZY0huYmFJX29WT0tSb0NnUklSM1dBd1ZNS2lkVE0xZl9zUVdyYjJZMzRhMDNFUklFM3RkaHUxX1NRQzl1T0hJTzNGbWJfbzMyWXRpdmJhYU5reG1NZXhXUzhteHBTRUczbnVYdnp3b2dSREd4V3FjNU5VVGVMLWJfNzZ4REtiek5DR0YxZEpEdEVlUTY1VGJuRzBEekctdUhOR3F4WUU0ZUlweDdSVWFRVlJ0U0c4LVJBU2wzX2w?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797584897.933832,
+   "title": "ECB sees wage growth at 2.7% in 3q 2027, 2.5% in 4q 2027|FJ",
+   "ts": 1797584512.0,
+   "url": "https://t.me/FinancialJuice/154603"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BCE",
+   "t": 1797584897.933832,
+   "title": "ECB wage tracker at 2.7% in 2027",
+   "ts": 1797584400.0,
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797584897.933832,
+   "title": "Tesla Cybercab crash: Police say robotaxi took 'evasive action'",
+   "ts": 1797584293.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQanNza2prcGNWUGtvMmVQZm0xVXJrTFAwa2NvcTh3N1doVEtFSGUwQUlPYkhMNF82SUJQb2dNd2ZHMkxKRWdmMXFzZDdMUS1wTFVvbENmeHBOUG9KU3FnMi0tWFg5SHV5Q1ZvLURIUFJZVlU5V2FweTVPdUJqV3NJR2pDU3pjdkJzOUNiSDFsTWRDMmNpeWNwU3Fmc0xKNW8?oc=5"
   }
  ],
  "journal": [],
@@ -1589,6 +1589,7 @@
   "726f82005267": 1797509687.696927,
   "72fd338dddaa": 1797452661.209399,
   "7322461f9e85": 1797446151.101807,
+  "733799bd7e80": 1797584897.933832,
   "73468e9349cc": 1797507313.083727,
   "73c87fd9b53d": 1797578960.014264,
   "73f09b26a03c": 1797529225.689436,
@@ -1621,6 +1622,7 @@
   "7a04ddd067aa": 1797487579.92637,
   "7a44c1e455d4": 1797527182.653321,
   "7a8511c04605": 1797533224.620242,
+  "7a96fcf656de": 1797584897.933832,
   "7a9f65c3e104": 1797542855.996111,
   "7aed6d36ab44": 1797532461.212096,
   "7b0325e71523": 1797523487.585471,
@@ -2170,6 +2172,7 @@
   "e98717bb25fd": 1797434557.365696,
   "e988a67dc0ee": 1797574898.029377,
   "e98fd3e6efed": 1797577064.681809,
+  "e9ebd4bc18cf": 1797584897.933832,
   "e9ebfc9b760d": 1797447785.14723,
   "e9ee519dce5d": 1797421035.894734,
   "ea227025526f": 1797401403.621182,
@@ -10879,6 +10882,18 @@
     "why"
    ]
   },
+  "733799bd7e80": {
+   "t": 1797584897.933832,
+   "tk": null,
+   "w": [
+    "2",
+    "2027",
+    "7",
+    "ecb",
+    "tracker",
+    "wage"
+   ]
+  },
   "73468e9349cc": {
    "t": 1797507313.083727,
    "tk": null,
@@ -11353,6 +11368,20 @@
     "november",
     "rate",
     "unemployment"
+   ]
+  },
+  "7a96fcf656de": {
+   "t": 1797584897.933832,
+   "tk": null,
+   "w": [
+    "2",
+    "2027",
+    "5",
+    "7",
+    "ecb",
+    "growth",
+    "sees",
+    "wage"
    ]
   },
   "7a9f65c3e104": {
@@ -19051,6 +19080,21 @@
     "small",
     "surveys",
     "ueda"
+   ]
+  },
+  "e9ebd4bc18cf": {
+   "t": 1797584897.933832,
+   "tk": null,
+   "w": [
+    "action",
+    "crash",
+    "cybercab",
+    "evasive",
+    "police",
+    "robotaxi",
+    "say",
+    "tesla",
+    "took"
    ]
   },
   "e9ebfc9b760d": {
