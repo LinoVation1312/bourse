@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797590225.02996,
-   "title": "ECB's Kazaks: Second-round wage effects remain a risk.|FJ",
-   "ts": 1797589841.0,
-   "url": "https://t.me/FinancialJuice/154613"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797590225.02996,
-   "title": "Warren Buffett's Successor, Greg Abel, Is Set to Enter 2027 With 47% of Berkshire Hathaway's $338 Billion Portfolio Invested in Just 3 Stocks",
-   "ts": 1797589441.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMTh0aDNvSU5pLUg3VG1LRzBSTzhSdk8yT2Nlb2hLb19QSUNVNGNZNnBaaC0wOXB0VWVRSGxvdjlBR1AwcWNIVWJTTjg0a2R5WXdZMHhyWE91MVdYcThSbGRzSHFvTlhtZXA3Uk1pM3AxMnFmVHhHYWFkVER3MTJSTUJfejZoNmFGaUN2YTlkUEhsbUdFb1FKMmRRTXZTZHl6d0E?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1797590974.273308,
    "title": "Micron Is Up 281% in a Year. Wells Fargo Says That’s Enough",
@@ -979,6 +961,24 @@
    "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
    "ts": 1797600803.0,
    "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "BigGo Finance",
+   "t": 1797608118.806136,
+   "title": "Anthropic Joins Nasdaq 100 One Month After IPO; JPMorgan Sees approximately $18.7 Billion in Buying Demand",
+   "ts": 1797607500.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CVDUybkdMZXRvaW1ndTRWSWk1eG5fNG5MTEV2MlE2UFQ3LXR4dUt6NVVrRXh2WmtYMWRBOEJkNS1wS2taellOWVp1MlNDdnRaU0dueWd6QmNyeEYycDV4RFJTQkVZVzM2SmxGVVo3b1BEa3NzcGc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1797608118.806136,
+   "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
+   "ts": 1797607949.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-kaplan-says-fed-must-face-inflation-before-ai-pays-off"
   }
  ],
  "journal": [],
@@ -1092,6 +1092,7 @@
   "0d9ae0a9f60a": 1797324421.428348,
   "0da3a972dcda": 1797535442.527846,
   "0df45cf1f858": 1797590225.02996,
+  "0e67411bb83a": 1797608118.806136,
   "0e6c2f42023a": 1797519035.543137,
   "0e7568600b50": 1797334549.551329,
   "0ee19e5da285": 1797327275.802808,
@@ -1194,7 +1195,6 @@
   "2163c5d93048": 1797578289.191432,
   "216ab8dce969": 1797594059.844079,
   "21b6a08b0577": 1797528388.219677,
-  "22bc54b3de03": 1797262156.21773,
   "22bd725daa82": 1797433076.362167,
   "22d5df39d039": 1797285521.458759,
   "22fba85e46b2": 1797583081.416257,
@@ -1317,7 +1317,6 @@
   "39cfe255a130": 1797452194.273849,
   "39fd6cdec045": 1797343225.546102,
   "3a7c0b4f77f9": 1797584226.540563,
-  "3ab62dc3ea4b": 1797262156.21773,
   "3ab8b2f77231": 1797516956.773808,
   "3aca8c5ccc2a": 1797401403.621182,
   "3ba2ad41c11c": 1797263261.635928,
@@ -1512,7 +1511,6 @@
   "60e388a28dd6": 1797331545.786528,
   "61197ccb66d3": 1797327275.802808,
   "6123a2eae1ea": 1797513798.984179,
-  "6128d664e723": 1797262156.21773,
   "613e2c68136e": 1797439824.171475,
   "616666fd063f": 1797265881.224548,
   "61a7f35c11d8": 1797542032.255156,
@@ -1692,6 +1690,7 @@
   "85bd77daa20d": 1797596191.447771,
   "85fe4d70dfc9": 1797419765.464006,
   "860c590ec8e3": 1797504240.773282,
+  "87399b142b9c": 1797608118.806136,
   "8766704d6212": 1797355397.791778,
   "876a4679f05c": 1797517834.194193,
   "87ca2a894c79": 1797415620.321406,
@@ -1818,7 +1817,6 @@
   "9fc0b78b1ffb": 1797545888.993525,
   "9fd27ab50f29": 1797424272.863088,
   "9fd93ea79f0c": 1797437114.130183,
-  "9fdfb9a928e9": 1797262156.21773,
   "9fe6abed5414": 1797520003.558196,
   "a018335cb604": 1797511222.185451,
   "a04317c94838": 1797602779.94194,
@@ -2225,6 +2223,7 @@
   "efc6e0939825": 1797457861.028708,
   "f00dce86c929": 1797407811.335409,
   "f064c9fe9ba2": 1797445666.529895,
+  "f08fada26c02": 1797608118.806136,
   "f09209a182b9": 1797520003.558196,
   "f09743278bc2": 1797583852.229178,
   "f0a99516ca71": 1797456563.328783,
@@ -2272,7 +2271,6 @@
   "f65539a485a5": 1797491255.28852,
   "f688679ea6f3": 1797428213.370813,
   "f7099a7530f7": 1797543348.193902,
-  "f716c7d84f95": 1797262156.21773,
   "f7621366d683": 1797496982.562715,
   "f7cf645f4861": 1797515824.344645,
   "f7f18d32ccaf": 1797523487.585471,
@@ -3497,6 +3495,21 @@
     "round",
     "second",
     "wage"
+   ]
+  },
+  "0e67411bb83a": {
+   "t": 1797608118.806136,
+   "tk": null,
+   "w": [
+    "before",
+    "face",
+    "fed",
+    "goldman",
+    "inflation",
+    "kaplan",
+    "must",
+    "off",
+    "pays"
    ]
   },
   "0e6c2f42023a": {
@@ -4928,24 +4941,6 @@
     "sharply",
     "slowed",
     "withheld"
-   ]
-  },
-  "22bc54b3de03": {
-   "t": 1797262156.21773,
-   "tk": null,
-   "w": [
-    "ahead",
-    "anthropic",
-    "busy",
-    "buy",
-    "meta",
-    "msft",
-    "outages",
-    "ratings",
-    "rebound",
-    "sees",
-    "wave",
-    "week"
    ]
   },
   "22bd725daa82": {
@@ -6747,22 +6742,6 @@
     "rally",
     "sbi",
     "sell"
-   ]
-  },
-  "3ab62dc3ea4b": {
-   "t": 1797262156.21773,
-   "tk": null,
-   "w": [
-    "10",
-    "closer",
-    "controls",
-    "disclosures",
-    "export",
-    "look",
-    "nasdaq",
-    "nvda",
-    "nvidia",
-    "valuation"
    ]
   },
   "3ab8b2f77231": {
@@ -9744,23 +9723,6 @@
     "outflow",
     "prabowo",
     "suffer"
-   ]
-  },
-  "6128d664e723": {
-   "t": 1797262156.21773,
-   "tk": null,
-   "w": [
-    "12",
-    "attacks",
-    "cl1",
-    "com",
-    "commodity",
-    "crude",
-    "escalating",
-    "november",
-    "production",
-    "saudi",
-    "tumbled"
    ]
   },
   "613e2c68136e": {
@@ -19877,6 +19839,27 @@
     "retail",
     "unavailable",
     "vision"
+   ]
+  },
+  "f08fada26c02": {
+   "t": 1797608118.806136,
+   "tk": null,
+   "w": [
+    "100",
+    "18",
+    "7",
+    "anthropic",
+    "approximately",
+    "billion",
+    "buying",
+    "demand",
+    "ipo",
+    "joins",
+    "jpmorgan",
+    "month",
+    "nasdaq",
+    "one",
+    "sees"
    ]
   },
   "f09209a182b9": {
