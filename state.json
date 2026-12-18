@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Invezz",
-   "t": 1797544516.492581,
-   "title": "Nasdaq jumps 4.1% as Nvidia leads Wall Street rally, chip stocks surge",
-   "ts": 1797543189.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNajZvOHBlTFlZSmNEUXVLQm1IbUszZkRiU3JkNExBVTRhS3RtV1dxOW5SQXV6aWhkS1djUmdXb3hjUzVTRkR1VlE3UlpGWElBUzhhSDJ4dUkyTWZwX244bFVFUklZSEpiS25rQTA2aHg2LVk3Tm9tMmNEX3lPRzVfUnhBY1o5Rk1mYk1qRGxyODh5Q05ocDFELW1lUEFjUlRrRC1YOF9zaw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Inflation data headlines holiday-shortened week as investors hope for Santa rally",
    "ts": 1797588194.0,
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGR6Z2hfZDJaamw2YTdzM3VEQlhQbC1ORHpHbmZBUGhGQVc2RHlQZ0JHT25jYnN2Rk5GTTE2WU9IN1NQYXh3VzdELWg1ODhwX0pSM1N3RmphZm5ZcUFsbUlwaE1lZGhldVpUTTFXOVo4N1VSN3BEUVlxNmJfQ2wzbmR4aG8xUVd6R1N6WUFpTVpDZXJqWHJFdE9rTjQzNUZ4T2Z5ZF9wMzZCbHM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797589431.351726,
+   "title": "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&P, Nasdaq, Wall Street",
+   "ts": 1797587979.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWEZyMm9kaHNocXg2Ym9vT1BxeFRSUVRnRHU1VDlZUS1GVHpRSEpTWl9QMUJsUmZCNGlNOFpSMzViRlFHU1ZnUEpzX01kLXNfR2JPeEpnWmM1bFpObkRDQ1hqUkNfenhJc1RHMXVJaWtlZjlKV2t0RHlvQUpXUnYwU2ZQZTB3MmVndzJKYkZtQW5MVUpOZWo4UkFxWC0?oc=5"
   }
  ],
  "journal": [],
@@ -1276,6 +1276,7 @@
   "34879ecd64fd": 1797577064.681809,
   "348c8f0d57b5": 1797531152.50783,
   "349ec82ca553": 1797516457.13188,
+  "34a86b40fe72": 1797589431.351726,
   "34e91887d4ec": 1797515824.344645,
   "35182bdda53b": 1797256576.282411,
   "3544acbd9f97": 1797533224.620242,
@@ -6122,6 +6123,30 @@
     "longer",
     "president",
     "prices"
+   ]
+  },
+  "34a86b40fe72": {
+   "t": 1797589431.351726,
+   "tk": null,
+   "w": [
+    "bank",
+    "decline",
+    "dow",
+    "estimates",
+    "falls",
+    "futures",
+    "guidance",
+    "japan",
+    "jones",
+    "micron",
+    "nasdaq",
+    "raises",
+    "rates",
+    "revenue",
+    "short",
+    "some",
+    "street",
+    "wall"
    ]
   },
   "34e91887d4ec": {
