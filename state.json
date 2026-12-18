@@ -262,87 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Demócrata",
-   "t": 1797531571.050701,
-   "title": "Nvidia rises 10% on the stock market between Lutnick’s appearance and talks with Anthropic",
-   "ts": 1797528151.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFJwRlJ6ckkycG9JS0JXWGg2X2tNalRaeG5wOFRSQUtXdUUwRXIwMmZWWTVONFAxYzFDY1FJUTVSRDg4UG56S0lCb051TnVzSm9KS0lPcjY1bGhIUXl4NWlzczBqR2pKNHRGVGZGc2ZhbFJ0c2pldkljYUo3RldXOU5hdUlRRFhJblR5M01PamMyNHlfLVI4LS1iVDRrY0Z2OExzM0FUNFhIa3gyclBuLU1fdFFNdWItZkhjSFlVT1RFMm9i0gHKAUFVX3lxTFBKamQ0Z0Z1Z18tRnhDNEE0RzlNbHJacmV4NU9oUlNpS3BDUE1YTWdkcnZZMldVQ3FZZkQyUzIxX1djQm1CSEpFMXlEVTFYcHNqNV83dVp5eWZCOGY4TWFuU3JNTW9xZklScDNJTXN2Q1VScmNWbWptdEhhaHc3TFZIb21RWEFpUnYxVlRqX04yU0RXZ01VaUdob3YyNFZMVTlNSGxRaVlYVlVacy0zT3RqZmlkcnNTNEtsd3UwWUs1bnRoenltWXNOVWc?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "Coinpedia",
-   "t": 1797531571.050701,
-   "title": "Here is Why Bernstein Expects Moderna Stock to Plunge by Over 83% in 2027",
-   "ts": 1797531373.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNclJkaDhJQ2lJMEdlN3pXaldqT2dFX2dHNTZiNE5XRWx5Nzl1TFItdXFGRXkxc1plSjc2cmRmTFZVR3Bkb0VaaFIwdWlvUlgxZlNwbEpSbUtWZUdxNjFfa2haN3ZhblZ3V1psU25jOHU3eU5qN1V6NExBYml1QUNMdTNBcnBpVkVzSU1mbVNqdmU2VVdZN05sdDhuWGVNVkJnbHlvZTg1TlhHRU5URTQ1U3BLYi3SAbQBQVVfeXFMTXJSZGg4SUNpSTBHZTd6V2pXak9nRV9nRzU2YjROV0VseTc5dUxSLXVxRkV5MXNaZUo3NnJkZkxWVUdwZG9FWmhSMHVpb1JYMWZTcGxKUm1LVmVHcTYxX2toWjd2YW5Wd1dabFNuYzh1N3lOajdVejRMQWJpdUFDTHUzQXJwaVZFc0lNZm1TanZlNlVXWTdObHQ4blhlTVZCZ2x5b2U4NU5YR0VOVEU0NVNwS2It?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Stocks Down Under",
-   "t": 1797531571.050701,
-   "title": "Vericel (NDQ:VCEL): The Regenerative Medicine Stock That Has Surged Over 70% in 2026 Without Needing a Blockbuster Drug",
-   "ts": 1797530930.0,
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wUlNmWHpCWWFBQUd1QjVCZ0lRZ2FHV000cEFvSVBQYzdicVplQVhCRDRwZ1dqSkZ1QXhpQVB5aVZvak4zdFdNN0p0eFlKMzVSTVNKVmwwS3JqSHpI?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797531571.050701,
-   "title": "Nebius Group Stocks Climb 10.2% as AI Cloud Rally Broadens",
-   "ts": 1797530063.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWG1JVC10Zm1JcFNTNVVGSDZ4VnB4OHVzMnllV2NBYWxJMFpLaVNpX3A1Tk14SlpiY2tvcWJSZWludUNkcWZFcHViNFZkeldWODVwTE1DaHl5LVRaWUlReEgzdlB5ZkU5ZEJPc2E0MmNPVW04RnNFMzZMaDd0cWd0enpxbHF0bFpXdE00R3A0SUQ5MmtrTFFQWA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797531571.050701,
-   "title": "Micron Stocks Rise 2.01% Ahead of $61.5 Billion Quarter Test Tonight",
-   "ts": 1797530305.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0g0YU53ckFEdDNWbUNWWVFYYXh0YUZIZEgtNk92eDljeFhJZWYzMnNmbTNZNU1CQXljVi1XZ0hYcjMtWlhMVVFZS1NZQzZHUktGT1pJeXdKaXhUSTdsZHlvUXdIMXpITmlqSGotcHkwQmxiTlhFQlBfcjRwbjVXbXd4bjNRN0MzUERSOUNsV3Rodw?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797532004.871163,
-   "title": "Wolfspeed Soars 36% on $600 Million Micron Deal: “A Defining Step”",
-   "ts": 1797529090.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMm1aM1paNHpMMjUxTy01eWRTNHBEVkszanRNSWdUZmhQZm9iTlR2d1FWaGFkU01Ob29nbTRnSV9nYW9DWDF6eXFlLVBPNUoxejhFdzVmdk9Vd2plRW0tS0w0QnpfMEcxWkVtTjN2aF9oZU5IZU1ram83VWR3ZkdVVnp4aThHeEx6c1RQT1NlbHlhZW5HQ2ljYkprQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Benzinga",
-   "t": 1797532004.871163,
-   "title": "Nvidia Jumps 10% on Trump's China Chip Comments, S&P 500 Rallies 2.9%: Stock Market Today",
-   "ts": 1797531058.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRGdrTlk1Q0E1dDFEdzR0Mi1YQ3MyUU1OQmltV2p3aEhvdW9MR2lQWDVHQTVWTHNnNktxWmFWV2xMQTdTdS1Fc1plc20tbk5lUDhuSTB5aV9BN2Y0R0VVWTd0MWRJdlJkZXNSNlFRNXlDX1QxVnV2Uk9uLWRSVTIybDlWMDJaRXdhRWZrdjF5QnFyc2I3ZEk5cUFpcGI2ZS1SMFZDMURtclFmQy16eWpuYWwwbjIwdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797532461.212096,
-   "title": "TROOPS advances 20% extending gains to fourth session (TROO)",
-   "ts": 1797532033.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTnc0aVRZaHJXUERlVU5WckliMmQ1NTQzVVMyU0REeklPRmVGTWhGUzNzQzZnVWFMdkdibmY0VVQyQ1BjVEp1cjVWZXNFRlFDZUpoMWtyM25aMUFhd1pGMFVBZHlpQ2trUUN1end5eEdsQVQwV2VEbUU2ZWJEV3BYVmUyQnBpY2Q0Vlhfd3RjdkFiUGlo?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797532461.212096,
-   "title": "Mistral AI launches Mistral 5 Nano and Flash with Nvidia $NVDA|FJ",
-   "ts": 1797532146.0,
-   "url": "https://t.me/FinancialJuice/154426"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Nasdaq",
    "t": 1797532461.212096,
@@ -979,14 +898,91 @@
    "title": "Trading Day: Nvidia supercharges Wall Street surge",
    "ts": 1797545050.0,
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeldsOHBrdmhxUjZQdWNqY1N1ZkdpeWlHNW1SUXdpU1lMOEtsdUxuendCRERyRU1SbXZHUDZ2ZzdjUTkyNHI2NG9HbDhfTjZBVG84YVNKZkIweXlyT2Y4RXppVFJKQjVzMmdxZ1FuMXZ1ajZPWlZfWlh5b1NFbEMybHhkWDZtdFQyTEU1QlZHTl9lbWZZM045OUppUm52YmotMWpv?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Financial Times",
+   "t": 1797573874.133626,
+   "title": "Chinese IPO applications plummet 94% in second half",
+   "ts": 1797566562.0,
+   "url": "https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Invezz",
+   "t": 1797573874.133626,
+   "title": "Nikkei 225 Index: Why Japan stocks are rising after the BoJ rate hike",
+   "ts": 1797573294.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXc1bE1wN0pxR2JsTGVhQndTYjJ2ZldTVjIyTG5WZ29uVlZjTmc0eC1uakZ4VDFaQVVBR1Y2MC1PSXFQUGJ4cUgzQnduOElUSHZiVHJMZWthVjJ6dWJFLTROZ08zampjbnp1QXljN3JzVjRGdDRyVjBab2NKSXFJMTI0ZEJONjBZSHQwTDBOcS1jdGEzNG1QNC1KOHotRFJUZFhxMFh2MA?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 7,
+   "src": "Fortune India",
+   "t": 1797573874.133626,
+   "title": "Atomberg Technologies IPO: Shares surge 49% on debut, market cap crosses ₹10,000 cr",
+   "ts": 1797572485.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM1dYSFB4QnZZc0pnN21PemlUVWtHSm5lcU9ieC1vaVQxZkZocTlkSEFpbGhmOUFWZktRaXJzMG0xRXBVRnFJQlRpaElSOUdXVFQ0VlBmZnR2VEVxdFVzQkQySWEycV95bWNrX1pYeFE0Z1VteW9NM25CWGtaZU16dFhGTVlxREVxQkdnUm9kaXJTREJkSGZXdFNsaEhzSHhuMFZfRFRmQjlCUTFQdTlFaXZLVlFEbGdneXd0MWxiTTNLeTRM0gHSAUFVX3lxTE9mSVZiOEx4V3NHX09IclV5b2pSeVA1VlFqWGlJN1RaRFhHWFFTUU1TcGpzVFlJOV8xOU9jd2NrTzlSVWtYMXpfV0NOeFNiRmRLUTlNYUZPQnRDQTJlZzlLdDhjNS1WU2Jxc19ET3NKRVZoVGpENmhKTXQ2dUwtMHh3ZjM5dXZ0YUg2cjNpNXplZ3VUTFhSY3J3aWIxeTJXdnd4MEE0STJvX0tPWnplc29tbUdlRUVZWUowTV9mS1JKREVVTGRvRXBzLVV3UmFZQk1lUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1797573874.133626,
+   "title": "BoJ: underlying CPI inflation likely to stay near 2% as central bank tweaks monetary easing|FJ",
+   "ts": 1797563128.0,
+   "url": "https://t.me/FinancialJuice/154556"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "CNBC",
+   "t": 1797573874.133626,
+   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+   "ts": 1797566283.0,
+   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797573874.133626,
+   "title": "Asian markets mixed after BOJ hikes rate to 1.5%; U.S. futures dip on Micron outlook",
+   "ts": 1797573498.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdE5DUmx5a3N3WG8wZmxNVzRlYkJlTG1sNU5OYk0ySnJIMGxKcU0wOVZiSW1HSF9iTjl5V0ZJY2UyNjcteEFEYlJkR2VOOVdPaUI2XzN3cjVHWU5seE9OdnI0dnpFSGlxRVhiRF81MlY1UnAtRWc5ZURQNkVndm44d2JDeHBjT0RfeFZIOUY5ck9nYVBGZ0FfVzJTdGRNVTVybTA4X1I2bmlqQTBqZk1LaFNpTXczcV8x?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797573874.133626,
+   "title": "Bank of Japan raises key rate 25bps to 1.5%, highest since 1995",
+   "ts": 1797571306.0,
+   "url": "https://seekingalpha.com/news/4684196-bank-of-japan-raises-key-rate-25bps-to-15-highest-since-1995?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797573874.133626,
+   "title": "Jpmorgan's Dimon tells bank CEOs he targets July for post-quantum encryption readiness, sources say|FJ",
+   "ts": 1797570092.0,
+   "url": "https://t.me/FinancialJuice/154561"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797573874.133626,
+   "title": "BOJ Raises Rates, Capping 2026 With Most Hikes Since 1989",
+   "ts": 1797566250.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-18/boj-raises-rates-ending-2026-with-third-hike-video"
   }
  ],
  "journal": [],
- "levels": {
-  "day|2026-12-17|CSIQ|+": 1,
-  "day|2026-12-17|NVDA|+": 2,
-  "day|2026-12-17|PAEEM.PA|+": 1
- },
+ "levels": {},
  "modes": {
   "date": "2026-12-16",
   "scores": {
@@ -1110,6 +1106,7 @@
   "11f8a028e3d9": 1797267632.187382,
   "123d8e0b1957": 1797353950.365093,
   "12768218fad0": 1797365698.756834,
+  "12af27c1f4eb": 1797573874.133626,
   "12f12fc98fbf": 1797335008.96626,
   "12f8a61d4d8f": 1797265881.224548,
   "13302515fe1b": 1797275751.299435,
@@ -1484,6 +1481,7 @@
   "5ff1a0ddd839": 1797440223.162726,
   "60536bb4c648": 1797519035.543137,
   "607e1374ceea": 1797430064.81327,
+  "60a9bfbb28c7": 1797573874.133626,
   "60e388a28dd6": 1797331545.786528,
   "61197ccb66d3": 1797327275.802808,
   "6123a2eae1ea": 1797513798.984179,
@@ -1582,6 +1580,7 @@
   "741e435f5465": 1797352542.444362,
   "7442e6851f32": 1797531571.050701,
   "747f3838b30f": 1797256576.282411,
+  "749efcb2713e": 1797573874.133626,
   "74c1a7dcf4fc": 1797334549.551329,
   "750c210e3fbf": 1797544984.371415,
   "7548f1caae32": 1797257316.78288,
@@ -1812,6 +1811,7 @@
   "a4a8de7ab785": 1797404903.112835,
   "a4b9484db027": 1797422985.008737,
   "a4c92f692623": 1797445666.529895,
+  "a4d68722c838": 1797573874.133626,
   "a4e312c2c4c6": 1797416186.240937,
   "a580ca190fd9": 1797359715.377354,
   "a67ca611a1a5": 1797531571.050701,
@@ -2139,6 +2139,7 @@
   "e867c873fe27": 1797263709.294262,
   "e874d8190372": 1797281434.690447,
   "e87f85ccdce1": 1797502222.965433,
+  "e886c59ccbe3": 1797573874.133626,
   "e8973082d38c": 1797531571.050701,
   "e8a53b7e9771": 1797414994.512883,
   "e8e63df0d056": 1797255065.701256,
@@ -2158,6 +2159,7 @@
   "eb413bffb95b": 1797340542.105903,
   "eb83a1b97ef6": 1797440223.162726,
   "ebdbf43e5828": 1797401403.621182,
+  "ebdd9c3fa15a": 1797573874.133626,
   "ec15be54c804": 1797265881.224548,
   "ec54a1cb4f03": 1797527182.653321,
   "ecf7229d5e67": 1797436707.015211,
@@ -2178,6 +2180,7 @@
   "f09209a182b9": 1797520003.558196,
   "f0a99516ca71": 1797456563.328783,
   "f0e72ead80e5": 1797362648.233133,
+  "f15ac7ce946a": 1797573874.133626,
   "f18ac58db0e5": 1797489860.401122,
   "f1c51b1231c0": 1797511222.185451,
   "f1cf5af0c0e7": 1797513798.984179,
@@ -2186,6 +2189,7 @@
   "f224f1e37e35": 1797360429.204701,
   "f2389edb4712": 1797252800.174967,
   "f253bf20e4d5": 1797260014.847268,
+  "f290fe9fe025": 1797573874.133626,
   "f29513f44c76": 1797542032.255156,
   "f2d980b93866": 1797238127.261734,
   "f2df162cf24a": 1797244669.417831,
@@ -2195,6 +2199,7 @@
   "f35d9c7409e2": 1797424272.863088,
   "f361c6e33fee": 1797283184.295357,
   "f3a77b75f962": 1797516956.773808,
+  "f3ab86b8ea29": 1797573874.133626,
   "f3bd282c1916": 1797266854.120751,
   "f3be394764d3": 1797417027.127613,
   "f3dec64e2d88": 1797438168.057946,
@@ -3691,6 +3696,21 @@
     "inflation",
     "macklem",
     "too"
+   ]
+  },
+  "12af27c1f4eb": {
+   "t": 1797573874.133626,
+   "tk": null,
+   "w": [
+    "1989",
+    "2026",
+    "boj",
+    "capping",
+    "hikes",
+    "most",
+    "raises",
+    "rates",
+    "since"
    ]
   },
   "12f8a61d4d8f": {
@@ -9291,6 +9311,19 @@
     "raise"
    ]
   },
+  "60a9bfbb28c7": {
+   "t": 1797573874.133626,
+   "tk": null,
+   "w": [
+    "94",
+    "applications",
+    "chinese",
+    "half",
+    "ipo",
+    "plummet",
+    "second"
+   ]
+  },
   "60e388a28dd6": {
    "t": 1797331545.786528,
    "tk": null,
@@ -10765,6 +10798,24 @@
     "more",
     "musalem",
     "needed",
+    "rate"
+   ]
+  },
+  "749efcb2713e": {
+   "t": 1797573874.133626,
+   "tk": null,
+   "w": [
+    "1",
+    "5",
+    "asian",
+    "boj",
+    "dip",
+    "futures",
+    "hikes",
+    "markets",
+    "micron",
+    "mixed",
+    "outlook",
     "rate"
    ]
   },
@@ -14089,6 +14140,25 @@
     "november",
     "ratings",
     "risk"
+   ]
+  },
+  "a4d68722c838": {
+   "t": 1797573874.133626,
+   "tk": null,
+   "w": [
+    "bank",
+    "ceos",
+    "dimon",
+    "encryption",
+    "jpmorgan",
+    "july",
+    "post",
+    "quantum",
+    "readiness",
+    "say",
+    "sources",
+    "targets",
+    "tells"
    ]
   },
   "a4e312c2c4c6": {
@@ -18564,6 +18634,21 @@
     "stmicroelectronics"
    ]
   },
+  "e886c59ccbe3": {
+   "t": 1797573874.133626,
+   "tk": null,
+   "w": [
+    "225",
+    "boj",
+    "hike",
+    "index",
+    "japan",
+    "nikkei",
+    "rate",
+    "rising",
+    "why"
+   ]
+  },
   "e8973082d38c": {
    "t": 1797531571.050701,
    "tk": null,
@@ -18823,6 +18908,23 @@
     "round",
     "valor",
     "valuation"
+   ]
+  },
+  "ebdd9c3fa15a": {
+   "t": 1797573874.133626,
+   "tk": null,
+   "w": [
+    "31",
+    "core",
+    "fresh",
+    "high",
+    "highest",
+    "inflation",
+    "japan",
+    "raises",
+    "rates",
+    "surges",
+    "year"
    ]
   },
   "ec15be54c804": {
@@ -19136,6 +19238,23 @@
     "world"
    ]
   },
+  "f15ac7ce946a": {
+   "t": 1797573874.133626,
+   "tk": null,
+   "w": [
+    "1",
+    "1995",
+    "25bps",
+    "5",
+    "bank",
+    "highest",
+    "japan",
+    "key",
+    "raises",
+    "rate",
+    "since"
+   ]
+  },
   "f18ac58db0e5": {
    "t": 1797489860.401122,
    "tk": null,
@@ -19237,6 +19356,25 @@
     "hsbc",
     "oppenheimer",
     "optimism"
+   ]
+  },
+  "f290fe9fe025": {
+   "t": 1797573874.133626,
+   "tk": null,
+   "w": [
+    "2",
+    "bank",
+    "boj",
+    "central",
+    "cpi",
+    "easing",
+    "inflation",
+    "likely",
+    "monetary",
+    "near",
+    "stay",
+    "tweaks",
+    "underlying"
    ]
   },
   "f29513f44c76": {
@@ -19389,6 +19527,23 @@
     "path",
     "president",
     "shouldn"
+   ]
+  },
+  "f3ab86b8ea29": {
+   "t": 1797573874.133626,
+   "tk": null,
+   "w": [
+    "000",
+    "10",
+    "49",
+    "atomberg",
+    "cap",
+    "crosses",
+    "debut",
+    "ipo",
+    "market",
+    "surge",
+    "technologies"
    ]
   },
   "f3be394764d3": {
