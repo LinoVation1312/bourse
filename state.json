@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "BFM",
-   "t": 1797588997.696543,
-   "title": "Les Experts : Christine Lagarde voit de l'inflation partout ! - 18/12",
-   "ts": 1797588962.0,
-   "url": "https://www.bfmtv.com/economie/replay-emissions/les-experts/les-experts-christine-lagarde-voit-de-l-inflation-partout-18-12_EN-202612180373.html"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797588997.696543,
-   "title": "Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-   "ts": 1797588194.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGR6Z2hfZDJaamw2YTdzM3VEQlhQbC1ORHpHbmZBUGhGQVc2RHlQZ0JHT25jYnN2Rk5GTTE2WU9IN1NQYXh3VzdELWg1ODhwX0pSM1N3RmphZm5ZcUFsbUlwaE1lZGhldVpUTTFXOVo4N1VSN3BEUVlxNmJfQ2wzbmR4aG8xUVd6R1N6WUFpTVpDZXJqWHJFdE9rTjQzNUZ4T2Z5ZF9wMzZCbHM?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797589431.351726,
-   "title": "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&P, Nasdaq, Wall Street",
-   "ts": 1797587979.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWEZyMm9kaHNocXg2Ym9vT1BxeFRSUVRnRHU1VDlZUS1GVHpRSEpTWl9QMUJsUmZCNGlNOFpSMzViRlFHU1ZnUEpzX01kLXNfR2JPeEpnWmM1bFpObkRDQ1hqUkNfenhJc1RHMXVJaWtlZjlKV2t0RHlvQUpXUnYwU2ZQZTB3MmVndzJKYkZtQW5MVUpOZWo4UkFxWC0?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "financialjuice (Telegram)",
-   "t": 1797590225.02996,
-   "title": "RUSSIAN INTEREST RATE DECISION ACTUAL 14.00% (FORECAST 14%, PREVIOUS 14.00%) $MACRO|FJ",
-   "ts": 1797589835.0,
-   "url": "https://t.me/FinancialJuice/154612"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "financialjuice (Telegram)",
    "t": 1797590225.02996,
@@ -979,6 +943,42 @@
    "title": "Jim Cramer: “Bull Markets Die From Too Much Supply.” Anthropic and SpaceX Are Among the Biggest Suppliers",
    "ts": 1797606736.0,
    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNM1JaN2hCRXZyNzV0MzdnWXhBLU1RLUJXYmctQmRlQ3ZYZHdXLU9xQUg0V3FkT0VMTGVZbm41MmxEd1ZfLVVYZUtWb1BSVWZick5ERUNTYlh0cGo4eEl1eklxd01GdDVxWmM3YzNuRlFEeENlS2h5VWhBdVozYmV4WUF1c2NSa29LV3dFNTFnOGRYZm9hMnBsYTc4SjU4eTBXOUhDQWlucVVWallRQWJyRDVzOFptUVJURjJRN0VDV3RkbUdtaUdPSWFUTkhTTmdQMjJCekZhNEZuTmRRUklEdTMzLTZKUktrUWUxNk12TE9UV0NsN1o5d2Z3MDc?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797607289.352136,
+   "title": "Quantinuum extends recent gains, surges another 13% (QNT)",
+   "ts": 1797606998.0,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUNLWGZvMWhVQTJpQ0xvTHdfUUlXZHVhZGgwMXgwbkFUSzBKbHBmcXZybnV4VXFuUDBTNTU2dVlIdTVLSGtMQlF5eWZ0NWtjSnh4RjhCTE11RlFKdW1zb1dnZTRPY1N1eHB5aGVJQ0RVQWRieFZ3TTNsUWIyTmVyT2NJZUtnRFhJYVlmN3lab3A?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "MS NOW",
+   "t": 1797607289.352136,
+   "title": "Stock market ‘desperate to rally’ and ‘being irrational’ amid Nvidia scandal: Zitron",
+   "ts": 1797604426.0,
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZzQ5UUdaSUNaRUJoX1oyRjk2QlhsYlF3aVlRblRhbFZVMGQxR1Y0aFVCdThuUXh5VTB1WHVFSnZtVVRnVWpNZ3dGME9WeDZxVWpwWm5TS3VFX3psQkFXU1FlSkxaV0RKZVVpa3JkU0F0VEhxd005QUJTNENBWXBLU0NKaWsyd2g1aXBvdG42Mk1JWkJ5elk5WnJveFNFVVB2amxocldCQVVpMDZCVTBNVEl6M0hfV2FPVE5yMWdlNDVaRF93MVJGM0JLM2xGRkdQWXBEeS1R?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Crypto Briefing",
+   "t": 1797607289.352136,
+   "title": "JPMorgan says retail stock buying fell 75% and momentum had its worst month in 40 years",
+   "ts": 1797606762.0,
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oTUg5ZktuNGJpSW1QdVdZX2kxbm9uMlZRRHVGWXlJaVlDVW81eFp1ai1lcjNBQV9tdVFqTXl5Mmc0Mm1kOVhmdGRmMGdUYTN3Vm9yVHBBbkpieC1CMXRtVFA5YnRySUlESTN6bzgzRnZYMDg1NWNSbWxVdkg5QQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797607289.352136,
+   "title": "4 Elite Dividend Stocks That Pay You Every Quarter Through Recessions and Rate Shocks",
+   "ts": 1797605872.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWJEOW11Y015dW5QMVZyM2N4NlQzVXMwWC13eTRtVHNHMUZMeXVNOGlVMDMxU3hvVXpTSmlWaFpaMXNfMW5zWGxNYW5ZcFA3cEpZVC02a1dDWVl4dU94LXVRYVpCcVh2WEJ1R0gxZmQ2VDRUWUNGY19zc0lERGQ4NnVLdHRiUkVIY19rT0w1WTdDUTluRHRv?oc=5"
   }
  ],
  "journal": [],
@@ -1272,6 +1272,7 @@
   "31c6920b320e": 1797509687.696927,
   "31e3b081d2ab": 1797276302.017972,
   "32075cc28e45": 1797353143.369594,
+  "320b718ff66f": 1797607289.352136,
   "3239d75b92d6": 1797438168.057946,
   "323b86ef09b4": 1797434126.258562,
   "327df3a3acf9": 1797454610.79348,
@@ -1314,7 +1315,6 @@
   "39ce73b5e3ea": 1797596880.548274,
   "39cfe255a130": 1797452194.273849,
   "39fd6cdec045": 1797343225.546102,
-  "3a674602afa6": 1797261394.742656,
   "3a7c0b4f77f9": 1797584226.540563,
   "3ab62dc3ea4b": 1797262156.21773,
   "3ab8b2f77231": 1797516956.773808,
@@ -1324,6 +1324,7 @@
   "3c896165b4e3": 1797537807.844494,
   "3ccb83988c06": 1797513798.984179,
   "3d258c8f926b": 1797601401.667405,
+  "3d7dd075f18b": 1797607289.352136,
   "3dae828a4c45": 1797596880.548274,
   "3dd92d37b19c": 1797365698.756834,
   "3dfa6a65b8ce": 1797574898.029377,
@@ -1616,7 +1617,6 @@
   "7579d50fae78": 1797513798.984179,
   "75936dda3522": 1797510332.258902,
   "76144ad4006c": 1797519427.000485,
-  "76348b537f5b": 1797261394.742656,
   "7640396fef7b": 1797401403.621182,
   "766b4c782b54": 1797524638.577984,
   "76c824df5de8": 1797588537.762443,
@@ -1629,6 +1629,7 @@
   "783def2b5a04": 1797265881.224548,
   "784e018fb40f": 1797264177.984787,
   "7951a83f405b": 1797268490.150882,
+  "7970d36ad7d9": 1797607289.352136,
   "79851036622e": 1797274010.689325,
   "7a04ddd067aa": 1797487579.92637,
   "7a44c1e455d4": 1797527182.653321,
@@ -1952,7 +1953,6 @@
   "ba58ad7dc54c": 1797427412.79746,
   "ba7d6a2c2889": 1797263261.635928,
   "baf5d373b6d1": 1797445666.529895,
-  "bb3f6a45b0f2": 1797261394.742656,
   "bb4729dfa914": 1797346111.836344,
   "bb5e8a2cc6ca": 1797436193.431795,
   "bc3afc735371": 1797436193.431795,
@@ -1996,7 +1996,6 @@
   "c4cb14655a77": 1797275062.201672,
   "c51d514f0398": 1797452661.209399,
   "c5430ae3e791": 1797280496.009497,
-  "c5737d710588": 1797261394.742656,
   "c5bfd7615a2c": 1797600139.988715,
   "c60ec1ad3880": 1797412405.909535,
   "c644660cb56e": 1797503412.564127,
@@ -2008,6 +2007,7 @@
   "c6a0aca21c28": 1797425108.304888,
   "c6a8f27305b5": 1797543749.024432,
   "c6f7ad6b35d1": 1797337329.37045,
+  "c7825d0661d5": 1797607289.352136,
   "c795afc40dfd": 1797451759.866389,
   "c7d0b5c02bff": 1797412405.909535,
   "c7d6b59b5063": 1797495095.208159,
@@ -2100,7 +2100,6 @@
   "d89d54305c5a": 1797444806.44236,
   "d8b97b02227e": 1797541531.091564,
   "d8ea817f2625": 1797575710.580369,
-  "d9150e7e0f4f": 1797261394.742656,
   "d918e850dd40": 1797495675.168964,
   "d9643ae4fcb6": 1797509687.696927,
   "d976cd50060d": 1797271618.727878,
@@ -2118,7 +2117,6 @@
   "da81663d17da": 1797372998.954999,
   "db3069417a53": 1797364401.516092,
   "db365162eebd": 1797451759.866389,
-  "dbe2f7ef12f7": 1797261394.742656,
   "dc3af97ea4e4": 1797515824.344645,
   "dc500cd75b01": 1797543348.193902,
   "dc52f426ac8c": 1797513798.984179,
@@ -2142,7 +2140,6 @@
   "e0b9af1778cd": 1797437639.177751,
   "e0d129b2c2b0": 1797578289.191432,
   "e14c6c3e1c83": 1797360959.83045,
-  "e2293d9ce1de": 1797261394.742656,
   "e24a5365ca06": 1797516956.773808,
   "e2b0e429f678": 1797517834.194193,
   "e31b12e432be": 1797576269.104032,
@@ -2302,7 +2299,6 @@
   "fc9b31ac6c03": 1797521431.722812,
   "fc9e09778a9f": 1797590225.02996,
   "fcc06454f9c1": 1797263261.635928,
-  "fd2e237dea09": 1797261394.742656,
   "fd317874bb4c": 1797270110.145981,
   "fd8e6d4c09ad": 1797606290.353572,
   "fdba6015688c": 1797541531.091564,
@@ -2313,7 +2309,8 @@
   "fec9d251b49b": 1797446151.101807,
   "fedc8a19b202": 1797516457.13188,
   "ff2b58042b47": 1797447785.14723,
-  "ff5c9c0dad92": 1797283184.295357
+  "ff5c9c0dad92": 1797283184.295357,
+  "ffd99d9db233": 1797607289.352136
  },
  "news_sigs": {
   "004f063056bf": {
@@ -6066,6 +6063,23 @@
     "écope"
    ]
   },
+  "320b718ff66f": {
+   "t": 1797607289.352136,
+   "tk": null,
+   "w": [
+    "40",
+    "75",
+    "buying",
+    "fell",
+    "had",
+    "jpmorgan",
+    "momentum",
+    "month",
+    "retail",
+    "worst",
+    "years"
+   ]
+  },
   "3239d75b92d6": {
    "t": 1797438168.057946,
    "tk": null,
@@ -6687,23 +6701,6 @@
     "trillion"
    ]
   },
-  "3a674602afa6": {
-   "t": 1797261394.742656,
-   "tk": null,
-   "w": [
-    "000",
-    "47",
-    "below",
-    "bitcoin",
-    "falls",
-    "fed",
-    "hikes",
-    "more",
-    "price",
-    "rate",
-    "traders"
-   ]
-  },
   "3a7c0b4f77f9": {
    "t": 1797584226.540563,
    "tk": null,
@@ -6850,6 +6847,20 @@
     "sign",
     "spending",
     "wedbush"
+   ]
+  },
+  "3d7dd075f18b": {
+   "t": 1797607289.352136,
+   "tk": null,
+   "w": [
+    "13",
+    "another",
+    "extends",
+    "gains",
+    "qnt",
+    "quantinuum",
+    "recent",
+    "surges"
    ]
   },
   "3dae828a4c45": {
@@ -11299,22 +11310,6 @@
     "see"
    ]
   },
-  "76348b537f5b": {
-   "t": 1797261394.742656,
-   "tk": null,
-   "w": [
-    "adopts",
-    "appointment",
-    "board",
-    "ecb",
-    "executive",
-    "future",
-    "members",
-    "opinions",
-    "president",
-    "two"
-   ]
-  },
   "7640396fef7b": {
    "t": 1797401403.621182,
    "tk": null,
@@ -11490,6 +11485,20 @@
     "through",
     "upgrade",
     "xovr"
+   ]
+  },
+  "7970d36ad7d9": {
+   "t": 1797607289.352136,
+   "tk": null,
+   "w": [
+    "being",
+    "desperate",
+    "irrational",
+    "market",
+    "nvidia",
+    "rally",
+    "scandal",
+    "zitron"
    ]
   },
   "79851036622e": {
@@ -15984,26 +15993,6 @@
     "surges"
    ]
   },
-  "bb3f6a45b0f2": {
-   "t": 1797261394.742656,
-   "tk": null,
-   "w": [
-    "365",
-    "been",
-    "europe",
-    "have",
-    "however",
-    "investigation",
-    "issue",
-    "majority",
-    "microsoft",
-    "msft",
-    "scope",
-    "services",
-    "still",
-    "under"
-   ]
-  },
   "bb4729dfa914": {
    "t": 1797346111.836344,
    "tk": null,
@@ -16547,26 +16536,6 @@
     "nuclear",
     "shareholders",
     "trump"
-   ]
-  },
-  "c5737d710588": {
-   "t": 1797261394.742656,
-   "tk": null,
-   "w": [
-    "365",
-    "europe",
-    "identified",
-    "impacting",
-    "issue",
-    "level",
-    "microsoft",
-    "msft",
-    "multiple",
-    "network",
-    "page",
-    "services",
-    "status",
-    "west"
    ]
   },
   "c5bfd7615a2c": {
@@ -18155,21 +18124,6 @@
     "valued"
    ]
   },
-  "d9150e7e0f4f": {
-   "t": 1797261394.742656,
-   "tk": null,
-   "w": [
-    "365",
-    "access",
-    "may",
-    "microsoft",
-    "msft",
-    "services",
-    "some",
-    "unable",
-    "users"
-   ]
-  },
   "d918e850dd40": {
    "t": 1797495675.168964,
    "tk": null,
@@ -18414,21 +18368,6 @@
     "rally",
     "rambus",
     "semiconductor"
-   ]
-  },
-  "dbe2f7ef12f7": {
-   "t": 1797261394.742656,
-   "tk": null,
-   "w": [
-    "14",
-    "2026",
-    "664bn",
-    "backlog",
-    "burn",
-    "cash",
-    "december",
-    "earnings",
-    "oracle"
    ]
   },
   "dc3af97ea4e4": {
@@ -18726,23 +18665,6 @@
     "other",
     "tariffs",
     "williams"
-   ]
-  },
-  "e2293d9ce1de": {
-   "t": 1797261394.742656,
-   "tk": null,
-   "w": [
-    "2027",
-    "8",
-    "cos",
-    "ecb",
-    "feb",
-    "hernandez",
-    "lagarde",
-    "names",
-    "next",
-    "president",
-    "step"
    ]
   },
   "e24a5365ca06": {
@@ -21029,22 +20951,6 @@
     "wars"
    ]
   },
-  "fd2e237dea09": {
-   "t": 1797261394.742656,
-   "tk": null,
-   "w": [
-    "12",
-    "2",
-    "kids",
-    "less",
-    "million",
-    "pledge",
-    "sends",
-    "spacex",
-    "treasury",
-    "worth"
-   ]
-  },
   "fd317874bb4c": {
    "t": 1797270110.145981,
    "tk": null,
@@ -21183,6 +21089,23 @@
     "results",
     "revenue",
     "strong"
+   ]
+  },
+  "ffd99d9db233": {
+   "t": 1797607289.352136,
+   "tk": null,
+   "w": [
+    "4",
+    "dividend",
+    "elite",
+    "every",
+    "pay",
+    "quarter",
+    "rate",
+    "recessions",
+    "shocks",
+    "through",
+    "you"
    ]
   }
  },
