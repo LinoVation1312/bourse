@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Crypto Briefing",
-   "t": 1797607289.352136,
-   "title": "JPMorgan says retail stock buying fell 75% and momentum had its worst month in 40 years",
-   "ts": 1797606762.0,
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oTUg5ZktuNGJpSW1QdVdZX2kxbm9uMlZRRHVGWXlJaVlDVW81eFp1ai1lcjNBQV9tdVFqTXl5Mmc0Mm1kOVhmdGRmMGdUYTN3Vm9yVHBBbkpieC1CMXRtVFA5YnRySUlESTN6bzgzRnZYMDg1NWNSbWxVdkg5QQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797607289.352136,
-   "title": "4 Elite Dividend Stocks That Pay You Every Quarter Through Recessions and Rate Shocks",
-   "ts": 1797605872.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWJEOW11Y015dW5QMVZyM2N4NlQzVXMwWC13eTRtVHNHMUZMeXVNOGlVMDMxU3hvVXpTSmlWaFpaMXNfMW5zWGxNYW5ZcFA3cEpZVC02a1dDWVl4dU94LXVRYVpCcVh2WEJ1R0gxZmQ2VDRUWUNGY19zc0lERGQ4NnVLdHRiUkVIY19rT0w1WTdDUTluRHRv?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797607679.741344,
-   "title": "Methode Electronics climbs 12%, continuing post-investor day rally (MEI)",
-   "ts": 1797607462.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUi1rVVBXYWNMMC1JdEJmTkpzUjAwUXM4bGdDcHJjX1BIZHl2MWJra2FlSllVZmFKbm9EX1JmbnhSQmxwZHJVN1prVkhtUmJ6NGlNc2hIVmhRWlJTMXcyWlVZTU5oS1NsbmxtM2lNWkhzTFRhaldiWDRTTWRqVDc5MmZSTlQyeUVBSjQ5UXBuNTVOMFhYRy1ETVEtaEZxWjBlSTE5dQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "CNBC",
    "t": 1797607679.741344,
@@ -979,6 +952,33 @@
    "title": "Anthropic gains 12% as Nasdaq 100 inclusion approaches (ANT)",
    "ts": 1797628516.0,
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNckF6cGt3VTZlWXRZTmJiT1FqeUlWR3oyUGV0TkRWMjVNZGY0eV91SEVOekJoYnFYeUVWUkpxa1NONEpGTmJVNFNNNVBJQkEyRkk2cjdQU183eXppZjRpdE9BN3RUUkR2YXNUZUstWVBKS0ZKakRtR0RqYzVsV2NCNzRteE9WdVhZcUxvOEtPUEQxZERfZ1E?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 10,
+   "src": "Yahoo Finance",
+   "t": 1797629622.671941,
+   "title": "NuScale Soars 15% as Nuclear Stocks Rally: White House Adviser Hails “The New American Nuclear Renaissance”",
+   "ts": 1797627132.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTEJfRTU5c1d0Ul83cE5HQXg1TUEwbFQ2YTFLQmpjMGc1aEdmQ1dkcVJjUDByZWdrSy1ZZGJyb1dkeUJBZk1ueWJ6ZHV0Yk5GNkgwb1FHejBhbERrS3dWU25qTHpDdXN3Um9sbDVzc1dXOTA0X1Q3bWRYX1Z2T2JTbUpXWm1janhLRWJVQjRiQng4cFFXanFHMzg2Y3c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797629622.671941,
+   "title": "Lumen Technologies advances 10% alongside sector rally (LUMN)",
+   "ts": 1797629097.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbEtuYTNfOWd6Q1B6WGlzUlRzN2NMOU0zSGt0Vl9qYUEtMmZmNU9kQXZ3QS1GN2ZYWERFanJ2VEw0N2JIaXBlWkxoVXdsM1ZFcDFjU0o2eVRqRW5GdGVEWHN6UFZLSjd6RzdqMnpyZS05cXJMQUlSMGtaRlA0Y0NRbDhmR0tEUFEzS0VobTNBWkFob3lPYVE?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Investing.com India",
+   "t": 1797629622.671941,
+   "title": "Weekly earnings results: Jabil surges on guidance while Micron, Nike and Accenture disappoint",
+   "ts": 1797627477.0,
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX196MjRqdVJsckhFaFVldDdiS2hPR1ZDNFVLM3lWNHhfdnhWeHlCQm9iRkc5ejdDV2sybU9aVFo2YkxwYjB6QnYtT053ZlVsOGQ5QmZHWTRwUk1PZmdXcGF6eXZpUElTX3FEcEVOeFRxVGhtWlJ4UGJoS090cmFkQ3hlTVE3NjZHd0hzS3VDeGtYT3dPSFBDUHAxcW92ZlFzUTZKcDFsZGlDaXZkY0F1eGRWWW9fckxNTk92UENmX2ljel8xSnJYemU0d01lcjNveWJkT2s0M01GN3I4Ty1RR3gwRHFReGM?oc=5"
   }
  ],
  "journal": [],
@@ -1496,6 +1496,7 @@
   "5dfcc40d8538": 1797433759.448086,
   "5e4c8884496b": 1797538418.141615,
   "5ec02da897a5": 1797582232.400487,
+  "5ed33b553a28": 1797629622.671941,
   "5f047684c383": 1797581675.913972,
   "5f0f71097259": 1797367062.982769,
   "5f5911935128": 1797533224.620242,
@@ -1898,6 +1899,7 @@
   "b198e0cfb535": 1797438168.057946,
   "b1b1be353e26": 1797342388.184733,
   "b1c0c3b91117": 1797507701.234849,
+  "b1cc6528e911": 1797629622.671941,
   "b1e47cf972ba": 1797337329.37045,
   "b20bd7a742be": 1797601401.667405,
   "b21a8b32b7d8": 1797344231.284145,
@@ -2136,6 +2138,7 @@
   "e35e32c94ca2": 1797316008.460261,
   "e375da5f6f5b": 1797373671.521796,
   "e38d1b52a9c4": 1797454222.344208,
+  "e39d298bd03d": 1797629622.671941,
   "e3bc56f2177d": 1797608911.731331,
   "e3eef0881097": 1797576269.104032,
   "e407776f0f5f": 1797492324.020726,
@@ -2285,6 +2288,7 @@
   "fc9724a573e9": 1797453851.384838,
   "fc9b31ac6c03": 1797521431.722812,
   "fc9e09778a9f": 1797590225.02996,
+  "fcb666cd5953": 1797629622.671941,
   "fd5dbf7c9857": 1797610429.18818,
   "fd8e6d4c09ad": 1797606290.353572,
   "fdba6015688c": 1797541531.091564,
@@ -9367,6 +9371,23 @@
     "youtube"
    ]
   },
+  "5ed33b553a28": {
+   "t": 1797629622.671941,
+   "tk": null,
+   "w": [
+    "accenture",
+    "disappoint",
+    "earnings",
+    "guidance",
+    "jabil",
+    "micron",
+    "nike",
+    "results",
+    "surges",
+    "weekly",
+    "while"
+   ]
+  },
   "5f047684c383": {
    "t": 1797581675.913972,
    "tk": null,
@@ -15076,6 +15097,23 @@
     "veritone"
    ]
   },
+  "b1cc6528e911": {
+   "t": 1797629622.671941,
+   "tk": null,
+   "w": [
+    "15",
+    "adviser",
+    "american",
+    "hails",
+    "house",
+    "nuclear",
+    "nuscale",
+    "rally",
+    "renaissance",
+    "soars",
+    "white"
+   ]
+  },
   "b1e47cf972ba": {
    "t": 1797337329.37045,
    "tk": "META",
@@ -20589,6 +20627,20 @@
     "rally",
     "rates",
     "update"
+   ]
+  },
+  "fcb666cd5953": {
+   "t": 1797629622.671941,
+   "tk": null,
+   "w": [
+    "10",
+    "advances",
+    "alongside",
+    "lumen",
+    "lumn",
+    "rally",
+    "sector",
+    "technologies"
    ]
   },
   "fd5dbf7c9857": {
