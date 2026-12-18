@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "BCE",
-   "t": 1797584897.933832,
-   "title": "ECB wage tracker at 2.7% in 2027",
-   "ts": 1797584400.0,
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Seeking Alpha",
    "t": 1797584897.933832,
    "title": "Tesla Cybercab crash: Police say robotaxi took 'evasive action'",
@@ -979,6 +970,15 @@
    "title": "Nuclear Buildout to Slow as Projects Face Delays, BNEF Says",
    "ts": 1797602400.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-18/nuclear-buildout-to-slow-as-projects-face-delays-bnef-says"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "BigGo Finance",
+   "t": 1797603837.847979,
+   "title": "Hong Kong Stocks: Southbound Funds Post HK$11.4 Billion Weekly Net Inflow; Tencent, China Construction Bank Draw Buying While BeiGene Sees HK$457 Million Net Selloff",
+   "ts": 1797600300.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92YkhGcVBrdHFVRXRhdVg2RTI1dUhEQUl2cFNIRmI5d0NIalJtZFE2MDhrTE5GQXZnN3k3bThpbklXUkJzWmJSLWVUel85cFl5NDllY0ZvUGJtMWpUX0V6Qk9zLXR3RFBsWHdsZkpfRjBnSWpGeFE?oc=5"
   }
  ],
  "journal": [],
@@ -1498,7 +1498,6 @@
   "5f4af8491eab": 1797269601.495244,
   "5f5911935128": 1797533224.620242,
   "5f76aa490353": 1797591371.654285,
-  "5f8e0677d9a9": 1797258160.889316,
   "5fd9411da51a": 1797524638.577984,
   "5ff1a0ddd839": 1797440223.162726,
   "60536bb4c648": 1797519035.543137,
@@ -1526,7 +1525,6 @@
   "63e0c30f290e": 1797370383.133935,
   "63e98eb1a97e": 1797509687.696927,
   "64166f3f5e84": 1797513798.984179,
-  "642fcda3d596": 1797258160.889316,
   "6489e579227a": 1797601015.771959,
   "64c34d3dccea": 1797536964.668353,
   "64e0414e659b": 1797513798.984179,
@@ -1869,6 +1867,7 @@
   "ab65d47f84bf": 1797493090.614418,
   "abca69785ec6": 1797513167.836141,
   "abe6c211bfe2": 1797426989.868895,
+  "ac157004b47a": 1797603837.847979,
   "ac372a94e084": 1797521431.722812,
   "ac4767ca832a": 1797370383.133935,
   "ac5545cbe4e9": 1797536596.54067,
@@ -2034,7 +2033,6 @@
   "cd7fd3474031": 1797264177.984787,
   "cd9430918089": 1797372165.652484,
   "cd9b6c483a71": 1797531152.50783,
-  "cdac364b3d69": 1797258160.889316,
   "cdb8cf50dbfb": 1797576269.104032,
   "cdbf4b402c13": 1797358784.112149,
   "cdf6e4f21265": 1797280972.594945,
@@ -9576,20 +9574,6 @@
     "same"
    ]
   },
-  "5f8e0677d9a9": {
-   "t": 1797258160.889316,
-   "tk": null,
-   "w": [
-    "12",
-    "arabia",
-    "crude",
-    "last",
-    "month",
-    "production",
-    "retreated",
-    "saudi"
-   ]
-  },
   "5fd9411da51a": {
    "t": 1797524638.577984,
    "tk": "NVDA",
@@ -9983,18 +9967,6 @@
     "overshoot",
     "overwhelmingly",
     "taylor"
-   ]
-  },
-  "642fcda3d596": {
-   "t": 1797258160.889316,
-   "tk": null,
-   "w": [
-    "7",
-    "bristol",
-    "crashes",
-    "failure",
-    "myers",
-    "stunning"
    ]
   },
   "6489e579227a": {
@@ -14864,6 +14836,35 @@
     "rates"
    ]
   },
+  "ac157004b47a": {
+   "t": 1797603837.847979,
+   "tk": null,
+   "w": [
+    "11",
+    "4",
+    "457",
+    "bank",
+    "beigene",
+    "billion",
+    "buying",
+    "china",
+    "construction",
+    "draw",
+    "funds",
+    "hong",
+    "inflow",
+    "kong",
+    "million",
+    "net",
+    "post",
+    "sees",
+    "selloff",
+    "southbound",
+    "tencent",
+    "weekly",
+    "while"
+   ]
+  },
   "ac372a94e084": {
    "t": 1797521431.722812,
    "tk": null,
@@ -17137,27 +17138,6 @@
     "plans",
     "rates",
     "why"
-   ]
-  },
-  "cdac364b3d69": {
-   "t": 1797258160.889316,
-   "tk": null,
-   "w": [
-    "49",
-    "bet",
-    "dan",
-    "fears",
-    "has",
-    "huge",
-    "ives",
-    "knuckle",
-    "moment",
-    "openai",
-    "oracle",
-    "plunged",
-    "sort",
-    "white",
-    "year"
    ]
   },
   "cdb8cf50dbfb": {
