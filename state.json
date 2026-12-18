@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797541531.091564,
-   "title": "Micron Q1 2027 Earnings $MU Adjusted Revenue $63.61B, est. $62.16B Adjusted EPS $39.93, est. $38.38 Adjusted Operating Income $53.18B, est. $51.61B Adjusted Gross Margin 87%, est. 86.4% Cash Flow from Operations $48.25B, est. $40.99B Core Data Center Revenue $20.89B, est. $16.96B Cloud Memory Revenue $20.91B, est. $17.52B Automotive & Embedded Revenue $8.32B, est. $6.54B Mobile & Client Revenue $1",
-   "ts": 1797541468.0,
-   "url": "https://t.me/FinancialJuice/154464"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797541531.091564,
-   "title": "Academy Sports Just Authorized a $1 Billion Buyback Worth Nearly 29% of Its Market Value",
-   "ts": 1797540442.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVGp5aVRSVE90Ty1QQ3Q5V2ZiM3RMUDhQaTNZOEZWX0NpWTBka0dDaFJfTE5iTzBFSktkYWw5LW9GN3BoOVRRNEQ5UEVfVGJsb3k4enRFS3JZWTJmYnMwcWtWSFZURUdDNGFEeGJDUS1HSUxURWU5amdwLXh0Z3JZdURHYm9JdHJBaUQyUkNzbGNFOGc5cERyaVRzc3U2QQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "FXLeaders",
-   "t": 1797541531.091564,
-   "title": "CoreWeave CRWV, NBIS, SNDK Stock Extend Recovery as Memory Market Eyes $2 Trillion in 2027",
-   "ts": 1797541307.0,
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYXZ0dFJzUVhVb1NMRFRhYkJvT2NYQTFVcU9CY3Rzbl9WTmtTMTlwZG02QS05a2lEOU5QczdtLTdOZWxEUk9MSDFaM1ZRUzdINjJ1ZzBwSldhNnVieW9xcFN5b0NJeXRTcFA0Y3lLcWZkaFNtajd3OGdmcUI1WmpZTGJSaXJabUJuZjNzb2VITDNJT3VLWTd5NkQzbFpnYVdXdzBNOXFhNGdEYzlEQmI5d0JyVTA1RnRQeHp2bjlJemVIRFBxTHlXSm9R?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "StockTitan",
    "t": 1797541531.091564,
@@ -979,6 +952,33 @@
    "title": "AI Stocks Make Up 34% of US Retail Investors' Assets… JPMorgan: \"When the Bubble Deflates, Consumption and the Economy Will Take a Hit\"",
    "ts": 1797579300.0,
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QZjc1OHJMREFnVFByb2MwNkd6SG1nYjRHd0lOZ2hmeTY2Njl5bGwwUkl2cWRqVFZudXpGNUUwZXhnSlZJaVBvVFI5dmMyQzg3SEdBVHNzN2ZLcmVkZGJGSTJ5RUFyU0o1bENoZDZFcGhDY3RGV2c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797581675.913972,
+   "title": "Ishihara: Japan Firms Can Absorb Further Rate Hikes",
+   "ts": 1797580721.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-18/ishihara-japan-firms-can-absorb-further-rate-hikes-video"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797581675.913972,
+   "title": "Japan Considers Nuclear-Powered Submarines in New Security Plans",
+   "ts": 1797579688.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/japan-considers-nuclear-powered-submarines-in-new-security-plans"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797581675.913972,
+   "title": "BOJ Hikes Rates to 30-Year High",
+   "ts": 1797579274.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-18/insight-with-haslinda-amin-12-18-2026-video"
   }
  ],
  "journal": [],
@@ -1057,6 +1057,7 @@
   "08a5c276552d": 1797404903.112835,
   "0971dc31f43e": 1797430607.152815,
   "09d793c9b649": 1797499915.10279,
+  "09e331b5b11b": 1797581675.913972,
   "09edb143f0f5": 1797433759.448086,
   "0a020efbb859": 1797446946.405097,
   "0a052c075253": 1797501103.094702,
@@ -1073,7 +1074,6 @@
   "0b57dc094c81": 1797430064.81327,
   "0b663a33deef": 1797354791.953533,
   "0b6db9e58fd0": 1797439824.171475,
-  "0b850aaaa75c": 1797235135.102801,
   "0bb16a49e093": 1797534603.74279,
   "0bee0614752e": 1797265881.224548,
   "0c4818ba64f5": 1797509687.696927,
@@ -1308,7 +1308,6 @@
   "3ab62dc3ea4b": 1797262156.21773,
   "3ab8b2f77231": 1797516956.773808,
   "3aca8c5ccc2a": 1797401403.621182,
-  "3b8e67539ca8": 1797235135.102801,
   "3ba2ad41c11c": 1797263261.635928,
   "3beb27c08b55": 1797441619.719549,
   "3c896165b4e3": 1797537807.844494,
@@ -1411,7 +1410,6 @@
   "4ed7a9aebbfd": 1797537807.844494,
   "4ee85d605b67": 1797507313.083727,
   "4ee9db40dcaa": 1797408626.014591,
-  "4f2b826ee911": 1797235135.102801,
   "4f5350c2a759": 1797578960.014264,
   "4f5d4dd9deec": 1797369222.953473,
   "4f67be0ac6f2": 1797324932.404934,
@@ -1484,6 +1482,7 @@
   "5e4c8884496b": 1797538418.141615,
   "5e627a518974": 1797252800.174967,
   "5e6e36edc55f": 1797250972.787436,
+  "5f047684c383": 1797581675.913972,
   "5f0f71097259": 1797367062.982769,
   "5f4af8491eab": 1797269601.495244,
   "5f5911935128": 1797533224.620242,
@@ -1556,6 +1555,7 @@
   "6bc0997c13d1": 1797435374.132803,
   "6bde15845b02": 1797457861.028708,
   "6bf5a4ba3b19": 1797538880.456025,
+  "6c0c2b2c0bdd": 1797581675.913972,
   "6c293556043d": 1797316008.460261,
   "6ca7b3516e6f": 1797267230.382961,
   "6cbd2ab233f9": 1797515474.867247,
@@ -1920,6 +1920,7 @@
   "b6a37d7145c2": 1797519035.543137,
   "b6f0074f89a5": 1797246946.368636,
   "b70777572d8e": 1797420564.321884,
+  "b70863cf51b6": 1797581675.913972,
   "b77b984a85cc": 1797255708.009336,
   "b7ca547d56b0": 1797246946.368636,
   "b7f750f9df28": 1797346111.836344,
@@ -3036,6 +3037,24 @@
     "taiwan"
    ]
   },
+  "09e331b5b11b": {
+   "t": 1797581675.913972,
+   "tk": "SPCX",
+   "w": [
+    "42",
+    "5",
+    "billion",
+    "broadband",
+    "exploration",
+    "faces",
+    "probe",
+    "program",
+    "senate",
+    "space",
+    "spcx",
+    "technologies"
+   ]
+  },
   "09edb143f0f5": {
    "t": 1797433759.448086,
    "tk": null,
@@ -3208,25 +3227,6 @@
     "not",
     "quickly",
     "rate"
-   ]
-  },
-  "0b850aaaa75c": {
-   "t": 1797235135.102801,
-   "tk": null,
-   "w": [
-    "1",
-    "34",
-    "49",
-    "augmente",
-    "brésil",
-    "casa",
-    "dans",
-    "dos",
-    "numéro",
-    "participation",
-    "totalenergies",
-    "ventos",
-    "éolien"
    ]
   },
   "0bb16a49e093": {
@@ -6579,28 +6579,6 @@
     "sharp"
    ]
   },
-  "3b8e67539ca8": {
-   "t": 1797235135.102801,
-   "tk": null,
-   "w": [
-    "advantaged",
-    "bet",
-    "burry",
-    "byd",
-    "carmaker",
-    "hails",
-    "his",
-    "michael",
-    "most",
-    "rival",
-    "sees",
-    "tesla",
-    "top",
-    "tremendous",
-    "upside",
-    "world"
-   ]
-  },
   "3ba2ad41c11c": {
    "t": 1797263261.635928,
    "tk": null,
@@ -8162,26 +8140,6 @@
     "valeur"
    ]
   },
-  "4f2b826ee911": {
-   "t": 1797235135.102801,
-   "tk": null,
-   "w": [
-    "2026",
-    "22",
-    "bank",
-    "but",
-    "can",
-    "cushion",
-    "hikes",
-    "rally",
-    "rate",
-    "rbi",
-    "regulatory",
-    "these",
-    "they",
-    "two"
-   ]
-  },
   "4f5350c2a759": {
    "t": 1797578960.014264,
    "tk": null,
@@ -9362,6 +9320,18 @@
     "outages"
    ]
   },
+  "5f047684c383": {
+   "t": 1797581675.913972,
+   "tk": null,
+   "w": [
+    "30",
+    "boj",
+    "high",
+    "hikes",
+    "rates",
+    "year"
+   ]
+  },
   "5f0f71097259": {
    "t": 1797367062.982769,
    "tk": null,
@@ -10407,6 +10377,20 @@
     "ruin",
     "south",
     "young"
+   ]
+  },
+  "6c0c2b2c0bdd": {
+   "t": 1797581675.913972,
+   "tk": null,
+   "w": [
+    "absorb",
+    "can",
+    "firms",
+    "further",
+    "hikes",
+    "ishihara",
+    "japan",
+    "rate"
    ]
   },
   "6c293556043d": {
@@ -15604,6 +15588,19 @@
     "sets",
     "share",
     "tech"
+   ]
+  },
+  "b70863cf51b6": {
+   "t": 1797581675.913972,
+   "tk": null,
+   "w": [
+    "considers",
+    "japan",
+    "nuclear",
+    "plans",
+    "powered",
+    "security",
+    "submarines"
    ]
   },
   "b7ca547d56b0": {
