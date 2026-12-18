@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1797600505.022053,
-   "title": "WH Sr. Adviser Hassett: China 2025 rare-earths threat risked us 20% GDP drop|FJ",
-   "ts": 1797600200.0,
-   "url": "https://t.me/FinancialJuice/154637"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Crédit News",
    "t": 1797601015.771959,
@@ -979,6 +970,15 @@
    "title": "‘The Fed is fighting a boom it mistakes for inflation,’ says Wellington-Altus’s James E. Thorne",
    "ts": 1797615669.0,
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLXo5WFVzbThkcFNua3d0S1RHRHB6Q1ZYbzdLdTJhRFE4NjM0dDdsay1IMjdzY0ZWanZvZjQzMzhMMnA3WUN1M2hJbW9GcW5Ld0NhNGFGSGVVUE1KTC1xN2tUWEh3alViY0loaENUeFBZdDdwU2hKVGswQXgyZnViZlpMZlB6TkpOMTBMUHZ5Q090dHlXWWhlaDNpSC1veVZiYXlTZmNPUW5weW9yUkhraHVnSnJUa2FvUXp1a1pkMjhma0o2Mk5kTw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 9,
+   "src": "Seeking Alpha",
+   "t": 1797616702.410114,
+   "title": "Micron’s $800 Billion Fantasy: Apple Deal And Q1 Earnings Won't Stop The Plunge (MU)",
+   "ts": 1797616236.0,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMGdXdWMtNlFCMl9sNk5LNmRmMnMxT1NVRTd0UDMzeWhFX1hndURud01FMndpS01QR2xSZHBxOWVrSldIWE94bmx4OE9TOEZFcXd0YU1CM3hsWVp3bDhIVGFrTXNPdTJ5OXZIVnhSX29rbnVwRng1cklGQ3VXenRWUnQ3R3hBcDhtOGxnZFItX1l6Wjk3OHJJRVM2ZXh2U05tZzNlbTRCQVZTVVRpUU5Pbg?oc=5"
   }
  ],
  "journal": [],
@@ -1755,6 +1755,7 @@
   "93de2d6d9a33": 1797527182.653321,
   "93fde0651b20": 1797350983.693657,
   "94239ce8e54b": 1797280972.594945,
+  "94463b684346": 1797616702.410114,
   "949557625e69": 1797330447.7898,
   "94a66d3a49a2": 1797408626.014591,
   "954529f2ddd8": 1797542032.255156,
@@ -13203,6 +13204,22 @@
     "saying",
     "spy",
     "whether"
+   ]
+  },
+  "94463b684346": {
+   "t": 1797616702.410114,
+   "tk": null,
+   "w": [
+    "800",
+    "apple",
+    "billion",
+    "deal",
+    "earnings",
+    "fantasy",
+    "micron",
+    "plunge",
+    "stop",
+    "won"
    ]
   },
   "949557625e69": {
