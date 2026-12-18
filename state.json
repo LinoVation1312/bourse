@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "MS NOW",
-   "t": 1797607289.352136,
-   "title": "Stock market ‘desperate to rally’ and ‘being irrational’ amid Nvidia scandal: Zitron",
-   "ts": 1797604426.0,
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZzQ5UUdaSUNaRUJoX1oyRjk2QlhsYlF3aVlRblRhbFZVMGQxR1Y0aFVCdThuUXh5VTB1WHVFSnZtVVRnVWpNZ3dGME9WeDZxVWpwWm5TS3VFX3psQkFXU1FlSkxaV0RKZVVpa3JkU0F0VEhxd005QUJTNENBWXBLU0NKaWsyd2g1aXBvdG42Mk1JWkJ5elk5WnJveFNFVVB2amxocldCQVVpMDZCVTBNVEl6M0hfV2FPVE5yMWdlNDVaRF93MVJGM0JLM2xGRkdQWXBEeS1R?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Crypto Briefing",
    "t": 1797607289.352136,
@@ -979,6 +970,15 @@
    "title": "Why Is Nike (NYSE:NKE) Stock Falling Today? Revenue Drops 11% as China Sales Plunge 29%",
    "ts": 1797627412.0,
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jVjk5cTYzOVBtVlJDUWFOUWl5d1l6UHdId0RTdElsTjVHTVVOdGZobTl3a2tDNTk4QTd5WkJSYThoNDBmRXV1VmNmWl9vcGRQWXk1UVhmeFFjRWwyTFFSMEVCVnEzNFd0LTk3Rw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797628800.145574,
+   "title": "Anthropic gains 12% as Nasdaq 100 inclusion approaches (ANT)",
+   "ts": 1797628516.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNckF6cGt3VTZlWXRZTmJiT1FqeUlWR3oyUGV0TkRWMjVNZGY0eV91SEVOekJoYnFYeUVWUkpxa1NONEpGTmJVNFNNNVBJQkEyRkk2cjdQU183eXppZjRpdE9BN3RUUkR2YXNUZUstWVBKS0ZKakRtR0RqYzVsV2NCNzRteE9WdVhZcUxvOEtPUEQxZERfZ1E?oc=5"
   }
  ],
  "journal": [],
@@ -1098,7 +1098,6 @@
   "0f1b3518e595": 1797509687.696927,
   "0f35bfe16f1e": 1797316008.460261,
   "0f9e3eadcab6": 1797501103.094702,
-  "0ff74bb1679a": 1797283184.295357,
   "101bf5a137f4": 1797585387.896302,
   "102cd978e137": 1797526604.23818,
   "10958d514d83": 1797350204.562104,
@@ -1222,7 +1221,6 @@
   "27e20b89000a": 1797430607.152815,
   "28531ab4651c": 1797515474.867247,
   "289d0f084cee": 1797433759.448086,
-  "28a1d4cb8b99": 1797283184.295357,
   "290e7fb1c830": 1797448213.987107,
   "2929397cde25": 1797532004.871163,
   "294d20d58855": 1797577759.502859,
@@ -1803,6 +1801,7 @@
   "9e60f9c27bd4": 1797576269.104032,
   "9ea0ad8e90a6": 1797410359.116668,
   "9ecbbd78e701": 1797427781.918091,
+  "9f0686a00c18": 1797628800.145574,
   "9f22135f865a": 1797514680.024883,
   "9f2fdd8c1a0f": 1797515824.344645,
   "9f3959bdf5e4": 1797606842.27014,
@@ -1892,6 +1891,7 @@
   "b096835ad359": 1797520003.558196,
   "b0b0c7b3d372": 1797348695.880286,
   "b0ba610c63c2": 1797429039.433468,
+  "b164d53c6288": 1797628800.145574,
   "b1763e50f534": 1797447785.14723,
   "b177464389c0": 1797510332.258902,
   "b17eb3bba79d": 1797534997.124618,
@@ -2230,7 +2230,6 @@
   "f3153ecbe321": 1797451759.866389,
   "f3318792c640": 1797578960.014264,
   "f35d9c7409e2": 1797424272.863088,
-  "f361c6e33fee": 1797283184.295357,
   "f3a77b75f962": 1797516956.773808,
   "f3ab86b8ea29": 1797573874.133626,
   "f3be394764d3": 1797417027.127613,
@@ -2268,7 +2267,6 @@
   "f8aff79213c0": 1797456563.328783,
   "f8b48c714727": 1797431524.807011,
   "f8fbaa2a53d0": 1797524129.424028,
-  "f910a3d90dc2": 1797283184.295357,
   "f948d40e0e4a": 1797367494.494622,
   "f951071414e9": 1797518248.429952,
   "f954c1a7d1c1": 1797601015.771959,
@@ -2298,7 +2296,6 @@
   "fedc8a19b202": 1797516457.13188,
   "ff1c3fd5997c": 1797624727.925935,
   "ff2b58042b47": 1797447785.14723,
-  "ff5c9c0dad92": 1797283184.295357,
   "ffd99d9db233": 1797607289.352136
  },
  "news_sigs": {
@@ -3553,21 +3550,6 @@
     "times",
     "trades",
     "while"
-   ]
-  },
-  "0ff74bb1679a": {
-   "t": 1797283184.295357,
-   "tk": null,
-   "w": [
-    "dow",
-    "fails",
-    "goldman",
-    "jpmorgan",
-    "market",
-    "rebound",
-    "sachs",
-    "slump",
-    "today"
    ]
   },
   "101bf5a137f4": {
@@ -5314,27 +5296,6 @@
     "more",
     "persistent",
     "tends"
-   ]
-  },
-  "28a1d4cb8b99": {
-   "t": 1797283184.295357,
-   "tk": null,
-   "w": [
-    "acceleration",
-    "activities",
-    "buildup",
-    "kcna",
-    "korea",
-    "north",
-    "nuclear",
-    "plans",
-    "revise",
-    "some",
-    "south",
-    "spurred",
-    "supplement",
-    "talks",
-    "will"
    ]
   },
   "290e7fb1c830": {
@@ -13796,6 +13757,20 @@
     "year"
    ]
   },
+  "9f0686a00c18": {
+   "t": 1797628800.145574,
+   "tk": null,
+   "w": [
+    "100",
+    "12",
+    "ant",
+    "anthropic",
+    "approaches",
+    "gains",
+    "inclusion",
+    "nasdaq"
+   ]
+  },
   "9f22135f865a": {
    "t": 1797514680.024883,
    "tk": null,
@@ -19816,20 +19791,6 @@
     "vowed"
    ]
   },
-  "f361c6e33fee": {
-   "t": 1797283184.295357,
-   "tk": null,
-   "w": [
-    "bell",
-    "cyberattack",
-    "digest",
-    "evening",
-    "meta",
-    "microsoft",
-    "outages",
-    "struck"
-   ]
-  },
   "f3a77b75f962": {
    "t": 1797516956.773808,
    "tk": null,
@@ -20400,18 +20361,6 @@
     "micron"
    ]
   },
-  "f910a3d90dc2": {
-   "t": 1797283184.295357,
-   "tk": null,
-   "w": [
-    "146",
-    "cloud",
-    "infrastructure",
-    "oracle",
-    "rose",
-    "sales"
-   ]
-  },
   "f948d40e0e4a": {
    "t": 1797367494.494622,
    "tk": null,
@@ -20775,22 +20724,6 @@
     "spy",
     "super",
     "watch"
-   ]
-  },
-  "ff5c9c0dad92": {
-   "t": 1797283184.295357,
-   "tk": null,
-   "w": [
-    "1",
-    "announces",
-    "beating",
-    "billion",
-    "guidance",
-    "nearly",
-    "oracle",
-    "results",
-    "revenue",
-    "strong"
    ]
   },
   "ffd99d9db233": {
