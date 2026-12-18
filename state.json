@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Investing.com",
-   "t": 1797578289.191432,
-   "title": "Asia stocks mixed as AI concerns persist; BOJ hikes rates to 31-yr high",
-   "ts": 1797575510.0,
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMHdzdGJIT29WZDdsTGRKWHpSWFhLN2ZtbGtnXzZyUVBjLXRxR050Nk1OT2NDZEpLdjI2WnJacDBIbXZTNlNSMkI4S2ZsLW1nQXJ5U1JFaDlOaXlzZkRVVDFHWnNKc3Q1OTU1bm1Tc3FNY05fVXFXaW00ZG11bGdacGRlanF1WWNsRlJIQzY4NzloVmUteXBlUzQxSzFTOWwzd2EwX3hKa2luMU1FT2NHZ0lZWFlBRWkwRVRXalJWenB2S1k?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "financialjuice (Telegram)",
    "t": 1797578960.014264,
@@ -979,6 +970,15 @@
    "title": "Okta vs. Fortinet: One AI Gatekeeper Surged 142% While the Other Faces a Valuation Ceiling",
    "ts": 1797596859.0,
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNnBnNllLQTh4Rmc2NXVQRXNSS0tuLUdMWm9EeklMdHFTQXpFSEZQUnFibWI3RmEwNWNLVlVxd1o3V05za2dGY3pST1MtemdyVFBfUEdHMmRlMkhjUXdUVWNnLTZCb25vQmpZcnFmNGZ1cVp2UE10NWdQNkV3OGljV1hfeGI3QjZCS1puWnBVLVFjQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Economic Times",
+   "t": 1797599216.489253,
+   "title": "Micron's sales jumped 366% and beat forecasts, yet the stock fell about 6%. What 'Sell the News' means for",
+   "ts": 1797598537.0,
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNQTRrRmlnd2NvVEFJZ3ExNlRLYWN2dG0wQ0t1UktncWljbDNmMWJsTjJuTWJJSDZkZ3YtU2RTU0EzUW9iTy04V3Q5eVcxYWxTRk5HSDgtUEV5VjB0ZFZKZFoweVZNWjRUd2VMMVRGZFljQWVNeFFrRUoxWV9kUUc3alBEMW9MWWZJYXpjM3o1NGNDY1diZ1NqOENaSWZmZDlSWmx1QmtBTWJzY3ktZnRjN2tNMzJBTUZ2S19LUUduTEF4dUViU195LTA4QWhJaHJPNjRfV0xfcXhCakp1Q2N5VkpXNUpyZmJxWElKTmo3SGx6bU5tRVRVR0kwMmpWQ0NyRkJhZDBLVGRRZ0VmM1E4V3JSTzJaZm_SAZwCQVVfeXFMUFdnQUNZeFJpNE5xNkFZajdyRlZpX3VNT3cwWXZ5ZUFjMmF6YnF2OUZFLWpzSlRybU5TbVpNQi10U0QxbVpfeUp2MzBzMnNtMTh5b2FsSTJWZHBOak1VZUpjb3JTXzFkVkQ1ekRzQzNScXI1REc4RXJOOHgzZkZkSVZnN2pZU0pCU3l6Wk1FOWUwb1ZHaWU0bXUzVzJncEtjbWFMVDZoS2EyOG1XdkZPSGV2eTVfc3JVZzdFVjVkY2IxVFZNYzNQLWpRRC0tUUJ6VVZXNVpTczM0bGhtTzdjYU1mT0FHckw0S09rQ1hhNlVNdGdlWVVBWlY3TEJDbF9Wamt2eHhEeFl2MjUydHBGam81aTVuMGVjNmt4Yjg?oc=5"
   }
  ],
  "journal": [],
@@ -1152,6 +1152,7 @@
   "1a3032a890f1": 1797421035.894734,
   "1a6551051732": 1797265881.224548,
   "1abc57e1edc2": 1797578960.014264,
+  "1ad5850d177b": 1797599216.489253,
   "1ae11c32632c": 1797444806.44236,
   "1b10f0c3e0e0": 1797521034.538008,
   "1b4379ae19f3": 1797536194.364899,
@@ -1239,7 +1240,6 @@
   "2deec7faabb3": 1797445294.958692,
   "2df156d901f4": 1797257316.78288,
   "2df97d6efb5d": 1797592817.764939,
-  "2e240cf0f14c": 1797253204.138526,
   "2e3d5834a319": 1797437114.130183,
   "2e71700e4efe": 1797515069.61369,
   "2e8c631f57d4": 1797272466.321692,
@@ -4405,6 +4405,26 @@
     "ueda"
    ]
   },
+  "1ad5850d177b": {
+   "t": 1797599216.489253,
+   "tk": null,
+   "w": [
+    "366",
+    "6",
+    "about",
+    "beat",
+    "fell",
+    "forecasts",
+    "jumped",
+    "means",
+    "micron",
+    "news",
+    "sales",
+    "sell",
+    "what",
+    "yet"
+   ]
+  },
   "1ae11c32632c": {
    "t": 1797444806.44236,
    "tk": null,
@@ -5601,19 +5621,6 @@
     "micron",
     "outlook",
     "strong"
-   ]
-  },
-  "2e240cf0f14c": {
-   "t": 1797253204.138526,
-   "tk": null,
-   "w": [
-    "artificielle",
-    "commercial",
-    "coup",
-    "frein",
-    "intelligence",
-    "openai",
-    "sérieux"
    ]
   },
   "2e3d5834a319": {
