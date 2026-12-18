@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797601798.614839,
-   "title": "Nvidia and AMD Shares Fall on Micron Warning On Data Center Limits",
-   "ts": 1797599753.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaDc5Ri1obXNiRWMwdzFGOVdfM1I1YXllM0EzTVNBV2NEanhvd1NiUlV2WlBFdUsyZE54alFBTC0tdmxUMzhoaHd0TThFREdIMnhyVG41YUFmcjlTWkFGanREcEozb2I3bWd0Nm5fM1BqbWdYWDM0c0poUDJsZXdzS0V0Qlh0WEFHNC1DSlNBQk9EMkxPUmlkc213?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "BCE",
    "t": 1797602779.94194,
@@ -979,6 +970,15 @@
    "title": "US Stock Market Adds $1.2 Trillion in Two Hours: What's Driving the Rally?",
    "ts": 1797616423.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcFZRZ1pEeEJKSm1zRGlaTHloZEtmNEF0YThEWEk0TDRhdTVqOFQySlJpVWFwZmNxd0RBMzhLMjlfU21CNUhBazVBQXk0WVFwNmhobm12ek5wY185bU9yMnVsQ1RhbW1HOGJtUmV4S01tSWNFdHpzOHItcFloZDlDS2dKM1ZxVFZaZ1lFS0tGNGZJNVE1cEhySkE1VW1GV1Z2?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797619426.992111,
+   "title": "Nvidia, AI and Other Tech Stocks Pop as Dow Soars 1,000 Points",
+   "ts": 1797618568.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNendtTVJ6THlJbzVXYm00SU1uVktsczMzZWp1ODU1RzAwcXdzcUlrWVQyQVBwa19jWTNpZTFVbl90SmV5Xy1nUEtnb3k3LXBwWlJSa1c0M3VpTlY5dXBzci1HcFFlaTZVc1FhaDRGREJSbVBocUplU2RmNTUtdTZRenREcmNMLTJNUi1GWjZ3WlEtV1ktYnRz?oc=5"
   }
  ],
  "journal": [],
@@ -1321,6 +1321,7 @@
   "3beb27c08b55": 1797441619.719549,
   "3c896165b4e3": 1797537807.844494,
   "3ccb83988c06": 1797513798.984179,
+  "3d00497f6b35": 1797619426.992111,
   "3d258c8f926b": 1797601401.667405,
   "3d7dd075f18b": 1797607289.352136,
   "3dae828a4c45": 1797596880.548274,
@@ -6785,6 +6786,21 @@
     "they",
     "upside",
     "while"
+   ]
+  },
+  "3d00497f6b35": {
+   "t": 1797619426.992111,
+   "tk": null,
+   "w": [
+    "000",
+    "1",
+    "dow",
+    "nvidia",
+    "other",
+    "points",
+    "pop",
+    "soars",
+    "tech"
    ]
   },
   "3d258c8f926b": {
