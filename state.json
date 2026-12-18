@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797597810.895993,
-   "title": "What Lutnick’s Chip Location Rule Could Mean for Nvidia and AMD Stock",
-   "ts": 1797597120.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYVQ3YldmU1pkbnp0T2ozbjZjYzExaEVLem96SGx5UjlVZDJFVWdFNW1pLVdwWDk4VDNYcHYxWUtVVXhLV1RXTmFpa19zRXNMZ0x0TzFOZEJfN0tMaUQwblV3bm9KRzRIOHVCWHFsNzRnRUZyQkY4OGJPeWhIY0tGMERWQnFKRkdHT0NvM19mUWFMeWtUR3EtcHVTbHNsQQ?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "A 65-Year-Old Who Bought 1,000 Intel Shares at $36 Has Watched a Six-Month Slide Send It Down 57%. Here’s What’s Left of His $98,000 Gain",
    "ts": 1797612878.0,
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGFUdS1tVUU5LWJ0cXdMcUlpSHBaRVlqaGxwSGNpNm9SNlF2WlZxSS1yY3YtMl9Fb1lYajZyNEVxeTNsTEI0QlFkZS1VQ0ZtWjNRN3Fza0M3YXRnQmRHc2dDQ0xtT3Z6WmxWSWM3eWdDS2pKeGZMQno5VXZyZ2VCRzBFS0NTeUlkdjlTZQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Barron's",
+   "t": 1797614327.848156,
+   "title": "Why Micron Stock’s Post-Earnings Tumble Is a Good Sign for AI",
+   "ts": 1797614160.0,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlRTbTBPaUZramZKZjRJS2ZBVlFWS3A4QVU0OWdkWEZndU5vT0o4N25RcWdDblR4bk1KTTZUWDNWOFNlUFVpNm5CbnhaZEtPZWFCS2kxalpwWFdmSTVLWHJUX2d2bGVUT1ctRUZWdW8tSnR0MHE2MUNPWGZXWFJ5S21xQUxjU28?oc=5"
   }
  ],
  "journal": [],
@@ -1125,7 +1125,6 @@
   "148de8ad9f2e": 1797316008.460261,
   "149ff0a3cc9c": 1797345655.596579,
   "14c4856e3ea5": 1797595218.832253,
-  "14e11dd3869b": 1797268490.150882,
   "14e8164454a0": 1797441994.832885,
   "14f543a65b48": 1797534997.124618,
   "1511af21628c": 1797543749.024432,
@@ -1216,7 +1215,6 @@
   "25694bb7b0f2": 1797504621.421444,
   "259f0a298354": 1797534997.124618,
   "25bf3024ae7f": 1797521034.538008,
-  "2606930ed485": 1797268490.150882,
   "267edf7b96db": 1797327275.802808,
   "26a048278815": 1797372998.954999,
   "26f2e8b182e2": 1797328717.153958,
@@ -1522,7 +1520,6 @@
   "62b1ca0318f0": 1797418221.778212,
   "62b690956cbe": 1797434557.365696,
   "62bc63a6e7f1": 1797597426.368728,
-  "630c28716692": 1797268490.150882,
   "633a000fd6c9": 1797356815.360648,
   "63491f781522": 1797439389.935439,
   "63817f6acc73": 1797281858.328946,
@@ -1556,6 +1553,7 @@
   "6843d728df8e": 1797525456.524697,
   "68b21d857b19": 1797327275.802808,
   "68c1fc719259": 1797432673.775268,
+  "69579836f09b": 1797614327.848156,
   "69a85652dc3b": 1797454610.79348,
   "69ac9b250475": 1797329725.420044,
   "69ecc194430e": 1797532004.871163,
@@ -1628,7 +1626,6 @@
   "77dba4ce05d7": 1797503030.988158,
   "77e074663f4b": 1797343225.546102,
   "78007305e926": 1797519035.543137,
-  "7951a83f405b": 1797268490.150882,
   "7970d36ad7d9": 1797607289.352136,
   "79851036622e": 1797274010.689325,
   "7a04ddd067aa": 1797487579.92637,
@@ -1700,7 +1697,6 @@
   "88e95ea2651b": 1797513167.836141,
   "892524dad988": 1797281434.690447,
   "8977402d146b": 1797455201.545141,
-  "89a196171ca6": 1797268490.150882,
   "89ccefb1673e": 1797545468.129435,
   "89f6a27f8f78": 1797342388.184733,
   "8a0253cff562": 1797522565.891181,
@@ -2049,7 +2045,6 @@
   "d03f89af02ac": 1797609738.65149,
   "d0425cba5832": 1797600139.988715,
   "d05424d6fa15": 1797273336.279095,
-  "d0ac203564e8": 1797268490.150882,
   "d0d93538ee5c": 1797443990.692264,
   "d0e58ad5c37c": 1797531152.50783,
   "d1484558c310": 1797497380.668483,
@@ -4029,20 +4024,6 @@
     "upside",
     "why",
     "year"
-   ]
-  },
-  "14e11dd3869b": {
-   "t": 1797268490.150882,
-   "tk": null,
-   "w": [
-    "agent",
-    "compete",
-    "gemini",
-    "googl",
-    "google",
-    "launches",
-    "meta",
-    "openai"
    ]
   },
   "14e8164454a0": {
@@ -9916,26 +9897,6 @@
     "pledged"
    ]
   },
-  "630c28716692": {
-   "t": 1797268490.150882,
-   "tk": null,
-   "w": [
-    "agent",
-    "australia",
-    "canada",
-    "compete",
-    "gemini",
-    "googl",
-    "google",
-    "korea",
-    "launches",
-    "meta",
-    "openai",
-    "rollout",
-    "south",
-    "starting"
-   ]
-  },
   "633a000fd6c9": {
    "t": 1797356815.360648,
    "tk": null,
@@ -10386,6 +10347,19 @@
     "meta",
     "settlement",
     "teens"
+   ]
+  },
+  "69579836f09b": {
+   "t": 1797614327.848156,
+   "tk": null,
+   "w": [
+    "earnings",
+    "good",
+    "micron",
+    "post",
+    "sign",
+    "tumble",
+    "why"
    ]
   },
   "69ac9b250475": {
@@ -11478,22 +11452,6 @@
     "usd"
    ]
   },
-  "7951a83f405b": {
-   "t": 1797268490.150882,
-   "tk": null,
-   "w": [
-    "held",
-    "nvidia",
-    "off",
-    "positioned",
-    "rating",
-    "rebound",
-    "sell",
-    "through",
-    "upgrade",
-    "xovr"
-   ]
-  },
   "7970d36ad7d9": {
    "t": 1797607289.352136,
    "tk": null,
@@ -12493,22 +12451,6 @@
     "surge",
     "thanks",
     "will"
-   ]
-  },
-  "89a196171ca6": {
-   "t": 1797268490.150882,
-   "tk": null,
-   "w": [
-    "12",
-    "cfo",
-    "climbs",
-    "manko",
-    "names",
-    "nearly",
-    "quantum",
-    "steve",
-    "xanadu",
-    "xndu"
    ]
   },
   "89f6a27f8f78": {
@@ -17360,23 +17302,6 @@
     "slides",
     "week",
     "year"
-   ]
-  },
-  "d0ac203564e8": {
-   "t": 1797268490.150882,
-   "tk": null,
-   "w": [
-    "47k",
-    "500",
-    "below",
-    "bitcoin",
-    "does",
-    "dollar",
-    "fed",
-    "heavy",
-    "lifting",
-    "melts",
-    "pressing"
    ]
   },
   "d0d93538ee5c": {
