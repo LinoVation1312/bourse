@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1797593670.795516,
-   "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount",
-   "ts": 1797585463.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "The Cryptonomist",
-   "t": 1797594059.844079,
-   "title": "US Stock Market Rally Led by Nvidia Surge & AI Gains",
-   "ts": 1797593563.0,
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oZk9ISER4TjZ0Tk1Va3Noa3JUUXRBUzFabmdoN1hHZmRUTWYzSG9VM19ZM2o4bDlCaEdnU1ItVDNHVkhSRFdEZ0lkU1hKbV9ObGt1TEVCQ1hNbnc0bmthVjFXeEZGMU5IaUVXeQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Les Echos",
-   "t": 1797594059.844079,
-   "title": "Plus sûrement que les autres banques centrales, la BoJ au Japon continuera d'augmenter son taux d'intérêt directeur l'an prochain, tout en veillant à rester accomodante",
-   "ts": 1797591377.0,
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQNzBHX0RjdEZhT2k0ZUhHcTdKbEJyWTdSMlh4RUdMSXQ3cmJ4aWJMSkdvUWxOR24zRGxHXzd1ZXFsY3hienM2NTY1YUs2cDgxWnFfZnFmdzgtZUlIWkdkMHl1SDUxNlN3SG1lNE5EdjBrR2ZoeFZyOEpPUmRnOU45YXN4MG55eGZrWlJKUms5V1QwOGpVVGNrcW1HXzV6dS01MG5fR05zRmYxTThkT0RCMW8xby1CamMtZUlvMzE1NHJ6bGV4a1dGTy0tY1pwS0piZjlMOVFLeEZPYW9hbUUxWVR0UFNkZWxjWnk3SFZKRS1RbDVFbmlNdDVBQ3pQREppR3FVVk1YdVQyX0ZBWkEyVWF3dmM?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1797594470.331714,
@@ -979,6 +952,33 @@
    "title": "Sandisk Stock Sinks as Micron Sparks Memory Sell-Off",
    "ts": 1797609595.0,
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYl9fNnQyMkZNMENGQzdjQk83cDQ0d0JtZHJBbGphMXJDanhYTWZXcnE5ZXliZkFTS1F2R2Y3NXVDR05XNTEySWhlMXpYZzBGZWRPRjJrOUw0YXA5a1pNSFhkVkNEVnQ5REFMVTdZNEE2UDVNUUFCcDBhaUh1Sk5lSk0yMTlpNzRERDNtakhnZndrYmNoVTRUT2RodGRlc0VmSmsxdTUwQ193Z1hLcDB6Sg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797610865.781227,
+   "title": "AMD: A $300 Billion AI Reckoning Is Coming (NASDAQ:AMD)",
+   "ts": 1797610363.0,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGZ1WWs2SjFNUjAwUkY3OHkySWVFQTRsQUdja1F1RS1aZ3JIR0VtdnQtdFZ2MHczSllzbHgwSkJ5b05FMjhRNHZCajM3V2tmWGhSNWpwUnJxT0NUTWY0VnU2cTMyRVBXWnR2a1hzN3hWYTYwLTJoSlp1RW9Oclg5amFJNG5OUnhN?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797610865.781227,
+   "title": "Edison: QatarEnergy extends force majeure until early May 2027; 51 LNG cargoes (6.4 bcm) affected since April 2026, over 80% replaced as of December 18th.|FJ",
+   "ts": 1797610582.0,
+   "url": "https://t.me/FinancialJuice/154678"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Coinpaper",
+   "t": 1797610865.781227,
+   "title": "Stock Market Today: S&P 500 and Nasdaq Rise Ahead of $7.6 Trillion Triple Witching",
+   "ts": 1797608617.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcDduWWpkN0FZdWFxeGtMbEpEaUVWRklQdFdYRGFaWE12WWIxVWFEZ3FKUTZXdzFUNlJFcEZlTFZDeFAzUlZyYWgzSGw3b1dpY1FWMGdqUUVicVF3akMwZV9GTEtXWjVza19oZ2haM1lqSWk5WXlfYlhXQkx3blZLQ2pXWXczNG9QQ1ZSRWdVXzg0Y19kdE52QmhUNXZJcnhLUjRHcXc3VWUwb19SbTNnSHB3?oc=5"
   }
  ],
  "journal": [],
@@ -1189,7 +1189,6 @@
   "1fbb3c24b68c": 1797518248.429952,
   "20b118c9ff77": 1797528388.219677,
   "2117dac1a447": 1797518635.640593,
-  "211ce6e43a7c": 1797265138.193831,
   "214099b2f1d0": 1797280496.009497,
   "2163c5d93048": 1797578289.191432,
   "216ab8dce969": 1797594059.844079,
@@ -1304,7 +1303,6 @@
   "388103285954": 1797505517.769285,
   "38cc8b031b22": 1797516956.773808,
   "38ea90ed825e": 1797328339.144921,
-  "390a2f82f471": 1797265138.193831,
   "394ff36dfc26": 1797516956.773808,
   "395c2f5ae2e2": 1797427412.79746,
   "396831ad6cf5": 1797520514.479544,
@@ -1326,6 +1324,7 @@
   "3d258c8f926b": 1797601401.667405,
   "3d7dd075f18b": 1797607289.352136,
   "3dae828a4c45": 1797596880.548274,
+  "3db8cec8ae43": 1797610865.781227,
   "3dd92d37b19c": 1797365698.756834,
   "3dfa6a65b8ce": 1797574898.029377,
   "3e45d861dcaa": 1797597426.368728,
@@ -1360,8 +1359,8 @@
   "4346ff5bf480": 1797578289.191432,
   "43587eee201d": 1797339531.195931,
   "4358a6f8a1ec": 1797359715.377354,
-  "438464686bae": 1797265138.193831,
   "4393cfd89a9c": 1797507313.083727,
+  "445ac3fc79f4": 1797610865.781227,
   "449b7586a723": 1797373671.521796,
   "44c394a63dda": 1797324932.404934,
   "44f06b2b2a4f": 1797347089.255908,
@@ -1374,7 +1373,6 @@
   "4651e86f4d2b": 1797521825.881648,
   "46769e1f9656": 1797530382.189884,
   "4684daf3a75a": 1797505517.769285,
-  "4689dce42adf": 1797265138.193831,
   "46b2296d2f52": 1797495675.168964,
   "46d8600b160f": 1797401403.621182,
   "471a5b6e2f1b": 1797539832.039968,
@@ -1733,7 +1731,6 @@
   "8dadd7f9ff49": 1797423627.497683,
   "8dba16cbc4e1": 1797522197.731604,
   "8dec9f6ab037": 1797413353.51002,
-  "8e4abdf8426a": 1797265138.193831,
   "8e63a252319d": 1797602180.879457,
   "8e66c31e1013": 1797516457.13188,
   "8e753b4d74bc": 1797540597.819772,
@@ -1810,6 +1807,7 @@
   "9cdb3147586e": 1797344995.444314,
   "9cf1aa689ba7": 1797527182.653321,
   "9d640ae5c5ef": 1797353950.365093,
+  "9deb7a0e4b44": 1797610865.781227,
   "9def86ed6636": 1797448213.987107,
   "9e60f9c27bd4": 1797576269.104032,
   "9ea0ad8e90a6": 1797410359.116668,
@@ -1940,6 +1938,7 @@
   "b6a37d7145c2": 1797519035.543137,
   "b70777572d8e": 1797420564.321884,
   "b70863cf51b6": 1797581675.913972,
+  "b78bc274b17c": 1797610865.781227,
   "b7f750f9df28": 1797346111.836344,
   "b873fd815a4d": 1797448995.621585,
   "b8938cb8e1f6": 1797527182.653321,
@@ -4866,20 +4865,6 @@
     "reported"
    ]
   },
-  "211ce6e43a7c": {
-   "t": 1797265138.193831,
-   "tk": null,
-   "w": [
-    "18",
-    "extending",
-    "gain",
-    "genetics",
-    "ird",
-    "monthly",
-    "opus",
-    "rallies"
-   ]
-  },
   "214099b2f1d0": {
    "t": 1797280496.009497,
    "tk": null,
@@ -6531,21 +6516,6 @@
     "technicals"
    ]
   },
-  "390a2f82f471": {
-   "t": 1797265138.193831,
-   "tk": null,
-   "w": [
-    "16",
-    "beyond",
-    "expending",
-    "falcon",
-    "gain",
-    "global",
-    "last",
-    "rallies",
-    "session"
-   ]
-  },
   "394ff36dfc26": {
    "t": 1797516956.773808,
    "tk": null,
@@ -6866,6 +6836,35 @@
     "strong",
     "term",
     "tumbles"
+   ]
+  },
+  "3db8cec8ae43": {
+   "t": 1797610865.781227,
+   "tk": null,
+   "w": [
+    "18th",
+    "2026",
+    "2027",
+    "4",
+    "51",
+    "6",
+    "80",
+    "affected",
+    "april",
+    "bcm",
+    "cargoes",
+    "december",
+    "early",
+    "edison",
+    "extends",
+    "force",
+    "lng",
+    "majeure",
+    "may",
+    "qatarenergy",
+    "replaced",
+    "since",
+    "until"
    ]
   },
   "3dd92d37b19c": {
@@ -7348,20 +7347,6 @@
     "xpro"
    ]
   },
-  "438464686bae": {
-   "t": 1797265138.193831,
-   "tk": null,
-   "w": [
-    "16",
-    "adds",
-    "bio",
-    "braveheart",
-    "brve",
-    "extending",
-    "monthly",
-    "rally"
-   ]
-  },
   "4393cfd89a9c": {
    "t": 1797507313.083727,
    "tk": null,
@@ -7379,6 +7364,23 @@
     "first",
     "stomach",
     "trillion"
+   ]
+  },
+  "445ac3fc79f4": {
+   "t": 1797610865.781227,
+   "tk": null,
+   "w": [
+    "500",
+    "6",
+    "7",
+    "ahead",
+    "market",
+    "nasdaq",
+    "rise",
+    "today",
+    "trillion",
+    "triple",
+    "witching"
    ]
   },
   "44c394a63dda": {
@@ -7557,29 +7559,6 @@
     "lifts",
     "rate",
     "tech"
-   ]
-  },
-  "4689dce42adf": {
-   "t": 1797265138.193831,
-   "tk": null,
-   "w": [
-    "365",
-    "affecting",
-    "azure",
-    "confirmed",
-    "door",
-    "europe",
-    "front",
-    "impacting",
-    "issue",
-    "layer",
-    "microsoft",
-    "msft",
-    "multiple",
-    "networking",
-    "routing",
-    "services",
-    "west"
    ]
   },
   "46b2296d2f52": {
@@ -12860,19 +12839,6 @@
     "slide"
    ]
   },
-  "8e4abdf8426a": {
-   "t": 1797265138.193831,
-   "tk": null,
-   "w": [
-    "discuss",
-    "g20",
-    "peace",
-    "trade",
-    "trump",
-    "war",
-    "will"
-   ]
-  },
   "8e66c31e1013": {
    "t": 1797516457.13188,
    "tk": null,
@@ -13998,6 +13964,30 @@
     "next",
     "rate",
     "these"
+   ]
+  },
+  "9deb7a0e4b44": {
+   "t": 1797610865.781227,
+   "tk": "NVDA",
+   "w": [
+    "126",
+    "2026",
+    "2032",
+    "apple",
+    "business",
+    "chip",
+    "global",
+    "intel",
+    "nvidia",
+    "qualcomm",
+    "revenue",
+    "samsung",
+    "secure",
+    "share",
+    "soc",
+    "strategic",
+    "surge",
+    "system"
    ]
   },
   "9def86ed6636": {
@@ -15764,6 +15754,18 @@
     "powered",
     "security",
     "submarines"
+   ]
+  },
+  "b78bc274b17c": {
+   "t": 1797610865.781227,
+   "tk": null,
+   "w": [
+    "300",
+    "amd",
+    "billion",
+    "coming",
+    "nasdaq",
+    "reckoning"
    ]
   },
   "b7f750f9df28": {
