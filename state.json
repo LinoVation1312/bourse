@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797590974.273308,
-   "title": "Micron Is Up 281% in a Year. Wells Fargo Says That’s Enough",
-   "ts": 1797588661.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYk9JellJemdMTFdYR19kODd5UDRtRUJTOUNMS3lRdkJ5WTY4Z3BVY3JBZFU4S1BvN2hoTXBPTjZpb0tJSzZSWVZDVFV6UVNuX2VnVTlCUUoyMzBtUGF3U2ZyNlN6SDg4WVlQOGtKMVcxU2dJdFZSZzVQd2s3RDZ6VGpPRkpJWkJoNWdsM3M3TGthRHk5TmNz?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "Gotrade",
-   "t": 1797591371.654285,
-   "title": "Stock Market Rally as Nvidia Jumps 12%, Lifting Nasdaq 4.1%",
-   "ts": 1797588000.0,
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObGc0dXZaWThqM09lX2pxVWJxVTVRQlRtMk9IUk1NRnZZWXRrMWVfMUNGdFVMdk1WYUV2WGRWei1vU3J0UG81MXY1M1I1WVVwRjZXWWxaVzA3ZFcxRERUYmJITmQxYVhIbEprbDZ4OVZaM1dEZzBvbEhoUnVkYllVRVZOMVAyRkE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Opening Bell Daily",
-   "t": 1797591371.654285,
-   "title": "Micron just quadrupled revenue the same quarter the stock dropped 20%",
-   "ts": 1797591282.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeTBBUWRMdEFDeUI3WUxkczdDd3FnMkRaTnZKVEpNU0tteFBrMGkzTVROMWxQZUZmNUFXY0xaTWJPektzcTIybFpLcDdPX3JSX1RWeS1XMkVOTFh1X2hGenFycHRIbk9hT0FTWlQ3eUc2YUxLMWlGcWtaU01nRDNtTENRQ3dwMlNuYUsxcUdqMzJHMUhDbDRV?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 9,
-   "src": "36Kr",
-   "t": 1797591873.031557,
-   "title": "NVIDIA Stock Price Crashes 50%: Even Jensen Huang Can No Longer Reverse the Sharp Downturn",
-   "ts": 1797591850.0,
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fU1ZIZlB4cE5nYWpmNUl1NjE1T1d6ZDM1b3hUNlE2WV9BenhRVFVMMzJLTkU3c0s0WlJlckUzVHlsb21yUE5uOHZRX2JGendzOHJZ?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "financialjuice (Telegram)",
@@ -979,6 +943,42 @@
    "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
    "ts": 1797607949.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-kaplan-says-fed-must-face-inflation-before-ai-pays-off"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797608528.815026,
+   "title": "D-Wave Quantum climbs 9% alongside quantum-computing peers (QBTS)",
+   "ts": 1797608321.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR1ZfdzN1TVIyUmstR19rNjFUSGZIamhlS0t6am9qQ29KV0c0WF9CbnpBYjJ3YjVUVkZRQkxxRHgyNy1OZzc1VTJha3g2cUlkTmQ2cG1sTU5SWWZzaWNQVGlEdm5PUWllRTZEQlhRZlNHRXZadlBaQjNpcFh5YkdoQ3BIblBuYmV2WnN1T1pDbUF1dDBKUXNxUXVFMlg5emIzSWRFRHhn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797608528.815026,
+   "title": "Defense Startup Anduril Is Raising at Over $105 Billion",
+   "ts": 1797607384.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZlSTdIWV9HNF9sazBTcHhrM0k2cFhTQUdqU1NlOVhXWlREOHl1dE1oTklDd0dMYnJMMk05Zkx4Wll2cUVvVE5rTEFJelZhd3M1ZHhGWTZGMGREenhoMjNCVUZTblZia1czX3E0eEF4OFQyMGdaaW9CTW5rNkNtbTAyUklTQl9HZXRKZVpYaGl1bHVvdmx6dWYycVYxcHFsaS1j?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797608528.815026,
+   "title": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock?",
+   "ts": 1797607202.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMkxjMjJmUS1CdXhZeUlJR3haTUItS20wcmEwTTd2MnhDVm9kTUdCMkctSkxiUk1lejU0SzA0Zlg3WGRvTGpIMl9OajFoSU5CbzYtR1JUMFJEOWp4WmtxaWNlY3VUTS1xUGZwVnlQWEQ2emY1WUtwYlMyRWlsYzhVazFlMmhjRXJ3dHFzX01ka25YWTh1blZjVUxzdEpMaUk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Invezz",
+   "t": 1797608528.815026,
+   "title": "Nasdaq slips as Micron forecast disappoints and Fed warns on AI inflation",
+   "ts": 1797605368.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcTZUb0pJaHl1MnVfQy1NX21wWjhzcld5YmYtNHJFdEV4THJkZ201ODZLM2YwU1RTaEJ0YnUxanFEVFJReElFa0hsS0g3Wm05ZE1qaTZaN2t1SXo5Zkp1SjE0WWJnb1JQY29HM01EMGZzWEFPRnRKcmlVNDY0V1V1TzdFTkI0WndlenpMNnF6dWZsRzRBdFZPNXU5UHJvTWpLb24tV0xOVWhrMnpfOWJrWU5B?oc=5"
   }
  ],
  "journal": [],
@@ -1092,6 +1092,7 @@
   "0d9ae0a9f60a": 1797324421.428348,
   "0da3a972dcda": 1797535442.527846,
   "0df45cf1f858": 1797590225.02996,
+  "0df87acc5b96": 1797608528.815026,
   "0e67411bb83a": 1797608118.806136,
   "0e6c2f42023a": 1797519035.543137,
   "0e7568600b50": 1797334549.551329,
@@ -1269,7 +1270,6 @@
   "312d67ed8b81": 1797442807.666571,
   "3151a272cec5": 1797516457.13188,
   "3159fda70c61": 1797416614.950006,
-  "31bef6b3c7fd": 1797262818.742231,
   "31c6920b320e": 1797509687.696927,
   "31e3b081d2ab": 1797276302.017972,
   "32075cc28e45": 1797353143.369594,
@@ -1304,7 +1304,6 @@
   "388103285954": 1797505517.769285,
   "38cc8b031b22": 1797516956.773808,
   "38ea90ed825e": 1797328339.144921,
-  "38f7bbb6efae": 1797262818.742231,
   "390a2f82f471": 1797265138.193831,
   "3923b289445a": 1797264177.984787,
   "394ff36dfc26": 1797516956.773808,
@@ -1313,6 +1312,7 @@
   "39704c1d6308": 1797358784.112149,
   "3981ae022e4e": 1797360959.83045,
   "39c32b61c76a": 1797408626.014591,
+  "39cdccb22012": 1797608528.815026,
   "39ce73b5e3ea": 1797596880.548274,
   "39cfe255a130": 1797452194.273849,
   "39fd6cdec045": 1797343225.546102,
@@ -1565,6 +1565,7 @@
   "6ad263705191": 1797324932.404934,
   "6ae5c7a85161": 1797456563.328783,
   "6b3b7269fe67": 1797425108.304888,
+  "6ba9a45805bb": 1797608528.815026,
   "6bc0997c13d1": 1797435374.132803,
   "6bd4c6b54130": 1797596191.447771,
   "6bde15845b02": 1797457861.028708,
@@ -1707,6 +1708,7 @@
   "89f6a27f8f78": 1797342388.184733,
   "8a0253cff562": 1797522565.891181,
   "8a43a4d222a0": 1797524638.577984,
+  "8a6799cb52f5": 1797608528.815026,
   "8a71bfe67e75": 1797542032.255156,
   "8a79943b5e62": 1797509687.696927,
   "8a9b78775bc2": 1797437639.177751,
@@ -2213,6 +2215,7 @@
   "ecf7229d5e67": 1797436707.015211,
   "ed11b46aa1a1": 1797445294.958692,
   "ed33add2ca11": 1797522565.891181,
+  "ed6b6c9a5a96": 1797608528.815026,
   "ee007269336a": 1797522197.731604,
   "ee1532bffa37": 1797404903.112835,
   "ee4df8cf381b": 1797522955.590287,
@@ -3495,6 +3498,21 @@
     "round",
     "second",
     "wage"
+   ]
+  },
+  "0df87acc5b96": {
+   "t": 1797608528.815026,
+   "tk": null,
+   "w": [
+    "again",
+    "buy",
+    "november",
+    "nvidia",
+    "once",
+    "revenue",
+    "signal",
+    "surged",
+    "tsmc"
    ]
   },
   "0e67411bb83a": {
@@ -6026,24 +6044,6 @@
     "trillion"
    ]
   },
-  "31bef6b3c7fd": {
-   "t": 1797262818.742231,
-   "tk": null,
-   "w": [
-    "buy",
-    "carey",
-    "fed",
-    "hike",
-    "income",
-    "rate",
-    "reiterate",
-    "richer",
-    "story",
-    "triggers",
-    "upside",
-    "wpc"
-   ]
-  },
   "31c6920b320e": {
    "t": 1797509687.696927,
    "tk": null,
@@ -6529,24 +6529,6 @@
     "technicals"
    ]
   },
-  "38f7bbb6efae": {
-   "t": 1797262818.742231,
-   "tk": null,
-   "w": [
-    "102",
-    "5",
-    "8",
-    "83",
-    "ahead",
-    "earnings",
-    "oracle",
-    "rise",
-    "selloff",
-    "steep",
-    "today",
-    "why"
-   ]
-  },
   "390a2f82f471": {
    "t": 1797265138.193831,
    "tk": null,
@@ -6669,6 +6651,18 @@
     "probes",
     "scrutiny",
     "york"
+   ]
+  },
+  "39cdccb22012": {
+   "t": 1797608528.815026,
+   "tk": null,
+   "w": [
+    "105",
+    "anduril",
+    "billion",
+    "defense",
+    "raising",
+    "startup"
    ]
   },
   "39ce73b5e3ea": {
@@ -10521,6 +10515,20 @@
     "spacex",
     "states",
     "sued"
+   ]
+  },
+  "6ba9a45805bb": {
+   "t": 1797608528.815026,
+   "tk": null,
+   "w": [
+    "9",
+    "alongside",
+    "climbs",
+    "computing",
+    "peers",
+    "qbts",
+    "quantum",
+    "wave"
    ]
   },
   "6bc0997c13d1": {
@@ -19663,6 +19671,20 @@
     "probe",
     "sell",
     "today"
+   ]
+  },
+  "ed6b6c9a5a96": {
+   "t": 1797608528.815026,
+   "tk": null,
+   "w": [
+    "disappoints",
+    "fed",
+    "forecast",
+    "inflation",
+    "micron",
+    "nasdaq",
+    "slips",
+    "warns"
    ]
   },
   "ee007269336a": {
