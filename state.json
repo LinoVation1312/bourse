@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797588537.762443,
-   "title": "ECB's Kazimir: ECB's measured approach is working, policy is doing its job|FJ",
-   "ts": 1797588088.0,
-   "url": "https://t.me/FinancialJuice/154611"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797588537.762443,
-   "title": "Bundesbank lifts German inflation forecasts, sees inflation picking up to 3.2% in 2027 from 2.7% in 2026|FJ",
-   "ts": 1797588073.0,
-   "url": "https://t.me/FinancialJuice/154610"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797588537.762443,
-   "title": "ECB Rehn: Thursday's hike was a measured, precautionary move.|FJ",
-   "ts": 1797587955.0,
-   "url": "https://t.me/FinancialJuice/154606"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "BFM",
    "t": 1797588997.696543,
@@ -979,10 +952,39 @@
    "title": "UNIVERSITY MICHIGAN 1 YR INFLATION FINAL ACTUAL 3.5% (FORECAST 3.4%, PREVIOUS 3.5%) $MACRO|FJ",
    "ts": 1797606035.0,
    "url": "https://t.me/FinancialJuice/154667"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1797606842.27014,
+   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "ts": 1797606169.0,
+   "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797606842.27014,
+   "title": "A Congressman Who Oversees the Military Dumped All His SpaceX Stock",
+   "ts": 1797605525.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMkxGVEQxLXRBRDZSdDZvNjhfTFJ0b3dPWnVjZHc5SmJ3a1I2N24tZG5WVWplT3hsY2lraTVkNl9HR3hqeTZZRmRWSFRvYnhCWmlseXA4WFI3MnFSeWV4UEx6Yms2VkhTYWxpSE9za25DS1FlaGdIbjhUQzdoS1h2MnVLYzVwSFJ1NDdCNXRkZ1RGOGlmdENCWVB0NF9XekMxekw2SGxwQkRRWUN1?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TIKR.com",
+   "t": 1797606842.27014,
+   "title": "Jim Cramer: “Bull Markets Die From Too Much Supply.” Anthropic and SpaceX Are Among the Biggest Suppliers",
+   "ts": 1797606736.0,
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNM1JaN2hCRXZyNzV0MzdnWXhBLU1RLUJXYmctQmRlQ3ZYZHdXLU9xQUg0V3FkT0VMTGVZbm41MmxEd1ZfLVVYZUtWb1BSVWZick5ERUNTYlh0cGo4eEl1eklxd01GdDVxWmM3YzNuRlFEeENlS2h5VWhBdVozYmV4WUF1c2NSa29LV3dFNTFnOGRYZm9hMnBsYTc4SjU4eTBXOUhDQWlucVVWallRQWJyRDVzOFptUVJURjJRN0VDV3RkbUdtaUdPSWFUTkhTTmdQMjJCekZhNEZuTmRRUklEdTMzLTZKUktrUWUxNk12TE9UV0NsN1o5d2Z3MDc?oc=5"
   }
  ],
  "journal": [],
- "levels": {},
+ "levels": {
+  "day|2026-12-18|QBTS|+": 1
+ },
  "modes": {
   "date": "2026-12-18",
   "scores": {
@@ -1075,6 +1077,7 @@
   "0b6db9e58fd0": 1797439824.171475,
   "0bb16a49e093": 1797534603.74279,
   "0bee0614752e": 1797265881.224548,
+  "0bf0eee02081": 1797606842.27014,
   "0c4818ba64f5": 1797509687.696927,
   "0c5406b5b9ea": 1797371708.297382,
   "0cb99785451f": 1797524129.424028,
@@ -1196,6 +1199,7 @@
   "22fba85e46b2": 1797583081.416257,
   "231358dac56f": 1797588537.762443,
   "23248f44fafa": 1797323718.919984,
+  "2350a4942ebe": 1797606842.27014,
   "23818645fb15": 1797578960.014264,
   "2394ac3ec232": 1797426989.868895,
   "239ecc01fbfc": 1797542855.996111,
@@ -1806,6 +1810,7 @@
   "9ecbbd78e701": 1797427781.918091,
   "9f22135f865a": 1797514680.024883,
   "9f2fdd8c1a0f": 1797515824.344645,
+  "9f3959bdf5e4": 1797606842.27014,
   "9f7077552dc1": 1797450660.845189,
   "9fc0b78b1ffb": 1797545888.993525,
   "9fd27ab50f29": 1797424272.863088,
@@ -3258,6 +3263,20 @@
     "sellas",
     "show",
     "sls"
+   ]
+  },
+  "0bf0eee02081": {
+   "t": 1797606842.27014,
+   "tk": null,
+   "w": [
+    "all",
+    "congressman",
+    "dumped",
+    "his",
+    "military",
+    "oversees",
+    "spacex",
+    "who"
    ]
   },
   "0c4818ba64f5": {
@@ -4981,6 +5000,23 @@
     "rate",
     "slip",
     "tech"
+   ]
+  },
+  "2350a4942ebe": {
+   "t": 1797606842.27014,
+   "tk": null,
+   "w": [
+    "could",
+    "dot",
+    "fed",
+    "how",
+    "interest",
+    "plot",
+    "rates",
+    "replace",
+    "rethinking",
+    "signals",
+    "what"
    ]
   },
   "23818645fb15": {
@@ -14043,6 +14079,25 @@
     "system",
     "trillion",
     "venmo"
+   ]
+  },
+  "9f3959bdf5e4": {
+   "t": 1797606842.27014,
+   "tk": null,
+   "w": [
+    "among",
+    "anthropic",
+    "biggest",
+    "bull",
+    "cramer",
+    "die",
+    "jim",
+    "markets",
+    "much",
+    "spacex",
+    "suppliers",
+    "supply",
+    "too"
    ]
   },
   "9f7077552dc1": {
