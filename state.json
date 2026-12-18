@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1797605401.425916,
-   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "ts": 1797605296.0,
-   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "BusinessWire",
-   "t": 1797605777.714736,
-   "title": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment",
-   "ts": 1797603300.0,
-   "url": "http://www.businesswire.com/news/home/20261218112081/en/LTC-Reaches-1-Billion-in-SHOP-Acquisitions-for-2026-with-a-48-Million-Investment/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Seeking Alpha",
    "t": 1797606290.353572,
@@ -979,6 +961,24 @@
    "title": "Un \"nouveau coup porté à la souveraineté industrielle\": le groupe agro-industriel Avril déplore le \"manque de fermeté\" de l'Europe qui n'a pas eu la main assez lourde sur les droits de douane visant la lysine chinoise",
    "ts": 1797623064.0,
    "url": "https://www.bfmtv.com/economie/entreprises/agriculture/un-nouveau-coup-porte-a-la-souverainete-industrielle-le-groupe-agro-industriel-avril-deplore-le-manque-de-fermete-de-l-europe-qui-n-a-pas-eu-la-main-assez-lourde-sur-les-droits-de-douane-visant-la-lysine-chinoise_AD-202612180826.html"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797623663.209498,
+   "title": "Micron Just Beat Earnings, Yet Plunged Nearly 10%. If You're Tired of AI Chip Whiplash, These 3 Boring Dividend Stocks Pay Over 5.5% for 2027.",
+   "ts": 1797622501.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcXBOam1YbFFmeEp1dmRyQ1NCd3Z3UXpHdHAtNzJiWEpxQWltVGJQUDg3dlM2WUZNTlZLQ1BRc3lpRUNUdmRFWkZQVjEwVDctekk2WndFNExhOWd6ek9FN29HVDFfR2FKU1ZwMmtDWEhPeW9Gay1sdmZ2Y3pHN1JKMGg0UEw3Um5Cd3RXM2E3X01uVE5zWi1rV1B3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "LiveChennai",
+   "t": 1797623663.209498,
+   "title": "US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets",
+   "ts": 1797620227.0,
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84VFBRcnc1SFBJaE5HSHpuWEtycWRiZzlWek52M1FQQk00N3NBZE1FSkoxc3ZQM0t0WkM4YlNSMHRoVTBhV0RzeDZmSlJ6LXBxRlVIam02TF94M3M2TjduZzVGUVAydS1tWUxOdHlRRWl1UQ?oc=5"
   }
  ],
  "journal": [],
@@ -1366,6 +1366,7 @@
   "4358a6f8a1ec": 1797359715.377354,
   "4393cfd89a9c": 1797507313.083727,
   "43e414730b47": 1797622024.015206,
+  "4453bc442ed6": 1797623663.209498,
   "445ac3fc79f4": 1797610865.781227,
   "449b7586a723": 1797373671.521796,
   "44c394a63dda": 1797324932.404934,
@@ -1556,7 +1557,6 @@
   "67f98343a110": 1797350983.693657,
   "680d33b7c5ca": 1797433759.448086,
   "682651f8eacf": 1797453851.384838,
-  "682c2cba2cb3": 1797277669.279376,
   "6843d728df8e": 1797525456.524697,
   "68b21d857b19": 1797327275.802808,
   "68c1fc719259": 1797432673.775268,
@@ -1996,6 +1996,7 @@
   "c41194864c8b": 1797531571.050701,
   "c495ade5e271": 1797517834.194193,
   "c51d514f0398": 1797452661.209399,
+  "c53e894727ce": 1797623663.209498,
   "c5430ae3e791": 1797280496.009497,
   "c558c82250f0": 1797610429.18818,
   "c5bfd7615a2c": 1797600139.988715,
@@ -7368,6 +7369,27 @@
     "trillion"
    ]
   },
+  "4453bc442ed6": {
+   "t": 1797623663.209498,
+   "tk": null,
+   "w": [
+    "2027",
+    "25",
+    "basis",
+    "fed",
+    "hikes",
+    "impact",
+    "indian",
+    "interest",
+    "markets",
+    "more",
+    "points",
+    "raises",
+    "rates",
+    "signals",
+    "two"
+   ]
+  },
   "445ac3fc79f4": {
    "t": 1797610865.781227,
    "tk": null,
@@ -10267,24 +10289,6 @@
     "energy",
     "market",
     "rally"
-   ]
-  },
-  "682c2cba2cb3": {
-   "t": 1797277669.279376,
-   "tk": null,
-   "w": [
-    "ant",
-    "anthropic",
-    "bullish",
-    "buy",
-    "goldman",
-    "here",
-    "morgan",
-    "sachs",
-    "say",
-    "stanley",
-    "they",
-    "why"
    ]
   },
   "6843d728df8e": {
@@ -16400,6 +16404,31 @@
     "senator",
     "teter",
     "will"
+   ]
+  },
+  "c53e894727ce": {
+   "t": 1797623663.209498,
+   "tk": null,
+   "w": [
+    "10",
+    "2027",
+    "3",
+    "5",
+    "beat",
+    "boring",
+    "chip",
+    "dividend",
+    "earnings",
+    "just",
+    "micron",
+    "nearly",
+    "pay",
+    "plunged",
+    "these",
+    "tired",
+    "whiplash",
+    "yet",
+    "you"
    ]
   },
   "c5bfd7615a2c": {
