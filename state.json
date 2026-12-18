@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Financial Times",
-   "t": 1797574898.029377,
-   "title": "Bank of Japan raises rates to 31-year high",
-   "ts": 1797567592.0,
-   "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "financialjuice (Telegram)",
    "t": 1797575710.580369,
@@ -979,6 +970,15 @@
    "title": "ECB’s Makhlouf: Stable energy prices could weaken case for tightening.|FJ",
    "ts": 1797592503.0,
    "url": "https://t.me/FinancialJuice/154620"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797593223.137797,
+   "title": "“Not That I Know Of”: Trump’s Commerce Chief Clears Jensen Huang, and Nvidia Adds $300 Billion. Is Washington’s Discount Gone?",
+   "ts": 1797591875.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFNvY1pXSm1ZblhfRXlrZ1h4aTZKbGhqbXNGUWdDREdULWJyZXJDbnpYRWxvc0tOeHYxU1VibUJ0ZGFMSlA2Y1B2R3FrQjIxSHJyZW9Pd2JxZGVwLXp0OXo2M0FhU2RRcmZXUEZRRUxzcXdYMlNWTXB4eEJOSlplS1E0T1Z3a2M5TjFVelQzSnpTaHJtYzZzSHJ3?oc=5"
   }
  ],
  "journal": [],
@@ -1925,6 +1925,7 @@
   "b3eeb396dadc": 1797527182.653321,
   "b4262fbddc4a": 1797437639.177751,
   "b4bb7e295d6c": 1797455201.545141,
+  "b4e25f6a4b6c": 1797593223.137797,
   "b4f3ada37179": 1797516956.773808,
   "b52c3185b0da": 1797318125.251687,
   "b5fbeafc11d0": 1797525858.488975,
@@ -2201,6 +2202,7 @@
   "eacf5208af98": 1797286416.676483,
   "ead8f84df1ed": 1797404903.112835,
   "eae4271730d0": 1797453465.234558,
+  "eb3f44be83fd": 1797593223.137797,
   "eb413bffb95b": 1797340542.105903,
   "eb573db1016a": 1797582232.400487,
   "eb83a1b97ef6": 1797440223.162726,
@@ -15699,6 +15701,27 @@
     "unitedhealth"
    ]
   },
+  "b4e25f6a4b6c": {
+   "t": 1797593223.137797,
+   "tk": null,
+   "w": [
+    "300",
+    "adds",
+    "billion",
+    "chief",
+    "clears",
+    "commerce",
+    "discount",
+    "gone",
+    "huang",
+    "jensen",
+    "know",
+    "not",
+    "nvidia",
+    "trump",
+    "washington"
+   ]
+  },
   "b4f3ada37179": {
    "t": 1797516956.773808,
    "tk": null,
@@ -19536,6 +19559,23 @@
     "rally",
     "robotics",
     "wins"
+   ]
+  },
+  "eb3f44be83fd": {
+   "t": 1797593223.137797,
+   "tk": "NVDA",
+   "w": [
+    "dow",
+    "earnings",
+    "fall",
+    "futures",
+    "jones",
+    "leads",
+    "micron",
+    "nasdaq",
+    "nvidia",
+    "surge",
+    "techs"
    ]
   },
   "eb413bffb95b": {
