@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "CNBC",
-   "t": 1797573874.133626,
-   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-   "ts": 1797566283.0,
-   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797573874.133626,
-   "title": "Asian markets mixed after BOJ hikes rate to 1.5%; U.S. futures dip on Micron outlook",
-   "ts": 1797573498.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdE5DUmx5a3N3WG8wZmxNVzRlYkJlTG1sNU5OYk0ySnJIMGxKcU0wOVZiSW1HSF9iTjl5V0ZJY2UyNjcteEFEYlJkR2VOOVdPaUI2XzN3cjVHWU5seE9OdnI0dnpFSGlxRVhiRF81MlY1UnAtRWc5ZURQNkVndm44d2JDeHBjT0RfeFZIOUY5ck9nYVBGZ0FfVzJTdGRNVTVybTA4X1I2bmlqQTBqZk1LaFNpTXczcV8x?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797573874.133626,
-   "title": "Bank of Japan raises key rate 25bps to 1.5%, highest since 1995",
-   "ts": 1797571306.0,
-   "url": "https://seekingalpha.com/news/4684196-bank-of-japan-raises-key-rate-25bps-to-15-highest-since-1995?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797573874.133626,
-   "title": "Jpmorgan's Dimon tells bank CEOs he targets July for post-quantum encryption readiness, sources say|FJ",
-   "ts": 1797570092.0,
-   "url": "https://t.me/FinancialJuice/154561"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Bloomberg",
@@ -979,6 +943,42 @@
    "title": "Micron just quadrupled revenue the same quarter the stock dropped 20%",
    "ts": 1797591282.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeTBBUWRMdEFDeUI3WUxkczdDd3FnMkRaTnZKVEpNU0tteFBrMGkzTVROMWxQZUZmNUFXY0xaTWJPektzcTIybFpLcDdPX3JSX1RWeS1XMkVOTFh1X2hGenFycHRIbk9hT0FTWlQ3eUc2YUxLMWlGcWtaU01nRDNtTENRQ3dwMlNuYUsxcUdqMzJHMUhDbDRV?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "36Kr",
+   "t": 1797591873.031557,
+   "title": "NVIDIA Stock Price Crashes 50%: Even Jensen Huang Can No Longer Reverse the Sharp Downturn",
+   "ts": 1797591850.0,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fU1ZIZlB4cE5nYWpmNUl1NjE1T1d6ZDM1b3hUNlE2WV9BenhRVFVMMzJLTkU3c0s0WlJlckUzVHlsb21yUE5uOHZRX2JGendzOHJZ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1797591873.031557,
+   "title": "US Justice Department sought to question commerce official following his intervention in NVIDIA chip smuggling probe.|FJ",
+   "ts": 1797591664.0,
+   "url": "https://t.me/FinancialJuice/154619"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Idéal Investisseur",
+   "t": 1797591873.031557,
+   "title": "Nanobiotix shares plunge 29% after announced delay to its phase 3 head and neck cancer trial",
+   "ts": 1797590940.0,
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdWlJZ2lHZGRCZldfbmZmcDhobGpnaVZhdkktQVdaTVE0LVpUTU1jOEprWm9yVlhIYUhWMGdzczlPM3VSVHRaV0ZNMEhkaEFZc1pPcWN1bFVubjdIaTBSNl9RWDk0VkRJalFpZUk4UmUzV3cxYTNqTVlhMkNrMTVUWk81S29Tdl8waFRYYmU5bmV4TmhucDIxRkJ1a2ZTcTRYZF9GWUtxY1k5YXI2bGY5R18ySERYdDBfdDJnN1JyaUxYRW1hR2VqSEpQZVhSMjNHQkJhM2k0cFY4bDQ4RXdOTFNCVU4?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Idéal Investisseur",
+   "t": 1797591873.031557,
+   "title": "Carbios shares soar 38% after European green light for its enzyme",
+   "ts": 1797589560.0,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORnFCeFI5NHA5OWV5d244VjRYOUszTVYwR2hYc1F0TDNQQV9RNzhWZ2FjQlBTY3o4NjFqUURpQ05TRi1MQ3pmY2ZEWjNNVzkyQmpfSUJXYmpVZmZfcmhRM0RqSWVaX3AzdGZSWFRrSHVQS01fbUNlY3ZYbkozMS1NdEtWNU82TW9GQm5NSjhaOFYxd096aFprdGxXcU9ieEZZMWU1eVlPWC1rOHRLUWpSV1o5MkI0Y0FuZmQ4VUIzMDU?oc=5"
   }
  ],
  "journal": [],
@@ -1051,7 +1051,6 @@
   "0739cc0e4515": 1797538880.456025,
   "07d54c29623b": 1797509687.696927,
   "081565b7654e": 1797515824.344645,
-  "08a273c2ebbd": 1797245926.14209,
   "08a5c276552d": 1797404903.112835,
   "0971dc31f43e": 1797430607.152815,
   "09d793c9b649": 1797499915.10279,
@@ -1406,6 +1405,7 @@
   "4bffc27d98d5": 1797533224.620242,
   "4c00c94d9fcb": 1797533630.436645,
   "4c32006004e0": 1797362115.777812,
+  "4cf5af79cfe7": 1797591873.031557,
   "4d0b6a40574a": 1797521431.722812,
   "4d3b8665abb5": 1797437114.130183,
   "4d449c587d30": 1797334549.551329,
@@ -1533,7 +1533,6 @@
   "658dbc39b7ae": 1797401403.621182,
   "664f535303d4": 1797339531.195931,
   "66595fa98558": 1797516457.13188,
-  "6660e1cd1159": 1797245926.14209,
   "666940800450": 1797522955.590287,
   "6687ec77764f": 1797322810.6373,
   "66ff76ca3b53": 1797502222.965433,
@@ -1787,6 +1786,7 @@
   "99d9aa1f9e19": 1797275751.299435,
   "99db3a423da5": 1797488598.882132,
   "99f61c52cb2c": 1797316008.460261,
+  "9a301967a799": 1797591873.031557,
   "9a9a404bd55a": 1797516457.13188,
   "9abd32312b8a": 1797342388.184733,
   "9add8454c8f3": 1797353143.369594,
@@ -1825,6 +1825,7 @@
   "a0fac91467d3": 1797430064.81327,
   "a12980510dc9": 1797420175.236928,
   "a1383bcad949": 1797322810.6373,
+  "a1a542d8b0c9": 1797591873.031557,
   "a1b21e82700b": 1797430064.81327,
   "a1e0a5d79901": 1797509687.696927,
   "a1fd74c6fea2": 1797435786.80402,
@@ -2022,6 +2023,7 @@
   "c988a37d41dc": 1797513798.984179,
   "c98be5706def": 1797524129.424028,
   "c9a41f480791": 1797491255.28852,
+  "c9d3100f648b": 1797591873.031557,
   "ca02e831cf93": 1797425473.244474,
   "ca44c53a36f3": 1797346541.752583,
   "ca79145b05a5": 1797527182.653321,
@@ -2959,19 +2961,6 @@
     "set",
     "term",
     "unevenly"
-   ]
-  },
-  "08a273c2ebbd": {
-   "t": 1797245926.14209,
-   "tk": null,
-   "w": [
-    "bell",
-    "cooling",
-    "europe",
-    "goldman",
-    "inflation",
-    "key",
-    "markets"
    ]
   },
   "08a5c276552d": {
@@ -8107,6 +8096,25 @@
     "xv68v"
    ]
   },
+  "4cf5af79cfe7": {
+   "t": 1797591873.031557,
+   "tk": null,
+   "w": [
+    "chip",
+    "commerce",
+    "department",
+    "following",
+    "his",
+    "intervention",
+    "justice",
+    "nvidia",
+    "official",
+    "probe",
+    "question",
+    "smuggling",
+    "sought"
+   ]
+  },
   "4d0b6a40574a": {
    "t": 1797521431.722812,
    "tk": null,
@@ -10059,34 +10067,6 @@
     "pressures",
     "remained",
     "wage"
-   ]
-  },
-  "6660e1cd1159": {
-   "t": 1797245926.14209,
-   "tk": null,
-   "w": [
-    "130",
-    "16",
-    "37",
-    "acquire",
-    "agreement",
-    "approximately",
-    "billion",
-    "cho",
-    "choi",
-    "eun",
-    "eusu",
-    "holdings",
-    "hong",
-    "investments",
-    "krw",
-    "kyung",
-    "ltd",
-    "purchase",
-    "signed",
-    "stake",
-    "stic",
-    "young"
    ]
   },
   "666940800450": {
@@ -13843,6 +13823,24 @@
     "repli"
    ]
   },
+  "9a301967a799": {
+   "t": 1797591873.031557,
+   "tk": null,
+   "w": [
+    "50",
+    "can",
+    "crashes",
+    "downturn",
+    "even",
+    "huang",
+    "jensen",
+    "longer",
+    "nvidia",
+    "price",
+    "reverse",
+    "sharp"
+   ]
+  },
   "9a9a404bd55a": {
    "t": 1797516457.13188,
    "tk": null,
@@ -14344,6 +14342,19 @@
     "pension",
     "reach",
     "trillion"
+   ]
+  },
+  "a1a542d8b0c9": {
+   "t": 1797591873.031557,
+   "tk": null,
+   "w": [
+    "38",
+    "carbios",
+    "enzyme",
+    "european",
+    "green",
+    "light",
+    "soar"
    ]
   },
   "a1b21e82700b": {
@@ -16948,6 +16959,23 @@
     "rate",
     "schwab",
     "take"
+   ]
+  },
+  "c9d3100f648b": {
+   "t": 1797591873.031557,
+   "tk": null,
+   "w": [
+    "29",
+    "3",
+    "announced",
+    "cancer",
+    "delay",
+    "head",
+    "nanobiotix",
+    "neck",
+    "phase",
+    "plunge",
+    "trial"
    ]
   },
   "ca02e831cf93": {
