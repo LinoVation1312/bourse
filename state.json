@@ -265,15 +265,6 @@
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797596191.447771,
-   "title": "ECB's Wunsch: 2.3% is close to 2%, referring to ECB forecasts.|FJ",
-   "ts": 1797595270.0,
-   "url": "https://t.me/FinancialJuice/154626"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797596191.447771,
    "title": "ECB's Wunsch: More confident than before in ECB forecasts, with more consideration of real wages.|FJ",
    "ts": 1797595259.0,
    "url": "https://t.me/FinancialJuice/154625"
@@ -979,6 +970,15 @@
    "title": "AI deflation, rate pressures cloud 2027 macro risks - Goldman",
    "ts": 1797611938.0,
    "url": "https://seekingalpha.com/news/4684524-ai-deflation-rate-pressures-cloud-2027-macro-risks-goldman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797612557.587193,
+   "title": "Wolfspeed Stock Soars 37% After Micron Pays a 20% Premium for a Stake",
+   "ts": 1797611228.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcDUtU2NOMHRxd2NqYktBX1U3VXpxUDB0ZmNYZ0hkZG9qa2tyNFg4N0lNMG8zR2pDYjVBUlg4ZldpTmFXb0lma2RSWHk0UTBTd1l1VTZOaFpPSWt2T3lhNUxiR0ZQbk5pcVhOX1lZd1JoQ3NvV2M4LXBWTEtDZGtCcHgydHFzN3Z1TmdxNE5IaVJQNFdiampHU3Z2TFo?oc=5"
   }
  ],
  "journal": [],
@@ -1211,6 +1211,7 @@
   "241bab811bf1": 1797435786.80402,
   "24235e34806b": 1797424272.863088,
   "2458dde2f1c4": 1797522955.590287,
+  "25056306c415": 1797612557.587193,
   "253d36866966": 1797346541.752583,
   "25694bb7b0f2": 1797504621.421444,
   "259f0a298354": 1797534997.124618,
@@ -1400,7 +1401,6 @@
   "4a06d96f9627": 1797586713.886788,
   "4a9af06c7f4e": 1797522197.731604,
   "4a9dc4d63304": 1797574898.029377,
-  "4ab4b1222618": 1797266854.120751,
   "4abc7bc3ca2f": 1797434951.986977,
   "4afb6f4b1515": 1797526604.23818,
   "4b0289eba7f6": 1797502222.965433,
@@ -1438,7 +1438,6 @@
   "50ea0af99500": 1797588537.762443,
   "512c8ec60690": 1797487579.92637,
   "513950185b94": 1797509687.696927,
-  "51a112273f18": 1797266854.120751,
   "51db4649d358": 1797317336.718658,
   "51ef52595b79": 1797497774.685346,
   "5211d4ea0f0f": 1797440223.162726,
@@ -1596,7 +1595,6 @@
   "717d708fea2d": 1797451759.866389,
   "718296009ea6": 1797446946.405097,
   "71c29ad6745a": 1797370871.892781,
-  "71faa5a197cf": 1797266854.120751,
   "726f82005267": 1797509687.696927,
   "72eb5da65710": 1797597426.368728,
   "72fd338dddaa": 1797452661.209399,
@@ -1756,7 +1754,6 @@
   "94a66d3a49a2": 1797408626.014591,
   "954529f2ddd8": 1797542032.255156,
   "95541061a355": 1797531571.050701,
-  "95954a49aa91": 1797266854.120751,
   "95b246ac2e16": 1797445294.958692,
   "95e9b416e691": 1797541531.091564,
   "95fa63e023c7": 1797527182.653321,
@@ -1828,7 +1825,6 @@
   "a1e0a5d79901": 1797509687.696927,
   "a1fd74c6fea2": 1797435786.80402,
   "a20c3d8317e2": 1797531571.050701,
-  "a25535cbbbbd": 1797266854.120751,
   "a28ef7793b35": 1797506012.287947,
   "a2d220ca3f6a": 1797401403.621182,
   "a34b93f3966a": 1797439824.171475,
@@ -1908,7 +1904,6 @@
   "b2bb75d954df": 1797533224.620242,
   "b2c0855f251d": 1797320644.331153,
   "b2e3ab8a341a": 1797509687.696927,
-  "b2f51eb2273e": 1797266854.120751,
   "b311918a23cf": 1797536596.54067,
   "b35bee754f89": 1797524638.577984,
   "b3769c41dad4": 1797516956.773808,
@@ -2242,7 +2237,6 @@
   "f361c6e33fee": 1797283184.295357,
   "f3a77b75f962": 1797516956.773808,
   "f3ab86b8ea29": 1797573874.133626,
-  "f3bd282c1916": 1797266854.120751,
   "f3be394764d3": 1797417027.127613,
   "f3dec64e2d88": 1797438168.057946,
   "f3e53da06f1c": 1797515824.344645,
@@ -5216,6 +5210,20 @@
     "think"
    ]
   },
+  "25056306c415": {
+   "t": 1797612557.587193,
+   "tk": null,
+   "w": [
+    "20",
+    "37",
+    "micron",
+    "pays",
+    "premium",
+    "soars",
+    "stake",
+    "wolfspeed"
+   ]
+  },
   "253d36866966": {
    "t": 1797346541.752583,
    "tk": null,
@@ -8012,20 +8020,6 @@
     "urea"
    ]
   },
-  "4ab4b1222618": {
-   "t": 1797266854.120751,
-   "tk": null,
-   "w": [
-    "10",
-    "advances",
-    "banking",
-    "cannabis",
-    "guidance",
-    "revised",
-    "trlv",
-    "trulieve"
-   ]
-  },
   "4abc7bc3ca2f": {
    "t": 1797434951.986977,
    "tk": null,
@@ -8568,22 +8562,6 @@
     "hike",
     "interest",
     "rate"
-   ]
-  },
-  "51a112273f18": {
-   "t": 1797266854.120751,
-   "tk": null,
-   "w": [
-    "60",
-    "anthropic",
-    "banks",
-    "billion",
-    "bullish",
-    "burn",
-    "cash",
-    "despite",
-    "forecast",
-    "ipo"
    ]
   },
   "51db4649d358": {
@@ -10964,17 +10942,6 @@
     "oracle",
     "points",
     "slides"
-   ]
-  },
-  "71faa5a197cf": {
-   "t": 1797266854.120751,
-   "tk": null,
-   "w": [
-    "banknotes",
-    "design",
-    "ecb",
-    "euro",
-    "selects"
    ]
   },
   "726f82005267": {
@@ -14264,18 +14231,6 @@
     "nvidia",
     "rises",
     "talks"
-   ]
-  },
-  "a25535cbbbbd": {
-   "t": 1797266854.120751,
-   "tk": null,
-   "w": [
-    "3",
-    "36",
-    "canadian",
-    "growth",
-    "healthcare",
-    "revenue"
    ]
   },
   "a28ef7793b35": {
