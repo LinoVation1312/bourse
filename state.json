@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797601798.614839,
-   "title": "Fed's Williams: Do not think markets are signaling recession fears|FJ",
-   "ts": 1797601427.0,
-   "url": "https://t.me/FinancialJuice/154658"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "AOL.com",
-   "t": 1797601798.614839,
-   "title": "AMD Stock Jumped 22% Right After Lisa Su’s Planned Sale",
-   "ts": 1797600812.0,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9saEtkWmNhRTh1ZDBVdDF1M0dMMjA0V3cxVmM4QVdpZHZ3dkg3bmFzV1BValhmdENISXIyNjU0b0JCQ29YUGx5Zmd3VXlPZmFXRUpzMklZM0JFV0ptNTVGcm5vRHJvWld4b1RkcU1keEhkakxjU1pJ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1797601798.614839,
    "title": "Nvidia and AMD Shares Fall on Micron Warning On Data Center Limits",
@@ -979,6 +961,24 @@
    "title": "Exxon Stock Rises on a $14.5 Billion LNG Bet",
    "ts": 1797616930.0,
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU3hiLTJISk84S0VrOTdwRXNRaUxpZ0ZSN3RMUHVseUItME9sQkxLSlRPOXJyUExlaVByUnJ1UjlmRDBzZGZLUWItQWV1ZnJmLUdLSHpKSFRQay1jbWxaa3U2bElPRzVFZ0lXVjhaX1o2bGpZLW1rTmYwWi00c3ZCUHBsVXlTUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Bloomberg",
+   "t": 1797619041.188294,
+   "title": "Colombia Unexpectedly Increases Key Interest Rate to 12.5%",
+   "ts": 1797618407.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/colombia-unexpectedly-increases-key-interest-rate-to-12-5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Coinpaper",
+   "t": 1797619041.188294,
+   "title": "US Stock Market Adds $1.2 Trillion in Two Hours: What's Driving the Rally?",
+   "ts": 1797616423.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcFZRZ1pEeEJKSm1zRGlaTHloZEtmNEF0YThEWEk0TDRhdTVqOFQySlJpVWFwZmNxd0RBMzhLMjlfU21CNUhBazVBQXk0WVFwNmhobm12ek5wY185bU9yMnVsQ1RhbW1HOGJtUmV4S01tSWNFdHpzOHItcFloZDlDS2dKM1ZxVFZaZ1lFS0tGNGZJNVE1cEhySkE1VW1GV1Z2?oc=5"
   }
  ],
  "journal": [],
@@ -1285,6 +1285,7 @@
   "34a86b40fe72": 1797589431.351726,
   "34e91887d4ec": 1797515824.344645,
   "3502f40cbc36": 1797613320.490782,
+  "35278439cc8a": 1797619041.188294,
   "3544acbd9f97": 1797533224.620242,
   "35451d760dae": 1797431912.788903,
   "358e1ab925b9": 1797413353.51002,
@@ -1522,6 +1523,7 @@
   "633a000fd6c9": 1797356815.360648,
   "63491f781522": 1797439389.935439,
   "63817f6acc73": 1797281858.328946,
+  "63c7fd5ce840": 1797619041.188294,
   "63e0c30f290e": 1797370383.133935,
   "63e98eb1a97e": 1797509687.696927,
   "64166f3f5e84": 1797513798.984179,
@@ -1768,7 +1770,6 @@
   "967ddab9886f": 1797316008.460261,
   "9684878ad990": 1797432294.96778,
   "968e8de799a1": 1797287045.336532,
-  "96953066a39a": 1797273336.279095,
   "96a173b4c01c": 1797513798.984179,
   "96d2761adce4": 1797517834.194193,
   "970777142c59": 1797365698.756834,
@@ -2049,7 +2050,6 @@
   "d019dfa748fb": 1797527182.653321,
   "d03f89af02ac": 1797609738.65149,
   "d0425cba5832": 1797600139.988715,
-  "d05424d6fa15": 1797273336.279095,
   "d0d93538ee5c": 1797443990.692264,
   "d0e58ad5c37c": 1797531152.50783,
   "d1484558c310": 1797497380.668483,
@@ -6253,6 +6253,22 @@
     "tells"
    ]
   },
+  "35278439cc8a": {
+   "t": 1797619041.188294,
+   "tk": null,
+   "w": [
+    "1",
+    "2",
+    "adds",
+    "driving",
+    "hours",
+    "market",
+    "rally",
+    "trillion",
+    "two",
+    "what"
+   ]
+  },
   "3544acbd9f97": {
    "t": 1797533224.620242,
    "tk": null,
@@ -9887,6 +9903,20 @@
     "trump"
    ]
   },
+  "63c7fd5ce840": {
+   "t": 1797619041.188294,
+   "tk": null,
+   "w": [
+    "12",
+    "5",
+    "colombia",
+    "increases",
+    "interest",
+    "key",
+    "rate",
+    "unexpectedly"
+   ]
+  },
   "63e0c30f290e": {
    "t": 1797370383.133935,
    "tk": null,
@@ -13407,22 +13437,6 @@
     "terminal",
     "token",
     "tokenized"
-   ]
-  },
-  "96953066a39a": {
-   "t": 1797273336.279095,
-   "tk": null,
-   "w": [
-    "49",
-    "alarm",
-    "brutal",
-    "dan",
-    "faces",
-    "ives",
-    "oracle",
-    "sounds",
-    "tumble",
-    "year"
    ]
   },
   "96a173b4c01c": {
@@ -17307,29 +17321,6 @@
     "trailing",
     "was",
     "white"
-   ]
-  },
-  "d05424d6fa15": {
-   "t": 1797273336.279095,
-   "tk": null,
-   "w": [
-    "30",
-    "5",
-    "52",
-    "777x",
-    "another",
-    "boeing",
-    "delay",
-    "engine",
-    "fears",
-    "fix",
-    "fresh",
-    "leaving",
-    "low",
-    "raises",
-    "slides",
-    "week",
-    "year"
    ]
   },
   "d0d93538ee5c": {
