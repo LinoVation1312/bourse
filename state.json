@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "BCE",
-   "t": 1797602779.94194,
-   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "ts": 1797602400.0,
-   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797602779.94194,
-   "title": "Bank of Japan Raises Interest Rates To Their Highest Level Since 1995 - Yen Still Weak?",
-   "ts": 1797599400.0,
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaE1GSWxNcEE0MlN6VW82cVh3LWJPUjlWM3NvcExPbXBDVWVpU2xWTk15Mnlpdnp0Z1VNMkRsTERWOW05eGlxcXk2NE9lazVJcmdPdjhndTVQc0JFcy1MX1hpOHRya0FFelBjWjQ1cHN4Y2VmdkUzb2hjMG5YWGIxNXFsd2pHQU9md2dBQTM4MjQzWGFsbGUtckZmYTFlajhkMmlFOFZPYnBxOHRza1pkMExmWTQyQk5qdVlBMkZZZ0UwZ0R1Z1pFRWNONFBpT21y?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "TheStreet",
    "t": 1797602779.94194,
@@ -979,6 +961,24 @@
    "title": "Nvidia, AI and Other Tech Stocks Pop as Dow Soars 1,000 Points",
    "ts": 1797618568.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNendtTVJ6THlJbzVXYm00SU1uVktsczMzZWp1ODU1RzAwcXdzcUlrWVQyQVBwa19jWTNpZTFVbl90SmV5Xy1nUEtnb3k3LXBwWlJSa1c0M3VpTlY5dXBzci1HcFFlaTZVc1FhaDRGREJSbVBocUplU2RmNTUtdTZRenREcmNMLTJNUi1GWjZ3WlEtV1ktYnRz?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797620737.176604,
+   "title": "Boost Run rallies again, climbs another 14%",
+   "ts": 1797620686.0,
+   "url": "https://seekingalpha.com/news/4684650-boost-run-rallies-again-climbs-another-14?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797620737.176604,
+   "title": "IQM Quantum Computers gains 14% to set new 52-week high (IQMX)",
+   "ts": 1797620500.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTy1Jd1ZrNElwNEd3ZDNSd1BtYnhFSkNnQ3FzeHpkUnAtZEx2Szk5bFJRUW1fVGxqeFliY3NaSlk2SXRmV2dJcVNPSE5WbC0zT1VObWRHZ1VVa1lKLXhIUm5UbFQzMzNnMzFQM2V6dm00eHVLdFh4bVhNbGVpN2FpQm9jeVVVTEpZTExKRElWYm5wRnoyVjFR?oc=5"
   }
  ],
  "journal": [],
@@ -1298,6 +1298,7 @@
   "368c964aa959": 1797416186.240937,
   "36fb084a110b": 1797452661.209399,
   "3709e32beb63": 1797414630.730859,
+  "37747512eb1a": 1797620737.176604,
   "37c6040cd939": 1797487579.92637,
   "388103285954": 1797505517.769285,
   "38cc8b031b22": 1797516956.773808,
@@ -1953,6 +1954,7 @@
   "bc3c55c586a3": 1797280000.014984,
   "bca0a207c5f8": 1797618163.696203,
   "bcb3bcd9c0fe": 1797430064.81327,
+  "bcc7e6f76b63": 1797620737.176604,
   "bd17b54420fe": 1797577759.502859,
   "bd37a75e8754": 1797316008.460261,
   "bd4abeb63350": 1797327847.745558,
@@ -1988,7 +1990,6 @@
   "c404067762e9": 1797321126.059024,
   "c41194864c8b": 1797531571.050701,
   "c495ade5e271": 1797517834.194193,
-  "c4cb14655a77": 1797275062.201672,
   "c51d514f0398": 1797452661.209399,
   "c5430ae3e791": 1797280496.009497,
   "c558c82250f0": 1797610429.18818,
@@ -2039,7 +2040,6 @@
   "cdbf4b402c13": 1797358784.112149,
   "cdf6e4f21265": 1797280972.594945,
   "ce67f81f69df": 1797330447.7898,
-  "cee18c558f2e": 1797275062.201672,
   "cee346bf644d": 1797284296.441264,
   "cef355ee0796": 1797517834.194193,
   "cfb9891b14a4": 1797518248.429952,
@@ -2266,6 +2266,7 @@
   "f65539a485a5": 1797491255.28852,
   "f688679ea6f3": 1797428213.370813,
   "f7099a7530f7": 1797543348.193902,
+  "f74d96a6c3ba": 1797620737.176604,
   "f7621366d683": 1797496982.562715,
   "f7cf645f4861": 1797515824.344645,
   "f7f18d32ccaf": 1797523487.585471,
@@ -2286,7 +2287,6 @@
   "fa6a7f6b85b5": 1797446151.101807,
   "fa70efbbbdb6": 1797276302.017972,
   "fa91f93f4506": 1797600505.022053,
-  "fb176395eb74": 1797275062.201672,
   "fb2eab717223": 1797444806.44236,
   "fbcd26978c1c": 1797601015.771959,
   "fc26dbbc2a08": 1797609306.282002,
@@ -15934,6 +15934,19 @@
     "victims"
    ]
   },
+  "bcc7e6f76b63": {
+   "t": 1797620737.176604,
+   "tk": null,
+   "w": [
+    "14",
+    "again",
+    "another",
+    "boost",
+    "climbs",
+    "rallies",
+    "run"
+   ]
+  },
   "bd17b54420fe": {
    "t": 1797577759.502859,
    "tk": null,
@@ -16399,20 +16412,6 @@
     "senator",
     "teter",
     "will"
-   ]
-  },
-  "c4cb14655a77": {
-   "t": 1797275062.201672,
-   "tk": null,
-   "w": [
-    "approve",
-    "company",
-    "fusion",
-    "media",
-    "merger",
-    "nuclear",
-    "shareholders",
-    "trump"
    ]
   },
   "c5bfd7615a2c": {
@@ -17124,17 +17123,6 @@
     "intelligence",
     "parked",
     "portfolio"
-   ]
-  },
-  "cee18c558f2e": {
-   "t": 1797275062.201672,
-   "tk": null,
-   "w": [
-    "cooperation",
-    "releases",
-    "sanctions",
-    "statement",
-    "treasury"
    ]
   },
   "cee346bf644d": {
@@ -20470,6 +20458,22 @@
     "trillion"
    ]
   },
+  "f74d96a6c3ba": {
+   "t": 1797620737.176604,
+   "tk": null,
+   "w": [
+    "14",
+    "52",
+    "computers",
+    "gains",
+    "high",
+    "iqm",
+    "iqmx",
+    "quantum",
+    "set",
+    "week"
+   ]
+  },
   "f7621366d683": {
    "t": 1797496982.562715,
    "tk": null,
@@ -20763,19 +20767,6 @@
     "nvda",
     "nvidia",
     "violations"
-   ]
-  },
-  "fb176395eb74": {
-   "t": 1797275062.201672,
-   "tk": null,
-   "w": [
-    "20",
-    "drops",
-    "loves",
-    "shoes",
-    "when",
-    "world",
-    "your"
    ]
   },
   "fbcd26978c1c": {
