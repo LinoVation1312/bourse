@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797537807.844494,
-   "title": "MapLight Therapeutics gains 16%, as biotech stocks surge (MPLT)",
-   "ts": 1797537269.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOXZMdVU1Qzh0R0xfVmhEMzRKZTlyRW5pRzJxNFZfOXNab09icVJMV2NTT08wQjU4RlhXLXI3SnBMaTZSSm1pRTRsYWJSakZlSjVRZ1FJd205WjFvNFFCcDdFRlo4Ym9JTnA2Z2ZpblVYOXB0dWIxVzdLSmJBY1JPaGoxc203R3dPWE9VdmE3MzN4QXNHeVFv?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Eurasia Business News",
-   "t": 1797537807.844494,
-   "title": "Wall Street Tech Rally Surges as Nvidia Leads Chip Stocks",
-   "ts": 1797537049.0,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSzNfczFfcEZJcXlRU0g0YjAyaTFObUZmRzR1X203ZWZ3cjl4RUIyVDhGRDhyN0JFdTYya2pwU1RMcnBzVlBhdWJGeU5XbGdPT1hVbDZiVzN5WEZHYWNid2FSN1owRUtnclhYVUt2c29YU1hRUlo4azl0YXB0ZWlsNVhUdXhvWnUyRkcwSFpQUUt0MHFhRTVSbHFPaWQ3ZDhNVGhaczFGWlB2WnA1QnlTeG5iQVNGa1BGbzkyUHBXNzBLc3UyT0dWX0tmSk5ib1E?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797537807.844494,
-   "title": "Musk: SpaceX shares to be distributed a few days before Christmas. $SPCX|FJ",
-   "ts": 1797537731.0,
-   "url": "https://t.me/FinancialJuice/154452"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "NBC News",
-   "t": 1797537807.844494,
-   "title": "Check your bread: Dave’s Killer Bread, Nature’s Own and more recalled over possible metal pieces",
-   "ts": 1797531954.0,
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTzVaUXJaVS1KTmh1cmRfUUVaWlhCZnk3SnczZEU3d0lRUExEOURxV19DMnJXb2E2NHdLMndYM2hEY2VUUGpTTGl0TDR2el9tZ0p0a3RHajZyakVUc2xEZEwxcVRiM29RWjItMWo3TTFLZGlROUF0c3NtQVRXNXIxRzAxb0phZnBubHc?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Reuters",
@@ -979,6 +943,42 @@
    "title": "More BOJ Rate Increases Expected: Advisory CEO",
    "ts": 1797576980.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-18/more-boj-rate-increases-expected-advisory-ceo-video"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "financialjuice (Telegram)",
+   "t": 1797578289.191432,
+   "title": "ECB's Moulin: Rate of 2.75% remains 'very moderate' compared with expected 2027 inflation.|FJ",
+   "ts": 1797578163.0,
+   "url": "https://t.me/FinancialJuice/154592"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "financialjuice (Telegram)",
+   "t": 1797578289.191432,
+   "title": "ECB's Moulin: Rate hikes unlikely to stifle french economic growth.|FJ",
+   "ts": 1797578149.0,
+   "url": "https://t.me/FinancialJuice/154591"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BitKE",
+   "t": 1797578289.191432,
+   "title": "INSTITUTIONAL | xStocks Brings 88 Hong Kong Stocks On-chain Including TenCent, Xiaomi, Pop Mart",
+   "ts": 1797577209.0,
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50S1pXZENnZWVtcnNYLVR6cXFwQlNDRF85Y1NNZ3pwYjlic3VNc2pXSHN1MjNIRUhGREhmWERjVm1lTmtUM25Pakx3VEZLVzVUNlBKdHFNdTJQZUdIVXNhSEVIS19lZWFvY2QtX0U0THJ2eUMwVDItMg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investing.com",
+   "t": 1797578289.191432,
+   "title": "Asia stocks mixed as AI concerns persist; BOJ hikes rates to 31-yr high",
+   "ts": 1797575510.0,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMHdzdGJIT29WZDdsTGRKWHpSWFhLN2ZtbGtnXzZyUVBjLXRxR050Nk1OT2NDZEpLdjI2WnJacDBIbXZTNlNSMkI4S2ZsLW1nQXJ5U1JFaDlOaXlzZkRVVDFHWnNKc3Q1OTU1bm1Tc3FNY05fVXFXaW00ZG11bGdacGRlanF1WWNsRlJIQzY4NzloVmUteXBlUzQxSzFTOWwzd2EwX3hKa2luMU1FT2NHZ0lZWFlBRWkwRVRXalJWenB2S1k?oc=5"
   }
  ],
  "journal": [],
@@ -1179,6 +1179,7 @@
   "2117dac1a447": 1797518635.640593,
   "211ce6e43a7c": 1797265138.193831,
   "214099b2f1d0": 1797280496.009497,
+  "2163c5d93048": 1797578289.191432,
   "21b6a08b0577": 1797528388.219677,
   "22bc54b3de03": 1797262156.21773,
   "22bd725daa82": 1797433076.362167,
@@ -1339,6 +1340,7 @@
   "42a26af33a20": 1797316008.460261,
   "42abd388dee6": 1797370383.133935,
   "433fa9466ea9": 1797526604.23818,
+  "4346ff5bf480": 1797578289.191432,
   "43587eee201d": 1797339531.195931,
   "4358a6f8a1ec": 1797359715.377354,
   "438464686bae": 1797265138.193831,
@@ -1639,6 +1641,7 @@
   "80ac55538e09": 1797344231.284145,
   "80d68b23cea0": 1797423627.497683,
   "80e145a8a57c": 1797236543.491375,
+  "81114d3e45f1": 1797578289.191432,
   "81ca8229d821": 1797456563.328783,
   "81cc866c5c8a": 1797487579.92637,
   "81f27084e337": 1797452661.209399,
@@ -2110,6 +2113,7 @@
   "e05fd6af3d07": 1797437639.177751,
   "e09a84697993": 1797512372.48763,
   "e0b9af1778cd": 1797437639.177751,
+  "e0d129b2c2b0": 1797578289.191432,
   "e14c6c3e1c83": 1797360959.83045,
   "e21a725a200e": 1797259527.598116,
   "e2293d9ce1de": 1797261394.742656,
@@ -4685,6 +4689,21 @@
     "vnda"
    ]
   },
+  "2163c5d93048": {
+   "t": 1797578289.191432,
+   "tk": null,
+   "w": [
+    "ecb",
+    "economic",
+    "french",
+    "growth",
+    "hikes",
+    "moulin",
+    "rate",
+    "stifle",
+    "unlikely"
+   ]
+  },
   "21b6a08b0577": {
    "t": 1797528388.219677,
    "tk": null,
@@ -7033,6 +7052,21 @@
     "peer",
     "rally",
     "vnet"
+   ]
+  },
+  "4346ff5bf480": {
+   "t": 1797578289.191432,
+   "tk": null,
+   "w": [
+    "31",
+    "asia",
+    "boj",
+    "concerns",
+    "high",
+    "hikes",
+    "mixed",
+    "persist",
+    "rates"
    ]
   },
   "43587eee201d": {
@@ -11683,6 +11717,24 @@
     "surge",
     "valuation",
     "year"
+   ]
+  },
+  "81114d3e45f1": {
+   "t": 1797578289.191432,
+   "tk": null,
+   "w": [
+    "88",
+    "brings",
+    "chain",
+    "hong",
+    "including",
+    "institutional",
+    "kong",
+    "mart",
+    "pop",
+    "tencent",
+    "xiaomi",
+    "xstocks"
    ]
   },
   "81ca8229d821": {
@@ -18243,6 +18295,24 @@
     "tech",
     "testify",
     "watch"
+   ]
+  },
+  "e0d129b2c2b0": {
+   "t": 1797578289.191432,
+   "tk": null,
+   "w": [
+    "2",
+    "2027",
+    "75",
+    "compared",
+    "ecb",
+    "expected",
+    "inflation",
+    "moderate",
+    "moulin",
+    "rate",
+    "remains",
+    "very"
    ]
   },
   "e14c6c3e1c83": {
