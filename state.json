@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "financialjuice (Telegram)",
-   "t": 1797578289.191432,
-   "title": "ECB's Moulin: Rate hikes unlikely to stifle french economic growth.|FJ",
-   "ts": 1797578149.0,
-   "url": "https://t.me/FinancialJuice/154591"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "BitKE",
    "t": 1797578289.191432,
@@ -979,6 +970,15 @@
    "title": "Canada Has Pledged $250 Billion Investment in India, Goyal Says",
    "ts": 1797595917.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-18/canada-has-pledged-250-billion-investment-in-india-goyal-says"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797597810.895993,
+   "title": "What Lutnick’s Chip Location Rule Could Mean for Nvidia and AMD Stock",
+   "ts": 1797597120.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYVQ3YldmU1pkbnp0T2ozbjZjYzExaEVLem96SGx5UjlVZDJFVWdFNW1pLVdwWDk4VDNYcHYxWUtVVXhLV1RXTmFpa19zRXNMZ0x0TzFOZEJfN0tMaUQwblV3bm9KRzRIOHVCWHFsNzRnRUZyQkY4OGJPeWhIY0tGMERWQnFKRkdHT0NvM19mUWFMeWtUR3EtcHVTbHNsQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1100,7 +1100,6 @@
   "10958d514d83": 1797350204.562104,
   "10e361b6332f": 1797439010.779327,
   "1118880671ed": 1797525858.488975,
-  "1137579cf7cb": 1797252022.212932,
   "116a51afed7b": 1797316008.460261,
   "11b66cd39218": 1797340542.105903,
   "11cbc62c1897": 1797356815.360648,
@@ -1587,7 +1586,6 @@
   "6eb42f9b3cdd": 1797368324.426027,
   "6ebde494ff5d": 1797437114.130183,
   "6f0aafd01822": 1797487579.92637,
-  "6f0cd8240ed2": 1797252022.212932,
   "6f38251aa886": 1797362115.777812,
   "6f5c313c58f6": 1797521431.722812,
   "6fbe7253d950": 1797509687.696927,
@@ -1662,7 +1660,6 @@
   "7ef85bad0a83": 1797327847.745558,
   "7f24b4b66428": 1797509687.696927,
   "7f2e4ee38bb8": 1797529614.786186,
-  "7f66fcfcd8cc": 1797252022.212932,
   "7f6b6ef52faf": 1797517834.194193,
   "7fc7a2675067": 1797532461.212096,
   "7fc8e7af622a": 1797511222.185451,
@@ -1917,7 +1914,6 @@
   "b1c0c3b91117": 1797507701.234849,
   "b1dbb29b3085": 1797264177.984787,
   "b1e47cf972ba": 1797337329.37045,
-  "b2039eb534b4": 1797252022.212932,
   "b21a8b32b7d8": 1797344231.284145,
   "b26c94ef3844": 1797432673.775268,
   "b2812c5e0450": 1797264177.984787,
@@ -2135,6 +2131,7 @@
   "dc52f426ac8c": 1797513798.984179,
   "dc8ecbf3e17d": 1797407437.470287,
   "dcea33673720": 1797522565.891181,
+  "dd33122768e6": 1797597810.895993,
   "dd4dbb0ebd88": 1797252800.174967,
   "dd5974666228": 1797513798.984179,
   "dd67f32e36f2": 1797532004.871163,
@@ -3659,24 +3656,6 @@
     "opportunity",
     "plunge",
     "right"
-   ]
-  },
-  "1137579cf7cb": {
-   "t": 1797252022.212932,
-   "tk": null,
-   "w": [
-    "2027",
-    "apple",
-    "company",
-    "end",
-    "hint",
-    "largest",
-    "not",
-    "nvidia",
-    "prediction",
-    "will",
-    "world",
-    "year"
    ]
   },
   "116a51afed7b": {
@@ -10886,19 +10865,6 @@
     "weekend"
    ]
   },
-  "6f0cd8240ed2": {
-   "t": 1797252022.212932,
-   "tk": null,
-   "w": [
-    "37",
-    "ahead",
-    "anthropic",
-    "billion",
-    "drops",
-    "share",
-    "unlock"
-   ]
-  },
   "6f38251aa886": {
    "t": 1797362115.777812,
    "tk": null,
@@ -12026,28 +11992,6 @@
     "micron",
     "push",
     "york"
-   ]
-  },
-  "7f66fcfcd8cc": {
-   "t": 1797252022.212932,
-   "tk": null,
-   "w": [
-    "3",
-    "303m",
-    "anthropic",
-    "bitcoin",
-    "charts",
-    "faces",
-    "green",
-    "rally",
-    "santa",
-    "seek",
-    "share",
-    "stay",
-    "tries",
-    "unlock",
-    "watch",
-    "week"
    ]
   },
   "7f6b6ef52faf": {
@@ -18672,6 +18616,21 @@
     "spacex",
     "upside",
     "which"
+   ]
+  },
+  "dd33122768e6": {
+   "t": 1797597810.895993,
+   "tk": null,
+   "w": [
+    "amd",
+    "chip",
+    "could",
+    "location",
+    "lutnick",
+    "mean",
+    "nvidia",
+    "rule",
+    "what"
    ]
   },
   "dd4dbb0ebd88": {
