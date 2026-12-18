@@ -264,33 +264,6 @@
    "kind": "info",
    "score": 4,
    "src": "Bloomberg",
-   "t": 1797580726.945944,
-   "title": "UK Gilts Get Little Relief From Surprise BOE Rate Hold",
-   "ts": 1797580446.0,
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/uk-gilts-get-little-relief-from-surprise-boe-rate-hold"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "BigGo Finance",
-   "t": 1797580726.945944,
-   "title": "AI Stocks Make Up 34% of US Retail Investors' Assets… JPMorgan: \"When the Bubble Deflates, Consumption and the Economy Will Take a Hit\"",
-   "ts": 1797579300.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QZjc1OHJMREFnVFByb2MwNkd6SG1nYjRHd0lOZ2hmeTY2Njl5bGwwUkl2cWRqVFZudXpGNUUwZXhnSlZJaVBvVFI5dmMyQzg3SEdBVHNzN2ZLcmVkZGJGSTJ5RUFyU0o1bENoZDZFcGhDY3RGV2c?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797581675.913972,
-   "title": "Ishihara: Japan Firms Can Absorb Further Rate Hikes",
-   "ts": 1797580721.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/ishihara-japan-firms-can-absorb-further-rate-hikes-video"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
    "t": 1797581675.913972,
    "title": "Japan Considers Nuclear-Powered Submarines in New Security Plans",
    "ts": 1797579688.0,
@@ -979,6 +952,33 @@
    "title": "Fed's Williams: We are seeing more demand factors hitting inflation; seeing a persistent demand shock - CNBC|FJ",
    "ts": 1797600949.0,
    "url": "https://t.me/FinancialJuice/154645"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797601401.667405,
+   "title": "Tilray to acquire Carlsberg’s Canadian business for over $500M",
+   "ts": 1797601136.0,
+   "url": "https://seekingalpha.com/news/4684394-tilray-acquire-carlsbergs-canadian-business?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797601401.667405,
+   "title": "Fed's Williams: The 'new thing' for inflation is demand factors|FJ",
+   "ts": 1797601038.0,
+   "url": "https://t.me/FinancialJuice/154646"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797601401.667405,
+   "title": "Anthropic looking to borrow $17B for Nvidia chips a sign AI spending continues: Wedbush (ANT)",
+   "ts": 1797600943.0,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMmpCUGNnejNHb296TUJLeFJYcjd4UmZvaXQ0bnVTTlAwbjZxNUhNZnVwdUNiOHVYQ3hsWDNuNHNYNUY3cDVPenl5MmZzQW1fV013TlNjSlI3TGwyM2VNbW1HNFQ0VEo3X3hGMmZDb1RtWmJxZTVjUmJ6Q3Y2QWZjZGZKU3l4Tl95bUpTX3EwZjEyWVVyeHllb1NIUk01dGtyMFZqNG5YUUt4VWxGVDl4QzFUZnctT2dINENKSHhKTzI?oc=5"
   }
  ],
  "journal": [],
@@ -1028,7 +1028,6 @@
   "016fc8706428": 1797574898.029377,
   "018e47bf38fe": 1797432673.775268,
   "019f3f5cfa9a": 1797455201.545141,
-  "01a6182469fc": 1797255708.009336,
   "01ab0ae78390": 1797441619.719549,
   "020f02e6fb23": 1797287045.336532,
   "024f83c54ac6": 1797436707.015211,
@@ -1244,7 +1243,6 @@
   "2e71700e4efe": 1797515069.61369,
   "2e8c631f57d4": 1797272466.321692,
   "2e96556219fc": 1797316008.460261,
-  "2efb196d5691": 1797255708.009336,
   "2efe6d851139": 1797324932.404934,
   "2f05d3c488de": 1797363582.316191,
   "2f0aac499aa3": 1797454610.79348,
@@ -1319,6 +1317,7 @@
   "3beb27c08b55": 1797441619.719549,
   "3c896165b4e3": 1797537807.844494,
   "3ccb83988c06": 1797513798.984179,
+  "3d258c8f926b": 1797601401.667405,
   "3d7cd9882a13": 1797258936.832249,
   "3dae828a4c45": 1797596880.548274,
   "3dd92d37b19c": 1797365698.756834,
@@ -1436,7 +1435,6 @@
   "50958681cc84": 1797404903.112835,
   "50dcb122355a": 1797520003.558196,
   "50ea0af99500": 1797588537.762443,
-  "50faef983fd2": 1797255708.009336,
   "512c8ec60690": 1797487579.92637,
   "513950185b94": 1797509687.696927,
   "51a112273f18": 1797266854.120751,
@@ -1632,7 +1630,6 @@
   "783def2b5a04": 1797265881.224548,
   "784e018fb40f": 1797264177.984787,
   "78661347b119": 1797260014.847268,
-  "791ae6025630": 1797255708.009336,
   "7951a83f405b": 1797268490.150882,
   "79851036622e": 1797274010.689325,
   "7a04ddd067aa": 1797487579.92637,
@@ -1646,7 +1643,6 @@
   "7b28f94b85fe": 1797370383.133935,
   "7b37f8c79067": 1797515069.61369,
   "7bc6dfa3aecb": 1797265881.224548,
-  "7bd38d220f0e": 1797255708.009336,
   "7bd735e88328": 1797574898.029377,
   "7bf0a98f9359": 1797526604.23818,
   "7c5721ded2f2": 1797350983.693657,
@@ -1672,6 +1668,7 @@
   "81f27084e337": 1797452661.209399,
   "8230dc7f07e2": 1797524638.577984,
   "82b1196367ac": 1797517457.478227,
+  "82e5f9f3b13b": 1797601401.667405,
   "82f290165fcb": 1797362648.233133,
   "82f9fa6376b9": 1797522565.891181,
   "8309f79dddf8": 1797331115.491095,
@@ -1875,6 +1872,7 @@
   "ac4767ca832a": 1797370383.133935,
   "ac5545cbe4e9": 1797536596.54067,
   "ac75ed9d86ac": 1797366428.26299,
+  "ac9829c9b90b": 1797601401.667405,
   "acb2f782d39e": 1797362648.233133,
   "acbcd653b107": 1797536596.54067,
   "ad86c95a8cd6": 1797516457.13188,
@@ -1907,6 +1905,7 @@
   "b1c0c3b91117": 1797507701.234849,
   "b1dbb29b3085": 1797264177.984787,
   "b1e47cf972ba": 1797337329.37045,
+  "b20bd7a742be": 1797601401.667405,
   "b21a8b32b7d8": 1797344231.284145,
   "b26c94ef3844": 1797432673.775268,
   "b2812c5e0450": 1797264177.984787,
@@ -1933,7 +1932,6 @@
   "b6a37d7145c2": 1797519035.543137,
   "b70777572d8e": 1797420564.321884,
   "b70863cf51b6": 1797581675.913972,
-  "b77b984a85cc": 1797255708.009336,
   "b7f750f9df28": 1797346111.836344,
   "b873fd815a4d": 1797448995.621585,
   "b8938cb8e1f6": 1797527182.653321,
@@ -1973,7 +1971,6 @@
   "c02beff8a64c": 1797521825.881648,
   "c06bbccf7fe3": 1797492324.020726,
   "c06c4e513c9d": 1797430607.152815,
-  "c073a6bc3df5": 1797255708.009336,
   "c0faee47e584": 1797418616.369913,
   "c1097d52a2d3": 1797520003.558196,
   "c12fa176f765": 1797456563.328783,
@@ -2014,7 +2011,6 @@
   "c7d6b59b5063": 1797495095.208159,
   "c7e6c8296f50": 1797574898.029377,
   "c81e8f8c2d55": 1797355397.791778,
-  "c83e3652dffc": 1797255708.009336,
   "c870b1206fcb": 1797519035.543137,
   "c8917fbac5d0": 1797592817.764939,
   "c90977b397f6": 1797264177.984787,
@@ -2258,7 +2254,6 @@
   "f47ca1f285fe": 1797509687.696927,
   "f4b2c5e43c0f": 1797448213.987107,
   "f4bd0b207353": 1797363582.316191,
-  "f4d42d0b3536": 1797255708.009336,
   "f4ee09b02bea": 1797456563.328783,
   "f52e3dd331ad": 1797426989.868895,
   "f53ec275f9cb": 1797491255.28852,
@@ -2267,7 +2262,6 @@
   "f56ec4cad94d": 1797321126.059024,
   "f57abf386a8b": 1797441619.719549,
   "f5ad5d9f710e": 1797453465.234558,
-  "f5ded362ccde": 1797255708.009336,
   "f5e0ac2d4228": 1797506012.287947,
   "f5f1402c13f7": 1797596191.447771,
   "f604a96ddc11": 1797437639.177751,
@@ -2624,23 +2618,6 @@
     "chip",
     "developing",
     "spacex"
-   ]
-  },
-  "01a6182469fc": {
-   "t": 1797255708.009336,
-   "tk": null,
-   "w": [
-    "1",
-    "7",
-    "8",
-    "9",
-    "actual",
-    "canadian",
-    "cpi",
-    "forecast",
-    "macro",
-    "previous",
-    "trim"
    ]
   },
   "01ab0ae78390": {
@@ -5678,20 +5655,6 @@
     "times"
    ]
   },
-  "2efb196d5691": {
-   "t": 1797255708.009336,
-   "tk": null,
-   "w": [
-    "2025",
-    "canadian",
-    "cpi",
-    "dollar",
-    "lowest",
-    "march",
-    "since",
-    "weakens"
-   ]
-  },
   "2efe6d851139": {
    "t": 1797324932.404934,
    "tk": null,
@@ -6806,6 +6769,23 @@
     "they",
     "upside",
     "while"
+   ]
+  },
+  "3d258c8f926b": {
+   "t": 1797601401.667405,
+   "tk": null,
+   "w": [
+    "17b",
+    "ant",
+    "anthropic",
+    "borrow",
+    "chips",
+    "continues",
+    "looking",
+    "nvidia",
+    "sign",
+    "spending",
+    "wedbush"
    ]
   },
   "3d7cd9882a13": {
@@ -8604,26 +8584,6 @@
     "lifts",
     "picking",
     "sees"
-   ]
-  },
-  "50faef983fd2": {
-   "t": 1797255708.009336,
-   "tk": null,
-   "w": [
-    "ahead",
-    "anthropic",
-    "dow",
-    "earnings",
-    "expiry",
-    "falls",
-    "futures",
-    "ipo",
-    "jones",
-    "lockup",
-    "micron",
-    "openai",
-    "oracle",
-    "rise"
    ]
   },
   "513950185b94": {
@@ -11576,22 +11536,6 @@
     "year"
    ]
   },
-  "791ae6025630": {
-   "t": 1797255708.009336,
-   "tk": null,
-   "w": [
-    "2027",
-    "357",
-    "billion",
-    "buffett",
-    "cash",
-    "history",
-    "market",
-    "stash",
-    "suggests",
-    "what"
-   ]
-  },
   "7951a83f405b": {
    "t": 1797268490.150882,
    "tk": null,
@@ -11756,22 +11700,6 @@
     "perplexity",
     "revenue",
     "soaring"
-   ]
-  },
-  "7bd38d220f0e": {
-   "t": 1797255708.009336,
-   "tk": null,
-   "w": [
-    "0",
-    "1",
-    "actual",
-    "canadian",
-    "core",
-    "cpi",
-    "forecast",
-    "macro",
-    "mom",
-    "previous"
    ]
   },
   "7bd735e88328": {
@@ -14992,6 +14920,18 @@
     "take"
    ]
   },
+  "ac9829c9b90b": {
+   "t": 1797601401.667405,
+   "tk": null,
+   "w": [
+    "demand",
+    "factors",
+    "fed",
+    "inflation",
+    "thing",
+    "williams"
+   ]
+  },
   "acb2f782d39e": {
    "t": 1797362648.233133,
    "tk": null,
@@ -15463,6 +15403,18 @@
     "treatment",
     "verification",
     "watchdog"
+   ]
+  },
+  "b20bd7a742be": {
+   "t": 1797601401.667405,
+   "tk": null,
+   "w": [
+    "500m",
+    "acquire",
+    "business",
+    "canadian",
+    "carlsberg",
+    "tilray"
    ]
   },
   "b21a8b32b7d8": {
@@ -20440,25 +20392,6 @@
     "one",
     "raises",
     "recession"
-   ]
-  },
-  "f4d42d0b3536": {
-   "t": 1797255708.009336,
-   "tk": null,
-   "w": [
-    "1",
-    "2",
-    "3",
-    "4",
-    "6",
-    "actual",
-    "breaking",
-    "canadian",
-    "cpi",
-    "forecast",
-    "macro",
-    "previous",
-    "yoy"
    ]
   },
   "f4ee09b02bea": {
