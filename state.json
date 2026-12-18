@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797609306.282002,
-   "title": "Arqit Quantum climbs nearly 9% alongside fiscal-year results and growth outlook",
-   "ts": 1797608790.0,
-   "url": "https://seekingalpha.com/news/4684484-arqit-quantum-climbs-nearly-9-alongside-fiscal-year-results-and-growth-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Barron's",
    "t": 1797609306.282002,
    "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
@@ -979,6 +970,15 @@
    "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results",
    "ts": 1797631560.0,
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNnlWb2VVVHprTm91UVVOZUJnWUxvemJyeFgzb25VU012QlNLa0ZtUmtfX2FGNENPUVR0RVMtRnlIa2M2MUxacXZVYk1zUGZpaWFGZnJ2QjRFYjBlbXF5MDlnVkRHbC1xaXJYamJ3R1hmcGdVX2YyWjZmeDl1VUREY1FvbmRfME1jM01iZUxNSlQydVRERk1FUDExZmhpbmF5OTBtUVJJaGIyVkg4bVQ4eXRseWg4QQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1797632985.324521,
+   "title": "Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027",
+   "ts": 1797632739.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-top-analysts-on-why-they-expect-lower-inflation-in-2027"
   }
  ],
  "journal": [],
@@ -1031,7 +1031,6 @@
   "018e47bf38fe": 1797432673.775268,
   "019f3f5cfa9a": 1797455201.545141,
   "01ab0ae78390": 1797441619.719549,
-  "020f02e6fb23": 1797287045.336532,
   "024f83c54ac6": 1797436707.015211,
   "025e8b49326f": 1797506012.287947,
   "028ea7444070": 1797358784.112149,
@@ -1766,7 +1765,6 @@
   "9673b274b007": 1797457861.028708,
   "967ddab9886f": 1797316008.460261,
   "9684878ad990": 1797432294.96778,
-  "968e8de799a1": 1797287045.336532,
   "96a173b4c01c": 1797513798.984179,
   "96d2761adce4": 1797517834.194193,
   "970777142c59": 1797365698.756834,
@@ -2012,6 +2010,7 @@
   "c870b1206fcb": 1797519035.543137,
   "c8917fbac5d0": 1797592817.764939,
   "c8ecff6a542b": 1797613909.505545,
+  "c8fd10e918bc": 1797632985.324521,
   "c9131a37e3d7": 1797544516.492581,
   "c95cacf3e4d7": 1797316008.460261,
   "c97d4a5025a9": 1797438546.017283,
@@ -2600,22 +2599,6 @@
     "inches",
     "losses",
     "tariffs",
-    "trump"
-   ]
-  },
-  "020f02e6fb23": {
-   "t": 1797287045.336532,
-   "tk": null,
-   "w": [
-    "32",
-    "approval",
-    "consecutive",
-    "ipsos",
-    "poll",
-    "sixth",
-    "source",
-    "steady",
-    "time",
     "trump"
    ]
   },
@@ -13221,23 +13204,6 @@
     "still"
    ]
   },
-  "968e8de799a1": {
-   "t": 1797287045.336532,
-   "tk": null,
-   "w": [
-    "coinbase",
-    "data",
-    "defi",
-    "deposit",
-    "growth",
-    "leads",
-    "nvidia",
-    "shows",
-    "terminal",
-    "token",
-    "tokenized"
-   ]
-  },
   "96a173b4c01c": {
    "t": 1797513798.984179,
    "tk": null,
@@ -16533,6 +16499,21 @@
     "what",
     "who",
     "year"
+   ]
+  },
+  "c8fd10e918bc": {
+   "t": 1797632985.324521,
+   "tk": null,
+   "w": [
+    "2027",
+    "analysts",
+    "expect",
+    "goldman",
+    "inflation",
+    "lower",
+    "they",
+    "top",
+    "why"
    ]
   },
   "c9131a37e3d7": {
