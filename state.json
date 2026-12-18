@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "Nasdaq",
-   "t": 1797592817.764939,
-   "title": "Billionaire Bill Ackman Says He’s Still Not Interested in Nvidia After Its Massive Sell-Off. Here’s Why.",
-   "ts": 1797591780.0,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU3JNTDlfZ3NuWk5WaUR3aEhiMzJGZVNmbWs1RnlEbUdsemRrS1hNVkhuU1FydS1iSVhfZ05jT3BUdXIxOEs3MHo3MWpFaTJzZVo3N2tPODBLam00dkljeWlCQjYtSW95WGtLWEJaLThfOWQ3c05RVkpQTUYyNGRBUXRHWFNyOTZ0dVRlRnNrN1FqRlVkeldfZEZYcXFOV2w2MExLeXFhMEM1by1HVkRwZnA3Wm9PYmt5OTc3Z3N3?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 6,
    "src": "SSBCrack",
@@ -979,6 +970,15 @@
    "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
    "ts": 1797606720.0,
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797609738.65149,
+   "title": "The EU and the UK expected to agree a two-year delay to the post-Brexit EV trade deal to avoid tariffs - Sources|FJ",
+   "ts": 1797609416.0,
+   "url": "https://t.me/FinancialJuice/154674"
   }
  ],
  "journal": [],
@@ -1640,7 +1640,6 @@
   "7a9f65c3e104": 1797542855.996111,
   "7aed6d36ab44": 1797532461.212096,
   "7b0325e71523": 1797523487.585471,
-  "7b219da7ed8f": 1797263709.294262,
   "7b28f94b85fe": 1797370383.133935,
   "7b37f8c79067": 1797515069.61369,
   "7bc6dfa3aecb": 1797265881.224548,
@@ -1950,7 +1949,6 @@
   "b8fc17727fad": 1797347956.777154,
   "b94cd5c26448": 1797531152.50783,
   "b975107896a8": 1797527585.027532,
-  "b9c547c7b785": 1797263709.294262,
   "b9fb69b5a412": 1797343225.546102,
   "ba291729308c": 1797452661.209399,
   "ba4f42bf4daf": 1797514680.024883,
@@ -2053,6 +2051,7 @@
   "cffd8c2754cd": 1797361502.34868,
   "d01780ddcaec": 1797317336.718658,
   "d019dfa748fb": 1797527182.653321,
+  "d03f89af02ac": 1797609738.65149,
   "d0425cba5832": 1797600139.988715,
   "d05424d6fa15": 1797273336.279095,
   "d0ac203564e8": 1797268490.150882,
@@ -2182,7 +2181,6 @@
   "e837bf4c625a": 1797519035.543137,
   "e839ae4cceaf": 1797366428.26299,
   "e84af104d8a4": 1797594059.844079,
-  "e867c873fe27": 1797263709.294262,
   "e874d8190372": 1797281434.690447,
   "e87f85ccdce1": 1797502222.965433,
   "e886c59ccbe3": 1797573874.133626,
@@ -11593,25 +11591,6 @@
     "type"
    ]
   },
-  "7b219da7ed8f": {
-   "t": 1797263709.294262,
-   "tk": null,
-   "w": [
-    "8",
-    "chinese",
-    "great",
-    "hopes",
-    "massive",
-    "nio",
-    "policy",
-    "rally",
-    "refund",
-    "soars",
-    "subsidy",
-    "tax",
-    "wall"
-   ]
-  },
   "7b28f94b85fe": {
    "t": 1797370383.133935,
    "tk": null,
@@ -15932,19 +15911,6 @@
     "their"
    ]
   },
-  "b9c547c7b785": {
-   "t": 1797263709.294262,
-   "tk": null,
-   "w": [
-    "canadian",
-    "cooling",
-    "dollar",
-    "faces",
-    "further",
-    "inflation",
-    "weakness"
-   ]
-  },
   "b9fb69b5a412": {
    "t": 1797343225.546102,
    "tk": null,
@@ -17345,6 +17311,24 @@
     "signalant",
     "taux",
     "traders"
+   ]
+  },
+  "d03f89af02ac": {
+   "t": 1797609738.65149,
+   "tk": null,
+   "w": [
+    "agree",
+    "avoid",
+    "brexit",
+    "deal",
+    "delay",
+    "expected",
+    "post",
+    "sources",
+    "tariffs",
+    "trade",
+    "two",
+    "year"
    ]
   },
   "d0425cba5832": {
@@ -19179,20 +19163,6 @@
     "nvidia",
     "rally",
     "surge"
-   ]
-  },
-  "e867c873fe27": {
-   "t": 1797263709.294262,
-   "tk": null,
-   "w": [
-    "6",
-    "acquisition",
-    "agrees",
-    "billion",
-    "exchange",
-    "intercontinental",
-    "marketaxess",
-    "mktx"
    ]
   },
   "e874d8190372": {
