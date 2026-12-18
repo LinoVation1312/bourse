@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "TIKR.com",
-   "t": 1797606842.27014,
-   "title": "Jim Cramer: “Bull Markets Die From Too Much Supply.” Anthropic and SpaceX Are Among the Biggest Suppliers",
-   "ts": 1797606736.0,
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNM1JaN2hCRXZyNzV0MzdnWXhBLU1RLUJXYmctQmRlQ3ZYZHdXLU9xQUg0V3FkT0VMTGVZbm41MmxEd1ZfLVVYZUtWb1BSVWZick5ERUNTYlh0cGo4eEl1eklxd01GdDVxWmM3YzNuRlFEeENlS2h5VWhBdVozYmV4WUF1c2NSa29LV3dFNTFnOGRYZm9hMnBsYTc4SjU4eTBXOUhDQWlucVVWallRQWJyRDVzOFptUVJURjJRN0VDV3RkbUdtaUdPSWFUTkhTTmdQMjJCekZhNEZuTmRRUklEdTMzLTZKUktrUWUxNk12TE9UV0NsN1o5d2Z3MDc?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "US Stock Market Today: Dow Jones and Nasdaq Rally Despite Micron’s Earnings Sell-Off",
    "ts": 1797626036.0,
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XUGNNbGYzM194U2dqLVZ2QlV4ZDg4emVaVnZrXy1QQmVGT09HNTRDNHVqUkJEbW9LQ2EzUF8tTUtNQkYxYVZQUzBfUV9pSFRPNWxfblIzU0lHalZzLU5pTHdxTm5mWUJfSXltNEZLa3dpQlBCVV9fT0MwbE53QQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "www.timothysykes.com",
+   "t": 1797626673.360807,
+   "title": "Oil Explorer Greenland Energy Company Rises 8% as Oil Shares Rally",
+   "ts": 1797625200.0,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSGNCcjM1bDBwNEpINmxHbTF6YmVGVnBtN0RmRnEtNHJoQkV5UndGLXNUN1IxUmFTUVU5ZVN0eGczUS1aVFFSd2FETWN4dW1TRUpmbUU0TXBTRlo1RTZQVnl3Nnd3azlTNS00ZkNmc2dZWGROUzJCVkVOREZkWThKUURfWE5YUFk?oc=5"
   }
  ],
  "journal": [],
@@ -1396,7 +1396,6 @@
   "47e428dee3d4": 1797455702.952868,
   "4812ce448362": 1797491255.28852,
   "4820ecb88b70": 1797340542.105903,
-  "483537ea8d79": 1797280972.594945,
   "483562f4ecff": 1797527585.027532,
   "4859db658032": 1797520003.558196,
   "48e3fd9ed6cd": 1797426989.868895,
@@ -1611,6 +1610,7 @@
   "733799bd7e80": 1797584897.933832,
   "7345e3fd2ef0": 1797600505.022053,
   "73468e9349cc": 1797507313.083727,
+  "734909439007": 1797626673.360807,
   "73c87fd9b53d": 1797578960.014264,
   "73f09b26a03c": 1797529225.689436,
   "741e435f5465": 1797352542.444362,
@@ -1757,7 +1757,6 @@
   "9378786e8a10": 1797502222.965433,
   "93de2d6d9a33": 1797527182.653321,
   "93fde0651b20": 1797350983.693657,
-  "94239ce8e54b": 1797280972.594945,
   "94463b684346": 1797616702.410114,
   "949557625e69": 1797330447.7898,
   "94a66d3a49a2": 1797408626.014591,
@@ -2041,7 +2040,6 @@
   "cd9b6c483a71": 1797531152.50783,
   "cdb8cf50dbfb": 1797576269.104032,
   "cdbf4b402c13": 1797358784.112149,
-  "cdf6e4f21265": 1797280972.594945,
   "ce67f81f69df": 1797330447.7898,
   "ceb93fdaa2eb": 1797623255.67956,
   "cee346bf644d": 1797284296.441264,
@@ -7851,19 +7849,6 @@
     "yields"
    ]
   },
-  "483537ea8d79": {
-   "t": 1797280972.594945,
-   "tk": null,
-   "w": [
-    "blanche",
-    "investigations",
-    "multiple",
-    "nvda",
-    "nvidia",
-    "scandal",
-    "underway"
-   ]
-  },
   "483562f4ecff": {
    "t": 1797527585.027532,
    "tk": null,
@@ -11077,6 +11062,20 @@
     "tim"
    ]
   },
+  "734909439007": {
+   "t": 1797626673.360807,
+   "tk": null,
+   "w": [
+    "8",
+    "company",
+    "energy",
+    "explorer",
+    "greenland",
+    "oil",
+    "rally",
+    "rises"
+   ]
+  },
   "73c87fd9b53d": {
    "t": 1797578960.014264,
    "tk": null,
@@ -13123,21 +13122,6 @@
     "toujours",
     "turcs",
     "uni"
-   ]
-  },
-  "94239ce8e54b": {
-   "t": 1797280972.594945,
-   "tk": null,
-   "w": [
-    "alice",
-    "blanche",
-    "certainly",
-    "huang",
-    "not",
-    "nvda",
-    "saying",
-    "spy",
-    "whether"
    ]
   },
   "94463b684346": {
@@ -17080,19 +17064,6 @@
     "rate",
     "williams",
     "york"
-   ]
-  },
-  "cdf6e4f21265": {
-   "t": 1797280972.594945,
-   "tk": null,
-   "w": [
-    "10",
-    "advance",
-    "climbs",
-    "daqo",
-    "energy",
-    "peers",
-    "solar"
    ]
   },
   "ce67f81f69df": {
