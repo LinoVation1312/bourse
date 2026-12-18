@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797533224.620242,
-   "title": "Nvidia offers details of business model shift announced December 10th $NVDA|FJ",
-   "ts": 1797532888.0,
-   "url": "https://t.me/FinancialJuice/154427"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797533224.620242,
-   "title": "Quanta Services climbs 7% amid broad market rally (PWR)",
-   "ts": 1797532887.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRHFzQl9lTVJYUEZmZTdHTGVpbjRsb0RuZ19QYl8xMmV2cVBSVFpFNk45djhISmtSdGlFSVFwdTNRZHk1Y3BzdVZjVE5fam52MjIzY2NaNDdOVUxMVzdOa1NOcy1jMHR1TkI5YmlwU1RRN3dQdW5OUFNHU2gwa1pYdHp3WnZTWVcwX0UtM2wzam85bDJBSGYwRVFR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "qz.com",
-   "t": 1797533630.436645,
-   "title": "The AI chip rally lifted Nvidia, Asian stocks, and Anthropic shares",
-   "ts": 1797533493.0,
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeWotMzRQVmVNbmhpeDN3TDN2STNfWWZwWWNoQktlRkRaQjl3Q2M4a1h4ekx5bEdEZU1PSE5ZaTlPTUJPcGJwdkw0M1M4alI1b0hqNVAyUi1zUWdpWHZxY0hzdjF1MUZKY09UYVR6MnU3QzloWkRSVlNfbVVtVzBYS3l5MndnZVZFX2c?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1797533630.436645,
    "title": "Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings",
@@ -979,6 +952,33 @@
    "title": "Bank of Japan raises rates to 31-year high",
    "ts": 1797567592.0,
    "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1797575710.580369,
+   "title": "BoJ's Governor Ueda: Underlying inflation is consistent with price goal.|FJ",
+   "ts": 1797575658.0,
+   "url": "https://t.me/FinancialJuice/154566"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "marketscreener.com",
+   "t": 1797575710.580369,
+   "title": "Oyo Hotels' parent rises 14% in India market debut, valued at $2.8 billion",
+   "ts": 1797572776.0,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNckZ3ektoMk82VTdMeG9EQlJ0VHNfdG1INmRQWEVXTmxHTHpaSVpsaTMyZEhEWW9nZ3B2aTRpc2p2WmZGRU44bXM0cmd2cmFsVHRVcFRHYkxXdlN1MV9FYk5fZmlxSEtxbFNaWVpaUXpGSlJ3NFB5TVp3N21xMnQ3c2g0bjdFeEFvWFZMZ015TENkZ0kwY1BnVENMM0pCcEdmUm1jbjhKTHBfcXp5Q3ZJODVEN2NRcVBvSG1zV1h3MkI?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797575710.580369,
+   "title": "BoJ's Governor Ueda: We need to keep paying attention to impact of middle east situation, AI development, Forex moves on Japan's economy, prices.|FJ",
+   "ts": 1797575678.0,
+   "url": "https://t.me/FinancialJuice/154567"
   }
  ],
  "journal": [],
@@ -1127,6 +1127,7 @@
   "1542993531bf": 1797354791.953533,
   "157193953d95": 1797435786.80402,
   "157e382373dd": 1797362648.233133,
+  "159903467fb8": 1797575710.580369,
   "15f6aa07a095": 1797516457.13188,
   "15f89f58de35": 1797441619.719549,
   "164cfb35299d": 1797453851.384838,
@@ -1170,6 +1171,7 @@
   "1ee292d79c93": 1797534997.124618,
   "1f0b915f42f4": 1797515474.867247,
   "1f24816e1a92": 1797350983.693657,
+  "1f31c5249e19": 1797575710.580369,
   "1f56106286e9": 1797346111.836344,
   "1f7778b3513b": 1797543348.193902,
   "1f798d833666": 1797534997.124618,
@@ -2054,8 +2056,10 @@
   "d812c2f2c6c7": 1797444806.44236,
   "d81a0f502336": 1797521825.881648,
   "d882d9c3d004": 1797515824.344645,
+  "d88672ea7524": 1797575710.580369,
   "d89d54305c5a": 1797444806.44236,
   "d8b97b02227e": 1797541531.091564,
+  "d8ea817f2625": 1797575710.580369,
   "d9150e7e0f4f": 1797261394.742656,
   "d918e850dd40": 1797495675.168964,
   "d9643ae4fcb6": 1797509687.696927,
@@ -4559,6 +4563,29 @@
     "policy",
     "president",
     "repeats"
+   ]
+  },
+  "1f31c5249e19": {
+   "t": 1797575710.580369,
+   "tk": null,
+   "w": [
+    "attention",
+    "boj",
+    "development",
+    "east",
+    "economy",
+    "forex",
+    "governor",
+    "impact",
+    "japan",
+    "keep",
+    "middle",
+    "moves",
+    "need",
+    "paying",
+    "prices",
+    "situation",
+    "ueda"
    ]
   },
   "1f56106286e9": {
@@ -17462,6 +17489,20 @@
     "some"
    ]
   },
+  "d88672ea7524": {
+   "t": 1797575710.580369,
+   "tk": null,
+   "w": [
+    "boj",
+    "consistent",
+    "goal",
+    "governor",
+    "inflation",
+    "price",
+    "ueda",
+    "underlying"
+   ]
+  },
   "d89d54305c5a": {
    "t": 1797444806.44236,
    "tk": null,
@@ -17489,6 +17530,24 @@
     "posts",
     "record",
     "revenue"
+   ]
+  },
+  "d8ea817f2625": {
+   "t": 1797575710.580369,
+   "tk": null,
+   "w": [
+    "14",
+    "2",
+    "8",
+    "billion",
+    "debut",
+    "hotels",
+    "india",
+    "market",
+    "oyo",
+    "parent",
+    "rises",
+    "valued"
    ]
   },
   "d9150e7e0f4f": {
