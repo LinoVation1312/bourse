@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Kiplinger",
-   "t": 1797542855.996111,
-   "title": "Dow Gains 1,057 Points as Nvidia Stock Soars: Stock Market Today",
-   "ts": 1797541994.0,
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFI2aHpwS25HeTRjeWw0aE56ZmdtYVZZMUdyVzd0aXo3NWNSc21Ka0ZXWTY4WjljeTd1NXBrMnIxenViQm55QzlNdnBYckctVS1oTXlBSlVTSHBFM1ZlUG5Pdzhxb0I5RUJld1NyNTlXYVBYekRhcnFjQWJtcGhtX3FHc3RpeEFGNGh0ZkdBU0NDS19Na1lxSGs5dzlpSjJzVkY1UzBlTUtHQQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Futu Futures Daily Report | U.S. stock short covering sent the Nasdaq up 4% in a single day; oil tankers in the Middle East came under repeated attacks, with WTI crude oil futures briefly breaking above $80; the Bank of Japan raised interest rates by 25 basis p",
    "ts": 1797584820.0,
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmVHS2xVSHliYzk2ZDktSEprTXpsamNTMmdEM2RrTEFjWDNsUkJlVFNtRDQtOWx4T0JVS3FLc1BZRm1YZExkeWZRVjdtMmxSWlhZYzZEYmpRVzF3RVllQndSU245OUdGX21jczJvSnNqMUFWSkx0Yk13OFg0U3lIZVNkN1YzRWJESHZDeHlYdW5GeDdrb1dfd2I2SGVzc0RldGlz?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Hindustan Times",
+   "t": 1797585892.646491,
+   "title": "IIT Bombay startup Atomberg makes stock market debut at 31% premium over IPO price | Business News",
+   "ts": 1797585025.0,
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeW5jbkhyTWVCdE9IY1NCWklseHpkQTJmZkFFMW5EQ3BBaWhkd0RTdC1zREhIbVFrVUsxYTZVTHlRRkJ6YkhIWl9PNE9jNTYwelowbE1pTGEzM2NSV2p3eTVGbF84NkY0cVQ5MFcwSmFKU09VWjZDS1JvNGd5clVkV1ItYW5yN0k3SnR2VnI2QlV2S3RMYm03UnR5UTFtTDA1WTFaT0JXenNGNWw3bHlQY1hxZ2dENTRFM0s4emF0cW9neXJqWVJQQVZJZUZkQ3hjeXpBSnFLZ202cUxy0gHiAUFVX3lxTFBmaE9yemNWX2F5Q2JDb1JtUURmaGRFQ2wtU1ZXbTFUb3QxVFdSYzFrWW12N01udlNIdC1NYWZYNTJWM09NaEVCS0dfb3dlN0xHejVoeUtwdXFCSnlzdU5iSG5fTE9feVJrYXU4V19qcXBvQ1V2U1NKeVB1dnhuMnlPc0ROU0RDRzlTYnZyVVdqclF0NVBpMGxMOUlrU2k0Yl9JM3NCX05lSHd6LXgwa3NkbVRQMm56RzByRkttY3lvdkN4R2FZZWphN3RSbTE3MUFMRXRGdmZ4R1A1T1lrbE0zUmc?oc=5"
   }
  ],
  "journal": [],
@@ -1771,6 +1771,7 @@
   "98a4a0518080": 1797519035.543137,
   "98f6ea7cb705": 1797527182.653321,
   "99b3cc9a27c6": 1797358784.112149,
+  "99c6b0088df1": 1797585892.646491,
   "99cdbb51d0fc": 1797451759.866389,
   "99d9aa1f9e19": 1797275751.299435,
   "99db3a423da5": 1797488598.882132,
@@ -13584,6 +13585,25 @@
     "price",
     "results",
     "ubs"
+   ]
+  },
+  "99c6b0088df1": {
+   "t": 1797585892.646491,
+   "tk": null,
+   "w": [
+    "31",
+    "atomberg",
+    "bombay",
+    "business",
+    "debut",
+    "iit",
+    "ipo",
+    "makes",
+    "market",
+    "news",
+    "premium",
+    "price",
+    "startup"
    ]
   },
   "99cdbb51d0fc": {
