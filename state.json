@@ -264,24 +264,6 @@
    "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
-   "t": 1797578960.014264,
-   "title": "BoJ's Governor Ueda: No comment on FX moves right after our policy change.|FJ",
-   "ts": 1797578373.0,
-   "url": "https://t.me/FinancialJuice/154593"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797579942.513795,
-   "title": "ECB's Rehn: We'll know in early 2027 if second-round effects are emerging.|FJ",
-   "ts": 1797579534.0,
-   "url": "https://t.me/FinancialJuice/154596"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
    "t": 1797579942.513795,
    "title": "ECB's Rehn: Too much uncertainty to comment on hikes next year.|FJ",
    "ts": 1797579442.0,
@@ -979,6 +961,24 @@
    "title": "WH Sr. Adviser Hassett: There's an argument for the Fed holding, cutting or hiking|FJ",
    "ts": 1797599758.0,
    "url": "https://t.me/FinancialJuice/154631"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "financialjuice (Telegram)",
+   "t": 1797600505.022053,
+   "title": "Nvidia asks neoclouds to report export control violations - CNBC $NVDA|FJ",
+   "ts": 1797600335.0,
+   "url": "https://t.me/FinancialJuice/154638"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1797600505.022053,
+   "title": "WH Sr. Adviser Hassett: China 2025 rare-earths threat risked us 20% GDP drop|FJ",
+   "ts": 1797600200.0,
+   "url": "https://t.me/FinancialJuice/154637"
   }
  ],
  "journal": [],
@@ -1607,6 +1607,7 @@
   "72fd338dddaa": 1797452661.209399,
   "7322461f9e85": 1797446151.101807,
   "733799bd7e80": 1797584897.933832,
+  "7345e3fd2ef0": 1797600505.022053,
   "73468e9349cc": 1797507313.083727,
   "73c87fd9b53d": 1797578960.014264,
   "73f09b26a03c": 1797529225.689436,
@@ -2300,6 +2301,7 @@
   "fa30249f2eea": 1797518248.429952,
   "fa6a7f6b85b5": 1797446151.101807,
   "fa70efbbbdb6": 1797276302.017972,
+  "fa91f93f4506": 1797600505.022053,
   "fb176395eb74": 1797275062.201672,
   "fb2eab717223": 1797444806.44236,
   "fc3f3b4aebe4": 1797524129.424028,
@@ -11188,6 +11190,23 @@
     "ecb",
     "tracker",
     "wage"
+   ]
+  },
+  "7345e3fd2ef0": {
+   "t": 1797600505.022053,
+   "tk": null,
+   "w": [
+    "20",
+    "2025",
+    "adviser",
+    "china",
+    "drop",
+    "earths",
+    "gdp",
+    "hassett",
+    "rare",
+    "risked",
+    "threat"
    ]
   },
   "73468e9349cc": {
@@ -21072,6 +21091,20 @@
     "odds",
     "tariffs",
     "trump"
+   ]
+  },
+  "fa91f93f4506": {
+   "t": 1797600505.022053,
+   "tk": null,
+   "w": [
+    "asks",
+    "cnbc",
+    "control",
+    "export",
+    "neoclouds",
+    "nvda",
+    "nvidia",
+    "violations"
    ]
   },
   "fb176395eb74": {
