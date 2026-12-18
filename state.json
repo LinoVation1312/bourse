@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "Invezz",
-   "t": 1797573874.133626,
-   "title": "Nikkei 225 Index: Why Japan stocks are rising after the BoJ rate hike",
-   "ts": 1797573294.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXc1bE1wN0pxR2JsTGVhQndTYjJ2ZldTVjIyTG5WZ29uVlZjTmc0eC1uakZ4VDFaQVVBR1Y2MC1PSXFQUGJ4cUgzQnduOElUSHZiVHJMZWthVjJ6dWJFLTROZ08zampjbnp1QXljN3JzVjRGdDRyVjBab2NKSXFJMTI0ZEJONjBZSHQwTDBOcS1jdGEzNG1QNC1KOHotRFJUZFhxMFh2MA?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 7,
    "src": "Fortune India",
@@ -979,6 +970,15 @@
    "title": "Warren Buffett's Successor, Greg Abel, Is Set to Enter 2027 With 47% of Berkshire Hathaway's $338 Billion Portfolio Invested in Just 3 Stocks",
    "ts": 1797589441.0,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMTh0aDNvSU5pLUg3VG1LRzBSTzhSdk8yT2Nlb2hLb19QSUNVNGNZNnBaaC0wOXB0VWVRSGxvdjlBR1AwcWNIVWJTTjg0a2R5WXdZMHhyWE91MVdYcThSbGRzSHFvTlhtZXA3Uk1pM3AxMnFmVHhHYWFkVER3MTJSTUJfejZoNmFGaUN2YTlkUEhsbUdFb1FKMmRRTXZTZHl6d0E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797590974.273308,
+   "title": "Micron Is Up 281% in a Year. Wells Fargo Says That’s Enough",
+   "ts": 1797588661.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYk9JellJemdMTFdYR19kODd5UDRtRUJTOUNMS3lRdkJ5WTY4Z3BVY3JBZFU4S1BvN2hoTXBPTjZpb0tJSzZSWVZDVFV6UVNuX2VnVTlCUUoyMzBtUGF3U2ZyNlN6SDg4WVlQOGtKMVcxU2dJdFZSZzVQd2s3RDZ6VGpPRkpJWkJoNWdsM3M3TGthRHk5TmNz?oc=5"
   }
  ],
  "journal": [],
@@ -1831,6 +1831,7 @@
   "a28ef7793b35": 1797506012.287947,
   "a2d220ca3f6a": 1797401403.621182,
   "a34b93f3966a": 1797439824.171475,
+  "a36d810aab2b": 1797590974.273308,
   "a3b8af88cb03": 1797524129.424028,
   "a3f8ba5e2e51": 1797331973.116458,
   "a49bc90df9b2": 1797401403.621182,
@@ -2109,7 +2110,6 @@
   "da81663d17da": 1797372998.954999,
   "db3069417a53": 1797364401.516092,
   "db365162eebd": 1797451759.866389,
-  "dbc60b2efea1": 1797245103.988171,
   "dbe2f7ef12f7": 1797261394.742656,
   "dc3af97ea4e4": 1797515824.344645,
   "dc500cd75b01": 1797543348.193902,
@@ -14438,6 +14438,18 @@
     "vote"
    ]
   },
+  "a36d810aab2b": {
+   "t": 1797590974.273308,
+   "tk": null,
+   "w": [
+    "281",
+    "enough",
+    "fargo",
+    "micron",
+    "wells",
+    "year"
+   ]
+  },
   "a3b8af88cb03": {
    "t": 1797524129.424028,
    "tk": null,
@@ -18280,21 +18292,6 @@
     "rally",
     "rambus",
     "semiconductor"
-   ]
-  },
-  "dbc60b2efea1": {
-   "t": 1797245103.988171,
-   "tk": null,
-   "w": [
-    "17",
-    "6",
-    "forecasts",
-    "india",
-    "inflation",
-    "jumps",
-    "november",
-    "retail",
-    "undershooting"
    ]
   },
   "dbe2f7ef12f7": {
