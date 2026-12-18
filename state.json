@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797540597.819772,
-   "title": "US Senators probe 'favored' SpaceX treatment in broadband program. $SPCX|FJ",
-   "ts": 1797540540.0,
-   "url": "https://t.me/FinancialJuice/154460"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "MarketWatch",
-   "t": 1797540597.819772,
-   "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
-   "ts": 1797540180.0,
-   "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797540987.207893,
-   "title": "Nvidia or Anthropic? Here's Which Stock Analysts Expect to Perform Better by the End of 2027.",
-   "ts": 1797539761.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaWpnYkJSQ2JWUTZ1SndVMUFzeFF0dC1ZVzREYXdiTXJnbVVvNzFhRlBWcmVLc3NxYUVWMnFIcnJEMEh3SWZzVWpEVXZ2S0F6ZUZDMGxGXzQ4czk4SlUwbVk2UXQ3R1JfUnJRdG9HaUJUU2poZ3FUUnFPbEJMRk04Z0RFbWE3eFBOM3haa1NMaFNMZmhmSHN6ZmdLdmhybWdMVUU5Vw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
@@ -979,6 +952,33 @@
    "title": "ECB's Rehn: Too much uncertainty to comment on hikes next year.|FJ",
    "ts": 1797579442.0,
    "url": "https://t.me/FinancialJuice/154595"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "The Economic Times",
+   "t": 1797580726.945944,
+   "title": "Atomberg Technologies shares surge 14% after stellar stock market debut",
+   "ts": 1797577497.0,
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSXR4VkpKWmtVd3FCR1Y2UEVSMEVWVVEtT2JDZ0tKQmNhVGxmTDh3MW5MZTlyTElpc3ZxZk51VGtCZlVWWndUX2lndkMzdFhVcHgxVTdyckVLNTk1OVVCakFhMWJUSHJ0ZXJCYnpUV29MWWt0V0xodTBYX1ZQZGtOZkVFblRGTlUzLWlNWEgyOEhFVXhLNkMwT1VxMGdsTzZtQi05U2xSdnhNNENMWTlQVHhjSndSY3VFbVd6Nk0wMDVweGxBU0tkbU1GTEtFMk1rckd4MjNtSnVOVno4bXh3U2VXTTdtazFj?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797580726.945944,
+   "title": "UK Gilts Get Little Relief From Surprise BOE Rate Hold",
+   "ts": 1797580446.0,
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/uk-gilts-get-little-relief-from-surprise-boe-rate-hold"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BigGo Finance",
+   "t": 1797580726.945944,
+   "title": "AI Stocks Make Up 34% of US Retail Investors' Assets… JPMorgan: \"When the Bubble Deflates, Consumption and the Economy Will Take a Hit\"",
+   "ts": 1797579300.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QZjc1OHJMREFnVFByb2MwNkd6SG1nYjRHd0lOZ2hmeTY2Njl5bGwwUkl2cWRqVFZudXpGNUUwZXhnSlZJaVBvVFI5dmMyQzg3SEdBVHNzN2ZLcmVkZGJGSTJ5RUFyU0o1bENoZDZFcGhDY3RGV2c?oc=5"
   }
  ],
  "journal": [],
@@ -1210,6 +1210,7 @@
   "267edf7b96db": 1797327275.802808,
   "26a048278815": 1797372998.954999,
   "26f2e8b182e2": 1797328717.153958,
+  "277c298db277": 1797580726.945944,
   "27e20b89000a": 1797430607.152815,
   "28531ab4651c": 1797515474.867247,
   "286c65f1a189": 1797264177.984787,
@@ -1719,6 +1720,7 @@
   "8e753b4d74bc": 1797540597.819772,
   "8e94eb9aa28c": 1797508810.132793,
   "8ead8fd37305": 1797413353.51002,
+  "8eb27d0c4dba": 1797580726.945944,
   "8eb731c9b0fe": 1797357221.541666,
   "8efac45600de": 1797259527.598116,
   "8f2293f96380": 1797516457.13188,
@@ -2221,6 +2223,7 @@
   "f2d980b93866": 1797238127.261734,
   "f2df162cf24a": 1797244669.417831,
   "f2fc1e7fe7a3": 1797340542.105903,
+  "f300277842e9": 1797580726.945944,
   "f3153ecbe321": 1797451759.866389,
   "f326ad7cef3a": 1797252800.174967,
   "f3318792c640": 1797578960.014264,
@@ -5150,6 +5153,26 @@
     "trillion",
     "while",
     "yoy"
+   ]
+  },
+  "277c298db277": {
+   "t": 1797580726.945944,
+   "tk": null,
+   "w": [
+    "34",
+    "assets",
+    "bubble",
+    "consumption",
+    "deflates",
+    "economy",
+    "hit",
+    "investors",
+    "jpmorgan",
+    "make",
+    "retail",
+    "take",
+    "when",
+    "will"
    ]
   },
   "27e20b89000a": {
@@ -12799,6 +12822,19 @@
     "world"
    ]
   },
+  "8eb27d0c4dba": {
+   "t": 1797580726.945944,
+   "tk": null,
+   "w": [
+    "14",
+    "atomberg",
+    "debut",
+    "market",
+    "stellar",
+    "surge",
+    "technologies"
+   ]
+  },
   "8eb731c9b0fe": {
    "t": 1797357221.541666,
    "tk": null,
@@ -19869,6 +19905,20 @@
     "results",
     "rise",
     "wholesale"
+   ]
+  },
+  "f300277842e9": {
+   "t": 1797580726.945944,
+   "tk": null,
+   "w": [
+    "boe",
+    "get",
+    "gilts",
+    "hold",
+    "little",
+    "rate",
+    "relief",
+    "surprise"
    ]
   },
   "f3153ecbe321": {
