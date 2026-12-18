@@ -261,60 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797543348.193902,
-   "title": "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback",
-   "ts": 1797542013.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWIzdTJJOGhtUmdVYzdINnM5RkFrbTNhV0VDODRRRTZwY1ZSVUhScU1MamNTTzJ5T3pEOF9XclFTdkZMYmNHMF9FZW1pd0QxalowQmlHTXdQbmpkOWhUZndxWEpKb3JUMXNpNkRZWC1EMTJpdGFWYWtBZHBMS25KXzZzemtqOW9EQlFXbnF4dEFRMnU3bzdVcg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Stocks Down Under",
-   "t": 1797543348.193902,
-   "title": "Amazon Stock Rises as CEO Eyes $1 Trillion in AWS Revenue",
-   "ts": 1797542695.0,
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZaWxrVlE2aU5abDcwaVlVWVlrQ2ZNc3VFdFVsaEdFaV9FNVFhVFp6Q3FtV3RydWVEN0t1N1RVVmpwa0NVNFc4Mnc4d1JhYUdpQUdNYzJMUzNDUHphblFUd1hMR2V2UDVXV2w5MElELVAwTHZfS21qc0xtWnZjVTg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1797543749.024432,
-   "title": "Quantum Computing climbs 12% amid broad tech rally",
-   "ts": 1797543458.0,
-   "url": "https://seekingalpha.com/news/4684094-quantum-computing-climbs-12-percent-amid-broad-tech-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Nasdaq",
-   "t": 1797543749.024432,
-   "title": "Stock Market Sell-Off: 3 Space, EV, and Air Taxi Stocks Down 60% or More That I'd Buy Right Now",
-   "ts": 1797542400.0,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSmV6VndqZnJnZHgxV3dPdml1VDI2NVFaOThDSmoySDZ5N3R0Y0hvVVZCenVXcExMWW83R1pfYjFnVVZidFlXNVBmMnhrMGlOZFhYcWJwLWJlM3JPaXBpVjREWkFjclAwUnVpUmlZUmFSb0RJZjB6UUVfXzBhdjIzOTBGZHpEMDJiTVlJcHItalk1NE9tWW9xMWc5TDVuU094QXNiVGpCOXR6NVVwUnhhdGJKSQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Nacionale",
-   "t": 1797543749.024432,
-   "title": "Did Micron beat earnings? Yes: record $63.6 billion quarter, but shares slipped after hours",
-   "ts": 1797543230.0,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGZhNnN1aGZrRExvWER5ZHVIbHRwNjhvUFlHbXpld1hNOFJvUm5YZzE3SkdEQ1lYWVN3RDMwdkdGX2NTcFN2UVozekdpa24zM1E0QWZPUVNHNXFQQkNLUTJGbU5kRVFNUU9OYW11aDRheDNBeVRPZ1JOWE5UcXh1Sm5jMHd1a1dlVXgzcW91a0t6V3ZGX1lIWGY3XzBlakFvTTdETWhHV3Z2ajMxLWVjQktCcw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Investor's Business Daily",
-   "t": 1797544142.77981,
-   "title": "Tech Futures Fall On Micron After Nvidia Leads Another Big Rally",
-   "ts": 1797543960.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTl1ZTMtcFY4ak90aER5aXpoaWJnMVp3dnVqUV9KOFAzdnotMDZXeEx3R19DcjhtakRSazNETWdSaldiQzVNX1dyWXI5ejA2bjFEckE3OXJSV0lFb1JDWlJhcGdWdkxIcG51Tm5CRTFyNmFNUmdfbzFhdnlMUEszZ0FoSUZiazJ3dDYyT1FoWXZMdjQ2UHIyWEg4aUZKNmUwYlhWNW1ZLU5yejFJbE9UZUtLOXpNQQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +925,60 @@
    "title": "Berkshire Hathaway's Biggest Buy Last Quarter Wasn't in Its $304 Billion Portfolio",
    "ts": 1797585601.0,
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOend4U0lwWUhIUUJJdmR3WnI3cWNzYS1idWp4ZHF1N2tGdHhBa2ttNWxiZ05FR1JoeWhEYnF4UUR0STJpY1NWMVFiNmh0RlVNNU13MFc5eTI5ekxSN3ZDaEJuOHZSTlV1WGVZSTBYblZheC0yNzdMSVhlbEUxOFFOcmJ5TVhUdWhSTzMzUTJuV0oxYWJ0WFFTbGhkZC1uR2hkNWdZ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Bloomberg",
+   "t": 1797588537.762443,
+   "title": "ECB Isn’t Necessarily Finished With Rate Hikes, Kazimir Says",
+   "ts": 1797588000.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-isn-t-necessarily-finished-with-rate-hikes-kazimir-says"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797588537.762443,
+   "title": "Micron guidance underwhelms; Bank of Japan lifts rates - what’s moving markets",
+   "ts": 1797586463.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY3E0U0c4cVEtRWxfWXphc09IZk9KUDJvcDY4bFYtczRRNDdIM0YyOTM5aTkxYkJmUXFiTjNZWTdpUV9ZT1RXaTVSeWFpNllDODBqT2g2MWtKN1hMV0pvRTRkeVVZMndBSjVrN0x3VnpZekl3WlNVbUhIbkZrNmlmTW41WFdUSUppT1dMUjRrcDNtU24yM1BuS2Z0ODE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "The New York Times",
+   "t": 1797588537.762443,
+   "title": "The Tug of War Between A.I. and Interest Rates",
+   "ts": 1797588160.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTBxRUFSWFlqWlZkTHlEOXZIQ3hyN05PN19Fbi10RVV1QXpKRjUyVkpZYXpKbTR1SXhETWhpUHdBdFRWOWtjNFIyMl9GRHZId0x5emZubWRxWFZBczV1ekxDbVFETzJQOUY1dEczamI4X1l3R0YyWjhCcXl5aXRUYS13RUJCRm55bzdSRw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797588537.762443,
+   "title": "ECB's Kazimir: ECB's measured approach is working, policy is doing its job|FJ",
+   "ts": 1797588088.0,
+   "url": "https://t.me/FinancialJuice/154611"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797588537.762443,
+   "title": "Bundesbank lifts German inflation forecasts, sees inflation picking up to 3.2% in 2027 from 2.7% in 2026|FJ",
+   "ts": 1797588073.0,
+   "url": "https://t.me/FinancialJuice/154610"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797588537.762443,
+   "title": "ECB Rehn: Thursday's hike was a measured, precautionary move.|FJ",
+   "ts": 1797587955.0,
+   "url": "https://t.me/FinancialJuice/154606"
   }
  ],
  "journal": [],
@@ -1187,6 +1187,7 @@
   "22bd725daa82": 1797433076.362167,
   "22d5df39d039": 1797285521.458759,
   "22fba85e46b2": 1797583081.416257,
+  "231358dac56f": 1797588537.762443,
   "23248f44fafa": 1797323718.919984,
   "23818645fb15": 1797578960.014264,
   "2394ac3ec232": 1797426989.868895,
@@ -1317,6 +1318,7 @@
   "3e334820aff4": 1797260424.058269,
   "3e525c757a64": 1797513798.984179,
   "3e5563acdd5d": 1797517834.194193,
+  "3e5d04661234": 1797588537.762443,
   "3e7cbc411fc5": 1797368324.426027,
   "3ee92a2c7a03": 1797281434.690447,
   "3f28b16c3cd5": 1797324932.404934,
@@ -1383,6 +1385,7 @@
   "4865a70874a1": 1797255065.701256,
   "48e3fd9ed6cd": 1797426989.868895,
   "4924229de262": 1797422985.008737,
+  "493ea052639b": 1797588537.762443,
   "4944865f8d79": 1797257316.78288,
   "496ab4c1a585": 1797319194.855121,
   "4988aaac3ca9": 1797520514.479544,
@@ -1421,6 +1424,7 @@
   "508fa4d1d5c5": 1797539296.912428,
   "50958681cc84": 1797404903.112835,
   "50dcb122355a": 1797520003.558196,
+  "50ea0af99500": 1797588537.762443,
   "50faef983fd2": 1797255708.009336,
   "512c8ec60690": 1797487579.92637,
   "513950185b94": 1797509687.696927,
@@ -1556,6 +1560,7 @@
   "6bf5a4ba3b19": 1797538880.456025,
   "6c0c2b2c0bdd": 1797581675.913972,
   "6c293556043d": 1797316008.460261,
+  "6ca3812312e0": 1797588537.762443,
   "6ca7b3516e6f": 1797267230.382961,
   "6cbd2ab233f9": 1797515474.867247,
   "6d36622fa1cf": 1797349300.172591,
@@ -1605,6 +1610,7 @@
   "76348b537f5b": 1797261394.742656,
   "7640396fef7b": 1797401403.621182,
   "766b4c782b54": 1797524638.577984,
+  "76c824df5de8": 1797588537.762443,
   "7749522b5bc3": 1797430607.152815,
   "77504ef9b8e1": 1797544984.371415,
   "77b5f231988e": 1797358784.112149,
@@ -4817,6 +4823,22 @@
     "steady"
    ]
   },
+  "231358dac56f": {
+   "t": 1797588537.762443,
+   "tk": null,
+   "w": [
+    "bank",
+    "guidance",
+    "japan",
+    "lifts",
+    "markets",
+    "micron",
+    "moving",
+    "rates",
+    "underwhelms",
+    "what"
+   ]
+  },
   "23248f44fafa": {
    "t": 1797323718.919984,
    "tk": null,
@@ -6753,6 +6775,19 @@
     "well"
    ]
   },
+  "3e5d04661234": {
+   "t": 1797588537.762443,
+   "tk": null,
+   "w": [
+    "ecb",
+    "finished",
+    "hikes",
+    "isn",
+    "kazimir",
+    "necessarily",
+    "rate"
+   ]
+  },
   "3e7cbc411fc5": {
    "t": 1797368324.426027,
    "tk": null,
@@ -7741,6 +7776,20 @@
     "sinks"
    ]
   },
+  "493ea052639b": {
+   "t": 1797588537.762443,
+   "tk": null,
+   "w": [
+    "approach",
+    "doing",
+    "ecb",
+    "job",
+    "kazimir",
+    "measured",
+    "policy",
+    "working"
+   ]
+  },
   "4944865f8d79": {
    "t": 1797257316.78288,
    "tk": null,
@@ -8342,6 +8391,24 @@
     "londres",
     "sanction",
     "trainline"
+   ]
+  },
+  "50ea0af99500": {
+   "t": 1797588537.762443,
+   "tk": null,
+   "w": [
+    "2",
+    "2026",
+    "2027",
+    "3",
+    "7",
+    "bundesbank",
+    "forecasts",
+    "german",
+    "inflation",
+    "lifts",
+    "picking",
+    "sees"
    ]
   },
   "50faef983fd2": {
@@ -10386,6 +10453,17 @@
     "saudi"
    ]
   },
+  "6ca3812312e0": {
+   "t": 1797588537.762443,
+   "tk": null,
+   "w": [
+    "between",
+    "interest",
+    "rates",
+    "tug",
+    "war"
+   ]
+  },
   "6ca7b3516e6f": {
    "t": 1797267230.382961,
    "tk": null,
@@ -11138,6 +11216,20 @@
     "rises",
     "sofi",
     "technologies"
+   ]
+  },
+  "76c824df5de8": {
+   "t": 1797588537.762443,
+   "tk": null,
+   "w": [
+    "ecb",
+    "hike",
+    "measured",
+    "move",
+    "precautionary",
+    "rehn",
+    "thursday",
+    "was"
    ]
   },
   "7749522b5bc3": {
