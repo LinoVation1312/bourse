@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797606290.353572,
-   "title": "UNIVERSITY MICHIGAN 1 YR INFLATION FINAL ACTUAL 3.5% (FORECAST 3.4%, PREVIOUS 3.5%) $MACRO|FJ",
-   "ts": 1797606035.0,
-   "url": "https://t.me/FinancialJuice/154667"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1797606842.27014,
-   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "ts": 1797606169.0,
-   "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1797606842.27014,
@@ -979,6 +961,24 @@
    "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
    "ts": 1797623938.0,
    "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+  },
+  {
+   "kind": "pos",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797625918.245283,
+   "title": "IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech",
+   "ts": 1797622902.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSmFEMTlPMWVnTlpJajdZMlhiNDdCMHN5d1RHVFBENFdDTVUzZGMzelY4alNmdWE2NG9aOEc1cmlncVNjN0VTcUFsQnhUTlNTay1oLWo5QzBYOUt6NVRvdFU0SklVUjV3bk5LYkNVaDNaN1pfUFR5Tm5wd1Z5MDk0OGhmYXd4dTl1aXJMWTluMzduejl0YWFHMUc0cy0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797625918.245283,
+   "title": "Micron’s Sequential Growth Went 74%, 31%, 17%, Then a 7% Guide. The Slowdown, Not Demand, Sank the Stock",
+   "ts": 1797622770.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa1IxdW96ZWNPZDFnMGtCSk5TQUJZMzc5VnRDd1dNMFRZUUI5MWprckpoSW9RYmtiUS1nRktBWDQ0d2hzNzdvbjl3ZjhFMGZCeF9lbndKZjVSWVpTbVlKMDk1NXdmWkFyZjZGX3ZYMWtpaEdzNVFoSEp0NUhIQWFXcHRBUjY1c2xLQy0xVGxsY3BVbHA2ZElXV0JVWDFkUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1322,6 +1322,7 @@
   "3afb5637cf5c": 1797610429.18818,
   "3b16303d7d6a": 1797610429.18818,
   "3beb27c08b55": 1797441619.719549,
+  "3c0ff02f7208": 1797625918.245283,
   "3c896165b4e3": 1797537807.844494,
   "3ccb83988c06": 1797513798.984179,
   "3d00497f6b35": 1797619426.992111,
@@ -1740,6 +1741,7 @@
   "8f2293f96380": 1797516457.13188,
   "8f481792199c": 1797416614.950006,
   "8f48589958a2": 1797355397.791778,
+  "8fde898aae74": 1797625918.245283,
   "904712c6d87a": 1797365698.756834,
   "904eb28ea318": 1797445294.958692,
   "90c5d8d69703": 1797533224.620242,
@@ -1953,7 +1955,6 @@
   "bb4729dfa914": 1797346111.836344,
   "bb5e8a2cc6ca": 1797436193.431795,
   "bc3afc735371": 1797436193.431795,
-  "bc3c55c586a3": 1797280000.014984,
   "bca0a207c5f8": 1797618163.696203,
   "bcb3bcd9c0fe": 1797430064.81327,
   "bcc7e6f76b63": 1797620737.176604,
@@ -6727,6 +6728,21 @@
     "stockholm",
     "surged",
     "weighed"
+   ]
+  },
+  "3c0ff02f7208": {
+   "t": 1797625918.245283,
+   "tk": null,
+   "w": [
+    "14",
+    "9",
+    "ionq",
+    "quantinuum",
+    "quantum",
+    "rally",
+    "rigetti",
+    "soars",
+    "tech"
    ]
   },
   "3c896165b4e3": {
@@ -12827,6 +12843,26 @@
     "starting"
    ]
   },
+  "8fde898aae74": {
+   "t": 1797625918.245283,
+   "tk": null,
+   "w": [
+    "17",
+    "31",
+    "7",
+    "74",
+    "demand",
+    "growth",
+    "guide",
+    "micron",
+    "not",
+    "sank",
+    "sequential",
+    "slowdown",
+    "then",
+    "went"
+   ]
+  },
   "904712c6d87a": {
    "t": 1797365698.756834,
    "tk": null,
@@ -15854,25 +15890,6 @@
     "sealsq",
     "sharp",
     "tumbles"
-   ]
-  },
-  "bc3c55c586a3": {
-   "t": 1797280000.014984,
-   "tk": null,
-   "w": [
-    "20",
-    "5",
-    "before",
-    "billion",
-    "buildout",
-    "call",
-    "credit",
-    "earnings",
-    "financing",
-    "oracle",
-    "preview",
-    "rising",
-    "stress"
    ]
   },
   "bcb3bcd9c0fe": {
