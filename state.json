@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797544142.77981,
-   "title": "Tech rally fuels 10% gain in SoundHound AI",
-   "ts": 1797543732.0,
-   "url": "https://seekingalpha.com/news/4684095-tech-rally-fuels-10-gain-in-soundhound-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797544142.77981,
-   "title": "Mastercard Is 22% of Bilionaire Chuck Akre’s $4.4 Billion Portfolio After a 12% Trim",
-   "ts": 1797543082.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTktNUzNyeEJUMDZ0OVVrX0sxY2thRzhDMzdvY2sxZjEzRVlYRlkyRHFJbUsxNnUyazlpVEpLY2hFQW1BSGxxeHVqUmR5dDUyajdfR1hPbGV0MVpMYVMweVFFQnl6TzhJdWppYVlfZ2MwSEhiRlUzQXp1OVFqS3M3Y1VkYUV0QTBhOTNCZG4ydkdVOGVnUkNyT2FWY0ljaVN6RXc?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Invezz",
@@ -979,6 +961,24 @@
    "title": "ECB Rehn: Thursday's hike was a measured, precautionary move.|FJ",
    "ts": 1797587955.0,
    "url": "https://t.me/FinancialJuice/154606"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "BFM",
+   "t": 1797588997.696543,
+   "title": "Les Experts : Christine Lagarde voit de l'inflation partout ! - 18/12",
+   "ts": 1797588962.0,
+   "url": "https://www.bfmtv.com/economie/replay-emissions/les-experts/les-experts-christine-lagarde-voit-de-l-inflation-partout-18-12_EN-202612180373.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797588997.696543,
+   "title": "Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+   "ts": 1797588194.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGR6Z2hfZDJaamw2YTdzM3VEQlhQbC1ORHpHbmZBUGhGQVc2RHlQZ0JHT25jYnN2Rk5GTTE2WU9IN1NQYXh3VzdELWg1ODhwX0pSM1N3RmphZm5ZcUFsbUlwaE1lZGhldVpUTTFXOVo4N1VSN3BEUVlxNmJfQ2wzbmR4aG8xUVd6R1N6WUFpTVpDZXJqWHJFdE9rTjQzNUZ4T2Z5ZF9wMzZCbHM?oc=5"
   }
  ],
  "journal": [],
@@ -1252,6 +1252,7 @@
   "2fe901b78256": 1797516956.773808,
   "2febea1df2ac": 1797513798.984179,
   "301ec519d261": 1797452194.273849,
+  "30740c31d425": 1797588997.696543,
   "30cbff63b46d": 1797513798.984179,
   "3125b24b7f53": 1797518635.640593,
   "312a8892729d": 1797342388.184733,
@@ -1421,6 +1422,7 @@
   "4fbe07d4dc3e": 1797487579.92637,
   "4fc1e7ae6b18": 1797577759.502859,
   "4fdf740f5bea": 1797455201.545141,
+  "508c46a078b7": 1797588997.696543,
   "508fa4d1d5c5": 1797539296.912428,
   "50958681cc84": 1797404903.112835,
   "50dcb122355a": 1797520003.558196,
@@ -5760,6 +5762,22 @@
     "rally"
    ]
   },
+  "30740c31d425": {
+   "t": 1797588997.696543,
+   "tk": null,
+   "w": [
+    "data",
+    "headlines",
+    "holiday",
+    "hope",
+    "inflation",
+    "investors",
+    "rally",
+    "santa",
+    "shortened",
+    "week"
+   ]
+  },
   "30cbff63b46d": {
    "t": 1797513798.984179,
    "tk": null,
@@ -8342,6 +8360,20 @@
     "out",
     "roll",
     "token"
+   ]
+  },
+  "508c46a078b7": {
+   "t": 1797588997.696543,
+   "tk": null,
+   "w": [
+    "12",
+    "18",
+    "christine",
+    "experts",
+    "inflation",
+    "lagarde",
+    "partout",
+    "voit"
    ]
   },
   "508fa4d1d5c5": {
