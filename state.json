@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 8,
-   "src": "Yahoo Finance",
-   "t": 1797604632.644017,
-   "title": "‘In This Stressed Market, We’d Defend $7.50,’ Says Freedom Capital’s Paul Meeks. TeraWulf Has Tumbled 14% in a Month as It Lands a $5.25 Billion Bond Deal",
-   "ts": 1797603447.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYUl0ZEptZjZkZGFoSWczMWRmaHFmQkVmbXk1QVE0Q2ZCd1M4dW5hR0dNckxxc083MDRWWWlEUVpzZkRSVVJhbFdvcThGdFRVUUpXNEN5Sk1WdllWYkdHQy14cWFJWDJCa2llck5lWHpJa2VHQlAwam1XN2tCeGVVYURYcjhTSmNKWkxha0twclgtQlBPanc?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797604632.644017,
-   "title": "David Tepper’s Biggest Holding Was Micron as of September. Today It’s Sliding 7% Despite a Record Quarter and a $36 Billion Buyback",
-   "ts": 1797603109.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSHQzVlBFWDdYQ2dMRjBYNHFKUjJfeWh4MnZyTlpSWWRhLXdwX042SkJiR2JRZXZqT21rNTBYZ0oxWmFmSWZFaGhSbW9ld3RlRVlEaF8tV05nbklaRDZ1SHhaZnp4Wm5oNkEtQXY2eC1XeTYxclpOXzMzRkJVckJSOGF3ZkVqSUR5LTJURV9RVHA0amJTSW1NSDJSalVsRG4zcXc?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,6 +961,24 @@
    "title": "TOP Financial Group sheds 14% despite broader market rally (TOP)",
    "ts": 1797621090.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXhvcTJVUnlHQXhQOUZBZUlWRW1aVGw3WHg3VzFTWC00ZTZ3QmJ1QnJjNFBkeWpDN1h5bWFKRzFpUEJZVXUyZE9pWWZDdjgxemRpZU1ic1NTMGJtNjZJbEdqcHllcVlFOG9QTzRDRmpIVXBNdl9wQ2FucFdZMzlvdTJITFpxQ1QzQ2RFLXp6ZkVjNV9MSkl5MTZoaw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Seeking Alpha",
+   "t": 1797622024.015206,
+   "title": "Xanadu Quantum Technologies gains 12% as five-day rally continues (XNDU)",
+   "ts": 1797621800.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZXdmNW1PVUU1X1EzQ04zRXpJNVB6ZHJ3Z2Z0WFVFM0phR1AwcTE3eDYtbEFwVEZWZXZlSFVrRDBxY0w0WC1BemNvaFJTcHFJbFhyM2tOMExjNW5BWkdLaC1VcElVMmNFOVBoZUs2QklqQmExMURyeGhQdXRBVzNjeEtqTEowNFR2UlpfdGNwM3FiWUNPQmlkQTdreGhrZlZfYnZkZ0JRZE5nWk9pSlpZ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "StocksToTrade",
+   "t": 1797622024.015206,
+   "title": "The Metals Company Jumps 16% as Mining Shares Rally",
+   "ts": 1797620400.0,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQTBJU0FDN3Q4T1dLTUJkSHRVU001OU5iNFpvelNpSURoZDBadVpkaGdzNFU1aGVRaHFaNFh2MGt2YkxEZGQ5SkxGYV9ZT2o1dHpXTnAyYWdteHp0b3N3TW5pRXFfYzZoZTc2eUdKdGJUTjBPSlkzWUZEMUVzR1dSVE9WMW8?oc=5"
   }
  ],
  "journal": [],
@@ -1185,6 +1185,7 @@
   "1f7778b3513b": 1797543348.193902,
   "1f798d833666": 1797534997.124618,
   "1fbb3c24b68c": 1797518248.429952,
+  "1ffad75c02b7": 1797622024.015206,
   "20b118c9ff77": 1797528388.219677,
   "2117dac1a447": 1797518635.640593,
   "214099b2f1d0": 1797280496.009497,
@@ -1268,7 +1269,6 @@
   "3151a272cec5": 1797516457.13188,
   "3159fda70c61": 1797416614.950006,
   "31c6920b320e": 1797509687.696927,
-  "31e3b081d2ab": 1797276302.017972,
   "32075cc28e45": 1797353143.369594,
   "320b718ff66f": 1797607289.352136,
   "3239d75b92d6": 1797438168.057946,
@@ -1365,6 +1365,7 @@
   "43587eee201d": 1797339531.195931,
   "4358a6f8a1ec": 1797359715.377354,
   "4393cfd89a9c": 1797507313.083727,
+  "43e414730b47": 1797622024.015206,
   "445ac3fc79f4": 1797610865.781227,
   "449b7586a723": 1797373671.521796,
   "44c394a63dda": 1797324932.404934,
@@ -1583,7 +1584,6 @@
   "6d36622fa1cf": 1797349300.172591,
   "6d8481a9b05c": 1797431524.807011,
   "6e27e72cf614": 1797337329.37045,
-  "6e49d6d08b5e": 1797276302.017972,
   "6e9b638edc48": 1797621186.393956,
   "6eb42f9b3cdd": 1797368324.426027,
   "6ebde494ff5d": 1797437114.130183,
@@ -1901,7 +1901,6 @@
   "b096835ad359": 1797520003.558196,
   "b0b0c7b3d372": 1797348695.880286,
   "b0ba610c63c2": 1797429039.433468,
-  "b1395e613198": 1797276302.017972,
   "b1763e50f534": 1797447785.14723,
   "b177464389c0": 1797510332.258902,
   "b17eb3bba79d": 1797534997.124618,
@@ -2269,6 +2268,7 @@
   "f5f1402c13f7": 1797596191.447771,
   "f604a96ddc11": 1797437639.177751,
   "f623f26434b8": 1797598216.977019,
+  "f64ebb481844": 1797622024.015206,
   "f65539a485a5": 1797491255.28852,
   "f688679ea6f3": 1797428213.370813,
   "f7099a7530f7": 1797543348.193902,
@@ -2291,7 +2291,6 @@
   "f9dfd5683acd": 1797404903.112835,
   "fa30249f2eea": 1797518248.429952,
   "fa6a7f6b85b5": 1797446151.101807,
-  "fa70efbbbdb6": 1797276302.017972,
   "fa91f93f4506": 1797600505.022053,
   "fb2eab717223": 1797444806.44236,
   "fbcd26978c1c": 1797601015.771959,
@@ -4767,6 +4766,18 @@
     "surges"
    ]
   },
+  "1ffad75c02b7": {
+   "t": 1797622024.015206,
+   "tk": null,
+   "w": [
+    "16",
+    "company",
+    "jumps",
+    "metals",
+    "mining",
+    "rally"
+   ]
+  },
   "2117dac1a447": {
    "t": 1797518635.640593,
    "tk": "META",
@@ -5952,18 +5963,6 @@
     "increase",
     "possible",
     "soon"
-   ]
-  },
-  "31e3b081d2ab": {
-   "t": 1797276302.017972,
-   "tk": null,
-   "w": [
-    "1",
-    "aaa",
-    "affirms",
-    "canada",
-    "credit",
-    "ratings"
    ]
   },
   "32075cc28e45": {
@@ -10680,20 +10679,6 @@
     "time"
    ]
   },
-  "6e49d6d08b5e": {
-   "t": 1797276302.017972,
-   "tk": null,
-   "w": [
-    "12",
-    "2027",
-    "advance",
-    "below",
-    "canadian",
-    "consensus",
-    "rbc",
-    "sees"
-   ]
-  },
   "6ebde494ff5d": {
    "t": 1797437114.130183,
    "tk": null,
@@ -15182,22 +15167,6 @@
     "jabil",
     "revenue",
     "surges"
-   ]
-  },
-  "b1395e613198": {
-   "t": 1797276302.017972,
-   "tk": null,
-   "w": [
-    "5",
-    "china",
-    "collapse",
-    "higher",
-    "merger",
-    "sends",
-    "small",
-    "spacex",
-    "tesla",
-    "update"
    ]
   },
   "b1763e50f534": {
@@ -20415,6 +20384,22 @@
     "while"
    ]
   },
+  "f64ebb481844": {
+   "t": 1797622024.015206,
+   "tk": null,
+   "w": [
+    "12",
+    "continues",
+    "day",
+    "five",
+    "gains",
+    "quantum",
+    "rally",
+    "technologies",
+    "xanadu",
+    "xndu"
+   ]
+  },
   "f65539a485a5": {
    "t": 1797491255.28852,
    "tk": null,
@@ -20749,17 +20734,6 @@
     "rocket",
     "today",
     "vernova"
-   ]
-  },
-  "fa70efbbbdb6": {
-   "t": 1797276302.017972,
-   "tk": null,
-   "w": [
-    "begins",
-    "g20",
-    "odds",
-    "tariffs",
-    "trump"
    ]
   },
   "fa91f93f4506": {
