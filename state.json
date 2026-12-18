@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "StockTitan",
-   "t": 1797541531.091564,
-   "title": "Micron Posts Record $63.61 Billion in Fiscal Q1 2027 Revenue",
-   "ts": 1797541260.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX19pVXp4Xy1uUG5IVVNSTWF3M01VUUVhc0VCa3F0RTlUUTZ0Q2pDSVRoQWk3WXFLNEhmLWdnRnh2c25wbi0yZEI4anAyLTZMV3p1azlLZF9nY09qTWktVjQ5cW5uTWRoamFpaFFiODMxazN2NnpVQkU5dlpPc200Z1dJMHk3Y3RzYU1uZTR3dUpqdlMyXzd4RFp3YjJSQ3dzRVdTMW9TVmVORVJhNkYxZktITU5JLV9IRjZN?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "The Globe and Mail",
-   "t": 1797541531.091564,
-   "title": "Live: Micron’s Q1 2027 Earnings Tonight Could Determine Whether the AI Stock Rally Has Legs",
-   "ts": 1797539118.0,
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONi1veDFXaWNuY3pmRTNNYXhHaTFic3BqSGFKTm1ZWG1hZWwyZ0c1S3I5enJ3eFY3TWp1bk4tcm9BelBIVVlhVldLV3hRa1RDUW5VYXlIOFBFNUhXTHR3WTNlS1drOVFab2hXVk1YWXVjN0FMOTFSeUFWX3c2TDYyWV9rRnh5V1c3NjU2cnJwbFNhSGtILXJQbEgwWV9Tc2htY2hMOVczd3dhQW14RVJuOFhPODZmVFBCc0lfZXZWLWVocV9zLXRZaDVlaW5WRjgxQWI4Uk1nNkFMa1V6cUMyQ2JwOVlvNUNJemF2N2wteDhob2p4MklpV2EzNmx4bU9sX1RlQg?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "Yahoo Finance",
    "t": 1797542032.255156,
@@ -979,6 +961,24 @@
    "title": "BOJ Hikes Rates to 30-Year High",
    "ts": 1797579274.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-18/insight-with-haslinda-amin-12-18-2026-video"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "NDTV Profit",
+   "t": 1797582232.400487,
+   "title": "12% Return In Seven Days: Sun Pharma Hits Record High, Set For $13 Million Inflows From Sensex Rejig",
+   "ts": 1797579064.0,
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY0lzV2JnWEdXdXpyZGNCUzd0b3FhWjJjY2Etd05KMEhpb1pDSHVQN2NUeFlJbWpvVVZ5V1FzZDNuUE9HMUtCUXpDUklxQjVraHRIdlFiWktuNzNqVWk5TzNwWmRZTk40S3RQT2tNYWVqSExPbnlpSk56Q0E5MmNWcncxS2ktVXNoZkw2elJzc3NmX0E3WHdDbHhKVk5Fa3FoeWoyMzZjRUJHbzBLWDlSVlpYbU0tM3JEUFhYeG5sSEpsaTJ1S21fVEloaUZLbThtdlhsdW1fNNIB3wFBVV95cUxQNTB4OVJlNjVZcHBvaURQYUg5RTFNNU5nWXh0MHNKSllpaTY0dkdSbW1JUUthTUJrcFR2cWpmcEhDbjFUTzY0cE9hZXJZOU9sejdxejdJSE4yNWNTd3AybmNMVjdBTWQ5ZnI4TWRSN2pfUklPOHU0V2tVTnpCRTVQLVVkbnZhWks3U2RnSTNJSWI4ZDBFSU9hX1dQaWNFNWMtMWFNU0FHYzNhSW9TV3ZwSjBUUFQteGk4bmd6bTYzVmRNMXBOWmVVS3VwMGZib0lrTUpEVlRQc0lxQUlaQU53?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797582232.400487,
+   "title": "Qualcomm confirms global job cuts, expects 5% layoff at Alphawave unit",
+   "ts": 1797581760.0,
+   "url": "https://seekingalpha.com/news/4684219-qualcomm-confirms-global-job-cuts-expects-5-layoff-at-alphawave-unit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1422,7 +1422,6 @@
   "508fa4d1d5c5": 1797539296.912428,
   "50958681cc84": 1797404903.112835,
   "50dcb122355a": 1797520003.558196,
-  "50e97eced20d": 1797236543.491375,
   "50faef983fd2": 1797255708.009336,
   "512c8ec60690": 1797487579.92637,
   "513950185b94": 1797509687.696927,
@@ -1482,6 +1481,7 @@
   "5e4c8884496b": 1797538418.141615,
   "5e627a518974": 1797252800.174967,
   "5e6e36edc55f": 1797250972.787436,
+  "5ec02da897a5": 1797582232.400487,
   "5f047684c383": 1797581675.913972,
   "5f0f71097259": 1797367062.982769,
   "5f4af8491eab": 1797269601.495244,
@@ -1648,7 +1648,6 @@
   "8076f7b78bd3": 1797502222.965433,
   "80ac55538e09": 1797344231.284145,
   "80d68b23cea0": 1797423627.497683,
-  "80e145a8a57c": 1797236543.491375,
   "81114d3e45f1": 1797578289.191432,
   "81ca8229d821": 1797456563.328783,
   "81cc866c5c8a": 1797487579.92637,
@@ -2051,6 +2050,7 @@
   "d38f0eb517c9": 1797239443.561615,
   "d3a7c39bdd84": 1797451759.866389,
   "d41626d20e83": 1797418221.778212,
+  "d43c2c344934": 1797582232.400487,
   "d43c5c38ea9f": 1797531152.50783,
   "d4535b41d9f0": 1797438546.017283,
   "d4de854bdcf5": 1797535442.527846,
@@ -2101,7 +2101,6 @@
   "db365162eebd": 1797451759.866389,
   "dbc60b2efea1": 1797245103.988171,
   "dbe2f7ef12f7": 1797261394.742656,
-  "dc3a077ff95e": 1797236543.491375,
   "dc3af97ea4e4": 1797515824.344645,
   "dc500cd75b01": 1797543348.193902,
   "dc52f426ac8c": 1797513798.984179,
@@ -2185,6 +2184,7 @@
   "ead8f84df1ed": 1797404903.112835,
   "eae4271730d0": 1797453465.234558,
   "eb413bffb95b": 1797340542.105903,
+  "eb573db1016a": 1797582232.400487,
   "eb83a1b97ef6": 1797440223.162726,
   "ebdbf43e5828": 1797401403.621182,
   "ebdd9c3fa15a": 1797573874.133626,
@@ -2296,7 +2296,6 @@
   "fe99e46a8195": 1797437114.130183,
   "fec9d251b49b": 1797446151.101807,
   "fedc8a19b202": 1797516457.13188,
-  "ff0966a09108": 1797236543.491375,
   "ff2b58042b47": 1797447785.14723,
   "ff48090982aa": 1797250972.787436,
   "ff5c9c0dad92": 1797283184.295357
@@ -8344,22 +8343,6 @@
     "trainline"
    ]
   },
-  "50e97eced20d": {
-   "t": 1797236543.491375,
-   "tk": null,
-   "w": [
-    "ahead",
-    "data",
-    "differentiated",
-    "earnings",
-    "inflation",
-    "limited",
-    "market",
-    "momentum",
-    "oracle",
-    "rebound"
-   ]
-  },
   "50faef983fd2": {
    "t": 1797255708.009336,
    "tk": null,
@@ -11796,29 +11779,6 @@
     "plunges",
     "revelations",
     "scrutiny"
-   ]
-  },
-  "80e145a8a57c": {
-   "t": 1797236543.491375,
-   "tk": "NVDA",
-   "w": [
-    "13",
-    "2027",
-    "52",
-    "beth",
-    "buying",
-    "chip",
-    "flags",
-    "kindig",
-    "low",
-    "nomura",
-    "nvda",
-    "sees",
-    "spree",
-    "supply",
-    "surge",
-    "valuation",
-    "year"
    ]
   },
   "81114d3e45f1": {
@@ -17419,6 +17379,22 @@
     "warning"
    ]
   },
+  "d43c2c344934": {
+   "t": 1797582232.400487,
+   "tk": null,
+   "w": [
+    "5",
+    "alphawave",
+    "confirms",
+    "cuts",
+    "expects",
+    "global",
+    "job",
+    "layoff",
+    "qualcomm",
+    "unit"
+   ]
+  },
   "d43c5c38ea9f": {
    "t": 1797531152.50783,
    "tk": null,
@@ -18145,25 +18121,6 @@
     "december",
     "earnings",
     "oracle"
-   ]
-  },
-  "dc3a077ff95e": {
-   "t": 1797236543.491375,
-   "tk": null,
-   "w": [
-    "advantaged",
-    "backs",
-    "burry",
-    "byd",
-    "calls",
-    "carmaker",
-    "com",
-    "hong",
-    "kong",
-    "michael",
-    "most",
-    "selloff",
-    "world"
    ]
   },
   "dc3af97ea4e4": {
@@ -19283,6 +19240,27 @@
     "microsoft",
     "msft",
     "rises"
+   ]
+  },
+  "eb573db1016a": {
+   "t": 1797582232.400487,
+   "tk": null,
+   "w": [
+    "12",
+    "13",
+    "days",
+    "high",
+    "hits",
+    "inflows",
+    "million",
+    "pharma",
+    "record",
+    "rejig",
+    "return",
+    "sensex",
+    "set",
+    "seven",
+    "sun"
    ]
   },
   "eb83a1b97ef6": {
@@ -20911,21 +20889,6 @@
     "lagarde",
     "months",
     "rise"
-   ]
-  },
-  "ff0966a09108": {
-   "t": 1797236543.491375,
-   "tk": null,
-   "w": [
-    "400",
-    "billion",
-    "capital",
-    "chief",
-    "iran",
-    "market",
-    "securities",
-    "target",
-    "their"
    ]
   },
   "ff5c9c0dad92": {
