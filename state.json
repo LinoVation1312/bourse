@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Livemint",
-   "t": 1797584226.540563,
-   "title": "PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up to 4%; buy, sell, hold? Advice",
-   "ts": 1797580672.0,
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPbnZBNUxnc21Ba2pjT3B2cjY4MWdEQVQ0VUtvc19Ka0xQXzhINzFvY0RUS0RxVUxzTkdSeGNsWVlBQ0VRNEs3NGpIcjhFYUZOVXhkSGw3MnRxRHJqSkkzVHJRQjR0eDgyNXRhdlFoYTlSNG12Q2QtN0NoOEFRb182ajQxZUNIS2FDdFlHMW5ZVGI4ZWQtN3lvek1jbFhDaC0xcVI4bnVPUlZNQUFLWDlTQm4zRHBUUmhwd29idWZDU2YycVpqSDRrVVhoQXpBVU9xOXNuVjV1Q28xLVk3Z0dsYXJER3VZYzNXbHRWUGNaMEtHRkdhcHl0dHluU0dtVWM4Nkl3aWI2QmVUUFFyRW1YVnp3alRidU3SAZwCQVVfeXFMUEROQ0dxaFVzNGwtSGlHNXZ2aWdMQUhNWGM0VDI4bzh0emRsWFFCRjRtOGJJQkdMVUZMRm1icG00Y3E4emNrdWVRRUpIaF8zd1JYbFVFVDBOUWNsTTljZHJ6MGZWemNZY0huYmFJX29WT0tSb0NnUklSM1dBd1ZNS2lkVE0xZl9zUVdyYjJZMzRhMDNFUklFM3RkaHUxX1NRQzl1T0hJTzNGbWJfbzMyWXRpdmJhYU5reG1NZXhXUzhteHBTRUczbnVYdnp3b2dSREd4V3FjNU5VVGVMLWJfNzZ4REtiek5DR0YxZEpEdEVlUTY1VGJuRzBEekctdUhOR3F4WUU0ZUlweDdSVWFRVlJ0U0c4LVJBU2wzX2w?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797584897.933832,
-   "title": "ECB sees wage growth at 2.7% in 3q 2027, 2.5% in 4q 2027|FJ",
-   "ts": 1797584512.0,
-   "url": "https://t.me/FinancialJuice/154603"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "BCE",
    "t": 1797584897.933832,
@@ -979,6 +961,24 @@
    "title": "Jim Cramer has a new verdict on SpaceX, Nvidia and Micron stocks",
    "ts": 1797602580.0,
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS1ZtdF9GRUdLYTlJNHNBSU9EV3dmZXhLalhMSmFaMFktMlJHWEQ2c2lvbklKQzlUWGV5UUQzbTRKYlFzNFA5OTJnTEs0MzRGblFUbm84UXVoaHJKX292NzRMSWlOUXRUWW9XMDBKMjRXeUMtekdKQWkxbW0ySFRwNmROVmx4dldrU1h0alAxeWQyZkI0RlV2eVdybWwyWkdpd3hwNGxOXzlQZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "BFM",
+   "t": 1797603328.46257,
+   "title": "L'ancien chancelier allemand Gerhard Schröder forcé de quitter ses fonctions dans une entreprise russe après les nouvelles sanctions de l'UE",
+   "ts": 1797602973.0,
+   "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/l-ancien-chancelier-allemand-gerhard-schroder-force-de-quitter-ses-fonctions-dans-une-entreprise-russe-apres-les-nouvelles-sanctions-de-l-ue_AD-202612180529.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797603328.46257,
+   "title": "Nuclear Buildout to Slow as Projects Face Delays, BNEF Says",
+   "ts": 1797602400.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/nuclear-buildout-to-slow-as-projects-face-delays-bnef-says"
   }
  ],
  "journal": [],
@@ -1117,6 +1117,7 @@
   "134fa3a70865": 1797493090.614418,
   "140f68f480ba": 1797513167.836141,
   "1428c6598c95": 1797351821.710339,
+  "1431f3324d74": 1797603328.46257,
   "14508eeebacb": 1797416186.240937,
   "145a3470459c": 1797513798.984179,
   "147fd742bafd": 1797432673.775268,
@@ -1239,7 +1240,6 @@
   "2ca687b6d2c8": 1797528830.471398,
   "2cf1495ca0b6": 1797447785.14723,
   "2deec7faabb3": 1797445294.958692,
-  "2df156d901f4": 1797257316.78288,
   "2df97d6efb5d": 1797592817.764939,
   "2e3d5834a319": 1797437114.130183,
   "2e71700e4efe": 1797515069.61369,
@@ -1395,7 +1395,6 @@
   "48e3fd9ed6cd": 1797426989.868895,
   "4924229de262": 1797422985.008737,
   "493ea052639b": 1797588537.762443,
-  "4944865f8d79": 1797257316.78288,
   "496ab4c1a585": 1797319194.855121,
   "4988aaac3ca9": 1797520514.479544,
   "4998ab5f90a6": 1797352542.444362,
@@ -1613,7 +1612,6 @@
   "749efcb2713e": 1797573874.133626,
   "74c1a7dcf4fc": 1797334549.551329,
   "750c210e3fbf": 1797544984.371415,
-  "7548f1caae32": 1797257316.78288,
   "75798a34a19a": 1797493483.834635,
   "7579d50fae78": 1797513798.984179,
   "75936dda3522": 1797510332.258902,
@@ -1897,7 +1895,6 @@
   "b096835ad359": 1797520003.558196,
   "b0b0c7b3d372": 1797348695.880286,
   "b0ba610c63c2": 1797429039.433468,
-  "b1306a1a24ab": 1797257316.78288,
   "b1395e613198": 1797276302.017972,
   "b142aa8e2e4d": 1797266415.527248,
   "b1763e50f534": 1797447785.14723,
@@ -2184,6 +2181,7 @@
   "e886c59ccbe3": 1797573874.133626,
   "e8973082d38c": 1797531571.050701,
   "e8a53b7e9771": 1797414994.512883,
+  "e8ef374d93e5": 1797603328.46257,
   "e95e17159fc6": 1797531152.50783,
   "e98717bb25fd": 1797434557.365696,
   "e988a67dc0ee": 1797574898.029377,
@@ -2215,7 +2213,6 @@
   "ee007269336a": 1797522197.731604,
   "ee1532bffa37": 1797404903.112835,
   "ee4df8cf381b": 1797522955.590287,
-  "ee57e88e7769": 1797257316.78288,
   "ee6af9bcbafd": 1797574898.029377,
   "eef99e30fb14": 1797450660.845189,
   "ef1586d5e11e": 1797433759.448086,
@@ -3911,6 +3908,27 @@
     "was"
    ]
   },
+  "1431f3324d74": {
+   "t": 1797603328.46257,
+   "tk": null,
+   "w": [
+    "allemand",
+    "ancien",
+    "après",
+    "chancelier",
+    "dans",
+    "entreprise",
+    "fonctions",
+    "forcé",
+    "gerhard",
+    "nouvelles",
+    "quitter",
+    "russe",
+    "sanctions",
+    "schröder",
+    "ses"
+   ]
+  },
   "14508eeebacb": {
    "t": 1797416186.240937,
    "tk": null,
@@ -5590,23 +5608,6 @@
     "private",
     "rate",
     "ratings"
-   ]
-  },
-  "2df156d901f4": {
-   "t": 1797257316.78288,
-   "tk": null,
-   "w": [
-    "2027",
-    "500",
-    "barclays",
-    "citi",
-    "forecasts",
-    "goldman",
-    "inflows",
-    "issue",
-    "surge",
-    "ubs",
-    "voo"
    ]
   },
   "2df97d6efb5d": {
@@ -7948,23 +7949,6 @@
     "measured",
     "policy",
     "working"
-   ]
-  },
-  "4944865f8d79": {
-   "t": 1797257316.78288,
-   "tk": null,
-   "w": [
-    "control",
-    "fed",
-    "few",
-    "hikes",
-    "inflation",
-    "louis",
-    "more",
-    "musalem",
-    "president",
-    "rate",
-    "sees"
    ]
   },
   "496ab4c1a585": {
@@ -11272,22 +11256,6 @@
     "truth",
     "venture",
     "very"
-   ]
-  },
-  "7548f1caae32": {
-   "t": 1797257316.78288,
-   "tk": null,
-   "w": [
-    "canadian",
-    "cpi",
-    "data",
-    "edge",
-    "focus",
-    "futures",
-    "market",
-    "today",
-    "traders",
-    "tsx"
    ]
   },
   "75798a34a19a": {
@@ -15261,20 +15229,6 @@
     "jabil",
     "revenue",
     "surges"
-   ]
-  },
-  "b1306a1a24ab": {
-   "t": 1797257316.78288,
-   "tk": null,
-   "w": [
-    "accounts",
-    "dept",
-    "first",
-    "receive",
-    "spacex",
-    "spcx",
-    "treasury",
-    "trump"
    ]
   },
   "b1395e613198": {
@@ -19300,6 +19254,19 @@
     "warns"
    ]
   },
+  "e8ef374d93e5": {
+   "t": 1797603328.46257,
+   "tk": null,
+   "w": [
+    "bnef",
+    "buildout",
+    "delays",
+    "face",
+    "nuclear",
+    "projects",
+    "slow"
+   ]
+  },
   "e95e17159fc6": {
    "t": 1797531152.50783,
    "tk": null,
@@ -19752,24 +19719,6 @@
     "quantum",
     "system",
     "upgrades"
-   ]
-  },
-  "ee57e88e7769": {
-   "t": 1797257316.78288,
-   "tk": "META",
-   "w": [
-    "cyberattack",
-    "facebook",
-    "instagram",
-    "internal",
-    "issue",
-    "meta",
-    "not",
-    "outage",
-    "resolved",
-    "technical",
-    "was",
-    "whatsapp"
    ]
   },
   "ee6af9bcbafd": {
