@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "TheStreet",
-   "t": 1797602779.94194,
-   "title": "Jim Cramer has a new verdict on SpaceX, Nvidia and Micron stocks",
-   "ts": 1797602580.0,
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS1ZtdF9GRUdLYTlJNHNBSU9EV3dmZXhLalhMSmFaMFktMlJHWEQ2c2lvbklKQzlUWGV5UUQzbTRKYlFzNFA5OTJnTEs0MzRGblFUbm84UXVoaHJKX292NzRMSWlOUXRUWW9XMDBKMjRXeUMtekdKQWkxbW0ySFRwNmROVmx4dldrU1h0alAxeWQyZkI0RlV2eVdybWwyWkdpd3hwNGxOXzlQZw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "BFM",
    "t": 1797603328.46257,
@@ -979,6 +970,15 @@
    "title": "IQM Quantum Computers gains 14% to set new 52-week high (IQMX)",
    "ts": 1797620500.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTy1Jd1ZrNElwNEd3ZDNSd1BtYnhFSkNnQ3FzeHpkUnAtZEx2Szk5bFJRUW1fVGxqeFliY3NaSlk2SXRmV2dJcVNPSE5WbC0zT1VObWRHZ1VVa1lKLXhIUm5UbFQzMzNnMzFQM2V6dm00eHVLdFh4bVhNbGVpN2FpQm9jeVVVTEpZTExKRElWYm5wRnoyVjFR?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797621186.393956,
+   "title": "Tilray Brands declines 3% as it agrees to acquire Carlsberg’s Canadian business (TLRY)",
+   "ts": 1797620705.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZUIxSnFtTGItc2dOMTVTTTVPZHAtX2hsbnBPSnp0aUJ6NVg3SWQ2WTM5cVMwakVOMzEta2NDc1p3eFp1Q2hiWnQ5UWpBOU9IM1N3aS1laWF2NE5nZmVmZ1pWQXR3ZkJGUDVTclZ6dE5FQTh2aUtZb29Ebk5rRDNwRW8yZGs0Yzhjb25GZkZadkJxYWRDd1g1c2ppb0xVTHpOV2N4VkVwOEl4LTdKYjNlam9mTzVJQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1111,6 +1111,7 @@
   "11d3ca94dce1": 1797281858.328946,
   "11db5b03315f": 1797529225.689436,
   "11de05ef5582": 1797593670.795516,
+  "11ea0e29ab06": 1797621186.393956,
   "123d8e0b1957": 1797353950.365093,
   "12768218fad0": 1797365698.756834,
   "12af27c1f4eb": 1797573874.133626,
@@ -1228,6 +1229,7 @@
   "2929397cde25": 1797532004.871163,
   "294d20d58855": 1797577759.502859,
   "2956efbee289": 1797360959.83045,
+  "29bea10f5214": 1797621186.393956,
   "2a0c42d167ef": 1797499510.667024,
   "2ae5d2a22eb0": 1797532461.212096,
   "2b096f501bf9": 1797426581.72295,
@@ -1542,6 +1544,7 @@
   "66595fa98558": 1797516457.13188,
   "666940800450": 1797522955.590287,
   "6687ec77764f": 1797322810.6373,
+  "66a8df33e67a": 1797621186.393956,
   "66ff76ca3b53": 1797502222.965433,
   "6743c2514d45": 1797328717.153958,
   "67444234a986": 1797522197.731604,
@@ -1581,6 +1584,7 @@
   "6d8481a9b05c": 1797431524.807011,
   "6e27e72cf614": 1797337329.37045,
   "6e49d6d08b5e": 1797276302.017972,
+  "6e9b638edc48": 1797621186.393956,
   "6eb42f9b3cdd": 1797368324.426027,
   "6ebde494ff5d": 1797437114.130183,
   "6f0aafd01822": 1797487579.92637,
@@ -10130,6 +10134,22 @@
     "previous",
     "spanish",
     "yoy"
+   ]
+  },
+  "66a8df33e67a": {
+   "t": 1797621186.393956,
+   "tk": null,
+   "w": [
+    "3",
+    "acquire",
+    "agrees",
+    "brands",
+    "business",
+    "canadian",
+    "carlsberg",
+    "declines",
+    "tilray",
+    "tlry"
    ]
   },
   "66ff76ca3b53": {
