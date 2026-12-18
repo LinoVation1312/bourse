@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Bloomberg",
-   "t": 1797597426.368728,
-   "title": "Canada Has Pledged $250 Billion Investment in India, Goyal Says",
-   "ts": 1797595917.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/canada-has-pledged-250-billion-investment-in-india-goyal-says"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1797597810.895993,
    "title": "What Lutnick’s Chip Location Rule Could Mean for Nvidia and AMD Stock",
@@ -979,6 +970,15 @@
    "title": "Nvidia’s board tells Congress it had to bring Huang back - NYT. $NVDA|FJ",
    "ts": 1797612878.0,
    "url": "https://t.me/FinancialJuice/154682"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797613909.505545,
+   "title": "A 65-Year-Old Who Bought 1,000 Intel Shares at $36 Has Watched a Six-Month Slide Send It Down 57%. Here’s What’s Left of His $98,000 Gain",
+   "ts": 1797612878.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGFUdS1tVUU5LWJ0cXdMcUlpSHBaRVlqaGxwSGNpNm9SNlF2WlZxSS1yY3YtMl9Fb1lYajZyNEVxeTNsTEI0QlFkZS1VQ0ZtWjNRN3Fza0M3YXRnQmRHc2dDQ0xtT3Z6WmxWSWM3eWdDS2pKeGZMQno5VXZyZ2VCRzBFS0NTeUlkdjlTZQ?oc=5"
   }
  ],
  "journal": [],
@@ -1586,6 +1586,7 @@
   "6f0aafd01822": 1797487579.92637,
   "6f38251aa886": 1797362115.777812,
   "6f5c313c58f6": 1797521431.722812,
+  "6f78ee5aa2c6": 1797613909.505545,
   "6fbe7253d950": 1797509687.696927,
   "6fc1ee5db888": 1797401403.621182,
   "6fe1b73a9af5": 1797409951.234985,
@@ -2011,6 +2012,7 @@
   "c81e8f8c2d55": 1797355397.791778,
   "c870b1206fcb": 1797519035.543137,
   "c8917fbac5d0": 1797592817.764939,
+  "c8ecff6a542b": 1797613909.505545,
   "c9131a37e3d7": 1797544516.492581,
   "c95cacf3e4d7": 1797316008.460261,
   "c97d4a5025a9": 1797438546.017283,
@@ -16739,6 +16741,34 @@
     "microsoft",
     "price",
     "target"
+   ]
+  },
+  "c8ecff6a542b": {
+   "t": 1797613909.505545,
+   "tk": null,
+   "w": [
+    "000",
+    "1",
+    "36",
+    "57",
+    "65",
+    "98",
+    "bought",
+    "gain",
+    "has",
+    "here",
+    "his",
+    "intel",
+    "left",
+    "month",
+    "old",
+    "send",
+    "six",
+    "slide",
+    "watched",
+    "what",
+    "who",
+    "year"
    ]
   },
   "c9131a37e3d7": {
