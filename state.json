@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797604632.644017,
-   "title": "Up 12% in a Day but Still 42% Off Its High, Is Nvidia Stock a Buy?",
-   "ts": 1797603730.0,
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSm40ZlI5M0xmZmJHQXM3YmtYWVBkRm5MejdMaXQzSWgxTk5iRkJpMEhITm93dW1aNjdsU1B0ZkQxSFF6aW8zWS1kT0tnWDZ6ZWNMcWQ2TWFTaVVaRmJkMVBwQUR4TnpRN1Fmak80TndEWDhkQm5XamZfbFpzQllRYWFybjBBTzNMY1I5TQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797604632.644017,
-   "title": "Rising Crude Oil Prices and Geopolitical Uncertainty Fuel Rally in Chevron Corp. (CVX)",
-   "ts": 1797602762.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEI5dTgxSUtvbFJRMXNNaDZPZXhab2ZCcHFwdFZwZ2gzMkZJeHdUT20tZkpzNlUtSFV2VFdxT3laT3duVkNwaWhsN0M4amc1OF9SMU5aelpMZW85RFptbzBTNTUyTU5YTWpHWGwwME9QTnQ5d2dhemJ0QjBGdkZUR3VzcFlQazVvYS0ybi1ZZEFPYzZsWE01Zg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "CNBC",
    "t": 1797605401.425916,
    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
@@ -979,6 +961,24 @@
    "title": "The Metals Company Jumps 16% as Mining Shares Rally",
    "ts": 1797620400.0,
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQTBJU0FDN3Q4T1dLTUJkSHRVU001OU5iNFpvelNpSURoZDBadVpkaGdzNFU1aGVRaHFaNFh2MGt2YkxEZGQ5SkxGYV9ZT2o1dHpXTnAyYWdteHp0b3N3TW5pRXFfYzZoZTc2eUdKdGJUTjBPSlkzWUZEMUVzR1dSVE9WMW8?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Barron's",
+   "t": 1797623255.67956,
+   "title": "Nvidia Stock’s 12% Lutnick Rally Looks Like Desperation",
+   "ts": 1797616260.0,
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQYW55cDU3Q0N6N0VoOEUyXy1wTTRHWEl0dXExemp1RHNNNXdqbnlLeFFyQlhKVUNFek9UMnBfd1J1WTd2ZzJNS1Y1bFhlMmRKV051eTRXX3laSGFqWnQxOGprNlJRUmVNajZWY09WSW9icmRuVXJOMXhWRQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BFM",
+   "t": 1797623255.67956,
+   "title": "Un \"nouveau coup porté à la souveraineté industrielle\": le groupe agro-industriel Avril déplore le \"manque de fermeté\" de l'Europe qui n'a pas eu la main assez lourde sur les droits de douane visant la lysine chinoise",
+   "ts": 1797623064.0,
+   "url": "https://www.bfmtv.com/economie/entreprises/agriculture/un-nouveau-coup-porte-a-la-souverainete-industrielle-le-groupe-agro-industriel-avril-deplore-le-manque-de-fermete-de-l-europe-qui-n-a-pas-eu-la-main-assez-lourde-sur-les-droits-de-douane-visant-la-lysine-chinoise_AD-202612180826.html"
   }
  ],
  "journal": [],
@@ -1922,6 +1922,7 @@
   "b3eeb396dadc": 1797527182.653321,
   "b4124a34e926": 1797609306.282002,
   "b4262fbddc4a": 1797437639.177751,
+  "b49d01a6b88e": 1797623255.67956,
   "b4bb7e295d6c": 1797455201.545141,
   "b4e25f6a4b6c": 1797593223.137797,
   "b4f3ada37179": 1797516956.773808,
@@ -2044,6 +2045,7 @@
   "cdbf4b402c13": 1797358784.112149,
   "cdf6e4f21265": 1797280972.594945,
   "ce67f81f69df": 1797330447.7898,
+  "ceb93fdaa2eb": 1797623255.67956,
   "cee346bf644d": 1797284296.441264,
   "cef355ee0796": 1797517834.194193,
   "cfb9891b14a4": 1797518248.429952,
@@ -15467,6 +15469,35 @@
     "unitedhealth"
    ]
   },
+  "b49d01a6b88e": {
+   "t": 1797623255.67956,
+   "tk": null,
+   "w": [
+    "agro",
+    "assez",
+    "avril",
+    "chinoise",
+    "coup",
+    "douane",
+    "droits",
+    "déplore",
+    "europe",
+    "fermeté",
+    "groupe",
+    "industriel",
+    "industrielle",
+    "lourde",
+    "lysine",
+    "main",
+    "manque",
+    "nouveau",
+    "pas",
+    "porté",
+    "qui",
+    "souveraineté",
+    "visant"
+   ]
+  },
   "b4e25f6a4b6c": {
    "t": 1797593223.137797,
    "tk": null,
@@ -17080,6 +17111,19 @@
     "intelligence",
     "parked",
     "portfolio"
+   ]
+  },
+  "ceb93fdaa2eb": {
+   "t": 1797623255.67956,
+   "tk": null,
+   "w": [
+    "12",
+    "desperation",
+    "like",
+    "looks",
+    "lutnick",
+    "nvidia",
+    "rally"
    ]
   },
   "cee346bf644d": {
