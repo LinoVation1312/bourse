@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1797575710.580369,
-   "title": "BoJ's Governor Ueda: Underlying inflation is consistent with price goal.|FJ",
-   "ts": 1797575658.0,
-   "url": "https://t.me/FinancialJuice/154566"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "marketscreener.com",
-   "t": 1797575710.580369,
-   "title": "Oyo Hotels' parent rises 14% in India market debut, valued at $2.8 billion",
-   "ts": 1797572776.0,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNckZ3ektoMk82VTdMeG9EQlJ0VHNfdG1INmRQWEVXTmxHTHpaSVpsaTMyZEhEWW9nZ3B2aTRpc2p2WmZGRU44bXM0cmd2cmFsVHRVcFRHYkxXdlN1MV9FYk5fZmlxSEtxbFNaWVpaUXpGSlJ3NFB5TVp3N21xMnQ3c2g0bjdFeEFvWFZMZ015TENkZ0kwY1BnVENMM0pCcEdmUm1jbjhKTHBfcXp5Q3ZJODVEN2NRcVBvSG1zV1h3MkI?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797575710.580369,
@@ -979,6 +961,24 @@
    "title": "“Not That I Know Of”: Trump’s Commerce Chief Clears Jensen Huang, and Nvidia Adds $300 Billion. Is Washington’s Discount Gone?",
    "ts": 1797591875.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFNvY1pXSm1ZblhfRXlrZ1h4aTZKbGhqbXNGUWdDREdULWJyZXJDbnpYRWxvc0tOeHYxU1VibUJ0ZGFMSlA2Y1B2R3FrQjIxSHJyZW9Pd2JxZGVwLXp0OXo2M0FhU2RRcmZXUEZRRUxzcXdYMlNWTXB4eEJOSlplS1E0T1Z3a2M5TjFVelQzSnpTaHJtYzZzSHJ3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797593670.795516,
+   "title": "ECB's Zigman: Energy prices must fall faster to avoid 2027 hike.|FJ",
+   "ts": 1797593365.0,
+   "url": "https://t.me/FinancialJuice/154624"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1797593670.795516,
+   "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount",
+   "ts": 1797585463.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5"
   }
  ],
  "journal": [],
@@ -1104,6 +1104,7 @@
   "11cbc62c1897": 1797356815.360648,
   "11d3ca94dce1": 1797281858.328946,
   "11db5b03315f": 1797529225.689436,
+  "11de05ef5582": 1797593670.795516,
   "11f8a028e3d9": 1797267632.187382,
   "123d8e0b1957": 1797353950.365093,
   "12768218fad0": 1797365698.756834,
@@ -2112,6 +2113,7 @@
   "d9cd037d8fb7": 1797432673.775268,
   "d9d79ae05290": 1797254270.844932,
   "da0f1dc73d1f": 1797365698.756834,
+  "da1109db5572": 1797593670.795516,
   "da525465520e": 1797410359.116668,
   "da72f7e0cb46": 1797527182.653321,
   "da81663d17da": 1797372998.954999,
@@ -2269,7 +2271,6 @@
   "f558535ac3ac": 1797516956.773808,
   "f56ec4cad94d": 1797321126.059024,
   "f57abf386a8b": 1797441619.719549,
-  "f5a86acce023": 1797247702.911629,
   "f5ad5d9f710e": 1797453465.234558,
   "f5ded362ccde": 1797255708.009336,
   "f5e0ac2d4228": 1797506012.287947,
@@ -2291,7 +2292,6 @@
   "f948d40e0e4a": 1797367494.494622,
   "f951071414e9": 1797518248.429952,
   "f95cd8cae015": 1797518635.640593,
-  "f95f7ecbf0d5": 1797247702.911629,
   "f9c278bc5ff9": 1797515474.867247,
   "f9dfd5683acd": 1797404903.112835,
   "fa30249f2eea": 1797518248.429952,
@@ -3716,6 +3716,25 @@
     "surge",
     "today",
     "why"
+   ]
+  },
+  "11de05ef5582": {
+   "t": 1797593670.795516,
+   "tk": null,
+   "w": [
+    "31",
+    "bank",
+    "high",
+    "hikes",
+    "japan",
+    "more",
+    "mount",
+    "raises",
+    "rates",
+    "risks",
+    "signals",
+    "year",
+    "yen"
    ]
   },
   "11f8a028e3d9": {
@@ -18332,6 +18351,22 @@
     "williams"
    ]
   },
+  "da1109db5572": {
+   "t": 1797593670.795516,
+   "tk": null,
+   "w": [
+    "2027",
+    "avoid",
+    "ecb",
+    "energy",
+    "fall",
+    "faster",
+    "hike",
+    "must",
+    "prices",
+    "zigman"
+   ]
+  },
   "da525465520e": {
    "t": 1797410359.116668,
    "tk": null,
@@ -20613,21 +20648,6 @@
     "talks"
    ]
   },
-  "f5a86acce023": {
-   "t": 1797247702.911629,
-   "tk": null,
-   "w": [
-    "falls",
-    "fears",
-    "gold",
-    "hike",
-    "oil",
-    "prices",
-    "rate",
-    "rising",
-    "stoke"
-   ]
-  },
   "f5ad5d9f710e": {
    "t": 1797453465.234558,
    "tk": null,
@@ -20915,23 +20935,6 @@
     "nvidia",
     "rating",
     "upgrade"
-   ]
-  },
-  "f95f7ecbf0d5": {
-   "t": 1797247702.911629,
-   "tk": null,
-   "w": [
-    "7",
-    "ahead",
-    "away",
-    "backing",
-    "big",
-    "event",
-    "funds",
-    "just",
-    "options",
-    "record",
-    "trillion"
    ]
   },
   "f9c278bc5ff9": {
