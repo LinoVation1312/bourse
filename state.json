@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797607289.352136,
-   "title": "Quantinuum extends recent gains, surges another 13% (QNT)",
-   "ts": 1797606998.0,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUNLWGZvMWhVQTJpQ0xvTHdfUUlXZHVhZGgwMXgwbkFUSzBKbHBmcXZybnV4VXFuUDBTNTU2dVlIdTVLSGtMQlF5eWZ0NWtjSnh4RjhCTE11RlFKdW1zb1dnZTRPY1N1eHB5aGVJQ0RVQWRieFZ3TTNsUWIyTmVyT2NJZUtnRFhJYVlmN3lab3A?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "MS NOW",
@@ -979,6 +970,15 @@
    "title": "Oil Explorer Greenland Energy Company Rises 8% as Oil Shares Rally",
    "ts": 1797625200.0,
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSGNCcjM1bDBwNEpINmxHbTF6YmVGVnBtN0RmRnEtNHJoQkV5UndGLXNUN1IxUmFTUVU5ZVN0eGczUS1aVFFSd2FETWN4dW1TRUpmbUU0TXBTRlo1RTZQVnl3Nnd3azlTNS00ZkNmc2dZWGROUzJCVkVOREZkWThKUURfWE5YUFk?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Stocks Down Under",
+   "t": 1797627945.375492,
+   "title": "Why Is Nike (NYSE:NKE) Stock Falling Today? Revenue Drops 11% as China Sales Plunge 29%",
+   "ts": 1797627412.0,
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jVjk5cTYzOVBtVlJDUWFOUWl5d1l6UHdId0RTdElsTjVHTVVOdGZobTl3a2tDNTk4QTd5WkJSYThoNDBmRXV1VmNmWl9vcGRQWXk1UVhmeFFjRWwyTFFSMEVCVnEzNFd0LTk3Rw?oc=5"
   }
  ],
  "journal": [],
@@ -1109,7 +1109,6 @@
   "116a51afed7b": 1797316008.460261,
   "11b66cd39218": 1797340542.105903,
   "11cbc62c1897": 1797356815.360648,
-  "11d3ca94dce1": 1797281858.328946,
   "11db5b03315f": 1797529225.689436,
   "11de05ef5582": 1797593670.795516,
   "11ea0e29ab06": 1797621186.393956,
@@ -1240,6 +1239,7 @@
   "2b518c6effa1": 1797347089.255908,
   "2bbc1261b7b7": 1797452194.273849,
   "2c30f9d37332": 1797536964.668353,
+  "2ca3d8953b5c": 1797627945.375492,
   "2ca687b6d2c8": 1797528830.471398,
   "2cf1495ca0b6": 1797447785.14723,
   "2deec7faabb3": 1797445294.958692,
@@ -1525,7 +1525,6 @@
   "62bc63a6e7f1": 1797597426.368728,
   "633a000fd6c9": 1797356815.360648,
   "63491f781522": 1797439389.935439,
-  "63817f6acc73": 1797281858.328946,
   "63c7fd5ce840": 1797619041.188294,
   "63e0c30f290e": 1797370383.133935,
   "63e98eb1a97e": 1797509687.696927,
@@ -3736,21 +3735,6 @@
     "village"
    ]
   },
-  "11d3ca94dce1": {
-   "t": 1797281858.328946,
-   "tk": null,
-   "w": [
-    "china",
-    "consumer",
-    "could",
-    "cuts",
-    "diageo",
-    "exporters",
-    "move",
-    "other",
-    "tariff"
-   ]
-  },
   "11db5b03315f": {
    "t": 1797529225.689436,
    "tk": null,
@@ -5540,6 +5524,25 @@
     "sciences",
     "wave",
     "wve"
+   ]
+  },
+  "2ca3d8953b5c": {
+   "t": 1797627945.375492,
+   "tk": null,
+   "w": [
+    "11",
+    "29",
+    "china",
+    "drops",
+    "falling",
+    "nike",
+    "nke",
+    "nyse",
+    "plunge",
+    "revenue",
+    "sales",
+    "today",
+    "why"
    ]
   },
   "2ca687b6d2c8": {
@@ -9850,18 +9853,6 @@
     "goldman",
     "mull",
     "sachs"
-   ]
-  },
-  "63817f6acc73": {
-   "t": 1797281858.328946,
-   "tk": null,
-   "w": [
-    "chips",
-    "controls",
-    "difficult",
-    "export",
-    "legislate",
-    "trump"
    ]
   },
   "63c7fd5ce840": {
