@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Réserve fédérale",
-   "t": 1797539832.039968,
-   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-   "ts": 1797539400.0,
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797539832.039968,
-   "title": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt",
-   "ts": 1797539269.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUlZheklrc0QxQkVyODlLYUtIdlhsa2NJMzhfN2djWFEycFM0YlhfUVFFSHVqWGpSejE2Z1RRVU9SNl9hdEtMSEJNU0xfaHVuTDFfNmFTYjBjUlVaRVp2THJZS2VfVjBYXzh4aS1pQWY2LVVDWjR1ZWZIcW9SNXAtX2s1VTYzLVhFUzZmOFJZdVY0aGZUNUE4NjZGVWRYVzg?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "financialjuice (Telegram)",
@@ -979,6 +961,24 @@
    "title": "BoJ's Governor Ueda: No comment on FX moves right after our policy change.|FJ",
    "ts": 1797578373.0,
    "url": "https://t.me/FinancialJuice/154593"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797579942.513795,
+   "title": "ECB's Rehn: We'll know in early 2027 if second-round effects are emerging.|FJ",
+   "ts": 1797579534.0,
+   "url": "https://t.me/FinancialJuice/154596"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797579942.513795,
+   "title": "ECB's Rehn: Too much uncertainty to comment on hikes next year.|FJ",
+   "ts": 1797579442.0,
+   "url": "https://t.me/FinancialJuice/154595"
   }
  ],
  "journal": [],
@@ -1414,6 +1414,7 @@
   "4f5350c2a759": 1797578960.014264,
   "4f5d4dd9deec": 1797369222.953473,
   "4f67be0ac6f2": 1797324932.404934,
+  "4f7d26cbe2be": 1797579942.513795,
   "4f84c3928765": 1797511222.185451,
   "4f84c7a9b190": 1797362115.777812,
   "4fbe07d4dc3e": 1797487579.92637,
@@ -1827,6 +1828,7 @@
   "a4c92f692623": 1797445666.529895,
   "a4d68722c838": 1797573874.133626,
   "a4e312c2c4c6": 1797416186.240937,
+  "a530882d2195": 1797579942.513795,
   "a580ca190fd9": 1797359715.377354,
   "a67ca611a1a5": 1797531571.050701,
   "a6876734aa4d": 1797440807.252949,
@@ -8224,6 +8226,21 @@
     "use"
    ]
   },
+  "4f7d26cbe2be": {
+   "t": 1797579942.513795,
+   "tk": null,
+   "w": [
+    "comment",
+    "ecb",
+    "hikes",
+    "much",
+    "next",
+    "rehn",
+    "too",
+    "uncertainty",
+    "year"
+   ]
+  },
   "4f84c3928765": {
    "t": 1797511222.185451,
    "tk": null,
@@ -14390,6 +14407,21 @@
     "upside",
     "win",
     "zero"
+   ]
+  },
+  "a530882d2195": {
+   "t": 1797579942.513795,
+   "tk": null,
+   "w": [
+    "2027",
+    "early",
+    "ecb",
+    "effects",
+    "emerging",
+    "know",
+    "rehn",
+    "round",
+    "second"
    ]
   },
   "a580ca190fd9": {
