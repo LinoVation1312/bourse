@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797535442.527846,
-   "title": "Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon",
-   "ts": 1797534000.0,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOVNfVndnb3R0QUMwajlYTzhDUUJadlE0ZmV2SWVENXdQanJ2ZmU1SmljVE55TXBNczVJVVFYSFcyVGdaNGg2Z2g4Q2U1VHc0ZXlUQkRMQmZULUN6MTlHWmRMTGJuVzZ1VDIwb0dXTFFPcVdkMUhfTUZ0SnpzdVpJM1hvc2sxeFpzM1BHSWVOdl8?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797536194.364899,
-   "title": "Meta plans to grow WhatsApp offerings - The Information. $META|FJ",
-   "ts": 1797535998.0,
-   "url": "https://t.me/FinancialJuice/154438"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797536194.364899,
    "title": "Meta plans enterprise version of Muse in 1H 2027 - The Information. $META|FJ",
@@ -979,6 +961,24 @@
    "title": "BoJ's Governor Ueda: Will examine upside price risks toward January meeting.|FJ",
    "ts": 1797576263.0,
    "url": "https://t.me/FinancialJuice/154573"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797577064.681809,
+   "title": "BoJ's Governor Ueda: Will revise estimated range for neutral rates once we have a little more data.|FJ",
+   "ts": 1797576944.0,
+   "url": "https://t.me/FinancialJuice/154576"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797577064.681809,
+   "title": "BoJ's Governor Ueda: Our surveys have shown that increasing number of small, medium-sized firms are feeling the impact of rising borrowing costs.|FJ",
+   "ts": 1797576783.0,
+   "url": "https://t.me/FinancialJuice/154575"
   }
  ],
  "journal": [],
@@ -1265,6 +1265,7 @@
   "33730bfc14b9": 1797526604.23818,
   "338772560479": 1797369222.953473,
   "3475c6bdb73c": 1797360959.83045,
+  "34879ecd64fd": 1797577064.681809,
   "348c8f0d57b5": 1797531152.50783,
   "349ec82ca553": 1797516457.13188,
   "34e91887d4ec": 1797515824.344645,
@@ -2152,6 +2153,7 @@
   "e95e17159fc6": 1797531152.50783,
   "e98717bb25fd": 1797434557.365696,
   "e988a67dc0ee": 1797574898.029377,
+  "e98fd3e6efed": 1797577064.681809,
   "e9ebfc9b760d": 1797447785.14723,
   "e9ee519dce5d": 1797421035.894734,
   "ea227025526f": 1797401403.621182,
@@ -5956,6 +5958,26 @@
     "only",
     "through",
     "would"
+   ]
+  },
+  "34879ecd64fd": {
+   "t": 1797577064.681809,
+   "tk": null,
+   "w": [
+    "boj",
+    "data",
+    "estimated",
+    "governor",
+    "have",
+    "little",
+    "more",
+    "neutral",
+    "once",
+    "range",
+    "rates",
+    "revise",
+    "ueda",
+    "will"
    ]
   },
   "348c8f0d57b5": {
@@ -18838,6 +18860,30 @@
     "rally",
     "tech",
     "underwhelms"
+   ]
+  },
+  "e98fd3e6efed": {
+   "t": 1797577064.681809,
+   "tk": null,
+   "w": [
+    "boj",
+    "borrowing",
+    "costs",
+    "feeling",
+    "firms",
+    "governor",
+    "have",
+    "impact",
+    "increasing",
+    "medium",
+    "number",
+    "our",
+    "rising",
+    "shown",
+    "sized",
+    "small",
+    "surveys",
+    "ueda"
    ]
   },
   "e9ebfc9b760d": {
