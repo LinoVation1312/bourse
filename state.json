@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797534997.124618,
-   "title": "Comfort Systems USA adds 5%, joining peer gains and broader market rally (FIX)",
-   "ts": 1797534633.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRUJseVRpeWVucWVSSEN6ampHa0FoVC0zMXk5bF82ZzB2Q1Z6Y2lzWmdXRjcyZUZLWUsyeU9FMEZKZXRQSlJRQklyZU9mV2ptWllJbTJBTHZDanA3ZUE0TlZMd2dPcElpSXQ3TXdRZ01OV1FJaXBQR0M1SDJSV0hjY21IOXg2c2FXNWhjbk40Vlo3TlpPMWRQRU1nMlRoLW1IdXVlbmlrdHhHNks1LThuSVpQbDctWms?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797534997.124618,
-   "title": "‘Has Got Room to Go,’ Says Citizens Analyst Pat Walravens of Oracle Stock. Shares Just Climbed 7% but Are Still Down 37% This Year",
-   "ts": 1797534248.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTUxZbElaMGp1RnRZZXhFZTJ4bk5pVDAxMzZUUmgxblRfYlB2RWV1Zkl4Y1I5YWNudmVyY1pwRnMwOWEydnVqeWlvVXFTOUdXUXp6TzM3akxOSXhDMjJBSjh2MEtMOFA5Mi1lcFRHNXZtTldLeEJUYnd5ODNRdFpKNGg3bkVjT1FQcDVueVZhMTRMTEZydGpiUzZaNA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797535442.527846,
-   "title": "Moderna Stocks Soar 12.25% as Bladder Cancer Vaccine Data Lifts Oncology Hopes",
-   "ts": 1797533933.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMjl3U1ZOR3RJNE1nRTNjZFFoVnQ3WUVaaW1jSGRlZGlCS0pDTUtNYklKUTFiWVUwT3RkTk83VUFmQl9mTUVPWHJrMFpzbjZzcGtZVHFlbnFnem5wWjJRZUd0eENyWEFnaEFUbHNuM2NaaUx2S0IxMEljNlMzYklUMTl3MkVrR0taMXZHUzJjcXNUdUxi?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1797535442.527846,
    "title": "Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon",
@@ -979,6 +952,33 @@
    "title": "BoJ's Governor Ueda: Japan's financial conditions have been accommodative.|FJ",
    "ts": 1797575727.0,
    "url": "https://t.me/FinancialJuice/154568"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1797576668.079908,
+   "title": "BoJ's Governor Ueda: More difficult from now will be to anchor underlying inflation at 2%.|FJ",
+   "ts": 1797576484.0,
+   "url": "https://t.me/FinancialJuice/154574"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Il Sole 24 ORE",
+   "t": 1797576668.079908,
+   "title": "Stock markets: Asia rises on the back of the Nvidia and AI boom. Oil prices fall",
+   "ts": 1797575562.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM3lkQ3BCOEs0bUJjQkpfUmZlUWFyLVJVbkszSk9IMTlhT2FwMzNVQVZ2VzdXUUFCZmxpSFdoNVJleWFiVU8yTF9fSExiTTBXYTFQekNhdTZQNjlndDB0UjdwamN2VElkUHRDMzR2TjhRS2ZWYmdKT3R4SWdGaElfLUo2U2ExMWVndUJNYXMxM1VpVkhDVUhWQ1hYUEMzX2RBQWgzRE13LWhZcXBMTGMwXzlSWHYzLVRjcHc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797576668.079908,
+   "title": "BoJ's Governor Ueda: Will examine upside price risks toward January meeting.|FJ",
+   "ts": 1797576263.0,
+   "url": "https://t.me/FinancialJuice/154573"
   }
  ],
  "journal": [],
@@ -1398,6 +1398,7 @@
   "4d449c587d30": 1797334549.551329,
   "4e6b9a8108f1": 1797447340.277394,
   "4e955253ac2d": 1797432294.96778,
+  "4ea12bf80332": 1797576668.079908,
   "4ed7a9aebbfd": 1797537807.844494,
   "4ee85d605b67": 1797507313.083727,
   "4ee9db40dcaa": 1797408626.014591,
@@ -1566,6 +1567,7 @@
   "709a6996c35f": 1797530382.189884,
   "71012b33c419": 1797517834.194193,
   "711d606adb06": 1797358784.112149,
+  "7124f304af15": 1797576668.079908,
   "714229ab8162": 1797439824.171475,
   "717d708fea2d": 1797451759.866389,
   "718296009ea6": 1797446946.405097,
@@ -2123,6 +2125,7 @@
   "e5bb8af06233": 1797495675.168964,
   "e60396262d38": 1797522197.731604,
   "e603f33b5ebf": 1797356387.851671,
+  "e62311ca1669": 1797576668.079908,
   "e636a13ed6b8": 1797267230.382961,
   "e63cc8eed050": 1797401403.621182,
   "e69ace2fb739": 1797493090.614418,
@@ -7985,6 +7988,23 @@
     "why"
    ]
   },
+  "4ea12bf80332": {
+   "t": 1797576668.079908,
+   "tk": null,
+   "w": [
+    "boj",
+    "examine",
+    "governor",
+    "january",
+    "meeting",
+    "price",
+    "risks",
+    "toward",
+    "ueda",
+    "upside",
+    "will"
+   ]
+  },
   "4ed7a9aebbfd": {
    "t": 1797537807.844494,
    "tk": null,
@@ -10589,6 +10609,21 @@
     "upside",
     "wall",
     "year"
+   ]
+  },
+  "7124f304af15": {
+   "t": 1797576668.079908,
+   "tk": null,
+   "w": [
+    "asia",
+    "back",
+    "boom",
+    "fall",
+    "markets",
+    "nvidia",
+    "oil",
+    "prices",
+    "rises"
    ]
   },
   "714229ab8162": {
@@ -18426,6 +18461,23 @@
     "price",
     "target",
     "upside"
+   ]
+  },
+  "e62311ca1669": {
+   "t": 1797576668.079908,
+   "tk": null,
+   "w": [
+    "2",
+    "anchor",
+    "boj",
+    "difficult",
+    "governor",
+    "inflation",
+    "more",
+    "now",
+    "ueda",
+    "underlying",
+    "will"
    ]
   },
   "e636a13ed6b8": {
