@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "BitKE",
-   "t": 1797578289.191432,
-   "title": "INSTITUTIONAL | xStocks Brings 88 Hong Kong Stocks On-chain Including TenCent, Xiaomi, Pop Mart",
-   "ts": 1797577209.0,
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50S1pXZENnZWVtcnNYLVR6cXFwQlNDRF85Y1NNZ3pwYjlic3VNc2pXSHN1MjNIRUhGREhmWERjVm1lTmtUM25Pakx3VEZLVzVUNlBKdHFNdTJQZUdIVXNhSEVIS19lZWFvY2QtX0U0THJ2eUMwVDItMg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Investing.com",
    "t": 1797578289.191432,
    "title": "Asia stocks mixed as AI concerns persist; BOJ hikes rates to 31-yr high",
@@ -979,6 +970,15 @@
    "title": "What Lutnick’s Chip Location Rule Could Mean for Nvidia and AMD Stock",
    "ts": 1797597120.0,
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYVQ3YldmU1pkbnp0T2ozbjZjYzExaEVLem96SGx5UjlVZDJFVWdFNW1pLVdwWDk4VDNYcHYxWUtVVXhLV1RXTmFpa19zRXNMZ0x0TzFOZEJfN0tMaUQwblV3bm9KRzRIOHVCWHFsNzRnRUZyQkY4OGJPeWhIY0tGMERWQnFKRkdHT0NvM19mUWFMeWtUR3EtcHVTbHNsQQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797598216.977019,
+   "title": "Okta vs. Fortinet: One AI Gatekeeper Surged 142% While the Other Faces a Valuation Ceiling",
+   "ts": 1797596859.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNnBnNllLQTh4Rmc2NXVQRXNSS0tuLUdMWm9EeklMdHFTQXpFSEZQUnFibWI3RmEwNWNLVlVxd1o3V05za2dGY3pST1MtemdyVFBfUEdHMmRlMkhjUXdUVWNnLTZCb25vQmpZcnFmNGZ1cVp2UE10NWdQNkV3OGljV1hfeGI3QjZCS1puWnBVLVFjQQ?oc=5"
   }
  ],
  "journal": [],
@@ -2283,6 +2283,7 @@
   "f5f1402c13f7": 1797596191.447771,
   "f604a96ddc11": 1797437639.177751,
   "f60e53a78521": 1797255065.701256,
+  "f623f26434b8": 1797598216.977019,
   "f65539a485a5": 1797491255.28852,
   "f688679ea6f3": 1797428213.370813,
   "f7099a7530f7": 1797543348.193902,
@@ -20816,6 +20817,23 @@
     "shocks",
     "strong",
     "supply"
+   ]
+  },
+  "f623f26434b8": {
+   "t": 1797598216.977019,
+   "tk": null,
+   "w": [
+    "142",
+    "ceiling",
+    "faces",
+    "fortinet",
+    "gatekeeper",
+    "okta",
+    "one",
+    "other",
+    "surged",
+    "valuation",
+    "while"
    ]
   },
   "f65539a485a5": {
