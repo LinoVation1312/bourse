@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797594470.331714,
-   "title": "Nvidia cools off after Lutnick's congressional testimony fuels rally (NVDA)",
-   "ts": 1797593946.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcFZHVlRQZ1lvM2s0YUYyOHBIbVZhV2lTNTRzYTQtWkM3cFdPNHR4ZmNSeHVqZW1HNVAxQmlzT2hYLUNoS0J0VENUcXdKbmVoWW5rcUJoaklHWE1UZlh5M2E5eTdZazZFNEVZWTRpOHpJbVNWbEt0M3VWMDlPOXcxWFJTRkVIQlVlajJSMXR2dnV4aW1SZWg4SmpRaTVzRzVqbmJaOFVpOA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1797595218.832253,
@@ -979,6 +970,15 @@
    "title": "Stock Market Today: S&P 500 and Nasdaq Rise Ahead of $7.6 Trillion Triple Witching",
    "ts": 1797608617.0,
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcDduWWpkN0FZdWFxeGtMbEpEaUVWRklQdFdYRGFaWE12WWIxVWFEZ3FKUTZXdzFUNlJFcEZlTFZDeFAzUlZyYWgzSGw3b1dpY1FWMGdqUUVicVF3akMwZV9GTEtXWjVza19oZ2haM1lqSWk5WXlfYlhXQkx3blZLQ2pXWXczNG9QQ1ZSRWdVXzg0Y19kdE52QmhUNXZJcnhLUjRHcXc3VWUwb19SbTNnSHB3?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797611299.843108,
+   "title": "Why Oracle Stock Surged Over 20% This Week",
+   "ts": 1797609024.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX3ZtQVB4NTZWdnlXQldnNkxkYTEwRmw1Ymx6YktPUkwzdTAyU19aYTFaTFhDUWliQWY3dTV1QVFpblBvbVdJNTkxbkM1YnlWaFEzR0c4UXpqNEZmM3ROdUVRcHJGazFMbzc3dmhZWWJiV1RneUJyNG41MFhxLUFsanUtUE1PcFJaRTlhWGNOTXQ4eFo0THVPSg?oc=5"
   }
  ],
  "journal": [],
@@ -1797,6 +1797,7 @@
   "9b02533ca475": 1797541531.091564,
   "9b0d42041393": 1797509687.696927,
   "9b460819d78c": 1797457861.028708,
+  "9bc24af4d944": 1797611299.843108,
   "9c01949ed222": 1797510332.258902,
   "9c135f493e6c": 1797277235.00558,
   "9c3a6da32225": 1797455201.545141,
@@ -13812,6 +13813,17 @@
     "rates",
     "rise",
     "vote"
+   ]
+  },
+  "9bc24af4d944": {
+   "t": 1797611299.843108,
+   "tk": null,
+   "w": [
+    "20",
+    "oracle",
+    "surged",
+    "week",
+    "why"
    ]
   },
   "9c01949ed222": {
