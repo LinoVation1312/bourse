@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 10,
-   "src": "Forex.com",
-   "t": 1797615149.088533,
-   "title": "Gold Forecast: Gold Loses $3500 as Tariff Fears and Inflation Revive Rate Concerns",
-   "ts": 1797612168.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVFdBVkloTkx2NDlieklpZzZJSGs2c0lWZHo1Unl1cDZGUE1SRTlkMEh3RmJ4T2lFX3Via29nOFFZUUpTNW03YjJlaTN5Q1NnVkg4SUlMUklhVnFyaUo3QWM0dWlVTmpTdjhrSlhwYmZUOEdBNm1pSFQtdENqd21iSlE5andPdGpGR2RYMW1xQXlOM0xHTVlMeC1uR0NVWHloQktfMVZuUWlMbGljR1pycVZyNnJFUHE1V0ZGOVgwQ01RQQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
    "t": 1797615149.088533,
@@ -979,6 +970,15 @@
    "title": "US Stock Futures Rise as Senate Approves AI Chip Export Controls and OpenAI Halts Experimental Model: Dow Jones, S&P, Nasdaq, Wall Street",
    "ts": 1797848457.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWjBFVFV0ajdfVFNhRjUzYlEzRWoxdEFuTkYzQkZsTjd5WEN0MEJxOEU3b2NCLTU5Z2Rma29iazZWMlhSUEtoNzZpNU96UXpxamtIQ0kxS0xRdW1wWDR4elZ5Uk1QYmUxaUtUQWNIVVJJTEVqaUpOMUNJMjZfdDk0dWJ3bWhuckk5XzRiZVZPYW1NMnUwTEFr?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797850826.256597,
+   "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
+   "ts": 1797849954.0,
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXdZdVVRWmRSd19pTFZacnlHOUJOa0lsM25WZGJFTjAzcHA0UlQxSk93U2daLUd4WlhndWl6YVc3MHVxQk0zMVRpZ3pwNHQ2WGJHbmlOd0NWWXBLVk9GOUp6eDlKT0FqLU1CNHZVdEpWWkpsM1lua19mSGhuTC00R0xoR0x3dUxDejJXbkp0MWNuc05QM25WYkFRRERQSXZUZm1ZY3ZQb3VXVG95ZFBybk8yU3UydEJ2a3JMT1NXU1lZQjB4V3FPcW9PRk1MWnhqTHVUTQ?oc=5"
   }
  ],
  "journal": [],
@@ -1028,7 +1028,6 @@
   "04883a27742d": 1797614746.086162,
   "057df4756185": 1797517834.194193,
   "0631607f0d81": 1797539832.039968,
-  "06642c4cd99f": 1797504986.267015,
   "06dbe810380b": 1797537807.844494,
   "0739cc0e4515": 1797538880.456025,
   "075de7ae333b": 1797592817.764939,
@@ -1508,6 +1507,7 @@
   "aed17446fb38": 1797519035.543137,
   "af748d2469b5": 1797834438.262661,
   "afa2aef10542": 1797532461.212096,
+  "b0224f132a89": 1797850826.256597,
   "b03683d0cbc4": 1797521825.881648,
   "b096835ad359": 1797520003.558196,
   "b164d53c6288": 1797628800.145574,
@@ -2020,19 +2020,6 @@
     "rate",
     "trump",
     "warsh"
-   ]
-  },
-  "06642c4cd99f": {
-   "t": 1797504986.267015,
-   "tk": null,
-   "w": [
-    "james",
-    "letitia",
-    "nvidia",
-    "opens",
-    "probe",
-    "wapo",
-    "york"
    ]
   },
   "06dbe810380b": {
@@ -8855,6 +8842,22 @@
     "nano",
     "nvda",
     "nvidia"
+   ]
+  },
+  "b0224f132a89": {
+   "t": 1797850826.256597,
+   "tk": null,
+   "w": [
+    "700",
+    "added",
+    "argument",
+    "billion",
+    "bulls",
+    "days",
+    "have",
+    "just",
+    "nvidia",
+    "six"
    ]
   },
   "b03683d0cbc4": {
