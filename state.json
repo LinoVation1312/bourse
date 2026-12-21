@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "StocksToTrade",
-   "t": 1797622024.015206,
-   "title": "The Metals Company Jumps 16% as Mining Shares Rally",
-   "ts": 1797620400.0,
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQTBJU0FDN3Q4T1dLTUJkSHRVU001OU5iNFpvelNpSURoZDBadVpkaGdzNFU1aGVRaHFaNFh2MGt2YkxEZGQ5SkxGYV9ZT2o1dHpXTnAyYWdteHp0b3N3TW5pRXFfYzZoZTc2eUdKdGJUTjBPSlkzWUZEMUVzR1dSVE9WMW8?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "Barron's",
    "t": 1797623255.67956,
@@ -979,6 +970,15 @@
    "title": "Stocks Rise on Year-End Rally Hopes; Senate Passes AI Chip Export Controls; Saudi Port Attacked",
    "ts": 1797857162.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-21/bloomberg-brief-12-21-2026-video"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797859672.561501,
+   "title": "Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will Be Worth This Much by the End of 2027",
+   "ts": 1797858062.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0pMT3hOUWcxamlGWXhnUTZ5RHBYSTM4ZTBJNl9EZVNLekdrZEQxWHRVblRxZWxFZ0ZQVEFPNHVJU3Jydnh2eEEyYnMtSE81VmJkYzJfMTJnRTJMeGlLZWlHV1hwT3FsMFhJRS1lWmtNQ1lxVTdXV2xkYkFYZkl2Z1Q2Y083d3VPVGU1X3N2M0pHLTdySVJIcUFtNlVMbHFJ?oc=5"
   }
  ],
  "journal": [],
@@ -1022,7 +1022,6 @@
   "016fc8706428": 1797574898.029377,
   "02da28cd8c8f": 1797834438.262661,
   "02fd4295ab41": 1797607679.741344,
-  "0323618ba8e8": 1797513798.984179,
   "04883a27742d": 1797614746.086162,
   "057df4756185": 1797517834.194193,
   "0631607f0d81": 1797539832.039968,
@@ -1065,11 +1064,9 @@
   "11ea0e29ab06": 1797621186.393956,
   "12af27c1f4eb": 1797573874.133626,
   "1431f3324d74": 1797603328.46257,
-  "145a3470459c": 1797513798.984179,
   "14c4856e3ea5": 1797595218.832253,
   "14f543a65b48": 1797534997.124618,
   "1511af21628c": 1797543749.024432,
-  "1536473c301c": 1797513798.984179,
   "159903467fb8": 1797575710.580369,
   "15cc7587a619": 1797840455.306069,
   "15dd584d1e6e": 1797857718.922097,
@@ -1142,10 +1139,8 @@
   "2fb18d2756b3": 1797525456.524697,
   "2fddd333d585": 1797542855.996111,
   "2fe901b78256": 1797516956.773808,
-  "2febea1df2ac": 1797513798.984179,
   "300314c02667": 1797608911.731331,
   "30740c31d425": 1797588997.696543,
-  "30cbff63b46d": 1797513798.984179,
   "3125b24b7f53": 1797518635.640593,
   "314b5f9c63a6": 1797613320.490782,
   "3151a272cec5": 1797516457.13188,
@@ -1178,7 +1173,6 @@
   "3c0ff02f7208": 1797625918.245283,
   "3c58efb9d1d2": 1797834438.262661,
   "3c896165b4e3": 1797537807.844494,
-  "3ccb83988c06": 1797513798.984179,
   "3d00497f6b35": 1797619426.992111,
   "3d258c8f926b": 1797601401.667405,
   "3d7dd075f18b": 1797607289.352136,
@@ -1187,7 +1181,6 @@
   "3dbbbd0c5a18": 1797851486.026959,
   "3dfa6a65b8ce": 1797574898.029377,
   "3e45d861dcaa": 1797597426.368728,
-  "3e525c757a64": 1797513798.984179,
   "3e5563acdd5d": 1797517834.194193,
   "3e5d04661234": 1797588537.762443,
   "3f238804a5d4": 1797630798.750759,
@@ -1286,16 +1279,12 @@
   "609fff60627a": 1797601798.614839,
   "60a9bfbb28c7": 1797573874.133626,
   "6109d9d76ca9": 1797612913.238327,
-  "6123a2eae1ea": 1797513798.984179,
   "61a7f35c11d8": 1797542032.255156,
-  "623d98a7fd93": 1797513798.984179,
   "62837791cd64": 1797517457.478227,
   "62bc63a6e7f1": 1797597426.368728,
   "63c7fd5ce840": 1797619041.188294,
-  "64166f3f5e84": 1797513798.984179,
   "6489e579227a": 1797601015.771959,
   "64c34d3dccea": 1797536964.668353,
-  "64e0414e659b": 1797513798.984179,
   "655393b32562": 1797528830.471398,
   "655b7208867c": 1797516956.773808,
   "65b94702c3ca": 1797632159.804895,
@@ -1323,10 +1312,10 @@
   "6f5c313c58f6": 1797521431.722812,
   "6f78ee5aa2c6": 1797613909.505545,
   "6ff0d527b901": 1797835666.487936,
-  "703181bc1da8": 1797513798.984179,
   "709a6996c35f": 1797530382.189884,
   "71012b33c419": 1797517834.194193,
   "7124f304af15": 1797576668.079908,
+  "714ad4b6954d": 1797859672.561501,
   "72eb5da65710": 1797597426.368728,
   "733799bd7e80": 1797584897.933832,
   "7345e3fd2ef0": 1797600505.022053,
@@ -1337,7 +1326,6 @@
   "7442e6851f32": 1797531571.050701,
   "749efcb2713e": 1797573874.133626,
   "750c210e3fbf": 1797544984.371415,
-  "7579d50fae78": 1797513798.984179,
   "76144ad4006c": 1797519427.000485,
   "766b4c782b54": 1797524638.577984,
   "76c824df5de8": 1797588537.762443,
@@ -1421,7 +1409,6 @@
   "95e9b416e691": 1797541531.091564,
   "95fa63e023c7": 1797527182.653321,
   "964c6a1210be": 1797605009.730069,
-  "96a173b4c01c": 1797513798.984179,
   "96d2761adce4": 1797517834.194193,
   "97647384f47d": 1797527182.653321,
   "98a4a0518080": 1797519035.543137,
@@ -1465,10 +1452,8 @@
   "a6cf22c64cc3": 1797523487.585471,
   "a7842b7a8cc6": 1797524129.424028,
   "a9827208c5fe": 1797543348.193902,
-  "a9863f5f07be": 1797513798.984179,
   "aa0cdcc492ed": 1797544142.77981,
   "aa191d5a8a7a": 1797852719.413302,
-  "aab5ebed3ca5": 1797513798.984179,
   "ab15fc1f085d": 1797621615.985819,
   "ab3972b5f362": 1797518635.640593,
   "ac157004b47a": 1797603837.847979,
@@ -1514,8 +1499,6 @@
   "bca0a207c5f8": 1797618163.696203,
   "bcc7e6f76b63": 1797620737.176604,
   "bd17b54420fe": 1797577759.502859,
-  "bdd66e192c6c": 1797513798.984179,
-  "be07bf42a038": 1797513798.984179,
   "be12427fa0e3": 1797523487.585471,
   "be5df969d0eb": 1797536964.668353,
   "bee48cdadc3f": 1797839398.62435,
@@ -1544,7 +1527,6 @@
   "c8ecff6a542b": 1797613909.505545,
   "c8fd10e918bc": 1797632985.324521,
   "c9131a37e3d7": 1797544516.492581,
-  "c988a37d41dc": 1797513798.984179,
   "c98be5706def": 1797524129.424028,
   "c9d3100f648b": 1797591873.031557,
   "c9dff01bec9e": 1797607679.741344,
@@ -1611,10 +1593,8 @@
   "db794598d9cc": 1797845235.441171,
   "dc3af97ea4e4": 1797515824.344645,
   "dc500cd75b01": 1797543348.193902,
-  "dc52f426ac8c": 1797513798.984179,
   "dcea33673720": 1797522565.891181,
   "dd33122768e6": 1797597810.895993,
-  "dd5974666228": 1797513798.984179,
   "dd67f32e36f2": 1797532004.871163,
   "dd968002a83b": 1797604632.644017,
   "ddbe61fe7f43": 1797515474.867247,
@@ -1669,7 +1649,6 @@
   "f1415bbcecfa": 1797577759.502859,
   "f15ac7ce946a": 1797573874.133626,
   "f1cd824b0f48": 1797845686.099903,
-  "f1cf5af0c0e7": 1797513798.984179,
   "f1d0f59823c3": 1797520003.558196,
   "f290fe9fe025": 1797573874.133626,
   "f29513f44c76": 1797542032.255156,
@@ -1890,22 +1869,6 @@
     "once",
     "parts",
     "rust"
-   ]
-  },
-  "0323618ba8e8": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "1",
-    "2026",
-    "2027",
-    "2028",
-    "2029",
-    "4",
-    "ecb",
-    "forecast",
-    "growth",
-    "respectively"
    ]
   },
   "04883a27742d": {
@@ -2544,20 +2507,6 @@
     "ses"
    ]
   },
-  "145a3470459c": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "bank",
-    "central",
-    "european",
-    "fed",
-    "follows",
-    "hike",
-    "interest",
-    "rate"
-   ]
-  },
   "14c4856e3ea5": {
    "t": 1797595218.832253,
    "tk": null,
@@ -2604,17 +2553,6 @@
     "quantum",
     "rally",
     "tech"
-   ]
-  },
-  "1536473c301c": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "46",
-    "buying",
-    "nasdaq",
-    "netflix",
-    "nflx"
    ]
   },
   "15cc7587a619": {
@@ -3547,19 +3485,6 @@
     "would"
    ]
   },
-  "2febea1df2ac": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "committing",
-    "ecb",
-    "not",
-    "particular",
-    "path",
-    "pre",
-    "rate"
-   ]
-  },
   "30740c31d425": {
    "t": 1797588997.696543,
    "tk": null,
@@ -3574,20 +3499,6 @@
     "santa",
     "shortened",
     "week"
-   ]
-  },
-  "30cbff63b46d": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "current",
-    "ecb",
-    "elevated",
-    "navigate",
-    "positioned",
-    "remains",
-    "uncertainty",
-    "well"
    ]
   },
   "3125b24b7f53": {
@@ -4061,24 +3972,6 @@
     "spcx"
    ]
   },
-  "3ccb83988c06": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "balanced",
-    "become",
-    "ecb",
-    "have",
-    "inflation",
-    "more",
-    "outlook",
-    "risks",
-    "still",
-    "they",
-    "upside",
-    "while"
-   ]
-  },
   "3d00497f6b35": {
    "t": 1797619426.992111,
    "tk": null,
@@ -4225,21 +4118,6 @@
     "own",
     "palantir",
     "want"
-   ]
-  },
-  "3e525c757a64": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "downside",
-    "ecb",
-    "growth",
-    "near",
-    "outlook",
-    "particularly",
-    "risks",
-    "still",
-    "term"
    ]
   },
   "3e5563acdd5d": {
@@ -5738,21 +5616,6 @@
     "updates"
    ]
   },
-  "623d98a7fd93": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "2",
-    "2026",
-    "4",
-    "5",
-    "ecb",
-    "energy",
-    "food",
-    "inflation",
-    "sees"
-   ]
-  },
   "62837791cd64": {
    "t": 1797517457.478227,
    "tk": null,
@@ -5839,24 +5702,6 @@
     "rising",
     "today",
     "why"
-   ]
-  },
-  "64e0414e659b": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "50",
-    "billion",
-    "buyout",
-    "deep",
-    "even",
-    "expose",
-    "global",
-    "gpn",
-    "lowball",
-    "payments",
-    "undervaluation",
-    "would"
    ]
   },
   "655393b32562": {
@@ -6210,24 +6055,6 @@
     "vertiv"
    ]
   },
-  "703181bc1da8": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "2",
-    "2026",
-    "2027",
-    "2028",
-    "2029",
-    "3",
-    "4",
-    "8",
-    "core",
-    "ecb",
-    "forecast",
-    "inflation"
-   ]
-  },
   "709a6996c35f": {
    "t": 1797530382.189884,
    "tk": null,
@@ -6274,6 +6101,29 @@
     "oil",
     "prices",
     "rises"
+   ]
+  },
+  "714ad4b6954d": {
+   "t": 1797859672.561501,
+   "tk": null,
+   "w": [
+    "000",
+    "15",
+    "2027",
+    "anthropic",
+    "between",
+    "end",
+    "evenly",
+    "investment",
+    "much",
+    "now",
+    "nvidia",
+    "prediction",
+    "right",
+    "spacex",
+    "split",
+    "will",
+    "worth"
    ]
   },
   "72eb5da65710": {
@@ -6418,23 +6268,6 @@
     "micron",
     "mixed",
     "outlook",
-    "rate"
-   ]
-  },
-  "7579d50fae78": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "2",
-    "50",
-    "75",
-    "actual",
-    "breaking",
-    "deposit",
-    "ecb",
-    "forecast",
-    "macro",
-    "previous",
     "rate"
    ]
   },
@@ -7577,32 +7410,6 @@
     "unit"
    ]
   },
-  "96a173b4c01c": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "assessment",
-    "based",
-    "data",
-    "decisions",
-    "dynamics",
-    "ecb",
-    "economic",
-    "financial",
-    "incoming",
-    "inflation",
-    "interest",
-    "light",
-    "outlook",
-    "particular",
-    "rate",
-    "risks",
-    "surrounding",
-    "underlying",
-    "well",
-    "will"
-   ]
-  },
   "96d2761adce4": {
    "t": 1797517834.194193,
    "tk": null,
@@ -8164,27 +7971,6 @@
     "tankers"
    ]
   },
-  "a9863f5f07be": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "app",
-    "declining",
-    "ecb",
-    "eurosystem",
-    "longer",
-    "maturing",
-    "measured",
-    "pace",
-    "payments",
-    "pepp",
-    "portfolios",
-    "predictable",
-    "principal",
-    "reinvests",
-    "securities"
-   ]
-  },
   "aa0cdcc492ed": {
    "t": 1797544142.77981,
    "tk": null,
@@ -8214,33 +8000,6 @@
     "rally",
     "rebound",
     "reclaims"
-   ]
-  },
-  "aab5ebed3ca5": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "2",
-    "adjust",
-    "all",
-    "ecb",
-    "ensure",
-    "functioning",
-    "inflation",
-    "instruments",
-    "mandate",
-    "medium",
-    "monetary",
-    "policy",
-    "preserve",
-    "ready",
-    "smooth",
-    "stabilises",
-    "stands",
-    "target",
-    "term",
-    "transmission",
-    "within"
    ]
   },
   "ab15fc1f085d": {
@@ -8869,38 +8628,6 @@
     "unemployment"
    ]
   },
-  "bdd66e192c6c": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "2",
-    "65",
-    "9",
-    "actual",
-    "ecb",
-    "forecast",
-    "interest",
-    "macro",
-    "previous",
-    "rate"
-   ]
-  },
-  "be07bf42a038": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "25",
-    "basis",
-    "ecb",
-    "interest",
-    "latest",
-    "move",
-    "points",
-    "policy",
-    "raises",
-    "rates"
-   ]
-  },
   "bee48cdadc3f": {
    "t": 1797839398.62435,
    "tk": null,
@@ -9259,35 +8986,6 @@
     "street",
     "surge",
     "wall"
-   ]
-  },
-  "c988a37d41dc": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "anchored",
-    "broader",
-    "conditions",
-    "contain",
-    "contributing",
-    "decision",
-    "ecb",
-    "energy",
-    "expectations",
-    "financing",
-    "help",
-    "higher",
-    "inflation",
-    "keeping",
-    "longer",
-    "pass",
-    "prices",
-    "term",
-    "through",
-    "tighter",
-    "today",
-    "well",
-    "will"
    ]
   },
   "c98be5706def": {
@@ -10304,23 +10002,6 @@
     "while"
    ]
   },
-  "dc52f426ac8c": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "25",
-    "add",
-    "another",
-    "bets",
-    "bps",
-    "ecb",
-    "fully",
-    "hike",
-    "price",
-    "rate",
-    "traders"
-   ]
-  },
   "dcea33673720": {
    "t": 1797522565.891181,
    "tk": null,
@@ -10347,27 +10028,6 @@
     "nvidia",
     "rule",
     "what"
-   ]
-  },
-  "dd5974666228": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "assessment",
-    "comprehensive",
-    "decision",
-    "ecb",
-    "growth",
-    "highly",
-    "incorporates",
-    "inflation",
-    "outlook",
-    "paths",
-    "remains",
-    "risks",
-    "surrounding",
-    "today",
-    "uncertain"
    ]
   },
   "dd67f32e36f2": {
@@ -11129,15 +10789,6 @@
     "sales",
     "surge",
     "why"
-   ]
-  },
-  "f1cf5af0c0e7": {
-   "t": 1797513798.984179,
-   "tk": null,
-   "w": [
-    "ecb",
-    "rate",
-    "statement"
    ]
   },
   "f1d0f59823c3": {
