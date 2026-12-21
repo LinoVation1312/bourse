@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797846853.063771,
-   "title": "FSCO: Higher Rates Should Lift This 15% Yield (NYSE:FSCO)",
-   "ts": 1797845745.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRkJESnRGQ2VQZVpuZFliUWticm1Kb3haekNxbGM5enpPWjM3aHdfX0g1U0J6OFQtMlhVMHdvXzNqZzdXd2doamhzeXNnUEFNN0pYSVNGT0ZxbHRIWVZFTnJoR290dnBsMUxUXzcwaDdxU2lFZ18yWlFKWmk0QW9mQ2NnbFVucHdPSEVoWnFWUnRrTTBoc3Aw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "MarketWatch",
-   "t": 1797847224.717969,
-   "title": "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.",
-   "ts": 1797847020.0,
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOU1BTcHNabG1CT193R3lqLVN2UlJROTY4T2lWR0Ytdjdia21fTDA2T0psLWJCMl9HOHBCWk53YmJmYnJUV2diaVVDODBPclBJZUFabEFobFl1MzZzNHkyYmpmZjEwempJUnE5cUFsVFhtd21makhsdzFlWTJhSGk3eVZ0TFdQeU5LdGpRdFZJeTNjbFIyLVNHLWhDcEpuNksyN09EWmRJeGNPdWdUZUJVcWF2NmxMbUYyMGFxTTg5aWZyRG5yN2I3N0NPeTEtSFU4MXAzM2kwSlZLYXh4V055QjRqVW9xYXV6LUk5YjAzWnotcmpraW91RDlWdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Stocktwits",
    "t": 1797847948.115311,
    "title": "Wall Street Heads Into PCE Week After Tech Rally — ANT, META, GOOGL, AMZN Stocks In Focus",
@@ -979,6 +961,24 @@
    "title": "‘Tesla Is a Granny Shot,’ Says Tom Lee. TSLA Is Up 14% in a Week as Elon Musk Says Used Tesla Prices Are ‘Rising Fast’",
    "ts": 1797868519.0,
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc09YMXVqOUxGVGpMdVNINXZadzVFNS1ZNklMeGdaZE93UUZULW94MGhyakpWeGhjNTVITzVRcmR2eF9PS29YWFZaUGtWTnBHM2hWVlplVm5uN1cwdXN0eGFtRUE0ZjhvV0IyUzJuZHJ5V1FrRTkySGUxZXpUTmR4dkZoNjQ4cXJtQVltQmdVeXVhN1FNbEE?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797870265.425915,
+   "title": "Viking Therapeutics tumbles 25% as AbbVie inks obesity pact with Raynovent (VKTX)",
+   "ts": 1797869720.0,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLW5hMzQ5cHdzdlhKRV9hdlhSUjdweGVoNGZJX1FsUnotQXZCUmp2cHpyVTdNOHdSSVFRTExwbkRDWmdvSGotSFcwOVFVM1RSZFJvcTUzUlkxNFhUdktramJNa09TRzMtc2hCY0N5cUIxREZWRDNKMzN4aHdBanRYR0dSNWJjdkJaclJob21QTDE3X0h1cFJ0ZnA5RzNvS1IzcHBvOFZkTnJlY2ZHWHZudQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797870265.425915,
+   "title": "‘Guilty Until Proven Innocent,’ Says Dan Ives of Memory Stocks. SanDisk Is Sliding 4% Today, Denting Its 199% Rally This Year",
+   "ts": 1797869299.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblo2X29UeWFiaTBoaDZUZkJWUlFLWkY3QlRBOEcxNDc3RFFBX0JGNk11TUdlcjhzejFqT3hyckx6cE9EOTZSN1RnVWtZRmNxeTdHOFo3Vk94TEZ4S1BOdGVyVVBCYS0wOUFqcWxSOGIzWWRaZXBFSGFuaUJUYmJoV21iVEtIam5xQkREbTRuNEo2cjlyc29pMUxJaGs3bG8?oc=5"
   }
  ],
  "journal": [],
@@ -1018,6 +1018,7 @@
   "01096ede72b0": 1797617600.526983,
   "010a340ae69e": 1797576269.104032,
   "016fc8706428": 1797574898.029377,
+  "02bc5f1899d1": 1797870265.425915,
   "02da28cd8c8f": 1797834438.262661,
   "02fd4295ab41": 1797607679.741344,
   "04883a27742d": 1797614746.086162,
@@ -1238,7 +1239,6 @@
   "5cd2f446e4c2": 1797525456.524697,
   "5cfa76e06469": 1797867863.348255,
   "5cfcef73fc65": 1797847948.115311,
-  "5d77b118889f": 1797524638.577984,
   "5e4c8884496b": 1797538418.141615,
   "5eb16caef3b9": 1797860951.927459,
   "5ec02da897a5": 1797582232.400487,
@@ -1247,7 +1247,6 @@
   "5f5911935128": 1797533224.620242,
   "5f611c9251e6": 1797852719.413302,
   "5f76aa490353": 1797591371.654285,
-  "5fd9411da51a": 1797524638.577984,
   "6030d91bb96d": 1797867042.419221,
   "609fff60627a": 1797601798.614839,
   "60a9bfbb28c7": 1797573874.133626,
@@ -1266,6 +1265,7 @@
   "67650bbe4494": 1797600139.988715,
   "6843d728df8e": 1797525456.524697,
   "68e2be371099": 1797857326.473436,
+  "6937871431a1": 1797870265.425915,
   "69579836f09b": 1797614327.848156,
   "69ecc194430e": 1797532004.871163,
   "6a8b3f750d55": 1797544142.77981,
@@ -1296,7 +1296,6 @@
   "7442e6851f32": 1797531571.050701,
   "749efcb2713e": 1797573874.133626,
   "750c210e3fbf": 1797544984.371415,
-  "766b4c782b54": 1797524638.577984,
   "76c824df5de8": 1797588537.762443,
   "77504ef9b8e1": 1797544984.371415,
   "7799db9f2f36": 1797856926.068426,
@@ -1321,7 +1320,6 @@
   "81114d3e45f1": 1797578289.191432,
   "81e4c89344ca": 1797596191.447771,
   "81f1d3ac3ef9": 1797630025.659327,
-  "8230dc7f07e2": 1797524638.577984,
   "82e5f9f3b13b": 1797601401.667405,
   "83fa7da923bc": 1797618163.696203,
   "840a05a6cabf": 1797604632.644017,
@@ -1335,7 +1333,6 @@
   "89ccefb1673e": 1797545468.129435,
   "89d4897535c5": 1797617600.526983,
   "89f90217b5e7": 1797860136.055797,
-  "8a43a4d222a0": 1797524638.577984,
   "8a6799cb52f5": 1797608528.815026,
   "8a71bfe67e75": 1797542032.255156,
   "8ad6b9f8613a": 1797850049.718146,
@@ -1416,7 +1413,6 @@
   "b20bd7a742be": 1797601401.667405,
   "b2bb75d954df": 1797533224.620242,
   "b311918a23cf": 1797536596.54067,
-  "b35bee754f89": 1797524638.577984,
   "b3eeb396dadc": 1797527182.653321,
   "b4124a34e926": 1797609306.282002,
   "b48bb944de38": 1797867863.348255,
@@ -1558,6 +1554,7 @@
   "f08fada26c02": 1797608118.806136,
   "f09743278bc2": 1797583852.229178,
   "f1415bbcecfa": 1797577759.502859,
+  "f1462dddd07c": 1797870265.425915,
   "f15ac7ce946a": 1797573874.133626,
   "f1cd824b0f48": 1797845686.099903,
   "f290fe9fe025": 1797573874.133626,
@@ -1662,6 +1659,22 @@
     "sachs",
     "surge",
     "yet"
+   ]
+  },
+  "02bc5f1899d1": {
+   "t": 1797870265.425915,
+   "tk": null,
+   "w": [
+    "25",
+    "abbvie",
+    "inks",
+    "obesity",
+    "pact",
+    "raynovent",
+    "therapeutics",
+    "tumbles",
+    "viking",
+    "vktx"
    ]
   },
   "02da28cd8c8f": {
@@ -4863,23 +4876,6 @@
     "week"
    ]
   },
-  "5d77b118889f": {
-   "t": 1797524638.577984,
-   "tk": "NVDA",
-   "w": [
-    "10",
-    "17",
-    "9",
-    "anthropic",
-    "billion",
-    "chip",
-    "coreweave",
-    "hunt",
-    "nebius",
-    "nvidia",
-    "soars"
-   ]
-  },
   "5e4c8884496b": {
    "t": 1797538418.141615,
    "tk": null,
@@ -4983,23 +4979,6 @@
     "quarter",
     "revenue",
     "same"
-   ]
-  },
-  "5fd9411da51a": {
-   "t": 1797524638.577984,
-   "tk": "NVDA",
-   "w": [
-    "17",
-    "7",
-    "anthropic",
-    "billion",
-    "chips",
-    "dell",
-    "eyes",
-    "micro",
-    "nvidia",
-    "soars",
-    "super"
    ]
   },
   "6030d91bb96d": {
@@ -5293,6 +5272,27 @@
     "santa",
     "tesla",
     "today"
+   ]
+  },
+  "6937871431a1": {
+   "t": 1797870265.425915,
+   "tk": null,
+   "w": [
+    "199",
+    "4",
+    "dan",
+    "denting",
+    "guilty",
+    "innocent",
+    "ives",
+    "memory",
+    "proven",
+    "rally",
+    "sandisk",
+    "sliding",
+    "today",
+    "until",
+    "year"
    ]
   },
   "69579836f09b": {
@@ -5713,19 +5713,6 @@
     "rate"
    ]
   },
-  "766b4c782b54": {
-   "t": 1797524638.577984,
-   "tk": null,
-   "w": [
-    "6",
-    "broad",
-    "market",
-    "rallies",
-    "rises",
-    "sofi",
-    "technologies"
-   ]
-  },
   "76c824df5de8": {
    "t": 1797588537.762443,
    "tk": null,
@@ -6063,19 +6050,6 @@
     "joby",
     "peers",
     "rally"
-   ]
-  },
-  "8230dc7f07e2": {
-   "t": 1797524638.577984,
-   "tk": null,
-   "w": [
-    "16",
-    "broader",
-    "gains",
-    "holdings",
-    "market",
-    "rallies",
-    "sharonai"
    ]
   },
   "83fa7da923bc": {
@@ -7355,21 +7329,6 @@
     "hike",
     "linked",
     "rally"
-   ]
-  },
-  "b35bee754f89": {
-   "t": 1797524638.577984,
-   "tk": null,
-   "w": [
-    "14",
-    "50m",
-    "advances",
-    "agreement",
-    "auxx",
-    "financing",
-    "gold",
-    "mining",
-    "royalty"
    ]
   },
   "b3eeb396dadc": {
