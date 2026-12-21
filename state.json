@@ -265,15 +265,6 @@
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1797620737.176604,
-   "title": "Boost Run rallies again, climbs another 14%",
-   "ts": 1797620686.0,
-   "url": "https://seekingalpha.com/news/4684650-boost-run-rallies-again-climbs-another-14?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797620737.176604,
    "title": "IQM Quantum Computers gains 14% to set new 52-week high (IQMX)",
    "ts": 1797620500.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTy1Jd1ZrNElwNEd3ZDNSd1BtYnhFSkNnQ3FzeHpkUnAtZEx2Szk5bFJRUW1fVGxqeFliY3NaSlk2SXRmV2dJcVNPSE5WbC0zT1VObWRHZ1VVa1lKLXhIUm5UbFQzMzNnMzFQM2V6dm00eHVLdFh4bVhNbGVpN2FpQm9jeVVVTEpZTExKRElWYm5wRnoyVjFR?oc=5"
@@ -979,6 +970,15 @@
    "title": "Amazon Signs a 20-Year Deal for Power From Vistra's Pennsylvania Nuclear Plant",
    "ts": 1797854180.0,
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRnB2Tm0xVkI1SkZJOEZCcV9ycjZtZGJ6RkRtLWMwZzRsdV8yQTRQaEtKU0JNY3NqdTdMYXEzbkFoUWxMa25UT2dDTnFHQUZmaHV6VGRZWmtYcUJkZEVfN1VmMU5CZDhIRDFQZVYzcF9FZkY3RTdDS3A0cUhEOGppTUxR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797856926.068426,
+   "title": "XE Stock Rockets As X-Energy Partners With Vistra, Amazon On 960MW Nuclear Project",
+   "ts": 1797854808.0,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM3hneDNGeFZuNUM0Qkl0NGYzbW0teTFFazVOZTQ4ZzdJd1JKRHdZTExIbXJhc2dBeFVRbzBYSk5MSHVlU2pWOGZQY180aHBhaFFaRnlCaFZCMWQzcUZsMk0xQ2tOZXFKcmxSSUZsU3EwTFBjUFNqZFFtdHRzNVVsUGNyVlVOWXJ1MEE?oc=5"
   }
  ],
  "journal": [],
@@ -1218,7 +1218,6 @@
   "493ea052639b": 1797588537.762443,
   "4988aaac3ca9": 1797520514.479544,
   "49f4319b11f6": 1797856483.580837,
-  "49fce5154818": 1797511222.185451,
   "4a06d96f9627": 1797586713.886788,
   "4a9af06c7f4e": 1797522197.731604,
   "4a9dc4d63304": 1797574898.029377,
@@ -1234,7 +1233,6 @@
   "4ed7a9aebbfd": 1797537807.844494,
   "4f5350c2a759": 1797578960.014264,
   "4f7d26cbe2be": 1797579942.513795,
-  "4f84c3928765": 1797511222.185451,
   "4fc1e7ae6b18": 1797577759.502859,
   "5010d47467cd": 1797610429.18818,
   "508c46a078b7": 1797588997.696543,
@@ -1340,6 +1338,7 @@
   "766b4c782b54": 1797524638.577984,
   "76c824df5de8": 1797588537.762443,
   "77504ef9b8e1": 1797544984.371415,
+  "7799db9f2f36": 1797856926.068426,
   "77d3695cbd45": 1797834438.262661,
   "78007305e926": 1797519035.543137,
   "7930fc46bc65": 1797839771.551046,
@@ -1360,7 +1359,6 @@
   "7f2e4ee38bb8": 1797529614.786186,
   "7f6b6ef52faf": 1797517834.194193,
   "7fc7a2675067": 1797532461.212096,
-  "7fc8e7af622a": 1797511222.185451,
   "81114d3e45f1": 1797578289.191432,
   "81e4c89344ca": 1797596191.447771,
   "81f1d3ac3ef9": 1797630025.659327,
@@ -1447,7 +1445,6 @@
   "9f3959bdf5e4": 1797606842.27014,
   "9fc0b78b1ffb": 1797545888.993525,
   "9fe6abed5414": 1797520003.558196,
-  "a018335cb604": 1797511222.185451,
   "a04317c94838": 1797602779.94194,
   "a04d0fb9c9d1": 1797540597.819772,
   "a06dd708eb2d": 1797855786.896569,
@@ -1640,7 +1637,6 @@
   "e623b84d5017": 1797592817.764939,
   "e679a9412d34": 1797600139.988715,
   "e6b3f89f0444": 1797522955.590287,
-  "e6bd5d541b7a": 1797511222.185451,
   "e733312ddadc": 1797630424.220813,
   "e77e7693804c": 1797846853.063771,
   "e80f7c6b3639": 1797540597.819772,
@@ -1672,7 +1668,6 @@
   "f09743278bc2": 1797583852.229178,
   "f1415bbcecfa": 1797577759.502859,
   "f15ac7ce946a": 1797573874.133626,
-  "f1c51b1231c0": 1797511222.185451,
   "f1cd824b0f48": 1797845686.099903,
   "f1cf5af0c0e7": 1797513798.984179,
   "f1d0f59823c3": 1797520003.558196,
@@ -4704,22 +4699,6 @@
     "year"
    ]
   },
-  "49fce5154818": {
-   "t": 1797511222.185451,
-   "tk": null,
-   "w": [
-    "2027",
-    "fed",
-    "few",
-    "hammack",
-    "more",
-    "need",
-    "raise",
-    "rates",
-    "times",
-    "will"
-   ]
-  },
   "4a06d96f9627": {
    "t": 1797586713.886788,
    "tk": null,
@@ -4957,20 +4936,6 @@
     "too",
     "uncertainty",
     "year"
-   ]
-  },
-  "4f84c3928765": {
-   "t": 1797511222.185451,
-   "tk": null,
-   "w": [
-    "4",
-    "5",
-    "boe",
-    "decision",
-    "hold",
-    "keeps",
-    "rates",
-    "surprise"
    ]
   },
   "4fc1e7ae6b18": {
@@ -6475,6 +6440,20 @@
     "surged"
    ]
   },
+  "7799db9f2f36": {
+   "t": 1797856926.068426,
+   "tk": null,
+   "w": [
+    "960mw",
+    "amazon",
+    "energy",
+    "nuclear",
+    "partners",
+    "project",
+    "rockets",
+    "vistra"
+   ]
+  },
   "77d3695cbd45": {
    "t": 1797834438.262661,
    "tk": null,
@@ -6740,23 +6719,6 @@
     "session",
     "troo",
     "troops"
-   ]
-  },
-  "7fc8e7af622a": {
-   "t": 1797511222.185451,
-   "tk": null,
-   "w": [
-    "day",
-    "elevated",
-    "every",
-    "fed",
-    "hammack",
-    "inflation",
-    "mindset",
-    "pricing",
-    "rises",
-    "risks",
-    "stays"
    ]
   },
   "81114d3e45f1": {
@@ -7957,18 +7919,6 @@
     "refinery",
     "russian",
     "sanctions"
-   ]
-  },
-  "a018335cb604": {
-   "t": 1797511222.185451,
-   "tk": null,
-   "w": [
-    "bringing",
-    "fed",
-    "hammack",
-    "inflation",
-    "priority",
-    "top"
    ]
   },
   "a04317c94838": {
@@ -10727,21 +10677,6 @@
     "there"
    ]
   },
-  "e6bd5d541b7a": {
-   "t": 1797511222.185451,
-   "tk": null,
-   "w": [
-    "based",
-    "been",
-    "broad",
-    "elevated",
-    "fed",
-    "hammack",
-    "has",
-    "inflation",
-    "persistently"
-   ]
-  },
   "e733312ddadc": {
    "t": 1797630424.220813,
    "tk": null,
@@ -11188,20 +11123,6 @@
     "raises",
     "rate",
     "since"
-   ]
-  },
-  "f1c51b1231c0": {
-   "t": 1797511222.185451,
-   "tk": null,
-   "w": [
-    "fed",
-    "hammack",
-    "has",
-    "rate",
-    "relatively",
-    "remained",
-    "stable",
-    "unemployment"
    ]
   },
   "f1cd824b0f48": {
