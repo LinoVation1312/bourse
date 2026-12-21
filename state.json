@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797612153.645546,
-   "title": "AI deflation, rate pressures cloud 2027 macro risks - Goldman",
-   "ts": 1797611938.0,
-   "url": "https://seekingalpha.com/news/4684524-ai-deflation-rate-pressures-cloud-2027-macro-risks-goldman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "pos",
    "score": 6,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "UK Stock Market Today: FTSE 100 Futures Climb On Renewed US Rate Hike Bets",
    "ts": 1797836880.0,
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSDZIQUFBaFlpZW5wbFlVaGh4cW1vSU00U20wal9QZjVtSEhzYV82cG0wS0pHVHZlWGROODB4bVExNnVlSnFMOXZnN1hpdFdFaHk0MUhCUTdmeUY4aXdKTElmTElyN2p6WkxiRGVzVU1MZ080SnlUM3h6d0dqRmVSRzhsZ2p4ZEI3RDZwQjk1NE1PdGNFeFE?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Bloomberg",
+   "t": 1797839771.551046,
+   "title": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
+   "ts": 1797838327.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk"
   }
  ],
  "journal": [],
@@ -1367,6 +1367,7 @@
   "77d3695cbd45": 1797834438.262661,
   "77dba4ce05d7": 1797503030.988158,
   "78007305e926": 1797519035.543137,
+  "7930fc46bc65": 1797839771.551046,
   "7970d36ad7d9": 1797607289.352136,
   "7a44c1e455d4": 1797527182.653321,
   "7a8511c04605": 1797533224.620242,
@@ -1587,6 +1588,7 @@
   "c9dff01bec9e": 1797607679.741344,
   "c9fc46c71296": 1797837042.046422,
   "ca79145b05a5": 1797527182.653321,
+  "cb39fb1c914a": 1797839771.551046,
   "cb48b4f253a2": 1797834438.262661,
   "cb9d92b8aad7": 1797595218.832253,
   "cbc7c79005e0": 1797496167.20799,
@@ -6896,6 +6898,21 @@
     "forecasts",
     "rate",
     "usd"
+   ]
+  },
+  "7930fc46bc65": {
+   "t": 1797839771.551046,
+   "tk": null,
+   "w": [
+    "2008",
+    "fresh",
+    "futures",
+    "highest",
+    "inflation",
+    "rice",
+    "risk",
+    "since",
+    "surge"
    ]
   },
   "7970d36ad7d9": {
