@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1797624727.925935,
-   "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-   "ts": 1797623938.0,
-   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
-  },
-  {
    "kind": "pos",
    "score": 7,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Stock Market Week Ahead: PCE Inflation, GDP and Anthropic Joining Nasdaq-100",
    "ts": 1797859782.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSVhKRDRyQ0hnQXBKLVNGU0NyY0phZmVoeVNKTjFaY3hjYnVSSGJSU2NDUE9HQlIxMnVXSVNRTTZFNW1aaTdsdXA0aGtpN1hVQmtxUExCdmVGRF9uX09MVlRnN2hRQzlybXRGazJIa0JMTXVkV21nd2NtRC05cngwUHNkVHVsb1BPemJnZFhQSFQzamRBbmlaVEs2d01BWFE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797861360.273641,
+   "title": "Micron Turned $10,000 Into $95,000 in 5 Years. Sandisk Just Lost 54% in 3 Months",
+   "ts": 1797860731.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVjRzU0NBN1ltUzdqdzN5eXBLWFV1aTF6NFlkZ1V0M0VqTVpPSFVUb2lEcWpReFByanlxM29nWDRkWHZXSUgzTkpRTEZpZW9RVEV5ZWtyUmhOUlozeXhZaEFJT2JTNGJEZjRCVmprSmNCekNxQW05cHBoMzM5dWdrSkdjMWtWb1A4N083OWdlOU5lQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1092,7 +1092,6 @@
   "1d2d05caea19": 1797536964.668353,
   "1d5748ae6d0d": 1797848389.292647,
   "1ee292d79c93": 1797534997.124618,
-  "1f0b915f42f4": 1797515474.867247,
   "1f31c5249e19": 1797575710.580369,
   "1f7778b3513b": 1797543348.193902,
   "1f798d833666": 1797534997.124618,
@@ -1119,7 +1118,6 @@
   "259f0a298354": 1797534997.124618,
   "25bf3024ae7f": 1797521034.538008,
   "277c298db277": 1797580726.945944,
-  "28531ab4651c": 1797515474.867247,
   "2929397cde25": 1797532004.871163,
   "294d20d58855": 1797577759.502859,
   "296c87ac1cd1": 1797621615.985819,
@@ -1194,6 +1192,7 @@
   "419be1d9512b": 1797533224.620242,
   "4217425d7001": 1797531152.50783,
   "421b79fc4f50": 1797530382.189884,
+  "422af9a7ae74": 1797861360.273641,
   "433fa9466ea9": 1797526604.23818,
   "4346ff5bf480": 1797578289.191432,
   "43530d261e01": 1797615951.395909,
@@ -1309,7 +1308,6 @@
   "6bf5a4ba3b19": 1797538880.456025,
   "6c0c2b2c0bdd": 1797581675.913972,
   "6ca3812312e0": 1797588537.762443,
-  "6cbd2ab233f9": 1797515474.867247,
   "6e9b638edc48": 1797621186.393956,
   "6f5c313c58f6": 1797521431.722812,
   "6f78ee5aa2c6": 1797613909.505545,
@@ -1563,7 +1561,6 @@
   "d4de854bdcf5": 1797535442.527846,
   "d4fd1f71da1f": 1797521431.722812,
   "d51c3b9c050e": 1797577759.502859,
-  "d5bcc117aa0b": 1797515474.867247,
   "d5eef292d6ad": 1797847224.717969,
   "d600ca0004b4": 1797543749.024432,
   "d63e68a9efd0": 1797605777.714736,
@@ -1596,7 +1593,6 @@
   "dd33122768e6": 1797597810.895993,
   "dd67f32e36f2": 1797532004.871163,
   "dd968002a83b": 1797604632.644017,
-  "ddbe61fe7f43": 1797515474.867247,
   "ddc55078868f": 1797632159.804895,
   "de0fb63cf0e4": 1797840455.306069,
   "deedaa576dae": 1797585387.896302,
@@ -1671,7 +1667,6 @@
   "f954c1a7d1c1": 1797601015.771959,
   "f95cd8cae015": 1797518635.640593,
   "f98e0980d157": 1797596191.447771,
-  "f9c278bc5ff9": 1797515474.867247,
   "fa30249f2eea": 1797518248.429952,
   "fa91f93f4506": 1797600505.022053,
   "fbcd26978c1c": 1797601015.771959,
@@ -2823,18 +2818,6 @@
     "trades"
    ]
   },
-  "1f0b915f42f4": {
-   "t": 1797515474.867247,
-   "tk": null,
-   "w": [
-    "decision",
-    "ecb",
-    "lagarde",
-    "policy",
-    "president",
-    "repeats"
-   ]
-  },
   "1f31c5249e19": {
    "t": 1797575710.580369,
    "tk": null,
@@ -3236,20 +3219,6 @@
     "take",
     "when",
     "will"
-   ]
-  },
-  "28531ab4651c": {
-   "t": 1797515474.867247,
-   "tk": null,
-   "w": [
-    "demand",
-    "driven",
-    "fed",
-    "goolsbee",
-    "inflation",
-    "more",
-    "persistent",
-    "tends"
    ]
   },
   "2929397cde25": {
@@ -4312,6 +4281,25 @@
     "wall",
     "why",
     "year"
+   ]
+  },
+  "422af9a7ae74": {
+   "t": 1797861360.273641,
+   "tk": null,
+   "w": [
+    "000",
+    "10",
+    "3",
+    "5",
+    "54",
+    "95",
+    "just",
+    "lost",
+    "micron",
+    "months",
+    "sandisk",
+    "turned",
+    "years"
    ]
   },
   "433fa9466ea9": {
@@ -6071,23 +6059,6 @@
     "rates",
     "tug",
     "war"
-   ]
-  },
-  "6cbd2ab233f9": {
-   "t": 1797515474.867247,
-   "tk": null,
-   "w": [
-    "about",
-    "fed",
-    "future",
-    "goolsbee",
-    "longer",
-    "low",
-    "most",
-    "one",
-    "optimistic",
-    "rates",
-    "run"
    ]
   },
   "6f5c313c58f6": {
@@ -9569,22 +9540,6 @@
     "will"
    ]
   },
-  "d5bcc117aa0b": {
-   "t": 1797515474.867247,
-   "tk": null,
-   "w": [
-    "driven",
-    "factors",
-    "fed",
-    "goolsbee",
-    "hike",
-    "inflation",
-    "path",
-    "rate",
-    "steepness",
-    "will"
-   ]
-  },
   "d5eef292d6ad": {
    "t": 1797847224.717969,
    "tk": null,
@@ -10065,23 +10020,6 @@
     "nvidia",
     "off",
     "still"
-   ]
-  },
-  "ddbe61fe7f43": {
-   "t": 1797515474.867247,
-   "tk": null,
-   "w": [
-    "88",
-    "crypto",
-    "family",
-    "holdings",
-    "lose",
-    "nearly",
-    "paper",
-    "plunging",
-    "trump",
-    "wealth",
-    "year"
    ]
   },
   "de0fb63cf0e4": {
@@ -11162,22 +11100,6 @@
     "rate",
     "rbi",
     "show"
-   ]
-  },
-  "f9c278bc5ff9": {
-   "t": 1797515474.867247,
-   "tk": null,
-   "w": [
-    "concerned",
-    "demand",
-    "drivers",
-    "fed",
-    "goolsbee",
-    "inflation",
-    "moving",
-    "overheating",
-    "shocks",
-    "supply"
    ]
   },
   "fa30249f2eea": {
