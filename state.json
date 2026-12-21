@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 4,
-   "src": "Nasdaq",
-   "t": 1797632159.804895,
-   "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results",
-   "ts": 1797631560.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNnlWb2VVVHprTm91UVVOZUJnWUxvemJyeFgzb25VU012QlNLa0ZtUmtfX2FGNENPUVR0RVMtRnlIa2M2MUxacXZVYk1zUGZpaWFGZnJ2QjRFYjBlbXF5MDlnVkRHbC1xaXJYamJ3R1hmcGdVX2YyWjZmeDl1VUREY1FvbmRfME1jM01iZUxNSlQydVRERk1FUDExZmhpbmF5OTBtUVJJaGIyVkg4bVQ4eXRseWg4QQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1797632985.324521,
-   "title": "Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027",
-   "ts": 1797632739.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-top-analysts-on-why-they-expect-lower-inflation-in-2027"
-  },
-  {
    "kind": "info",
    "score": 8,
    "src": "Kotak Neo",
@@ -979,6 +961,24 @@
    "title": "Berkshire Hathaway now owns 10% of Delta Air Lines",
    "ts": 1797866187.0,
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZktzeTk2VG5ELVpDcm9fbi1WWUd3cC1PLW9QcHF5Mm9uVFB0TXZnNTdRaVQ5dFNDbFFVLVd5YjFfZm5jS2FCVHlKSFNHdnkxUFlfVWNWemk3Qjd5SE0wb0x2THNqeGlHT2JGZlhad3JQd3MtVkpscXk5bVNrNG9sMDNZZjNfUEplajluNU40Ym5ZbGRBOEtsZVN5NTlNam5hOWdrekVwaEM5VGJFVkNtYURFcw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Economic Times",
+   "t": 1797867042.419221,
+   "title": "Gold price today crashes, bullion experts make projections for 2027",
+   "ts": 1797863567.0,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaE52ZWxJLVotdlA4eG9ua2ZJV3dNQkhab1R0c3lsamJCcXF2bmhRSUtOY1h2QzE1VGVJcE1jd1ZIRzNhSlpOa0hPZVl5VDVVNC1CaVVRdUtVY3RyUGJ5eDNsMXBMcl9fMDM1SEdPVzRRaWl5TTVhM3NDcFNoVlhHUGlmR2NsQjBaemkwNDFIekZkelZPUGVYc3QtZG1SSHRxSUttWFd1bUdjM25IVk91QVNza3JEYkRvZ2VtN19yNTJxZVhwanZuUF9ZX1pZUFRE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Invezz",
+   "t": 1797867042.419221,
+   "title": "Tesla stock trades around $400 as investors weigh growth prospects without SpaceX",
+   "ts": 1797866738.0,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVTFHTFlSN0VBVTN3TFdjTUNWQnA5MS1kdmpuMU1TQ2dLX1dKQnVTYUdGbFVJNjR2VEJpcGphWjg2OXlqazVtVEJtNzZ2U2lPVk1sbTY2cHdDb25Nd2Y1aHpuMlNCVlQ1aHJfMDhrTXVJVC00eW5LSHo0U1FLZkthbmtHWXhWNG1uU1NTVFV0QzZwbU5PR3Y1X1FoR1RwaWNzejB6OEwtVFR3enEwWnVxQUJ3R0RTQlY3SkNtdHBYOU5Lbkk?oc=5"
   }
  ],
  "journal": [],
@@ -1057,6 +1057,7 @@
   "11db5b03315f": 1797529225.689436,
   "11de05ef5582": 1797593670.795516,
   "11ea0e29ab06": 1797621186.393956,
+  "121b129c47b3": 1797867042.419221,
   "12af27c1f4eb": 1797573874.133626,
   "1431f3324d74": 1797603328.46257,
   "14c4856e3ea5": 1797595218.832253,
@@ -1201,7 +1202,6 @@
   "4c00c94d9fcb": 1797533630.436645,
   "4c7487d752fe": 1797607679.741344,
   "4cf5af79cfe7": 1797591873.031557,
-  "4d0b6a40574a": 1797521431.722812,
   "4dfcee3a7ce0": 1797596191.447771,
   "4e1a3815e60f": 1797857326.473436,
   "4ea12bf80332": 1797576668.079908,
@@ -1251,6 +1251,7 @@
   "5f611c9251e6": 1797852719.413302,
   "5f76aa490353": 1797591371.654285,
   "5fd9411da51a": 1797524638.577984,
+  "6030d91bb96d": 1797867042.419221,
   "609fff60627a": 1797601798.614839,
   "60a9bfbb28c7": 1797573874.133626,
   "6109d9d76ca9": 1797612913.238327,
@@ -1282,7 +1283,6 @@
   "6c0c2b2c0bdd": 1797581675.913972,
   "6ca3812312e0": 1797588537.762443,
   "6e9b638edc48": 1797621186.393956,
-  "6f5c313c58f6": 1797521431.722812,
   "6f67be5a61b8": 1797863113.06947,
   "6f78ee5aa2c6": 1797613909.505545,
   "6ff0d527b901": 1797835666.487936,
@@ -1359,7 +1359,6 @@
   "8fde898aae74": 1797625918.245283,
   "90c5d8d69703": 1797533224.620242,
   "9115f30b6813": 1797839000.538828,
-  "91ea620dcec7": 1797521431.722812,
   "91f438d91770": 1797856483.580837,
   "92956757bd68": 1797541531.091564,
   "93de2d6d9a33": 1797527182.653321,
@@ -1411,7 +1410,6 @@
   "aa7996a31fde": 1797862572.888845,
   "ab15fc1f085d": 1797621615.985819,
   "ac157004b47a": 1797603837.847979,
-  "ac372a94e084": 1797521431.722812,
   "ac5545cbe4e9": 1797536596.54067,
   "ac9829c9b90b": 1797601401.667405,
   "acbcd653b107": 1797536596.54067,
@@ -1499,7 +1497,6 @@
   "d43c5c38ea9f": 1797531152.50783,
   "d4b65486334c": 1797590225.02996,
   "d4de854bdcf5": 1797535442.527846,
-  "d4fd1f71da1f": 1797521431.722812,
   "d51c3b9c050e": 1797577759.502859,
   "d5eef292d6ad": 1797847224.717969,
   "d600ca0004b4": 1797543749.024432,
@@ -1598,7 +1595,6 @@
   "fbcd26978c1c": 1797601015.771959,
   "fc26dbbc2a08": 1797609306.282002,
   "fc3f3b4aebe4": 1797524129.424028,
-  "fc9b31ac6c03": 1797521431.722812,
   "fc9e09778a9f": 1797590225.02996,
   "fcb666cd5953": 1797629622.671941,
   "fd5dbf7c9857": 1797610429.18818,
@@ -2280,6 +2276,21 @@
     "signals",
     "year",
     "yen"
+   ]
+  },
+  "121b129c47b3": {
+   "t": 1797867042.419221,
+   "tk": null,
+   "w": [
+    "2027",
+    "bullion",
+    "crashes",
+    "experts",
+    "gold",
+    "make",
+    "price",
+    "projections",
+    "today"
    ]
   },
   "12af27c1f4eb": {
@@ -4347,24 +4358,6 @@
     "sought"
    ]
   },
-  "4d0b6a40574a": {
-   "t": 1797521431.722812,
-   "tk": null,
-   "w": [
-    "develops",
-    "ecb",
-    "expected",
-    "further",
-    "hike",
-    "inflation",
-    "majority",
-    "policymakers",
-    "rate",
-    "scope",
-    "see",
-    "sources"
-   ]
-  },
   "4dfcee3a7ce0": {
    "t": 1797596191.447771,
    "tk": null,
@@ -5078,6 +5071,22 @@
     "super"
    ]
   },
+  "6030d91bb96d": {
+   "t": 1797867042.419221,
+   "tk": null,
+   "w": [
+    "400",
+    "around",
+    "growth",
+    "investors",
+    "prospects",
+    "spacex",
+    "tesla",
+    "trades",
+    "weigh",
+    "without"
+   ]
+  },
   "609fff60627a": {
    "t": 1797601798.614839,
    "tk": null,
@@ -5551,24 +5560,6 @@
     "rates",
     "tug",
     "war"
-   ]
-  },
-  "6f5c313c58f6": {
-   "t": 1797521431.722812,
-   "tk": null,
-   "w": [
-    "6",
-    "9",
-    "ahead",
-    "bloom",
-    "earnings",
-    "energy",
-    "extends",
-    "infrastructure",
-    "micron",
-    "rally",
-    "soars",
-    "vertiv"
    ]
   },
   "6f67be5a61b8": {
@@ -6542,26 +6533,6 @@
     "summary"
    ]
   },
-  "91ea620dcec7": {
-   "t": 1797521431.722812,
-   "tk": null,
-   "w": [
-    "confirms",
-    "data",
-    "ecb",
-    "february",
-    "first",
-    "highly",
-    "hike",
-    "march",
-    "move",
-    "opportunity",
-    "sources",
-    "trends",
-    "unlikely",
-    "would"
-   ]
-  },
   "92956757bd68": {
    "t": 1797541531.091564,
    "tk": null,
@@ -7302,20 +7273,6 @@
     "tencent",
     "weekly",
     "while"
-   ]
-  },
-  "ac372a94e084": {
-   "t": 1797521431.722812,
-   "tk": null,
-   "w": [
-    "bailey",
-    "boe",
-    "can",
-    "future",
-    "hikes",
-    "out",
-    "rate",
-    "rule"
    ]
   },
   "ac9829c9b90b": {
@@ -8520,23 +8477,6 @@
     "sells",
     "trims",
     "wood"
-   ]
-  },
-  "d4fd1f71da1f": {
-   "t": 1797521431.722812,
-   "tk": null,
-   "w": [
-    "9",
-    "bitcoin",
-    "ceo",
-    "fears",
-    "have",
-    "proof",
-    "quantum",
-    "rebounds",
-    "soars",
-    "strategy",
-    "threat"
    ]
   },
   "d51c3b9c050e": {
@@ -9959,24 +9899,6 @@
     "weinberg"
    ]
   },
-  "fc9b31ac6c03": {
-   "t": 1797521431.722812,
-   "tk": null,
-   "w": [
-    "1",
-    "30",
-    "500",
-    "6",
-    "add",
-    "equities",
-    "market",
-    "minutes",
-    "nasdaq",
-    "surge",
-    "today",
-    "trillion"
-   ]
-  },
   "fc9e09778a9f": {
    "t": 1797590225.02996,
    "tk": null,
@@ -10102,7 +10024,7 @@
  "offset": 125508288,
  "positions": {},
  "sent": {
-  "flash|CSIQ": "2026-12-17T19:30:07+00:00",
+  "flash|CSIQ": "2026-12-21T15:30:42+00:00",
   "flash|QNC": "2026-12-17T15:30:31+00:00",
   "idea|AAPL|capitulation|2026-12-14": "2026-12-14T21:28:48+00:00",
   "idea|AMZN|breakout|2026-12-18": "2026-12-18T21:26:31+00:00",
