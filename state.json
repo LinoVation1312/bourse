@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797612153.645546,
-   "title": "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He’s Already Having Second Thoughts.",
-   "ts": 1797610461.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWg2ekpRcXkxdEVLeGJLRDB6ZHNEWVk2c0liN3RlZFNSNlFSenhTcXFiX2w3dGlCLWxhS0tkSjgxUG5oMmpVOHNQNnllRmZ2OUxiaXc1T3NWaFdUXzd6ZUw1SHFvRll0TnhGUFBPRmp1Skt5NXNMdEJwdUpjNHgxcmdlanlwMGJlam9MVnd0bnIxeVJ4THZBeFlOcWI0UQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797612153.645546,
@@ -979,6 +970,15 @@
    "title": "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks",
    "ts": 1797835620.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMnl6UWJ3c0dtU01yc3RJRDRpa3RCak5ETmRtNTZpSlFRbm5TampVQTdhS1RYQ2g3M3R2YjRHc00yOFlNNXVZeE1wU3dEcXY3Yy1iaEhob2UyUnNWNldrUTZjY2VKSzlWQ09JNHNFMkVWVGFiNF9SRW81cWpHaWxOS3hVY0RTRjRWcG9kTURnNzByc1JZQ3E2aFFn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797839398.62435,
+   "title": "UK Stock Market Today: FTSE 100 Futures Climb On Renewed US Rate Hike Bets",
+   "ts": 1797836880.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSDZIQUFBaFlpZW5wbFlVaGh4cW1vSU00U20wal9QZjVtSEhzYV82cG0wS0pHVHZlWGROODB4bVExNnVlSnFMOXZnN1hpdFdFaHk0MUhCUTdmeUY4aXdKTElmTElyN2p6WkxiRGVzVU1MZ080SnlUM3h6d0dqRmVSRzhsZ2p4ZEI3RDZwQjk1NE1PdGNFeFE?oc=5"
   }
  ],
  "journal": [],
@@ -1358,7 +1358,6 @@
   "7442e6851f32": 1797531571.050701,
   "749efcb2713e": 1797573874.133626,
   "750c210e3fbf": 1797544984.371415,
-  "75798a34a19a": 1797493483.834635,
   "7579d50fae78": 1797513798.984179,
   "75936dda3522": 1797510332.258902,
   "76144ad4006c": 1797519427.000485,
@@ -1538,7 +1537,6 @@
   "b5fbeafc11d0": 1797525858.488975,
   "b6148fa68c14": 1797527182.653321,
   "b630367d1b78": 1797604632.644017,
-  "b6912436f8a3": 1797493483.834635,
   "b6a37d7145c2": 1797519035.543137,
   "b70863cf51b6": 1797581675.913972,
   "b78bc274b17c": 1797610865.781227,
@@ -1554,6 +1552,7 @@
   "be07bf42a038": 1797513798.984179,
   "be12427fa0e3": 1797523487.585471,
   "be5df969d0eb": 1797536964.668353,
+  "bee48cdadc3f": 1797839398.62435,
   "bfe1bd634e76": 1797621615.985819,
   "c02beff8a64c": 1797521825.881648,
   "c1097d52a2d3": 1797520003.558196,
@@ -6759,20 +6758,6 @@
     "rate"
    ]
   },
-  "75798a34a19a": {
-   "t": 1797493483.834635,
-   "tk": null,
-   "w": [
-    "asian",
-    "back",
-    "banks",
-    "central",
-    "loom",
-    "rally",
-    "roar",
-    "trades"
-   ]
-  },
   "7579d50fae78": {
    "t": 1797513798.984179,
    "tk": null,
@@ -9292,21 +9277,6 @@
     "was"
    ]
   },
-  "b6912436f8a3": {
-   "t": 1797493483.834635,
-   "tk": null,
-   "w": [
-    "70",
-    "arm",
-    "billion",
-    "funds",
-    "mandate",
-    "scottish",
-    "ubs",
-    "widows",
-    "wins"
-   ]
-  },
   "b70863cf51b6": {
    "t": 1797581675.913972,
    "tk": null,
@@ -9456,6 +9426,22 @@
     "policy",
     "raises",
     "rates"
+   ]
+  },
+  "bee48cdadc3f": {
+   "t": 1797839398.62435,
+   "tk": null,
+   "w": [
+    "100",
+    "bets",
+    "climb",
+    "ftse",
+    "futures",
+    "hike",
+    "market",
+    "rate",
+    "renewed",
+    "today"
    ]
   },
   "c02beff8a64c": {
