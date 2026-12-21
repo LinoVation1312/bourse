@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "CNBC Monde",
-   "t": 1797851879.855094,
-   "title": "AI trade in focus as Senate passes pill to tighten chip export controls",
-   "ts": 1797851402.0,
-   "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Coinpedia",
    "t": 1797852719.413302,
@@ -979,6 +970,15 @@
    "title": "Stocks Surge Into Year End as Volatility Gauges Tumble and Chipmakers Lead",
    "ts": 1797873360.0,
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOejY2QnIyejdkM1RqSkpadDlzRzdQb1Vxd2JsNnFtdW9qLTBpY0hyTjdkc2FxY2hUM3dFQ1RwQ1hEU0twbVVSelhRZ0NhZkhHZE1rT213alNCY05hMldIZVcyTVR0ZTdtVTBWZkNOMHkySmRfUTNtYUlqSW1qSVZ4aEh5WUVTMjdfejV5djU5bHZrZ01EQlpIa1B3WmhjZDRzR2F6Uw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "TradingNEWS",
+   "t": 1797874653.882216,
+   "title": "Roblox Stock Price Forecast — RBLX ($76.90) $87.28 Upside Target on 24% Holiday User Surge and $84 PT Lift",
+   "ts": 1797874523.0,
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc3dRb2F3WHJjMUxPTDFrXzA1MkJ1Nkl6WkhrRlV0a0tvMFVObGE4ZHd6QlBobFlVT0l1ZnJVNXBDMFdsdUFFalBwTTlSS0hCbEVOMWJZSUhrWTJiLWNUUk54bGxxTUpwSW5XYXpUN3p0QVk4OE1WZG1nRExibGFtOEROSHRTVV9jSEI2em10dlR1MENEd3NtUC1fVUJQZlZlZEZVb3hkMGtJakVhRnVPUktKV0NGUFRETW1fb3hVdGxpeUtrdnc?oc=5"
   }
  ],
  "journal": [],
@@ -1116,7 +1116,6 @@
   "2c30f9d37332": 1797536964.668353,
   "2c3e037d6c7f": 1797837618.664648,
   "2ca3d8953b5c": 1797627945.375492,
-  "2ca687b6d2c8": 1797528830.471398,
   "2df97d6efb5d": 1797592817.764939,
   "2e0110b78337": 1797841384.747513,
   "2f15890604f5": 1797602779.94194,
@@ -1233,6 +1232,7 @@
   "5f047684c383": 1797581675.913972,
   "5f5911935128": 1797533224.620242,
   "5f611c9251e6": 1797852719.413302,
+  "5f7065704d94": 1797874653.882216,
   "5f76aa490353": 1797591371.654285,
   "6030d91bb96d": 1797867042.419221,
   "609fff60627a": 1797601798.614839,
@@ -1244,7 +1244,6 @@
   "63c7fd5ce840": 1797619041.188294,
   "6489e579227a": 1797601015.771959,
   "64c34d3dccea": 1797536964.668353,
-  "655393b32562": 1797528830.471398,
   "65b94702c3ca": 1797632159.804895,
   "6658082f6bd4": 1797857718.922097,
   "665ceea106c0": 1797864731.978444,
@@ -3036,21 +3035,6 @@
     "why"
    ]
   },
-  "2ca687b6d2c8": {
-   "t": 1797528830.471398,
-   "tk": null,
-   "w": [
-    "chicago",
-    "depends",
-    "disinflation",
-    "fed",
-    "goolsbee",
-    "interest",
-    "pace",
-    "path",
-    "rate"
-   ]
-  },
   "2df97d6efb5d": {
    "t": 1797592817.764939,
    "tk": null,
@@ -4759,6 +4743,28 @@
     "rally"
    ]
   },
+  "5f7065704d94": {
+   "t": 1797874653.882216,
+   "tk": null,
+   "w": [
+    "24",
+    "28",
+    "76",
+    "84",
+    "87",
+    "90",
+    "forecast",
+    "holiday",
+    "lift",
+    "price",
+    "rblx",
+    "roblox",
+    "surge",
+    "target",
+    "upside",
+    "user"
+   ]
+  },
   "5f76aa490353": {
    "t": 1797591371.654285,
    "tk": null,
@@ -4942,20 +4948,6 @@
     "rising",
     "today",
     "why"
-   ]
-  },
-  "655393b32562": {
-   "t": 1797528830.471398,
-   "tk": null,
-   "w": [
-    "10",
-    "faces",
-    "grilling",
-    "jumps",
-    "lutnick",
-    "megaspeed",
-    "nvidia",
-    "senate"
    ]
   },
   "65b94702c3ca": {
