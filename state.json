@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "MarketWatch",
-   "t": 1797851879.855094,
-   "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
-   "ts": 1797851520.0,
-   "url": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "CNBC Monde",
    "t": 1797851879.855094,
    "title": "AI trade in focus as Senate passes pill to tighten chip export controls",
@@ -979,6 +970,15 @@
    "title": "Anthropic Shares Fall 10% on Nasdaq 100 Debut",
    "ts": 1797869798.0,
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JWXJRa2xUYTFNY3RIc29FMHFMVGZpa1Z3aFV1R3hHbGdjd1NKbGpTbHJTam9aZXp4UlN3YXg3ZGN5WDBvb0xXc1ktYzJPQ1AzTHJEcHhSYmNsS0tYanU4M2pDOVpTMzhiT1lTbWV3ejFGRnND?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Moomoo",
+   "t": 1797874171.820528,
+   "title": "Stocks Surge Into Year End as Volatility Gauges Tumble and Chipmakers Lead",
+   "ts": 1797873360.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOejY2QnIyejdkM1RqSkpadDlzRzdQb1Vxd2JsNnFtdW9qLTBpY0hyTjdkc2FxY2hUM3dFQ1RwQ1hEU0twbVVSelhRZ0NhZkhHZE1rT213alNCY05hMldIZVcyTVR0ZTdtVTBWZkNOMHkySmRfUTNtYUlqSW1qSVZ4aEh5WUVTMjdfejV5djU5bHZrZ01EQlpIa1B3WmhjZDRzR2F6Uw?oc=5"
   }
  ],
  "journal": [],
@@ -1086,10 +1086,8 @@
   "1f798d833666": 1797534997.124618,
   "1fe20205dfa8": 1797872277.305658,
   "1ffad75c02b7": 1797622024.015206,
-  "20b118c9ff77": 1797528388.219677,
   "2163c5d93048": 1797578289.191432,
   "216ab8dce969": 1797594059.844079,
-  "21b6a08b0577": 1797528388.219677,
   "22026875f4c1": 1797612913.238327,
   "225eaf074039": 1797869809.414299,
   "22842ff1e12d": 1797860136.055797,
@@ -1329,6 +1327,7 @@
   "8d03ba628b1f": 1797541531.091564,
   "8d3e0e6c8643": 1797535442.527846,
   "8d8fb06746ab": 1797610429.18818,
+  "8dc1e6766e2f": 1797874171.820528,
   "8e63a252319d": 1797602180.879457,
   "8e729b9fdbaf": 1797624727.925935,
   "8e753b4d74bc": 1797540597.819772,
@@ -2628,21 +2627,6 @@
     "taux",
     "tout",
     "veillant"
-   ]
-  },
-  "21b6a08b0577": {
-   "t": 1797528388.219677,
-   "tk": null,
-   "w": [
-    "copilot",
-    "figure",
-    "growth",
-    "information",
-    "microsoft",
-    "seat",
-    "sharply",
-    "slowed",
-    "withheld"
    ]
   },
   "22026875f4c1": {
@@ -6094,6 +6078,20 @@
     "soars",
     "spacex",
     "true"
+   ]
+  },
+  "8dc1e6766e2f": {
+   "t": 1797874171.820528,
+   "tk": null,
+   "w": [
+    "chipmakers",
+    "end",
+    "gauges",
+    "lead",
+    "surge",
+    "tumble",
+    "volatility",
+    "year"
    ]
   },
   "8e729b9fdbaf": {
