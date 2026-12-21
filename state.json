@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797630424.220813,
-   "title": "Nasdaq jumps ~6% for the week as tech stocks lead rally (PDD)",
-   "ts": 1797630085.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeHFrdUVId1RIZi1VRTlVVktMeWEzMmtPOHlZcFVkSS1reEtiRWk5WWxRZU1iTDZoUV9QdFZ3NzM5cHdCRTM1X005ckc2VXAyMXBCTGVoNDBLaWxoWkFMdDFOZTNEcUFGOTlxYlZIbXZNZG1vLVVUM2xhdEQxb3lpdnZPa0ZGdXF3TGxNcWI1akhObUVrVlE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Nasdaq",
    "t": 1797630424.220813,
    "title": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
@@ -979,6 +970,15 @@
    "title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood",
    "ts": 1797862528.0,
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWEVBdDYtaDlmVThNZXo4dHBmd1lpRGk0cDBTTmhDWVhEc1FQeG83M1VxRUJ5RGJqSm1vTGFzbGl2VXNpQXhfUXRERjV3YmZ3VUdrY0RON3lFM3lYeXVtS2JOVVcwb1VQeF9QRTVTX1lFRU9qa3FSNVRVWUJjSUpnLVZ3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797865102.754355,
+   "title": "Lutnick-Backed Rare Earth Firm Warns of Default Risk on US Deal",
+   "ts": 1797863962.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/lutnick-backed-rare-earth-firm-warns-of-default-risk-on-us-deal"
   }
  ],
  "journal": [],
@@ -1080,7 +1080,6 @@
   "1b4379ae19f3": 1797536194.364899,
   "1c3a95c651a8": 1797612153.645546,
   "1cc60b590186": 1797536194.364899,
-  "1ce60a4d4453": 1797519427.000485,
   "1d2d05caea19": 1797536964.668353,
   "1d5748ae6d0d": 1797848389.292647,
   "1ee292d79c93": 1797534997.124618,
@@ -1238,7 +1237,6 @@
   "5a1df3a5e4af": 1797863936.324677,
   "5b4f9ac29022": 1797592817.764939,
   "5c759c7322d0": 1797538418.141615,
-  "5ca3f1a3a360": 1797519427.000485,
   "5cc3a28b8921": 1797586713.886788,
   "5cc5c526c084": 1797613320.490782,
   "5cd2f446e4c2": 1797525456.524697,
@@ -1302,7 +1300,6 @@
   "7442e6851f32": 1797531571.050701,
   "749efcb2713e": 1797573874.133626,
   "750c210e3fbf": 1797544984.371415,
-  "76144ad4006c": 1797519427.000485,
   "766b4c782b54": 1797524638.577984,
   "76c824df5de8": 1797588537.762443,
   "77504ef9b8e1": 1797544984.371415,
@@ -1409,7 +1406,6 @@
   "a4d68722c838": 1797573874.133626,
   "a530882d2195": 1797579942.513795,
   "a67ca611a1a5": 1797531571.050701,
-  "a6bc11de92d9": 1797519427.000485,
   "a6cf22c64cc3": 1797523487.585471,
   "a7842b7a8cc6": 1797524129.424028,
   "a9827208c5fe": 1797543348.193902,
@@ -1497,6 +1493,7 @@
   "cd9b6c483a71": 1797531152.50783,
   "cdb8cf50dbfb": 1797576269.104032,
   "ceb93fdaa2eb": 1797623255.67956,
+  "cee5524786fd": 1797865102.754355,
   "cf2d9301f42b": 1797851879.855094,
   "d019dfa748fb": 1797527182.653321,
   "d03f89af02ac": 1797609738.65149,
@@ -2584,20 +2581,6 @@
     "thoughts",
     "trump",
     "warsh"
-   ]
-  },
-  "1ce60a4d4453": {
-   "t": 1797519427.000485,
-   "tk": null,
-   "w": [
-    "2027",
-    "3",
-    "9",
-    "ecb",
-    "forecasts",
-    "inflation",
-    "peaking",
-    "see"
    ]
   },
   "1d5748ae6d0d": {
@@ -4911,20 +4894,6 @@
     "trillion"
    ]
   },
-  "5ca3f1a3a360": {
-   "t": 1797519427.000485,
-   "tk": null,
-   "w": [
-    "2",
-    "2027",
-    "5",
-    "ecb",
-    "inflation",
-    "milder",
-    "scenario",
-    "sees"
-   ]
-  },
   "5cc3a28b8921": {
    "t": 1797586713.886788,
    "tk": null,
@@ -5858,19 +5827,6 @@
     "mixed",
     "outlook",
     "rate"
-   ]
-  },
-  "76144ad4006c": {
-   "t": 1797519427.000485,
-   "tk": null,
-   "w": [
-    "2",
-    "2029",
-    "back",
-    "ecb",
-    "forecasts",
-    "inflation",
-    "see"
    ]
   },
   "766b4c782b54": {
@@ -8488,6 +8444,21 @@
     "lutnick",
     "nvidia",
     "rally"
+   ]
+  },
+  "cee5524786fd": {
+   "t": 1797865102.754355,
+   "tk": null,
+   "w": [
+    "backed",
+    "deal",
+    "default",
+    "earth",
+    "firm",
+    "lutnick",
+    "rare",
+    "risk",
+    "warns"
    ]
   },
   "cf2d9301f42b": {
