@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "The Motley Fool Canada",
-   "t": 1797614746.086162,
-   "title": "TSX Today: BlackBerry Stock Soars 13% as Canadian Stocks Shake Off Gold Sell-off",
-   "ts": 1797611400.0,
-   "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOemxOWTlHd3l6cklyZkVaRzcyT3F1cGR4NU9RaUU0NEp3MmFkSDVGbkFwTWtrSldybWp2d3FVd1ZIdDVYRGxCWW94a1BpRlp1WnB2eW9yVXJYLWJzVjNXamtJR0hxYjE0T1NoSGhCek1kQTloSkNtZk5SY1lSd0cyazVWRjYwd1VTOHV1a0RnNmlpSTVXc3hVV05VUFE2bF8xdV9wOG0zS3RGYlM0XzFJUllpT01Yd2pKSEE4V3pkSEE5ZkFSYlVpSVVObXc0bm5NcjJuQWFnNDdWdkZMZ0ROSmF6MG1famoxbGpsZzJmNFB4TlM0N3J6ZVlSSFhQRTNWc3Q4bUxzdnhxX3JCMkpGdHdQY2plRkZRMWx6dGZqOS1fUEZaOTF1UDAxaUt4djNhNVBUTTQ5RTFHaTRVVFBIUnVMTFFHZUYtWWRDRzkzVF9paG51VFQ5RVdTWGRiR3N2bVQ3MmI2aTV2UlIzQng1YnFzY29EMUhBSWc1OUdLWGNrZ0Y2bVhlb3Q1S3ZOTXNoY0NtQ240eWRCNDE5LVZn?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "StreetInsider",
@@ -979,6 +970,15 @@
    "title": "IIFL Finance shares plunge 13% on reports of potential Rs 9,292 crore tax penalty",
    "ts": 1797845848.0,
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNc1QwT1U2WnlkblgwWDVxejJHTm8xLVlRSjNVczI4SWJLdERobE5pY1ptcFZmdVliVTFaWHo2U1dIZ3NMRXdwUTZLNGhSazdsd1dXTzFOY0ZTc3V1bUxrTXN4SUc1RGZWOXJoY0ZZUUtaMUJKTlBFbUVIMW1SZ2x6b2pHYkg5d3dnOU5xQXRsdUJOUjNsdldfd0lnYkU1aE9QYTQ2QUxhS2czbmg2c1paUjNOajU3MmZCRmMta3JjN0dfTWxmRk5uTzkyVk5sbDRWZWE2Z0liNkkzWWhmemMwUWxNSkt3bWlf0gHuAUFVX3lxTE5HcWx2WERPWFVNSmZRN3N4WXFfcmtqTUFSLVMtdVJRb2tDSGZRbHhKVjdHclBCc1U3TVZRTFRuOTNzeGdjM1pBeEtHeU1XYUplLTE2U2FueGp1ZS0yVi1WcDRreGo1aGZzRDZTdjVyVzZsb0dJWWZhSVVUNTIxVXRtRjFOTDN3NzBtTmZzQnJVZVFlVWJxMFI0X0MzYWdLMW1ScnZRbWdqY2lGa3NZak85aGtnS1JKZUlMR3UyWUdtSkNtQUFETXZveU5ZOTlWMFdXNXd6YURHY1VReXRCXy1CN3A1cEpGNE9GTkhqaGc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797849640.23361,
+   "title": "X-energy, Amazon, Vistra team up on 960 MW nuclear project in Pennsylvania (AMZN)",
+   "ts": 1797849415.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX0NQMEJhOFgteHRPaTJDTkNNVkJUVGZ3d3VXQnNLQzhuZ0VFWDc2bTh6aUNtczZiRndqV0RpOFUwNDVGREZpUllQSVJTWVBKYzNFUlVNZ2RQWGQ4QVNZbjRDdUdDeTdSdEFoTzZVZW01MDhmSUdHUThaU0JTS2JnYU9naTFjQ2tyYnRvQ3k4MGNDMHpBbWJtMWpGekI2ZFF6UDNMWDJnckdiVTVic2RB?oc=5"
   }
  ],
  "journal": [],
@@ -1403,6 +1403,7 @@
   "87399b142b9c": 1797608118.806136,
   "876a4679f05c": 1797517834.194193,
   "881d6a7a28ce": 1797522565.891181,
+  "8869d63e3991": 1797849640.23361,
   "88e95ea2651b": 1797513167.836141,
   "89ccefb1673e": 1797545468.129435,
   "89d4897535c5": 1797617600.526983,
@@ -1633,6 +1634,7 @@
   "da1109db5572": 1797593670.795516,
   "da4723ae50da": 1797834438.262661,
   "da72f7e0cb46": 1797527182.653321,
+  "db6a89c2c261": 1797849640.23361,
   "db794598d9cc": 1797845235.441171,
   "dc3af97ea4e4": 1797515824.344645,
   "dc500cd75b01": 1797543348.193902,
@@ -7378,6 +7380,21 @@
     "rallies",
     "takeda",
     "therapeutics"
+   ]
+  },
+  "8869d63e3991": {
+   "t": 1797849640.23361,
+   "tk": null,
+   "w": [
+    "960",
+    "amazon",
+    "amzn",
+    "energy",
+    "nuclear",
+    "pennsylvania",
+    "project",
+    "team",
+    "vistra"
    ]
   },
   "88e95ea2651b": {
