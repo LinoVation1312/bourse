@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Barron's",
-   "t": 1797857326.473436,
-   "title": "Nvidia, Anthropic, Stock Market, PCE | December 21 Barron's Daily",
-   "ts": 1797857040.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeUdpbnkweGJ1cEV5bjNFYnVYMlVwSjd0U0JZOVprTUFUWURIQ0pIZm9oY25QUE9vWjhqd1VfeW54UHpLQjJTdmZ6U21aMjNmbGxsSXRPVDgyUkpDYlVUQ3BmYW9MVTFXQmZXaTdJWHdSWEVjQmVDeU9DckFqYmwxeQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Traders Union",
    "t": 1797857326.473436,
@@ -979,6 +970,15 @@
    "title": "EU Set to Cut Tariffs on Venezuelan Goods as Trade Surges",
    "ts": 1797875366.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-21/eu-set-to-cut-tariffs-on-venezuelan-goods-as-trade-surges"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797877619.085045,
+   "title": "Wolfspeed retreats 8% as five-day rally cools, peers also lower (WOLF)",
+   "ts": 1797876958.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNDFHQVBta290SnJDYzFZeGw2dkQ2TkI2X29Pblhrc0JkeXNORlpfQ3JxcV9Sa05IZHZpVjR0YlRZR0FzLXlVWjNWUHZEX1NWYTE5WXJNbExKc0oxYVI0NHpIRllVYnJHSG5uVVdWTkFvRk42UFRCSnBvb0JmY2hOQzBYcVI5N1d0WGgzZEFzM29KRDNkSUY2VHVQNGNyeGVpMmVpTjd3cUpRV0k?oc=5"
   }
  ],
  "journal": [],
@@ -1105,11 +1105,11 @@
   "258c54b57a79": 1797867863.348255,
   "259f0a298354": 1797534997.124618,
   "277c298db277": 1797580726.945944,
-  "2929397cde25": 1797532004.871163,
   "294d20d58855": 1797577759.502859,
   "296c87ac1cd1": 1797621615.985819,
   "29bea10f5214": 1797621186.393956,
   "29d6c4b6a0f5": 1797860562.442163,
+  "2ac1e80bed62": 1797877619.085045,
   "2ae5d2a22eb0": 1797532461.212096,
   "2b1e72cad32b": 1797544516.492581,
   "2bf7d9e59027": 1797862572.888845,
@@ -1250,7 +1250,6 @@
   "6937871431a1": 1797870265.425915,
   "69579836f09b": 1797614327.848156,
   "69a711206cf4": 1797872933.193453,
-  "69ecc194430e": 1797532004.871163,
   "6a0757324710": 1797875791.032129,
   "6a8b3f750d55": 1797544142.77981,
   "6a9f04c18d21": 1797536964.668353,
@@ -1277,7 +1276,6 @@
   "7345f4c5f775": 1797630025.659327,
   "734909439007": 1797626673.360807,
   "73c87fd9b53d": 1797578960.014264,
-  "7442e6851f32": 1797531571.050701,
   "749efcb2713e": 1797573874.133626,
   "750c210e3fbf": 1797544984.371415,
   "76c49c4c48cb": 1797873320.744306,
@@ -1340,7 +1338,6 @@
   "94463b684346": 1797616702.410114,
   "952db2f65744": 1797869809.414299,
   "954529f2ddd8": 1797542032.255156,
-  "95541061a355": 1797531571.050701,
   "95ba8d5e8b24": 1797867863.348255,
   "95d2bde8b31f": 1797621615.985819,
   "95e9b416e691": 1797541531.091564,
@@ -1367,12 +1364,10 @@
   "a0fe1a99d322": 1797610429.18818,
   "a183d1f4b892": 1797618163.696203,
   "a1a542d8b0c9": 1797591873.031557,
-  "a20c3d8317e2": 1797531571.050701,
   "a36d810aab2b": 1797590974.273308,
   "a3f6455ce386": 1797630424.220813,
   "a4d68722c838": 1797573874.133626,
   "a530882d2195": 1797579942.513795,
-  "a67ca611a1a5": 1797531571.050701,
   "a9827208c5fe": 1797543348.193902,
   "aa0cdcc492ed": 1797544142.77981,
   "aa191d5a8a7a": 1797852719.413302,
@@ -1412,7 +1407,6 @@
   "c18a44b0bccb": 1797577759.502859,
   "c279d764fde7": 1797866680.849338,
   "c2deb6518f6d": 1797590225.02996,
-  "c41194864c8b": 1797531571.050701,
   "c4952c4daa59": 1797854222.394666,
   "c4ef6e99f276": 1797855043.140948,
   "c53e894727ce": 1797623663.209498,
@@ -1476,7 +1470,6 @@
   "db838a2a62b3": 1797867476.222282,
   "dc500cd75b01": 1797543348.193902,
   "dd33122768e6": 1797597810.895993,
-  "dd67f32e36f2": 1797532004.871163,
   "dd968002a83b": 1797604632.644017,
   "ddc55078868f": 1797632159.804895,
   "de0fb63cf0e4": 1797840455.306069,
@@ -1501,7 +1494,6 @@
   "e80f7c6b3639": 1797540597.819772,
   "e84af104d8a4": 1797594059.844079,
   "e886c59ccbe3": 1797573874.133626,
-  "e8973082d38c": 1797531571.050701,
   "e8ef374d93e5": 1797603328.46257,
   "e92701245eb0": 1797630798.750759,
   "e988a67dc0ee": 1797574898.029377,
@@ -2900,27 +2892,6 @@
     "will"
    ]
   },
-  "2929397cde25": {
-   "t": 1797532004.871163,
-   "tk": "NVDA",
-   "w": [
-    "127k",
-    "china",
-    "chips",
-    "h200",
-    "highlights",
-    "huang",
-    "indicted",
-    "jensen",
-    "licenses",
-    "lutnick",
-    "not",
-    "nvidia",
-    "received",
-    "sell",
-    "should"
-   ]
-  },
   "296c87ac1cd1": {
    "t": 1797621615.985819,
    "tk": null,
@@ -2952,6 +2923,23 @@
     "odds",
     "test",
     "today"
+   ]
+  },
+  "2ac1e80bed62": {
+   "t": 1797877619.085045,
+   "tk": null,
+   "w": [
+    "8",
+    "also",
+    "cools",
+    "day",
+    "five",
+    "lower",
+    "peers",
+    "rally",
+    "retreats",
+    "wolf",
+    "wolfspeed"
    ]
   },
   "2b1e72cad32b": {
@@ -5071,25 +5059,6 @@
     "upside"
    ]
   },
-  "69ecc194430e": {
-   "t": 1797532004.871163,
-   "tk": null,
-   "w": [
-    "10",
-    "2",
-    "500",
-    "9",
-    "china",
-    "chip",
-    "comments",
-    "jumps",
-    "market",
-    "nvidia",
-    "rallies",
-    "today",
-    "trump"
-   ]
-  },
   "6a0757324710": {
    "t": 1797875791.032129,
    "tk": null,
@@ -5460,23 +5429,6 @@
     "unichem",
     "update",
     "usfda"
-   ]
-  },
-  "7442e6851f32": {
-   "t": 1797531571.050701,
-   "tk": null,
-   "w": [
-    "01",
-    "2",
-    "5",
-    "61",
-    "ahead",
-    "billion",
-    "micron",
-    "quarter",
-    "rise",
-    "test",
-    "tonight"
    ]
   },
   "749efcb2713e": {
@@ -6338,20 +6290,6 @@
     "trade"
    ]
   },
-  "95541061a355": {
-   "t": 1797531571.050701,
-   "tk": null,
-   "w": [
-    "2027",
-    "83",
-    "bernstein",
-    "expects",
-    "here",
-    "moderna",
-    "plunge",
-    "why"
-   ]
-  },
   "95ba8d5e8b24": {
    "t": 1797867863.348255,
    "tk": null,
@@ -6729,21 +6667,6 @@
     "soar"
    ]
   },
-  "a20c3d8317e2": {
-   "t": 1797531571.050701,
-   "tk": null,
-   "w": [
-    "10",
-    "anthropic",
-    "appearance",
-    "between",
-    "lutnick",
-    "market",
-    "nvidia",
-    "rises",
-    "talks"
-   ]
-  },
   "a36d810aab2b": {
    "t": 1797590974.273308,
    "tk": null,
@@ -6788,25 +6711,6 @@
     "rehn",
     "round",
     "second"
-   ]
-  },
-  "a67ca611a1a5": {
-   "t": 1797531571.050701,
-   "tk": null,
-   "w": [
-    "17",
-    "anthropic",
-    "billion",
-    "buying",
-    "chips",
-    "how",
-    "loan",
-    "not",
-    "nvidia",
-    "reported",
-    "work",
-    "would",
-    "yet"
    ]
   },
   "aa0cdcc492ed": {
@@ -7319,25 +7223,6 @@
     "story",
     "term",
     "weaker"
-   ]
-  },
-  "c41194864c8b": {
-   "t": 1797531571.050701,
-   "tk": null,
-   "w": [
-    "2026",
-    "70",
-    "blockbuster",
-    "drug",
-    "has",
-    "medicine",
-    "ndq",
-    "needing",
-    "regenerative",
-    "surged",
-    "vcel",
-    "vericel",
-    "without"
    ]
   },
   "c4952c4daa59": {
@@ -8292,21 +8177,6 @@
     "what"
    ]
   },
-  "dd67f32e36f2": {
-   "t": 1797532004.871163,
-   "tk": null,
-   "w": [
-    "36",
-    "600",
-    "deal",
-    "defining",
-    "micron",
-    "million",
-    "soars",
-    "step",
-    "wolfspeed"
-   ]
-  },
   "dd968002a83b": {
    "t": 1797604632.644017,
    "tk": null,
@@ -8613,20 +8483,6 @@
     "rate",
     "rising",
     "why"
-   ]
-  },
-  "e8973082d38c": {
-   "t": 1797531571.050701,
-   "tk": null,
-   "w": [
-    "10",
-    "2",
-    "broadens",
-    "climb",
-    "cloud",
-    "group",
-    "nebius",
-    "rally"
    ]
   },
   "e8ef374d93e5": {
