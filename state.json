@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797613320.490782,
-   "title": "Microsoft joins Post-Quantum Cryptography Alliance to form industry standard for changing cryptographic algorithms without rewriting applications. $MSFT|FJ",
-   "ts": 1797613264.0,
-   "url": "https://t.me/FinancialJuice/154685"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797613320.490782,
@@ -979,6 +970,15 @@
    "title": "The memory market has approached a signal that has been followed three times by a plunge in Micron's stock price",
    "ts": 1797843501.0,
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSDN0dkpfbmZsZ2ZBSFd4QS1ETWh0Q0pGckFXYWRYSHF0dUpqLVpHRUZOMjlhT0VNSnhXSWlnVWNOZG9wVXdEYnQ1TC1NT3B5OE5jZE1md3lLUERhWmJhR05KV1hpamRnWWQ3ZHhQNUtDcHYyQWZHQkFkNkxsOW4yUFBqX2VOdFBSaWZBdzNHRk1DX2YtajJkRlRJMDBlUHVDUXpzY09GV0trX01lRjM5ck41aW1tWDdpVGFmdDhNeld5SGpLMUxOdzlCSWlfT2E0OTctaEFwUXgtMXhK?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "MEXC",
+   "t": 1797845686.099903,
+   "title": "Micron Earnings: Why Drop 7.9% After 366% Sales Surge?",
+   "ts": 1797842712.0,
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40WjNtSk9xOHdDek5weTRNVHJaOHktZDJjUU44b2F6YlIzY0VEWFQ0clhTb21ZdElHYTd1U3JyQUtDd1RUMTBCeWhJVlFVTjF1QTUtNEY0ZllFekJLczJ1RTkyZXd4aks4aU8xVEtNaXBrZw?oc=5"
   }
  ],
  "journal": [],
@@ -1041,7 +1041,6 @@
   "08ea740b2736": 1797601798.614839,
   "095bc7f66c80": 1797621615.985819,
   "097fb3d3389c": 1797601798.614839,
-  "09d793c9b649": 1797499915.10279,
   "09e331b5b11b": 1797581675.913972,
   "0a052c075253": 1797501103.094702,
   "0a6797ba9e4e": 1797515824.344645,
@@ -1709,6 +1708,7 @@
   "f1415bbcecfa": 1797577759.502859,
   "f15ac7ce946a": 1797573874.133626,
   "f1c51b1231c0": 1797511222.185451,
+  "f1cd824b0f48": 1797845686.099903,
   "f1cf5af0c0e7": 1797513798.984179,
   "f1d0f59823c3": 1797520003.558196,
   "f290fe9fe025": 1797573874.133626,
@@ -2215,20 +2215,6 @@
     "signaling",
     "think",
     "williams"
-   ]
-  },
-  "09d793c9b649": {
-   "t": 1797499915.10279,
-   "tk": null,
-   "w": [
-    "2024",
-    "defies",
-    "first",
-    "hike",
-    "rate",
-    "selloff",
-    "since",
-    "taiwan"
    ]
   },
   "09e331b5b11b": {
@@ -11731,6 +11717,21 @@
     "remained",
     "stable",
     "unemployment"
+   ]
+  },
+  "f1cd824b0f48": {
+   "t": 1797845686.099903,
+   "tk": null,
+   "w": [
+    "366",
+    "7",
+    "9",
+    "drop",
+    "earnings",
+    "micron",
+    "sales",
+    "surge",
+    "why"
    ]
   },
   "f1cf5af0c0e7": {
