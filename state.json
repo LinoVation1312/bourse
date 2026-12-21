@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797625918.245283,
-   "title": "Micron’s Sequential Growth Went 74%, 31%, 17%, Then a 7% Guide. The Slowdown, Not Demand, Sank the Stock",
-   "ts": 1797622770.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa1IxdW96ZWNPZDFnMGtCSk5TQUJZMzc5VnRDd1dNMFRZUUI5MWprckpoSW9RYmtiUS1nRktBWDQ0d2hzNzdvbjl3ZjhFMGZCeF9lbndKZjVSWVpTbVlKMDk1NXdmWkFyZjZGX3ZYMWtpaEdzNVFoSEp0NUhIQWFXcHRBUjY1c2xLQy0xVGxsY3BVbHA2ZElXV0JVWDFkUQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Stocks Down Under",
-   "t": 1797626294.146141,
-   "title": "US Stock Market Today: Dow Jones and Nasdaq Rally Despite Micron’s Earnings Sell-Off",
-   "ts": 1797626036.0,
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XUGNNbGYzM194U2dqLVZ2QlV4ZDg4emVaVnZrXy1QQmVGT09HNTRDNHVqUkJEbW9LQ2EzUF8tTUtNQkYxYVZQUzBfUV9pSFRPNWxfblIzU0lHalZzLU5pTHdxTm5mWUJfSXltNEZLa3dpQlBCVV9fT0MwbE53QQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "www.timothysykes.com",
-   "t": 1797626673.360807,
-   "title": "Oil Explorer Greenland Energy Company Rises 8% as Oil Shares Rally",
-   "ts": 1797625200.0,
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSGNCcjM1bDBwNEpINmxHbTF6YmVGVnBtN0RmRnEtNHJoQkV5UndGLXNUN1IxUmFTUVU5ZVN0eGczUS1aVFFSd2FETWN4dW1TRUpmbUU0TXBTRlo1RTZQVnl3Nnd3azlTNS00ZkNmc2dZWGROUzJCVkVOREZkWThKUURfWE5YUFk?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "Stocks Down Under",
@@ -979,6 +952,33 @@
    "title": "Large banks defy Iran war concerns with expansion in UAE - report (JPM)",
    "ts": 1797860189.0,
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTTZUR2pmT0ZjOXplR3Q5Y2dYRThfcnNQVGFoejU5b3VrVElrN0FVMDRlV0VIMTRmRkgzcmtJbG4xRGQxNFpvdlRhZmJ0NzV2SFNyT1JRenExQmR4UVU1SW1qWTRnVGNSRWJwUUkxQnJWVEdnWEpqZlJSSTI5X0VIOWJvam1tTnM2d3JmUGFSb2JEcUp1cHR3RHYtVkQwdml4SmZpRmtn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Oninvest",
+   "t": 1797862572.888845,
+   "title": "Goldman Sachs Cited Five Reasons for the \"Santa Claus Rally\" in the U.S. at the End of the Year",
+   "ts": 1797861617.0,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbmZ0X0VSNmJQRC15dUxmYnYwcTdTcTk3MmduNzh2akdXUHdkMGxzWXJXMEVFNm1pOXByRjBWdEYtM0tvb0xtX2k2OEwxd1gxOU9XU1NuNjZmc3k5YjlCN3VQb2dNV283OE5PdUF2SlM5YXZ5eU9MRDRKOWs2cGVuRngtOHhEMGZPYUVMOHdNUTRyYkMtOWNEWlZ3SzRZdjFFV2hwMHdVMmhyZHV6NURUa2I0TGJxOS1wWjdrS1dHa0N3dw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797862572.888845,
+   "title": "Cars.com Shares Rise 31% as Capital One Agrees to Acquire Automotive Marketplace for $993 Million",
+   "ts": 1797860348.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPakdadVhJa3FocXE4REpKNW5IX29ObmNxQW1aUV9vWFZGakdVSXFhd2dueE5JQXRkWk1DOVIydG5fQVlWS05xai00TW9lTFk3UXBKdkZqSjltTlRCRUdwSEtCXzNJSFVhU1NCMUo2Y0tGU1J4MTJnVVl1YUhxbnlQOWN1eGtZOEtiWkpLQUE0aGZDdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797862572.888845,
+   "title": "Anthropic shares fall on Nasdaq-100 debut as $19 billion buying boost fades",
+   "ts": 1797860220.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeGFvUmhaeWJqaFlFWUxRWmwyUjJZS3d1a2VZR25wVV9TRF82WnJrSEZYN3BzUEJPc2Vsdy1weEpKYVoxWUNpT2toX09FR0lsbjJ4R0FDRTgzbUVjRXZ0RHkzMnlKbHdoc1ZSQ0ZpN3ozczUtdllpSHlzd3FUVjV3SEJ2T2NZbTFFN1BKR2JHdTBaSjd6b0Z4d0ZxYmwzZw?oc=5"
   }
  ],
  "journal": [],
@@ -1067,12 +1067,12 @@
   "159903467fb8": 1797575710.580369,
   "15cc7587a619": 1797840455.306069,
   "15dd584d1e6e": 1797857718.922097,
-  "15f6aa07a095": 1797516457.13188,
   "182bf8e699ec": 1797577759.502859,
   "18a880fe5aed": 1797839000.538828,
   "18c5ae35e17a": 1797533630.436645,
   "18d37ac20e87": 1797632159.804895,
   "1937cc63721f": 1797849251.506327,
+  "19605e114ac8": 1797862572.888845,
   "196b43fec796": 1797522955.590287,
   "197ede26a8bb": 1797521825.881648,
   "1a006041edc0": 1797614746.086162,
@@ -1083,7 +1083,6 @@
   "1b4379ae19f3": 1797536194.364899,
   "1bd03909583e": 1797519035.543137,
   "1c3a95c651a8": 1797612153.645546,
-  "1c52c92c4fdc": 1797516457.13188,
   "1cc60b590186": 1797536194.364899,
   "1ce60a4d4453": 1797519427.000485,
   "1d2d05caea19": 1797536964.668353,
@@ -1122,6 +1121,7 @@
   "29d6c4b6a0f5": 1797860562.442163,
   "2ae5d2a22eb0": 1797532461.212096,
   "2b1e72cad32b": 1797544516.492581,
+  "2bf7d9e59027": 1797862572.888845,
   "2c30f9d37332": 1797536964.668353,
   "2c3e037d6c7f": 1797837618.664648,
   "2ca3d8953b5c": 1797627945.375492,
@@ -1133,20 +1133,17 @@
   "2fa33d6bc1ab": 1797531152.50783,
   "2fb18d2756b3": 1797525456.524697,
   "2fddd333d585": 1797542855.996111,
-  "2fe901b78256": 1797516956.773808,
   "300314c02667": 1797608911.731331,
   "3044ee53c35e": 1797860951.927459,
   "30740c31d425": 1797588997.696543,
   "3125b24b7f53": 1797518635.640593,
   "314b5f9c63a6": 1797613320.490782,
-  "3151a272cec5": 1797516457.13188,
   "320b718ff66f": 1797607289.352136,
   "331809cfabfa": 1797522565.891181,
   "33730bfc14b9": 1797526604.23818,
   "33f4be42debb": 1797596880.548274,
   "34879ecd64fd": 1797577064.681809,
   "348c8f0d57b5": 1797531152.50783,
-  "349ec82ca553": 1797516457.13188,
   "34a86b40fe72": 1797589431.351726,
   "3502f40cbc36": 1797613320.490782,
   "35278439cc8a": 1797619041.188294,
@@ -1155,14 +1152,11 @@
   "368adea03cea": 1797615543.490417,
   "37001c7a61a6": 1797851486.026959,
   "37747512eb1a": 1797620737.176604,
-  "38cc8b031b22": 1797516956.773808,
-  "394ff36dfc26": 1797516956.773808,
   "396831ad6cf5": 1797520514.479544,
   "39cd00c54c6d": 1797615149.088533,
   "39cdccb22012": 1797608528.815026,
   "39ce73b5e3ea": 1797596880.548274,
   "3a7c0b4f77f9": 1797584226.540563,
-  "3ab8b2f77231": 1797516956.773808,
   "3afb5637cf5c": 1797610429.18818,
   "3b16303d7d6a": 1797610429.18818,
   "3c0ff02f7208": 1797625918.245283,
@@ -1281,10 +1275,8 @@
   "6489e579227a": 1797601015.771959,
   "64c34d3dccea": 1797536964.668353,
   "655393b32562": 1797528830.471398,
-  "655b7208867c": 1797516956.773808,
   "65b94702c3ca": 1797632159.804895,
   "6658082f6bd4": 1797857718.922097,
-  "66595fa98558": 1797516457.13188,
   "666940800450": 1797522955.590287,
   "66a8df33e67a": 1797621186.393956,
   "67444234a986": 1797522197.731604,
@@ -1374,7 +1366,6 @@
   "8a6799cb52f5": 1797608528.815026,
   "8a71bfe67e75": 1797542032.255156,
   "8ad6b9f8613a": 1797850049.718146,
-  "8b2dc60d22d0": 1797516457.13188,
   "8b483ca04f8b": 1797842407.04629,
   "8c75a321a815": 1797578960.014264,
   "8c9190195311": 1797518248.429952,
@@ -1383,17 +1374,14 @@
   "8d8fb06746ab": 1797610429.18818,
   "8dba16cbc4e1": 1797522197.731604,
   "8e63a252319d": 1797602180.879457,
-  "8e66c31e1013": 1797516457.13188,
   "8e729b9fdbaf": 1797624727.925935,
   "8e753b4d74bc": 1797540597.819772,
   "8eb27d0c4dba": 1797580726.945944,
-  "8f2293f96380": 1797516457.13188,
   "8fde898aae74": 1797625918.245283,
   "90c5d8d69703": 1797533224.620242,
   "9115f30b6813": 1797839000.538828,
   "91ea620dcec7": 1797521431.722812,
   "91f438d91770": 1797856483.580837,
-  "924f3c1ebbae": 1797516956.773808,
   "92956757bd68": 1797541531.091564,
   "93de2d6d9a33": 1797527182.653321,
   "94463b684346": 1797616702.410114,
@@ -1411,7 +1399,6 @@
   "99c6b0088df1": 1797585892.646491,
   "9a301967a799": 1797591873.031557,
   "9a67e2f0de67": 1797614746.086162,
-  "9a9a404bd55a": 1797516457.13188,
   "9b02533ca475": 1797541531.091564,
   "9bc24af4d944": 1797611299.843108,
   "9c588a5242bf": 1797630424.220813,
@@ -1446,6 +1433,7 @@
   "a9827208c5fe": 1797543348.193902,
   "aa0cdcc492ed": 1797544142.77981,
   "aa191d5a8a7a": 1797852719.413302,
+  "aa7996a31fde": 1797862572.888845,
   "ab15fc1f085d": 1797621615.985819,
   "ab3972b5f362": 1797518635.640593,
   "ac157004b47a": 1797603837.847979,
@@ -1454,7 +1442,6 @@
   "ac9829c9b90b": 1797601401.667405,
   "acbcd653b107": 1797536596.54067,
   "ad693b64599e": 1797613320.490782,
-  "ad86c95a8cd6": 1797516457.13188,
   "adaa324b17ec": 1797521825.881648,
   "ae7c6bf2580c": 1797611782.805028,
   "aed17446fb38": 1797519035.543137,
@@ -1470,12 +1457,10 @@
   "b2bb75d954df": 1797533224.620242,
   "b311918a23cf": 1797536596.54067,
   "b35bee754f89": 1797524638.577984,
-  "b3769c41dad4": 1797516956.773808,
   "b3eeb396dadc": 1797527182.653321,
   "b4124a34e926": 1797609306.282002,
   "b49d01a6b88e": 1797623255.67956,
   "b4e25f6a4b6c": 1797593223.137797,
-  "b4f3ada37179": 1797516956.773808,
   "b5c353e95290": 1797604632.644017,
   "b5fbeafc11d0": 1797525858.488975,
   "b6148fa68c14": 1797527182.653321,
@@ -1545,7 +1530,6 @@
   "d0e58ad5c37c": 1797531152.50783,
   "d1fc7fdf5fa5": 1797851879.855094,
   "d222f2a2f344": 1797518635.640593,
-  "d24e76844f12": 1797516457.13188,
   "d2d0c00549de": 1797592817.764939,
   "d35379da7913": 1797590225.02996,
   "d43c2c344934": 1797582232.400487,
@@ -1569,8 +1553,6 @@
   "d8b97b02227e": 1797541531.091564,
   "d8ea817f2625": 1797575710.580369,
   "d9455924a20b": 1797861905.382707,
-  "d979b88c1885": 1797516457.13188,
-  "d97de007ca4f": 1797516956.773808,
   "d9b665cdd8c3": 1797542855.996111,
   "d9b9a77f6cf8": 1797536964.668353,
   "da1109db5572": 1797593670.795516,
@@ -1592,7 +1574,6 @@
   "df51e22961ec": 1797610429.18818,
   "df61fee80d83": 1797839000.538828,
   "e0d129b2c2b0": 1797578289.191432,
-  "e24a5365ca06": 1797516956.773808,
   "e2b0e429f678": 1797517834.194193,
   "e31b12e432be": 1797576269.104032,
   "e39d298bd03d": 1797629622.671941,
@@ -1640,10 +1621,8 @@
   "f29513f44c76": 1797542032.255156,
   "f300277842e9": 1797580726.945944,
   "f3318792c640": 1797578960.014264,
-  "f3a77b75f962": 1797516956.773808,
   "f3ab86b8ea29": 1797573874.133626,
   "f54596898a11": 1797525456.524697,
-  "f558535ac3ac": 1797516956.773808,
   "f5f1402c13f7": 1797596191.447771,
   "f623f26434b8": 1797598216.977019,
   "f64ebb481844": 1797622024.015206,
@@ -1669,7 +1648,6 @@
   "fdba6015688c": 1797541531.091564,
   "fe5db56db523": 1797521034.538008,
   "fec6014e467f": 1797585387.896302,
-  "fedc8a19b202": 1797516457.13188,
   "ff1c3fd5997c": 1797624727.925935,
   "ffd99d9db233": 1797607289.352136
  },
@@ -2525,19 +2503,6 @@
     "yorkville"
    ]
   },
-  "15f6aa07a095": {
-   "t": 1797516457.13188,
-   "tk": null,
-   "w": [
-    "boris",
-    "christine",
-    "lagarde",
-    "monetary",
-    "policy",
-    "statement",
-    "vuj"
-   ]
-  },
   "18a880fe5aed": {
    "t": 1797839000.538828,
    "tk": null,
@@ -2572,6 +2537,22 @@
     "oil",
     "record",
     "world"
+   ]
+  },
+  "19605e114ac8": {
+   "t": 1797862572.888845,
+   "tk": null,
+   "w": [
+    "100",
+    "19",
+    "anthropic",
+    "billion",
+    "boost",
+    "buying",
+    "debut",
+    "fades",
+    "fall",
+    "nasdaq"
    ]
   },
   "196b43fec796": {
@@ -2712,24 +2693,6 @@
     "thoughts",
     "trump",
     "warsh"
-   ]
-  },
-  "1c52c92c4fdc": {
-   "t": 1797516457.13188,
-   "tk": null,
-   "w": [
-    "cold",
-    "could",
-    "disrupted",
-    "ecb",
-    "gas",
-    "increase",
-    "lagarde",
-    "president",
-    "prices",
-    "still",
-    "supplies",
-    "winter"
    ]
   },
   "1ce60a4d4453": {
@@ -3235,6 +3198,24 @@
     "trade"
    ]
   },
+  "2bf7d9e59027": {
+   "t": 1797862572.888845,
+   "tk": null,
+   "w": [
+    "31",
+    "993",
+    "acquire",
+    "agrees",
+    "automotive",
+    "capital",
+    "cars",
+    "com",
+    "marketplace",
+    "million",
+    "one",
+    "rise"
+   ]
+  },
   "2c30f9d37332": {
    "t": 1797536964.668353,
    "tk": null,
@@ -3404,20 +3385,6 @@
     "today"
    ]
   },
-  "2fe901b78256": {
-   "t": 1797516956.773808,
-   "tk": null,
-   "w": [
-    "ecb",
-    "framework",
-    "good",
-    "lagarde",
-    "opportunity",
-    "ops",
-    "stocktaking",
-    "would"
-   ]
-  },
   "3044ee53c35e": {
    "t": 1797860951.927459,
    "tk": null,
@@ -3488,20 +3455,6 @@
     "rewriting",
     "standard",
     "without"
-   ]
-  },
-  "3151a272cec5": {
-   "t": 1797516457.13188,
-   "tk": null,
-   "w": [
-    "council",
-    "ecb",
-    "governing",
-    "lagarde",
-    "president",
-    "sense",
-    "strong",
-    "uncertainty"
    ]
   },
   "320b718ff66f": {
@@ -3586,22 +3539,6 @@
     "market",
     "rally",
     "recent"
-   ]
-  },
-  "349ec82ca553": {
-   "t": 1797516457.13188,
-   "tk": null,
-   "w": [
-    "conflict",
-    "could",
-    "ecb",
-    "energy",
-    "higher",
-    "keep",
-    "lagarde",
-    "longer",
-    "president",
-    "prices"
    ]
   },
   "34a86b40fe72": {
@@ -3718,33 +3655,6 @@
     "selling"
    ]
   },
-  "38cc8b031b22": {
-   "t": 1797516956.773808,
-   "tk": null,
-   "w": [
-    "conditions",
-    "eased",
-    "ecb",
-    "financing",
-    "have",
-    "lagarde",
-    "most",
-    "recent",
-    "weeks"
-   ]
-  },
-  "394ff36dfc26": {
-   "t": 1797516956.773808,
-   "tk": null,
-   "w": [
-    "back",
-    "come",
-    "ecb",
-    "lagarde",
-    "mrr",
-    "will"
-   ]
-  },
   "396831ad6cf5": {
    "t": 1797520514.479544,
    "tk": null,
@@ -3828,20 +3738,6 @@
     "rally",
     "sbi",
     "sell"
-   ]
-  },
-  "3ab8b2f77231": {
-   "t": 1797516956.773808,
-   "tk": null,
-   "w": [
-    "2027",
-    "ecb",
-    "information",
-    "lagarde",
-    "lot",
-    "president",
-    "receiving",
-    "will"
    ]
   },
   "3b16303d7d6a": {
@@ -5698,18 +5594,6 @@
     "what"
    ]
   },
-  "66595fa98558": {
-   "t": 1797516457.13188,
-   "tk": null,
-   "w": [
-    "ecb",
-    "lagarde",
-    "moderate",
-    "pressures",
-    "remained",
-    "wage"
-   ]
-  },
   "666940800450": {
    "t": 1797522955.590287,
    "tk": null,
@@ -6918,23 +6802,6 @@
     "wall"
    ]
   },
-  "8b2dc60d22d0": {
-   "t": 1797516457.13188,
-   "tk": null,
-   "w": [
-    "2",
-    "2026",
-    "2027",
-    "7",
-    "ecb",
-    "growth",
-    "lagarde",
-    "pay",
-    "suggests",
-    "tracker",
-    "wage"
-   ]
-  },
   "8b483ca04f8b": {
    "t": 1797842407.04629,
    "tk": null,
@@ -6995,23 +6862,6 @@
     "true"
    ]
   },
-  "8e66c31e1013": {
-   "t": 1797516457.13188,
-   "tk": null,
-   "w": [
-    "2",
-    "around",
-    "ecb",
-    "expectations",
-    "inflation",
-    "lagarde",
-    "longer",
-    "measures",
-    "most",
-    "stand",
-    "term"
-   ]
-  },
   "8e729b9fdbaf": {
    "t": 1797624727.925935,
    "tk": null,
@@ -7058,17 +6908,6 @@
     "stellar",
     "surge",
     "technologies"
-   ]
-  },
-  "8f2293f96380": {
-   "t": 1797516457.13188,
-   "tk": null,
-   "w": [
-    "ecb",
-    "highly",
-    "lagarde",
-    "outlook",
-    "uncertain"
    ]
   },
   "8fde898aae74": {
@@ -7140,27 +6979,6 @@
     "trends",
     "unlikely",
     "would"
-   ]
-  },
-  "924f3c1ebbae": {
-   "t": 1797516956.773808,
-   "tk": null,
-   "w": [
-    "assumptions",
-    "crosscheck",
-    "ecb",
-    "effects",
-    "embedded",
-    "indirect",
-    "lagarde",
-    "partly",
-    "president",
-    "projections",
-    "round",
-    "second",
-    "seeing",
-    "some",
-    "still"
    ]
   },
   "92956757bd68": {
@@ -7450,19 +7268,6 @@
     "soars",
     "today",
     "tsx"
-   ]
-  },
-  "9a9a404bd55a": {
-   "t": 1797516457.13188,
-   "tk": null,
-   "w": [
-    "closely",
-    "deals",
-    "ecb",
-    "lagarde",
-    "monitor",
-    "wage",
-    "will"
    ]
   },
   "9b02533ca475": {
@@ -7902,6 +7707,22 @@
     "reclaims"
    ]
   },
+  "aa7996a31fde": {
+   "t": 1797862572.888845,
+   "tk": null,
+   "w": [
+    "cited",
+    "claus",
+    "end",
+    "five",
+    "goldman",
+    "rally",
+    "reasons",
+    "sachs",
+    "santa",
+    "year"
+   ]
+  },
   "ab15fc1f085d": {
    "t": 1797621615.985819,
    "tk": null,
@@ -8021,22 +7842,6 @@
     "technical",
     "under",
     "update"
-   ]
-  },
-  "ad86c95a8cd6": {
-   "t": 1797516457.13188,
-   "tk": null,
-   "w": [
-    "1927",
-    "banks",
-    "brent",
-    "crude",
-    "forecast",
-    "lift",
-    "major",
-    "price",
-    "survey",
-    "wsj"
    ]
   },
   "adaa324b17ec": {
@@ -8256,20 +8061,6 @@
     "royalty"
    ]
   },
-  "b3769c41dad4": {
-   "t": 1797516956.773808,
-   "tk": null,
-   "w": [
-    "ecb",
-    "euro",
-    "has",
-    "impact",
-    "inflation",
-    "lagarde",
-    "president",
-    "weakening"
-   ]
-  },
   "b3eeb396dadc": {
    "t": 1797527182.653321,
    "tk": null,
@@ -8344,18 +8135,6 @@
     "nvidia",
     "trump",
     "washington"
-   ]
-  },
-  "b4f3ada37179": {
-   "t": 1797516956.773808,
-   "tk": null,
-   "w": [
-    "approach",
-    "ecb",
-    "lagarde",
-    "measured",
-    "should",
-    "stick"
    ]
   },
   "b5c353e95290": {
@@ -9282,21 +9061,6 @@
     "wells"
    ]
   },
-  "d24e76844f12": {
-   "t": 1797516457.13188,
-   "tk": null,
-   "w": [
-    "conditions",
-    "easing",
-    "ecb",
-    "financial",
-    "lagarde",
-    "offsetting",
-    "president",
-    "prior",
-    "tightening"
-   ]
-  },
   "d2d0c00549de": {
    "t": 1797592817.764939,
    "tk": null,
@@ -9679,33 +9443,6 @@
     "war"
    ]
   },
-  "d979b88c1885": {
-   "t": 1797516457.13188,
-   "tk": null,
-   "w": [
-    "2028",
-    "above",
-    "ecb",
-    "lagarde",
-    "remain",
-    "somewhat",
-    "target",
-    "will"
-   ]
-  },
-  "d97de007ca4f": {
-   "t": 1797516956.773808,
-   "tk": null,
-   "w": [
-    "any",
-    "ecb",
-    "fixated",
-    "lagarde",
-    "not",
-    "particular",
-    "rate"
-   ]
-  },
   "d9b665cdd8c3": {
    "t": 1797542855.996111,
    "tk": null,
@@ -10003,19 +9740,6 @@
     "rate",
     "remains",
     "very"
-   ]
-  },
-  "e24a5365ca06": {
-   "t": 1797516956.773808,
-   "tk": null,
-   "w": [
-    "acquires",
-    "brokerage",
-    "business",
-    "canadian",
-    "estate",
-    "newmark",
-    "real"
    ]
   },
   "e2b0e429f678": {
@@ -10699,20 +10423,6 @@
     "underlying"
    ]
   },
-  "f3a77b75f962": {
-   "t": 1797516956.773808,
-   "tk": null,
-   "w": [
-    "any",
-    "commit",
-    "ecb",
-    "lagarde",
-    "particular",
-    "path",
-    "president",
-    "shouldn"
-   ]
-  },
   "f3ab86b8ea29": {
    "t": 1797573874.133626,
    "tk": null,
@@ -10745,19 +10455,6 @@
     "three",
     "traders",
     "year"
-   ]
-  },
-  "f558535ac3ac": {
-   "t": 1797516956.773808,
-   "tk": null,
-   "w": [
-    "cloud",
-    "ecb",
-    "lagarde",
-    "president",
-    "really",
-    "uncertainty",
-    "under"
    ]
   },
   "f5f1402c13f7": {
@@ -11108,19 +10805,6 @@
     "micron",
     "unveiling",
     "york"
-   ]
-  },
-  "fedc8a19b202": {
-   "t": 1797516457.13188,
-   "tk": null,
-   "w": [
-    "coming",
-    "ecb",
-    "headline",
-    "inflation",
-    "lagarde",
-    "months",
-    "rise"
    ]
   },
   "ff1c3fd5997c": {
