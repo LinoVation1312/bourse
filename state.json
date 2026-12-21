@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797865102.754355,
-   "title": "Lutnick-Backed Rare Earth Firm Warns of Default Risk on US Deal",
-   "ts": 1797863962.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/lutnick-backed-rare-earth-firm-warns-of-default-risk-on-us-deal"
-  },
-  {
-   "kind": "neg",
-   "score": 8,
-   "src": "Yahoo Finance",
-   "t": 1797865840.826432,
-   "title": "‘Big Short’ Investor Steve Eisman Says CoreWeave Could Go Bankrupt and Sketched a $100 Million Bet Against Its Debt. CRWV Still Soared 36% Last Week",
-   "ts": 1797863054.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaEJvM2xIZ1BJdlJVTmhJcjlwNXQ5RGR4QXQ1WGlSS0tRbVgzaU9RMTNmeThuanVTNldRekp4VmdtakpuU3dQVlZMbUVSR1lXZTVCYlVnempUcUpuWW5wQmczamxKSk1DQ1VQT0VRUldFTUUwb1dEblhSYmVhdVpOS2ViZW5Ub1JxX0Eyb1JYVlZfZ0JMeElSOGF6enM?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797866250.956344,
-   "title": "Elon Musk Pushed Back Starship’s Double-Catch Flight, Citing Weather and Launchpad Glitches. SpaceX Stock Has Jumped 8% in a Week Anyway",
-   "ts": 1797864692.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV2NBMjhjQVNrOUFqT252OGNCMGZBQU1fZGtXMmNYSjdTTXc0OU1JVmtVNFpVeGh6MmJ1STdBVlVPX1h1c1FFWUNobHg0UVM5OEM4U2Zjd0VJNTdjZllXOGZyQU00MXQ0Q0x2bjE4NVdXS2dnZXhtUmRxQ0tyc1ZDanhGMDhfcGJWdFV6aWdBX0RMMzNEcW84ZThzbw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "www.marketscreener.com",
    "t": 1797866680.849338,
@@ -979,6 +952,33 @@
    "title": "NVDU: Why NVIDIA Shares Can Rally Back To The Jensen Top At $170",
    "ts": 1797888492.0,
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVVNPamMtc2picnktdzd0WlpWOEUxZFZZSWM3N1g0NEV1WDdjZ2hqenprYkJPaTQtc2ZfeXZNSlZfa1VRWHJQN0Z3c0liMWRITXJyTXRoRE1CSjlhc21wZmxBaTFWRE96RWM2ZlNlYi00blpfd3dZRzNmWHltV2pMZWxSczFwTFFMbGk4Wm5fblcyUFFvRVRhdGthbnBSeTd5OS1WOWNB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "BBC",
+   "t": 1797889733.760854,
+   "title": "US Congress passes export control legislation in wake of Nvidia scandal",
+   "ts": 1797889400.0,
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "MarketWatch",
+   "t": 1797889733.760854,
+   "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+   "ts": 1797889620.0,
+   "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Cryptonews.net",
+   "t": 1797889733.760854,
+   "title": "Binance to Open USDC Contracts for Four Assets Including Nvidia and Intel",
+   "ts": 1797889613.0,
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tVzU5VE1INEx3cklaYVRFakFpNXMwNDExNTJzd1B1eHpqZUR4UE5ndmtDYnJDbG9HdnpTSGNZQkFzQmNnblB6M0Z6YzRQQjgwSTFTaElJTQ?oc=5"
   }
  ],
  "journal": [],
@@ -1022,6 +1022,7 @@
   "02da28cd8c8f": 1797834438.262661,
   "02fd4295ab41": 1797607679.741344,
   "04883a27742d": 1797614746.086162,
+  "04adf55fb514": 1797889733.760854,
   "067896297e17": 1797858832.334614,
   "075de7ae333b": 1797592817.764939,
   "07aad771bdf0": 1797841384.747513,
@@ -1040,6 +1041,7 @@
   "0df87acc5b96": 1797608528.815026,
   "0e67411bb83a": 1797608118.806136,
   "0f06c648b7fd": 1797596191.447771,
+  "0f28e8b027f7": 1797889733.760854,
   "101bf5a137f4": 1797585387.896302,
   "1060b769b6a5": 1797630424.220813,
   "1065a9951e9a": 1797851879.855094,
@@ -1051,7 +1053,6 @@
   "12af27c1f4eb": 1797573874.133626,
   "1431f3324d74": 1797603328.46257,
   "14c4856e3ea5": 1797595218.832253,
-  "1511af21628c": 1797543749.024432,
   "159903467fb8": 1797575710.580369,
   "15a818ad8171": 1797863113.06947,
   "15cc7587a619": 1797840455.306069,
@@ -1193,6 +1194,7 @@
   "58789aa214a4": 1797610429.18818,
   "58a456680f2d": 1797613320.490782,
   "5a1df3a5e4af": 1797863936.324677,
+  "5a8d6a514f00": 1797889733.760854,
   "5b4f9ac29022": 1797592817.764939,
   "5cc3a28b8921": 1797586713.886788,
   "5cc5c526c084": 1797613320.490782,
@@ -1319,6 +1321,7 @@
   "9f0686a00c18": 1797628800.145574,
   "9f3959bdf5e4": 1797606842.27014,
   "9fc0b78b1ffb": 1797545888.993525,
+  "9fc3d97c148e": 1797889733.760854,
   "a04317c94838": 1797602779.94194,
   "a06dd708eb2d": 1797855786.896569,
   "a0fe1a99d322": 1797610429.18818,
@@ -1368,7 +1371,6 @@
   "c558c82250f0": 1797610429.18818,
   "c5bfd7615a2c": 1797600139.988715,
   "c689ba454d6b": 1797594470.331714,
-  "c6a8f27305b5": 1797543749.024432,
   "c7825d0661d5": 1797607289.352136,
   "c7e6c8296f50": 1797574898.029377,
   "c8917fbac5d0": 1797592817.764939,
@@ -1404,7 +1406,6 @@
   "d4b65486334c": 1797590225.02996,
   "d51c3b9c050e": 1797577759.502859,
   "d5eef292d6ad": 1797847224.717969,
-  "d600ca0004b4": 1797543749.024432,
   "d63e68a9efd0": 1797605777.714736,
   "d65fd2b6c4ef": 1797615149.088533,
   "d707dcd9e6ce": 1797630798.750759,
@@ -1653,6 +1654,21 @@
     "rates",
     "will",
     "williams"
+   ]
+  },
+  "04adf55fb514": {
+   "t": 1797889733.760854,
+   "tk": null,
+   "w": [
+    "assets",
+    "binance",
+    "contracts",
+    "four",
+    "including",
+    "intel",
+    "nvidia",
+    "open",
+    "usdc"
    ]
   },
   "067896297e17": {
@@ -2114,19 +2130,6 @@
     "upside",
     "why",
     "year"
-   ]
-  },
-  "1511af21628c": {
-   "t": 1797543749.024432,
-   "tk": null,
-   "w": [
-    "12",
-    "broad",
-    "climbs",
-    "computing",
-    "quantum",
-    "rally",
-    "tech"
    ]
   },
   "15cc7587a619": {
@@ -4253,6 +4256,25 @@
     "warns"
    ]
   },
+  "5a8d6a514f00": {
+   "t": 1797889733.760854,
+   "tk": null,
+   "w": [
+    "2",
+    "anthropic",
+    "below",
+    "cap",
+    "falls",
+    "hitting",
+    "just",
+    "mark",
+    "market",
+    "milestone",
+    "one",
+    "session",
+    "trillion"
+   ]
+  },
   "5b4f9ac29022": {
    "t": 1797592817.764939,
    "tk": null,
@@ -6006,6 +6028,20 @@
     "wall"
    ]
   },
+  "9fc3d97c148e": {
+   "t": 1797889733.760854,
+   "tk": null,
+   "w": [
+    "congress",
+    "control",
+    "export",
+    "legislation",
+    "nvidia",
+    "passes",
+    "scandal",
+    "wake"
+   ]
+  },
   "a04317c94838": {
    "t": 1797602779.94194,
    "tk": null,
@@ -6689,25 +6725,6 @@
     "testimony"
    ]
   },
-  "c6a8f27305b5": {
-   "t": 1797543749.024432,
-   "tk": null,
-   "w": [
-    "6",
-    "63",
-    "beat",
-    "billion",
-    "but",
-    "did",
-    "earnings",
-    "hours",
-    "micron",
-    "quarter",
-    "record",
-    "slipped",
-    "yes"
-   ]
-  },
   "c8917fbac5d0": {
    "t": 1797592817.764939,
    "tk": null,
@@ -7226,24 +7243,6 @@
     "santa",
     "these",
     "year"
-   ]
-  },
-  "d600ca0004b4": {
-   "t": 1797543749.024432,
-   "tk": null,
-   "w": [
-    "3",
-    "60",
-    "air",
-    "buy",
-    "market",
-    "more",
-    "now",
-    "off",
-    "right",
-    "sell",
-    "space",
-    "taxi"
    ]
   },
   "d63e68a9efd0": {
