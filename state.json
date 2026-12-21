@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Coinpaper",
-   "t": 1797610865.781227,
-   "title": "Stock Market Today: S&P 500 and Nasdaq Rise Ahead of $7.6 Trillion Triple Witching",
-   "ts": 1797608617.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcDduWWpkN0FZdWFxeGtMbEpEaUVWRklQdFdYRGFaWE12WWIxVWFEZ3FKUTZXdzFUNlJFcEZlTFZDeFAzUlZyYWgzSGw3b1dpY1FWMGdqUUVicVF3akMwZV9GTEtXWjVza19oZ2haM1lqSWk5WXlfYlhXQkx3blZLQ2pXWXczNG9QQ1ZSRWdVXzg0Y19kdE52QmhUNXZJcnhLUjRHcXc3VWUwb19SbTNnSHB3?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 6,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Premier Energies vs Emmvee Photovoltaic: Jefferies sees 57% upside in one solar stock",
    "ts": 1797833541.0,
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYm5mdVZqNnFvb0dVR3RvaXFpRERfQlNNbkVheFhjaWZ4R1NVN3BwQTlsa2ROV0FJcjF0dHJPbFZHZmVLTzl3bTZ1c3BPQXRuMHBHQ3lNX0xwT2hvWXQ4SG5ZS0ZfRUt2NHZCR0NYQ292TEM3TlZ4TVYzYm9HVUY5d0htNlZ4N0FiQ2w5RVo3WGQ5OEppV1hvMzBiQWhPZndST2ZTYlpEaDVCd1pEMWJ2bHFDemZQakFZNHlqT1lpd3pFNF95NjRCZm1TRTLSAdMBQVVfeXFMT1pQQ256UkQzVWMzcnRKeG4yTFI1T01xY3M2RDJHdmJPM19TTndTUWl5TXdGcmFjNVBCMEZId2lYRkhPclVuRkZETjJWVDZuQjJTeGR4bVNzakxjb1dIZk96OWZmbmk5Q3J1eDkwb3EyWnFMNFdEem1yWm5PWElfTF9GTklJNi05aHBabFRrWFhQQUFlRDV1SVhjYXdOMXo5SXRuZExSSTQxN205WGJZODVjV3pSRWRhMWtMaC15bTN4YmpBa05fVWhUbFJ6QTlqNk5nMA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Bloomberg",
+   "t": 1797837618.664648,
+   "title": "Kering Takes €1.2 Billion Impairment on Its 30% Valentino Stake",
+   "ts": 1797836534.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/kering-takes-1-2-billion-impairment-on-its-30-valentino-stake"
   }
  ],
  "journal": [],
@@ -1141,6 +1141,7 @@
   "2ae5d2a22eb0": 1797532461.212096,
   "2b1e72cad32b": 1797544516.492581,
   "2c30f9d37332": 1797536964.668353,
+  "2c3e037d6c7f": 1797837618.664648,
   "2ca3d8953b5c": 1797627945.375492,
   "2ca687b6d2c8": 1797528830.471398,
   "2df97d6efb5d": 1797592817.764939,
@@ -3578,6 +3579,21 @@
     "sciences",
     "wave",
     "wve"
+   ]
+  },
+  "2c3e037d6c7f": {
+   "t": 1797837618.664648,
+   "tk": null,
+   "w": [
+    "1",
+    "2",
+    "30",
+    "billion",
+    "impairment",
+    "kering",
+    "stake",
+    "takes",
+    "valentino"
    ]
   },
   "2ca3d8953b5c": {
