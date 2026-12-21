@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797613320.490782,
-   "title": "Nvidia’s board tells Congress it had to bring Huang back - NYT. $NVDA|FJ",
-   "ts": 1797612878.0,
-   "url": "https://t.me/FinancialJuice/154682"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1797613909.505545,
    "title": "A 65-Year-Old Who Bought 1,000 Intel Shares at $36 Has Watched a Six-Month Slide Send It Down 57%. Here’s What’s Left of His $98,000 Gain",
@@ -979,6 +970,15 @@
    "title": "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.",
    "ts": 1797847020.0,
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOU1BTcHNabG1CT193R3lqLVN2UlJROTY4T2lWR0Ytdjdia21fTDA2T0psLWJCMl9HOHBCWk53YmJmYnJUV2diaVVDODBPclBJZUFabEFobFl1MzZzNHkyYmpmZjEwempJUnE5cUFsVFhtd21makhsdzFlWTJhSGk3eVZ0TFdQeU5LdGpRdFZJeTNjbFIyLVNHLWhDcEpuNksyN09EWmRJeGNPdWdUZUJVcWF2NmxMbUYyMGFxTTg5aWZyRG5yN2I3N0NPeTEtSFU4MXAzM2kwSlZLYXh4V055QjRqVW9xYXV6LUk5YjAzWnotcmpraW91RDlWdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Stocktwits",
+   "t": 1797847948.115311,
+   "title": "Wall Street Heads Into PCE Week After Tech Rally — ANT, META, GOOGL, AMZN Stocks In Focus",
+   "ts": 1797847038.0,
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPaEEzX2dzZlBVN2lKbjNIQ3Jjd2FOdE1sNm04MzNJcXZ5WURsN0JXRmM3VUw5WXhoeVFYSWtoWTR4bjlfVHZuRkJCUW04UVNla09MV0hzdWQzZUNIZEMtV3dpNXg1emxtLWh0d1FDSkVZeExqanN4NFhUcVdCZEY2NVVWTFBLeEQ0ZXRDdnlpLWswbmd4dHJwLTVscThxNzkyWFFCLW10OTBUV1dTRzdDVHVDRnZuMzJnQzhfWWtKd2kzUzFSZy1SR1dNdjBzdFRXUHh4SFJuNGVBQkUzWEVwUElUTUtmRGNwVFpmYWo1N244c0treFdvQlppX2ZOSlEyVUxZUUQ2SHV2Z2lwSW5wX1dtUXhSZnQwbm5DaGp3?oc=5"
   }
  ],
  "journal": [],
@@ -1085,7 +1085,6 @@
   "18c5ae35e17a": 1797533630.436645,
   "18d37ac20e87": 1797632159.804895,
   "196b43fec796": 1797522955.590287,
-  "1970c875e2de": 1797502222.965433,
   "197ede26a8bb": 1797521825.881648,
   "1a006041edc0": 1797614746.086162,
   "1abc57e1edc2": 1797578960.014264,
@@ -1234,7 +1233,6 @@
   "4a9af06c7f4e": 1797522197.731604,
   "4a9dc4d63304": 1797574898.029377,
   "4afb6f4b1515": 1797526604.23818,
-  "4b0289eba7f6": 1797502222.965433,
   "4b5f6e76a7a5": 1797592817.764939,
   "4bffc27d98d5": 1797533224.620242,
   "4c00c94d9fcb": 1797533630.436645,
@@ -1286,6 +1284,7 @@
   "5cc3a28b8921": 1797586713.886788,
   "5cc5c526c084": 1797613320.490782,
   "5cd2f446e4c2": 1797525456.524697,
+  "5cfcef73fc65": 1797847948.115311,
   "5d43b0513973": 1797523487.585471,
   "5d77b118889f": 1797524638.577984,
   "5e4c8884496b": 1797538418.141615,
@@ -1316,7 +1315,6 @@
   "66595fa98558": 1797516457.13188,
   "666940800450": 1797522955.590287,
   "66a8df33e67a": 1797621186.393956,
-  "66ff76ca3b53": 1797502222.965433,
   "67444234a986": 1797522197.731604,
   "67650bbe4494": 1797600139.988715,
   "6843d728df8e": 1797525456.524697,
@@ -1381,7 +1379,6 @@
   "7f6b6ef52faf": 1797517834.194193,
   "7fc7a2675067": 1797532461.212096,
   "7fc8e7af622a": 1797511222.185451,
-  "8076f7b78bd3": 1797502222.965433,
   "81114d3e45f1": 1797578289.191432,
   "81e4c89344ca": 1797596191.447771,
   "81f1d3ac3ef9": 1797630025.659327,
@@ -1435,7 +1432,6 @@
   "91ea620dcec7": 1797521431.722812,
   "924f3c1ebbae": 1797516956.773808,
   "92956757bd68": 1797541531.091564,
-  "9378786e8a10": 1797502222.965433,
   "93de2d6d9a33": 1797527182.653321,
   "94463b684346": 1797616702.410114,
   "954529f2ddd8": 1797542032.255156,
@@ -1665,7 +1661,6 @@
   "e3bc56f2177d": 1797608911.731331,
   "e3eef0881097": 1797576269.104032,
   "e44d3c01e4ec": 1797509687.696927,
-  "e4c8fb4d05e6": 1797502222.965433,
   "e60396262d38": 1797522197.731604,
   "e62311ca1669": 1797576668.079908,
   "e623b84d5017": 1797592817.764939,
@@ -1678,7 +1673,6 @@
   "e80f7c6b3639": 1797540597.819772,
   "e837bf4c625a": 1797519035.543137,
   "e84af104d8a4": 1797594059.844079,
-  "e87f85ccdce1": 1797502222.965433,
   "e886c59ccbe3": 1797573874.133626,
   "e8973082d38c": 1797531571.050701,
   "e8ef374d93e5": 1797603328.46257,
@@ -2840,20 +2834,6 @@
     "innio",
     "major",
     "rally"
-   ]
-  },
-  "1970c875e2de": {
-   "t": 1797502222.965433,
-   "tk": null,
-   "w": [
-    "140",
-    "billion",
-    "buying",
-    "end",
-    "jpmorgan",
-    "see",
-    "strategists",
-    "year"
    ]
   },
   "197ede26a8bb": {
@@ -5721,6 +5701,24 @@
     "sound"
    ]
   },
+  "5cfcef73fc65": {
+   "t": 1797847948.115311,
+   "tk": null,
+   "w": [
+    "amzn",
+    "ant",
+    "focus",
+    "googl",
+    "heads",
+    "meta",
+    "pce",
+    "rally",
+    "street",
+    "tech",
+    "wall",
+    "week"
+   ]
+  },
   "5d43b0513973": {
    "t": 1797523487.585471,
    "tk": null,
@@ -6142,19 +6140,6 @@
     "declines",
     "tilray",
     "tlry"
-   ]
-  },
-  "66ff76ca3b53": {
-   "t": 1797502222.965433,
-   "tk": null,
-   "w": [
-    "11",
-    "3",
-    "acquire",
-    "astrazeneca",
-    "billion",
-    "pharmaceuticals",
-    "rhythm"
    ]
   },
   "67444234a986": {
@@ -7801,27 +7786,6 @@
     "operating",
     "operations",
     "revenue"
-   ]
-  },
-  "9378786e8a10": {
-   "t": 1797502222.965433,
-   "tk": null,
-   "w": [
-    "100",
-    "500",
-    "ahead",
-    "dow",
-    "fed",
-    "futures",
-    "hikes",
-    "market",
-    "more",
-    "nasdaq",
-    "raises",
-    "rates",
-    "signals",
-    "sink",
-    "today"
    ]
   },
   "94463b684346": {
@@ -11256,20 +11220,6 @@
     "nvidia",
     "rally",
     "surge"
-   ]
-  },
-  "e87f85ccdce1": {
-   "t": 1797502222.965433,
-   "tk": null,
-   "w": [
-    "40",
-    "6",
-    "boosted",
-    "cac",
-    "mid",
-    "morning",
-    "soaring",
-    "stmicroelectronics"
    ]
   },
   "e886c59ccbe3": {
