@@ -265,15 +265,6 @@
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797613320.490782,
-   "title": "Nvidia board told Congress that they were worried about a future without Huang. $NVDA|FJ",
-   "ts": 1797612934.0,
-   "url": "https://t.me/FinancialJuice/154683"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797613320.490782,
    "title": "Nvidia’s board tells Congress it had to bring Huang back - NYT. $NVDA|FJ",
    "ts": 1797612878.0,
    "url": "https://t.me/FinancialJuice/154682"
@@ -979,6 +970,15 @@
    "title": "FSCO: Higher Rates Should Lift This 15% Yield (NYSE:FSCO)",
    "ts": 1797845745.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRkJESnRGQ2VQZVpuZFliUWticm1Kb3haekNxbGM5enpPWjM3aHdfX0g1U0J6OFQtMlhVMHdvXzNqZzdXd2doamhzeXNnUEFNN0pYSVNGT0ZxbHRIWVZFTnJoR290dnBsMUxUXzcwaDdxU2lFZ18yWlFKWmk0QW9mQ2NnbFVucHdPSEVoWnFWUnRrTTBoc3Aw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "MarketWatch",
+   "t": 1797847224.717969,
+   "title": "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.",
+   "ts": 1797847020.0,
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOU1BTcHNabG1CT193R3lqLVN2UlJROTY4T2lWR0Ytdjdia21fTDA2T0psLWJCMl9HOHBCWk53YmJmYnJUV2diaVVDODBPclBJZUFabEFobFl1MzZzNHkyYmpmZjEwempJUnE5cUFsVFhtd21makhsdzFlWTJhSGk3eVZ0TFdQeU5LdGpRdFZJeTNjbFIyLVNHLWhDcEpuNksyN09EWmRJeGNPdWdUZUJVcWF2NmxMbUYyMGFxTTg5aWZyRG5yN2I3N0NPeTEtSFU4MXAzM2kwSlZLYXh4V055QjRqVW9xYXV6LUk5YjAzWnotcmpraW91RDlWdw?oc=5"
   }
  ],
  "journal": [],
@@ -1613,6 +1613,7 @@
   "d4fd1f71da1f": 1797521431.722812,
   "d51c3b9c050e": 1797577759.502859,
   "d5bcc117aa0b": 1797515474.867247,
+  "d5eef292d6ad": 1797847224.717969,
   "d600ca0004b4": 1797543749.024432,
   "d62a52bdbb9b": 1797515069.61369,
   "d63e68a9efd0": 1797605777.714736,
@@ -10319,6 +10320,24 @@
     "rate",
     "steepness",
     "will"
+   ]
+  },
+  "d5eef292d6ad": {
+   "t": 1797847224.717969,
+   "tk": null,
+   "w": [
+    "could",
+    "drive",
+    "end",
+    "forces",
+    "goldman",
+    "market",
+    "rally",
+    "real",
+    "sachs",
+    "santa",
+    "these",
+    "year"
    ]
   },
   "d600ca0004b4": {
