@@ -265,15 +265,6 @@
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797613320.490782,
-   "title": "Microsoft: Accelerating target to transition critical products and services to hybrid cryptography to end-2027 from 2029. $MSFT|FJ",
-   "ts": 1797613280.0,
-   "url": "https://t.me/FinancialJuice/154686"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797613320.490782,
    "title": "Microsoft joins Post-Quantum Cryptography Alliance to form industry standard for changing cryptographic algorithms without rewriting applications. $MSFT|FJ",
    "ts": 1797613264.0,
    "url": "https://t.me/FinancialJuice/154685"
@@ -979,6 +970,15 @@
    "title": "Berkshire boosts stake in Delta Air Lines to 10.6%",
    "ts": 1797842162.0,
    "url": "https://seekingalpha.com/news/4684900-berkshire-boosts-stake-in-delta-air-lines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Oninvest",
+   "t": 1797845235.441171,
+   "title": "The memory market has approached a signal that has been followed three times by a plunge in Micron's stock price",
+   "ts": 1797843501.0,
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSDN0dkpfbmZsZ2ZBSFd4QS1ETWh0Q0pGckFXYWRYSHF0dUpqLVpHRUZOMjlhT0VNSnhXSWlnVWNOZG9wVXdEYnQ1TC1NT3B5OE5jZE1md3lLUERhWmJhR05KV1hpamRnWWQ3ZHhQNUtDcHYyQWZHQkFkNkxsOW4yUFBqX2VOdFBSaWZBdzNHRk1DX2YtajJkRlRJMDBlUHVDUXpzY09GV0trX01lRjM5ck41aW1tWDdpVGFmdDhNeld5SGpLMUxOdzlCSWlfT2E0OTctaEFwUXgtMXhK?oc=5"
   }
  ],
  "journal": [],
@@ -1138,7 +1138,6 @@
   "294d20d58855": 1797577759.502859,
   "296c87ac1cd1": 1797621615.985819,
   "29bea10f5214": 1797621186.393956,
-  "2a0c42d167ef": 1797499510.667024,
   "2ae5d2a22eb0": 1797532461.212096,
   "2b1e72cad32b": 1797544516.492581,
   "2c30f9d37332": 1797536964.668353,
@@ -1642,6 +1641,7 @@
   "da1109db5572": 1797593670.795516,
   "da4723ae50da": 1797834438.262661,
   "da72f7e0cb46": 1797527182.653321,
+  "db794598d9cc": 1797845235.441171,
   "dc3af97ea4e4": 1797515824.344645,
   "dc500cd75b01": 1797543348.193902,
   "dc52f426ac8c": 1797513798.984179,
@@ -3554,18 +3554,6 @@
     "plunges",
     "recent",
     "therapeutics"
-   ]
-  },
-  "2a0c42d167ef": {
-   "t": 1797499510.667024,
-   "tk": null,
-   "w": [
-    "ahead",
-    "boe",
-    "decisions",
-    "ecb",
-    "rate",
-    "rise"
    ]
   },
   "2b1e72cad32b": {
@@ -10777,6 +10765,24 @@
     "market",
     "peer",
     "rally"
+   ]
+  },
+  "db794598d9cc": {
+   "t": 1797845235.441171,
+   "tk": null,
+   "w": [
+    "approached",
+    "been",
+    "followed",
+    "has",
+    "market",
+    "memory",
+    "micron",
+    "plunge",
+    "price",
+    "signal",
+    "three",
+    "times"
    ]
   },
   "dc3af97ea4e4": {
