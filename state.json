@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 9,
-   "src": "Seeking Alpha",
-   "t": 1797616702.410114,
-   "title": "Micron’s $800 Billion Fantasy: Apple Deal And Q1 Earnings Won't Stop The Plunge (MU)",
-   "ts": 1797616236.0,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMGdXdWMtNlFCMl9sNk5LNmRmMnMxT1NVRTd0UDMzeWhFX1hndURud01FMndpS01QR2xSZHBxOWVrSldIWE94bmx4OE9TOEZFcXd0YU1CM3hsWVp3bDhIVGFrTXNPdTJ5OXZIVnhSX29rbnVwRng1cklGQ3VXenRWUnQ3R3hBcDhtOGxnZFItX1l6Wjk3OHJJRVM2ZXh2U05tZzNlbTRCQVZTVVRpUU5Pbg?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "TradingNEWS",
-   "t": 1797617600.526983,
-   "title": "Broadcom Stock Forecast: AVGO Holds $384 After 7.87% Surge on $125B AI Guide; $389.64 Break Opens $440",
-   "ts": 1797617129.0,
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbHREbTJobm5IdmxVUlhpRHFWXzA1X3drRHp0WlR3OFFlX3RfMUptY1M4Wi1NTlpoRURndWh0c1Rtck5pVG1uMmZadGh2QU95czFtSnFLS3I1QThmVThOZjRMN3BkMnNLVGlrM3VZcVdzWmNKeHVhZEdveGt5azFZSFhmUXJhV3JFZTVVUFdBbHpCdTVIZnRSYUsyaU40WE9TdmtkbnllUFJlb2xERmdCWjYtNl82aUUwbXhyUkEwa3FTUUdveGstV3pTSnBvdlIwcGdFYWtn?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Nasdaq",
@@ -979,6 +961,24 @@
    "title": "AI trade in focus as Senate passes pill to tighten chip export controls",
    "ts": 1797851402.0,
    "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Coinpedia",
+   "t": 1797852719.413302,
+   "title": "Nvidia Stock Reclaims $145 After 25% Rebound: Can NVDA Extend Its Rally?",
+   "ts": 1797851890.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHpzQkpQN084Zml2c3g2REptVUMtYVBJejNUbTRrSEZlVmt0ZkQ1WWp1Z0piWnZTZVlKYUlILUVyb1hzSjB1S3p4aDRwaXBvaldhZnlORVVJU3RobVFWLVJRdlQtcWFZRTViYjY4cjZDMlprcTFHOVJ5TUJWWThJY21RRDA5SW9rOTMzcTdmc1UwXzBWUEhUMGFyMFRkNDJ0bWhJc2VjRzRsSW4zVTFkbWJJb9IBswFBVV95cUxOaHpzQkpQN084Zml2c3g2REptVUMtYVBJejNUbTRrSEZlVmt0ZkQ1WWp1Z0piWnZTZVlKYUlILUVyb1hzSjB1S3p4aDRwaXBvaldhZnlORVVJU3RobVFWLVJRdlQtcWFZRTViYjY4cjZDMlprcTFHOVJ5TUJWWThJY21RRDA5SW9rOTMzcTdmc1UwXzBWUEhUMGFyMFRkNDJ0bWhJc2VjRzRsSW4zVTFkbWJJbw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Philippine News Agency",
+   "t": 1797852719.413302,
+   "title": "Oil price rally drags PSEi, peso",
+   "ts": 1797851280.0,
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rNElGNmEwS0ZzZDVhWkFzbWtsU01HU3JNdnRyQzVtaEwxUEh5S1RONS1FMkZsVGlFLU5fRGRtSW9MMUVabHdTM1lGVDZVd0Z2d0p1WnRmYnFUdjZZSWN2MGJCUmZaZ0lQZWtzRUJVMA?oc=5"
   }
  ],
  "journal": [],
@@ -1100,7 +1100,6 @@
   "1ce60a4d4453": 1797519427.000485,
   "1d2d05caea19": 1797536964.668353,
   "1d5748ae6d0d": 1797848389.292647,
-  "1df9a84e9781": 1797506847.166112,
   "1e53a5799ea8": 1797509687.696927,
   "1ee292d79c93": 1797534997.124618,
   "1f0b915f42f4": 1797515474.867247,
@@ -1221,7 +1220,6 @@
   "4651e86f4d2b": 1797521825.881648,
   "46769e1f9656": 1797530382.189884,
   "471a5b6e2f1b": 1797539832.039968,
-  "478459b7a93a": 1797506847.166112,
   "47a6795b25bd": 1797533224.620242,
   "47e221dc1e65": 1797542855.996111,
   "483562f4ecff": 1797527585.027532,
@@ -1291,6 +1289,7 @@
   "5ed33b553a28": 1797629622.671941,
   "5f047684c383": 1797581675.913972,
   "5f5911935128": 1797533224.620242,
+  "5f611c9251e6": 1797852719.413302,
   "5f76aa490353": 1797591371.654285,
   "5fd9411da51a": 1797524638.577984,
   "60536bb4c648": 1797519035.543137,
@@ -1489,6 +1488,7 @@
   "a9827208c5fe": 1797543348.193902,
   "a9863f5f07be": 1797513798.984179,
   "aa0cdcc492ed": 1797544142.77981,
+  "aa191d5a8a7a": 1797852719.413302,
   "aab5ebed3ca5": 1797513798.984179,
   "ab15fc1f085d": 1797621615.985819,
   "ab3972b5f362": 1797518635.640593,
@@ -4731,20 +4731,6 @@
     "update"
    ]
   },
-  "478459b7a93a": {
-   "t": 1797506847.166112,
-   "tk": null,
-   "w": [
-    "200",
-    "250",
-    "cuts",
-    "fargo",
-    "nvidia",
-    "price",
-    "target",
-    "wells"
-   ]
-  },
   "47a6795b25bd": {
    "t": 1797533224.620242,
    "tk": null,
@@ -5786,6 +5772,18 @@
     "nvidia",
     "offers",
     "shift"
+   ]
+  },
+  "5f611c9251e6": {
+   "t": 1797852719.413302,
+   "tk": null,
+   "w": [
+    "drags",
+    "oil",
+    "peso",
+    "price",
+    "psei",
+    "rally"
    ]
   },
   "5f76aa490353": {
@@ -8556,6 +8554,21 @@
     "mastercard",
     "portfolio",
     "trim"
+   ]
+  },
+  "aa191d5a8a7a": {
+   "t": 1797852719.413302,
+   "tk": null,
+   "w": [
+    "145",
+    "25",
+    "can",
+    "extend",
+    "nvda",
+    "nvidia",
+    "rally",
+    "rebound",
+    "reclaims"
    ]
   },
   "aab5ebed3ca5": {
