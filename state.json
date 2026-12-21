@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 4,
-   "src": "Barron's",
-   "t": 1797614327.848156,
-   "title": "Why Micron Stock’s Post-Earnings Tumble Is a Good Sign for AI",
-   "ts": 1797614160.0,
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlRTbTBPaUZramZKZjRJS2ZBVlFWS3A4QVU0OWdkWEZndU5vT0o4N25RcWdDblR4bk1KTTZUWDNWOFNlUFVpNm5CbnhaZEtPZWFCS2kxalpwWFdmSTVLWHJUX2d2bGVUT1ctRUZWdW8tSnR0MHE2MUNPWGZXWFJ5S21xQUxjU28?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 6,
    "src": "The Motley Fool Canada",
@@ -979,6 +970,15 @@
    "title": "The chief strategist at a $64 billion firm shares 4 trades to defend against looming rate hikes",
    "ts": 1797848100.0,
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZjdoQ0tTcFlpZUw1SkJ3NnNlZnEzaHFtMVhBemJQdmFHazQ4Z3Z6MzRRYUUzeS1uNnpZVDNOMndJMGVsWlJsa0ZSTHVtTy1QV3duTVlsSkFJUDh4eVVtM0J0aThuTW1WaFp2UnB6Nmg5TDlXMnVrdWJGbnJ1bGtKS0p6RlRFcjg3N25Qcm1NcE80M2NkMDlZZ0x3UXc3empsZGdj?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "The Economic Times",
+   "t": 1797849251.506327,
+   "title": "IIFL Finance shares plunge 13% on reports of potential Rs 9,292 crore tax penalty",
+   "ts": 1797845848.0,
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNc1QwT1U2WnlkblgwWDVxejJHTm8xLVlRSjNVczI4SWJLdERobE5pY1ptcFZmdVliVTFaWHo2U1dIZ3NMRXdwUTZLNGhSazdsd1dXTzFOY0ZTc3V1bUxrTXN4SUc1RGZWOXJoY0ZZUUtaMUJKTlBFbUVIMW1SZ2x6b2pHYkg5d3dnOU5xQXRsdUJOUjNsdldfd0lnYkU1aE9QYTQ2QUxhS2czbmg2c1paUjNOajU3MmZCRmMta3JjN0dfTWxmRk5uTzkyVk5sbDRWZWE2Z0liNkkzWWhmemMwUWxNSkt3bWlf0gHuAUFVX3lxTE5HcWx2WERPWFVNSmZRN3N4WXFfcmtqTUFSLVMtdVJRb2tDSGZRbHhKVjdHclBCc1U3TVZRTFRuOTNzeGdjM1pBeEtHeU1XYUplLTE2U2FueGp1ZS0yVi1WcDRreGo1aGZzRDZTdjVyVzZsb0dJWWZhSVVUNTIxVXRtRjFOTDN3NzBtTmZzQnJVZVFlVWJxMFI0X0MzYWdLMW1ScnZRbWdqY2lGa3NZak85aGtnS1JKZUlMR3UyWUdtSkNtQUFETXZveU5ZOTlWMFdXNXd6YURHY1VReXRCXy1CN3A1cEpGNE9GTkhqaGc?oc=5"
   }
  ],
  "journal": [],
@@ -1084,6 +1084,7 @@
   "18a880fe5aed": 1797839000.538828,
   "18c5ae35e17a": 1797533630.436645,
   "18d37ac20e87": 1797632159.804895,
+  "1937cc63721f": 1797849251.506327,
   "196b43fec796": 1797522955.590287,
   "197ede26a8bb": 1797521825.881648,
   "1a006041edc0": 1797614746.086162,
@@ -1124,6 +1125,7 @@
   "23b6f0ffe85b": 1797504621.421444,
   "23c12676d310": 1797521825.881648,
   "2401c94c656d": 1797517834.194193,
+  "2448715332aa": 1797849251.506327,
   "2458dde2f1c4": 1797522955.590287,
   "25056306c415": 1797612557.587193,
   "25694bb7b0f2": 1797504621.421444,
@@ -1561,7 +1563,6 @@
   "c53e894727ce": 1797623663.209498,
   "c558c82250f0": 1797610429.18818,
   "c5bfd7615a2c": 1797600139.988715,
-  "c644660cb56e": 1797503412.564127,
   "c689ba454d6b": 1797594470.331714,
   "c6a8f27305b5": 1797543749.024432,
   "c7825d0661d5": 1797607289.352136,
@@ -3344,6 +3345,22 @@
     "nvidia",
     "secretary",
     "will"
+   ]
+  },
+  "2448715332aa": {
+   "t": 1797849251.506327,
+   "tk": null,
+   "w": [
+    "13",
+    "292",
+    "9",
+    "crore",
+    "finance",
+    "iifl",
+    "penalty",
+    "plunge",
+    "potential",
+    "tax"
    ]
   },
   "2458dde2f1c4": {
@@ -9548,25 +9565,6 @@
     "palantir",
     "rally",
     "techs"
-   ]
-  },
-  "c644660cb56e": {
-   "t": 1797503412.564127,
-   "tk": null,
-   "w": [
-    "11",
-    "500",
-    "base",
-    "bitcoin",
-    "coinbase",
-    "etf",
-    "etfs",
-    "exposure",
-    "gold",
-    "ishares",
-    "puts",
-    "tied",
-    "tokens"
    ]
   },
   "c689ba454d6b": {
