@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Bloomberg",
-   "t": 1797619041.188294,
-   "title": "Colombia Unexpectedly Increases Key Interest Rate to 12.5%",
-   "ts": 1797618407.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/colombia-unexpectedly-increases-key-interest-rate-to-12-5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Coinpaper",
    "t": 1797619041.188294,
@@ -979,6 +970,15 @@
    "title": "Gold slips on hawkish Fed rate outlook ahead of US inflation data",
    "ts": 1797848043.0,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 8,
+   "src": "The Financial Express",
+   "t": 1797855043.140948,
+   "title": "Anthropic enters Nasdaq-100 after 86% surge in shares since IPO",
+   "ts": 1797851921.0,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMF9IamM3R3BUSV9jVUZUN0F6aXA4RFpFOTBzbzM4aVM1cm93UmxlemNtY3c2V3VEVHlJaWYzeHdCOVF5OWRnNWg0OGpnQjY1VERRWHFPUzhZNkxzaVVnRXg4NG1VMHAtUzBzdVluLTh5WWpjOXZhYkhUVVdORGdXUkxHTzF1dlNVTXp3QUhjSjN4ekJZLWNONEtiT0Y5ZmdySFl1Tm44eXUtNlNGbUxXcmR5bHVhZEFiclFJ0gHCAUFVX3lxTE55Z2RFb2paeW5Hc3p5N2U5MnNKUGYwcEY5UUItamw1ZGVGVC15NG5tRV9VN01GcllORU54U2ZzY05GRkVfaFZTY0dlcnR0eWY2aEZ2VDBZSDBmY1BaY29xMjdRMmJSRXp3R0EzOVJzLXpvaXZ5S3lhbE9mS2wtYTFxWlpCSEhwZFNRZ1VYUGd5bzZ0WnZ5TVFHdHFVWllHdUk5R2I4UkFGS3VocjdZeC1haHlSdWxhSVdhcTFCVEtia2NR?oc=5"
   }
  ],
  "journal": [],
@@ -1420,7 +1420,6 @@
   "8e66c31e1013": 1797516457.13188,
   "8e729b9fdbaf": 1797624727.925935,
   "8e753b4d74bc": 1797540597.819772,
-  "8e94eb9aa28c": 1797508810.132793,
   "8eb27d0c4dba": 1797580726.945944,
   "8f2293f96380": 1797516457.13188,
   "8fde898aae74": 1797625918.245283,
@@ -1555,6 +1554,7 @@
   "c41194864c8b": 1797531571.050701,
   "c4952c4daa59": 1797854222.394666,
   "c495ade5e271": 1797517834.194193,
+  "c4ef6e99f276": 1797855043.140948,
   "c53e894727ce": 1797623663.209498,
   "c558c82250f0": 1797610429.18818,
   "c5bfd7615a2c": 1797600139.988715,
@@ -1614,6 +1614,7 @@
   "d66fce69344e": 1797537807.844494,
   "d6c431b976b6": 1797533224.620242,
   "d707dcd9e6ce": 1797630798.750759,
+  "d717ecd8b536": 1797855043.140948,
   "d71e8adb5e2c": 1797606290.353572,
   "d7519e451de2": 1797587082.653915,
   "d81a0f502336": 1797521825.881648,
@@ -7549,19 +7550,6 @@
     "treatment"
    ]
   },
-  "8e94eb9aa28c": {
-   "t": 1797508810.132793,
-   "tk": null,
-   "w": [
-    "explain",
-    "lennar",
-    "market",
-    "micron",
-    "more",
-    "nvidia",
-    "today"
-   ]
-  },
   "8eb27d0c4dba": {
    "t": 1797580726.945944,
    "tk": null,
@@ -9468,6 +9456,20 @@
     "will"
    ]
   },
+  "c4ef6e99f276": {
+   "t": 1797855043.140948,
+   "tk": null,
+   "w": [
+    "100",
+    "86",
+    "anthropic",
+    "enters",
+    "ipo",
+    "nasdaq",
+    "since",
+    "surge"
+   ]
+  },
   "c53e894727ce": {
    "t": 1797623663.209498,
    "tk": null,
@@ -10385,6 +10387,23 @@
     "surges",
     "three",
     "wall"
+   ]
+  },
+  "d717ecd8b536": {
+   "t": 1797855043.140948,
+   "tk": "MSFT",
+   "w": [
+    "alarm",
+    "become",
+    "business",
+    "ceo",
+    "costly",
+    "could",
+    "cyberattacks",
+    "every",
+    "microsoft",
+    "sounds",
+    "threat"
    ]
   },
   "d71e8adb5e2c": {
