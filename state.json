@@ -265,15 +265,6 @@
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797613320.490782,
-   "title": "Microsoft accelerates effort to ward off AI-assisted hacking. $MSFT|FJ",
-   "ts": 1797613249.0,
-   "url": "https://t.me/FinancialJuice/154684"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797613320.490782,
    "title": "Nvidia board told Congress that they were worried about a future without Huang. $NVDA|FJ",
    "ts": 1797612934.0,
    "url": "https://t.me/FinancialJuice/154683"
@@ -979,6 +970,15 @@
    "title": "Micron Earnings: Why Drop 7.9% After 366% Sales Surge?",
    "ts": 1797842712.0,
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40WjNtSk9xOHdDek5weTRNVHJaOHktZDJjUU44b2F6YlIzY0VEWFQ0clhTb21ZdElHYTd1U3JyQUtDd1RUMTBCeWhJVlFVTjF1QTUtNEY0ZllFekJLczJ1RTkyZXd4aks4aU8xVEtNaXBrZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797846853.063771,
+   "title": "FSCO: Higher Rates Should Lift This 15% Yield (NYSE:FSCO)",
+   "ts": 1797845745.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRkJESnRGQ2VQZVpuZFliUWticm1Kb3haekNxbGM5enpPWjM3aHdfX0g1U0J6OFQtMlhVMHdvXzNqZzdXd2doamhzeXNnUEFNN0pYSVNGT0ZxbHRIWVZFTnJoR290dnBsMUxUXzcwaDdxU2lFZ18yWlFKWmk0QW9mQ2NnbFVucHdPSEVoWnFWUnRrTTBoc3Aw?oc=5"
   }
  ],
  "journal": [],
@@ -1042,7 +1042,6 @@
   "095bc7f66c80": 1797621615.985819,
   "097fb3d3389c": 1797601798.614839,
   "09e331b5b11b": 1797581675.913972,
-  "0a052c075253": 1797501103.094702,
   "0a6797ba9e4e": 1797515824.344645,
   "0ab1772c03fc": 1797509687.696927,
   "0bb16a49e093": 1797534603.74279,
@@ -1061,7 +1060,6 @@
   "0e6c2f42023a": 1797519035.543137,
   "0f06c648b7fd": 1797596191.447771,
   "0f1b3518e595": 1797509687.696927,
-  "0f9e3eadcab6": 1797501103.094702,
   "101bf5a137f4": 1797585387.896302,
   "102cd978e137": 1797526604.23818,
   "1060b769b6a5": 1797630424.220813,
@@ -1527,7 +1525,6 @@
   "b311918a23cf": 1797536596.54067,
   "b35bee754f89": 1797524638.577984,
   "b3769c41dad4": 1797516956.773808,
-  "b3cf459ff7fc": 1797501103.094702,
   "b3eeb396dadc": 1797527182.653321,
   "b4124a34e926": 1797609306.282002,
   "b49d01a6b88e": 1797623255.67956,
@@ -1676,6 +1673,7 @@
   "e6bd5d541b7a": 1797511222.185451,
   "e733312ddadc": 1797630424.220813,
   "e76da47c9efc": 1797509687.696927,
+  "e77e7693804c": 1797846853.063771,
   "e80f7c6b3639": 1797540597.819772,
   "e837bf4c625a": 1797519035.543137,
   "e84af104d8a4": 1797594059.844079,
@@ -2234,27 +2232,6 @@
     "technologies"
    ]
   },
-  "0a052c075253": {
-   "t": 1797501103.094702,
-   "tk": null,
-   "w": [
-    "45",
-    "acquires",
-    "canadian",
-    "derived",
-    "dha",
-    "fermentation",
-    "grower",
-    "interest",
-    "mara",
-    "microalgae",
-    "precision",
-    "renewables",
-    "securing",
-    "technology",
-    "umios"
-   ]
-  },
   "0a6797ba9e4e": {
    "t": 1797515824.344645,
    "tk": null,
@@ -2514,25 +2491,6 @@
     "given",
     "hike",
     "taylor"
-   ]
-  },
-  "0f9e3eadcab6": {
-   "t": 1797501103.094702,
-   "tk": null,
-   "w": [
-    "103",
-    "8",
-    "bargain",
-    "decade",
-    "earnings",
-    "forward",
-    "growing",
-    "less",
-    "nvidia",
-    "revenue",
-    "times",
-    "trades",
-    "while"
    ]
   },
   "101bf5a137f4": {
@@ -9109,21 +9067,6 @@
     "weakening"
    ]
   },
-  "b3cf459ff7fc": {
-   "t": 1797501103.094702,
-   "tk": null,
-   "w": [
-    "democrat",
-    "doj",
-    "fallout",
-    "fbi",
-    "house",
-    "key",
-    "nvidia",
-    "probe",
-    "prompts"
-   ]
-  },
   "b3eeb396dadc": {
    "t": 1797527182.653321,
    "tk": null,
@@ -11253,6 +11196,20 @@
     "preliminary",
     "ramsden",
     "survey"
+   ]
+  },
+  "e77e7693804c": {
+   "t": 1797846853.063771,
+   "tk": null,
+   "w": [
+    "15",
+    "fsco",
+    "higher",
+    "lift",
+    "nyse",
+    "rates",
+    "should",
+    "yield"
    ]
   },
   "e837bf4c625a": {
