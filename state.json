@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797864731.978444,
-   "title": "Blue Dolphin Energy Company: Watch Cash Flow As Loan Defaults Remain A Risk (OTCMKTS:BDCO)",
-   "ts": 1797863418.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSWhIeG1MWFNsM2NRakZySXVxcU9nTXdmNXNHN2g2ZzB0TjBEeGlRUDVaT1N6Y1hsdFRKRE1maW1ISElNdmVyeUpSREFWQUI4SEpaRjFtakRJSXFoRVdvNmIwQVVldUNaMDJBNXpjajM0T0RnVVVwZktPTzg1WlJudjNrU2g0RkRwclNjZXZsN0xfclpGZ0paQ3hB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "AOL.com",
    "t": 1797864731.978444,
    "title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood",
@@ -979,6 +970,15 @@
    "title": "Trump says GDP growth would be double its current rate if the Fed would cut rates",
    "ts": 1797888144.0,
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR1QtVmJTQXZycXFfX2tsdTNic2FqRk1RQVM2MDE4TF9ZXzBzTnRnLUgzVTA4bXdYSkxseWpWVHZ2eXNtakQ1QWpORERRVy1xNUFjWTM0Q3BieV9IeVFEN3VEWnc4VWh6alVlWlVhNkdENk4wQ1ZDeXBsZkxEamtyVV8xeVlmSmUzbXJOSXN4S2xVMHdpaEYyYzVEbEVzSjNyeDZXYjE2NG11ZjY3U2pjSjBtN1VWQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "CNBC",
+   "t": 1797888926.777693,
+   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "ts": 1797888876.0,
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
   }
  ],
  "journal": [],
@@ -1331,6 +1331,7 @@
   "a4d68722c838": 1797573874.133626,
   "a530882d2195": 1797579942.513795,
   "a9827208c5fe": 1797543348.193902,
+  "a99959e48668": 1797888926.777693,
   "aa0cdcc492ed": 1797544142.77981,
   "aa191d5a8a7a": 1797852719.413302,
   "aa7996a31fde": 1797862572.888845,
@@ -1354,6 +1355,7 @@
   "b630367d1b78": 1797604632.644017,
   "b70863cf51b6": 1797581675.913972,
   "b78bc274b17c": 1797610865.781227,
+  "b7e79571af07": 1797888926.777693,
   "bca0a207c5f8": 1797618163.696203,
   "bcc7e6f76b63": 1797620737.176604,
   "bd17b54420fe": 1797577759.502859,
@@ -6152,6 +6154,23 @@
     "rehn",
     "round",
     "second"
+   ]
+  },
+  "a99959e48668": {
+   "t": 1797888926.777693,
+   "tk": null,
+   "w": [
+    "bills",
+    "control",
+    "export",
+    "fallout",
+    "house",
+    "nvidia",
+    "passes",
+    "scandal",
+    "sending",
+    "them",
+    "trump"
    ]
   },
   "aa0cdcc492ed": {
