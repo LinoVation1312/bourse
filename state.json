@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797857718.922097,
-   "title": "Microsoft, Palantir, Apple among Yorkville Ives favorite stocks for 2027 (MSFT)",
-   "ts": 1797857277.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTFgtUUxkengycklYakpIOU9pT0RuY0l4ZlU5aVk4al90ZUdIQlAyOFEtWEpRZEdDYVJTWHdQeWF3b0g3MWFkdS1rZVNIV25aaU1Hei0wLUlNNElfbmpsMUFNNDdqam9GWnVHMkRJaG13SnhzLTF3X0I2TnJVcmN1TmVqUmhMMERTUUoxQUtVaDR5Rm1vNGd0WThsUjJhREZESWxrSXBWQkNCdDBD?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Business Today",
    "t": 1797857718.922097,
    "title": "Suzlon shares hit 52-week low, crash 46% in six months; what's weighing on this renewable energy stock?",
@@ -979,6 +970,15 @@
    "title": "SpaceX shares land in kids' Trump Accounts: 'Just incredible'",
    "ts": 1797875220.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUEwwbkhUODRDdFZfdFpSOFZYNnBSVVhJTkpJWUFMNVRmY1hhWlJkMnBhempNRXU2Ml9IOWVXZ3J5ZFVNYUttVVlDZDJhX1BVM012c2hPb2VGMEhDc2FPdVBmMS0xeWFtZThjY0tvV3NaUjR2QmRuZjNnR3pXTWpKS3U2OEUwWU1CdmlTMjFycFF6czBxVHlMU3dR0gGfAUFVX3lxTE5FeXJYUDkyc0RfZHR2ekhMZ045SmdoQmg1dG51UWxNSUpDYlNrdVJJQmx4U1J5WHprb3k2NlhaQkpoT05ESEpiQjQ3b0pua3BJM1RIbEhLc2NPRGVDNGpjRWpOUl9jZGJMZEdXb3AxVk01VlF4NWlVUGRxQlF5aDVlNEFFQTUyVG55c3dCcnpBckRkcW82TklFQjdXM2F3cw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 10,
+   "src": "Yahoo Finance",
+   "t": 1797878457.351677,
+   "title": "X-energy Stock Surges 17% on Amazon-Backed Nuclear Project",
+   "ts": 1797876127.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcFV5Qml6OXlrZTlOZ1FMTzlZUEFKZno2WG9yTXlKN0EtdVhjYWVwekFkSURvWEx1ODM3RHhiUkpBM2VjWHVHLVVnYWItSWJfRS1KUDFJNWRFZ1otR21jdVhFbl9hby1wSm9wOWZBQWtOMDRlTUhOeGZFMEFBbS1KdVpna0hxdjA0S21uLWpVR0hudDA?oc=5"
   }
  ],
  "journal": [],
@@ -1110,7 +1110,6 @@
   "29bea10f5214": 1797621186.393956,
   "29d6c4b6a0f5": 1797860562.442163,
   "2ac1e80bed62": 1797877619.085045,
-  "2ae5d2a22eb0": 1797532461.212096,
   "2b1e72cad32b": 1797544516.492581,
   "2bf7d9e59027": 1797862572.888845,
   "2c30f9d37332": 1797536964.668353,
@@ -1290,13 +1289,11 @@
   "7a8511c04605": 1797533224.620242,
   "7a96fcf656de": 1797584897.933832,
   "7a9f65c3e104": 1797542855.996111,
-  "7aed6d36ab44": 1797532461.212096,
   "7bd735e88328": 1797574898.029377,
   "7c8e13dcd1c7": 1797537807.844494,
   "7d0c2531cdd8": 1797542855.996111,
   "7d4a909927b1": 1797853475.359995,
   "7d6d5231cccb": 1797834438.262661,
-  "7fc7a2675067": 1797532461.212096,
   "7ff92998febb": 1797866680.849338,
   "81114d3e45f1": 1797578289.191432,
   "81e4c89344ca": 1797596191.447771,
@@ -1307,6 +1304,7 @@
   "83fa7da923bc": 1797618163.696203,
   "840a05a6cabf": 1797604632.644017,
   "842d333340c0": 1797591371.654285,
+  "84642574aa5a": 1797878457.351677,
   "84c539fe1ae1": 1797878052.509077,
   "85379f9ae008": 1797841384.747513,
   "856b7f9eb9b1": 1797536194.364899,
@@ -1382,7 +1380,6 @@
   "ad693b64599e": 1797613320.490782,
   "ae7c6bf2580c": 1797611782.805028,
   "af748d2469b5": 1797834438.262661,
-  "afa2aef10542": 1797532461.212096,
   "b0224f132a89": 1797850826.256597,
   "b164d53c6288": 1797628800.145574,
   "b17eb3bba79d": 1797534997.124618,
@@ -5605,20 +5602,6 @@
     "winner"
    ]
   },
-  "7aed6d36ab44": {
-   "t": 1797532461.212096,
-   "tk": null,
-   "w": [
-    "2",
-    "2026",
-    "bought",
-    "fund",
-    "have",
-    "investors",
-    "trillion",
-    "type"
-   ]
-  },
   "7bd735e88328": {
    "t": 1797574898.029377,
    "tk": null,
@@ -5704,20 +5687,6 @@
     "sells",
     "turned",
     "youtuber"
-   ]
-  },
-  "7fc7a2675067": {
-   "t": 1797532461.212096,
-   "tk": null,
-   "w": [
-    "20",
-    "advances",
-    "extending",
-    "fourth",
-    "gains",
-    "session",
-    "troo",
-    "troops"
    ]
   },
   "7ff92998febb": {
@@ -5866,6 +5835,19 @@
     "nasdaq",
     "nvidia",
     "rally"
+   ]
+  },
+  "84642574aa5a": {
+   "t": 1797878457.351677,
+   "tk": null,
+   "w": [
+    "17",
+    "amazon",
+    "backed",
+    "energy",
+    "nuclear",
+    "project",
+    "surges"
    ]
   },
   "84c539fe1ae1": {
@@ -6913,19 +6895,6 @@
     "nvidia",
     "traders",
     "wary"
-   ]
-  },
-  "afa2aef10542": {
-   "t": 1797532461.212096,
-   "tk": null,
-   "w": [
-    "5",
-    "flash",
-    "launches",
-    "mistral",
-    "nano",
-    "nvda",
-    "nvidia"
    ]
   },
   "b0224f132a89": {
