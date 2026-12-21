@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797619426.992111,
-   "title": "Nvidia, AI and Other Tech Stocks Pop as Dow Soars 1,000 Points",
-   "ts": 1797618568.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNendtTVJ6THlJbzVXYm00SU1uVktsczMzZWp1ODU1RzAwcXdzcUlrWVQyQVBwa19jWTNpZTFVbl90SmV5Xy1nUEtnb3k3LXBwWlJSa1c0M3VpTlY5dXBzci1HcFFlaTZVc1FhaDRGREJSbVBocUplU2RmNTUtdTZRenREcmNMLTJNUi1GWjZ3WlEtV1ktYnRz?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT Shares Join Nasdaq-100 – 3 Charts To Watch This Week",
    "ts": 1797854467.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVhkYmpNWEJpVGlaNjd6YlQ0bVhIQW51cExwU2Z0ZFVVVWlQa1VEVFNYNFYzVjBGaURpWFlvVGJlWmNYdkNEMFoyR1N1V09SYks5YnFrNk10dHRwS1FERl9vaHdhOFJzTTVwR3RHa2NZZl91VThoejc5aWNOd3R5dTh3eDZvZmlzU3BtX1M5LWlaVnA4RWg5LVR3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "StockTitan",
+   "t": 1797856483.580837,
+   "title": "Amazon Signs a 20-Year Deal for Power From Vistra's Pennsylvania Nuclear Plant",
+   "ts": 1797854180.0,
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRnB2Tm0xVkI1SkZJOEZCcV9ycjZtZGJ6RkRtLWMwZzRsdV8yQTRQaEtKU0JNY3NqdTdMYXEzbkFoUWxMa25UT2dDTnFHQUZmaHV6VGRZWmtYcUJkZEVfN1VmMU5CZDhIRDFQZVYzcF9FZkY3RTdDS3A0cUhEOGppTUxR?oc=5"
   }
  ],
  "journal": [],
@@ -1086,7 +1086,6 @@
   "1aef8193a96b": 1797853841.507304,
   "1b10f0c3e0e0": 1797521034.538008,
   "1b4379ae19f3": 1797536194.364899,
-  "1b52eb64b871": 1797510831.702401,
   "1baeb5dec19a": 1797515824.344645,
   "1bd03909583e": 1797519035.543137,
   "1c3a95c651a8": 1797612153.645546,
@@ -1218,6 +1217,7 @@
   "4859db658032": 1797520003.558196,
   "493ea052639b": 1797588537.762443,
   "4988aaac3ca9": 1797520514.479544,
+  "49f4319b11f6": 1797856483.580837,
   "49fce5154818": 1797511222.185451,
   "4a06d96f9627": 1797586713.886788,
   "4a9af06c7f4e": 1797522197.731604,
@@ -1336,7 +1336,6 @@
   "749efcb2713e": 1797573874.133626,
   "750c210e3fbf": 1797544984.371415,
   "7579d50fae78": 1797513798.984179,
-  "75936dda3522": 1797510332.258902,
   "76144ad4006c": 1797519427.000485,
   "766b4c782b54": 1797524638.577984,
   "76c824df5de8": 1797588537.762443,
@@ -1411,6 +1410,7 @@
   "90c5d8d69703": 1797533224.620242,
   "9115f30b6813": 1797839000.538828,
   "91ea620dcec7": 1797521431.722812,
+  "91f438d91770": 1797856483.580837,
   "924f3c1ebbae": 1797516956.773808,
   "92956757bd68": 1797541531.091564,
   "93de2d6d9a33": 1797527182.653321,
@@ -1433,7 +1433,6 @@
   "9a9a404bd55a": 1797516457.13188,
   "9b02533ca475": 1797541531.091564,
   "9bc24af4d944": 1797611299.843108,
-  "9c01949ed222": 1797510332.258902,
   "9c588a5242bf": 1797630424.220813,
   "9c6e945ef4f1": 1797520514.479544,
   "9cac1ad5a306": 1797527585.027532,
@@ -1490,7 +1489,6 @@
   "b03683d0cbc4": 1797521825.881648,
   "b096835ad359": 1797520003.558196,
   "b164d53c6288": 1797628800.145574,
-  "b177464389c0": 1797510332.258902,
   "b17eb3bba79d": 1797534997.124618,
   "b1cc6528e911": 1797629622.671941,
   "b20bd7a742be": 1797601401.667405,
@@ -1548,7 +1546,6 @@
   "c8ecff6a542b": 1797613909.505545,
   "c8fd10e918bc": 1797632985.324521,
   "c9131a37e3d7": 1797544516.492581,
-  "c981be565cb9": 1797510332.258902,
   "c988a37d41dc": 1797513798.984179,
   "c98be5706def": 1797524129.424028,
   "c9d3100f648b": 1797591873.031557,
@@ -1625,7 +1622,6 @@
   "ddbe61fe7f43": 1797515474.867247,
   "ddc55078868f": 1797632159.804895,
   "de0fb63cf0e4": 1797840455.306069,
-  "de3b51295f0d": 1797510831.702401,
   "deedaa576dae": 1797585387.896302,
   "def59baa412d": 1797613320.490782,
   "df42b0797cbe": 1797612153.645546,
@@ -2800,19 +2796,6 @@
     "offerings",
     "plans",
     "whatsapp"
-   ]
-  },
-  "1b52eb64b871": {
-   "t": 1797510831.702401,
-   "tk": null,
-   "w": [
-    "8",
-    "apple",
-    "bags",
-    "chip",
-    "deal",
-    "jumps",
-    "micron"
    ]
   },
   "1baeb5dec19a": {
@@ -4705,6 +4688,22 @@
     "why"
    ]
   },
+  "49f4319b11f6": {
+   "t": 1797856483.580837,
+   "tk": null,
+   "w": [
+    "20",
+    "amazon",
+    "deal",
+    "nuclear",
+    "pennsylvania",
+    "plant",
+    "power",
+    "signs",
+    "vistra",
+    "year"
+   ]
+  },
   "49fce5154818": {
    "t": 1797511222.185451,
    "tk": null,
@@ -6419,25 +6418,6 @@
     "rate"
    ]
   },
-  "75936dda3522": {
-   "t": 1797510332.258902,
-   "tk": null,
-   "w": [
-    "59",
-    "63",
-    "accepted",
-    "according",
-    "azkoyen",
-    "bid",
-    "cnmv",
-    "electronics",
-    "market",
-    "ohmnia",
-    "regulator",
-    "spanish",
-    "takeover"
-   ]
-  },
   "76144ad4006c": {
    "t": 1797519427.000485,
    "tk": null,
@@ -7790,17 +7770,6 @@
     "why"
    ]
   },
-  "9c01949ed222": {
-   "t": 1797510332.258902,
-   "tk": null,
-   "w": [
-    "boe",
-    "holds",
-    "rates",
-    "rise",
-    "unexpectedly"
-   ]
-  },
   "9c588a5242bf": {
    "t": 1797630424.220813,
    "tk": null,
@@ -8573,21 +8542,6 @@
     "totalenergies"
    ]
   },
-  "b177464389c0": {
-   "t": 1797510332.258902,
-   "tk": null,
-   "w": [
-    "11",
-    "discount",
-    "full",
-    "olivetti",
-    "plummet",
-    "seco",
-    "sells",
-    "stake",
-    "steep"
-   ]
-  },
   "b17eb3bba79d": {
    "t": 1797534997.124618,
    "tk": null,
@@ -9346,21 +9300,6 @@
     "street",
     "surge",
     "wall"
-   ]
-  },
-  "c981be565cb9": {
-   "t": 1797510332.258902,
-   "tk": null,
-   "w": [
-    "118",
-    "about",
-    "backstop",
-    "billion",
-    "lot",
-    "nvidia",
-    "paying",
-    "really",
-    "who"
    ]
   },
   "c988a37d41dc": {
@@ -10536,22 +10475,6 @@
     "prices",
     "record",
     "trade"
-   ]
-  },
-  "de3b51295f0d": {
-   "t": 1797510831.702401,
-   "tk": null,
-   "w": [
-    "bank",
-    "england",
-    "even",
-    "gather",
-    "raise",
-    "rates",
-    "reuters",
-    "set",
-    "signs",
-    "slowdown"
    ]
   },
   "deedaa576dae": {
