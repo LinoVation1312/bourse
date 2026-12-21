@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1797613320.490782,
-   "title": "Microsoft: To update technical guidance and mobilize field and partner ecosystem under move to post-quantum cryptography. $MSFT|FJ",
-   "ts": 1797613291.0,
-   "url": "https://t.me/FinancialJuice/154687"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797613320.490782,
@@ -979,6 +970,15 @@
    "title": "World Stock Market Today – Nikkei 225, Kospi and Hang Seng Rise After Wall Street Rally; Sensex, Nifty Fall",
    "ts": 1797838577.0,
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTFlBU0JvbENrTnpVbUhZT01hQjFMY1l4RFNtUlU2UDhERl96QXVXN0lsOENHMUVWcm5KNkJlSDRSbHV4Znk5LTVPVlNUNTdTaHFpX0JDY3doWEdQQjBPZ2FlQVRyRlVFVGlqbnhVRHk0a2RWN0VBRXZwclVnMkFVa2sxNTc4b24zTENLaXR2eGtBVXI0NGR1OHJNNTZWejZ2cjhKbDJyOVcwOGtVWUhVVDJibU9jQnVKU2JVazI0UkVuT3Qwa0Ywc3lsYTFMQjQ3VE1iSjE3TFRXNWFsU3ZVUHpB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797842407.04629,
+   "title": "Berkshire boosts stake in Delta Air Lines to 10.6%",
+   "ts": 1797842162.0,
+   "url": "https://seekingalpha.com/news/4684900-berkshire-boosts-stake-in-delta-air-lines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1419,6 +1419,7 @@
   "8a71bfe67e75": 1797542032.255156,
   "8a79943b5e62": 1797509687.696927,
   "8b2dc60d22d0": 1797516457.13188,
+  "8b483ca04f8b": 1797842407.04629,
   "8c5023e985a3": 1797512009.548152,
   "8c75a321a815": 1797578960.014264,
   "8c9190195311": 1797518248.429952,
@@ -7596,6 +7597,20 @@
     "suggests",
     "tracker",
     "wage"
+   ]
+  },
+  "8b483ca04f8b": {
+   "t": 1797842407.04629,
+   "tk": null,
+   "w": [
+    "10",
+    "6",
+    "air",
+    "berkshire",
+    "boosts",
+    "delta",
+    "lines",
+    "stake"
    ]
   },
   "8c5023e985a3": {
