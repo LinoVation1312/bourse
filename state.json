@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "pos",
-   "score": 4,
-   "src": "24/7 Wall St.",
-   "t": 1797863113.06947,
-   "title": "'As NVIDIA Goes, Goes the Market,' Says Suze Orman. NVDA Stock Surged 11% Last Week as Bernstein Touted Its Chip Rental Plan",
-   "ts": 1797862920.0,
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWUZHRUdJb25tSWU0UF9DSmQ5YUw1dFhHNlY3RDg2SGVOZ0VBM0NhY0M0b2ZDTXE5ZEYtWG5lelFiQ2toSm00eXVIZHFDU3ktWUVYR2FKRDFmM1pOTC15V2NLMmdiXzhCaGJLOGI0ZkljbTluQlhMZkRKVnlpby1RMUlkTmMyWnRqZ3V2dFUxbGd0cWRhT0YzMWxWaUtaVDd3eEc0SF9KM3BKMXdQQ0drT0tvdW5HRFdNTFE1MFBNSFhUeHlnc1VGdkc5SFJmN2RROGt5cDRMUElBSENSSlA3RGtoOGh2dzBJekZLWTZYNDNVdWd3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797863113.06947,
-   "title": "Micron: More Pain Despite Supply Crunch And Rich Margins - Buy The Selloff (MU)",
-   "ts": 1797861600.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVFJWSVRKWU50X1ZmUXJ0Nm5ieVJZeEZwZkp3OUdXMU9LQTZkUXMxNk1QeEw4XzhoYnJ1b2dqdnZmakV3NFE2aTI4NnFtTEludzk1Mm5YbHJVY0RmbFZqYmlPUVB6eExKWmVjMjMyaW5FYm81R2EtNEZBdjRSY0c0WVRJRWFFYW44cUZERVlfem9LTm9QOS1IWVMyZThEVHpYNG1Od1RqdWJLN1V5aFdSakN3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Invezz",
-   "t": 1797864731.978444,
-   "title": "Nasdaq leads Wall Street higher as megacap stocks rally ahead of PCE data",
-   "ts": 1797864332.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1V2NktOQWplaUlBQkIxTmtkZ1lkRGZqdU5WM1Noa0wyTlNIZjcxbFhzQkx5RmJld2RGTFF5RnBNdXBZbmpCZ19ldU03ZWxBa2pNZzloS25hLVFiZVNacWRnYjhzcTFqcGxOaHNGTFRzVW9WY3pabnRndnRQNXF3OS1Nc2NYR0Yzb092ZTIxV2pOZ3NIWkhGMTRKUjJFUzRKRGs3aVNFZk1xd1h1NnE4QnRn?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797864731.978444,
-   "title": "Tech Billionaire Egon Durban’s Firm Has 63% of Its $4.33 Billion Stock Portfolio in Just Two Stocks",
-   "ts": 1797863292.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2VsVEZwd3hzMGdBU25Kc09nZGs5X25Dd1V4Z3FjNkxNMWhQRnQ5YUhnWmJpMjQ2YnVFeHRzV3hrMjY0RkRpUmJkNGdYS20wUl9MVGEzMFU1elAxenVTeklQSzNSY0w5S0dmWEVvLWYtbFhjWTI0SGdLRVB4RjdGMG9Nbmk4dmlRSTlsYkN3WWVGSkNOcU53V2tiSGlTQzA?oc=5"
-  },
-  {
-   "kind": "pos",
    "score": 5,
    "src": "CoinCodex",
    "t": 1797864731.978444,
@@ -979,6 +943,42 @@
    "title": "Morgan Stanley sees SpaceX launch surge, robotaxi boom, robot disappointment in 2027",
    "ts": 1797886410.0,
    "url": "https://seekingalpha.com/news/4685463-morgan-stanley-sees-spacex-launch-surge-robotaxi-boom-robot-disappointment-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Réserve fédérale",
+   "t": 1797887120.575038,
+   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "ts": 1797886800.0,
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797887120.575038,
+   "title": "Nvidia: The Selloff Of A Lifetime, The Opportunity Of A Decade (NASDAQ:NVDA)",
+   "ts": 1797886716.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWtBcVlVVmNsNEladGw0NXlmYXFFVWdJWmNMX3RrT2hmRFFvWTZlZGVCN191TzFVcTZGcjNUcS16aEZBVTQ1Y0hDV1NneEpPR2pBX2xKd0c0Z1FjT1pxQXFwZm4xYXBjMW5pdklOOGJ2MEJvYWJGN1dHbE1CdHo5dDRuYjVpN1pNZFQ4YW8tdkJPUjBhRmZHaEJzS19lTDNyZkg4?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "NBC News",
+   "t": 1797887120.575038,
+   "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
+   "ts": 1797880231.0,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzlkWnVINTlFWTJMVTVlVHk5Y1Vtb0V4eHVKVTBwN1RsaGVUNUt0YUVHLWxOSEZkSEh4U05zRWswNzd3ZXNWQ0VtLVI0VmZaeHNQall0a2NZTjBkdUVNREhYZ1Zvd1B2OUNDX2Rkby1KSEJnUkRBUkJkT2NsbVlyWTVvUHJPYTJDVnVHOFNMZTZfRDlxdXY4anN3VWVmd0ZELTNOSmJ4YVFkUFJyUTV3NGlJRzhETzhrZUFz?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797887120.575038,
+   "title": "Canadian Large Cap Leaders Split Corp. 7.5% PFD SHARES declares CAD 0.1875 dividend",
+   "ts": 1797886814.0,
+   "url": "https://seekingalpha.com/news/4685481-canadian-large-cap-leaders-split-corp-7_5-percent-pfd-shares-declares-cad-0_1875-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1017,6 +1017,7 @@
   "01096ede72b0": 1797617600.526983,
   "010a340ae69e": 1797576269.104032,
   "016fc8706428": 1797574898.029377,
+  "0201c38479cc": 1797887120.575038,
   "02bc5f1899d1": 1797870265.425915,
   "02da28cd8c8f": 1797834438.262661,
   "02fd4295ab41": 1797607679.741344,
@@ -1210,6 +1211,7 @@
   "5f611c9251e6": 1797852719.413302,
   "5f7065704d94": 1797874653.882216,
   "5f76aa490353": 1797591371.654285,
+  "5fb8db37d38f": 1797887120.575038,
   "6030d91bb96d": 1797867042.419221,
   "609fff60627a": 1797601798.614839,
   "60a9bfbb28c7": 1797573874.133626,
@@ -1256,6 +1258,7 @@
   "73c87fd9b53d": 1797578960.014264,
   "749efcb2713e": 1797573874.133626,
   "750c210e3fbf": 1797544984.371415,
+  "76aa1e3be07e": 1797887120.575038,
   "76c49c4c48cb": 1797873320.744306,
   "76c824df5de8": 1797588537.762443,
   "77504ef9b8e1": 1797544984.371415,
@@ -1270,6 +1273,7 @@
   "7d0c2531cdd8": 1797542855.996111,
   "7d4a909927b1": 1797853475.359995,
   "7d6d5231cccb": 1797834438.262661,
+  "7f973ea19f17": 1797887120.575038,
   "7ff92998febb": 1797866680.849338,
   "81114d3e45f1": 1797578289.191432,
   "81e4c89344ca": 1797596191.447771,
@@ -1395,6 +1399,7 @@
   "cb9d92b8aad7": 1797595218.832253,
   "cc371a329bf3": 1797605401.425916,
   "cccafde70bcf": 1797841384.747513,
+  "cccea3add22d": 1797887120.575038,
   "cccefe9a7ff8": 1797617600.526983,
   "cdb8cf50dbfb": 1797576269.104032,
   "cdd4bcfc36f5": 1797883558.60695,
@@ -1566,6 +1571,37 @@
     "sachs",
     "surge",
     "yet"
+   ]
+  },
+  "0201c38479cc": {
+   "t": 1797887120.575038,
+   "tk": null,
+   "w": [
+    "2026",
+    "2027",
+    "31",
+    "additional",
+    "announces",
+    "banks",
+    "board",
+    "capital",
+    "complex",
+    "december",
+    "effect",
+    "federal",
+    "final",
+    "largest",
+    "levels",
+    "maintained",
+    "most",
+    "requirement",
+    "reserve",
+    "revising",
+    "rule",
+    "takes",
+    "through",
+    "until",
+    "will"
    ]
   },
   "02bc5f1899d1": {
@@ -5154,6 +5190,21 @@
     "rate"
    ]
   },
+  "76aa1e3be07e": {
+   "t": 1797887120.575038,
+   "tk": null,
+   "w": [
+    "autopilot",
+    "crash",
+    "decapitated",
+    "lawsuit",
+    "owner",
+    "semitruck",
+    "tesla",
+    "was",
+    "widow"
+   ]
+  },
   "76c49c4c48cb": {
    "t": 1797873320.744306,
    "tk": null,
@@ -5380,6 +5431,25 @@
     "sells",
     "turned",
     "youtuber"
+   ]
+  },
+  "7f973ea19f17": {
+   "t": 1797887120.575038,
+   "tk": null,
+   "w": [
+    "0",
+    "1875",
+    "5",
+    "7",
+    "cad",
+    "canadian",
+    "cap",
+    "declares",
+    "dividend",
+    "large",
+    "leaders",
+    "pfd",
+    "split"
    ]
   },
   "7ff92998febb": {
@@ -7118,6 +7188,19 @@
     "today",
     "wall",
     "world"
+   ]
+  },
+  "cccea3add22d": {
+   "t": 1797887120.575038,
+   "tk": null,
+   "w": [
+    "decade",
+    "lifetime",
+    "nasdaq",
+    "nvda",
+    "nvidia",
+    "opportunity",
+    "selloff"
    ]
   },
   "cccefe9a7ff8": {
