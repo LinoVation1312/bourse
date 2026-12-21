@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "The Financial Express",
-   "t": 1797837042.046422,
-   "title": "Premier Energies vs Emmvee Photovoltaic: Jefferies sees 57% upside in one solar stock",
-   "ts": 1797833541.0,
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYm5mdVZqNnFvb0dVR3RvaXFpRERfQlNNbkVheFhjaWZ4R1NVN3BwQTlsa2ROV0FJcjF0dHJPbFZHZmVLTzl3bTZ1c3BPQXRuMHBHQ3lNX0xwT2hvWXQ4SG5ZS0ZfRUt2NHZCR0NYQ292TEM3TlZ4TVYzYm9HVUY5d0htNlZ4N0FiQ2w5RVo3WGQ5OEppV1hvMzBiQWhPZndST2ZTYlpEaDVCd1pEMWJ2bHFDemZQakFZNHlqT1lpd3pFNF95NjRCZm1TRTLSAdMBQVVfeXFMT1pQQ256UkQzVWMzcnRKeG4yTFI1T01xY3M2RDJHdmJPM19TTndTUWl5TXdGcmFjNVBCMEZId2lYRkhPclVuRkZETjJWVDZuQjJTeGR4bVNzakxjb1dIZk96OWZmbmk5Q3J1eDkwb3EyWnFMNFdEem1yWm5PWElfTF9GTklJNi05aHBabFRrWFhQQUFlRDV1SVhjYXdOMXo5SXRuZExSSTQxN205WGJZODVjV3pSRWRhMWtMaC15bTN4YmpBa05fVWhUbFJ6QTlqNk5nMA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Bloomberg",
-   "t": 1797837618.664648,
-   "title": "Kering Takes €1.2 Billion Impairment on Its 30% Valentino Stake",
-   "ts": 1797836534.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/kering-takes-1-2-billion-impairment-on-its-30-valentino-stake"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Investing.com",
-   "t": 1797839000.538828,
-   "title": "Oracle Earnings Summary: Stock Rose +24% as Forward Estimate Revision Remain Quiet",
-   "ts": 1797838418.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU19UWlZSTHFYRXczbTNEWHJ1N0l6UmtrOTZZRTNQRWlfek5HS3Z4LXNQVElTclFuVlV3S2tCcFJxUXpMSE11TW9TVlNmSU4yeVgzUzQ3dG9EOEJ4WFZNQ04zcV9Bd1RLTG0yTlFEZlBJMklNN3ZuVDJFMVpETDlpR1VSblVpZGlLZVBBX1AzbGNkRU1Rc1U3TTc0REV3UTgwZkJWSmpkZlZxUHZpaXNZRmUxZlV0aFNPb3dObjJMdTVJUQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797839000.538828,
-   "title": "Africa’s Top Hoteliers Eye $200 Billion Tourism Opportunity",
-   "ts": 1797837289.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/africa-s-top-hoteliers-eye-200-billion-tourism-opportunity"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1797839000.538828,
@@ -979,6 +943,42 @@
    "title": "Anthropic Sinks 10% on Nasdaq-100 Debut as Index Buying Fades, Yann LeCun Says “Time to Declaude,” Per Unusual Whales",
    "ts": 1797866459.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ2xrQWJqY1VLd25Bd1RscW5FRGUwQlE4WG85NXgzSm9CNEpEVk9uTVFvWmVranNnZnllUjZadEgyQWQ4M2tzLTVlcndXeEtQS09MTnNNVkl3NWRJUEVkclU1RG5zbnNKRkNYck02a3l2QWx3b1JWYUp1UGV4dzRlemZvV2NweE9ianQxVXFSQjN0a0VRX1J6ZGZ3?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 8,
+   "src": "Seeking Alpha",
+   "t": 1797868249.691465,
+   "title": "Gesher Acquisition Corp. II tumbles 21% after Friday's steep gains",
+   "ts": 1797868064.0,
+   "url": "https://seekingalpha.com/news/4685234-gesher-acquisition-corp-ii-tumbles-21-after-fridays-steep-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797868249.691465,
+   "title": "Jin Medical International tumbles 28% after sharp Friday gains (ZJYL)",
+   "ts": 1797867824.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMjlQRC16WllTbk45WmxVMjZETS1FT2NDZHk4SDRGaGx2WWlzdzhtWmN2N1BidDUyVDlSdnhXY0JqN3JJQndrcHFPV3N2YlNvTE5idHpUeDVOSFAyTEdodW80a0VTdUJ0UXBuRjJRWUM4QnI3NHFZRm9uYVhZc2ZUWHlxVDFSWG4tek93c2J6aVJvZTRvYzJTek5TTGptR091?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797868249.691465,
+   "title": "KNOT Offshore Partners jumps 18% amid unsolicited cash buyout proposal (KNOP)",
+   "ts": 1797867963.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXhNX0ZSN01Fb2p6ZHZCSkpNNGliTHViTndnelZEd3F1M29fNFlKNWxPMzlUOWluc0tLOWtpZkpINEhNY2x3MG51X3A1eW5tTDRCUFcycTBpNkFhNklFS0hCSFc2UEJQTng4dXpvWWN1SVFzVXNWTFN3VzIzOFdKR3FHZXdBTHZWeTJpQTVYakpaSjY0ZGdqcjl3cVZGY0Y3MkFWQi1ndmF6aHJrcklCbkhOMXhndw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797868249.691465,
+   "title": "Powerus Corporation sheds 18%, retreating from a five-day rally (PUSA)",
+   "ts": 1797867892.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYktPT0JLMUdoZEpNby14SllyRkFnbWNFUmtMZHB2UHB1cEZhR2JTWm1SdVI3Wkp6QVNJVnhITF9jYUhrWDZvSDdaYlpua014T1dfZE00X3hOV0tsaFc4MUhUQ3VPX0luNjYyLXFnWExvcS1qZW9CTDRxYk5ERm5fNl90Qlg4dEt1cjdIaFc0bkNtU25IMUx6WnZCZ01LRjUx?oc=5"
   }
  ],
  "journal": [],
@@ -1131,8 +1131,8 @@
   "3044ee53c35e": 1797860951.927459,
   "30740c31d425": 1797588997.696543,
   "314b5f9c63a6": 1797613320.490782,
+  "31734e067b9d": 1797868249.691465,
   "320b718ff66f": 1797607289.352136,
-  "331809cfabfa": 1797522565.891181,
   "33730bfc14b9": 1797526604.23818,
   "33f4be42debb": 1797596880.548274,
   "34030f7edb9b": 1797865840.826432,
@@ -1188,6 +1188,7 @@
   "47e221dc1e65": 1797542855.996111,
   "483562f4ecff": 1797527585.027532,
   "493ea052639b": 1797588537.762443,
+  "494b4144b424": 1797868249.691465,
   "49f4319b11f6": 1797856483.580837,
   "4a06d96f9627": 1797586713.886788,
   "4a763c7cb922": 1797864731.978444,
@@ -1219,6 +1220,7 @@
   "543d24017d47": 1797843206.110496,
   "545510f92cf1": 1797525456.524697,
   "5494de928f05": 1797610429.18818,
+  "550a16622484": 1797868249.691465,
   "5515674ff314": 1797523487.585471,
   "55f628e8f8a2": 1797611782.805028,
   "56441fe2da56": 1797863113.06947,
@@ -1324,7 +1326,6 @@
   "81f1d3ac3ef9": 1797630025.659327,
   "8230dc7f07e2": 1797524638.577984,
   "82e5f9f3b13b": 1797601401.667405,
-  "82f9fa6376b9": 1797522565.891181,
   "83fa7da923bc": 1797618163.696203,
   "840a05a6cabf": 1797604632.644017,
   "842d333340c0": 1797591371.654285,
@@ -1333,12 +1334,10 @@
   "8578affecffa": 1797537807.844494,
   "85bd77daa20d": 1797596191.447771,
   "87399b142b9c": 1797608118.806136,
-  "881d6a7a28ce": 1797522565.891181,
   "8869d63e3991": 1797849640.23361,
   "89ccefb1673e": 1797545468.129435,
   "89d4897535c5": 1797617600.526983,
   "89f90217b5e7": 1797860136.055797,
-  "8a0253cff562": 1797522565.891181,
   "8a43a4d222a0": 1797524638.577984,
   "8a6799cb52f5": 1797608528.815026,
   "8a71bfe67e75": 1797542032.255156,
@@ -1489,6 +1488,7 @@
   "d1fc7fdf5fa5": 1797851879.855094,
   "d2d0c00549de": 1797592817.764939,
   "d35379da7913": 1797590225.02996,
+  "d3c0a7fa2a14": 1797868249.691465,
   "d43c2c344934": 1797582232.400487,
   "d43c5c38ea9f": 1797531152.50783,
   "d4b65486334c": 1797590225.02996,
@@ -1518,7 +1518,6 @@
   "db794598d9cc": 1797845235.441171,
   "db838a2a62b3": 1797867476.222282,
   "dc500cd75b01": 1797543348.193902,
-  "dcea33673720": 1797522565.891181,
   "dd33122768e6": 1797597810.895993,
   "dd67f32e36f2": 1797532004.871163,
   "dd968002a83b": 1797604632.644017,
@@ -1559,10 +1558,10 @@
   "ebdd9c3fa15a": 1797573874.133626,
   "ec54a1cb4f03": 1797527182.653321,
   "ed1edf8ecbc0": 1797632159.804895,
-  "ed33add2ca11": 1797522565.891181,
   "ed6b6c9a5a96": 1797608528.815026,
   "ee4df8cf381b": 1797522955.590287,
   "ee6af9bcbafd": 1797574898.029377,
+  "eee1b95c5d3f": 1797868249.691465,
   "f08fada26c02": 1797608118.806136,
   "f09743278bc2": 1797583852.229178,
   "f1415bbcecfa": 1797577759.502859,
@@ -3256,6 +3255,19 @@
     "without"
    ]
   },
+  "31734e067b9d": {
+   "t": 1797868249.691465,
+   "tk": null,
+   "w": [
+    "21",
+    "acquisition",
+    "friday",
+    "gains",
+    "gesher",
+    "steep",
+    "tumbles"
+   ]
+  },
   "320b718ff66f": {
    "t": 1797607289.352136,
    "tk": null,
@@ -3271,23 +3283,6 @@
     "retail",
     "worst",
     "years"
-   ]
-  },
-  "331809cfabfa": {
-   "t": 1797522565.891181,
-   "tk": null,
-   "w": [
-    "29th",
-    "banking",
-    "before",
-    "board",
-    "committee",
-    "january",
-    "nvda",
-    "nvidia",
-    "requests",
-    "senate",
-    "testimony"
    ]
   },
   "33730bfc14b9": {
@@ -4139,6 +4134,21 @@
     "working"
    ]
   },
+  "494b4144b424": {
+   "t": 1797868249.691465,
+   "tk": null,
+   "w": [
+    "28",
+    "friday",
+    "gains",
+    "international",
+    "jin",
+    "medical",
+    "sharp",
+    "tumbles",
+    "zjyl"
+   ]
+  },
   "49f4319b11f6": {
    "t": 1797856483.580837,
    "tk": null,
@@ -4607,6 +4617,21 @@
     "one",
     "peers",
     "rally"
+   ]
+  },
+  "550a16622484": {
+   "t": 1797868249.691465,
+   "tk": "MSFT",
+   "w": [
+    "boss",
+    "cyberattacks",
+    "imposing",
+    "microsoft",
+    "permanent",
+    "risk",
+    "tax",
+    "warns",
+    "world"
    ]
   },
   "5515674ff314": {
@@ -6091,25 +6116,6 @@
     "sharonai"
    ]
   },
-  "82f9fa6376b9": {
-   "t": 1797522565.891181,
-   "tk": null,
-   "w": [
-    "apple",
-    "costco",
-    "cramer",
-    "demand",
-    "fair",
-    "goldilocks",
-    "investors",
-    "market",
-    "micron",
-    "nvidia",
-    "priced",
-    "room",
-    "stories"
-   ]
-  },
   "83fa7da923bc": {
    "t": 1797618163.696203,
    "tk": null,
@@ -6210,22 +6216,6 @@
     "strengthen"
    ]
   },
-  "881d6a7a28ce": {
-   "t": 1797522565.891181,
-   "tk": null,
-   "w": [
-    "21",
-    "coincide",
-    "filing",
-    "iam",
-    "iambic",
-    "ind",
-    "milestone",
-    "rallies",
-    "takeda",
-    "therapeutics"
-   ]
-  },
   "8869d63e3991": {
    "t": 1797849640.23361,
    "tk": null,
@@ -6278,23 +6268,6 @@
     "rewrote",
     "swings",
     "year"
-   ]
-  },
-  "8a0253cff562": {
-   "t": 1797522565.891181,
-   "tk": null,
-   "w": [
-    "commerce",
-    "entities",
-    "know",
-    "list",
-    "lutnick",
-    "not",
-    "nvda",
-    "nvidia",
-    "secretary",
-    "sell",
-    "what"
    ]
   },
   "8a71bfe67e75": {
@@ -8361,6 +8334,22 @@
     "warren"
    ]
   },
+  "d3c0a7fa2a14": {
+   "t": 1797868249.691465,
+   "tk": null,
+   "w": [
+    "18",
+    "buyout",
+    "cash",
+    "jumps",
+    "knop",
+    "knot",
+    "offshore",
+    "partners",
+    "proposal",
+    "unsolicited"
+   ]
+  },
   "d43c2c344934": {
    "t": 1797582232.400487,
    "tk": null,
@@ -8805,19 +8794,6 @@
     "strengthen",
     "surges",
     "while"
-   ]
-  },
-  "dcea33673720": {
-   "t": 1797522565.891181,
-   "tk": null,
-   "w": [
-    "2027",
-    "anthropic",
-    "has",
-    "most",
-    "spacex",
-    "upside",
-    "which"
    ]
   },
   "dd33122768e6": {
@@ -9392,6 +9368,21 @@
     "shakes",
     "street",
     "wall"
+   ]
+  },
+  "eee1b95c5d3f": {
+   "t": 1797868249.691465,
+   "tk": null,
+   "w": [
+    "18",
+    "corporation",
+    "day",
+    "five",
+    "powerus",
+    "pusa",
+    "rally",
+    "retreating",
+    "sheds"
    ]
   },
   "f08fada26c02": {
