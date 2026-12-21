@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Financial Times",
-   "t": 1797853475.359995,
-   "title": "Imperial Brands receives new £29bn takeover offer",
-   "ts": 1797843664.0,
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVRDTjNMSWFEWVJ4cHdxVlJFbnRlSkt2c0QtblRaaVhrQnNXYXllaU93YnMwdGswdHdKWDF4aFhROU50UGFiQ3ZaYkdwcDJNRzBHNDNjVW5vNkQ3SkxBTjVEdm0zTHBmQ1RNN1NDMGpJR216U09KRGpFUnRYQV80WDlteTY?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Demócrata",
    "t": 1797853475.359995,
@@ -979,6 +970,15 @@
    "title": "Ouverture Wall Street : les indices poursuivent leur rebond, Anthropic chute de 11%",
    "ts": 1797874740.0,
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGRYeDBxM01JdV9KZDVsVmVhMGtRbUZUTWpHd19acXBxZ0J1N2ZHdDBXUTBnaEJWR3R4eGJhSmJCRlhyRGFBdEpOMlVRclQzVUo2WG80Wkc3VmdLdm40ZGE0clhYSW9HWkQyaWkwODM2bTQxdnFFYWhEenBTWG12dnNvSVJKcWZIeDFpU09aMmJ6UkZJbUNaal9qZXV4WlhqQ19hblRkT21MaHM?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797875445.759884,
+   "title": "Capital One Financial (COF) Agreed A $1 Billion All Cash Acquisition",
+   "ts": 1797873278.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdlZqSjJ1cG52WHMxRnVOY3RUOFRDb2VDY1diUkdXSHpVZFFKZnRKVDE4cWk2RllqU25iWldSbTlwT2daSWxVUDVZTTN4X3RiMFY3YzJ6enU0RUIxQmI4c2swWFF2QnhLSWZ3a2l1RXM4X1Iydll4dGtJUUlfZUU3YU03eEJZM0VjR2dWaVl2Qnh1eFJOVlk1TXlRSkI5dw?oc=5"
   }
  ],
  "journal": [],
@@ -1263,6 +1263,7 @@
   "6bebd50f12ec": 1797609306.282002,
   "6bf5a4ba3b19": 1797538880.456025,
   "6c0c2b2c0bdd": 1797581675.913972,
+  "6c665ac48ef9": 1797875445.759884,
   "6ca3812312e0": 1797588537.762443,
   "6e9b638edc48": 1797621186.393956,
   "6f67be5a61b8": 1797863113.06947,
@@ -1298,7 +1299,6 @@
   "7d0c2531cdd8": 1797542855.996111,
   "7d4a909927b1": 1797853475.359995,
   "7d6d5231cccb": 1797834438.262661,
-  "7f2e4ee38bb8": 1797529614.786186,
   "7fc7a2675067": 1797532461.212096,
   "7ff92998febb": 1797866680.849338,
   "81114d3e45f1": 1797578289.191432,
@@ -1544,6 +1544,7 @@
   "f954c1a7d1c1": 1797601015.771959,
   "f98e0980d157": 1797596191.447771,
   "fa91f93f4506": 1797600505.022053,
+  "fad1df7ad8ff": 1797875445.759884,
   "fbcd26978c1c": 1797601015.771959,
   "fc26dbbc2a08": 1797609306.282002,
   "fc9e09778a9f": 1797590225.02996,
@@ -5260,6 +5261,22 @@
     "rate"
    ]
   },
+  "6c665ac48ef9": {
+   "t": 1797875445.759884,
+   "tk": null,
+   "w": [
+    "1",
+    "acquisition",
+    "agreed",
+    "all",
+    "billion",
+    "capital",
+    "cash",
+    "cof",
+    "financial",
+    "one"
+   ]
+  },
   "6ca3812312e0": {
    "t": 1797588537.762443,
    "tk": null,
@@ -5729,20 +5746,6 @@
     "sells",
     "turned",
     "youtuber"
-   ]
-  },
-  "7f2e4ee38bb8": {
-   "t": 1797529614.786186,
-   "tk": null,
-   "w": [
-    "25",
-    "billion",
-    "chipmaking",
-    "deepens",
-    "investment",
-    "micron",
-    "push",
-    "york"
    ]
   },
   "7fc7a2675067": {
