@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797618163.696203,
-   "title": "Anthropic Climbs 4% to a Record High as Index Funds Get Ready to Buy Ahead of Its Nasdaq-100 Debut. It’s Up 48% in a Month",
-   "ts": 1797616984.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlZuZldYVU5FdlVLZ0JWLTRwMWRYakVKMFZBTHI1amprSVgxR3F3V3pkZE9IbEZYRUYzX1pXOFYtUTlTakZzTjNZdDZ2TEZGY3VoenFoNDNKZ09fbmo1OXNtTTdNaEtXUTg1WHlTVnhoMFR0YWFYTng0UDRMcjNtbjBsZTg5c29WNWdaaERTNk9VLTYzV1JKZE5ycw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1797618163.696203,
@@ -979,6 +970,15 @@
    "title": "Logista falls 8.75% on the stock market after rejecting an offer for takeover linked to Imperial Brands by Altria",
    "ts": 1797852509.0,
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdFBUaWdNYUFtYnJOUlN1Yzd5VFpMbjhYV1dZTnlsMGJkcHVzY0VQYmJxXzgtS0xVVE9LR2s0cERqQTdMQW85X19sVzBCNUNuX3A5WEdVRzJWb0tSTmJXOW82QjlRZGF1QUM5aURnYmtYekZOcGZmR3Btenp0MmdCWEwzcUY5MmlWMm9ua0QwdExJU3NGc3o5eWVOVDNMRW1QendLZGVYZjBYM1ZPV2h4alVPSDBJVUNsQS13cWY2WXVkYUxmeXpxUFd4ME9fOG5CSkVGbEJGeUtuYnFIbFQ5VWtGSdIB6AFBVV95cUxPZXZZYzZaWmJUYnk0T2ZEQUdyRmlLVUdpSEthMjc2MjhFR2JYLWd1YUtxeEw1SS1QY0xfLTJWVnY0eUVCZ1lTcm1MUGxxdk9lV1RDWE5iSTE2TGRjZ1A1R0hTOWVVTUN1OV90MFBYMlh1bUtlWk1WTE5Vc0FLUEZEbTh1TUlDWS01cDh0R2JqY0I2VmU1TWV1N1NQRUZKSldrdEN2cXhzTEhXeXk4M2NoQjMyd001Z29SZ3B1ak1PS0Z6eUVEMHVlMDNub250amk1N1VBa2ZCcjl2ckJ2UWdlTUlZWXRERG1R?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Coingecko",
+   "t": 1797853841.507304,
+   "title": "SpaceX (Coinbase Tokenized Stock) Price: SPCXC/USD Live Price Chart, Market Cap & News Today",
+   "ts": 1797850857.0,
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JY19LYlN5N1BmenFtNVMxUkVCTDBRSnFpVlVWVFljUWtQZGZwQ0p2Z29YMDZCMzl3VEdQQng1cmNndlYtMGxsLU1NQjQwTi1ULWlRUFZoLWdQb0Q4SW54SmNQU3RnMElzUVdHNW9kRi1CeGtX?oc=5"
   }
  ],
  "journal": [],
@@ -1089,6 +1089,7 @@
   "1a006041edc0": 1797614746.086162,
   "1abc57e1edc2": 1797578960.014264,
   "1ad5850d177b": 1797599216.489253,
+  "1aef8193a96b": 1797853841.507304,
   "1b10f0c3e0e0": 1797521034.538008,
   "1b4379ae19f3": 1797536194.364899,
   "1b52eb64b871": 1797510831.702401,
@@ -2858,6 +2859,24 @@
     "sell",
     "what",
     "yet"
+   ]
+  },
+  "1aef8193a96b": {
+   "t": 1797853841.507304,
+   "tk": null,
+   "w": [
+    "cap",
+    "chart",
+    "coinbase",
+    "live",
+    "market",
+    "news",
+    "price",
+    "spacex",
+    "spcxc",
+    "today",
+    "tokenized",
+    "usd"
    ]
   },
   "1b10f0c3e0e0": {
