@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797856926.068426,
-   "title": "XE Stock Rockets As X-Energy Partners With Vistra, Amazon On 960MW Nuclear Project",
-   "ts": 1797854808.0,
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM3hneDNGeFZuNUM0Qkl0NGYzbW0teTFFazVOZTQ4ZzdJd1JKRHdZTExIbXJhc2dBeFVRbzBYSk5MSHVlU2pWOGZQY180aHBhaFFaRnlCaFZCMWQzcUZsMk0xQ2tOZXFKcmxSSUZsU3EwTFBjUFNqZFFtdHRzNVVsUGNyVlVOWXJ1MEE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Barron's",
    "t": 1797857326.473436,
@@ -979,6 +970,15 @@
    "title": "Themes Uranium & Nuclear ETF declares $0.3415 dividend",
    "ts": 1797876157.0,
    "url": "https://seekingalpha.com/news/4685368-themes-uranium-and-nuclear-etf-declares-0_3415-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1797877060.722854,
+   "title": "EU Set to Cut Tariffs on Venezuelan Goods as Trade Surges",
+   "ts": 1797875366.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/eu-set-to-cut-tariffs-on-venezuelan-goods-as-trade-surges"
   }
  ],
  "journal": [],
@@ -1120,7 +1120,6 @@
   "2e0110b78337": 1797841384.747513,
   "2f15890604f5": 1797602779.94194,
   "2f47f8968b2a": 1797533224.620242,
-  "2fa33d6bc1ab": 1797531152.50783,
   "2fddd333d585": 1797542855.996111,
   "300314c02667": 1797608911.731331,
   "3044ee53c35e": 1797860951.927459,
@@ -1131,7 +1130,6 @@
   "33f4be42debb": 1797596880.548274,
   "34030f7edb9b": 1797865840.826432,
   "34879ecd64fd": 1797577064.681809,
-  "348c8f0d57b5": 1797531152.50783,
   "34a86b40fe72": 1797589431.351726,
   "3502f40cbc36": 1797613320.490782,
   "35278439cc8a": 1797619041.188294,
@@ -1160,12 +1158,12 @@
   "3dfe1cb24648": 1797863113.06947,
   "3e45d861dcaa": 1797597426.368728,
   "3e5d04661234": 1797588537.762443,
+  "3f0b4ae6061c": 1797877060.722854,
   "3f238804a5d4": 1797630798.750759,
   "40c4b19cec22": 1797533630.436645,
   "413b7f3a9da6": 1797544142.77981,
   "419be1d9512b": 1797533224.620242,
   "41a5e94038d4": 1797876423.275085,
-  "4217425d7001": 1797531152.50783,
   "422af9a7ae74": 1797861360.273641,
   "4346ff5bf480": 1797578289.191432,
   "43530d261e01": 1797615951.395909,
@@ -1404,7 +1402,6 @@
   "b630367d1b78": 1797604632.644017,
   "b70863cf51b6": 1797581675.913972,
   "b78bc274b17c": 1797610865.781227,
-  "b94cd5c26448": 1797531152.50783,
   "bca0a207c5f8": 1797618163.696203,
   "bcc7e6f76b63": 1797620737.176604,
   "bd17b54420fe": 1797577759.502859,
@@ -1440,7 +1437,6 @@
   "cc371a329bf3": 1797605401.425916,
   "cccafde70bcf": 1797841384.747513,
   "cccefe9a7ff8": 1797617600.526983,
-  "cd9b6c483a71": 1797531152.50783,
   "cdb8cf50dbfb": 1797576269.104032,
   "ce4d950b9416": 1797867476.222282,
   "ceb93fdaa2eb": 1797623255.67956,
@@ -1448,13 +1444,11 @@
   "cf2d9301f42b": 1797851879.855094,
   "d03f89af02ac": 1797609738.65149,
   "d0425cba5832": 1797600139.988715,
-  "d0e58ad5c37c": 1797531152.50783,
   "d1fc7fdf5fa5": 1797851879.855094,
   "d2d0c00549de": 1797592817.764939,
   "d35379da7913": 1797590225.02996,
   "d3c0a7fa2a14": 1797868249.691465,
   "d43c2c344934": 1797582232.400487,
-  "d43c5c38ea9f": 1797531152.50783,
   "d4b65486334c": 1797590225.02996,
   "d4de854bdcf5": 1797535442.527846,
   "d51c3b9c050e": 1797577759.502859,
@@ -1510,11 +1504,9 @@
   "e8973082d38c": 1797531571.050701,
   "e8ef374d93e5": 1797603328.46257,
   "e92701245eb0": 1797630798.750759,
-  "e95e17159fc6": 1797531152.50783,
   "e988a67dc0ee": 1797574898.029377,
   "e98fd3e6efed": 1797577064.681809,
   "e9ebd4bc18cf": 1797584897.933832,
-  "ea2832c040c0": 1797531152.50783,
   "ea36556e70e8": 1797606290.353572,
   "ea8b7289e881": 1797544984.371415,
   "eb3f44be83fd": 1797593223.137797,
@@ -3253,23 +3245,6 @@
     "will"
    ]
   },
-  "348c8f0d57b5": {
-   "t": 1797531152.50783,
-   "tk": null,
-   "w": [
-    "7",
-    "broader",
-    "climbs",
-    "coin",
-    "coinbase",
-    "global",
-    "lifts",
-    "losses",
-    "market",
-    "rally",
-    "recent"
-   ]
-  },
   "34a86b40fe72": {
    "t": 1797589431.351726,
    "tk": null,
@@ -3711,6 +3686,19 @@
     "rate"
    ]
   },
+  "3f0b4ae6061c": {
+   "t": 1797877060.722854,
+   "tk": null,
+   "w": [
+    "cut",
+    "goods",
+    "set",
+    "surges",
+    "tariffs",
+    "trade",
+    "venezuelan"
+   ]
+  },
   "3f238804a5d4": {
    "t": 1797630798.750759,
    "tk": null,
@@ -3772,27 +3760,6 @@
     "nasdaq",
     "risks",
     "since"
-   ]
-  },
-  "4217425d7001": {
-   "t": 1797531152.50783,
-   "tk": null,
-   "w": [
-    "14",
-    "47",
-    "but",
-    "buy",
-    "convinced",
-    "has",
-    "here",
-    "intel",
-    "isn",
-    "only",
-    "ratings",
-    "street",
-    "wall",
-    "why",
-    "year"
    ]
   },
   "422af9a7ae74": {
@@ -7262,19 +7229,6 @@
     "reckoning"
    ]
   },
-  "b94cd5c26448": {
-   "t": 1797531152.50783,
-   "tk": null,
-   "w": [
-    "6",
-    "broad",
-    "climbs",
-    "corning",
-    "glw",
-    "market",
-    "rally"
-   ]
-  },
   "bcc7e6f76b63": {
    "t": 1797620737.176604,
    "tk": null,
@@ -7713,28 +7667,6 @@
     "sees"
    ]
   },
-  "cd9b6c483a71": {
-   "t": 1797531152.50783,
-   "tk": null,
-   "w": [
-    "10",
-    "2027",
-    "7",
-    "above",
-    "deliveries",
-    "face",
-    "fewer",
-    "hold",
-    "home",
-    "homebuyers",
-    "lennar",
-    "may",
-    "mortgage",
-    "plans",
-    "rates",
-    "why"
-   ]
-  },
   "cdb8cf50dbfb": {
    "t": 1797576269.104032,
    "tk": null,
@@ -7856,25 +7788,6 @@
     "white"
    ]
   },
-  "d0e58ad5c37c": {
-   "t": 1797531152.50783,
-   "tk": null,
-   "w": [
-    "6",
-    "china",
-    "chip",
-    "chips",
-    "climbs",
-    "export",
-    "extends",
-    "more",
-    "offer",
-    "qualcomm",
-    "rally",
-    "reported",
-    "trump"
-   ]
-  },
   "d1fc7fdf5fa5": {
    "t": 1797851879.855094,
    "tk": null,
@@ -7962,19 +7875,6 @@
     "layoff",
     "qualcomm",
     "unit"
-   ]
-  },
-  "d43c5c38ea9f": {
-   "t": 1797531152.50783,
-   "tk": null,
-   "w": [
-    "687",
-    "cme",
-    "futures",
-    "jumped",
-    "nvidia",
-    "single",
-    "volume"
    ]
   },
   "d4b65486334c": {
@@ -8740,22 +8640,6 @@
     "nuclear",
     "projects",
     "slow"
-   ]
-  },
-  "e95e17159fc6": {
-   "t": 1797531152.50783,
-   "tk": null,
-   "w": [
-    "accenture",
-    "alphabet",
-    "anthropic",
-    "explain",
-    "market",
-    "micron",
-    "moderna",
-    "more",
-    "nvidia",
-    "today"
    ]
   },
   "e988a67dc0ee": {
