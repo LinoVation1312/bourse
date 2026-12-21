@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Stocktwits",
-   "t": 1797847948.115311,
-   "title": "Wall Street Heads Into PCE Week After Tech Rally — ANT, META, GOOGL, AMZN Stocks In Focus",
-   "ts": 1797847038.0,
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPaEEzX2dzZlBVN2lKbjNIQ3Jjd2FOdE1sNm04MzNJcXZ5WURsN0JXRmM3VUw5WXhoeVFYSWtoWTR4bjlfVHZuRkJCUW04UVNla09MV0hzdWQzZUNIZEMtV3dpNXg1emxtLWh0d1FDSkVZeExqanN4NFhUcVdCZEY2NVVWTFBLeEQ0ZXRDdnlpLWswbmd4dHJwLTVscThxNzkyWFFCLW10OTBUV1dTRzdDVHVDRnZuMzJnQzhfWWtKd2kzUzFSZy1SR1dNdjBzdFRXUHh4SFJuNGVBQkUzWEVwUElUTUtmRGNwVFpmYWo1N244c0treFdvQlppX2ZOSlEyVUxZUUQ2SHV2Z2lwSW5wX1dtUXhSZnQwbm5DaGp3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Business Insider",
    "t": 1797848389.292647,
@@ -979,6 +970,15 @@
    "title": "‘Guilty Until Proven Innocent,’ Says Dan Ives of Memory Stocks. SanDisk Is Sliding 4% Today, Denting Its 199% Rally This Year",
    "ts": 1797869299.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblo2X29UeWFiaTBoaDZUZkJWUlFLWkY3QlRBOEcxNDc3RFFBX0JGNk11TUdlcjhzejFqT3hyckx6cE9EOTZSN1RnVWtZRmNxeTdHOFo3Vk94TEZ4S1BOdGVyVVBCYS0wOUFqcWxSOGIzWWRaZXBFSGFuaUJUYmJoV21iVEtIam5xQkREbTRuNEo2cjlyc29pMUxJaGs3bG8?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Invezz",
+   "t": 1797871485.983992,
+   "title": "Anthropic stock falls 11% after Nasdaq-100 debut as investors take profits",
+   "ts": 1797871142.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcXhJSzh5bUcyU29tSkdUVWMtUDI4Q1Y3RjVMcGJUNVF6N2t2N1dMMG1XOE8yY1ZVNHNrdFl3T3E1R09CSm11NEJfWERyd2I4TlNEM1ZicWNGdi1EbzFvVFRwcnpyMnN6eU1aZHFDdmFWNUNzSTlaYXF2ZkdzQXlKa3pwWTRkTHYyTzN6Q1BORW94TFRtUU1RVWtTNWVTcTZSWmpaaDViQXBUNGFybkE?oc=5"
   }
  ],
  "journal": [],
@@ -1014,7 +1014,6 @@
  },
  "news_seen": {
   "007ea9b11c66": 1797630025.659327,
-  "00fec8164bc5": 1797525858.488975,
   "01096ede72b0": 1797617600.526983,
   "010a340ae69e": 1797576269.104032,
   "016fc8706428": 1797574898.029377,
@@ -1051,7 +1050,6 @@
   "1060b769b6a5": 1797630424.220813,
   "1065a9951e9a": 1797851879.855094,
   "10c98b5a1841": 1797615543.490417,
-  "1118880671ed": 1797525858.488975,
   "115c5e1b95a8": 1797632159.804895,
   "11db5b03315f": 1797529225.689436,
   "11de05ef5582": 1797593670.795516,
@@ -1415,7 +1413,6 @@
   "b49d01a6b88e": 1797623255.67956,
   "b4e25f6a4b6c": 1797593223.137797,
   "b5c353e95290": 1797604632.644017,
-  "b5fbeafc11d0": 1797525858.488975,
   "b6148fa68c14": 1797527182.653321,
   "b630367d1b78": 1797604632.644017,
   "b70863cf51b6": 1797581675.913972,
@@ -1576,25 +1573,11 @@
   "fd8e6d4c09ad": 1797606290.353572,
   "fdba6015688c": 1797541531.091564,
   "fec6014e467f": 1797585387.896302,
+  "fef665493c80": 1797871485.983992,
   "ff1c3fd5997c": 1797624727.925935,
   "ffd99d9db233": 1797607289.352136
  },
  "news_sigs": {
-  "00fec8164bc5": {
-   "t": 1797525858.488975,
-   "tk": null,
-   "w": [
-    "11",
-    "broad",
-    "capital",
-    "gains",
-    "market",
-    "one",
-    "rally",
-    "twenty",
-    "xxi"
-   ]
-  },
   "01096ede72b0": {
    "t": 1797617600.526983,
    "tk": null,
@@ -2171,19 +2154,6 @@
     "rally",
     "rates",
     "worse"
-   ]
-  },
-  "1118880671ed": {
-   "t": 1797525858.488975,
-   "tk": null,
-   "w": [
-    "55",
-    "barron",
-    "buying",
-    "netflix",
-    "opportunity",
-    "plunge",
-    "right"
    ]
   },
   "115c5e1b95a8": {
@@ -9675,6 +9645,21 @@
     "rally",
     "tonight",
     "whether"
+   ]
+  },
+  "fef665493c80": {
+   "t": 1797871485.983992,
+   "tk": null,
+   "w": [
+    "100",
+    "11",
+    "anthropic",
+    "debut",
+    "falls",
+    "investors",
+    "nasdaq",
+    "profits",
+    "take"
    ]
   },
   "ff1c3fd5997c": {
