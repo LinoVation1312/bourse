@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "BCE",
-   "t": 1797851486.026959,
-   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-   "ts": 1797850800.0,
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Idéal Investisseur",
-   "t": 1797851879.855094,
-   "title": "Carbios shares drop 15% and erase part of the December 18 surge",
-   "ts": 1797849240.0,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVJhcVUzWjM0SDhheGk2RkRPNlRlTVp2dEhVU2NoaS1aY2EyNXdDWG91dkFURkNvSGNNUEN6RDZaNjRkTEx2Y2lZZ1ItTC1NUThPd3cxT1lib21RQzJwWVNzdGJncFpPd3k5Z2RKekFKcXhHQzA0Z1BTUF80UTJzS0drWXpNbjBVX2JTRWFYYkRUclh4ZkZZWkJHR0NsUnU2MXVQYUFkc2hLNFl2ZnJLNURBdUJPMG5mQ0x5Ym1R?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "MarketWatch",
    "t": 1797851879.855094,
    "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
@@ -979,6 +961,24 @@
    "title": "Freedom sees a 44% upside potential for SpaceX stock. It likes AI more than space.",
    "ts": 1797870051.0,
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNDZLTGE1NElBQjl3cW5qemttUU9pelBSR0Y0cXRPYWtpZzFCcENBMFl1VE9wdjV0Rk5IR3ZrdUh0UjB2bmdtcWx2dVhDV0xiTHZUQlVjdG5fMFRpaDl1Q0d0Ti04bkM0VTN2VGZNeUxZLXpVOFl5SnNyRDBiT1l5dDJBTVBVanZtNEhwTFNndlVBTmU3ZTI2Q0NNWDRHQzVqcllhMi1uVWViVmc5WW9VTQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797873320.744306,
+   "title": "Airbnb (ABNB) Surged on Accelerated Booking Growth and Guidance Hike",
+   "ts": 1797872264.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkxzbkdENTN2UFMyNThRMEJYVU5sR2c4Q2daQ2dwaDNxWVFTRVZ6RkFvMFlSVEV0NWpTVE92RW14b3VaanM1aWRUdW5IdUN4aDkwNGNJdldwbXEtQzhGREVraHZPaHlzWUtLT2ZjUWFuNEJXRVV5NDZsSzM5TlMtelJ6MG82T0MtM0wyVTVyNVJ2S1JMdWFmWHl4ZTVFemVUMmpPNXhB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BeritaJejaring.co.id",
+   "t": 1797873320.744306,
+   "title": "Anthropic Shares Fall 10% on Nasdaq 100 Debut",
+   "ts": 1797869798.0,
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JWXJRa2xUYTFNY3RIc29FMHFMVGZpa1Z3aFV1R3hHbGdjd1NKbGpTbHJTam9aZXp4UlN3YXg3ZGN5WDBvb0xXc1ktYzJPQ1AzTHJEcHhSYmNsS0tYanU4M2pDOVpTMzhiT1lTbWV3ejFGRnND?oc=5"
   }
  ],
  "journal": [],
@@ -1180,7 +1180,6 @@
   "471a5b6e2f1b": 1797539832.039968,
   "47a6795b25bd": 1797533224.620242,
   "47e221dc1e65": 1797542855.996111,
-  "483562f4ecff": 1797527585.027532,
   "493ea052639b": 1797588537.762443,
   "494b4144b424": 1797868249.691465,
   "49f4319b11f6": 1797856483.580837,
@@ -1286,6 +1285,7 @@
   "7442e6851f32": 1797531571.050701,
   "749efcb2713e": 1797573874.133626,
   "750c210e3fbf": 1797544984.371415,
+  "76c49c4c48cb": 1797873320.744306,
   "76c824df5de8": 1797588537.762443,
   "77504ef9b8e1": 1797544984.371415,
   "7799db9f2f36": 1797856926.068426,
@@ -1355,7 +1355,6 @@
   "9b02533ca475": 1797541531.091564,
   "9bc24af4d944": 1797611299.843108,
   "9c588a5242bf": 1797630424.220813,
-  "9cac1ad5a306": 1797527585.027532,
   "9cbd9516b892": 1797834438.262661,
   "9cc9c9f974f8": 1797535442.527846,
   "9deb7a0e4b44": 1797610865.781227,
@@ -1406,7 +1405,6 @@
   "b70863cf51b6": 1797581675.913972,
   "b78bc274b17c": 1797610865.781227,
   "b94cd5c26448": 1797531152.50783,
-  "b975107896a8": 1797527585.027532,
   "bca0a207c5f8": 1797618163.696203,
   "bcc7e6f76b63": 1797620737.176604,
   "bd17b54420fe": 1797577759.502859,
@@ -1437,6 +1435,7 @@
   "ca9aea74c6c7": 1797868608.488063,
   "cb39fb1c914a": 1797839771.551046,
   "cb48b4f253a2": 1797834438.262661,
+  "cb6e04d94528": 1797873320.744306,
   "cb9d92b8aad7": 1797595218.832253,
   "cc371a329bf3": 1797605401.425916,
   "cccafde70bcf": 1797841384.747513,
@@ -3985,22 +3984,6 @@
     "test"
    ]
   },
-  "483562f4ecff": {
-   "t": 1797527585.027532,
-   "tk": null,
-   "w": [
-    "bessent",
-    "charge",
-    "commerce",
-    "control",
-    "export",
-    "implementer",
-    "lutnick",
-    "policy",
-    "secretary",
-    "treasury"
-   ]
-  },
   "493ea052639b": {
    "t": 1797588537.762443,
    "tk": null,
@@ -5540,6 +5523,18 @@
     "rate"
    ]
   },
+  "76c49c4c48cb": {
+   "t": 1797873320.744306,
+   "tk": null,
+   "w": [
+    "10",
+    "100",
+    "anthropic",
+    "debut",
+    "fall",
+    "nasdaq"
+   ]
+  },
   "76c824df5de8": {
    "t": 1797588537.762443,
    "tk": null,
@@ -6510,22 +6505,6 @@
     "would"
    ]
   },
-  "9cac1ad5a306": {
-   "t": 1797527585.027532,
-   "tk": null,
-   "w": [
-    "bessent",
-    "china",
-    "commerce",
-    "controls",
-    "export",
-    "greer",
-    "lead",
-    "lutnick",
-    "secretary",
-    "trump"
-   ]
-  },
   "9deb7a0e4b44": {
    "t": 1797610865.781227,
    "tk": "NVDA",
@@ -7242,19 +7221,6 @@
     "rally"
    ]
   },
-  "b975107896a8": {
-   "t": 1797527585.027532,
-   "tk": null,
-   "w": [
-    "1",
-    "10",
-    "extend",
-    "gains",
-    "last",
-    "nvidia",
-    "their"
-   ]
-  },
   "bcc7e6f76b63": {
    "t": 1797620737.176604,
    "tk": null,
@@ -7613,6 +7579,20 @@
     "reuters",
     "state",
     "tracking"
+   ]
+  },
+  "cb6e04d94528": {
+   "t": 1797873320.744306,
+   "tk": null,
+   "w": [
+    "abnb",
+    "accelerated",
+    "airbnb",
+    "booking",
+    "growth",
+    "guidance",
+    "hike",
+    "surged"
    ]
   },
   "cb9d92b8aad7": {
