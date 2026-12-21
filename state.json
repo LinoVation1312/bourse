@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797839000.538828,
-   "title": "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks",
-   "ts": 1797835620.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMnl6UWJ3c0dtU01yc3RJRDRpa3RCak5ETmRtNTZpSlFRbm5TampVQTdhS1RYQ2g3M3R2YjRHc00yOFlNNXVZeE1wU3dEcXY3Yy1iaEhob2UyUnNWNldrUTZjY2VKSzlWQ09JNHNFMkVWVGFiNF9SRW81cWpHaWxOS3hVY0RTRjRWcG9kTURnNzByc1JZQ3E2aFFn?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797839398.62435,
-   "title": "UK Stock Market Today: FTSE 100 Futures Climb On Renewed US Rate Hike Bets",
-   "ts": 1797836880.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSDZIQUFBaFlpZW5wbFlVaGh4cW1vSU00U20wal9QZjVtSEhzYV82cG0wS0pHVHZlWGROODB4bVExNnVlSnFMOXZnN1hpdFdFaHk0MUhCUTdmeUY4aXdKTElmTElyN2p6WkxiRGVzVU1MZ080SnlUM3h6d0dqRmVSRzhsZ2p4ZEI3RDZwQjk1NE1PdGNFeFE?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Bloomberg",
-   "t": 1797839771.551046,
-   "title": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
-   "ts": 1797838327.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Kotak Neo",
    "t": 1797840455.306069,
@@ -979,6 +952,33 @@
    "title": "Powerus Corporation sheds 18%, retreating from a five-day rally (PUSA)",
    "ts": 1797867892.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYktPT0JLMUdoZEpNby14SllyRkFnbWNFUmtMZHB2UHB1cEZhR2JTWm1SdVI3Wkp6QVNJVnhITF9jYUhrWDZvSDdaYlpua014T1dfZE00X3hOV0tsaFc4MUhUQ3VPX0luNjYyLXFnWExvcS1qZW9CTDRxYk5ERm5fNl90Qlg4dEt1cjdIaFc0bkNtU25IMUx6WnZCZ01LRjUx?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797868608.488063,
+   "title": "Nvidia Stock Fell 50% in 10 Weeks. Here’s How Long It Could Take to Recover, According to History.",
+   "ts": 1797867301.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaU5IRDhHLVloVVEwSGhrUWF5QUJzUkltRWZvNVVHQUhwc21XdXJqQ2xlTm9rTE5rVzJDeHhWNHhwUjBoaXJuZUI4WnRHSGlsdGZrQzFlTDRRLTNSMUZkV1dDdUdOZVNfbGhCUjBGUi1rSy1ielllb3ZudW81cDA2QUlPS09lZHlVOGRQaXAxWFJIZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797868608.488063,
+   "title": "Ondas advances 10% as its three-day rally continues (ONDS)",
+   "ts": 1797868392.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeUlfMTl6Y052SHRMdEZaZUxidVFtRE9FUVpBZGhHcXZEcFFyMWVub2xBX2xISUhGZEZKckhBdTFxcDFBSDk3YVVOX3JnSlNnSGhxNDNjMDdDVnNhaW1CZlpzQU1jWnhzV1VNQndYSnFqdWZIaTJjT2lLNElyelhzQ01KWEJJSGMxZFZDRUNsWkZfUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797868608.488063,
+   "title": "Dan Niles Dumps Nvidia Stock and Warns of $8.4 Billion in AI Losses",
+   "ts": 1797867486.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXpmMmQ3U0xpVFJsbnR2LVZweUdFdzNqeWRla1JLRnRTbmU3WkdwYkJ1eTVFVjlCZ0p3NElUeHdLaWpUZWlSb3pPZjVRdlJTYUdFV0ZmWERZYVdYLW5UalExTDJGb2pfWkVJOUdyUUR2MFlfbDVNQmN6YTY1cE0zc0xJd1dGb2R5aGZkTHFDcHEyMzZwSUt3?oc=5"
   }
  ],
  "journal": [],
@@ -1072,7 +1072,6 @@
   "18d37ac20e87": 1797632159.804895,
   "1937cc63721f": 1797849251.506327,
   "19605e114ac8": 1797862572.888845,
-  "196b43fec796": 1797522955.590287,
   "1a006041edc0": 1797614746.086162,
   "1abc57e1edc2": 1797578960.014264,
   "1ad5850d177b": 1797599216.489253,
@@ -1082,6 +1081,7 @@
   "1cc60b590186": 1797536194.364899,
   "1d2d05caea19": 1797536964.668353,
   "1d5748ae6d0d": 1797848389.292647,
+  "1dd3a98dc66e": 1797868608.488063,
   "1e71757b64d3": 1797866250.956344,
   "1ee292d79c93": 1797534997.124618,
   "1f31c5249e19": 1797575710.580369,
@@ -1101,8 +1101,8 @@
   "23818645fb15": 1797578960.014264,
   "239ecc01fbfc": 1797542855.996111,
   "23fda95460b8": 1797867863.348255,
+  "2404e5949cb4": 1797868608.488063,
   "2448715332aa": 1797849251.506327,
-  "2458dde2f1c4": 1797522955.590287,
   "24d679948111": 1797864731.978444,
   "25056306c415": 1797612557.587193,
   "258c54b57a79": 1797867863.348255,
@@ -1263,7 +1263,6 @@
   "65b94702c3ca": 1797632159.804895,
   "6658082f6bd4": 1797857718.922097,
   "665ceea106c0": 1797864731.978444,
-  "666940800450": 1797522955.590287,
   "66a8df33e67a": 1797621186.393956,
   "67650bbe4494": 1797600139.988715,
   "6843d728df8e": 1797525456.524697,
@@ -1371,6 +1370,7 @@
   "995f563d878a": 1797605009.730069,
   "99c6b0088df1": 1797585892.646491,
   "9a301967a799": 1797591873.031557,
+  "9a4690ffb7d6": 1797868608.488063,
   "9a67e2f0de67": 1797614746.086162,
   "9b02533ca475": 1797541531.091564,
   "9bc24af4d944": 1797611299.843108,
@@ -1442,7 +1442,6 @@
   "be5df969d0eb": 1797536964.668353,
   "bee48cdadc3f": 1797839398.62435,
   "bfe1bd634e76": 1797621615.985819,
-  "c148cc145b7b": 1797522955.590287,
   "c18a44b0bccb": 1797577759.502859,
   "c1ac0470f7b6": 1797527182.653321,
   "c279d764fde7": 1797866680.849338,
@@ -1467,6 +1466,7 @@
   "c9dff01bec9e": 1797607679.741344,
   "c9fc46c71296": 1797837042.046422,
   "ca79145b05a5": 1797527182.653321,
+  "ca9aea74c6c7": 1797868608.488063,
   "cb39fb1c914a": 1797839771.551046,
   "cb48b4f253a2": 1797834438.262661,
   "cb9d92b8aad7": 1797595218.832253,
@@ -1537,7 +1537,6 @@
   "e62311ca1669": 1797576668.079908,
   "e623b84d5017": 1797592817.764939,
   "e679a9412d34": 1797600139.988715,
-  "e6b3f89f0444": 1797522955.590287,
   "e733312ddadc": 1797630424.220813,
   "e77e7693804c": 1797846853.063771,
   "e80f7c6b3639": 1797540597.819772,
@@ -1559,7 +1558,6 @@
   "ec54a1cb4f03": 1797527182.653321,
   "ed1edf8ecbc0": 1797632159.804895,
   "ed6b6c9a5a96": 1797608528.815026,
-  "ee4df8cf381b": 1797522955.590287,
   "ee6af9bcbafd": 1797574898.029377,
   "eee1b95c5d3f": 1797868249.691465,
   "f08fada26c02": 1797608118.806136,
@@ -2435,19 +2433,6 @@
     "nasdaq"
    ]
   },
-  "196b43fec796": {
-   "t": 1797522955.590287,
-   "tk": null,
-   "w": [
-    "12",
-    "almost",
-    "gains",
-    "indexes",
-    "innio",
-    "major",
-    "rally"
-   ]
-  },
   "1abc57e1edc2": {
    "t": 1797578960.014264,
    "tk": null,
@@ -2550,6 +2535,21 @@
     "rate",
     "strategist",
     "trades"
+   ]
+  },
+  "1dd3a98dc66e": {
+   "t": 1797868608.488063,
+   "tk": null,
+   "w": [
+    "4",
+    "8",
+    "billion",
+    "dan",
+    "dumps",
+    "losses",
+    "niles",
+    "nvidia",
+    "warns"
    ]
   },
   "1e71757b64d3": {
@@ -2831,6 +2831,20 @@
     "yann"
    ]
   },
+  "2404e5949cb4": {
+   "t": 1797868608.488063,
+   "tk": null,
+   "w": [
+    "10",
+    "advances",
+    "continues",
+    "day",
+    "ondas",
+    "onds",
+    "rally",
+    "three"
+   ]
+  },
   "2448715332aa": {
    "t": 1797849251.506327,
    "tk": null,
@@ -2845,22 +2859,6 @@
     "plunge",
     "potential",
     "tax"
-   ]
-  },
-  "2458dde2f1c4": {
-   "t": 1797522955.590287,
-   "tk": null,
-   "w": [
-    "commerce",
-    "don",
-    "huang",
-    "indicted",
-    "jensen",
-    "lutnick",
-    "nvda",
-    "secretary",
-    "should",
-    "think"
    ]
   },
   "24d679948111": {
@@ -5260,21 +5258,6 @@
     "trump"
    ]
   },
-  "666940800450": {
-   "t": 1797522955.590287,
-   "tk": null,
-   "w": [
-    "9",
-    "broad",
-    "gains",
-    "indexes",
-    "lifts",
-    "market",
-    "pershing",
-    "rally",
-    "square"
-   ]
-  },
   "66a8df33e67a": {
    "t": 1797621186.393956,
    "tk": null,
@@ -7652,20 +7635,6 @@
     "today"
    ]
   },
-  "c148cc145b7b": {
-   "t": 1797522955.590287,
-   "tk": null,
-   "w": [
-    "bonds",
-    "canadian",
-    "demand",
-    "foreign",
-    "government",
-    "high",
-    "record",
-    "sets"
-   ]
-  },
   "c18a44b0bccb": {
    "t": 1797577759.502859,
    "tk": null,
@@ -7986,6 +7955,25 @@
     "spcx",
     "tech",
     "write"
+   ]
+  },
+  "ca9aea74c6c7": {
+   "t": 1797868608.488063,
+   "tk": null,
+   "w": [
+    "10",
+    "50",
+    "according",
+    "could",
+    "fell",
+    "here",
+    "history",
+    "how",
+    "long",
+    "nvidia",
+    "recover",
+    "take",
+    "weeks"
    ]
   },
   "cb48b4f253a2": {
@@ -9331,21 +9319,6 @@
     "nasdaq",
     "slips",
     "warns"
-   ]
-  },
-  "ee4df8cf381b": {
-   "t": 1797522955.590287,
-   "tk": null,
-   "w": [
-    "2027",
-    "31st",
-    "binance",
-    "complete",
-    "january",
-    "post",
-    "quantum",
-    "system",
-    "upgrades"
    ]
   },
   "ee6af9bcbafd": {
