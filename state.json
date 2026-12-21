@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 8,
-   "src": "Seeking Alpha",
-   "t": 1797867476.222282,
-   "title": "Silicon Valley Acquisition Corp. plummets 46%, below 52-week low",
-   "ts": 1797867371.0,
-   "url": "https://seekingalpha.com/news/4685200-silicon-valley-acquisition-corp-plummets-46-percent-below-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "The Moscow Times",
@@ -979,6 +970,15 @@
    "title": "Hugging Face CEO tells Warren to back off Nvidia acquisition opposition",
    "ts": 1797887040.0,
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVB0NXo2YjBxcVRCSi1SWV9vMElmWHVHSnFFRDM0ZjlmNm03TkVlQkhnX2ZtLVhGR2N4bXR5TDQ1Q0VfM09SSjVxYUNEX25jWk5QTkw3SGNaeUZXYnVJSjFNUVJjZU41VVBRRlRheHMyU3NtMHdTdF8ya1R3Qkpub3Vna084OWRXdUM3ekVJelIzYTFBcFlhdUh1dlRBTFdmZ0RqZ3I5UFjSAa4BQVVfeXFMT2ZLYm5Hd2lsaDJ4QU5rOG1vM0RTZlNHSVhOVjByNEIwb0tubWZVdTI0WUhWM0ZjU283a1pnczM2d0xzMi1RTHY3ZkpyUEtKWUVSWVNKb0N4b21VV2VaNjBIWTNxN1dFSC0wanpxR29iNW9Nd0pualhXdEpmV3NubVFpT01LT2hPTTZNTUU5eHlfV0ZKTHVHUGlkbUhHY0ctSVphVVE0U3NqNkJheHVR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Free Malaysia Today",
+   "t": 1797892002.215978,
+   "title": "Wall Street closes higher for fourth straight day as Alphabet, Meta climb",
+   "ts": 1797889516.0,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUzZpRU9vUVFyWWpTYTQzTnRSRHRfbHBob2xSZWxUcnk2Z2R3ZnJhYkpPOWNHRkVSUWVGU3BxVGFJbDVMYjdJWU5UMFZJX1ZTc19YdWNrLVduR1hrVHJhWUJ6cllfQ2tsbkRjaE14N2J0NmlpdE9QbkVMZjRZSUZvTkNUM2RxNDlQazNRdWRJNGxzRFZPMzVsWEFGVzVnbk9lMTZpMzh4NHdmVTV0N2JxRWJsaE1kdllwVkFDTTJsUlo3VU1sYkV3azg0RnFqMTRQ?oc=5"
   }
  ],
  "journal": [],
@@ -1395,6 +1395,7 @@
   "cf2d9301f42b": 1797851879.855094,
   "d03f89af02ac": 1797609738.65149,
   "d0425cba5832": 1797600139.988715,
+  "d183be67e0ba": 1797892002.215978,
   "d1fc7fdf5fa5": 1797851879.855094,
   "d2d0c00549de": 1797592817.764939,
   "d35379da7913": 1797590225.02996,
@@ -7079,6 +7080,22 @@
     "trailing",
     "was",
     "white"
+   ]
+  },
+  "d183be67e0ba": {
+   "t": 1797892002.215978,
+   "tk": null,
+   "w": [
+    "alphabet",
+    "climb",
+    "closes",
+    "day",
+    "fourth",
+    "higher",
+    "meta",
+    "straight",
+    "street",
+    "wall"
    ]
   },
   "d1fc7fdf5fa5": {
