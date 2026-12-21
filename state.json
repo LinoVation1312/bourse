@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797625918.245283,
-   "title": "IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech",
-   "ts": 1797622902.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSmFEMTlPMWVnTlpJajdZMlhiNDdCMHN5d1RHVFBENFdDTVUzZGMzelY4alNmdWE2NG9aOEc1cmlncVNjN0VTcUFsQnhUTlNTay1oLWo5QzBYOUt6NVRvdFU0SklVUjV3bk5LYkNVaDNaN1pfUFR5Tm5wd1Z5MDk0OGhmYXd4dTl1aXJMWTluMzduejl0YWFHMUc0cy0?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Micron Turned $10,000 Into $95,000 in 5 Years. Sandisk Just Lost 54% in 3 Months",
    "ts": 1797860731.0,
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVjRzU0NBN1ltUzdqdzN5eXBLWFV1aTF6NFlkZ1V0M0VqTVpPSFVUb2lEcWpReFByanlxM29nWDRkWHZXSUgzTkpRTEZpZW9RVEV5ZWtyUmhOUlozeXhZaEFJT2JTNGJEZjRCVmprSmNCekNxQW05cHBoMzM5dWdrSkdjMWtWb1A4N083OWdlOU5lQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797861905.382707,
+   "title": "Large banks defy Iran war concerns with expansion in UAE - report (JPM)",
+   "ts": 1797860189.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTTZUR2pmT0ZjOXplR3Q5Y2dYRThfcnNQVGFoejU5b3VrVElrN0FVMDRlV0VIMTRmRkgzcmtJbG4xRGQxNFpvdlRhZmJ0NzV2SFNyT1JRenExQmR4UVU1SW1qWTRnVGNSRWJwUUkxQnJWVEdnWEpqZlJSSTI5X0VIOWJvam1tTnM2d3JmUGFSb2JEcUp1cHR3RHYtVkQwdml4SmZpRmtn?oc=5"
   }
  ],
  "journal": [],
@@ -1030,14 +1030,12 @@
   "075de7ae333b": 1797592817.764939,
   "07aad771bdf0": 1797841384.747513,
   "07adb922066a": 1797626294.146141,
-  "081565b7654e": 1797515824.344645,
   "087d7a740cb1": 1797596191.447771,
   "0881ca2f9389": 1797602779.94194,
   "08ea740b2736": 1797601798.614839,
   "095bc7f66c80": 1797621615.985819,
   "097fb3d3389c": 1797601798.614839,
   "09e331b5b11b": 1797581675.913972,
-  "0a6797ba9e4e": 1797515824.344645,
   "0bb16a49e093": 1797534603.74279,
   "0bf0eee02081": 1797606842.27014,
   "0c15d2fb81ba": 1797834438.262661,
@@ -1083,7 +1081,6 @@
   "1aef8193a96b": 1797853841.507304,
   "1b10f0c3e0e0": 1797521034.538008,
   "1b4379ae19f3": 1797536194.364899,
-  "1baeb5dec19a": 1797515824.344645,
   "1bd03909583e": 1797519035.543137,
   "1c3a95c651a8": 1797612153.645546,
   "1c52c92c4fdc": 1797516457.13188,
@@ -1151,7 +1148,6 @@
   "348c8f0d57b5": 1797531152.50783,
   "349ec82ca553": 1797516457.13188,
   "34a86b40fe72": 1797589431.351726,
-  "34e91887d4ec": 1797515824.344645,
   "3502f40cbc36": 1797613320.490782,
   "35278439cc8a": 1797619041.188294,
   "3544acbd9f97": 1797533224.620242,
@@ -1184,7 +1180,6 @@
   "3e5d04661234": 1797588537.762443,
   "3f238804a5d4": 1797630798.750759,
   "405deaaa3527": 1797527182.653321,
-  "406516c4647c": 1797515824.344645,
   "40c4b19cec22": 1797533630.436645,
   "411171ffe5e2": 1797527182.653321,
   "413b7f3a9da6": 1797544142.77981,
@@ -1257,7 +1252,6 @@
   "59b84ba4eb44": 1797517834.194193,
   "59c322149835": 1797543348.193902,
   "5b4f9ac29022": 1797592817.764939,
-  "5bc5e96c62b3": 1797515824.344645,
   "5c759c7322d0": 1797538418.141615,
   "5ca3f1a3a360": 1797519427.000485,
   "5cc3a28b8921": 1797586713.886788,
@@ -1429,7 +1423,6 @@
   "9deb7a0e4b44": 1797610865.781227,
   "9e60f9c27bd4": 1797576269.104032,
   "9f0686a00c18": 1797628800.145574,
-  "9f2fdd8c1a0f": 1797515824.344645,
   "9f3959bdf5e4": 1797606842.27014,
   "9fc0b78b1ffb": 1797545888.993525,
   "9fe6abed5414": 1797520003.558196,
@@ -1572,22 +1565,20 @@
   "d71e8adb5e2c": 1797606290.353572,
   "d7519e451de2": 1797587082.653915,
   "d81a0f502336": 1797521825.881648,
-  "d882d9c3d004": 1797515824.344645,
   "d88672ea7524": 1797575710.580369,
   "d8b97b02227e": 1797541531.091564,
   "d8ea817f2625": 1797575710.580369,
+  "d9455924a20b": 1797861905.382707,
   "d979b88c1885": 1797516457.13188,
   "d97de007ca4f": 1797516956.773808,
   "d9b665cdd8c3": 1797542855.996111,
   "d9b9a77f6cf8": 1797536964.668353,
-  "d9c15270dd9d": 1797515824.344645,
   "da1109db5572": 1797593670.795516,
   "da4723ae50da": 1797834438.262661,
   "da72f7e0cb46": 1797527182.653321,
   "db55b93b04c8": 1797853475.359995,
   "db6a89c2c261": 1797849640.23361,
   "db794598d9cc": 1797845235.441171,
-  "dc3af97ea4e4": 1797515824.344645,
   "dc500cd75b01": 1797543348.193902,
   "dcea33673720": 1797522565.891181,
   "dd33122768e6": 1797597810.895993,
@@ -1651,7 +1642,6 @@
   "f3318792c640": 1797578960.014264,
   "f3a77b75f962": 1797516956.773808,
   "f3ab86b8ea29": 1797573874.133626,
-  "f3e53da06f1c": 1797515824.344645,
   "f54596898a11": 1797525456.524697,
   "f558535ac3ac": 1797516956.773808,
   "f5f1402c13f7": 1797596191.447771,
@@ -1660,7 +1650,6 @@
   "f7099a7530f7": 1797543348.193902,
   "f72ef68307f7": 1797624727.925935,
   "f74d96a6c3ba": 1797620737.176604,
-  "f7cf645f4861": 1797515824.344645,
   "f7f18d32ccaf": 1797523487.585471,
   "f8fbaa2a53d0": 1797524129.424028,
   "f951071414e9": 1797518248.429952,
@@ -1997,22 +1986,6 @@
     "today"
    ]
   },
-  "081565b7654e": {
-   "t": 1797515824.344645,
-   "tk": null,
-   "w": [
-    "ecb",
-    "economy",
-    "grow",
-    "lagarde",
-    "modestly",
-    "near",
-    "president",
-    "set",
-    "term",
-    "unevenly"
-   ]
-  },
   "087d7a740cb1": {
    "t": 1797596191.447771,
    "tk": null,
@@ -2090,20 +2063,6 @@
     "space",
     "spcx",
     "technologies"
-   ]
-  },
-  "0a6797ba9e4e": {
-   "t": 1797515824.344645,
-   "tk": null,
-   "w": [
-    "boe",
-    "downed",
-    "ecb",
-    "hike",
-    "hold",
-    "pound",
-    "rate",
-    "readies"
    ]
   },
   "0bb16a49e093": {
@@ -2717,19 +2676,6 @@
     "offerings",
     "plans",
     "whatsapp"
-   ]
-  },
-  "1baeb5dec19a": {
-   "t": 1797515824.344645,
-   "tk": null,
-   "w": [
-    "consumption",
-    "drive",
-    "ecb",
-    "growth",
-    "lagarde",
-    "public",
-    "spending"
    ]
   },
   "1bd03909583e": {
@@ -3682,18 +3628,6 @@
     "wall"
    ]
   },
-  "34e91887d4ec": {
-   "t": 1797515824.344645,
-   "tk": null,
-   "w": [
-    "ecb",
-    "expanding",
-    "lagarde",
-    "manufacturing",
-    "related",
-    "services"
-   ]
-  },
   "3502f40cbc36": {
    "t": 1797613320.490782,
    "tk": null,
@@ -4177,21 +4111,6 @@
     "lutnick",
     "micron",
     "nvidia"
-   ]
-  },
-  "406516c4647c": {
-   "t": 1797515824.344645,
-   "tk": null,
-   "w": [
-    "105",
-    "750",
-    "become",
-    "bill",
-    "billion",
-    "could",
-    "nvidia",
-    "openai",
-    "problem"
    ]
   },
   "40c4b19cec22": {
@@ -5278,20 +5197,6 @@
     "stable",
     "tightening",
     "weaken"
-   ]
-  },
-  "5bc5e96c62b3": {
-   "t": 1797515824.344645,
-   "tk": null,
-   "w": [
-    "ahead",
-    "digital",
-    "ecb",
-    "euro",
-    "lagarde",
-    "move",
-    "preparations",
-    "ready"
    ]
   },
   "5c759c7322d0": {
@@ -7701,24 +7606,6 @@
     "nasdaq"
    ]
   },
-  "9f2fdd8c1a0f": {
-   "t": 1797515824.344645,
-   "tk": null,
-   "w": [
-    "5",
-    "biggest",
-    "cyber",
-    "day",
-    "fed",
-    "financial",
-    "peterson",
-    "risk",
-    "steroids",
-    "system",
-    "trillion",
-    "venmo"
-   ]
-  },
   "9f3959bdf5e4": {
    "t": 1797606842.27014,
    "tk": null,
@@ -9730,21 +9617,6 @@
     "secretary"
    ]
   },
-  "d882d9c3d004": {
-   "t": 1797515824.344645,
-   "tk": null,
-   "w": [
-    "ecb",
-    "labour",
-    "lagarde",
-    "market",
-    "president",
-    "showing",
-    "softening",
-    "solid",
-    "some"
-   ]
-  },
   "d88672ea7524": {
    "t": 1797575710.580369,
    "tk": null,
@@ -9790,6 +9662,21 @@
     "parent",
     "rises",
     "valued"
+   ]
+  },
+  "d9455924a20b": {
+   "t": 1797861905.382707,
+   "tk": null,
+   "w": [
+    "banks",
+    "concerns",
+    "defy",
+    "expansion",
+    "iran",
+    "jpm",
+    "large",
+    "uae",
+    "war"
    ]
   },
   "d979b88c1885": {
@@ -9841,18 +9728,6 @@
     "nike",
     "nke",
     "saw"
-   ]
-  },
-  "d9c15270dd9d": {
-   "t": 1797515824.344645,
-   "tk": null,
-   "w": [
-    "cooled",
-    "demand",
-    "ecb",
-    "further",
-    "labour",
-    "lagarde"
    ]
   },
   "da1109db5572": {
@@ -9937,18 +9812,6 @@
     "signal",
     "three",
     "times"
-   ]
-  },
-  "dc3af97ea4e4": {
-   "t": 1797515824.344645,
-   "tk": null,
-   "w": [
-    "also",
-    "ecb",
-    "exports",
-    "lagarde",
-    "pick",
-    "should"
    ]
   },
   "dc500cd75b01": {
@@ -10867,20 +10730,6 @@
     "technologies"
    ]
   },
-  "f3e53da06f1c": {
-   "t": 1797515824.344645,
-   "tk": null,
-   "w": [
-    "call",
-    "ecb",
-    "energy",
-    "lagarde",
-    "reiterates",
-    "support",
-    "tailored",
-    "temporary"
-   ]
-  },
   "f54596898a11": {
    "t": 1797525456.524697,
    "tk": null,
@@ -11005,22 +10854,6 @@
     "quantum",
     "set",
     "week"
-   ]
-  },
-  "f7cf645f4861": {
-   "t": 1797515824.344645,
-   "tk": null,
-   "w": [
-    "benefit",
-    "ecb",
-    "energy",
-    "growth",
-    "lagarde",
-    "lower",
-    "medium",
-    "prices",
-    "should",
-    "term"
    ]
   },
   "f7f18d32ccaf": {
