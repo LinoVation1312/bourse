@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Nasdaq",
-   "t": 1797630424.220813,
-   "title": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
-   "ts": 1797629520.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPajhiLXdJempZMWJKTWtIRnhELWk0aVVnbG4tZ0tzel9rbEk1RHF1MWhhWHl5WGhXeUNtQXQxemM0QXRzRjZ1WlNURlB5b2JMRUJOUmV2ZHVFZHAxTnBid1VGbWVrZjMyUUw4bmVqNkh1VTBhRnFydjhXOFE3NW1uUjZTdHZaMGpzRDFvN1RqbHNBVHVEbGpVWkROZnNYWFhCSVpHOUtGQnpsQW8zME9kM1FmZ193QQ?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 6,
    "src": "Bloomberg",
@@ -979,10 +970,21 @@
    "title": "Lutnick-Backed Rare Earth Firm Warns of Default Risk on US Deal",
    "ts": 1797863962.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-21/lutnick-backed-rare-earth-firm-warns-of-default-risk-on-us-deal"
+  },
+  {
+   "kind": "neg",
+   "score": 8,
+   "src": "Yahoo Finance",
+   "t": 1797865840.826432,
+   "title": "‘Big Short’ Investor Steve Eisman Says CoreWeave Could Go Bankrupt and Sketched a $100 Million Bet Against Its Debt. CRWV Still Soared 36% Last Week",
+   "ts": 1797863054.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaEJvM2xIZ1BJdlJVTmhJcjlwNXQ5RGR4QXQ1WGlSS0tRbVgzaU9RMTNmeThuanVTNldRekp4VmdtakpuU3dQVlZMbUVSR1lXZTVCYlVnempUcUpuWW5wQmczamxKSk1DQ1VQT0VRUldFTUUwb1dEblhSYmVhdVpOS2ViZW5Ub1JxX0Eyb1JYVlZfZ0JMeElSOGF6enM?oc=5"
   }
  ],
  "journal": [],
- "levels": {},
+ "levels": {
+  "day|2026-12-21|CSIQ|-": 1
+ },
  "modes": {
   "date": "2026-12-21",
   "scores": {
@@ -1134,6 +1136,7 @@
   "331809cfabfa": 1797522565.891181,
   "33730bfc14b9": 1797526604.23818,
   "33f4be42debb": 1797596880.548274,
+  "34030f7edb9b": 1797865840.826432,
   "34879ecd64fd": 1797577064.681809,
   "348c8f0d57b5": 1797531152.50783,
   "34a86b40fe72": 1797589431.351726,
@@ -1187,7 +1190,6 @@
   "47a6795b25bd": 1797533224.620242,
   "47e221dc1e65": 1797542855.996111,
   "483562f4ecff": 1797527585.027532,
-  "4859db658032": 1797520003.558196,
   "493ea052639b": 1797588537.762443,
   "4988aaac3ca9": 1797520514.479544,
   "49f4319b11f6": 1797856483.580837,
@@ -1213,7 +1215,6 @@
   "5010d47467cd": 1797610429.18818,
   "508c46a078b7": 1797588997.696543,
   "508fa4d1d5c5": 1797539296.912428,
-  "50dcb122355a": 1797520003.558196,
   "50e9a7447791": 1797612913.238327,
   "50ea0af99500": 1797588537.762443,
   "5298294cd563": 1797600139.988715,
@@ -1391,7 +1392,6 @@
   "9f0686a00c18": 1797628800.145574,
   "9f3959bdf5e4": 1797606842.27014,
   "9fc0b78b1ffb": 1797545888.993525,
-  "9fe6abed5414": 1797520003.558196,
   "a04317c94838": 1797602779.94194,
   "a04d0fb9c9d1": 1797540597.819772,
   "a06dd708eb2d": 1797855786.896569,
@@ -1425,7 +1425,6 @@
   "afa2aef10542": 1797532461.212096,
   "b0224f132a89": 1797850826.256597,
   "b03683d0cbc4": 1797521825.881648,
-  "b096835ad359": 1797520003.558196,
   "b164d53c6288": 1797628800.145574,
   "b17eb3bba79d": 1797534997.124618,
   "b1cc6528e911": 1797629622.671941,
@@ -1444,7 +1443,6 @@
   "b70863cf51b6": 1797581675.913972,
   "b78bc274b17c": 1797610865.781227,
   "b8938cb8e1f6": 1797527182.653321,
-  "b8f934354a90": 1797520003.558196,
   "b94cd5c26448": 1797531152.50783,
   "b975107896a8": 1797527585.027532,
   "bca0a207c5f8": 1797618163.696203,
@@ -1455,7 +1453,6 @@
   "bee48cdadc3f": 1797839398.62435,
   "bfe1bd634e76": 1797621615.985819,
   "c02beff8a64c": 1797521825.881648,
-  "c1097d52a2d3": 1797520003.558196,
   "c148cc145b7b": 1797522955.590287,
   "c18a44b0bccb": 1797577759.502859,
   "c1ac0470f7b6": 1797527182.653321,
@@ -1483,7 +1480,6 @@
   "cb39fb1c914a": 1797839771.551046,
   "cb48b4f253a2": 1797834438.262661,
   "cb9d92b8aad7": 1797595218.832253,
-  "cbf7e99ccad4": 1797520003.558196,
   "cc371a329bf3": 1797605401.425916,
   "cc57974bdbbf": 1797524129.424028,
   "ccbf9ae911ac": 1797526604.23818,
@@ -1580,12 +1576,10 @@
   "ee4df8cf381b": 1797522955.590287,
   "ee6af9bcbafd": 1797574898.029377,
   "f08fada26c02": 1797608118.806136,
-  "f09209a182b9": 1797520003.558196,
   "f09743278bc2": 1797583852.229178,
   "f1415bbcecfa": 1797577759.502859,
   "f15ac7ce946a": 1797573874.133626,
   "f1cd824b0f48": 1797845686.099903,
-  "f1d0f59823c3": 1797520003.558196,
   "f290fe9fe025": 1797573874.133626,
   "f29513f44c76": 1797542032.255156,
   "f300277842e9": 1797580726.945944,
@@ -3322,6 +3316,32 @@
     "technology"
    ]
   },
+  "34030f7edb9b": {
+   "t": 1797865840.826432,
+   "tk": null,
+   "w": [
+    "100",
+    "36",
+    "against",
+    "bankrupt",
+    "bet",
+    "big",
+    "coreweave",
+    "could",
+    "crwv",
+    "debt",
+    "eisman",
+    "investor",
+    "last",
+    "million",
+    "short",
+    "sketched",
+    "soared",
+    "steve",
+    "still",
+    "week"
+   ]
+  },
   "34879ecd64fd": {
    "t": 1797577064.681809,
    "tk": null,
@@ -4149,21 +4169,6 @@
     "treasury"
    ]
   },
-  "4859db658032": {
-   "t": 1797520003.558196,
-   "tk": null,
-   "w": [
-    "100",
-    "amd",
-    "fuel",
-    "gains",
-    "market",
-    "nasdaq",
-    "nvidia",
-    "p500",
-    "rebound"
-   ]
-  },
   "493ea052639b": {
    "t": 1797588537.762443,
    "tk": null,
@@ -4548,20 +4553,6 @@
     "surges",
     "trial",
     "vaccine"
-   ]
-  },
-  "50dcb122355a": {
-   "t": 1797520003.558196,
-   "tk": null,
-   "w": [
-    "16",
-    "dévisse",
-    "excessive",
-    "jefferies",
-    "juge",
-    "londres",
-    "sanction",
-    "trainline"
    ]
   },
   "50e9a7447791": {
@@ -7054,20 +7045,6 @@
     "wall"
    ]
   },
-  "9fe6abed5414": {
-   "t": 1797520003.558196,
-   "tk": null,
-   "w": [
-    "georgian",
-    "halted",
-    "imports",
-    "lifts",
-    "oil",
-    "refinery",
-    "russian",
-    "sanctions"
-   ]
-  },
   "a04317c94838": {
    "t": 1797602779.94194,
    "tk": null,
@@ -7533,23 +7510,6 @@
     "prices"
    ]
   },
-  "b096835ad359": {
-   "t": 1797520003.558196,
-   "tk": null,
-   "w": [
-    "14",
-    "approve",
-    "billion",
-    "exxon",
-    "investment",
-    "lng",
-    "papua",
-    "project",
-    "reuters",
-    "santos",
-    "totalenergies"
-   ]
-  },
   "b17eb3bba79d": {
    "t": 1797534997.124618,
    "tk": null,
@@ -7798,25 +7758,6 @@
     "reckoning"
    ]
   },
-  "b8f934354a90": {
-   "t": 1797520003.558196,
-   "tk": null,
-   "w": [
-    "about",
-    "bailey",
-    "boe",
-    "can",
-    "cyber",
-    "defences",
-    "gov",
-    "nervous",
-    "people",
-    "risks",
-    "understand",
-    "why",
-    "working"
-   ]
-  },
   "b94cd5c26448": {
    "t": 1797531152.50783,
    "tk": null,
@@ -7902,16 +7843,6 @@
     "passing",
     "seen",
     "through"
-   ]
-  },
-  "c1097d52a2d3": {
-   "t": 1797520003.558196,
-   "tk": null,
-   "w": [
-    "boursier",
-    "coup",
-    "currys",
-    "jus"
    ]
   },
   "c148cc145b7b": {
@@ -8277,30 +8208,6 @@
     "raises",
     "rates",
     "since"
-   ]
-  },
-  "cbf7e99ccad4": {
-   "t": 1797520003.558196,
-   "tk": null,
-   "w": [
-    "between",
-    "bis",
-    "carries",
-    "difference",
-    "entity",
-    "fact",
-    "law",
-    "list",
-    "massive",
-    "nvda",
-    "nvidia",
-    "private",
-    "reporter",
-    "sell",
-    "semafor",
-    "there",
-    "weight",
-    "which"
    ]
   },
   "cc371a329bf3": {
@@ -9707,22 +9614,6 @@
     "sees"
    ]
   },
-  "f09209a182b9": {
-   "t": 1797520003.558196,
-   "tk": null,
-   "w": [
-    "bailey",
-    "boe",
-    "burnham",
-    "cause",
-    "could",
-    "cyber",
-    "disruption",
-    "right",
-    "risks",
-    "say"
-   ]
-  },
   "f09743278bc2": {
    "t": 1797583852.229178,
    "tk": null,
@@ -9798,25 +9689,6 @@
     "sales",
     "surge",
     "why"
-   ]
-  },
-  "f1d0f59823c3": {
-   "t": 1797520003.558196,
-   "tk": "NVDA",
-   "w": [
-    "17",
-    "9",
-    "anthropic",
-    "astera",
-    "billion",
-    "chip",
-    "debt",
-    "extends",
-    "labs",
-    "nvidia",
-    "rally",
-    "soars",
-    "talks"
    ]
   },
   "f290fe9fe025": {
