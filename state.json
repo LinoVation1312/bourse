@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "Stocks Down Under",
-   "t": 1797627945.375492,
-   "title": "Why Is Nike (NYSE:NKE) Stock Falling Today? Revenue Drops 11% as China Sales Plunge 29%",
-   "ts": 1797627412.0,
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jVjk5cTYzOVBtVlJDUWFOUWl5d1l6UHdId0RTdElsTjVHTVVOdGZobTl3a2tDNTk4QTd5WkJSYThoNDBmRXV1VmNmWl9vcGRQWXk1UVhmeFFjRWwyTFFSMEVCVnEzNFd0LTk3Rw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797628800.145574,
-   "title": "Anthropic gains 12% as Nasdaq 100 inclusion approaches (ANT)",
-   "ts": 1797628516.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNckF6cGt3VTZlWXRZTmJiT1FqeUlWR3oyUGV0TkRWMjVNZGY0eV91SEVOekJoYnFYeUVWUkpxa1NONEpGTmJVNFNNNVBJQkEyRkk2cjdQU183eXppZjRpdE9BN3RUUkR2YXNUZUstWVBKS0ZKakRtR0RqYzVsV2NCNzRteE9WdVhZcUxvOEtPUEQxZERfZ1E?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 10,
-   "src": "Yahoo Finance",
-   "t": 1797629622.671941,
-   "title": "NuScale Soars 15% as Nuclear Stocks Rally: White House Adviser Hails “The New American Nuclear Renaissance”",
-   "ts": 1797627132.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTEJfRTU5c1d0Ul83cE5HQXg1TUEwbFQ2YTFLQmpjMGc1aEdmQ1dkcVJjUDByZWdrSy1ZZGJyb1dkeUJBZk1ueWJ6ZHV0Yk5GNkgwb1FHejBhbERrS3dWU25qTHpDdXN3Um9sbDVzc1dXOTA0X1Q3bWRYX1Z2T2JTbUpXWm1janhLRWJVQjRiQng4cFFXanFHMzg2Y3c?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +952,33 @@
    "title": "Anthropic shares fall on Nasdaq-100 debut as $19 billion buying boost fades",
    "ts": 1797860220.0,
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeGFvUmhaeWJqaFlFWUxRWmwyUjJZS3d1a2VZR25wVV9TRF82WnJrSEZYN3BzUEJPc2Vsdy1weEpKYVoxWUNpT2toX09FR0lsbjJ4R0FDRTgzbUVjRXZ0RHkzMnlKbHdoc1ZSQ0ZpN3ozczUtdllpSHlzd3FUVjV3SEJ2T2NZbTFFN1BKR2JHdTBaSjd6b0Z4d0ZxYmwzZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797863113.06947,
+   "title": "Strategy acquires 1,500 bitcoins in past week; Saylor defies AI/quantum threats to crypto (MSTR)",
+   "ts": 1797862714.0,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNFZiN3FfLV9EZ1VDOG5acVcwOUE0NHVEYkJBZ01QZFl3MFQ4YUtxM2pSTW9BOVNmcUVHTUFBZ3FpMG43cUJyRjA0VUQ1Rm9TSDZDc0x3MnIyVUdUN3pMT1lvdzR1X2hpRVFQN1pnLVlqa3RjVndfcFVVOVk0VzNoWmgtYnN6bk45dDVLTjk3dEtrWGVCZTRCTUR1X2oyeENHYVdmME9vTG5lWUkwTTFkMzM5UVhZdEpfVk05VDF3Vkwydw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "24/7 Wall St.",
+   "t": 1797863113.06947,
+   "title": "'As NVIDIA Goes, Goes the Market,' Says Suze Orman. NVDA Stock Surged 11% Last Week as Bernstein Touted Its Chip Rental Plan",
+   "ts": 1797862920.0,
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWUZHRUdJb25tSWU0UF9DSmQ5YUw1dFhHNlY3RDg2SGVOZ0VBM0NhY0M0b2ZDTXE5ZEYtWG5lelFiQ2toSm00eXVIZHFDU3ktWUVYR2FKRDFmM1pOTC15V2NLMmdiXzhCaGJLOGI0ZkljbTluQlhMZkRKVnlpby1RMUlkTmMyWnRqZ3V2dFUxbGd0cWRhT0YzMWxWaUtaVDd3eEc0SF9KM3BKMXdQQ0drT0tvdW5HRFdNTFE1MFBNSFhUeHlnc1VGdkc5SFJmN2RROGt5cDRMUElBSENSSlA3RGtoOGh2dzBJekZLWTZYNDNVdWd3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797863113.06947,
+   "title": "Micron: More Pain Despite Supply Crunch And Rich Margins - Buy The Selloff (MU)",
+   "ts": 1797861600.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVFJWSVRKWU50X1ZmUXJ0Nm5ieVJZeEZwZkp3OUdXMU9LQTZkUXMxNk1QeEw4XzhoYnJ1b2dqdnZmakV3NFE2aTI4NnFtTEludzk1Mm5YbHJVY0RmbFZqYmlPUVB6eExKWmVjMjMyaW5FYm81R2EtNEZBdjRSY0c0WVRJRWFFYW44cUZERVlfem9LTm9QOS1IWVMyZThEVHpYNG1Od1RqdWJLN1V5aFdSakN3?oc=5"
   }
  ],
  "journal": [],
@@ -1065,6 +1065,7 @@
   "14f543a65b48": 1797534997.124618,
   "1511af21628c": 1797543749.024432,
   "159903467fb8": 1797575710.580369,
+  "15a818ad8171": 1797863113.06947,
   "15cc7587a619": 1797840455.306069,
   "15dd584d1e6e": 1797857718.922097,
   "182bf8e699ec": 1797577759.502859,
@@ -1169,6 +1170,7 @@
   "3db8cec8ae43": 1797610865.781227,
   "3dbbbd0c5a18": 1797851486.026959,
   "3dfa6a65b8ce": 1797574898.029377,
+  "3dfe1cb24648": 1797863113.06947,
   "3e45d861dcaa": 1797597426.368728,
   "3e5563acdd5d": 1797517834.194193,
   "3e5d04661234": 1797588537.762443,
@@ -1232,10 +1234,10 @@
   "5489f49ef913": 1797521825.881648,
   "5494de928f05": 1797610429.18818,
   "549a987ecfa2": 1797522197.731604,
-  "54f71f591777": 1797517457.478227,
   "5515674ff314": 1797523487.585471,
   "55bfd664e5e4": 1797521825.881648,
   "55f628e8f8a2": 1797611782.805028,
+  "56441fe2da56": 1797863113.06947,
   "57d49749add7": 1797542855.996111,
   "584f3eaf466f": 1797574898.029377,
   "58772e64d890": 1797524129.424028,
@@ -1268,7 +1270,6 @@
   "60a9bfbb28c7": 1797573874.133626,
   "6109d9d76ca9": 1797612913.238327,
   "61a7f35c11d8": 1797542032.255156,
-  "62837791cd64": 1797517457.478227,
   "62bc63a6e7f1": 1797597426.368728,
   "633190af6b80": 1797860951.927459,
   "63c7fd5ce840": 1797619041.188294,
@@ -1296,6 +1297,7 @@
   "6ca3812312e0": 1797588537.762443,
   "6e9b638edc48": 1797621186.393956,
   "6f5c313c58f6": 1797521431.722812,
+  "6f67be5a61b8": 1797863113.06947,
   "6f78ee5aa2c6": 1797613909.505545,
   "6ff0d527b901": 1797835666.487936,
   "709a6996c35f": 1797530382.189884,
@@ -1340,14 +1342,12 @@
   "81e4c89344ca": 1797596191.447771,
   "81f1d3ac3ef9": 1797630025.659327,
   "8230dc7f07e2": 1797524638.577984,
-  "82b1196367ac": 1797517457.478227,
   "82e5f9f3b13b": 1797601401.667405,
   "82f9fa6376b9": 1797522565.891181,
   "838dd6cc94d0": 1797520514.479544,
   "83fa7da923bc": 1797618163.696203,
   "840a05a6cabf": 1797604632.644017,
   "842d333340c0": 1797591371.654285,
-  "84b4aa5d8b93": 1797517457.478227,
   "84e2db0e8c97": 1797519035.543137,
   "852f317dfd1c": 1797521034.538008,
   "85379f9ae008": 1797841384.747513,
@@ -3937,6 +3937,25 @@
     "édition"
    ]
   },
+  "3dfe1cb24648": {
+   "t": 1797863113.06947,
+   "tk": null,
+   "w": [
+    "1",
+    "500",
+    "acquires",
+    "bitcoins",
+    "crypto",
+    "defies",
+    "mstr",
+    "past",
+    "quantum",
+    "saylor",
+    "strategy",
+    "threats",
+    "week"
+   ]
+  },
   "3e45d861dcaa": {
    "t": 1797597426.368728,
    "tk": null,
@@ -4886,26 +4905,6 @@
     "will"
    ]
   },
-  "54f71f591777": {
-   "t": 1797517457.478227,
-   "tk": "NVDA",
-   "w": [
-    "b300",
-    "cloud",
-    "deployment",
-    "firm",
-    "first",
-    "goes",
-    "iren",
-    "live",
-    "managed",
-    "neocloud",
-    "nvidia",
-    "powered",
-    "premarket",
-    "surges"
-   ]
-  },
   "5515674ff314": {
    "t": 1797523487.585471,
    "tk": null,
@@ -4947,6 +4946,27 @@
     "tariffs",
     "toward",
     "working"
+   ]
+  },
+  "56441fe2da56": {
+   "t": 1797863113.06947,
+   "tk": null,
+   "w": [
+    "11",
+    "bernstein",
+    "chip",
+    "goes",
+    "last",
+    "market",
+    "nvda",
+    "nvidia",
+    "orman",
+    "plan",
+    "rental",
+    "surged",
+    "suze",
+    "touted",
+    "week"
    ]
   },
   "57d49749add7": {
@@ -5442,30 +5462,6 @@
     "updates"
    ]
   },
-  "62837791cd64": {
-   "t": 1797517457.478227,
-   "tk": null,
-   "w": [
-    "2028",
-    "2031",
-    "25",
-    "advanced",
-    "billion",
-    "facility",
-    "first",
-    "hbm",
-    "invest",
-    "line",
-    "marcy",
-    "micron",
-    "packaging",
-    "pilot",
-    "production",
-    "site",
-    "wolfspeed",
-    "york"
-   ]
-  },
   "62bc63a6e7f1": {
    "t": 1797597426.368728,
    "tk": null,
@@ -5866,6 +5862,22 @@
     "rally",
     "soars",
     "vertiv"
+   ]
+  },
+  "6f67be5a61b8": {
+   "t": 1797863113.06947,
+   "tk": null,
+   "w": [
+    "buy",
+    "crunch",
+    "despite",
+    "margins",
+    "micron",
+    "more",
+    "pain",
+    "rich",
+    "selloff",
+    "supply"
    ]
   },
   "709a6996c35f": {
@@ -6470,21 +6482,6 @@
     "sharonai"
    ]
   },
-  "82b1196367ac": {
-   "t": 1797517457.478227,
-   "tk": null,
-   "w": [
-    "burden",
-    "depend",
-    "ecb",
-    "lagarde",
-    "neutral",
-    "president",
-    "proof",
-    "rate",
-    "shouldn"
-   ]
-  },
   "82f9fa6376b9": {
    "t": 1797522565.891181,
    "tk": null,
@@ -6574,18 +6571,6 @@
     "nasdaq",
     "nvidia",
     "rally"
-   ]
-  },
-  "84b4aa5d8b93": {
-   "t": 1797517457.478227,
-   "tk": null,
-   "w": [
-    "banks",
-    "cybersecurity",
-    "deepening",
-    "dialogue",
-    "ecb",
-    "lagarde"
    ]
   },
   "84e2db0e8c97": {
