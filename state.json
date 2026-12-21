@@ -262,51 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797629622.671941,
-   "title": "Lumen Technologies advances 10% alongside sector rally (LUMN)",
-   "ts": 1797629097.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbEtuYTNfOWd6Q1B6WGlzUlRzN2NMOU0zSGt0Vl9qYUEtMmZmNU9kQXZ3QS1GN2ZYWERFanJ2VEw0N2JIaXBlWkxoVXdsM1ZFcDFjU0o2eVRqRW5GdGVEWHN6UFZLSjd6RzdqMnpyZS05cXJMQUlSMGtaRlA0Y0NRbDhmR0tEUFEzS0VobTNBWkFob3lPYVE?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Investing.com India",
-   "t": 1797629622.671941,
-   "title": "Weekly earnings results: Jabil surges on guidance while Micron, Nike and Accenture disappoint",
-   "ts": 1797627477.0,
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX196MjRqdVJsckhFaFVldDdiS2hPR1ZDNFVLM3lWNHhfdnhWeHlCQm9iRkc5ejdDV2sybU9aVFo2YkxwYjB6QnYtT053ZlVsOGQ5QmZHWTRwUk1PZmdXcGF6eXZpUElTX3FEcEVOeFRxVGhtWlJ4UGJoS090cmFkQ3hlTVE3NjZHd0hzS3VDeGtYT3dPSFBDUHAxcW92ZlFzUTZKcDFsZGlDaXZkY0F1eGRWWW9fckxNTk92UENmX2ljel8xSnJYemU0d01lcjNveWJkT2s0M01GN3I4Ty1RR3gwRHFReGM?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 8,
-   "src": "Yahoo Finance",
-   "t": 1797630025.659327,
-   "title": "Joby Aviation Soars 13%, Archer Up 9% as Air-Taxi Stocks Rebound From Selloff",
-   "ts": 1797627528.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSzFsRlhyU3E0eUxEZGhKMjRzcXJQWW9HTlpjOFVhcmVxMlBQVmc5MWIydDR2V2ZNWjh3Wmg0MFYxTXBVNTh3ZXRWa1BpZEdXWkwxUkxQVUs3S3FEdG1UaUNJT09Id3BQaXVMT1dqaEdVNFNfMC1SVmNaYzdmNndqT2kzZ1pxZTNsdjMzQXVaRzRON1R1NXR1QV9B?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797630025.659327,
-   "title": "Joby Aviation gains 13% as peers rally (JOBY)",
-   "ts": 1797629496.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaUpOYjlCeTRlcUdfMnpHdWhfaGktRWJZNTZkWmhlemFXaTk2emNjUm5ja2xNSlRackJ1anNJMEZqaHA4MjB2X1ZDZC14Z0g5VkRhU1I4ZE53YkxwQ3JzclFmejR2OXBDby1pN3JlVjd2RlhuVTlCS0I1c21lQlV1Wg?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 10,
-   "src": "CNBC",
-   "t": 1797630424.220813,
-   "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-   "ts": 1797630261.0,
-   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797630424.220813,
@@ -979,6 +934,51 @@
    "title": "Micron: More Pain Despite Supply Crunch And Rich Margins - Buy The Selloff (MU)",
    "ts": 1797861600.0,
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVFJWSVRKWU50X1ZmUXJ0Nm5ieVJZeEZwZkp3OUdXMU9LQTZkUXMxNk1QeEw4XzhoYnJ1b2dqdnZmakV3NFE2aTI4NnFtTEludzk1Mm5YbHJVY0RmbFZqYmlPUVB6eExKWmVjMjMyaW5FYm81R2EtNEZBdjRSY0c0WVRJRWFFYW44cUZERVlfem9LTm9QOS1IWVMyZThEVHpYNG1Od1RqdWJLN1V5aFdSakN3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Invezz",
+   "t": 1797864731.978444,
+   "title": "Nasdaq leads Wall Street higher as megacap stocks rally ahead of PCE data",
+   "ts": 1797864332.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1V2NktOQWplaUlBQkIxTmtkZ1lkRGZqdU5WM1Noa0wyTlNIZjcxbFhzQkx5RmJld2RGTFF5RnBNdXBZbmpCZ19ldU03ZWxBa2pNZzloS25hLVFiZVNacWRnYjhzcTFqcGxOaHNGTFRzVW9WY3pabnRndnRQNXF3OS1Nc2NYR0Yzb092ZTIxV2pOZ3NIWkhGMTRKUjJFUzRKRGs3aVNFZk1xd1h1NnE4QnRn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797864731.978444,
+   "title": "Tech Billionaire Egon Durban’s Firm Has 63% of Its $4.33 Billion Stock Portfolio in Just Two Stocks",
+   "ts": 1797863292.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2VsVEZwd3hzMGdBU25Kc09nZGs5X25Dd1V4Z3FjNkxNMWhQRnQ5YUhnWmJpMjQ2YnVFeHRzV3hrMjY0RkRpUmJkNGdYS20wUl9MVGEzMFU1elAxenVTeklQSzNSY0w5S0dmWEVvLWYtbFhjWTI0SGdLRVB4RjdGMG9Nbmk4dmlRSTlsYkN3WWVGSkNOcU53V2tiSGlTQzA?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "CoinCodex",
+   "t": 1797864731.978444,
+   "title": "Marvell Stock Price Surges 19% in a Week on AI Recovery and Lumentum Deal",
+   "ts": 1797862620.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMmlBbDF3QkFkRmRwVlhsVUlTdXp5RmZuTjNlSTNOcWx3XzhITVZVdXpiYy11UWx2Xy1vdTFiQ083Skg2Qm9BSWx0dEhydTJKQkRvaXJTUmluNjlwRzVtbHRPZFE0QVZHZEM2ZEI2Q0lsWDBYZ2JCX0Z3QTlzVU91MHB0MXhYSjRJTVR4dTJBMlc3SU9uTEFZUHpWRW12Nk5tbTdyV1NmS25XWTNJWGc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797864731.978444,
+   "title": "Blue Dolphin Energy Company: Watch Cash Flow As Loan Defaults Remain A Risk (OTCMKTS:BDCO)",
+   "ts": 1797863418.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSWhIeG1MWFNsM2NRakZySXVxcU9nTXdmNXNHN2g2ZzB0TjBEeGlRUDVaT1N6Y1hsdFRKRE1maW1ISElNdmVyeUpSREFWQUI4SEpaRjFtakRJSXFoRVdvNmIwQVVldUNaMDJBNXpjajM0T0RnVVVwZktPTzg1WlJudjNrU2g0RkRwclNjZXZsN0xfclpGZ0paQ3hB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "AOL.com",
+   "t": 1797864731.978444,
+   "title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood",
+   "ts": 1797862528.0,
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWEVBdDYtaDlmVThNZXo4dHBmd1lpRGk0cDBTTmhDWVhEc1FQeG83M1VxRUJ5RGJqSm1vTGFzbGl2VXNpQXhfUXRERjV3YmZ3VUdrY0RON3lFM3lYeXVtS2JOVVcwb1VQeF9QRTVTX1lFRU9qa3FSNVRVWUJjSUpnLVZ3?oc=5"
   }
  ],
  "journal": [],
@@ -1013,7 +1013,6 @@
  "news_seen": {
   "004f063056bf": 1797521825.881648,
   "007ea9b11c66": 1797630025.659327,
-  "00a089ebdc6d": 1797519035.543137,
   "00fec8164bc5": 1797525858.488975,
   "01096ede72b0": 1797617600.526983,
   "010a340ae69e": 1797576269.104032,
@@ -1045,7 +1044,6 @@
   "0df45cf1f858": 1797590225.02996,
   "0df87acc5b96": 1797608528.815026,
   "0e67411bb83a": 1797608118.806136,
-  "0e6c2f42023a": 1797519035.543137,
   "0f06c648b7fd": 1797596191.447771,
   "101bf5a137f4": 1797585387.896302,
   "102cd978e137": 1797526604.23818,
@@ -1080,7 +1078,6 @@
   "1aef8193a96b": 1797853841.507304,
   "1b10f0c3e0e0": 1797521034.538008,
   "1b4379ae19f3": 1797536194.364899,
-  "1bd03909583e": 1797519035.543137,
   "1c3a95c651a8": 1797612153.645546,
   "1cc60b590186": 1797536194.364899,
   "1ce60a4d4453": 1797519427.000485,
@@ -1106,6 +1103,7 @@
   "23c12676d310": 1797521825.881648,
   "2448715332aa": 1797849251.506327,
   "2458dde2f1c4": 1797522955.590287,
+  "24d679948111": 1797864731.978444,
   "25056306c415": 1797612557.587193,
   "259f0a298354": 1797534997.124618,
   "25bf3024ae7f": 1797521034.538008,
@@ -1195,6 +1193,7 @@
   "4988aaac3ca9": 1797520514.479544,
   "49f4319b11f6": 1797856483.580837,
   "4a06d96f9627": 1797586713.886788,
+  "4a763c7cb922": 1797864731.978444,
   "4a9af06c7f4e": 1797522197.731604,
   "4a9dc4d63304": 1797574898.029377,
   "4ae282dce084": 1797857718.922097,
@@ -1221,7 +1220,6 @@
   "5298294cd563": 1797600139.988715,
   "52e2ec2b6b72": 1797540987.207893,
   "531117faf37f": 1797606290.353572,
-  "532b5fb9d765": 1797519035.543137,
   "543d24017d47": 1797843206.110496,
   "545510f92cf1": 1797525456.524697,
   "5489f49ef913": 1797521825.881648,
@@ -1256,7 +1254,6 @@
   "5f611c9251e6": 1797852719.413302,
   "5f76aa490353": 1797591371.654285,
   "5fd9411da51a": 1797524638.577984,
-  "60536bb4c648": 1797519035.543137,
   "609fff60627a": 1797601798.614839,
   "60a9bfbb28c7": 1797573874.133626,
   "6109d9d76ca9": 1797612913.238327,
@@ -1269,6 +1266,7 @@
   "655393b32562": 1797528830.471398,
   "65b94702c3ca": 1797632159.804895,
   "6658082f6bd4": 1797857718.922097,
+  "665ceea106c0": 1797864731.978444,
   "666940800450": 1797522955.590287,
   "66a8df33e67a": 1797621186.393956,
   "67444234a986": 1797522197.731604,
@@ -1310,7 +1308,6 @@
   "77504ef9b8e1": 1797544984.371415,
   "7799db9f2f36": 1797856926.068426,
   "77d3695cbd45": 1797834438.262661,
-  "78007305e926": 1797519035.543137,
   "7930fc46bc65": 1797839771.551046,
   "7970d36ad7d9": 1797607289.352136,
   "7a44c1e455d4": 1797527182.653321,
@@ -1337,7 +1334,6 @@
   "83fa7da923bc": 1797618163.696203,
   "840a05a6cabf": 1797604632.644017,
   "842d333340c0": 1797591371.654285,
-  "84e2db0e8c97": 1797519035.543137,
   "852f317dfd1c": 1797521034.538008,
   "85379f9ae008": 1797841384.747513,
   "856b7f9eb9b1": 1797536194.364899,
@@ -1379,7 +1375,6 @@
   "95fa63e023c7": 1797527182.653321,
   "964c6a1210be": 1797605009.730069,
   "97647384f47d": 1797527182.653321,
-  "98a4a0518080": 1797519035.543137,
   "98f6ea7cb705": 1797527182.653321,
   "995f563d878a": 1797605009.730069,
   "99c6b0088df1": 1797585892.646491,
@@ -1394,6 +1389,7 @@
   "9cc9c9f974f8": 1797535442.527846,
   "9cf1aa689ba7": 1797527182.653321,
   "9deb7a0e4b44": 1797610865.781227,
+  "9dedd183f886": 1797864731.978444,
   "9e60f9c27bd4": 1797576269.104032,
   "9f0686a00c18": 1797628800.145574,
   "9f3959bdf5e4": 1797606842.27014,
@@ -1429,7 +1425,6 @@
   "ad693b64599e": 1797613320.490782,
   "adaa324b17ec": 1797521825.881648,
   "ae7c6bf2580c": 1797611782.805028,
-  "aed17446fb38": 1797519035.543137,
   "af748d2469b5": 1797834438.262661,
   "afa2aef10542": 1797532461.212096,
   "b0224f132a89": 1797850826.256597,
@@ -1450,7 +1445,6 @@
   "b5fbeafc11d0": 1797525858.488975,
   "b6148fa68c14": 1797527182.653321,
   "b630367d1b78": 1797604632.644017,
-  "b6a37d7145c2": 1797519035.543137,
   "b70863cf51b6": 1797581675.913972,
   "b78bc274b17c": 1797610865.781227,
   "b8938cb8e1f6": 1797527182.653321,
@@ -1470,7 +1464,6 @@
   "c18a44b0bccb": 1797577759.502859,
   "c1ac0470f7b6": 1797527182.653321,
   "c27d89aaede1": 1797523487.585471,
-  "c2a2bbcbe299": 1797519035.543137,
   "c2deb6518f6d": 1797590225.02996,
   "c41194864c8b": 1797531571.050701,
   "c4952c4daa59": 1797854222.394666,
@@ -1482,7 +1475,6 @@
   "c6a8f27305b5": 1797543749.024432,
   "c7825d0661d5": 1797607289.352136,
   "c7e6c8296f50": 1797574898.029377,
-  "c870b1206fcb": 1797519035.543137,
   "c8917fbac5d0": 1797592817.764939,
   "c8ecff6a542b": 1797613909.505545,
   "c8fd10e918bc": 1797632985.324521,
@@ -1555,6 +1547,7 @@
   "df51e22961ec": 1797610429.18818,
   "df61fee80d83": 1797839000.538828,
   "e0d129b2c2b0": 1797578289.191432,
+  "e1d892d5873b": 1797864731.978444,
   "e31b12e432be": 1797576269.104032,
   "e39d298bd03d": 1797629622.671941,
   "e3bc56f2177d": 1797608911.731331,
@@ -1567,7 +1560,6 @@
   "e733312ddadc": 1797630424.220813,
   "e77e7693804c": 1797846853.063771,
   "e80f7c6b3639": 1797540597.819772,
-  "e837bf4c625a": 1797519035.543137,
   "e84af104d8a4": 1797594059.844079,
   "e886c59ccbe3": 1797573874.133626,
   "e8973082d38c": 1797531571.050701,
@@ -1610,6 +1602,7 @@
   "f72ef68307f7": 1797624727.925935,
   "f74d96a6c3ba": 1797620737.176604,
   "f7f18d32ccaf": 1797523487.585471,
+  "f8ab3385990b": 1797864731.978444,
   "f8fbaa2a53d0": 1797524129.424028,
   "f954c1a7d1c1": 1797601015.771959,
   "f98e0980d157": 1797596191.447771,
@@ -1644,21 +1637,6 @@
     "type",
     "while",
     "won"
-   ]
-  },
-  "00a089ebdc6d": {
-   "t": 1797519035.543137,
-   "tk": null,
-   "w": [
-    "2028",
-    "73",
-    "8",
-    "assume",
-    "barrel",
-    "ecb",
-    "forecasts",
-    "oil",
-    "price"
    ]
   },
   "00fec8164bc5": {
@@ -2154,22 +2132,6 @@
     "pays"
    ]
   },
-  "0e6c2f42023a": {
-   "t": 1797519035.543137,
-   "tk": null,
-   "w": [
-    "china",
-    "chips",
-    "commerce",
-    "lutnick",
-    "megaspeed",
-    "nvda",
-    "nvidia",
-    "secretary",
-    "smuggled",
-    "were"
-   ]
-  },
   "0f06c648b7fd": {
    "t": 1797596191.447771,
    "tk": null,
@@ -2603,21 +2565,6 @@
     "whatsapp"
    ]
   },
-  "1bd03909583e": {
-   "t": 1797519035.543137,
-   "tk": null,
-   "w": [
-    "accounts",
-    "broadcom",
-    "chip",
-    "denies",
-    "musk",
-    "news",
-    "pledges",
-    "spacex",
-    "trump"
-   ]
-  },
   "1c3a95c651a8": {
    "t": 1797612153.645546,
    "tk": null,
@@ -2949,6 +2896,22 @@
     "secretary",
     "should",
     "think"
+   ]
+  },
+  "24d679948111": {
+   "t": 1797864731.978444,
+   "tk": null,
+   "w": [
+    "ahead",
+    "data",
+    "higher",
+    "leads",
+    "megacap",
+    "nasdaq",
+    "pce",
+    "rally",
+    "street",
+    "wall"
    ]
   },
   "25056306c415": {
@@ -4288,6 +4251,25 @@
     "year"
    ]
   },
+  "4a763c7cb922": {
+   "t": 1797864731.978444,
+   "tk": null,
+   "w": [
+    "33",
+    "4",
+    "63",
+    "billion",
+    "billionaire",
+    "durban",
+    "egon",
+    "firm",
+    "has",
+    "just",
+    "portfolio",
+    "tech",
+    "two"
+   ]
+  },
   "4a9af06c7f4e": {
    "t": 1797522197.731604,
    "tk": null,
@@ -4682,20 +4664,6 @@
     "michigan",
     "previous",
     "university"
-   ]
-  },
-  "532b5fb9d765": {
-   "t": 1797519035.543137,
-   "tk": null,
-   "w": [
-    "2027",
-    "3",
-    "7",
-    "adverse",
-    "ecb",
-    "inflation",
-    "scenario",
-    "sees"
    ]
   },
   "545510f92cf1": {
@@ -5182,24 +5150,6 @@
     "super"
    ]
   },
-  "60536bb4c648": {
-   "t": 1797519035.543137,
-   "tk": null,
-   "w": [
-    "advanced",
-    "believe",
-    "billions",
-    "china",
-    "chips",
-    "commerce",
-    "got",
-    "lutnick",
-    "nvda",
-    "nvidia",
-    "secretary",
-    "smuggled"
-   ]
-  },
   "609fff60627a": {
    "t": 1797601798.614839,
    "tk": null,
@@ -5401,6 +5351,22 @@
     "week",
     "weighing",
     "what"
+   ]
+  },
+  "665ceea106c0": {
+   "t": 1797864731.978444,
+   "tk": null,
+   "w": [
+    "but",
+    "cuts",
+    "demands",
+    "fed",
+    "isn",
+    "market",
+    "mood",
+    "rate",
+    "today",
+    "trump"
    ]
   },
   "666940800450": {
@@ -5979,24 +5945,6 @@
     "shed"
    ]
   },
-  "78007305e926": {
-   "t": 1797519035.543137,
-   "tk": null,
-   "w": [
-    "1",
-    "10",
-    "2027",
-    "2028",
-    "2029",
-    "assume",
-    "ecb",
-    "eur",
-    "exchange",
-    "forecasts",
-    "rate",
-    "usd"
-   ]
-  },
   "7930fc46bc65": {
    "t": 1797839771.551046,
    "tk": null,
@@ -6352,21 +6300,6 @@
     "nasdaq",
     "nvidia",
     "rally"
-   ]
-  },
-  "84e2db0e8c97": {
-   "t": 1797519035.543137,
-   "tk": null,
-   "w": [
-    "chips",
-    "commerce",
-    "directly",
-    "lutnick",
-    "megaspeed",
-    "nvidia",
-    "secretary",
-    "unlikely",
-    "went"
    ]
   },
   "852f317dfd1c": {
@@ -6899,22 +6832,6 @@
     "unit"
    ]
   },
-  "98a4a0518080": {
-   "t": 1797519035.543137,
-   "tk": null,
-   "w": [
-    "2027",
-    "25",
-    "boe",
-    "chartered",
-    "deliver",
-    "expects",
-    "february",
-    "hike",
-    "rate",
-    "standard"
-   ]
-  },
   "98f6ea7cb705": {
    "t": 1797527182.653321,
    "tk": null,
@@ -7105,6 +7022,20 @@
     "strategic",
     "surge",
     "system"
+   ]
+  },
+  "9dedd183f886": {
+   "t": 1797864731.978444,
+   "tk": null,
+   "w": [
+    "19",
+    "deal",
+    "lumentum",
+    "marvell",
+    "price",
+    "recovery",
+    "surges",
+    "week"
    ]
   },
   "9e60f9c27bd4": {
@@ -7588,20 +7519,6 @@
     "power",
     "soars",
     "texas"
-   ]
-  },
-  "aed17446fb38": {
-   "t": 1797519035.543137,
-   "tk": null,
-   "w": [
-    "2027",
-    "83",
-    "assume",
-    "barrel",
-    "ecb",
-    "forecasts",
-    "oil",
-    "price"
    ]
   },
   "af748d2469b5": {
@@ -8099,20 +8016,6 @@
     "state"
    ]
   },
-  "c2a2bbcbe299": {
-   "t": 1797519035.543137,
-   "tk": null,
-   "w": [
-    "7",
-    "chip",
-    "dow",
-    "gains",
-    "jones",
-    "nvidia",
-    "rally",
-    "rises"
-   ]
-  },
   "c2deb6518f6d": {
    "t": 1797590225.02996,
    "tk": null,
@@ -8253,20 +8156,6 @@
     "record",
     "slipped",
     "yes"
-   ]
-  },
-  "c870b1206fcb": {
-   "t": 1797519035.543137,
-   "tk": null,
-   "w": [
-    "1",
-    "15",
-    "2026",
-    "assume",
-    "ecb",
-    "exchange",
-    "forecasts",
-    "rate"
    ]
   },
   "c8917fbac5d0": {
@@ -9520,21 +9409,6 @@
     "yield"
    ]
   },
-  "e837bf4c625a": {
-   "t": 1797519035.543137,
-   "tk": null,
-   "w": [
-    "2",
-    "2029",
-    "71",
-    "assume",
-    "barrel",
-    "ecb",
-    "forecasts",
-    "oil",
-    "price"
-   ]
-  },
   "e84af104d8a4": {
    "t": 1797594059.844079,
    "tk": null,
@@ -10199,6 +10073,25 @@
     "smuggling",
     "sold",
     "son"
+   ]
+  },
+  "f8ab3385990b": {
+   "t": 1797864731.978444,
+   "tk": null,
+   "w": [
+    "bdco",
+    "blue",
+    "cash",
+    "company",
+    "defaults",
+    "dolphin",
+    "energy",
+    "flow",
+    "loan",
+    "otcmkts",
+    "remain",
+    "risk",
+    "watch"
    ]
   },
   "f954c1a7d1c1": {
