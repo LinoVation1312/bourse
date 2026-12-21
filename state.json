@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797849640.23361,
-   "title": "X-energy, Amazon, Vistra team up on 960 MW nuclear project in Pennsylvania (AMZN)",
-   "ts": 1797849415.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX0NQMEJhOFgteHRPaTJDTkNNVkJUVGZ3d3VXQnNLQzhuZ0VFWDc2bTh6aUNtczZiRndqV0RpOFUwNDVGREZpUllQSVJTWVBKYzNFUlVNZ2RQWGQ4QVNZbjRDdUdDeTdSdEFoTzZVZW01MDhmSUdHUThaU0JTS2JnYU9naTFjQ2tyYnRvQ3k4MGNDMHpBbWJtMWpGekI2ZFF6UDNMWDJnckdiVTVic2RB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797850049.718146,
-   "title": "US Stock Futures Rise as Senate Approves AI Chip Export Controls and OpenAI Halts Experimental Model: Dow Jones, S&P, Nasdaq, Wall Street",
-   "ts": 1797848457.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWjBFVFV0ajdfVFNhRjUzYlEzRWoxdEFuTkYzQkZsTjd5WEN0MEJxOEU3b2NCLTU5Z2Rma29iazZWMlhSUEtoNzZpNU96UXpxamtIQ0kxS0xRdW1wWDR4elZ5Uk1QYmUxaUtUQWNIVVJJTEVqaUpOMUNJMjZfdDk0dWJ3bWhuckk5XzRiZVZPYW1NMnUwTEFr?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797850826.256597,
-   "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
-   "ts": 1797849954.0,
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXdZdVVRWmRSd19pTFZacnlHOUJOa0lsM25WZGJFTjAzcHA0UlQxSk93U2daLUd4WlhndWl6YVc3MHVxQk0zMVRpZ3pwNHQ2WGJHbmlOd0NWWXBLVk9GOUp6eDlKT0FqLU1CNHZVdEpWWkpsM1lua19mSGhuTC00R0xoR0x3dUxDejJXbkp0MWNuc05QM25WYkFRRERQSXZUZm1ZY3ZQb3VXVG95ZFBybk8yU3UydEJ2a3JMT1NXU1lZQjB4V3FPcW9PRk1MWnhqTHVUTQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "DD News",
    "t": 1797851486.026959,
@@ -979,6 +952,33 @@
    "title": "Stock Market Today: Dow Up As Anthropic Plummets; Aerospace, Telecom Plays Pop (Live Coverage)",
    "ts": 1797866820.0,
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMExwRl9ZbE1XMXpXR3dIcG9ZQUdXS0FFXy1ZYlhkRVNCVk14U0VMZi1uLWxTRWdzS2tRRHgtUXlTMEhJaXNTejBUbDl4RjVuNFE1QzNzUWpKaHJMYUdzeVRycENkc1JTeG5NVi1FUFZVNDFWQlp6dTJRbnNjRzlwNFpkZjZaelF3OGE5cEdvTXY3VGZOaGhWRU52TWo1aEszbVZ0bmplbHBwSTVvYzZwUTZnOHJkaHN3c1g0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "The Washington Post",
+   "t": 1797872277.305658,
+   "title": "Top Democrats warn Nvidia’s $13 billion deal could cement its AI dominance",
+   "ts": 1797871642.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObmlwMHlKdWpYVTVCQmxWekwxaUtEancxaEprUFpRLXB2S1dQVmp0eWFRWmZaUVk0ZkdrQmlJLWh2R1pCczhCYWVyRmFhZlRXNjZyV3pTSWJJTXNZZXlYbGNnUl9FbEx2UWEtRHd1Q3ZoUkpKNDBjc0RIbkx0TElRTTJydlpYa0RSMUlfOEF0SENMVHQxY3ByT200cjAzNFB6TFc0dGhZNG1xN2g3OHdFaDZfSTVZbjBzR1htZHNEY2lTQ1pi?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1797872277.305658,
+   "title": "Anthropic Plunges as Investors Sell Nasdaq 100 Inclusion Rally",
+   "ts": 1797867052.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797872277.305658,
+   "title": "Cars.com shares jump 33% on $993 million Capital One takeover deal",
+   "ts": 1797870540.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTThtVU80RWYwdlZRT2J0bjhHTFp5RmEwV3RiN2NsQklYeGN1bVQ2YXdnTFRBck9BeTlIU0RWX2k5Um9MRkFWeWFyMHBXODJ0US1NUVdXMnZ4SjZnSHpIVHpNc1JmUzBWZ0NBamhHQVgyT2haZVQwRkdVMklQNFVpbjQtOThoTzhEXzliM08zcDhpQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1046,7 +1046,6 @@
   "0e67411bb83a": 1797608118.806136,
   "0f06c648b7fd": 1797596191.447771,
   "101bf5a137f4": 1797585387.896302,
-  "102cd978e137": 1797526604.23818,
   "1060b769b6a5": 1797630424.220813,
   "1065a9951e9a": 1797851879.855094,
   "10c98b5a1841": 1797615543.490417,
@@ -1086,6 +1085,7 @@
   "1f31c5249e19": 1797575710.580369,
   "1f7778b3513b": 1797543348.193902,
   "1f798d833666": 1797534997.124618,
+  "1fe20205dfa8": 1797872277.305658,
   "1ffad75c02b7": 1797622024.015206,
   "20b118c9ff77": 1797528388.219677,
   "2163c5d93048": 1797578289.191432,
@@ -1132,7 +1132,6 @@
   "314b5f9c63a6": 1797613320.490782,
   "31734e067b9d": 1797868249.691465,
   "320b718ff66f": 1797607289.352136,
-  "33730bfc14b9": 1797526604.23818,
   "33f4be42debb": 1797596880.548274,
   "34030f7edb9b": 1797865840.826432,
   "34879ecd64fd": 1797577064.681809,
@@ -1174,7 +1173,6 @@
   "4217425d7001": 1797531152.50783,
   "421b79fc4f50": 1797530382.189884,
   "422af9a7ae74": 1797861360.273641,
-  "433fa9466ea9": 1797526604.23818,
   "4346ff5bf480": 1797578289.191432,
   "43530d261e01": 1797615951.395909,
   "43e414730b47": 1797622024.015206,
@@ -1193,12 +1191,12 @@
   "4a763c7cb922": 1797864731.978444,
   "4a9dc4d63304": 1797574898.029377,
   "4ae282dce084": 1797857718.922097,
-  "4afb6f4b1515": 1797526604.23818,
   "4b0fd87d30fe": 1797869809.414299,
   "4b5f6e76a7a5": 1797592817.764939,
   "4bffc27d98d5": 1797533224.620242,
   "4c00c94d9fcb": 1797533630.436645,
   "4c7487d752fe": 1797607679.741344,
+  "4cf004332f59": 1797872277.305658,
   "4cf5af79cfe7": 1797591873.031557,
   "4dfcee3a7ce0": 1797596191.447771,
   "4e1a3815e60f": 1797857326.473436,
@@ -1303,7 +1301,6 @@
   "7a9f65c3e104": 1797542855.996111,
   "7aed6d36ab44": 1797532461.212096,
   "7bd735e88328": 1797574898.029377,
-  "7bf0a98f9359": 1797526604.23818,
   "7c8e13dcd1c7": 1797537807.844494,
   "7d0c2531cdd8": 1797542855.996111,
   "7d4a909927b1": 1797853475.359995,
@@ -1409,6 +1406,7 @@
   "b311918a23cf": 1797536596.54067,
   "b3eeb396dadc": 1797527182.653321,
   "b4124a34e926": 1797609306.282002,
+  "b43220421739": 1797872277.305658,
   "b48bb944de38": 1797867863.348255,
   "b49d01a6b88e": 1797623255.67956,
   "b4e25f6a4b6c": 1797593223.137797,
@@ -1454,7 +1452,6 @@
   "cb48b4f253a2": 1797834438.262661,
   "cb9d92b8aad7": 1797595218.832253,
   "cc371a329bf3": 1797605401.425916,
-  "ccbf9ae911ac": 1797526604.23818,
   "cccafde70bcf": 1797841384.747513,
   "cccefe9a7ff8": 1797617600.526983,
   "cd9b6c483a71": 1797531152.50783,
@@ -2598,6 +2595,20 @@
     "tech"
    ]
   },
+  "1fe20205dfa8": {
+   "t": 1797872277.305658,
+   "tk": null,
+   "w": [
+    "100",
+    "anthropic",
+    "inclusion",
+    "investors",
+    "nasdaq",
+    "plunges",
+    "rally",
+    "sell"
+   ]
+  },
   "1ffad75c02b7": {
    "t": 1797622024.015206,
    "tk": null,
@@ -3251,19 +3262,6 @@
     "years"
    ]
   },
-  "33730bfc14b9": {
-   "t": 1797526604.23818,
-   "tk": null,
-   "w": [
-    "10",
-    "applied",
-    "broad",
-    "gains",
-    "optoelectronics",
-    "rally",
-    "technology"
-   ]
-  },
   "34030f7edb9b": {
    "t": 1797865840.826432,
    "tk": null,
@@ -3886,20 +3884,6 @@
     "years"
    ]
   },
-  "433fa9466ea9": {
-   "t": 1797526604.23818,
-   "tk": null,
-   "w": [
-    "14",
-    "broad",
-    "gains",
-    "group",
-    "market",
-    "peer",
-    "rally",
-    "vnet"
-   ]
-  },
   "4346ff5bf480": {
    "t": 1797578289.191432,
    "tk": null,
@@ -4193,22 +4177,6 @@
     "tesla"
    ]
   },
-  "4afb6f4b1515": {
-   "t": 1797526604.23818,
-   "tk": null,
-   "w": [
-    "11",
-    "alongside",
-    "broad",
-    "corporation",
-    "gains",
-    "kopin",
-    "kopn",
-    "market",
-    "rally",
-    "rebound"
-   ]
-  },
   "4b0fd87d30fe": {
    "t": 1797869809.414299,
    "tk": null,
@@ -4278,6 +4246,22 @@
     "methode",
     "post",
     "rally"
+   ]
+  },
+  "4cf004332f59": {
+   "t": 1797872277.305658,
+   "tk": null,
+   "w": [
+    "13",
+    "billion",
+    "cement",
+    "could",
+    "deal",
+    "democrats",
+    "dominance",
+    "nvidia",
+    "top",
+    "warn"
    ]
   },
   "4cf5af79cfe7": {
@@ -5771,22 +5755,6 @@
     "trump"
    ]
   },
-  "7bf0a98f9359": {
-   "t": 1797526604.23818,
-   "tk": null,
-   "w": [
-    "13",
-    "advances",
-    "center",
-    "expansion",
-    "google",
-    "hudson",
-    "lease",
-    "pacific",
-    "properties",
-    "rincon"
-   ]
-  },
   "7d0c2531cdd8": {
    "t": 1797542855.996111,
    "tk": null,
@@ -7249,6 +7217,22 @@
     "trillion"
    ]
   },
+  "b43220421739": {
+   "t": 1797872277.305658,
+   "tk": null,
+   "w": [
+    "33",
+    "993",
+    "capital",
+    "cars",
+    "com",
+    "deal",
+    "jump",
+    "million",
+    "one",
+    "takeover"
+   ]
+  },
   "b49d01a6b88e": {
    "t": 1797623255.67956,
    "tk": null,
@@ -7819,21 +7803,6 @@
     "will",
     "williams",
     "york"
-   ]
-  },
-  "ccbf9ae911ac": {
-   "t": 1797526604.23818,
-   "tk": null,
-   "w": [
-    "24",
-    "bladder",
-    "cancer",
-    "moderna",
-    "mrna",
-    "promising",
-    "results",
-    "surges",
-    "vaccine"
    ]
   },
   "cccafde70bcf": {
