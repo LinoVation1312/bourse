@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Traders Union",
-   "t": 1797857326.473436,
-   "title": "U.S. stock market today: Can Nvidia and Tesla fuel a Santa rally?",
-   "ts": 1797856785.0,
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNkdoZlVxUUtZQXU0MEtsa1FiLXlkQnRNQTlLX3laUXZsaThoa3ZEaUpqbWY1cGJHMkhlUU4wNzVzOFRkY1F1UVZTdzNkNnRLb0NXZ2Q0MGxGOEJxLTdfVDRpZkdKSHdkMDRXNjlCajVzdGpNRUg4VjdoRTYwR3lGdXhHM2JWNlpPekJ2Sw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 9,
-   "src": "Opening Bell Daily",
-   "t": 1797857718.922097,
-   "title": "Tesla and Nvidia: shares jump up to 12.6% in Big Tech rally",
-   "ts": 1797857305.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORHdOQ0RJMjE4bDZncnNxN2xrQjVqQkJ4ZDY2SjIxMEIxSHF1UWZFN24zUkVDa2ZRTDZnT2tyeTYyRVo2RWpEb0Y2b1J4YllmM1VZb214U0hWU2xqWm4yLUVib3RMRkNYT1RWY1Z4V2lLT0twUzRkVDUwUGVyblNXNg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Seeking Alpha",
    "t": 1797857718.922097,
    "title": "Microsoft, Palantir, Apple among Yorkville Ives favorite stocks for 2027 (MSFT)",
@@ -979,6 +961,24 @@
    "title": "Wolfspeed retreats 8% as five-day rally cools, peers also lower (WOLF)",
    "ts": 1797876958.0,
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNDFHQVBta290SnJDYzFZeGw2dkQ2TkI2X29Pblhrc0JkeXNORlpfQ3JxcV9Sa05IZHZpVjR0YlRZR0FzLXlVWjNWUHZEX1NWYTE5WXJNbExKc0oxYVI0NHpIRllVYnJHSG5uVVdWTkFvRk42UFRCSnBvb0JmY2hOQzBYcVI5N1d0WGgzZEFzM29KRDNkSUY2VHVQNGNyeGVpMmVpTjd3cUpRV0k?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Reuters",
+   "t": 1797878052.509077,
+   "title": "Investors sue Australian data centre developer NextDC over 42% share price crash - Reuters",
+   "ts": 1797872633.0,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON3JlaHVJczRJQldqczN2VkhHRXU5MXBnUEExTlNLdEF1dlpzaWtwS1hQdF9qNFIxTlZaZkJySXBfem9tUzhCOXdVRDJFeThzOG1TQnlmVXRxdU9hTU1YRkctQjltWkZ2anZiTFRqNGlKN2psMkxfOFVVeloxZkFoT2ZJM1ZYWHhHYjlmVnczdHJJZ0JaVS1SNXM1UFBmbXAyR3NEd2VXYTlxVlpsWkV3dHkxMEFFcGowNHVBM2w5dGh5dEh2c3MwUmIwTGo?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Fox Business",
+   "t": 1797878052.509077,
+   "title": "SpaceX shares land in kids' Trump Accounts: 'Just incredible'",
+   "ts": 1797875220.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUEwwbkhUODRDdFZfdFpSOFZYNnBSVVhJTkpJWUFMNVRmY1hhWlJkMnBhempNRXU2Ml9IOWVXZ3J5ZFVNYUttVVlDZDJhX1BVM012c2hPb2VGMEhDc2FPdVBmMS0xeWFtZThjY0tvV3NaUjR2QmRuZjNnR3pXTWpKS3U2OEUwWU1CdmlTMjFycFF6czBxVHlMU3dR0gGfAUFVX3lxTE5FeXJYUDkyc0RfZHR2ekhMZ045SmdoQmg1dG51UWxNSUpDYlNrdVJJQmx4U1J5WHprb3k2NlhaQkpoT05ESEpiQjQ3b0pua3BJM1RIbEhLc2NPRGVDNGpjRWpOUl9jZGJMZEdXb3AxVk01VlF4NWlVUGRxQlF5aDVlNEFFQTUyVG55c3dCcnpBckRkcW82TklFQjdXM2F3cw?oc=5"
   }
  ],
  "journal": [],
@@ -1263,6 +1263,7 @@
   "6c0c2b2c0bdd": 1797581675.913972,
   "6c665ac48ef9": 1797875445.759884,
   "6ca3812312e0": 1797588537.762443,
+  "6dff3950142c": 1797878052.509077,
   "6e9b638edc48": 1797621186.393956,
   "6f67be5a61b8": 1797863113.06947,
   "6f78ee5aa2c6": 1797613909.505545,
@@ -1306,6 +1307,7 @@
   "83fa7da923bc": 1797618163.696203,
   "840a05a6cabf": 1797604632.644017,
   "842d333340c0": 1797591371.654285,
+  "84c539fe1ae1": 1797878052.509077,
   "85379f9ae008": 1797841384.747513,
   "856b7f9eb9b1": 1797536194.364899,
   "8578affecffa": 1797537807.844494,
@@ -5266,6 +5268,19 @@
     "war"
    ]
   },
+  "6dff3950142c": {
+   "t": 1797878052.509077,
+   "tk": null,
+   "w": [
+    "accounts",
+    "incredible",
+    "just",
+    "kids",
+    "land",
+    "spacex",
+    "trump"
+   ]
+  },
   "6f67be5a61b8": {
    "t": 1797863113.06947,
    "tk": null,
@@ -5851,6 +5866,24 @@
     "nasdaq",
     "nvidia",
     "rally"
+   ]
+  },
+  "84c539fe1ae1": {
+   "t": 1797878052.509077,
+   "tk": null,
+   "w": [
+    "42",
+    "australian",
+    "centre",
+    "crash",
+    "data",
+    "developer",
+    "investors",
+    "nextdc",
+    "price",
+    "reuters",
+    "share",
+    "sue"
    ]
   },
   "856b7f9eb9b1": {
