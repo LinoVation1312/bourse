@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1797621615.985819,
-   "title": "Indaptus Therapeutics plunges 23%, giving up recent gains amid Blue Lake investment disclosure",
-   "ts": 1797621423.0,
-   "url": "https://seekingalpha.com/news/4684646-indaptus-therapeutics-plunges-23-giving-up-recent-gains-amid-blue-lake-investment-disclosure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797621615.985819,
-   "title": "York Space Systems adds 15% amid broader market rally (YSS)",
-   "ts": 1797621305.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSi0xeG0ySTJSR2l6U3FlN0N6UFZGUkExOGhuUS1IMWFuU0NocEJNU21rY0NjM0xVT1J3bjhXQ09wcGktX1JCUWxYd2llN1NxNHloUkJnTklrWXBjdDVodmdnRHZyUzUwTVlVRGVydGhPVlZkVmxXTHZhQzI2dm5iQU5PRHhYYWRCeUgxTURJMG5TbjR2?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797621615.985819,
-   "title": "TOP Financial Group sheds 14% despite broader market rally (TOP)",
-   "ts": 1797621090.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXhvcTJVUnlHQXhQOUZBZUlWRW1aVGw3WHg3VzFTWC00ZTZ3QmJ1QnJjNFBkeWpDN1h5bWFKRzFpUEJZVXUyZE9pWWZDdjgxemRpZU1ic1NTMGJtNjZJbEdqcHllcVlFOG9QTzRDRmpIVXBNdl9wQ2FucFdZMzlvdTJITFpxQ1QzQ2RFLXp6ZkVjNV9MSkl5MTZoaw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 7,
    "src": "Seeking Alpha",
@@ -979,6 +952,33 @@
    "title": "U.S. stock market today: Can Nvidia and Tesla fuel a Santa rally?",
    "ts": 1797856785.0,
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNkdoZlVxUUtZQXU0MEtsa1FiLXlkQnRNQTlLX3laUXZsaThoa3ZEaUpqbWY1cGJHMkhlUU4wNzVzOFRkY1F1UVZTdzNkNnRLb0NXZ2Q0MGxGOEJxLTdfVDRpZkdKSHdkMDRXNjlCajVzdGpNRUg4VjdoRTYwR3lGdXhHM2JWNlpPekJ2Sw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "Opening Bell Daily",
+   "t": 1797857718.922097,
+   "title": "Tesla and Nvidia: shares jump up to 12.6% in Big Tech rally",
+   "ts": 1797857305.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORHdOQ0RJMjE4bDZncnNxN2xrQjVqQkJ4ZDY2SjIxMEIxSHF1UWZFN24zUkVDa2ZRTDZnT2tyeTYyRVo2RWpEb0Y2b1J4YllmM1VZb214U0hWU2xqWm4yLUVib3RMRkNYT1RWY1Z4V2lLT0twUzRkVDUwUGVyblNXNg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797857718.922097,
+   "title": "Microsoft, Palantir, Apple among Yorkville Ives favorite stocks for 2027 (MSFT)",
+   "ts": 1797857277.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTFgtUUxkengycklYakpIOU9pT0RuY0l4ZlU5aVk4al90ZUdIQlAyOFEtWEpRZEdDYVJTWHdQeWF3b0g3MWFkdS1rZVNIV25aaU1Hei0wLUlNNElfbmpsMUFNNDdqam9GWnVHMkRJaG13SnhzLTF3X0I2TnJVcmN1TmVqUmhMMERTUUoxQUtVaDR5Rm1vNGd0WThsUjJhREZESWxrSXBWQkNCdDBD?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Business Today",
+   "t": 1797857718.922097,
+   "title": "Suzlon shares hit 52-week low, crash 46% in six months; what's weighing on this renewable energy stock?",
+   "ts": 1797854498.0,
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTi1OVXF0dTBHbWZWby03NmdoYXJCaVNJeDhNalU4STRseV9najUxWHhlZmN0Ym8tSjhpbDh4aE1VX0I4eDFuaTJmQ29idm9yZTlnNlh5eEh3ZjBYNEpRNjJrc3JCVnpQMlExejFxNkZlZ3FRaUFFYUEzQk1mcndPRkJvVWJUUGNTaHVkcFQwUTY1Yk9tWVpWMUFHNHB1RHkyN29iV0RhYXNyTDJNLUg3MW5TRnRBUjB3VExELWJtcW9CTXgxYzM3VUtmT0NyOHdEYThYa1k1bENpM1Bjbm11RFM5eS0zV1ZvNDVLY25uY1A1aGY4a0djTjE1bER3X1XSAf8BQVVfeXFMTk4tTlVxdHUwR21mVm8tNzZnaGFyQmlTSXg4TWpVOEk0bHlfZ2o1MVh4ZWZjdGJvLUo4aWw4eGhNVV9COHgxbmkyZkNvYnZvcmU5ZzZYeXhId2YwWDRKUTYya3NyQlZ6UDJRMXoxcTZGZWdxUWlBRWFBM0JNZnJ3T0ZCb1ViVFBjU2h1ZHBUMFE2NWJPbVlaVjFBRzRwdUR5MjdvYldEYWFzckwyTS1INzFuU0Z0QVIwd1RMRC1ibXFvQk14MWMzN1VLZk9Dcjh3RGE4WGtZNWxDaTNQY25tdURTOXktM1dWbzQ1S2NubmNQNWhmOGtHY04xNWxEd19V?oc=5"
   }
  ],
  "journal": [],
@@ -1072,6 +1072,7 @@
   "1536473c301c": 1797513798.984179,
   "159903467fb8": 1797575710.580369,
   "15cc7587a619": 1797840455.306069,
+  "15dd584d1e6e": 1797857718.922097,
   "15f6aa07a095": 1797516457.13188,
   "182bf8e699ec": 1797577759.502859,
   "18a880fe5aed": 1797839000.538828,
@@ -1200,7 +1201,6 @@
   "419be1d9512b": 1797533224.620242,
   "4217425d7001": 1797531152.50783,
   "421b79fc4f50": 1797530382.189884,
-  "4278a2f8be27": 1797512009.548152,
   "433fa9466ea9": 1797526604.23818,
   "4346ff5bf480": 1797578289.191432,
   "43530d261e01": 1797615951.395909,
@@ -1221,6 +1221,7 @@
   "4a06d96f9627": 1797586713.886788,
   "4a9af06c7f4e": 1797522197.731604,
   "4a9dc4d63304": 1797574898.029377,
+  "4ae282dce084": 1797857718.922097,
   "4afb6f4b1515": 1797526604.23818,
   "4b5f6e76a7a5": 1797592817.764939,
   "4bffc27d98d5": 1797533224.620242,
@@ -1298,6 +1299,7 @@
   "655393b32562": 1797528830.471398,
   "655b7208867c": 1797516956.773808,
   "65b94702c3ca": 1797632159.804895,
+  "6658082f6bd4": 1797857718.922097,
   "66595fa98558": 1797516457.13188,
   "666940800450": 1797522955.590287,
   "66a8df33e67a": 1797621186.393956,
@@ -1393,7 +1395,6 @@
   "8ad6b9f8613a": 1797850049.718146,
   "8b2dc60d22d0": 1797516457.13188,
   "8b483ca04f8b": 1797842407.04629,
-  "8c5023e985a3": 1797512009.548152,
   "8c75a321a815": 1797578960.014264,
   "8c9190195311": 1797518248.429952,
   "8d03ba628b1f": 1797541531.091564,
@@ -2640,6 +2641,21 @@
     "nadella",
     "urges",
     "warns"
+   ]
+  },
+  "15dd584d1e6e": {
+   "t": 1797857718.922097,
+   "tk": null,
+   "w": [
+    "2027",
+    "among",
+    "apple",
+    "favorite",
+    "ives",
+    "microsoft",
+    "msft",
+    "palantir",
+    "yorkville"
    ]
   },
   "15f6aa07a095": {
@@ -4410,19 +4426,6 @@
     "year"
    ]
   },
-  "4278a2f8be27": {
-   "t": 1797512009.548152,
-   "tk": null,
-   "w": [
-    "anthropic",
-    "dream",
-    "market",
-    "nvidia",
-    "saving",
-    "team",
-    "unlikely"
-   ]
-  },
   "433fa9466ea9": {
    "t": 1797526604.23818,
    "tk": null,
@@ -4747,6 +4750,20 @@
     "rally",
     "surge",
     "urea"
+   ]
+  },
+  "4ae282dce084": {
+   "t": 1797857718.922097,
+   "tk": null,
+   "w": [
+    "12",
+    "6",
+    "big",
+    "jump",
+    "nvidia",
+    "rally",
+    "tech",
+    "tesla"
    ]
   },
   "4afb6f4b1515": {
@@ -5880,6 +5897,25 @@
     "soars",
     "tops",
     "trillion"
+   ]
+  },
+  "6658082f6bd4": {
+   "t": 1797857718.922097,
+   "tk": null,
+   "w": [
+    "46",
+    "52",
+    "crash",
+    "energy",
+    "hit",
+    "low",
+    "months",
+    "renewable",
+    "six",
+    "suzlon",
+    "week",
+    "weighing",
+    "what"
    ]
   },
   "66595fa98558": {
@@ -7176,19 +7212,6 @@
     "delta",
     "lines",
     "stake"
-   ]
-  },
-  "8c5023e985a3": {
-   "t": 1797512009.548152,
-   "tk": null,
-   "w": [
-    "chip",
-    "futures",
-    "hikes",
-    "rally",
-    "rate",
-    "resumes",
-    "surge"
    ]
   },
   "8c75a321a815": {
