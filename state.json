@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797613909.505545,
-   "title": "A 65-Year-Old Who Bought 1,000 Intel Shares at $36 Has Watched a Six-Month Slide Send It Down 57%. Here’s What’s Left of His $98,000 Gain",
-   "ts": 1797612878.0,
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGFUdS1tVUU5LWJ0cXdMcUlpSHBaRVlqaGxwSGNpNm9SNlF2WlZxSS1yY3YtMl9Fb1lYajZyNEVxeTNsTEI0QlFkZS1VQ0ZtWjNRN3Fza0M3YXRnQmRHc2dDQ0xtT3Z6WmxWSWM3eWdDS2pKeGZMQno5VXZyZ2VCRzBFS0NTeUlkdjlTZQ?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 4,
    "src": "Barron's",
@@ -979,6 +970,15 @@
    "title": "Wall Street Heads Into PCE Week After Tech Rally — ANT, META, GOOGL, AMZN Stocks In Focus",
    "ts": 1797847038.0,
    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPaEEzX2dzZlBVN2lKbjNIQ3Jjd2FOdE1sNm04MzNJcXZ5WURsN0JXRmM3VUw5WXhoeVFYSWtoWTR4bjlfVHZuRkJCUW04UVNla09MV0hzdWQzZUNIZEMtV3dpNXg1emxtLWh0d1FDSkVZeExqanN4NFhUcVdCZEY2NVVWTFBLeEQ0ZXRDdnlpLWswbmd4dHJwLTVscThxNzkyWFFCLW10OTBUV1dTRzdDVHVDRnZuMzJnQzhfWWtKd2kzUzFSZy1SR1dNdjBzdFRXUHh4SFJuNGVBQkUzWEVwUElUTUtmRGNwVFpmYWo1N244c0treFdvQlppX2ZOSlEyVUxZUUQ2SHV2Z2lwSW5wX1dtUXhSZnQwbm5DaGp3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Business Insider",
+   "t": 1797848389.292647,
+   "title": "The chief strategist at a $64 billion firm shares 4 trades to defend against looming rate hikes",
+   "ts": 1797848100.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZjdoQ0tTcFlpZUw1SkJ3NnNlZnEzaHFtMVhBemJQdmFHazQ4Z3Z6MzRRYUUzeS1uNnpZVDNOMndJMGVsWlJsa0ZSTHVtTy1QV3duTVlsSkFJUDh4eVVtM0J0aThuTW1WaFp2UnB6Nmg5TDlXMnVrdWJGbnJ1bGtKS0p6RlRFcjg3N25Qcm1NcE80M2NkMDlZZ0x3UXc3empsZGdj?oc=5"
   }
  ],
  "journal": [],
@@ -1099,6 +1099,7 @@
   "1cc60b590186": 1797536194.364899,
   "1ce60a4d4453": 1797519427.000485,
   "1d2d05caea19": 1797536964.668353,
+  "1d5748ae6d0d": 1797848389.292647,
   "1df9a84e9781": 1797506847.166112,
   "1e53a5799ea8": 1797509687.696927,
   "1ee292d79c93": 1797534997.124618,
@@ -1490,7 +1491,6 @@
   "a7842b7a8cc6": 1797524129.424028,
   "a9827208c5fe": 1797543348.193902,
   "a9863f5f07be": 1797513798.984179,
-  "a9a20eca195c": 1797502611.821007,
   "aa0cdcc492ed": 1797544142.77981,
   "aab5ebed3ca5": 1797513798.984179,
   "ab15fc1f085d": 1797621615.985819,
@@ -3001,6 +3001,24 @@
     "inflation",
     "peaking",
     "see"
+   ]
+  },
+  "1d5748ae6d0d": {
+   "t": 1797848389.292647,
+   "tk": null,
+   "w": [
+    "4",
+    "64",
+    "against",
+    "billion",
+    "chief",
+    "defend",
+    "firm",
+    "hikes",
+    "looming",
+    "rate",
+    "strategist",
+    "trades"
    ]
   },
   "1e53a5799ea8": {
@@ -8574,19 +8592,6 @@
     "principal",
     "reinvests",
     "securities"
-   ]
-  },
-  "a9a20eca195c": {
-   "t": 1797502611.821007,
-   "tk": null,
-   "w": [
-    "how",
-    "huang",
-    "jensen",
-    "nvidia",
-    "plunge",
-    "scandal",
-    "unfolded"
    ]
   },
   "aa0cdcc492ed": {
