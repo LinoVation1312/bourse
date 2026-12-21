@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Coinpedia",
-   "t": 1797852719.413302,
-   "title": "Nvidia Stock Reclaims $145 After 25% Rebound: Can NVDA Extend Its Rally?",
-   "ts": 1797851890.0,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHpzQkpQN084Zml2c3g2REptVUMtYVBJejNUbTRrSEZlVmt0ZkQ1WWp1Z0piWnZTZVlKYUlILUVyb1hzSjB1S3p4aDRwaXBvaldhZnlORVVJU3RobVFWLVJRdlQtcWFZRTViYjY4cjZDMlprcTFHOVJ5TUJWWThJY21RRDA5SW9rOTMzcTdmc1UwXzBWUEhUMGFyMFRkNDJ0bWhJc2VjRzRsSW4zVTFkbWJJb9IBswFBVV95cUxOaHpzQkpQN084Zml2c3g2REptVUMtYVBJejNUbTRrSEZlVmt0ZkQ1WWp1Z0piWnZTZVlKYUlILUVyb1hzSjB1S3p4aDRwaXBvaldhZnlORVVJU3RobVFWLVJRdlQtcWFZRTViYjY4cjZDMlprcTFHOVJ5TUJWWThJY21RRDA5SW9rOTMzcTdmc1UwXzBWUEhUMGFyMFRkNDJ0bWhJc2VjRzRsSW4zVTFkbWJJbw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Philippine News Agency",
-   "t": 1797852719.413302,
-   "title": "Oil price rally drags PSEi, peso",
-   "ts": 1797851280.0,
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rNElGNmEwS0ZzZDVhWkFzbWtsU01HU3JNdnRyQzVtaEwxUEh5S1RONS1FMkZsVGlFLU5fRGRtSW9MMUVabHdTM1lGVDZVd0Z2d0p1WnRmYnFUdjZZSWN2MGJCUmZaZ0lQZWtzRUJVMA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Financial Times",
    "t": 1797853475.359995,
@@ -979,6 +961,24 @@
    "title": "Roblox Stock Price Forecast — RBLX ($76.90) $87.28 Upside Target on 24% Holiday User Surge and $84 PT Lift",
    "ts": 1797874523.0,
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc3dRb2F3WHJjMUxPTDFrXzA1MkJ1Nkl6WkhrRlV0a0tvMFVObGE4ZHd6QlBobFlVT0l1ZnJVNXBDMFdsdUFFalBwTTlSS0hCbEVOMWJZSUhrWTJiLWNUUk54bGxxTUpwSW5XYXpUN3p0QVk4OE1WZG1nRExibGFtOEROSHRTVV9jSEI2em10dlR1MENEd3NtUC1fVUJQZlZlZEZVb3hkMGtJakVhRnVPUktKV0NGUFRETW1fb3hVdGxpeUtrdnc?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797875045.340838,
+   "title": "European natural gas prices plunge to four-month lows as supply crunch fears ease",
+   "ts": 1797874519.0,
+   "url": "https://seekingalpha.com/news/4685320-european-natural-gas-prices-plunge-to-four-month-lows-as-supply-crunch-fears-ease?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Le Revenu",
+   "t": 1797875045.340838,
+   "title": "Ouverture Wall Street : les indices poursuivent leur rebond, Anthropic chute de 11%",
+   "ts": 1797874740.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGRYeDBxM01JdV9KZDVsVmVhMGtRbUZUTWpHd19acXBxZ0J1N2ZHdDBXUTBnaEJWR3R4eGJhSmJCRlhyRGFBdEpOMlVRclQzVUo2WG80Wkc3VmdLdm40ZGE0clhYSW9HWkQyaWkwODM2bTQxdnFFYWhEenBTWG12dnNvSVJKcWZIeDFpU09aMmJ6UkZJbUNaal9qZXV4WlhqQ19hblRkT21MaHM?oc=5"
   }
  ],
  "journal": [],
@@ -1049,7 +1049,6 @@
   "1065a9951e9a": 1797851879.855094,
   "10c98b5a1841": 1797615543.490417,
   "115c5e1b95a8": 1797632159.804895,
-  "11db5b03315f": 1797529225.689436,
   "11de05ef5582": 1797593670.795516,
   "11ea0e29ab06": 1797621186.393956,
   "121b129c47b3": 1797867042.419221,
@@ -1091,6 +1090,7 @@
   "22026875f4c1": 1797612913.238327,
   "225eaf074039": 1797869809.414299,
   "22842ff1e12d": 1797860136.055797,
+  "22eb160731dc": 1797875045.340838,
   "22fba85e46b2": 1797583081.416257,
   "231358dac56f": 1797588537.762443,
   "2350a4942ebe": 1797606842.27014,
@@ -1278,7 +1278,6 @@
   "7345f4c5f775": 1797630025.659327,
   "734909439007": 1797626673.360807,
   "73c87fd9b53d": 1797578960.014264,
-  "73f09b26a03c": 1797529225.689436,
   "7442e6851f32": 1797531571.050701,
   "749efcb2713e": 1797573874.133626,
   "750c210e3fbf": 1797544984.371415,
@@ -1331,6 +1330,7 @@
   "8e729b9fdbaf": 1797624727.925935,
   "8e753b4d74bc": 1797540597.819772,
   "8eb27d0c4dba": 1797580726.945944,
+  "8f2a0d420714": 1797875045.340838,
   "8fde898aae74": 1797625918.245283,
   "90c5d8d69703": 1797533224.620242,
   "9115f30b6813": 1797839000.538828,
@@ -2140,18 +2140,6 @@
     "today"
    ]
   },
-  "11db5b03315f": {
-   "t": 1797529225.689436,
-   "tk": null,
-   "w": [
-    "10",
-    "nvidia",
-    "rising",
-    "surge",
-    "today",
-    "why"
-   ]
-  },
   "11de05ef5582": {
    "t": 1797593670.795516,
    "tk": null,
@@ -2681,6 +2669,22 @@
     "rise",
     "trillion",
     "will"
+   ]
+  },
+  "22eb160731dc": {
+   "t": 1797875045.340838,
+   "tk": null,
+   "w": [
+    "11",
+    "anthropic",
+    "chute",
+    "indices",
+    "leur",
+    "ouverture",
+    "poursuivent",
+    "rebond",
+    "street",
+    "wall"
    ]
   },
   "22fba85e46b2": {
@@ -5450,20 +5454,6 @@
     "usfda"
    ]
   },
-  "73f09b26a03c": {
-   "t": 1797529225.689436,
-   "tk": null,
-   "w": [
-    "17",
-    "broad",
-    "dec",
-    "leads",
-    "market",
-    "nvidia",
-    "rally",
-    "today"
-   ]
-  },
   "7442e6851f32": {
    "t": 1797531571.050701,
    "tk": null,
@@ -6132,6 +6122,24 @@
     "stellar",
     "surge",
     "technologies"
+   ]
+  },
+  "8f2a0d420714": {
+   "t": 1797875045.340838,
+   "tk": null,
+   "w": [
+    "crunch",
+    "ease",
+    "european",
+    "fears",
+    "four",
+    "gas",
+    "lows",
+    "month",
+    "natural",
+    "plunge",
+    "prices",
+    "supply"
    ]
   },
   "8fde898aae74": {
