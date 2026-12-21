@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Coinpedia",
-   "t": 1797860951.927459,
-   "title": "Oil Price Rebound Risk Rises as Goldman Sachs Flags Brent Undervaluation",
-   "ts": 1797857366.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGNMS2tCV2JTaHlnb19YVE5IcGNTRDdfblczRGZfUU80NlpYT1I5NE93bE1hZnFyaC1lSDRrS0ZnN2w3ZTRCRzQzQnhZanp5Vk80d3E2RlhIY2c4aHZEcEZEVHdVY1lNU1pWRTVlQmxOVDhNdnhkUElJRy0taDVJa2E5ZWd1RlUwMDh0a0ZjV3RtbXowOXk2amhENlNOcHQzNnM2ZlV1b2Jhb1BLS1U3cUx30gG3AUFVX3lxTE5hVWJHMnBQQ3A5R1Jja24tTXdqeXgzeE9BU0o4WGI2N3hvQkhrc1BoejBBNjhZR2FNd1owemZVVEZ2QXdJUEdDbFlYek9NT2lEQnhTYWFYcEpORVdTRk43OG9GOTlyNC1hV0gzYU5tZVg2N0hvWWZZWmI0Ynhud3BFbnhPbEZUU2k3eUFCUmg0bDJvQU5jbTY5NWpwZnROTlhqVnpKdUlBT3lGZnRCWnljVXM4UUs0Yw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Bloomberg",
    "t": 1797860951.927459,
@@ -979,6 +970,15 @@
    "title": "SpaceX (NASDAQ: SPCX) stock price falls to $152 as Musk distributes $2.8 bn in shares",
    "ts": 1797881451.0,
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWIwYkNkM01ZNVh1R19NbGdDREhDOGtGeVJnM3FhVXNGLUFaREQwOWtickhwOG5adF9PNkRKVXoyUlZObHl3WFRFUXl2M2hGYUVqdm9HXzN2em1iQmFzWlNxX05DSzI1WHJZV2tUR0JaZjhRTkNsSktqZFMwMVlBTTExMklSQmFzNENHV1F3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BFM",
+   "t": 1797882610.99149,
+   "title": "Le Boeing 777-9 devait être lancé dès 2020: l'avionneur américain annonce avoir réalisé 75% des vols de certification de son gros porteur mais il faudra sûrement attendre 2028 pour monter à bord",
+   "ts": 1797882266.0,
+   "url": "https://www.bfmtv.com/economie/entreprises/aeronautique/le-boeing-777-9-devait-voler-des-2020-l-avionneur-americain-annonce-avoir-realise-75-des-vols-de-certification-de-son-gros-porteur-mais-il-faudra-surement-attendre-2028-pour-le-voir-dans-les-airs_AD-202612210650.html"
   }
  ],
  "journal": [],
@@ -1069,7 +1069,6 @@
   "1ad5850d177b": 1797599216.489253,
   "1aef8193a96b": 1797853841.507304,
   "1c3a95c651a8": 1797612153.645546,
-  "1d2d05caea19": 1797536964.668353,
   "1d5748ae6d0d": 1797848389.292647,
   "1dd3a98dc66e": 1797868608.488063,
   "1e71757b64d3": 1797866250.956344,
@@ -1103,7 +1102,6 @@
   "2ac1e80bed62": 1797877619.085045,
   "2b1e72cad32b": 1797544516.492581,
   "2bf7d9e59027": 1797862572.888845,
-  "2c30f9d37332": 1797536964.668353,
   "2c3e037d6c7f": 1797837618.664648,
   "2ca3d8953b5c": 1797627945.375492,
   "2df97d6efb5d": 1797592817.764939,
@@ -1189,6 +1187,7 @@
   "50e9a7447791": 1797612913.238327,
   "50ea0af99500": 1797588537.762443,
   "50eb1ed0b666": 1797866680.849338,
+  "526c5da10e2c": 1797882610.99149,
   "5298294cd563": 1797600139.988715,
   "52e2ec2b6b72": 1797540987.207893,
   "531117faf37f": 1797606290.353572,
@@ -1226,7 +1225,6 @@
   "633190af6b80": 1797860951.927459,
   "63c7fd5ce840": 1797619041.188294,
   "6489e579227a": 1797601015.771959,
-  "64c34d3dccea": 1797536964.668353,
   "65b94702c3ca": 1797632159.804895,
   "6658082f6bd4": 1797857718.922097,
   "665ceea106c0": 1797864731.978444,
@@ -1238,7 +1236,6 @@
   "69a711206cf4": 1797872933.193453,
   "6a0757324710": 1797875791.032129,
   "6a8b3f750d55": 1797544142.77981,
-  "6a9f04c18d21": 1797536964.668353,
   "6b279b25fe95": 1797834438.262661,
   "6b3f4b2c6c60": 1797867863.348255,
   "6b87a4ebdbf9": 1797875791.032129,
@@ -1378,7 +1375,6 @@
   "bcc7e6f76b63": 1797620737.176604,
   "bd17b54420fe": 1797577759.502859,
   "bd649fb61dbf": 1797871888.304579,
-  "be5df969d0eb": 1797536964.668353,
   "bee48cdadc3f": 1797839398.62435,
   "bfe1bd634e76": 1797621615.985819,
   "c18a44b0bccb": 1797577759.502859,
@@ -1436,7 +1432,6 @@
   "d8ea817f2625": 1797575710.580369,
   "d9455924a20b": 1797861905.382707,
   "d9b665cdd8c3": 1797542855.996111,
-  "d9b9a77f6cf8": 1797536964.668353,
   "da1109db5572": 1797593670.795516,
   "da4723ae50da": 1797834438.262661,
   "db55b93b04c8": 1797853475.359995,
@@ -2846,21 +2841,6 @@
     "rise"
    ]
   },
-  "2c30f9d37332": {
-   "t": 1797536964.668353,
-   "tk": null,
-   "w": [
-    "13",
-    "advances",
-    "biotech",
-    "life",
-    "peers",
-    "rally",
-    "sciences",
-    "wave",
-    "wve"
-   ]
-  },
   "2c3e037d6c7f": {
    "t": 1797837618.664648,
    "tk": null,
@@ -4190,6 +4170,38 @@
     "unit"
    ]
   },
+  "526c5da10e2c": {
+   "t": 1797882610.99149,
+   "tk": null,
+   "w": [
+    "2020",
+    "2028",
+    "75",
+    "777",
+    "9",
+    "américain",
+    "annonce",
+    "attendre",
+    "avionneur",
+    "avoir",
+    "boeing",
+    "bord",
+    "certification",
+    "devait",
+    "dès",
+    "faudra",
+    "gros",
+    "lancé",
+    "mais",
+    "monter",
+    "porteur",
+    "réalisé",
+    "son",
+    "sûrement",
+    "vols",
+    "être"
+   ]
+  },
   "5298294cd563": {
    "t": 1797600139.988715,
    "tk": null,
@@ -4725,23 +4737,6 @@
     "tensions"
    ]
   },
-  "64c34d3dccea": {
-   "t": 1797536964.668353,
-   "tk": null,
-   "w": [
-    "900",
-    "dow",
-    "jumps",
-    "leads",
-    "market",
-    "nvidia",
-    "points",
-    "rally",
-    "rising",
-    "today",
-    "why"
-   ]
-  },
   "65b94702c3ca": {
    "t": 1797632159.804895,
    "tk": null,
@@ -4913,19 +4908,6 @@
     "gain",
     "rally",
     "soundhound",
-    "tech"
-   ]
-  },
-  "6a9f04c18d21": {
-   "t": 1797536964.668353,
-   "tk": null,
-   "w": [
-    "15",
-    "higher",
-    "qmco",
-    "quantum",
-    "rally",
-    "sends",
     "tech"
    ]
   },
