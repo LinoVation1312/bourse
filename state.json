@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797863113.06947,
-   "title": "Strategy acquires 1,500 bitcoins in past week; Saylor defies AI/quantum threats to crypto (MSTR)",
-   "ts": 1797862714.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNFZiN3FfLV9EZ1VDOG5acVcwOUE0NHVEYkJBZ01QZFl3MFQ4YUtxM2pSTW9BOVNmcUVHTUFBZ3FpMG43cUJyRjA0VUQ1Rm9TSDZDc0x3MnIyVUdUN3pMT1lvdzR1X2hpRVFQN1pnLVlqa3RjVndfcFVVOVk0VzNoWmgtYnN6bk45dDVLTjk3dEtrWGVCZTRCTUR1X2oyeENHYVdmME9vTG5lWUkwTTFkMzM5UVhZdEpfVk05VDF3Vkwydw?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "24/7 Wall St.",
@@ -979,6 +970,15 @@
    "title": "Musk and SpaceX Donate $20 Billion to Children’s Investment Accounts",
    "ts": 1797883390.0,
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQczd1SnFlNWNsdnNtMXMwMUJMb181UlRnMEN1Z2tHdU1LQ05TdzdxNjJ6WE1Nb3BwcHdxU08xSTY1VHdtZmxSamhJaWJmRVBoc282NmRUQXI5V19JNU9mTDhqZi01bzdtbXVobkJfNGJabFZiLWRFOWNTUmVXc3RncHBJR1hHOTA?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797886598.406313,
+   "title": "Morgan Stanley sees SpaceX launch surge, robotaxi boom, robot disappointment in 2027",
+   "ts": 1797886410.0,
+   "url": "https://seekingalpha.com/news/4685463-morgan-stanley-sees-spacex-launch-surge-robotaxi-boom-robot-disappointment-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1159,6 +1159,7 @@
   "47e221dc1e65": 1797542855.996111,
   "493ea052639b": 1797588537.762443,
   "494b4144b424": 1797868249.691465,
+  "49e810befda7": 1797886598.406313,
   "49f4319b11f6": 1797856483.580837,
   "4a06d96f9627": 1797586713.886788,
   "4a763c7cb922": 1797864731.978444,
@@ -1183,7 +1184,6 @@
   "50eb1ed0b666": 1797866680.849338,
   "526c5da10e2c": 1797882610.99149,
   "5298294cd563": 1797600139.988715,
-  "52e2ec2b6b72": 1797540987.207893,
   "531117faf37f": 1797606290.353572,
   "543d24017d47": 1797843206.110496,
   "5494de928f05": 1797610429.18818,
@@ -3714,6 +3714,23 @@
     "zjyl"
    ]
   },
+  "49e810befda7": {
+   "t": 1797886598.406313,
+   "tk": null,
+   "w": [
+    "2027",
+    "boom",
+    "disappointment",
+    "launch",
+    "morgan",
+    "robot",
+    "robotaxi",
+    "sees",
+    "spacex",
+    "stanley",
+    "surge"
+   ]
+  },
   "49f4319b11f6": {
    "t": 1797856483.580837,
    "tk": null,
@@ -4102,22 +4119,6 @@
     "nec",
     "news",
     "white"
-   ]
-  },
-  "52e2ec2b6b72": {
-   "t": 1797540987.207893,
-   "tk": null,
-   "w": [
-    "2027",
-    "analysts",
-    "anthropic",
-    "better",
-    "end",
-    "expect",
-    "here",
-    "nvidia",
-    "perform",
-    "which"
    ]
   },
   "531117faf37f": {
