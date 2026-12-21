@@ -984,29 +984,30 @@
  "journal": [],
  "levels": {},
  "modes": {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "scores": {
-   "Banques": -5.2,
-   "Crypto": -19.0,
-   "Cybersécurité": 36.1,
-   "Défense & drones": 6.1,
-   "IA & semi-conducteurs": 11.7,
-   "Logiciels IA": -7.0,
-   "Nucléaire & uranium": -12.2,
-   "Obésité & biotech": 3.0,
-   "Or & métaux précieux": -2.8,
-   "Quantique": 18.9,
-   "Robotique & conduite autonome": 0.3,
-   "Solaire & hydrogène": -1.2,
-   "Spatial": -2.6,
-   "Tech chinoise": -1.7,
-   "Terres rares & lithium": -8.2,
-   "Électricité des data centers": 7.7
+   "Banques": 1.6,
+   "Crypto": -8.1,
+   "Cybersécurité": 38.6,
+   "Défense & drones": 10.6,
+   "IA & semi-conducteurs": 11.0,
+   "Logiciels IA": 2.3,
+   "Nucléaire & uranium": -1.9,
+   "Obésité & biotech": 1.1,
+   "Or & métaux précieux": 0.5,
+   "Quantique": 48.7,
+   "Robotique & conduite autonome": 4.3,
+   "Solaire & hydrogène": -0.1,
+   "Spatial": 12.6,
+   "Tech chinoise": -2.2,
+   "Terres rares & lithium": -4.6,
+   "Électricité des data centers": 14.3
   },
   "top": [
-   "Cybersécurité",
    "Quantique",
-   "Défense & drones"
+   "Cybersécurité",
+   "Électricité des data centers",
+   "Spatial"
   ]
  },
  "news_seen": {
@@ -12473,7 +12474,7 @@
  },
  "slots": {
   "matin": "2026-11-24",
-  "modes": "2026-12-18",
+  "modes": "2026-12-21",
   "ouverture": "2026-12-18",
   "soir": "2026-12-18"
  },
