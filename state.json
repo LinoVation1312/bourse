@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 8,
-   "src": "The Financial Express",
-   "t": 1797855043.140948,
-   "title": "Anthropic enters Nasdaq-100 after 86% surge in shares since IPO",
-   "ts": 1797851921.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMF9IamM3R3BUSV9jVUZUN0F6aXA4RFpFOTBzbzM4aVM1cm93UmxlemNtY3c2V3VEVHlJaWYzeHdCOVF5OWRnNWg0OGpnQjY1VERRWHFPUzhZNkxzaVVnRXg4NG1VMHAtUzBzdVluLTh5WWpjOXZhYkhUVVdORGdXUkxHTzF1dlNVTXp3QUhjSjN4ekJZLWNONEtiT0Y5ZmdySFl1Tm44eXUtNlNGbUxXcmR5bHVhZEFiclFJ0gHCAUFVX3lxTE55Z2RFb2paeW5Hc3p5N2U5MnNKUGYwcEY5UUItamw1ZGVGVC15NG5tRV9VN01GcllORU54U2ZzY05GRkVfaFZTY0dlcnR0eWY2aEZ2VDBZSDBmY1BaY29xMjdRMmJSRXp3R0EzOVJzLXpvaXZ5S3lhbE9mS2wtYTFxWlpCSEhwZFNRZ1VYUGd5bzZ0WnZ5TVFHdHFVWllHdUk5R2I4UkFGS3VocjdZeC1haHlSdWxhSVdhcTFCVEtia2NR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797855786.896569,
-   "title": "Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT Shares Join Nasdaq-100 – 3 Charts To Watch This Week",
-   "ts": 1797854467.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVhkYmpNWEJpVGlaNjd6YlQ0bVhIQW51cExwU2Z0ZFVVVWlQa1VEVFNYNFYzVjBGaURpWFlvVGJlWmNYdkNEMFoyR1N1V09SYks5YnFrNk10dHRwS1FERl9vaHdhOFJzTTVwR3RHa2NZZl91VThoejc5aWNOd3R5dTh3eDZvZmlzU3BtX1M5LWlaVnA4RWg5LVR3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "StockTitan",
-   "t": 1797856483.580837,
-   "title": "Amazon Signs a 20-Year Deal for Power From Vistra's Pennsylvania Nuclear Plant",
-   "ts": 1797854180.0,
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRnB2Tm0xVkI1SkZJOEZCcV9ycjZtZGJ6RkRtLWMwZzRsdV8yQTRQaEtKU0JNY3NqdTdMYXEzbkFoUWxMa25UT2dDTnFHQUZmaHV6VGRZWmtYcUJkZEVfN1VmMU5CZDhIRDFQZVYzcF9FZkY3RTdDS3A0cUhEOGppTUxR?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +952,33 @@
    "title": "Nvidia Is Driving “About a Quarter of S&P Earnings Growth,” per Goldman. Index Funds Can’t Escape Its Slump",
    "ts": 1797875704.0,
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHBrYmttZlFwVTE4M1BNR1k3d1Z6T0RwanNHdEFVWlo5VFVGUFJlUHRObHJpTzRfNEM0TE5IWUVKYndkZGxqNW1tT0ZsN1Q5dmMtMzV2Qms1SWJ1UEk4bG83UFJUTUFFUHVtSVBPel8wNkhLOUZWanhTOWxjQXFyQXVORFdiRTM5cVVPV0ZoVGZpVW03ellSN2VhV2FKeXNOelZoR3VZSUU5XzJORi0wcE92VWdVMlF0alYxeHl6YUVMQ09mQlE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "bloomingbit",
+   "t": 1797876423.275085,
+   "title": "Anthropic Drops 11% Intraday on First Day in Nasdaq 100, Risks Biggest Decline Since IPO",
+   "ts": 1797875414.0,
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzWXZDb2s0dnlibEV1dUtidFRhSnlWOEtrdWhYeWtNRlhncGlXd1BuNXZQWWlrNy1FcUxjMGo1SXg3RWFzc1dtRW1LOE1xcTJOaGpfUA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Coinpaper",
+   "t": 1797876423.275085,
+   "title": "Stock Market Today: S&P 500, Nasdaq Extend Rally Ahead of Inflation Data",
+   "ts": 1797875843.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZmdBbjlRZ1d5bzZ1bzhSRm5XeW1nNzM4OGZsemdTaVduU3d3YlBOdlFNcFV4ZEpqZDhzNlVOdnk1RGRILXBDQWI3dUpMX0cwbVB5dzJibUhqbEFuZmFsblFWa3dsZUY3Vy1rWkhUSjZpeUZZXzRhck0wTVRYc2lYbzNhdGZZVjBLYTBoTzhvaGpVM2tGNlZxRlpkUE5TSUFiLVBVZA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797876423.275085,
+   "title": "Themes Uranium & Nuclear ETF declares $0.3415 dividend",
+   "ts": 1797876157.0,
+   "url": "https://seekingalpha.com/news/4685368-themes-uranium-and-nuclear-etf-declares-0_3415-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1164,8 +1164,8 @@
   "40c4b19cec22": 1797533630.436645,
   "413b7f3a9da6": 1797544142.77981,
   "419be1d9512b": 1797533224.620242,
+  "41a5e94038d4": 1797876423.275085,
   "4217425d7001": 1797531152.50783,
-  "421b79fc4f50": 1797530382.189884,
   "422af9a7ae74": 1797861360.273641,
   "4346ff5bf480": 1797578289.191432,
   "43530d261e01": 1797615951.395909,
@@ -1173,7 +1173,6 @@
   "4453bc442ed6": 1797623663.209498,
   "445ac3fc79f4": 1797610865.781227,
   "45fe80a7e58a": 1797577759.502859,
-  "46769e1f9656": 1797530382.189884,
   "471a5b6e2f1b": 1797539832.039968,
   "47a6795b25bd": 1797533224.620242,
   "47e221dc1e65": 1797542855.996111,
@@ -1271,7 +1270,6 @@
   "6f67be5a61b8": 1797863113.06947,
   "6f78ee5aa2c6": 1797613909.505545,
   "6ff0d527b901": 1797835666.487936,
-  "709a6996c35f": 1797530382.189884,
   "7124f304af15": 1797576668.079908,
   "714ad4b6954d": 1797859672.561501,
   "72ac6d06df74": 1797867863.348255,
@@ -1306,7 +1304,9 @@
   "81114d3e45f1": 1797578289.191432,
   "81e4c89344ca": 1797596191.447771,
   "81f1d3ac3ef9": 1797630025.659327,
+  "826f4d3fcd9b": 1797876423.275085,
   "82e5f9f3b13b": 1797601401.667405,
+  "8357c6770d3f": 1797876423.275085,
   "83fa7da923bc": 1797618163.696203,
   "840a05a6cabf": 1797604632.644017,
   "842d333340c0": 1797591371.654285,
@@ -3755,6 +3755,25 @@
     "tech"
    ]
   },
+  "41a5e94038d4": {
+   "t": 1797876423.275085,
+   "tk": null,
+   "w": [
+    "100",
+    "11",
+    "anthropic",
+    "biggest",
+    "day",
+    "decline",
+    "drops",
+    "first",
+    "intraday",
+    "ipo",
+    "nasdaq",
+    "risks",
+    "since"
+   ]
+  },
   "4217425d7001": {
    "t": 1797531152.50783,
    "tk": null,
@@ -3881,23 +3900,6 @@
     "gdp",
     "growth",
     "view"
-   ]
-  },
-  "46769e1f9656": {
-   "t": 1797530382.189884,
-   "tk": null,
-   "w": [
-    "500",
-    "again",
-    "best",
-    "days",
-    "leaps",
-    "nvidia",
-    "one",
-    "other",
-    "rally",
-    "toward",
-    "year"
    ]
   },
   "471a5b6e2f1b": {
@@ -5344,24 +5346,6 @@
     "supply"
    ]
   },
-  "709a6996c35f": {
-   "t": 1797530382.189884,
-   "tk": null,
-   "w": [
-    "2027",
-    "563m",
-    "approval",
-    "cash",
-    "construction",
-    "eyes",
-    "nano",
-    "nasdaq",
-    "nne",
-    "nrc",
-    "nuclear",
-    "position"
-   ]
-  },
   "7124f304af15": {
    "t": 1797576668.079908,
    "tk": null,
@@ -5865,6 +5849,35 @@
     "joby",
     "peers",
     "rally"
+   ]
+  },
+  "826f4d3fcd9b": {
+   "t": 1797876423.275085,
+   "tk": null,
+   "w": [
+    "500",
+    "ahead",
+    "data",
+    "extend",
+    "inflation",
+    "market",
+    "nasdaq",
+    "rally",
+    "today"
+   ]
+  },
+  "8357c6770d3f": {
+   "t": 1797876423.275085,
+   "tk": null,
+   "w": [
+    "0",
+    "3415",
+    "declares",
+    "dividend",
+    "etf",
+    "nuclear",
+    "themes",
+    "uranium"
    ]
   },
   "83fa7da923bc": {
