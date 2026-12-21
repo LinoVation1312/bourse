@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "Bloomberg",
-   "t": 1797860136.055797,
-   "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Rise Ever-Higher",
-   "ts": 1797858900.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797860562.442163,
-   "title": "US Stock Market Today: S&P 500 Futures Climb On Fed Hike Odds And Inflation Test",
-   "ts": 1797858476.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTNMaTZENkdJUXcxTDlZRnFwQk1YRng1bFpZM18wc21JUGVLaDhTNEFuRHRFZnNzR05JblNSODR3el82UGFWSTVZZTJxM0s1eHVQdEFJX0dYZlBPOUVTSjlFdjlWU1FCMk0wdzh3SWRFLTZidUZXNFdHVDYwX1FXLVhuWTI0MXZNblgtNHZHeXBhZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "Coinpedia",
    "t": 1797860951.927459,
    "title": "Oil Price Rebound Risk Rises as Goldman Sachs Flags Brent Undervaluation",
@@ -979,6 +961,24 @@
    "title": "Alphabet Stock Gains 10% in Four Days on Gemini AI Launches",
    "ts": 1797879774.0,
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVVd6U3pweDdTZjVCYXJUVUlXZ3l0cXFsYm8wTUVOeDE0N2hJYzBpdHlwSVNOWVpNU24tczUwaW81NzA0RHhweTNMTXBQc3ZOY0RYb3lObVE1a3NNSURRcFVLYUlMUVVmNDJaTzd4T0toU0c4V2hHQkNSSFdqbk5UcDlUdm8wN3gwbUpxak5n?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "CNBC",
+   "t": 1797881836.781073,
+   "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+   "ts": 1797880523.0,
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Beinsure",
+   "t": 1797881836.781073,
+   "title": "SpaceX (NASDAQ: SPCX) stock price falls to $152 as Musk distributes $2.8 bn in shares",
+   "ts": 1797881451.0,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWIwYkNkM01ZNVh1R19NbGdDREhDOGtGeVJnM3FhVXNGLUFaREQwOWtickhwOG5adF9PNkRKVXoyUlZObHl3WFRFUXl2M2hGYUVqdm9HXzN2em1iQmFzWlNxX05DSzI1WHJZV2tUR0JaZjhRTkNsSktqZFMwMVlBTTExMklSQmFzNENHV1F3?oc=5"
   }
  ],
  "journal": [],
@@ -1068,9 +1068,7 @@
   "1abc57e1edc2": 1797578960.014264,
   "1ad5850d177b": 1797599216.489253,
   "1aef8193a96b": 1797853841.507304,
-  "1b4379ae19f3": 1797536194.364899,
   "1c3a95c651a8": 1797612153.645546,
-  "1cc60b590186": 1797536194.364899,
   "1d2d05caea19": 1797536964.668353,
   "1d5748ae6d0d": 1797848389.292647,
   "1dd3a98dc66e": 1797868608.488063,
@@ -1139,6 +1137,7 @@
   "3c0ff02f7208": 1797625918.245283,
   "3c58efb9d1d2": 1797834438.262661,
   "3c5c07219456": 1797869809.414299,
+  "3c60c1093b44": 1797881836.781073,
   "3c896165b4e3": 1797537807.844494,
   "3d00497f6b35": 1797619426.992111,
   "3d258c8f926b": 1797601401.667405,
@@ -1161,6 +1160,7 @@
   "4453bc442ed6": 1797623663.209498,
   "445ac3fc79f4": 1797610865.781227,
   "45fe80a7e58a": 1797577759.502859,
+  "4604610353e5": 1797881836.781073,
   "471a5b6e2f1b": 1797539832.039968,
   "47e221dc1e65": 1797542855.996111,
   "493ea052639b": 1797588537.762443,
@@ -1293,7 +1293,6 @@
   "84642574aa5a": 1797878457.351677,
   "84c539fe1ae1": 1797878052.509077,
   "85379f9ae008": 1797841384.747513,
-  "856b7f9eb9b1": 1797536194.364899,
   "8578affecffa": 1797537807.844494,
   "85bd77daa20d": 1797596191.447771,
   "87399b142b9c": 1797608118.806136,
@@ -2314,18 +2313,6 @@
     "today",
     "tokenized",
     "usd"
-   ]
-  },
-  "1b4379ae19f3": {
-   "t": 1797536194.364899,
-   "tk": null,
-   "w": [
-    "grow",
-    "information",
-    "meta",
-    "offerings",
-    "plans",
-    "whatsapp"
    ]
   },
   "1c3a95c651a8": {
@@ -3374,6 +3361,21 @@
     "vistra"
    ]
   },
+  "3c60c1093b44": {
+   "t": 1797881836.781073,
+   "tk": null,
+   "w": [
+    "bills",
+    "chip",
+    "control",
+    "export",
+    "house",
+    "nvidia",
+    "scandal",
+    "vote",
+    "wake"
+   ]
+  },
   "3c896165b4e3": {
    "t": 1797537807.844494,
    "tk": null,
@@ -3734,6 +3736,22 @@
     "gdp",
     "growth",
     "view"
+   ]
+  },
+  "4604610353e5": {
+   "t": 1797881836.781073,
+   "tk": null,
+   "w": [
+    "152",
+    "2",
+    "8",
+    "distributes",
+    "falls",
+    "musk",
+    "nasdaq",
+    "price",
+    "spacex",
+    "spcx"
    ]
   },
   "471a5b6e2f1b": {
@@ -5679,19 +5697,6 @@
     "reuters",
     "share",
     "sue"
-   ]
-  },
-  "856b7f9eb9b1": {
-   "t": 1797536194.364899,
-   "tk": null,
-   "w": [
-    "2027",
-    "enterprise",
-    "information",
-    "meta",
-    "muse",
-    "plans",
-    "version"
    ]
   },
   "8578affecffa": {
