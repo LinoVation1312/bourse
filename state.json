@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797610865.781227,
-   "title": "Edison: QatarEnergy extends force majeure until early May 2027; 51 LNG cargoes (6.4 bcm) affected since April 2026, over 80% replaced as of December 18th.|FJ",
-   "ts": 1797610582.0,
-   "url": "https://t.me/FinancialJuice/154678"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Coinpaper",
    "t": 1797610865.781227,
    "title": "Stock Market Today: S&P 500 and Nasdaq Rise Ahead of $7.6 Trillion Triple Witching",
@@ -979,6 +970,15 @@
    "title": "Indian shares fall tracking higher crude; state banks, pharma drag - Reuters",
    "ts": 1797828833.0,
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Financial Express",
+   "t": 1797837042.046422,
+   "title": "Premier Energies vs Emmvee Photovoltaic: Jefferies sees 57% upside in one solar stock",
+   "ts": 1797833541.0,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYm5mdVZqNnFvb0dVR3RvaXFpRERfQlNNbkVheFhjaWZ4R1NVN3BwQTlsa2ROV0FJcjF0dHJPbFZHZmVLTzl3bTZ1c3BPQXRuMHBHQ3lNX0xwT2hvWXQ4SG5ZS0ZfRUt2NHZCR0NYQ292TEM3TlZ4TVYzYm9HVUY5d0htNlZ4N0FiQ2w5RVo3WGQ5OEppV1hvMzBiQWhPZndST2ZTYlpEaDVCd1pEMWJ2bHFDemZQakFZNHlqT1lpd3pFNF95NjRCZm1TRTLSAdMBQVVfeXFMT1pQQ256UkQzVWMzcnRKeG4yTFI1T01xY3M2RDJHdmJPM19TTndTUWl5TXdGcmFjNVBCMEZId2lYRkhPclVuRkZETjJWVDZuQjJTeGR4bVNzakxjb1dIZk96OWZmbmk5Q3J1eDkwb3EyWnFMNFdEem1yWm5PWElfTF9GTklJNi05aHBabFRrWFhQQUFlRDV1SVhjYXdOMXo5SXRuZExSSTQxN205WGJZODVjV3pSRWRhMWtMaC15bTN4YmpBa05fVWhUbFJ6QTlqNk5nMA?oc=5"
   }
  ],
  "journal": [],
@@ -1028,7 +1028,6 @@
   "057df4756185": 1797517834.194193,
   "0631607f0d81": 1797539832.039968,
   "06642c4cd99f": 1797504986.267015,
-  "069450750b71": 1797491255.28852,
   "06dbe810380b": 1797537807.844494,
   "0739cc0e4515": 1797538880.456025,
   "075de7ae333b": 1797592817.764939,
@@ -1229,7 +1228,6 @@
   "478459b7a93a": 1797506847.166112,
   "47a6795b25bd": 1797533224.620242,
   "47e221dc1e65": 1797542855.996111,
-  "4812ce448362": 1797491255.28852,
   "483562f4ecff": 1797527585.027532,
   "4859db658032": 1797520003.558196,
   "493ea052639b": 1797588537.762443,
@@ -1287,7 +1285,6 @@
   "5b4f9ac29022": 1797592817.764939,
   "5bc5e96c62b3": 1797515824.344645,
   "5c759c7322d0": 1797538418.141615,
-  "5ca31e47e6f0": 1797491255.28852,
   "5ca3f1a3a360": 1797519427.000485,
   "5cc3a28b8921": 1797586713.886788,
   "5cc5c526c084": 1797613320.490782,
@@ -1400,7 +1397,6 @@
   "840a05a6cabf": 1797604632.644017,
   "842d333340c0": 1797591371.654285,
   "84b4aa5d8b93": 1797517457.478227,
-  "84c031f5c16b": 1797491255.28852,
   "84e2db0e8c97": 1797519035.543137,
   "852f317dfd1c": 1797521034.538008,
   "856b7f9eb9b1": 1797536194.364899,
@@ -1587,9 +1583,9 @@
   "c981be565cb9": 1797510332.258902,
   "c988a37d41dc": 1797513798.984179,
   "c98be5706def": 1797524129.424028,
-  "c9a41f480791": 1797491255.28852,
   "c9d3100f648b": 1797591873.031557,
   "c9dff01bec9e": 1797607679.741344,
+  "c9fc46c71296": 1797837042.046422,
   "ca79145b05a5": 1797527182.653321,
   "cb48b4f253a2": 1797834438.262661,
   "cb9d92b8aad7": 1797595218.832253,
@@ -1670,7 +1666,6 @@
   "e3bc56f2177d": 1797608911.731331,
   "e3eef0881097": 1797576269.104032,
   "e407776f0f5f": 1797492324.020726,
-  "e44a78d60419": 1797491255.28852,
   "e44d3c01e4ec": 1797509687.696927,
   "e4c8fb4d05e6": 1797502222.965433,
   "e5bb8af06233": 1797495675.168964,
@@ -1726,14 +1721,12 @@
   "f3ab86b8ea29": 1797573874.133626,
   "f3e53da06f1c": 1797515824.344645,
   "f47ca1f285fe": 1797509687.696927,
-  "f53ec275f9cb": 1797491255.28852,
   "f54596898a11": 1797525456.524697,
   "f558535ac3ac": 1797516956.773808,
   "f5e0ac2d4228": 1797506012.287947,
   "f5f1402c13f7": 1797596191.447771,
   "f623f26434b8": 1797598216.977019,
   "f64ebb481844": 1797622024.015206,
-  "f65539a485a5": 1797491255.28852,
   "f7099a7530f7": 1797543348.193902,
   "f72ef68307f7": 1797624727.925935,
   "f74d96a6c3ba": 1797620737.176604,
@@ -2051,20 +2044,6 @@
     "probe",
     "wapo",
     "york"
-   ]
-  },
-  "069450750b71": {
-   "t": 1797491255.28852,
-   "tk": null,
-   "w": [
-    "10",
-    "despite",
-    "funding",
-    "openai",
-    "soaring",
-    "softbank",
-    "troubles",
-    "why"
    ]
   },
   "06dbe810380b": {
@@ -4880,22 +4859,6 @@
     "test"
    ]
   },
-  "4812ce448362": {
-   "t": 1797491255.28852,
-   "tk": null,
-   "w": [
-    "17",
-    "australia",
-    "drop",
-    "goldman",
-    "house",
-    "peak",
-    "prices",
-    "sachs",
-    "sees",
-    "trough"
-   ]
-  },
   "483562f4ecff": {
    "t": 1797527585.027532,
    "tk": null,
@@ -5750,21 +5713,6 @@
     "market",
     "money",
     "trillion"
-   ]
-  },
-  "5ca31e47e6f0": {
-   "t": 1797491255.28852,
-   "tk": null,
-   "w": [
-    "12",
-    "business",
-    "healthy",
-    "high",
-    "hits",
-    "india",
-    "inox",
-    "outlook",
-    "soars"
    ]
   },
   "5ca3f1a3a360": {
@@ -7365,22 +7313,6 @@
     "dialogue",
     "ecb",
     "lagarde"
-   ]
-  },
-  "84c031f5c16b": {
-   "t": 1797491255.28852,
-   "tk": null,
-   "w": [
-    "12",
-    "35",
-    "australia",
-    "chance",
-    "goldman",
-    "months",
-    "next",
-    "recession",
-    "sachs",
-    "sees"
    ]
   },
   "84e2db0e8c97": {
@@ -9942,19 +9874,6 @@
     "sealsq"
    ]
   },
-  "c9a41f480791": {
-   "t": 1797491255.28852,
-   "tk": null,
-   "w": [
-    "advantage",
-    "charles",
-    "environment",
-    "interest",
-    "rate",
-    "schwab",
-    "take"
-   ]
-  },
   "c9d3100f648b": {
    "t": 1797591873.031557,
    "tk": null,
@@ -9970,6 +9889,22 @@
     "phase",
     "plunge",
     "trial"
+   ]
+  },
+  "c9fc46c71296": {
+   "t": 1797837042.046422,
+   "tk": null,
+   "w": [
+    "57",
+    "emmvee",
+    "energies",
+    "jefferies",
+    "one",
+    "photovoltaic",
+    "premier",
+    "sees",
+    "solar",
+    "upside"
    ]
   },
   "ca79145b05a5": {
@@ -11224,23 +11159,6 @@
     "watch"
    ]
   },
-  "e44a78d60419": {
-   "t": 1797491255.28852,
-   "tk": null,
-   "w": [
-    "52",
-    "9",
-    "965",
-    "buyback",
-    "crore",
-    "despite",
-    "low",
-    "patanjali",
-    "plan",
-    "tumble",
-    "week"
-   ]
-  },
   "e44d3c01e4ec": {
    "t": 1797509687.696927,
    "tk": null,
@@ -12058,26 +11976,6 @@
     "wait"
    ]
   },
-  "f53ec275f9cb": {
-   "t": 1797491255.28852,
-   "tk": null,
-   "w": [
-    "6",
-    "december",
-    "eurozone",
-    "flash",
-    "growing",
-    "higher",
-    "interest",
-    "low",
-    "month",
-    "pmi",
-    "rates",
-    "slips",
-    "take",
-    "toll"
-   ]
-  },
   "f54596898a11": {
    "t": 1797525456.524697,
    "tk": null,
@@ -12172,21 +12070,6 @@
     "technologies",
     "xanadu",
     "xndu"
-   ]
-  },
-  "f65539a485a5": {
-   "t": 1797491255.28852,
-   "tk": null,
-   "w": [
-    "21",
-    "75m",
-    "offering",
-    "plunges",
-    "premarket",
-    "pricing",
-    "protara",
-    "public",
-    "therapeutics"
    ]
   },
   "f7099a7530f7": {
