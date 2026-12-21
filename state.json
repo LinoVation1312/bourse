@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Kotak Neo",
-   "t": 1797840455.306069,
-   "title": "Muthoot Finance, Manappuram Finance and IIFL Finance Shares Trade Mixed as Gold Prices Fall Nearly 30% From Record High",
-   "ts": 1797838077.0,
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQURxSXFtYnJ5Y0JlZjBGbFNENlJmTVdzcHVVZ1hzMUVmTnFCY2tzX2hCOHoyVldKcjJaaTVRVWRib3NLTnlzYmc0NXg1M3hmNmNsY2RSdHN1WDFPTWlLR3htWWJNUUJjOW9ROWxUQklBTmt6SFdVTThib0UzV3ZlZjNjOUpRanMxWXZucGVSbEZsdURnUGhicVdxT0dRajl6R20tNjF4LWotc2oycUxxa0hja3F2ZkRmaEtsR2FXYmQzUlhkOEZOTWY3dDlVUV9nSW44enVZWlpKd0Y0Sk50czhkdmF0MHdjV3VDTkpzbjJfV3VyTGc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Trefis",
    "t": 1797841384.747513,
@@ -979,6 +970,15 @@
    "title": "Dan Niles Dumps Nvidia Stock and Warns of $8.4 Billion in AI Losses",
    "ts": 1797867486.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXpmMmQ3U0xpVFJsbnR2LVZweUdFdzNqeWRla1JLRnRTbmU3WkdwYkJ1eTVFVjlCZ0p3NElUeHdLaWpUZWlSb3pPZjVRdlJTYUdFV0ZmWERZYVdYLW5UalExTDJGb2pfWkVJOUdyUUR2MFlfbDVNQmN6YTY1cE0zc0xJd1dGb2R5aGZkTHFDcHEyMzZwSUt3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797869263.24656,
+   "title": "Anthropic stock sinks 10% on its first day in the Nasdaq-100",
+   "ts": 1797868434.0,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnRZWFQ5OGRVOFZ3RXd3bzNSa3BQTUNQRHpyS1A4bFpjczRidEU2OElWT1BJbFlvMUNxelU0Zng0VV85bGZ3V2NVV2pwQVBqbkdsX0xLM0UtdUZHN3BOdXJRMU90cEJmcDItemNJZVFkQ0VQdVRLVDVIcTczQ2dkajhSbHZnNUlMZXF4YlU4SWNVNTFkR0VfbnJkektlVVFHWFFZUWRlNENOTDBqcG54aDZUc0s1QWFHODIw?oc=5"
   }
  ],
  "journal": [],
@@ -1221,7 +1221,6 @@
   "545510f92cf1": 1797525456.524697,
   "5494de928f05": 1797610429.18818,
   "550a16622484": 1797868249.691465,
-  "5515674ff314": 1797523487.585471,
   "55f628e8f8a2": 1797611782.805028,
   "56441fe2da56": 1797863113.06947,
   "57d49749add7": 1797542855.996111,
@@ -1238,7 +1237,6 @@
   "5cd2f446e4c2": 1797525456.524697,
   "5cfa76e06469": 1797867863.348255,
   "5cfcef73fc65": 1797847948.115311,
-  "5d43b0513973": 1797523487.585471,
   "5d77b118889f": 1797524638.577984,
   "5e4c8884496b": 1797538418.141615,
   "5eb16caef3b9": 1797860951.927459,
@@ -1310,7 +1308,6 @@
   "7a96fcf656de": 1797584897.933832,
   "7a9f65c3e104": 1797542855.996111,
   "7aed6d36ab44": 1797532461.212096,
-  "7b0325e71523": 1797523487.585471,
   "7bd735e88328": 1797574898.029377,
   "7bf0a98f9359": 1797526604.23818,
   "7c8e13dcd1c7": 1797537807.844494,
@@ -1398,7 +1395,6 @@
   "a4d68722c838": 1797573874.133626,
   "a530882d2195": 1797579942.513795,
   "a67ca611a1a5": 1797531571.050701,
-  "a6cf22c64cc3": 1797523487.585471,
   "a7842b7a8cc6": 1797524129.424028,
   "a9827208c5fe": 1797543348.193902,
   "aa0cdcc492ed": 1797544142.77981,
@@ -1438,14 +1434,12 @@
   "bca0a207c5f8": 1797618163.696203,
   "bcc7e6f76b63": 1797620737.176604,
   "bd17b54420fe": 1797577759.502859,
-  "be12427fa0e3": 1797523487.585471,
   "be5df969d0eb": 1797536964.668353,
   "bee48cdadc3f": 1797839398.62435,
   "bfe1bd634e76": 1797621615.985819,
   "c18a44b0bccb": 1797577759.502859,
   "c1ac0470f7b6": 1797527182.653321,
   "c279d764fde7": 1797866680.849338,
-  "c27d89aaede1": 1797523487.585471,
   "c2deb6518f6d": 1797590225.02996,
   "c41194864c8b": 1797531571.050701,
   "c4952c4daa59": 1797854222.394666,
@@ -1529,6 +1523,7 @@
   "df51e22961ec": 1797610429.18818,
   "df61fee80d83": 1797839000.538828,
   "e0d129b2c2b0": 1797578289.191432,
+  "e1322a1bfb39": 1797869263.24656,
   "e1d892d5873b": 1797864731.978444,
   "e31b12e432be": 1797576269.104032,
   "e39d298bd03d": 1797629622.671941,
@@ -1577,7 +1572,6 @@
   "f7099a7530f7": 1797543348.193902,
   "f72ef68307f7": 1797624727.925935,
   "f74d96a6c3ba": 1797620737.176604,
-  "f7f18d32ccaf": 1797523487.585471,
   "f8ab3385990b": 1797864731.978444,
   "f8fbaa2a53d0": 1797524129.424028,
   "f954c1a7d1c1": 1797601015.771959,
@@ -4632,21 +4626,6 @@
     "world"
    ]
   },
-  "5515674ff314": {
-   "t": 1797523487.585471,
-   "tk": null,
-   "w": [
-    "approves",
-    "center",
-    "data",
-    "ferc",
-    "mexico",
-    "openai",
-    "oracle",
-    "orcl",
-    "pipe"
-   ]
-  },
   "55f628e8f8a2": {
    "t": 1797611782.805028,
    "tk": null,
@@ -4868,20 +4847,6 @@
     "tech",
     "wall",
     "week"
-   ]
-  },
-  "5d43b0513973": {
-   "t": 1797523487.585471,
-   "tk": null,
-   "w": [
-    "8",
-    "advances",
-    "alongside",
-    "broad",
-    "infleqtion",
-    "infq",
-    "market",
-    "rally"
    ]
   },
   "5d77b118889f": {
@@ -7662,23 +7627,6 @@
     "witching"
    ]
   },
-  "c27d89aaede1": {
-   "t": 1797523487.585471,
-   "tk": null,
-   "w": [
-    "action",
-    "bank",
-    "board",
-    "employee",
-    "enforcement",
-    "federal",
-    "former",
-    "heritage",
-    "issues",
-    "reserve",
-    "state"
-   ]
-  },
   "c2deb6518f6d": {
    "t": 1797590225.02996,
    "tk": null,
@@ -8949,6 +8897,19 @@
     "very"
    ]
   },
+  "e1322a1bfb39": {
+   "t": 1797869263.24656,
+   "tk": null,
+   "w": [
+    "10",
+    "100",
+    "anthropic",
+    "day",
+    "first",
+    "nasdaq",
+    "sinks"
+   ]
+  },
   "e31b12e432be": {
    "t": 1797576269.104032,
    "tk": null,
@@ -9665,22 +9626,6 @@
     "quantum",
     "set",
     "week"
-   ]
-  },
-  "f7f18d32ccaf": {
-   "t": 1797523487.585471,
-   "tk": null,
-   "w": [
-    "briefing",
-    "commerce",
-    "denies",
-    "lutnick",
-    "nvda",
-    "nvidia",
-    "secretary",
-    "smuggling",
-    "sold",
-    "son"
    ]
   },
   "f8ab3385990b": {
