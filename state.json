@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Invezz",
-   "t": 1797867042.419221,
-   "title": "Tesla stock trades around $400 as investors weigh growth prospects without SpaceX",
-   "ts": 1797866738.0,
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVTFHTFlSN0VBVTN3TFdjTUNWQnA5MS1kdmpuMU1TQ2dLX1dKQnVTYUdGbFVJNjR2VEJpcGphWjg2OXlqazVtVEJtNzZ2U2lPVk1sbTY2cHdDb25Nd2Y1aHpuMlNCVlQ1aHJfMDhrTXVJVC00eW5LSHo0U1FLZkthbmtHWXhWNG1uU1NTVFV0QzZwbU5PR3Y1X1FoR1RwaWNzejB6OEwtVFR3enEwWnVxQUJ3R0RTQlY3SkNtdHBYOU5Lbkk?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 8,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "From $1,000 to More Than $12,000 in a Decade: Apple’s Run Continues, With Shares Up More Than 20% in 2026",
    "ts": 1797889908.0,
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR0QtQ2pZR0swZE9XRWpBOHNBX2hCMnJLMUhRbHhFakV6VzMyVmFiNzhSOGdSMG01R2lPUEVJQVpaWURNaVdCYzJJc0Izc0hyaUw5VEZUakQtOGNqeENGN0pZRHJXUER0MmpfM2tsN2x0V0dSQ2toSE56NmZpM0ZfSGRDNFE3T0tmLVE?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "The Hill",
+   "t": 1797891170.859377,
+   "title": "Hugging Face CEO tells Warren to back off Nvidia acquisition opposition",
+   "ts": 1797887040.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVB0NXo2YjBxcVRCSi1SWV9vMElmWHVHSnFFRDM0ZjlmNm03TkVlQkhnX2ZtLVhGR2N4bXR5TDQ1Q0VfM09SSjVxYUNEX25jWk5QTkw3SGNaeUZXYnVJSjFNUVJjZU41VVBRRlRheHMyU3NtMHdTdF8ya1R3Qkpub3Vna084OWRXdUM3ekVJelIzYTFBcFlhdUh1dlRBTFdmZ0RqZ3I5UFjSAa4BQVVfeXFMT2ZLYm5Hd2lsaDJ4QU5rOG1vM0RTZlNHSVhOVjByNEIwb0tubWZVdTI0WUhWM0ZjU283a1pnczM2d0xzMi1RTHY3ZkpyUEtKWUVSWVNKb0N4b21VV2VaNjBIWTNxN1dFSC0wanpxR29iNW9Nd0pualhXdEpmV3NubVFpT01LT2hPTTZNTUU5eHlfV0ZKTHVHUGlkbUhHY0ctSVphVVE0U3NqNkJheHVR?oc=5"
   }
  ],
  "journal": [],
@@ -1251,11 +1251,9 @@
   "7350c410ba18": 1797884137.453481,
   "73c87fd9b53d": 1797578960.014264,
   "749efcb2713e": 1797573874.133626,
-  "750c210e3fbf": 1797544984.371415,
   "76aa1e3be07e": 1797887120.575038,
   "76c49c4c48cb": 1797873320.744306,
   "76c824df5de8": 1797588537.762443,
-  "77504ef9b8e1": 1797544984.371415,
   "7799db9f2f36": 1797856926.068426,
   "77d3695cbd45": 1797834438.262661,
   "791cace24b0f": 1797866680.849338,
@@ -1282,7 +1280,6 @@
   "85bd77daa20d": 1797596191.447771,
   "87399b142b9c": 1797608118.806136,
   "8869d63e3991": 1797849640.23361,
-  "89ccefb1673e": 1797545468.129435,
   "89d4897535c5": 1797617600.526983,
   "89f90217b5e7": 1797860136.055797,
   "8a6799cb52f5": 1797608528.815026,
@@ -1327,6 +1324,7 @@
   "a0fe1a99d322": 1797610429.18818,
   "a183d1f4b892": 1797618163.696203,
   "a1a542d8b0c9": 1797591873.031557,
+  "a26b6721d805": 1797891170.859377,
   "a36d810aab2b": 1797590974.273308,
   "a3f6455ce386": 1797630424.220813,
   "a4d68722c838": 1797573874.133626,
@@ -1452,7 +1450,6 @@
   "e98fd3e6efed": 1797577064.681809,
   "e9ebd4bc18cf": 1797584897.933832,
   "ea36556e70e8": 1797606290.353572,
-  "ea8b7289e881": 1797544984.371415,
   "eb3f44be83fd": 1797593223.137797,
   "eb573db1016a": 1797582232.400487,
   "ebdd9c3fa15a": 1797573874.133626,
@@ -5106,23 +5103,6 @@
     "was"
    ]
   },
-  "77504ef9b8e1": {
-   "t": 1797544984.371415,
-   "tk": null,
-   "w": [
-    "1",
-    "14",
-    "about",
-    "beat",
-    "carmax",
-    "earnings",
-    "etf",
-    "makes",
-    "retail",
-    "spdr",
-    "surged"
-   ]
-  },
   "7799db9f2f36": {
    "t": 1797856926.068426,
    "tk": null,
@@ -6112,6 +6092,22 @@
     "green",
     "light",
     "soar"
+   ]
+  },
+  "a26b6721d805": {
+   "t": 1797891170.859377,
+   "tk": null,
+   "w": [
+    "acquisition",
+    "back",
+    "ceo",
+    "face",
+    "hugging",
+    "nvidia",
+    "off",
+    "opposition",
+    "tells",
+    "warren"
    ]
   },
   "a36d810aab2b": {
@@ -7870,23 +7866,6 @@
     "msft",
     "nasdaq",
     "price"
-   ]
-  },
-  "ea8b7289e881": {
-   "t": 1797544984.371415,
-   "tk": null,
-   "w": [
-    "chairman",
-    "entire",
-    "gop",
-    "military",
-    "mounts",
-    "musk",
-    "oversight",
-    "scrutiny",
-    "sold",
-    "spacex",
-    "stake"
    ]
   },
   "eb3f44be83fd": {
