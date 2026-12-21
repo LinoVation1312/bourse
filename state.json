@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1797622024.015206,
-   "title": "Xanadu Quantum Technologies gains 12% as five-day rally continues (XNDU)",
-   "ts": 1797621800.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZXdmNW1PVUU1X1EzQ04zRXpJNVB6ZHJ3Z2Z0WFVFM0phR1AwcTE3eDYtbEFwVEZWZXZlSFVrRDBxY0w0WC1BemNvaFJTcHFJbFhyM2tOMExjNW5BWkdLaC1VcElVMmNFOVBoZUs2QklqQmExMURyeGhQdXRBVzNjeEtqTEowNFR2UlpfdGNwM3FiWUNPQmlkQTdreGhrZlZfYnZkZ0JRZE5nWk9pSlpZ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
    "src": "StocksToTrade",
    "t": 1797622024.015206,
    "title": "The Metals Company Jumps 16% as Mining Shares Rally",
@@ -979,6 +970,15 @@
    "title": "Suzlon shares hit 52-week low, crash 46% in six months; what's weighing on this renewable energy stock?",
    "ts": 1797854498.0,
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTi1OVXF0dTBHbWZWby03NmdoYXJCaVNJeDhNalU4STRseV9najUxWHhlZmN0Ym8tSjhpbDh4aE1VX0I4eDFuaTJmQ29idm9yZTlnNlh5eEh3ZjBYNEpRNjJrc3JCVnpQMlExejFxNkZlZ3FRaUFFYUEzQk1mcndPRkJvVWJUUGNTaHVkcFQwUTY1Yk9tWVpWMUFHNHB1RHkyN29iV0RhYXNyTDJNLUg3MW5TRnRBUjB3VExELWJtcW9CTXgxYzM3VUtmT0NyOHdEYThYa1k1bENpM1Bjbm11RFM5eS0zV1ZvNDVLY25uY1A1aGY4a0djTjE1bER3X1XSAf8BQVVfeXFMTk4tTlVxdHUwR21mVm8tNzZnaGFyQmlTSXg4TWpVOEk0bHlfZ2o1MVh4ZWZjdGJvLUo4aWw4eGhNVV9COHgxbmkyZkNvYnZvcmU5ZzZYeXhId2YwWDRKUTYya3NyQlZ6UDJRMXoxcTZGZWdxUWlBRWFBM0JNZnJ3T0ZCb1ViVFBjU2h1ZHBUMFE2NWJPbVlaVjFBRzRwdUR5MjdvYldEYWFzckwyTS1INzFuU0Z0QVIwd1RMRC1ibXFvQk14MWMzN1VLZk9Dcjh3RGE4WGtZNWxDaTNQY25tdURTOXktM1dWbzQ1S2NubmNQNWhmOGtHY04xNWxEd19V?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1797858832.334614,
+   "title": "Stocks Rise on Year-End Rally Hopes; Senate Passes AI Chip Export Controls; Saudi Port Attacked",
+   "ts": 1797857162.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-21/bloomberg-brief-12-21-2026-video"
   }
  ],
  "journal": [],
@@ -1026,6 +1026,7 @@
   "04883a27742d": 1797614746.086162,
   "057df4756185": 1797517834.194193,
   "0631607f0d81": 1797539832.039968,
+  "067896297e17": 1797858832.334614,
   "06dbe810380b": 1797537807.844494,
   "0739cc0e4515": 1797538880.456025,
   "075de7ae333b": 1797592817.764939,
@@ -1063,7 +1064,6 @@
   "11de05ef5582": 1797593670.795516,
   "11ea0e29ab06": 1797621186.393956,
   "12af27c1f4eb": 1797573874.133626,
-  "140f68f480ba": 1797513167.836141,
   "1431f3324d74": 1797603328.46257,
   "145a3470459c": 1797513798.984179,
   "14c4856e3ea5": 1797595218.832253,
@@ -1385,7 +1385,6 @@
   "876a4679f05c": 1797517834.194193,
   "881d6a7a28ce": 1797522565.891181,
   "8869d63e3991": 1797849640.23361,
-  "88e95ea2651b": 1797513167.836141,
   "89ccefb1673e": 1797545468.129435,
   "89d4897535c5": 1797617600.526983,
   "8a0253cff562": 1797522565.891181,
@@ -1472,7 +1471,6 @@
   "aab5ebed3ca5": 1797513798.984179,
   "ab15fc1f085d": 1797621615.985819,
   "ab3972b5f362": 1797518635.640593,
-  "abca69785ec6": 1797513167.836141,
   "ac157004b47a": 1797603837.847979,
   "ac372a94e084": 1797521431.722812,
   "ac5545cbe4e9": 1797536596.54067,
@@ -1952,6 +1950,25 @@
     "rate",
     "trump",
     "warsh"
+   ]
+  },
+  "067896297e17": {
+   "t": 1797858832.334614,
+   "tk": null,
+   "w": [
+    "attacked",
+    "chip",
+    "controls",
+    "end",
+    "export",
+    "hopes",
+    "passes",
+    "port",
+    "rally",
+    "rise",
+    "saudi",
+    "senate",
+    "year"
    ]
   },
   "06dbe810380b": {
@@ -2504,33 +2521,6 @@
     "raises",
     "rates",
     "since"
-   ]
-  },
-  "140f68f480ba": {
-   "t": 1797513167.836141,
-   "tk": null,
-   "w": [
-    "10",
-    "6",
-    "60",
-    "8",
-    "80",
-    "avec",
-    "chaos",
-    "chute",
-    "contracte",
-    "dans",
-    "guerre",
-    "inflation",
-    "iran",
-    "mois",
-    "monnaie",
-    "pib",
-    "plonge",
-    "qui",
-    "unis",
-    "économique",
-    "états"
    ]
   },
   "1431f3324d74": {
@@ -7090,24 +7080,6 @@
     "vistra"
    ]
   },
-  "88e95ea2651b": {
-   "t": 1797513167.836141,
-   "tk": null,
-   "w": [
-    "49",
-    "50",
-    "days",
-    "experts",
-    "falls",
-    "investors",
-    "next",
-    "nvidia",
-    "price",
-    "share",
-    "weigh",
-    "what"
-   ]
-  },
   "89d4897535c5": {
    "t": 1797617600.526983,
    "tk": null,
@@ -8296,21 +8268,6 @@
     "lawsuits",
     "meta",
     "more"
-   ]
-  },
-  "abca69785ec6": {
-   "t": 1797513167.836141,
-   "tk": null,
-   "w": [
-    "2027",
-    "bank",
-    "bite",
-    "brazil",
-    "central",
-    "forecast",
-    "gdp",
-    "halves",
-    "rates"
    ]
   },
   "ac157004b47a": {
