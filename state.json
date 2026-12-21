@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "www.marketscreener.com",
-   "t": 1797866680.849338,
-   "title": "EU and Britain delay EV trade rules to avoid 10% tariffs",
-   "ts": 1797863163.0,
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPS2xVbzZQOFNEY3kxb014Nko0dlNYZFlkNjE5MWlkZjRqQjFjelU5QW13NXFUY2RLV0lxUjY4eGc5Z0VMWWx2MW9PSXc4R0daNUpnaXhGd0xLVVR4N1dzWnJBcDJrem1PM1EwMWVxbEFvY2JfdUhqRFg1dldYLVN4OXdaRXRwbVI1VDlPandWXzY3VTNHSnJWUzFRbEpJR2ViUmptS2pSVjk2UktFVnNSX2VvTndqRTd2NHBwc0F0bzR3ZUEtdFdkT0FreUF1WTB1M1JXdE1wSzBLbkd0VjZnbVhLM095dUVLaVotcVJ0M2VHSFE5bUg3SVBCWHhMa3NmdU13ak95VmNPQU5lbTlzSUxxbkc5U3RCZVpXdHpJTTJtQWRQZU5j?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "Binance to Open USDC Contracts for Four Assets Including Nvidia and Intel",
    "ts": 1797889613.0,
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tVzU5VE1INEx3cklaYVRFakFpNXMwNDExNTJzd1B1eHpqZUR4UE5ndmtDYnJDbG9HdnpTSGNZQkFzQmNnblB6M0Z6YzRQQjgwSTFTaElJTQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797890101.668295,
+   "title": "USA Rare Earth warns of default risk on $1.6B government package",
+   "ts": 1797889866.0,
+   "url": "https://seekingalpha.com/news/4685508-usa-rare-earth-warns-of-default-risk-on-1_6b-government-package?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1145,7 +1145,6 @@
   "3e5d04661234": 1797588537.762443,
   "3f0b4ae6061c": 1797877060.722854,
   "3f238804a5d4": 1797630798.750759,
-  "413b7f3a9da6": 1797544142.77981,
   "41a5e94038d4": 1797876423.275085,
   "422af9a7ae74": 1797861360.273641,
   "4346ff5bf480": 1797578289.191432,
@@ -1226,7 +1225,6 @@
   "69579836f09b": 1797614327.848156,
   "69a711206cf4": 1797872933.193453,
   "6a0757324710": 1797875791.032129,
-  "6a8b3f750d55": 1797544142.77981,
   "6b279b25fe95": 1797834438.262661,
   "6b3f4b2c6c60": 1797867863.348255,
   "6b87a4ebdbf9": 1797875791.032129,
@@ -1302,6 +1300,7 @@
   "91f438d91770": 1797856483.580837,
   "922bd500e046": 1797867863.348255,
   "94463b684346": 1797616702.410114,
+  "94b5e05cdfbc": 1797890101.668295,
   "952db2f65744": 1797869809.414299,
   "954fe2be88ce": 1797878851.597978,
   "95ba8d5e8b24": 1797867863.348255,
@@ -1332,7 +1331,6 @@
   "a4d68722c838": 1797573874.133626,
   "a530882d2195": 1797579942.513795,
   "a99959e48668": 1797888926.777693,
-  "aa0cdcc492ed": 1797544142.77981,
   "aa191d5a8a7a": 1797852719.413302,
   "aa7996a31fde": 1797862572.888845,
   "ab15fc1f085d": 1797621615.985819,
@@ -1444,6 +1442,7 @@
   "e733312ddadc": 1797630424.220813,
   "e77e7693804c": 1797846853.063771,
   "e84af104d8a4": 1797594059.844079,
+  "e86c073a6227": 1797890101.668295,
   "e886c59ccbe3": 1797573874.133626,
   "e8ef374d93e5": 1797603328.46257,
   "e92701245eb0": 1797630798.750759,
@@ -3489,21 +3488,6 @@
     "technologies"
    ]
   },
-  "413b7f3a9da6": {
-   "t": 1797544142.77981,
-   "tk": null,
-   "w": [
-    "another",
-    "big",
-    "fall",
-    "futures",
-    "leads",
-    "micron",
-    "nvidia",
-    "rally",
-    "tech"
-   ]
-  },
   "41a5e94038d4": {
    "t": 1797876423.275085,
    "tk": null,
@@ -4721,18 +4705,6 @@
     "stopped"
    ]
   },
-  "6a8b3f750d55": {
-   "t": 1797544142.77981,
-   "tk": null,
-   "w": [
-    "10",
-    "fuels",
-    "gain",
-    "rally",
-    "soundhound",
-    "tech"
-   ]
-  },
   "6b279b25fe95": {
    "t": 1797834438.262661,
    "tk": null,
@@ -5758,6 +5730,21 @@
     "won"
    ]
   },
+  "94b5e05cdfbc": {
+   "t": 1797890101.668295,
+   "tk": null,
+   "w": [
+    "1",
+    "default",
+    "earth",
+    "government",
+    "package",
+    "rare",
+    "risk",
+    "usa",
+    "warns"
+   ]
+  },
   "952db2f65744": {
    "t": 1797869809.414299,
    "tk": null,
@@ -6188,22 +6175,6 @@
     "sending",
     "them",
     "trump"
-   ]
-  },
-  "aa0cdcc492ed": {
-   "t": 1797544142.77981,
-   "tk": null,
-   "w": [
-    "12",
-    "22",
-    "4",
-    "akre",
-    "bilionaire",
-    "billion",
-    "chuck",
-    "mastercard",
-    "portfolio",
-    "trim"
    ]
   },
   "aa191d5a8a7a": {
