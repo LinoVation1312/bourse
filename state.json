@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797862572.888845,
-   "title": "Cars.com Shares Rise 31% as Capital One Agrees to Acquire Automotive Marketplace for $993 Million",
-   "ts": 1797860348.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPakdadVhJa3FocXE4REpKNW5IX29ObmNxQW1aUV9vWFZGakdVSXFhd2dueE5JQXRkWk1DOVIydG5fQVlWS05xai00TW9lTFk3UXBKdkZqSjltTlRCRUdwSEtCXzNJSFVhU1NCMUo2Y0tGU1J4MTJnVVl1YUhxbnlQOWN1eGtZOEtiWkpLQUE0aGZDdw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Amazon Instead of Nvidia: Tech Optimist Dan Ives Updates His Top Stock Picks for 2027",
    "ts": 1797883195.0,
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcmhSMEI4aXNrdFF3MDE5UDBFWXc5aEdnRkN3VnhscEFNTjNTazNhcmxtdEM1Q2FHcUw1dXZPUFl2MVlsS1JRcEFpVmp4Zy1mVXZyWWtGUk9Ick9UV1JRWHpSLWszdzZNdkJVd29reFE1bWlmMWpscm9xMm8tTGUtNUotek1RdUNYUDJrejlJNTZVTVVyaGt5bzA5NjdLQS1qX1hRblVHSzZ0LWYyWkZLMFI3VGU2WGc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1797885031.071273,
+   "title": "SpaceX Starts Trump Account Gift That May Top $20 Billion",
+   "ts": 1797883124.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion"
   }
  ],
  "journal": [],
@@ -1179,7 +1179,6 @@
   "5010d47467cd": 1797610429.18818,
   "5070e09b67ee": 1797867863.348255,
   "508c46a078b7": 1797588997.696543,
-  "508fa4d1d5c5": 1797539296.912428,
   "50e9a7447791": 1797612913.238327,
   "50ea0af99500": 1797588537.762443,
   "50eb1ed0b666": 1797866680.849338,
@@ -1189,6 +1188,7 @@
   "531117faf37f": 1797606290.353572,
   "543d24017d47": 1797843206.110496,
   "5494de928f05": 1797610429.18818,
+  "54b54adfcf1a": 1797885031.071273,
   "550a16622484": 1797868249.691465,
   "551602525c9b": 1797883558.60695,
   "55f628e8f8a2": 1797611782.805028,
@@ -4035,25 +4035,6 @@
     "voit"
    ]
   },
-  "508fa4d1d5c5": {
-   "t": 1797539296.912428,
-   "tk": null,
-   "w": [
-    "15",
-    "cancer",
-    "fuel",
-    "investor",
-    "moderna",
-    "mrna",
-    "nasdaq",
-    "optimism",
-    "promising",
-    "results",
-    "surges",
-    "trial",
-    "vaccine"
-   ]
-  },
   "50e9a7447791": {
    "t": 1797612913.238327,
    "tk": null,
@@ -4203,6 +4184,21 @@
     "one",
     "peers",
     "rally"
+   ]
+  },
+  "54b54adfcf1a": {
+   "t": 1797885031.071273,
+   "tk": null,
+   "w": [
+    "20",
+    "account",
+    "billion",
+    "gift",
+    "may",
+    "spacex",
+    "starts",
+    "top",
+    "trump"
    ]
   },
   "550a16622484": {
