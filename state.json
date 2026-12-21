@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797611299.843108,
-   "title": "Why Oracle Stock Surged Over 20% This Week",
-   "ts": 1797609024.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX3ZtQVB4NTZWdnlXQldnNkxkYTEwRmw1Ymx6YktPUkwzdTAyU19aYTFaTFhDUWliQWY3dTV1QVFpblBvbVdJNTkxbkM1YnlWaFEzR0c4UXpqNEZmM3ROdUVRcHJGazFMbzc3dmhZWWJiV1RneUJyNG41MFhxLUFsanUtUE1PcFJaRTlhWGNOTXQ4eFo0THVPSg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797611782.805028,
-   "title": "Canada working toward expansion of steel, aluminum tariffs.|FJ",
-   "ts": 1797611618.0,
-   "url": "https://t.me/FinancialJuice/154679"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797611782.805028,
-   "title": "Galaxy Digital Stock Soars 16% After Texas Confirms 1.63 GW of Power",
-   "ts": 1797610321.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdkRuQ0REcGxwSDBLelpTLXg5enpDTnkxUUw3TVMwSUxBMmpfUTRoVlJDVE5abkM4dVZfR2pQd2wxZmY1MlFGaFhQa3Azc1MwRkhVS0lTUTdYY255cU9VY3dwU2JGdHJ6RE1rcjhmZzc4U045WmV4aHhDTlpWV0hxNVdiM2I2R093OUxVbDlBekdVZG02U0tvSHN3?oc=5"
-  },
-  {
    "kind": "info",
    "score": 7,
    "src": "Yahoo Finance",
@@ -979,6 +952,33 @@
    "title": "Kering Takes €1.2 Billion Impairment on Its 30% Valentino Stake",
    "ts": 1797836534.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-21/kering-takes-1-2-billion-impairment-on-its-30-valentino-stake"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investing.com",
+   "t": 1797839000.538828,
+   "title": "Oracle Earnings Summary: Stock Rose +24% as Forward Estimate Revision Remain Quiet",
+   "ts": 1797838418.0,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU19UWlZSTHFYRXczbTNEWHJ1N0l6UmtrOTZZRTNQRWlfek5HS3Z4LXNQVElTclFuVlV3S2tCcFJxUXpMSE11TW9TVlNmSU4yeVgzUzQ3dG9EOEJ4WFZNQ04zcV9Bd1RLTG0yTlFEZlBJMklNN3ZuVDJFMVpETDlpR1VSblVpZGlLZVBBX1AzbGNkRU1Rc1U3TTc0REV3UTgwZkJWSmpkZlZxUHZpaXNZRmUxZlV0aFNPb3dObjJMdTVJUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797839000.538828,
+   "title": "Africa’s Top Hoteliers Eye $200 Billion Tourism Opportunity",
+   "ts": 1797837289.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/africa-s-top-hoteliers-eye-200-billion-tourism-opportunity"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797839000.538828,
+   "title": "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks",
+   "ts": 1797835620.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMnl6UWJ3c0dtU01yc3RJRDRpa3RCak5ETmRtNTZpSlFRbm5TampVQTdhS1RYQ2g3M3R2YjRHc00yOFlNNXVZeE1wU3dEcXY3Yy1iaEhob2UyUnNWNldrUTZjY2VKSzlWQ09JNHNFMkVWVGFiNF9SRW81cWpHaWxOS3hVY0RTRjRWcG9kTURnNzByc1JZQ3E2aFFn?oc=5"
   }
  ],
  "journal": [],
@@ -1072,7 +1072,6 @@
   "11de05ef5582": 1797593670.795516,
   "11ea0e29ab06": 1797621186.393956,
   "12af27c1f4eb": 1797573874.133626,
-  "134fa3a70865": 1797493090.614418,
   "140f68f480ba": 1797513167.836141,
   "1431f3324d74": 1797603328.46257,
   "145a3470459c": 1797513798.984179,
@@ -1083,6 +1082,7 @@
   "159903467fb8": 1797575710.580369,
   "15f6aa07a095": 1797516457.13188,
   "182bf8e699ec": 1797577759.502859,
+  "18a880fe5aed": 1797839000.538828,
   "18c5ae35e17a": 1797533630.436645,
   "18d37ac20e87": 1797632159.804895,
   "196b43fec796": 1797522955.590287,
@@ -1434,6 +1434,7 @@
   "8f2293f96380": 1797516457.13188,
   "8fde898aae74": 1797625918.245283,
   "90c5d8d69703": 1797533224.620242,
+  "9115f30b6813": 1797839000.538828,
   "91ea620dcec7": 1797521431.722812,
   "924f3c1ebbae": 1797516956.773808,
   "92956757bd68": 1797541531.091564,
@@ -1501,7 +1502,6 @@
   "aab5ebed3ca5": 1797513798.984179,
   "ab15fc1f085d": 1797621615.985819,
   "ab3972b5f362": 1797518635.640593,
-  "ab65d47f84bf": 1797493090.614418,
   "abca69785ec6": 1797513167.836141,
   "ac157004b47a": 1797603837.847979,
   "ac372a94e084": 1797521431.722812,
@@ -1658,6 +1658,7 @@
   "df0ff9da2aed": 1797507701.234849,
   "df42b0797cbe": 1797612153.645546,
   "df51e22961ec": 1797610429.18818,
+  "df61fee80d83": 1797839000.538828,
   "e09a84697993": 1797512372.48763,
   "e0d129b2c2b0": 1797578289.191432,
   "e24a5365ca06": 1797516956.773808,
@@ -1673,7 +1674,6 @@
   "e62311ca1669": 1797576668.079908,
   "e623b84d5017": 1797592817.764939,
   "e679a9412d34": 1797600139.988715,
-  "e69ace2fb739": 1797493090.614418,
   "e6b3f89f0444": 1797522955.590287,
   "e6bd5d541b7a": 1797511222.185451,
   "e733312ddadc": 1797630424.220813,
@@ -2689,19 +2689,6 @@
     "since"
    ]
   },
-  "134fa3a70865": {
-   "t": 1797493090.614418,
-   "tk": null,
-   "w": [
-    "ahead",
-    "bank",
-    "decision",
-    "england",
-    "focus",
-    "gilts",
-    "rate"
-   ]
-  },
   "140f68f480ba": {
    "t": 1797513167.836141,
    "tk": null,
@@ -2834,6 +2821,27 @@
     "policy",
     "statement",
     "vuj"
+   ]
+  },
+  "18a880fe5aed": {
+   "t": 1797839000.538828,
+   "tk": null,
+   "w": [
+    "alphabet",
+    "amazon",
+    "energy",
+    "excesses",
+    "eyeing",
+    "flags",
+    "gold",
+    "isaac",
+    "nvidia",
+    "opportunities",
+    "paul",
+    "risks",
+    "valuation",
+    "warns",
+    "while"
    ]
   },
   "18c5ae35e17a": {
@@ -7750,6 +7758,22 @@
     "systems"
    ]
   },
+  "9115f30b6813": {
+   "t": 1797839000.538828,
+   "tk": null,
+   "w": [
+    "24",
+    "earnings",
+    "estimate",
+    "forward",
+    "oracle",
+    "quiet",
+    "remain",
+    "revision",
+    "rose",
+    "summary"
+   ]
+  },
   "91ea620dcec7": {
    "t": 1797521431.722812,
    "tk": null,
@@ -11025,6 +11049,20 @@
     "will"
    ]
   },
+  "df61fee80d83": {
+   "t": 1797839000.538828,
+   "tk": null,
+   "w": [
+    "200",
+    "africa",
+    "billion",
+    "eye",
+    "hoteliers",
+    "opportunity",
+    "top",
+    "tourism"
+   ]
+  },
   "e09a84697993": {
    "t": 1797512372.48763,
    "tk": null,
@@ -11225,22 +11263,6 @@
     "hiking",
     "holding",
     "there"
-   ]
-  },
-  "e69ace2fb739": {
-   "t": 1797493090.614418,
-   "tk": null,
-   "w": [
-    "4",
-    "429",
-    "75",
-    "acquisition",
-    "crore",
-    "deal",
-    "kwality",
-    "surge",
-    "wall",
-    "zero"
    ]
   },
   "e6bd5d541b7a": {
