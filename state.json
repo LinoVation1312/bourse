@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Coinpaper",
-   "t": 1797619041.188294,
-   "title": "US Stock Market Adds $1.2 Trillion in Two Hours: What's Driving the Rally?",
-   "ts": 1797616423.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcFZRZ1pEeEJKSm1zRGlaTHloZEtmNEF0YThEWEk0TDRhdTVqOFQySlJpVWFwZmNxd0RBMzhLMjlfU21CNUhBazVBQXk0WVFwNmhobm12ek5wY185bU9yMnVsQ1RhbW1HOGJtUmV4S01tSWNFdHpzOHItcFloZDlDS2dKM1ZxVFZaZ1lFS0tGNGZJNVE1cEhySkE1VW1GV1Z2?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Anthropic enters Nasdaq-100 after 86% surge in shares since IPO",
    "ts": 1797851921.0,
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMF9IamM3R3BUSV9jVUZUN0F6aXA4RFpFOTBzbzM4aVM1cm93UmxlemNtY3c2V3VEVHlJaWYzeHdCOVF5OWRnNWg0OGpnQjY1VERRWHFPUzhZNkxzaVVnRXg4NG1VMHAtUzBzdVluLTh5WWpjOXZhYkhUVVdORGdXUkxHTzF1dlNVTXp3QUhjSjN4ekJZLWNONEtiT0Y5ZmdySFl1Tm44eXUtNlNGbUxXcmR5bHVhZEFiclFJ0gHCAUFVX3lxTE55Z2RFb2paeW5Hc3p5N2U5MnNKUGYwcEY5UUItamw1ZGVGVC15NG5tRV9VN01GcllORU54U2ZzY05GRkVfaFZTY0dlcnR0eWY2aEZ2VDBZSDBmY1BaY29xMjdRMmJSRXp3R0EzOVJzLXpvaXZ5S3lhbE9mS2wtYTFxWlpCSEhwZFNRZ1VYUGd5bzZ0WnZ5TVFHdHFVWllHdUk5R2I4UkFGS3VocjdZeC1haHlSdWxhSVdhcTFCVEtia2NR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797855786.896569,
+   "title": "Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT Shares Join Nasdaq-100 – 3 Charts To Watch This Week",
+   "ts": 1797854467.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVhkYmpNWEJpVGlaNjd6YlQ0bVhIQW51cExwU2Z0ZFVVVWlQa1VEVFNYNFYzVjBGaURpWFlvVGJlWmNYdkNEMFoyR1N1V09SYks5YnFrNk10dHRwS1FERl9vaHdhOFJzTTVwR3RHa2NZZl91VThoejc5aWNOd3R5dTh3eDZvZmlzU3BtX1M5LWlaVnA4RWg5LVR3?oc=5"
   }
  ],
  "journal": [],
@@ -1012,7 +1012,6 @@
  },
  "news_seen": {
   "004f063056bf": 1797521825.881648,
-  "0070d4fb35c2": 1797509687.696927,
   "007a4b794e8b": 1797518248.429952,
   "007ea9b11c66": 1797630025.659327,
   "00a089ebdc6d": 1797519035.543137,
@@ -1032,7 +1031,6 @@
   "075de7ae333b": 1797592817.764939,
   "07aad771bdf0": 1797841384.747513,
   "07adb922066a": 1797626294.146141,
-  "07d54c29623b": 1797509687.696927,
   "081565b7654e": 1797515824.344645,
   "087d7a740cb1": 1797596191.447771,
   "0881ca2f9389": 1797602779.94194,
@@ -1041,23 +1039,19 @@
   "097fb3d3389c": 1797601798.614839,
   "09e331b5b11b": 1797581675.913972,
   "0a6797ba9e4e": 1797515824.344645,
-  "0ab1772c03fc": 1797509687.696927,
   "0bb16a49e093": 1797534603.74279,
   "0bf0eee02081": 1797606842.27014,
   "0c15d2fb81ba": 1797834438.262661,
-  "0c4818ba64f5": 1797509687.696927,
   "0cb99785451f": 1797524129.424028,
   "0cbe795372d2": 1797615149.088533,
   "0ce1e218e34b": 1797527182.653321,
   "0d3a1e459df8": 1797596880.548274,
-  "0d42755a5bfa": 1797509687.696927,
   "0da3a972dcda": 1797535442.527846,
   "0df45cf1f858": 1797590225.02996,
   "0df87acc5b96": 1797608528.815026,
   "0e67411bb83a": 1797608118.806136,
   "0e6c2f42023a": 1797519035.543137,
   "0f06c648b7fd": 1797596191.447771,
-  "0f1b3518e595": 1797509687.696927,
   "101bf5a137f4": 1797585387.896302,
   "102cd978e137": 1797526604.23818,
   "1060b769b6a5": 1797630424.220813,
@@ -1101,7 +1095,6 @@
   "1ce60a4d4453": 1797519427.000485,
   "1d2d05caea19": 1797536964.668353,
   "1d5748ae6d0d": 1797848389.292647,
-  "1e53a5799ea8": 1797509687.696927,
   "1ee292d79c93": 1797534997.124618,
   "1f0b915f42f4": 1797515474.867247,
   "1f31c5249e19": 1797575710.580369,
@@ -1156,7 +1149,6 @@
   "3125b24b7f53": 1797518635.640593,
   "314b5f9c63a6": 1797613320.490782,
   "3151a272cec5": 1797516457.13188,
-  "31c6920b320e": 1797509687.696927,
   "320b718ff66f": 1797607289.352136,
   "331809cfabfa": 1797522565.891181,
   "33730bfc14b9": 1797526604.23818,
@@ -1250,7 +1242,6 @@
   "50dcb122355a": 1797520003.558196,
   "50e9a7447791": 1797612913.238327,
   "50ea0af99500": 1797588537.762443,
-  "513950185b94": 1797509687.696927,
   "5298294cd563": 1797600139.988715,
   "52e2ec2b6b72": 1797540987.207893,
   "531117faf37f": 1797606290.353572,
@@ -1301,7 +1292,6 @@
   "62837791cd64": 1797517457.478227,
   "62bc63a6e7f1": 1797597426.368728,
   "63c7fd5ce840": 1797619041.188294,
-  "63e98eb1a97e": 1797509687.696927,
   "64166f3f5e84": 1797513798.984179,
   "6489e579227a": 1797601015.771959,
   "64c34d3dccea": 1797536964.668353,
@@ -1330,13 +1320,11 @@
   "6e9b638edc48": 1797621186.393956,
   "6f5c313c58f6": 1797521431.722812,
   "6f78ee5aa2c6": 1797613909.505545,
-  "6fbe7253d950": 1797509687.696927,
   "6ff0d527b901": 1797835666.487936,
   "703181bc1da8": 1797513798.984179,
   "709a6996c35f": 1797530382.189884,
   "71012b33c419": 1797517834.194193,
   "7124f304af15": 1797576668.079908,
-  "726f82005267": 1797509687.696927,
   "72eb5da65710": 1797597426.368728,
   "733799bd7e80": 1797584897.933832,
   "7345e3fd2ef0": 1797600505.022053,
@@ -1370,7 +1358,6 @@
   "7d0c2531cdd8": 1797542855.996111,
   "7d4a909927b1": 1797853475.359995,
   "7d6d5231cccb": 1797834438.262661,
-  "7f24b4b66428": 1797509687.696927,
   "7f2e4ee38bb8": 1797529614.786186,
   "7f6b6ef52faf": 1797517834.194193,
   "7fc7a2675067": 1797532461.212096,
@@ -1404,7 +1391,6 @@
   "8a43a4d222a0": 1797524638.577984,
   "8a6799cb52f5": 1797608528.815026,
   "8a71bfe67e75": 1797542032.255156,
-  "8a79943b5e62": 1797509687.696927,
   "8ad6b9f8613a": 1797850049.718146,
   "8b2dc60d22d0": 1797516457.13188,
   "8b483ca04f8b": 1797842407.04629,
@@ -1413,7 +1399,6 @@
   "8c9190195311": 1797518248.429952,
   "8d03ba628b1f": 1797541531.091564,
   "8d3e0e6c8643": 1797535442.527846,
-  "8d69058abb49": 1797509687.696927,
   "8d8fb06746ab": 1797610429.18818,
   "8dba16cbc4e1": 1797522197.731604,
   "8e63a252319d": 1797602180.879457,
@@ -1447,7 +1432,6 @@
   "9a67e2f0de67": 1797614746.086162,
   "9a9a404bd55a": 1797516457.13188,
   "9b02533ca475": 1797541531.091564,
-  "9b0d42041393": 1797509687.696927,
   "9bc24af4d944": 1797611299.843108,
   "9c01949ed222": 1797510332.258902,
   "9c588a5242bf": 1797630424.220813,
@@ -1467,12 +1451,11 @@
   "a018335cb604": 1797511222.185451,
   "a04317c94838": 1797602779.94194,
   "a04d0fb9c9d1": 1797540597.819772,
-  "a09836341a95": 1797509687.696927,
+  "a06dd708eb2d": 1797855786.896569,
   "a0b3d7ecedcf": 1797522197.731604,
   "a0fe1a99d322": 1797610429.18818,
   "a183d1f4b892": 1797618163.696203,
   "a1a542d8b0c9": 1797591873.031557,
-  "a1e0a5d79901": 1797509687.696927,
   "a20c3d8317e2": 1797531571.050701,
   "a36d810aab2b": 1797590974.273308,
   "a3b8af88cb03": 1797524129.424028,
@@ -1512,7 +1495,6 @@
   "b1cc6528e911": 1797629622.671941,
   "b20bd7a742be": 1797601401.667405,
   "b2bb75d954df": 1797533224.620242,
-  "b2e3ab8a341a": 1797509687.696927,
   "b311918a23cf": 1797536596.54067,
   "b35bee754f89": 1797524638.577984,
   "b3769c41dad4": 1797516956.773808,
@@ -1549,7 +1531,6 @@
   "c1ac0470f7b6": 1797527182.653321,
   "c27d89aaede1": 1797523487.585471,
   "c2a2bbcbe299": 1797519035.543137,
-  "c2dab2096e66": 1797509687.696927,
   "c2deb6518f6d": 1797590225.02996,
   "c41194864c8b": 1797531571.050701,
   "c4952c4daa59": 1797854222.394666,
@@ -1622,7 +1603,6 @@
   "d88672ea7524": 1797575710.580369,
   "d8b97b02227e": 1797541531.091564,
   "d8ea817f2625": 1797575710.580369,
-  "d9643ae4fcb6": 1797509687.696927,
   "d979b88c1885": 1797516457.13188,
   "d97de007ca4f": 1797516956.773808,
   "d9b665cdd8c3": 1797542855.996111,
@@ -1659,7 +1639,6 @@
   "e39d298bd03d": 1797629622.671941,
   "e3bc56f2177d": 1797608911.731331,
   "e3eef0881097": 1797576269.104032,
-  "e44d3c01e4ec": 1797509687.696927,
   "e60396262d38": 1797522197.731604,
   "e62311ca1669": 1797576668.079908,
   "e623b84d5017": 1797592817.764939,
@@ -1667,7 +1646,6 @@
   "e6b3f89f0444": 1797522955.590287,
   "e6bd5d541b7a": 1797511222.185451,
   "e733312ddadc": 1797630424.220813,
-  "e76da47c9efc": 1797509687.696927,
   "e77e7693804c": 1797846853.063771,
   "e80f7c6b3639": 1797540597.819772,
   "e837bf4c625a": 1797519035.543137,
@@ -1709,7 +1687,6 @@
   "f3a77b75f962": 1797516956.773808,
   "f3ab86b8ea29": 1797573874.133626,
   "f3e53da06f1c": 1797515824.344645,
-  "f47ca1f285fe": 1797509687.696927,
   "f54596898a11": 1797525456.524697,
   "f558535ac3ac": 1797516956.773808,
   "f5f1402c13f7": 1797596191.447771,
@@ -1759,20 +1736,6 @@
     "type",
     "while",
     "won"
-   ]
-  },
-  "0070d4fb35c2": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "boe",
-    "comfort",
-    "conflict",
-    "continues",
-    "energy",
-    "mann",
-    "prices",
-    "small"
    ]
   },
   "007a4b794e8b": {
@@ -2080,21 +2043,6 @@
     "today"
    ]
   },
-  "07d54c29623b": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "4",
-    "affect",
-    "boe",
-    "cpi",
-    "expectations",
-    "greene",
-    "inflation",
-    "still",
-    "would"
-   ]
-  },
   "081565b7654e": {
    "t": 1797515824.344645,
    "tk": null,
@@ -2252,25 +2200,6 @@
     "since"
    ]
   },
-  "0c4818ba64f5": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "5",
-    "been",
-    "day",
-    "fears",
-    "fed",
-    "hacked",
-    "has",
-    "never",
-    "payment",
-    "peterson",
-    "raising",
-    "system",
-    "trillion"
-   ]
-  },
   "0cb99785451f": {
    "t": 1797524129.424028,
    "tk": null,
@@ -2327,24 +2256,6 @@
     "maker",
     "premium",
     "subscribed"
-   ]
-  },
-  "0d42755a5bfa": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "16",
-    "estimates",
-    "fall",
-    "full",
-    "guidance",
-    "millerknoll",
-    "miss",
-    "quarter",
-    "reduced",
-    "results",
-    "second",
-    "year"
    ]
   },
   "0da3a972dcda": {
@@ -2435,20 +2346,6 @@
     "forecasts",
     "referring",
     "wunsch"
-   ]
-  },
-  "0f1b3518e595": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "boe",
-    "case",
-    "current",
-    "evidence",
-    "further",
-    "given",
-    "hike",
-    "taylor"
    ]
   },
   "101bf5a137f4": {
@@ -3015,20 +2912,6 @@
     "rate",
     "strategist",
     "trades"
-   ]
-  },
-  "1e53a5799ea8": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "4",
-    "against",
-    "bank",
-    "england",
-    "expectations",
-    "holds",
-    "interest",
-    "rates"
    ]
   },
   "1f0b915f42f4": {
@@ -3775,18 +3658,6 @@
     "sense",
     "strong",
     "uncertainty"
-   ]
-  },
-  "31c6920b320e": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "boe",
-    "breeden",
-    "february",
-    "increase",
-    "possible",
-    "soon"
    ]
   },
   "320b718ff66f": {
@@ -5198,20 +5069,6 @@
     "sees"
    ]
   },
-  "513950185b94": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "bank",
-    "december",
-    "ditches",
-    "england",
-    "expected",
-    "hike",
-    "interest",
-    "rate"
-   ]
-  },
   "5298294cd563": {
    "t": 1797600139.988715,
    "tk": null,
@@ -5962,18 +5819,6 @@
     "unexpectedly"
    ]
   },
-  "63e98eb1a97e": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "boe",
-    "cpi",
-    "energy",
-    "overshoot",
-    "overwhelmingly",
-    "taylor"
-   ]
-  },
   "6489e579227a": {
    "t": 1797601015.771959,
    "tk": null,
@@ -6346,25 +6191,6 @@
     "vertiv"
    ]
   },
-  "6fbe7253d950": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "anchoring",
-    "bank",
-    "boe",
-    "breaching",
-    "central",
-    "credibility",
-    "high",
-    "inflation",
-    "mann",
-    "research",
-    "risk",
-    "shows",
-    "threshold"
-   ]
-  },
   "703181bc1da8": {
    "t": 1797513798.984179,
    "tk": null,
@@ -6429,19 +6255,6 @@
     "oil",
     "prices",
     "rises"
-   ]
-  },
-  "726f82005267": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "boe",
-    "breeden",
-    "jobs",
-    "judge",
-    "market",
-    "remains",
-    "slack"
    ]
   },
   "72eb5da65710": {
@@ -6904,24 +6717,6 @@
     "youtuber"
    ]
   },
-  "7f24b4b66428": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "back",
-    "boe",
-    "did",
-    "evidence",
-    "hike",
-    "justify",
-    "month",
-    "mpc",
-    "not",
-    "november",
-    "rate",
-    "since"
-   ]
-  },
   "7f2e4ee38bb8": {
    "t": 1797529614.786186,
    "tk": null,
@@ -7358,23 +7153,6 @@
     "strong"
    ]
   },
-  "8a79943b5e62": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "crude",
-    "end",
-    "fed",
-    "flat",
-    "higher",
-    "hike",
-    "indian",
-    "rate",
-    "reuters",
-    "weigh",
-    "worries"
-   ]
-  },
   "8ad6b9f8613a": {
    "t": 1797850049.718146,
    "tk": null,
@@ -7485,17 +7263,6 @@
     "soars",
     "spacex",
     "true"
-   ]
-  },
-  "8d69058abb49": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "boe",
-    "here",
-    "rate",
-    "read",
-    "statement"
    ]
   },
   "8e66c31e1013": {
@@ -8012,23 +7779,6 @@
     "trillion"
    ]
   },
-  "9b0d42041393": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "4",
-    "but",
-    "edge",
-    "february",
-    "held",
-    "interest",
-    "knife",
-    "possible",
-    "rates",
-    "rise",
-    "vote"
-   ]
-  },
   "9bc24af4d944": {
    "t": 1797611299.843108,
    "tk": null,
@@ -8285,19 +8035,28 @@
     "year"
    ]
   },
-  "a09836341a95": {
-   "t": 1797509687.696927,
+  "a06dd708eb2d": {
+   "t": 1797855786.896569,
    "tk": null,
    "w": [
-    "21bps",
-    "bets",
-    "boe",
-    "boost",
-    "february",
-    "hike",
-    "price",
-    "rate",
-    "traders"
+    "100",
+    "3",
+    "ant",
+    "bitcoin",
+    "charts",
+    "claus",
+    "faces",
+    "inflation",
+    "join",
+    "nasdaq",
+    "rally",
+    "santa",
+    "street",
+    "test",
+    "trails",
+    "wall",
+    "watch",
+    "week"
    ]
   },
   "a0fe1a99d322": {
@@ -8346,19 +8105,6 @@
     "green",
     "light",
     "soar"
-   ]
-  },
-  "a1e0a5d79901": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "2027",
-    "approach",
-    "boe",
-    "complicates",
-    "conditional",
-    "pill",
-    "shift"
    ]
   },
   "a20c3d8317e2": {
@@ -8912,24 +8658,6 @@
     "year"
    ]
   },
-  "b2e3ab8a341a": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "deal",
-    "firm",
-    "gambles",
-    "holds",
-    "israel",
-    "nuclear",
-    "recognition",
-    "reuters",
-    "riyadh",
-    "saudi",
-    "trump",
-    "win"
-   ]
-  },
   "b311918a23cf": {
    "t": 1797536596.54067,
    "tk": null,
@@ -9371,22 +9099,6 @@
     "nvidia",
     "rally",
     "rises"
-   ]
-  },
-  "c2dab2096e66": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "bailey",
-    "boe",
-    "chance",
-    "consider",
-    "decision",
-    "depth",
-    "february",
-    "good",
-    "more",
-    "mpr"
    ]
   },
   "c2deb6518f6d": {
@@ -10522,21 +10234,6 @@
     "valued"
    ]
   },
-  "d9643ae4fcb6": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "0",
-    "actual",
-    "boe",
-    "cut",
-    "forecast",
-    "macro",
-    "mpc",
-    "previous",
-    "vote"
-   ]
-  },
   "d979b88c1885": {
    "t": 1797516457.13188,
    "tk": null,
@@ -11048,25 +10745,6 @@
     "various"
    ]
   },
-  "e44d3c01e4ec": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "bank",
-    "boe",
-    "february",
-    "increase",
-    "least",
-    "more",
-    "needed",
-    "one",
-    "possibly",
-    "probably",
-    "ramsden",
-    "rate",
-    "soon"
-   ]
-  },
   "e60396262d38": {
    "t": 1797522197.731604,
    "tk": null,
@@ -11153,20 +10831,6 @@
     "rally",
     "tech",
     "week"
-   ]
-  },
-  "e76da47c9efc": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "agents",
-    "boe",
-    "but",
-    "encouraging",
-    "pay",
-    "preliminary",
-    "ramsden",
-    "survey"
    ]
   },
   "e77e7693804c": {
@@ -11784,26 +11448,6 @@
     "support",
     "tailored",
     "temporary"
-   ]
-  },
-  "f47ca1f285fe": {
-   "t": 1797509687.696927,
-   "tk": null,
-   "w": [
-    "boe",
-    "effects",
-    "energy",
-    "evidence",
-    "gives",
-    "knock",
-    "lack",
-    "limited",
-    "round",
-    "scope",
-    "second",
-    "shock",
-    "some",
-    "wait"
    ]
   },
   "f54596898a11": {
