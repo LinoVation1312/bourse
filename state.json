@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797861360.273641,
-   "title": "Micron Turned $10,000 Into $95,000 in 5 Years. Sandisk Just Lost 54% in 3 Months",
-   "ts": 1797860731.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVjRzU0NBN1ltUzdqdzN5eXBLWFV1aTF6NFlkZ1V0M0VqTVpPSFVUb2lEcWpReFByanlxM29nWDRkWHZXSUgzTkpRTEZpZW9RVEV5ZWtyUmhOUlozeXhZaEFJT2JTNGJEZjRCVmprSmNCekNxQW05cHBoMzM5dWdrSkdjMWtWb1A4N083OWdlOU5lQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797861905.382707,
-   "title": "Large banks defy Iran war concerns with expansion in UAE - report (JPM)",
-   "ts": 1797860189.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTTZUR2pmT0ZjOXplR3Q5Y2dYRThfcnNQVGFoejU5b3VrVElrN0FVMDRlV0VIMTRmRkgzcmtJbG4xRGQxNFpvdlRhZmJ0NzV2SFNyT1JRenExQmR4UVU1SW1qWTRnVGNSRWJwUUkxQnJWVEdnWEpqZlJSSTI5X0VIOWJvam1tTnM2d3JmUGFSb2JEcUp1cHR3RHYtVkQwdml4SmZpRmtn?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Oninvest",
-   "t": 1797862572.888845,
-   "title": "Goldman Sachs Cited Five Reasons for the \"Santa Claus Rally\" in the U.S. at the End of the Year",
-   "ts": 1797861617.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbmZ0X0VSNmJQRC15dUxmYnYwcTdTcTk3MmduNzh2akdXUHdkMGxzWXJXMEVFNm1pOXByRjBWdEYtM0tvb0xtX2k2OEwxd1gxOU9XU1NuNjZmc3k5YjlCN3VQb2dNV283OE5PdUF2SlM5YXZ5eU9MRDRKOWs2cGVuRngtOHhEMGZPYUVMOHdNUTRyYkMtOWNEWlZ3SzRZdjFFV2hwMHdVMmhyZHV6NURUa2I0TGJxOS1wWjdrS1dHa0N3dw?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +952,33 @@
    "title": "Wall Street vise une quatrième séance de hausse, portée par Alphabet et Meta",
    "ts": 1797882319.0,
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVmdUeDFoQzNXUTI3VWRYVk1lcHM2OG1kTExPQ0ZCcnAyNU9MM3NlZ1Zic3huOUYtX3RPdTAzU2doNGlhTXMwUFBWTWQta0FZNlJFMV9YN253Y09IbjVPOV8wbThtM0w3T3ZJM012UDZ5bXhfN2M1dlloazZNMnRfZjhQSVZ3Mzg0QVo4SFByTEZxOThIZkZSci1FaW1HS0JkRHYySnFDWHl6WVgtLWFkZkZDMEpacG95SG95dG1jVE5ZWXZGVVlVNUZNSUJ2anZP?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1797884137.453481,
+   "title": "Musk, SpaceX Begin Trump Account Gift That Could Top $20 Billion",
+   "ts": 1797883124.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Fox Business",
+   "t": 1797884137.453481,
+   "title": "Week ahead: New inflation data, GDP reading and a possible Santa Claus rally",
+   "ts": 1797877260.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTkxwVmJsUGhBa1UyZWlNdWRVY1RZNmxyYllkQThaLU1ZRTRQQnBtdWdZaGlHenEzN0NCTXE5eVEwMndGZEJZQkJwaHFFZUh3cjI3SUx5OHpfdDY5UzRuZm1UUFZzOUstOFBTM2s3bUVfY04teHZwTElPb2R6dzZSWUIwajI3aW83WlhXa28wazR0UUpSS2JsQTF6MkR6QmFMMTl5Vi04WdIBrAFBVV95cUxQQlZfekZjVXYweWNrR0FzTjBsMzBIQWdZM0xWUzRzaFNxSXpBcm1xaXlDUVVTQmFQTy1MLTRLTWRNbmVSU0NoUElJbjN2clYwcEgtZHhVaWw3UHZlaThBc3dPTnhaaEJSdlNDNTIzYWVKN0lzMVhkVmwxYlVTTlN1RVFoRGxGc1ZGN3NmM3RMZ05wSnp0bmctdXQ2THpqSnVQZlZLaGFmSTNvOVBt?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Oninvest",
+   "t": 1797884137.453481,
+   "title": "Amazon Instead of Nvidia: Tech Optimist Dan Ives Updates His Top Stock Picks for 2027",
+   "ts": 1797883195.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcmhSMEI4aXNrdFF3MDE5UDBFWXc5aEdnRkN3VnhscEFNTjNTazNhcmxtdEM1Q2FHcUw1dXZPUFl2MVlsS1JRcEFpVmp4Zy1mVXZyWWtGUk9Ick9UV1JRWHpSLWszdzZNdkJVd29reFE1bWlmMWpscm9xMm8tTGUtNUotek1RdUNYUDJrejlJNTZVTVVyaGt5bzA5NjdLQS1qX1hRblVHSzZ0LWYyWkZLMFI3VGU2WGc?oc=5"
   }
  ],
  "journal": [],
@@ -1201,12 +1201,10 @@
   "59c322149835": 1797543348.193902,
   "5a1df3a5e4af": 1797863936.324677,
   "5b4f9ac29022": 1797592817.764939,
-  "5c759c7322d0": 1797538418.141615,
   "5cc3a28b8921": 1797586713.886788,
   "5cc5c526c084": 1797613320.490782,
   "5cfa76e06469": 1797867863.348255,
   "5cfcef73fc65": 1797847948.115311,
-  "5e4c8884496b": 1797538418.141615,
   "5eb16caef3b9": 1797860951.927459,
   "5ec02da897a5": 1797582232.400487,
   "5ed33b553a28": 1797629622.671941,
@@ -1257,6 +1255,7 @@
   "7345e3fd2ef0": 1797600505.022053,
   "7345f4c5f775": 1797630025.659327,
   "734909439007": 1797626673.360807,
+  "7350c410ba18": 1797884137.453481,
   "73c87fd9b53d": 1797578960.014264,
   "749efcb2713e": 1797573874.133626,
   "750c210e3fbf": 1797544984.371415,
@@ -1308,6 +1307,7 @@
   "8f2a0d420714": 1797875045.340838,
   "8fde898aae74": 1797625918.245283,
   "9115f30b6813": 1797839000.538828,
+  "918e7d874bfe": 1797884137.453481,
   "91f438d91770": 1797856483.580837,
   "922bd500e046": 1797867863.348255,
   "92956757bd68": 1797541531.091564,
@@ -1353,6 +1353,7 @@
   "ac9829c9b90b": 1797601401.667405,
   "ad693b64599e": 1797613320.490782,
   "ae7c6bf2580c": 1797611782.805028,
+  "aedf1af76f6d": 1797884137.453481,
   "af748d2469b5": 1797834438.262661,
   "b0224f132a89": 1797850826.256597,
   "b164d53c6288": 1797628800.145574,
@@ -4376,21 +4377,6 @@
     "weaken"
    ]
   },
-  "5c759c7322d0": {
-   "t": 1797538418.141615,
-   "tk": null,
-   "w": [
-    "07",
-    "8",
-    "assets",
-    "fall",
-    "fund",
-    "ici",
-    "market",
-    "money",
-    "trillion"
-   ]
-  },
   "5cc3a28b8921": {
    "t": 1797586713.886788,
    "tk": null,
@@ -4440,24 +4426,6 @@
     "tech",
     "wall",
     "week"
-   ]
-  },
-  "5e4c8884496b": {
-   "t": 1797538418.141615,
-   "tk": null,
-   "w": [
-    "earnings",
-    "edge",
-    "hearing",
-    "investor",
-    "live",
-    "lucas",
-    "lutnick",
-    "martyn",
-    "micron",
-    "nvidia",
-    "senate",
-    "youtube"
    ]
   },
   "5eb16caef3b9": {
@@ -5203,6 +5171,22 @@
     "rises"
    ]
   },
+  "7350c410ba18": {
+   "t": 1797884137.453481,
+   "tk": null,
+   "w": [
+    "ahead",
+    "claus",
+    "data",
+    "gdp",
+    "inflation",
+    "possible",
+    "rally",
+    "reading",
+    "santa",
+    "week"
+   ]
+  },
   "73c87fd9b53d": {
    "t": 1797578960.014264,
    "tk": null,
@@ -5899,6 +5883,22 @@
     "revision",
     "rose",
     "summary"
+   ]
+  },
+  "918e7d874bfe": {
+   "t": 1797884137.453481,
+   "tk": null,
+   "w": [
+    "20",
+    "account",
+    "begin",
+    "billion",
+    "could",
+    "gift",
+    "musk",
+    "spacex",
+    "top",
+    "trump"
    ]
   },
   "922bd500e046": {
@@ -6600,6 +6600,24 @@
     "power",
     "soars",
     "texas"
+   ]
+  },
+  "aedf1af76f6d": {
+   "t": 1797884137.453481,
+   "tk": null,
+   "w": [
+    "2027",
+    "amazon",
+    "dan",
+    "his",
+    "instead",
+    "ives",
+    "nvidia",
+    "optimist",
+    "picks",
+    "tech",
+    "top",
+    "updates"
    ]
   },
   "af748d2469b5": {
