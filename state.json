@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "StreetInsider",
-   "t": 1797614746.086162,
-   "title": "Fed’s Williams says the AI boom will likely push interest rates higher",
-   "ts": 1797611191.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTRLZGNVcW1mT3VSSVZhSC0ybUJIU0tBR2hPX2JmMHZNVGNxTkpxMFAtRVN6NGcyd0ZfeGhlRGE0d09MQzk4cXlObkl0TWhrOFBJRVliaDRZNXVVbm82XzFmZ2h1b3g4cTVPRzFJaGM1YUtDblQ4bUhZTE5tQlQzX05zeFVjcjBFclNvMzVVZDBmbmhpcnQ1UXg4ZFZ0VGJ4MGxYYUY2SmV3YW1yaEs3Tmd3VXB3Wmx4NDBfMXdrZHJUUkVZ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 10,
    "src": "Forex.com",
    "t": 1797615149.088533,
@@ -979,6 +970,15 @@
    "title": "X-energy, Amazon, Vistra team up on 960 MW nuclear project in Pennsylvania (AMZN)",
    "ts": 1797849415.0,
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX0NQMEJhOFgteHRPaTJDTkNNVkJUVGZ3d3VXQnNLQzhuZ0VFWDc2bTh6aUNtczZiRndqV0RpOFUwNDVGREZpUllQSVJTWVBKYzNFUlVNZ2RQWGQ4QVNZbjRDdUdDeTdSdEFoTzZVZW01MDhmSUdHUThaU0JTS2JnYU9naTFjQ2tyYnRvQ3k4MGNDMHpBbWJtMWpGekI2ZFF6UDNMWDJnckdiVTVic2RB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797850049.718146,
+   "title": "US Stock Futures Rise as Senate Approves AI Chip Export Controls and OpenAI Halts Experimental Model: Dow Jones, S&P, Nasdaq, Wall Street",
+   "ts": 1797848457.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWjBFVFV0ajdfVFNhRjUzYlEzRWoxdEFuTkYzQkZsTjd5WEN0MEJxOEU3b2NCLTU5Z2Rma29iazZWMlhSUEtoNzZpNU96UXpxamtIQ0kxS0xRdW1wWDR4elZ5Uk1QYmUxaUtUQWNIVVJJTEVqaUpOMUNJMjZfdDk0dWJ3bWhuckk5XzRiZVZPYW1NMnUwTEFr?oc=5"
   }
  ],
  "journal": [],
@@ -1399,7 +1399,6 @@
   "856b7f9eb9b1": 1797536194.364899,
   "8578affecffa": 1797537807.844494,
   "85bd77daa20d": 1797596191.447771,
-  "860c590ec8e3": 1797504240.773282,
   "87399b142b9c": 1797608118.806136,
   "876a4679f05c": 1797517834.194193,
   "881d6a7a28ce": 1797522565.891181,
@@ -1412,6 +1411,7 @@
   "8a6799cb52f5": 1797608528.815026,
   "8a71bfe67e75": 1797542032.255156,
   "8a79943b5e62": 1797509687.696927,
+  "8ad6b9f8613a": 1797850049.718146,
   "8b2dc60d22d0": 1797516457.13188,
   "8b483ca04f8b": 1797842407.04629,
   "8c5023e985a3": 1797512009.548152,
@@ -7337,21 +7337,6 @@
     "strengthen"
    ]
   },
-  "860c590ec8e3": {
-   "t": 1797504240.773282,
-   "tk": null,
-   "w": [
-    "1",
-    "backed",
-    "billion",
-    "global",
-    "india",
-    "ipo",
-    "temasek",
-    "ust",
-    "weigh"
-   ]
-  },
   "876a4679f05c": {
    "t": 1797517834.194193,
    "tk": null,
@@ -7482,6 +7467,28 @@
     "reuters",
     "weigh",
     "worries"
+   ]
+  },
+  "8ad6b9f8613a": {
+   "t": 1797850049.718146,
+   "tk": null,
+   "w": [
+    "approves",
+    "chip",
+    "controls",
+    "dow",
+    "experimental",
+    "export",
+    "futures",
+    "halts",
+    "jones",
+    "model",
+    "nasdaq",
+    "openai",
+    "rise",
+    "senate",
+    "street",
+    "wall"
    ]
   },
   "8b2dc60d22d0": {
