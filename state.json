@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797862572.888845,
-   "title": "Anthropic shares fall on Nasdaq-100 debut as $19 billion buying boost fades",
-   "ts": 1797860220.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeGFvUmhaeWJqaFlFWUxRWmwyUjJZS3d1a2VZR25wVV9TRF82WnJrSEZYN3BzUEJPc2Vsdy1weEpKYVoxWUNpT2toX09FR0lsbjJ4R0FDRTgzbUVjRXZ0RHkzMnlKbHdoc1ZSQ0ZpN3ozczUtdllpSHlzd3FUVjV3SEJ2T2NZbTFFN1BKR2JHdTBaSjd6b0Z4d0ZxYmwzZw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1797863113.06947,
@@ -979,6 +970,15 @@
    "title": "SpaceX Starts Trump Account Gift That May Top $20 Billion",
    "ts": 1797883124.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "The New York Times",
+   "t": 1797885429.767692,
+   "title": "Musk and SpaceX Donate $20 Billion to Children’s Investment Accounts",
+   "ts": 1797883390.0,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQczd1SnFlNWNsdnNtMXMwMUJMb181UlRnMEN1Z2tHdU1LQ05TdzdxNjJ6WE1Nb3BwcHdxU08xSTY1VHdtZmxSamhJaWJmRVBoc282NmRUQXI5V19JNU9mTDhqZi01bzdtbXVobkJfNGJabFZiLWRFOWNTUmVXc3RncHBJR1hHOTA?oc=5"
   }
  ],
  "journal": [],
@@ -1113,6 +1113,7 @@
   "31734e067b9d": 1797868249.691465,
   "31e2d1c9a3ee": 1797880239.856917,
   "320b718ff66f": 1797607289.352136,
+  "33e24a44d66b": 1797885429.767692,
   "33f4be42debb": 1797596880.548274,
   "34030f7edb9b": 1797865840.826432,
   "34879ecd64fd": 1797577064.681809,
@@ -3006,6 +3007,20 @@
     "retail",
     "worst",
     "years"
+   ]
+  },
+  "33e24a44d66b": {
+   "t": 1797885429.767692,
+   "tk": null,
+   "w": [
+    "20",
+    "accounts",
+    "billion",
+    "children",
+    "donate",
+    "investment",
+    "musk",
+    "spacex"
    ]
   },
   "34030f7edb9b": {
