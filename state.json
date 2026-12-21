@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797630798.750759,
-   "title": "SolarEdge Technologies accelerates recent gains, rises 10% (SEDG)",
-   "ts": 1797630541.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLW9YWlRyTVBkWnhTdFV6cVlxYVJkcFhlNVNDWGdVM2twdmcwdWpaMlZHc2RzaTRQWkN4cVhKYWJiX3FBX0V1VEtoVGRDeU8tdlk0WGwyTXlIVGRrbFRGZDljUUJmZ3NpWG5leDMwMHZsZ1kteUtiRmNJSlNMNV9BNnpaOENPM0p0V2pUNDlsQ0xINVlyamxVUVdR?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797632159.804895,
-   "title": "Anthropic market cap tops $2 trillion as stock soars to record high",
-   "ts": 1797631809.0,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNkM0M1ZsQUVVanRybHpXR2ZHckMyOEtRVDVfZFBxRGFQY0pMMnVjUUh0OVZMMldhQU95QU5fXzVNMUxzdTJRcEhpaVUtbElqUjdWLTRkS3ZqUHBIWkJIbEhTSjBrV09WZFozQkkxRUNXRm9oN0RwM2t0MVZ4YTRWSU1NdHdlcm1yb2trTU1iZkZxcld1alhBY2VqTERPUk9Qdmd6YS1MV0FPWHpFa05yY0E1bjNEVGRYcWM4UzQtTUE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797632159.804895,
-   "title": "ChargePoint extends recent rally with another 14% advance (CHPT)",
-   "ts": 1797631755.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT1VSYkVBZXFGOVRDajBvRWFyY21aT2VyUjhJUThVenNVRVJBNzN0Smt5ZDdjX1RxcFRaZFlRRlAwbWVUWUJHd0pldTV3aElTM2FQNlh6clZ2cF9sUEg1NElFNTJ3U1B3QVVsUUZUd1UwRnhySU5nNzh0bDh5cVJoRDVzSzdpblhtalBfa3paanNpenc4LUVrcExR?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 4,
    "src": "Nasdaq",
@@ -979,6 +952,33 @@
    "title": "Elon Musk Pushed Back Starship’s Double-Catch Flight, Citing Weather and Launchpad Glitches. SpaceX Stock Has Jumped 8% in a Week Anyway",
    "ts": 1797864692.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV2NBMjhjQVNrOUFqT252OGNCMGZBQU1fZGtXMmNYSjdTTXc0OU1JVmtVNFpVeGh6MmJ1STdBVlVPX1h1c1FFWUNobHg0UVM5OEM4U2Zjd0VJNTdjZllXOGZyQU00MXQ0Q0x2bjE4NVdXS2dnZXhtUmRxQ0tyc1ZDanhGMDhfcGJWdFV6aWdBX0RMMzNEcW84ZThzbw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "www.marketscreener.com",
+   "t": 1797866680.849338,
+   "title": "EU and Britain delay EV trade rules to avoid 10% tariffs",
+   "ts": 1797863163.0,
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPS2xVbzZQOFNEY3kxb014Nko0dlNYZFlkNjE5MWlkZjRqQjFjelU5QW13NXFUY2RLV0lxUjY4eGc5Z0VMWWx2MW9PSXc4R0daNUpnaXhGd0xLVVR4N1dzWnJBcDJrem1PM1EwMWVxbEFvY2JfdUhqRFg1dldYLVN4OXdaRXRwbVI1VDlPandWXzY3VTNHSnJWUzFRbEpJR2ViUmptS2pSVjk2UktFVnNSX2VvTndqRTd2NHBwc0F0bzR3ZUEtdFdkT0FreUF1WTB1M1JXdE1wSzBLbkd0VjZnbVhLM095dUVLaVotcVJ0M2VHSFE5bUg3SVBCWHhMa3NmdU13ak95VmNPQU5lbTlzSUxxbkc5U3RCZVpXdHpJTTJtQWRQZU5j?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797866680.849338,
+   "title": "KNOT Offshore Partners surges after $12.50/unit buyout proposal (KNOP:NYSE)",
+   "ts": 1797866406.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSXNPYkVMWjNnR0FmdFdRM0dCbHg5SWMtUTdxNTJHOFVVNzFoMmNpWXpUVzdiTmZoYzk1UU00Q0xxNG1kZlNMOFZOYXpkUTJjMUdHUnAtQTVsUHBKWU5zMVMyYkVfQ2p4WDFEa19ERFVzNllQYXl0dkEyRlZGUE8xZ1hGZ1RabWhVS2E2aDQ0a1Y4WDBvckhnQ0tSWklqXzF6QUE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797866680.849338,
+   "title": "Berkshire Hathaway now owns 10% of Delta Air Lines",
+   "ts": 1797866187.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZktzeTk2VG5ELVpDcm9fbi1WWUd3cC1PLW9QcHF5Mm9uVFB0TXZnNTdRaVQ5dFNDbFFVLVd5YjFfZm5jS2FCVHlKSFNHdnkxUFlfVWNWemk3Qjd5SE0wb0x2THNqeGlHT2JGZlhad3JQd3MtVkpscXk5bVNrNG9sMDNZZjNfUEplajluNU40Ym5ZbGRBOEtsZVN5NTlNam5hOWdrekVwaEM5VGJFVkNtYURFcw?oc=5"
   }
  ],
  "journal": [],
@@ -1078,7 +1078,6 @@
   "1abc57e1edc2": 1797578960.014264,
   "1ad5850d177b": 1797599216.489253,
   "1aef8193a96b": 1797853841.507304,
-  "1b10f0c3e0e0": 1797521034.538008,
   "1b4379ae19f3": 1797536194.364899,
   "1c3a95c651a8": 1797612153.645546,
   "1cc60b590186": 1797536194.364899,
@@ -1108,7 +1107,6 @@
   "24d679948111": 1797864731.978444,
   "25056306c415": 1797612557.587193,
   "259f0a298354": 1797534997.124618,
-  "25bf3024ae7f": 1797521034.538008,
   "277c298db277": 1797580726.945944,
   "2929397cde25": 1797532004.871163,
   "294d20d58855": 1797577759.502859,
@@ -1216,6 +1214,7 @@
   "508fa4d1d5c5": 1797539296.912428,
   "50e9a7447791": 1797612913.238327,
   "50ea0af99500": 1797588537.762443,
+  "50eb1ed0b666": 1797866680.849338,
   "5298294cd563": 1797600139.988715,
   "52e2ec2b6b72": 1797540987.207893,
   "531117faf37f": 1797606290.353572,
@@ -1305,6 +1304,7 @@
   "77504ef9b8e1": 1797544984.371415,
   "7799db9f2f36": 1797856926.068426,
   "77d3695cbd45": 1797834438.262661,
+  "791cace24b0f": 1797866680.849338,
   "7930fc46bc65": 1797839771.551046,
   "7970d36ad7d9": 1797607289.352136,
   "7a44c1e455d4": 1797527182.653321,
@@ -1321,6 +1321,7 @@
   "7d6d5231cccb": 1797834438.262661,
   "7f2e4ee38bb8": 1797529614.786186,
   "7fc7a2675067": 1797532461.212096,
+  "7ff92998febb": 1797866680.849338,
   "81114d3e45f1": 1797578289.191432,
   "81e4c89344ca": 1797596191.447771,
   "81f1d3ac3ef9": 1797630025.659327,
@@ -1330,7 +1331,6 @@
   "83fa7da923bc": 1797618163.696203,
   "840a05a6cabf": 1797604632.644017,
   "842d333340c0": 1797591371.654285,
-  "852f317dfd1c": 1797521034.538008,
   "85379f9ae008": 1797841384.747513,
   "856b7f9eb9b1": 1797536194.364899,
   "8578affecffa": 1797537807.844494,
@@ -1453,6 +1453,7 @@
   "c148cc145b7b": 1797522955.590287,
   "c18a44b0bccb": 1797577759.502859,
   "c1ac0470f7b6": 1797527182.653321,
+  "c279d764fde7": 1797866680.849338,
   "c27d89aaede1": 1797523487.585471,
   "c2deb6518f6d": 1797590225.02996,
   "c41194864c8b": 1797531571.050701,
@@ -1603,7 +1604,6 @@
   "fd5dbf7c9857": 1797610429.18818,
   "fd8e6d4c09ad": 1797606290.353572,
   "fdba6015688c": 1797541531.091564,
-  "fe5db56db523": 1797521034.538008,
   "fec6014e467f": 1797585387.896302,
   "ff1c3fd5997c": 1797624727.925935,
   "ffd99d9db233": 1797607289.352136
@@ -2528,18 +2528,6 @@
     "usd"
    ]
   },
-  "1b10f0c3e0e0": {
-   "t": 1797521034.538008,
-   "tk": null,
-   "w": [
-    "9",
-    "biotech",
-    "pharmaceuticals",
-    "rally",
-    "recursion",
-    "rises"
-   ]
-  },
   "1b4379ae19f3": {
    "t": 1797536194.364899,
    "tk": null,
@@ -2941,24 +2929,6 @@
     "rally",
     "systems",
     "usa"
-   ]
-  },
-  "25bf3024ae7f": {
-   "t": 1797521034.538008,
-   "tk": null,
-   "w": [
-    "ceo",
-    "chief",
-    "cramer",
-    "huang",
-    "jensen",
-    "jim",
-    "make",
-    "name",
-    "nvidia",
-    "scientist",
-    "soar",
-    "would"
    ]
   },
   "277c298db277": {
@@ -4570,6 +4540,23 @@
     "sees"
    ]
   },
+  "50eb1ed0b666": {
+   "t": 1797866680.849338,
+   "tk": null,
+   "w": [
+    "12",
+    "50",
+    "buyout",
+    "knop",
+    "knot",
+    "nyse",
+    "offshore",
+    "partners",
+    "proposal",
+    "surges",
+    "unit"
+   ]
+  },
   "5298294cd563": {
    "t": 1797600139.988715,
    "tk": null,
@@ -5873,6 +5860,19 @@
     "shed"
    ]
   },
+  "791cace24b0f": {
+   "t": 1797866680.849338,
+   "tk": null,
+   "w": [
+    "10",
+    "avoid",
+    "britain",
+    "delay",
+    "rules",
+    "tariffs",
+    "trade"
+   ]
+  },
   "7930fc46bc65": {
    "t": 1797839771.551046,
    "tk": null,
@@ -6075,6 +6075,20 @@
     "troops"
    ]
   },
+  "7ff92998febb": {
+   "t": 1797866680.849338,
+   "tk": null,
+   "w": [
+    "10",
+    "air",
+    "berkshire",
+    "delta",
+    "hathaway",
+    "lines",
+    "now",
+    "owns"
+   ]
+  },
   "81114d3e45f1": {
    "t": 1797578289.191432,
    "tk": null,
@@ -6210,22 +6224,6 @@
     "nasdaq",
     "nvidia",
     "rally"
-   ]
-  },
-  "852f317dfd1c": {
-   "t": 1797521034.538008,
-   "tk": null,
-   "w": [
-    "2",
-    "500",
-    "again",
-    "higher",
-    "lead",
-    "nvidia",
-    "other",
-    "rallies",
-    "street",
-    "wall"
    ]
   },
   "856b7f9eb9b1": {
@@ -10063,20 +10061,6 @@
     "rally",
     "tonight",
     "whether"
-   ]
-  },
-  "fe5db56db523": {
-   "t": 1797521034.538008,
-   "tk": null,
-   "w": [
-    "25",
-    "billion",
-    "gains",
-    "investment",
-    "manufacturing",
-    "micron",
-    "unveiling",
-    "york"
    ]
   },
   "ff1c3fd5997c": {
