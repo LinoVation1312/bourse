@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "Kotak Neo",
-   "t": 1797834438.262661,
-   "title": "NVIDIA Stock Price Rises 12.50% Since Jensen Huang’s Return as CEO, After the Initial 31.5% Rally in November",
-   "ts": 1797832149.0,
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcXFpN2l4NmZmQ0JudDVUcnAtVVdXd3MxMDBpVDV2bmNEdTY4T0EzdnBFUnZlTUdXbjB2YjVlX1BhSVVCUG1rY0ZYakltTnluWlY2OWdnLThNck9HRExKNWFRWG0yc2wzZk00akdvbHVuMnAyX1dxSjlwVXd5dXRGLU1QVFN3SkVSY20zckdaSkpqRUtGd3hfS3daSmxFaU8xZzdVWEI3XzdWWWdCMFBrUTVCdVJEV3ZXb19EMVppTDdwVDJoRnNlb2gzS2k2V1p6UmZSYzdZTFMtaU14UUVQVk5ETHg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Ynetnews",
-   "t": 1797834438.262661,
-   "title": "From IPO slump to $2 trillion: Anthropic's wild ride on Wall Street",
-   "ts": 1797832310.0,
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zTldXWGIzVEkxbUZRTG9wVlpvSlp0YkJyNjdwODJRQ25WMXU1WHZwdFVfd2xMUVhJQ21yOG5VMDVUbzV1Rjlta0V6V0l3WjM5QjV3eG1yOWJoajlYRmlscDNn?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "The Star",
    "t": 1797834438.262661,
@@ -979,6 +961,24 @@
    "title": "Tesla stock trades around $400 as investors weigh growth prospects without SpaceX",
    "ts": 1797866738.0,
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVTFHTFlSN0VBVTN3TFdjTUNWQnA5MS1kdmpuMU1TQ2dLX1dKQnVTYUdGbFVJNjR2VEJpcGphWjg2OXlqazVtVEJtNzZ2U2lPVk1sbTY2cHdDb25Nd2Y1aHpuMlNCVlQ1aHJfMDhrTXVJVC00eW5LSHo0U1FLZkthbmtHWXhWNG1uU1NTVFV0QzZwbU5PR3Y1X1FoR1RwaWNzejB6OEwtVFR3enEwWnVxQUJ3R0RTQlY3SkNtdHBYOU5Lbkk?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 8,
+   "src": "Seeking Alpha",
+   "t": 1797867476.222282,
+   "title": "Silicon Valley Acquisition Corp. plummets 46%, below 52-week low",
+   "ts": 1797867371.0,
+   "url": "https://seekingalpha.com/news/4685200-silicon-valley-acquisition-corp-plummets-46-percent-below-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Moscow Times",
+   "t": 1797867476.222282,
+   "title": "Russian Stocks Fall After Central Bank Signals Possible Rate Hike",
+   "ts": 1797867372.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnpFSklPell5Y0cyUm1ieGpTYUJNNjhGdUlNVXlVLXRZZER0emRmUjBsalg2X3JmbUlVN2o4YVRhVmVmTlJhQnhzcnFUM25iS1hWV1hXSTd5Ym5Za2d2MW1rRWdGRUFVRUhMdDhuX3VfM280T0ItaDBGSUFmcVRxcmNLSDNGMFFiVEVIQmFqSnVhak1nZHBCcUxERmtxQXRsR1FMTm9zSDJNd2ROb0pZVy1hMU1rZw?oc=5"
   }
  ],
  "journal": [],
@@ -1013,7 +1013,6 @@
   ]
  },
  "news_seen": {
-  "004f063056bf": 1797521825.881648,
   "007ea9b11c66": 1797630025.659327,
   "00fec8164bc5": 1797525858.488975,
   "01096ede72b0": 1797617600.526983,
@@ -1074,7 +1073,6 @@
   "1937cc63721f": 1797849251.506327,
   "19605e114ac8": 1797862572.888845,
   "196b43fec796": 1797522955.590287,
-  "197ede26a8bb": 1797521825.881648,
   "1a006041edc0": 1797614746.086162,
   "1abc57e1edc2": 1797578960.014264,
   "1ad5850d177b": 1797599216.489253,
@@ -1102,7 +1100,6 @@
   "23734871e981": 1797610429.18818,
   "23818645fb15": 1797578960.014264,
   "239ecc01fbfc": 1797542855.996111,
-  "23c12676d310": 1797521825.881648,
   "2448715332aa": 1797849251.506327,
   "2458dde2f1c4": 1797522955.590287,
   "24d679948111": 1797864731.978444,
@@ -1183,7 +1180,6 @@
   "4453bc442ed6": 1797623663.209498,
   "445ac3fc79f4": 1797610865.781227,
   "45fe80a7e58a": 1797577759.502859,
-  "4651e86f4d2b": 1797521825.881648,
   "46769e1f9656": 1797530382.189884,
   "471a5b6e2f1b": 1797539832.039968,
   "47a6795b25bd": 1797533224.620242,
@@ -1220,11 +1216,9 @@
   "531117faf37f": 1797606290.353572,
   "543d24017d47": 1797843206.110496,
   "545510f92cf1": 1797525456.524697,
-  "5489f49ef913": 1797521825.881648,
   "5494de928f05": 1797610429.18818,
   "549a987ecfa2": 1797522197.731604,
   "5515674ff314": 1797523487.585471,
-  "55bfd664e5e4": 1797521825.881648,
   "55f628e8f8a2": 1797611782.805028,
   "56441fe2da56": 1797863113.06947,
   "57d49749add7": 1797542855.996111,
@@ -1414,12 +1408,10 @@
   "ac9829c9b90b": 1797601401.667405,
   "acbcd653b107": 1797536596.54067,
   "ad693b64599e": 1797613320.490782,
-  "adaa324b17ec": 1797521825.881648,
   "ae7c6bf2580c": 1797611782.805028,
   "af748d2469b5": 1797834438.262661,
   "afa2aef10542": 1797532461.212096,
   "b0224f132a89": 1797850826.256597,
-  "b03683d0cbc4": 1797521825.881648,
   "b164d53c6288": 1797628800.145574,
   "b17eb3bba79d": 1797534997.124618,
   "b1cc6528e911": 1797629622.671941,
@@ -1447,7 +1439,6 @@
   "be5df969d0eb": 1797536964.668353,
   "bee48cdadc3f": 1797839398.62435,
   "bfe1bd634e76": 1797621615.985819,
-  "c02beff8a64c": 1797521825.881648,
   "c148cc145b7b": 1797522955.590287,
   "c18a44b0bccb": 1797577759.502859,
   "c1ac0470f7b6": 1797527182.653321,
@@ -1483,6 +1474,7 @@
   "cccefe9a7ff8": 1797617600.526983,
   "cd9b6c483a71": 1797531152.50783,
   "cdb8cf50dbfb": 1797576269.104032,
+  "ce4d950b9416": 1797867476.222282,
   "ceb93fdaa2eb": 1797623255.67956,
   "cee5524786fd": 1797865102.754355,
   "cf2d9301f42b": 1797851879.855094,
@@ -1508,7 +1500,6 @@
   "d717ecd8b536": 1797855043.140948,
   "d71e8adb5e2c": 1797606290.353572,
   "d7519e451de2": 1797587082.653915,
-  "d81a0f502336": 1797521825.881648,
   "d88672ea7524": 1797575710.580369,
   "d8b97b02227e": 1797541531.091564,
   "d8ea817f2625": 1797575710.580369,
@@ -1521,6 +1512,7 @@
   "db55b93b04c8": 1797853475.359995,
   "db6a89c2c261": 1797849640.23361,
   "db794598d9cc": 1797845235.441171,
+  "db838a2a62b3": 1797867476.222282,
   "dc500cd75b01": 1797543348.193902,
   "dcea33673720": 1797522565.891181,
   "dd33122768e6": 1797597810.895993,
@@ -1605,23 +1597,6 @@
   "ffd99d9db233": 1797607289.352136
  },
  "news_sigs": {
-  "004f063056bf": {
-   "t": 1797521825.881648,
-   "tk": null,
-   "w": [
-    "cramer",
-    "fed",
-    "jim",
-    "one",
-    "raising",
-    "rates",
-    "recommend",
-    "there",
-    "type",
-    "while",
-    "won"
-   ]
-  },
   "00fec8164bc5": {
    "t": 1797525858.488975,
    "tk": null,
@@ -2472,20 +2447,6 @@
     "rally"
    ]
   },
-  "197ede26a8bb": {
-   "t": 1797521825.881648,
-   "tk": null,
-   "w": [
-    "bailey",
-    "boe",
-    "carefully",
-    "gov",
-    "inflation",
-    "services",
-    "strong",
-    "watching"
-   ]
-  },
   "1abc57e1edc2": {
    "t": 1797578960.014264,
    "tk": null,
@@ -2845,21 +2806,6 @@
     "remaining",
     "rpo",
     "total"
-   ]
-  },
-  "23c12676d310": {
-   "t": 1797521825.881648,
-   "tk": null,
-   "w": [
-    "bailey",
-    "boe",
-    "can",
-    "gov",
-    "have",
-    "out",
-    "raise",
-    "rates",
-    "rule"
    ]
   },
   "2448715332aa": {
@@ -4046,21 +3992,6 @@
     "view"
    ]
   },
-  "4651e86f4d2b": {
-   "t": 1797521825.881648,
-   "tk": null,
-   "w": [
-    "back",
-    "bailey",
-    "boe",
-    "did",
-    "evidence",
-    "gov",
-    "hike",
-    "justify",
-    "not"
-   ]
-  },
   "46769e1f9656": {
    "t": 1797530382.189884,
    "tk": null,
@@ -4615,23 +4546,6 @@
     "rate"
    ]
   },
-  "5489f49ef913": {
-   "t": 1797521825.881648,
-   "tk": null,
-   "w": [
-    "commerce",
-    "did",
-    "know",
-    "lutnick",
-    "not",
-    "nvda",
-    "nvidia",
-    "secretary",
-    "trading",
-    "trump",
-    "was"
-   ]
-  },
   "5494de928f05": {
    "t": 1797610429.18818,
    "tk": null,
@@ -4678,21 +4592,6 @@
     "oracle",
     "orcl",
     "pipe"
-   ]
-  },
-  "55bfd664e5e4": {
-   "t": 1797521825.881648,
-   "tk": null,
-   "w": [
-    "8",
-    "broad",
-    "higher",
-    "moves",
-    "rally",
-    "solutions",
-    "tech",
-    "tracking",
-    "viavi"
    ]
   },
   "55f628e8f8a2": {
@@ -7326,25 +7225,6 @@
     "update"
    ]
   },
-  "adaa324b17ec": {
-   "t": 1797521825.881648,
-   "tk": null,
-   "w": [
-    "1",
-    "2027",
-    "7",
-    "alphabet",
-    "apple",
-    "big",
-    "hit",
-    "just",
-    "lead",
-    "record",
-    "safest",
-    "tech",
-    "trillion"
-   ]
-  },
   "ae7c6bf2580c": {
    "t": 1797611782.805028,
    "tk": null,
@@ -7399,21 +7279,6 @@
     "just",
     "nvidia",
     "six"
-   ]
-  },
-  "b03683d0cbc4": {
-   "t": 1797521825.881648,
-   "tk": null,
-   "w": [
-    "bailey",
-    "boe",
-    "due",
-    "energy",
-    "gov",
-    "inflation",
-    "lower",
-    "peak",
-    "prices"
    ]
   },
   "b17eb3bba79d": {
@@ -7734,21 +7599,6 @@
     "rate",
     "renewed",
     "today"
-   ]
-  },
-  "c02beff8a64c": {
-   "t": 1797521825.881648,
-   "tk": null,
-   "w": [
-    "bailey",
-    "boe",
-    "energy",
-    "gov",
-    "haven",
-    "inflation",
-    "passing",
-    "seen",
-    "through"
    ]
   },
   "c148cc145b7b": {
@@ -8246,6 +8096,20 @@
     "will"
    ]
   },
+  "ce4d950b9416": {
+   "t": 1797867476.222282,
+   "tk": null,
+   "w": [
+    "bank",
+    "central",
+    "fall",
+    "hike",
+    "possible",
+    "rate",
+    "russian",
+    "signals"
+   ]
+  },
   "ceb93fdaa2eb": {
    "t": 1797623255.67956,
    "tk": null,
@@ -8667,23 +8531,6 @@
     "wasn"
    ]
   },
-  "d81a0f502336": {
-   "t": 1797521825.881648,
-   "tk": null,
-   "w": [
-    "admits",
-    "chips",
-    "commerce",
-    "entities",
-    "getting",
-    "kept",
-    "lutnick",
-    "megaspeed",
-    "nvda",
-    "nvidia",
-    "secretary"
-   ]
-  },
   "d88672ea7524": {
    "t": 1797575710.580369,
    "tk": null,
@@ -8852,6 +8699,21 @@
     "signal",
     "three",
     "times"
+   ]
+  },
+  "db838a2a62b3": {
+   "t": 1797867476.222282,
+   "tk": null,
+   "w": [
+    "46",
+    "52",
+    "acquisition",
+    "below",
+    "low",
+    "plummets",
+    "silicon",
+    "valley",
+    "week"
    ]
   },
   "dc500cd75b01": {
