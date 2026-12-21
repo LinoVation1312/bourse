@@ -262,60 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Trefis",
-   "t": 1797841384.747513,
-   "title": "Amazon’s $300 Billion Anthropic Stake Now Swings Its Profit",
-   "ts": 1797839915.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY1pKUEE3M2U0QUpaWlNhMFJ1QldmVDdOcFU0NUpmcTZaQVZJaHlnOVpPZXM4U0lfaVlYNG9jTGtrV2Fibl9WSkxfNTZtTkpOWlZ2dGgxTG50czdINEQ2QlhvQVlFNXdZM3k5Y3I3QWQyNjdvY2t0SnJOT1h0SktIS2NBbFFBc3lUNlNadEtnYlJjdXpJUHJmbnF3b1V3MXRSbVJkUWUxZ3RwRXh6X25CTGRYUEFINTE1TnFZ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Livemint",
-   "t": 1797841384.747513,
-   "title": "Vedanta Oil and Gas shares: Anil Agarwal-owned stock crashes 6%; opportunity to buy or wait for more dip? Experts' views",
-   "ts": 1797840960.0,
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQVHY1aEJ2VnZLVjRZWTMtUjBEWTJ2bF92d2NwMldhTnJsWDJTSThVN203V2RlYkw4b2FmdDl5UlFXWm5NSHNpWWRrQnpnSm5UbXM0T3doS2lzNU55LXdQZWNaZGhJemNlbzJjV0dBdVZNNXVObnN3ektCQlN6THdqZlJ2MDh1Mkd1eGxNVUlYR0VVRVNZNGFXM19PeHl3LTBvazg0ZUktWVpnS25ldEJiU0UxalA3RVdTZ0Fxb1pibWNNOU9qY1ktOFRvSGV6U0QwLVh6WnBOb21lQktUcllwbFRlRTVrY1o2YTFmRlN4NWo2STE4bFJLMmxQanJIbnh2b05KTnVYQXRIS0RjbW0yTzI1VdIBmAJBVV95cUxOZHFMamFKNzNUcEpLWERzb25RVGQ3cjZDSmtJTkE1NDhBZlBNM0pmMnNqVU9aYUh4OTdyeTR6cXlKMnV4ZlFQVVVOTFJRaU1xeVM5S1AySjc5aDVHWmdGM2VFcEstQ21KbTgza1RtTUoxaC04eTBXNjZOLTFNNXdqQU1odHJBZjRISjFnMmpzUmxSTnZfSG9Jc1NnaXpzT0E4dDRtYkJHU1k2QVNBRUwwMm9EZWlZUlRxaGNJSTBiUEdyQzdQTE5MeXpGVXZFOEN2Zzl0eUR2WEFiZy1DNGdGR0FVYTJOUEg0bDNrNmdnX1lZQ1ViYkYtVjFYdXFzSDdnS3JJWmFfb20tTkpRcEcwQ0JCd240emd1?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Kotak Neo",
-   "t": 1797841384.747513,
-   "title": "World Stock Market Today – Nikkei 225, Kospi and Hang Seng Rise After Wall Street Rally; Sensex, Nifty Fall",
-   "ts": 1797838577.0,
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTFlBU0JvbENrTnpVbUhZT01hQjFMY1l4RFNtUlU2UDhERl96QXVXN0lsOENHMUVWcm5KNkJlSDRSbHV4Znk5LTVPVlNUNTdTaHFpX0JDY3doWEdQQjBPZ2FlQVRyRlVFVGlqbnhVRHk0a2RWN0VBRXZwclVnMkFVa2sxNTc4b24zTENLaXR2eGtBVXI0NGR1OHJNNTZWejZ2cjhKbDJyOVcwOGtVWUhVVDJibU9jQnVKU2JVazI0UkVuT3Qwa0Ywc3lsYTFMQjQ3VE1iSjE3TFRXNWFsU3ZVUHpB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797842407.04629,
-   "title": "Berkshire boosts stake in Delta Air Lines to 10.6%",
-   "ts": 1797842162.0,
-   "url": "https://seekingalpha.com/news/4684900-berkshire-boosts-stake-in-delta-air-lines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "Oninvest",
-   "t": 1797845235.441171,
-   "title": "The memory market has approached a signal that has been followed three times by a plunge in Micron's stock price",
-   "ts": 1797843501.0,
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSDN0dkpfbmZsZ2ZBSFd4QS1ETWh0Q0pGckFXYWRYSHF0dUpqLVpHRUZOMjlhT0VNSnhXSWlnVWNOZG9wVXdEYnQ1TC1NT3B5OE5jZE1md3lLUERhWmJhR05KV1hpamRnWWQ3ZHhQNUtDcHYyQWZHQkFkNkxsOW4yUFBqX2VOdFBSaWZBdzNHRk1DX2YtajJkRlRJMDBlUHVDUXpzY09GV0trX01lRjM5ck41aW1tWDdpVGFmdDhNeld5SGpLMUxOdzlCSWlfT2E0OTctaEFwUXgtMXhK?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "MEXC",
-   "t": 1797845686.099903,
-   "title": "Micron Earnings: Why Drop 7.9% After 366% Sales Surge?",
-   "ts": 1797842712.0,
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40WjNtSk9xOHdDek5weTRNVHJaOHktZDJjUU44b2F6YlIzY0VEWFQ0clhTb21ZdElHYTd1U3JyQUtDd1RUMTBCeWhJVlFVTjF1QTUtNEY0ZllFekJLczJ1RTkyZXd4aks4aU8xVEtNaXBrZw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797846853.063771,
@@ -979,6 +925,60 @@
    "title": "Anthropic stock sinks 10% on its first day in the Nasdaq-100",
    "ts": 1797868434.0,
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnRZWFQ5OGRVOFZ3RXd3bzNSa3BQTUNQRHpyS1A4bFpjczRidEU2OElWT1BJbFlvMUNxelU0Zng0VV85bGZ3V2NVV2pwQVBqbkdsX0xLM0UtdUZHN3BOdXJRMU90cEJmcDItemNJZVFkQ0VQdVRLVDVIcTczQ2dkajhSbHZnNUlMZXF4YlU4SWNVNTFkR0VfbnJkektlVVFHWFFZUWRlNENOTDBqcG54aDZUc0s1QWFHODIw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Invezz",
+   "t": 1797869809.414299,
+   "title": "AST SpaceMobile stock surges 24% after AT&T, Verizon and T-Mobile deal",
+   "ts": 1797869250.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONjZJTlpIRlhrUUpueWZLMTIxanZSNFNha0lCdWZTNkliX0lwNmNPMUNHV0t0RzRudzZOYVZwRGRfSVVpVlpjOGlDRkJxVDQycHA4STRXQTNUNlNVTkUwcTY3c0ItMmdXSnBSMFNNODJXYUtyZ1lkUHI5cjBOd3dGNEk4NklCQTFrUjhDTUVMWGZsUWZhNmdLQ01kWUZ1SW9LbEd6LVRB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Invezz",
+   "t": 1797869809.414299,
+   "title": "X-Energy, Vistra stocks rise as Amazon backs proposed nuclear project",
+   "ts": 1797866256.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMzBMbnNSU05YTHBUallNSU9KazBwMVhxZUpuTnZaSkJ1VkdIZmVOMXlHOUZMV1B1ZVd1R2p6QnpCeDJwWDlVY1BEVVZaTmZHcHd6UXFPc2Nfek5JUHdVVEtCT1lfWUJMWUpuQ05EVEFfaXNjcGg5dVlCVVExZTN2bzdFRWFJc0VmVWJVUmlVdnpyRnpPdktnMTd3RlRFcXROSFczRE15QmJkaXM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BFM",
+   "t": 1797869809.414299,
+   "title": "\"On s'attendait à un coup de rabot, on a pris un coup de massue\": des syndicats déplorent les 900 suppressions de postes attendues chez France Travail en 2027 alors que le chômage augmente",
+   "ts": 1797869690.0,
+   "url": "https://www.bfmtv.com/economie/emploi/on-s-attendait-a-un-coup-de-rabot-on-a-pris-un-coup-de-massue-des-syndicats-deplorent-les-900-suppressions-de-postes-attendues-chez-france-travail-en-2027-alors-que-le-chomage-augmente_AD-202612210516.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797869809.414299,
+   "title": "Uber Is Down 29% Since My Buy Call, And I'm Still Bullish Despite Tesla's Robotaxis",
+   "ts": 1797868860.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYnBJNkVVREt2YkRJLXBCTW1mNlFYdXd6LXRxcHJYcnU3YmM4MGtBV0FwbTZPbGF2d005aXJRcGU3QXY3Sm53VjlWak1BLWZ6M3E5STRDVVR1RmQxSU5DV0MzOThfWTBXXzNKWjB1RzdheEZfbGVLeEZ2MzFGemluU2VHWnZiZUVZUEstOHctbjZJVDA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "AOL.com",
+   "t": 1797869809.414299,
+   "title": "Berkshire Hathaway Can’t Stop Buying Delta Stock. It Now Owns More Than 10%",
+   "ts": 1797868638.0,
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQmx5SW5xSUFUN3RaMnFCR0JuY21sM0pwanpnOHhMREk1OXI5LUcwZWhsWVJraGNnWEhGZzVEbVNGSFNvXzdaTlJXYXZFOUJwV3UwS1ozcktlUzZjMkVPRmVjVTBKUER3NVhkNVVNUlFjdTdIeDZocHBPcUJKTXF4NHV3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797869809.414299,
+   "title": "‘Tesla Is a Granny Shot,’ Says Tom Lee. TSLA Is Up 14% in a Week as Elon Musk Says Used Tesla Prices Are ‘Rising Fast’",
+   "ts": 1797868519.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc09YMXVqOUxGVGpMdVNINXZadzVFNS1ZNklMeGdaZE93UUZULW94MGhyakpWeGhjNTVITzVRcmR2eF9PS29YWFZaUGtWTnBHM2hWVlplVm5uN1cwdXN0eGFtRUE0ZjhvV0IyUzJuZHJ5V1FrRTkySGUxZXpUTmR4dkZoNjQ4cXJtQVltQmdVeXVhN1FNbEE?oc=5"
   }
  ],
  "journal": [],
@@ -1037,7 +1037,6 @@
   "0bb16a49e093": 1797534603.74279,
   "0bf0eee02081": 1797606842.27014,
   "0c15d2fb81ba": 1797834438.262661,
-  "0cb99785451f": 1797524129.424028,
   "0cbe795372d2": 1797615149.088533,
   "0ce1e218e34b": 1797527182.653321,
   "0d3a1e459df8": 1797596880.548274,
@@ -1093,6 +1092,7 @@
   "216ab8dce969": 1797594059.844079,
   "21b6a08b0577": 1797528388.219677,
   "22026875f4c1": 1797612913.238327,
+  "225eaf074039": 1797869809.414299,
   "22842ff1e12d": 1797860136.055797,
   "22fba85e46b2": 1797583081.416257,
   "231358dac56f": 1797588537.762443,
@@ -1154,6 +1154,7 @@
   "3b16303d7d6a": 1797610429.18818,
   "3c0ff02f7208": 1797625918.245283,
   "3c58efb9d1d2": 1797834438.262661,
+  "3c5c07219456": 1797869809.414299,
   "3c896165b4e3": 1797537807.844494,
   "3d00497f6b35": 1797619426.992111,
   "3d258c8f926b": 1797601401.667405,
@@ -1195,6 +1196,7 @@
   "4a9dc4d63304": 1797574898.029377,
   "4ae282dce084": 1797857718.922097,
   "4afb6f4b1515": 1797526604.23818,
+  "4b0fd87d30fe": 1797869809.414299,
   "4b5f6e76a7a5": 1797592817.764939,
   "4bffc27d98d5": 1797533224.620242,
   "4c00c94d9fcb": 1797533630.436645,
@@ -1225,7 +1227,6 @@
   "56441fe2da56": 1797863113.06947,
   "57d49749add7": 1797542855.996111,
   "584f3eaf466f": 1797574898.029377,
-  "58772e64d890": 1797524129.424028,
   "58789aa214a4": 1797610429.18818,
   "58a456680f2d": 1797613320.490782,
   "59c322149835": 1797543348.193902,
@@ -1355,6 +1356,7 @@
   "92956757bd68": 1797541531.091564,
   "93de2d6d9a33": 1797527182.653321,
   "94463b684346": 1797616702.410114,
+  "952db2f65744": 1797869809.414299,
   "954529f2ddd8": 1797542032.255156,
   "95541061a355": 1797531571.050701,
   "95ba8d5e8b24": 1797867863.348255,
@@ -1390,12 +1392,10 @@
   "a1a542d8b0c9": 1797591873.031557,
   "a20c3d8317e2": 1797531571.050701,
   "a36d810aab2b": 1797590974.273308,
-  "a3b8af88cb03": 1797524129.424028,
   "a3f6455ce386": 1797630424.220813,
   "a4d68722c838": 1797573874.133626,
   "a530882d2195": 1797579942.513795,
   "a67ca611a1a5": 1797531571.050701,
-  "a7842b7a8cc6": 1797524129.424028,
   "a9827208c5fe": 1797543348.193902,
   "aa0cdcc492ed": 1797544142.77981,
   "aa191d5a8a7a": 1797852719.413302,
@@ -1455,7 +1455,6 @@
   "c8ecff6a542b": 1797613909.505545,
   "c8fd10e918bc": 1797632985.324521,
   "c9131a37e3d7": 1797544516.492581,
-  "c98be5706def": 1797524129.424028,
   "c9d3100f648b": 1797591873.031557,
   "c9dff01bec9e": 1797607679.741344,
   "c9fc46c71296": 1797837042.046422,
@@ -1465,7 +1464,6 @@
   "cb48b4f253a2": 1797834438.262661,
   "cb9d92b8aad7": 1797595218.832253,
   "cc371a329bf3": 1797605401.425916,
-  "cc57974bdbbf": 1797524129.424028,
   "ccbf9ae911ac": 1797526604.23818,
   "cccafde70bcf": 1797841384.747513,
   "cccefe9a7ff8": 1797617600.526983,
@@ -1522,6 +1520,7 @@
   "df42b0797cbe": 1797612153.645546,
   "df51e22961ec": 1797610429.18818,
   "df61fee80d83": 1797839000.538828,
+  "e0cba78c8785": 1797869809.414299,
   "e0d129b2c2b0": 1797578289.191432,
   "e1322a1bfb39": 1797869263.24656,
   "e1d892d5873b": 1797864731.978444,
@@ -1554,6 +1553,7 @@
   "ed1edf8ecbc0": 1797632159.804895,
   "ed6b6c9a5a96": 1797608528.815026,
   "ee6af9bcbafd": 1797574898.029377,
+  "eec291ead921": 1797869809.414299,
   "eee1b95c5d3f": 1797868249.691465,
   "f08fada26c02": 1797608118.806136,
   "f09743278bc2": 1797583852.229178,
@@ -1573,13 +1573,11 @@
   "f72ef68307f7": 1797624727.925935,
   "f74d96a6c3ba": 1797620737.176604,
   "f8ab3385990b": 1797864731.978444,
-  "f8fbaa2a53d0": 1797524129.424028,
   "f954c1a7d1c1": 1797601015.771959,
   "f98e0980d157": 1797596191.447771,
   "fa91f93f4506": 1797600505.022053,
   "fbcd26978c1c": 1797601015.771959,
   "fc26dbbc2a08": 1797609306.282002,
-  "fc3f3b4aebe4": 1797524129.424028,
   "fc9e09778a9f": 1797590225.02996,
   "fcb666cd5953": 1797629622.671941,
   "fd5dbf7c9857": 1797610429.18818,
@@ -1962,22 +1960,6 @@
     "return",
     "rises",
     "since"
-   ]
-  },
-  "0cb99785451f": {
-   "t": 1797524129.424028,
-   "tk": null,
-   "w": [
-    "15b",
-    "approves",
-    "center",
-    "data",
-    "entergy",
-    "louisiana",
-    "meta",
-    "plan",
-    "power",
-    "regulator"
    ]
   },
   "0cbe795372d2": {
@@ -2704,6 +2686,26 @@
     "mistake",
     "sløk",
     "torsten"
+   ]
+  },
+  "225eaf074039": {
+   "t": 1797869809.414299,
+   "tk": null,
+   "w": [
+    "14",
+    "elon",
+    "fast",
+    "granny",
+    "lee",
+    "musk",
+    "prices",
+    "rising",
+    "shot",
+    "tesla",
+    "tom",
+    "tsla",
+    "used",
+    "week"
    ]
   },
   "22842ff1e12d": {
@@ -3586,6 +3588,20 @@
     "shareholder"
    ]
   },
+  "3c5c07219456": {
+   "t": 1797869809.414299,
+   "tk": null,
+   "w": [
+    "amazon",
+    "backs",
+    "energy",
+    "nuclear",
+    "project",
+    "proposed",
+    "rise",
+    "vistra"
+   ]
+  },
   "3c896165b4e3": {
    "t": 1797537807.844494,
    "tk": null,
@@ -4240,6 +4256,19 @@
     "rebound"
    ]
   },
+  "4b0fd87d30fe": {
+   "t": 1797869809.414299,
+   "tk": null,
+   "w": [
+    "24",
+    "ast",
+    "deal",
+    "mobile",
+    "spacemobile",
+    "surges",
+    "verizon"
+   ]
+  },
   "4b5f6e76a7a5": {
    "t": 1797592817.764939,
    "tk": null,
@@ -4683,21 +4712,6 @@
     "raises",
     "rates",
     "year"
-   ]
-  },
-  "58772e64d890": {
-   "t": 1797524129.424028,
-   "tk": null,
-   "w": [
-    "11",
-    "bitmine",
-    "bmnr",
-    "climbs",
-    "crypto",
-    "immersion",
-    "linked",
-    "rally",
-    "technologies"
    ]
   },
   "58789aa214a4": {
@@ -6491,6 +6505,22 @@
     "won"
    ]
   },
+  "952db2f65744": {
+   "t": 1797869809.414299,
+   "tk": null,
+   "w": [
+    "29",
+    "bullish",
+    "buy",
+    "call",
+    "despite",
+    "robotaxis",
+    "since",
+    "still",
+    "tesla",
+    "uber"
+   ]
+  },
   "954529f2ddd8": {
    "t": 1797542032.255156,
    "tk": null,
@@ -6995,24 +7025,6 @@
     "year"
    ]
   },
-  "a3b8af88cb03": {
-   "t": 1797524129.424028,
-   "tk": null,
-   "w": [
-    "1",
-    "100",
-    "16",
-    "consolidation",
-    "effect",
-    "empire",
-    "global",
-    "magic",
-    "megl",
-    "share",
-    "takes",
-    "tumbles"
-   ]
-  },
   "a4d68722c838": {
    "t": 1797573874.133626,
    "tk": null,
@@ -7064,22 +7076,6 @@
     "work",
     "would",
     "yet"
-   ]
-  },
-  "a7842b7a8cc6": {
-   "t": 1797524129.424028,
-   "tk": null,
-   "w": [
-    "3",
-    "attacks",
-    "east",
-    "escalates",
-    "iran",
-    "middle",
-    "oil",
-    "prices",
-    "surge",
-    "tankers"
    ]
   },
   "aa0cdcc492ed": {
@@ -7842,21 +7838,6 @@
     "wall"
    ]
   },
-  "c98be5706def": {
-   "t": 1797524129.424028,
-   "tk": null,
-   "w": [
-    "150",
-    "behind",
-    "exposes",
-    "million",
-    "offering",
-    "quantum",
-    "rally",
-    "risks",
-    "sealsq"
-   ]
-  },
   "c9d3100f648b": {
    "t": 1797591873.031557,
    "tk": null,
@@ -7969,22 +7950,6 @@
     "will",
     "williams",
     "york"
-   ]
-  },
-  "cc57974bdbbf": {
-   "t": 1797524129.424028,
-   "tk": null,
-   "w": [
-    "8",
-    "acquire",
-    "agreement",
-    "climbs",
-    "developer",
-    "energy",
-    "enlight",
-    "enlt",
-    "german",
-    "renewable"
    ]
   },
   "ccbf9ae911ac": {
@@ -8879,6 +8844,22 @@
     "tourism"
    ]
   },
+  "e0cba78c8785": {
+   "t": 1797869809.414299,
+   "tk": null,
+   "w": [
+    "10",
+    "berkshire",
+    "buying",
+    "can",
+    "delta",
+    "hathaway",
+    "more",
+    "now",
+    "owns",
+    "stop"
+   ]
+  },
   "e0d129b2c2b0": {
    "t": 1797578289.191432,
    "tk": null,
@@ -9302,6 +9283,31 @@
     "shakes",
     "street",
     "wall"
+   ]
+  },
+  "eec291ead921": {
+   "t": 1797869809.414299,
+   "tk": null,
+   "w": [
+    "2027",
+    "900",
+    "alors",
+    "attendait",
+    "attendues",
+    "augmente",
+    "chez",
+    "chômage",
+    "coup",
+    "déplorent",
+    "france",
+    "massue",
+    "postes",
+    "pris",
+    "que",
+    "rabot",
+    "suppressions",
+    "syndicats",
+    "travail"
    ]
   },
   "eee1b95c5d3f": {
