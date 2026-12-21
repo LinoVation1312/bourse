@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797612557.587193,
-   "title": "Wolfspeed Stock Soars 37% After Micron Pays a 20% Premium for a Stake",
-   "ts": 1797611228.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcDUtU2NOMHRxd2NqYktBX1U3VXpxUDB0ZmNYZ0hkZG9qa2tyNFg4N0lNMG8zR2pDYjVBUlg4ZldpTmFXb0lma2RSWHk0UTBTd1l1VTZOaFpPSWt2T3lhNUxiR0ZQbk5pcVhOX1lZd1JoQ3NvV2M4LXBWTEtDZGtCcHgydHFzN3Z1TmdxNE5IaVJQNFdiampHU3Z2TFo?oc=5"
-  },
-  {
    "kind": "info",
    "score": 7,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
    "ts": 1797838327.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Kotak Neo",
+   "t": 1797840455.306069,
+   "title": "Muthoot Finance, Manappuram Finance and IIFL Finance Shares Trade Mixed as Gold Prices Fall Nearly 30% From Record High",
+   "ts": 1797838077.0,
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQURxSXFtYnJ5Y0JlZjBGbFNENlJmTVdzcHVVZ1hzMUVmTnFCY2tzX2hCOHoyVldKcjJaaTVRVWRib3NLTnlzYmc0NXg1M3hmNmNsY2RSdHN1WDFPTWlLR3htWWJNUUJjOW9ROWxUQklBTmt6SFdVTThib0UzV3ZlZjNjOUpRanMxWXZucGVSbEZsdURnUGhicVdxT0dRajl6R20tNjF4LWotc2oycUxxa0hja3F2ZkRmaEtsR2FXYmQzUlhkOEZOTWY3dDlVUV9nSW44enVZWlpKd0Y0Sk50czhkdmF0MHdjV3VDTkpzbjJfV3VyTGc?oc=5"
   }
  ],
  "journal": [],
@@ -1080,6 +1080,7 @@
   "1511af21628c": 1797543749.024432,
   "1536473c301c": 1797513798.984179,
   "159903467fb8": 1797575710.580369,
+  "15cc7587a619": 1797840455.306069,
   "15f6aa07a095": 1797516457.13188,
   "182bf8e699ec": 1797577759.502859,
   "18a880fe5aed": 1797839000.538828,
@@ -1653,6 +1654,7 @@
   "dd968002a83b": 1797604632.644017,
   "ddbe61fe7f43": 1797515474.867247,
   "ddc55078868f": 1797632159.804895,
+  "de0fb63cf0e4": 1797840455.306069,
   "de3b51295f0d": 1797510831.702401,
   "deedaa576dae": 1797585387.896302,
   "def59baa412d": 1797613320.490782,
@@ -2809,6 +2811,21 @@
     "nasdaq",
     "netflix",
     "nflx"
+   ]
+  },
+  "15cc7587a619": {
+   "t": 1797840455.306069,
+   "tk": "MSFT",
+   "w": [
+    "cheaper",
+    "cyberattacks",
+    "defences",
+    "easier",
+    "making",
+    "microsoft",
+    "nadella",
+    "urges",
+    "warns"
    ]
   },
   "15f6aa07a095": {
@@ -10950,6 +10967,25 @@
     "trump",
     "wealth",
     "year"
+   ]
+  },
+  "de0fb63cf0e4": {
+   "t": 1797840455.306069,
+   "tk": null,
+   "w": [
+    "30",
+    "fall",
+    "finance",
+    "gold",
+    "high",
+    "iifl",
+    "manappuram",
+    "mixed",
+    "muthoot",
+    "nearly",
+    "prices",
+    "record",
+    "trade"
    ]
   },
   "de3b51295f0d": {
