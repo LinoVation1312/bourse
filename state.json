@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797615149.088533,
-   "title": "Progress Software Stock Crashes 18% After Hours on a Revenue Miss",
-   "ts": 1797614010.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVDZpQzJ1OVN4dV9mR1JoaC1rVnNmeldpUmV6dVhwdlV5TXk4ajBQWEFWWGg1ZW5LZjBqWW95Q1lXUlkzNlJ6S1UtR2Rta3JJYWE3djBmS1BnUjRtMC16eE8xMWZIX2RFaWYyWnBLS0NRMVZaNDhzdDk0VDh3dVFVdlpZelVhRXZ1dFVybWFZZ0w1eHdSUnZLV2NaMlJDbzBN?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797615149.088533,
-   "title": "Quebec Asks Banks to Review Processes After Alphabet, Amazon Bond Deals",
-   "ts": 1797614109.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/quebec-asks-banks-to-review-processes-after-alphabet-amazon-bond-deals"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "The Truth About Mortgage",
    "t": 1797615543.490417,
@@ -979,6 +961,24 @@
    "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
    "ts": 1797849954.0,
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXdZdVVRWmRSd19pTFZacnlHOUJOa0lsM25WZGJFTjAzcHA0UlQxSk93U2daLUd4WlhndWl6YVc3MHVxQk0zMVRpZ3pwNHQ2WGJHbmlOd0NWWXBLVk9GOUp6eDlKT0FqLU1CNHZVdEpWWkpsM1lua19mSGhuTC00R0xoR0x3dUxDejJXbkp0MWNuc05QM25WYkFRRERQSXZUZm1ZY3ZQb3VXVG95ZFBybk8yU3UydEJ2a3JMT1NXU1lZQjB4V3FPcW9PRk1MWnhqTHVUTQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "DD News",
+   "t": 1797851486.026959,
+   "title": "Stock markets decline amid elevated crude oil prices, selling in PSU banks",
+   "ts": 1797850860.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYl9UekpveWV6WENtUjdzazIzNk5raVhfazFsU2FnV0FYbmhnYzFMT3MyQlBlRktVMFNDQUFVSDlHYkRySHExQ2F4TVV5QlVBczlFblVwS19kUjNjWlM5c1hMYjdIMWhJV3d4MExZdVFyWUMxdXVhYXpRR3lNcm5hTzJpZVFqaWdHZmVwWGREVzlsQTdZWUdWNFZnTTZfZkU4?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BCE",
+   "t": 1797851486.026959,
+   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "ts": 1797850800.0,
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
   }
  ],
  "journal": [],
@@ -1171,8 +1171,8 @@
   "3544acbd9f97": 1797533224.620242,
   "36107a7c0339": 1797609306.282002,
   "368adea03cea": 1797615543.490417,
+  "37001c7a61a6": 1797851486.026959,
   "37747512eb1a": 1797620737.176604,
-  "388103285954": 1797505517.769285,
   "38cc8b031b22": 1797516956.773808,
   "394ff36dfc26": 1797516956.773808,
   "396831ad6cf5": 1797520514.479544,
@@ -1192,6 +1192,7 @@
   "3d7dd075f18b": 1797607289.352136,
   "3dae828a4c45": 1797596880.548274,
   "3db8cec8ae43": 1797610865.781227,
+  "3dbbbd0c5a18": 1797851486.026959,
   "3dfa6a65b8ce": 1797574898.029377,
   "3e45d861dcaa": 1797597426.368728,
   "3e525c757a64": 1797513798.984179,
@@ -1219,7 +1220,6 @@
   "45fe80a7e58a": 1797577759.502859,
   "4651e86f4d2b": 1797521825.881648,
   "46769e1f9656": 1797530382.189884,
-  "4684daf3a75a": 1797505517.769285,
   "471a5b6e2f1b": 1797539832.039968,
   "478459b7a93a": 1797506847.166112,
   "47a6795b25bd": 1797533224.620242,
@@ -1733,7 +1733,6 @@
   "fbcd26978c1c": 1797601015.771959,
   "fc26dbbc2a08": 1797609306.282002,
   "fc3f3b4aebe4": 1797524129.424028,
-  "fc6a938d4f3e": 1797505517.769285,
   "fc9b31ac6c03": 1797521431.722812,
   "fc9e09778a9f": 1797590225.02996,
   "fcb666cd5953": 1797629622.671941,
@@ -3991,19 +3990,19 @@
     "today"
    ]
   },
-  "388103285954": {
-   "t": 1797505517.769285,
+  "37001c7a61a6": {
+   "t": 1797851486.026959,
    "tk": null,
    "w": [
-    "36",
-    "backlog",
-    "builds",
-    "buy",
-    "demand",
-    "nordson",
-    "packaging",
-    "surges",
-    "upgrading"
+    "banks",
+    "crude",
+    "decline",
+    "elevated",
+    "markets",
+    "oil",
+    "prices",
+    "psu",
+    "selling"
    ]
   },
   "38cc8b031b22": {
@@ -4304,6 +4303,24 @@
     "replaced",
     "since",
     "until"
+   ]
+  },
+  "3dbbbd0c5a18": {
+   "t": 1797851486.026959,
+   "tk": null,
+   "w": [
+    "banking",
+    "buffers",
+    "build",
+    "capital",
+    "ecb",
+    "focusing",
+    "macroprudential",
+    "policy",
+    "releasable",
+    "sector",
+    "strategy",
+    "updates"
    ]
   },
   "3dfa6a65b8ce": {
@@ -4696,20 +4713,6 @@
     "rally",
     "toward",
     "year"
-   ]
-  },
-  "4684daf3a75a": {
-   "t": 1797505517.769285,
-   "tk": null,
-   "w": [
-    "ahead",
-    "boe",
-    "bounce",
-    "decisions",
-    "ecb",
-    "lifts",
-    "rate",
-    "tech"
    ]
   },
   "471a5b6e2f1b": {
@@ -12109,20 +12112,6 @@
     "plunges",
     "week",
     "weinberg"
-   ]
-  },
-  "fc6a938d4f3e": {
-   "t": 1797505517.769285,
-   "tk": null,
-   "w": [
-    "6",
-    "beat",
-    "carmax",
-    "com",
-    "earnings",
-    "investing",
-    "strong",
-    "surges"
    ]
   },
   "fc9b31ac6c03": {
