@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "AOL.com",
-   "t": 1797864731.978444,
-   "title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood",
-   "ts": 1797862528.0,
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWEVBdDYtaDlmVThNZXo4dHBmd1lpRGk0cDBTTmhDWVhEc1FQeG83M1VxRUJ5RGJqSm1vTGFzbGl2VXNpQXhfUXRERjV3YmZ3VUdrY0RON3lFM3lYeXVtS2JOVVcwb1VQeF9QRTVTX1lFRU9qa3FSNVRVWUJjSUpnLVZ3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Bloomberg",
    "t": 1797865102.754355,
    "title": "Lutnick-Backed Rare Earth Firm Warns of Default Risk on US Deal",
@@ -979,6 +970,15 @@
    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
    "ts": 1797888876.0,
    "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797889316.326201,
+   "title": "NVDU: Why NVIDIA Shares Can Rally Back To The Jensen Top At $170",
+   "ts": 1797888492.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVVNPamMtc2picnktdzd0WlpWOEUxZFZZSWM3N1g0NEV1WDdjZ2hqenprYkJPaTQtc2ZfeXZNSlZfa1VRWHJQN0Z3c0liMWRITXJyTXRoRE1CSjlhc21wZmxBaTFWRE96RWM2ZlNlYi00blpfd3dZRzNmWHltV2pMZWxSczFwTFFMbGk4Wm5fblcyUFFvRVRhdGthbnBSeTd5OS1WOWNB?oc=5"
   }
  ],
  "journal": [],
@@ -1071,7 +1071,6 @@
   "1dd3a98dc66e": 1797868608.488063,
   "1e71757b64d3": 1797866250.956344,
   "1f31c5249e19": 1797575710.580369,
-  "1f7778b3513b": 1797543348.193902,
   "1fe20205dfa8": 1797872277.305658,
   "1ffad75c02b7": 1797622024.015206,
   "2163c5d93048": 1797578289.191432,
@@ -1193,7 +1192,6 @@
   "584f3eaf466f": 1797574898.029377,
   "58789aa214a4": 1797610429.18818,
   "58a456680f2d": 1797613320.490782,
-  "59c322149835": 1797543348.193902,
   "5a1df3a5e4af": 1797863936.324677,
   "5b4f9ac29022": 1797592817.764939,
   "5cc3a28b8921": 1797586713.886788,
@@ -1330,7 +1328,6 @@
   "a3f6455ce386": 1797630424.220813,
   "a4d68722c838": 1797573874.133626,
   "a530882d2195": 1797579942.513795,
-  "a9827208c5fe": 1797543348.193902,
   "a99959e48668": 1797888926.777693,
   "aa0cdcc492ed": 1797544142.77981,
   "aa191d5a8a7a": 1797852719.413302,
@@ -1423,7 +1420,6 @@
   "db6a89c2c261": 1797849640.23361,
   "db794598d9cc": 1797845235.441171,
   "db838a2a62b3": 1797867476.222282,
-  "dc500cd75b01": 1797543348.193902,
   "dd33122768e6": 1797597810.895993,
   "dd968002a83b": 1797604632.644017,
   "ddc55078868f": 1797632159.804895,
@@ -1477,9 +1473,9 @@
   "f5f1402c13f7": 1797596191.447771,
   "f623f26434b8": 1797598216.977019,
   "f64ebb481844": 1797622024.015206,
-  "f7099a7530f7": 1797543348.193902,
   "f72ef68307f7": 1797624727.925935,
   "f74d96a6c3ba": 1797620737.176604,
+  "f84a334b609b": 1797889316.326201,
   "f8ab3385990b": 1797864731.978444,
   "f954c1a7d1c1": 1797601015.771959,
   "f98e0980d157": 1797596191.447771,
@@ -2369,21 +2365,6 @@
     "prices",
     "situation",
     "ueda"
-   ]
-  },
-  "1f7778b3513b": {
-   "t": 1797543348.193902,
-   "tk": null,
-   "w": [
-    "36",
-    "5",
-    "billion",
-    "buyback",
-    "despite",
-    "falls",
-    "micron",
-    "quarter",
-    "record"
    ]
   },
   "1fe20205dfa8": {
@@ -7499,19 +7480,6 @@
     "week"
    ]
   },
-  "dc500cd75b01": {
-   "t": 1797543348.193902,
-   "tk": null,
-   "w": [
-    "366",
-    "margins",
-    "micron",
-    "revenue",
-    "strengthen",
-    "surges",
-    "while"
-   ]
-  },
   "dd33122768e6": {
    "t": 1797597810.895993,
    "tk": null,
@@ -8316,20 +8284,6 @@
     "xndu"
    ]
   },
-  "f7099a7530f7": {
-   "t": 1797543348.193902,
-   "tk": null,
-   "w": [
-    "1",
-    "amazon",
-    "aws",
-    "ceo",
-    "eyes",
-    "revenue",
-    "rises",
-    "trillion"
-   ]
-  },
   "f72ef68307f7": {
    "t": 1797624727.925935,
    "tk": null,
@@ -8359,6 +8313,21 @@
     "quantum",
     "set",
     "week"
+   ]
+  },
+  "f84a334b609b": {
+   "t": 1797889316.326201,
+   "tk": null,
+   "w": [
+    "170",
+    "back",
+    "can",
+    "jensen",
+    "nvdu",
+    "nvidia",
+    "rally",
+    "top",
+    "why"
    ]
   },
   "f8ab3385990b": {
