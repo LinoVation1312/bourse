@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1797630798.750759,
-   "title": "Anthropic Surges 13% to Record High as Wall Street Extends Three-Day Rally | Closing Bell",
-   "ts": 1797630163.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/anthropic-surges-13-to-record-high-closing-bell-video"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "‘Big Short’ Investor Steve Eisman Says CoreWeave Could Go Bankrupt and Sketched a $100 Million Bet Against Its Debt. CRWV Still Soared 36% Last Week",
    "ts": 1797863054.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaEJvM2xIZ1BJdlJVTmhJcjlwNXQ5RGR4QXQ1WGlSS0tRbVgzaU9RMTNmeThuanVTNldRekp4VmdtakpuU3dQVlZMbUVSR1lXZTVCYlVnempUcUpuWW5wQmczamxKSk1DQ1VQT0VRUldFTUUwb1dEblhSYmVhdVpOS2ViZW5Ub1JxX0Eyb1JYVlZfZ0JMeElSOGF6enM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797866250.956344,
+   "title": "Elon Musk Pushed Back Starship’s Double-Catch Flight, Citing Weather and Launchpad Glitches. SpaceX Stock Has Jumped 8% in a Week Anyway",
+   "ts": 1797864692.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV2NBMjhjQVNrOUFqT252OGNCMGZBQU1fZGtXMmNYSjdTTXc0OU1JVmtVNFpVeGh6MmJ1STdBVlVPX1h1c1FFWUNobHg0UVM5OEM4U2Zjd0VJNTdjZllXOGZyQU00MXQ0Q0x2bjE4NVdXS2dnZXhtUmRxQ0tyc1ZDanhGMDhfcGJWdFV6aWdBX0RMMzNEcW84ZThzbw?oc=5"
   }
  ],
  "journal": [],
@@ -1084,6 +1084,7 @@
   "1cc60b590186": 1797536194.364899,
   "1d2d05caea19": 1797536964.668353,
   "1d5748ae6d0d": 1797848389.292647,
+  "1e71757b64d3": 1797866250.956344,
   "1ee292d79c93": 1797534997.124618,
   "1f31c5249e19": 1797575710.580369,
   "1f7778b3513b": 1797543348.193902,
@@ -1147,7 +1148,6 @@
   "368adea03cea": 1797615543.490417,
   "37001c7a61a6": 1797851486.026959,
   "37747512eb1a": 1797620737.176604,
-  "396831ad6cf5": 1797520514.479544,
   "39cd00c54c6d": 1797615149.088533,
   "39cdccb22012": 1797608528.815026,
   "39ce73b5e3ea": 1797596880.548274,
@@ -1191,7 +1191,6 @@
   "47e221dc1e65": 1797542855.996111,
   "483562f4ecff": 1797527585.027532,
   "493ea052639b": 1797588537.762443,
-  "4988aaac3ca9": 1797520514.479544,
   "49f4319b11f6": 1797856483.580837,
   "4a06d96f9627": 1797586713.886788,
   "4a763c7cb922": 1797864731.978444,
@@ -1328,7 +1327,6 @@
   "8230dc7f07e2": 1797524638.577984,
   "82e5f9f3b13b": 1797601401.667405,
   "82f9fa6376b9": 1797522565.891181,
-  "838dd6cc94d0": 1797520514.479544,
   "83fa7da923bc": 1797618163.696203,
   "840a05a6cabf": 1797604632.644017,
   "842d333340c0": 1797591371.654285,
@@ -1381,7 +1379,6 @@
   "9b02533ca475": 1797541531.091564,
   "9bc24af4d944": 1797611299.843108,
   "9c588a5242bf": 1797630424.220813,
-  "9c6e945ef4f1": 1797520514.479544,
   "9cac1ad5a306": 1797527585.027532,
   "9cbd9516b892": 1797834438.262661,
   "9cc9c9f974f8": 1797535442.527846,
@@ -1485,7 +1482,6 @@
   "ccbf9ae911ac": 1797526604.23818,
   "cccafde70bcf": 1797841384.747513,
   "cccefe9a7ff8": 1797617600.526983,
-  "cd7ad43f7649": 1797520514.479544,
   "cd9b6c483a71": 1797531152.50783,
   "cdb8cf50dbfb": 1797576269.104032,
   "ceb93fdaa2eb": 1797623255.67956,
@@ -2595,6 +2591,30 @@
     "trades"
    ]
   },
+  "1e71757b64d3": {
+   "t": 1797866250.956344,
+   "tk": null,
+   "w": [
+    "8",
+    "anyway",
+    "back",
+    "catch",
+    "citing",
+    "double",
+    "elon",
+    "flight",
+    "glitches",
+    "has",
+    "jumped",
+    "launchpad",
+    "musk",
+    "pushed",
+    "spacex",
+    "starship",
+    "weather",
+    "week"
+   ]
+  },
   "1f31c5249e19": {
    "t": 1797575710.580369,
    "tk": null,
@@ -3493,22 +3513,6 @@
     "selling"
    ]
   },
-  "396831ad6cf5": {
-   "t": 1797520514.479544,
-   "tk": null,
-   "w": [
-    "approved",
-    "chip",
-    "commerce",
-    "licenses",
-    "lutnick",
-    "nvda",
-    "nvidia",
-    "objections",
-    "secretary",
-    "some"
-   ]
-  },
   "39cd00c54c6d": {
    "t": 1797615149.088533,
    "tk": null,
@@ -4181,29 +4185,6 @@
     "measured",
     "policy",
     "working"
-   ]
-  },
-  "4988aaac3ca9": {
-   "t": 1797520514.479544,
-   "tk": null,
-   "w": [
-    "3",
-    "5",
-    "9",
-    "agreed",
-    "anthropic",
-    "billion",
-    "bond",
-    "center",
-    "data",
-    "help",
-    "here",
-    "interest",
-    "jumps",
-    "matters",
-    "pay",
-    "terawulf",
-    "why"
    ]
   },
   "49f4319b11f6": {
@@ -6177,24 +6158,6 @@
     "stories"
    ]
   },
-  "838dd6cc94d0": {
-   "t": 1797520514.479544,
-   "tk": null,
-   "w": [
-    "5",
-    "amd",
-    "chip",
-    "extend",
-    "gains",
-    "index",
-    "intel",
-    "jump",
-    "nearly",
-    "nvidia",
-    "rally",
-    "semiconductor"
-   ]
-  },
   "83fa7da923bc": {
    "t": 1797618163.696203,
    "tk": null,
@@ -6900,18 +6863,6 @@
     "valuation",
     "worth",
     "would"
-   ]
-  },
-  "9c6e945ef4f1": {
-   "t": 1797520514.479544,
-   "tk": null,
-   "w": [
-    "8",
-    "early",
-    "more",
-    "nvidia",
-    "rises",
-    "trading"
    ]
   },
   "9cac1ad5a306": {
