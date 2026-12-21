@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Nasdaq",
-   "t": 1797617600.526983,
-   "title": "Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14%",
-   "ts": 1797616260.0,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGVRMVR6QjBtQ09YdVhmUGRCZjJRTmVTUXlLUC1lQ1dMY29UUW42RVk4V0RxTzhSbHI3MnA3VTV5UUhoN2E4REFuRXE1TlZjb1phTkoyUzlBSDVoZUt4UU9xbDZmUVpFSk0zZHc1UEVkem8yWW4wQTdGX1g5MFV3VWtEUE9ablM3eEs3OXNMN0VSX19jN0NlMTN2UEFPOUhSWjNjNmxlT2ZQV3lyNUE2ZnNOREt2ZWkxeWhJVTJKYw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "TheStreet",
-   "t": 1797617600.526983,
-   "title": "Michael Burry sees new risk for Nvidia and Oracle stock",
-   "ts": 1797617239.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN1g0bGVPS1BLTmdJNFhvekhPSG5EVVNYeVNZS2RUZkFWVmxmZ1FlZE9hd0wtSUV5U3RpWW9CeFg2OUN6aXdOOHFYV3AxdjNlUmJ3LXZ0M0VKVzdHYVVVcDNLb05vT0hsUDdHQzZtRUU5emJrRXpvZTFuOXdfbkNtN0dJNjdzcHpUNjhYeXFEaW1YNFBfVWpIYUJJcjYyb2M?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
@@ -979,6 +961,24 @@
    "title": "Oil price rally drags PSEi, peso",
    "ts": 1797851280.0,
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rNElGNmEwS0ZzZDVhWkFzbWtsU01HU3JNdnRyQzVtaEwxUEh5S1RONS1FMkZsVGlFLU5fRGRtSW9MMUVabHdTM1lGVDZVd0Z2d0p1WnRmYnFUdjZZSWN2MGJCUmZaZ0lQZWtzRUJVMA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Financial Times",
+   "t": 1797853475.359995,
+   "title": "Imperial Brands receives new £29bn takeover offer",
+   "ts": 1797843664.0,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVRDTjNMSWFEWVJ4cHdxVlJFbnRlSkt2c0QtblRaaVhrQnNXYXllaU93YnMwdGswdHdKWDF4aFhROU50UGFiQ3ZaYkdwcDJNRzBHNDNjVW5vNkQ3SkxBTjVEdm0zTHBmQ1RNN1NDMGpJR216U09KRGpFUnRYQV80WDlteTY?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Demócrata",
+   "t": 1797853475.359995,
+   "title": "Logista falls 8.75% on the stock market after rejecting an offer for takeover linked to Imperial Brands by Altria",
+   "ts": 1797852509.0,
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdFBUaWdNYUFtYnJOUlN1Yzd5VFpMbjhYV1dZTnlsMGJkcHVzY0VQYmJxXzgtS0xVVE9LR2s0cERqQTdMQW85X19sVzBCNUNuX3A5WEdVRzJWb0tSTmJXOW82QjlRZGF1QUM5aURnYmtYekZOcGZmR3Btenp0MmdCWEwzcUY5MmlWMm9ua0QwdExJU3NGc3o5eWVOVDNMRW1QendLZGVYZjBYM1ZPV2h4alVPSDBJVUNsQS13cWY2WXVkYUxmeXpxUFd4ME9fOG5CSkVGbEJGeUtuYnFIbFQ5VWtGSdIB6AFBVV95cUxPZXZZYzZaWmJUYnk0T2ZEQUdyRmlLVUdpSEthMjc2MjhFR2JYLWd1YUtxeEw1SS1QY0xfLTJWVnY0eUVCZ1lTcm1MUGxxdk9lV1RDWE5iSTE2TGRjZ1A1R0hTOWVVTUN1OV90MFBYMlh1bUtlWk1WTE5Vc0FLUEZEbTh1TUlDWS01cDh0R2JqY0I2VmU1TWV1N1NQRUZKSldrdEN2cXhzTEhXeXk4M2NoQjMyd001Z29SZ3B1ak1PS0Z6eUVEMHVlMDNub250amk1N1VBa2ZCcjl2ckJ2UWdlTUlZWXRERG1R?oc=5"
   }
  ],
  "journal": [],
@@ -1367,6 +1367,7 @@
   "7bf0a98f9359": 1797526604.23818,
   "7c8e13dcd1c7": 1797537807.844494,
   "7d0c2531cdd8": 1797542855.996111,
+  "7d4a909927b1": 1797853475.359995,
   "7d6d5231cccb": 1797834438.262661,
   "7f24b4b66428": 1797509687.696927,
   "7f2e4ee38bb8": 1797529614.786186,
@@ -1508,7 +1509,6 @@
   "b164d53c6288": 1797628800.145574,
   "b177464389c0": 1797510332.258902,
   "b17eb3bba79d": 1797534997.124618,
-  "b1c0c3b91117": 1797507701.234849,
   "b1cc6528e911": 1797629622.671941,
   "b20bd7a742be": 1797601401.667405,
   "b2bb75d954df": 1797533224.620242,
@@ -1628,6 +1628,7 @@
   "da1109db5572": 1797593670.795516,
   "da4723ae50da": 1797834438.262661,
   "da72f7e0cb46": 1797527182.653321,
+  "db55b93b04c8": 1797853475.359995,
   "db6a89c2c261": 1797849640.23361,
   "db794598d9cc": 1797845235.441171,
   "dc3af97ea4e4": 1797515824.344645,
@@ -1644,7 +1645,6 @@
   "de3b51295f0d": 1797510831.702401,
   "deedaa576dae": 1797585387.896302,
   "def59baa412d": 1797613320.490782,
-  "df0ff9da2aed": 1797507701.234849,
   "df42b0797cbe": 1797612153.645546,
   "df51e22961ec": 1797610429.18818,
   "df61fee80d83": 1797839000.538828,
@@ -6854,6 +6854,18 @@
     "total"
    ]
   },
+  "7d4a909927b1": {
+   "t": 1797853475.359995,
+   "tk": null,
+   "w": [
+    "29bn",
+    "brands",
+    "imperial",
+    "offer",
+    "receives",
+    "takeover"
+   ]
+  },
   "7d6d5231cccb": {
    "t": 1797834438.262661,
    "tk": null,
@@ -10582,6 +10594,24 @@
     "rally"
    ]
   },
+  "db55b93b04c8": {
+   "t": 1797853475.359995,
+   "tk": null,
+   "w": [
+    "75",
+    "8",
+    "altria",
+    "brands",
+    "falls",
+    "imperial",
+    "linked",
+    "logista",
+    "market",
+    "offer",
+    "rejecting",
+    "takeover"
+   ]
+  },
   "db794598d9cc": {
    "t": 1797845235.441171,
    "tk": null,
@@ -10805,21 +10835,6 @@
     "msft",
     "off",
     "ward"
-   ]
-  },
-  "df0ff9da2aed": {
-   "t": 1797507701.234849,
-   "tk": null,
-   "w": [
-    "75",
-    "lead",
-    "loses",
-    "market",
-    "plunge",
-    "renault",
-    "stellantis",
-    "stla",
-    "value"
    ]
   },
   "df42b0797cbe": {
