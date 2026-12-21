@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Bloomberg",
-   "t": 1797860951.927459,
-   "title": "Big Pharma Deals to Keep Biotech IPO Activity Soaring in 2027",
-   "ts": 1797859800.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/big-pharma-deals-to-keep-biotech-ipo-activity-soaring-in-2027"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Blockonomi",
-   "t": 1797860951.927459,
-   "title": "Stock Market Week Ahead: PCE Inflation, GDP and Anthropic Joining Nasdaq-100",
-   "ts": 1797859782.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSVhKRDRyQ0hnQXBKLVNGU0NyY0phZmVoeVNKTjFaY3hjYnVSSGJSU2NDUE9HQlIxMnVXSVNRTTZFNW1aaTdsdXA0aGtpN1hVQmtxUExCdmVGRF9uX09MVlRnN2hRQzlybXRGazJIa0JMTXVkV21nd2NtRC05cngwUHNkVHVsb1BPemJnZFhQSFQzamRBbmlaVEs2d01BWFE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1797861360.273641,
    "title": "Micron Turned $10,000 Into $95,000 in 5 Years. Sandisk Just Lost 54% in 3 Months",
@@ -979,6 +961,24 @@
    "title": "Le Boeing 777-9 devait être lancé dès 2020: l'avionneur américain annonce avoir réalisé 75% des vols de certification de son gros porteur mais il faudra sûrement attendre 2028 pour monter à bord",
    "ts": 1797882266.0,
    "url": "https://www.bfmtv.com/economie/entreprises/aeronautique/le-boeing-777-9-devait-voler-des-2020-l-avionneur-americain-annonce-avoir-realise-75-des-vols-de-certification-de-son-gros-porteur-mais-il-faudra-surement-attendre-2028-pour-le-voir-dans-les-airs_AD-202612210650.html"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "New York Post",
+   "t": 1797883558.60695,
+   "title": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
+   "ts": 1797883200.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNzQ1Um9rMGtjZVlTSnVjYUNQa2dObktBdGVnNkstTlh5TFhrcUUtdGhjRHluR2RXcEk2MG1rTmlsTmE2X1FwOVZnWWN2MlNxZ0tSUFpoWHkwdVZ2Z1VFTXFIMnlEV1VYaWxWanB2X2xTZnpLSXJpV3g3WWhiVnlhVDlxRjFmM1JxRnBkMEM3UUtmb3BaXzltMTY5amp1NXZRMWRV?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Zonebourse Suisse",
+   "t": 1797883558.60695,
+   "title": "Wall Street vise une quatrième séance de hausse, portée par Alphabet et Meta",
+   "ts": 1797882319.0,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVmdUeDFoQzNXUTI3VWRYVk1lcHM2OG1kTExPQ0ZCcnAyNU9MM3NlZ1Zic3huOUYtX3RPdTAzU2doNGlhTXMwUFBWTWQta0FZNlJFMV9YN253Y09IbjVPOV8wbThtM0w3T3ZJM012UDZ5bXhfN2M1dlloazZNMnRfZjhQSVZ3Mzg0QVo4SFByTEZxOThIZkZSci1FaW1HS0JkRHYySnFDWHl6WVgtLWFkZkZDMEpacG95SG95dG1jVE5ZWXZGVVlVNUZNSUJ2anZP?oc=5"
   }
  ],
  "journal": [],
@@ -1023,7 +1023,6 @@
   "04883a27742d": 1797614746.086162,
   "0631607f0d81": 1797539832.039968,
   "067896297e17": 1797858832.334614,
-  "06dbe810380b": 1797537807.844494,
   "0739cc0e4515": 1797538880.456025,
   "075de7ae333b": 1797592817.764939,
   "07aad771bdf0": 1797841384.747513,
@@ -1136,7 +1135,6 @@
   "3c58efb9d1d2": 1797834438.262661,
   "3c5c07219456": 1797869809.414299,
   "3c60c1093b44": 1797881836.781073,
-  "3c896165b4e3": 1797537807.844494,
   "3d00497f6b35": 1797619426.992111,
   "3d258c8f926b": 1797601401.667405,
   "3d7dd075f18b": 1797607289.352136,
@@ -1176,7 +1174,6 @@
   "4dfcee3a7ce0": 1797596191.447771,
   "4e1a3815e60f": 1797857326.473436,
   "4ea12bf80332": 1797576668.079908,
-  "4ed7a9aebbfd": 1797537807.844494,
   "4f5350c2a759": 1797578960.014264,
   "4f7d26cbe2be": 1797579942.513795,
   "4fc1e7ae6b18": 1797577759.502859,
@@ -1194,6 +1191,7 @@
   "543d24017d47": 1797843206.110496,
   "5494de928f05": 1797610429.18818,
   "550a16622484": 1797868249.691465,
+  "551602525c9b": 1797883558.60695,
   "55f628e8f8a2": 1797611782.805028,
   "56441fe2da56": 1797863113.06947,
   "57d49749add7": 1797542855.996111,
@@ -1273,7 +1271,6 @@
   "7a96fcf656de": 1797584897.933832,
   "7a9f65c3e104": 1797542855.996111,
   "7bd735e88328": 1797574898.029377,
-  "7c8e13dcd1c7": 1797537807.844494,
   "7d0c2531cdd8": 1797542855.996111,
   "7d4a909927b1": 1797853475.359995,
   "7d6d5231cccb": 1797834438.262661,
@@ -1290,7 +1287,6 @@
   "84642574aa5a": 1797878457.351677,
   "84c539fe1ae1": 1797878052.509077,
   "85379f9ae008": 1797841384.747513,
-  "8578affecffa": 1797537807.844494,
   "85bd77daa20d": 1797596191.447771,
   "87399b142b9c": 1797608118.806136,
   "8869d63e3991": 1797849640.23361,
@@ -1405,6 +1401,7 @@
   "cccafde70bcf": 1797841384.747513,
   "cccefe9a7ff8": 1797617600.526983,
   "cdb8cf50dbfb": 1797576269.104032,
+  "cdd4bcfc36f5": 1797883558.60695,
   "ce4d950b9416": 1797867476.222282,
   "ceb93fdaa2eb": 1797623255.67956,
   "cee5524786fd": 1797865102.754355,
@@ -1422,7 +1419,6 @@
   "d600ca0004b4": 1797543749.024432,
   "d63e68a9efd0": 1797605777.714736,
   "d65fd2b6c4ef": 1797615149.088533,
-  "d66fce69344e": 1797537807.844494,
   "d707dcd9e6ce": 1797630798.750759,
   "d717ecd8b536": 1797855043.140948,
   "d71e8adb5e2c": 1797606290.353572,
@@ -1680,20 +1676,6 @@
     "saudi",
     "senate",
     "year"
-   ]
-  },
-  "06dbe810380b": {
-   "t": 1797537807.844494,
-   "tk": null,
-   "w": [
-    "chip",
-    "leads",
-    "nvidia",
-    "rally",
-    "street",
-    "surges",
-    "tech",
-    "wall"
    ]
   },
   "0739cc0e4515": {
@@ -3353,20 +3335,6 @@
     "wake"
    ]
   },
-  "3c896165b4e3": {
-   "t": 1797537807.844494,
-   "tk": null,
-   "w": [
-    "before",
-    "christmas",
-    "days",
-    "distributed",
-    "few",
-    "musk",
-    "spacex",
-    "spcx"
-   ]
-  },
   "3d00497f6b35": {
    "t": 1797619426.992111,
    "tk": null,
@@ -4004,19 +3972,6 @@
     "will"
    ]
   },
-  "4ed7a9aebbfd": {
-   "t": 1797537807.844494,
-   "tk": null,
-   "w": [
-    "16",
-    "biotech",
-    "gains",
-    "maplight",
-    "mplt",
-    "surge",
-    "therapeutics"
-   ]
-  },
   "4f5350c2a759": {
    "t": 1797578960.014264,
    "tk": null,
@@ -4283,6 +4238,21 @@
     "tax",
     "warns",
     "world"
+   ]
+  },
+  "551602525c9b": {
+   "t": 1797883558.60695,
+   "tk": null,
+   "w": [
+    "alphabet",
+    "hausse",
+    "meta",
+    "portée",
+    "quatrième",
+    "street",
+    "séance",
+    "vise",
+    "wall"
    ]
   },
   "55f628e8f8a2": {
@@ -5676,24 +5646,6 @@
     "reuters",
     "share",
     "sue"
-   ]
-  },
-  "8578affecffa": {
-   "t": 1797537807.844494,
-   "tk": null,
-   "w": [
-    "100",
-    "boe",
-    "day",
-    "five",
-    "ftse",
-    "holds",
-    "losing",
-    "rates",
-    "reuters",
-    "snaps",
-    "steady",
-    "streak"
    ]
   },
   "85bd77daa20d": {
@@ -7293,6 +7245,19 @@
     "will"
    ]
   },
+  "cdd4bcfc36f5": {
+   "t": 1797883558.60695,
+   "tk": null,
+   "w": [
+    "100",
+    "11",
+    "anthropic",
+    "index",
+    "joins",
+    "nasdaq",
+    "plunge"
+   ]
+  },
   "ce4d950b9416": {
    "t": 1797867476.222282,
    "tk": null,
@@ -7574,24 +7539,6 @@
     "rate",
     "revive",
     "tariff"
-   ]
-  },
-  "d66fce69344e": {
-   "t": 1797537807.844494,
-   "tk": null,
-   "w": [
-    "bread",
-    "check",
-    "dave",
-    "killer",
-    "metal",
-    "more",
-    "nature",
-    "own",
-    "pieces",
-    "possible",
-    "recalled",
-    "your"
    ]
   },
   "d707dcd9e6ce": {
