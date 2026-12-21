@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 8,
-   "src": "Barron's",
-   "t": 1797623255.67956,
-   "title": "Nvidia Stock’s 12% Lutnick Rally Looks Like Desperation",
-   "ts": 1797616260.0,
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQYW55cDU3Q0N6N0VoOEUyXy1wTTRHWEl0dXExemp1RHNNNXdqbnlLeFFyQlhKVUNFek9UMnBfd1J1WTd2ZzJNS1Y1bFhlMmRKV051eTRXX3laSGFqWnQxOGprNlJRUmVNajZWY09WSW9icmRuVXJOMXhWRQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "BFM",
-   "t": 1797623255.67956,
-   "title": "Un \"nouveau coup porté à la souveraineté industrielle\": le groupe agro-industriel Avril déplore le \"manque de fermeté\" de l'Europe qui n'a pas eu la main assez lourde sur les droits de douane visant la lysine chinoise",
-   "ts": 1797623064.0,
-   "url": "https://www.bfmtv.com/economie/entreprises/agriculture/un-nouveau-coup-porte-a-la-souverainete-industrielle-le-groupe-agro-industriel-avril-deplore-le-manque-de-fermete-de-l-europe-qui-n-a-pas-eu-la-main-assez-lourde-sur-les-droits-de-douane-visant-la-lysine-chinoise_AD-202612180826.html"
-  },
-  {
    "kind": "neg",
    "score": 7,
    "src": "Yahoo Finance",
@@ -979,6 +961,24 @@
    "title": "Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will Be Worth This Much by the End of 2027",
    "ts": 1797858062.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0pMT3hOUWcxamlGWXhnUTZ5RHBYSTM4ZTBJNl9EZVNLekdrZEQxWHRVblRxZWxFZ0ZQVEFPNHVJU3Jydnh2eEEyYnMtSE81VmJkYzJfMTJnRTJMeGlLZWlHV1hwT3FsMFhJRS1lWmtNQ1lxVTdXV2xkYkFYZkl2Z1Q2Y083d3VPVGU1X3N2M0pHLTdySVJIcUFtNlVMbHFJ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797860136.055797,
+   "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
+   "ts": 1797859811.0,
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ0JWdDhPN0ZzZi03bFRzcE1GdmZrMGNNakJYN0lGWFh5V2dBOGtNUzREVGJnOXpfVVFzeE02QnAxdEZxV2o4aml6a2xrRVN4bTJGakFCdllVUXNMdEZUSDBERFhKWWQ4Z2pKeEkxWGJKLXlaN1NOdDAzajlVTTRQVi13RGhZbVNCVF9VaDQzbF9aY0VEbEU2dHpraU9ZUXZOR2o4am13VzQwNXplYmpBVGU1YV83ck5NdkFvX1F6ckUzWlU2d2pwMno3VEYwTFh1R2xHcTlfendHODFrQzJUS1NKeHhpZ2NCTzVZVC1saXE2VEhZTk1ONTl3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Bloomberg",
+   "t": 1797860136.055797,
+   "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Rise Ever-Higher",
+   "ts": 1797858900.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher"
   }
  ],
  "journal": [],
@@ -1105,6 +1105,7 @@
   "216ab8dce969": 1797594059.844079,
   "21b6a08b0577": 1797528388.219677,
   "22026875f4c1": 1797612913.238327,
+  "22842ff1e12d": 1797860136.055797,
   "22fba85e46b2": 1797583081.416257,
   "231358dac56f": 1797588537.762443,
   "2350a4942ebe": 1797606842.27014,
@@ -1375,6 +1376,7 @@
   "8869d63e3991": 1797849640.23361,
   "89ccefb1673e": 1797545468.129435,
   "89d4897535c5": 1797617600.526983,
+  "89f90217b5e7": 1797860136.055797,
   "8a0253cff562": 1797522565.891181,
   "8a43a4d222a0": 1797524638.577984,
   "8a6799cb52f5": 1797608528.815026,
@@ -3018,6 +3020,22 @@
     "mistake",
     "sløk",
     "torsten"
+   ]
+  },
+  "22842ff1e12d": {
+   "t": 1797860136.055797,
+   "tk": null,
+   "w": [
+    "1",
+    "binge",
+    "debt",
+    "ever",
+    "force",
+    "higher",
+    "rates",
+    "rise",
+    "trillion",
+    "will"
    ]
   },
   "22fba85e46b2": {
@@ -6932,6 +6950,24 @@
     "holds",
     "opens",
     "surge"
+   ]
+  },
+  "89f90217b5e7": {
+   "t": 1797860136.055797,
+   "tk": null,
+   "w": [
+    "952",
+    "billion",
+    "book",
+    "chart",
+    "day",
+    "leads",
+    "nvidia",
+    "one",
+    "record",
+    "rewrote",
+    "swings",
+    "year"
    ]
   },
   "8a0253cff562": {
