@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "The Truth About Mortgage",
-   "t": 1797615543.490417,
-   "title": "Mortgage Rates Back Near 7.375% and a Stock Market Rally with Legs Could Make It Worse",
-   "ts": 1797615131.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNamNxeEpoc09aMjJ0TDd2T1kxamZEYldpNUhJU3VBM1NkU1pXSWNXSWliYzNaX1o1WFEtY2lpMUFiQndJUHg2NElDVmxwYy1YdGk5Ym8zUmY4dXdVSDgzNWFDa2M4dUtjSlFENWhYTUR6UnhLZ3A3aElBMnRndEhFdWd6Qk5fM3N1VlJTQjJnNkd1MGx2TzJqMG1WZXpnaVFxNUdmNEhsS2VKYzZQcERkR1NZM3FQVlFJSHN0RUFEVmpfdw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "GuruFocus",
-   "t": 1797615543.490417,
-   "title": "Indaptus Therapeutics (INDP) Stock Plunges 21.5% Today as Market Rallies",
-   "ts": 1797615320.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWxlSnJ4V0FHNWlNeU5feFgxaW9HVVZnSUxBUHRVYnZENTNiazBSYWhtNGdlM1NlaGpVU0RLbmJNdTZlWFJRb1o2X1p3YTAzWjk4Mmd3U0M0cDdrQi16RVdnZl90LUJzQXdSRm5Wa2lXN1p1YlRQQ3BxVW12U0MyZzU2bG9VWmtLcm9qT0U1bUdpNm81SFhwUnNLcXprYVpkQWd6cDBxdEJMWTQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1797615951.395909,
-   "title": "‘The Fed is fighting a boom it mistakes for inflation,’ says Wellington-Altus’s James E. Thorne",
-   "ts": 1797615669.0,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLXo5WFVzbThkcFNua3d0S1RHRHB6Q1ZYbzdLdTJhRFE4NjM0dDdsay1IMjdzY0ZWanZvZjQzMzhMMnA3WUN1M2hJbW9GcW5Ld0NhNGFGSGVVUE1KTC1xN2tUWEh3alViY0loaENUeFBZdDdwU2hKVGswQXgyZnViZlpMZlB6TkpOMTBMUHZ5Q090dHlXWWhlaDNpSC1veVZiYXlTZmNPUW5weW9yUkhraHVnSnJUa2FvUXp1a1pkMjhma0o2Mk5kTw?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 9,
    "src": "Seeking Alpha",
@@ -979,6 +952,33 @@
    "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
    "ts": 1797850800.0,
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Idéal Investisseur",
+   "t": 1797851879.855094,
+   "title": "Carbios shares drop 15% and erase part of the December 18 surge",
+   "ts": 1797849240.0,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVJhcVUzWjM0SDhheGk2RkRPNlRlTVp2dEhVU2NoaS1aY2EyNXdDWG91dkFURkNvSGNNUEN6RDZaNjRkTEx2Y2lZZ1ItTC1NUThPd3cxT1lib21RQzJwWVNzdGJncFpPd3k5Z2RKekFKcXhHQzA0Z1BTUF80UTJzS0drWXpNbjBVX2JTRWFYYkRUclh4ZkZZWkJHR0NsUnU2MXVQYUFkc2hLNFl2ZnJLNURBdUJPMG5mQ0x5Ym1R?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1797851879.855094,
+   "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
+   "ts": 1797851520.0,
+   "url": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC Monde",
+   "t": 1797851879.855094,
+   "title": "AI trade in focus as Senate passes pill to tighten chip export controls",
+   "ts": 1797851402.0,
+   "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html"
   }
  ],
  "journal": [],
@@ -1021,7 +1021,6 @@
   "010a340ae69e": 1797576269.104032,
   "014dc3e701d5": 1797514680.024883,
   "016fc8706428": 1797574898.029377,
-  "025e8b49326f": 1797506012.287947,
   "02da28cd8c8f": 1797834438.262661,
   "02fd4295ab41": 1797607679.741344,
   "0323618ba8e8": 1797513798.984179,
@@ -1062,6 +1061,7 @@
   "101bf5a137f4": 1797585387.896302,
   "102cd978e137": 1797526604.23818,
   "1060b769b6a5": 1797630424.220813,
+  "1065a9951e9a": 1797851879.855094,
   "10c98b5a1841": 1797615543.490417,
   "1118880671ed": 1797525858.488975,
   "115c5e1b95a8": 1797632159.804895,
@@ -1478,7 +1478,6 @@
   "a1a542d8b0c9": 1797591873.031557,
   "a1e0a5d79901": 1797509687.696927,
   "a20c3d8317e2": 1797531571.050701,
-  "a28ef7793b35": 1797506012.287947,
   "a36d810aab2b": 1797590974.273308,
   "a3b8af88cb03": 1797524129.424028,
   "a3f6455ce386": 1797630424.220813,
@@ -1552,7 +1551,6 @@
   "c148cc145b7b": 1797522955.590287,
   "c18a44b0bccb": 1797577759.502859,
   "c1ac0470f7b6": 1797527182.653321,
-  "c23e6a439932": 1797506012.287947,
   "c27d89aaede1": 1797523487.585471,
   "c2a2bbcbe299": 1797519035.543137,
   "c2dab2096e66": 1797509687.696927,
@@ -1592,11 +1590,13 @@
   "cdb8cf50dbfb": 1797576269.104032,
   "ceb93fdaa2eb": 1797623255.67956,
   "cef355ee0796": 1797517834.194193,
+  "cf2d9301f42b": 1797851879.855094,
   "cfb9891b14a4": 1797518248.429952,
   "d019dfa748fb": 1797527182.653321,
   "d03f89af02ac": 1797609738.65149,
   "d0425cba5832": 1797600139.988715,
   "d0e58ad5c37c": 1797531152.50783,
+  "d1fc7fdf5fa5": 1797851879.855094,
   "d222f2a2f344": 1797518635.640593,
   "d24e76844f12": 1797516457.13188,
   "d2d0c00549de": 1797592817.764939,
@@ -1713,7 +1713,6 @@
   "f47ca1f285fe": 1797509687.696927,
   "f54596898a11": 1797525456.524697,
   "f558535ac3ac": 1797516956.773808,
-  "f5e0ac2d4228": 1797506012.287947,
   "f5f1402c13f7": 1797596191.447771,
   "f623f26434b8": 1797598216.977019,
   "f64ebb481844": 1797622024.015206,
@@ -1900,27 +1899,6 @@
     "sachs",
     "surge",
     "yet"
-   ]
-  },
-  "025e8b49326f": {
-   "t": 1797506012.287947,
-   "tk": null,
-   "w": [
-    "49",
-    "90",
-    "again",
-    "alert",
-    "counts",
-    "disposition",
-    "eased",
-    "estimated",
-    "fall",
-    "market",
-    "plunge",
-    "taiwan",
-    "thresholds",
-    "warning",
-    "weighted"
    ]
   },
   "02da28cd8c8f": {
@@ -2526,6 +2504,21 @@
     "soars",
     "time",
     "trillion"
+   ]
+  },
+  "1065a9951e9a": {
+   "t": 1797851879.855094,
+   "tk": null,
+   "w": [
+    "chip",
+    "controls",
+    "export",
+    "focus",
+    "passes",
+    "pill",
+    "senate",
+    "tighten",
+    "trade"
    ]
   },
   "10c98b5a1841": {
@@ -8443,22 +8436,6 @@
     "talks"
    ]
   },
-  "a28ef7793b35": {
-   "t": 1797506012.287947,
-   "tk": null,
-   "w": [
-    "1",
-    "25",
-    "ahead",
-    "dax",
-    "decision",
-    "ecb",
-    "german",
-    "rises",
-    "surge",
-    "tech"
-   ]
-  },
   "a36d810aab2b": {
    "t": 1797590974.273308,
    "tk": null,
@@ -9410,19 +9387,6 @@
     "witching"
    ]
   },
-  "c23e6a439932": {
-   "t": 1797506012.287947,
-   "tk": null,
-   "w": [
-    "among",
-    "analyst",
-    "broadcom",
-    "cisco",
-    "microsoft",
-    "picks",
-    "top"
-   ]
-  },
   "c27d89aaede1": {
    "t": 1797523487.585471,
    "tk": null,
@@ -10003,6 +9967,20 @@
     "rate"
    ]
   },
+  "cf2d9301f42b": {
+   "t": 1797851879.855094,
+   "tk": null,
+   "w": [
+    "15",
+    "18",
+    "carbios",
+    "december",
+    "drop",
+    "erase",
+    "part",
+    "surge"
+   ]
+  },
   "cfb9891b14a4": {
    "t": 1797518248.429952,
    "tk": null,
@@ -10090,6 +10068,25 @@
     "rally",
     "reported",
     "trump"
+   ]
+  },
+  "d1fc7fdf5fa5": {
+   "t": 1797851879.855094,
+   "tk": null,
+   "w": [
+    "1",
+    "500",
+    "6",
+    "america",
+    "bank",
+    "coming",
+    "fund",
+    "index",
+    "retirement",
+    "trillion",
+    "warns",
+    "wave",
+    "your"
    ]
   },
   "d222f2a2f344": {
@@ -11833,21 +11830,6 @@
     "really",
     "uncertainty",
     "under"
-   ]
-  },
-  "f5e0ac2d4228": {
-   "t": 1797506012.287947,
-   "tk": null,
-   "w": [
-    "changed",
-    "funding",
-    "hands",
-    "just",
-    "meta",
-    "one",
-    "oracle",
-    "own",
-    "question"
    ]
   },
   "f5f1402c13f7": {
