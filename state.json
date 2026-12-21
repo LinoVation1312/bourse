@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797623663.209498,
-   "title": "Micron Just Beat Earnings, Yet Plunged Nearly 10%. If You're Tired of AI Chip Whiplash, These 3 Boring Dividend Stocks Pay Over 5.5% for 2027.",
-   "ts": 1797622501.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcXBOam1YbFFmeEp1dmRyQ1NCd3Z3UXpHdHAtNzJiWEpxQWltVGJQUDg3dlM2WUZNTlZLQ1BRc3lpRUNUdmRFWkZQVjEwVDctekk2WndFNExhOWd6ek9FN29HVDFfR2FKU1ZwMmtDWEhPeW9Gay1sdmZ2Y3pHN1JKMGg0UEw3Um5Cd3RXM2E3X01uVE5zWi1rV1B3?oc=5"
-  },
-  {
    "kind": "info",
    "score": 7,
    "src": "LiveChennai",
@@ -979,6 +970,15 @@
    "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Rise Ever-Higher",
    "ts": 1797858900.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797860562.442163,
+   "title": "US Stock Market Today: S&P 500 Futures Climb On Fed Hike Odds And Inflation Test",
+   "ts": 1797858476.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTNMaTZENkdJUXcxTDlZRnFwQk1YRng1bFpZM18wc21JUGVLaDhTNEFuRHRFZnNzR05JblNSODR3el82UGFWSTVZZTJxM0s1eHVQdEFJX0dYZlBPOUVTSjlFdjlWU1FCMk0wdzh3SWRFLTZidUZXNFdHVDYwX1FXLVhuWTI0MXZNblgtNHZHeXBhZw?oc=5"
   }
  ],
  "journal": [],
@@ -1018,7 +1018,6 @@
   "00fec8164bc5": 1797525858.488975,
   "01096ede72b0": 1797617600.526983,
   "010a340ae69e": 1797576269.104032,
-  "014dc3e701d5": 1797514680.024883,
   "016fc8706428": 1797574898.029377,
   "02da28cd8c8f": 1797834438.262661,
   "02fd4295ab41": 1797607679.741344,
@@ -1125,6 +1124,7 @@
   "294d20d58855": 1797577759.502859,
   "296c87ac1cd1": 1797621615.985819,
   "29bea10f5214": 1797621186.393956,
+  "29d6c4b6a0f5": 1797860562.442163,
   "2ae5d2a22eb0": 1797532461.212096,
   "2b1e72cad32b": 1797544516.492581,
   "2c30f9d37332": 1797536964.668353,
@@ -1431,7 +1431,6 @@
   "9deb7a0e4b44": 1797610865.781227,
   "9e60f9c27bd4": 1797576269.104032,
   "9f0686a00c18": 1797628800.145574,
-  "9f22135f865a": 1797514680.024883,
   "9f2fdd8c1a0f": 1797515824.344645,
   "9f3959bdf5e4": 1797606842.27014,
   "9fc0b78b1ffb": 1797545888.993525,
@@ -1497,7 +1496,6 @@
   "b8f934354a90": 1797520003.558196,
   "b94cd5c26448": 1797531152.50783,
   "b975107896a8": 1797527585.027532,
-  "ba4f42bf4daf": 1797514680.024883,
   "bca0a207c5f8": 1797618163.696203,
   "bcc7e6f76b63": 1797620737.176604,
   "bd17b54420fe": 1797577759.502859,
@@ -1797,19 +1795,6 @@
     "spacex",
     "today",
     "you"
-   ]
-  },
-  "014dc3e701d5": {
-   "t": 1797514680.024883,
-   "tk": null,
-   "w": [
-    "14",
-    "2026",
-    "7",
-    "climbs",
-    "ethiopia",
-    "inflation",
-    "november"
    ]
   },
   "016fc8706428": {
@@ -3304,6 +3289,22 @@
     "plunges",
     "recent",
     "therapeutics"
+   ]
+  },
+  "29d6c4b6a0f5": {
+   "t": 1797860562.442163,
+   "tk": null,
+   "w": [
+    "500",
+    "climb",
+    "fed",
+    "futures",
+    "hike",
+    "inflation",
+    "market",
+    "odds",
+    "test",
+    "today"
    ]
   },
   "2b1e72cad32b": {
@@ -7711,19 +7712,6 @@
     "nasdaq"
    ]
   },
-  "9f22135f865a": {
-   "t": 1797514680.024883,
-   "tk": null,
-   "w": [
-    "determined",
-    "fully",
-    "functionality",
-    "microsoft",
-    "msft",
-    "restored",
-    "service"
-   ]
-  },
   "9f2fdd8c1a0f": {
    "t": 1797515824.344645,
    "tk": null,
@@ -8613,25 +8601,6 @@
     "last",
     "nvidia",
     "their"
-   ]
-  },
-  "ba4f42bf4daf": {
-   "t": 1797514680.024883,
-   "tk": null,
-   "w": [
-    "17",
-    "2026",
-    "conference",
-    "council",
-    "december",
-    "ecb",
-    "governing",
-    "live",
-    "player",
-    "press",
-    "title",
-    "video",
-    "youtube"
    ]
   },
   "bcc7e6f76b63": {
