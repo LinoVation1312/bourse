@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797618163.696203,
-   "title": "Exxon Stock Rises on a $14.5 Billion LNG Bet",
-   "ts": 1797616930.0,
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU3hiLTJISk84S0VrOTdwRXNRaUxpZ0ZSN3RMUHVseUItME9sQkxLSlRPOXJyUExlaVByUnJ1UjlmRDBzZGZLUWItQWV1ZnJmLUdLSHpKSFRQay1jbWxaa3U2bElPRzVFZ0lXVjhaX1o2bGpZLW1rTmYwWi00c3ZCUHBsVXlTUQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Bloomberg",
    "t": 1797619041.188294,
@@ -979,6 +970,15 @@
    "title": "SpaceX (Coinbase Tokenized Stock) Price: SPCXC/USD Live Price Chart, Market Cap & News Today",
    "ts": 1797850857.0,
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JY19LYlN5N1BmenFtNVMxUkVCTDBRSnFpVlVWVFljUWtQZGZwQ0p2Z29YMDZCMzl3VEdQQng1cmNndlYtMGxsLU1NQjQwTi1ULWlRUFZoLWdQb0Q4SW54SmNQU3RnMElzUVdHNW9kRi1CeGtX?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Reuters",
+   "t": 1797854222.394666,
+   "title": "Gold slips on hawkish Fed rate outlook ahead of US inflation data",
+   "ts": 1797848043.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5"
   }
  ],
  "journal": [],
@@ -1553,6 +1553,7 @@
   "c2dab2096e66": 1797509687.696927,
   "c2deb6518f6d": 1797590225.02996,
   "c41194864c8b": 1797531571.050701,
+  "c4952c4daa59": 1797854222.394666,
   "c495ade5e271": 1797517834.194193,
   "c53e894727ce": 1797623663.209498,
   "c558c82250f0": 1797610429.18818,
@@ -9432,6 +9433,21 @@
     "vcel",
     "vericel",
     "without"
+   ]
+  },
+  "c4952c4daa59": {
+   "t": 1797854222.394666,
+   "tk": null,
+   "w": [
+    "ahead",
+    "data",
+    "fed",
+    "gold",
+    "hawkish",
+    "inflation",
+    "outlook",
+    "rate",
+    "slips"
    ]
   },
   "c495ade5e271": {
