@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Business Today",
-   "t": 1797857718.922097,
-   "title": "Suzlon shares hit 52-week low, crash 46% in six months; what's weighing on this renewable energy stock?",
-   "ts": 1797854498.0,
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTi1OVXF0dTBHbWZWby03NmdoYXJCaVNJeDhNalU4STRseV9najUxWHhlZmN0Ym8tSjhpbDh4aE1VX0I4eDFuaTJmQ29idm9yZTlnNlh5eEh3ZjBYNEpRNjJrc3JCVnpQMlExejFxNkZlZ3FRaUFFYUEzQk1mcndPRkJvVWJUUGNTaHVkcFQwUTY1Yk9tWVpWMUFHNHB1RHkyN29iV0RhYXNyTDJNLUg3MW5TRnRBUjB3VExELWJtcW9CTXgxYzM3VUtmT0NyOHdEYThYa1k1bENpM1Bjbm11RFM5eS0zV1ZvNDVLY25uY1A1aGY4a0djTjE1bER3X1XSAf8BQVVfeXFMTk4tTlVxdHUwR21mVm8tNzZnaGFyQmlTSXg4TWpVOEk0bHlfZ2o1MVh4ZWZjdGJvLUo4aWw4eGhNVV9COHgxbmkyZkNvYnZvcmU5ZzZYeXhId2YwWDRKUTYya3NyQlZ6UDJRMXoxcTZGZWdxUWlBRWFBM0JNZnJ3T0ZCb1ViVFBjU2h1ZHBUMFE2NWJPbVlaVjFBRzRwdUR5MjdvYldEYWFzckwyTS1INzFuU0Z0QVIwd1RMRC1ibXFvQk14MWMzN1VLZk9Dcjh3RGE4WGtZNWxDaTNQY25tdURTOXktM1dWbzQ1S2NubmNQNWhmOGtHY04xNWxEd19V?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Bloomberg",
    "t": 1797858832.334614,
@@ -979,6 +970,15 @@
    "title": "X-energy Stock Surges 17% on Amazon-Backed Nuclear Project",
    "ts": 1797876127.0,
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcFV5Qml6OXlrZTlOZ1FMTzlZUEFKZno2WG9yTXlKN0EtdVhjYWVwekFkSURvWEx1ODM3RHhiUkpBM2VjWHVHLVVnYWItSWJfRS1KUDFJNWRFZ1otR21jdVhFbl9hby1wSm9wOWZBQWtOMDRlTUhOeGZFMEFBbS1KdVpna0hxdjA0S21uLWpVR0hudDA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797878851.597978,
+   "title": "Let's See How Much Tesla Is Really Worth After The Failed SpaceX Merger (NASDAQ:TSLA)",
+   "ts": 1797878334.0,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZVd0Um1BY09YSEpQOWZkSC1qSlBBS1B6dXAtVWNEYzc3NktIMFRWNFNNME5FQld0UTV1WTY3cFhpcDhsZjZKNl9IZEE1Z29hVmdfeHZWNFUwSFgySTE3WERuWDNxd25qVXRCOWpyVERFOW5nVjR0VldHaFZfSUh1WWNjU0o4c2FoNXgzOWRBdE9PTDkxZGZqckxhUWV5SmxrZHRRR0pXMTR6a3FoQzZDWg?oc=5"
   }
  ],
  "journal": [],
@@ -1118,7 +1118,6 @@
   "2df97d6efb5d": 1797592817.764939,
   "2e0110b78337": 1797841384.747513,
   "2f15890604f5": 1797602779.94194,
-  "2f47f8968b2a": 1797533224.620242,
   "2fddd333d585": 1797542855.996111,
   "300314c02667": 1797608911.731331,
   "3044ee53c35e": 1797860951.927459,
@@ -1132,7 +1131,6 @@
   "34a86b40fe72": 1797589431.351726,
   "3502f40cbc36": 1797613320.490782,
   "35278439cc8a": 1797619041.188294,
-  "3544acbd9f97": 1797533224.620242,
   "36107a7c0339": 1797609306.282002,
   "368adea03cea": 1797615543.490417,
   "37001c7a61a6": 1797851486.026959,
@@ -1161,7 +1159,6 @@
   "3f238804a5d4": 1797630798.750759,
   "40c4b19cec22": 1797533630.436645,
   "413b7f3a9da6": 1797544142.77981,
-  "419be1d9512b": 1797533224.620242,
   "41a5e94038d4": 1797876423.275085,
   "422af9a7ae74": 1797861360.273641,
   "4346ff5bf480": 1797578289.191432,
@@ -1171,7 +1168,6 @@
   "445ac3fc79f4": 1797610865.781227,
   "45fe80a7e58a": 1797577759.502859,
   "471a5b6e2f1b": 1797539832.039968,
-  "47a6795b25bd": 1797533224.620242,
   "47e221dc1e65": 1797542855.996111,
   "493ea052639b": 1797588537.762443,
   "494b4144b424": 1797868249.691465,
@@ -1182,7 +1178,6 @@
   "4ae282dce084": 1797857718.922097,
   "4b0fd87d30fe": 1797869809.414299,
   "4b5f6e76a7a5": 1797592817.764939,
-  "4bffc27d98d5": 1797533224.620242,
   "4c00c94d9fcb": 1797533630.436645,
   "4c7487d752fe": 1797607679.741344,
   "4cf004332f59": 1797872277.305658,
@@ -1226,7 +1221,6 @@
   "5ec02da897a5": 1797582232.400487,
   "5ed33b553a28": 1797629622.671941,
   "5f047684c383": 1797581675.913972,
-  "5f5911935128": 1797533224.620242,
   "5f611c9251e6": 1797852719.413302,
   "5f7065704d94": 1797874653.882216,
   "5f76aa490353": 1797591371.654285,
@@ -1286,7 +1280,6 @@
   "791cace24b0f": 1797866680.849338,
   "7930fc46bc65": 1797839771.551046,
   "7970d36ad7d9": 1797607289.352136,
-  "7a8511c04605": 1797533224.620242,
   "7a96fcf656de": 1797584897.933832,
   "7a9f65c3e104": 1797542855.996111,
   "7bd735e88328": 1797574898.029377,
@@ -1330,7 +1323,6 @@
   "8eb27d0c4dba": 1797580726.945944,
   "8f2a0d420714": 1797875045.340838,
   "8fde898aae74": 1797625918.245283,
-  "90c5d8d69703": 1797533224.620242,
   "9115f30b6813": 1797839000.538828,
   "91f438d91770": 1797856483.580837,
   "922bd500e046": 1797867863.348255,
@@ -1338,6 +1330,7 @@
   "94463b684346": 1797616702.410114,
   "952db2f65744": 1797869809.414299,
   "954529f2ddd8": 1797542032.255156,
+  "954fe2be88ce": 1797878851.597978,
   "95ba8d5e8b24": 1797867863.348255,
   "95d2bde8b31f": 1797621615.985819,
   "95e9b416e691": 1797541531.091564,
@@ -1385,7 +1378,6 @@
   "b17eb3bba79d": 1797534997.124618,
   "b1cc6528e911": 1797629622.671941,
   "b20bd7a742be": 1797601401.667405,
-  "b2bb75d954df": 1797533224.620242,
   "b311918a23cf": 1797536596.54067,
   "b4124a34e926": 1797609306.282002,
   "b43220421739": 1797872277.305658,
@@ -1450,7 +1442,6 @@
   "d63e68a9efd0": 1797605777.714736,
   "d65fd2b6c4ef": 1797615149.088533,
   "d66fce69344e": 1797537807.844494,
-  "d6c431b976b6": 1797533224.620242,
   "d707dcd9e6ce": 1797630798.750759,
   "d717ecd8b536": 1797855043.140948,
   "d71e8adb5e2c": 1797606290.353572,
@@ -3074,20 +3065,6 @@
     "taken"
    ]
   },
-  "2f47f8968b2a": {
-   "t": 1797533224.620242,
-   "tk": null,
-   "w": [
-    "approach",
-    "chips",
-    "nvda",
-    "nvidia",
-    "overseas",
-    "ownership",
-    "retain",
-    "under"
-   ]
-  },
   "2fddd333d585": {
    "t": 1797542855.996111,
    "tk": null,
@@ -3286,20 +3263,6 @@
     "trillion",
     "two",
     "what"
-   ]
-  },
-  "3544acbd9f97": {
-   "t": 1797533224.620242,
-   "tk": null,
-   "w": [
-    "cloud",
-    "nvda",
-    "nvidia",
-    "proposes",
-    "providers",
-    "revenue",
-    "sharing",
-    "terms"
    ]
   },
   "36107a7c0339": {
@@ -3880,29 +3843,6 @@
     "update"
    ]
   },
-  "47a6795b25bd": {
-   "t": 1797533224.620242,
-   "tk": null,
-   "w": [
-    "200",
-    "chips",
-    "cloud",
-    "commitments",
-    "companies",
-    "computing",
-    "latest",
-    "model",
-    "multiple",
-    "nvda",
-    "nvidia",
-    "rubin",
-    "seeking",
-    "under",
-    "use",
-    "vera",
-    "years"
-   ]
-  },
   "47e221dc1e65": {
    "t": 1797542855.996111,
    "tk": null,
@@ -4053,22 +3993,6 @@
     "makhlouf",
     "rise",
     "would"
-   ]
-  },
-  "4bffc27d98d5": {
-   "t": 1797533224.620242,
-   "tk": null,
-   "w": [
-    "15",
-    "blowout",
-    "carmax",
-    "ceo",
-    "earnings",
-    "industry",
-    "outpaced",
-    "sales",
-    "significantly",
-    "soars"
    ]
   },
   "4c00c94d9fcb": {
@@ -4677,22 +4601,6 @@
     "hikes",
     "rates",
     "year"
-   ]
-  },
-  "5f5911935128": {
-   "t": 1797533224.620242,
-   "tk": null,
-   "w": [
-    "10th",
-    "announced",
-    "business",
-    "december",
-    "details",
-    "model",
-    "nvda",
-    "nvidia",
-    "offers",
-    "shift"
    ]
   },
   "5f611c9251e6": {
@@ -6152,21 +6060,6 @@
     "went"
    ]
   },
-  "90c5d8d69703": {
-   "t": 1797533224.620242,
-   "tk": null,
-   "w": [
-    "5",
-    "broader",
-    "cadence",
-    "cdns",
-    "climbs",
-    "design",
-    "market",
-    "rally",
-    "systems"
-   ]
-  },
   "9115f30b6813": {
    "t": 1797839000.538828,
    "tk": null,
@@ -6303,6 +6196,24 @@
     "rally",
     "reignites",
     "trade"
+   ]
+  },
+  "954fe2be88ce": {
+   "t": 1797878851.597978,
+   "tk": null,
+   "w": [
+    "failed",
+    "how",
+    "let",
+    "merger",
+    "much",
+    "nasdaq",
+    "really",
+    "see",
+    "spacex",
+    "tesla",
+    "tsla",
+    "worth"
    ]
   },
   "95ba8d5e8b24": {
@@ -6961,26 +6872,6 @@
     "canadian",
     "carlsberg",
     "tilray"
-   ]
-  },
-  "b2bb75d954df": {
-   "t": 1797533224.620242,
-   "tk": null,
-   "w": [
-    "2026",
-    "28",
-    "5",
-    "800",
-    "cancer",
-    "high",
-    "merck",
-    "moderna",
-    "rallies",
-    "surge",
-    "trial",
-    "update",
-    "vaccine",
-    "year"
    ]
   },
   "b311918a23cf": {
@@ -7894,20 +7785,6 @@
     "possible",
     "recalled",
     "your"
-   ]
-  },
-  "d6c431b976b6": {
-   "t": 1797533224.620242,
-   "tk": null,
-   "w": [
-    "7",
-    "broad",
-    "climbs",
-    "market",
-    "pwr",
-    "quanta",
-    "rally",
-    "services"
    ]
   },
   "d707dcd9e6ce": {
@@ -9265,7 +9142,7 @@
  "offset": 125508288,
  "positions": {},
  "sent": {
-  "flash|CSIQ": "2026-12-21T15:30:42+00:00",
+  "flash|CSIQ": "2026-12-21T18:47:31+00:00",
   "flash|QNC": "2026-12-17T15:30:31+00:00",
   "idea|AAPL|capitulation|2026-12-14": "2026-12-14T21:28:48+00:00",
   "idea|AMZN|breakout|2026-12-18": "2026-12-18T21:26:31+00:00",
