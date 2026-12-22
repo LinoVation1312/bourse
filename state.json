@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "Oninvest",
-   "t": 1797872933.193453,
-   "title": "Freedom sees a 44% upside potential for SpaceX stock. It likes AI more than space.",
-   "ts": 1797870051.0,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNDZLTGE1NElBQjl3cW5qemttUU9pelBSR0Y0cXRPYWtpZzFCcENBMFl1VE9wdjV0Rk5IR3ZrdUh0UjB2bmdtcWx2dVhDV0xiTHZUQlVjdG5fMFRpaDl1Q0d0Ti04bkM0VTN2VGZNeUxZLXpVOFl5SnNyRDBiT1l5dDJBTVBVanZtNEhwTFNndlVBTmU3ZTI2Q0NNWDRHQzVqcllhMi1uVWViVmc5WW9VTQ?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Milan Stock Exchange opens higher in year-end rally, banks perform well, tech stocks down",
    "ts": 1797928477.0,
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN21zQkhINzMtNk9xSlJKTEtNTFI2cVZoRzVCb2d2RU9JVUFDbVhBa0ZuSm42SUJIcjFSbEw1VVRvOU9GNTRTWDhCT0taOEVSTW42TWpLc2tfTHppSENKbnRTYnprNHRxOTRyT25VMWFuOGMtaTFqb2VJbmxwRER2YlZSWllTLUd6VWMtcmkxWTZTT3loN2VabjRuTWpNZ091UGdFU3lGaElTdk4yYl8yWUNGb0hodUl1NzVPLUY5VjNBV2xFZWJlajZXSE9LMmprUFAwaU9pZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797929633.601638,
+   "title": "Michael Burry exits Nvidia position, reopens Palantir short (NVDA)",
+   "ts": 1797929405.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNV93R2FyYWpaTWRnTU14YUhkcEhQcXFtdUtUdWRtMzlkM0ctcFEyX2Exb2RwbnM2eUoyTUtFVG5QNl8tSmk5RjhPM0tCd0o0QTEzbWI2alJ2dnZ6OUJFWHJ6cVZvd1k2bnNHSWUtUDh0cU8xM29tR01CUl9TYV85akt1OUFHR0oyS3BLeDhTdzJfLVZLd2Y3TzVib3M?oc=5"
   }
  ],
  "journal": [],
@@ -1020,6 +1020,7 @@
   "04883a27742d": 1797614746.086162,
   "04adf55fb514": 1797889733.760854,
   "067896297e17": 1797858832.334614,
+  "06c58d2e3808": 1797929633.601638,
   "075de7ae333b": 1797592817.764939,
   "07aad771bdf0": 1797841384.747513,
   "07adb922066a": 1797626294.146141,
@@ -1431,9 +1432,9 @@
   "eec291ead921": 1797869809.414299,
   "eee1b95c5d3f": 1797868249.691465,
   "f08fada26c02": 1797608118.806136,
-  "f09743278bc2": 1797583852.229178,
   "f1462dddd07c": 1797870265.425915,
   "f1cd824b0f48": 1797845686.099903,
+  "f23601f73d38": 1797929633.601638,
   "f358c36bd191": 1797880239.856917,
   "f5f1402c13f7": 1797596191.447771,
   "f623f26434b8": 1797598216.977019,
@@ -1612,6 +1613,21 @@
     "saudi",
     "senate",
     "year"
+   ]
+  },
+  "06c58d2e3808": {
+   "t": 1797929633.601638,
+   "tk": null,
+   "w": [
+    "burry",
+    "exits",
+    "michael",
+    "nvda",
+    "nvidia",
+    "palantir",
+    "position",
+    "reopens",
+    "short"
    ]
   },
   "075de7ae333b": {
@@ -7624,32 +7640,6 @@
     "nasdaq",
     "one",
     "sees"
-   ]
-  },
-  "f09743278bc2": {
-   "t": 1797583852.229178,
-   "tk": null,
-   "w": [
-    "attacks",
-    "bettors",
-    "china",
-    "chips",
-    "control",
-    "crypto",
-    "four",
-    "has",
-    "heart",
-    "john",
-    "kennedy",
-    "lost",
-    "move",
-    "next",
-    "nvda",
-    "nvidia",
-    "reaching",
-    "serious",
-    "wager",
-    "warns"
    ]
   },
   "f1cd824b0f48": {
