@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797875445.759884,
-   "title": "Capital One Financial (COF) Agreed A $1 Billion All Cash Acquisition",
-   "ts": 1797873278.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdlZqSjJ1cG52WHMxRnVOY3RUOFRDb2VDY1diUkdXSHpVZFFKZnRKVDE4cWk2RllqU25iWldSbTlwT2daSWxVUDVZTTN4X3RiMFY3YzJ6enU0RUIxQmI4c2swWFF2QnhLSWZ3a2l1RXM4X1Iydll4dGtJUUlfZUU3YU03eEJZM0VjR2dWaVl2Qnh1eFJOVlk1TXlRSkI5dw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 7,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "BSR REIT: Interest Rate Risk Adds Uncertainty (NYSE:BSRT)",
    "ts": 1797931585.0,
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUlNkTWpESkxoa3J2QkU0M3F0RHp4UndSbVJHMnJKc1pTd2E3TFZ4Rk9WTnNtS3NTV3dFUzBKLTZNcVpRR2dzMWp3ZXJiVTRIZXJWWkJkQkF6TkVaWWRlcHRpNzg3QXYzeWxVMHZ4V19RcWo1YVlnNUZRODRMaXluOERBMmtfbzhoalZJaXJR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797932626.555557,
+   "title": "INTC, NVDA Stocks In Focus: Nvidia’s China Setback Reportedly Opens A $20B Door For Intel",
+   "ts": 1797931645.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWdBaVBDVEstaVJ5WkcwV3pFN3Q2OHptSVY1NmRmeXRaZXo0WjZ2SFpzYUM4UmpPcy1nZUxWbnNzZzNLWmpybmxEVVA4VTY2WV9qczktaVh5akxHNTRJZjU2NXVib0lWTHM1dURVQlVCTjhybXpxWXdRUktaR1JZcF9XM1RNRFBKTHRkUk05c0FPd19aRFZLaFpR?oc=5"
   }
  ],
  "journal": [],
@@ -1152,7 +1152,6 @@
   "494b4144b424": 1797868249.691465,
   "49e810befda7": 1797886598.406313,
   "49f4319b11f6": 1797856483.580837,
-  "4a06d96f9627": 1797586713.886788,
   "4a763c7cb922": 1797864731.978444,
   "4ae282dce084": 1797857718.922097,
   "4b0fd87d30fe": 1797869809.414299,
@@ -1189,7 +1188,6 @@
   "5a8d6a514f00": 1797889733.760854,
   "5ae3e447751f": 1797890515.137584,
   "5b4f9ac29022": 1797592817.764939,
-  "5cc3a28b8921": 1797586713.886788,
   "5cc5c526c084": 1797613320.490782,
   "5cfa76e06469": 1797867863.348255,
   "5cfcef73fc65": 1797847948.115311,
@@ -1347,6 +1345,7 @@
   "bd649fb61dbf": 1797871888.304579,
   "bee48cdadc3f": 1797839398.62435,
   "bfe1bd634e76": 1797621615.985819,
+  "c074a12be0f2": 1797932626.555557,
   "c279d764fde7": 1797866680.849338,
   "c2deb6518f6d": 1797590225.02996,
   "c4952c4daa59": 1797854222.394666,
@@ -3569,23 +3568,6 @@
     "year"
    ]
   },
-  "4a06d96f9627": {
-   "t": 1797586713.886788,
-   "tk": null,
-   "w": [
-    "1989",
-    "again",
-    "ending",
-    "hikes",
-    "interest",
-    "japan",
-    "lifts",
-    "most",
-    "rate",
-    "since",
-    "year"
-   ]
-  },
   "4a763c7cb922": {
    "t": 1797864731.978444,
    "tk": null,
@@ -4139,20 +4121,6 @@
     "stable",
     "tightening",
     "weaken"
-   ]
-  },
-  "5cc3a28b8921": {
-   "t": 1797586713.886788,
-   "tk": null,
-   "w": [
-    "000",
-    "2027",
-    "5",
-    "alphabet",
-    "before",
-    "buy",
-    "not",
-    "nvidia"
    ]
   },
   "5cc5c526c084": {
@@ -6388,6 +6356,22 @@
     "rate",
     "renewed",
     "today"
+   ]
+  },
+  "c074a12be0f2": {
+   "t": 1797932626.555557,
+   "tk": null,
+   "w": [
+    "20b",
+    "china",
+    "door",
+    "focus",
+    "intc",
+    "intel",
+    "nvda",
+    "nvidia",
+    "opens",
+    "setback"
    ]
   },
   "c2deb6518f6d": {
