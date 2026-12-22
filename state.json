@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "BFM",
-   "t": 1797869809.414299,
-   "title": "\"On s'attendait à un coup de rabot, on a pris un coup de massue\": des syndicats déplorent les 900 suppressions de postes attendues chez France Travail en 2027 alors que le chômage augmente",
-   "ts": 1797869690.0,
-   "url": "https://www.bfmtv.com/economie/emploi/on-s-attendait-a-un-coup-de-rabot-on-a-pris-un-coup-de-massue-des-syndicats-deplorent-les-900-suppressions-de-postes-attendues-chez-france-travail-en-2027-alors-que-le-chomage-augmente_AD-202612210516.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Seeking Alpha",
    "t": 1797869809.414299,
    "title": "Uber Is Down 29% Since My Buy Call, And I'm Still Bullish Despite Tesla's Robotaxis",
@@ -979,6 +970,15 @@
    "title": "Intel eyes a major breakthrough in China's AI chip market as Nvidia stumbles",
    "ts": 1797922146.0,
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcGVyczFpczU0bWxmNElKUm1nRkRRdzZES3BKR200a1o3X1locWRCQ3FfU0cweUplZU4xd21WQ0Uxb0EwSkVzTWRJWEdFeE5YQzJiVW9NelRkRmhoMk55eEg3UW8zVENrRl9zUTdub2pBWWFRMUs2LW1lN2JpaVVSdWoxSldaWHVQNzlfSnBDTFBoQm8xVHhoMWFpZE03ZEcwZThnZ0dOWnNpTWpf?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Zonebourse Suisse",
+   "t": 1797925708.711785,
+   "title": "CrediaBank obtient l’autorisation de la Banque centrale européenne (BCE) et de la Banque de Grèce pour l’acquisition de 70,03 % de HSBC Bank Malta pour 200 millions d’euros",
+   "ts": 1797925564.0,
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSkQ3TTBxT0xRak9vd1p0ZXJJelI3ZnpfZGJGRWJVdjc2NFFWajlDZ3JJYXBOSWd2cGstMjBLS3NOcHhMRjF6OW5VMG5DNFBBVFplaVVaRTRWSF9CMVhUdU1pWm43dEU4MUc0ckgwU3pSalREam9kZDdPZnhyczFoNVd1Y3pNQXBqdUo0SFViS25MVVZzLVpTTzc1VHZEWlM4YnRzV1NoWlpiS3pPWDNXSFVVenVNTTRyQWhNOFJVYUctVjFILUxodmV3MjdnUTNXVk9JeVVRV2dWVzB4Z215Z2dPcTc4OU92VzJnNg?oc=5"
   }
  ],
  "journal": [],
@@ -1159,7 +1159,6 @@
   "4cf5af79cfe7": 1797591873.031557,
   "4dfcee3a7ce0": 1797596191.447771,
   "4e1a3815e60f": 1797857326.473436,
-  "4f7d26cbe2be": 1797579942.513795,
   "5010d47467cd": 1797610429.18818,
   "5070e09b67ee": 1797867863.348255,
   "508c46a078b7": 1797588997.696543,
@@ -1311,7 +1310,6 @@
   "a26b6721d805": 1797891170.859377,
   "a36d810aab2b": 1797590974.273308,
   "a3f6455ce386": 1797630424.220813,
-  "a530882d2195": 1797579942.513795,
   "a99959e48668": 1797888926.777693,
   "aa191d5a8a7a": 1797852719.413302,
   "aa7996a31fde": 1797862572.888845,
@@ -1361,6 +1359,7 @@
   "c9d3100f648b": 1797591873.031557,
   "c9dff01bec9e": 1797607679.741344,
   "c9fc46c71296": 1797837042.046422,
+  "ca02f99b377e": 1797925708.711785,
   "ca9aea74c6c7": 1797868608.488063,
   "cb39fb1c914a": 1797839771.551046,
   "cb48b4f253a2": 1797834438.262661,
@@ -3698,21 +3697,6 @@
     "pce"
    ]
   },
-  "4f7d26cbe2be": {
-   "t": 1797579942.513795,
-   "tk": null,
-   "w": [
-    "comment",
-    "ecb",
-    "hikes",
-    "much",
-    "next",
-    "rehn",
-    "too",
-    "uncertainty",
-    "year"
-   ]
-  },
   "5070e09b67ee": {
    "t": 1797867863.348255,
    "tk": null,
@@ -5864,21 +5848,6 @@
     "year"
    ]
   },
-  "a530882d2195": {
-   "t": 1797579942.513795,
-   "tk": null,
-   "w": [
-    "2027",
-    "early",
-    "ecb",
-    "effects",
-    "emerging",
-    "know",
-    "rehn",
-    "round",
-    "second"
-   ]
-  },
   "a99959e48668": {
    "t": 1797888926.777693,
    "tk": null,
@@ -6585,6 +6554,29 @@
     "sees",
     "solar",
     "upside"
+   ]
+  },
+  "ca02f99b377e": {
+   "t": 1797925708.711785,
+   "tk": null,
+   "w": [
+    "03",
+    "200",
+    "70",
+    "acquisition",
+    "autorisation",
+    "bank",
+    "banque",
+    "bce",
+    "centrale",
+    "crediabank",
+    "européenne",
+    "euros",
+    "grèce",
+    "hsbc",
+    "malta",
+    "millions",
+    "obtient"
    ]
   },
   "ca9aea74c6c7": {
