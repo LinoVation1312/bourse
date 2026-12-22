@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1797868249.691465,
-   "title": "Jin Medical International tumbles 28% after sharp Friday gains (ZJYL)",
-   "ts": 1797867824.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMjlQRC16WllTbk45WmxVMjZETS1FT2NDZHk4SDRGaGx2WWlzdzhtWmN2N1BidDUyVDlSdnhXY0JqN3JJQndrcHFPV3N2YlNvTE5idHpUeDVOSFAyTEdodW80a0VTdUJ0UXBuRjJRWUM4QnI3NHFZRm9uYVhZc2ZUWHlxVDFSWG4tek93c2J6aVJvZTRvYzJTek5TTGptR091?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "Korea to mark 25 years of uninterrupted US stock buying, combined holdings top $800 billion",
    "ts": 1797920838.0,
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoWkVBOU15YXJHZ21Nak1BWGhNRjliSjJIcjFycXdiUW0zRllCaTAxVnVxOGF4STFVQjhwcVh6TzV6UjVWVHdONHkwRV9OUl9qeVdtX3AzMA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Traders Union",
+   "t": 1797922747.841369,
+   "title": "London stock market faces pressure as billion-dollar takeovers rise 58%",
+   "ts": 1797922589.0,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTW5rWFN6Z2hsckVNX3JBOVVLaVRxOVJOeUw1amZvME5EdEVNb01WNkpidzc3Z2lpbU5uVFdCNE5YZnM5ZFJBb3VhRFpLQUo1azEwcmJ5MzU2c05YYnh5ZHJxMWNzZm9iWDZwMlI4N25LUzVxN1dIVmhiV2JEaGlOcFFBX3dMTVgzRFQ3aU5B?oc=5"
   }
  ],
  "journal": [],
@@ -1107,7 +1107,6 @@
   "33e24a44d66b": 1797885429.767692,
   "33f4be42debb": 1797596880.548274,
   "34030f7edb9b": 1797865840.826432,
-  "34879ecd64fd": 1797577064.681809,
   "34a86b40fe72": 1797589431.351726,
   "3502f40cbc36": 1797613320.490782,
   "35278439cc8a": 1797619041.188294,
@@ -1233,6 +1232,7 @@
   "6f67be5a61b8": 1797863113.06947,
   "6f78ee5aa2c6": 1797613909.505545,
   "6ff0d527b901": 1797835666.487936,
+  "70dc1303b956": 1797922747.841369,
   "714ad4b6954d": 1797859672.561501,
   "72ac6d06df74": 1797867863.348255,
   "72eb5da65710": 1797597426.368728,
@@ -1429,7 +1429,6 @@
   "e86c073a6227": 1797890101.668295,
   "e8ef374d93e5": 1797603328.46257,
   "e92701245eb0": 1797630798.750759,
-  "e98fd3e6efed": 1797577064.681809,
   "e9ebd4bc18cf": 1797584897.933832,
   "ea36556e70e8": 1797606290.353572,
   "eb3f44be83fd": 1797593223.137797,
@@ -2895,26 +2894,6 @@
     "steve",
     "still",
     "week"
-   ]
-  },
-  "34879ecd64fd": {
-   "t": 1797577064.681809,
-   "tk": null,
-   "w": [
-    "boj",
-    "data",
-    "estimated",
-    "governor",
-    "have",
-    "little",
-    "more",
-    "neutral",
-    "once",
-    "range",
-    "rates",
-    "revise",
-    "ueda",
-    "will"
    ]
   },
   "34a86b40fe72": {
@@ -4784,6 +4763,21 @@
     "rich",
     "selloff",
     "supply"
+   ]
+  },
+  "70dc1303b956": {
+   "t": 1797922747.841369,
+   "tk": null,
+   "w": [
+    "58",
+    "billion",
+    "dollar",
+    "faces",
+    "london",
+    "market",
+    "pressure",
+    "rise",
+    "takeovers"
    ]
   },
   "714ad4b6954d": {
@@ -7554,30 +7548,6 @@
     "nuclear",
     "projects",
     "slow"
-   ]
-  },
-  "e98fd3e6efed": {
-   "t": 1797577064.681809,
-   "tk": null,
-   "w": [
-    "boj",
-    "borrowing",
-    "costs",
-    "feeling",
-    "firms",
-    "governor",
-    "have",
-    "impact",
-    "increasing",
-    "medium",
-    "number",
-    "our",
-    "rising",
-    "shown",
-    "sized",
-    "small",
-    "surveys",
-    "ueda"
    ]
   },
   "e9ebd4bc18cf": {
