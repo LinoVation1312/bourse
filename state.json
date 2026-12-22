@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1797888465.923054,
-   "title": "Trump says GDP growth would be double its current rate if the Fed would cut rates",
-   "ts": 1797888144.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR1QtVmJTQXZycXFfX2tsdTNic2FqRk1RQVM2MDE4TF9ZXzBzTnRnLUgzVTA4bXdYSkxseWpWVHZ2eXNtakQ1QWpORERRVy1xNUFjWTM0Q3BieV9IeVFEN3VEWnc4VWh6alVlWlVhNkdENk4wQ1ZDeXBsZkxEamtyVV8xeVlmSmUzbXJOSXN4S2xVMHdpaEYyYzVEbEVzSjNyeDZXYjE2NG11ZjY3U2pjSjBtN1VWQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "CNBC",
-   "t": 1797888926.777693,
-   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-   "ts": 1797888876.0,
-   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1797889316.326201,
@@ -979,6 +961,24 @@
    "title": "Prediction: This Quantum Computing Stock Will Plunge by 50% (or More) in 2027",
    "ts": 1797945542.0,
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZjFzamEyVlk0VlUtQm5fX1diYUR0WTZEdEpJUXRGanFsZ0pVelo5UEZKWGNLQkRjYkp4ZzZCY0Q3RkdINmF3LXZCUjdaT1p6OXFsR0pIclJTMFlmS0Z6UHpBR1JQOWpaTXBxZGFobktIR2RsaDIya2VqQ2hZMU9TdWNVVEZTdmN0aFNFRGpETk12bHAyQzJfbU9MVEZEY3FtLWtpRg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797946506.104227,
+   "title": "Bitmine announces formation of Post-Quantum Institutional Alliance. Bitmine: Alliance includes Bitmine, Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, ETHLabs, Fireblocks, Kraken.|FJ",
+   "ts": 1797946364.0,
+   "url": "https://t.me/FinancialJuice/154717"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "JournalArta",
+   "t": 1797946506.104227,
+   "title": "Clean Harbors’ 21.6% Gain Puts Earnings Growth and Acquisition Costs in Focus",
+   "ts": 1797945840.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSndCM25TX0xkdnpUa3o3MzRnb1FXZklvUlBzVE5yWklqTmFSak54T3RwT1BjdjZjRGFFeTBTOHpyLUh3MlJUZGs3MGRsUjZQb0p1LUVISXJ5S2FDWEhvdmhIRFlPRjNaU0Z3WTZhVGphTTVJeE1Mb3lJY1dWZ21PSDZnNUNoSW1hV3FFNml2Q3dwNWM3Vm55SUdwZFNoZ1owV3M2ZFcwLVd5UGlFNFdxcE9Tc3k?oc=5"
   }
  ],
  "journal": [],
@@ -1123,6 +1123,7 @@
   "3f0b4ae6061c": 1797877060.722854,
   "3f238804a5d4": 1797630798.750759,
   "41a5e94038d4": 1797876423.275085,
+  "41d4609b9427": 1797946506.104227,
   "422af9a7ae74": 1797861360.273641,
   "43530d261e01": 1797615951.395909,
   "43e414730b47": 1797622024.015206,
@@ -1216,7 +1217,6 @@
   "714ad4b6954d": 1797859672.561501,
   "720f918a0ed2": 1797933014.385329,
   "72ac6d06df74": 1797867863.348255,
-  "7345e3fd2ef0": 1797600505.022053,
   "7345f4c5f775": 1797630025.659327,
   "734909439007": 1797626673.360807,
   "7350c410ba18": 1797884137.453481,
@@ -1416,7 +1416,6 @@
   "f8ab3385990b": 1797864731.978444,
   "f90581732ba1": 1797937844.96702,
   "f954c1a7d1c1": 1797601015.771959,
-  "fa91f93f4506": 1797600505.022053,
   "fad1df7ad8ff": 1797875445.759884,
   "fb04b4965f6a": 1797938673.11395,
   "fb1e06dfbb1c": 1797933014.385329,
@@ -1425,6 +1424,7 @@
   "fc26dbbc2a08": 1797609306.282002,
   "fca9697ea531": 1797924442.540991,
   "fcb666cd5953": 1797629622.671941,
+  "fd0a992ce9c2": 1797946506.104227,
   "fd5dbf7c9857": 1797610429.18818,
   "fd8e6d4c09ad": 1797606290.353572,
   "fef665493c80": 1797871485.983992,
@@ -3071,6 +3071,29 @@
     "since"
    ]
   },
+  "41d4609b9427": {
+   "t": 1797946506.104227,
+   "tk": null,
+   "w": [
+    "alliance",
+    "anchorage",
+    "announces",
+    "bitgo",
+    "bitmine",
+    "bny",
+    "coinbase",
+    "digital",
+    "ethereum",
+    "ethlabs",
+    "fireblocks",
+    "formation",
+    "includes",
+    "institutional",
+    "kraken",
+    "post",
+    "quantum"
+   ]
+  },
   "422af9a7ae74": {
    "t": 1797861360.273641,
    "tk": null,
@@ -4482,23 +4505,6 @@
     "nano",
     "rally",
     "recent"
-   ]
-  },
-  "7345e3fd2ef0": {
-   "t": 1797600505.022053,
-   "tk": null,
-   "w": [
-    "20",
-    "2025",
-    "adviser",
-    "china",
-    "drop",
-    "earths",
-    "gdp",
-    "hassett",
-    "rare",
-    "risked",
-    "threat"
    ]
   },
   "7345f4c5f775": {
@@ -7252,20 +7258,6 @@
     "williams"
    ]
   },
-  "fa91f93f4506": {
-   "t": 1797600505.022053,
-   "tk": null,
-   "w": [
-    "asks",
-    "cnbc",
-    "control",
-    "export",
-    "neoclouds",
-    "nvda",
-    "nvidia",
-    "violations"
-   ]
-  },
   "fb04b4965f6a": {
    "t": 1797938673.11395,
    "tk": null,
@@ -7357,6 +7349,23 @@
     "rally",
     "sector",
     "technologies"
+   ]
+  },
+  "fd0a992ce9c2": {
+   "t": 1797946506.104227,
+   "tk": null,
+   "w": [
+    "21",
+    "6",
+    "acquisition",
+    "clean",
+    "costs",
+    "earnings",
+    "focus",
+    "gain",
+    "growth",
+    "harbors",
+    "puts"
    ]
   },
   "fd5dbf7c9857": {
