@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797873320.744306,
-   "title": "Airbnb (ABNB) Surged on Accelerated Booking Growth and Guidance Hike",
-   "ts": 1797872264.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkxzbkdENTN2UFMyNThRMEJYVU5sR2c4Q2daQ2dwaDNxWVFTRVZ6RkFvMFlSVEV0NWpTVE92RW14b3VaanM1aWRUdW5IdUN4aDkwNGNJdldwbXEtQzhGREVraHZPaHlzWUtLT2ZjUWFuNEJXRVV5NDZsSzM5TlMtelJ6MG82T0MtM0wyVTVyNVJ2S1JMdWFmWHl4ZTVFemVUMmpPNXhB?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "BeritaJejaring.co.id",
@@ -979,6 +970,15 @@
    "title": "Michael Burry exits Nvidia position, reopens Palantir short (NVDA)",
    "ts": 1797929405.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNV93R2FyYWpaTWRnTU14YUhkcEhQcXFtdUtUdWRtMzlkM0ctcFEyX2Exb2RwbnM2eUoyTUtFVG5QNl8tSmk5RjhPM0tCd0o0QTEzbWI2alJ2dnZ6OUJFWHJ6cVZvd1k2bnNHSWUtUDh0cU8xM29tR01CUl9TYV85akt1OUFHR0oyS3BLeDhTdzJfLVZLd2Y3TzVib3M?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Cryptonews.net",
+   "t": 1797929996.207753,
+   "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
+   "ts": 1797928741.0,
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yc2RsaHctWkV6Y3MwUE55U0ktQy1nOWhGU2RBYUJIN0sxaDdYNmpUc0h1U0FFNlctUTNicjJOXzRPTmVpa2YwdlZSNGhJLWpnQk1HVWVraTE?oc=5"
   }
  ],
  "journal": [],
@@ -1117,7 +1117,6 @@
   "39cd00c54c6d": 1797615149.088533,
   "39cdccb22012": 1797608528.815026,
   "39ce73b5e3ea": 1797596880.548274,
-  "3a7c0b4f77f9": 1797584226.540563,
   "3afb5637cf5c": 1797610429.18818,
   "3b16303d7d6a": 1797610429.18818,
   "3c0ff02f7208": 1797625918.245283,
@@ -1139,6 +1138,7 @@
   "422af9a7ae74": 1797861360.273641,
   "43530d261e01": 1797615951.395909,
   "43e414730b47": 1797622024.015206,
+  "4421337f9784": 1797929996.207753,
   "4453bc442ed6": 1797623663.209498,
   "445ac3fc79f4": 1797610865.781227,
   "45a97ec3349a": 1797923547.489229,
@@ -3038,29 +3038,6 @@
     "turnaround"
    ]
   },
-  "3a7c0b4f77f9": {
-   "t": 1797584226.540563,
-   "tk": null,
-   "w": [
-    "4",
-    "49",
-    "advice",
-    "bank",
-    "buy",
-    "fdi",
-    "gain",
-    "hike",
-    "hold",
-    "india",
-    "limit",
-    "pnb",
-    "proposed",
-    "psu",
-    "rally",
-    "sbi",
-    "sell"
-   ]
-  },
   "3b16303d7d6a": {
    "t": 1797610429.18818,
    "tk": null,
@@ -3375,6 +3352,25 @@
     "mistakes",
     "thorne",
     "wellington"
+   ]
+  },
+  "4421337f9784": {
+   "t": 1797929996.207753,
+   "tk": null,
+   "w": [
+    "30",
+    "all",
+    "bitcoin",
+    "bitmax",
+    "boom",
+    "btc",
+    "buying",
+    "jumps",
+    "korea",
+    "now",
+    "plans",
+    "rode",
+    "sell"
    ]
   },
   "4453bc442ed6": {
