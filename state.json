@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797923547.489229,
-   "title": "UK GDP YoY Actual 1.8% (Forecast 1.9%, Previous 1.9%)|FJ",
-   "ts": 1797923216.0,
-   "url": "https://t.me/FinancialJuice/154714"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797923547.489229,
-   "title": "UK GDP QoQ Actual 0.6% (Forecast 0.7%, Previous 0.7%)|FJ",
-   "ts": 1797923135.0,
-   "url": "https://t.me/FinancialJuice/154713"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797923547.489229,
-   "title": "Intel wins chip purchase commitments from ByteDance, Alibaba and Tencent amid Nvidia's China challenges",
-   "ts": 1797923091.0,
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZHFCdHZiSzRhQ2Z6Y0g3Tm1yd3RxazhPWlFKSFQ4OTl3VTJVeFAwZ2dqeFhYQjZPNVhkVkhxMW5ON1J4Y2t5VEhHSzFrczR4bjNOLWdvcXZRaGlEREI1V0tuNkR5NWE0RzRtSjVyRzY3MkhPRDFOVFVIUmM5YS1WNmF5SWdqZlZlQmJoZU03SVBzS1BUdzlTY2V6RWl1RDM0cXVOdmtwTkhUQWZNNkRRbGZNYWxKR3JYVk1YUm9PdTE2Z2pHaDRXSkxVY0pacEt3bWpkM1drQ3lic1A5eUtOM0FURQ?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 4,
    "src": "Bloomberg",
@@ -979,6 +952,33 @@
    "title": "Monolithic Power Systems retreats 9% amid tech and semiconductor sell-off (MPWR)",
    "ts": 1797953479.0,
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFhMbGF2a1g2Y3pESi02Sk5pYUxvMzBiZEo3UDl6b284cDFjX0RvVWhzUHBjZF9CaldMeUxkbmlONWRZSWctWXJTY21Qb050bDJiNHVRa0QxbjhQeFBoMHdMcTJXWVcwZWUxeFpNTTF6VVZWR3NFczBHaGlJREhQYmNWVVRpM2ROV3BPNmdxRENqRXNmVlhvZlNseW5HazNpOWpma0FLVUtuUUxjbVpqZ3RXWjRncFVRN3c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Seeking Alpha",
+   "t": 1797954280.928897,
+   "title": "USA Rare Earth climbs 12% alongside funding package default risk (USAR)",
+   "ts": 1797954102.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMFhHSm9IMXRJWnRCVS1TRmdFenY2VU1BemRJM2Y4ZVBvbWhxdFl2a3R3eE1oSVBQV2JPVGVhVjU1REF3dVpNSzlEMDNLV1JHSVN5WU9TaTljNkZGNkNSQU5ubFFmbkVucTJZRXdLNERPWEl0WGpwMndZNjNWeURiaDNVVTFBcGp1azJZUWt2bEl4LTNaZ1luSU94cUJEMklLa2hnSl9uTThtNGZpMkE?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797954280.928897,
+   "title": "BioAge Labs tumbles 25% amid positive Phase 2 trial results",
+   "ts": 1797954074.0,
+   "url": "https://seekingalpha.com/news/4685784-bioage-labs-tumbles-25-percent-amid-positive-phase-2-trial-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "BFM",
+   "t": 1797954280.928897,
+   "title": "L'éco du monde : Italie, les prix à la production s'envolent de 15 % sur un an – 22/12",
+   "ts": 1797954060.0,
+   "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/l-eco-du-monde-italie-les-prix-a-la-production-s-envolent-de-15-sur-un-an-22-12_EN-202612220482.html"
   }
  ],
  "journal": [],
@@ -1029,7 +1029,6 @@
   "0c15d2fb81ba": 1797834438.262661,
   "0cbe795372d2": 1797615149.088533,
   "0dbd54c74271": 1797931790.612796,
-  "0df87acc5b96": 1797608528.815026,
   "0f28e8b027f7": 1797889733.760854,
   "0fc172b0061f": 1797951364.091876,
   "1060b769b6a5": 1797630424.220813,
@@ -1102,13 +1101,13 @@
   "36107a7c0339": 1797609306.282002,
   "3659131758db": 1797944022.266794,
   "368adea03cea": 1797615543.490417,
+  "36ee02da5419": 1797954280.928897,
   "37001c7a61a6": 1797851486.026959,
   "37747512eb1a": 1797620737.176604,
   "378a81dc7797": 1797880239.856917,
   "379325591016": 1797924012.62064,
   "38b66a61ffee": 1797951921.712309,
   "39cd00c54c6d": 1797615149.088533,
-  "39cdccb22012": 1797608528.815026,
   "3afb5637cf5c": 1797610429.18818,
   "3b16303d7d6a": 1797610429.18818,
   "3c0ff02f7208": 1797625918.245283,
@@ -1205,7 +1204,6 @@
   "6b279b25fe95": 1797834438.262661,
   "6b3f4b2c6c60": 1797867863.348255,
   "6b87a4ebdbf9": 1797875791.032129,
-  "6ba9a45805bb": 1797608528.815026,
   "6bebd50f12ec": 1797609306.282002,
   "6c665ac48ef9": 1797875445.759884,
   "6dff3950142c": 1797878052.509077,
@@ -1251,7 +1249,6 @@
   "89d4897535c5": 1797617600.526983,
   "89d77b615b22": 1797929262.538957,
   "89f90217b5e7": 1797860136.055797,
-  "8a6799cb52f5": 1797608528.815026,
   "8ad6b9f8613a": 1797850049.718146,
   "8b483ca04f8b": 1797842407.04629,
   "8d66399eccbd": 1797951364.091876,
@@ -1259,6 +1256,7 @@
   "8dc1e6766e2f": 1797874171.820528,
   "8e729b9fdbaf": 1797624727.925935,
   "8f2a0d420714": 1797875045.340838,
+  "8f9523925647": 1797954280.928897,
   "8fde898aae74": 1797625918.245283,
   "9115f30b6813": 1797839000.538828,
   "918e7d874bfe": 1797884137.453481,
@@ -1290,6 +1288,7 @@
   "a183d1f4b892": 1797618163.696203,
   "a26b6721d805": 1797891170.859377,
   "a3f6455ce386": 1797630424.220813,
+  "a8dfb7409738": 1797954280.928897,
   "a99959e48668": 1797888926.777693,
   "aa191d5a8a7a": 1797852719.413302,
   "aa7996a31fde": 1797862572.888845,
@@ -1347,6 +1346,7 @@
   "cf2d9301f42b": 1797851879.855094,
   "cf66ec5364b0": 1797933392.149064,
   "cf8c35be358d": 1797939428.623759,
+  "cfa2847161d6": 1797954280.928897,
   "cfe5e25254e3": 1797941268.846805,
   "d03f89af02ac": 1797609738.65149,
   "d145d89e1b93": 1797927377.80871,
@@ -1387,7 +1387,6 @@
   "ebddf9a47761": 1797935955.749596,
   "ece3b382cc5c": 1797934571.204717,
   "ed1edf8ecbc0": 1797632159.804895,
-  "ed6b6c9a5a96": 1797608528.815026,
   "eec291ead921": 1797869809.414299,
   "eee1b95c5d3f": 1797868249.691465,
   "ef8ace1af03f": 1797932209.599303,
@@ -1671,21 +1670,6 @@
     "ukraine",
     "volodymyr",
     "zelensky"
-   ]
-  },
-  "0df87acc5b96": {
-   "t": 1797608528.815026,
-   "tk": null,
-   "w": [
-    "again",
-    "buy",
-    "november",
-    "nvidia",
-    "once",
-    "revenue",
-    "signal",
-    "surged",
-    "tsmc"
    ]
   },
   "0fc172b0061f": {
@@ -2711,6 +2695,21 @@
     "today"
    ]
   },
+  "36ee02da5419": {
+   "t": 1797954280.928897,
+   "tk": null,
+   "w": [
+    "12",
+    "15",
+    "22",
+    "envolent",
+    "italie",
+    "monde",
+    "prix",
+    "production",
+    "éco"
+   ]
+  },
   "37001c7a61a6": {
    "t": 1797851486.026959,
    "tk": null,
@@ -2782,18 +2781,6 @@
     "processes",
     "quebec",
     "review"
-   ]
-  },
-  "39cdccb22012": {
-   "t": 1797608528.815026,
-   "tk": null,
-   "w": [
-    "105",
-    "anduril",
-    "billion",
-    "defense",
-    "raising",
-    "startup"
    ]
   },
   "3b16303d7d6a": {
@@ -4301,20 +4288,6 @@
     "slump"
    ]
   },
-  "6ba9a45805bb": {
-   "t": 1797608528.815026,
-   "tk": null,
-   "w": [
-    "9",
-    "alongside",
-    "climbs",
-    "computing",
-    "peers",
-    "qbts",
-    "quantum",
-    "wave"
-   ]
-  },
   "6bebd50f12ec": {
    "t": 1797609306.282002,
    "tk": null,
@@ -5439,6 +5412,23 @@
     "warren"
    ]
   },
+  "a8dfb7409738": {
+   "t": 1797954280.928897,
+   "tk": null,
+   "w": [
+    "12",
+    "alongside",
+    "climbs",
+    "default",
+    "earth",
+    "funding",
+    "package",
+    "rare",
+    "risk",
+    "usa",
+    "usar"
+   ]
+  },
   "a99959e48668": {
    "t": 1797888926.777693,
    "tk": null,
@@ -6291,6 +6281,21 @@
     "viking"
    ]
   },
+  "cfa2847161d6": {
+   "t": 1797954280.928897,
+   "tk": null,
+   "w": [
+    "2",
+    "25",
+    "bioage",
+    "labs",
+    "phase",
+    "positive",
+    "results",
+    "trial",
+    "tumbles"
+   ]
+  },
   "d03f89af02ac": {
    "t": 1797609738.65149,
    "tk": null,
@@ -6799,20 +6804,6 @@
     "extends",
     "rally",
     "recent"
-   ]
-  },
-  "ed6b6c9a5a96": {
-   "t": 1797608528.815026,
-   "tk": null,
-   "w": [
-    "disappoints",
-    "fed",
-    "forecast",
-    "inflation",
-    "micron",
-    "nasdaq",
-    "slips",
-    "warns"
    ]
   },
   "eec291ead921": {
