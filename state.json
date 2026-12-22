@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797867863.348255,
-   "title": "Cars.com Soars 33% on $993 Million Capital One Deal: Fairbank Vows to “Transform How Cars Are Bought”",
-   "ts": 1797866418.0,
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVlBmVk14Q3VsRDVYYUhXNjg5SWExbi1lTDZyaEdmN0h6QndCdEpxX05WMk12eTUtd1RpOHBkel9SdUlMWDJDcjNDZXNmT1lRN3NIYm5TUjI1RURDS0xYTUVmRWJhcUo3c1M3Y2dpc21ZZWZwUmFsWTVmZkthU1hMSTIzRTkyUTJRMExsWE1sZw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Pernod, Carlsberg Take India IPO Route as Alcohol Market Surges",
    "ts": 1797915460.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-22/pernod-carlsberg-take-india-ipo-route-as-alcohol-market-surges"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797920663.638669,
+   "title": "World Bank raises China’s 2026 GDP growth forecast to 4.5%, keeps 2027–2028 unchanged",
+   "ts": 1797919718.0,
+   "url": "https://seekingalpha.com/news/4685547-world-bank-raises-chinas-2026-gdp-growth-forecast-to-45-keeps-20272028-unchanged?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1014,7 +1014,6 @@
   "007ea9b11c66": 1797630025.659327,
   "01096ede72b0": 1797617600.526983,
   "010a340ae69e": 1797576269.104032,
-  "016fc8706428": 1797574898.029377,
   "0201c38479cc": 1797887120.575038,
   "02bc5f1899d1": 1797870265.425915,
   "02da28cd8c8f": 1797834438.262661,
@@ -1136,7 +1135,6 @@
   "3dae828a4c45": 1797596880.548274,
   "3db8cec8ae43": 1797610865.781227,
   "3dbbbd0c5a18": 1797851486.026959,
-  "3dfa6a65b8ce": 1797574898.029377,
   "3dfe1cb24648": 1797863113.06947,
   "3e45d861dcaa": 1797597426.368728,
   "3e5d04661234": 1797588537.762443,
@@ -1159,7 +1157,6 @@
   "49f4319b11f6": 1797856483.580837,
   "4a06d96f9627": 1797586713.886788,
   "4a763c7cb922": 1797864731.978444,
-  "4a9dc4d63304": 1797574898.029377,
   "4ae282dce084": 1797857718.922097,
   "4b0fd87d30fe": 1797869809.414299,
   "4b5f6e76a7a5": 1797592817.764939,
@@ -1189,7 +1186,6 @@
   "551602525c9b": 1797883558.60695,
   "55f628e8f8a2": 1797611782.805028,
   "56441fe2da56": 1797863113.06947,
-  "584f3eaf466f": 1797574898.029377,
   "58789aa214a4": 1797610429.18818,
   "58a456680f2d": 1797613320.490782,
   "5a1df3a5e4af": 1797863936.324677,
@@ -1220,6 +1216,7 @@
   "665ceea106c0": 1797864731.978444,
   "66a8df33e67a": 1797621186.393956,
   "67650bbe4494": 1797600139.988715,
+  "687287ca0496": 1797920663.638669,
   "68e2be371099": 1797857326.473436,
   "6937871431a1": 1797870265.425915,
   "69579836f09b": 1797614327.848156,
@@ -1258,7 +1255,6 @@
   "7930fc46bc65": 1797839771.551046,
   "7970d36ad7d9": 1797607289.352136,
   "7a96fcf656de": 1797584897.933832,
-  "7bd735e88328": 1797574898.029377,
   "7d4a909927b1": 1797853475.359995,
   "7d6d5231cccb": 1797834438.262661,
   "7f973ea19f17": 1797887120.575038,
@@ -1369,7 +1365,6 @@
   "c5bfd7615a2c": 1797600139.988715,
   "c689ba454d6b": 1797594470.331714,
   "c7825d0661d5": 1797607289.352136,
-  "c7e6c8296f50": 1797574898.029377,
   "c8917fbac5d0": 1797592817.764939,
   "c8ecff6a542b": 1797613909.505545,
   "c8fd10e918bc": 1797632985.324521,
@@ -1444,7 +1439,6 @@
   "e86c073a6227": 1797890101.668295,
   "e8ef374d93e5": 1797603328.46257,
   "e92701245eb0": 1797630798.750759,
-  "e988a67dc0ee": 1797574898.029377,
   "e98fd3e6efed": 1797577064.681809,
   "e9ebd4bc18cf": 1797584897.933832,
   "ea36556e70e8": 1797606290.353572,
@@ -1452,7 +1446,6 @@
   "eb573db1016a": 1797582232.400487,
   "ed1edf8ecbc0": 1797632159.804895,
   "ed6b6c9a5a96": 1797608528.815026,
-  "ee6af9bcbafd": 1797574898.029377,
   "eec291ead921": 1797869809.414299,
   "eee1b95c5d3f": 1797868249.691465,
   "f08fada26c02": 1797608118.806136,
@@ -1524,29 +1517,6 @@
     "spacex",
     "today",
     "you"
-   ]
-  },
-  "016fc8706428": {
-   "t": 1797574898.029377,
-   "tk": null,
-   "w": [
-    "2026",
-    "33",
-    "4",
-    "earnings",
-    "goldman",
-    "growth",
-    "investors",
-    "longer",
-    "market",
-    "only",
-    "profit",
-    "reviews",
-    "reward",
-    "rises",
-    "sachs",
-    "surge",
-    "yet"
    ]
   },
   "0201c38479cc": {
@@ -3370,29 +3340,6 @@
     "updates"
    ]
   },
-  "3dfa6a65b8ce": {
-   "t": 1797574898.029377,
-   "tk": null,
-   "w": [
-    "2026",
-    "9",
-    "affaires",
-    "chiffre",
-    "chronique",
-    "fait",
-    "février",
-    "malgré",
-    "marchés",
-    "nvidia",
-    "plonge",
-    "près",
-    "record",
-    "street",
-    "trembler",
-    "wall",
-    "édition"
-   ]
-  },
   "3dfe1cb24648": {
    "t": 1797863113.06947,
    "tk": null,
@@ -3733,23 +3680,6 @@
     "portfolio",
     "tech",
     "two"
-   ]
-  },
-  "4a9dc4d63304": {
-   "t": 1797574898.029377,
-   "tk": null,
-   "w": [
-    "10",
-    "382",
-    "crore",
-    "fertiliser",
-    "fertilizers",
-    "national",
-    "plan",
-    "plant",
-    "rally",
-    "surge",
-    "urea"
    ]
   },
   "4ae282dce084": {
@@ -4209,19 +4139,6 @@
     "week"
    ]
   },
-  "584f3eaf466f": {
-   "t": 1797574898.029377,
-   "tk": null,
-   "w": [
-    "31",
-    "bank",
-    "high",
-    "japan",
-    "raises",
-    "rates",
-    "year"
-   ]
-  },
   "58789aa214a4": {
    "t": 1797610429.18818,
    "tk": null,
@@ -4638,6 +4555,26 @@
     "mccormick",
     "senator",
     "shows"
+   ]
+  },
+  "687287ca0496": {
+   "t": 1797920663.638669,
+   "tk": null,
+   "w": [
+    "2026",
+    "2027",
+    "2028",
+    "4",
+    "5",
+    "bank",
+    "china",
+    "forecast",
+    "gdp",
+    "growth",
+    "keeps",
+    "raises",
+    "unchanged",
+    "world"
    ]
   },
   "68e2be371099": {
@@ -5186,29 +5123,6 @@
     "growth",
     "sees",
     "wage"
-   ]
-  },
-  "7bd735e88328": {
-   "t": 1797574898.029377,
-   "tk": null,
-   "w": [
-    "2026",
-    "2027",
-    "67",
-    "ackman",
-    "administration",
-    "bill",
-    "breakthrough",
-    "crashed",
-    "deadline",
-    "faces",
-    "fannie",
-    "freddie",
-    "have",
-    "mac",
-    "mae",
-    "sees",
-    "trump"
    ]
   },
   "7d4a909927b1": {
@@ -7808,19 +7722,6 @@
     "slow"
    ]
   },
-  "e988a67dc0ee": {
-   "t": 1797574898.029377,
-   "tk": null,
-   "w": [
-    "fuels",
-    "guidance",
-    "micron",
-    "optimism",
-    "rally",
-    "tech",
-    "underwhelms"
-   ]
-  },
   "e98fd3e6efed": {
    "t": 1797577064.681809,
    "tk": null,
@@ -7937,28 +7838,6 @@
     "nasdaq",
     "slips",
     "warns"
-   ]
-  },
-  "ee6af9bcbafd": {
-   "t": 1797574898.029377,
-   "tk": null,
-   "w": [
-    "2026",
-    "9",
-    "chronicle",
-    "despite",
-    "february",
-    "market",
-    "markets",
-    "nearly",
-    "nvidia",
-    "overseas",
-    "plunges",
-    "record",
-    "revenue",
-    "shakes",
-    "street",
-    "wall"
    ]
   },
   "eec291ead921": {
