@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Oninvest",
-   "t": 1797884137.453481,
-   "title": "Amazon Instead of Nvidia: Tech Optimist Dan Ives Updates His Top Stock Picks for 2027",
-   "ts": 1797883195.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcmhSMEI4aXNrdFF3MDE5UDBFWXc5aEdnRkN3VnhscEFNTjNTazNhcmxtdEM1Q2FHcUw1dXZPUFl2MVlsS1JRcEFpVmp4Zy1mVXZyWWtGUk9Ick9UV1JRWHpSLWszdzZNdkJVd29reFE1bWlmMWpscm9xMm8tTGUtNUotek1RdUNYUDJrejlJNTZVTVVyaGt5bzA5NjdLQS1qX1hRblVHSzZ0LWYyWkZLMFI3VGU2WGc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1797885031.071273,
-   "title": "SpaceX Starts Trump Account Gift That May Top $20 Billion",
-   "ts": 1797883124.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "The New York Times",
    "t": 1797885429.767692,
@@ -979,6 +961,24 @@
    "title": "Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here",
    "ts": 1797941223.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVGZXQ2pTbzhFS3h0Nmh4NkFCRzQ0SnFCMjR5M2xEczVPaWQ2NTBFemNpODFwczNWbHhRVWdFZDJwb2VpSGw2QjlCODVMeVVONWFzWWs3WXlEVzM5Q1g2TGRCTUF0dzlmMjdHLU1VUzBfUEZLakw0cmJUY0xlQktUMzNnb1hrUFJkYXVVczF4MU5XMlM3MHU5dEFuVHFJZms?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797942719.151675,
+   "title": "Elon Musk Just Gave Away $1.5 Billion of SpaceX Stock to Kids’ Trump Accounts",
+   "ts": 1797941617.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXMzLXJ6LTVtbzg3UmdVeEhEVjRzUlZmbzdEX25aT0VVOThGTzhqRnNYZFc0SHI0UEJPZzE3blRMTkVMLVdTdnduRGc5TENfR2o1SExPTmNvR3JVbTY0RE1PNEc1NFh4aVFwU3hKZnI4T0lBd1VoZkNZSEUzUUpqRXd1aWhGOXVZcmJHc2l6ZTFYWlU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797942719.151675,
+   "title": "There’s a $2.1 Trillion Squeeze Coming for the Weakest Borrowers",
+   "ts": 1797941908.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/there-s-a-2-1-trillion-squeeze-coming-for-the-weakest-borrowers"
   }
  ],
  "journal": [],
@@ -1031,7 +1031,6 @@
   "0bf0eee02081": 1797606842.27014,
   "0c15d2fb81ba": 1797834438.262661,
   "0cbe795372d2": 1797615149.088533,
-  "0d3a1e459df8": 1797596880.548274,
   "0dbd54c74271": 1797931790.612796,
   "0df87acc5b96": 1797608528.815026,
   "0e67411bb83a": 1797608118.806136,
@@ -1096,7 +1095,6 @@
   "31e2d1c9a3ee": 1797880239.856917,
   "320b718ff66f": 1797607289.352136,
   "33e24a44d66b": 1797885429.767692,
-  "33f4be42debb": 1797596880.548274,
   "3400f90e1a76": 1797927377.80871,
   "34030f7edb9b": 1797865840.826432,
   "3502f40cbc36": 1797613320.490782,
@@ -1109,7 +1107,6 @@
   "379325591016": 1797924012.62064,
   "39cd00c54c6d": 1797615149.088533,
   "39cdccb22012": 1797608528.815026,
-  "39ce73b5e3ea": 1797596880.548274,
   "3afb5637cf5c": 1797610429.18818,
   "3b16303d7d6a": 1797610429.18818,
   "3c0ff02f7208": 1797625918.245283,
@@ -1120,7 +1117,6 @@
   "3d00497f6b35": 1797619426.992111,
   "3d258c8f926b": 1797601401.667405,
   "3d7dd075f18b": 1797607289.352136,
-  "3dae828a4c45": 1797596880.548274,
   "3db8cec8ae43": 1797610865.781227,
   "3dbbbd0c5a18": 1797851486.026959,
   "3dfe1cb24648": 1797863113.06947,
@@ -1135,6 +1131,7 @@
   "4453bc442ed6": 1797623663.209498,
   "445ac3fc79f4": 1797610865.781227,
   "45a97ec3349a": 1797923547.489229,
+  "45ea9c46c7a2": 1797942719.151675,
   "4604610353e5": 1797881836.781073,
   "46e2afa871d7": 1797919777.276838,
   "47a988a5289d": 1797923547.489229,
@@ -1323,6 +1320,7 @@
   "b78bc274b17c": 1797610865.781227,
   "b7e79571af07": 1797888926.777693,
   "b9b0a75f9ed9": 1797890515.137584,
+  "ba8565d29abb": 1797942719.151675,
   "bc2a9a7a8088": 1797923547.489229,
   "bca0a207c5f8": 1797618163.696203,
   "bcc7e6f76b63": 1797620737.176604,
@@ -1746,21 +1744,6 @@
     "progress",
     "revenue",
     "software"
-   ]
-  },
-  "0d3a1e459df8": {
-   "t": 1797596880.548274,
-   "tk": null,
-   "w": [
-    "132x",
-    "31",
-    "atomberg",
-    "fan",
-    "ipo",
-    "lists",
-    "maker",
-    "premium",
-    "subscribed"
    ]
   },
   "0dbd54c74271": {
@@ -2839,25 +2822,6 @@
     "startup"
    ]
   },
-  "39ce73b5e3ea": {
-   "t": 1797596880.548274,
-   "tk": null,
-   "w": [
-    "change",
-    "china",
-    "citi",
-    "delays",
-    "don",
-    "nike",
-    "reset",
-    "results",
-    "shipping",
-    "tariffs",
-    "test",
-    "thesis",
-    "turnaround"
-   ]
-  },
   "3b16303d7d6a": {
    "t": 1797610429.18818,
    "tk": null,
@@ -2996,23 +2960,6 @@
     "quantinuum",
     "recent",
     "surges"
-   ]
-  },
-  "3dae828a4c45": {
-   "t": 1797596880.548274,
-   "tk": null,
-   "w": [
-    "demand",
-    "despite",
-    "earnings",
-    "fears",
-    "long",
-    "micron",
-    "record",
-    "remain",
-    "strong",
-    "term",
-    "tumbles"
    ]
   },
   "3db8cec8ae43": {
@@ -3248,6 +3195,20 @@
     "purchase",
     "tencent",
     "wins"
+   ]
+  },
+  "45ea9c46c7a2": {
+   "t": 1797942719.151675,
+   "tk": null,
+   "w": [
+    "1",
+    "2",
+    "borrowers",
+    "coming",
+    "squeeze",
+    "there",
+    "trillion",
+    "weakest"
    ]
   },
   "4604610353e5": {
@@ -5972,6 +5933,24 @@
     "decade",
     "more",
     "run"
+   ]
+  },
+  "ba8565d29abb": {
+   "t": 1797942719.151675,
+   "tk": null,
+   "w": [
+    "1",
+    "5",
+    "accounts",
+    "away",
+    "billion",
+    "elon",
+    "gave",
+    "just",
+    "kids",
+    "musk",
+    "spacex",
+    "trump"
    ]
   },
   "bc2a9a7a8088": {
