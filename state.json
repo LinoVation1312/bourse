@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797889316.326201,
-   "title": "NVDU: Why NVIDIA Shares Can Rally Back To The Jensen Top At $170",
-   "ts": 1797888492.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVVNPamMtc2picnktdzd0WlpWOEUxZFZZSWM3N1g0NEV1WDdjZ2hqenprYkJPaTQtc2ZfeXZNSlZfa1VRWHJQN0Z3c0liMWRITXJyTXRoRE1CSjlhc21wZmxBaTFWRE96RWM2ZlNlYi00blpfd3dZRzNmWHltV2pMZWxSczFwTFFMbGk4Wm5fblcyUFFvRVRhdGthbnBSeTd5OS1WOWNB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "BBC",
-   "t": 1797889733.760854,
-   "title": "US Congress passes export control legislation in wake of Nvidia scandal",
-   "ts": 1797889400.0,
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "MarketWatch",
    "t": 1797889733.760854,
    "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
@@ -979,6 +961,24 @@
    "title": "Clean Harbors’ 21.6% Gain Puts Earnings Growth and Acquisition Costs in Focus",
    "ts": 1797945840.0,
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSndCM25TX0xkdnpUa3o3MzRnb1FXZklvUlBzVE5yWklqTmFSak54T3RwT1BjdjZjRGFFeTBTOHpyLUh3MlJUZGs3MGRsUjZQb0p1LUVISXJ5S2FDWEhvdmhIRFlPRjNaU0Z3WTZhVGphTTVJeE1Mb3lJY1dWZ21PSDZnNUNoSW1hV3FFNml2Q3dwNWM3Vm55SUdwZFNoZ1owV3M2ZFcwLVd5UGlFNFdxcE9Tc3k?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797946886.985652,
+   "title": "China Semiconductor Association urges China to review tariff on US chip products.|FJ",
+   "ts": 1797946721.0,
+   "url": "https://t.me/FinancialJuice/154718"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1797946886.985652,
+   "title": "Stocks making the biggest moves premarket Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
+   "ts": 1797945300.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd1hhX3dNMWtfTV96Y2ZJZGsxQUhzVXVsLWJENWRmOGNGVXJPdE1hSnRTOHVqbmEzdENCTEhPNjg3R3pJVTFPV2tZSGtMQkZ2TjZKNEZQTlpVR2h2TXQ5WTd3U2w2YVUyNjRiMHdqZlFqMFFLQ0QtZGcxZGNKcjFyeEgwOWoxS2Zic0NtNGRudl9yNVJ0VzhxYWxiN3JnUUw0czR4U3MxbDJJeWFxQXRMRm9EOWl5RnMw0gG-AUFVX3lxTE9tUVFJemZoV2lKMENqQW4xQVB3cHUxSENiSU1RcXNlRDVhdUtJVk5DZzBRVmVCakVKR01CRnRFNVVxc1h0aUxmSkhGTVhPcHNQeGhmOTkyUDVZM3VhSW05UkJhUkFKSUswRHA4RnVrUU5qQmVzLThjWHR3WDJYMTdJSG9mbWpjeGhJNG1JMVZPcHd2N1FnOVZBdkdaNWRGQnNBeE44SC12RVZocTZIZE16Mm4wR2lRXzFVN05BNlE?oc=5"
   }
  ],
  "journal": [],
@@ -1041,6 +1041,7 @@
   "115c5e1b95a8": 1797632159.804895,
   "11ea0e29ab06": 1797621186.393956,
   "121b129c47b3": 1797867042.419221,
+  "12bd6d2650d4": 1797946886.985652,
   "1431f3324d74": 1797603328.46257,
   "146ffd31395c": 1797939428.623759,
   "15a818ad8171": 1797863113.06947,
@@ -1185,10 +1186,10 @@
   "609fff60627a": 1797601798.614839,
   "6109d9d76ca9": 1797612913.238327,
   "61a3ba62c4ae": 1797939804.606693,
+  "62590e2e1dce": 1797946886.985652,
   "633190af6b80": 1797860951.927459,
   "637ffe25a227": 1797945191.822883,
   "63c7fd5ce840": 1797619041.188294,
-  "6489e579227a": 1797601015.771959,
   "648dd0d05580": 1797939804.606693,
   "65b94702c3ca": 1797632159.804895,
   "6658082f6bd4": 1797857718.922097,
@@ -1415,11 +1416,9 @@
   "f84a334b609b": 1797889316.326201,
   "f8ab3385990b": 1797864731.978444,
   "f90581732ba1": 1797937844.96702,
-  "f954c1a7d1c1": 1797601015.771959,
   "fad1df7ad8ff": 1797875445.759884,
   "fb04b4965f6a": 1797938673.11395,
   "fb1e06dfbb1c": 1797933014.385329,
-  "fbcd26978c1c": 1797601015.771959,
   "fc13ecb184d6": 1797944022.266794,
   "fc26dbbc2a08": 1797609306.282002,
   "fca9697ea531": 1797924442.540991,
@@ -1881,6 +1880,23 @@
     "price",
     "projections",
     "today"
+   ]
+  },
+  "12bd6d2650d4": {
+   "t": 1797946886.985652,
+   "tk": null,
+   "w": [
+    "amd",
+    "amrize",
+    "biggest",
+    "fmc",
+    "making",
+    "more",
+    "moves",
+    "nvidia",
+    "premarket",
+    "qualcomm",
+    "tuesday"
    ]
   },
   "1431f3324d74": {
@@ -4019,6 +4035,20 @@
     "tariff"
    ]
   },
+  "62590e2e1dce": {
+   "t": 1797946886.985652,
+   "tk": null,
+   "w": [
+    "association",
+    "china",
+    "chip",
+    "products",
+    "review",
+    "semiconductor",
+    "tariff",
+    "urges"
+   ]
+  },
   "633190af6b80": {
    "t": 1797860951.927459,
    "tk": null,
@@ -4062,25 +4092,6 @@
     "key",
     "rate",
     "unexpectedly"
-   ]
-  },
-  "6489e579227a": {
-   "t": 1797601015.771959,
-   "tk": null,
-   "w": [
-    "2",
-    "75",
-    "bce",
-    "christine",
-    "défend",
-    "face",
-    "hausse",
-    "inflationnistes",
-    "lagarde",
-    "nouvelle",
-    "retour",
-    "taux",
-    "tensions"
    ]
   },
   "648dd0d05580": {
@@ -7241,23 +7252,6 @@
     "why"
    ]
   },
-  "f954c1a7d1c1": {
-   "t": 1797601015.771959,
-   "tk": null,
-   "w": [
-    "cnbc",
-    "demand",
-    "factors",
-    "fed",
-    "hitting",
-    "inflation",
-    "more",
-    "persistent",
-    "seeing",
-    "shock",
-    "williams"
-   ]
-  },
   "fb04b4965f6a": {
    "t": 1797938673.11395,
    "tk": null,
@@ -7293,19 +7287,6 @@
     "sec",
     "tougher",
     "violators"
-   ]
-  },
-  "fbcd26978c1c": {
-   "t": 1797601015.771959,
-   "tk": "MSFT",
-   "w": [
-    "faces",
-    "four",
-    "lawsuit",
-    "microsoft",
-    "msft",
-    "safety",
-    "states"
    ]
   },
   "fc26dbbc2a08": {
