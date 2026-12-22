@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797946506.104227,
-   "title": "Bitmine announces formation of Post-Quantum Institutional Alliance. Bitmine: Alliance includes Bitmine, Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, ETHLabs, Fireblocks, Kraken.|FJ",
-   "ts": 1797946364.0,
-   "url": "https://t.me/FinancialJuice/154717"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "JournalArta",
@@ -979,6 +970,15 @@
    "title": "Prediction: These Will Be SpaceX's and Tesla's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
    "ts": 1797968520.0,
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSzgtOEhzeUFYYU5ETnFMY194VUdwcWJoZmxJby1JYlJwanRwM05FZk1iX3llQWxHNzNaR25hbThWN1dMbEZNdEptUmNhZWhrYm5DTkd6dUdKWE9nR2pjVHRyX216YkZmU2ZhU2s3akR2dG9TelViYWR3T1JnY2cwLXZwMUNMRDlSUGd6eVFKREZiMmtJMmxSNmZRRGtnN0VyYlpGYl9hTml1ZnVMY1VFQ3BlNmVFZnU1bEE?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797969701.473696,
+   "title": "FMC Corporation: From Earnings Risk To Default Risk (Rating Downgrade) (NYSE:FMC)",
+   "ts": 1797968840.0,
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbnZCWmgxLXZyd1AzUDIyM0VGcUIxOWZkYThaNzdoejk3SWkzTVVWNlBvN1hSckxBdDgyQmdtYU1BUkd3eEk0aE9xYjhHaDlnQng4a2RaSVNaM3I2MXViMUZnYXpXdzhRNDBhdVNDa2t2dE0tVVJ4ZFRDdXlFN21oNU84clN3c1NZVWE1NUt5aENIMG9tMU9IUzd6d0tQMm1oeWQtUnFiX202SFg3ZmloY0tHa2I1Rm55RzFFM3gwYlptUXFtY0xHaC1qV2pNVXZLaEhxbEh3?oc=5"
   }
  ],
  "journal": [],
@@ -1033,6 +1033,7 @@
   "0fc0b2190bb1": 1797966346.746045,
   "0fc172b0061f": 1797951364.091876,
   "1036d303a8e5": 1797959488.358705,
+  "103cb494c8aa": 1797969701.473696,
   "1060b769b6a5": 1797630424.220813,
   "1065a9951e9a": 1797851879.855094,
   "115c5e1b95a8": 1797632159.804895,
@@ -1667,6 +1668,20 @@
     "ridiculous",
     "salesforce",
     "years"
+   ]
+  },
+  "103cb494c8aa": {
+   "t": 1797969701.473696,
+   "tk": null,
+   "w": [
+    "corporation",
+    "default",
+    "downgrade",
+    "earnings",
+    "fmc",
+    "nyse",
+    "rating",
+    "risk"
    ]
   },
   "1060b769b6a5": {
