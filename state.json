@@ -264,24 +264,6 @@
    "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
-   "t": 1797876423.275085,
-   "title": "Themes Uranium & Nuclear ETF declares $0.3415 dividend",
-   "ts": 1797876157.0,
-   "url": "https://seekingalpha.com/news/4685368-themes-uranium-and-nuclear-etf-declares-0_3415-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "pos",
-   "score": 6,
-   "src": "Bloomberg",
-   "t": 1797877060.722854,
-   "title": "EU Set to Cut Tariffs on Venezuelan Goods as Trade Surges",
-   "ts": 1797875366.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/eu-set-to-cut-tariffs-on-venezuelan-goods-as-trade-surges"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
    "t": 1797877619.085045,
    "title": "Wolfspeed retreats 8% as five-day rally cools, peers also lower (WOLF)",
    "ts": 1797876958.0,
@@ -979,6 +961,24 @@
    "title": "Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan",
    "ts": 1797934080.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjYtV1Myd1lqVFVPMW4yNjFFWEFTa0x4d1cwSHNORmt6UFBQNEdOMENDWmFBT0xKOVlzemUtbTh2WEFibnJPRDlhY0NfREdONFNqeVVzZDlYTUJ0VnprdVF0U2k0SkNQN01IcVB6UFhKTWRSLWpUeHByWFlNSE9MdDhlaTgyc2FTMnRFeUFFSlZmVjlWZkl4WEl3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Reuters",
+   "t": 1797935955.749596,
+   "title": "Gold extends losses on rate-hike bets; key US inflation in focus - Reuters",
+   "ts": 1797930497.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Bloomberg.com",
+   "t": 1797935955.749596,
+   "title": "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap",
+   "ts": 1797935396.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5"
   }
  ],
  "journal": [],
@@ -1034,7 +1034,6 @@
   "0cbe795372d2": 1797615149.088533,
   "0d3a1e459df8": 1797596880.548274,
   "0dbd54c74271": 1797931790.612796,
-  "0df45cf1f858": 1797590225.02996,
   "0df87acc5b96": 1797608528.815026,
   "0e67411bb83a": 1797608118.806136,
   "0f06c648b7fd": 1797596191.447771,
@@ -1232,6 +1231,7 @@
   "7345f4c5f775": 1797630025.659327,
   "734909439007": 1797626673.360807,
   "7350c410ba18": 1797884137.453481,
+  "736845fccf47": 1797935955.749596,
   "76aa1e3be07e": 1797887120.575038,
   "76c49c4c48cb": 1797873320.744306,
   "7799db9f2f36": 1797856926.068426,
@@ -1340,7 +1340,6 @@
   "bfe1bd634e76": 1797621615.985819,
   "c074a12be0f2": 1797932626.555557,
   "c279d764fde7": 1797866680.849338,
-  "c2deb6518f6d": 1797590225.02996,
   "c4952c4daa59": 1797854222.394666,
   "c4ef6e99f276": 1797855043.140948,
   "c50f04927df9": 1797929262.538957,
@@ -1379,9 +1378,7 @@
   "d1fc7fdf5fa5": 1797851879.855094,
   "d2d0c00549de": 1797592817.764939,
   "d2e59f3a79e6": 1797927377.80871,
-  "d35379da7913": 1797590225.02996,
   "d3c0a7fa2a14": 1797868249.691465,
-  "d4b65486334c": 1797590225.02996,
   "d5eef292d6ad": 1797847224.717969,
   "d63e68a9efd0": 1797605777.714736,
   "d65fd2b6c4ef": 1797615149.088533,
@@ -1418,6 +1415,7 @@
   "e92701245eb0": 1797630798.750759,
   "ea36556e70e8": 1797606290.353572,
   "eb3f44be83fd": 1797593223.137797,
+  "ebddf9a47761": 1797935955.749596,
   "ece3b382cc5c": 1797934571.204717,
   "ed1edf8ecbc0": 1797632159.804895,
   "ed6b6c9a5a96": 1797608528.815026,
@@ -1444,7 +1442,6 @@
   "fb1e06dfbb1c": 1797933014.385329,
   "fbcd26978c1c": 1797601015.771959,
   "fc26dbbc2a08": 1797609306.282002,
-  "fc9e09778a9f": 1797590225.02996,
   "fca9697ea531": 1797924442.540991,
   "fcb666cd5953": 1797629622.671941,
   "fd5dbf7c9857": 1797610429.18818,
@@ -1821,20 +1818,6 @@
     "ukraine",
     "volodymyr",
     "zelensky"
-   ]
-  },
-  "0df45cf1f858": {
-   "t": 1797590225.02996,
-   "tk": null,
-   "w": [
-    "ecb",
-    "effects",
-    "kazaks",
-    "remain",
-    "risk",
-    "round",
-    "second",
-    "wage"
    ]
   },
   "0df87acc5b96": {
@@ -4769,6 +4752,22 @@
     "week"
    ]
   },
+  "736845fccf47": {
+   "t": 1797935955.749596,
+   "tk": null,
+   "w": [
+    "bets",
+    "extends",
+    "focus",
+    "gold",
+    "hike",
+    "inflation",
+    "key",
+    "losses",
+    "rate",
+    "reuters"
+   ]
+  },
   "76aa1e3be07e": {
    "t": 1797887120.575038,
    "tk": null,
@@ -6264,21 +6263,6 @@
     "setback"
    ]
   },
-  "c2deb6518f6d": {
-   "t": 1797590225.02996,
-   "tk": null,
-   "w": [
-    "adds",
-    "ecb",
-    "euro",
-    "inflation",
-    "kazaks",
-    "medium",
-    "story",
-    "term",
-    "weaker"
-   ]
-  },
   "c4952c4daa59": {
    "t": 1797854222.394666,
    "tk": null,
@@ -6853,29 +6837,6 @@
     "threat"
    ]
   },
-  "d35379da7913": {
-   "t": 1797590225.02996,
-   "tk": null,
-   "w": [
-    "2027",
-    "3",
-    "338",
-    "47",
-    "abel",
-    "berkshire",
-    "billion",
-    "buffett",
-    "enter",
-    "greg",
-    "hathaway",
-    "invested",
-    "just",
-    "portfolio",
-    "set",
-    "successor",
-    "warren"
-   ]
-  },
   "d3c0a7fa2a14": {
    "t": 1797868249.691465,
    "tk": null,
@@ -6890,22 +6851,6 @@
     "partners",
     "proposal",
     "unsolicited"
-   ]
-  },
-  "d4b65486334c": {
-   "t": 1797590225.02996,
-   "tk": null,
-   "w": [
-    "00",
-    "14",
-    "actual",
-    "decision",
-    "forecast",
-    "interest",
-    "macro",
-    "previous",
-    "rate",
-    "russian"
    ]
   },
   "d5eef292d6ad": {
@@ -7378,6 +7323,21 @@
     "techs"
    ]
   },
+  "ebddf9a47761": {
+   "t": 1797935955.749596,
+   "tk": null,
+   "w": [
+    "chip",
+    "end",
+    "hold",
+    "markets",
+    "puts",
+    "rally",
+    "selloff",
+    "wrap",
+    "year"
+   ]
+  },
   "ece3b382cc5c": {
    "t": 1797934571.204717,
    "tk": null,
@@ -7748,22 +7708,6 @@
     "plunges",
     "week",
     "weinberg"
-   ]
-  },
-  "fc9e09778a9f": {
-   "t": 1797590225.02996,
-   "tk": null,
-   "w": [
-    "1",
-    "5",
-    "asian",
-    "bank",
-    "japan",
-    "market",
-    "raises",
-    "rally",
-    "rates",
-    "update"
    ]
   },
   "fca9697ea531": {
