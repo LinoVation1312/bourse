@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1797927377.80871,
-   "title": "China summons chipmakers over threat from new US export controls, FT reports - Reuters",
-   "ts": 1797917364.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3U5ajc3YVhURFBoazU2dEpwblFWYjNnMWJpbFNRNzlhY0t4dGdUOVhRc244dVNYa1ZiUjR5NlBTaUtlOERtaFRwTjBWUnctUG51dFhCNHY1dERQWXlEMmRucnVVVlVwX3hPaFBydW1VUmd2VTRQa3JqT0tKUHN4UC1aNTBHckdlbm13aHdLUG5wY3I5YU54V1NGTThlYjlNNWZuUDdIcEpVZDZjdVdHRndTeVRHNWlYemc?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "IANS LIVE",
-   "t": 1797928434.197099,
-   "title": "Capri Global Capital, IIFL Finance, other gold loan stocks tumble up to 11 pc after FM Sitharaman's remarks",
-   "ts": 1797925920.0,
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc21admw5MWF5RlQ3UzdoU2pEbDdZZHB5N3BZTTEtbnpQMlo4QUUxNnFBYUNHRDZVWUg4Y04zalQ3S19KZ0haTElMOXQ3N0RGa0xybGZIOGpWbnlkcGJYUkJSVXRrUy0waVhVZTVBMkxld2ZONEtSRXM1WVNwOVZTcVRuOUR4alZIcUEwSDFUbko0ZTFKNUppdXFCa0xuYmZPWk5Pbm4zNkhZYWd5X0NWWXpmRndSWXJuNlZQWDNBOGdFd21sZ3Jyb2lwNGp6QV9KNUVSYnNYNA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "finance.biggo.com",
    "t": 1797929262.538957,
@@ -979,6 +961,24 @@
    "title": "Nvidia Stock Slides 5% as Congress Passes Sweeping AI Chip Export Controls",
    "ts": 1797956700.0,
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYjZxYXd3MnB5Y2pVQUV2LXBzWGZZTUgwWVJzbDZoMjBTeHZWbENicFNEMlNlcDdzS05MaU55cTNsZG1xbm1Yd0NaVlpDc2h4LXBHOWtsZW8yZFFGNFAxaTdUb1pqOGoxU3ZyaERiNno3UlMzSDl5U0VJalZwWjg0RUM5ZEhJVG43NjdmcHVBN2tQb2RVSGdMUnlvM1FRdENybk42eVljZzRSV1dFTkJJ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797957710.510871,
+   "title": "Rare earth stocks rise as House passes AI export controls; China could retaliate against rare earths",
+   "ts": 1797957199.0,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRnk1cmswdF9CdjhUeDlQZmtWUGRjVEdLbzE5TS1uRkR6Vm8tSWI1RkwxZmd1R3Q2TkluX2lOZjM0bFUtWUdmQzhxMVJpOWQ5NUdKWVV3elZtS2pOY0xSbkhsdmltUTJGbEd3a1gtaFU5d2lOZXdMdmR6cnloaDUyaG1DOW01ai0yUUhfU0twMjU1Q0pXUUZvNm5ncEdoQ283SF9jUTJ5Y3NLTGRPcS1HbG5scmV1dEpSVF91N2kzUE45VG5uZE5MNC1rUWd0aUFzMGRj?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "PrimeXBT",
+   "t": 1797957710.510871,
+   "title": "Norway’s crude oil output fell 8.7% year-on-year in November",
+   "ts": 1797955354.0,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdnlaNmhXTVpGRHJZV0hzcEFhWGtpVzBuYUFvZkF6SDNFYnczd2I3cF9EZ2JrMHhtNEF5OXdsTm1NQ3ZXWTlRZ3hGLUZzV1hRU2NaR2ktcTdobjBxUklZeHJ5ZEF1bWd2amRTRnpkZThaUTNaYUl0X1NNZms4czVmUUhkRmV6Wm1zZ0VvSS13?oc=5"
   }
  ],
  "journal": [],
@@ -1157,7 +1157,6 @@
   "550a16622484": 1797868249.691465,
   "551602525c9b": 1797883558.60695,
   "55e590ba4960": 1797923547.489229,
-  "55f628e8f8a2": 1797611782.805028,
   "5626ef8e15a2": 1797926448.873098,
   "56441fe2da56": 1797863113.06947,
   "58a456680f2d": 1797613320.490782,
@@ -1200,6 +1199,7 @@
   "6b3f4b2c6c60": 1797867863.348255,
   "6b87a4ebdbf9": 1797875791.032129,
   "6c665ac48ef9": 1797875445.759884,
+  "6daee1572474": 1797957710.510871,
   "6dff3950142c": 1797878052.509077,
   "6e9b638edc48": 1797621186.393956,
   "6f00fdf76f84": 1797942029.798249,
@@ -1287,7 +1287,6 @@
   "aa7996a31fde": 1797862572.888845,
   "ab15fc1f085d": 1797621615.985819,
   "ad693b64599e": 1797613320.490782,
-  "ae7c6bf2580c": 1797611782.805028,
   "aedf1af76f6d": 1797884137.453481,
   "af0683ebc95d": 1797956821.84982,
   "af748d2469b5": 1797834438.262661,
@@ -1330,6 +1329,7 @@
   "cb4fcefdd00a": 1797888465.923054,
   "cb6e04d94528": 1797873320.744306,
   "cbc8f429c588": 1797950989.889003,
+  "ccca25e88a22": 1797957710.510871,
   "cccafde70bcf": 1797841384.747513,
   "cccea3add22d": 1797887120.575038,
   "cccefe9a7ff8": 1797617600.526983,
@@ -3570,19 +3570,6 @@
     "yoy"
    ]
   },
-  "55f628e8f8a2": {
-   "t": 1797611782.805028,
-   "tk": null,
-   "w": [
-    "aluminum",
-    "canada",
-    "expansion",
-    "steel",
-    "tariffs",
-    "toward",
-    "working"
-   ]
-  },
   "5626ef8e15a2": {
    "t": 1797926448.873098,
    "tk": null,
@@ -4241,6 +4228,24 @@
     "cof",
     "financial",
     "one"
+   ]
+  },
+  "6daee1572474": {
+   "t": 1797957710.510871,
+   "tk": null,
+   "w": [
+    "against",
+    "china",
+    "controls",
+    "could",
+    "earth",
+    "earths",
+    "export",
+    "house",
+    "passes",
+    "rare",
+    "retaliate",
+    "rise"
    ]
   },
   "6dff3950142c": {
@@ -5415,21 +5420,6 @@
     "update"
    ]
   },
-  "ae7c6bf2580c": {
-   "t": 1797611782.805028,
-   "tk": null,
-   "w": [
-    "1",
-    "16",
-    "63",
-    "confirms",
-    "digital",
-    "galaxy",
-    "power",
-    "soars",
-    "texas"
-   ]
-  },
   "aedf1af76f6d": {
    "t": 1797884137.453481,
    "tk": null,
@@ -6042,6 +6032,21 @@
     "places",
     "rare",
     "risk"
+   ]
+  },
+  "ccca25e88a22": {
+   "t": 1797957710.510871,
+   "tk": null,
+   "w": [
+    "7",
+    "8",
+    "crude",
+    "fell",
+    "norway",
+    "november",
+    "oil",
+    "output",
+    "year"
    ]
   },
   "cccafde70bcf": {
