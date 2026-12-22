@@ -263,24 +263,6 @@
   {
    "kind": "neg",
    "score": 5,
-   "src": "Moomoo",
-   "t": 1797874171.820528,
-   "title": "Stocks Surge Into Year End as Volatility Gauges Tumble and Chipmakers Lead",
-   "ts": 1797873360.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOejY2QnIyejdkM1RqSkpadDlzRzdQb1Vxd2JsNnFtdW9qLTBpY0hyTjdkc2FxY2hUM3dFQ1RwQ1hEU0twbVVSelhRZ0NhZkhHZE1rT213alNCY05hMldIZVcyTVR0ZTdtVTBWZkNOMHkySmRfUTNtYUlqSW1qSVZ4aEh5WUVTMjdfejV5djU5bHZrZ01EQlpIa1B3WmhjZDRzR2F6Uw?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "TradingNEWS",
-   "t": 1797874653.882216,
-   "title": "Roblox Stock Price Forecast — RBLX ($76.90) $87.28 Upside Target on 24% Holiday User Surge and $84 PT Lift",
-   "ts": 1797874523.0,
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc3dRb2F3WHJjMUxPTDFrXzA1MkJ1Nkl6WkhrRlV0a0tvMFVObGE4ZHd6QlBobFlVT0l1ZnJVNXBDMFdsdUFFalBwTTlSS0hCbEVOMWJZSUhrWTJiLWNUUk54bGxxTUpwSW5XYXpUN3p0QVk4OE1WZG1nRExibGFtOEROSHRTVV9jSEI2em10dlR1MENEd3NtUC1fVUJQZlZlZEZVb3hkMGtJakVhRnVPUktKV0NGUFRETW1fb3hVdGxpeUtrdnc?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
    "src": "Seeking Alpha",
    "t": 1797875045.340838,
    "title": "European natural gas prices plunge to four-month lows as supply crunch fears ease",
@@ -979,6 +961,24 @@
    "title": "ASML shares fall 2.96% after House passes MATCH Act on chip export controls",
    "ts": 1797930128.0,
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSXcyckFneXd4dTRUV3RtaVQ4MHdycHdQOXVsamxiaURaeFpNZ2ZTRkw0Znp0bUpjUU9xLVRmZWZBR0ZINmlBaGJOa0hyQm9RN0ktTUVfTU4xQkZIR0pMNlI0WDk5N25qQ0ktU3lZSXVIMS1BMVZCVFNFZmU0QUtURzRSZGh3b25ZT2FjYmYwYzUwVEtvTVZSME9BTmxpc2w1bEw4?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "BFM",
+   "t": 1797931790.612796,
+   "title": "\"La première frappe 100% efficace avec notre propre missile balistique\": Volodymyr Zelensky annonce que l'Ukraine a frappé pour la première fois \"avec succès\" une cible russe avec son missile FP-7",
+   "ts": 1797931751.0,
+   "url": "https://www.bfmtv.com/economie/entreprises/defense/la-premiere-frappe-100-efficace-avec-notre-propre-missile-balistique-volodymyr-zelensky-annonce-que-l-ukraine-a-frappe-pour-la-premiere-fois-avec-succes-une-cible-russe-avec-son-missile-fp-7_AV-202612220259.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Trefis",
+   "t": 1797931790.612796,
+   "title": "Oracle Stock Rides A 7-Day Winning Streak To A 25% Gain",
+   "ts": 1797930038.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFh0QkowNXdGVHlaLXlYQVI5cElpdVgyOE14bnVrOTdEcjA5TUxhbUJ4MlhpOGRSSFE3ZXRPWUZUQ2pyNEZDZGM2NGRpTEpLUXUzNkVoT3ZmdHl6YmJ3aEVvTHJLTE95TnlLLWV3c1JFZ1ZWMnExTFROVmo2cXVRaHRNc2w0SlFmQzY3eXh6TzJRcDQ4X082UkNzNS0yWlhqSTNZTEthNUpSUTFGMF83bV9XWHBVdw?oc=5"
   }
  ],
  "journal": [],
@@ -1033,6 +1033,7 @@
   "0c15d2fb81ba": 1797834438.262661,
   "0cbe795372d2": 1797615149.088533,
   "0d3a1e459df8": 1797596880.548274,
+  "0dbd54c74271": 1797931790.612796,
   "0df45cf1f858": 1797590225.02996,
   "0df87acc5b96": 1797608528.815026,
   "0e67411bb83a": 1797608118.806136,
@@ -1230,6 +1231,7 @@
   "6f78ee5aa2c6": 1797613909.505545,
   "6ff0d527b901": 1797835666.487936,
   "70dc1303b956": 1797922747.841369,
+  "71099ecdd0e6": 1797931790.612796,
   "714ad4b6954d": 1797859672.561501,
   "72ac6d06df74": 1797867863.348255,
   "72eb5da65710": 1797597426.368728,
@@ -1290,8 +1292,8 @@
   "95ba8d5e8b24": 1797867863.348255,
   "95d2bde8b31f": 1797621615.985819,
   "964c6a1210be": 1797605009.730069,
+  "98b5b041dd51": 1797931790.612796,
   "995f563d878a": 1797605009.730069,
-  "99c6b0088df1": 1797585892.646491,
   "9a301967a799": 1797591873.031557,
   "9a4690ffb7d6": 1797868608.488063,
   "9a67e2f0de67": 1797614746.086162,
@@ -1796,6 +1798,33 @@
     "maker",
     "premium",
     "subscribed"
+   ]
+  },
+  "0dbd54c74271": {
+   "t": 1797931790.612796,
+   "tk": null,
+   "w": [
+    "100",
+    "7",
+    "annonce",
+    "avec",
+    "balistique",
+    "cible",
+    "efficace",
+    "fois",
+    "frappe",
+    "frappé",
+    "missile",
+    "notre",
+    "première",
+    "propre",
+    "que",
+    "russe",
+    "son",
+    "succès",
+    "ukraine",
+    "volodymyr",
+    "zelensky"
    ]
   },
   "0df45cf1f858": {
@@ -4719,6 +4748,20 @@
     "takeovers"
    ]
   },
+  "71099ecdd0e6": {
+   "t": 1797931790.612796,
+   "tk": null,
+   "w": [
+    "25",
+    "7",
+    "day",
+    "gain",
+    "oracle",
+    "rides",
+    "streak",
+    "winning"
+   ]
+  },
   "714ad4b6954d": {
    "t": 1797859672.561501,
    "tk": null,
@@ -5568,25 +5611,6 @@
     "nvidia",
     "probe",
     "theft"
-   ]
-  },
-  "99c6b0088df1": {
-   "t": 1797585892.646491,
-   "tk": null,
-   "w": [
-    "31",
-    "atomberg",
-    "bombay",
-    "business",
-    "debut",
-    "iit",
-    "ipo",
-    "makes",
-    "market",
-    "news",
-    "premium",
-    "price",
-    "startup"
    ]
   },
   "9a301967a799": {
