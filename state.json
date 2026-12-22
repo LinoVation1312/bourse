@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797945191.822883,
-   "title": "Anthropic Enters The Nasdaq 100: The SpaceX Analogue And My Bullish Conviction (SP500)",
-   "ts": 1797944400.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQmd6c2xlQUIwREpreU1Vem1od1EtalRDQ2JxUVBPWWg5a3pzQkxvRng4cGZTVXdITkp2U2xfNk1uUHBNNk53N0xEU2w0YzVySmxvYzRfTkNVeWUxaWIwbHBXUHBvejZmbDJRLWlmU25UOTFZLU9tUFZKZGhFMEZBTFpMVzRKTXFILTNVa0xyRGhGOEx2b1IxZnFER3JVVG1ua21Ja0ZreGNEdV9oRFhJRlFhZ0txY1d4VGc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Trefis",
    "t": 1797945636.669357,
    "title": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
@@ -979,6 +970,15 @@
    "title": "Nvidia, Marvell, Micron, Anthropic, Coherent, and More Stocks That Explain Today’s Market",
    "ts": 1797964093.0,
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVi1Yd29UamdLREdkUDhydG1wNm5Vdlo4aG5SNlFmY3g4M2phT1hXd295Y0ZCYkpnWWc2Q1VFblJ3TFN4SG9FT3E5NUIzSnR4UjVDR21yZGRjTkRwdVg4cnZhbS0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "www.stonex.com",
+   "t": 1797968140.530204,
+   "title": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed’s Abandon of the Third Mandate",
+   "ts": 1797965688.0,
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVkFRRXExX2JVQloySjJ6TTNZSENnakJrbUwwdjhMZ012V0Itb1c5emJLRnpGZVlLMk01MGg1aDhqaU82UTdTSGdQNVdqVEowcUFrbnk3blFRTGxwNmtSdTdXU3VFenNHZ3Y2d2k5bm5iRlVfQlZ4czB2R1hoZWU3Y0N3Zno3dVZqYjgzc0NpQ3A1WmVFZ0pfOHJ6QUhlOFpVdjd0SDBnMjRNVTY1ZDlDaU9xMUR0NjNQcm5HaHlRbkktYzN2TWw4a3JBWkx5U0UtMzExcw?oc=5"
   }
  ],
  "journal": [],
@@ -1186,6 +1186,7 @@
   "6b279b25fe95": 1797834438.262661,
   "6b3f4b2c6c60": 1797867863.348255,
   "6b87a4ebdbf9": 1797875791.032129,
+  "6bd6a38a2ec2": 1797968140.530204,
   "6c665ac48ef9": 1797875445.759884,
   "6daee1572474": 1797957710.510871,
   "6db6016cff97": 1797959488.358705,
@@ -4029,6 +4030,23 @@
     "per",
     "quarter",
     "slump"
+   ]
+  },
+  "6bd6a38a2ec2": {
+   "t": 1797968140.530204,
+   "tk": null,
+   "w": [
+    "2027",
+    "abandon",
+    "fears",
+    "fed",
+    "hikes",
+    "indices",
+    "mandate",
+    "outlook",
+    "rate",
+    "recession",
+    "third"
    ]
   },
   "6c665ac48ef9": {
