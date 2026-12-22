@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "AP News",
-   "t": 1797937844.96702,
-   "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
-   "ts": 1797931020.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "Moneycontrol.com",
@@ -979,6 +970,15 @@
    "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
    "ts": 1797962643.0,
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQc29UNWkwUGw1d2NLWGYtRUJ6X0w1MVkyeHEtbzRmOXA3MmcxUGl0MklDVFB2T18wdUNrZ1RqR3l1dER4RWkwbkJNdGlrbzJVR205cHF4dG9oeUp0QkVBcFY1X3EwYWhHMnhGU05rNW1XNjZpM0tFaXJuYVBJbXI0bmpxOHFrV3BlYUlEeVBnZ0RXNEU1RWNabUdKWVVMMXc0REswWVVLYk9ETWRBWTM1d2lHOFVJQXlIMVZMa3BPcWZvMzhfTlhZbV9QOTlLQ0F1UlZTcXFBSXlwVFJocW80Uy1qWkxDS3U2OUdUbUpWM0hHWVZEa1V0d1ZmaEozb3c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "The Economic Times",
+   "t": 1797963598.307314,
+   "title": "$500 billion wiped out from US stock market today: Why are Nasdaq, Dow and S&P 500 falling today? Nvidia,",
+   "ts": 1797960174.0,
+   "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOZHU4dEJVZF91X09iRWR3UkNVTE1Uc1JybWxpUGtoTFBnTmZsZlBnYVBmMzdKV3Q0R3gybm95M0E3TmxpS3JnZ09wWUxScjhTdlN0OUJpbVprNzJmWkVuVlhaTEZNb2dwaHhGbGhSbUFJcV93cFZYX2MzTlZmbnZxYWFkX084Uk1wLWhSTmNYenhSRW5LT3M2RWxiV2g1Y3FCRGUwVUFkdExHTDU3ZUhyT191UlhtS3BiYWZJNlE0aVI3eFVWSG5zUVlRZDlVSHAxV3l3a2xHZWNXUU84N1Rtd3VrMzk5bFZrdWdUelFHcU8tY1dZaGVucUVFYUxsbDhTdHRaSTcyVUt6RnBqYXNUUHB2WUJuSmVabFBCZU03XzU5MjNCQ2p5WnI3U25JUFpPVlN5T1dUOEJyMk5sUTdYX185ODZNbUZ6YURJR3hNT05aOEYwelY5ZU50djljeEVmQzVyUlZsSDlKeDktUjRCNmFwT2lmeFNLY25yNVN6TjdWb1ZLcFHSAYsDQVVfeXFMTXpCM1hsdUpialV1cElmTUdfSVRGTFpOYUNwTmtJOUZENjI2LWxpQzhtcXRRM3VwNnZRWHlwbi1FUmI2ODFoRFdBS3pCczUtZ1pTUFpkT1FwTGNVN182NFlLN1BCXzBZSUtaY1NZMXhNWVFkemVjdUMzOFIxQ3U5Q2x6OGZid3dmcDBCUXktVzVUY3hZSHRTWTVHWS0tUE1oM196bVJFZGsyUVA3OXo3YmEtdFFkUmtXdmgxcUVCZ2ttTXVhQ3NKeVIxczJtblRoRGd1bWF1aW15QTIwSEp6OFdhTTFrTlNiODZtMFdBdjh5ZWRsTV8xX0xqdTZrTUcxV0gzenNTdVdkVEF1RlBEaU55UTJ2N1Y3UE1aTzJic3V1ZUROaDV6d1p3aGVVTWNOc0lDdlZJY25MYnNtcktVbWZCcUNQbG4wWXdNTUMwT3FHZnVsSGo0NU5xZjhlX3RBSTI4RDNGRWhLaUNCaXRXLW9UNUgyWGR6U2l2ODRjRWpteUk0WF8tdFp6b2s?oc=5"
   }
  ],
  "journal": [],
@@ -1015,7 +1015,6 @@
  },
  "news_seen": {
   "007ea9b11c66": 1797630025.659327,
-  "01096ede72b0": 1797617600.526983,
   "0201c38479cc": 1797887120.575038,
   "02bc5f1899d1": 1797870265.425915,
   "02da28cd8c8f": 1797834438.262661,
@@ -1074,6 +1073,7 @@
   "292f14d91fda": 1797948068.692863,
   "296c87ac1cd1": 1797621615.985819,
   "29b9fd6d85d2": 1797923547.489229,
+  "29bc17832a4a": 1797963598.307314,
   "29bea10f5214": 1797621186.393956,
   "29d6c4b6a0f5": 1797860562.442163,
   "29e7fd566eff": 1797923547.489229,
@@ -1239,7 +1239,6 @@
   "86a1c4508d18": 1797927377.80871,
   "86a1ef2e7dd5": 1797959488.358705,
   "8869d63e3991": 1797849640.23361,
-  "89d4897535c5": 1797617600.526983,
   "89d77b615b22": 1797929262.538957,
   "89f90217b5e7": 1797860136.055797,
   "8ad6b9f8613a": 1797850049.718146,
@@ -1332,7 +1331,6 @@
   "ccca25e88a22": 1797957710.510871,
   "cccafde70bcf": 1797841384.747513,
   "cccea3add22d": 1797887120.575038,
-  "cccefe9a7ff8": 1797617600.526983,
   "cd8e7527b633": 1797953888.962759,
   "cdd4bcfc36f5": 1797883558.60695,
   "ce4d950b9416": 1797867476.222282,
@@ -1410,25 +1408,6 @@
   "ffe85af24094": 1797875791.032129
  },
  "news_sigs": {
-  "01096ede72b0": {
-   "t": 1797617600.526983,
-   "tk": null,
-   "w": [
-    "14",
-    "18",
-    "blackberry",
-    "dec",
-    "makes",
-    "market",
-    "midday",
-    "possible",
-    "rally",
-    "rise",
-    "santa",
-    "seem",
-    "soars"
-   ]
-  },
   "0201c38479cc": {
    "t": 1797887120.575038,
    "tk": null,
@@ -2276,6 +2255,23 @@
     "reuters",
     "three",
     "week"
+   ]
+  },
+  "29bc17832a4a": {
+   "t": 1797963598.307314,
+   "tk": null,
+   "w": [
+    "500",
+    "billion",
+    "dow",
+    "falling",
+    "market",
+    "nasdaq",
+    "nvidia",
+    "out",
+    "today",
+    "why",
+    "wiped"
    ]
   },
   "29d6c4b6a0f5": {
@@ -4715,27 +4711,6 @@
     "vistra"
    ]
   },
-  "89d4897535c5": {
-   "t": 1797617600.526983,
-   "tk": null,
-   "w": [
-    "125b",
-    "384",
-    "389",
-    "440",
-    "64",
-    "7",
-    "87",
-    "avgo",
-    "break",
-    "broadcom",
-    "forecast",
-    "guide",
-    "holds",
-    "opens",
-    "surge"
-   ]
-  },
   "89d77b615b22": {
    "t": 1797929262.538957,
    "tk": null,
@@ -6048,18 +6023,6 @@
     "nvidia",
     "opportunity",
     "selloff"
-   ]
-  },
-  "cccefe9a7ff8": {
-   "t": 1797617600.526983,
-   "tk": null,
-   "w": [
-    "burry",
-    "michael",
-    "nvidia",
-    "oracle",
-    "risk",
-    "sees"
    ]
   },
   "cd8e7527b633": {
