@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1797927377.80871,
-   "title": "ASML shares fall around 3% after House passes bill tightening AI export controls",
-   "ts": 1797927215.0,
-   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "毎日新聞",
-   "t": 1797927377.80871,
-   "title": "Tokyo stocks mixed as concerns over tighter US chip export controls weigh",
-   "ts": 1797926504.0,
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IWkdzdi1mOUZ0c0N5YVBNcEdZT0JrZ3JTeVY1QWhwRGlRN2Npc1JIQndTUEREMHVSVEpmQjA5VjlRbG9NSldIMWVQNU0zUTdFVFNxNm5YMU9aVWkyZ29GaldRcTRjNEJLdGpzd1lpUFZkMXM?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1797927377.80871,
-   "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
-   "ts": 1797923399.0,
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 4,
    "src": "Bloomberg",
@@ -979,6 +952,33 @@
    "title": "Rising Oil Prices, Treasury Yields Help Stall S&P 500 Santa Rally",
    "ts": 1797953760.0,
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTdnYU5CWWduY1Y0SUozWXpkN19YTGdLZk8tMVlVcUY0c21rNFg3dGtjcDBKSkhuRXMwbnphajVnVVNrVWpHVDNOSTNFc1gxY0N0a0dPTUtUSWhvYkFEVXNuS3NybUwxWW9yWDJ4RThCd3puc0djS1FpVzhnQVZseUJOcHVmTFdpSE9v?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797956821.84982,
+   "title": "D-Wave Quantum slides 7% as quantum peers trade lower (QBTS)",
+   "ts": 1797956371.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON1VyeDI3NHRHazB5QlJjV21YTHJhTm9zWkFMM2NhZVA2Rzh6Vk9JdVROZnJhc2NpTDFqM3NEWTRST0ZPeUJydGN3a2NUWjhXdkNOWWRHWWk2aHpqOHBjNHNPcHJud19mbVpZMXRYaVBjNmpDcjJHSl9STEtpbFpsejB0NVhsQlIzeklDaG91VHA1MVRq?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797956821.84982,
+   "title": "Rigetti Computing loses 9% as quantum-computing peers also decline (RGTI)",
+   "ts": 1797956368.0,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTWRWOFVFcXZDeHFGblZjOW13cUtUM3B0VVlZRVkybzl5X1Z5eEpSel85ZHJhU01JWHZhX2N2RkN5LVd1TldfRDhsMllpMDY0NWhvUWpyTW5KY21lY1FubDAwUk1PVHJvRjUycXFjNkMzVmM5bmdoMVFTV0pIblIydDFYUDBIMFBuZUt5X0lHa1ZqUVpTZFQ2ZlhLUnpVVUxkVmtMdXAybFdYN1cyaTBGMA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Coinpaper",
+   "t": 1797956821.84982,
+   "title": "Stock Market Today: S&P 500 and Nasdaq Fall, $500 Billion Wiped Out in 30 Minutes",
+   "ts": 1797953440.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdTU0aUdwYklGck1mOWZfV1pTZGZ1dEtlZ0owTWg1SDZMNzIyR2RHalM1Y2E4TzhyWG9CcllFMDMyMUVqRm9DWjI2TnRhN21IdUFwN2pnUXF0UGRKai0wc1FJNXJrd3cyZ0lGWGhYOE5BNGJjVWdON1UtMEJqb3hEN3hnMXdra3QwNmJNczMwT0tiajEzZ2l5VjUyWmdvd042TFhXQTFlQl84WVBvWnZV?oc=5"
   }
  ],
  "journal": [],
@@ -1061,6 +1061,7 @@
   "1dd3a98dc66e": 1797868608.488063,
   "1e71757b64d3": 1797866250.956344,
   "1ed48c4e5f23": 1797947666.352618,
+  "1fbdfb94fcce": 1797956821.84982,
   "1fe20205dfa8": 1797872277.305658,
   "1ffad75c02b7": 1797622024.015206,
   "22026875f4c1": 1797612913.238327,
@@ -1112,7 +1113,6 @@
   "3c60c1093b44": 1797881836.781073,
   "3c808b788df9": 1797932209.599303,
   "3d00497f6b35": 1797619426.992111,
-  "3db8cec8ae43": 1797610865.781227,
   "3dbbbd0c5a18": 1797851486.026959,
   "3dfe1cb24648": 1797863113.06947,
   "3e71087e4e20": 1797949728.711293,
@@ -1126,7 +1126,6 @@
   "43e414730b47": 1797622024.015206,
   "4421337f9784": 1797929996.207753,
   "4453bc442ed6": 1797623663.209498,
-  "445ac3fc79f4": 1797610865.781227,
   "45a97ec3349a": 1797923547.489229,
   "45ea9c46c7a2": 1797942719.151675,
   "45eef0823220": 1797947666.352618,
@@ -1135,6 +1134,7 @@
   "47a988a5289d": 1797923547.489229,
   "489b4fa89284": 1797890515.137584,
   "48c271bd26fd": 1797949272.747482,
+  "48eed2e27c1f": 1797956821.84982,
   "494b4144b424": 1797868249.691465,
   "49e810befda7": 1797886598.406313,
   "49f4319b11f6": 1797856483.580837,
@@ -1194,6 +1194,7 @@
   "69579836f09b": 1797614327.848156,
   "69a711206cf4": 1797872933.193453,
   "6a0757324710": 1797875791.032129,
+  "6a890f2a7482": 1797956821.84982,
   "6b279b25fe95": 1797834438.262661,
   "6b3f4b2c6c60": 1797867863.348255,
   "6b87a4ebdbf9": 1797875791.032129,
@@ -1272,7 +1273,6 @@
   "9bee90c01c37": 1797946039.015147,
   "9c588a5242bf": 1797630424.220813,
   "9cbd9516b892": 1797834438.262661,
-  "9deb7a0e4b44": 1797610865.781227,
   "9dedd183f886": 1797864731.978444,
   "9f0686a00c18": 1797628800.145574,
   "9fc3d97c148e": 1797889733.760854,
@@ -1289,6 +1289,7 @@
   "ad693b64599e": 1797613320.490782,
   "ae7c6bf2580c": 1797611782.805028,
   "aedf1af76f6d": 1797884137.453481,
+  "af0683ebc95d": 1797956821.84982,
   "af748d2469b5": 1797834438.262661,
   "b0224f132a89": 1797850826.256597,
   "b076cfeb11f6": 1797955061.586534,
@@ -1300,7 +1301,6 @@
   "b48bb944de38": 1797867863.348255,
   "b49d01a6b88e": 1797623255.67956,
   "b6b98b94cb9d": 1797923547.489229,
-  "b78bc274b17c": 1797610865.781227,
   "b7e79571af07": 1797888926.777693,
   "b9b0a75f9ed9": 1797890515.137584,
   "b9ce7186b7a5": 1797954670.695617,
@@ -1360,6 +1360,7 @@
   "db6a89c2c261": 1797849640.23361,
   "db794598d9cc": 1797845235.441171,
   "db838a2a62b3": 1797867476.222282,
+  "dbe57321240b": 1797956821.84982,
   "ddc55078868f": 1797632159.804895,
   "de0fb63cf0e4": 1797840455.306069,
   "def59baa412d": 1797613320.490782,
@@ -2078,6 +2079,20 @@
     "solutions",
     "tissue",
     "world"
+   ]
+  },
+  "1fbdfb94fcce": {
+   "t": 1797956821.84982,
+   "tk": null,
+   "w": [
+    "7",
+    "lower",
+    "peers",
+    "qbts",
+    "quantum",
+    "slides",
+    "trade",
+    "wave"
    ]
   },
   "1fe20205dfa8": {
@@ -2866,35 +2881,6 @@
     "tech"
    ]
   },
-  "3db8cec8ae43": {
-   "t": 1797610865.781227,
-   "tk": null,
-   "w": [
-    "18th",
-    "2026",
-    "2027",
-    "4",
-    "51",
-    "6",
-    "80",
-    "affected",
-    "april",
-    "bcm",
-    "cargoes",
-    "december",
-    "early",
-    "edison",
-    "extends",
-    "force",
-    "lng",
-    "majeure",
-    "may",
-    "qatarenergy",
-    "replaced",
-    "since",
-    "until"
-   ]
-  },
   "3dbbbd0c5a18": {
    "t": 1797851486.026959,
    "tk": null,
@@ -3100,23 +3086,6 @@
     "rates",
     "signals",
     "two"
-   ]
-  },
-  "445ac3fc79f4": {
-   "t": 1797610865.781227,
-   "tk": null,
-   "w": [
-    "500",
-    "6",
-    "7",
-    "ahead",
-    "market",
-    "nasdaq",
-    "rise",
-    "today",
-    "trillion",
-    "triple",
-    "witching"
    ]
   },
   "45a97ec3349a": {
@@ -4171,6 +4140,21 @@
     "stopped"
    ]
   },
+  "6a890f2a7482": {
+   "t": 1797956821.84982,
+   "tk": null,
+   "w": [
+    "9",
+    "also",
+    "computing",
+    "decline",
+    "loses",
+    "peers",
+    "quantum",
+    "rgti",
+    "rigetti"
+   ]
+  },
   "6b279b25fe95": {
    "t": 1797834438.262661,
    "tk": null,
@@ -5209,30 +5193,6 @@
     "would"
    ]
   },
-  "9deb7a0e4b44": {
-   "t": 1797610865.781227,
-   "tk": "NVDA",
-   "w": [
-    "126",
-    "2026",
-    "2032",
-    "apple",
-    "business",
-    "chip",
-    "global",
-    "intel",
-    "nvidia",
-    "qualcomm",
-    "revenue",
-    "samsung",
-    "secure",
-    "share",
-    "soc",
-    "strategic",
-    "surge",
-    "system"
-   ]
-  },
   "9dedd183f886": {
    "t": 1797864731.978444,
    "tk": null,
@@ -5484,6 +5444,22 @@
     "updates"
    ]
   },
+  "af0683ebc95d": {
+   "t": 1797956821.84982,
+   "tk": null,
+   "w": [
+    "30",
+    "500",
+    "billion",
+    "fall",
+    "market",
+    "minutes",
+    "nasdaq",
+    "out",
+    "today",
+    "wiped"
+   ]
+  },
   "af748d2469b5": {
    "t": 1797834438.262661,
    "tk": null,
@@ -5629,18 +5605,6 @@
     "plunge",
     "qip",
     "sessions"
-   ]
-  },
-  "b78bc274b17c": {
-   "t": 1797610865.781227,
-   "tk": null,
-   "w": [
-    "300",
-    "amd",
-    "billion",
-    "coming",
-    "nasdaq",
-    "reckoning"
    ]
   },
   "b9b0a75f9ed9": {
