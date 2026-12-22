@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Trefis",
-   "t": 1797945636.669357,
-   "title": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
-   "ts": 1797945010.0,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFJzNklwSm1DRjlRWjlNd0Y2eEZ4ZVZ1QWxmRk15aUczcjJxVjgxdVdEUGdxVzQ3NHJHVTU4SlNRWElIVDZ6bUdrdkxyOWY3RHNzSWw2bldlc1hvSkJreTl4WXZNNkMzdlEwWmcxcFBhc25DNy13b2tjNEtOOWk0STJzUmRYXzg5REJWaDVnNExvanR5cnJrTFo2eWpTNkU3LXp2V1VBeVJxSHBIM3U3Y2RjODdoWjc5OTFQQ2QwSQ?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "The Motley Fool",
-   "t": 1797946039.015147,
-   "title": "Prediction: This Quantum Computing Stock Will Plunge by 50% (or More) in 2027",
-   "ts": 1797945542.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZjFzamEyVlk0VlUtQm5fX1diYUR0WTZEdEpJUXRGanFsZ0pVelo5UEZKWGNLQkRjYkp4ZzZCY0Q3RkdINmF3LXZCUjdaT1p6OXFsR0pIclJTMFlmS0Z6UHpBR1JQOWpaTXBxZGFobktIR2RsaDIya2VqQ2hZMU9TdWNVVEZTdmN0aFNFRGpETk12bHAyQzJfbU9MVEZEY3FtLWtpRg?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1797946506.104227,
@@ -979,6 +961,24 @@
    "title": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed’s Abandon of the Third Mandate",
    "ts": 1797965688.0,
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVkFRRXExX2JVQloySjJ6TTNZSENnakJrbUwwdjhMZ012V0Itb1c5emJLRnpGZVlLMk01MGg1aDhqaU82UTdTSGdQNVdqVEowcUFrbnk3blFRTGxwNmtSdTdXU3VFenNHZ3Y2d2k5bm5iRlVfQlZ4czB2R1hoZWU3Y0N3Zno3dVZqYjgzc0NpQ3A1WmVFZ0pfOHJ6QUhlOFpVdjd0SDBnMjRNVTY1ZDlDaU9xMUR0NjNQcm5HaHlRbkktYzN2TWw4a3JBWkx5U0UtMzExcw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1797969296.624361,
+   "title": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
+   "ts": 1797968725.0,
+   "url": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Nasdaq",
+   "t": 1797969296.624361,
+   "title": "Prediction: These Will Be SpaceX's and Tesla's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+   "ts": 1797968520.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSzgtOEhzeUFYYU5ETnFMY194VUdwcWJoZmxJby1JYlJwanRwM05FZk1iX3llQWxHNzNaR25hbThWN1dMbEZNdEptUmNhZWhrYm5DTkd6dUdKWE9nR2pjVHRyX216YkZmU2ZhU2s3akR2dG9TelViYWR3T1JnY2cwLXZwMUNMRDlSUGd6eVFKREZiMmtJMmxSNmZRRGtnN0VyYlpGYl9hTml1ZnVMY1VFQ3BlNmVFZnU1bEE?oc=5"
   }
  ],
  "journal": [],
@@ -1114,7 +1114,6 @@
   "422af9a7ae74": 1797861360.273641,
   "426d8e7a5488": 1797950989.889003,
   "4421337f9784": 1797929996.207753,
-  "4453bc442ed6": 1797623663.209498,
   "45a97ec3349a": 1797923547.489229,
   "45ea9c46c7a2": 1797942719.151675,
   "45eef0823220": 1797947666.352618,
@@ -1311,12 +1310,12 @@
   "bee48cdadc3f": 1797839398.62435,
   "c074a12be0f2": 1797932626.555557,
   "c1780fcf9cef": 1797960327.875128,
+  "c25451f31a0a": 1797969296.624361,
   "c279d764fde7": 1797866680.849338,
   "c410424923dd": 1797955061.586534,
   "c4952c4daa59": 1797854222.394666,
   "c4ef6e99f276": 1797855043.140948,
   "c50f04927df9": 1797929262.538957,
-  "c53e894727ce": 1797623663.209498,
   "c8fd10e918bc": 1797632985.324521,
   "c91681294063": 1797949272.747482,
   "c9fc46c71296": 1797837042.046422,
@@ -1358,6 +1357,7 @@
   "db794598d9cc": 1797845235.441171,
   "db838a2a62b3": 1797867476.222282,
   "dbe57321240b": 1797956821.84982,
+  "dd88a231e46c": 1797969296.624361,
   "ddc55078868f": 1797632159.804895,
   "de0fb63cf0e4": 1797840455.306069,
   "df4d9355ea4c": 1797940587.079783,
@@ -2928,27 +2928,6 @@
     "plans",
     "rode",
     "sell"
-   ]
-  },
-  "4453bc442ed6": {
-   "t": 1797623663.209498,
-   "tk": null,
-   "w": [
-    "2027",
-    "25",
-    "basis",
-    "fed",
-    "hikes",
-    "impact",
-    "indian",
-    "interest",
-    "markets",
-    "more",
-    "points",
-    "raises",
-    "rates",
-    "signals",
-    "two"
    ]
   },
   "45a97ec3349a": {
@@ -5754,6 +5733,25 @@
     "use"
    ]
   },
+  "c25451f31a0a": {
+   "t": 1797969296.624361,
+   "tk": null,
+   "w": [
+    "1",
+    "2027",
+    "buy",
+    "end",
+    "hint",
+    "only",
+    "prediction",
+    "prices",
+    "spacex",
+    "tesla",
+    "these",
+    "will",
+    "year"
+   ]
+  },
   "c410424923dd": {
    "t": 1797955061.586534,
    "tk": null,
@@ -5825,31 +5823,6 @@
     "three",
     "yoy",
     "yuanta"
-   ]
-  },
-  "c53e894727ce": {
-   "t": 1797623663.209498,
-   "tk": null,
-   "w": [
-    "10",
-    "2027",
-    "3",
-    "5",
-    "beat",
-    "boring",
-    "chip",
-    "dividend",
-    "earnings",
-    "just",
-    "micron",
-    "nearly",
-    "pay",
-    "plunged",
-    "these",
-    "tired",
-    "whiplash",
-    "yet",
-    "you"
    ]
   },
   "c8fd10e918bc": {
@@ -6443,6 +6416,21 @@
     "silicon",
     "valley",
     "week"
+   ]
+  },
+  "dd88a231e46c": {
+   "t": 1797969296.624361,
+   "tk": null,
+   "w": [
+    "another",
+    "latest",
+    "make",
+    "meta",
+    "move",
+    "nvidia",
+    "plus",
+    "setback",
+    "what"
    ]
   },
   "de0fb63cf0e4": {
