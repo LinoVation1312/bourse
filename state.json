@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 6,
-   "src": "Réserve fédérale",
-   "t": 1797887120.575038,
-   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-   "ts": 1797886800.0,
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
-  },
-  {
-   "kind": "info",
-   "score": 6,
    "src": "Seeking Alpha",
    "t": 1797887120.575038,
    "title": "Nvidia: The Selloff Of A Lifetime, The Opportunity Of A Decade (NASDAQ:NVDA)",
@@ -979,6 +970,15 @@
    "title": "Defence Stock Under ₹60 With ₹1,665 Cr Order Book and 47% Revenue Growth Guidance for FY27 to Keep on Your Watchlist",
    "ts": 1797940837.0,
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmxLdlNVOUc0N2NqVVRkdVpTRjFtbW1kVWd3Y0JsQjU2UDlzLTFHenptQUkya1ZfcE95MVduTlJmSWFWODRvRTQ5bDB6ZV9uNEVITkdRZzVLOEVOeFYzRVdCckRYQmIzMTVWS2Q5SFl2VXJXSmtjYmwwUnU3VlpOWjFBSlJ0ZGtWVi1TYzdIRHNkT1lNTUVfaU5ET0tqcjBVWW4xbXJOVXpfX1c2RExxd0J0RXNhejBaaEptaE42dFFaT2gzVHNpR2JLNm5nNVA3Wko2OE96dF9fa2F0WHZqODdYLUtPVGxvR01Kd0IxZlk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Federal",
+   "t": 1797944387.207911,
+   "title": "Stock market outlook 2027: Earnings growth, crude oil key to sustaining rally",
+   "ts": 1797943985.0,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcnc4YktlUWJHRUhxRFVIUWlXaml1clY2ejJIYWtCMEhPemNJeGJHZTdCTEFhSm5fNFdrSHJsMEEtbnZkOU96WElYdFFKckM2Vk91UFFlamFEU1VveDRwWXlPNTF4djBYUmE0ZGFvOXNwdzVUZWJfZkpqVkFOT2F6aGY2bXdubVVCRThPVld1TEpQUTBCM3JnVlpUWk5sVjJOZHVpUnRkNFlwSUcxblNUcA?oc=5"
   }
  ],
  "journal": [],
@@ -1223,6 +1223,7 @@
   "734909439007": 1797626673.360807,
   "7350c410ba18": 1797884137.453481,
   "736845fccf47": 1797935955.749596,
+  "759b2c443b59": 1797944387.207911,
   "76aa1e3be07e": 1797887120.575038,
   "76c49c4c48cb": 1797873320.744306,
   "7799db9f2f36": 1797856926.068426,
@@ -4600,6 +4601,22 @@
     "losses",
     "rate",
     "reuters"
+   ]
+  },
+  "759b2c443b59": {
+   "t": 1797944387.207911,
+   "tk": null,
+   "w": [
+    "2027",
+    "crude",
+    "earnings",
+    "growth",
+    "key",
+    "market",
+    "oil",
+    "outlook",
+    "rally",
+    "sustaining"
    ]
   },
   "76aa1e3be07e": {
