@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Fox Business",
-   "t": 1797884137.453481,
-   "title": "Week ahead: New inflation data, GDP reading and a possible Santa Claus rally",
-   "ts": 1797877260.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTkxwVmJsUGhBa1UyZWlNdWRVY1RZNmxyYllkQThaLU1ZRTRQQnBtdWdZaGlHenEzN0NCTXE5eVEwMndGZEJZQkJwaHFFZUh3cjI3SUx5OHpfdDY5UzRuZm1UUFZzOUstOFBTM2s3bUVfY04teHZwTElPb2R6dzZSWUIwajI3aW83WlhXa28wazR0UUpSS2JsQTF6MkR6QmFMMTl5Vi04WdIBrAFBVV95cUxQQlZfekZjVXYweWNrR0FzTjBsMzBIQWdZM0xWUzRzaFNxSXpBcm1xaXlDUVVTQmFQTy1MLTRLTWRNbmVSU0NoUElJbjN2clYwcEgtZHhVaWw3UHZlaThBc3dPTnhaaEJSdlNDNTIzYWVKN0lzMVhkVmwxYlVTTlN1RVFoRGxGc1ZGN3NmM3RMZ05wSnp0bmctdXQ2THpqSnVQZlZLaGFmSTNvOVBt?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Oninvest",
    "t": 1797884137.453481,
@@ -979,6 +970,15 @@
    "title": "From Apple to Nvidia: 16 technology stocks earn A+ dividend growth grades (VGT)",
    "ts": 1797940133.0,
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONUpoTkl0LVdncm9HWWF3MlJQbWVOQnVmNEhVaXZmdGZ3ZnByY1R5c0p0WVlJZGxpcWw2RDBXLVdiUWN6TTNwWEhlWURxTHVIdm1PNkRhVFQzOUxmVkRYR2JxRFhEeXMwSnBLSUZPT0tqam1GaVVkZ2RreFJTRDRzN0xLa0tUUlJsNnhjeEMxSkt0MUxKTXVnVTVwM1FGcTBMVUxWbmMxZFFqQ3Rod0E?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 8,
+   "src": "Yahoo Finance",
+   "t": 1797942029.798249,
+   "title": "Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here",
+   "ts": 1797941223.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVGZXQ2pTbzhFS3h0Nmh4NkFCRzQ0SnFCMjR5M2xEczVPaWQ2NTBFemNpODFwczNWbHhRVWdFZDJwb2VpSGw2QjlCODVMeVVONWFzWWs3WXlEVzM5Q1g2TGRCTUF0dzlmMjdHLU1VUzBfUEZLakw0cmJUY0xlQktUMzNnb1hrUFJkYXVVczF4MU5XMlM3MHU5dEFuVHFJZms?oc=5"
   }
  ],
  "journal": [],
@@ -1023,7 +1023,6 @@
   "06c58d2e3808": 1797929633.601638,
   "07aad771bdf0": 1797841384.747513,
   "07adb922066a": 1797626294.146141,
-  "087d7a740cb1": 1797596191.447771,
   "0881ca2f9389": 1797602779.94194,
   "08ea740b2736": 1797601798.614839,
   "095bc7f66c80": 1797621615.985819,
@@ -1036,7 +1035,6 @@
   "0dbd54c74271": 1797931790.612796,
   "0df87acc5b96": 1797608528.815026,
   "0e67411bb83a": 1797608118.806136,
-  "0f06c648b7fd": 1797596191.447771,
   "0f28e8b027f7": 1797889733.760854,
   "1060b769b6a5": 1797630424.220813,
   "1065a9951e9a": 1797851879.855094,
@@ -1151,7 +1149,6 @@
   "4c7487d752fe": 1797607679.741344,
   "4cde8fc61ac9": 1797928434.197099,
   "4cf004332f59": 1797872277.305658,
-  "4dfcee3a7ce0": 1797596191.447771,
   "4e1a3815e60f": 1797857326.473436,
   "5010d47467cd": 1797610429.18818,
   "5070e09b67ee": 1797867863.348255,
@@ -1212,11 +1209,11 @@
   "6b3f4b2c6c60": 1797867863.348255,
   "6b87a4ebdbf9": 1797875791.032129,
   "6ba9a45805bb": 1797608528.815026,
-  "6bd4c6b54130": 1797596191.447771,
   "6bebd50f12ec": 1797609306.282002,
   "6c665ac48ef9": 1797875445.759884,
   "6dff3950142c": 1797878052.509077,
   "6e9b638edc48": 1797621186.393956,
+  "6f00fdf76f84": 1797942029.798249,
   "6f67be5a61b8": 1797863113.06947,
   "6f78ee5aa2c6": 1797613909.505545,
   "6ff0d527b901": 1797835666.487936,
@@ -1243,7 +1240,6 @@
   "7d6d5231cccb": 1797834438.262661,
   "7f973ea19f17": 1797887120.575038,
   "7ff92998febb": 1797866680.849338,
-  "81e4c89344ca": 1797596191.447771,
   "81f1d3ac3ef9": 1797630025.659327,
   "826f4d3fcd9b": 1797876423.275085,
   "82e5f9f3b13b": 1797601401.667405,
@@ -1255,7 +1251,6 @@
   "84c539fe1ae1": 1797878052.509077,
   "84d5969c02cc": 1797939040.607495,
   "85379f9ae008": 1797841384.747513,
-  "85bd77daa20d": 1797596191.447771,
   "86a1c4508d18": 1797927377.80871,
   "87399b142b9c": 1797608118.806136,
   "8869d63e3991": 1797849640.23361,
@@ -1419,7 +1414,6 @@
   "f1cd824b0f48": 1797845686.099903,
   "f23601f73d38": 1797929633.601638,
   "f358c36bd191": 1797880239.856917,
-  "f5f1402c13f7": 1797596191.447771,
   "f623f26434b8": 1797598216.977019,
   "f64ebb481844": 1797622024.015206,
   "f72ef68307f7": 1797624727.925935,
@@ -1429,7 +1423,6 @@
   "f8ab3385990b": 1797864731.978444,
   "f90581732ba1": 1797937844.96702,
   "f954c1a7d1c1": 1797601015.771959,
-  "f98e0980d157": 1797596191.447771,
   "fa91f93f4506": 1797600505.022053,
   "fad1df7ad8ff": 1797875445.759884,
   "fb04b4965f6a": 1797938673.11395,
@@ -1645,21 +1638,6 @@
     "today"
    ]
   },
-  "087d7a740cb1": {
-   "t": 1797596191.447771,
-   "tk": null,
-   "w": [
-    "before",
-    "confident",
-    "consideration",
-    "ecb",
-    "forecasts",
-    "more",
-    "real",
-    "wages",
-    "wunsch"
-   ]
-  },
   "0881ca2f9389": {
    "t": 1797602779.94194,
    "tk": null,
@@ -1840,19 +1818,6 @@
     "must",
     "off",
     "pays"
-   ]
-  },
-  "0f06c648b7fd": {
-   "t": 1797596191.447771,
-   "tk": null,
-   "w": [
-    "2",
-    "3",
-    "close",
-    "ecb",
-    "forecasts",
-    "referring",
-    "wunsch"
    ]
   },
   "1060b769b6a5": {
@@ -3505,21 +3470,6 @@
     "warn"
    ]
   },
-  "4dfcee3a7ce0": {
-   "t": 1797596191.447771,
-   "tk": null,
-   "w": [
-    "2",
-    "ecb",
-    "goal",
-    "hit",
-    "may",
-    "more",
-    "needed",
-    "tightening",
-    "wunsch"
-   ]
-  },
   "4e1a3815e60f": {
    "t": 1797857326.473436,
    "tk": null,
@@ -4459,25 +4409,6 @@
     "wave"
    ]
   },
-  "6bd4c6b54130": {
-   "t": 1797596191.447771,
-   "tk": null,
-   "w": [
-    "85",
-    "citi",
-    "deal",
-    "door",
-    "extension",
-    "google",
-    "opens",
-    "opportunities",
-    "rddt",
-    "reddit",
-    "revenue",
-    "sees",
-    "upside"
-   ]
-  },
   "6bebd50f12ec": {
    "t": 1797609306.282002,
    "tk": null,
@@ -4522,6 +4453,23 @@
     "land",
     "spacex",
     "trump"
+   ]
+  },
+  "6f00fdf76f84": {
+   "t": 1797942029.798249,
+   "tk": null,
+   "w": [
+    "10",
+    "57",
+    "analyst",
+    "here",
+    "investors",
+    "lost",
+    "microsoft",
+    "month",
+    "one",
+    "predicts",
+    "surge"
    ]
   },
   "6f67be5a61b8": {
@@ -4896,27 +4844,6 @@
     "owns"
    ]
   },
-  "81e4c89344ca": {
-   "t": 1797596191.447771,
-   "tk": null,
-   "w": [
-    "2026",
-    "54",
-    "8",
-    "above",
-    "behind",
-    "company",
-    "high",
-    "jump",
-    "listing",
-    "price",
-    "rally",
-    "record",
-    "remain",
-    "urban",
-    "what"
-   ]
-  },
   "81f1d3ac3ef9": {
    "t": 1797630025.659327,
    "tk": null,
@@ -5040,21 +4967,6 @@
     "house",
     "semiconductor",
     "slide"
-   ]
-  },
-  "85bd77daa20d": {
-   "t": 1797596191.447771,
-   "tk": null,
-   "w": [
-    "global",
-    "increases",
-    "interest",
-    "jci",
-    "middle",
-    "optimism",
-    "rate",
-    "rupiah",
-    "strengthen"
    ]
   },
   "86a1c4508d18": {
@@ -7302,24 +7214,6 @@
     "tvl"
    ]
   },
-  "f5f1402c13f7": {
-   "t": 1797596191.447771,
-   "tk": "NVDA",
-   "w": [
-    "chatter",
-    "china",
-    "commerce",
-    "department",
-    "justice",
-    "market",
-    "nvidia",
-    "official",
-    "probe",
-    "question",
-    "senior",
-    "sought"
-   ]
-  },
   "f623f26434b8": {
    "t": 1797598216.977019,
    "tk": null,
@@ -7469,21 +7363,6 @@
     "seeing",
     "shock",
     "williams"
-   ]
-  },
-  "f98e0980d157": {
-   "t": 1797596191.447771,
-   "tk": null,
-   "w": [
-    "cool",
-    "frontloaded",
-    "hikes",
-    "india",
-    "minutes",
-    "prices",
-    "rate",
-    "rbi",
-    "show"
    ]
   },
   "fa91f93f4506": {
