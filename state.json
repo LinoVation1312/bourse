@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "CNBC",
-   "t": 1797881836.781073,
-   "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-   "ts": 1797880523.0,
-   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Beinsure",
-   "t": 1797881836.781073,
-   "title": "SpaceX (NASDAQ: SPCX) stock price falls to $152 as Musk distributes $2.8 bn in shares",
-   "ts": 1797881451.0,
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWIwYkNkM01ZNVh1R19NbGdDREhDOGtGeVJnM3FhVXNGLUFaREQwOWtickhwOG5adF9PNkRKVXoyUlZObHl3WFRFUXl2M2hGYUVqdm9HXzN2em1iQmFzWlNxX05DSzI1WHJZV2tUR0JaZjhRTkNsSktqZFMwMVlBTTExMklSQmFzNENHV1F3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "BFM",
    "t": 1797882610.99149,
@@ -979,6 +961,24 @@
    "title": "Semiconductor Chip Shares Slide as US House Clears AI Export Control Bill",
    "ts": 1797936763.0,
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb1RTVl9NNWJMYk1NSWx3RDBjQ0RvMV9WczZFSzIwcWJObGlYV05MQmdDbWphTkVqakExY3VoNG84ekhEbTk4dzZtb3h6TGpXeUk5cFhtMkl6WUo5R3JZa3dhYy1WUmVISi1tZjlTUmNDWnFDZnJpWFRmbmsycElpOEt6YWxjb05xTk5MNmx0alFTZ0FXb2tVSzFNY3J4a19YNnVhV2xLVW1OajNWUkVFbHdDbFZBNE9YXzF0eTFiWExTdXVz?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "CoinCodex",
+   "t": 1797939428.623759,
+   "title": "Viking Therapeutics Stock Crashes 27% After AbbVie Licenses Chinese Obesity Drug",
+   "ts": 1797938820.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeC11bXVmNE1La0hZa3pNVzRJRjJTWE5ES1plMkxlTUR0bFFVTEhHRDg2eGJHVERNczhrcTludnlJOHBKOFB2dlpnQnhLc3ROZWQ3bWhselhCUVNXcmk2aTFUTFhjM2FYMG9LdWppdDFUa04zRmQxbEdfYzhKNmVTaUJCeHNrNDAtVy1DZVhuWlI2MjJsNFA5bDM1RkVJbjlkVDhQUklFaGx4R2lUQkF0NVBHZHFqdUk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Reuters",
+   "t": 1797939428.623759,
+   "title": "Gold extends losses as dollar firms ahead of US inflation data",
+   "ts": 1797937670.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1042,10 +1042,10 @@
   "1065a9951e9a": 1797851879.855094,
   "10c98b5a1841": 1797615543.490417,
   "115c5e1b95a8": 1797632159.804895,
-  "11de05ef5582": 1797593670.795516,
   "11ea0e29ab06": 1797621186.393956,
   "121b129c47b3": 1797867042.419221,
   "1431f3324d74": 1797603328.46257,
+  "146ffd31395c": 1797939428.623759,
   "14c4856e3ea5": 1797595218.832253,
   "15a818ad8171": 1797863113.06947,
   "15cc7587a619": 1797840455.306069,
@@ -1364,6 +1364,7 @@
   "cee5524786fd": 1797865102.754355,
   "cf2d9301f42b": 1797851879.855094,
   "cf66ec5364b0": 1797933392.149064,
+  "cf8c35be358d": 1797939428.623759,
   "d03f89af02ac": 1797609738.65149,
   "d0425cba5832": 1797600139.988715,
   "d145d89e1b93": 1797927377.80871,
@@ -1379,7 +1380,6 @@
   "d71e8adb5e2c": 1797606290.353572,
   "d80ffb44a49e": 1797939040.607495,
   "d9455924a20b": 1797861905.382707,
-  "da1109db5572": 1797593670.795516,
   "da4723ae50da": 1797834438.262661,
   "db55b93b04c8": 1797853475.359995,
   "db6a89c2c261": 1797849640.23361,
@@ -1923,25 +1923,6 @@
     "today"
    ]
   },
-  "11de05ef5582": {
-   "t": 1797593670.795516,
-   "tk": null,
-   "w": [
-    "31",
-    "bank",
-    "high",
-    "hikes",
-    "japan",
-    "more",
-    "mount",
-    "raises",
-    "rates",
-    "risks",
-    "signals",
-    "year",
-    "yen"
-   ]
-  },
   "121b129c47b3": {
    "t": 1797867042.419221,
    "tk": null,
@@ -1976,6 +1957,20 @@
     "sanctions",
     "schröder",
     "ses"
+   ]
+  },
+  "146ffd31395c": {
+   "t": 1797939428.623759,
+   "tk": null,
+   "w": [
+    "ahead",
+    "data",
+    "dollar",
+    "extends",
+    "firms",
+    "gold",
+    "inflation",
+    "losses"
    ]
   },
   "14c4856e3ea5": {
@@ -6583,6 +6578,21 @@
     "worldline"
    ]
   },
+  "cf8c35be358d": {
+   "t": 1797939428.623759,
+   "tk": null,
+   "w": [
+    "27",
+    "abbvie",
+    "chinese",
+    "crashes",
+    "drug",
+    "licenses",
+    "obesity",
+    "therapeutics",
+    "viking"
+   ]
+  },
   "d03f89af02ac": {
    "t": 1797609738.65149,
    "tk": null,
@@ -6836,22 +6846,6 @@
     "large",
     "uae",
     "war"
-   ]
-  },
-  "da1109db5572": {
-   "t": 1797593670.795516,
-   "tk": null,
-   "w": [
-    "2027",
-    "avoid",
-    "ecb",
-    "energy",
-    "fall",
-    "faster",
-    "hike",
-    "must",
-    "prices",
-    "zigman"
    ]
   },
   "da4723ae50da": {
