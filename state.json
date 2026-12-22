@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Idéal Investisseur",
-   "t": 1797933392.149064,
-   "title": "Worldline shares climb back above €11.38 and rebound 43% over one month",
-   "ts": 1797932640.0,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQejRhckkzQmptY01NbEstNFFDQ2oxTGFyVDZQU3hVMm5oSk9rU3I3VUhqVk14TFZ6bUZ3elI3S2dvdWphLUx3dWpEU3ZEV2NTV1pQYXlvVnN3UGt0c2hudmU4YlZ0Sm5wZzl2QVlBb0RfOFluX3A4bjNPWjJvRkVRZ3dlRVZWRjhQTXl3bFVrdk9uZldBaGFOZkI0RUY3VXdHQ1hJdFNBU0lxQjF2Q2ZONy12LWpMNEhzRFJIeGxkb0VQdVlTLU0zUzJOQQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1797933982.80552,
@@ -979,6 +970,15 @@
    "title": "Meta can't use Section 230 against ad deception suit. $META|FJ",
    "ts": 1797959898.0,
    "url": "https://t.me/FinancialJuice/154742"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1797961120.130102,
+   "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
+   "ts": 1797960983.0,
+   "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html"
   }
  ],
  "journal": [],
@@ -1027,7 +1027,6 @@
   "095bc7f66c80": 1797621615.985819,
   "096a2f9c9542": 1797937844.96702,
   "0c15d2fb81ba": 1797834438.262661,
-  "0cbe795372d2": 1797615149.088533,
   "0dbd54c74271": 1797931790.612796,
   "0f28e8b027f7": 1797889733.760854,
   "0fc172b0061f": 1797951364.091876,
@@ -1102,7 +1101,6 @@
   "379325591016": 1797924012.62064,
   "38566668fda1": 1797954670.695617,
   "38b66a61ffee": 1797951921.712309,
-  "39cd00c54c6d": 1797615149.088533,
   "3c0ff02f7208": 1797625918.245283,
   "3c58efb9d1d2": 1797834438.262661,
   "3c5c07219456": 1797869809.414299,
@@ -1145,6 +1143,7 @@
   "50eb1ed0b666": 1797866680.849338,
   "520d9cdcd364": 1797926448.873098,
   "526c5da10e2c": 1797882610.99149,
+  "52dc23516c14": 1797961120.130102,
   "533d0f5f1e0c": 1797937844.96702,
   "541fa3da0dd3": 1797919777.276838,
   "543d24017d47": 1797843206.110496,
@@ -1221,6 +1220,7 @@
   "7ac4055d6add": 1797921419.718623,
   "7d4a909927b1": 1797853475.359995,
   "7d6d5231cccb": 1797834438.262661,
+  "7e75bd9c60c0": 1797961120.130102,
   "7ed06d6072a7": 1797959488.358705,
   "7f973ea19f17": 1797887120.575038,
   "7ff92998febb": 1797866680.849338,
@@ -1347,7 +1347,6 @@
   "d2e59f3a79e6": 1797927377.80871,
   "d3c0a7fa2a14": 1797868249.691465,
   "d5eef292d6ad": 1797847224.717969,
-  "d65fd2b6c4ef": 1797615149.088533,
   "d707dcd9e6ce": 1797630798.750759,
   "d717ecd8b536": 1797855043.140948,
   "d80ffb44a49e": 1797939040.607495,
@@ -1603,19 +1602,6 @@
     "return",
     "rises",
     "since"
-   ]
-  },
-  "0cbe795372d2": {
-   "t": 1797615149.088533,
-   "tk": null,
-   "w": [
-    "18",
-    "crashes",
-    "hours",
-    "miss",
-    "progress",
-    "revenue",
-    "software"
    ]
   },
   "0dbd54c74271": {
@@ -2689,21 +2675,6 @@
     "updates"
    ]
   },
-  "39cd00c54c6d": {
-   "t": 1797615149.088533,
-   "tk": null,
-   "w": [
-    "alphabet",
-    "amazon",
-    "asks",
-    "banks",
-    "bond",
-    "deals",
-    "processes",
-    "quebec",
-    "review"
-   ]
-  },
   "3c0ff02f7208": {
    "t": 1797625918.245283,
    "tk": null,
@@ -3372,6 +3343,22 @@
     "sûrement",
     "vols",
     "être"
+   ]
+  },
+  "52dc23516c14": {
+   "t": 1797961120.130102,
+   "tk": null,
+   "w": [
+    "bill",
+    "chinese",
+    "chip",
+    "controls",
+    "export",
+    "likely",
+    "most",
+    "part",
+    "retaliation",
+    "trigger"
    ]
   },
   "533d0f5f1e0c": {
@@ -4486,6 +4473,19 @@
     "sells",
     "turned",
     "youtuber"
+   ]
+  },
+  "7e75bd9c60c0": {
+   "t": 1797961120.130102,
+   "tk": "META",
+   "w": [
+    "antitrust",
+    "assistants",
+    "draws",
+    "india",
+    "meta",
+    "probe",
+    "rival"
    ]
   },
   "7ed06d6072a7": {
@@ -6269,22 +6269,6 @@
     "santa",
     "these",
     "year"
-   ]
-  },
-  "d65fd2b6c4ef": {
-   "t": 1797615149.088533,
-   "tk": null,
-   "w": [
-    "3500",
-    "concerns",
-    "fears",
-    "forecast",
-    "gold",
-    "inflation",
-    "loses",
-    "rate",
-    "revive",
-    "tariff"
    ]
   },
   "d707dcd9e6ce": {
