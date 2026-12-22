@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797927377.80871,
-   "title": "Radiant World Boss Says Fake Invoices Aren’t Fraud in Interview",
-   "ts": 1797921023.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/radiant-world-boss-says-fake-invoices-aren-t-fraud-in-interview"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Reuters",
@@ -979,6 +970,15 @@
    "title": "Stock Market Today: S&P 500 and Nasdaq Fall, $500 Billion Wiped Out in 30 Minutes",
    "ts": 1797953440.0,
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdTU0aUdwYklGck1mOWZfV1pTZGZ1dEtlZ0owTWg1SDZMNzIyR2RHalM1Y2E4TzhyWG9CcllFMDMyMUVqRm9DWjI2TnRhN21IdUFwN2pnUXF0UGRKai0wc1FJNXJrd3cyZ0lGWGhYOE5BNGJjVWdON1UtMEJqb3hEN3hnMXdra3QwNmJNczMwT0tiajEzZ2l5VjUyWmdvd042TFhXQTFlQl84WVBvWnZV?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "CoinCodex",
+   "t": 1797957323.432667,
+   "title": "Nvidia Stock Slides 5% as Congress Passes Sweeping AI Chip Export Controls",
+   "ts": 1797956700.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYjZxYXd3MnB5Y2pVQUV2LXBzWGZZTUgwWVJzbDZoMjBTeHZWbENicFNEMlNlcDdzS05MaU55cTNsZG1xbm1Yd0NaVlpDc2h4LXBHOWtsZW8yZFFGNFAxaTdUb1pqOGoxU3ZyaERiNno3UlMzSDl5U0VJalZwWjg0RUM5ZEhJVG43NjdmcHVBN2tQb2RVSGdMUnlvM1FRdENybk42eVljZzRSV1dFTkJJ?oc=5"
   }
  ],
  "journal": [],
@@ -1179,6 +1179,7 @@
   "6109d9d76ca9": 1797612913.238327,
   "61a3ba62c4ae": 1797939804.606693,
   "62590e2e1dce": 1797946886.985652,
+  "627e0be8128c": 1797957323.432667,
   "633190af6b80": 1797860951.927459,
   "637ffe25a227": 1797945191.822883,
   "63c7fd5ce840": 1797619041.188294,
@@ -1269,7 +1270,6 @@
   "98b5b041dd51": 1797931790.612796,
   "9a4690ffb7d6": 1797868608.488063,
   "9a67e2f0de67": 1797614746.086162,
-  "9bc24af4d944": 1797611299.843108,
   "9bee90c01c37": 1797946039.015147,
   "9c588a5242bf": 1797630424.220813,
   "9cbd9516b892": 1797834438.262661,
@@ -3890,6 +3890,21 @@
     "urges"
    ]
   },
+  "627e0be8128c": {
+   "t": 1797957323.432667,
+   "tk": null,
+   "w": [
+    "5",
+    "chip",
+    "congress",
+    "controls",
+    "export",
+    "nvidia",
+    "passes",
+    "slides",
+    "sweeping"
+   ]
+  },
   "633190af6b80": {
    "t": 1797860951.927459,
    "tk": null,
@@ -5151,17 +5166,6 @@
     "soars",
     "today",
     "tsx"
-   ]
-  },
-  "9bc24af4d944": {
-   "t": 1797611299.843108,
-   "tk": null,
-   "w": [
-    "20",
-    "oracle",
-    "surged",
-    "week",
-    "why"
    ]
   },
   "9bee90c01c37": {
