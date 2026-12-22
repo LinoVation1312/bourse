@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "MarketWatch",
-   "t": 1797889733.760854,
-   "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
-   "ts": 1797889620.0,
-   "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Cryptonews.net",
-   "t": 1797889733.760854,
-   "title": "Binance to Open USDC Contracts for Four Assets Including Nvidia and Intel",
-   "ts": 1797889613.0,
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tVzU5VE1INEx3cklaYVRFakFpNXMwNDExNTJzd1B1eHpqZUR4UE5ndmtDYnJDbG9HdnpTSGNZQkFzQmNnblB6M0Z6YzRQQjgwSTFTaElJTQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797890101.668295,
@@ -979,6 +961,24 @@
    "title": "Stocks making the biggest moves premarket Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
    "ts": 1797945300.0,
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd1hhX3dNMWtfTV96Y2ZJZGsxQUhzVXVsLWJENWRmOGNGVXJPdE1hSnRTOHVqbmEzdENCTEhPNjg3R3pJVTFPV2tZSGtMQkZ2TjZKNEZQTlpVR2h2TXQ5WTd3U2w2YVUyNjRiMHdqZlFqMFFLQ0QtZGcxZGNKcjFyeEgwOWoxS2Zic0NtNGRudl9yNVJ0VzhxYWxiN3JnUUw0czR4U3MxbDJJeWFxQXRMRm9EOWl5RnMw0gG-AUFVX3lxTE9tUVFJemZoV2lKMENqQW4xQVB3cHUxSENiSU1RcXNlRDVhdUtJVk5DZzBRVmVCakVKR01CRnRFNVVxc1h0aUxmSkhGTVhPcHNQeGhmOTkyUDVZM3VhSW05UkJhUkFKSUswRHA4RnVrUU5qQmVzLThjWHR3WDJYMTdJSG9mbWpjeGhJNG1JMVZPcHd2N1FnOVZBdkdaNWRGQnNBeE44SC12RVZocTZIZE16Mm4wR2lRXzFVN05BNlE?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797947296.036611,
+   "title": "Infleqtion plans to acquire Rydberg to advance quantum RF sensing commercialization",
+   "ts": 1797946758.0,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQmxlcEkwZ0JCWDA3eWVHbmFfYkxUVXF4R3dKNlgzUEJLMGY4cGdFUlZHaHA5aDVmWE5CRklUZ29SaVp3cER5ZjVLWWRQZ3ZsWE5yXzRFVnZsY1NURW5WR19fcDQ2MENPSVRYcm16Mzg0MEhvclZtdkdSUkFvVmk0YU9BY3pTWTVJMXZmV3RzNXdZZE1mY0FIT3pTWHBXcVBqbGU3WHlaXy01Y25NRUpOVkpnX0ZCRERELTZWcDBn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797947296.036611,
+   "title": "JPMorgan Chase (JPM) Stock Still Looks Reasonable Despite Its 119% Run",
+   "ts": 1797944986.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUW5TdDhDMWo2UmVNT3BEU3JNaFBjQmlCUzlWLXhITUQ5bWJuc0w0Y0l1cFlvVEZ3cDJvMEx4NnFXNWQ2LWRwMWhYanZPU1ZrUGZpeFlZRGItSWZBa3VON2cxbHNtRGhlZUxaMmhkQUVQYm9Da2pqNHdvVWNNN0FDX3kzQXRkeTZNT2w5bXd4NllxVWdkSW9VeGVLRQ?oc=5"
   }
  ],
  "journal": [],
@@ -1065,6 +1065,7 @@
   "1fe20205dfa8": 1797872277.305658,
   "1ffad75c02b7": 1797622024.015206,
   "22026875f4c1": 1797612913.238327,
+  "2231422441ed": 1797947296.036611,
   "225eaf074039": 1797869809.414299,
   "22842ff1e12d": 1797860136.055797,
   "22eb160731dc": 1797875045.340838,
@@ -1116,7 +1117,6 @@
   "3c60c1093b44": 1797881836.781073,
   "3c808b788df9": 1797932209.599303,
   "3d00497f6b35": 1797619426.992111,
-  "3d258c8f926b": 1797601401.667405,
   "3d7dd075f18b": 1797607289.352136,
   "3db8cec8ae43": 1797610865.781227,
   "3dbbbd0c5a18": 1797851486.026959,
@@ -1192,6 +1192,7 @@
   "63c7fd5ce840": 1797619041.188294,
   "648dd0d05580": 1797939804.606693,
   "65b94702c3ca": 1797632159.804895,
+  "65da8f5c7c59": 1797947296.036611,
   "6658082f6bd4": 1797857718.922097,
   "665ceea106c0": 1797864731.978444,
   "66a8df33e67a": 1797621186.393956,
@@ -1237,7 +1238,6 @@
   "7ff92998febb": 1797866680.849338,
   "81f1d3ac3ef9": 1797630025.659327,
   "826f4d3fcd9b": 1797876423.275085,
-  "82e5f9f3b13b": 1797601401.667405,
   "8357c6770d3f": 1797876423.275085,
   "836bfa13473b": 1797928838.425742,
   "83fa7da923bc": 1797618163.696203,
@@ -1300,7 +1300,6 @@
   "aa7996a31fde": 1797862572.888845,
   "ab15fc1f085d": 1797621615.985819,
   "ac157004b47a": 1797603837.847979,
-  "ac9829c9b90b": 1797601401.667405,
   "ad693b64599e": 1797613320.490782,
   "ae7c6bf2580c": 1797611782.805028,
   "aedf1af76f6d": 1797884137.453481,
@@ -1308,7 +1307,6 @@
   "b0224f132a89": 1797850826.256597,
   "b164d53c6288": 1797628800.145574,
   "b1cc6528e911": 1797629622.671941,
-  "b20bd7a742be": 1797601401.667405,
   "b4124a34e926": 1797609306.282002,
   "b43220421739": 1797872277.305658,
   "b48002e91c67": 1797919777.276838,
@@ -2206,6 +2204,20 @@
     "torsten"
    ]
   },
+  "2231422441ed": {
+   "t": 1797947296.036611,
+   "tk": null,
+   "w": [
+    "acquire",
+    "advance",
+    "commercialization",
+    "infleqtion",
+    "plans",
+    "quantum",
+    "rydberg",
+    "sensing"
+   ]
+  },
   "225eaf074039": {
    "t": 1797869809.414299,
    "tk": null,
@@ -2942,23 +2954,6 @@
     "pop",
     "soars",
     "tech"
-   ]
-  },
-  "3d258c8f926b": {
-   "t": 1797601401.667405,
-   "tk": null,
-   "w": [
-    "17b",
-    "ant",
-    "anthropic",
-    "borrow",
-    "chips",
-    "continues",
-    "looking",
-    "nvidia",
-    "sign",
-    "spending",
-    "wedbush"
    ]
   },
   "3d7dd075f18b": {
@@ -4130,6 +4125,21 @@
     "soars",
     "tops",
     "trillion"
+   ]
+  },
+  "65da8f5c7c59": {
+   "t": 1797947296.036611,
+   "tk": null,
+   "w": [
+    "119",
+    "chase",
+    "despite",
+    "jpm",
+    "jpmorgan",
+    "looks",
+    "reasonable",
+    "run",
+    "still"
    ]
   },
   "6658082f6bd4": {
@@ -5642,18 +5652,6 @@
     "while"
    ]
   },
-  "ac9829c9b90b": {
-   "t": 1797601401.667405,
-   "tk": null,
-   "w": [
-    "demand",
-    "factors",
-    "fed",
-    "inflation",
-    "thing",
-    "williams"
-   ]
-  },
   "ad693b64599e": {
    "t": 1797613320.490782,
    "tk": null,
@@ -5750,18 +5748,6 @@
     "renaissance",
     "soars",
     "white"
-   ]
-  },
-  "b20bd7a742be": {
-   "t": 1797601401.667405,
-   "tk": null,
-   "w": [
-    "500m",
-    "acquire",
-    "business",
-    "canadian",
-    "carlsberg",
-    "tilray"
    ]
   },
   "b4124a34e926": {
