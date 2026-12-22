@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797919777.276838,
-   "title": "Pernod, Carlsberg Take India IPO Route as Alcohol Market Surges",
-   "ts": 1797915460.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/pernod-carlsberg-take-india-ipo-route-as-alcohol-market-surges"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "Flowers Foods: Hestia Capital Management, which owns about 7.2% of the shares, calls for urgent changes to governance, strategy and the board",
    "ts": 1797946023.0,
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbVJSQUxicHVydXMxclh2MDI3ZzVWVU43U3Z2dUpObjdmX0k3bU5wQlFfSHNDQXFDQnpQbmU1MWc3a3lTUEg5dFlPLXU0alBZWXJVNUdDOExJUC13WElzbXN2ZGFFbmVnZkl3VU1VTXRnRHp1NW9Uc251NlliVVRpZ2tiOUtKM1luOTU0UmJ4SXAydVJIdzdGWjZWcE5vWWtZUlowZUxKc3VxczBvM1NSb1ZhVDJPUWNycEw0TjdsajZacHBOU25sdHkyd2J1VVNsZWNWdVFiZ3JJVGdDNy1MNlFIdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Le Revenu",
+   "t": 1797949728.711293,
+   "title": "Intel profite des difficultés de Nvidia pour s’ouvrir les portes du marché chinois",
+   "ts": 1797949200.0,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNmJXcjZhbEd2LVV6ajY5OHBkRmxfQzEzc1NnWE8yQVVucmNVSEpHb0RaY3FidmFYTmhiQVNfWk96ei1hdzZnbEZTRW4tRzRoZFRJUlhkOE13MFN3TGFQdzZTUWRFa3Z4YXk2TTNhaWJocnIwWDlVS3Zhb2pnRUcybFVTN0Y0SFlERXVRWnZMUndKM0JKUTZKMWNoeE9vaVBnM0xLYVNUY1NfQ3NCdlZqQ01mSzYzbzM3WV93X1U2Q2dzeFFYOUoyZllKNGxQbmpl?oc=5"
   }
  ],
  "journal": [],
@@ -1121,6 +1121,7 @@
   "3db8cec8ae43": 1797610865.781227,
   "3dbbbd0c5a18": 1797851486.026959,
   "3dfe1cb24648": 1797863113.06947,
+  "3e71087e4e20": 1797949728.711293,
   "3f0b4ae6061c": 1797877060.722854,
   "3f238804a5d4": 1797630798.750759,
   "41a5e94038d4": 1797876423.275085,
@@ -1299,7 +1300,6 @@
   "aa191d5a8a7a": 1797852719.413302,
   "aa7996a31fde": 1797862572.888845,
   "ab15fc1f085d": 1797621615.985819,
-  "ac157004b47a": 1797603837.847979,
   "ad693b64599e": 1797613320.490782,
   "ae7c6bf2580c": 1797611782.805028,
   "aedf1af76f6d": 1797884137.453481,
@@ -3033,6 +3033,20 @@
     "strategy",
     "threats",
     "week"
+   ]
+  },
+  "3e71087e4e20": {
+   "t": 1797949728.711293,
+   "tk": null,
+   "w": [
+    "chinois",
+    "difficultés",
+    "intel",
+    "marché",
+    "nvidia",
+    "ouvrir",
+    "portes",
+    "profite"
    ]
   },
   "3f0b4ae6061c": {
@@ -5629,35 +5643,6 @@
     "rally",
     "sheds",
     "top"
-   ]
-  },
-  "ac157004b47a": {
-   "t": 1797603837.847979,
-   "tk": null,
-   "w": [
-    "11",
-    "4",
-    "457",
-    "bank",
-    "beigene",
-    "billion",
-    "buying",
-    "china",
-    "construction",
-    "draw",
-    "funds",
-    "hong",
-    "inflow",
-    "kong",
-    "million",
-    "net",
-    "post",
-    "sees",
-    "selloff",
-    "southbound",
-    "tencent",
-    "weekly",
-    "while"
    ]
   },
   "ad693b64599e": {
