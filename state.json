@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1797924012.62064,
-   "title": "Radiant World Founder on Fraud Allegations",
-   "ts": 1797923686.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-22/radiant-world-founder-on-fraud-allegations-video"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "investingLive",
-   "t": 1797924442.540991,
-   "title": "Intel eyes a major breakthrough in China's AI chip market as Nvidia stumbles",
-   "ts": 1797922146.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcGVyczFpczU0bWxmNElKUm1nRkRRdzZES3BKR200a1o3X1locWRCQ3FfU0cweUplZU4xd21WQ0Uxb0EwSkVzTWRJWEdFeE5YQzJiVW9NelRkRmhoMk55eEg3UW8zVENrRl9zUTdub2pBWWFRMUs2LW1lN2JpaVVSdWoxSldaWHVQNzlfSnBDTFBoQm8xVHhoMWFpZE03ZEcwZThnZ0dOWnNpTWpf?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 6,
    "src": "Zonebourse Suisse",
@@ -979,6 +961,24 @@
    "title": "L'éco du monde : Italie, les prix à la production s'envolent de 15 % sur un an – 22/12",
    "ts": 1797954060.0,
    "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/l-eco-du-monde-italie-les-prix-a-la-production-s-envolent-de-15-sur-un-an-22-12_EN-202612220482.html"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1797954670.695617,
+   "title": "AXT plunges 16% amid broad technology and semiconductor selling pressure (AXTI)",
+   "ts": 1797954479.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSlJuX1lYNTllWk5LRHA3RElYdTZIU1FqMmk2UDU3VTdXOHlWUDNZSnhvTWxEMl8zdmNLdG1mVXdJNzB0LTRDQ3I3VFJlQm5UYko1NUJCRmxsT2Y2YnJUajEzOTNTamp0MDZUU1ZXT3ZMdkxkREZVeF9kS05zU2dhNlRrQVdJR1lxNGYzY2M4am5DY3ktdXJWdlpmUllwa3dOOHUtTWhnU3VPV3dhWGtLZ1pQcnBEdllk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797954670.695617,
+   "title": "Legend Biotech loses 14% as recent rally reverses (LEGN)",
+   "ts": 1797954257.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGhpY0RKTzd5aDdWc1k0WnBBbTUzbk82MnZMWGtNS0RCakJKZE94OVpvNFhsdHNHSUhVRTRiODRqQ0h6SElaYWdYOFNwQ3RlU01zdUIyTGFlSFdWd2hIc3dpOC01OEVOV0V1NDFwV21mbnZhNjNGTjJoWmg2dHh0bUM3bkg0S0tCQnRSTzl6MlVEeHVFdG5KOVlR?oc=5"
   }
  ],
  "journal": [],
@@ -1087,7 +1087,6 @@
   "2ca3d8953b5c": 1797627945.375492,
   "2e0110b78337": 1797841384.747513,
   "2ed892c2ed99": 1797929262.538957,
-  "300314c02667": 1797608911.731331,
   "3044ee53c35e": 1797860951.927459,
   "314b5f9c63a6": 1797613320.490782,
   "31734e067b9d": 1797868249.691465,
@@ -1106,6 +1105,7 @@
   "37747512eb1a": 1797620737.176604,
   "378a81dc7797": 1797880239.856917,
   "379325591016": 1797924012.62064,
+  "38566668fda1": 1797954670.695617,
   "38b66a61ffee": 1797951921.712309,
   "39cd00c54c6d": 1797615149.088533,
   "3afb5637cf5c": 1797610429.18818,
@@ -1262,6 +1262,7 @@
   "918e7d874bfe": 1797884137.453481,
   "91f438d91770": 1797856483.580837,
   "922bd500e046": 1797867863.348255,
+  "9237afc43423": 1797954670.695617,
   "92484ee16207": 1797939804.606693,
   "94463b684346": 1797616702.410114,
   "9499e52d8af2": 1797919777.276838,
@@ -1298,6 +1299,7 @@
   "aedf1af76f6d": 1797884137.453481,
   "af748d2469b5": 1797834438.262661,
   "b0224f132a89": 1797850826.256597,
+  "b137073e9ae5": 1797954670.695617,
   "b164d53c6288": 1797628800.145574,
   "b1cc6528e911": 1797629622.671941,
   "b4124a34e926": 1797609306.282002,
@@ -1309,6 +1311,7 @@
   "b78bc274b17c": 1797610865.781227,
   "b7e79571af07": 1797888926.777693,
   "b9b0a75f9ed9": 1797890515.137584,
+  "b9ce7186b7a5": 1797954670.695617,
   "ba8565d29abb": 1797942719.151675,
   "bc2a9a7a8088": 1797923547.489229,
   "bca0a207c5f8": 1797618163.696203,
@@ -1378,7 +1381,6 @@
   "e1322a1bfb39": 1797869263.24656,
   "e1d892d5873b": 1797864731.978444,
   "e39d298bd03d": 1797629622.671941,
-  "e3bc56f2177d": 1797608911.731331,
   "e44ef11ec66d": 1797948784.212733,
   "e733312ddadc": 1797630424.220813,
   "e77e7693804c": 1797846853.063771,
@@ -2747,6 +2749,21 @@
     "fraud",
     "radiant",
     "world"
+   ]
+  },
+  "38566668fda1": {
+   "t": 1797954670.695617,
+   "tk": null,
+   "w": [
+    "16",
+    "axt",
+    "axti",
+    "broad",
+    "plunges",
+    "pressure",
+    "selling",
+    "semiconductor",
+    "technology"
    ]
   },
   "38b66a61ffee": {
@@ -5573,6 +5590,20 @@
     "six"
    ]
   },
+  "b137073e9ae5": {
+   "t": 1797954670.695617,
+   "tk": null,
+   "w": [
+    "14",
+    "biotech",
+    "legend",
+    "legn",
+    "loses",
+    "rally",
+    "recent",
+    "reverses"
+   ]
+  },
   "b1cc6528e911": {
    "t": 1797629622.671941,
    "tk": null,
@@ -6705,20 +6736,6 @@
     "first",
     "nasdaq",
     "sinks"
-   ]
-  },
-  "e3bc56f2177d": {
-   "t": 1797608911.731331,
-   "tk": null,
-   "w": [
-    "12",
-    "advance",
-    "computing",
-    "gains",
-    "peers",
-    "quantum",
-    "rgti",
-    "rigetti"
    ]
   },
   "e44ef11ec66d": {
