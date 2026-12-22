@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797938673.11395,
-   "title": "Wall Street’s 2026 boom has given way to a rare market reversal not seen since 1987, when stocks plunged 33%",
-   "ts": 1797938100.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYngtSG5EMWZNU3RHNG1fR0hiaW5oTVdyR19WeWg0ZjJtNEhqM3lvUEJuWGI3VnM1Zno4Q0pCZEpGalhmQ0tVcXlSRk45QUZrNEtuU3BqZ0Jwb0IwZEpsTktMNlpoZGVDS2NSNGs1WjdvVV9oQkNQVTRROUFoOXVIQzduS2pIX2IzalI2UG1WcVhVRGFDVHpn?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "CoinCodex",
-   "t": 1797939040.607495,
-   "title": "Xerox Stock Surges 42% as Firms Print Records Against Cyberattacks",
-   "ts": 1797938340.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYTh5MGYzM0toTzRpbUxUOWpSMm5tdV9LeXdMbjNuWVE1emdyVnNVSnAwV3hZekRrdzZJXzFkcWpibjFmNGhaeUVQc2ZVQ0ZNQ0EyamVnVExiQkVxbVo1SDRmamdqbnJqai1FZldWb08tR1ZwUm05QzZlYlVTOEIxNi1lMmI3MEw5QkV0OTdpb3NnaHRVMnBnY2ltMkc2Vkx3UlczTA?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "marketscreener.com",
@@ -979,6 +961,24 @@
    "title": "S&P Lowers Nvidia’s Credit Rating",
    "ts": 1797961620.0,
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LZ0JpTGxTTnJHS2RDZ2VicUFVWEdmLTBhMmZ4YklyV2k3cFVzT000WFAwRGphMm0tTnh1U2RBaXpnTmNmcnRLMnBBQk1INmNkNU80elhSa0RnYVRXWDZiM1pET0FJXzNBdWxES3hac2xnaXFQTFgzTGFB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797965410.346118,
+   "title": "Rackspace Technology drops 12% as tech stocks retreat, ending a three-day rally (RXT)",
+   "ts": 1797965036.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVG9xLV8tRTh1bDNuWUwyTktDd2w3aTA5UlBpU0Q5Vy1BTWphcTYyRmtFTUo4TUloWTZCd25VWjNSWEJiVkNGbEh3ay1DTmd0aG9GdkNfY3paV0QwN3BwY0ZXdUc3WjA4Z1pzMm16Q1ZMQ1FsYXVuWG9XTzNnR1lUd3U3RkhNTVB4eFRRSjRBbnlibmFzX21Rc3VDVVpNaTl5bUtOTTFUR196b1BDbEdZR0F3bnE4QQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797965410.346118,
+   "title": "QuantumScape retreats 6% as broader market and peers decline (QS)",
+   "ts": 1797965117.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbGZOLUtXa2ZpZ05ZT0RKMUJlcmF1M0tuQW93OVZYeEtoWE9MTmlySU93dXNHYXZKcFF1QmlNc1M0N1E1ZktYdlNOT3l0Qm5mVF9mWVlPTkdlZWtxTkNHOXllR1ZoZDZvMzlIVEctUU5YemlTT3VyWFZQTDNJNmpQWVRBcnF0ZkFfd3FZNDFqb0JYMjQ2M0pQM2p6UFFkQjlvdVMtVXNzVTg?oc=5"
   }
  ],
  "journal": [],
@@ -1018,6 +1018,7 @@
   "0201c38479cc": 1797887120.575038,
   "02bc5f1899d1": 1797870265.425915,
   "02da28cd8c8f": 1797834438.262661,
+  "03247a7eb1c0": 1797965410.346118,
   "04adf55fb514": 1797889733.760854,
   "067896297e17": 1797858832.334614,
   "06c58d2e3808": 1797929633.601638,
@@ -1025,6 +1026,7 @@
   "07adb922066a": 1797626294.146141,
   "095bc7f66c80": 1797621615.985819,
   "096a2f9c9542": 1797937844.96702,
+  "0add4f8e40ce": 1797965410.346118,
   "0c15d2fb81ba": 1797834438.262661,
   "0dbd54c74271": 1797931790.612796,
   "0f28e8b027f7": 1797889733.760854,
@@ -1104,7 +1106,6 @@
   "3c5c07219456": 1797869809.414299,
   "3c60c1093b44": 1797881836.781073,
   "3c808b788df9": 1797932209.599303,
-  "3d00497f6b35": 1797619426.992111,
   "3dbbbd0c5a18": 1797851486.026959,
   "3dfe1cb24648": 1797863113.06947,
   "3e71087e4e20": 1797949728.711293,
@@ -1264,6 +1265,7 @@
   "98b5b041dd51": 1797931790.612796,
   "9a4690ffb7d6": 1797868608.488063,
   "9a957573f0ba": 1797958486.027028,
+  "9ad08eaeed04": 1797965410.346118,
   "9bee90c01c37": 1797946039.015147,
   "9c588a5242bf": 1797630424.220813,
   "9cbd9516b892": 1797834438.262661,
@@ -1275,6 +1277,7 @@
   "a26b6721d805": 1797891170.859377,
   "a37ced6588b9": 1797963065.533314,
   "a3f6455ce386": 1797630424.220813,
+  "a4a5681b076e": 1797965410.346118,
   "a8dfb7409738": 1797954280.928897,
   "a99959e48668": 1797888926.777693,
   "aa191d5a8a7a": 1797852719.413302,
@@ -2711,21 +2714,6 @@
     "reit",
     "risk",
     "uncertainty"
-   ]
-  },
-  "3d00497f6b35": {
-   "t": 1797619426.992111,
-   "tk": null,
-   "w": [
-    "000",
-    "1",
-    "dow",
-    "nvidia",
-    "other",
-    "points",
-    "pop",
-    "soars",
-    "tech"
    ]
   },
   "3dbbbd0c5a18": {
@@ -5044,6 +5032,23 @@
     "price"
    ]
   },
+  "9ad08eaeed04": {
+   "t": 1797965410.346118,
+   "tk": null,
+   "w": [
+    "12",
+    "day",
+    "drops",
+    "ending",
+    "rackspace",
+    "rally",
+    "retreat",
+    "rxt",
+    "tech",
+    "technology",
+    "three"
+   ]
+  },
   "9bee90c01c37": {
    "t": 1797946039.015147,
    "tk": null,
@@ -5189,6 +5194,19 @@
     "restrictions",
     "street",
     "wall"
+   ]
+  },
+  "a4a5681b076e": {
+   "t": 1797965410.346118,
+   "tk": null,
+   "w": [
+    "6",
+    "broader",
+    "decline",
+    "market",
+    "peers",
+    "quantumscape",
+    "retreats"
    ]
   },
   "a8dfb7409738": {
