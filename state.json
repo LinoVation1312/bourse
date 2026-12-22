@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Coinpaper",
-   "t": 1797876423.275085,
-   "title": "Stock Market Today: S&P 500, Nasdaq Extend Rally Ahead of Inflation Data",
-   "ts": 1797875843.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZmdBbjlRZ1d5bzZ1bzhSRm5XeW1nNzM4OGZsemdTaVduU3d3YlBOdlFNcFV4ZEpqZDhzNlVOdnk1RGRILXBDQWI3dUpMX0cwbVB5dzJibUhqbEFuZmFsblFWa3dsZUY3Vy1rWkhUSjZpeUZZXzRhck0wTVRYc2lYbzNhdGZZVjBLYTBoTzhvaGpVM2tGNlZxRlpkUE5TSUFiLVBVZA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797876423.275085,
@@ -979,6 +970,15 @@
    "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market.",
    "ts": 1797931261.0,
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdm9uQ1d4QXJJVzY1THQyVTNFeThrTTY1UVJOMmNhWHVKU19zNjJjSWkwOS1aUW9QLU5CTENTQjFyV3B2SENlWElnd2ZVdlRfWG80NEpCYzVGMGhvOTVLVkNBSTZjaTd3WGNmTC1tckZKdWxrZVZOM2tZMXpqbEcxNTZIVzdTWlY4a1ZLZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Nasdaq",
+   "t": 1797934571.204717,
+   "title": "Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan",
+   "ts": 1797934080.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjYtV1Myd1lqVFVPMW4yNjFFWEFTa0x4d1cwSHNORmt6UFBQNEdOMENDWmFBT0xKOVlzemUtbTh2WEFibnJPRDlhY0NfREdONFNqeVVzZDlYTUJ0VnprdVF0U2k0SkNQN01IcVB6UFhKTWRSLWpUeHByWFlNSE9MdDhlaTgyc2FTMnRFeUFFSlZmVjlWZkl4WEl3?oc=5"
   }
  ],
  "journal": [],
@@ -1073,7 +1073,6 @@
   "225eaf074039": 1797869809.414299,
   "22842ff1e12d": 1797860136.055797,
   "22eb160731dc": 1797875045.340838,
-  "231358dac56f": 1797588537.762443,
   "2350a4942ebe": 1797606842.27014,
   "23734871e981": 1797610429.18818,
   "23fda95460b8": 1797867863.348255,
@@ -1133,7 +1132,6 @@
   "3dbbbd0c5a18": 1797851486.026959,
   "3dfe1cb24648": 1797863113.06947,
   "3e45d861dcaa": 1797597426.368728,
-  "3e5d04661234": 1797588537.762443,
   "3f0b4ae6061c": 1797877060.722854,
   "3f238804a5d4": 1797630798.750759,
   "41a5e94038d4": 1797876423.275085,
@@ -1148,7 +1146,6 @@
   "46e2afa871d7": 1797919777.276838,
   "47a988a5289d": 1797923547.489229,
   "489b4fa89284": 1797890515.137584,
-  "493ea052639b": 1797588537.762443,
   "494b4144b424": 1797868249.691465,
   "49e810befda7": 1797886598.406313,
   "49f4319b11f6": 1797856483.580837,
@@ -1167,7 +1164,6 @@
   "5070e09b67ee": 1797867863.348255,
   "508c46a078b7": 1797588997.696543,
   "50e9a7447791": 1797612913.238327,
-  "50ea0af99500": 1797588537.762443,
   "50eb1ed0b666": 1797866680.849338,
   "520d9cdcd364": 1797926448.873098,
   "526c5da10e2c": 1797882610.99149,
@@ -1224,7 +1220,6 @@
   "6bd4c6b54130": 1797596191.447771,
   "6bebd50f12ec": 1797609306.282002,
   "6c665ac48ef9": 1797875445.759884,
-  "6ca3812312e0": 1797588537.762443,
   "6dff3950142c": 1797878052.509077,
   "6e9b638edc48": 1797621186.393956,
   "6f67be5a61b8": 1797863113.06947,
@@ -1242,7 +1237,6 @@
   "7350c410ba18": 1797884137.453481,
   "76aa1e3be07e": 1797887120.575038,
   "76c49c4c48cb": 1797873320.744306,
-  "76c824df5de8": 1797588537.762443,
   "7799db9f2f36": 1797856926.068426,
   "77d3695cbd45": 1797834438.262661,
   "791cace24b0f": 1797866680.849338,
@@ -1427,6 +1421,7 @@
   "e92701245eb0": 1797630798.750759,
   "ea36556e70e8": 1797606290.353572,
   "eb3f44be83fd": 1797593223.137797,
+  "ece3b382cc5c": 1797934571.204717,
   "ed1edf8ecbc0": 1797632159.804895,
   "ed6b6c9a5a96": 1797608528.815026,
   "eec291ead921": 1797869809.414299,
@@ -2399,22 +2394,6 @@
     "wall"
    ]
   },
-  "231358dac56f": {
-   "t": 1797588537.762443,
-   "tk": null,
-   "w": [
-    "bank",
-    "guidance",
-    "japan",
-    "lifts",
-    "markets",
-    "micron",
-    "moving",
-    "rates",
-    "underwhelms",
-    "what"
-   ]
-  },
   "2350a4942ebe": {
    "t": 1797606842.27014,
    "tk": null,
@@ -3284,19 +3263,6 @@
     "want"
    ]
   },
-  "3e5d04661234": {
-   "t": 1797588537.762443,
-   "tk": null,
-   "w": [
-    "ecb",
-    "finished",
-    "hikes",
-    "isn",
-    "kazimir",
-    "necessarily",
-    "rate"
-   ]
-  },
   "3f0b4ae6061c": {
    "t": 1797877060.722854,
    "tk": null,
@@ -3507,20 +3473,6 @@
     "lights",
     "nuclear",
     "vistra"
-   ]
-  },
-  "493ea052639b": {
-   "t": 1797588537.762443,
-   "tk": null,
-   "w": [
-    "approach",
-    "doing",
-    "ecb",
-    "job",
-    "kazimir",
-    "measured",
-    "policy",
-    "working"
    ]
   },
   "494b4144b424": {
@@ -3795,24 +3747,6 @@
     "micron",
     "préférée",
     "tech"
-   ]
-  },
-  "50ea0af99500": {
-   "t": 1797588537.762443,
-   "tk": null,
-   "w": [
-    "2",
-    "2026",
-    "2027",
-    "3",
-    "7",
-    "bundesbank",
-    "forecasts",
-    "german",
-    "inflation",
-    "lifts",
-    "picking",
-    "sees"
    ]
   },
   "50eb1ed0b666": {
@@ -4699,17 +4633,6 @@
     "one"
    ]
   },
-  "6ca3812312e0": {
-   "t": 1797588537.762443,
-   "tk": null,
-   "w": [
-    "between",
-    "interest",
-    "rates",
-    "tug",
-    "war"
-   ]
-  },
   "6dff3950142c": {
    "t": 1797878052.509077,
    "tk": null,
@@ -4928,20 +4851,6 @@
     "debut",
     "fall",
     "nasdaq"
-   ]
-  },
-  "76c824df5de8": {
-   "t": 1797588537.762443,
-   "tk": null,
-   "w": [
-    "ecb",
-    "hike",
-    "measured",
-    "move",
-    "precautionary",
-    "rehn",
-    "thursday",
-    "was"
    ]
   },
   "7799db9f2f36": {
@@ -7524,6 +7433,22 @@
     "nvidia",
     "surge",
     "techs"
+   ]
+  },
+  "ece3b382cc5c": {
+   "t": 1797934571.204717,
+   "tk": null,
+   "w": [
+    "bad",
+    "broadcom",
+    "ceo",
+    "got",
+    "hock",
+    "investors",
+    "just",
+    "news",
+    "nvidia",
+    "tan"
    ]
   },
   "ed1edf8ecbc0": {
