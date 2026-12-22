@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "TIKR.com",
-   "t": 1797875791.032129,
-   "title": "Nvidia Is Driving “About a Quarter of S&P Earnings Growth,” per Goldman. Index Funds Can’t Escape Its Slump",
-   "ts": 1797875704.0,
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHBrYmttZlFwVTE4M1BNR1k3d1Z6T0RwanNHdEFVWlo5VFVGUFJlUHRObHJpTzRfNEM0TE5IWUVKYndkZGxqNW1tT0ZsN1Q5dmMtMzV2Qms1SWJ1UEk4bG83UFJUTUFFUHVtSVBPel8wNkhLOUZWanhTOWxjQXFyQXVORFdiRTM5cVVPV0ZoVGZpVW03ellSN2VhV2FKeXNOelZoR3VZSUU5XzJORi0wcE92VWdVMlF0alYxeHl6YUVMQ09mQlE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "bloomingbit",
    "t": 1797876423.275085,
@@ -979,6 +970,15 @@
    "title": "Dow Jones futures advance despite AI valuation fears, Fed rate hike bets",
    "ts": 1797929799.0,
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYW9pc1drTVd0TG5PUkdrRXpHVmplTEhyU2RxcDMwNlM4aE5rNUtobENwZVlvOGVFRzZHNTJ3Z000WU1xZTBPZzlEYjQ0VDJ3UDRMUzIxRWY0S2NESjdqcUpKeDFPRml3dTNQbGg0ekExbWU3TmlvQjBaamdXRW9HVnVndG5JRTVtNG9pcEV5ajlZX2dqcTBiejdyOXQ5UnVDbUxtaFpCQy02SUNsQVZZSTdPXzl1N0Z4XzR5VmMzazRRalptQnpTR2RfSzJSUXZLdUxJ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Idéal Investisseur",
+   "t": 1797933392.149064,
+   "title": "Worldline shares climb back above €11.38 and rebound 43% over one month",
+   "ts": 1797932640.0,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQejRhckkzQmptY01NbEstNFFDQ2oxTGFyVDZQU3hVMm5oSk9rU3I3VUhqVk14TFZ6bUZ3elI3S2dvdWphLUx3dWpEU3ZEV2NTV1pQYXlvVnN3UGt0c2hudmU4YlZ0Sm5wZzl2QVlBb0RfOFluX3A4bjNPWjJvRkVRZ3dlRVZWRjhQTXl3bFVrdk9uZldBaGFOZkI0RUY3VXdHQ1hJdFNBU0lxQjF2Q2ZONy12LWpMNEhzRFJIeGxkb0VQdVlTLU0zUzJOQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1379,6 +1379,7 @@
   "ceb93fdaa2eb": 1797623255.67956,
   "cee5524786fd": 1797865102.754355,
   "cf2d9301f42b": 1797851879.855094,
+  "cf66ec5364b0": 1797933392.149064,
   "d03f89af02ac": 1797609738.65149,
   "d0425cba5832": 1797600139.988715,
   "d145d89e1b93": 1797927377.80871,
@@ -6845,6 +6846,22 @@
     "erase",
     "part",
     "surge"
+   ]
+  },
+  "cf66ec5364b0": {
+   "t": 1797933392.149064,
+   "tk": null,
+   "w": [
+    "11",
+    "38",
+    "43",
+    "above",
+    "back",
+    "climb",
+    "month",
+    "one",
+    "rebound",
+    "worldline"
    ]
   },
   "d03f89af02ac": {
