@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797880239.856917,
-   "title": "Vistra Jumped Nearly 7% on a 20-Year Amazon Nuclear Deal. The Stock Makes Up About 3% of the Utilities ETF XLU",
-   "ts": 1797878612.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWVLU21QMXRKSmU2UF9vc3lfSGNFeFI1VXNXSkIzakM4QkYyWFFSbmtaTTdkT0t6a0tNWU9rUWdOYkR6RVJsQ05qRkxfTEdRdkdZQ0ZtVUpfeHNwcE5FOU55TE5NTXlWWUdqY1NpS2RpTlNkRFRpVGlKaGJUNWxUamFhZUt6MHhTc3hJSUV1NGREX0Rf?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "PrimeXBT",
-   "t": 1797880239.856917,
-   "title": "Alphabet Stock Gains 10% in Four Days on Gemini AI Launches",
-   "ts": 1797879774.0,
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVVd6U3pweDdTZjVCYXJUVUlXZ3l0cXFsYm8wTUVOeDE0N2hJYzBpdHlwSVNOWVpNU24tczUwaW81NzA0RHhweTNMTXBQc3ZOY0RYb3lObVE1a3NNSURRcFVLYUlMUVVmNDJaTzd4T0toU0c4V2hHQkNSSFdqbk5UcDlUdm8wN3gwbUpxak5n?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
    "src": "CNBC",
    "t": 1797881836.781073,
    "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
@@ -979,6 +961,24 @@
    "title": "Wall Street’s 2026 boom has given way to a rare market reversal not seen since 1987, when stocks plunged 33%",
    "ts": 1797938100.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYngtSG5EMWZNU3RHNG1fR0hiaW5oTVdyR19WeWg0ZjJtNEhqM3lvUEJuWGI3VnM1Zno4Q0pCZEpGalhmQ0tVcXlSRk45QUZrNEtuU3BqZ0Jwb0IwZEpsTktMNlpoZGVDS2NSNGs1WjdvVV9oQkNQVTRROUFoOXVIQzduS2pIX2IzalI2UG1WcVhVRGFDVHpn?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "CoinCodex",
+   "t": 1797939040.607495,
+   "title": "Xerox Stock Surges 42% as Firms Print Records Against Cyberattacks",
+   "ts": 1797938340.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYTh5MGYzM0toTzRpbUxUOWpSMm5tdV9LeXdMbjNuWVE1emdyVnNVSnAwV3hZekRrdzZJXzFkcWpibjFmNGhaeUVQc2ZVQ0ZNQ0EyamVnVExiQkVxbVo1SDRmamdqbnJqai1FZldWb08tR1ZwUm05QzZlYlVTOEIxNi1lMmI3MEw5QkV0OTdpb3NnaHRVMnBnY2ltMkc2Vkx3UlczTA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "marketscreener.com",
+   "t": 1797939040.607495,
+   "title": "Semiconductor Chip Shares Slide as US House Clears AI Export Control Bill",
+   "ts": 1797936763.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb1RTVl9NNWJMYk1NSWx3RDBjQ0RvMV9WczZFSzIwcWJObGlYV05MQmdDbWphTkVqakExY3VoNG84ekhEbTk4dzZtb3h6TGpXeUk5cFhtMkl6WUo5R3JZa3dhYy1WUmVISi1tZjlTUmNDWnFDZnJpWFRmbmsycElpOEt6YWxjb05xTk5MNmx0alFTZ0FXb2tVSzFNY3J4a19YNnVhV2xLVW1OajNWUkVFbHdDbFZBNE9YXzF0eTFiWExTdXVz?oc=5"
   }
  ],
  "journal": [],
@@ -1051,6 +1051,7 @@
   "15cc7587a619": 1797840455.306069,
   "15dd584d1e6e": 1797857718.922097,
   "16796dad606c": 1797927377.80871,
+  "16d1eb3838f2": 1797939040.607495,
   "1769a9dfb115": 1797919777.276838,
   "17df6962f94d": 1797871888.304579,
   "18a880fe5aed": 1797839000.538828,
@@ -1251,6 +1252,7 @@
   "840a05a6cabf": 1797604632.644017,
   "84642574aa5a": 1797878457.351677,
   "84c539fe1ae1": 1797878052.509077,
+  "84d5969c02cc": 1797939040.607495,
   "85379f9ae008": 1797841384.747513,
   "85bd77daa20d": 1797596191.447771,
   "86a1c4508d18": 1797927377.80871,
@@ -1318,7 +1320,6 @@
   "b48002e91c67": 1797919777.276838,
   "b48bb944de38": 1797867863.348255,
   "b49d01a6b88e": 1797623255.67956,
-  "b4e25f6a4b6c": 1797593223.137797,
   "b5c353e95290": 1797604632.644017,
   "b630367d1b78": 1797604632.644017,
   "b6b98b94cb9d": 1797923547.489229,
@@ -1376,6 +1377,7 @@
   "d707dcd9e6ce": 1797630798.750759,
   "d717ecd8b536": 1797855043.140948,
   "d71e8adb5e2c": 1797606290.353572,
+  "d80ffb44a49e": 1797939040.607495,
   "d9455924a20b": 1797861905.382707,
   "da1109db5572": 1797593670.795516,
   "da4723ae50da": 1797834438.262661,
@@ -1404,7 +1406,6 @@
   "e8ef374d93e5": 1797603328.46257,
   "e92701245eb0": 1797630798.750759,
   "ea36556e70e8": 1797606290.353572,
-  "eb3f44be83fd": 1797593223.137797,
   "ebddf9a47761": 1797935955.749596,
   "ece3b382cc5c": 1797934571.204717,
   "ed1edf8ecbc0": 1797632159.804895,
@@ -5020,6 +5021,20 @@
     "sue"
    ]
   },
+  "84d5969c02cc": {
+   "t": 1797939040.607495,
+   "tk": null,
+   "w": [
+    "bill",
+    "chip",
+    "clears",
+    "control",
+    "export",
+    "house",
+    "semiconductor",
+    "slide"
+   ]
+  },
   "85bd77daa20d": {
    "t": 1797596191.447771,
    "tk": null,
@@ -5936,27 +5951,6 @@
     "visant"
    ]
   },
-  "b4e25f6a4b6c": {
-   "t": 1797593223.137797,
-   "tk": null,
-   "w": [
-    "300",
-    "adds",
-    "billion",
-    "chief",
-    "clears",
-    "commerce",
-    "discount",
-    "gone",
-    "huang",
-    "jensen",
-    "know",
-    "not",
-    "nvidia",
-    "trump",
-    "washington"
-   ]
-  },
   "b5c353e95290": {
    "t": 1797604632.644017,
    "tk": null,
@@ -6815,6 +6809,20 @@
     "tci"
    ]
   },
+  "d80ffb44a49e": {
+   "t": 1797939040.607495,
+   "tk": null,
+   "w": [
+    "42",
+    "against",
+    "cyberattacks",
+    "firms",
+    "print",
+    "records",
+    "surges",
+    "xerox"
+   ]
+  },
   "d9455924a20b": {
    "t": 1797861905.382707,
    "tk": null,
@@ -7145,23 +7153,6 @@
     "msft",
     "nasdaq",
     "price"
-   ]
-  },
-  "eb3f44be83fd": {
-   "t": 1797593223.137797,
-   "tk": "NVDA",
-   "w": [
-    "dow",
-    "earnings",
-    "fall",
-    "futures",
-    "jones",
-    "leads",
-    "micron",
-    "nasdaq",
-    "nvidia",
-    "surge",
-    "techs"
    ]
   },
   "ebddf9a47761": {
