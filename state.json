@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "BFM",
-   "t": 1797882610.99149,
-   "title": "Le Boeing 777-9 devait être lancé dès 2020: l'avionneur américain annonce avoir réalisé 75% des vols de certification de son gros porteur mais il faudra sûrement attendre 2028 pour monter à bord",
-   "ts": 1797882266.0,
-   "url": "https://www.bfmtv.com/economie/entreprises/aeronautique/le-boeing-777-9-devait-voler-des-2020-l-avionneur-americain-annonce-avoir-realise-75-des-vols-de-certification-de-son-gros-porteur-mais-il-faudra-surement-attendre-2028-pour-le-voir-dans-les-airs_AD-202612210650.html"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "New York Post",
-   "t": 1797883558.60695,
-   "title": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
-   "ts": 1797883200.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNzQ1Um9rMGtjZVlTSnVjYUNQa2dObktBdGVnNkstTlh5TFhrcUUtdGhjRHluR2RXcEk2MG1rTmlsTmE2X1FwOVZnWWN2MlNxZ0tSUFpoWHkwdVZ2Z1VFTXFIMnlEV1VYaWxWanB2X2xTZnpLSXJpV3g3WWhiVnlhVDlxRjFmM1JxRnBkMEM3UUtmb3BaXzltMTY5amp1NXZRMWRV?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Zonebourse Suisse",
-   "t": 1797883558.60695,
-   "title": "Wall Street vise une quatrième séance de hausse, portée par Alphabet et Meta",
-   "ts": 1797882319.0,
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVmdUeDFoQzNXUTI3VWRYVk1lcHM2OG1kTExPQ0ZCcnAyNU9MM3NlZ1Zic3huOUYtX3RPdTAzU2doNGlhTXMwUFBWTWQta0FZNlJFMV9YN253Y09IbjVPOV8wbThtM0w3T3ZJM012UDZ5bXhfN2M1dlloazZNMnRfZjhQSVZ3Mzg0QVo4SFByTEZxOThIZkZSci1FaW1HS0JkRHYySnFDWHl6WVgtLWFkZkZDMEpacG95SG95dG1jVE5ZWXZGVVlVNUZNSUJ2anZP?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Bloomberg",
    "t": 1797884137.453481,
@@ -979,6 +952,33 @@
    "title": "Gold extends losses as dollar firms ahead of US inflation data",
    "ts": 1797937670.0,
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "BigGo Finance",
+   "t": 1797939804.606693,
+   "title": "U.S. Chip Export Controls Spark AI Concerns; Taiwan Stock Market Plunges 853 Points, Taiwan Dollar Depreciates 8.8 Cents to Close at NT$33.12",
+   "ts": 1797939300.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GejR3OUh2ajFHaGt6NWE3dmJ5eVFMRXRGdG0wQmJnZWtjYXZlSnpISmhhTjQ1SE5ycm9SYnN6NEozMzRXTXMxbFc3QXRobjdiQl9UdzJnRUx1c0w5ZjJlTUNnR1B3b0hKdkM4My1hZUVSN2dEelE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Barron's",
+   "t": 1797939804.606693,
+   "title": "Anthropic Stock Can’t Hold Its $2 Trillion Valuation—and That Makes Total Sense",
+   "ts": 1797939540.0,
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CaFlpOXF6cGNfeFZSb1dxa29iREZ2b1prMWVBd0dQTXpxNFB6VFFILU5DMWtzRUJFQmM3bU13ZEtFUU9WS05qZXo0c0tCbkhhaS0yNk1nOExlVkN0OWFraXdwaWcxNDQtS2JPSkNLTFFtRldTb3lVcG5jNkwwZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797939804.606693,
+   "title": "Home Depot: The Tariff Refund Flatters FY26, And Rates Decide FY27 (NYSE:HD)",
+   "ts": 1797939122.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXVndGdhUVNfZ2xTOEJPLTJRcXZZSUdZdG5jcEFIMERVMHZ5UGxNX1l1M2cwSXlIaUtyanp5bHpwNTZzalV6d2dPckpiWnhzaUhmVFh2WnBxUm1RU196MlBSWWNrNmd3eDNEdW81T2d6YWNWMFVCVjdiY3ZVdFVRVEw0dDJJT0dfOEMwUUNJdGg3bG5vSWw0YkdXQ0dRRy01ZkNUVEVFenY?oc=5"
   }
  ],
  "journal": [],
@@ -1068,7 +1068,6 @@
   "1e71757b64d3": 1797866250.956344,
   "1fe20205dfa8": 1797872277.305658,
   "1ffad75c02b7": 1797622024.015206,
-  "216ab8dce969": 1797594059.844079,
   "22026875f4c1": 1797612913.238327,
   "225eaf074039": 1797869809.414299,
   "22842ff1e12d": 1797860136.055797,
@@ -1192,10 +1191,12 @@
   "6030d91bb96d": 1797867042.419221,
   "609fff60627a": 1797601798.614839,
   "6109d9d76ca9": 1797612913.238327,
+  "61a3ba62c4ae": 1797939804.606693,
   "62bc63a6e7f1": 1797597426.368728,
   "633190af6b80": 1797860951.927459,
   "63c7fd5ce840": 1797619041.188294,
   "6489e579227a": 1797601015.771959,
+  "648dd0d05580": 1797939804.606693,
   "65b94702c3ca": 1797632159.804895,
   "6658082f6bd4": 1797857718.922097,
   "665ceea106c0": 1797864731.978444,
@@ -1274,6 +1275,7 @@
   "918e7d874bfe": 1797884137.453481,
   "91f438d91770": 1797856483.580837,
   "922bd500e046": 1797867863.348255,
+  "92484ee16207": 1797939804.606693,
   "94463b684346": 1797616702.410114,
   "9499e52d8af2": 1797919777.276838,
   "94b5e05cdfbc": 1797890101.668295,
@@ -1401,7 +1403,6 @@
   "e679a9412d34": 1797600139.988715,
   "e733312ddadc": 1797630424.220813,
   "e77e7693804c": 1797846853.063771,
-  "e84af104d8a4": 1797594059.844079,
   "e86c073a6227": 1797890101.668295,
   "e8ef374d93e5": 1797603328.46257,
   "e92701245eb0": 1797630798.750759,
@@ -2262,31 +2263,6 @@
     "metals",
     "mining",
     "rally"
-   ]
-  },
-  "216ab8dce969": {
-   "t": 1797594059.844079,
-   "tk": null,
-   "w": [
-    "accomodante",
-    "augmenter",
-    "autres",
-    "banques",
-    "boj",
-    "centrales",
-    "continuera",
-    "directeur",
-    "intérêt",
-    "japon",
-    "plus",
-    "prochain",
-    "que",
-    "rester",
-    "son",
-    "sûrement",
-    "taux",
-    "tout",
-    "veillant"
    ]
   },
   "22026875f4c1": {
@@ -4131,6 +4107,22 @@
     "what"
    ]
   },
+  "61a3ba62c4ae": {
+   "t": 1797939804.606693,
+   "tk": null,
+   "w": [
+    "decide",
+    "depot",
+    "flatters",
+    "fy26",
+    "fy27",
+    "home",
+    "nyse",
+    "rates",
+    "refund",
+    "tariff"
+   ]
+  },
   "62bc63a6e7f1": {
    "t": 1797597426.368728,
    "tk": null,
@@ -4192,6 +4184,29 @@
     "retour",
     "taux",
     "tensions"
+   ]
+  },
+  "648dd0d05580": {
+   "t": 1797939804.606693,
+   "tk": null,
+   "w": [
+    "12",
+    "33",
+    "8",
+    "853",
+    "cents",
+    "chip",
+    "close",
+    "concerns",
+    "controls",
+    "depreciates",
+    "dollar",
+    "export",
+    "market",
+    "plunges",
+    "points",
+    "spark",
+    "taiwan"
    ]
   },
   "65b94702c3ca": {
@@ -5285,6 +5300,21 @@
     "official",
     "pce",
     "rose"
+   ]
+  },
+  "92484ee16207": {
+   "t": 1797939804.606693,
+   "tk": null,
+   "w": [
+    "2",
+    "anthropic",
+    "can",
+    "hold",
+    "makes",
+    "sense",
+    "total",
+    "trillion",
+    "valuation"
    ]
   },
   "94463b684346": {
@@ -7109,18 +7139,6 @@
     "rates",
     "should",
     "yield"
-   ]
-  },
-  "e84af104d8a4": {
-   "t": 1797594059.844079,
-   "tk": null,
-   "w": [
-    "gains",
-    "led",
-    "market",
-    "nvidia",
-    "rally",
-    "surge"
    ]
   },
   "e8ef374d93e5": {
