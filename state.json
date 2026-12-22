@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797890515.137584,
-   "title": "From $1,000 to More Than $12,000 in a Decade: Apple’s Run Continues, With Shares Up More Than 20% in 2026",
-   "ts": 1797889908.0,
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR0QtQ2pZR0swZE9XRWpBOHNBX2hCMnJLMUhRbHhFakV6VzMyVmFiNzhSOGdSMG01R2lPUEVJQVpaWURNaVdCYzJJc0Izc0hyaUw5VEZUakQtOGNqeENGN0pZRHJXUER0MmpfM2tsN2x0V0dSQ2toSE56NmZpM0ZfSGRDNFE3T0tmLVE?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "The Hill",
@@ -979,6 +970,15 @@
    "title": "H.B. Fuller Completes Acquisition of Advanced Medical Solutions to Create World’s Second Largest Tissue Bonding Adhesives Company",
    "ts": 1797946200.0,
    "url": "http://www.businesswire.com/news/home/20261222412776/en/H.B.-Fuller-Completes-Acquisition-of-Advanced-Medical-Solutions-to-Create-World%E2%80%99s-Second-Largest-Tissue-Bonding-Adhesives-Company/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797948068.692863,
+   "title": "US Redbook YoY Actual 11.6% (Forecast -, Previous 9.8%)|FJ",
+   "ts": 1797947858.0,
+   "url": "https://t.me/FinancialJuice/154720"
   }
  ],
  "journal": [],
@@ -1077,6 +1077,7 @@
   "24d679948111": 1797864731.978444,
   "25056306c415": 1797612557.587193,
   "258c54b57a79": 1797867863.348255,
+  "292f14d91fda": 1797948068.692863,
   "296c87ac1cd1": 1797621615.985819,
   "29b9fd6d85d2": 1797923547.489229,
   "29bea10f5214": 1797621186.393956,
@@ -1257,7 +1258,6 @@
   "8b483ca04f8b": 1797842407.04629,
   "8d8fb06746ab": 1797610429.18818,
   "8dc1e6766e2f": 1797874171.820528,
-  "8e63a252319d": 1797602180.879457,
   "8e729b9fdbaf": 1797624727.925935,
   "8f2a0d420714": 1797875045.340838,
   "8fde898aae74": 1797625918.245283,
@@ -2390,6 +2390,21 @@
     "inflation",
     "rate",
     "yields"
+   ]
+  },
+  "292f14d91fda": {
+   "t": 1797948068.692863,
+   "tk": null,
+   "w": [
+    "11",
+    "6",
+    "8",
+    "9",
+    "actual",
+    "forecast",
+    "previous",
+    "redbook",
+    "yoy"
    ]
   },
   "296c87ac1cd1": {
