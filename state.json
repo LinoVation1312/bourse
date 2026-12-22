@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797949272.747482,
-   "title": "Cloudflare Soars 21% in a Week on $8.6 Billion AI Deal as Its CEO Warns of “Y2K Every Single Day”",
-   "ts": 1797946626.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ3FKNzYtcnFiM25CbDBuVUg5SVgzcm5ETmg5MnYtLVBiY0FqQV9ubkdfRU02ME1RT1huek9SZmhVVjF1ZTVDVy1nMFpVSXR1eUdxZ1RGcTBWVV8tcGwxNDZpQ3g4MlhsNE9QcnZkSEY5NlBrMzRjLTZ4MnZSWS1XMHFFY19PVlhzR2c2dmVBOU81bVNj?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "CoinCodex",
@@ -979,6 +970,15 @@
    "title": "Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks",
    "ts": 1797975530.0,
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQkpzbFNTNFRDSTlRZXZkbUR4MUsxSHRHdGZyTHBOWk5JZ21qekNxTkFPZzBLWlo1NVJUa3lNZ0x4WUxHZ0Y3UXVoZjIzNWN4RXBQTHlucnFBOFlCSnpZdUhzbzUxdFpTODNfel8yMDVNRUNGVm5HYmxkVjd1T1AwYTZuZ2NQdEhPbVJwMmRxOVh1dkNsZ2RRRkU5X1Zad1NGLUJGSFFXalgwaV9tLXBJ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Livemint",
+   "t": 1797978373.649531,
+   "title": "Bitcoin Rallies After Anthropic Research on Quantum Threat",
+   "ts": 1797976078.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRUhXUWp5TDZNSWZxc2JuNjJNblRQLWJFeE1HbFVIbTUtTUJlb2xYeGRBWEJqLWJNODVhRjdCWW9MOW1uZ1RwbzdWLVljeGNtem52Q3lnSkE0blBwbFBfenM1TFAyYlk3WGltOHdxZmt0UXIzd25ReXNFczFhVTdqZTZ5c1NzbUF2dVR3eGVaNUhSRGhHVE9zclp1cjYxR05LMUd6TjVDdFRGSUR1REZj0gG0AUFVX3lxTE5mTnlVdWRpc3RFdWdkdkJXVGtOZ1pCWWVaRGdWaUVYMm41YnJSUFRHQnlpa181eWl4V3FDNkFBNmtubFdPQndFQ202YTc3cXV1SjB2WXFnMUlzTTd2eS1tMXRkLUoxM04xdzNJTXJsYVhHeXFzT1ZyS09mQy0tNEZLVnZlRkg3LS1XVWl6aUZFWWJKTnVUY1hJeFZrTEtXbTVjZ2ZlRjF0Z2dCaGlHd3NNMVNJYg?oc=5"
   }
  ],
  "journal": [],
@@ -1385,6 +1385,7 @@
   "f84a334b609b": 1797889316.326201,
   "f8ab3385990b": 1797864731.978444,
   "f90581732ba1": 1797937844.96702,
+  "f938037d6f19": 1797978373.649531,
   "fad1df7ad8ff": 1797875445.759884,
   "fb04b4965f6a": 1797938673.11395,
   "fb1e06dfbb1c": 1797933014.385329,
@@ -6726,6 +6727,18 @@
     "nvidia",
     "passes",
     "why"
+   ]
+  },
+  "f938037d6f19": {
+   "t": 1797978373.649531,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "bitcoin",
+    "quantum",
+    "rallies",
+    "research",
+    "threat"
    ]
   },
   "fb04b4965f6a": {
