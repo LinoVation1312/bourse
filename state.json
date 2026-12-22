@@ -261,60 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "The Moscow Times",
-   "t": 1797867476.222282,
-   "title": "Russian Stocks Fall After Central Bank Signals Possible Rate Hike",
-   "ts": 1797867372.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnpFSklPell5Y0cyUm1ieGpTYUJNNjhGdUlNVXlVLXRZZER0emRmUjBsalg2X3JmbUlVN2o4YVRhVmVmTlJhQnhzcnFUM25iS1hWV1hXSTd5Ym5Za2d2MW1rRWdGRUFVRUhMdDhuX3VfM280T0ItaDBGSUFmcVRxcmNLSDNGMFFiVEVIQmFqSnVhak1nZHBCcUxERmtxQXRsR1FMTm9zSDJNd2ROb0pZVy1hMU1rZw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 10,
-   "src": "Seeking Alpha",
-   "t": 1797867863.348255,
-   "title": "Soren Acquisition Corp. tumbles 22% as recent rally fades (SORN)",
-   "ts": 1797867329.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPODcwTFhHMG5DYUcycG95TVViTG56UUdUcThOM0JFQ3RiLXBtSU9FaGJ3ajZ3WVM4Z0JjR2FSTjd4bGl6aktSeUw5Y2Z3X2pGVVlYNm93eWZwZUFzZnljWDhIQWJ6VEZ6djROdmVTazE2bVd1ZlFtMWFudUd0Qnp6aWFJXy0weDFlSzdpQ2RTZ0hZbmc2cTlPRQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "StockTitan",
-   "t": 1797867863.348255,
-   "title": "A Fed Official Estimates Core PCE Inflation Rose to 3.4% in November",
-   "ts": 1797867689.0,
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CWGljYWFyTFN4Y1JMdnFnR2hWblptaFNCMk5mY1NLVE1OR2pyX3gyLTl6YkNkaGJqcnFCeWx4UXljTHdRNFk3SDh1aEswQmV6NFZlQUdWNnRWXzB0SWluQ3R5OUVqYzQ5TW9vMXNrbVhTUUozbTM2bkI1Zw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Reuters",
-   "t": 1797867863.348255,
-   "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
-   "ts": 1797864416.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797867863.348255,
-   "title": "Veraxa Biotech slides 15% as shares pull back after strong monthly surge (VRXA)",
-   "ts": 1797867705.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFlHYlpkSXotSTZnTzJ5MDNMU1VaN2U1WEpDb2dqdlA1WmNjWHNfY1Q1RGZBSzFDSGNWT3R0cUNkb3lkZFVkem0teXdfeUdkWkR5OW5xYkh3S0p5cFNUdE9ubzNfRjA4TW54clBqT0VEQ04wYVU3Tzl3X0JZN1hJQkZLTVBLQmpQbDMyM21Fblk2bGhIXzdpUHRVek1ZZWZMRE1nWlRnOWVLOGVnQUE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797867863.348255,
-   "title": "Forge Nano Holdings drops almost 18% as recent rally cools",
-   "ts": 1797867704.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNzRuM19vSDdRa0tEVTFFTmdwTGs1czZKS0tpeUhzZ21GYXZhWDVTT3h2YXZHUlFsbm9HY3owOXl2bk9UenRCam9VNFQtb0dpV3dfMlk0bVYwXzlyQ0o1S2NIOW9QTDBJaUdPN29DY2F2OHB6Sl8tcW4xZnIwMndsSFlZTEh6ckoxSFpnNzBQZFdieGxMWUNBSFF2aw?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,12 +925,64 @@
    "title": "Wall Street closes higher for fourth straight day as Alphabet, Meta climb",
    "ts": 1797889516.0,
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUzZpRU9vUVFyWWpTYTQzTnRSRHRfbHBob2xSZWxUcnk2Z2R3ZnJhYkpPOWNHRkVSUWVGU3BxVGFJbDVMYjdJWU5UMFZJX1ZTc19YdWNrLVduR1hrVHJhWUJ6cllfQ2tsbkRjaE14N2J0NmlpdE9QbkVMZjRZSUZvTkNUM2RxNDlQazNRdWRJNGxzRFZPMzVsWEFGVzVnbk9lMTZpMzh4NHdmVTV0N2JxRWJsaE1kdllwVkFDTTJsUlo3VU1sYkV3azg0RnFqMTRQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "Invezz",
+   "t": 1797919777.276838,
+   "title": "Tamron stock crashes 17% as Sony walks away from takeover talks",
+   "ts": 1797919744.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT2Q2VG1aa2R0S3lfTkdPcDE3Zlg2eGlleGtjUXl5TlJ4R1FYR1o5UGhsQ19lbTJFck8zakxUS0dBQlZ1d0ZXWG1DMjFPVngwUHhvYURaMUh2OS1rTUEyVl90RktGTURuQ09LQWNMNVpVRTBFaXJSWm9xQV9va05xWHJYTTNrd0dnWkpHUV80bmpSQVdyTmNJMUQ0VkFjZ0k?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Seeking Alpha",
+   "t": 1797919777.276838,
+   "title": "Trump slaps 100% tariff on anthracite coal imports on national security grounds",
+   "ts": 1797917888.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQlBxTF8yVHZXZC1CdENMelR4dVk4ZTJyUW8yVHdoc2tuRVJuWV8tYWkzU3FqdkE5RUhINjhiZ2tGOU05VlZLT083c2xDQUtCYVo2dTM0TjYwTjZfRG9QRkFOS1FPZmlZd05ZQlVGMUx0TmF5WC1kMFdjSEMwb3ZWWjJNZU5kX0hadkh6Z0dubGo3SmZ6V0lEQzlkODQzQWM5XzVGMU5jdHlpWHZYRHVfbDFSR21UeHM?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "The Economic Times",
+   "t": 1797919777.276838,
+   "title": "Mphasis - IT stocks mayhem! Infosys, Wipro, LTM tumble up to 31% in 2026. Check full list before year-end",
+   "ts": 1797916197.0,
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNl9QU3JTTWV6bEhBVFF5YzJGb3JOZWhyc1BldXJfZkk1VVJBc3BUZG40WnVUT0RCbDAxb3VpZU9KTVJZYnFOUFBRN20zSUhVV0hVTUxvS19vbWZlNHJMaUVzOWljOGJUcjlGTjdJVk9lRVUzVTFsMHhwRW03Ym5LWlp0SnRpU05FbGJpanhEMnlMdjhDVE1vdGdQZUFxbzF2Nlp1MEdrNEVjTVU3MmYxRmg5V0ZneE5BdDBma1poWENIZ011dW5TeGRiem1TUUQ5T2RrNzJueFlOSkFuczdaNnBoX2dJdGZsRjNVSXVxeDFqNk51LUZkemlweEwwU1U?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1797919777.276838,
+   "title": "XE Stock Eyes Best Month Ever — Wall Street Sees Shares Doubling As Another Amazon-Backed Nuclear Project Clears NRC Hurdle",
+   "ts": 1797918120.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNmpCNlcwVlRmQkMtNWRKMTNIalNkSGliZk1QdElndW1TaUFOSlVTNzM3VFQyVHlKck1DdjZlckMzVnMtc0plY1BhaUFFSnN3YklxeXpGMkpERUR6ZXRIbnZneEJYeVNQcDhPdDVSWHlJT2tWQjZmdXhFVkhTck1nalRnMC1vdk5wYmhISS1pZmhVZFU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797919777.276838,
+   "title": "RBA minutes flag inflation above 3% until late 2027, signal restrictive rates",
+   "ts": 1797916419.0,
+   "url": "https://seekingalpha.com/news/4685546-rba-minutes-flag-inflation-above-3-until-late-2027-signal-restrictive-rates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797919777.276838,
+   "title": "Pernod, Carlsberg Take India IPO Route as Alcohol Market Surges",
+   "ts": 1797915460.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/pernod-carlsberg-take-india-ipo-route-as-alcohol-market-surges"
   }
  ],
  "journal": [],
- "levels": {
-  "day|2026-12-21|CSIQ|-": 1
- },
+ "levels": {},
  "modes": {
   "date": "2026-12-21",
   "scores": {
@@ -1050,13 +1048,13 @@
   "11de05ef5582": 1797593670.795516,
   "11ea0e29ab06": 1797621186.393956,
   "121b129c47b3": 1797867042.419221,
-  "12af27c1f4eb": 1797573874.133626,
   "1431f3324d74": 1797603328.46257,
   "14c4856e3ea5": 1797595218.832253,
   "159903467fb8": 1797575710.580369,
   "15a818ad8171": 1797863113.06947,
   "15cc7587a619": 1797840455.306069,
   "15dd584d1e6e": 1797857718.922097,
+  "1769a9dfb115": 1797919777.276838,
   "17df6962f94d": 1797871888.304579,
   "182bf8e699ec": 1797577759.502859,
   "18a880fe5aed": 1797839000.538828,
@@ -1153,6 +1151,7 @@
   "445ac3fc79f4": 1797610865.781227,
   "45fe80a7e58a": 1797577759.502859,
   "4604610353e5": 1797881836.781073,
+  "46e2afa871d7": 1797919777.276838,
   "489b4fa89284": 1797890515.137584,
   "493ea052639b": 1797588537.762443,
   "494b4144b424": 1797868249.691465,
@@ -1182,6 +1181,7 @@
   "526c5da10e2c": 1797882610.99149,
   "5298294cd563": 1797600139.988715,
   "531117faf37f": 1797606290.353572,
+  "541fa3da0dd3": 1797919777.276838,
   "543d24017d47": 1797843206.110496,
   "5494de928f05": 1797610429.18818,
   "54b54adfcf1a": 1797885031.071273,
@@ -1210,7 +1210,6 @@
   "5fb8db37d38f": 1797887120.575038,
   "6030d91bb96d": 1797867042.419221,
   "609fff60627a": 1797601798.614839,
-  "60a9bfbb28c7": 1797573874.133626,
   "6109d9d76ca9": 1797612913.238327,
   "62bc63a6e7f1": 1797597426.368728,
   "633190af6b80": 1797860951.927459,
@@ -1250,7 +1249,6 @@
   "734909439007": 1797626673.360807,
   "7350c410ba18": 1797884137.453481,
   "73c87fd9b53d": 1797578960.014264,
-  "749efcb2713e": 1797573874.133626,
   "76aa1e3be07e": 1797887120.575038,
   "76c49c4c48cb": 1797873320.744306,
   "76c824df5de8": 1797588537.762443,
@@ -1298,6 +1296,7 @@
   "91f438d91770": 1797856483.580837,
   "922bd500e046": 1797867863.348255,
   "94463b684346": 1797616702.410114,
+  "9499e52d8af2": 1797919777.276838,
   "94b5e05cdfbc": 1797890101.668295,
   "952db2f65744": 1797869809.414299,
   "954fe2be88ce": 1797878851.597978,
@@ -1326,7 +1325,6 @@
   "a26b6721d805": 1797891170.859377,
   "a36d810aab2b": 1797590974.273308,
   "a3f6455ce386": 1797630424.220813,
-  "a4d68722c838": 1797573874.133626,
   "a530882d2195": 1797579942.513795,
   "a99959e48668": 1797888926.777693,
   "aa191d5a8a7a": 1797852719.413302,
@@ -1344,6 +1342,7 @@
   "b20bd7a742be": 1797601401.667405,
   "b4124a34e926": 1797609306.282002,
   "b43220421739": 1797872277.305658,
+  "b48002e91c67": 1797919777.276838,
   "b48bb944de38": 1797867863.348255,
   "b49d01a6b88e": 1797623255.67956,
   "b4e25f6a4b6c": 1797593223.137797,
@@ -1443,7 +1442,6 @@
   "e77e7693804c": 1797846853.063771,
   "e84af104d8a4": 1797594059.844079,
   "e86c073a6227": 1797890101.668295,
-  "e886c59ccbe3": 1797573874.133626,
   "e8ef374d93e5": 1797603328.46257,
   "e92701245eb0": 1797630798.750759,
   "e988a67dc0ee": 1797574898.029377,
@@ -1452,7 +1450,6 @@
   "ea36556e70e8": 1797606290.353572,
   "eb3f44be83fd": 1797593223.137797,
   "eb573db1016a": 1797582232.400487,
-  "ebdd9c3fa15a": 1797573874.133626,
   "ed1edf8ecbc0": 1797632159.804895,
   "ed6b6c9a5a96": 1797608528.815026,
   "ee6af9bcbafd": 1797574898.029377,
@@ -1462,18 +1459,16 @@
   "f09743278bc2": 1797583852.229178,
   "f1415bbcecfa": 1797577759.502859,
   "f1462dddd07c": 1797870265.425915,
-  "f15ac7ce946a": 1797573874.133626,
   "f1cd824b0f48": 1797845686.099903,
-  "f290fe9fe025": 1797573874.133626,
   "f300277842e9": 1797580726.945944,
   "f3318792c640": 1797578960.014264,
   "f358c36bd191": 1797880239.856917,
-  "f3ab86b8ea29": 1797573874.133626,
   "f5f1402c13f7": 1797596191.447771,
   "f623f26434b8": 1797598216.977019,
   "f64ebb481844": 1797622024.015206,
   "f72ef68307f7": 1797624727.925935,
   "f74d96a6c3ba": 1797620737.176604,
+  "f7d05bf2b3ea": 1797919777.276838,
   "f84a334b609b": 1797889316.326201,
   "f8ab3385990b": 1797864731.978444,
   "f954c1a7d1c1": 1797601015.771959,
@@ -2076,21 +2071,6 @@
     "today"
    ]
   },
-  "12af27c1f4eb": {
-   "t": 1797573874.133626,
-   "tk": null,
-   "w": [
-    "1989",
-    "2026",
-    "boj",
-    "capping",
-    "hikes",
-    "most",
-    "raises",
-    "rates",
-    "since"
-   ]
-  },
   "1431f3324d74": {
    "t": 1797603328.46257,
    "tk": null,
@@ -2158,6 +2138,20 @@
     "msft",
     "palantir",
     "yorkville"
+   ]
+  },
+  "1769a9dfb115": {
+   "t": 1797919777.276838,
+   "tk": null,
+   "w": [
+    "17",
+    "away",
+    "crashes",
+    "sony",
+    "takeover",
+    "talks",
+    "tamron",
+    "walks"
    ]
   },
   "17df6962f94d": {
@@ -3615,6 +3609,22 @@
     "spcx"
    ]
   },
+  "46e2afa871d7": {
+   "t": 1797919777.276838,
+   "tk": null,
+   "w": [
+    "100",
+    "anthracite",
+    "coal",
+    "grounds",
+    "imports",
+    "national",
+    "security",
+    "slaps",
+    "tariff",
+    "trump"
+   ]
+  },
   "489b4fa89284": {
    "t": 1797890515.137584,
    "tk": null,
@@ -4081,6 +4091,28 @@
     "university"
    ]
   },
+  "541fa3da0dd3": {
+   "t": 1797919777.276838,
+   "tk": null,
+   "w": [
+    "amazon",
+    "another",
+    "backed",
+    "best",
+    "clears",
+    "doubling",
+    "ever",
+    "eyes",
+    "hurdle",
+    "month",
+    "nrc",
+    "nuclear",
+    "project",
+    "sees",
+    "street",
+    "wall"
+   ]
+  },
   "5494de928f05": {
    "t": 1797610429.18818,
    "tk": null,
@@ -4443,19 +4475,6 @@
     "micron",
     "nvidia",
     "warning"
-   ]
-  },
-  "60a9bfbb28c7": {
-   "t": 1797573874.133626,
-   "tk": null,
-   "w": [
-    "94",
-    "applications",
-    "chinese",
-    "half",
-    "ipo",
-    "plummet",
-    "second"
    ]
   },
   "6109d9d76ca9": {
@@ -5042,24 +5061,6 @@
     "unichem",
     "update",
     "usfda"
-   ]
-  },
-  "749efcb2713e": {
-   "t": 1797573874.133626,
-   "tk": null,
-   "w": [
-    "1",
-    "5",
-    "asian",
-    "boj",
-    "dip",
-    "futures",
-    "hikes",
-    "markets",
-    "micron",
-    "mixed",
-    "outlook",
-    "rate"
    ]
   },
   "76aa1e3be07e": {
@@ -5710,6 +5711,21 @@
     "won"
    ]
   },
+  "9499e52d8af2": {
+   "t": 1797919777.276838,
+   "tk": null,
+   "w": [
+    "alcohol",
+    "carlsberg",
+    "india",
+    "ipo",
+    "market",
+    "pernod",
+    "route",
+    "surges",
+    "take"
+   ]
+  },
   "94b5e05cdfbc": {
    "t": 1797890101.668295,
    "tk": null,
@@ -6109,25 +6125,6 @@
     "year"
    ]
   },
-  "a4d68722c838": {
-   "t": 1797573874.133626,
-   "tk": null,
-   "w": [
-    "bank",
-    "ceos",
-    "dimon",
-    "encryption",
-    "jpmorgan",
-    "july",
-    "post",
-    "quantum",
-    "readiness",
-    "say",
-    "sources",
-    "targets",
-    "tells"
-   ]
-  },
   "a530882d2195": {
    "t": 1797579942.513795,
    "tk": null,
@@ -6383,6 +6380,26 @@
     "million",
     "one",
     "takeover"
+   ]
+  },
+  "b48002e91c67": {
+   "t": 1797919777.276838,
+   "tk": null,
+   "w": [
+    "2026",
+    "31",
+    "before",
+    "check",
+    "end",
+    "full",
+    "infosys",
+    "list",
+    "ltm",
+    "mayhem",
+    "mphasis",
+    "tumble",
+    "wipro",
+    "year"
    ]
   },
   "b49d01a6b88e": {
@@ -7778,21 +7795,6 @@
     "surge"
    ]
   },
-  "e886c59ccbe3": {
-   "t": 1797573874.133626,
-   "tk": null,
-   "w": [
-    "225",
-    "boj",
-    "hike",
-    "index",
-    "japan",
-    "nikkei",
-    "rate",
-    "rising",
-    "why"
-   ]
-  },
   "e8ef374d93e5": {
    "t": 1797603328.46257,
    "tk": null,
@@ -7907,23 +7909,6 @@
     "set",
     "seven",
     "sun"
-   ]
-  },
-  "ebdd9c3fa15a": {
-   "t": 1797573874.133626,
-   "tk": null,
-   "w": [
-    "31",
-    "core",
-    "fresh",
-    "high",
-    "highest",
-    "inflation",
-    "japan",
-    "raises",
-    "rates",
-    "surges",
-    "year"
    ]
   },
   "ed1edf8ecbc0": {
@@ -8082,23 +8067,6 @@
     "sees"
    ]
   },
-  "f15ac7ce946a": {
-   "t": 1797573874.133626,
-   "tk": null,
-   "w": [
-    "1",
-    "1995",
-    "25bps",
-    "5",
-    "bank",
-    "highest",
-    "japan",
-    "key",
-    "raises",
-    "rate",
-    "since"
-   ]
-  },
   "f1cd824b0f48": {
    "t": 1797845686.099903,
    "tk": null,
@@ -8112,25 +8080,6 @@
     "sales",
     "surge",
     "why"
-   ]
-  },
-  "f290fe9fe025": {
-   "t": 1797573874.133626,
-   "tk": null,
-   "w": [
-    "2",
-    "bank",
-    "boj",
-    "central",
-    "cpi",
-    "easing",
-    "inflation",
-    "likely",
-    "monetary",
-    "near",
-    "stay",
-    "tweaks",
-    "underlying"
    ]
   },
   "f300277842e9": {
@@ -8187,23 +8136,6 @@
     "spacex",
     "surge",
     "tvl"
-   ]
-  },
-  "f3ab86b8ea29": {
-   "t": 1797573874.133626,
-   "tk": null,
-   "w": [
-    "000",
-    "10",
-    "49",
-    "atomberg",
-    "cap",
-    "crosses",
-    "debut",
-    "ipo",
-    "market",
-    "surge",
-    "technologies"
    ]
   },
   "f5f1402c13f7": {
@@ -8286,6 +8218,24 @@
     "quantum",
     "set",
     "week"
+   ]
+  },
+  "f7d05bf2b3ea": {
+   "t": 1797919777.276838,
+   "tk": null,
+   "w": [
+    "2027",
+    "3",
+    "above",
+    "flag",
+    "inflation",
+    "late",
+    "minutes",
+    "rates",
+    "rba",
+    "restrictive",
+    "signal",
+    "until"
    ]
   },
   "f84a334b609b": {
