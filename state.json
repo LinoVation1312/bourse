@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Reuters",
-   "t": 1797923547.489229,
-   "title": "Gold hits near three-week low; US inflation data in focus - Reuters",
-   "ts": 1797919004.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797923547.489229,
@@ -979,6 +970,15 @@
    "title": "Live updates: Starship soars in orbit, notching key milestones as SpaceX aims for the ‘holy grail’ of rocketry",
    "ts": 1797950160.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSjkySEV2VWszbTJ4cDVBT1FYTXd0WGc5WlcxaDRBLUNydUNvSUd3aDBURGhUZE5VQ0tWRjVfUExZVWJGSU1tQVpWYTdoWksxQk9OT1FQOHN3WHNvVDdiV3NyUTJLM2M1YVJmQ09fa0RuNUFpNWpSZkRHcU44XzBuZW5IMEExT290RGRscE9TdENhYS1BVkh6WUJfdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797953888.962759,
+   "title": "Monolithic Power Systems retreats 9% amid tech and semiconductor sell-off (MPWR)",
+   "ts": 1797953479.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFhMbGF2a1g2Y3pESi02Sk5pYUxvMzBiZEo3UDl6b284cDFjX0RvVWhzUHBjZF9CaldMeUxkbmlONWRZSWctWXJTY21Qb050bDJiNHVRa0QxbjhQeFBoMHdMcTJXWVcwZWUxeFpNTTF6VVZWR3NFczBHaGlJREhQYmNWVVRpM2ROV3BPNmdxRENqRXNmVlhvZlNseW5HazNpOWpma0FLVUtuUUxjbVpqZ3RXWjRncFVRN3c?oc=5"
   }
  ],
  "journal": [],
@@ -1030,7 +1030,6 @@
   "0cbe795372d2": 1797615149.088533,
   "0dbd54c74271": 1797931790.612796,
   "0df87acc5b96": 1797608528.815026,
-  "0e67411bb83a": 1797608118.806136,
   "0f28e8b027f7": 1797889733.760854,
   "0fc172b0061f": 1797951364.091876,
   "1060b769b6a5": 1797630424.220813,
@@ -1248,7 +1247,6 @@
   "84d5969c02cc": 1797939040.607495,
   "85379f9ae008": 1797841384.747513,
   "86a1c4508d18": 1797927377.80871,
-  "87399b142b9c": 1797608118.806136,
   "8869d63e3991": 1797849640.23361,
   "89d4897535c5": 1797617600.526983,
   "89d77b615b22": 1797929262.538957,
@@ -1341,6 +1339,7 @@
   "cccafde70bcf": 1797841384.747513,
   "cccea3add22d": 1797887120.575038,
   "cccefe9a7ff8": 1797617600.526983,
+  "cd8e7527b633": 1797953888.962759,
   "cdd4bcfc36f5": 1797883558.60695,
   "ce4d950b9416": 1797867476.222282,
   "ceb93fdaa2eb": 1797623255.67956,
@@ -1393,7 +1392,6 @@
   "eee1b95c5d3f": 1797868249.691465,
   "ef8ace1af03f": 1797932209.599303,
   "efc0f0eaca92": 1797953413.686078,
-  "f08fada26c02": 1797608118.806136,
   "f1462dddd07c": 1797870265.425915,
   "f1cd824b0f48": 1797845686.099903,
   "f23601f73d38": 1797929633.601638,
@@ -1688,21 +1686,6 @@
     "signal",
     "surged",
     "tsmc"
-   ]
-  },
-  "0e67411bb83a": {
-   "t": 1797608118.806136,
-   "tk": null,
-   "w": [
-    "before",
-    "face",
-    "fed",
-    "goldman",
-    "inflation",
-    "kaplan",
-    "must",
-    "off",
-    "pays"
    ]
   },
   "0fc172b0061f": {
@@ -6192,6 +6175,22 @@
     "sees"
    ]
   },
+  "cd8e7527b633": {
+   "t": 1797953888.962759,
+   "tk": null,
+   "w": [
+    "9",
+    "monolithic",
+    "mpwr",
+    "off",
+    "power",
+    "retreats",
+    "sell",
+    "semiconductor",
+    "systems",
+    "tech"
+   ]
+  },
   "cdd4bcfc36f5": {
    "t": 1797883558.60695,
    "tk": null,
@@ -6870,27 +6869,6 @@
     "world"
    ]
   },
-  "f08fada26c02": {
-   "t": 1797608118.806136,
-   "tk": null,
-   "w": [
-    "100",
-    "18",
-    "7",
-    "anthropic",
-    "approximately",
-    "billion",
-    "buying",
-    "demand",
-    "ipo",
-    "joins",
-    "jpmorgan",
-    "month",
-    "nasdaq",
-    "one",
-    "sees"
-   ]
-  },
   "f1cd824b0f48": {
    "t": 1797845686.099903,
    "tk": null,
@@ -7239,7 +7217,7 @@
  "offset": 125508288,
  "positions": {},
  "sent": {
-  "flash|CSIQ": "2026-12-21T18:47:31+00:00",
+  "flash|CSIQ": "2026-12-22T15:38:08+00:00",
   "flash|QNC": "2026-12-17T15:30:31+00:00",
   "idea|AAPL|capitulation|2026-12-14": "2026-12-14T21:28:48+00:00",
   "idea|AMZN|breakout|2026-12-18": "2026-12-18T21:26:31+00:00",
