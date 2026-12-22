@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1797887120.575038,
-   "title": "Nvidia: The Selloff Of A Lifetime, The Opportunity Of A Decade (NASDAQ:NVDA)",
-   "ts": 1797886716.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWtBcVlVVmNsNEladGw0NXlmYXFFVWdJWmNMX3RrT2hmRFFvWTZlZGVCN191TzFVcTZGcjNUcS16aEZBVTQ1Y0hDV1NneEpPR2pBX2xKd0c0Z1FjT1pxQXFwZm4xYXBjMW5pdklOOGJ2MEJvYWJGN1dHbE1CdHo5dDRuYjVpN1pNZFQ4YW8tdkJPUjBhRmZHaEJzS19lTDNyZkg4?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "NBC News",
@@ -979,6 +970,15 @@
    "title": "Stock market outlook 2027: Earnings growth, crude oil key to sustaining rally",
    "ts": 1797943985.0,
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcnc4YktlUWJHRUhxRFVIUWlXaml1clY2ejJIYWtCMEhPemNJeGJHZTdCTEFhSm5fNFdrSHJsMEEtbnZkOU96WElYdFFKckM2Vk91UFFlamFEU1VveDRwWXlPNTF4djBYUmE0ZGFvOXNwdzVUZWJfZkpqVkFOT2F6aGY2bXdubVVCRThPVld1TEpQUTBCM3JnVlpUWk5sVjJOZHVpUnRkNFlwSUcxblNUcA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797945191.822883,
+   "title": "Anthropic Enters The Nasdaq 100: The SpaceX Analogue And My Bullish Conviction (SP500)",
+   "ts": 1797944400.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQmd6c2xlQUIwREpreU1Vem1od1EtalRDQ2JxUVBPWWg5a3pzQkxvRng4cGZTVXdITkp2U2xfNk1uUHBNNk53N0xEU2w0YzVySmxvYzRfTkNVeWUxaWIwbHBXUHBvejZmbDJRLWlmU25UOTFZLU9tUFZKZGhFMEZBTFpMVzRKTXFILTNVa0xyRGhGOEx2b1IxZnFER3JVVG1ua21Ja0ZreGNEdV9oRFhJRlFhZ0txY1d4VGc?oc=5"
   }
  ],
  "journal": [],
@@ -1056,7 +1056,6 @@
   "1942564770a8": 1797930810.298794,
   "19605e114ac8": 1797862572.888845,
   "1a006041edc0": 1797614746.086162,
-  "1ad5850d177b": 1797599216.489253,
   "1aef8193a96b": 1797853841.507304,
   "1c3a95c651a8": 1797612153.645546,
   "1d5748ae6d0d": 1797848389.292647,
@@ -1187,6 +1186,7 @@
   "6109d9d76ca9": 1797612913.238327,
   "61a3ba62c4ae": 1797939804.606693,
   "633190af6b80": 1797860951.927459,
+  "637ffe25a227": 1797945191.822883,
   "63c7fd5ce840": 1797619041.188294,
   "6489e579227a": 1797601015.771959,
   "648dd0d05580": 1797939804.606693,
@@ -2050,26 +2050,6 @@
     "fades",
     "fall",
     "nasdaq"
-   ]
-  },
-  "1ad5850d177b": {
-   "t": 1797599216.489253,
-   "tk": null,
-   "w": [
-    "366",
-    "6",
-    "about",
-    "beat",
-    "fell",
-    "forecasts",
-    "jumped",
-    "means",
-    "micron",
-    "news",
-    "sales",
-    "sell",
-    "what",
-    "yet"
    ]
   },
   "1aef8193a96b": {
@@ -4050,6 +4030,21 @@
     "risk",
     "sachs",
     "undervaluation"
+   ]
+  },
+  "637ffe25a227": {
+   "t": 1797945191.822883,
+   "tk": null,
+   "w": [
+    "100",
+    "analogue",
+    "anthropic",
+    "bullish",
+    "conviction",
+    "enters",
+    "nasdaq",
+    "sp500",
+    "spacex"
    ]
   },
   "63c7fd5ce840": {
