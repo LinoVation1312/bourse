@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "finance.biggo.com",
-   "t": 1797929262.538957,
-   "title": "【Yuanta Financial Holding FY2026 Q3 Earnings Call】First Three Quarters Net Profit After Tax NT$55 Billion, Up 106% YoY; Securities Subsidiary Earns NT$37.1 Billion, Up 125% YoY",
-   "ts": 1797928440.0,
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTV1F2bVFMcEkxVENPVDZSSU12Sm05bHU3YVJaTGhmbUZsVWZrR2JkblM4UllrMmppclAyeDFaX2tjdFpVRVdjXzhwYWVBSEI3R2FYdFBtZzF6UEVIUUlra3JB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1797929262.538957,
-   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "ts": 1797928967.0,
-   "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1797929262.538957,
-   "title": "Milan Stock Exchange opens higher in year-end rally, banks perform well, tech stocks down",
-   "ts": 1797928477.0,
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN21zQkhINzMtNk9xSlJKTEtNTFI2cVZoRzVCb2d2RU9JVUFDbVhBa0ZuSm42SUJIcjFSbEw1VVRvOU9GNTRTWDhCT0taOEVSTW42TWpLc2tfTHppSENKbnRTYnprNHRxOTRyT25VMWFuOGMtaTFqb2VJbmxwRER2YlZSWllTLUd6VWMtcmkxWTZTT3loN2VabjRuTWpNZ091UGdFU3lGaElTdk4yYl8yWUNGb0hodUl1NzVPLUY5VjNBV2xFZWJlajZXSE9LMmprUFAwaU9pZw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797929633.601638,
@@ -979,6 +952,33 @@
    "title": "Norway’s crude oil output fell 8.7% year-on-year in November",
    "ts": 1797955354.0,
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdnlaNmhXTVpGRHJZV0hzcEFhWGtpVzBuYUFvZkF6SDNFYnczd2I3cF9EZ2JrMHhtNEF5OXdsTm1NQ3ZXWTlRZ3hGLUZzV1hRU2NaR2ktcTdobjBxUklZeHJ5ZEF1bWd2amRTRnpkZThaUTNaYUl0X1NNZms4czVmUUhkRmV6Wm1zZ0VvSS13?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "Livemint",
+   "t": 1797958108.719509,
+   "title": "US Markets Today: Nvidia falls 5%, AMD drops 8% as chip export curbs trigger AI stock selloff; Nasdaq 100 sinks 2%",
+   "ts": 1797954975.0,
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQT1NpTm0zdzF5X0FQdG1ISldIbGpzOTZMczQ0QnhFSzUwejRTRE9BT1NDT0pVM2FjWVQ5dUM4SXpkdUNoYlhQNm5HUDRvSmhHQllMUC1tSV9vMWpyNnE5QXJESVhmWk9zcWZoVndQZ3c1OC1lcWs2YkY0anVLREt1dDVXcFF2XzdXc3RPNksxVXZGbWI4bHlSY0xldWliRHNERUlUNFlDNlRqNVZwckJwb0U4a281MVF6cDRzekczUnBuRXI2dldGRm9pMmFfaU1rdzI3U1YxRWdvV1B2TU5wckt2X1ZVdV9fR29ScUlyVVFZUmlWZnNFV3gxeWpsRmlrWUpLbTNNNEVSd9IBjwJBVV95cUxPVEN1Q28tRF90MWo4UTM4OWhRZnZONFRpTFJVRXBtd3JfdjQyWW1XTU1MNWo4ZEFFNGM2SlRENElGY3dRSWZfdzZfRFdIY3ZhTTlNVmhfUFIxbDJYWkJLQXc1eDEzWUh4OU40b0N4bFI3NE5FakYySVIwZF9Bcjk4SUwzc2dxbnJXZVdTc01nNHU4SFdKUWRqMWxlaEZJUk43cGpIeDQxTTZBWXZJNUwtTmJCZ3FERi15VEt2b1I2aHhCN1dVMVNDanR2bE1zdTJaazlGZUJGMy1MQWwwT2xBZHlLX1VsVEJMbU5NUFo1MWxBS2M3RzdVcng5bUtRRGhadzctQzR3cnpaRUp1SlBV?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797958108.719509,
+   "title": "Senator Rochester asks FBI to seize Nvidia's Huang's devices. $NVDA|FJ",
+   "ts": 1797958060.0,
+   "url": "https://t.me/FinancialJuice/154738"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797958108.719509,
+   "title": "This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom)",
+   "ts": 1797957121.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHdyelNqQXVxNzZRZDRLSURsOTJBcEJCMXVHcGZEb1RRVC1EamQ4VGhBdHNWNEM5QWJMQjNnS1U1ZmdpUDNpbGNxYUwwSEFhcTFIMkhXOTlONkZULXR5dXJSN1lNbWUya05FUVZOT1BOVmtBVjQ1VzJhdHJIVzdZa2JDX01URzEtRkZnWmszNkoyT2xS?oc=5"
   }
  ],
  "journal": [],
@@ -1055,7 +1055,6 @@
   "19605e114ac8": 1797862572.888845,
   "1a006041edc0": 1797614746.086162,
   "1aef8193a96b": 1797853841.507304,
-  "1c3a95c651a8": 1797612153.645546,
   "1d5748ae6d0d": 1797848389.292647,
   "1d98b617dc83": 1797948784.212733,
   "1dd3a98dc66e": 1797868608.488063,
@@ -1232,6 +1231,7 @@
   "7ff92998febb": 1797866680.849338,
   "81f1d3ac3ef9": 1797630025.659327,
   "826f4d3fcd9b": 1797876423.275085,
+  "82eab757703d": 1797958108.719509,
   "8357c6770d3f": 1797876423.275085,
   "836bfa13473b": 1797928838.425742,
   "83fa7da923bc": 1797618163.696203,
@@ -1304,6 +1304,7 @@
   "b9b0a75f9ed9": 1797890515.137584,
   "b9ce7186b7a5": 1797954670.695617,
   "ba8565d29abb": 1797942719.151675,
+  "bbbdd9bdf72c": 1797958108.719509,
   "bc2a9a7a8088": 1797923547.489229,
   "bca0a207c5f8": 1797618163.696203,
   "bcc7e6f76b63": 1797620737.176604,
@@ -1364,7 +1365,6 @@
   "ddc55078868f": 1797632159.804895,
   "de0fb63cf0e4": 1797840455.306069,
   "def59baa412d": 1797613320.490782,
-  "df42b0797cbe": 1797612153.645546,
   "df4d9355ea4c": 1797940587.079783,
   "df61fee80d83": 1797839000.538828,
   "e0cba78c8785": 1797869809.414299,
@@ -1390,6 +1390,7 @@
   "f358c36bd191": 1797880239.856917,
   "f64e6c2e904d": 1797944022.266794,
   "f64ebb481844": 1797622024.015206,
+  "f70dc98ac25a": 1797958108.719509,
   "f72ef68307f7": 1797624727.925935,
   "f74d96a6c3ba": 1797620737.176604,
   "f7d05bf2b3ea": 1797919777.276838,
@@ -1968,27 +1969,6 @@
     "today",
     "tokenized",
     "usd"
-   ]
-  },
-  "1c3a95c651a8": {
-   "t": 1797612153.645546,
-   "tk": null,
-   "w": [
-    "2",
-    "already",
-    "fed",
-    "handpicked",
-    "having",
-    "hikes",
-    "interest",
-    "kevin",
-    "later",
-    "rate",
-    "run",
-    "second",
-    "thoughts",
-    "trump",
-    "warsh"
    ]
   },
   "1d5748ae6d0d": {
@@ -4672,6 +4652,20 @@
     "today"
    ]
   },
+  "82eab757703d": {
+   "t": 1797958108.719509,
+   "tk": null,
+   "w": [
+    "2027",
+    "alphabet",
+    "beat",
+    "broadcom",
+    "hint",
+    "not",
+    "nvidia",
+    "will"
+   ]
+  },
   "8357c6770d3f": {
    "t": 1797876423.275085,
    "tk": null,
@@ -5635,6 +5629,29 @@
     "trump"
    ]
   },
+  "bbbdd9bdf72c": {
+   "t": 1797958108.719509,
+   "tk": null,
+   "w": [
+    "100",
+    "2",
+    "5",
+    "8",
+    "amd",
+    "chip",
+    "curbs",
+    "drops",
+    "export",
+    "falls",
+    "markets",
+    "nasdaq",
+    "nvidia",
+    "selloff",
+    "sinks",
+    "today",
+    "trigger"
+   ]
+  },
   "bc2a9a7a8088": {
    "t": 1797923547.489229,
    "tk": null,
@@ -6524,20 +6541,6 @@
     "ward"
    ]
   },
-  "df42b0797cbe": {
-   "t": 1797612153.645546,
-   "tk": null,
-   "w": [
-    "2027",
-    "cloud",
-    "deflation",
-    "goldman",
-    "macro",
-    "pressures",
-    "rate",
-    "risks"
-   ]
-  },
   "df61fee80d83": {
    "t": 1797839000.538828,
    "tk": null,
@@ -6800,6 +6803,21 @@
     "technologies",
     "xanadu",
     "xndu"
+   ]
+  },
+  "f70dc98ac25a": {
+   "t": 1797958108.719509,
+   "tk": null,
+   "w": [
+    "asks",
+    "devices",
+    "fbi",
+    "huang",
+    "nvda",
+    "nvidia",
+    "rochester",
+    "seize",
+    "senator"
    ]
   },
   "f72ef68307f7": {
