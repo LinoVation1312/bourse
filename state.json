@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Reuters",
-   "t": 1797935955.749596,
-   "title": "Gold extends losses on rate-hike bets; key US inflation in focus - Reuters",
-   "ts": 1797930497.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Bloomberg.com",
    "t": 1797935955.749596,
@@ -979,6 +970,15 @@
    "title": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’",
    "ts": 1797960580.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Le Revenu",
+   "t": 1797962278.562905,
+   "title": "Wall Street : le Nasdaq recule, Nvidia et Anthropic décrochent",
+   "ts": 1797961860.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObkI4ZTdPZTlSTXlOUWMyaDQ0Y1RXNGthTHFYSUdialJzTEZZd25td1RNdDJKNW5WV1VvZGpHeEo5RTRQV0J2dmtMcWlhY080Y29wbWpZMTlCOWxWdG1vbERYOU9DY05obl9CRDVlbUpPRko2cXdaWjJZakJKLTJlbWlRZ0RlR09OWlVkZDZfMHh3YXNhRVdoMjJLS1paM2dLR2s5cWtR?oc=5"
   }
  ],
  "journal": [],
@@ -1083,6 +1083,7 @@
   "2ca3d8953b5c": 1797627945.375492,
   "2e0110b78337": 1797841384.747513,
   "2ed892c2ed99": 1797929262.538957,
+  "2fb064c0a10a": 1797962278.562905,
   "3044ee53c35e": 1797860951.927459,
   "31734e067b9d": 1797868249.691465,
   "31e2d1c9a3ee": 1797880239.856917,
@@ -2395,6 +2396,19 @@
     "remains",
     "year",
     "yield"
+   ]
+  },
+  "2fb064c0a10a": {
+   "t": 1797962278.562905,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "décrochent",
+    "nasdaq",
+    "nvidia",
+    "recule",
+    "street",
+    "wall"
    ]
   },
   "3044ee53c35e": {
