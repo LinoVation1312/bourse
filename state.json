@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "https://www.nigeriahousingmarket.com/",
-   "t": 1797933014.385329,
-   "title": "SEC to Impose Tougher Sanctions on Capital Market Violators from 2027",
-   "ts": 1797931532.0,
-   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQbF9fNnpmdUZqc0phbGRyT1NkdTRZZS1rQzUwLUxpQmFDeUxGWjZKNURlbzgtTW5tN09Lc09YWFczQWN6SElTOEFlOUtlUHFuMjUzUW9BZ3FiTW91aUtkbU9TcHprX2tYb25DRi1vVlZQQ2IzcS16SXJRQU40U3lYdlNGM2pwWFM4c1AyemtOOWF0Wkp0RmlpbXdUMVV2b3d3ZllQT20xbTFTdWZ2eU1jQVJuWG13UkpNdjJhNDRFdGozYTVNY2daV3BSYVFrbUpBbEZSNlB3VFdLMHVqa1lxZDk3dEFZMm1GSW9WTHI4ZGVGZFBDOGNIVkhHNU1QenkzWDFrb05WSTI2QTg1b0pZYm0tdmpqaWlhX3d3Y1JZTWdoNXZHa0w5b2tsUFUyUThzaG9fSnA1TWNJU2RTcWFDaENWSWlkU195OHg1Mg?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "www.tmgm.com",
    "t": 1797933014.385329,
@@ -979,6 +970,15 @@
    "title": "Maurel et Prom shares gain 7.5% in one week after the Gran Tierra acquisition",
    "ts": 1797956220.0,
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWVp4SDNacHpSSElCZmNDVXhvQlB5RlFMaTBGbU5XaDNSTFAxY0NuM01OXzJUQWFUQTNZcTVRcy1lZ3p6QVVnLUpMTUNTdnRCazBqMDEzZXN4RFowN2xwX1ZMQ2h0amt1Sk42VFpScFVjaTBtd1ZaMDBxNTZMUkJ0X21YVWZHMW5JQU5XUGJkQ1dWeVRTdzRiY1dpRFp6NC1qcFY1OW9sam1RcE1pY3UycVozSC1HWDRkdzJPQlFER1RkdXhmR0NjWU1yNkFZY2gw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "CNBC",
+   "t": 1797959866.021639,
+   "title": "Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’",
+   "ts": 1797959846.0,
+   "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
   }
  ],
  "journal": [],
@@ -1199,7 +1199,6 @@
   "6e9b638edc48": 1797621186.393956,
   "6f00fdf76f84": 1797942029.798249,
   "6f67be5a61b8": 1797863113.06947,
-  "6f78ee5aa2c6": 1797613909.505545,
   "6ff0d527b901": 1797835666.487936,
   "7082f0c1af6a": 1797951364.091876,
   "70cfcf50aab2": 1797949272.747482,
@@ -1213,6 +1212,7 @@
   "7350c410ba18": 1797884137.453481,
   "736845fccf47": 1797935955.749596,
   "759b2c443b59": 1797944387.207911,
+  "75d38a1e8f83": 1797959866.021639,
   "76aa1e3be07e": 1797887120.575038,
   "76c49c4c48cb": 1797873320.744306,
   "77740ba2b0b5": 1797955061.586534,
@@ -1319,7 +1319,6 @@
   "c4ef6e99f276": 1797855043.140948,
   "c50f04927df9": 1797929262.538957,
   "c53e894727ce": 1797623663.209498,
-  "c8ecff6a542b": 1797613909.505545,
   "c8fd10e918bc": 1797632985.324521,
   "c91681294063": 1797949272.747482,
   "c9fc46c71296": 1797837042.046422,
@@ -4359,6 +4358,23 @@
     "sustaining"
    ]
   },
+  "75d38a1e8f83": {
+   "t": 1797959866.021639,
+   "tk": null,
+   "w": [
+    "because",
+    "control",
+    "credit",
+    "cut",
+    "executive",
+    "export",
+    "nvidia",
+    "oversight",
+    "potential",
+    "rating",
+    "violations"
+   ]
+  },
   "76aa1e3be07e": {
    "t": 1797887120.575038,
    "tk": null,
@@ -5839,34 +5855,6 @@
     "whiplash",
     "yet",
     "you"
-   ]
-  },
-  "c8ecff6a542b": {
-   "t": 1797613909.505545,
-   "tk": null,
-   "w": [
-    "000",
-    "1",
-    "36",
-    "57",
-    "65",
-    "98",
-    "bought",
-    "gain",
-    "has",
-    "here",
-    "his",
-    "intel",
-    "left",
-    "month",
-    "old",
-    "send",
-    "six",
-    "slide",
-    "watched",
-    "what",
-    "who",
-    "year"
    ]
   },
   "c8fd10e918bc": {
