@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797920663.638669,
-   "title": "World Bank raises China’s 2026 GDP growth forecast to 4.5%, keeps 2027–2028 unchanged",
-   "ts": 1797919718.0,
-   "url": "https://seekingalpha.com/news/4685547-world-bank-raises-chinas-2026-gdp-growth-forecast-to-45-keeps-20272028-unchanged?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "BigGo Finance",
-   "t": 1797921419.718623,
-   "title": "Taiwan Stock Market Bottoming After 30% Selloff? KGI Securities Says Panic Near Its End, Names Three Investment Directions",
-   "ts": 1797919500.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RZXpLSkg3Tks0dmdOT0pITTlUa0Q1d0VQTUxuWW1iQkpwcWpYal9vQWtSWGFiWF9HQnhtR0tWZ21NWktHblgxbFpoV1FFWkMtNzZ5THRQSHV1cnVGd19BQlZKUHEwWDFZXzVrYy03RnBDTE5xZUE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "The Korea Herald",
    "t": 1797921419.718623,
@@ -979,6 +961,24 @@
    "title": "Intel profite des difficultés de Nvidia pour s’ouvrir les portes du marché chinois",
    "ts": 1797949200.0,
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNmJXcjZhbEd2LVV6ajY5OHBkRmxfQzEzc1NnWE8yQVVucmNVSEpHb0RaY3FidmFYTmhiQVNfWk96ei1hdzZnbEZTRW4tRzRoZFRJUlhkOE13MFN3TGFQdzZTUWRFa3Z4YXk2TTNhaWJocnIwWDlVS3Zhb2pnRUcybFVTN0Y0SFlERXVRWnZMUndKM0JKUTZKMWNoeE9vaVBnM0xLYVNUY1NfQ3NCdlZqQ01mSzYzbzM3WV93X1U2Q2dzeFFYOUoyZllKNGxQbmpl?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "cwibc.co.id",
+   "t": 1797950989.889003,
+   "title": "Nvidia Shares Fall 48.5% as China Risks Pressure Stock",
+   "ts": 1797947480.0,
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xaWlBMmN3aWw4OHNXOGhPQm9qZ05PN2ZoclpmeE0tN2dNa2gxR25tOGRVRDZ3T1J5OU5XQ1NFS3JQeGw3bVRRRHd5UnEtWm40QzlyVkRhc0JCTWhFXzVJUThjd0s?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797950989.889003,
+   "title": "US export controls act places rare earth minerals at risk: Ives",
+   "ts": 1797950552.0,
+   "url": "https://seekingalpha.com/news/4685696-us-export-controls-act-places-rare-earth-minerals-at-risk-ives?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1130,6 +1130,7 @@
   "41a5e94038d4": 1797876423.275085,
   "41d4609b9427": 1797946506.104227,
   "422af9a7ae74": 1797861360.273641,
+  "426d8e7a5488": 1797950989.889003,
   "43530d261e01": 1797615951.395909,
   "43e414730b47": 1797622024.015206,
   "4421337f9784": 1797929996.207753,
@@ -1278,9 +1279,7 @@
   "95ba8d5e8b24": 1797867863.348255,
   "95d2bde8b31f": 1797621615.985819,
   "961e2b8ebb57": 1797937844.96702,
-  "964c6a1210be": 1797605009.730069,
   "98b5b041dd51": 1797931790.612796,
-  "995f563d878a": 1797605009.730069,
   "9a4690ffb7d6": 1797868608.488063,
   "9a67e2f0de67": 1797614746.086162,
   "9bc24af4d944": 1797611299.843108,
@@ -1345,6 +1344,7 @@
   "cb48b4f253a2": 1797834438.262661,
   "cb4fcefdd00a": 1797888465.923054,
   "cb6e04d94528": 1797873320.744306,
+  "cbc8f429c588": 1797950989.889003,
   "cc371a329bf3": 1797605401.425916,
   "cccafde70bcf": 1797841384.747513,
   "cccea3add22d": 1797887120.575038,
@@ -3152,6 +3152,19 @@
     "sandisk",
     "turned",
     "years"
+   ]
+  },
+  "426d8e7a5488": {
+   "t": 1797950989.889003,
+   "tk": null,
+   "w": [
+    "48",
+    "5",
+    "china",
+    "fall",
+    "nvidia",
+    "pressure",
+    "risks"
    ]
   },
   "43530d261e01": {
@@ -5313,36 +5326,6 @@
     "trillion"
    ]
   },
-  "964c6a1210be": {
-   "t": 1797605009.730069,
-   "tk": "NVDA",
-   "w": [
-    "allegedly",
-    "china",
-    "chips",
-    "employees",
-    "fired",
-    "foxconn",
-    "nvidia",
-    "probes",
-    "shipped",
-    "stolen",
-    "taiwan",
-    "unit"
-   ]
-  },
-  "995f563d878a": {
-   "t": 1797605009.730069,
-   "tk": "NVDA",
-   "w": [
-    "chip",
-    "cooperating",
-    "foxconn",
-    "nvidia",
-    "probe",
-    "theft"
-   ]
-  },
   "9a67e2f0de67": {
    "t": 1797614746.086162,
    "tk": null,
@@ -6246,6 +6229,21 @@
     "guidance",
     "hike",
     "surged"
+   ]
+  },
+  "cbc8f429c588": {
+   "t": 1797950989.889003,
+   "tk": null,
+   "w": [
+    "act",
+    "controls",
+    "earth",
+    "export",
+    "ives",
+    "minerals",
+    "places",
+    "rare",
+    "risk"
    ]
   },
   "cc371a329bf3": {
