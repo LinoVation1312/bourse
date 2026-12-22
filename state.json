@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797947666.352618,
-   "title": "Abercrombie & Fitch: A Tough 2027 Setup Behind The Tariff-Boosted Earnings (Downgrade)",
-   "ts": 1797946824.0,
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSG1BNm5kdzREc1BaOEM0QWlTZHJZb2FQTG5YcTJxSkFNd3hpN0hXM3dXS3FtU2lnNjE1QXZObjNWSVZjMEVLdkNZcUplazRCaGZVVllXUGtWY2stRXpyWlQycW84ODNjQXgwTXgxSmw4cTVtWHVhQXgxLTktVGhYUkN3em1YYjBxSlVadl91bVRtYy1XVEM1eS1iZ01fNjlsZWJEMzFXenZkbFFPQzZtSVNYdG1TMmNidW5LRHphQ01vSExKU2lmaW1n?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "US Equity Indexes Fall as Chips Export Control Legislation Knocks Out Semiconductors",
    "ts": 1797973094.0,
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdDducmFwMGF1STRGUnliSENlaWY4Mkt3T0hiQXMwUGowem01UnFiTUJOck1qUXliaVdDbkYzdWplekV3RTNqVFZ5YWtqXzZMZUJVLUNpRHJjNkZJVXp0ZG1BQnNLVWRZUm1fY1Z5Z0NiVHoxQzhBeURNaWJLNWlvSE4ybno3bEdtZi04LWk0MlRuME1jWEJRdGRBeWt3WkJDMHJwa0ZXdXE0VWVNTHJHVl84ZDB0RzFYSzRaVkhvOFE1Q241UVNYNFJCcXFfZmNoclBV?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 9,
+   "src": "Coinpaper",
+   "t": 1797974990.14985,
+   "title": "Nvidia Stock Falls Nearly 5% as S&P Downgrades Its Credit Rating",
+   "ts": 1797973849.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNejRzdEplWkVZLXVNZlJ5M0lZTzdMZ1JGREFqcHdXMjdad2xEQWZSd25NSy16dWx4bGNHTkxTUnl4d0lNR0hGb3hwaVBwaDQ4Vm40RmVHQlF6ZzYwVUtaLTJrTldkZS1IbXN4ck11eEdoY0RhUHV0NW1BOE5Md1JleFVVTmcwMFFlU2F2TDJRM2h0VkF6Y2ROaDV3TQ?oc=5"
   }
  ],
  "journal": [],
@@ -1020,6 +1020,7 @@
   "02bc5f1899d1": 1797870265.425915,
   "02da28cd8c8f": 1797834438.262661,
   "03247a7eb1c0": 1797965410.346118,
+  "047075d2e1d4": 1797974990.14985,
   "04adf55fb514": 1797889733.760854,
   "067896297e17": 1797858832.334614,
   "06c58d2e3808": 1797929633.601638,
@@ -1470,6 +1471,19 @@
     "price",
     "rate",
     "what"
+   ]
+  },
+  "047075d2e1d4": {
+   "t": 1797974990.14985,
+   "tk": null,
+   "w": [
+    "5",
+    "credit",
+    "downgrades",
+    "falls",
+    "nearly",
+    "nvidia",
+    "rating"
    ]
   },
   "04adf55fb514": {
