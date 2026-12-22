@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797933982.80552,
-   "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market.",
-   "ts": 1797931261.0,
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdm9uQ1d4QXJJVzY1THQyVTNFeThrTTY1UVJOMmNhWHVKU19zNjJjSWkwOS1aUW9QLU5CTENTQjFyV3B2SENlWElnd2ZVdlRfWG80NEpCYzVGMGhvOTVLVkNBSTZjaTd3WGNmTC1tckZKdWxrZVZOM2tZMXpqbEcxNTZIVzdTWlY4a1ZLZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Nasdaq",
-   "t": 1797934571.204717,
-   "title": "Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan",
-   "ts": 1797934080.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjYtV1Myd1lqVFVPMW4yNjFFWEFTa0x4d1cwSHNORmt6UFBQNEdOMENDWmFBT0xKOVlzemUtbTh2WEFibnJPRDlhY0NfREdONFNqeVVzZDlYTUJ0VnprdVF0U2k0SkNQN01IcVB6UFhKTWRSLWpUeHByWFlNSE9MdDhlaTgyc2FTMnRFeUFFSlZmVjlWZkl4WEl3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Reuters",
    "t": 1797935955.749596,
@@ -979,6 +961,24 @@
    "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
    "ts": 1797960983.0,
    "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797961504.409397,
+   "title": "Nvidia stock extends losses as S&P cuts chip giant's credit rating",
+   "ts": 1797961129.0,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Bloomberg",
+   "t": 1797961504.409397,
+   "title": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’",
+   "ts": 1797960580.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure"
   }
  ],
  "journal": [],
@@ -1033,7 +1033,6 @@
   "1036d303a8e5": 1797959488.358705,
   "1060b769b6a5": 1797630424.220813,
   "1065a9951e9a": 1797851879.855094,
-  "10c98b5a1841": 1797615543.490417,
   "115c5e1b95a8": 1797632159.804895,
   "11ea0e29ab06": 1797621186.393956,
   "121b129c47b3": 1797867042.419221,
@@ -1093,7 +1092,6 @@
   "34f6f71371be": 1797950585.640491,
   "35278439cc8a": 1797619041.188294,
   "3659131758db": 1797944022.266794,
-  "368adea03cea": 1797615543.490417,
   "36ee02da5419": 1797954280.928897,
   "37001c7a61a6": 1797851486.026959,
   "37747512eb1a": 1797620737.176604,
@@ -1298,6 +1296,7 @@
   "b49d01a6b88e": 1797623255.67956,
   "b6b98b94cb9d": 1797923547.489229,
   "b7e79571af07": 1797888926.777693,
+  "b8b9efa73978": 1797961504.409397,
   "b9b0a75f9ed9": 1797890515.137584,
   "b9ce7186b7a5": 1797954670.695617,
   "ba8565d29abb": 1797942719.151675,
@@ -1383,6 +1382,7 @@
   "f1cd824b0f48": 1797845686.099903,
   "f23601f73d38": 1797929633.601638,
   "f358c36bd191": 1797880239.856917,
+  "f36fa6a686de": 1797961504.409397,
   "f64e6c2e904d": 1797944022.266794,
   "f64ebb481844": 1797622024.015206,
   "f70dc98ac25a": 1797958108.719509,
@@ -1399,6 +1399,7 @@
   "fc13ecb184d6": 1797944022.266794,
   "fca9697ea531": 1797924442.540991,
   "fcb666cd5953": 1797629622.671941,
+  "fcd2f305bda4": 1797961504.409397,
   "fd0a992ce9c2": 1797946506.104227,
   "fef665493c80": 1797871485.983992,
   "ff1c3fd5997c": 1797624727.925935,
@@ -1686,24 +1687,6 @@
     "senate",
     "tighten",
     "trade"
-   ]
-  },
-  "10c98b5a1841": {
-   "t": 1797615543.490417,
-   "tk": null,
-   "w": [
-    "375",
-    "7",
-    "back",
-    "could",
-    "legs",
-    "make",
-    "market",
-    "mortgage",
-    "near",
-    "rally",
-    "rates",
-    "worse"
    ]
   },
   "115c5e1b95a8": {
@@ -2570,21 +2553,6 @@
     "under",
     "watchlist",
     "your"
-   ]
-  },
-  "368adea03cea": {
-   "t": 1797615543.490417,
-   "tk": null,
-   "w": [
-    "21",
-    "5",
-    "indaptus",
-    "indp",
-    "market",
-    "plunges",
-    "rallies",
-    "therapeutics",
-    "today"
    ]
   },
   "36ee02da5419": {
@@ -5539,6 +5507,19 @@
     "sessions"
    ]
   },
+  "b8b9efa73978": {
+   "t": 1797961504.409397,
+   "tk": null,
+   "w": [
+    "credit",
+    "cut",
+    "failure",
+    "management",
+    "nvidia",
+    "rating",
+    "senior"
+   ]
+  },
   "b9b0a75f9ed9": {
    "t": 1797890515.137584,
    "tk": null,
@@ -6903,6 +6884,20 @@
     "rally",
     "sector",
     "technologies"
+   ]
+  },
+  "fcd2f305bda4": {
+   "t": 1797961504.409397,
+   "tk": null,
+   "w": [
+    "chip",
+    "credit",
+    "cuts",
+    "extends",
+    "giant",
+    "losses",
+    "nvidia",
+    "rating"
    ]
   },
   "fd0a992ce9c2": {
