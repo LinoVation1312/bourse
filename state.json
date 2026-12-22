@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797942719.151675,
-   "title": "Elon Musk Just Gave Away $1.5 Billion of SpaceX Stock to Kids’ Trump Accounts",
-   "ts": 1797941617.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXMzLXJ6LTVtbzg3UmdVeEhEVjRzUlZmbzdEX25aT0VVOThGTzhqRnNYZFc0SHI0UEJPZzE3blRMTkVMLVdTdnduRGc5TENfR2o1SExPTmNvR3JVbTY0RE1PNEc1NFh4aVFwU3hKZnI4T0lBd1VoZkNZSEUzUUpqRXd1aWhGOXVZcmJHc2l6ZTFYWlU?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Bloomberg",
    "t": 1797942719.151675,
@@ -979,6 +970,15 @@
    "title": "BlackBerry rallies 15% in six sessions, yet Wall Street sticks to hold",
    "ts": 1797966732.0,
    "url": "https://seekingalpha.com/news/4685882-blackberry-rallies-15-in-six-sessions-yet-wall-street-sticks-to-hold?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investor's Business Daily",
+   "t": 1797967286.996997,
+   "title": "Stock Market Today: Nasdaq Slammed By Chip Export Control News; Cybersecurity Stocks Skid (Live Coverage)",
+   "ts": 1797966360.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMXdjUFMteUpYa2xweHFrTDRuNHBteFhUc05NbndKaTRaT1UxSTBlNEVrb1h3Tnl0OXAyMVZSd1RKVFRVRHlJUnA2TWE2VU1Sdi1KMDRSQ0xTc2pTQXZ1SUVUVWlTWm5NakJka25YLTVfNHBsdDZDVE5tZEcxQXJQM1F3MGM0VkRZTEpWbG9KOG5FSnV2b3RXMUNWRXNxRFVtWEVFbzBCdGx3c3N5OERsdjNIdkRoMkNqWHR1RTBROEFVY2kw?oc=5"
   }
  ],
  "journal": [],
@@ -1024,7 +1024,6 @@
   "06c58d2e3808": 1797929633.601638,
   "07aad771bdf0": 1797841384.747513,
   "07adb922066a": 1797626294.146141,
-  "095bc7f66c80": 1797621615.985819,
   "096a2f9c9542": 1797937844.96702,
   "0add4f8e40ce": 1797965410.346118,
   "0c15d2fb81ba": 1797834438.262661,
@@ -1076,7 +1075,6 @@
   "24d679948111": 1797864731.978444,
   "258c54b57a79": 1797867863.348255,
   "292f14d91fda": 1797948068.692863,
-  "296c87ac1cd1": 1797621615.985819,
   "29b9fd6d85d2": 1797923547.489229,
   "29bc17832a4a": 1797963598.307314,
   "29d6c4b6a0f5": 1797860562.442163,
@@ -1261,7 +1259,6 @@
   "952db2f65744": 1797869809.414299,
   "954fe2be88ce": 1797878851.597978,
   "95ba8d5e8b24": 1797867863.348255,
-  "95d2bde8b31f": 1797621615.985819,
   "961e2b8ebb57": 1797937844.96702,
   "96565c1cc92a": 1797959488.358705,
   "968059fa5a20": 1797955061.586534,
@@ -1287,7 +1284,6 @@
   "aa03b659f8b7": 1797965796.809859,
   "aa191d5a8a7a": 1797852719.413302,
   "aa7996a31fde": 1797862572.888845,
-  "ab15fc1f085d": 1797621615.985819,
   "aedf1af76f6d": 1797884137.453481,
   "af0683ebc95d": 1797956821.84982,
   "af748d2469b5": 1797834438.262661,
@@ -1312,7 +1308,6 @@
   "bce65b564862": 1797890515.137584,
   "bd649fb61dbf": 1797871888.304579,
   "bee48cdadc3f": 1797839398.62435,
-  "bfe1bd634e76": 1797621615.985819,
   "c074a12be0f2": 1797932626.555557,
   "c1780fcf9cef": 1797960327.875128,
   "c279d764fde7": 1797866680.849338,
@@ -1408,6 +1403,7 @@
   "fd0a992ce9c2": 1797946506.104227,
   "fef665493c80": 1797871485.983992,
   "ff1c3fd5997c": 1797624727.925935,
+  "ff27484b66d5": 1797967286.996997,
   "ffe85af24094": 1797875791.032129
  },
  "news_sigs": {
@@ -2297,23 +2293,6 @@
     "previous",
     "redbook",
     "yoy"
-   ]
-  },
-  "296c87ac1cd1": {
-   "t": 1797621615.985819,
-   "tk": null,
-   "w": [
-    "23",
-    "blue",
-    "disclosure",
-    "gains",
-    "giving",
-    "indaptus",
-    "investment",
-    "lake",
-    "plunges",
-    "recent",
-    "therapeutics"
    ]
   },
   "29b9fd6d85d2": {
@@ -5050,21 +5029,6 @@
     "tumbles"
    ]
   },
-  "95d2bde8b31f": {
-   "t": 1797621615.985819,
-   "tk": null,
-   "w": [
-    "15",
-    "adds",
-    "broader",
-    "market",
-    "rally",
-    "space",
-    "systems",
-    "york",
-    "yss"
-   ]
-  },
   "961e2b8ebb57": {
    "t": 1797937844.96702,
    "tk": null,
@@ -5383,21 +5347,6 @@
     "sachs",
     "santa",
     "year"
-   ]
-  },
-  "ab15fc1f085d": {
-   "t": 1797621615.985819,
-   "tk": null,
-   "w": [
-    "14",
-    "broader",
-    "despite",
-    "financial",
-    "group",
-    "market",
-    "rally",
-    "sheds",
-    "top"
    ]
   },
   "aedf1af76f6d": {
@@ -7018,6 +6967,24 @@
     "spy",
     "super",
     "watch"
+   ]
+  },
+  "ff27484b66d5": {
+   "t": 1797967286.996997,
+   "tk": null,
+   "w": [
+    "chip",
+    "control",
+    "coverage",
+    "cybersecurity",
+    "export",
+    "live",
+    "market",
+    "nasdaq",
+    "news",
+    "skid",
+    "slammed",
+    "today"
    ]
   },
   "ffe85af24094": {
