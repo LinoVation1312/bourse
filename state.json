@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797929633.601638,
-   "title": "Michael Burry exits Nvidia position, reopens Palantir short (NVDA)",
-   "ts": 1797929405.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNV93R2FyYWpaTWRnTU14YUhkcEhQcXFtdUtUdWRtMzlkM0ctcFEyX2Exb2RwbnM2eUoyTUtFVG5QNl8tSmk5RjhPM0tCd0o0QTEzbWI2alJ2dnZ6OUJFWHJ6cVZvd1k2bnNHSWUtUDh0cU8xM29tR01CUl9TYV85akt1OUFHR0oyS3BLeDhTdzJfLVZLd2Y3TzVib3M?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Cryptonews.net",
-   "t": 1797929996.207753,
-   "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
-   "ts": 1797928741.0,
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yc2RsaHctWkV6Y3MwUE55U0ktQy1nOWhGU2RBYUJIN0sxaDdYNmpUc0h1U0FFNlctUTNicjJOXzRPTmVpa2YwdlZSNGhJLWpnQk1HVWVraTE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "PrimeXBT",
    "t": 1797930810.298794,
@@ -979,6 +961,24 @@
    "title": "This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom)",
    "ts": 1797957121.0,
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHdyelNqQXVxNzZRZDRLSURsOTJBcEJCMXVHcGZEb1RRVC1EamQ4VGhBdHNWNEM5QWJMQjNnS1U1ZmdpUDNpbGNxYUwwSEFhcTFIMkhXOTlONkZULXR5dXJSN1lNbWUya05FUVZOT1BOVmtBVjQ1VzJhdHJIVzdZa2JDX01URzEtRkZnWmszNkoyT2xS?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "The Globe and Mail",
+   "t": 1797958486.027028,
+   "title": "Anthropic’s $17 Billion Nvidia Financing Talks Make the Stock a Risky Chase Above $135",
+   "ts": 1797955265.0,
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMXZJMnJXLWJHSE82OEhsZVlLZFptTEhvTDFVZ05tNUtxZ2lkNEd0YWxoZjBsektuVXh3a1BKaTdPYVJtQS1NbTNiOFRYd1FsTjVjSDFxaktJc0ZvRUxLWkZWb3puUDlyQ2NaNHl6bmVfQWMwVFhjbXVFa3F1T1VjNHBoTEJnRE5GcV95aDNLY2RKb0c2ekE5QUN0RzFBY0lsZmdWYjBPanBYbXFxT0R6cVpqNmMtR1Vkc19JUUxqZ2doMlVtUTh5STRUdjlQaG14VnVGT1FXVFhQeXhIekRvSElzT19xcWZjRmlpUTRiVldRZ0lUUjZlTjh6cTU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CryptoRank",
+   "t": 1797958486.027028,
+   "title": "Bitcoin Falls 28% Below 2024 Halving Price in Historic First",
+   "ts": 1797955262.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWVlua3NMTE9RUGJ4U0o2amxORmI4WGVqMkF6MG05Wm5zeHdYa1FTN0ZOSEFkUEpFdnNHSDc4WG90dXZNUzNRSVVDS001Tm1oYkpzSlBYVUpuVzU1cHUtYmd3WUZlQWNKTDB2LWNaT1lxRURBR3ppQmdvZEM2VGFvWmVZN1BqaDNwSk1ycC1Hb0ZnWWcxR3JDakRpZ3VZdw?oc=5"
   }
  ],
  "journal": [],
@@ -1042,6 +1042,7 @@
   "146ffd31395c": 1797939428.623759,
   "14b016feedcb": 1797947666.352618,
   "15a818ad8171": 1797863113.06947,
+  "15ae46e81044": 1797958486.027028,
   "15cc7587a619": 1797840455.306069,
   "15dd584d1e6e": 1797857718.922097,
   "16796dad606c": 1797927377.80871,
@@ -1072,7 +1073,6 @@
   "2404e5949cb4": 1797868608.488063,
   "2448715332aa": 1797849251.506327,
   "24d679948111": 1797864731.978444,
-  "25056306c415": 1797612557.587193,
   "258c54b57a79": 1797867863.348255,
   "292f14d91fda": 1797948068.692863,
   "296c87ac1cd1": 1797621615.985819,
@@ -1171,6 +1171,7 @@
   "5ee8da90a405": 1797921419.718623,
   "5f611c9251e6": 1797852719.413302,
   "5f7065704d94": 1797874653.882216,
+  "5f98a5dc8aa5": 1797958486.027028,
   "5fb8db37d38f": 1797887120.575038,
   "5ffd895fb6ad": 1797940587.079783,
   "6030d91bb96d": 1797867042.419221,
@@ -1270,6 +1271,7 @@
   "98b5b041dd51": 1797931790.612796,
   "9a4690ffb7d6": 1797868608.488063,
   "9a67e2f0de67": 1797614746.086162,
+  "9a957573f0ba": 1797958486.027028,
   "9bee90c01c37": 1797946039.015147,
   "9c588a5242bf": 1797630424.220813,
   "9cbd9516b892": 1797834438.262661,
@@ -1822,6 +1824,19 @@
     "sciences"
    ]
   },
+  "15ae46e81044": {
+   "t": 1797958486.027028,
+   "tk": "MSFT",
+   "w": [
+    "investments",
+    "microsoft",
+    "msft",
+    "scale",
+    "sharp",
+    "surge",
+    "validates"
+   ]
+  },
   "15cc7587a619": {
    "t": 1797840455.306069,
    "tk": "MSFT",
@@ -2252,20 +2267,6 @@
     "rally",
     "street",
     "wall"
-   ]
-  },
-  "25056306c415": {
-   "t": 1797612557.587193,
-   "tk": null,
-   "w": [
-    "20",
-    "37",
-    "micron",
-    "pays",
-    "premium",
-    "soars",
-    "stake",
-    "wolfspeed"
    ]
   },
   "258c54b57a79": {
@@ -3777,6 +3778,23 @@
     "user"
    ]
   },
+  "5f98a5dc8aa5": {
+   "t": 1797958486.027028,
+   "tk": null,
+   "w": [
+    "135",
+    "17",
+    "above",
+    "anthropic",
+    "billion",
+    "chase",
+    "financing",
+    "make",
+    "nvidia",
+    "risky",
+    "talks"
+   ]
+  },
   "5ffd895fb6ad": {
    "t": 1797940587.079783,
    "tk": null,
@@ -5165,6 +5183,21 @@
     "soars",
     "today",
     "tsx"
+   ]
+  },
+  "9a957573f0ba": {
+   "t": 1797958486.027028,
+   "tk": null,
+   "w": [
+    "2024",
+    "28",
+    "below",
+    "bitcoin",
+    "falls",
+    "first",
+    "halving",
+    "historic",
+    "price"
    ]
   },
   "9bee90c01c37": {
