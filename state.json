@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797875045.340838,
-   "title": "European natural gas prices plunge to four-month lows as supply crunch fears ease",
-   "ts": 1797874519.0,
-   "url": "https://seekingalpha.com/news/4685320-european-natural-gas-prices-plunge-to-four-month-lows-as-supply-crunch-fears-ease?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Le Revenu",
-   "t": 1797875045.340838,
-   "title": "Ouverture Wall Street : les indices poursuivent leur rebond, Anthropic chute de 11%",
-   "ts": 1797874740.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGRYeDBxM01JdV9KZDVsVmVhMGtRbUZUTWpHd19acXBxZ0J1N2ZHdDBXUTBnaEJWR3R4eGJhSmJCRlhyRGFBdEpOMlVRclQzVUo2WG80Wkc3VmdLdm40ZGE0clhYSW9HWkQyaWkwODM2bTQxdnFFYWhEenBTWG12dnNvSVJKcWZIeDFpU09aMmJ6UkZJbUNaal9qZXV4WlhqQ19hblRkT21MaHM?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,6 +961,24 @@
    "title": "Oracle Stock Rides A 7-Day Winning Streak To A 25% Gain",
    "ts": 1797930038.0,
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFh0QkowNXdGVHlaLXlYQVI5cElpdVgyOE14bnVrOTdEcjA5TUxhbUJ4MlhpOGRSSFE3ZXRPWUZUQ2pyNEZDZGM2NGRpTEpLUXUzNkVoT3ZmdHl6YmJ3aEVvTHJLTE95TnlLLWV3c1JFZ1ZWMnExTFROVmo2cXVRaHRNc2w0SlFmQzY3eXh6TzJRcDQ4X082UkNzNS0yWlhqSTNZTEthNUpSUTFGMF83bV9XWHBVdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Financial Times",
+   "t": 1797932209.599303,
+   "title": "What US chip export controls will mean for Nvidia and the world",
+   "ts": 1797929779.0,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd19rQTk1TnVLQlVYX0dFREFZb2M0Q1RxcGloYWsxR3hoYThjazFtWXBldXlTcUJ4RlF6RmhBVXB6TDJVU1dWYkNFMzFwY2RhWThEZXdoMDBWY1dDbzZ3TXYxbjQxQTBjbVpoc0VYUlhrQWZJMVFvSlI0TjBfZHo2OHBicS0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797932209.599303,
+   "title": "BSR REIT: Interest Rate Risk Adds Uncertainty (NYSE:BSRT)",
+   "ts": 1797931585.0,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUlNkTWpESkxoa3J2QkU0M3F0RHp4UndSbVJHMnJKc1pTd2E3TFZ4Rk9WTnNtS3NTV3dFUzBKLTZNcVpRR2dzMWp3ZXJiVTRIZXJWWkJkQkF6TkVaWWRlcHRpNzg3QXYzeWxVMHZ4V19RcWo1YVlnNUZRODRMaXluOERBMmtfbzhoalZJaXJR?oc=5"
   }
  ],
  "journal": [],
@@ -1124,6 +1124,7 @@
   "3c58efb9d1d2": 1797834438.262661,
   "3c5c07219456": 1797869809.414299,
   "3c60c1093b44": 1797881836.781073,
+  "3c808b788df9": 1797932209.599303,
   "3d00497f6b35": 1797619426.992111,
   "3d258c8f926b": 1797601401.667405,
   "3d7dd075f18b": 1797607289.352136,
@@ -1429,6 +1430,7 @@
   "ed6b6c9a5a96": 1797608528.815026,
   "eec291ead921": 1797869809.414299,
   "eee1b95c5d3f": 1797868249.691465,
+  "ef8ace1af03f": 1797932209.599303,
   "f08fada26c02": 1797608118.806136,
   "f1462dddd07c": 1797870265.425915,
   "f1cd824b0f48": 1797845686.099903,
@@ -3119,6 +3121,21 @@
     "scandal",
     "vote",
     "wake"
+   ]
+  },
+  "3c808b788df9": {
+   "t": 1797932209.599303,
+   "tk": null,
+   "w": [
+    "adds",
+    "bsr",
+    "bsrt",
+    "interest",
+    "nyse",
+    "rate",
+    "reit",
+    "risk",
+    "uncertainty"
    ]
   },
   "3d00497f6b35": {
@@ -7553,6 +7570,20 @@
     "rally",
     "retreating",
     "sheds"
+   ]
+  },
+  "ef8ace1af03f": {
+   "t": 1797932209.599303,
+   "tk": null,
+   "w": [
+    "chip",
+    "controls",
+    "export",
+    "mean",
+    "nvidia",
+    "what",
+    "will",
+    "world"
    ]
   },
   "f08fada26c02": {
