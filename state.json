@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1797919777.276838,
-   "title": "Trump slaps 100% tariff on anthracite coal imports on national security grounds",
-   "ts": 1797917888.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQlBxTF8yVHZXZC1CdENMelR4dVk4ZTJyUW8yVHdoc2tuRVJuWV8tYWkzU3FqdkE5RUhINjhiZ2tGOU05VlZLT083c2xDQUtCYVo2dTM0TjYwTjZfRG9QRkFOS1FPZmlZd05ZQlVGMUx0TmF5WC1kMFdjSEMwb3ZWWjJNZU5kX0hadkh6Z0dubGo3SmZ6V0lEQzlkODQzQWM5XzVGMU5jdHlpWHZYRHVfbDFSR21UeHM?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "The Economic Times",
-   "t": 1797919777.276838,
-   "title": "Mphasis - IT stocks mayhem! Infosys, Wipro, LTM tumble up to 31% in 2026. Check full list before year-end",
-   "ts": 1797916197.0,
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNl9QU3JTTWV6bEhBVFF5YzJGb3JOZWhyc1BldXJfZkk1VVJBc3BUZG40WnVUT0RCbDAxb3VpZU9KTVJZYnFOUFBRN20zSUhVV0hVTUxvS19vbWZlNHJMaUVzOWljOGJUcjlGTjdJVk9lRVUzVTFsMHhwRW03Ym5LWlp0SnRpU05FbGJpanhEMnlMdjhDVE1vdGdQZUFxbzF2Nlp1MEdrNEVjTVU3MmYxRmg5V0ZneE5BdDBma1poWENIZ011dW5TeGRiem1TUUQ5T2RrNzJueFlOSkFuczdaNnBoX2dJdGZsRjNVSXVxeDFqNk51LUZkemlweEwwU1U?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797919777.276838,
-   "title": "XE Stock Eyes Best Month Ever — Wall Street Sees Shares Doubling As Another Amazon-Backed Nuclear Project Clears NRC Hurdle",
-   "ts": 1797918120.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNmpCNlcwVlRmQkMtNWRKMTNIalNkSGliZk1QdElndW1TaUFOSlVTNzM3VFQyVHlKck1DdjZlckMzVnMtc0plY1BhaUFFSnN3YklxeXpGMkpERUR6ZXRIbnZneEJYeVNQcDhPdDVSWHlJT2tWQjZmdXhFVkhTck1nalRnMC1vdk5wYmhISS1pZmhVZFU?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797919777.276838,
-   "title": "RBA minutes flag inflation above 3% until late 2027, signal restrictive rates",
-   "ts": 1797916419.0,
-   "url": "https://seekingalpha.com/news/4685546-rba-minutes-flag-inflation-above-3-until-late-2027-signal-restrictive-rates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Bloomberg",
@@ -979,6 +943,42 @@
    "title": "Marvell LiquidSecurity 2 hardware security module receives NIST certification for post-quantum cryptography algorithms. $MRVL|FJ",
    "ts": 1797948189.0,
    "url": "https://t.me/FinancialJuice/154722"
+  },
+  {
+   "kind": "pos",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797949272.747482,
+   "title": "Cloudflare Soars 21% in a Week on $8.6 Billion AI Deal as Its CEO Warns of “Y2K Every Single Day”",
+   "ts": 1797946626.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ3FKNzYtcnFiM25CbDBuVUg5SVgzcm5ETmg5MnYtLVBiY0FqQV9ubkdfRU02ME1RT1huek9SZmhVVjF1ZTVDVy1nMFpVSXR1eUdxZ1RGcTBWVV8tcGwxNDZpQ3g4MlhsNE9QcnZkSEY5NlBrMzRjLTZ4MnZSWS1XMHFFY19PVlhzR2c2dmVBOU81bVNj?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CoinCodex",
+   "t": 1797949272.747482,
+   "title": "SpaceX Stock Eyes 100% Rally as Morgan Stanley Reaffirms $300 Price Target",
+   "ts": 1797947040.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVBxM01vQ2E5X0pGaXQ4Z2xocUtQODlxV1o4S1lyblZzVUFBdi04UllXY0dUUERlemh2ejNsVEU2Qm1mZ2huUnJ3YzVEZlQtRE9nclE3Nk92ZFhDdVU1Y1gwM291T0ZWSE1jakp0eXd5R1IyTUZYX2plQS1kVVVHcTNRa05fNXkyTVI5bS0zeFp6ZWdabXhyOW13eXN0eWtyek5CcWFqaGlCaWV2MEE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797949272.747482,
+   "title": "Nvidia, Alphabet, and SpaceX turned 2026 into a trillion-dollar soap opera: Chart of the Day",
+   "ts": 1797946869.0,
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcC14OURTQlM1c1A2THB0djFJdC13X2ZfSUE2cVlkSGNibUQ1Uk40TXJ5SElnWlY0cHZmZGNxWnBoNVZuUUM2RFkwTmhIRzZYdi1Obk9RaTdILXZyUC1iN3g4eW1hdjZITTkzSnBQUWZHZWxybkc5TXMtM2diMEY5MWF6cVJoTFlScHBENEdEd0ZhQ0w3OTR1RXFIWDhOY2l5dENGOC1peGNoMU1xUUpjaXVPRGdZVlduNW9MN0pYUks0clg5N284LTVCUTBVTWlmdVRmZ1VoRnE0UjFzaXJB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "marketscreener.com",
+   "t": 1797949272.747482,
+   "title": "Flowers Foods: Hestia Capital Management, which owns about 7.2% of the shares, calls for urgent changes to governance, strategy and the board",
+   "ts": 1797946023.0,
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbVJSQUxicHVydXMxclh2MDI3ZzVWVU43U3Z2dUpObjdmX0k3bU5wQlFfSHNDQXFDQnpQbmU1MWc3a3lTUEg5dFlPLXU0alBZWXJVNUdDOExJUC13WElzbXN2ZGFFbmVnZkl3VU1VTXRnRHp1NW9Uc251NlliVVRpZ2tiOUtKM1luOTU0UmJ4SXAydVJIdzdGWjZWcE5vWWtZUlowZUxKc3VxczBvM1NSb1ZhVDJPUWNycEw0TjdsajZacHBOU25sdHkyd2J1VVNsZWNWdVFiZ3JJVGdDNy1MNlFIdw?oc=5"
   }
  ],
  "journal": [],
@@ -1039,7 +1039,7 @@
   "11ea0e29ab06": 1797621186.393956,
   "121b129c47b3": 1797867042.419221,
   "12bd6d2650d4": 1797946886.985652,
-  "1431f3324d74": 1797603328.46257,
+  "144c8bab7fd2": 1797949272.747482,
   "146ffd31395c": 1797939428.623759,
   "14b016feedcb": 1797947666.352618,
   "15a818ad8171": 1797863113.06947,
@@ -1138,6 +1138,7 @@
   "46e2afa871d7": 1797919777.276838,
   "47a988a5289d": 1797923547.489229,
   "489b4fa89284": 1797890515.137584,
+  "48c271bd26fd": 1797949272.747482,
   "494b4144b424": 1797868249.691465,
   "49e810befda7": 1797886598.406313,
   "49f4319b11f6": 1797856483.580837,
@@ -1214,6 +1215,7 @@
   "6f67be5a61b8": 1797863113.06947,
   "6f78ee5aa2c6": 1797613909.505545,
   "6ff0d527b901": 1797835666.487936,
+  "70cfcf50aab2": 1797949272.747482,
   "70dc1303b956": 1797922747.841369,
   "71099ecdd0e6": 1797931790.612796,
   "714ad4b6954d": 1797859672.561501,
@@ -1334,6 +1336,7 @@
   "c7825d0661d5": 1797607289.352136,
   "c8ecff6a542b": 1797613909.505545,
   "c8fd10e918bc": 1797632985.324521,
+  "c91681294063": 1797949272.747482,
   "c9dff01bec9e": 1797607679.741344,
   "c9fc46c71296": 1797837042.046422,
   "ca02f99b377e": 1797925708.711785,
@@ -1383,6 +1386,7 @@
   "df51e22961ec": 1797610429.18818,
   "df61fee80d83": 1797839000.538828,
   "e0cba78c8785": 1797869809.414299,
+  "e0f0cda8df28": 1797949272.747482,
   "e1322a1bfb39": 1797869263.24656,
   "e1d892d5873b": 1797864731.978444,
   "e39d298bd03d": 1797629622.671941,
@@ -1391,7 +1395,6 @@
   "e733312ddadc": 1797630424.220813,
   "e77e7693804c": 1797846853.063771,
   "e86c073a6227": 1797890101.668295,
-  "e8ef374d93e5": 1797603328.46257,
   "e92701245eb0": 1797630798.750759,
   "ea36556e70e8": 1797606290.353572,
   "ebddf9a47761": 1797935955.749596,
@@ -1851,25 +1854,20 @@
     "tuesday"
    ]
   },
-  "1431f3324d74": {
-   "t": 1797603328.46257,
+  "144c8bab7fd2": {
+   "t": 1797949272.747482,
    "tk": null,
    "w": [
-    "allemand",
-    "ancien",
-    "après",
-    "chancelier",
-    "dans",
-    "entreprise",
-    "fonctions",
-    "forcé",
-    "gerhard",
-    "nouvelles",
-    "quitter",
-    "russe",
-    "sanctions",
-    "schröder",
-    "ses"
+    "100",
+    "300",
+    "eyes",
+    "morgan",
+    "price",
+    "rally",
+    "reaffirms",
+    "spacex",
+    "stanley",
+    "target"
    ]
   },
   "146ffd31395c": {
@@ -3300,6 +3298,26 @@
     "lights",
     "nuclear",
     "vistra"
+   ]
+  },
+  "48c271bd26fd": {
+   "t": 1797949272.747482,
+   "tk": null,
+   "w": [
+    "21",
+    "6",
+    "8",
+    "billion",
+    "ceo",
+    "cloudflare",
+    "day",
+    "deal",
+    "every",
+    "single",
+    "soars",
+    "warns",
+    "week",
+    "y2k"
    ]
   },
   "494b4144b424": {
@@ -6166,6 +6184,28 @@
     "why"
    ]
   },
+  "c91681294063": {
+   "t": 1797949272.747482,
+   "tk": null,
+   "w": [
+    "2",
+    "7",
+    "about",
+    "board",
+    "calls",
+    "capital",
+    "changes",
+    "flowers",
+    "foods",
+    "governance",
+    "hestia",
+    "management",
+    "owns",
+    "strategy",
+    "urgent",
+    "which"
+   ]
+  },
   "c9fc46c71296": {
    "t": 1797837042.046422,
    "tk": null,
@@ -6867,6 +6907,23 @@
     "stop"
    ]
   },
+  "e0f0cda8df28": {
+   "t": 1797949272.747482,
+   "tk": null,
+   "w": [
+    "2026",
+    "alphabet",
+    "chart",
+    "day",
+    "dollar",
+    "nvidia",
+    "opera",
+    "soap",
+    "spacex",
+    "trillion",
+    "turned"
+   ]
+  },
   "e1322a1bfb39": {
    "t": 1797869263.24656,
    "tk": null,
@@ -6932,19 +6989,6 @@
     "rates",
     "should",
     "yield"
-   ]
-  },
-  "e8ef374d93e5": {
-   "t": 1797603328.46257,
-   "tk": null,
-   "w": [
-    "bnef",
-    "buildout",
-    "delays",
-    "face",
-    "nuclear",
-    "projects",
-    "slow"
    ]
   },
   "ea36556e70e8": {
