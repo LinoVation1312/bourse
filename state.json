@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Investor's Business Daily",
-   "t": 1797871888.304579,
-   "title": "Stock Market Today: Dow Up As Anthropic Plummets; Aerospace, Telecom Plays Pop (Live Coverage)",
-   "ts": 1797866820.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMExwRl9ZbE1XMXpXR3dIcG9ZQUdXS0FFXy1ZYlhkRVNCVk14U0VMZi1uLWxTRWdzS2tRRHgtUXlTMEhJaXNTejBUbDl4RjVuNFE1QzNzUWpKaHJMYUdzeVRycENkc1JTeG5NVi1FUFZVNDFWQlp6dTJRbnNjRzlwNFpkZjZaelF3OGE5cEdvTXY3VGZOaGhWRU52TWo1aEszbVZ0bmplbHBwSTVvYzZwUTZnOHJkaHN3c1g0?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "The Washington Post",
    "t": 1797872277.305658,
@@ -979,6 +970,15 @@
    "title": "China summons chipmakers over threat from new US export controls, FT reports - Reuters",
    "ts": 1797917364.0,
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3U5ajc3YVhURFBoazU2dEpwblFWYjNnMWJpbFNRNzlhY0t4dGdUOVhRc244dVNYa1ZiUjR5NlBTaUtlOERtaFRwTjBWUnctUG51dFhCNHY1dERQWXlEMmRucnVVVlVwX3hPaFBydW1VUmd2VTRQa3JqT0tKUHN4UC1aNTBHckdlbm13aHdLUG5wY3I5YU54V1NGTThlYjlNNWZuUDdIcEpVZDZjdVdHRndTeVRHNWlYemc?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "IANS LIVE",
+   "t": 1797928434.197099,
+   "title": "Capri Global Capital, IIFL Finance, other gold loan stocks tumble up to 11 pc after FM Sitharaman's remarks",
+   "ts": 1797925920.0,
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc21admw5MWF5RlQ3UzdoU2pEbDdZZHB5N3BZTTEtbnpQMlo4QUUxNnFBYUNHRDZVWUg4Y04zalQ3S19KZ0haTElMOXQ3N0RGa0xybGZIOGpWbnlkcGJYUkJSVXRrUy0waVhVZTVBMkxld2ZONEtSRXM1WVNwOVZTcVRuOUR4alZIcUEwSDFUbko0ZTFKNUppdXFCa0xuYmZPWk5Pbm4zNkhZYWd5X0NWWXpmRndSWXJuNlZQWDNBOGdFd21sZ3Jyb2lwNGp6QV9KNUVSYnNYNA?oc=5"
   }
  ],
  "journal": [],
@@ -1155,6 +1155,7 @@
   "4b0fd87d30fe": 1797869809.414299,
   "4b5f6e76a7a5": 1797592817.764939,
   "4c7487d752fe": 1797607679.741344,
+  "4cde8fc61ac9": 1797928434.197099,
   "4cf004332f59": 1797872277.305658,
   "4cf5af79cfe7": 1797591873.031557,
   "4dfcee3a7ce0": 1797596191.447771,
@@ -3620,6 +3621,24 @@
     "methode",
     "post",
     "rally"
+   ]
+  },
+  "4cde8fc61ac9": {
+   "t": 1797928434.197099,
+   "tk": null,
+   "w": [
+    "11",
+    "capital",
+    "capri",
+    "finance",
+    "global",
+    "gold",
+    "iifl",
+    "loan",
+    "other",
+    "remarks",
+    "sitharaman",
+    "tumble"
    ]
   },
   "4cf004332f59": {
