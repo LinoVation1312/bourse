@@ -261,51 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Reuters",
-   "t": 1797939428.623759,
-   "title": "Gold extends losses as dollar firms ahead of US inflation data",
-   "ts": 1797937670.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "BigGo Finance",
-   "t": 1797939804.606693,
-   "title": "U.S. Chip Export Controls Spark AI Concerns; Taiwan Stock Market Plunges 853 Points, Taiwan Dollar Depreciates 8.8 Cents to Close at NT$33.12",
-   "ts": 1797939300.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GejR3OUh2ajFHaGt6NWE3dmJ5eVFMRXRGdG0wQmJnZWtjYXZlSnpISmhhTjQ1SE5ycm9SYnN6NEozMzRXTXMxbFc3QXRobjdiQl9UdzJnRUx1c0w5ZjJlTUNnR1B3b0hKdkM4My1hZUVSN2dEelE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Barron's",
-   "t": 1797939804.606693,
-   "title": "Anthropic Stock Can’t Hold Its $2 Trillion Valuation—and That Makes Total Sense",
-   "ts": 1797939540.0,
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CaFlpOXF6cGNfeFZSb1dxa29iREZ2b1prMWVBd0dQTXpxNFB6VFFILU5DMWtzRUJFQmM3bU13ZEtFUU9WS05qZXo0c0tCbkhhaS0yNk1nOExlVkN0OWFraXdwaWcxNDQtS2JPSkNLTFFtRldTb3lVcG5jNkwwZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797939804.606693,
-   "title": "Home Depot: The Tariff Refund Flatters FY26, And Rates Decide FY27 (NYSE:HD)",
-   "ts": 1797939122.0,
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXVndGdhUVNfZ2xTOEJPLTJRcXZZSUdZdG5jcEFIMERVMHZ5UGxNX1l1M2cwSXlIaUtyanp5bHpwNTZzalV6d2dPckpiWnhzaUhmVFh2WnBxUm1RU196MlBSWWNrNmd3eDNEdW81T2d6YWNWMFVCVjdiY3ZVdFVRVEw0dDJJT0dfOEMwUUNJdGg3bG5vSWw0YkdXQ0dRRy01ZkNUVEVFenY?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797940587.079783,
-   "title": "From Apple to Nvidia: 16 technology stocks earn A+ dividend growth grades (VGT)",
-   "ts": 1797940133.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONUpoTkl0LVdncm9HWWF3MlJQbWVOQnVmNEhVaXZmdGZ3ZnByY1R5c0p0WVlJZGxpcWw2RDBXLVdiUWN6TTNwWEhlWURxTHVIdm1PNkRhVFQzOUxmVkRYR2JxRFhEeXMwSnBLSUZPT0tqam1GaVVkZ2RreFJTRDRzN0xLa0tUUlJsNnhjeEMxSkt0MUxKTXVnVTVwM1FGcTBMVUxWbmMxZFFqQ3Rod0E?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 8,
    "src": "Yahoo Finance",
@@ -979,6 +934,51 @@
    "title": "Why did consumer confidence drop in December? Job worries, falling stocks and more Fed rate hikes",
    "ts": 1797965140.0,
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVDE3Zk9uVk9fUUt6VXdnQ09oMWZ0WDk3TGFfMDlCQ282SWxrOEowVG80NmNqdEdnSXRKZWtCOFZja2J6bXlYMnlBOFlVcEd1cjVNSlZTOTdGX1o2bndPM1ZMR1lBNXpMeFdkM3RrQzhEOFg3cDdwaFdwd293U3lUZ293MXp5ZzU0czJaM0JXMEcwZThiUEJmXzdWR2NmWGhRcndOSFRWbG5jcnlrd29odEpkYVNOYUE1dnp2SEc2aw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Invezz",
+   "t": 1797966346.746045,
+   "title": "Coherent stock plunges 14% as US chip export curbs trigger AI selloff",
+   "ts": 1797965171.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN3JPOFVHQUNPc25vZWtqM3pBemZfRVk5X3VSWnZlNVdtSkxYZ002NGNBM3JxY00wUGFyN25pZFVPbTR4dW1USzdlWkgybVRxZE1mZWZvMGRpQ0lJMjJuMDhacy1hajRoX1Q3eHU1eVNfNWRHZFhZbXdSeTFVYWNlWU5YYkdxdGhnQTE2ZXR1UmR5TUZ0aTdRLVYtVFl1SkVfc29yOGpJTTJNR3JQeVczQjdySTU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Globe and Mail",
+   "t": 1797966346.746045,
+   "title": "CEO Matthew Murphy Sold $1.1 Million of Marvell Stock Last Week. Today It’s Tumbling 10% Despite a Post-Quantum Security Win",
+   "ts": 1797963097.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOOHhfOWVsTG9PbjJkMjBNLUo0S0wzU3Q4XzVJVWpqcjh5cjdENEtoOUlQWkJHRi1CblNxTUMxTWw3SzNpQmVDNDRtREVVUm5jOUk5T3hWWlBmbHppUUNWcFR2X3JTN0xOYTNQM2lEdjUydnJCMEZNNUY4WE5wNlB4YUdERUZUdGNWR2J6Wl9UTkFZZmRFRDlTb0U1VHFZX3U1ZWZIR19pRW45bmM2UnR6X3g5VmxEZkpDSURIQTlzOVlzNngxZnNydDVPbnRMZlNoblVuOHAwWlRHbHl0QWx0bE1RM1U5d0pZS3lFWTZQeFlvQlFsOU1iX2FsN21QNFZCR1RGRWVkMkRVcFFQZjNpRHI3NjlfdTNkRVp0TGNQaWU5bE5ESzVlYVRZTQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797966346.746045,
+   "title": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna",
+   "ts": 1797966008.0,
+   "url": "https://seekingalpha.com/news/4685916-stock-market-is-pricing-4-5-interest-rate-hikes-totaling-100-125-bps-smbcs-joe-lavorgna?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797966346.746045,
+   "title": "Quantum retreats 9% as technology stocks trade lower (QMCO)",
+   "ts": 1797965927.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT2ZnY0puS3N5YlRyRTFSUzE1NzlQMTRUWlhqQkEwRWhYeEFrTFFocWFOWnh3X2dJSkc2anZjblhDenBXLTFfWHgxUzRCblh4T1ZuMGVucVEyTm9PZXFKXzZ6RW0tTG55RUwyakx5NEs1VC1SMHlRRFBnbGRPZDZuRUhkVW5QSXNna0RYdnFETWJ5MGtmcUM1a0hRaExlUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "NBC News",
+   "t": 1797966346.746045,
+   "title": "New export controls put global AI chip industry on edge, rattling markets",
+   "ts": 1797960761.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5"
   }
  ],
  "journal": [],
@@ -1030,6 +1030,7 @@
   "0c15d2fb81ba": 1797834438.262661,
   "0dbd54c74271": 1797931790.612796,
   "0f28e8b027f7": 1797889733.760854,
+  "0fc0b2190bb1": 1797966346.746045,
   "0fc172b0061f": 1797951364.091876,
   "1036d303a8e5": 1797959488.358705,
   "1060b769b6a5": 1797630424.220813,
@@ -1064,6 +1065,7 @@
   "1fbdfb94fcce": 1797956821.84982,
   "1fe20205dfa8": 1797872277.305658,
   "1ffad75c02b7": 1797622024.015206,
+  "22194af07d7d": 1797966346.746045,
   "2231422441ed": 1797947296.036611,
   "225eaf074039": 1797869809.414299,
   "22842ff1e12d": 1797860136.055797,
@@ -1097,7 +1099,6 @@
   "3659131758db": 1797944022.266794,
   "36ee02da5419": 1797954280.928897,
   "37001c7a61a6": 1797851486.026959,
-  "37747512eb1a": 1797620737.176604,
   "378a81dc7797": 1797880239.856917,
   "379325591016": 1797924012.62064,
   "38566668fda1": 1797954670.695617,
@@ -1123,6 +1124,7 @@
   "45ea9c46c7a2": 1797942719.151675,
   "45eef0823220": 1797947666.352618,
   "4604610353e5": 1797881836.781073,
+  "46daa8f4298c": 1797966346.746045,
   "46e2afa871d7": 1797919777.276838,
   "47a988a5289d": 1797923547.489229,
   "489b4fa89284": 1797890515.137584,
@@ -1198,6 +1200,7 @@
   "6f00fdf76f84": 1797942029.798249,
   "6f67be5a61b8": 1797863113.06947,
   "6ff0d527b901": 1797835666.487936,
+  "7033bb81a019": 1797966346.746045,
   "7082f0c1af6a": 1797951364.091876,
   "70cfcf50aab2": 1797949272.747482,
   "70dc1303b956": 1797922747.841369,
@@ -1219,6 +1222,7 @@
   "791cace24b0f": 1797866680.849338,
   "7930fc46bc65": 1797839771.551046,
   "7ac4055d6add": 1797921419.718623,
+  "7d3ce5d67be1": 1797966346.746045,
   "7d4a909927b1": 1797853475.359995,
   "7d6d5231cccb": 1797834438.262661,
   "7e75bd9c60c0": 1797961120.130102,
@@ -1301,12 +1305,12 @@
   "b6b98b94cb9d": 1797923547.489229,
   "b7e79571af07": 1797888926.777693,
   "b8b9efa73978": 1797961504.409397,
+  "b98d153e7acf": 1797966346.746045,
   "b9b0a75f9ed9": 1797890515.137584,
   "b9ce7186b7a5": 1797954670.695617,
   "ba8565d29abb": 1797942719.151675,
   "bbbdd9bdf72c": 1797958108.719509,
   "bc2a9a7a8088": 1797923547.489229,
-  "bcc7e6f76b63": 1797620737.176604,
   "bce65b564862": 1797890515.137584,
   "bd649fb61dbf": 1797871888.304579,
   "bee48cdadc3f": 1797839398.62435,
@@ -1390,7 +1394,6 @@
   "f64ebb481844": 1797622024.015206,
   "f70dc98ac25a": 1797958108.719509,
   "f72ef68307f7": 1797624727.925935,
-  "f74d96a6c3ba": 1797620737.176604,
   "f7d05bf2b3ea": 1797919777.276838,
   "f80c4ea99609": 1797963065.533314,
   "f83bb2bb7278": 1797950585.640491,
@@ -1615,6 +1618,20 @@
     "ukraine",
     "volodymyr",
     "zelensky"
+   ]
+  },
+  "0fc0b2190bb1": {
+   "t": 1797966346.746045,
+   "tk": null,
+   "w": [
+    "14",
+    "chip",
+    "coherent",
+    "curbs",
+    "export",
+    "plunges",
+    "selloff",
+    "trigger"
    ]
   },
   "0fc172b0061f": {
@@ -2078,6 +2095,29 @@
     "metals",
     "mining",
     "rally"
+   ]
+  },
+  "22194af07d7d": {
+   "t": 1797966346.746045,
+   "tk": null,
+   "w": [
+    "1",
+    "10",
+    "ceo",
+    "despite",
+    "last",
+    "marvell",
+    "matthew",
+    "million",
+    "murphy",
+    "post",
+    "quantum",
+    "security",
+    "sold",
+    "today",
+    "tumbling",
+    "week",
+    "win"
    ]
   },
   "2231422441ed": {
@@ -2991,6 +3031,26 @@
     "price",
     "spacex",
     "spcx"
+   ]
+  },
+  "46daa8f4298c": {
+   "t": 1797966346.746045,
+   "tk": null,
+   "w": [
+    "100",
+    "125",
+    "4",
+    "5",
+    "bps",
+    "hikes",
+    "interest",
+    "joe",
+    "lavorgna",
+    "market",
+    "pricing",
+    "rate",
+    "smbc",
+    "totaling"
    ]
   },
   "46e2afa871d7": {
@@ -4111,6 +4171,21 @@
     "rich",
     "selloff",
     "supply"
+   ]
+  },
+  "7033bb81a019": {
+   "t": 1797966346.746045,
+   "tk": null,
+   "w": [
+    "chip",
+    "controls",
+    "edge",
+    "export",
+    "global",
+    "industry",
+    "markets",
+    "put",
+    "rattling"
    ]
   },
   "7082f0c1af6a": {
@@ -5521,6 +5596,19 @@
     "senior"
    ]
   },
+  "b98d153e7acf": {
+   "t": 1797966346.746045,
+   "tk": null,
+   "w": [
+    "9",
+    "lower",
+    "qmco",
+    "quantum",
+    "retreats",
+    "technology",
+    "trade"
+   ]
+  },
   "b9b0a75f9ed9": {
    "t": 1797890515.137584,
    "tk": null,
@@ -5608,19 +5696,6 @@
     "our",
     "still",
     "vote"
-   ]
-  },
-  "bcc7e6f76b63": {
-   "t": 1797620737.176604,
-   "tk": null,
-   "w": [
-    "14",
-    "again",
-    "another",
-    "boost",
-    "climbs",
-    "rallies",
-    "run"
    ]
   },
   "bce65b564862": {
@@ -6713,22 +6788,6 @@
     "quantum",
     "readiness",
     "warning"
-   ]
-  },
-  "f74d96a6c3ba": {
-   "t": 1797620737.176604,
-   "tk": null,
-   "w": [
-    "14",
-    "52",
-    "computers",
-    "gains",
-    "high",
-    "iqm",
-    "iqmx",
-    "quantum",
-    "set",
-    "week"
    ]
   },
   "f7d05bf2b3ea": {
