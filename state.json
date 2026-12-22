@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797947296.036611,
-   "title": "Infleqtion plans to acquire Rydberg to advance quantum RF sensing commercialization",
-   "ts": 1797946758.0,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQmxlcEkwZ0JCWDA3eWVHbmFfYkxUVXF4R3dKNlgzUEJLMGY4cGdFUlZHaHA5aDVmWE5CRklUZ29SaVp3cER5ZjVLWWRQZ3ZsWE5yXzRFVnZsY1NURW5WR19fcDQ2MENPSVRYcm16Mzg0MEhvclZtdkdSUkFvVmk0YU9BY3pTWTVJMXZmV3RzNXdZZE1mY0FIT3pTWHBXcVBqbGU3WHlaXy01Y25NRUpOVkpnX0ZCRERELTZWcDBn?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797947296.036611,
-   "title": "JPMorgan Chase (JPM) Stock Still Looks Reasonable Despite Its 119% Run",
-   "ts": 1797944986.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUW5TdDhDMWo2UmVNT3BEU3JNaFBjQmlCUzlWLXhITUQ5bWJuc0w0Y0l1cFlvVEZ3cDJvMEx4NnFXNWQ2LWRwMWhYanZPU1ZrUGZpeFlZRGItSWZBa3VON2cxbHNtRGhlZUxaMmhkQUVQYm9Da2pqNHdvVWNNN0FDX3kzQXRkeTZNT2w5bXd4NllxVWdkSW9VeGVLRQ?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +961,24 @@
    "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
    "ts": 1797972986.0,
    "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797973825.337888,
+   "title": "Nvidia chips found this year in Iranian drones - NYT.|FJ",
+   "ts": 1797973466.0,
+   "url": "https://t.me/FinancialJuice/154749"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "marketscreener.com",
+   "t": 1797973825.337888,
+   "title": "US Equity Indexes Fall as Chips Export Control Legislation Knocks Out Semiconductors",
+   "ts": 1797973094.0,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdDducmFwMGF1STRGUnliSENlaWY4Mkt3T0hiQXMwUGowem01UnFiTUJOck1qUXliaVdDbkYzdWplekV3RTNqVFZ5YWtqXzZMZUJVLUNpRHJjNkZJVXp0ZG1BQnNLVWRZUm1fY1Z5Z0NiVHoxQzhBeURNaWJLNWlvSE4ybno3bEdtZi04LWk0MlRuME1jWEJRdGRBeWt3WkJDMHJwa0ZXdXE0VWVNTHJHVl84ZDB0RzFYSzRaVkhvOFE1Q241UVNYNFJCcXFfZmNoclBV?oc=5"
   }
  ],
  "journal": [],
@@ -1082,7 +1082,6 @@
   "2ac1e80bed62": 1797877619.085045,
   "2bf7d9e59027": 1797862572.888845,
   "2c3e037d6c7f": 1797837618.664648,
-  "2ca3d8953b5c": 1797627945.375492,
   "2e0110b78337": 1797841384.747513,
   "2ed892c2ed99": 1797929262.538957,
   "2fb064c0a10a": 1797962278.562905,
@@ -1135,6 +1134,7 @@
   "4c217b6f804f": 1797933982.80552,
   "4cde8fc61ac9": 1797928434.197099,
   "4cf004332f59": 1797872277.305658,
+  "4df4cac206ff": 1797973825.337888,
   "4e1a3815e60f": 1797857326.473436,
   "5070e09b67ee": 1797867863.348255,
   "50eb1ed0b666": 1797866680.849338,
@@ -1277,6 +1277,7 @@
   "a06dd708eb2d": 1797855786.896569,
   "a0a4723d5d8e": 1797945636.669357,
   "a26b6721d805": 1797891170.859377,
+  "a318041d0c6b": 1797973825.337888,
   "a37ced6588b9": 1797963065.533314,
   "a3f6455ce386": 1797630424.220813,
   "a4a5681b076e": 1797965410.346118,
@@ -2381,25 +2382,6 @@
     "valentino"
    ]
   },
-  "2ca3d8953b5c": {
-   "t": 1797627945.375492,
-   "tk": null,
-   "w": [
-    "11",
-    "29",
-    "china",
-    "drops",
-    "falling",
-    "nike",
-    "nke",
-    "nyse",
-    "plunge",
-    "revenue",
-    "sales",
-    "today",
-    "why"
-   ]
-  },
   "2e0110b78337": {
    "t": 1797841384.747513,
    "tk": null,
@@ -3219,6 +3201,19 @@
     "nvidia",
     "top",
     "warn"
+   ]
+  },
+  "4df4cac206ff": {
+   "t": 1797973825.337888,
+   "tk": null,
+   "w": [
+    "chips",
+    "drones",
+    "found",
+    "iranian",
+    "nvidia",
+    "nyt",
+    "year"
    ]
   },
   "4e1a3815e60f": {
@@ -5219,6 +5214,22 @@
     "opposition",
     "tells",
     "warren"
+   ]
+  },
+  "a318041d0c6b": {
+   "t": 1797973825.337888,
+   "tk": null,
+   "w": [
+    "chips",
+    "control",
+    "equity",
+    "export",
+    "fall",
+    "indexes",
+    "knocks",
+    "legislation",
+    "out",
+    "semiconductors"
    ]
   },
   "a37ced6588b9": {
