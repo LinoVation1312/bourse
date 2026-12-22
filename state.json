@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797867863.348255,
-   "title": "Anthropic Sinks 10% on Nasdaq-100 Debut as Index Buying Fades, Yann LeCun Says “Time to Declaude,” Per Unusual Whales",
-   "ts": 1797866459.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ2xrQWJqY1VLd25Bd1RscW5FRGUwQlE4WG85NXgzSm9CNEpEVk9uTVFvWmVranNnZnllUjZadEgyQWQ4M2tzLTVlcndXeEtQS09MTnNNVkl3NWRJUEVkclU1RG5zbnNKRkNYck02a3l2QWx3b1JWYUp1UGV4dzRlemZvV2NweE9ianQxVXFSQjN0a0VRX1J6ZGZ3?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 8,
-   "src": "Seeking Alpha",
-   "t": 1797868249.691465,
-   "title": "Gesher Acquisition Corp. II tumbles 21% after Friday's steep gains",
-   "ts": 1797868064.0,
-   "url": "https://seekingalpha.com/news/4685234-gesher-acquisition-corp-ii-tumbles-21-after-fridays-steep-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "Seeking Alpha",
@@ -979,6 +961,24 @@
    "title": "World Bank raises China’s 2026 GDP growth forecast to 4.5%, keeps 2027–2028 unchanged",
    "ts": 1797919718.0,
    "url": "https://seekingalpha.com/news/4685547-world-bank-raises-chinas-2026-gdp-growth-forecast-to-45-keeps-20272028-unchanged?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "BigGo Finance",
+   "t": 1797921419.718623,
+   "title": "Taiwan Stock Market Bottoming After 30% Selloff? KGI Securities Says Panic Near Its End, Names Three Investment Directions",
+   "ts": 1797919500.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RZXpLSkg3Tks0dmdOT0pITTlUa0Q1d0VQTUxuWW1iQkpwcWpYal9vQWtSWGFiWF9HQnhtR0tWZ21NWktHblgxbFpoV1FFWkMtNzZ5THRQSHV1cnVGd19BQlZKUHEwWDFZXzVrYy03RnBDTE5xZUE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Korea Herald",
+   "t": 1797921419.718623,
+   "title": "Korea to mark 25 years of uninterrupted US stock buying, combined holdings top $800 billion",
+   "ts": 1797920838.0,
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoWkVBOU15YXJHZ21Nak1BWGhNRjliSjJIcjFycXdiUW0zRllCaTAxVnVxOGF4STFVQjhwcVh6TzV6UjVWVHdONHkwRV9OUl9qeVdtX3AzMA?oc=5"
   }
  ],
  "journal": [],
@@ -1049,7 +1049,6 @@
   "121b129c47b3": 1797867042.419221,
   "1431f3324d74": 1797603328.46257,
   "14c4856e3ea5": 1797595218.832253,
-  "159903467fb8": 1797575710.580369,
   "15a818ad8171": 1797863113.06947,
   "15cc7587a619": 1797840455.306069,
   "15dd584d1e6e": 1797857718.922097,
@@ -1068,7 +1067,6 @@
   "1d5748ae6d0d": 1797848389.292647,
   "1dd3a98dc66e": 1797868608.488063,
   "1e71757b64d3": 1797866250.956344,
-  "1f31c5249e19": 1797575710.580369,
   "1fe20205dfa8": 1797872277.305658,
   "1ffad75c02b7": 1797622024.015206,
   "2163c5d93048": 1797578289.191432,
@@ -1199,6 +1197,7 @@
   "5eb16caef3b9": 1797860951.927459,
   "5ec02da897a5": 1797582232.400487,
   "5ed33b553a28": 1797629622.671941,
+  "5ee8da90a405": 1797921419.718623,
   "5f047684c383": 1797581675.913972,
   "5f611c9251e6": 1797852719.413302,
   "5f7065704d94": 1797874653.882216,
@@ -1255,6 +1254,7 @@
   "7930fc46bc65": 1797839771.551046,
   "7970d36ad7d9": 1797607289.352136,
   "7a96fcf656de": 1797584897.933832,
+  "7ac4055d6add": 1797921419.718623,
   "7d4a909927b1": 1797853475.359995,
   "7d6d5231cccb": 1797834438.262661,
   "7f973ea19f17": 1797887120.575038,
@@ -1404,8 +1404,6 @@
   "d717ecd8b536": 1797855043.140948,
   "d71e8adb5e2c": 1797606290.353572,
   "d7519e451de2": 1797587082.653915,
-  "d88672ea7524": 1797575710.580369,
-  "d8ea817f2625": 1797575710.580369,
   "d9455924a20b": 1797861905.382707,
   "da1109db5572": 1797593670.795516,
   "da4723ae50da": 1797834438.262661,
@@ -2307,29 +2305,6 @@
     "starship",
     "weather",
     "week"
-   ]
-  },
-  "1f31c5249e19": {
-   "t": 1797575710.580369,
-   "tk": null,
-   "w": [
-    "attention",
-    "boj",
-    "development",
-    "east",
-    "economy",
-    "forex",
-    "governor",
-    "impact",
-    "japan",
-    "keep",
-    "middle",
-    "moves",
-    "need",
-    "paying",
-    "prices",
-    "situation",
-    "ueda"
    ]
   },
   "1fe20205dfa8": {
@@ -4304,6 +4279,26 @@
     "while"
    ]
   },
+  "5ee8da90a405": {
+   "t": 1797921419.718623,
+   "tk": null,
+   "w": [
+    "30",
+    "bottoming",
+    "directions",
+    "end",
+    "investment",
+    "kgi",
+    "market",
+    "names",
+    "near",
+    "panic",
+    "securities",
+    "selloff",
+    "taiwan",
+    "three"
+   ]
+  },
   "5f047684c383": {
    "t": 1797581675.913972,
    "tk": null,
@@ -5123,6 +5118,23 @@
     "growth",
     "sees",
     "wage"
+   ]
+  },
+  "7ac4055d6add": {
+   "t": 1797921419.718623,
+   "tk": null,
+   "w": [
+    "25",
+    "800",
+    "billion",
+    "buying",
+    "combined",
+    "holdings",
+    "korea",
+    "mark",
+    "top",
+    "uninterrupted",
+    "years"
    ]
   },
   "7d4a909927b1": {
@@ -7270,38 +7282,6 @@
     "portfolio",
     "quarter",
     "wasn"
-   ]
-  },
-  "d88672ea7524": {
-   "t": 1797575710.580369,
-   "tk": null,
-   "w": [
-    "boj",
-    "consistent",
-    "goal",
-    "governor",
-    "inflation",
-    "price",
-    "ueda",
-    "underlying"
-   ]
-  },
-  "d8ea817f2625": {
-   "t": 1797575710.580369,
-   "tk": null,
-   "w": [
-    "14",
-    "2",
-    "8",
-    "billion",
-    "debut",
-    "hotels",
-    "india",
-    "market",
-    "oyo",
-    "parent",
-    "rises",
-    "valued"
    ]
   },
   "d9455924a20b": {
