@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797948784.212733,
-   "title": "Marvell LiquidSecurity 2 hardware security module receives NIST certification for post-quantum cryptography algorithms. $MRVL|FJ",
-   "ts": 1797948189.0,
-   "url": "https://t.me/FinancialJuice/154722"
-  },
-  {
    "kind": "pos",
    "score": 7,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge",
    "ts": 1797976345.0,
    "url": "https://seekingalpha.com/news/4685968-bitcoins-quantum-worries-ease-anthropics-research-sparks-6-surge?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Invezz",
+   "t": 1797977992.606691,
+   "title": "Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks",
+   "ts": 1797975530.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQkpzbFNTNFRDSTlRZXZkbUR4MUsxSHRHdGZyTHBOWk5JZ21qekNxTkFPZzBLWlo1NVJUa3lNZ0x4WUxHZ0Y3UXVoZjIzNWN4RXBQTHlucnFBOFlCSnpZdUhzbzUxdFpTODNfel8yMDVNRUNGVm5HYmxkVjd1T1AwYTZuZ2NQdEhPbVJwMmRxOVh1dkNsZ2RRRkU5X1Zad1NGLUJGSFFXalgwaV9tLXBJ?oc=5"
   }
  ],
  "journal": [],
@@ -1035,7 +1035,6 @@
   "1036d303a8e5": 1797959488.358705,
   "103cb494c8aa": 1797969701.473696,
   "1065a9951e9a": 1797851879.855094,
-  "115c5e1b95a8": 1797632159.804895,
   "121b129c47b3": 1797867042.419221,
   "12bd6d2650d4": 1797946886.985652,
   "144c8bab7fd2": 1797949272.747482,
@@ -1050,7 +1049,6 @@
   "1769a9dfb115": 1797919777.276838,
   "17df6962f94d": 1797871888.304579,
   "18a880fe5aed": 1797839000.538828,
-  "18d37ac20e87": 1797632159.804895,
   "18e4ecf393e5": 1797965796.809859,
   "1937cc63721f": 1797849251.506327,
   "1942564770a8": 1797930810.298794,
@@ -1084,6 +1082,7 @@
   "2c3e037d6c7f": 1797837618.664648,
   "2e0110b78337": 1797841384.747513,
   "2ed892c2ed99": 1797929262.538957,
+  "2f6b178aea9f": 1797977992.606691,
   "2fb064c0a10a": 1797962278.562905,
   "3044ee53c35e": 1797860951.927459,
   "31734e067b9d": 1797868249.691465,
@@ -1174,7 +1173,6 @@
   "633190af6b80": 1797860951.927459,
   "637ffe25a227": 1797945191.822883,
   "648dd0d05580": 1797939804.606693,
-  "65b94702c3ca": 1797632159.804895,
   "65da8f5c7c59": 1797947296.036611,
   "6658082f6bd4": 1797857718.922097,
   "665ceea106c0": 1797864731.978444,
@@ -1356,7 +1354,6 @@
   "db838a2a62b3": 1797867476.222282,
   "dbe57321240b": 1797956821.84982,
   "dd88a231e46c": 1797969296.624361,
-  "ddc55078868f": 1797632159.804895,
   "de0fb63cf0e4": 1797840455.306069,
   "df4d9355ea4c": 1797940587.079783,
   "df61fee80d83": 1797839000.538828,
@@ -1371,7 +1368,6 @@
   "e8734abf7220": 1797974220.673465,
   "ebddf9a47761": 1797935955.749596,
   "ece3b382cc5c": 1797934571.204717,
-  "ed1edf8ecbc0": 1797632159.804895,
   "eec291ead921": 1797869809.414299,
   "eee1b95c5d3f": 1797868249.691465,
   "ef8ace1af03f": 1797932209.599303,
@@ -1686,25 +1682,6 @@
     "senate",
     "tighten",
     "trade"
-   ]
-  },
-  "115c5e1b95a8": {
-   "t": 1797632159.804895,
-   "tk": null,
-   "w": [
-    "18",
-    "dec",
-    "despite",
-    "earnings",
-    "finds",
-    "footing",
-    "market",
-    "micron",
-    "plunge",
-    "post",
-    "record",
-    "results",
-    "today"
    ]
   },
   "121b129c47b3": {
@@ -2424,6 +2401,20 @@
     "remains",
     "year",
     "yield"
+   ]
+  },
+  "2f6b178aea9f": {
+   "t": 1797977992.606691,
+   "tk": null,
+   "w": [
+    "chip",
+    "closes",
+    "controls",
+    "export",
+    "hit",
+    "lower",
+    "nasdaq",
+    "nvidia"
    ]
   },
   "2fb064c0a10a": {
@@ -3780,21 +3771,6 @@
     "points",
     "spark",
     "taiwan"
-   ]
-  },
-  "65b94702c3ca": {
-   "t": 1797632159.804895,
-   "tk": null,
-   "w": [
-    "2",
-    "anthropic",
-    "cap",
-    "high",
-    "market",
-    "record",
-    "soars",
-    "tops",
-    "trillion"
    ]
   },
   "65da8f5c7c59": {
@@ -6530,20 +6506,6 @@
     "news",
     "nvidia",
     "tan"
-   ]
-  },
-  "ed1edf8ecbc0": {
-   "t": 1797632159.804895,
-   "tk": null,
-   "w": [
-    "14",
-    "advance",
-    "another",
-    "chargepoint",
-    "chpt",
-    "extends",
-    "rally",
-    "recent"
    ]
   },
   "eec291ead921": {
