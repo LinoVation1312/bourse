@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797887120.575038,
-   "title": "Canadian Large Cap Leaders Split Corp. 7.5% PFD SHARES declares CAD 0.1875 dividend",
-   "ts": 1797886814.0,
-   "url": "https://seekingalpha.com/news/4685481-canadian-large-cap-leaders-split-corp-7_5-percent-pfd-shares-declares-cad-0_1875-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Seeking Alpha",
    "t": 1797888465.923054,
@@ -979,6 +970,15 @@
    "title": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
    "ts": 1797945010.0,
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFJzNklwSm1DRjlRWjlNd0Y2eEZ4ZVZ1QWxmRk15aUczcjJxVjgxdVdEUGdxVzQ3NHJHVTU4SlNRWElIVDZ6bUdrdkxyOWY3RHNzSWw2bldlc1hvSkJreTl4WXZNNkMzdlEwWmcxcFBhc25DNy13b2tjNEtOOWk0STJzUmRYXzg5REJWaDVnNExvanR5cnJrTFo2eWpTNkU3LXp2V1VBeVJxSHBIM3U3Y2RjODdoWjc5OTFQQ2QwSQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "The Motley Fool",
+   "t": 1797946039.015147,
+   "title": "Prediction: This Quantum Computing Stock Will Plunge by 50% (or More) in 2027",
+   "ts": 1797945542.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZjFzamEyVlk0VlUtQm5fX1diYUR0WTZEdEpJUXRGanFsZ0pVelo5UEZKWGNLQkRjYkp4ZzZCY0Q3RkdINmF3LXZCUjdaT1p6OXFsR0pIclJTMFlmS0Z6UHpBR1JQOWpaTXBxZGFobktIR2RsaDIya2VqQ2hZMU9TdWNVVEZTdmN0aFNFRGpETk12bHAyQzJfbU9MVEZEY3FtLWtpRg?oc=5"
   }
  ],
  "journal": [],
@@ -1152,7 +1152,6 @@
   "50eb1ed0b666": 1797866680.849338,
   "520d9cdcd364": 1797926448.873098,
   "526c5da10e2c": 1797882610.99149,
-  "5298294cd563": 1797600139.988715,
   "531117faf37f": 1797606290.353572,
   "533d0f5f1e0c": 1797937844.96702,
   "541fa3da0dd3": 1797919777.276838,
@@ -1194,7 +1193,6 @@
   "6658082f6bd4": 1797857718.922097,
   "665ceea106c0": 1797864731.978444,
   "66a8df33e67a": 1797621186.393956,
-  "67650bbe4494": 1797600139.988715,
   "687287ca0496": 1797920663.638669,
   "68e2be371099": 1797857326.473436,
   "6937871431a1": 1797870265.425915,
@@ -1281,6 +1279,7 @@
   "9a4690ffb7d6": 1797868608.488063,
   "9a67e2f0de67": 1797614746.086162,
   "9bc24af4d944": 1797611299.843108,
+  "9bee90c01c37": 1797946039.015147,
   "9c588a5242bf": 1797630424.220813,
   "9cbd9516b892": 1797834438.262661,
   "9deb7a0e4b44": 1797610865.781227,
@@ -1335,7 +1334,6 @@
   "c50f04927df9": 1797929262.538957,
   "c53e894727ce": 1797623663.209498,
   "c558c82250f0": 1797610429.18818,
-  "c5bfd7615a2c": 1797600139.988715,
   "c7825d0661d5": 1797607289.352136,
   "c8ecff6a542b": 1797613909.505545,
   "c8fd10e918bc": 1797632985.324521,
@@ -1360,7 +1358,6 @@
   "cf8c35be358d": 1797939428.623759,
   "cfe5e25254e3": 1797941268.846805,
   "d03f89af02ac": 1797609738.65149,
-  "d0425cba5832": 1797600139.988715,
   "d145d89e1b93": 1797927377.80871,
   "d183be67e0ba": 1797892002.215978,
   "d1fc7fdf5fa5": 1797851879.855094,
@@ -1392,7 +1389,6 @@
   "e1d892d5873b": 1797864731.978444,
   "e39d298bd03d": 1797629622.671941,
   "e3bc56f2177d": 1797608911.731331,
-  "e679a9412d34": 1797600139.988715,
   "e733312ddadc": 1797630424.220813,
   "e77e7693804c": 1797846853.063771,
   "e86c073a6227": 1797890101.668295,
@@ -3533,23 +3529,6 @@
     "être"
    ]
   },
-  "5298294cd563": {
-   "t": 1797600139.988715,
-   "tk": null,
-   "w": [
-    "director",
-    "forward",
-    "good",
-    "hassett",
-    "house",
-    "inflation",
-    "looking",
-    "lots",
-    "nec",
-    "news",
-    "white"
-   ]
-  },
   "531117faf37f": {
    "t": 1797606290.353572,
    "tk": null,
@@ -4168,21 +4147,6 @@
     "declines",
     "tilray",
     "tlry"
-   ]
-  },
-  "67650bbe4494": {
-   "t": 1797600139.988715,
-   "tk": null,
-   "w": [
-    "china",
-    "chip",
-    "controls",
-    "export",
-    "failed",
-    "hearing",
-    "mccormick",
-    "senator",
-    "shows"
    ]
   },
   "687287ca0496": {
@@ -5353,6 +5317,20 @@
     "why"
    ]
   },
+  "9bee90c01c37": {
+   "t": 1797946039.015147,
+   "tk": null,
+   "w": [
+    "2027",
+    "50",
+    "computing",
+    "more",
+    "plunge",
+    "prediction",
+    "quantum",
+    "will"
+   ]
+  },
   "9c588a5242bf": {
    "t": 1797630424.220813,
    "tk": null,
@@ -6152,26 +6130,6 @@
     "you"
    ]
   },
-  "c5bfd7615a2c": {
-   "t": 1797600139.988715,
-   "tk": null,
-   "w": [
-    "among",
-    "buys",
-    "dow",
-    "earnings",
-    "fall",
-    "five",
-    "futures",
-    "jones",
-    "led",
-    "micron",
-    "nvidia",
-    "palantir",
-    "rally",
-    "techs"
-   ]
-  },
   "c8ecff6a542b": {
    "t": 1797613909.505545,
    "tk": null,
@@ -6499,27 +6457,6 @@
     "trade",
     "two",
     "year"
-   ]
-  },
-  "d0425cba5832": {
-   "t": 1797600139.988715,
-   "tk": null,
-   "w": [
-    "1",
-    "6",
-    "9",
-    "cpi",
-    "director",
-    "hassett",
-    "house",
-    "line",
-    "month",
-    "nec",
-    "only",
-    "top",
-    "trailing",
-    "was",
-    "white"
    ]
   },
   "d145d89e1b93": {
@@ -6942,20 +6879,6 @@
     "quantum",
     "rgti",
     "rigetti"
-   ]
-  },
-  "e679a9412d34": {
-   "t": 1797600139.988715,
-   "tk": null,
-   "w": [
-    "adviser",
-    "argument",
-    "cutting",
-    "fed",
-    "hassett",
-    "hiking",
-    "holding",
-    "there"
    ]
   },
   "e733312ddadc": {
