@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "BeritaJejaring.co.id",
-   "t": 1797873320.744306,
-   "title": "Anthropic Shares Fall 10% on Nasdaq 100 Debut",
-   "ts": 1797869798.0,
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JWXJRa2xUYTFNY3RIc29FMHFMVGZpa1Z3aFV1R3hHbGdjd1NKbGpTbHJTam9aZXp4UlN3YXg3ZGN5WDBvb0xXc1ktYzJPQ1AzTHJEcHhSYmNsS0tYanU4M2pDOVpTMzhiT1lTbWV3ejFGRnND?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "Moomoo",
@@ -979,6 +970,15 @@
    "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
    "ts": 1797928741.0,
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yc2RsaHctWkV6Y3MwUE55U0ktQy1nOWhGU2RBYUJIN0sxaDdYNmpUc0h1U0FFNlctUTNicjJOXzRPTmVpa2YwdlZSNGhJLWpnQk1HVWVraTE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "PrimeXBT",
+   "t": 1797930810.298794,
+   "title": "ASML shares fall 2.96% after House passes MATCH Act on chip export controls",
+   "ts": 1797930128.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSXcyckFneXd4dTRUV3RtaVQ4MHdycHdQOXVsamxiaURaeFpNZ2ZTRkw0Znp0bUpjUU9xLVRmZWZBR0ZINmlBaGJOa0hyQm9RN0ktTUVfTU4xQkZIR0pMNlI0WDk5N25qQ0ktU3lZSXVIMS1BMVZCVFNFZmU0QUtURzRSZGh3b25ZT2FjYmYwYzUwVEtvTVZSME9BTmxpc2w1bEw4?oc=5"
   }
  ],
  "journal": [],
@@ -1057,6 +1057,7 @@
   "18a880fe5aed": 1797839000.538828,
   "18d37ac20e87": 1797632159.804895,
   "1937cc63721f": 1797849251.506327,
+  "1942564770a8": 1797930810.298794,
   "19605e114ac8": 1797862572.888845,
   "1a006041edc0": 1797614746.086162,
   "1ad5850d177b": 1797599216.489253,
@@ -1233,7 +1234,6 @@
   "714ad4b6954d": 1797859672.561501,
   "72ac6d06df74": 1797867863.348255,
   "72eb5da65710": 1797597426.368728,
-  "733799bd7e80": 1797584897.933832,
   "7345e3fd2ef0": 1797600505.022053,
   "7345f4c5f775": 1797630025.659327,
   "734909439007": 1797626673.360807,
@@ -1246,7 +1246,6 @@
   "791cace24b0f": 1797866680.849338,
   "7930fc46bc65": 1797839771.551046,
   "7970d36ad7d9": 1797607289.352136,
-  "7a96fcf656de": 1797584897.933832,
   "7ac4055d6add": 1797921419.718623,
   "7d4a909927b1": 1797853475.359995,
   "7d6d5231cccb": 1797834438.262661,
@@ -1424,7 +1423,6 @@
   "e86c073a6227": 1797890101.668295,
   "e8ef374d93e5": 1797603328.46257,
   "e92701245eb0": 1797630798.750759,
-  "e9ebd4bc18cf": 1797584897.933832,
   "ea36556e70e8": 1797606290.353572,
   "eb3f44be83fd": 1797593223.137797,
   "ed1edf8ecbc0": 1797632159.804895,
@@ -2135,6 +2133,23 @@
     "valuation",
     "warns",
     "while"
+   ]
+  },
+  "1942564770a8": {
+   "t": 1797930810.298794,
+   "tk": null,
+   "w": [
+    "2",
+    "96",
+    "act",
+    "asml",
+    "chip",
+    "controls",
+    "export",
+    "fall",
+    "house",
+    "match",
+    "passes"
    ]
   },
   "19605e114ac8": {
@@ -4799,18 +4814,6 @@
     "surge"
    ]
   },
-  "733799bd7e80": {
-   "t": 1797584897.933832,
-   "tk": null,
-   "w": [
-    "2",
-    "2027",
-    "7",
-    "ecb",
-    "tracker",
-    "wage"
-   ]
-  },
   "7345e3fd2ef0": {
    "t": 1797600505.022053,
    "tk": null,
@@ -4983,20 +4986,6 @@
     "rally",
     "scandal",
     "zitron"
-   ]
-  },
-  "7a96fcf656de": {
-   "t": 1797584897.933832,
-   "tk": null,
-   "w": [
-    "2",
-    "2027",
-    "5",
-    "7",
-    "ecb",
-    "growth",
-    "sees",
-    "wage"
    ]
   },
   "7ac4055d6add": {
@@ -7502,21 +7491,6 @@
     "nuclear",
     "projects",
     "slow"
-   ]
-  },
-  "e9ebd4bc18cf": {
-   "t": 1797584897.933832,
-   "tk": null,
-   "w": [
-    "action",
-    "crash",
-    "cybercab",
-    "evasive",
-    "police",
-    "robotaxi",
-    "say",
-    "tesla",
-    "took"
    ]
   },
   "ea36556e70e8": {
