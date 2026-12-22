@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 6,
-   "src": "The New York Times",
-   "t": 1797885429.767692,
-   "title": "Musk and SpaceX Donate $20 Billion to Children’s Investment Accounts",
-   "ts": 1797883390.0,
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQczd1SnFlNWNsdnNtMXMwMUJMb181UlRnMEN1Z2tHdU1LQ05TdzdxNjJ6WE1Nb3BwcHdxU08xSTY1VHdtZmxSamhJaWJmRVBoc282NmRUQXI5V19JNU9mTDhqZi01bzdtbXVobkJfNGJabFZiLWRFOWNTUmVXc3RncHBJR1hHOTA?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797886598.406313,
-   "title": "Morgan Stanley sees SpaceX launch surge, robotaxi boom, robot disappointment in 2027",
-   "ts": 1797886410.0,
-   "url": "https://seekingalpha.com/news/4685463-morgan-stanley-sees-spacex-launch-surge-robotaxi-boom-robot-disappointment-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 6,
    "src": "Réserve fédérale",
    "t": 1797887120.575038,
    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
@@ -979,6 +961,24 @@
    "title": "There’s a $2.1 Trillion Squeeze Coming for the Weakest Borrowers",
    "ts": 1797941908.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-22/there-s-a-2-1-trillion-squeeze-coming-for-the-weakest-borrowers"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1797944022.266794,
+   "title": "Amazon's and Alphabet’s Anthropic Stakes Are Up 67% Since Its IPO. Here’s What That Means for Their Stocks.",
+   "ts": 1797942901.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVnpqZnFwSVlmdVlpQlBZVGtqMUpOUXlJVVlFaFFGS0QxRFRBaXB6WkRpaVVleXd2T3ZzenlnVWhjTUtYZy1MbE82bVBZWUxMcUE0bWFELWxjNDlXOGxuSDl1bUtIb1UyaHQyX21tNm5ZaUVTc09xaEl1STQ3MTZWRFFIb1BVWjF2YjJYSkxyODZoOXJDNEk0ZXRJY1RhYURyTFRn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Trade Brains",
+   "t": 1797944022.266794,
+   "title": "Defence Stock Under ₹60 With ₹1,665 Cr Order Book and 47% Revenue Growth Guidance for FY27 to Keep on Your Watchlist",
+   "ts": 1797940837.0,
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmxLdlNVOUc0N2NqVVRkdVpTRjFtbW1kVWd3Y0JsQjU2UDlzLTFHenptQUkya1ZfcE95MVduTlJmSWFWODRvRTQ5bDB6ZV9uNEVITkdRZzVLOEVOeFYzRVdCckRYQmIzMTVWS2Q5SFl2VXJXSmtjYmwwUnU3VlpOWjFBSlJ0ZGtWVi1TYzdIRHNkT1lNTUVfaU5ET0tqcjBVWW4xbXJOVXpfX1c2RExxd0J0RXNhejBaaEptaE42dFFaT2gzVHNpR2JLNm5nNVA3Wko2OE96dF9fa2F0WHZqODdYLUtPVGxvR01Kd0IxZlk?oc=5"
   }
  ],
  "journal": [],
@@ -1100,6 +1100,7 @@
   "3502f40cbc36": 1797613320.490782,
   "35278439cc8a": 1797619041.188294,
   "36107a7c0339": 1797609306.282002,
+  "3659131758db": 1797944022.266794,
   "368adea03cea": 1797615543.490417,
   "37001c7a61a6": 1797851486.026959,
   "37747512eb1a": 1797620737.176604,
@@ -1408,7 +1409,7 @@
   "f1cd824b0f48": 1797845686.099903,
   "f23601f73d38": 1797929633.601638,
   "f358c36bd191": 1797880239.856917,
-  "f623f26434b8": 1797598216.977019,
+  "f64e6c2e904d": 1797944022.266794,
   "f64ebb481844": 1797622024.015206,
   "f72ef68307f7": 1797624727.925935,
   "f74d96a6c3ba": 1797620737.176604,
@@ -1422,6 +1423,7 @@
   "fb04b4965f6a": 1797938673.11395,
   "fb1e06dfbb1c": 1797933014.385329,
   "fbcd26978c1c": 1797601015.771959,
+  "fc13ecb184d6": 1797944022.266794,
   "fc26dbbc2a08": 1797609306.282002,
   "fca9697ea531": 1797924442.540991,
   "fcb666cd5953": 1797629622.671941,
@@ -2735,6 +2737,27 @@
     "first",
     "rally",
     "solid"
+   ]
+  },
+  "3659131758db": {
+   "t": 1797944022.266794,
+   "tk": null,
+   "w": [
+    "1",
+    "47",
+    "60",
+    "665",
+    "book",
+    "defence",
+    "fy27",
+    "growth",
+    "guidance",
+    "keep",
+    "order",
+    "revenue",
+    "under",
+    "watchlist",
+    "your"
    ]
   },
   "368adea03cea": {
@@ -7128,21 +7151,21 @@
     "tvl"
    ]
   },
-  "f623f26434b8": {
-   "t": 1797598216.977019,
+  "f64e6c2e904d": {
+   "t": 1797944022.266794,
    "tk": null,
    "w": [
-    "142",
-    "ceiling",
-    "faces",
-    "fortinet",
-    "gatekeeper",
-    "okta",
-    "one",
-    "other",
-    "surged",
-    "valuation",
-    "while"
+    "67",
+    "alphabet",
+    "amazon",
+    "anthropic",
+    "here",
+    "ipo",
+    "means",
+    "since",
+    "stakes",
+    "their",
+    "what"
    ]
   },
   "f64ebb481844": {
