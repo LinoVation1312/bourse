@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797948784.212733,
-   "title": "SIFCO stock surges on $230M acquisition offer from Arcline",
-   "ts": 1797948308.0,
-   "url": "https://seekingalpha.com/news/4685688-sifco-stock-surges-on-230m-acquisition-offer-from-arcline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
@@ -979,6 +970,15 @@
    "title": "Costco cutting prices on popular items after receiving tariff refunds",
    "ts": 1797973140.0,
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1NoNU1saHlnUmFvdHRtWGtvVkdFVU9vX3labXJpdU5GVEdzTFFGemRVaVlzSWFtc2lCUThhbWFTSk4zT2hReGdsMkg4cmpsT3Q5eVhzZzhqampiSDlsOGQ1ZHp4bHhTU09IMl9ZWlc5LTlRUDc2SVVOdVBKOUFkVHY4UEdaUmdiek9pQjd1TXNaNWNtd0JXOU1EN3ZxQ0hsWWl1YtIBqgFBVV95cUxPOUF5WEVaZ1RuMUQ5Sk9ZaWZ2VnZadnpKc3FtODdlTHRrQS1OQ3NKa2tnZWtJTDVxYWZ2NHJPOXByV0FveEhrcHRDNTc1cFMxYUJicFRuS0RPSlBkSDlPYlN6R3lKSks5ME1XMFFmUkxveEx0NGhqY0x3aDZ1R0ZZM1JBdF9ydUs3NTZ0LUxtU1RlU0s3LXZhbmdjN3pIZW1UNWpRMUFZcG52QQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 8,
+   "src": "Seeking Alpha",
+   "t": 1797976547.245115,
+   "title": "Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge",
+   "ts": 1797976345.0,
+   "url": "https://seekingalpha.com/news/4685968-bitcoins-quantum-worries-ease-anthropics-research-sparks-6-surge?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1108,7 +1108,6 @@
   "3dfe1cb24648": 1797863113.06947,
   "3e71087e4e20": 1797949728.711293,
   "3f0b4ae6061c": 1797877060.722854,
-  "3f238804a5d4": 1797630798.750759,
   "41a5e94038d4": 1797876423.275085,
   "41d4609b9427": 1797946506.104227,
   "422af9a7ae74": 1797861360.273641,
@@ -1197,6 +1196,7 @@
   "6dff3950142c": 1797878052.509077,
   "6e710f965da4": 1797963065.533314,
   "6e995d011ec3": 1797971213.166731,
+  "6ef9e2b8c9a1": 1797976547.245115,
   "6f00fdf76f84": 1797942029.798249,
   "6f67be5a61b8": 1797863113.06947,
   "6ff0d527b901": 1797835666.487936,
@@ -1345,7 +1345,6 @@
   "d3c0a7fa2a14": 1797868249.691465,
   "d5eef292d6ad": 1797847224.717969,
   "d66b95cea91f": 1797964604.65709,
-  "d707dcd9e6ce": 1797630798.750759,
   "d717ecd8b536": 1797855043.140948,
   "d80ffb44a49e": 1797939040.607495,
   "d9455924a20b": 1797861905.382707,
@@ -1370,7 +1369,6 @@
   "e77e7693804c": 1797846853.063771,
   "e86c073a6227": 1797890101.668295,
   "e8734abf7220": 1797974220.673465,
-  "e92701245eb0": 1797630798.750759,
   "ebddf9a47761": 1797935955.749596,
   "ece3b382cc5c": 1797934571.204717,
   "ed1edf8ecbc0": 1797632159.804895,
@@ -2812,20 +2810,6 @@
     "venezuelan"
    ]
   },
-  "3f238804a5d4": {
-   "t": 1797630798.750759,
-   "tk": null,
-   "w": [
-    "10",
-    "accelerates",
-    "gains",
-    "recent",
-    "rises",
-    "sedg",
-    "solaredge",
-    "technologies"
-   ]
-  },
   "41a5e94038d4": {
    "t": 1797876423.275085,
    "tk": null,
@@ -4148,6 +4132,21 @@
     "billion",
     "treasury",
     "yield"
+   ]
+  },
+  "6ef9e2b8c9a1": {
+   "t": 1797976547.245115,
+   "tk": null,
+   "w": [
+    "6",
+    "anthropic",
+    "bitcoin",
+    "ease",
+    "quantum",
+    "research",
+    "sparks",
+    "surge",
+    "worries"
    ]
   },
   "6f00fdf76f84": {
@@ -6234,25 +6233,6 @@
     "lowers",
     "nvidia",
     "rating"
-   ]
-  },
-  "d707dcd9e6ce": {
-   "t": 1797630798.750759,
-   "tk": null,
-   "w": [
-    "13",
-    "anthropic",
-    "bell",
-    "closing",
-    "day",
-    "extends",
-    "high",
-    "rally",
-    "record",
-    "street",
-    "surges",
-    "three",
-    "wall"
    ]
   },
   "d717ecd8b536": {
