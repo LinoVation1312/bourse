@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797875791.032129,
-   "title": "Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure",
-   "ts": 1797873063.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSWtKQXpZZ0plY0hHZzJOUEpyN3J4SUpWZVBGVnc4YTFHMmM1czRzOVgxbHlKblhoTlpWXzZwal9KN09UUERfSmZYa1FNZGo0a2VrcjhxcWFEMFhaLTRyTS1WVERTWnp5TVB2dDNEZWNHREhGVmhzbC1rWHA2WjRxNHZieGZ3OFRQMnRtQWRrU2hvVnlkSXA1THNOa25OLU0?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "AOL.com",
-   "t": 1797875791.032129,
-   "title": "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway",
-   "ts": 1797874991.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcjdRRnlnejI4dEV3TXRiV0ZjSHJoN1htV2RoTlVqN2gwYTRwTzJOV2lKMHdobVVBWk0wbHBvZWp6UExmOEhDX1hPbnFON2lCRWR2eDRMcy1DUlFPM3FQejBvV1AzNk5IUUVUbjVEaXBkVVNZOG9Pc05wOWZOcjRzZw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "TIKR.com",
    "t": 1797875791.032129,
@@ -979,6 +961,24 @@
    "title": "INTC, NVDA Stocks In Focus: Nvidia’s China Setback Reportedly Opens A $20B Door For Intel",
    "ts": 1797931645.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWdBaVBDVEstaVJ5WkcwV3pFN3Q2OHptSVY1NmRmeXRaZXo0WjZ2SFpzYUM4UmpPcy1nZUxWbnNzZzNLWmpybmxEVVA4VTY2WV9qczktaVh5akxHNTRJZjU2NXVib0lWTHM1dURVQlVCTjhybXpxWXdRUktaR1JZcF9XM1RNRFBKTHRkUk05c0FPd19aRFZLaFpR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "https://www.nigeriahousingmarket.com/",
+   "t": 1797933014.385329,
+   "title": "SEC to Impose Tougher Sanctions on Capital Market Violators from 2027",
+   "ts": 1797931532.0,
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQbF9fNnpmdUZqc0phbGRyT1NkdTRZZS1rQzUwLUxpQmFDeUxGWjZKNURlbzgtTW5tN09Lc09YWFczQWN6SElTOEFlOUtlUHFuMjUzUW9BZ3FiTW91aUtkbU9TcHprX2tYb25DRi1vVlZQQ2IzcS16SXJRQU40U3lYdlNGM2pwWFM4c1AyemtOOWF0Wkp0RmlpbXdUMVV2b3d3ZllQT20xbTFTdWZ2eU1jQVJuWG13UkpNdjJhNDRFdGozYTVNY2daV3BSYVFrbUpBbEZSNlB3VFdLMHVqa1lxZDk3dEFZMm1GSW9WTHI4ZGVGZFBDOGNIVkhHNU1QenkzWDFrb05WSTI2QTg1b0pZYm0tdmpqaWlhX3d3Y1JZTWdoNXZHa0w5b2tsUFUyUThzaG9fSnA1TWNJU2RTcWFDaENWSWlkU195OHg1Mg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "www.tmgm.com",
+   "t": 1797933014.385329,
+   "title": "Dow Jones futures advance despite AI valuation fears, Fed rate hike bets",
+   "ts": 1797929799.0,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYW9pc1drTVd0TG5PUkdrRXpHVmplTEhyU2RxcDMwNlM4aE5rNUtobENwZVlvOGVFRzZHNTJ3Z000WU1xZTBPZzlEYjQ0VDJ3UDRMUzIxRWY0S2NESjdqcUpKeDFPRml3dTNQbGg0ekExbWU3TmlvQjBaamdXRW9HVnVndG5JRTVtNG9pcEV5ajlZX2dqcTBiejdyOXQ5UnVDbUxtaFpCQy02SUNsQVZZSTdPXzl1N0Z4XzR5VmMzazRRalptQnpTR2RfSzJSUXZLdUxJ?oc=5"
   }
  ],
  "journal": [],
@@ -1232,6 +1232,7 @@
   "70dc1303b956": 1797922747.841369,
   "71099ecdd0e6": 1797931790.612796,
   "714ad4b6954d": 1797859672.561501,
+  "720f918a0ed2": 1797933014.385329,
   "72ac6d06df74": 1797867863.348255,
   "72eb5da65710": 1797597426.368728,
   "7345e3fd2ef0": 1797600505.022053,
@@ -1394,7 +1395,6 @@
   "d707dcd9e6ce": 1797630798.750759,
   "d717ecd8b536": 1797855043.140948,
   "d71e8adb5e2c": 1797606290.353572,
-  "d7519e451de2": 1797587082.653915,
   "d9455924a20b": 1797861905.382707,
   "da1109db5572": 1797593670.795516,
   "da4723ae50da": 1797834438.262661,
@@ -1447,6 +1447,7 @@
   "f98e0980d157": 1797596191.447771,
   "fa91f93f4506": 1797600505.022053,
   "fad1df7ad8ff": 1797875445.759884,
+  "fb1e06dfbb1c": 1797933014.385329,
   "fbcd26978c1c": 1797601015.771959,
   "fc26dbbc2a08": 1797609306.282002,
   "fc9e09778a9f": 1797590225.02996,
@@ -4770,6 +4771,23 @@
     "worth"
    ]
   },
+  "720f918a0ed2": {
+   "t": 1797933014.385329,
+   "tk": null,
+   "w": [
+    "advance",
+    "bets",
+    "despite",
+    "dow",
+    "fears",
+    "fed",
+    "futures",
+    "hike",
+    "jones",
+    "rate",
+    "valuation"
+   ]
+  },
   "72ac6d06df74": {
    "t": 1797867863.348255,
    "tk": null,
@@ -7109,22 +7127,6 @@
     "tci"
    ]
   },
-  "d7519e451de2": {
-   "t": 1797587082.653915,
-   "tk": null,
-   "w": [
-    "304",
-    "berkshire",
-    "biggest",
-    "billion",
-    "buy",
-    "hathaway",
-    "last",
-    "portfolio",
-    "quarter",
-    "wasn"
-   ]
-  },
   "d9455924a20b": {
    "t": 1797861905.382707,
    "tk": null,
@@ -7801,6 +7803,20 @@
     "nvda",
     "nvidia",
     "violations"
+   ]
+  },
+  "fb1e06dfbb1c": {
+   "t": 1797933014.385329,
+   "tk": null,
+   "w": [
+    "2027",
+    "capital",
+    "impose",
+    "market",
+    "sanctions",
+    "sec",
+    "tougher",
+    "violators"
    ]
   },
   "fbcd26978c1c": {
