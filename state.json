@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "www.tmgm.com",
-   "t": 1797933014.385329,
-   "title": "Dow Jones futures advance despite AI valuation fears, Fed rate hike bets",
-   "ts": 1797929799.0,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYW9pc1drTVd0TG5PUkdrRXpHVmplTEhyU2RxcDMwNlM4aE5rNUtobENwZVlvOGVFRzZHNTJ3Z000WU1xZTBPZzlEYjQ0VDJ3UDRMUzIxRWY0S2NESjdqcUpKeDFPRml3dTNQbGg0ekExbWU3TmlvQjBaamdXRW9HVnVndG5JRTVtNG9pcEV5ajlZX2dqcTBiejdyOXQ5UnVDbUxtaFpCQy02SUNsQVZZSTdPXzl1N0Z4XzR5VmMzazRRalptQnpTR2RfSzJSUXZLdUxJ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Idéal Investisseur",
    "t": 1797933392.149064,
@@ -979,11 +970,21 @@
    "title": "Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’",
    "ts": 1797959846.0,
    "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797960327.875128,
+   "title": "Meta can't use Section 230 against ad deception suit. $META|FJ",
+   "ts": 1797959898.0,
+   "url": "https://t.me/FinancialJuice/154742"
   }
  ],
  "journal": [],
  "levels": {
-  "day|2026-12-22|CSIQ|-": 1
+  "day|2026-12-22|CSIQ|-": 1,
+  "day|2026-12-22|NVDA|-": 1
  },
  "modes": {
   "date": "2026-12-21",
@@ -1185,7 +1186,6 @@
   "687287ca0496": 1797920663.638669,
   "68e2be371099": 1797857326.473436,
   "6937871431a1": 1797870265.425915,
-  "69579836f09b": 1797614327.848156,
   "69a711206cf4": 1797872933.193453,
   "6a0757324710": 1797875791.032129,
   "6a890f2a7482": 1797956821.84982,
@@ -1313,6 +1313,7 @@
   "bee48cdadc3f": 1797839398.62435,
   "bfe1bd634e76": 1797621615.985819,
   "c074a12be0f2": 1797932626.555557,
+  "c1780fcf9cef": 1797960327.875128,
   "c279d764fde7": 1797866680.849338,
   "c410424923dd": 1797955061.586534,
   "c4952c4daa59": 1797854222.394666,
@@ -3973,19 +3974,6 @@
     "year"
    ]
   },
-  "69579836f09b": {
-   "t": 1797614327.848156,
-   "tk": null,
-   "w": [
-    "earnings",
-    "good",
-    "micron",
-    "post",
-    "sign",
-    "tumble",
-    "why"
-   ]
-  },
   "69a711206cf4": {
    "t": 1797872933.193453,
    "tk": null,
@@ -5757,6 +5745,20 @@
     "nvidia",
     "opens",
     "setback"
+   ]
+  },
+  "c1780fcf9cef": {
+   "t": 1797960327.875128,
+   "tk": null,
+   "w": [
+    "230",
+    "against",
+    "can",
+    "deception",
+    "meta",
+    "section",
+    "suit",
+    "use"
    ]
   },
   "c410424923dd": {
