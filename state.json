@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797946886.985652,
-   "title": "China Semiconductor Association urges China to review tariff on US chip products.|FJ",
-   "ts": 1797946721.0,
-   "url": "https://t.me/FinancialJuice/154718"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "CNBC",
    "t": 1797946886.985652,
@@ -979,6 +970,15 @@
    "title": "Anthropic retreats 9% amid tech drop, as Nasdaq 100 inclusion rally cools (ANT)",
    "ts": 1797970978.0,
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU0k3UWNuZFdHMS1jNk1ka25HeTlONXZlUktETnh2UlJLeWNkTUhyUFhmU0JPeVp5aUUzZlV6WFZ3SWVGMzNYOGpFLVRZUnJqVXNENl9Qd20yYlczLXlPZ3Jkb0RudkZtSEFBc2pRUldBaW0xTDd4a0ZqSGtIekxzTlMtQnZ3NzZUT2RLc2lJZ1BqanZBZ3E2R0lmS2JoN0Q5bGszWThJMmFCX3FHUVE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797971673.528001,
+   "title": "3 Indian IT Stocks Holding Up Better Against New US Tariffs",
+   "ts": 1797970181.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMG9ZZnROYW9peWxrV212amt4ejl0UWYzTlRmQXVMZFFLX1BDVkl5NHFqUEY5aWVidU9HdFVBTHNQXzhzVmlLQ3RGaFRSTG04Zm9SSjNvby1vbG5uNjZqNV9KMUd1bGhIMkNxR3hzVjFRcUJtY0xhWHRlR1NNTVd6YW9VQzhaQzNFLXY0bmcwNjFIMjNNZ1hzZFV2dw?oc=5"
   }
  ],
  "journal": [],
@@ -1101,7 +1101,6 @@
   "379325591016": 1797924012.62064,
   "38566668fda1": 1797954670.695617,
   "38b66a61ffee": 1797951921.712309,
-  "3c0ff02f7208": 1797625918.245283,
   "3c58efb9d1d2": 1797834438.262661,
   "3c5c07219456": 1797869809.414299,
   "3c60c1093b44": 1797881836.781073,
@@ -1167,6 +1166,7 @@
   "5fb8db37d38f": 1797887120.575038,
   "5ffd895fb6ad": 1797940587.079783,
   "6030d91bb96d": 1797867042.419221,
+  "60755c9084cd": 1797971673.528001,
   "6191e8a70c89": 1797967689.156483,
   "61a3ba62c4ae": 1797939804.606693,
   "61e64b8a63fc": 1797971213.166731,
@@ -1250,7 +1250,6 @@
   "8dc1e6766e2f": 1797874171.820528,
   "8f2a0d420714": 1797875045.340838,
   "8f9523925647": 1797954280.928897,
-  "8fde898aae74": 1797625918.245283,
   "9115f30b6813": 1797839000.538828,
   "918e7d874bfe": 1797884137.453481,
   "91f438d91770": 1797856483.580837,
@@ -1316,6 +1315,7 @@
   "c1780fcf9cef": 1797960327.875128,
   "c25451f31a0a": 1797969296.624361,
   "c279d764fde7": 1797866680.849338,
+  "c291411af203": 1797971673.528001,
   "c410424923dd": 1797955061.586534,
   "c4952c4daa59": 1797854222.394666,
   "c4ef6e99f276": 1797855043.140948,
@@ -2699,21 +2699,6 @@
     "updates"
    ]
   },
-  "3c0ff02f7208": {
-   "t": 1797625918.245283,
-   "tk": null,
-   "w": [
-    "14",
-    "9",
-    "ionq",
-    "quantinuum",
-    "quantum",
-    "rally",
-    "rigetti",
-    "soars",
-    "tech"
-   ]
-  },
   "3c58efb9d1d2": {
    "t": 1797834438.262661,
    "tk": null,
@@ -3685,6 +3670,18 @@
     "trades",
     "weigh",
     "without"
+   ]
+  },
+  "60755c9084cd": {
+   "t": 1797971673.528001,
+   "tk": null,
+   "w": [
+    "3",
+    "against",
+    "better",
+    "holding",
+    "indian",
+    "tariffs"
    ]
   },
   "6191e8a70c89": {
@@ -4880,26 +4877,6 @@
     "supply"
    ]
   },
-  "8fde898aae74": {
-   "t": 1797625918.245283,
-   "tk": null,
-   "w": [
-    "17",
-    "31",
-    "7",
-    "74",
-    "demand",
-    "growth",
-    "guide",
-    "micron",
-    "not",
-    "sank",
-    "sequential",
-    "slowdown",
-    "then",
-    "went"
-   ]
-  },
   "9115f30b6813": {
    "t": 1797839000.538828,
    "tk": null,
@@ -5763,6 +5740,19 @@
     "these",
     "will",
     "year"
+   ]
+  },
+  "c291411af203": {
+   "t": 1797971673.528001,
+   "tk": "META",
+   "w": [
+    "antitrust",
+    "ban",
+    "faces",
+    "fresh",
+    "heat",
+    "meta",
+    "whatsapp"
    ]
   },
   "c410424923dd": {
