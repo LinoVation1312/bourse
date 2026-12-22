@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Invezz",
-   "t": 1797869809.414299,
-   "title": "X-Energy, Vistra stocks rise as Amazon backs proposed nuclear project",
-   "ts": 1797866256.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMzBMbnNSU05YTHBUallNSU9KazBwMVhxZUpuTnZaSkJ1VkdIZmVOMXlHOUZMV1B1ZVd1R2p6QnpCeDJwWDlVY1BEVVZaTmZHcHd6UXFPc2Nfek5JUHdVVEtCT1lfWUJMWUpuQ05EVEFfaXNjcGg5dVlCVVExZTN2bzdFRWFJc0VmVWJVUmlVdnpyRnpPdktnMTd3RlRFcXROSFczRE15QmJkaXM?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "BFM",
    "t": 1797869809.414299,
@@ -979,6 +970,15 @@
    "title": "Radiant World Founder on Fraud Allegations",
    "ts": 1797923686.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-22/radiant-world-founder-on-fraud-allegations-video"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "investingLive",
+   "t": 1797924442.540991,
+   "title": "Intel eyes a major breakthrough in China's AI chip market as Nvidia stumbles",
+   "ts": 1797922146.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcGVyczFpczU0bWxmNElKUm1nRkRRdzZES3BKR200a1o3X1locWRCQ3FfU0cweUplZU4xd21WQ0Uxb0EwSkVzTWRJWEdFeE5YQzJiVW9NelRkRmhoMk55eEg3UW8zVENrRl9zUTdub2pBWWFRMUs2LW1lN2JpaVVSdWoxSldaWHVQNzlfSnBDTFBoQm8xVHhoMWFpZE03ZEcwZThnZ0dOWnNpTWpf?oc=5"
   }
  ],
  "journal": [],
@@ -1456,6 +1456,7 @@
   "fbcd26978c1c": 1797601015.771959,
   "fc26dbbc2a08": 1797609306.282002,
   "fc9e09778a9f": 1797590225.02996,
+  "fca9697ea531": 1797924442.540991,
   "fcb666cd5953": 1797629622.671941,
   "fd5dbf7c9857": 1797610429.18818,
   "fd8e6d4c09ad": 1797606290.353572,
@@ -8001,6 +8002,21 @@
     "rally",
     "rates",
     "update"
+   ]
+  },
+  "fca9697ea531": {
+   "t": 1797924442.540991,
+   "tk": null,
+   "w": [
+    "breakthrough",
+    "china",
+    "chip",
+    "eyes",
+    "intel",
+    "major",
+    "market",
+    "nvidia",
+    "stumbles"
    ]
   },
   "fcb666cd5953": {
