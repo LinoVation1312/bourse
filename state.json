@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "bloomingbit",
-   "t": 1797876423.275085,
-   "title": "Anthropic Drops 11% Intraday on First Day in Nasdaq 100, Risks Biggest Decline Since IPO",
-   "ts": 1797875414.0,
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzWXZDb2s0dnlibEV1dUtidFRhSnlWOEtrdWhYeWtNRlhncGlXd1BuNXZQWWlrNy1FcUxjMGo1SXg3RWFzc1dtRW1LOE1xcTJOaGpfUA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Coinpaper",
    "t": 1797876423.275085,
@@ -979,6 +970,15 @@
    "title": "Worldline shares climb back above €11.38 and rebound 43% over one month",
    "ts": 1797932640.0,
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQejRhckkzQmptY01NbEstNFFDQ2oxTGFyVDZQU3hVMm5oSk9rU3I3VUhqVk14TFZ6bUZ3elI3S2dvdWphLUx3dWpEU3ZEV2NTV1pQYXlvVnN3UGt0c2hudmU4YlZ0Sm5wZzl2QVlBb0RfOFluX3A4bjNPWjJvRkVRZ3dlRVZWRjhQTXl3bFVrdk9uZldBaGFOZkI0RUY3VXdHQ1hJdFNBU0lxQjF2Q2ZONy12LWpMNEhzRFJIeGxkb0VQdVlTLU0zUzJOQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1797933982.80552,
+   "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market.",
+   "ts": 1797931261.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdm9uQ1d4QXJJVzY1THQyVTNFeThrTTY1UVJOMmNhWHVKU19zNjJjSWkwOS1aUW9QLU5CTENTQjFyV3B2SENlWElnd2ZVdlRfWG80NEpCYzVGMGhvOTVLVkNBSTZjaTd3WGNmTC1tckZKdWxrZVZOM2tZMXpqbEcxNTZIVzdTWlY4a1ZLZw?oc=5"
   }
  ],
  "journal": [],
@@ -1156,6 +1156,7 @@
   "4ae282dce084": 1797857718.922097,
   "4b0fd87d30fe": 1797869809.414299,
   "4b5f6e76a7a5": 1797592817.764939,
+  "4c217b6f804f": 1797933982.80552,
   "4c7487d752fe": 1797607679.741344,
   "4cde8fc61ac9": 1797928434.197099,
   "4cf004332f59": 1797872277.305658,
@@ -3628,6 +3629,24 @@
     "makhlouf",
     "rise",
     "would"
+   ]
+  },
+  "4c217b6f804f": {
+   "t": 1797933982.80552,
+   "tk": null,
+   "w": [
+    "2027",
+    "arrived",
+    "doozy",
+    "driven",
+    "fed",
+    "forecast",
+    "has",
+    "hike",
+    "market",
+    "rate",
+    "street",
+    "wall"
    ]
   },
   "4c7487d752fe": {
