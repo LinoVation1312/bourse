@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 8,
-   "src": "Yahoo Finance",
-   "t": 1797942029.798249,
-   "title": "Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here",
-   "ts": 1797941223.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVGZXQ2pTbzhFS3h0Nmh4NkFCRzQ0SnFCMjR5M2xEczVPaWQ2NTBFemNpODFwczNWbHhRVWdFZDJwb2VpSGw2QjlCODVMeVVONWFzWWs3WXlEVzM5Q1g2TGRCTUF0dzlmMjdHLU1VUzBfUEZLakw0cmJUY0xlQktUMzNnb1hrUFJkYXVVczF4MU5XMlM3MHU5dEFuVHFJZms?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "New export controls put global AI chip industry on edge, rattling markets",
    "ts": 1797960761.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797966801.423072,
+   "title": "BlackBerry rallies 15% in six sessions, yet Wall Street sticks to hold",
+   "ts": 1797966732.0,
+   "url": "https://seekingalpha.com/news/4685882-blackberry-rallies-15-in-six-sessions-yet-wall-street-sticks-to-hold?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1029,6 +1029,7 @@
   "0add4f8e40ce": 1797965410.346118,
   "0c15d2fb81ba": 1797834438.262661,
   "0dbd54c74271": 1797931790.612796,
+  "0e230d2ed859": 1797966801.423072,
   "0f28e8b027f7": 1797889733.760854,
   "0fc0b2190bb1": 1797966346.746045,
   "0fc172b0061f": 1797951364.091876,
@@ -1036,7 +1037,6 @@
   "1060b769b6a5": 1797630424.220813,
   "1065a9951e9a": 1797851879.855094,
   "115c5e1b95a8": 1797632159.804895,
-  "11ea0e29ab06": 1797621186.393956,
   "121b129c47b3": 1797867042.419221,
   "12bd6d2650d4": 1797946886.985652,
   "144c8bab7fd2": 1797949272.747482,
@@ -1079,7 +1079,6 @@
   "296c87ac1cd1": 1797621615.985819,
   "29b9fd6d85d2": 1797923547.489229,
   "29bc17832a4a": 1797963598.307314,
-  "29bea10f5214": 1797621186.393956,
   "29d6c4b6a0f5": 1797860562.442163,
   "29e7fd566eff": 1797923547.489229,
   "2ac1e80bed62": 1797877619.085045,
@@ -1131,6 +1130,7 @@
   "48c271bd26fd": 1797949272.747482,
   "48eed2e27c1f": 1797956821.84982,
   "494b4144b424": 1797868249.691465,
+  "49d3a267ad87": 1797966801.423072,
   "49e810befda7": 1797886598.406313,
   "49f4319b11f6": 1797856483.580837,
   "4a763c7cb922": 1797864731.978444,
@@ -1180,7 +1180,6 @@
   "65da8f5c7c59": 1797947296.036611,
   "6658082f6bd4": 1797857718.922097,
   "665ceea106c0": 1797864731.978444,
-  "66a8df33e67a": 1797621186.393956,
   "687287ca0496": 1797920663.638669,
   "68e2be371099": 1797857326.473436,
   "6937871431a1": 1797870265.425915,
@@ -1196,7 +1195,6 @@
   "6dec3b3fc90a": 1797963065.533314,
   "6dff3950142c": 1797878052.509077,
   "6e710f965da4": 1797963065.533314,
-  "6e9b638edc48": 1797621186.393956,
   "6f00fdf76f84": 1797942029.798249,
   "6f67be5a61b8": 1797863113.06947,
   "6ff0d527b901": 1797835666.487936,
@@ -1618,6 +1616,22 @@
     "ukraine",
     "volodymyr",
     "zelensky"
+   ]
+  },
+  "0e230d2ed859": {
+   "t": 1797966801.423072,
+   "tk": null,
+   "w": [
+    "15",
+    "blackberry",
+    "hold",
+    "rallies",
+    "sessions",
+    "six",
+    "sticks",
+    "street",
+    "wall",
+    "yet"
    ]
   },
   "0fc0b2190bb1": {
@@ -3872,22 +3886,6 @@
     "rate",
     "today",
     "trump"
-   ]
-  },
-  "66a8df33e67a": {
-   "t": 1797621186.393956,
-   "tk": null,
-   "w": [
-    "3",
-    "acquire",
-    "agrees",
-    "brands",
-    "business",
-    "canadian",
-    "carlsberg",
-    "declines",
-    "tilray",
-    "tlry"
    ]
   },
   "687287ca0496": {
