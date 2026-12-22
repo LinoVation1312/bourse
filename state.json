@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1797939040.607495,
-   "title": "Semiconductor Chip Shares Slide as US House Clears AI Export Control Bill",
-   "ts": 1797936763.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb1RTVl9NNWJMYk1NSWx3RDBjQ0RvMV9WczZFSzIwcWJObGlYV05MQmdDbWphTkVqakExY3VoNG84ekhEbTk4dzZtb3h6TGpXeUk5cFhtMkl6WUo5R3JZa3dhYy1WUmVISi1tZjlTUmNDWnFDZnJpWFRmbmsycElpOEt6YWxjb05xTk5MNmx0alFTZ0FXb2tVSzFNY3J4a19YNnVhV2xLVW1OajNWUkVFbHdDbFZBNE9YXzF0eTFiWExTdXVz?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "CoinCodex",
-   "t": 1797939428.623759,
-   "title": "Viking Therapeutics Stock Crashes 27% After AbbVie Licenses Chinese Obesity Drug",
-   "ts": 1797938820.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeC11bXVmNE1La0hZa3pNVzRJRjJTWE5ES1plMkxlTUR0bFFVTEhHRDg2eGJHVERNczhrcTludnlJOHBKOFB2dlpnQnhLc3ROZWQ3bWhselhCUVNXcmk2aTFUTFhjM2FYMG9LdWppdDFUa04zRmQxbEdfYzhKNmVTaUJCeHNrNDAtVy1DZVhuWlI2MjJsNFA5bDM1RkVJbjlkVDhQUklFaGx4R2lUQkF0NVBHZHFqdUk?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Reuters",
    "t": 1797939428.623759,
@@ -979,6 +961,24 @@
    "title": "QuantumScape retreats 6% as broader market and peers decline (QS)",
    "ts": 1797965117.0,
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbGZOLUtXa2ZpZ05ZT0RKMUJlcmF1M0tuQW93OVZYeEtoWE9MTmlySU93dXNHYXZKcFF1QmlNc1M0N1E1ZktYdlNOT3l0Qm5mVF9mWVlPTkdlZWtxTkNHOXllR1ZoZDZvMzlIVEctUU5YemlTT3VyWFZQTDNJNmpQWVRBcnF0ZkFfd3FZNDFqb0JYMjQ2M0pQM2p6UFFkQjlvdVMtVXNzVTg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797965796.809859,
+   "title": "United States Antimony jumps 23%, extending three-day rally (UAMY)",
+   "ts": 1797965288.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeGNsR2M5YVVkNnJFWHlRUXRyUTREdVpvV3dkaTg2TVpGUFpDOWtwZlJMQjEteFkyVlV2Mzl6aVJPUEY4czNlUVpVZTBmUVo1bWpuMUdxTGpsXzVjTVExTjB5YnlBOUNyUmx6ekdwTkxjaEsxRzdoYWR3cWt1blJNYkpXRW1UNlhxNWxOdksyVGR6Vm44Qjl6amdocw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Nacionale",
+   "t": 1797965796.809859,
+   "title": "Why did consumer confidence drop in December? Job worries, falling stocks and more Fed rate hikes",
+   "ts": 1797965140.0,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVDE3Zk9uVk9fUUt6VXdnQ09oMWZ0WDk3TGFfMDlCQ282SWxrOEowVG80NmNqdEdnSXRKZWtCOFZja2J6bXlYMnlBOFlVcEd1cjVNSlZTOTdGX1o2bndPM1ZMR1lBNXpMeFdkM3RrQzhEOFg3cDdwaFdwd293U3lUZ293MXp5ZzU0czJaM0JXMEcwZThiUEJmXzdWR2NmWGhRcndOSFRWbG5jcnlrd29odEpkYVNOYUE1dnp2SEc2aw?oc=5"
   }
  ],
  "journal": [],
@@ -1051,6 +1051,7 @@
   "17df6962f94d": 1797871888.304579,
   "18a880fe5aed": 1797839000.538828,
   "18d37ac20e87": 1797632159.804895,
+  "18e4ecf393e5": 1797965796.809859,
   "1937cc63721f": 1797849251.506327,
   "1942564770a8": 1797930810.298794,
   "19605e114ac8": 1797862572.888845,
@@ -1278,8 +1279,10 @@
   "a37ced6588b9": 1797963065.533314,
   "a3f6455ce386": 1797630424.220813,
   "a4a5681b076e": 1797965410.346118,
+  "a6adccb81966": 1797965796.809859,
   "a8dfb7409738": 1797954280.928897,
   "a99959e48668": 1797888926.777693,
+  "aa03b659f8b7": 1797965796.809859,
   "aa191d5a8a7a": 1797852719.413302,
   "aa7996a31fde": 1797862572.888845,
   "ab15fc1f085d": 1797621615.985819,
@@ -1875,6 +1878,25 @@
     "valuation",
     "warns",
     "while"
+   ]
+  },
+  "18e4ecf393e5": {
+   "t": 1797965796.809859,
+   "tk": null,
+   "w": [
+    "confidence",
+    "consumer",
+    "december",
+    "did",
+    "drop",
+    "falling",
+    "fed",
+    "hikes",
+    "job",
+    "more",
+    "rate",
+    "why",
+    "worries"
    ]
   },
   "1942564770a8": {
@@ -5207,6 +5229,22 @@
     "peers",
     "quantumscape",
     "retreats"
+   ]
+  },
+  "a6adccb81966": {
+   "t": 1797965796.809859,
+   "tk": null,
+   "w": [
+    "23",
+    "antimony",
+    "day",
+    "extending",
+    "jumps",
+    "rally",
+    "states",
+    "three",
+    "uamy",
+    "united"
    ]
   },
   "a8dfb7409738": {
