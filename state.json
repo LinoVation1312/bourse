@@ -261,60 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797868249.691465,
-   "title": "KNOT Offshore Partners jumps 18% amid unsolicited cash buyout proposal (KNOP)",
-   "ts": 1797867963.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXhNX0ZSN01Fb2p6ZHZCSkpNNGliTHViTndnelZEd3F1M29fNFlKNWxPMzlUOWluc0tLOWtpZkpINEhNY2x3MG51X3A1eW5tTDRCUFcycTBpNkFhNklFS0hCSFc2UEJQTng4dXpvWWN1SVFzVXNWTFN3VzIzOFdKR3FHZXdBTHZWeTJpQTVYakpaSjY0ZGdqcjl3cVZGY0Y3MkFWQi1ndmF6aHJrcklCbkhOMXhndw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797868249.691465,
-   "title": "Powerus Corporation sheds 18%, retreating from a five-day rally (PUSA)",
-   "ts": 1797867892.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYktPT0JLMUdoZEpNby14SllyRkFnbWNFUmtMZHB2UHB1cEZhR2JTWm1SdVI3Wkp6QVNJVnhITF9jYUhrWDZvSDdaYlpua014T1dfZE00X3hOV0tsaFc4MUhUQ3VPX0luNjYyLXFnWExvcS1qZW9CTDRxYk5ERm5fNl90Qlg4dEt1cjdIaFc0bkNtU25IMUx6WnZCZ01LRjUx?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1797868608.488063,
-   "title": "Nvidia Stock Fell 50% in 10 Weeks. Here’s How Long It Could Take to Recover, According to History.",
-   "ts": 1797867301.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaU5IRDhHLVloVVEwSGhrUWF5QUJzUkltRWZvNVVHQUhwc21XdXJqQ2xlTm9rTE5rVzJDeHhWNHhwUjBoaXJuZUI4WnRHSGlsdGZrQzFlTDRRLTNSMUZkV1dDdUdOZVNfbGhCUjBGUi1rSy1ielllb3ZudW81cDA2QUlPS09lZHlVOGRQaXAxWFJIZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797868608.488063,
-   "title": "Ondas advances 10% as its three-day rally continues (ONDS)",
-   "ts": 1797868392.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeUlfMTl6Y052SHRMdEZaZUxidVFtRE9FUVpBZGhHcXZEcFFyMWVub2xBX2xISUhGZEZKckhBdTFxcDFBSDk3YVVOX3JnSlNnSGhxNDNjMDdDVnNhaW1CZlpzQU1jWnhzV1VNQndYSnFqdWZIaTJjT2lLNElyelhzQ01KWEJJSGMxZFZDRUNsWkZfUQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1797868608.488063,
-   "title": "Dan Niles Dumps Nvidia Stock and Warns of $8.4 Billion in AI Losses",
-   "ts": 1797867486.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXpmMmQ3U0xpVFJsbnR2LVZweUdFdzNqeWRla1JLRnRTbmU3WkdwYkJ1eTVFVjlCZ0p3NElUeHdLaWpUZWlSb3pPZjVRdlJTYUdFV0ZmWERZYVdYLW5UalExTDJGb2pfWkVJOUdyUUR2MFlfbDVNQmN6YTY1cE0zc0xJd1dGb2R5aGZkTHFDcHEyMzZwSUt3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797869263.24656,
-   "title": "Anthropic stock sinks 10% on its first day in the Nasdaq-100",
-   "ts": 1797868434.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnRZWFQ5OGRVOFZ3RXd3bzNSa3BQTUNQRHpyS1A4bFpjczRidEU2OElWT1BJbFlvMUNxelU0Zng0VV85bGZ3V2NVV2pwQVBqbkdsX0xLM0UtdUZHN3BOdXJRMU90cEJmcDItemNJZVFkQ0VQdVRLVDVIcTczQ2dkajhSbHZnNUlMZXF4YlU4SWNVNTFkR0VfbnJkektlVVFHWFFZUWRlNENOTDBqcG54aDZUc0s1QWFHODIw?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Invezz",
@@ -979,6 +925,60 @@
    "title": "London stock market faces pressure as billion-dollar takeovers rise 58%",
    "ts": 1797922589.0,
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTW5rWFN6Z2hsckVNX3JBOVVLaVRxOVJOeUw1amZvME5EdEVNb01WNkpidzc3Z2lpbU5uVFdCNE5YZnM5ZFJBb3VhRFpLQUo1azEwcmJ5MzU2c05YYnh5ZHJxMWNzZm9iWDZwMlI4N25LUzVxN1dIVmhiV2JEaGlOcFFBX3dMTVgzRFQ3aU5B?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Livemint",
+   "t": 1797923547.489229,
+   "title": "Capri Global Capital shares plunge 15% in 2 sessions: Gold loan jitters overshadow ₹3,500 crore QIP fundraising | Buy?",
+   "ts": 1797922425.0,
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNcHdoME5oQkJUWlFaUzM0UWx4ai1pOG1NQW9PRUZETjhzd1lESTR4UlRqdDB2cG56bWdyNUhzdHMzZU5leVZjTkw3NElQYS05SHllTWROWWMxMGJ1YmR1bWNNdmdmZm4xeTRCRFdEcy1tY3FCTC0yVzVxN1JoMzVjZUxlVERQbmdHTjltcjcyMlpGWFpkamZXbWdSUWlwTmROWGZ3Y3cyOWlJelBmeDNSQ1ZmNDZtWjAxZ0NvcmNGZUFNTFltZ0pOb2NqaG40Ui1VZGw0T0JHVExCS2YwS1pMSlB3RkhJWTBwTGNaSFVfdUNwbXkzZW83YmJEbFV4c1ZhMURjRlNSVkxZUWprQVdn0gGUAkFVX3lxTE9LVEpSUEx3SjJkQy1yRkJ4LV9xRHV2Qi1DR3ItNHNJQjZEblAyaEZfQW9ncnhfTmNJVFdpWWlIcjh5bTF4TUZwUHQ1MXhtOW9kdHVyQzFTdFlWXzZ1LWNvcERRbUtReE9kaTBnVWtQdUdfOWxQanRtYUFYaFNEQ3M5cHE3WmM0UmZmN0JtbjZjYk9aSUEzN3phdmtiUXZVVHI0ZXViMVpwYTMzanJSdjdVN25MVEx3NGhQUG43cWw3TmNDSkNqd3VVa1dEQnRjR2hHSzR5SjJWc2xzQUpKSzF4elBzeGpTUVU4ZVlIUjhTNlE2ZFZaTVhhTVlCcTF2RG16cmh6N1ZScnlMamp5SHBMVlZsMA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1797923547.489229,
+   "title": "ASML: Congressional vote on MATCH Act does not in itself introduce immediate changes to ASML's operations Still intend to increase our capacity for DUV immersion in 2027 by 30%; continue to investigate increasing capacity for 2028 beyond the 30% increase|FJ",
+   "ts": 1797923216.0,
+   "url": "https://t.me/FinancialJuice/154715"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Reuters",
+   "t": 1797923547.489229,
+   "title": "Gold hits near three-week low; US inflation data in focus - Reuters",
+   "ts": 1797919004.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797923547.489229,
+   "title": "UK GDP YoY Actual 1.8% (Forecast 1.9%, Previous 1.9%)|FJ",
+   "ts": 1797923216.0,
+   "url": "https://t.me/FinancialJuice/154714"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1797923547.489229,
+   "title": "UK GDP QoQ Actual 0.6% (Forecast 0.7%, Previous 0.7%)|FJ",
+   "ts": 1797923135.0,
+   "url": "https://t.me/FinancialJuice/154713"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1797923547.489229,
+   "title": "Intel wins chip purchase commitments from ByteDance, Alibaba and Tencent amid Nvidia's China challenges",
+   "ts": 1797923091.0,
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZHFCdHZiSzRhQ2Z6Y0g3Tm1yd3RxazhPWlFKSFQ4OTl3VTJVeFAwZ2dqeFhYQjZPNVhkVkhxMW5ON1J4Y2t5VEhHSzFrczR4bjNOLWdvcXZRaGlEREI1V0tuNkR5NWE0RzRtSjVyRzY3MkhPRDFOVFVIUmM5YS1WNmF5SWdqZlZlQmJoZU03SVBzS1BUdzlTY2V6RWl1RDM0cXVOdmtwTkhUQWZNNkRRbGZNYWxKR3JYVk1YUm9PdTE2Z2pHaDRXSkxVY0pacEt3bWpkM1drQ3lic1A5eUtOM0FURQ?oc=5"
   }
  ],
  "journal": [],
@@ -1053,7 +1053,6 @@
   "15dd584d1e6e": 1797857718.922097,
   "1769a9dfb115": 1797919777.276838,
   "17df6962f94d": 1797871888.304579,
-  "182bf8e699ec": 1797577759.502859,
   "18a880fe5aed": 1797839000.538828,
   "18d37ac20e87": 1797632159.804895,
   "1937cc63721f": 1797849251.506327,
@@ -1086,10 +1085,11 @@
   "25056306c415": 1797612557.587193,
   "258c54b57a79": 1797867863.348255,
   "277c298db277": 1797580726.945944,
-  "294d20d58855": 1797577759.502859,
   "296c87ac1cd1": 1797621615.985819,
+  "29b9fd6d85d2": 1797923547.489229,
   "29bea10f5214": 1797621186.393956,
   "29d6c4b6a0f5": 1797860562.442163,
+  "29e7fd566eff": 1797923547.489229,
   "2ac1e80bed62": 1797877619.085045,
   "2bf7d9e59027": 1797862572.888845,
   "2c3e037d6c7f": 1797837618.664648,
@@ -1143,9 +1143,10 @@
   "43e414730b47": 1797622024.015206,
   "4453bc442ed6": 1797623663.209498,
   "445ac3fc79f4": 1797610865.781227,
-  "45fe80a7e58a": 1797577759.502859,
+  "45a97ec3349a": 1797923547.489229,
   "4604610353e5": 1797881836.781073,
   "46e2afa871d7": 1797919777.276838,
+  "47a988a5289d": 1797923547.489229,
   "489b4fa89284": 1797890515.137584,
   "493ea052639b": 1797588537.762443,
   "494b4144b424": 1797868249.691465,
@@ -1163,7 +1164,6 @@
   "4e1a3815e60f": 1797857326.473436,
   "4f5350c2a759": 1797578960.014264,
   "4f7d26cbe2be": 1797579942.513795,
-  "4fc1e7ae6b18": 1797577759.502859,
   "5010d47467cd": 1797610429.18818,
   "5070e09b67ee": 1797867863.348255,
   "508c46a078b7": 1797588997.696543,
@@ -1179,6 +1179,7 @@
   "54b54adfcf1a": 1797885031.071273,
   "550a16622484": 1797868249.691465,
   "551602525c9b": 1797883558.60695,
+  "55e590ba4960": 1797923547.489229,
   "55f628e8f8a2": 1797611782.805028,
   "56441fe2da56": 1797863113.06947,
   "58789aa214a4": 1797610429.18818,
@@ -1340,18 +1341,18 @@
   "b4e25f6a4b6c": 1797593223.137797,
   "b5c353e95290": 1797604632.644017,
   "b630367d1b78": 1797604632.644017,
+  "b6b98b94cb9d": 1797923547.489229,
   "b70863cf51b6": 1797581675.913972,
   "b78bc274b17c": 1797610865.781227,
   "b7e79571af07": 1797888926.777693,
   "b9b0a75f9ed9": 1797890515.137584,
+  "bc2a9a7a8088": 1797923547.489229,
   "bca0a207c5f8": 1797618163.696203,
   "bcc7e6f76b63": 1797620737.176604,
   "bce65b564862": 1797890515.137584,
-  "bd17b54420fe": 1797577759.502859,
   "bd649fb61dbf": 1797871888.304579,
   "bee48cdadc3f": 1797839398.62435,
   "bfe1bd634e76": 1797621615.985819,
-  "c18a44b0bccb": 1797577759.502859,
   "c279d764fde7": 1797866680.849338,
   "c2deb6518f6d": 1797590225.02996,
   "c4952c4daa59": 1797854222.394666,
@@ -1391,7 +1392,6 @@
   "d3c0a7fa2a14": 1797868249.691465,
   "d43c2c344934": 1797582232.400487,
   "d4b65486334c": 1797590225.02996,
-  "d51c3b9c050e": 1797577759.502859,
   "d5eef292d6ad": 1797847224.717969,
   "d63e68a9efd0": 1797605777.714736,
   "d65fd2b6c4ef": 1797615149.088533,
@@ -1439,7 +1439,6 @@
   "eee1b95c5d3f": 1797868249.691465,
   "f08fada26c02": 1797608118.806136,
   "f09743278bc2": 1797583852.229178,
-  "f1415bbcecfa": 1797577759.502859,
   "f1462dddd07c": 1797870265.425915,
   "f1cd824b0f48": 1797845686.099903,
   "f300277842e9": 1797580726.945944,
@@ -2615,6 +2614,22 @@
     "therapeutics"
    ]
   },
+  "29b9fd6d85d2": {
+   "t": 1797923547.489229,
+   "tk": null,
+   "w": [
+    "data",
+    "focus",
+    "gold",
+    "hits",
+    "inflation",
+    "low",
+    "near",
+    "reuters",
+    "three",
+    "week"
+   ]
+  },
   "29d6c4b6a0f5": {
    "t": 1797860562.442163,
    "tk": null,
@@ -3447,24 +3462,21 @@
     "witching"
    ]
   },
-  "45fe80a7e58a": {
-   "t": 1797577759.502859,
+  "45a97ec3349a": {
+   "t": 1797923547.489229,
    "tk": null,
    "w": [
-    "0",
-    "2",
-    "2026",
-    "2027",
-    "4",
-    "5",
-    "9",
-    "bank",
-    "cuts",
-    "forecast",
-    "france",
-    "gdp",
-    "growth",
-    "view"
+    "alibaba",
+    "bytedance",
+    "challenges",
+    "china",
+    "chip",
+    "commitments",
+    "intel",
+    "nvidia",
+    "purchase",
+    "tencent",
+    "wins"
    ]
   },
   "4604610353e5": {
@@ -3497,6 +3509,20 @@
     "slaps",
     "tariff",
     "trump"
+   ]
+  },
+  "47a988a5289d": {
+   "t": 1797923547.489229,
+   "tk": null,
+   "w": [
+    "0",
+    "6",
+    "7",
+    "actual",
+    "forecast",
+    "gdp",
+    "previous",
+    "qoq"
    ]
   },
   "489b4fa89284": {
@@ -3765,20 +3791,6 @@
     "year"
    ]
   },
-  "4fc1e7ae6b18": {
-   "t": 1797577759.502859,
-   "tk": null,
-   "w": [
-    "ecb",
-    "level",
-    "moderate",
-    "moulin",
-    "policy",
-    "rate",
-    "still",
-    "very"
-   ]
-  },
   "5070e09b67ee": {
    "t": 1797867863.348255,
    "tk": null,
@@ -4013,6 +4025,20 @@
     "séance",
     "vise",
     "wall"
+   ]
+  },
+  "55e590ba4960": {
+   "t": 1797923547.489229,
+   "tk": null,
+   "w": [
+    "1",
+    "8",
+    "9",
+    "actual",
+    "forecast",
+    "gdp",
+    "previous",
+    "yoy"
    ]
   },
   "55f628e8f8a2": {
@@ -6337,6 +6363,29 @@
     "was"
    ]
   },
+  "b6b98b94cb9d": {
+   "t": 1797923547.489229,
+   "tk": null,
+   "w": [
+    "15",
+    "2",
+    "3",
+    "500",
+    "buy",
+    "capital",
+    "capri",
+    "crore",
+    "fundraising",
+    "global",
+    "gold",
+    "jitters",
+    "loan",
+    "overshadow",
+    "plunge",
+    "qip",
+    "sessions"
+   ]
+  },
   "b70863cf51b6": {
    "t": 1797581675.913972,
    "tk": null,
@@ -6378,6 +6427,38 @@
     "run"
    ]
   },
+  "bc2a9a7a8088": {
+   "t": 1797923547.489229,
+   "tk": null,
+   "w": [
+    "2027",
+    "2028",
+    "30",
+    "act",
+    "asml",
+    "beyond",
+    "capacity",
+    "changes",
+    "congressional",
+    "continue",
+    "does",
+    "duv",
+    "immediate",
+    "immersion",
+    "increase",
+    "increasing",
+    "intend",
+    "introduce",
+    "investigate",
+    "itself",
+    "match",
+    "not",
+    "operations",
+    "our",
+    "still",
+    "vote"
+   ]
+  },
   "bcc7e6f76b63": {
    "t": 1797620737.176604,
    "tk": null,
@@ -6413,23 +6494,6 @@
     "winning"
    ]
   },
-  "bd17b54420fe": {
-   "t": 1797577759.502859,
-   "tk": null,
-   "w": [
-    "2",
-    "5",
-    "6",
-    "8",
-    "actual",
-    "forecast",
-    "macro",
-    "previous",
-    "rate",
-    "swedish",
-    "unemployment"
-   ]
-  },
   "bd649fb61dbf": {
    "t": 1797871888.304579,
    "tk": null,
@@ -6462,19 +6526,6 @@
     "rate",
     "renewed",
     "today"
-   ]
-  },
-  "c18a44b0bccb": {
-   "t": 1797577759.502859,
-   "tk": null,
-   "w": [
-    "advisory",
-    "boj",
-    "ceo",
-    "expected",
-    "increases",
-    "more",
-    "rate"
    ]
   },
   "c2deb6518f6d": {
@@ -7039,21 +7090,6 @@
     "previous",
     "rate",
     "russian"
-   ]
-  },
-  "d51c3b9c050e": {
-   "t": 1797577759.502859,
-   "tk": null,
-   "w": [
-    "accelerate",
-    "boj",
-    "governor",
-    "inflation",
-    "next",
-    "spring",
-    "toward",
-    "ueda",
-    "will"
    ]
   },
   "d5eef292d6ad": {
@@ -7729,25 +7765,6 @@
     "serious",
     "wager",
     "warns"
-   ]
-  },
-  "f1415bbcecfa": {
-   "t": 1797577759.502859,
-   "tk": null,
-   "w": [
-    "1",
-    "2",
-    "2026",
-    "2027",
-    "5",
-    "9",
-    "bank",
-    "forecast",
-    "france",
-    "inflation",
-    "previously",
-    "raises",
-    "sees"
    ]
   },
   "f1cd824b0f48": {
