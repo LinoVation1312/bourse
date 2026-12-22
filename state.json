@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1797946886.985652,
-   "title": "Stocks making the biggest moves premarket Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
-   "ts": 1797945300.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd1hhX3dNMWtfTV96Y2ZJZGsxQUhzVXVsLWJENWRmOGNGVXJPdE1hSnRTOHVqbmEzdENCTEhPNjg3R3pJVTFPV2tZSGtMQkZ2TjZKNEZQTlpVR2h2TXQ5WTd3U2w2YVUyNjRiMHdqZlFqMFFLQ0QtZGcxZGNKcjFyeEgwOWoxS2Zic0NtNGRudl9yNVJ0VzhxYWxiN3JnUUw0czR4U3MxbDJJeWFxQXRMRm9EOWl5RnMw0gG-AUFVX3lxTE9tUVFJemZoV2lKMENqQW4xQVB3cHUxSENiSU1RcXNlRDVhdUtJVk5DZzBRVmVCakVKR01CRnRFNVVxc1h0aUxmSkhGTVhPcHNQeGhmOTkyUDVZM3VhSW05UkJhUkFKSUswRHA4RnVrUU5qQmVzLThjWHR3WDJYMTdJSG9mbWpjeGhJNG1JMVZPcHd2N1FnOVZBdkdaNWRGQnNBeE44SC12RVZocTZIZE16Mm4wR2lRXzFVN05BNlE?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "3 Indian IT Stocks Holding Up Better Against New US Tariffs",
    "ts": 1797970181.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMG9ZZnROYW9peWxrV212amt4ejl0UWYzTlRmQXVMZFFLX1BDVkl5NHFqUEY5aWVidU9HdFVBTHNQXzhzVmlLQ3RGaFRSTG04Zm9SSjNvby1vbG5uNjZqNV9KMUd1bGhIMkNxR3hzVjFRcUJtY0xhWHRlR1NNTVd6YW9VQzhaQzNFLXY0bmcwNjFIMjNNZ1hzZFV2dw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "CNBC",
+   "t": 1797973213.636739,
+   "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+   "ts": 1797972986.0,
+   "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html"
   }
  ],
  "journal": [],
@@ -1098,6 +1098,7 @@
   "37001c7a61a6": 1797851486.026959,
   "378a81dc7797": 1797880239.856917,
   "379325591016": 1797924012.62064,
+  "37d2d94cd865": 1797973213.636739,
   "38566668fda1": 1797954670.695617,
   "38b66a61ffee": 1797951921.712309,
   "3c58efb9d1d2": 1797834438.262661,
@@ -2644,6 +2645,22 @@
     "fraud",
     "radiant",
     "world"
+   ]
+  },
+  "37d2d94cd865": {
+   "t": 1797973213.636739,
+   "tk": null,
+   "w": [
+    "40",
+    "about",
+    "before",
+    "etf",
+    "hop",
+    "nvidia",
+    "quarter",
+    "think",
+    "twice",
+    "you"
    ]
   },
   "38566668fda1": {
