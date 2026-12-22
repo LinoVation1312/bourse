@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797947666.352618,
-   "title": "Nvidia, ASML ADRs drop premarket; Gilead Sciences jumps",
-   "ts": 1797946647.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWVc1S3I2U04wZjVCY3FLNzlJVi1nWE5TMnBOM1NxOXM4Y0Rfb01rSDFEeThlZEtlZkVqenJuLVBWTzVFUXdWcVdYZGZBZFdHdTNfcjdSaUdSWGRDS2w4dktEejRaZDlnaXN0T2hZNjdTb3Q1Xzk2X2EwaklxZ1FienYwMXlwc19PQUVSZUpNQk5kVUJyUXJ6eWdkbm4?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "BusinessWire",
-   "t": 1797947666.352618,
-   "title": "H.B. Fuller Completes Acquisition of Advanced Medical Solutions to Create World’s Second Largest Tissue Bonding Adhesives Company",
-   "ts": 1797946200.0,
-   "url": "http://www.businesswire.com/news/home/20261222412776/en/H.B.-Fuller-Completes-Acquisition-of-Advanced-Medical-Solutions-to-Create-World%E2%80%99s-Second-Largest-Tissue-Bonding-Adhesives-Company/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797948068.692863,
-   "title": "US Redbook YoY Actual 11.6% (Forecast -, Previous 9.8%)|FJ",
-   "ts": 1797947858.0,
-   "url": "https://t.me/FinancialJuice/154720"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797948784.212733,
-   "title": "Chip stocks tumble as Washington moves to tighten AI export controls",
-   "ts": 1797946440.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNERzcngxVmJlRWNDVnZ2cUNlbmtDMF9WRV94dHl2bDVqSVI1aWptWXBFSUJkclBid3p3OWhMczIzaEF2VlY4TlNibWctdUtUdDJlSXRqdHZSa2hadWVRVF91dUtYWkgyNWJMeUV0Q29oeC0wbWd6T2dHLVpyWDQ5cXowRFhLR2RNOGU4ckZHbE9uZUxkNktKNUljZVlVQTdU?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +943,42 @@
    "title": "Nvidia Stock Falls Nearly 5% as S&P Downgrades Its Credit Rating",
    "ts": 1797973849.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNejRzdEplWkVZLXVNZlJ5M0lZTzdMZ1JGREFqcHdXMjdad2xEQWZSd25NSy16dWx4bGNHTkxTUnl4d0lNR0hGb3hwaVBwaDQ4Vm40RmVHQlF6ZzYwVUtaLTJrTldkZS1IbXN4ck11eEdoY0RhUHV0NW1BOE5Md1JleFVVTmcwMFFlU2F2TDJRM2h0VkF6Y2ROaDV3TQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 10,
+   "src": "Investor's Business Daily",
+   "t": 1797976191.127044,
+   "title": "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due",
+   "ts": 1797975780.0,
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Stocks Down Under",
+   "t": 1797976191.127044,
+   "title": "Nvidia (NASDAQ:NVDA) Stock Falls Over 4% as S&P Cuts Credit Rating Amid Chip Export Concerns",
+   "ts": 1797975560.0,
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12cmVlWGdrSzVKQnROZ0hLZjBfdlRuVkxxQS1fUmxlR2loaE1VamdBcUtrUF80dng5c01LMDhpWHA1SGg0WEVkRVd3VTlPbWREWmwteHRzNTJveWFCdnA4TUd5WVMxZUdPTFdMWXdFNFk3ZkQ3R2FRZ3FmYw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797976191.127044,
+   "title": "Chipmakers Were Hit By Congress' AI Export Control Bills. Stocks Ended a Four-Day Rally and Fell.",
+   "ts": 1797974647.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMzZob2dLVGpXaFFpQWFhdXJSMm5yU0NOMkZ3cXd3M29BRXM2VklrZ0p0eDhLTDdtN29ObWR4OEIzUF9keTk3WUJkYk1xYnlpemM0akJma3NINi1xZmY3ZnY1dDJCYzZPQlFBVFpCLWVXZWpYc1N6NUFKMG5FdkpTM1RGWmtCek8tXzhnZi1iZ0dGeHNNWVh6a1NCSWk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Fox Business",
+   "t": 1797976191.127044,
+   "title": "Costco cutting prices on popular items after receiving tariff refunds",
+   "ts": 1797973140.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1NoNU1saHlnUmFvdHRtWGtvVkdFVU9vX3labXJpdU5GVEdzTFFGemRVaVlzSWFtc2lCUThhbWFTSk4zT2hReGdsMkg4cmpsT3Q5eVhzZzhqampiSDlsOGQ1ZHp4bHhTU09IMl9ZWlc5LTlRUDc2SVVOdVBKOUFkVHY4UEdaUmdiek9pQjd1TXNaNWNtd0JXOU1EN3ZxQ0hsWWl1YtIBqgFBVV95cUxPOUF5WEVaZ1RuMUQ5Sk9ZaWZ2VnZadnpKc3FtODdlTHRrQS1OQ3NKa2tnZWtJTDVxYWZ2NHJPOXByV0FveEhrcHRDNTc1cFMxYUJicFRuS0RPSlBkSDlPYlN6R3lKSks5ME1XMFFmUkxveEx0NGhqY0x3aDZ1R0ZZM1JBdF9ydUs3NTZ0LUxtU1RlU0s3LXZhbmdjN3pIZW1UNWpRMUFZcG52QQ?oc=5"
   }
  ],
  "journal": [],
@@ -1034,7 +1034,6 @@
   "0fc172b0061f": 1797951364.091876,
   "1036d303a8e5": 1797959488.358705,
   "103cb494c8aa": 1797969701.473696,
-  "1060b769b6a5": 1797630424.220813,
   "1065a9951e9a": 1797851879.855094,
   "115c5e1b95a8": 1797632159.804895,
   "121b129c47b3": 1797867042.419221,
@@ -1064,6 +1063,7 @@
   "1ed48c4e5f23": 1797947666.352618,
   "1fbdfb94fcce": 1797956821.84982,
   "1fe20205dfa8": 1797872277.305658,
+  "1ff16e26e028": 1797976191.127044,
   "22194af07d7d": 1797966346.746045,
   "2231422441ed": 1797947296.036611,
   "225eaf074039": 1797869809.414299,
@@ -1124,6 +1124,7 @@
   "489b4fa89284": 1797890515.137584,
   "48c271bd26fd": 1797949272.747482,
   "48eed2e27c1f": 1797956821.84982,
+  "48f644c51455": 1797976191.127044,
   "494b4144b424": 1797868249.691465,
   "49d3a267ad87": 1797966801.423072,
   "49e810befda7": 1797886598.406313,
@@ -1178,6 +1179,7 @@
   "65da8f5c7c59": 1797947296.036611,
   "6658082f6bd4": 1797857718.922097,
   "665ceea106c0": 1797864731.978444,
+  "668d75553864": 1797976191.127044,
   "687287ca0496": 1797920663.638669,
   "68e2be371099": 1797857326.473436,
   "6937871431a1": 1797870265.425915,
@@ -1266,7 +1268,6 @@
   "9ac1ed04d8d2": 1797967689.156483,
   "9ad08eaeed04": 1797965410.346118,
   "9bee90c01c37": 1797946039.015147,
-  "9c588a5242bf": 1797630424.220813,
   "9cbd9516b892": 1797834438.262661,
   "9dedd183f886": 1797864731.978444,
   "9fc3d97c148e": 1797889733.760854,
@@ -1275,7 +1276,6 @@
   "a26b6721d805": 1797891170.859377,
   "a318041d0c6b": 1797973825.337888,
   "a37ced6588b9": 1797963065.533314,
-  "a3f6455ce386": 1797630424.220813,
   "a4a5681b076e": 1797965410.346118,
   "a6adccb81966": 1797965796.809859,
   "a8dfb7409738": 1797954280.928897,
@@ -1366,7 +1366,7 @@
   "e1322a1bfb39": 1797869263.24656,
   "e1d892d5873b": 1797864731.978444,
   "e44ef11ec66d": 1797948784.212733,
-  "e733312ddadc": 1797630424.220813,
+  "e49dc2a20853": 1797976191.127044,
   "e77e7693804c": 1797846853.063771,
   "e86c073a6227": 1797890101.668295,
   "e8734abf7220": 1797974220.673465,
@@ -1673,23 +1673,6 @@
     "nyse",
     "rating",
     "risk"
-   ]
-  },
-  "1060b769b6a5": {
-   "t": 1797630424.220813,
-   "tk": null,
-   "w": [
-    "12",
-    "2",
-    "above",
-    "anthropic",
-    "cap",
-    "close",
-    "first",
-    "market",
-    "soars",
-    "time",
-    "trillion"
    ]
   },
   "1065a9951e9a": {
@@ -2099,6 +2082,24 @@
     "plunges",
     "rally",
     "sell"
+   ]
+  },
+  "1ff16e26e028": {
+   "t": 1797976191.127044,
+   "tk": null,
+   "w": [
+    "bills",
+    "chipmakers",
+    "congress",
+    "control",
+    "day",
+    "ended",
+    "export",
+    "fell",
+    "four",
+    "hit",
+    "rally",
+    "were"
    ]
   },
   "22194af07d7d": {
@@ -3063,6 +3064,23 @@
     "y2k"
    ]
   },
+  "48f644c51455": {
+   "t": 1797976191.127044,
+   "tk": null,
+   "w": [
+    "4",
+    "chip",
+    "concerns",
+    "credit",
+    "cuts",
+    "export",
+    "falls",
+    "nasdaq",
+    "nvda",
+    "nvidia",
+    "rating"
+   ]
+  },
   "494b4144b424": {
    "t": 1797868249.691465,
    "tk": null,
@@ -3843,6 +3861,26 @@
     "rate",
     "today",
     "trump"
+   ]
+  },
+  "668d75553864": {
+   "t": 1797976191.127044,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "data",
+    "dow",
+    "due",
+    "falls",
+    "fed",
+    "futures",
+    "inflation",
+    "jones",
+    "key",
+    "levels",
+    "market",
+    "nvidia",
+    "tumble"
    ]
   },
   "687287ca0496": {
@@ -5064,21 +5102,6 @@
     "prediction",
     "quantum",
     "will"
-   ]
-  },
-  "9c588a5242bf": {
-   "t": 1797630424.220813,
-   "tk": null,
-   "w": [
-    "apple",
-    "how",
-    "much",
-    "nvidia",
-    "same",
-    "traded",
-    "valuation",
-    "worth",
-    "would"
    ]
   },
   "9dedd183f886": {
@@ -6470,18 +6493,18 @@
     "surges"
    ]
   },
-  "e733312ddadc": {
-   "t": 1797630424.220813,
+  "e49dc2a20853": {
+   "t": 1797976191.127044,
    "tk": null,
    "w": [
-    "6",
-    "jumps",
-    "lead",
-    "nasdaq",
-    "pdd",
-    "rally",
-    "tech",
-    "week"
+    "costco",
+    "cutting",
+    "items",
+    "popular",
+    "prices",
+    "receiving",
+    "refunds",
+    "tariff"
    ]
   },
   "e77e7693804c": {
