@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 8,
-   "src": "Invezz",
-   "t": 1797880239.856917,
-   "title": "Nvidia, SpaceX, Circle fuel a surge into Binance's bStocks as TVL nears $1 billion",
-   "ts": 1797877465.0,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb25JT1FudFFJMXlyT2lqNks5YWliUGRSX2kweHY2QUlwQ3o3dnoydVFQazEzOXozamhJTU9IUUljZnJ3eWFEa19kVDZGa1d0U0hBTDdwdkdZNXd6dm1BQVRGTzZScFVPZXpBbVVRaURfMEJ0RGgxQVRZRHdXOFJncGJOTEN0Qm9YSzBsd1BwZExCdy1Ed2Nlc3pvRnMybGRMSmVXY2psTWJBb05LVlJrQzN2emx3RzFyQVlxQkVkQXM?oc=5"
-  },
-  {
    "kind": "info",
    "score": 7,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Midcap, smallcap stocks tumble up to 12% as market selloff deepens; Capri Global, SRF, Waaree Energies,...",
    "ts": 1797934929.0,
    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPRHEyeUVyQk5CN1NEZ2F1MkU3VFRELTJxRmNRMlMyaXZ6WnlvMnhCa0JoeGtiT2xXVlFiZlJyaFVQd1lKVTNmTHd0aGtNb1ZWbHBhMGp1dUVQcEcxdy10aUFSdnhoRnpTTUtpOUdhZlJNQmNjU1NkT2NCNVUxbHNaV3FxSU10Z0xBNE9nVzRMQnczeV9jWGNGTDZNQ01wTEVnN0VDWEFtM2RfZG5Id1NScHNqRDlGS0luSE4tcVZ5N19ocjNRTlhyekNHWGVqR3ZhUXJqNGZETmViRmVuNG1VWWFlbXBNcmtKUkdROEJzNDA0WVhjeFg0Q3RueUlTOWxfNnduVWVCem9ac21ralBIb2lHR3ZOVjl30gGYAkFVX3lxTE9EcTJ5RXJCTkI3U0RnYXUyRTdUVEQtMnFGY1EyUzJpdnpaeW8yeEJrQmh4a2JPbFdWUWJmUnJoVVB3WUpVM2ZMd3Roa01vVlZscGEwanV1RVBwRzF3LXRpQVJ2eGhGelNNS2k5R2FmUk1CY2NTU2RPY0I1VTFsc1pXcXFJTXRnTEE0T2dXNExCdzN5X2NYY0ZMNk1DTXBMRWc3RUNYQW0zZF9kbkh3U1Jwc2pEOUZLSW5ITi1xVnk3X2hyM1FOWHJ6Q0dYZWpHdmFRcmo0ZkROZWJGZW40bVVZYWVtcE1ya0pSR1E4QnM0MDRZWGN4WDRDdG55SVM5bF82d25VZUJ6b1pzbWtqUEhvaUdHdk5WOXc?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1797938673.11395,
+   "title": "Wall Street’s 2026 boom has given way to a rare market reversal not seen since 1987, when stocks plunged 33%",
+   "ts": 1797938100.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYngtSG5EMWZNU3RHNG1fR0hiaW5oTVdyR19WeWg0ZjJtNEhqM3lvUEJuWGI3VnM1Zno4Q0pCZEpGalhmQ0tVcXlSRk45QUZrNEtuU3BqZ0Jwb0IwZEpsTktMNlpoZGVDS2NSNGs1WjdvVV9oQkNQVTRROUFoOXVIQzduS2pIX2IzalI2UG1WcVhVRGFDVHpn?oc=5"
   }
  ],
  "journal": [],
@@ -1021,7 +1021,6 @@
   "04adf55fb514": 1797889733.760854,
   "067896297e17": 1797858832.334614,
   "06c58d2e3808": 1797929633.601638,
-  "075de7ae333b": 1797592817.764939,
   "07aad771bdf0": 1797841384.747513,
   "07adb922066a": 1797626294.146141,
   "087d7a740cb1": 1797596191.447771,
@@ -1090,7 +1089,6 @@
   "2bf7d9e59027": 1797862572.888845,
   "2c3e037d6c7f": 1797837618.664648,
   "2ca3d8953b5c": 1797627945.375492,
-  "2df97d6efb5d": 1797592817.764939,
   "2e0110b78337": 1797841384.747513,
   "2ed892c2ed99": 1797929262.538957,
   "2f15890604f5": 1797602779.94194,
@@ -1150,7 +1148,6 @@
   "4a763c7cb922": 1797864731.978444,
   "4ae282dce084": 1797857718.922097,
   "4b0fd87d30fe": 1797869809.414299,
-  "4b5f6e76a7a5": 1797592817.764939,
   "4c217b6f804f": 1797933982.80552,
   "4c7487d752fe": 1797607679.741344,
   "4cde8fc61ac9": 1797928434.197099,
@@ -1181,7 +1178,6 @@
   "5a1df3a5e4af": 1797863936.324677,
   "5a8d6a514f00": 1797889733.760854,
   "5ae3e447751f": 1797890515.137584,
-  "5b4f9ac29022": 1797592817.764939,
   "5cc5c526c084": 1797613320.490782,
   "5cfa76e06469": 1797867863.348255,
   "5cfcef73fc65": 1797847948.115311,
@@ -1346,7 +1342,6 @@
   "c5bfd7615a2c": 1797600139.988715,
   "c689ba454d6b": 1797594470.331714,
   "c7825d0661d5": 1797607289.352136,
-  "c8917fbac5d0": 1797592817.764939,
   "c8ecff6a542b": 1797613909.505545,
   "c8fd10e918bc": 1797632985.324521,
   "c9dff01bec9e": 1797607679.741344,
@@ -1373,7 +1368,6 @@
   "d145d89e1b93": 1797927377.80871,
   "d183be67e0ba": 1797892002.215978,
   "d1fc7fdf5fa5": 1797851879.855094,
-  "d2d0c00549de": 1797592817.764939,
   "d2e59f3a79e6": 1797927377.80871,
   "d3c0a7fa2a14": 1797868249.691465,
   "d5eef292d6ad": 1797847224.717969,
@@ -1402,7 +1396,6 @@
   "e1d892d5873b": 1797864731.978444,
   "e39d298bd03d": 1797629622.671941,
   "e3bc56f2177d": 1797608911.731331,
-  "e623b84d5017": 1797592817.764939,
   "e679a9412d34": 1797600139.988715,
   "e733312ddadc": 1797630424.220813,
   "e77e7693804c": 1797846853.063771,
@@ -1437,6 +1430,7 @@
   "f98e0980d157": 1797596191.447771,
   "fa91f93f4506": 1797600505.022053,
   "fad1df7ad8ff": 1797875445.759884,
+  "fb04b4965f6a": 1797938673.11395,
   "fb1e06dfbb1c": 1797933014.385329,
   "fbcd26978c1c": 1797601015.771959,
   "fc26dbbc2a08": 1797609306.282002,
@@ -1616,24 +1610,6 @@
     "position",
     "reopens",
     "short"
-   ]
-  },
-  "075de7ae333b": {
-   "t": 1797592817.764939,
-   "tk": null,
-   "w": [
-    "ackman",
-    "bill",
-    "billionaire",
-    "here",
-    "interested",
-    "massive",
-    "not",
-    "nvidia",
-    "off",
-    "sell",
-    "still",
-    "why"
    ]
   },
   "07aad771bdf0": {
@@ -2621,22 +2597,6 @@
     "why"
    ]
   },
-  "2df97d6efb5d": {
-   "t": 1797592817.764939,
-   "tk": null,
-   "w": [
-    "36",
-    "beat",
-    "billion",
-    "buyback",
-    "despite",
-    "earnings",
-    "fall",
-    "micron",
-    "outlook",
-    "strong"
-   ]
-  },
   "2e0110b78337": {
    "t": 1797841384.747513,
    "tk": null,
@@ -3523,20 +3483,6 @@
     "verizon"
    ]
   },
-  "4b5f6e76a7a5": {
-   "t": 1797592817.764939,
-   "tk": null,
-   "w": [
-    "back",
-    "ecb",
-    "expectations",
-    "hike",
-    "inflation",
-    "makhlouf",
-    "rise",
-    "would"
-   ]
-  },
   "4c217b6f804f": {
    "t": 1797933982.80552,
    "tk": null,
@@ -3996,21 +3942,6 @@
     "one",
     "session",
     "trillion"
-   ]
-  },
-  "5b4f9ac29022": {
-   "t": 1797592817.764939,
-   "tk": null,
-   "w": [
-    "case",
-    "could",
-    "ecb",
-    "energy",
-    "makhlouf",
-    "prices",
-    "stable",
-    "tightening",
-    "weaken"
    ]
   },
   "5cc5c526c084": {
@@ -6349,19 +6280,6 @@
     "testimony"
    ]
   },
-  "c8917fbac5d0": {
-   "t": 1797592817.764939,
-   "tk": null,
-   "w": [
-    "650",
-    "680",
-    "citigroup",
-    "cuts",
-    "microsoft",
-    "price",
-    "target"
-   ]
-  },
   "c8ecff6a542b": {
    "t": 1797613909.505545,
    "tk": null,
@@ -6761,21 +6679,6 @@
     "your"
    ]
   },
-  "d2d0c00549de": {
-   "t": 1797592817.764939,
-   "tk": null,
-   "w": [
-    "around",
-    "ecb",
-    "makhlouf",
-    "medium",
-    "outlook",
-    "risks",
-    "sided",
-    "term",
-    "two"
-   ]
-  },
   "d2e59f3a79e6": {
    "t": 1797927377.80871,
    "tk": null,
@@ -7162,20 +7065,6 @@
     "quantum",
     "rgti",
     "rigetti"
-   ]
-  },
-  "e623b84d5017": {
-   "t": 1797592817.764939,
-   "tk": null,
-   "w": [
-    "bank",
-    "inflation",
-    "japan",
-    "pressure",
-    "raises",
-    "rates",
-    "weakness",
-    "yen"
    ]
   },
   "e679a9412d34": {
@@ -7637,6 +7526,29 @@
     "nvda",
     "nvidia",
     "violations"
+   ]
+  },
+  "fb04b4965f6a": {
+   "t": 1797938673.11395,
+   "tk": null,
+   "w": [
+    "1987",
+    "2026",
+    "33",
+    "boom",
+    "given",
+    "has",
+    "market",
+    "not",
+    "plunged",
+    "rare",
+    "reversal",
+    "seen",
+    "since",
+    "street",
+    "wall",
+    "way",
+    "when"
    ]
   },
   "fb1e06dfbb1c": {
