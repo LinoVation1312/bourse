@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "JournalArta",
-   "t": 1797946506.104227,
-   "title": "Clean Harbors’ 21.6% Gain Puts Earnings Growth and Acquisition Costs in Focus",
-   "ts": 1797945840.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSndCM25TX0xkdnpUa3o3MzRnb1FXZklvUlBzVE5yWklqTmFSak54T3RwT1BjdjZjRGFFeTBTOHpyLUh3MlJUZGs3MGRsUjZQb0p1LUVISXJ5S2FDWEhvdmhIRFlPRjNaU0Z3WTZhVGphTTVJeE1Mb3lJY1dWZ21PSDZnNUNoSW1hV3FFNml2Q3dwNWM3Vm55SUdwZFNoZ1owV3M2ZFcwLVd5UGlFNFdxcE9Tc3k?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
@@ -979,6 +970,15 @@
    "title": "FMC Corporation: From Earnings Risk To Default Risk (Rating Downgrade) (NYSE:FMC)",
    "ts": 1797968840.0,
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbnZCWmgxLXZyd1AzUDIyM0VGcUIxOWZkYThaNzdoejk3SWkzTVVWNlBvN1hSckxBdDgyQmdtYU1BUkd3eEk0aE9xYjhHaDlnQng4a2RaSVNaM3I2MXViMUZnYXpXdzhRNDBhdVNDa2t2dE0tVVJ4ZFRDdXlFN21oNU84clN3c1NZVWE1NUt5aENIMG9tMU9IUzd6d0tQMm1oeWQtUnFiX202SFg3ZmloY0tHa2I1Rm55RzFFM3gwYlptUXFtY0xHaC1qV2pNVXZLaEhxbEh3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1797971213.166731,
+   "title": "Anthropic retreats 9% amid tech drop, as Nasdaq 100 inclusion rally cools (ANT)",
+   "ts": 1797970978.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU0k3UWNuZFdHMS1jNk1ka25HeTlONXZlUktETnh2UlJLeWNkTUhyUFhmU0JPeVp5aUUzZlV6WFZ3SWVGMzNYOGpFLVRZUnJqVXNENl9Qd20yYlczLXlPZ3Jkb0RudkZtSEFBc2pRUldBaW0xTDd4a0ZqSGtIekxzTlMtQnZ3NzZUT2RLc2lJZ1BqanZBZ3E2R0lmS2JoN0Q5bGszWThJMmFCX3FHUVE?oc=5"
   }
  ],
  "journal": [],
@@ -1169,6 +1169,7 @@
   "6030d91bb96d": 1797867042.419221,
   "6191e8a70c89": 1797967689.156483,
   "61a3ba62c4ae": 1797939804.606693,
+  "61e64b8a63fc": 1797971213.166731,
   "62590e2e1dce": 1797946886.985652,
   "627e0be8128c": 1797957323.432667,
   "633190af6b80": 1797860951.927459,
@@ -1194,6 +1195,7 @@
   "6dec3b3fc90a": 1797963065.533314,
   "6dff3950142c": 1797878052.509077,
   "6e710f965da4": 1797963065.533314,
+  "6e995d011ec3": 1797971213.166731,
   "6f00fdf76f84": 1797942029.798249,
   "6f67be5a61b8": 1797863113.06947,
   "6ff0d527b901": 1797835666.487936,
@@ -1297,6 +1299,7 @@
   "b43220421739": 1797872277.305658,
   "b48002e91c67": 1797919777.276838,
   "b48bb944de38": 1797867863.348255,
+  "b5fbf2ef05ad": 1797971213.166731,
   "b6b98b94cb9d": 1797923547.489229,
   "b7e79571af07": 1797888926.777693,
   "b8b9efa73978": 1797961504.409397,
@@ -5500,6 +5503,23 @@
     "tumble",
     "wipro",
     "year"
+   ]
+  },
+  "b5fbf2ef05ad": {
+   "t": 1797971213.166731,
+   "tk": null,
+   "w": [
+    "100",
+    "9",
+    "ant",
+    "anthropic",
+    "cools",
+    "drop",
+    "inclusion",
+    "nasdaq",
+    "rally",
+    "retreats",
+    "tech"
    ]
   },
   "b6b98b94cb9d": {
