@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797923547.489229,
-   "title": "ASML: Congressional vote on MATCH Act does not in itself introduce immediate changes to ASML's operations Still intend to increase our capacity for DUV immersion in 2027 by 30%; continue to investigate increasing capacity for 2028 beyond the 30% increase|FJ",
-   "ts": 1797923216.0,
-   "url": "https://t.me/FinancialJuice/154715"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "Reuters",
    "t": 1797923547.489229,
    "title": "Gold hits near three-week low; US inflation data in focus - Reuters",
@@ -979,6 +970,15 @@
    "title": "Nvidia and 2 AI Chip Stocks in Focus After Intel China Orders",
    "ts": 1797948640.0,
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQlozQjQ1MF9nSFNqUktxeUlZMTRvNnRMdVRqRS1qeWNQeGl6bzQzME9zRUQxMjJjd3hVbTZael9xNE5Xd240ZXJaV2JNTlV3SjcxQUlKU3lId1Y1Wmt5RXUyNTZYbzhxRVlUYW9QcWRfbGJtcVFsRDRHX3ZlcG5oMDRETy1ZZ2hOR1RjR0U1Qng?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "CNN",
+   "t": 1797951921.712309,
+   "title": "Live updates: Starship soars in orbit, notching key milestones as SpaceX aims for the ‘holy grail’ of rocketry",
+   "ts": 1797950160.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSjkySEV2VWszbTJ4cDVBT1FYTXd0WGc5WlcxaDRBLUNydUNvSUd3aDBURGhUZE5VQ0tWRjVfUExZVWJGSU1tQVpWYTdoWksxQk9OT1FQOHN3WHNvVDdiV3NyUTJLM2M1YVJmQ09fa0RuNUFpNWpSZkRHcU44XzBuZW5IMEExT290RGRscE9TdENhYS1BVkh6WUJfdw?oc=5"
   }
  ],
  "journal": [],
@@ -1111,6 +1111,7 @@
   "37747512eb1a": 1797620737.176604,
   "378a81dc7797": 1797880239.856917,
   "379325591016": 1797924012.62064,
+  "38b66a61ffee": 1797951921.712309,
   "39cd00c54c6d": 1797615149.088533,
   "39cdccb22012": 1797608528.815026,
   "3afb5637cf5c": 1797610429.18818,
@@ -1162,7 +1163,6 @@
   "50eb1ed0b666": 1797866680.849338,
   "520d9cdcd364": 1797926448.873098,
   "526c5da10e2c": 1797882610.99149,
-  "531117faf37f": 1797606290.353572,
   "533d0f5f1e0c": 1797937844.96702,
   "541fa3da0dd3": 1797919777.276838,
   "543d24017d47": 1797843206.110496,
@@ -1366,11 +1366,9 @@
   "d2e59f3a79e6": 1797927377.80871,
   "d3c0a7fa2a14": 1797868249.691465,
   "d5eef292d6ad": 1797847224.717969,
-  "d63e68a9efd0": 1797605777.714736,
   "d65fd2b6c4ef": 1797615149.088533,
   "d707dcd9e6ce": 1797630798.750759,
   "d717ecd8b536": 1797855043.140948,
-  "d71e8adb5e2c": 1797606290.353572,
   "d80ffb44a49e": 1797939040.607495,
   "d9455924a20b": 1797861905.382707,
   "da4723ae50da": 1797834438.262661,
@@ -1397,7 +1395,6 @@
   "e77e7693804c": 1797846853.063771,
   "e86c073a6227": 1797890101.668295,
   "e92701245eb0": 1797630798.750759,
-  "ea36556e70e8": 1797606290.353572,
   "ebddf9a47761": 1797935955.749596,
   "ece3b382cc5c": 1797934571.204717,
   "ed1edf8ecbc0": 1797632159.804895,
@@ -1428,7 +1425,6 @@
   "fcb666cd5953": 1797629622.671941,
   "fd0a992ce9c2": 1797946506.104227,
   "fd5dbf7c9857": 1797610429.18818,
-  "fd8e6d4c09ad": 1797606290.353572,
   "fef665493c80": 1797871485.983992,
   "ff1c3fd5997c": 1797624727.925935,
   "ffd99d9db233": 1797607289.352136,
@@ -2851,6 +2847,25 @@
     "world"
    ]
   },
+  "38b66a61ffee": {
+   "t": 1797951921.712309,
+   "tk": null,
+   "w": [
+    "aims",
+    "grail",
+    "holy",
+    "key",
+    "live",
+    "milestones",
+    "notching",
+    "orbit",
+    "rocketry",
+    "soars",
+    "spacex",
+    "starship",
+    "updates"
+   ]
+  },
   "39cd00c54c6d": {
    "t": 1797615149.088533,
    "tk": null,
@@ -3655,24 +3670,6 @@
     "sûrement",
     "vols",
     "être"
-   ]
-  },
-  "531117faf37f": {
-   "t": 1797606290.353572,
-   "tk": null,
-   "w": [
-    "1",
-    "3",
-    "4",
-    "5",
-    "actual",
-    "final",
-    "forecast",
-    "inflation",
-    "macro",
-    "michigan",
-    "previous",
-    "university"
    ]
   },
   "533d0f5f1e0c": {
@@ -6554,22 +6551,6 @@
     "year"
    ]
   },
-  "d63e68a9efd0": {
-   "t": 1797605777.714736,
-   "tk": null,
-   "w": [
-    "1",
-    "2026",
-    "48",
-    "acquisitions",
-    "billion",
-    "investment",
-    "ltc",
-    "million",
-    "reaches",
-    "shop"
-   ]
-  },
   "d65fd2b6c4ef": {
    "t": 1797615149.088533,
    "tk": null,
@@ -6620,27 +6601,6 @@
     "microsoft",
     "sounds",
     "threat"
-   ]
-  },
-  "d71e8adb5e2c": {
-   "t": 1797606290.353572,
-   "tk": null,
-   "w": [
-    "37",
-    "49",
-    "6",
-    "added",
-    "billion",
-    "billionaire",
-    "chris",
-    "fund",
-    "hedge",
-    "hohn",
-    "marietta",
-    "martin",
-    "more",
-    "portfolio",
-    "tci"
    ]
   },
   "d80ffb44a49e": {
@@ -6938,19 +6898,6 @@
     "rates",
     "should",
     "yield"
-   ]
-  },
-  "ea36556e70e8": {
-   "t": 1797606290.353572,
-   "tk": null,
-   "w": [
-    "24",
-    "buy",
-    "dip",
-    "microsoft",
-    "msft",
-    "nasdaq",
-    "price"
    ]
   },
   "ebddf9a47761": {
@@ -7382,29 +7329,6 @@
     "tumbles",
     "xtend",
     "xtnd"
-   ]
-  },
-  "fd8e6d4c09ad": {
-   "t": 1797606290.353572,
-   "tk": null,
-   "w": [
-    "105",
-    "40",
-    "arrêts",
-    "dans",
-    "france",
-    "jours",
-    "mois",
-    "monde",
-    "multiplier",
-    "perdus",
-    "plus",
-    "production",
-    "rien",
-    "ses",
-    "stellantis",
-    "trois",
-    "usines"
    ]
   },
   "fef665493c80": {
