@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Invezz",
-   "t": 1797869809.414299,
-   "title": "AST SpaceMobile stock surges 24% after AT&T, Verizon and T-Mobile deal",
-   "ts": 1797869250.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONjZJTlpIRlhrUUpueWZLMTIxanZSNFNha0lCdWZTNkliX0lwNmNPMUNHV0t0RzRudzZOYVZwRGRfSVVpVlpjOGlDRkJxVDQycHA4STRXQTNUNlNVTkUwcTY3c0ItMmdXSnBSMFNNODJXYUtyZ1lkUHI5cjBOd3dGNEk4NklCQTFrUjhDTUVMWGZsUWZhNmdLQ01kWUZ1SW9LbEd6LVRB?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Invezz",
@@ -979,6 +970,15 @@
    "title": "Intel wins chip purchase commitments from ByteDance, Alibaba and Tencent amid Nvidia's China challenges",
    "ts": 1797923091.0,
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZHFCdHZiSzRhQ2Z6Y0g3Tm1yd3RxazhPWlFKSFQ4OTl3VTJVeFAwZ2dqeFhYQjZPNVhkVkhxMW5ON1J4Y2t5VEhHSzFrczR4bjNOLWdvcXZRaGlEREI1V0tuNkR5NWE0RzRtSjVyRzY3MkhPRDFOVFVIUmM5YS1WNmF5SWdqZlZlQmJoZU03SVBzS1BUdzlTY2V6RWl1RDM0cXVOdmtwTkhUQWZNNkRRbGZNYWxKR3JYVk1YUm9PdTE2Z2pHaDRXSkxVY0pacEt3bWpkM1drQ3lic1A5eUtOM0FURQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1797924012.62064,
+   "title": "Radiant World Founder on Fraud Allegations",
+   "ts": 1797923686.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-22/radiant-world-founder-on-fraud-allegations-video"
   }
  ],
  "journal": [],
@@ -1067,7 +1067,6 @@
   "1e71757b64d3": 1797866250.956344,
   "1fe20205dfa8": 1797872277.305658,
   "1ffad75c02b7": 1797622024.015206,
-  "2163c5d93048": 1797578289.191432,
   "216ab8dce969": 1797594059.844079,
   "22026875f4c1": 1797612913.238327,
   "225eaf074039": 1797869809.414299,
@@ -1115,6 +1114,7 @@
   "37001c7a61a6": 1797851486.026959,
   "37747512eb1a": 1797620737.176604,
   "378a81dc7797": 1797880239.856917,
+  "379325591016": 1797924012.62064,
   "39cd00c54c6d": 1797615149.088533,
   "39cdccb22012": 1797608528.815026,
   "39ce73b5e3ea": 1797596880.548274,
@@ -1138,7 +1138,6 @@
   "3f238804a5d4": 1797630798.750759,
   "41a5e94038d4": 1797876423.275085,
   "422af9a7ae74": 1797861360.273641,
-  "4346ff5bf480": 1797578289.191432,
   "43530d261e01": 1797615951.395909,
   "43e414730b47": 1797622024.015206,
   "4453bc442ed6": 1797623663.209498,
@@ -1257,7 +1256,6 @@
   "7d6d5231cccb": 1797834438.262661,
   "7f973ea19f17": 1797887120.575038,
   "7ff92998febb": 1797866680.849338,
-  "81114d3e45f1": 1797578289.191432,
   "81e4c89344ca": 1797596191.447771,
   "81f1d3ac3ef9": 1797630025.659327,
   "826f4d3fcd9b": 1797876423.275085,
@@ -1416,7 +1414,6 @@
   "df51e22961ec": 1797610429.18818,
   "df61fee80d83": 1797839000.538828,
   "e0cba78c8785": 1797869809.414299,
-  "e0d129b2c2b0": 1797578289.191432,
   "e1322a1bfb39": 1797869263.24656,
   "e1d892d5873b": 1797864731.978444,
   "e39d298bd03d": 1797629622.671941,
@@ -2304,21 +2301,6 @@
     "rally"
    ]
   },
-  "2163c5d93048": {
-   "t": 1797578289.191432,
-   "tk": null,
-   "w": [
-    "ecb",
-    "economic",
-    "french",
-    "growth",
-    "hikes",
-    "moulin",
-    "rate",
-    "stifle",
-    "unlikely"
-   ]
-  },
   "216ab8dce969": {
    "t": 1797594059.844079,
    "tk": null,
@@ -3024,6 +3006,17 @@
     "launches"
    ]
   },
+  "379325591016": {
+   "t": 1797924012.62064,
+   "tk": null,
+   "w": [
+    "allegations",
+    "founder",
+    "fraud",
+    "radiant",
+    "world"
+   ]
+  },
   "39cd00c54c6d": {
    "t": 1797615149.088533,
    "tk": null,
@@ -3392,21 +3385,6 @@
     "sandisk",
     "turned",
     "years"
-   ]
-  },
-  "4346ff5bf480": {
-   "t": 1797578289.191432,
-   "tk": null,
-   "w": [
-    "31",
-    "asia",
-    "boj",
-    "concerns",
-    "high",
-    "hikes",
-    "mixed",
-    "persist",
-    "rates"
    ]
   },
   "43530d261e01": {
@@ -5158,24 +5136,6 @@
     "lines",
     "now",
     "owns"
-   ]
-  },
-  "81114d3e45f1": {
-   "t": 1797578289.191432,
-   "tk": null,
-   "w": [
-    "88",
-    "brings",
-    "chain",
-    "hong",
-    "including",
-    "institutional",
-    "kong",
-    "mart",
-    "pop",
-    "tencent",
-    "xiaomi",
-    "xstocks"
    ]
   },
   "81e4c89344ca": {
@@ -7458,24 +7418,6 @@
     "now",
     "owns",
     "stop"
-   ]
-  },
-  "e0d129b2c2b0": {
-   "t": 1797578289.191432,
-   "tk": null,
-   "w": [
-    "2",
-    "2027",
-    "75",
-    "compared",
-    "ecb",
-    "expected",
-    "inflation",
-    "moderate",
-    "moulin",
-    "rate",
-    "remains",
-    "very"
    ]
   },
   "e1322a1bfb39": {
