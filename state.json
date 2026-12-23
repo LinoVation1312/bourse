@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "BigGo Finance",
-   "t": 1798030120.149443,
-   "title": "Trump Signals No Immediate Plan to Strike Iran, Oil Prices Retreat and US Stock Futures Surge",
-   "ts": 1798026900.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15NFZFcWtUZ050UktQS2ZSYkpNYThTQWNzUElFOUk2ekRwTTBOV0xlejVqWmZNTWYxZUVxRVVVNWFaUUt0ZE9YR2FDMUVHNWRSOVJPaW0tSFhiN1NuR3oxenB0SEhoRk82ancwd0hTd2ljQTVLbkE?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "BoC Meeting Minutes: Governing Council members no longer expected inflation to continue rising in 2026. Ahead of Bank of Canada's Oct 28 rate announcement, GC members reached a clear consensus to raise the policy rate to 2.75% Near-term inflation outlook improved since Oct. MPR report Expects growth to rebound in 2027 after soft 4Q Members focused on whether to raise the policy rate at its Decembe",
    "ts": 1798050940.0,
    "url": "https://t.me/FinancialJuice/154772"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798051370.966676,
+   "title": "2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off",
+   "ts": 1798050300.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONTlOelpwcjFSQU4tQWl0dlFwbFZ1Rk5tTV9teEZuNHBuQ2xMNm8ta1ZyYkJtUG9BQ09sSjR5MVlDLTRzaXlQWVFWRzVXZDJIaXFUN1dCVXhZdk5kSXk0cWMwQjJuUTFFSktVbV95dUF4dEV3dmpuSGQ3WV8yQjFRTnctZFN0Rk9SQmZfU2tkVFAxdFJ5R0JmSVpLTlk3UQ?oc=5"
   }
  ],
  "journal": [],
@@ -1335,6 +1335,7 @@
   "86a1ef2e7dd5": 1797959488.358705,
   "86a9bdb9a1aa": 1798017409.750707,
   "86bb13bec8a3": 1798035281.430565,
+  "86eddb026279": 1798051370.966676,
   "8869d63e3991": 1797849640.23361,
   "888fa3b0002b": 1798022330.095092,
   "89d77b615b22": 1797929262.538957,
@@ -6372,6 +6373,21 @@
     "more",
     "preferred",
     "rate"
+   ]
+  },
+  "86eddb026279": {
+   "t": 1798051370.966676,
+   "tk": null,
+   "w": [
+    "100",
+    "2",
+    "anthropic",
+    "could",
+    "help",
+    "nasdaq",
+    "off",
+    "sell",
+    "tailwinds"
    ]
   },
   "8869d63e3991": {
