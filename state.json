@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797957710.510871,
-   "title": "Rare earth stocks rise as House passes AI export controls; China could retaliate against rare earths",
-   "ts": 1797957199.0,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRnk1cmswdF9CdjhUeDlQZmtWUGRjVEdLbzE5TS1uRkR6Vm8tSWI1RkwxZmd1R3Q2TkluX2lOZjM0bFUtWUdmQzhxMVJpOWQ5NUdKWVV3elZtS2pOY0xSbkhsdmltUTJGbEd3a1gtaFU5d2lOZXdMdmR6cnloaDUyaG1DOW01ai0yUUhfU0twMjU1Q0pXUUZvNm5ncEdoQ283SF9jUTJ5Y3NLTGRPcS1HbG5scmV1dEpSVF91N2kzUE45VG5uZE5MNC1rUWd0aUFzMGRj?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "PrimeXBT",
    "t": 1797957710.510871,
    "title": "Norway’s crude oil output fell 8.7% year-on-year in November",
@@ -979,6 +970,15 @@
    "title": "Intel faces additional company-specific concerns - Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
    "ts": 1798010940.0,
    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQZDVkbzVzWlJia0R6M3lvVXBLQUd0SlRQU2ZTcHdFcEdxY213em5yalZFMkxWTkYzQWFEMklxU01yVTdHUU1pbWwxWnBDb1hybTd5TXhDZXo3dVV4aVdJZkM5NE1xVUtFYmVoamQwb202S1M2RjA1OEJfcE9SYkZ5bk9iT0ZwZEJxdjBzVEpGdUhYNEEwMlZIeU5qUmR2b1FPdEdfaWFMemNQNTdpRThpVnRIMEZJaXNnZUEwVnlCQklJWDNhcGN3SUMxbFdkRFZUXzhzMzc1Rm4xcFR6OXdTWEZuek91Sktkb21QQmNTaXM1c0owamQxdFMtZ3pnSmMyWVpDMW1nZzlDSW1NTnNud0dNR3hXS244RzRKZE15Yw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MoneyVox",
+   "t": 1798014551.862504,
+   "title": "Coup dur pour les semi-conducteurs, Boa Concept bondit... Le journal de la bourse du mardi 22 décembre 2026",
+   "ts": 1798013330.0,
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNR2VhcmFJeWZUT00wSzZIWmNsRGhaYzJqLWZSa2g0cGhaZGp1QWZXc3R4UEZyaU1tTVZXN01rby10ZmRKdzJzNFhoOUNDN0lvYV9GRGp5Smk5bzYtYjVNXzdwaFRaSldabW01ZXNkVWo1RWExaW4yN3BzNU5WV2s0b2tvaE9xNkJTYjhjRlNOQ0NtRldrSkp6akVicGJaNFNXdkxuZWM1a2RnWXBzNWtmMDFpYVBXcnBweGF1cEkzcHMxWHlocGo3Nkd1UGh5WThjN1IzYkI5RzVrcG9ObmtieFZ3VWUtdTA?oc=5"
   }
  ],
  "journal": [],
@@ -1017,6 +1017,7 @@
   "03247a7eb1c0": 1797965410.346118,
   "047075d2e1d4": 1797974990.14985,
   "04adf55fb514": 1797889733.760854,
+  "0611abb29d4c": 1798014551.862504,
   "067896297e17": 1797858832.334614,
   "06c58d2e3808": 1797929633.601638,
   "07aad771bdf0": 1797841384.747513,
@@ -1505,6 +1506,25 @@
     "nvidia",
     "open",
     "usdc"
+   ]
+  },
+  "0611abb29d4c": {
+   "t": 1798014551.862504,
+   "tk": null,
+   "w": [
+    "2026",
+    "22",
+    "boa",
+    "bondit",
+    "bourse",
+    "concept",
+    "conducteurs",
+    "coup",
+    "dur",
+    "décembre",
+    "journal",
+    "mardi",
+    "semi"
    ]
   },
   "067896297e17": {
