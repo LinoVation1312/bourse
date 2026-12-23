@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1798040611.942614,
-   "title": "Three noisy services drove 40% of November’s Core PCE gain",
-   "ts": 1798040434.0,
-   "url": "https://seekingalpha.com/news/4686242-three-noisy-services-drove-40-percent-of-november-s-core-pce-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Investor's Business Daily",
-   "t": 1798040611.942614,
-   "title": "Trump Signals Opposition To AI Chips Bill, Warns Of China Trade War",
-   "ts": 1798040340.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVRIcmQ2WDBfQlpvc3hueHRfRldWTDlrbEJiVXotY3RVYlVDMWtlazhoSjBLRks5S0JVTlZPUkd2MjhnTHRkUlVaTmdzRy1mZjc5Ny12ZFR1RGs0ZXZLY0hObGUxVFhUR1hjalpLX2I5R243YUxWSlpSYk02b3BTdVNRbDRDemVZSWgxekpXeHozZUZ0NHNV?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1798040611.942614,
@@ -979,6 +961,24 @@
    "title": "Moderna (MRNA) Skyrockets 755% YTD",
    "ts": 1798062091.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVmtfdnhRaE1udWxYblEzR1l3MEJ3UGFLd3Q1ZU5BSzdlbU1pUkxiX1NHOXdpSE01MWpLSnUxM3pOV09CY3ZQWThiUUlGNEphVnNXZHdSbmkwWVUtMWNmY1VPYkp1NFl5SnUzMTJwT0txQlZkQlZGeTZfd0pFQlBYQWpVMkQ5ZDBReUduU1NPMWdzN2swTFBuWnF5VTU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Invezz",
+   "t": 1798063981.54156,
+   "title": "Nasdaq rises 1.1% as Nvidia leads Wall Street rebound amid rate hike bets",
+   "ts": 1798061002.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNFlnTURZcVp1QU12bk83eEdqV3kyQ0pDd29fR3h0ekg5S3NQLVFYYU5PdzRhOENvUDZRWGVyTWF5REVjdjVyWmFOUTZkQzQ4SzdEVmE5NjlBS3BkTUJxRkRPX1M3S0lPTTdhYWdmX0Vsc3pQMnJlTVF4dnBuRDhHMG1rWTZFSXVObmtpbTlDS2V1RHJtUnYySWtYdFJseEZzNnBSbFFldW1jLWdfZUpMdUpzako0Umw5?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798063981.54156,
+   "title": "‘Big Short’ Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades",
+   "ts": 1798062698.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSURVbHZ5QjhnM2c3TVNVZUR0RkRpV0J6UmEteDQ0QnFMcmY4aG4wN3BuWm9YVXhhVXJrUFJQUUhsdFIxY040TDlJTzFBRHduYVdOTS1Jd2JxSnotZGx6ZkZaTW9kUm44Z01xZEI5VnA2d09WaG16eG1FdDVQSE84U1E2RENGRk5PbF9YYTVvV1VVRVZKc2lISEttQTlsQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1287,6 +1287,7 @@
   "6b3f4b2c6c60": 1797867863.348255,
   "6b87a4ebdbf9": 1797875791.032129,
   "6bd6a38a2ec2": 1797968140.530204,
+  "6bfb6afe8f6a": 1798063981.54156,
   "6c311741480c": 1798007847.322823,
   "6c665ac48ef9": 1797875445.759884,
   "6c7a558fc073": 1798024171.830658,
@@ -1299,6 +1300,7 @@
   "6ef9e2b8c9a1": 1797976547.245115,
   "6efb6024f87c": 1798018704.146979,
   "6f00fdf76f84": 1797942029.798249,
+  "6f21c7b5aff5": 1798063981.54156,
   "6f67be5a61b8": 1797863113.06947,
   "6ff0d527b901": 1797835666.487936,
   "7033bb81a019": 1797966346.746045,
@@ -1616,6 +1618,7 @@
   "fb1e06dfbb1c": 1797933014.385329,
   "fb8e0a5728dd": 1798022726.230067,
   "fc13ecb184d6": 1797944022.266794,
+  "fc313209eb41": 1798063981.54156,
   "fc5e94a96316": 1798038888.438741,
   "fc7e8c3d7089": 1798042191.362001,
   "fca9697ea531": 1797924442.540991,
@@ -5734,6 +5737,23 @@
     "third"
    ]
   },
+  "6bfb6afe8f6a": {
+   "t": 1798063981.54156,
+   "tk": null,
+   "w": [
+    "1",
+    "bets",
+    "hike",
+    "leads",
+    "nasdaq",
+    "nvidia",
+    "rate",
+    "rebound",
+    "rises",
+    "street",
+    "wall"
+   ]
+  },
   "6c311741480c": {
    "t": 1798007847.322823,
    "tk": null,
@@ -5906,6 +5926,29 @@
     "one",
     "predicts",
     "surge"
+   ]
+  },
+  "6f21c7b5aff5": {
+   "t": 1798063981.54156,
+   "tk": null,
+   "w": [
+    "avgo",
+    "big",
+    "broadcom",
+    "burry",
+    "exit",
+    "fades",
+    "goes",
+    "investor",
+    "long",
+    "michael",
+    "natural",
+    "nvda",
+    "nvidia",
+    "quick",
+    "reign",
+    "short",
+    "winner"
    ]
   },
   "6f67be5a61b8": {
