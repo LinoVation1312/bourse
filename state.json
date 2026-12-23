@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1798007041.83389,
-   "title": "Afghanistan Says Pakistan Airstrike Kills 12 as Tensions Climb",
-   "ts": 1798005323.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/afghanistan-says-pakistan-airstrike-kills-12-as-tensions-climb"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Kotak Neo",
-   "t": 1798007847.322823,
-   "title": "Nasdaq Futures Fall 0.65% After Wall Street Tech Selloff; Nvidia and AMD Shares Slide on US Chip Export Bill",
-   "ts": 1798006176.0,
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOakxiYWZPQkVYMTlaSnc1YTlPTmNyaUhYWGVhWXNEWVd5U0pUSFlaVENwX1kwYmRzd3h2eXBzTm5Jd0pRRmJnVWVkeVdRaVN3NmZ3MDdQWUFqbW1lUE9yRDhzdnZYeVd6X0ZCYkNzODF6OUVHcndEbklqX1g2S2pMenZCM1FMTmV5XzlmdC0xc1l5Q2VKVmM4dldvY1RMd3BqVVBkaTAxYk42SW5uR0ZYWXlHN2g2NWF1VXZkYkFGTlNLMlIydUhEa2hRWjRxVmFxTG5DVTFCSlg0blZBVWNBYnFGaXpLajk4eHVhN0t5UzE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Reuters",
-   "t": 1798007847.322823,
-   "title": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire - Reuters",
-   "ts": 1798005218.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Livemint",
-   "t": 1798007847.322823,
-   "title": "Office leasing holds firm; beware spillover from rising interest rates",
-   "ts": 1798007223.0,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTWt5MlRMZS1ZYVBHX2gzMndCc1JJUGVqWW5jSW5vOVlwel82YmVPNW1HcFBaby1KM0JKWmt6dXh6dzJhY3k4UWJPZ2dXRGZWR3NySUt5OXgxU3pnTTlERXh6Wm56UmZNNEwxNllGNHYwbWhxV1dfR0UtNUVnc0RTdU01TDJCb28zX2lLaXJjWmpYUlR4bGVybTgzQTVIUmRiNk1RWkxUZFZ0eWZ1ZmI5OFNfWDZBc2w3bVI2NkxBTdIBxAFBVV95cUxOWHJhTldDOGlheFJNUWhrTUViSWd6R1lFLXh3TXhvanJzRDZmbFBzMkUySU9KMGxKN3ZkTDF3QUc2TDRTV082S2k2eW1FNHE4SkZ5Rml2TGRIMmZCdTdlR0tqYkI3QWZvaWtBdUJKNWJuZU1FODFJZGNIMGZycEU1aUlUcnFyOEExT1FlS0dCeFQ4emk3STVLcWdGbjlvdE1XNTlwNEUzTjRBSzJHMGdhTHlUUGIyNHgyYmZPZjhIM1FXRlpv?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Kotak Neo",
@@ -979,6 +943,42 @@
    "title": "January Fed hike odds inch up after hot inflation data (US10Y)",
    "ts": 1798036062.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRDNlT3VST2dibjdZMWJLOTBaZVlYcUVDZ3RNeGI5bWI1ZWxTZjhjYnhMbE5SREEzSE90VUdRYXd0aGN6NGd4aWlDRkwyNWxkZTNZNEZnRE9SaktvYTRsclhwRllEY2F1ZjRUMThFVVMwcnV3a01nMEtTMjVKdkczQkdyT0FGVHp6YzNGWjNEVEFQRjQxR09z?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798036654.939788,
+   "title": "Broadcom: Forget Nvidia (Rating Upgrade) (NASDAQ:AVGO)",
+   "ts": 1798036470.0,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeTNiYlAxNHlvbmFwbzhYWU94NUxBMEtlck1Bejl5UGVldGFveXhXVUMzRHVOb1hENk5RN1ZMUlIyQlBNcV83d1VTZF9UeThRRWlkOENWSzZPVTNwdnRuaFdEajVWd1JxN0NqdkQ1czFpTmltQVdOd0FKUGd6MVlEYTZ5TFU?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1798036654.939788,
+   "title": "Radiant World Boss Fails to Lift Asset Freeze in Fraud Claim",
+   "ts": 1798036118.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/radiant-world-boss-fails-to-lift-asset-freeze-in-fraud-claim"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798036654.939788,
+   "title": "After Selling Amazon Stock, This Congressman Bought Anthropic and SpaceX",
+   "ts": 1798034823.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMTFEa1hGOFdNeVk0OUtUaHoyRTVXNHhEQ0IwWjN3dWFtVndHbDhHbUpEREV4QmlXLW8wcDJPOFkwQUZUVFluRDJhMXRsaGJnM1RETlFQaUtrTHN2UFB4M1hnR2RHSmVDOEl0d3B0OXlWSDdQMkNyaVptNDZGbjNQSnBObEVST1J4MElzeFNNaS1mWGZIZjBBRGtFVHl1VHNmOTlwUmVXTQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798036654.939788,
+   "title": "Traders bet on further Fed rate hikes in 2027",
+   "ts": 1798033420.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRENWVVFxQzlLX2hWUlVKemxOYVFLcmczWEtTdXJxbVV1R04xNXVycnc3TzI5djRTbG5PMS1FSHBuUl82RlRFSzg3RDdSWHRQZktpSlAxNGlGRkxNNUNTTGdxNUI1WGJEbEE1RzhTQWYwOWNpdDhEMF8teU9jWUROTGdPSWhnYzBxYU5iSTB5UEdPcmhWVFphRw?oc=5"
   }
  ],
  "journal": [],
@@ -1031,6 +1031,7 @@
   "0a3e8fa87011": 1798034615.487374,
   "0a3fe46f1dfa": 1798035828.788306,
   "0add4f8e40ce": 1797965410.346118,
+  "0af0ee1b5363": 1798036654.939788,
   "0b0aa805efce": 1798030120.149443,
   "0c15d2fb81ba": 1797834438.262661,
   "0cc388cf38f4": 1798023486.024119,
@@ -1087,6 +1088,7 @@
   "2448715332aa": 1797849251.506327,
   "24d679948111": 1797864731.978444,
   "258c54b57a79": 1797867863.348255,
+  "28a7526e8501": 1798036654.939788,
   "292f14d91fda": 1797948068.692863,
   "29b9fd6d85d2": 1797923547.489229,
   "29bc17832a4a": 1797963598.307314,
@@ -1125,6 +1127,7 @@
   "3c60c1093b44": 1797881836.781073,
   "3c808b788df9": 1797932209.599303,
   "3ce8bb0a3ca0": 1798021045.93423,
+  "3cf24ef532f3": 1798036654.939788,
   "3dbbbd0c5a18": 1797851486.026959,
   "3dfe1cb24648": 1797863113.06947,
   "3e71087e4e20": 1797949728.711293,
@@ -1279,6 +1282,7 @@
   "7ff92998febb": 1797866680.849338,
   "826356304740": 1797959488.358705,
   "826f4d3fcd9b": 1797876423.275085,
+  "82a1784b37f9": 1798036654.939788,
   "82eab757703d": 1797958108.719509,
   "830f3408d774": 1798018704.146979,
   "831adf8de81d": 1798026224.51427,
@@ -1323,6 +1327,7 @@
   "9641efa36a65": 1798021949.819748,
   "96565c1cc92a": 1797959488.358705,
   "968059fa5a20": 1797955061.586534,
+  "96938b0f98db": 1798036654.939788,
   "9719e2bdc2a1": 1798033312.942725,
   "98b5b041dd51": 1797931790.612796,
   "98bdfb61919a": 1798018704.146979,
@@ -1776,6 +1781,19 @@
     "veto",
     "war",
     "warns"
+   ]
+  },
+  "0af0ee1b5363": {
+   "t": 1798036654.939788,
+   "tk": null,
+   "w": [
+    "avgo",
+    "broadcom",
+    "forget",
+    "nasdaq",
+    "nvidia",
+    "rating",
+    "upgrade"
    ]
   },
   "0c15d2fb81ba": {
@@ -2627,6 +2645,19 @@
     "inflation",
     "rate",
     "yields"
+   ]
+  },
+  "28a7526e8501": {
+   "t": 1798036654.939788,
+   "tk": null,
+   "w": [
+    "2027",
+    "bet",
+    "fed",
+    "further",
+    "hikes",
+    "rate",
+    "traders"
    ]
   },
   "292f14d91fda": {
@@ -5487,6 +5518,18 @@
     "today"
    ]
   },
+  "82a1784b37f9": {
+   "t": 1798036654.939788,
+   "tk": null,
+   "w": [
+    "amazon",
+    "anthropic",
+    "bought",
+    "congressman",
+    "selling",
+    "spacex"
+   ]
+  },
   "82eab757703d": {
    "t": 1797958108.719509,
    "tk": null,
@@ -6080,6 +6123,21 @@
     "musk",
     "spacex",
     "trump"
+   ]
+  },
+  "96938b0f98db": {
+   "t": 1798036654.939788,
+   "tk": null,
+   "w": [
+    "asset",
+    "boss",
+    "claim",
+    "fails",
+    "fraud",
+    "freeze",
+    "lift",
+    "radiant",
+    "world"
    ]
   },
   "9719e2bdc2a1": {
