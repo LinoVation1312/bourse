@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "www.stonex.com",
-   "t": 1797968140.530204,
-   "title": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed’s Abandon of the Third Mandate",
-   "ts": 1797965688.0,
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVkFRRXExX2JVQloySjJ6TTNZSENnakJrbUwwdjhMZ012V0Itb1c5emJLRnpGZVlLMk01MGg1aDhqaU82UTdTSGdQNVdqVEowcUFrbnk3blFRTGxwNmtSdTdXU3VFenNHZ3Y2d2k5bm5iRlVfQlZ4czB2R1hoZWU3Y0N3Zno3dVZqYjgzc0NpQ3A1WmVFZ0pfOHJ6QUhlOFpVdjd0SDBnMjRNVTY1ZDlDaU9xMUR0NjNQcm5HaHlRbkktYzN2TWw4a3JBWkx5U0UtMzExcw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1797969296.624361,
-   "title": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
-   "ts": 1797968725.0,
-   "url": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Nasdaq",
    "t": 1797969296.624361,
@@ -979,6 +961,24 @@
    "title": "Mexico’s Inflation Soars More Than Expected in Test for Banxico",
    "ts": 1798028237.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/mexico-s-inflation-soars-more-than-expected-in-test-for-banxico"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Reuters",
+   "t": 1798029222.863748,
+   "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire - Reuters",
+   "ts": 1798027482.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Financial Times",
+   "t": 1798029222.863748,
+   "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+   "ts": 1798027207.0,
+   "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1"
   }
  ],
  "journal": [],
@@ -1032,6 +1032,7 @@
   "0f28e8b027f7": 1797889733.760854,
   "0fc0b2190bb1": 1797966346.746045,
   "0fc172b0061f": 1797951364.091876,
+  "0fcc3bed8ff1": 1798029222.863748,
   "102718e3b64d": 1798016813.166843,
   "1036d303a8e5": 1797959488.358705,
   "103cb494c8aa": 1797969701.473696,
@@ -1063,6 +1064,7 @@
   "1ed48c4e5f23": 1797947666.352618,
   "1fbdfb94fcce": 1797956821.84982,
   "1fe20205dfa8": 1797872277.305658,
+  "1fe9ea6c307e": 1798029222.863748,
   "1ff16e26e028": 1797976191.127044,
   "22194af07d7d": 1797966346.746045,
   "2231422441ed": 1797947296.036611,
@@ -1258,6 +1260,7 @@
   "7e75bd9c60c0": 1797961120.130102,
   "7e8eff6992ad": 1797967689.156483,
   "7ed06d6072a7": 1797959488.358705,
+  "7f4d99154781": 1798029222.863748,
   "7f973ea19f17": 1797887120.575038,
   "7fb3328a991c": 1798008389.294938,
   "7ff92998febb": 1797866680.849338,
@@ -1296,6 +1299,7 @@
   "92484ee16207": 1797939804.606693,
   "9499e52d8af2": 1797919777.276838,
   "94b5e05cdfbc": 1797890101.668295,
+  "94e2af559e7f": 1798029222.863748,
   "952db2f65744": 1797869809.414299,
   "954fe2be88ce": 1797878851.597978,
   "95ba8d5e8b24": 1797867863.348255,
@@ -1757,6 +1761,24 @@
     "rebound"
    ]
   },
+  "0fcc3bed8ff1": {
+   "t": 1798029222.863748,
+   "tk": null,
+   "w": [
+    "2027",
+    "banks",
+    "east",
+    "exports",
+    "fall",
+    "forecast",
+    "middle",
+    "oil",
+    "prices",
+    "return",
+    "street",
+    "wall"
+   ]
+  },
   "102718e3b64d": {
    "t": 1798016813.166843,
    "tk": null,
@@ -2211,6 +2233,22 @@
     "plunges",
     "rally",
     "sell"
+   ]
+  },
+  "1fe9ea6c307e": {
+   "t": 1798029222.863748,
+   "tk": "NVDA",
+   "w": [
+    "credit",
+    "downgrades",
+    "emergency",
+    "huang",
+    "jensen",
+    "nvidia",
+    "plan",
+    "rating",
+    "reveals",
+    "succession"
    ]
   },
   "1ff16e26e028": {
@@ -5148,6 +5186,23 @@
     "nvidia",
     "potential",
     "violations"
+   ]
+  },
+  "7f4d99154781": {
+   "t": 1798029222.863748,
+   "tk": null,
+   "w": [
+    "attack",
+    "before",
+    "ceasefire",
+    "christmas",
+    "heavy",
+    "hours",
+    "launches",
+    "missile",
+    "reuters",
+    "russia",
+    "ukraine"
    ]
   },
   "7f973ea19f17": {
