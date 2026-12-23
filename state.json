@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Business Upturn",
-   "t": 1798024562.133619,
-   "title": "Jindal Drilling shares surge 13% to ₹548.90 on heavy volume",
-   "ts": 1798022504.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWUpLd3ZMVU1WaTlWZmpBQmVOblRpVHlWMGZ0aDNWcmJyMHhybzM4UHpENEdFcm56Q1k1b2loVVJDU3VXc25USVZTaFlycG9NcUJuX3dubF8wcXlDUWpPU1BHN0tMVWdpWWxuY0hIX0h4b3ZZOWRjQS1LUzRfbGl5ZHlUSWVZMWlYRzlRdVNmN3NoOHlnTi12bDh6aHpESEJ6ZmJvcC1CY3ktRzFQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "MarketWatch",
@@ -979,6 +970,15 @@
    "title": "U.S. Tightens Semiconductor Export Controls on China, Prompting Retaliation Warnings and Allied Pushback",
    "ts": 1798041224.0,
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNUdYVWFNUy05RTNZdFUtQkxsMlpIbU1DVTlVcXo2QWdnUG5CLWZwOUZqeTRKZFpKbllranMyckRrNHRmM2VmaGMyLXlDSzViQ0F2SENnOFBoOERqaU1nMGFrMDRVTTlGSDdkVEx3N1p2LWdkUlkzVEMtdjBpUkl4UVlEUWpLMmx2?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798045143.481195,
+   "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+   "ts": 1798035896.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRENWVVFxQzlLX2hWUlVKemxOYVFLcmczWEtTdXJxbVV1R04xNXVycnc3TzI5djRTbG5PMS1FSHBuUl82RlRFSzg3RDdSWHRQZktpSlAxNGlGRkxNNUNTTGdxNUI1WGJEbEE1RzhTQWYwOWNpdDhEMF8teU9jWUROTGdPSWhnYzBxYU5iSTB5UEdPcmhWVFphRw?oc=5"
   }
  ],
  "journal": [],
@@ -1098,6 +1098,7 @@
   "2448715332aa": 1797849251.506327,
   "24d679948111": 1797864731.978444,
   "258c54b57a79": 1797867863.348255,
+  "280eedb3871a": 1798045143.481195,
   "28a7526e8501": 1798036654.939788,
   "2907d9e63420": 1798042692.592018,
   "292f14d91fda": 1797948068.692863,
@@ -2844,6 +2845,20 @@
     "inflation",
     "rate",
     "yields"
+   ]
+  },
+  "280eedb3871a": {
+   "t": 1798045143.481195,
+   "tk": null,
+   "w": [
+    "2027",
+    "fed",
+    "hikes",
+    "inflation",
+    "keeps",
+    "rate",
+    "sticky",
+    "track"
    ]
   },
   "28a7526e8501": {
