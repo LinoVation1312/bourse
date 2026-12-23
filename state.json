@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Equitypandit",
-   "t": 1798007041.83389,
-   "title": "Bosch Shares Surge 12% on Stock Split and Bonus Ex-Date",
-   "ts": 1798006004.0,
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN2NtR2wxaUJBWUpwWkI5Mko5VlhzMk14TFRqQnU3NE56QjNkOEY2YVZVYm5oUHBwNUxnNWNzRGlKWWdrUVdMYjJuS1BxMWVfTWhEU2p4N0ZmajF5REliekRoQ29OVjd4eWp0RmVsdDBBcFNGUnVwa3RMTnItZG5wZkd2QmhGbjgxYmVPdA?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Bloomberg",
@@ -979,6 +970,15 @@
    "title": "US inflation rises 3.8% in November, keeping Fed rate hikes in focus",
    "ts": 1798035488.0,
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTVfRUJqd1dOLXB6d1VGdng5aGdROGZZYWZXTGZTS21uUVhfRFpiT1RTNVVrb1plNGlYb1RSUDFRdlhTYXU2eEI5QzRnLWJrWlJKMXp6bWhCU0Z2Rmw3ZElCZHBkdWZaS1dWb25Yd1YwdGs2SmQtVzI0SW1ZY01OcFFZdWExR1kwOUhNeUIzVGd6NEtrcFBubmljV2k5RFVTMllINw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1798036208.686811,
+   "title": "January Fed hike odds inch up after hot inflation data (US10Y)",
+   "ts": 1798036062.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRDNlT3VST2dibjdZMWJLOTBaZVlYcUVDZ3RNeGI5bWI1ZWxTZjhjYnhMbE5SREEzSE90VUdRYXd0aGN6NGd4aWlDRkwyNWxkZTNZNEZnRE9SaktvYTRsclhwRllEY2F1ZjRUMThFVVMwcnV3a01nMEtTMjVKdkczQkdyT0FGVHp6YzNGWjNEVEFQRjQxR09z?oc=5"
   }
  ],
  "journal": [],
@@ -1093,6 +1093,7 @@
   "29d6c4b6a0f5": 1797860562.442163,
   "29e7fd566eff": 1797923547.489229,
   "2ac1e80bed62": 1797877619.085045,
+  "2b45e64e0b68": 1798036208.686811,
   "2bf7d9e59027": 1797862572.888845,
   "2c3e037d6c7f": 1797837618.664648,
   "2e0110b78337": 1797841384.747513,
@@ -2707,6 +2708,21 @@
     "retreats",
     "wolf",
     "wolfspeed"
+   ]
+  },
+  "2b45e64e0b68": {
+   "t": 1798036208.686811,
+   "tk": null,
+   "w": [
+    "data",
+    "fed",
+    "hike",
+    "hot",
+    "inch",
+    "inflation",
+    "january",
+    "odds",
+    "us10y"
    ]
   },
   "2bf7d9e59027": {
