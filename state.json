@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797955061.586534,
-   "title": "The tariff payback: Costco plans to selectively lower prices (COST)",
-   "ts": 1797954811.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZDh6OF9GbDNpWXhKenE3UFlqRHprQnZ1QmZaWllPZ1kwY2hmOWUwd0h6bjY2em1XWE5xUXZqejlzeUI1VkstSXhBRlRVTHJwbDRFV0ZSZDJKeDluNmk5aEFJdGJOZzJIWS16MEtYRWIyZEJpbl9OaUxEREtwSEE3cDFvVTdkSElOVy1YYUk2OHpiQmZwV1FYV01GeloyU1FvOVpTTlM3TmMzZk5XTTRzMWpPWVk2eGM?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Beinsure",
-   "t": 1797955061.586534,
-   "title": "Elon Musk donates $1.52 bn in SpaceX stock to Trump Accounts for kids",
-   "ts": 1797952535.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRF85STN5SWIyU1RmWlg1X1VIbFMzajlnTG9qcWh5UWNrUGFWTUFXOGU5ZGhXdzFBSnI2RmRTT0Z3bzFlR3QyNDVtQ1AyUVBSOHJvczR2SWlsVnQ4TUdiZ2syUkdJdXhPcjdoZ1ZlZXZIaEtOWk81ckx3Tlo0STBlUmlOUTF4MVk4bkRZcmJ4LWZQeTljMnNrVDFjNA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Investor's Business Daily",
    "t": 1797955061.586534,
@@ -979,6 +961,24 @@
    "title": "Seychelles Central Bank Holds Key Interest Rate at 1.75% for 1Q",
    "ts": 1798007570.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/seychelles-central-bank-holds-key-interest-rate-at-1-75-for-1q"
+  },
+  {
+   "kind": "info",
+   "score": 10,
+   "src": "Livemint",
+   "t": 1798009965.752643,
+   "title": "Gold rates already crashed over 16% in 2026; can upcoming US inflation data ease Fed rate hike fears? Buy, sell or hold?",
+   "ts": 1798007021.0,
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQeVB1SzNKZkhBMjlfYUhJb3YwdExkWmZYTGZrSkZsLUx4QlV1cm5EaXpreHFaVVdKNE1lVzFUb1dqNFFvMmFZNWJDOUZVNEw4UkVQRlpZSExwdDJKQ053M25wSy14SHFTU0xvMDdnRVRSZUtGcnVQeTFIenRfQzFWTC1kYkk2Vl9STlRRaXhZdzE0VVV1Z1lIeW1vY1VObTA0YkVFLVNTZ203enloaVJHMUpZeEl1bHVjMlJ0bTlNOG1TNHR6RWl3X3RvMER4YW5saE4xWndlQWpfNmt1ZklBRjNlRjlZZUZBS1pDZ1NnZWd5Y1Ztck91ODhPb3FTZ3d6bmV4SWdUMzJDMHQ5UTVVcXI2NNIBmAJBVV95cUxQOUdlX0FONUtfRDBCYVFMb3VYYWdiS0tIU2E0ZzBZZkRURzk1Vkpha2J6emxSZHFrNVpSWE9rM2N2VDVnSEhXVVpUMkhKdUx4TVliWmdQVmxwLWpfSnFzYVY4MHhfeFFjS0g4M1Y2OWZyS05tWjVHY00wV21LSFBiejZuUzFQdW04X2RkZkk3Zk96VUVOUlhQeUFkMTN3QU1vczJZcGFjWnJURllnMEFrTVptd2hBZzRQcnEyTWVhREZoT0llT0tudzZsR1RvSWpPUTBJZGVucUhyYl9CY1hQSjJhbW45TGMzVVdjVmhMNzJ5bm9xWGtXTDVGRFdnUXptR0tNdl85blQ1SnRMdE1sYmFKZ1FrNG9k?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "AOL.com",
+   "t": 1798009965.752643,
+   "title": "Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla’s 743% Rally in 2020, Says Market Commentator: Here’s What’s Driving It",
+   "ts": 1798008120.0,
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPUDhabUNCM09BVUs2U0lMcldvLUlqODc0ejN2cFhsOEs1X0ZrTG9sQVBQd0JoLVB4bVN0VHBBQkZlUGdQWE1MTkZydUNTemk1WTFWZWRvVFdFdEtfYU1vVXljcUtaYlJuYXFaMjREbkx1Rk82MGhNMldPVQ?oc=5"
   }
  ],
  "journal": [],
@@ -1078,6 +1078,7 @@
   "2c3e037d6c7f": 1797837618.664648,
   "2e0110b78337": 1797841384.747513,
   "2ed892c2ed99": 1797929262.538957,
+  "2f3774558760": 1798009965.752643,
   "2f6b178aea9f": 1797977992.606691,
   "2fb064c0a10a": 1797962278.562905,
   "3044ee53c35e": 1797860951.927459,
@@ -1281,6 +1282,7 @@
   "a37ced6588b9": 1797963065.533314,
   "a4a5681b076e": 1797965410.346118,
   "a6adccb81966": 1797965796.809859,
+  "a7a35c1722bb": 1798009965.752643,
   "a7b0af0dfd7d": 1798007847.322823,
   "a8dfb7409738": 1797954280.928897,
   "a99959e48668": 1797888926.777693,
@@ -2413,6 +2415,30 @@
     "remains",
     "year",
     "yield"
+   ]
+  },
+  "2f3774558760": {
+   "t": 1798009965.752643,
+   "tk": null,
+   "w": [
+    "16",
+    "2026",
+    "already",
+    "buy",
+    "can",
+    "crashed",
+    "data",
+    "ease",
+    "fears",
+    "fed",
+    "gold",
+    "hike",
+    "hold",
+    "inflation",
+    "rate",
+    "rates",
+    "sell",
+    "upcoming"
    ]
   },
   "2f6b178aea9f": {
@@ -5402,6 +5428,27 @@
     "three",
     "uamy",
     "united"
+   ]
+  },
+  "a7a35c1722bb": {
+   "t": 1798009965.752643,
+   "tk": null,
+   "w": [
+    "2020",
+    "500",
+    "743",
+    "biggest",
+    "commentator",
+    "driving",
+    "gain",
+    "here",
+    "market",
+    "moderna",
+    "rally",
+    "since",
+    "tesla",
+    "track",
+    "what"
    ]
   },
   "a7b0af0dfd7d": {
