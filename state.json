@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "MarketWatch",
-   "t": 1798024171.830658,
-   "title": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
-   "ts": 1798023480.0,
-   "url": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Business Upturn",
@@ -979,6 +970,15 @@
    "title": "Specific change ASML is seeking concerns the company's ability to service its hundred-million-dollar machines - CNBC. $ASML $NVDA|FJ",
    "ts": 1798043923.0,
    "url": "https://t.me/FinancialJuice/154764"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "조선일보",
+   "t": 1798044773.318082,
+   "title": "U.S. Tightens Semiconductor Export Controls on China, Prompting Retaliation Warnings and Allied Pushback",
+   "ts": 1798041224.0,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNUdYVWFNUy05RTNZdFUtQkxsMlpIbU1DVTlVcXo2QWdnUG5CLWZwOUZqeTRKZFpKbllranMyckRrNHRmM2VmaGMyLXlDSzViQ0F2SENnOFBoOERqaU1nMGFrMDRVTTlGSDdkVEx3N1p2LWdkUlkzVEMtdjBpUkl4UVlEUWpLMmx2?oc=5"
   }
  ],
  "journal": [],
@@ -1365,6 +1365,7 @@
   "9ad08eaeed04": 1797965410.346118,
   "9bba9ef5e130": 1798041053.50026,
   "9be59673277e": 1798028497.095241,
+  "9be7c750c2bd": 1798044773.318082,
   "9bee90c01c37": 1797946039.015147,
   "9cbd9516b892": 1797834438.262661,
   "9ceb1720dcd6": 1798032081.021661,
@@ -6713,6 +6714,22 @@
     "street",
     "wall",
     "yet"
+   ]
+  },
+  "9be7c750c2bd": {
+   "t": 1798044773.318082,
+   "tk": null,
+   "w": [
+    "allied",
+    "china",
+    "controls",
+    "export",
+    "prompting",
+    "pushback",
+    "retaliation",
+    "semiconductor",
+    "tightens",
+    "warnings"
    ]
   },
   "9bee90c01c37": {
