@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "CNBC",
-   "t": 1798006071.772668,
-   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-   "ts": 1798005601.0,
-   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "머니투데이",
-   "t": 1798006071.772668,
-   "title": "Retail investors in overseas stocks, who had weathered an 85% plunge, poured nearly 500 billion won into SOXL this month amid a rebound",
-   "ts": 1798003807.0,
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ob3Q0UzdhaEJqbzlyQnVEMDVCVG1XVnBHWWUxel9fSm9JYzJTQm05cENUNDRQc0VCeENmVThhdzJZQmNIQU0yLXZWUHpRdFlObmd2SERKbnE3amstaXhjcGNId05QS3ZORENfSA?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Kotak Neo",
@@ -979,6 +961,24 @@
    "title": "Nasdaq futures fall after hot inflation number, chip stock decline puts year-end rally on hold: Live updates",
    "ts": 1798032909.0,
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Moomoo",
+   "t": 1798034615.487374,
+   "title": "U.S. Stock Market Movements | Plan to Purchase $250 Billion Worth of NVIDIA Chips by 2027; SpaceX (SPCX.US) Rises Over 1% in Pre-Market Trading",
+   "ts": 1798034342.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObUZEUG9zZWhvVXpxX1R0dVU0V1dDTlJ3T2dtMnJwS19vMUQ3dHZYcl9HaVZxdWFpWldYd0dJa0pfMHY5MHlBdXZZbU9TdnltcUl5N1poOXVHMUJfVE9lWlZVV3NTeXExMW10SVVONmplOHJWNF9keE9uR0x0MW9fWVJzcFRDX2VPYlNxVlQtaGJhWDU0R3MzWVIwNTNDOW0tV3FjdlQ4aw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798034615.487374,
+   "title": "Canadian Stock Market Today: TSX Futures Steady As Oil Driven Inflation Risks Return",
+   "ts": 1798031436.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZGZBVjNvZFFfWllXdEl3Qk9UZ2g0OUt5V2ZMNzRWUjNvZnZpalZSVklxU3BEU19tN1E5aVJaY0xMck9hYl9URzZvd0h5eF92czNUZ0Jpb1pXZVpLdERubjZuZUVZMmRtSW9zOXFTUHN3eF84cVEta005d1FLR1lzdjZYNXREengxZGJKWTdzX25ITF8xNEtfLVYybTM?oc=5"
   }
  ],
  "journal": [],
@@ -1022,10 +1022,13 @@
   "04d76cf9d624": 1798030940.417522,
   "058698580f6f": 1798027702.061111,
   "0611abb29d4c": 1798014551.862504,
+  "061fd180be26": 1798034615.487374,
   "067896297e17": 1797858832.334614,
   "06c58d2e3808": 1797929633.601638,
   "07aad771bdf0": 1797841384.747513,
+  "08779717fb7f": 1798034615.487374,
   "096a2f9c9542": 1797937844.96702,
+  "0a3e8fa87011": 1798034615.487374,
   "0add4f8e40ce": 1797965410.346118,
   "0b0aa805efce": 1798030120.149443,
   "0c15d2fb81ba": 1797834438.262661,
@@ -1651,6 +1654,28 @@
     "semi"
    ]
   },
+  "061fd180be26": {
+   "t": 1798034615.487374,
+   "tk": null,
+   "w": [
+    "1",
+    "2027",
+    "250",
+    "billion",
+    "chips",
+    "market",
+    "movements",
+    "nvidia",
+    "plan",
+    "pre",
+    "purchase",
+    "rises",
+    "spacex",
+    "spcx",
+    "trading",
+    "worth"
+   ]
+  },
   "067896297e17": {
    "t": 1797858832.334614,
    "tk": null,
@@ -1697,6 +1722,23 @@
     "profit",
     "stake",
     "swings"
+   ]
+  },
+  "08779717fb7f": {
+   "t": 1798034615.487374,
+   "tk": null,
+   "w": [
+    "canadian",
+    "driven",
+    "futures",
+    "inflation",
+    "market",
+    "oil",
+    "return",
+    "risks",
+    "steady",
+    "today",
+    "tsx"
    ]
   },
   "096a2f9c9542": {
