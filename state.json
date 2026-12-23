@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "FXEmpire",
-   "t": 1797967689.156483,
-   "title": "Nasdaq 100: Chip Sell-Off Puts Four-Day Stock Market Rally to the Test",
-   "ts": 1797965800.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS0FFYWxEQzVtTDZ2UC1JYXlZNTB1MHdyVlpHUmxtbDdzaWNrSW5lbGJqYnpEdUdWM3QtVUxsSkZwWHFkcGFqTC1JeldLeUxoVGNaYXFZeVQ0ajJPSmZ1Z3pSaUcyYXA4MWNSNHJPS2hicXBrN0drbEZqMFF4cUFGRXZ5Uy1PS1VqUVB5ZkN3ZGphMUxGVWRNOGd0M1ZFVnNVN0pYd3pvYU9ZZDFtektJMnpFeHc2QQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Barron's",
-   "t": 1797967689.156483,
-   "title": "Nvidia, Marvell, Micron, Anthropic, Coherent, and More Stocks That Explain Today’s Market",
-   "ts": 1797964093.0,
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVi1Yd29UamdLREdkUDhydG1wNm5Vdlo4aG5SNlFmY3g4M2phT1hXd295Y0ZCYkpnWWc2Q1VFblJ3TFN4SG9FT3E5NUIzSnR4UjVDR21yZGRjTkRwdVg4cnZhbS0?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "www.stonex.com",
    "t": 1797968140.530204,
@@ -979,6 +961,24 @@
    "title": "Trump signals hesitation over signing chip export control bill",
    "ts": 1798024425.0,
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRG5ndkFpRDZLazdoTGV6elNnZnptV0I5UHp3STdHVXU1dFpzUUtOYl9oNVRJc2tmallWSTg3elVOSHhtTVNpQTlENWV3WFVHYWU4ZEF1TWhrT0RXQ2VtX3MweE5IRU54WGJGeGMzTFowQ2dyNTAtRURhSU1HdUdfMmMxbHlNMHdUTVF1TDJ1dVljdDZJdmZiM29TdnZMUmxxZ1lqSS13WEdqNE9VWkNDeEdEbUlfN0I5OWpv?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "MarketWatch",
+   "t": 1798028497.095241,
+   "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
+   "ts": 1798028400.0,
+   "url": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Bloomberg",
+   "t": 1798028497.095241,
+   "title": "Mexico’s Inflation Soars More Than Expected in Test for Banxico",
+   "ts": 1798028237.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/mexico-s-inflation-soars-more-than-expected-in-test-for-banxico"
   }
  ],
  "journal": [],
@@ -1310,8 +1310,10 @@
   "9a957573f0ba": 1797958486.027028,
   "9ac1ed04d8d2": 1797967689.156483,
   "9ad08eaeed04": 1797965410.346118,
+  "9be59673277e": 1798028497.095241,
   "9bee90c01c37": 1797946039.015147,
   "9cbd9516b892": 1797834438.262661,
+  "9d868033e6bf": 1798028497.095241,
   "9dedd183f886": 1797864731.978444,
   "9e96574a7c6d": 1798023486.024119,
   "9f777914001b": 1798021045.93423,
@@ -5858,6 +5860,25 @@
     "three"
    ]
   },
+  "9be59673277e": {
+   "t": 1798028497.095241,
+   "tk": null,
+   "w": [
+    "250",
+    "billion",
+    "buying",
+    "celebrating",
+    "chips",
+    "elon",
+    "isn",
+    "musk",
+    "nvidia",
+    "spacex",
+    "street",
+    "wall",
+    "yet"
+   ]
+  },
   "9bee90c01c37": {
    "t": 1797946039.015147,
    "tk": null,
@@ -5870,6 +5891,19 @@
     "prediction",
     "quantum",
     "will"
+   ]
+  },
+  "9d868033e6bf": {
+   "t": 1798028497.095241,
+   "tk": null,
+   "w": [
+    "banxico",
+    "expected",
+    "inflation",
+    "mexico",
+    "more",
+    "soars",
+    "test"
    ]
   },
   "9dedd183f886": {
