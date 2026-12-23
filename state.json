@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1797954670.695617,
-   "title": "AXT plunges 16% amid broad technology and semiconductor selling pressure (AXTI)",
-   "ts": 1797954479.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSlJuX1lYNTllWk5LRHA3RElYdTZIU1FqMmk2UDU3VTdXOHlWUDNZSnhvTWxEMl8zdmNLdG1mVXdJNzB0LTRDQ3I3VFJlQm5UYko1NUJCRmxsT2Y2YnJUajEzOTNTamp0MDZUU1ZXT3ZMdkxkREZVeF9kS05zU2dhNlRrQVdJR1lxNGYzY2M4am5DY3ktdXJWdlpmUllwa3dOOHUtTWhnU3VPV3dhWGtLZ1pQcnBEdllk?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "Pakistani airstrike in Afghanistan kills 12, Taliban government says - Reuters",
    "ts": 1797998966.0,
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1798008389.294938,
+   "title": "Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news",
+   "ts": 1798008158.0,
+   "url": "https://seekingalpha.com/news/4685988-asia-markets-diverge-nikkei-falls-on-boj-rate-hike-signals-hang-seng-jumps-on-intel-ai-chip-news?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1226,6 +1226,7 @@
   "7e8eff6992ad": 1797967689.156483,
   "7ed06d6072a7": 1797959488.358705,
   "7f973ea19f17": 1797887120.575038,
+  "7fb3328a991c": 1798008389.294938,
   "7ff92998febb": 1797866680.849338,
   "826356304740": 1797959488.358705,
   "826f4d3fcd9b": 1797876423.275085,
@@ -4633,6 +4634,27 @@
     "leaders",
     "pfd",
     "split"
+   ]
+  },
+  "7fb3328a991c": {
+   "t": 1798008389.294938,
+   "tk": null,
+   "w": [
+    "asia",
+    "boj",
+    "chip",
+    "diverge",
+    "falls",
+    "hang",
+    "hike",
+    "intel",
+    "jumps",
+    "markets",
+    "news",
+    "nikkei",
+    "rate",
+    "seng",
+    "signals"
    ]
   },
   "7ff92998febb": {
