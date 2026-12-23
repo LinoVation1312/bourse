@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "The Economic Times",
-   "t": 1798014009.485251,
-   "title": "Intel faces additional company-specific concerns - Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
-   "ts": 1798010940.0,
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQZDVkbzVzWlJia0R6M3lvVXBLQUd0SlRQU2ZTcHdFcEdxY213em5yalZFMkxWTkYzQWFEMklxU01yVTdHUU1pbWwxWnBDb1hybTd5TXhDZXo3dVV4aVdJZkM5NE1xVUtFYmVoamQwb202S1M2RjA1OEJfcE9SYkZ5bk9iT0ZwZEJxdjBzVEpGdUhYNEEwMlZIeU5qUmR2b1FPdEdfaWFMemNQNTdpRThpVnRIMEZJaXNnZUEwVnlCQklJWDNhcGN3SUMxbFdkRFZUXzhzMzc1Rm4xcFR6OXdTWEZuek91Sktkb21QQmNTaXM1c0owamQxdFMtZ3pnSmMyWVpDMW1nZzlDSW1NTnNud0dNR3hXS244RzRKZE15Yw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "MoneyVox",
@@ -979,6 +970,15 @@
    "title": "Alphabet Holds 29 Stocks, but 95% of Its Stock Portfolio Is One: $84 Billion of SpaceX",
    "ts": 1798038457.0,
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOb1c3UUJMS2N2TlhMUFphTjk1bWVOcTFkVUVNQjAwSVZ1ZURqZWlBN0cwa2l5d2pnSHJLUjhiY3NOUjYwR29DaFhmWkZRUlFmazJjRGtFZ18xak5nczVndlRtbWloWW1EZUpVS1BGZ2VPRTBnV0hfM2N0Nmd4enNPWVAzQllTdXFXVXl3TENaVXBROGM2QWt2MFZ3dVIzckNmS2Q3RVBpbDViWENvZk8zTWpLSW54ek5ZRWJoRU0wenJhVzNyUDdrSlNOaWh4U0tLOEdZblJHM3NuQ2hENlpYc05pYw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TradingKey",
+   "t": 1798039360.781234,
+   "title": "Space Exploration Technologies Ord Shs Class A Stock (SPCX) Moved Up by 5.54% on Dec 23: Drivers Behind the Movement",
+   "ts": 1798038920.0,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOC1ySnA2WjNqeU9iT2gtaDNGUjlyQjZLa0RhNUJnZkItVFFHZW5CQm5YZmJIMTBKU2ZwZHJOSjFSREVNd2EwYlprenJ2NEM1YzVlQnVCRG5KTm1mWmVGRnpHei1qNmhXOGkwM0tqWFhzVEU1c1B2NnV2ZTZrRlBHWTZrM1BxVGVDQ3Fr?oc=5"
   }
  ],
  "journal": [],
@@ -1085,6 +1085,7 @@
   "22842ff1e12d": 1797860136.055797,
   "22eb160731dc": 1797875045.340838,
   "22f06f84a3d3": 1798013394.209837,
+  "231c9a91bc40": 1798039360.781234,
   "23fda95460b8": 1797867863.348255,
   "2403e4d51c22": 1798025825.945492,
   "2404e5949cb4": 1797868608.488063,
@@ -2606,6 +2607,27 @@
     "lifting",
     "million",
     "stake"
+   ]
+  },
+  "231c9a91bc40": {
+   "t": 1798039360.781234,
+   "tk": null,
+   "w": [
+    "23",
+    "5",
+    "54",
+    "behind",
+    "class",
+    "dec",
+    "drivers",
+    "exploration",
+    "moved",
+    "movement",
+    "ord",
+    "shs",
+    "space",
+    "spcx",
+    "technologies"
    ]
   },
   "23fda95460b8": {
