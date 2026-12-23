@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "BFM",
-   "t": 1798006071.772668,
-   "title": "Malgré l’embargo, des puces Nvidia de dernière génération auraient été acheminées clandestinement vers l’Iran et retrouvées dans des drones utilisés lors d’attaques contre les forces américaines",
-   "ts": 1798002412.0,
-   "url": "https://www.bfmtv.com/economie/entreprises/defense/malgre-l-embargo-des-puces-nvidia-de-derniere-generation-auraient-ete-acheminees-clandestinement-vers-l-iran-et-retrouvees-dans-des-drones-utilises-lors-d-attaques-contre-les-forces-americaines_AD-202612230042.html"
-  },
-  {
-   "kind": "pos",
-   "score": 6,
-   "src": "Kotak Neo",
-   "t": 1798007041.83389,
-   "title": "Why Are Solar Stocks Up Today? Premier Energies, Waaree Energies and IREDA Shares Surge Up to 9% on Key Update",
-   "ts": 1798005934.0,
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQ29Ra0k3VXZZSHdWNG5xclQ4eExEMUtmMW5VYVZMUUJCd3haRENWeVc1VVVXQTRDSVkwQmdmWkU1Z0VJVTBES2h5MkR5NmdKU0FzTXRmZWVlV1dRT0kya1owSk9fWGVvaWNmZUtSWVhZVVhMSlV0T3hIWkcwaXVEUHdzc3FzZEhYaUw4cjZjRXdYZndfZ2hwdlVtcGQ5a3NsU2dVR1JYYTRXOGVBUE9HQzh3SWhaZEZ3RTJqTWNhQ29GVzg2eEo3cmcxdEhWS1QyeGdhMUxRX01FbUNQWFg2RnUwajNoMTlW?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Equitypandit",
@@ -979,6 +961,24 @@
    "title": "The Fed's Preferred Inflation Gauge Climbed More Than Expected Last Month, Cementing Rate Hike Forecasts",
    "ts": 1798034065.0,
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGlhYUoyWjlDTTI1VEJRUEp6QkhHOV9KdXVKZlozZlNHai03M21JNEI0WlJ0QzVlNXBIck1jeE5tRWRrR3Q2Y0RPb2N4cGEyMlphdktfZHdjMHFJMlE0cDlWbEFiVDFsb0NjYjFEUGVIaEdoNzFGQkJYeVpsa0xUT2ZQVV9yc3MzN1VYc3pyUVlocUQwZkxtQjVXYjBodkM1aE9UZFJ3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Axios",
+   "t": 1798035828.788306,
+   "title": "Trump warns China chip curbs could force trade war, hinting at veto",
+   "ts": 1798029273.0,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Invezz",
+   "t": 1798035828.788306,
+   "title": "US inflation rises 3.8% in November, keeping Fed rate hikes in focus",
+   "ts": 1798035488.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTVfRUJqd1dOLXB6d1VGdng5aGdROGZZYWZXTGZTS21uUVhfRFpiT1RTNVVrb1plNGlYb1RSUDFRdlhTYXU2eEI5QzRnLWJrWlJKMXp6bWhCU0Z2Rmw3ZElCZHBkdWZaS1dWb25Yd1YwdGs2SmQtVzI0SW1ZY01OcFFZdWExR1kwOUhNeUIzVGd6NEtrcFBubmljV2k5RFVTMllINw?oc=5"
   }
  ],
  "journal": [],
@@ -1029,6 +1029,7 @@
   "08779717fb7f": 1798034615.487374,
   "096a2f9c9542": 1797937844.96702,
   "0a3e8fa87011": 1798034615.487374,
+  "0a3fe46f1dfa": 1798035828.788306,
   "0add4f8e40ce": 1797965410.346118,
   "0b0aa805efce": 1798030120.149443,
   "0c15d2fb81ba": 1797834438.262661,
@@ -1063,6 +1064,7 @@
   "1942564770a8": 1797930810.298794,
   "19605e114ac8": 1797862572.888845,
   "1a247921e1d2": 1798033312.942725,
+  "1ae620a6ad2c": 1798035828.788306,
   "1aef8193a96b": 1797853841.507304,
   "1d5748ae6d0d": 1797848389.292647,
   "1d98b617dc83": 1797948784.212733,
@@ -1758,6 +1760,23 @@
     "vktx"
    ]
   },
+  "0a3fe46f1dfa": {
+   "t": 1798035828.788306,
+   "tk": null,
+   "w": [
+    "china",
+    "chip",
+    "could",
+    "curbs",
+    "force",
+    "hinting",
+    "trade",
+    "trump",
+    "veto",
+    "war",
+    "warns"
+   ]
+  },
   "0c15d2fb81ba": {
    "t": 1797834438.262661,
    "tk": null,
@@ -2214,6 +2233,22 @@
     "profits",
     "take",
     "week"
+   ]
+  },
+  "1ae620a6ad2c": {
+   "t": 1798035828.788306,
+   "tk": null,
+   "w": [
+    "3",
+    "8",
+    "fed",
+    "focus",
+    "hikes",
+    "inflation",
+    "keeping",
+    "november",
+    "rate",
+    "rises"
    ]
   },
   "1aef8193a96b": {
