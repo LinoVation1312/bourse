@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "MarketWatch",
-   "t": 1798023486.024119,
-   "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
-   "ts": 1798023180.0,
-   "url": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Investir Les Echos",
-   "t": 1798023486.024119,
-   "title": "L'inflation américaine pourrait encourager le rally de Noël... ou le ruiner",
-   "ts": 1798022822.0,
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPelo4UmFZRVV6RTJGRGphX0FNU1M3TUszNUNRWVpxNGE0WXhvUHZ3MTlRUUVrc3RoRzZYN3FTR3ptS3ozcU5nczBGM1p6NU0wbmVMalo0eTN4YWpPT2JvR3liSGgtbkVWbG9QZjhybEI3VmhJUlhjWGxLcDBaQVA5dE9LTTM5MVJNTElFT2ZMRE1oYmNmNU9FVVJkQWQ0VEp0aXJrdUF1TUVpM2t6WE9DQlhDUmU2eUlaUHpINks1RkkxMkUtTFFDSWVUbUNpdFV3ZXo3NVZPVDgzQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "BigGo Finance",
-   "t": 1798023486.024119,
-   "title": "Southbound Funds Cut Hong Kong Stock Purchases by Nearly HK$1 Trillion This Year; HK$6 Trillion Holdings Turn Into Pricing Force",
-   "ts": 1798021560.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzci1mNm1NTXVuT1dkNnRkSjExVTZrYlU1aGZUdk9hTlFwUkk4NUJsTHFSQkU0c2Z0dXNjSGpjTVhrNl9JYlAzbGF2aDFfYndrSkxtdmpCSkNRX2IzUjlXRXJ0aHNsUUJtd2pQV3JVdm1pXzNOS1E?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Coinpedia",
    "t": 1798024171.830658,
@@ -979,6 +952,33 @@
    "title": "Blackstone’s Dividend Just Fell 13%. Here’s Why Retirees Who Want Steady Wall Street Income Own BlackRock and Franklin Instead",
    "ts": 1798039627.0,
    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNcDFzOEUweHNvb3JxWjFoa2xoVmdPakFaQkRYQ2xhQUxOa3I0Y0F2ZkxORzBhY0hHRDBwYmI0bzZJOGF3M1ZUaEZVLWpIeFdtSjlDNy1UcGRHVXFTaThuUnVZYWxiOEtLeGhjZXpxWnVaS0xVdkhVU25wQlRUc1ZCZ3ZBWi1sRkZGZmVjRnBna0ZmSUlvU1lHT2FxRmhyR2V2dm9JNzJVSjZXckpwY21sU1c3MmdzUV83dGpJSjc2ajV1NU9jMElZWEVBcXRNeXZ5OXVia3pLcWJ4Zmc1ZjE4eng2MXZoNndXdUdSX0NhZ3NITmp5R2EwVHZiSU95UlJ1ZmtHRjJyS0pVb2VhZ1F5blA3WGRBSzhvMldwaTJ5X2NsVGJJWkZydERPTENrVXc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "L'Echo",
+   "t": 1798043620.610406,
+   "title": "Les bourses en direct | Wall Street sans entrain après l’inflation PCE, Anthropic et SpaceX à nouveau dans le panier d’achat",
+   "ts": 1798040616.0,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRnVMY0NuLXpmMXlPa0hzWktkYlVtMnU3VnhxX3kyXzJWT2k3SjBWTEw4VVBJVjRiaE1RX1dhZjBXZE1IREZaMXB2YkE4QVBYTXdpWWtPTmVPeEdlX2N6WFNLd2g2SVRRM0lPaTlKd0ZiWjB3VUhVdk9XN1pTdGNWX2MzNHc1cnJGRTVXUmU3clRtU2Jib0twczVIMGNvaWpRNkV3WGlYTVhvUExuTlFSZVZtNGFJSWZocV9UNXg1VFlhdG8?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798043620.610406,
+   "title": "SolarEdge Technologies retreats 5% as solar peers trade lower (SEDG)",
+   "ts": 1798043224.0,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcFp5SWR5ay1ldUs3TmJLWDN3Tm5OYmJMdmhROUtVYk9hRFhwWXhfWTZuT0lUa2V0LUEyeVI1WXllZzdIanRSZnJ6QVRrRG9oY0R3YjdmRGxaYmFOZ0xKQUZWS1cxOFA1UFRWanZqZ0RZTEVQZE1qcFJQbnhIcWNXd2VkUXVIVWhRNjJOREozV0FsY2lHWXg1c3lyYld1dlRuRnpSamtpNFpoUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1798043620.610406,
+   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+   "ts": 1798043072.0,
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
   }
  ],
  "journal": [],
@@ -1026,6 +1026,7 @@
   "04d76cf9d624": 1798030940.417522,
   "0584bed5f824": 1798042692.592018,
   "058698580f6f": 1798027702.061111,
+  "05c848dab6d6": 1798043620.610406,
   "0611abb29d4c": 1798014551.862504,
   "061fd180be26": 1798034615.487374,
   "067896297e17": 1797858832.334614,
@@ -1311,6 +1312,7 @@
   "831adf8de81d": 1798026224.51427,
   "8357c6770d3f": 1797876423.275085,
   "836bfa13473b": 1797928838.425742,
+  "83b8c548b67a": 1798043620.610406,
   "84642574aa5a": 1797878457.351677,
   "84c539fe1ae1": 1797878052.509077,
   "84d5969c02cc": 1797939040.607495,
@@ -1407,6 +1409,7 @@
   "b48bb944de38": 1797867863.348255,
   "b5d75907bbaf": 1798039771.153733,
   "b5fbf2ef05ad": 1797971213.166731,
+  "b688212205b6": 1798043620.610406,
   "b6b98b94cb9d": 1797923547.489229,
   "b73860936d98": 1798031588.968704,
   "b7e79571af07": 1797888926.777693,
@@ -1487,6 +1490,7 @@
   "e0cba78c8785": 1797869809.414299,
   "e0f0cda8df28": 1797949272.747482,
   "e1322a1bfb39": 1797869263.24656,
+  "e191fbbff7a3": 1798043620.610406,
   "e1c9d5897bf1": 1798029723.933509,
   "e1d60405d587": 1798006071.772668,
   "e1d892d5873b": 1797864731.978444,
@@ -1750,6 +1754,27 @@
     "vie",
     "voice",
     "win"
+   ]
+  },
+  "05c848dab6d6": {
+   "t": 1798043620.610406,
+   "tk": null,
+   "w": [
+    "achat",
+    "anthropic",
+    "après",
+    "bourses",
+    "dans",
+    "direct",
+    "entrain",
+    "inflation",
+    "nouveau",
+    "panier",
+    "pce",
+    "sans",
+    "spacex",
+    "street",
+    "wall"
    ]
   },
   "0611abb29d4c": {
@@ -5954,6 +5979,21 @@
     "uranium"
    ]
   },
+  "83b8c548b67a": {
+   "t": 1798043620.610406,
+   "tk": null,
+   "w": [
+    "5",
+    "lower",
+    "peers",
+    "retreats",
+    "sedg",
+    "solar",
+    "solaredge",
+    "technologies",
+    "trade"
+   ]
+  },
   "84642574aa5a": {
    "t": 1797878457.351677,
    "tk": null,
@@ -8525,6 +8565,21 @@
     "first",
     "nasdaq",
     "sinks"
+   ]
+  },
+  "e191fbbff7a3": {
+   "t": 1798043620.610406,
+   "tk": null,
+   "w": [
+    "against",
+    "asml",
+    "bill",
+    "chip",
+    "lobbying",
+    "nvidia",
+    "plans",
+    "push",
+    "targeted"
    ]
   },
   "e1c9d5897bf1": {
