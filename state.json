@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "StockTitan",
-   "t": 1798027702.061111,
-   "title": "Trump Reportedly Says the AI Chip Export Bill Would Likely Cause a Trade War",
-   "ts": 1798026829.0,
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemZ3ejIyOUVhWUVzTC1WaDE1eXlYc0w1Wk16bU9fdEsyMzZaZF9sU2Q1djkzMmMzNFpXRHJ4RnNiT3ZZYjFBUHpxaTllNzRleVRuakxFTm1ScEliaW5JX0J3MkplbG53TllnTHdfOXpQc2Y3UnNySmVLczhybnJDbHNB?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "CNBC",
    "t": 1798027702.061111,
@@ -979,6 +970,15 @@
    "title": "Senator asks if Nvidia received tax breaks on Megaspeed sales. $NVDA|FJ",
    "ts": 1798046375.0,
    "url": "https://t.me/FinancialJuice/154768"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798047039.566981,
+   "title": "SpaceX stock pops after unprecedented Starship 'double catch,' reported Nvidia chip plan",
+   "ts": 1798046477.0,
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY1EzVjNIUUhFR0VXZ1ZYc2JkdnpGckE3NGl6SGRmNWNtVkpSRTZtZ00zZWhrbU9CZjlpdHctQlh0cEZaLW1mS203VzVndUFtbG9fdUhHQXA0X1l3SkRUMWtnQkVnWWdkSEJfQnRNMWZFN1NURm9yLV8yanJoVkNGdXRlZVFIZ0JYYzU1RUNXUHdwcVNROXRmU2R4S19CeWduZTd0bFo4dnhDeUJudmNIOTVzWE1SX0Fpdzg2UWpiZ192eExfQThNNkpHYmliUVM2RlROT1IxTTlMTDdmSFlSZ1VpQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1292,6 +1292,7 @@
   "77880ecfa9f1": 1798039771.153733,
   "7799db9f2f36": 1797856926.068426,
   "77d3695cbd45": 1797834438.262661,
+  "786bb415429d": 1798047039.566981,
   "791cace24b0f": 1797866680.849338,
   "7930fc46bc65": 1797839771.551046,
   "7ac4055d6add": 1797921419.718623,
@@ -5748,6 +5749,22 @@
     "luxury",
     "reuters",
     "shed"
+   ]
+  },
+  "786bb415429d": {
+   "t": 1798047039.566981,
+   "tk": null,
+   "w": [
+    "catch",
+    "chip",
+    "double",
+    "nvidia",
+    "plan",
+    "pops",
+    "reported",
+    "spacex",
+    "starship",
+    "unprecedented"
    ]
   },
   "791cace24b0f": {
