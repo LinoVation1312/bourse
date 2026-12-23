@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1797973825.337888,
-   "title": "US Equity Indexes Fall as Chips Export Control Legislation Knocks Out Semiconductors",
-   "ts": 1797973094.0,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdDducmFwMGF1STRGUnliSENlaWY4Mkt3T0hiQXMwUGowem01UnFiTUJOck1qUXliaVdDbkYzdWplekV3RTNqVFZ5YWtqXzZMZUJVLUNpRHJjNkZJVXp0ZG1BQnNLVWRZUm1fY1Z5Z0NiVHoxQzhBeURNaWJLNWlvSE4ybno3bEdtZi04LWk0MlRuME1jWEJRdGRBeWt3WkJDMHJwa0ZXdXE0VWVNTHJHVl84ZDB0RzFYSzRaVkhvOFE1Q241UVNYNFJCcXFfZmNoclBV?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 9,
    "src": "Coinpaper",
@@ -979,6 +970,15 @@
    "title": "Citi sees Anthropic revenue topping $1 trillion by 2031, backs $185 target",
    "ts": 1798029562.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcUt1VGdsMF9uUnY4M202dnpzWHJVc1FBT25FYnNjWTcxbVdEWHgtZUtweVlTQ2xHcE1KaGZSNmJILTFidjZCZjA0Slp4Yk5MWGxqdWZpdkhDbTBYRFZhRnRkdEN3SG45ZE1YaGRUa2U5Wm9BdFhRSUR4SzZ6ZEZSLUNNYVRlRmFrMHY3UWxJMnctLVhKOHZQUUVMUkl0aUZI?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798030940.417522,
+   "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket",
+   "ts": 1798030039.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkw1cDE1SmR2Z0dCNTNnX3VsQkh3ZHNyTVprN1dranJscmw0RHJfNXI1WktpZWJGMkhkOHZHaXljOUJrWVc2aFRpTmdYTjg2OVljVmtyN01EWU1zS0g4aEtuaUlvcU5DVXlybkxEemx1UWpqZVNfTGNRRjV3SFdRQzlXdEZGcDIyU29iNUMwUWdvN3hGNWYwVEc4Y2xKSXVNMHc?oc=5"
   }
  ],
  "journal": [],
@@ -1018,6 +1018,7 @@
   "03247a7eb1c0": 1797965410.346118,
   "047075d2e1d4": 1797974990.14985,
   "04adf55fb514": 1797889733.760854,
+  "04d76cf9d624": 1798030940.417522,
   "058698580f6f": 1798027702.061111,
   "0611abb29d4c": 1798014551.862504,
   "067896297e17": 1797858832.334614,
@@ -1565,6 +1566,23 @@
     "nvidia",
     "open",
     "usdc"
+   ]
+  },
+  "04d76cf9d624": {
+   "t": 1798030940.417522,
+   "tk": null,
+   "w": [
+    "250b",
+    "chip",
+    "closer",
+    "deal",
+    "draw",
+    "gain",
+    "nvda",
+    "nvidia",
+    "premarket",
+    "spacex",
+    "spcx"
    ]
   },
   "058698580f6f": {
