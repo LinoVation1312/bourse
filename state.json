@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798021949.819748,
-   "title": "SpaceX on track to buy $250B Nvidia chips next year",
-   "ts": 1798021562.0,
-   "url": "https://seekingalpha.com/news/4686028-spacex-on-track-to-buy-250b-nvidia-chips-next-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "BFM",
-   "t": 1798022330.095092,
-   "title": "Le coffre-fort : Maurgane Nlandu - 2026, le coup d'envoi du marché permanent ? - 23/12",
-   "ts": 1798021861.0,
-   "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/le-coffre-fort-maurgane-nlandu-2026-le-coup-d-envoi-du-marche-permanent-23-12_EN-202612230312.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1798022726.230067,
-   "title": "Weakest Borrowers Face a $2.1 Trillion Debt Wall They Can’t Escape",
-   "ts": 1798022451.0,
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/weakest-borrowers-face-a-2-1-trillion-debt-wall-they-can-t-escape"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Admirals",
    "t": 1798023122.415893,
    "title": "Pre-Election Year 2027 Stock Market: Pattern vs the Fed",
@@ -979,6 +952,33 @@
    "title": "Private Credit Lenders Brace for More Defaults",
    "ts": 1798041938.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-23/private-credit-lenders-brace-for-more-defaults-video"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798042692.592018,
+   "title": "Cathie Wood’s ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch",
+   "ts": 1798041788.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNakw2QzNTYzNYNGVzUzVpbXZxLUdULWpXR3NLX202RHBBbkxkdnF3UUE4ZktzLUFtX1JEZ21uZm54SmJZamNPak9fUzRTTnFqZUNmNEtPTFhBdERtTVVEaGtNRzMzYTVNcmctQnZSdDhjd3Y2ZzFHYVNqMGhzN3k0TlZZcDlScTZXZ0tpTWZDY0VFX2h4RkVnMUcxQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "24/7 Wall St.",
+   "t": 1798042692.592018,
+   "title": "A Celebrity Broker Warns of a \"Deep Recession,\" So He Moves a Three-Year Cushion Out of Stocks Before Retiring at 63 With $2 Million. Without It, a 35% Crash Costs Him More Than It Should",
+   "ts": 1798042320.0,
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPQ2NkTkVXRnVEeE41bGdtQnhBNjduZ2oyazctM3Z0TmRicXpwMkszeWdUR1JCUW56Rjlhc1otSkJkVEs1ZFlXWGNJa0kwNFJNdmg1aG9vTmpWRFZNbG9ZQmFPZjE2SS14YXlGMURuSzdOQ2RKbWhDeFZ5RlVZbWw1X1FwU3hPNjUxVmd1MlVTeEpPaE9PZjdRdzVJZXVSNHdSXzNjeWZLY041ZDd0aWk1cEVFRUNfZ0MwVmFpVnl0UnYzWkpoTWpUSWs1cVNjVmEyZlN6YTViUFhjTlZTYmE2T2RBYmVreVJEelZoVDBjOGMwODlUZGlwdFNxM0tKY0NOUHVWWlJzZjBscndVQ05ZaGNVTEx4bUdycF9jd09rM2gwdUZXeUMzaXJmeUEwQVJmbU5WLUdXcW5haDZ0WEVzS1dRZTlQazU0cDZVLWpmY3A?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798042692.592018,
+   "title": "Final US Inflation Report of 2026 Doesn’t Look Good For Bitcoin and Stocks",
+   "ts": 1798040783.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFNMNEpjelpCYXgtWExwTjkxcWNKVnBzQl90YnFlZXJpRU9fX1lKb3VzMjYyQUJqT1hJRVpxc2pPTGliNkZheXpCQXVHODg5Qi1WWVI5WGFLOHF6STJUVDY5ZUJCUEwwUEJyVUw0WVdQWmh3Z0h6ZG1MTUlITkx5YnZSLW5yT0tMUXF2MjZPYzhHZWd2aHRYRzB4NA?oc=5"
   }
  ],
  "journal": [],
@@ -1024,6 +1024,7 @@
   "047075d2e1d4": 1797974990.14985,
   "04adf55fb514": 1797889733.760854,
   "04d76cf9d624": 1798030940.417522,
+  "0584bed5f824": 1798042692.592018,
   "058698580f6f": 1798027702.061111,
   "0611abb29d4c": 1798014551.862504,
   "061fd180be26": 1798034615.487374,
@@ -1097,6 +1098,7 @@
   "24d679948111": 1797864731.978444,
   "258c54b57a79": 1797867863.348255,
   "28a7526e8501": 1798036654.939788,
+  "2907d9e63420": 1798042692.592018,
   "292f14d91fda": 1797948068.692863,
   "29b9fd6d85d2": 1797923547.489229,
   "29bc17832a4a": 1797963598.307314,
@@ -1428,6 +1430,7 @@
   "c410424923dd": 1797955061.586534,
   "c4952c4daa59": 1797854222.394666,
   "c4ef6e99f276": 1797855043.140948,
+  "c4efb5292a19": 1798042692.592018,
   "c50f04927df9": 1797929262.538957,
   "c91681294063": 1797949272.747482,
   "c9fc46c71296": 1797837042.046422,
@@ -1702,6 +1705,34 @@
     "premarket",
     "spacex",
     "spcx"
+   ]
+  },
+  "0584bed5f824": {
+   "t": 1798042692.592018,
+   "tk": null,
+   "w": [
+    "2",
+    "35",
+    "63",
+    "before",
+    "broker",
+    "celebrity",
+    "costs",
+    "crash",
+    "cushion",
+    "deep",
+    "him",
+    "million",
+    "more",
+    "moves",
+    "out",
+    "recession",
+    "retiring",
+    "should",
+    "three",
+    "warns",
+    "without",
+    "year"
    ]
   },
   "058698580f6f": {
@@ -2796,6 +2827,19 @@
     "hikes",
     "rate",
     "traders"
+   ]
+  },
+  "2907d9e63420": {
+   "t": 1798042692.592018,
+   "tk": null,
+   "w": [
+    "2026",
+    "bitcoin",
+    "doesn",
+    "final",
+    "good",
+    "inflation",
+    "look"
    ]
   },
   "292f14d91fda": {
@@ -7619,6 +7663,30 @@
     "nasdaq",
     "since",
     "surge"
+   ]
+  },
+  "c4efb5292a19": {
+   "t": 1798042692.592018,
+   "tk": null,
+   "w": [
+    "20",
+    "8",
+    "ark",
+    "boosted",
+    "cathie",
+    "climbed",
+    "halving",
+    "has",
+    "nearly",
+    "nvidia",
+    "semiconductor",
+    "stake",
+    "stretch",
+    "taiwan",
+    "tsm",
+    "week",
+    "while",
+    "wood"
    ]
   },
   "c50f04927df9": {
