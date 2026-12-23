@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1798033312.942725,
-   "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-   "ts": 1798033281.0,
-   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1798033312.942725,
@@ -979,6 +970,15 @@
    "title": "Micron, SanDisk, and SK hynix Are Rebounding in Pre-Market After Export-Bill Sell-Off — Here’s Why",
    "ts": 1798052050.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2NsYVdnRTJkOUlzQk1aaGc4NGE5RGVQTWJBQlFyM3pqTWdhdngtbHJJS1ctU0V1OXYxLVNGS2VpajRqY1VHVkotNFZ5MDJ6NzMyTkVJbGRuWENGenhjRjU5MV9pUjcwMTE2b18zQjNUbUl5SGxHeXFMei1ELWRvbGs3dDliWEc0cGt4a1FDVmhZQkY4cVlQLVJqZXhBSThx?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "AOL.com",
+   "t": 1798053523.016029,
+   "title": "Elon Musk Gifted $1.5 Billion of SpaceX Stock for Trump Accounts. Today SPCX Is Gaining 5%. Here’s What the Gift Means for Shareholders",
+   "ts": 1798052039.0,
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rZUtLQ04wX0xfVjBDdjJQRXhHYlRYQWFhZ2dlZktpU25nNkdHZk9qMmRMdTF5THRNeU9GUXlfbHdtQkdOZDRaNDdmdWpNVTlaVVpsQXRsZWo0Vk84MFpMWllwdWN4cUszYW9ZQzFjbG9QZw?oc=5"
   }
  ],
  "journal": [],
@@ -1540,6 +1540,7 @@
   "e8734abf7220": 1797974220.673465,
   "e9f4b89f8956": 1798037425.657306,
   "ebddf9a47761": 1797935955.749596,
+  "ecc4c6b17a7c": 1798053523.016029,
   "ece3b382cc5c": 1797934571.204717,
   "eec291ead921": 1797869809.414299,
   "eee1b95c5d3f": 1797868249.691465,
@@ -9310,6 +9311,29 @@
     "selloff",
     "wrap",
     "year"
+   ]
+  },
+  "ecc4c6b17a7c": {
+   "t": 1798053523.016029,
+   "tk": null,
+   "w": [
+    "1",
+    "5",
+    "accounts",
+    "billion",
+    "elon",
+    "gaining",
+    "gift",
+    "gifted",
+    "here",
+    "means",
+    "musk",
+    "shareholders",
+    "spacex",
+    "spcx",
+    "today",
+    "trump",
+    "what"
    ]
   },
   "ece3b382cc5c": {
