@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "Reuters",
-   "t": 1798032931.187473,
-   "title": "Gold holds steady ahead of key US inflation data - Reuters",
-   "ts": 1798030200.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "WSJ",
-   "t": 1798033312.942725,
-   "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War",
-   "ts": 1798030680.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "CNBC",
    "t": 1798033312.942725,
    "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
@@ -979,6 +961,24 @@
    "title": "Microsoft: OpenAI's Problem Is Your Opportunity (NASDAQ:MSFT)",
    "ts": 1798050831.0,
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkxTcjIwblhUdUhPb1ZSTkJRUG55Q0JvU01ZeFFhUktUeHpLdTlQRktEUTVURjR3bG5QNXd2V3A2WjhhN0ZxbHNJM1Rsd2pPNnctU09oOWU2VGZKR1ppd3VDMlg5dGFkeTNzNldHQTVISzdSeDBreVJyMjhKR0Q3VjFyeUp6dDhCNlIxNVRB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "JournalArta",
+   "t": 1798053125.950639,
+   "title": "Apple's 26% Rally Meets 23 Estimate Cuts on Memory Costs",
+   "ts": 1798049734.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjc5cXJsZXY3YnY3MWJWUExHamt3TTIwNHpFRXM5bHYtNS1KRGI5cHdfWU1kYXJrSWVaeGFhRF9NWWFwNW1aMDlSdUp1MVIxRGJrNHZETlpETGJKLU1EOHBuMTlEQ2p0NlowYWluQjByY0RaYnFmSjV1NGN5c3gwallKMHk5TWplZmRaVHdiY2VfZndvNDdkX3NTWmZiRDEzVHZtNFBwRkw2YjF1ejVFUHdB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798053125.950639,
+   "title": "Micron, SanDisk, and SK hynix Are Rebounding in Pre-Market After Export-Bill Sell-Off — Here’s Why",
+   "ts": 1798052050.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2NsYVdnRTJkOUlzQk1aaGc4NGE5RGVQTWJBQlFyM3pqTWdhdngtbHJJS1ctU0V1OXYxLVNGS2VpajRqY1VHVkotNFZ5MDJ6NzMyTkVJbGRuWENGenhjRjU5MV9pUjcwMTE2b18zQjNUbUl5SGxHeXFMei1ELWRvbGs3dDliWEc0cGt4a1FDVmhZQkY4cVlQLVJqZXhBSThx?oc=5"
   }
  ],
  "journal": [],
@@ -1039,6 +1039,7 @@
   "0add4f8e40ce": 1797965410.346118,
   "0af0ee1b5363": 1798036654.939788,
   "0b0aa805efce": 1798030120.149443,
+  "0b7dc980fc7a": 1798053125.950639,
   "0c15d2fb81ba": 1797834438.262661,
   "0cc388cf38f4": 1798023486.024119,
   "0dbd54c74271": 1797931790.612796,
@@ -1103,6 +1104,7 @@
   "2448715332aa": 1797849251.506327,
   "24d679948111": 1797864731.978444,
   "258c54b57a79": 1797867863.348255,
+  "27521fcf98cc": 1798053125.950639,
   "280eedb3871a": 1798045143.481195,
   "28a7526e8501": 1798036654.939788,
   "2907d9e63420": 1798042692.592018,
@@ -1960,6 +1962,21 @@
     "nvidia",
     "rating",
     "upgrade"
+   ]
+  },
+  "0b7dc980fc7a": {
+   "t": 1798053125.950639,
+   "tk": null,
+   "w": [
+    "23",
+    "26",
+    "apple",
+    "costs",
+    "cuts",
+    "estimate",
+    "meets",
+    "memory",
+    "rally"
    ]
   },
   "0c15d2fb81ba": {
@@ -2933,6 +2950,24 @@
     "inflation",
     "rate",
     "yields"
+   ]
+  },
+  "27521fcf98cc": {
+   "t": 1798053125.950639,
+   "tk": null,
+   "w": [
+    "bill",
+    "export",
+    "here",
+    "hynix",
+    "market",
+    "micron",
+    "off",
+    "pre",
+    "rebounding",
+    "sandisk",
+    "sell",
+    "why"
    ]
   },
   "280eedb3871a": {
