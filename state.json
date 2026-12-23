@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "BFM",
-   "t": 1798026224.51427,
-   "title": "La part la plus élevée au monde: Volodymyr Zelensky approuve le budget 2027 de l'Ukraine qui consacre 43% du PIB à la défense avec des dépenses militaires record",
-   "ts": 1798025863.0,
-   "url": "https://www.bfmtv.com/economie/la-part-la-plus-elevee-au-monde-volodymyr-zelensky-approuve-le-budget-2027-de-l-ukraine-qui-consacre-43-du-pib-a-la-defense-avec-des-depenses-militaires-record_AD-202612230348.html"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Investing.com",
-   "t": 1798026224.51427,
-   "title": "Erste upgrades Broadcom, SpaceX and Inditex, sees positive 2027 for stocks",
-   "ts": 1798025989.0,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT2h4SXBQWThsOUY3RmU0OGQ5eEZYLXltZllsd2lyaDFxaXlla0dTM1NIQndvUUlPLTdGbW1BajVhazdMekMwUkppbThuSTdpMkQ0WDh5SWxicldQaHNrRW83eUhzckxyN3hMMlNNeUI0REVub3JQSG9LQXIzU2RwQ01UcTdZOW9STzNDS0k4X2swSW1vTUFrZWdIdzRCTVpkNE1fV3lUQ2swU19GVncwWkd0bGVYMGFvSzg0UTBNRjBQR3lJVUhGOA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "StockTitan",
    "t": 1798027702.061111,
@@ -979,6 +961,24 @@
    "title": "SpaceX Will Fuel Most Of Nvidia's Growth In 2027",
    "ts": 1798045440.0,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0JvZlNKaExMUWlfVFotWU1yZkxibnRhRW42YmhwYWtJUjkzclhweWpQb1poTHo4TGRibVpNcVF0d3FqQjJ3ejdTd041ZGQ1RmhGeHgxT285ZEc5Rml0dV8wNTc3T2M1OVl0UVl5SVNuOFZTMTZleUN0Y0QxNzY4YThzRWJsTF9fOUhCUlE0Z29HOHhPWW9OZHA5dDZlRkxFTUE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798046664.336646,
+   "title": "My 2027 S&P 500 Market Outlook: Nuclear Powering The Future",
+   "ts": 1798046437.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM3BJR1BncFBhMmg2Z2xVR250WERHMW1xWWROMUxfWTJTRFplN0EyVTV6dmRROEFVaUhWbk5fV3RNNUNlNlVrT2JtalBFZWw5QWJLQzJTSG9SRW91V3BTdDZnY1RJUV9BSGo1dlM3MXI0VFBlRG85SUVQOXpYa0FqZHhUMEVJRDBaNzhMaTZsMDg4dUxFM0s0OTdjUmdCaTJFZzU4cVlR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1798046664.336646,
+   "title": "Senator asks if Nvidia received tax breaks on Megaspeed sales. $NVDA|FJ",
+   "ts": 1798046375.0,
+   "url": "https://t.me/FinancialJuice/154768"
   }
  ],
  "journal": [],
@@ -1109,6 +1109,7 @@
   "2ac1e80bed62": 1797877619.085045,
   "2b45e64e0b68": 1798036208.686811,
   "2bf7d9e59027": 1797862572.888845,
+  "2c0a89761bf4": 1798046664.336646,
   "2c3e037d6c7f": 1797837618.664648,
   "2e0110b78337": 1797841384.747513,
   "2e549377f273": 1798014009.485251,
@@ -1181,6 +1182,7 @@
   "4a763c7cb922": 1797864731.978444,
   "4ae282dce084": 1797857718.922097,
   "4b0fd87d30fe": 1797869809.414299,
+  "4b58203d8e24": 1798046664.336646,
   "4b87620454d0": 1798007847.322823,
   "4c217b6f804f": 1797933982.80552,
   "4cde8fc61ac9": 1797928434.197099,
@@ -3008,6 +3010,19 @@
     "rise"
    ]
   },
+  "2c0a89761bf4": {
+   "t": 1798046664.336646,
+   "tk": null,
+   "w": [
+    "2027",
+    "500",
+    "future",
+    "market",
+    "nuclear",
+    "outlook",
+    "powering"
+   ]
+  },
   "2c3e037d6c7f": {
    "t": 1797837618.664648,
    "tk": null,
@@ -4109,6 +4124,21 @@
     "spacemobile",
     "surges",
     "verizon"
+   ]
+  },
+  "4b58203d8e24": {
+   "t": 1798046664.336646,
+   "tk": null,
+   "w": [
+    "asks",
+    "breaks",
+    "megaspeed",
+    "nvda",
+    "nvidia",
+    "received",
+    "sales",
+    "senator",
+    "tax"
    ]
   },
   "4b87620454d0": {
