@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "Kotak Neo",
-   "t": 1798007847.322823,
-   "title": "Vedanta Aluminium Share Price Trades Flat After ₹3,400 Crore Buyback Approval; Stock Down 34% Since Listing",
-   "ts": 1798006438.0,
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZ1ZTMk5sVDNmMk1UQkJqS2JjQU9CeTR1czNMaGlOV28xY1RPc1lyVnJrSUFmaXNKZTBHdlhQWDBNOHI5SGpxUDlKc3djZVc2UVFvM1owMnlrRk1Zcmg4RC02cmxTbEQ3enVYRHJ2MDRiTUZTWDR0aGhWV05iVTV5MUxNSS1IUjFuLWFrSXNTbjNYUEN1UzZaR1loV09nS3BQeF9VS19pXzl3U3VEZzBRNGpjbTYyeXNoeGlYZU5WQUozQTA1czIzbHJiMFpIVGl6VGljZFc5cnBPRTk1QktLNXo5WQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1798007847.322823,
-   "title": "Pakistani airstrike in Afghanistan kills 12, Taliban government says - Reuters",
-   "ts": 1797998966.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +961,24 @@
    "title": "Traders bet on further Fed rate hikes in 2027",
    "ts": 1798033420.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRENWVVFxQzlLX2hWUlVKemxOYVFLcmczWEtTdXJxbVV1R04xNXVycnc3TzI5djRTbG5PMS1FSHBuUl82RlRFSzg3RDdSWHRQZktpSlAxNGlGRkxNNUNTTGdxNUI1WGJEbEE1RzhTQWYwOWNpdDhEMF8teU9jWUROTGdPSWhnYzBxYU5iSTB5UEdPcmhWVFphRw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798037425.657306,
+   "title": "KB Home earnings: Net orders fall 24%, cancellation rate climbs to 25%",
+   "ts": 1798036947.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRzhFQ0lnS0R2SDRGaW9CeG9iaExIMVpZcnBhZ19JVmRUMVFqSTRoTGR6NGdfekw3MTcyZkxaOU9nVWxZNkZTLWFPSXhGV1pBUkY1ZFdwMnBUQTNlY0w4SmZxaWozNVljdzA5eFh2ZldlVnBkVWx6dVF6Z2VhVloxMnJhNmxIQUdzVFJ5R2xHVmJhZjYzQk1FWGk3MWtVTXdRTEFNcXRKUFUyUldmWUxqT2ZqSQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1798037425.657306,
+   "title": "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
+   "ts": 1798036620.0,
+   "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories"
   }
  ],
  "journal": [],
@@ -1049,6 +1049,7 @@
   "126dc3c01a47": 1798019108.422525,
   "12bd6d2650d4": 1797946886.985652,
   "144c8bab7fd2": 1797949272.747482,
+  "1466ffd8c085": 1798037425.657306,
   "146ffd31395c": 1797939428.623759,
   "14b016feedcb": 1797947666.352618,
   "15a818ad8171": 1797863113.06947,
@@ -1465,6 +1466,7 @@
   "e77e7693804c": 1797846853.063771,
   "e86c073a6227": 1797890101.668295,
   "e8734abf7220": 1797974220.673465,
+  "e9f4b89f8956": 1798037425.657306,
   "ebddf9a47761": 1797935955.749596,
   "ece3b382cc5c": 1797934571.204717,
   "eec291ead921": 1797869809.414299,
@@ -1479,6 +1481,7 @@
   "f358c36bd191": 1797880239.856917,
   "f36fa6a686de": 1797961504.409397,
   "f45e9b3a26e3": 1798019855.473329,
+  "f5f366b2e5cd": 1798037425.657306,
   "f64e6c2e904d": 1797944022.266794,
   "f70dc98ac25a": 1797958108.719509,
   "f790c5a77baa": 1798006071.772668,
@@ -2047,6 +2050,21 @@
     "spacex",
     "stanley",
     "target"
+   ]
+  },
+  "1466ffd8c085": {
+   "t": 1798037425.657306,
+   "tk": null,
+   "w": [
+    "500",
+    "700",
+    "crushed",
+    "every",
+    "gain",
+    "healthcare",
+    "micron",
+    "other",
+    "year"
    ]
   },
   "146ffd31395c": {
@@ -8143,6 +8161,22 @@
     "yield"
    ]
   },
+  "e9f4b89f8956": {
+   "t": 1798037425.657306,
+   "tk": null,
+   "w": [
+    "24",
+    "25",
+    "cancellation",
+    "climbs",
+    "earnings",
+    "fall",
+    "home",
+    "net",
+    "orders",
+    "rate"
+   ]
+  },
   "ebddf9a47761": {
    "t": 1797935955.749596,
    "tk": null,
@@ -8288,6 +8322,21 @@
     "outlook",
     "rate",
     "tests"
+   ]
+  },
+  "f5f366b2e5cd": {
+   "t": 1798037425.657306,
+   "tk": "SPCX",
+   "w": [
+    "analyst",
+    "calls",
+    "downgraded",
+    "ebay",
+    "spacex",
+    "street",
+    "top",
+    "upgraded",
+    "wall"
    ]
   },
   "f64e6c2e904d": {
