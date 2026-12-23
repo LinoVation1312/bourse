@@ -261,78 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1798018704.146979,
-   "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
-   "ts": 1798018568.0,
-   "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798018704.146979,
-   "title": "3 US Industrial Stocks Linked To India Tariff Cuts Led By Deere Stock",
-   "ts": 1798017027.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcjFLbmV0WjlhaGhsU2pxOHg2T0NWWlh5X3R3eXY2ZkVFT05zblI1MFEtSVBhZW1WOF9LNzVrTmQtNlR3UWpQd0VEemU5eS1XSXB3cTQteHdMWHl4bXJyWXJ3S1BrZzZQMTdfTTlSVFNTYlo2TjBKRVdnUVdVNUZMbmF5bnFpX0RZTDhGNW9ObjlGRTRJQVNEZmxn?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 6,
-   "src": "Moneycontrol.com",
-   "t": 1798019108.422525,
-   "title": "FirstCry arm Swara Baby Products shares jump 6% as Q2 profit rises 35%, revenue surges 46%",
-   "ts": 1798017079.0,
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPU3pqajJmdmN0YUJqRmhtbUt0WkhYanBmVGlScnlIOVZ5QzIwMlNORzRhTVdUWDRHZ0RvZmNkeUNkV3lmVFJTTjl0Wno3cndpd2NGblJDN2tsMk14LS1zNkdjeUFPVFNxYjRTRFh1VVU4UVlyNjFjUS1CX09sLS1nNTlzLXRyYnlRSHZmdmU2X01SYnBkRUpIUzJTendNZ2lVSXRxenl1bUhLNjJLSDJRRlVmbmJLV2tLOTNEQko2WTVIRTh6d1hOTGZiSy1FcXBfbUpaZEZETHphX1RZTmxkVFhBVkE0QdIB6wFBVV95cUxQT0l1MF9Oejd5X2EzeGRianpTWDhVQm5RN21rTWh5c0kxZC1GM2hqMTItOTlreFVGWG92ZjlhVE9jMUlYN1gwb016Nk1PWmk4ZmZONWVDRVlxdUlpLXJTOHY3ek9XeGctSU5Sc0hFU1RsX0JWMTVhb3dqMmZPOU5mY2NvUnFxQkJGVi1WOTEza0RVR1VuR1BfNGU2bW5UUHc0di1GNXBzN1BUbHk3YlhSWkhVSC1CdVl5WGFtWVVubDZVclBtZ1lTTlR2MTlWa0lvUHROalFpd1p4dTBJU1ZERmFtemJMUVRBTmhB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "cwibc.co.id",
-   "t": 1798019108.422525,
-   "title": "Markets Slide as Fed Inflation Report Raises Rate Concerns",
-   "ts": 1798015601.0,
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sdEk2dnZkTDU2cFdXZ0laVFhwaU9sNG5GZm93RG92Nm5GZXZMTnB4U2tTUXo4R3BLWGQ1eC1kTFBBNzNUc3A1NE8xTnpjNWVHZ1pJd1pzOHpTc3FvNmhyc3JZbHhsa3Q1?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Kotak Neo",
-   "t": 1798019485.294967,
-   "title": "Indigo Stock Price, HPCL Share Price Fall as Brent Crude Surges 4% to $94.20 Amid West Asia Tensions",
-   "ts": 1798018606.0,
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS3g3WVlhSGZyMWlLSmdleVpUVDluY0pHbFlLZHFwenNGcXczSTI3RUFmVWVraklFZVFyX3VfcF80QjFPNm9aUFNnWWhvRWM3czFIQS1XTHE3dFgydk84TklldFRJYzN0WnJrYTFMMkdhU1Z6WTZOSjlBQmljXzBjYzdHVExWQWhKMUs5UGR1VTMtTzcwb3ZjdnJpZ1o2RE5ZY3ZEelZXaWdWYmdLMFZJTVNXaVFCTnZqczVZa0tUelJqeS1OQ1h1Zzljc19acFhP?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Limapagi",
-   "t": 1798019855.473329,
-   "title": "Stock Futures Fall as US Inflation Data Tests Rate Outlook",
-   "ts": 1798016583.0,
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wU21lSHV1R3FlYXlRSHhFVUN6VC1vTnd5LUZyRkQ4UXdCRkhfSHVpaThiQlJYZUN6di1YWU1sVy1XbWNxVWxpRE8ybG1FNU9MWWpiYUlNTmRjdm4wMWdpVTdyMGMtSHBWZXNpSGJBSTc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Reuters",
-   "t": 1798020534.814104,
-   "title": "Gold edges higher as oil prices ease; US inflation data eyed - Reuters",
-   "ts": 1798019052.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "CNBC",
-   "t": 1798020534.814104,
-   "title": "Trump reportedly warns AI chip export curbs risk ‘large scale trade war’",
-   "ts": 1798019853.0,
-   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "MarketsMojo",
@@ -979,6 +907,78 @@
    "title": "Bitcoin quantum scare: Sell the rallies and look to stocks",
    "ts": 1798038753.0,
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMUhSTjVuTnhLMXVGNzRBVVN6dzhiaHlrQnBEbHZUd3Z5cUFJVHhENG9saGg2MlRidXk4TGh4eFdOalRRdlI4WG9PdWxoSExWZ2VfdjYxWHFBN0VDQm5yQU11VVVNYlJSYXQ1c3Y5Z3lLVFJDRXU4ZzVoa0pwTjEtd2FCVFVQWXBKeGloVVgyeTl6NnhBaVp1N0MzWkczSDNxaXJ5V2xuNA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1798040611.942614,
+   "title": "Not Nvidia. Not Palantir. The Hottest Big Stock of 2026 Is a Vaccine Maker -- Recently Up 720%!",
+   "ts": 1798039202.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNTRKT1VTdmd0cUh6cVJqNk9DamwxYjJmUHppSFdkQVlBNDdDX19ObmYxdWZDVjQ2UW4yNGtyTVhnM2tMMzVJdkdWZlVIWC1uRnFEdU1HNHREdHlpZGVwZDQyakU4TGVaaHRyTVZJSktmMkpQRTlVLTU0NEY2NXd0V0tfdHNVd0NybC1QQi1kUEo0WlYtaGY4?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1798040611.942614,
+   "title": "Three noisy services drove 40% of November’s Core PCE gain",
+   "ts": 1798040434.0,
+   "url": "https://seekingalpha.com/news/4686242-three-noisy-services-drove-40-percent-of-november-s-core-pce-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Investor's Business Daily",
+   "t": 1798040611.942614,
+   "title": "Trump Signals Opposition To AI Chips Bill, Warns Of China Trade War",
+   "ts": 1798040340.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVRIcmQ2WDBfQlpvc3hueHRfRldWTDlrbEJiVXotY3RVYlVDMWtlazhoSjBLRks5S0JVTlZPUkd2MjhnTHRkUlVaTmdzRy1mZjc5Ny12ZFR1RGs0ZXZLY0hObGUxVFhUR1hjalpLX2I5R243YUxWSlpSYk02b3BTdVNRbDRDemVZSWgxekpXeHozZUZ0NHNV?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1798040611.942614,
+   "title": "General Fusion Group gains 14%, on track for a three-day soaring streak (GFUZ)",
+   "ts": 1798040448.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZjA4RUlDemVqVjNXTDJXV3VzMWZ3LWZvbWdMNkx1cFdicFVUWmFuaWlFeU91dkxlVEZTYXVFWkE0OHRsclM5cnZmYkJJWTVtX25FRlpwTDEzeFFiUzN4dW40NkNtelFfY2dKSFpjSWM1MjhyaG1sZFdlcnR5N2tvdGVwcjdidEhkRFpZZ1BJWGJDMnRiZGxhY2lMaS0zeVV0dVhVX0ZQTmVGTVk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "BFM",
+   "t": 1798040611.942614,
+   "title": "L'éco du monde : Indicateur du jour, l'indice PCE américain – 23/12",
+   "ts": 1798040284.0,
+   "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/l-eco-du-monde-indicateur-du-jour-l-indice-pce-americain-23-12_EN-202612230473.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1798040611.942614,
+   "title": "Seabridge Gold advances 11% with KSM Project substantially started designation (SA)",
+   "ts": 1798040206.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOEhpUFVLZFk3ZVpvcUpneEZRUDA5ai13aDEyWWR1ak9nM0dlZkZGTzBUcTFiWm5VaFlNQU14VDBsNjBSMDdOeTY0eUZtQVpnUTN6THRrTXpXR1F4aVB3OUNSY3p2ZE1GRkx2Nlc3SFlab2N3b2cwQy01RTRCTnhKaWM1eHNCb3MwRnlpZ2pfQkVTaWt1RTRrelBHcS1MNDZ0bmVJRDFHUTZZVlVUYXF0TFJPZGxzQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investing.com",
+   "t": 1798040611.942614,
+   "title": "Anthropic, SpaceX among market cap stock movers on Wednesday",
+   "ts": 1798040075.0,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMHJ4RUV0M0Vpd1lxMGl6ejdIb1dLZVd2RjVDckMzdUI1cE9QdVotblJwRUY2VnlLamY2OVRaZVE2UE5QdV9NdTF0bzdUV1B5cG5zVFVKNUl1Q3pWdU5JSGhnUGJZOXZPUFZjRmQtb2M0X2xmZk5MSmlqRm5HWV81Z1VYMzdITmJsdWlwazc2My0wQTlwQ0ZRNlkxekx2Rk8tcU1oZ21GYkdiOTNZOWZBdXh3bVktN3NoWDY2Y1JR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "inkl",
+   "t": 1798040611.942614,
+   "title": "Fed Rate Hike Forecast for 2027 Raises Fresh Concerns Over Wall Street's AI-Driven Stock Market Boom",
+   "ts": 1798037755.0,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnJQbVEzT2xXbllCUkhBNTJFd2tpTElnSE5Iblk4aHRSWVV3VldRNm9QbEZnSkxlTDlMNnlrN2pYclVPeG1xUDNuQUtidU1TQ3pNcVptZW5rZGxiYjBpd3FJRm92aE0ta3ViWjZNVW0yV3B5cV96cXJFVHRKRjBLdG1kSmVXSEtUX0VBVHVOcXNySGFPVUVCNDc5Y1JycEZNZWxXclY4WnZlM04tbG93LV9jdDF1RWY1QndQTmhmMDNzWDA?oc=5"
   }
  ],
  "journal": [],
@@ -1016,6 +1016,7 @@
   "00ca519a99f4": 1798034128.758259,
   "013d01b51493": 1798021949.819748,
   "0201c38479cc": 1797887120.575038,
+  "021e9f541cd9": 1798040611.942614,
   "02bc5f1899d1": 1797870265.425915,
   "02da28cd8c8f": 1797834438.262661,
   "03247a7eb1c0": 1797965410.346118,
@@ -1072,6 +1073,7 @@
   "1ae620a6ad2c": 1798035828.788306,
   "1aef8193a96b": 1797853841.507304,
   "1c16d85dd003": 1798037809.173055,
+  "1cbe160fc3ae": 1798040611.942614,
   "1d5748ae6d0d": 1797848389.292647,
   "1d98b617dc83": 1797948784.212733,
   "1dd3a98dc66e": 1797868608.488063,
@@ -1267,6 +1269,7 @@
   "7185bb8ade40": 1798020534.814104,
   "71d5e8c09f73": 1798025825.945492,
   "720f918a0ed2": 1797933014.385329,
+  "72105b3358a9": 1798040611.942614,
   "72ac6d06df74": 1797867863.348255,
   "7350c410ba18": 1797884137.453481,
   "736845fccf47": 1797935955.749596,
@@ -1281,7 +1284,9 @@
   "791cace24b0f": 1797866680.849338,
   "7930fc46bc65": 1797839771.551046,
   "7ac4055d6add": 1797921419.718623,
+  "7b0726626089": 1798040611.942614,
   "7c0a5e650326": 1798007041.83389,
+  "7c73abe5b844": 1798040611.942614,
   "7d3ce5d67be1": 1797966346.746045,
   "7d4a909927b1": 1797853475.359995,
   "7d6d5231cccb": 1797834438.262661,
@@ -1354,11 +1359,14 @@
   "9ceb1720dcd6": 1798032081.021661,
   "9d868033e6bf": 1798028497.095241,
   "9dedd183f886": 1797864731.978444,
+  "9e55b073b834": 1798040611.942614,
   "9e96574a7c6d": 1798023486.024119,
   "9f777914001b": 1798021045.93423,
   "9fc3d97c148e": 1797889733.760854,
+  "a04fb9ab2ee1": 1798040611.942614,
   "a06dd708eb2d": 1797855786.896569,
   "a0a4723d5d8e": 1797945636.669357,
+  "a1050ca76642": 1798040611.942614,
   "a26b6721d805": 1797891170.859377,
   "a2b0d5857818": 1798006071.772668,
   "a318041d0c6b": 1797973825.337888,
@@ -1461,6 +1469,7 @@
   "db838373fdcc": 1798019108.422525,
   "db838a2a62b3": 1797867476.222282,
   "dbe57321240b": 1797956821.84982,
+  "dd4c2dc6fa0f": 1798040611.942614,
   "dd88a231e46c": 1797969296.624361,
   "de0fb63cf0e4": 1797840455.306069,
   "df4d9355ea4c": 1797940587.079783,
@@ -1493,6 +1502,7 @@
   "f158472fff28": 1798025825.945492,
   "f1cd824b0f48": 1797845686.099903,
   "f23601f73d38": 1797929633.601638,
+  "f28e6024f149": 1798040611.942614,
   "f331d38f20e4": 1798032459.705725,
   "f358c36bd191": 1797880239.856917,
   "f36fa6a686de": 1797961504.409397,
@@ -1574,6 +1584,21 @@
     "through",
     "until",
     "will"
+   ]
+  },
+  "021e9f541cd9": {
+   "t": 1798040611.942614,
+   "tk": null,
+   "w": [
+    "12",
+    "23",
+    "américain",
+    "indicateur",
+    "indice",
+    "jour",
+    "monde",
+    "pce",
+    "éco"
    ]
   },
   "02bc5f1899d1": {
@@ -2357,6 +2382,21 @@
     "not",
     "nvidia",
     "should"
+   ]
+  },
+  "1cbe160fc3ae": {
+   "t": 1798040611.942614,
+   "tk": null,
+   "w": [
+    "bill",
+    "china",
+    "chips",
+    "opposition",
+    "signals",
+    "trade",
+    "trump",
+    "war",
+    "warns"
    ]
   },
   "1d5748ae6d0d": {
@@ -5309,6 +5349,22 @@
     "valuation"
    ]
   },
+  "72105b3358a9": {
+   "t": 1798040611.942614,
+   "tk": null,
+   "w": [
+    "2026",
+    "720",
+    "big",
+    "hottest",
+    "maker",
+    "not",
+    "nvidia",
+    "palantir",
+    "recently",
+    "vaccine"
+   ]
+  },
   "72ac6d06df74": {
    "t": 1797867863.348255,
    "tk": null,
@@ -5514,6 +5570,25 @@
     "top",
     "uninterrupted",
     "years"
+   ]
+  },
+  "7b0726626089": {
+   "t": 1798040611.942614,
+   "tk": null,
+   "w": [
+    "2027",
+    "boom",
+    "concerns",
+    "driven",
+    "fed",
+    "forecast",
+    "fresh",
+    "hike",
+    "market",
+    "raises",
+    "rate",
+    "street",
+    "wall"
    ]
   },
   "7c0a5e650326": {
@@ -6548,6 +6623,21 @@
     "wake"
    ]
   },
+  "a04fb9ab2ee1": {
+   "t": 1798040611.942614,
+   "tk": null,
+   "w": [
+    "11",
+    "advances",
+    "designation",
+    "gold",
+    "ksm",
+    "project",
+    "seabridge",
+    "started",
+    "substantially"
+   ]
+  },
   "a06dd708eb2d": {
    "t": 1797855786.896569,
    "tk": null,
@@ -6584,6 +6674,23 @@
     "nvidia",
     "what",
     "why"
+   ]
+  },
+  "a1050ca76642": {
+   "t": 1798040611.942614,
+   "tk": null,
+   "w": [
+    "14",
+    "day",
+    "fusion",
+    "gains",
+    "general",
+    "gfuz",
+    "group",
+    "soaring",
+    "streak",
+    "three",
+    "track"
    ]
   },
   "a26b6721d805": {
@@ -8154,6 +8261,19 @@
     "week"
    ]
   },
+  "dd4c2dc6fa0f": {
+   "t": 1798040611.942614,
+   "tk": null,
+   "w": [
+    "among",
+    "anthropic",
+    "cap",
+    "market",
+    "movers",
+    "spacex",
+    "wednesday"
+   ]
+  },
   "dd88a231e46c": {
    "t": 1797969296.624361,
    "tk": null,
@@ -8547,6 +8667,21 @@
     "sales",
     "surge",
     "why"
+   ]
+  },
+  "f28e6024f149": {
+   "t": 1798040611.942614,
+   "tk": null,
+   "w": [
+    "40",
+    "core",
+    "drove",
+    "gain",
+    "noisy",
+    "november",
+    "pce",
+    "services",
+    "three"
    ]
   },
   "f358c36bd191": {
