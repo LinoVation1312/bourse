@@ -261,51 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "CNN",
-   "t": 1797951921.712309,
-   "title": "Live updates: Starship soars in orbit, notching key milestones as SpaceX aims for the ‘holy grail’ of rocketry",
-   "ts": 1797950160.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSjkySEV2VWszbTJ4cDVBT1FYTXd0WGc5WlcxaDRBLUNydUNvSUd3aDBURGhUZE5VQ0tWRjVfUExZVWJGSU1tQVpWYTdoWksxQk9OT1FQOHN3WHNvVDdiV3NyUTJLM2M1YVJmQ09fa0RuNUFpNWpSZkRHcU44XzBuZW5IMEExT290RGRscE9TdENhYS1BVkh6WUJfdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797953888.962759,
-   "title": "Monolithic Power Systems retreats 9% amid tech and semiconductor sell-off (MPWR)",
-   "ts": 1797953479.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFhMbGF2a1g2Y3pESi02Sk5pYUxvMzBiZEo3UDl6b284cDFjX0RvVWhzUHBjZF9CaldMeUxkbmlONWRZSWctWXJTY21Qb050bDJiNHVRa0QxbjhQeFBoMHdMcTJXWVcwZWUxeFpNTTF6VVZWR3NFczBHaGlJREhQYmNWVVRpM2ROV3BPNmdxRENqRXNmVlhvZlNseW5HazNpOWpma0FLVUtuUUxjbVpqZ3RXWjRncFVRN3c?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1797954280.928897,
-   "title": "USA Rare Earth climbs 12% alongside funding package default risk (USAR)",
-   "ts": 1797954102.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMFhHSm9IMXRJWnRCVS1TRmdFenY2VU1BemRJM2Y4ZVBvbWhxdFl2a3R3eE1oSVBQV2JPVGVhVjU1REF3dVpNSzlEMDNLV1JHSVN5WU9TaTljNkZGNkNSQU5ubFFmbkVucTJZRXdLNERPWEl0WGpwMndZNjNWeURiaDNVVTFBcGp1azJZUWt2bEl4LTNaZ1luSU94cUJEMklLa2hnSl9uTThtNGZpMkE?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1797954280.928897,
-   "title": "BioAge Labs tumbles 25% amid positive Phase 2 trial results",
-   "ts": 1797954074.0,
-   "url": "https://seekingalpha.com/news/4685784-bioage-labs-tumbles-25-percent-amid-positive-phase-2-trial-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "BFM",
-   "t": 1797954280.928897,
-   "title": "L'éco du monde : Italie, les prix à la production s'envolent de 15 % sur un an – 22/12",
-   "ts": 1797954060.0,
-   "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/l-eco-du-monde-italie-les-prix-a-la-production-s-envolent-de-15-sur-un-an-22-12_EN-202612220482.html"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "Seeking Alpha",
@@ -979,6 +934,51 @@
    "title": "Afghanistan Says Pakistan Airstrike Kills 12 as Tensions Climb",
    "ts": 1798005323.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/afghanistan-says-pakistan-airstrike-kills-12-as-tensions-climb"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Kotak Neo",
+   "t": 1798007847.322823,
+   "title": "Nasdaq Futures Fall 0.65% After Wall Street Tech Selloff; Nvidia and AMD Shares Slide on US Chip Export Bill",
+   "ts": 1798006176.0,
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOakxiYWZPQkVYMTlaSnc1YTlPTmNyaUhYWGVhWXNEWVd5U0pUSFlaVENwX1kwYmRzd3h2eXBzTm5Jd0pRRmJnVWVkeVdRaVN3NmZ3MDdQWUFqbW1lUE9yRDhzdnZYeVd6X0ZCYkNzODF6OUVHcndEbklqX1g2S2pMenZCM1FMTmV5XzlmdC0xc1l5Q2VKVmM4dldvY1RMd3BqVVBkaTAxYk42SW5uR0ZYWXlHN2g2NWF1VXZkYkFGTlNLMlIydUhEa2hRWjRxVmFxTG5DVTFCSlg0blZBVWNBYnFGaXpLajk4eHVhN0t5UzE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Reuters",
+   "t": 1798007847.322823,
+   "title": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire - Reuters",
+   "ts": 1798005218.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Livemint",
+   "t": 1798007847.322823,
+   "title": "Office leasing holds firm; beware spillover from rising interest rates",
+   "ts": 1798007223.0,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTWt5MlRMZS1ZYVBHX2gzMndCc1JJUGVqWW5jSW5vOVlwel82YmVPNW1HcFBaby1KM0JKWmt6dXh6dzJhY3k4UWJPZ2dXRGZWR3NySUt5OXgxU3pnTTlERXh6Wm56UmZNNEwxNllGNHYwbWhxV1dfR0UtNUVnc0RTdU01TDJCb28zX2lLaXJjWmpYUlR4bGVybTgzQTVIUmRiNk1RWkxUZFZ0eWZ1ZmI5OFNfWDZBc2w3bVI2NkxBTdIBxAFBVV95cUxOWHJhTldDOGlheFJNUWhrTUViSWd6R1lFLXh3TXhvanJzRDZmbFBzMkUySU9KMGxKN3ZkTDF3QUc2TDRTV082S2k2eW1FNHE4SkZ5Rml2TGRIMmZCdTdlR0tqYkI3QWZvaWtBdUJKNWJuZU1FODFJZGNIMGZycEU1aUlUcnFyOEExT1FlS0dCeFQ4emk3STVLcWdGbjlvdE1XNTlwNEUzTjRBSzJHMGdhTHlUUGIyNHgyYmZPZjhIM1FXRlpv?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Kotak Neo",
+   "t": 1798007847.322823,
+   "title": "Vedanta Aluminium Share Price Trades Flat After ₹3,400 Crore Buyback Approval; Stock Down 34% Since Listing",
+   "ts": 1798006438.0,
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZ1ZTMk5sVDNmMk1UQkJqS2JjQU9CeTR1czNMaGlOV28xY1RPc1lyVnJrSUFmaXNKZTBHdlhQWDBNOHI5SGpxUDlKc3djZVc2UVFvM1owMnlrRk1Zcmg4RC02cmxTbEQ3enVYRHJ2MDRiTUZTWDR0aGhWV05iVTV5MUxNSS1IUjFuLWFrSXNTbjNYUEN1UzZaR1loV09nS3BQeF9VS19pXzl3U3VEZzBRNGpjbTYyeXNoeGlYZU5WQUozQTA1czIzbHJiMFpIVGl6VGljZFc5cnBPRTk1QktLNXo5WQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1798007847.322823,
+   "title": "Pakistani airstrike in Afghanistan kills 12, Taliban government says - Reuters",
+   "ts": 1797998966.0,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5"
   }
  ],
  "journal": [],
@@ -1127,6 +1127,7 @@
   "4a763c7cb922": 1797864731.978444,
   "4ae282dce084": 1797857718.922097,
   "4b0fd87d30fe": 1797869809.414299,
+  "4b87620454d0": 1798007847.322823,
   "4c217b6f804f": 1797933982.80552,
   "4cde8fc61ac9": 1797928434.197099,
   "4cf004332f59": 1797872277.305658,
@@ -1148,6 +1149,7 @@
   "5626ef8e15a2": 1797926448.873098,
   "56441fe2da56": 1797863113.06947,
   "5a1df3a5e4af": 1797863936.324677,
+  "5a35aadf6b47": 1798007847.322823,
   "5a8d6a514f00": 1797889733.760854,
   "5ae3e447751f": 1797890515.137584,
   "5cfa76e06469": 1797867863.348255,
@@ -1184,6 +1186,7 @@
   "6b3f4b2c6c60": 1797867863.348255,
   "6b87a4ebdbf9": 1797875791.032129,
   "6bd6a38a2ec2": 1797968140.530204,
+  "6c311741480c": 1798007847.322823,
   "6c665ac48ef9": 1797875445.759884,
   "6daee1572474": 1797957710.510871,
   "6db6016cff97": 1797959488.358705,
@@ -1276,6 +1279,7 @@
   "a37ced6588b9": 1797963065.533314,
   "a4a5681b076e": 1797965410.346118,
   "a6adccb81966": 1797965796.809859,
+  "a7b0af0dfd7d": 1798007847.322823,
   "a8dfb7409738": 1797954280.928897,
   "a99959e48668": 1797888926.777693,
   "aa03b659f8b7": 1797965796.809859,
@@ -1364,6 +1368,7 @@
   "e1322a1bfb39": 1797869263.24656,
   "e1d60405d587": 1798006071.772668,
   "e1d892d5873b": 1797864731.978444,
+  "e2f037268657": 1798007847.322823,
   "e44ef11ec66d": 1797948784.212733,
   "e49dc2a20853": 1797976191.127044,
   "e77e7693804c": 1797846853.063771,
@@ -3175,6 +3180,26 @@
     "verizon"
    ]
   },
+  "4b87620454d0": {
+   "t": 1798007847.322823,
+   "tk": null,
+   "w": [
+    "3",
+    "34",
+    "400",
+    "aluminium",
+    "approval",
+    "buyback",
+    "crore",
+    "flat",
+    "listing",
+    "price",
+    "share",
+    "since",
+    "trades",
+    "vedanta"
+   ]
+  },
   "4c217b6f804f": {
    "t": 1797933982.80552,
    "tk": null,
@@ -3497,6 +3522,24 @@
     "permanent",
     "tax",
     "warns"
+   ]
+  },
+  "5a35aadf6b47": {
+   "t": 1798007847.322823,
+   "tk": null,
+   "w": [
+    "ahead",
+    "attack",
+    "ballistic",
+    "ceasefire",
+    "forces",
+    "hit",
+    "homes",
+    "infrastructure",
+    "missiles",
+    "reuters",
+    "russian",
+    "ukraine"
    ]
   },
   "5a8d6a514f00": {
@@ -4043,6 +4086,21 @@
     "rate",
     "recession",
     "third"
+   ]
+  },
+  "6c311741480c": {
+   "t": 1798007847.322823,
+   "tk": null,
+   "w": [
+    "beware",
+    "firm",
+    "holds",
+    "interest",
+    "leasing",
+    "office",
+    "rates",
+    "rising",
+    "spillover"
    ]
   },
   "6c665ac48ef9": {
@@ -5308,6 +5366,27 @@
     "united"
    ]
   },
+  "a7b0af0dfd7d": {
+   "t": 1798007847.322823,
+   "tk": null,
+   "w": [
+    "0",
+    "65",
+    "amd",
+    "bill",
+    "chip",
+    "export",
+    "fall",
+    "futures",
+    "nasdaq",
+    "nvidia",
+    "selloff",
+    "slide",
+    "street",
+    "tech",
+    "wall"
+   ]
+  },
   "a8dfb7409738": {
    "t": 1797954280.928897,
    "tk": null,
@@ -6567,6 +6646,20 @@
     "rate",
     "sales",
     "starting"
+   ]
+  },
+  "e2f037268657": {
+   "t": 1798007847.322823,
+   "tk": null,
+   "w": [
+    "12",
+    "afghanistan",
+    "airstrike",
+    "government",
+    "kills",
+    "pakistani",
+    "reuters",
+    "taliban"
    ]
   },
   "e44ef11ec66d": {
