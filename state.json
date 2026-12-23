@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Invezz",
-   "t": 1798035828.788306,
-   "title": "US inflation rises 3.8% in November, keeping Fed rate hikes in focus",
-   "ts": 1798035488.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTVfRUJqd1dOLXB6d1VGdng5aGdROGZZYWZXTGZTS21uUVhfRFpiT1RTNVVrb1plNGlYb1RSUDFRdlhTYXU2eEI5QzRnLWJrWlJKMXp6bWhCU0Z2Rmw3ZElCZHBkdWZaS1dWb25Yd1YwdGs2SmQtVzI0SW1ZY01OcFFZdWExR1kwOUhNeUIzVGd6NEtrcFBubmljV2k5RFVTMllINw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1798036208.686811,
-   "title": "January Fed hike odds inch up after hot inflation data (US10Y)",
-   "ts": 1798036062.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRDNlT3VST2dibjdZMWJLOTBaZVlYcUVDZ3RNeGI5bWI1ZWxTZjhjYnhMbE5SREEzSE90VUdRYXd0aGN6NGd4aWlDRkwyNWxkZTNZNEZnRE9SaktvYTRsclhwRllEY2F1ZjRUMThFVVMwcnV3a01nMEtTMjVKdkczQkdyT0FGVHp6YzNGWjNEVEFQRjQxR09z?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +961,24 @@
    "title": "Global ETFs Hit Record $3 Trillion in Inflows as Stocks Slide",
    "ts": 1798054200.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVkRhYUlFeW9iRk5NaTRLeDZpdU1vZTRMUjhQamNuMGxrOVc0ZDhtYVFqRUNNeHJLUWdzd3BoVDJxaGcxcl9DQTVZdEE0Q0NydlFQT0w2MjhaMEIzM2lQUDNYdktVNGp1MXBOaFVHMnBRbGJKWDh4NF9pXzE3d0Zjaml3eTRiZkotdllZbElKRHk1dUFmSHQwOUw3aE8?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Boursorama",
+   "t": 1798055149.043871,
+   "title": "Wall Street progresse grâce à Nvidia, mais les échanges restent irréguliers, les chiffres de l'inflation incit",
+   "ts": 1798054093.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQMkZZSmpqMmdWT1NlRzhIbGpraFZjT1pYa3RxbjBGbm04aDNPdmxXeERCLTltY3VlSjFxVlV2WlhFcmV5a2lFSTlGV1Y4V3RXV0c4ZEs2TFRINTU5Z0JwRmprdDk5eWlvZVJfQThDYUI2Q0pxOHNyU1RSeENIME9aVTd0ZXd1bVliXzBhLWxGMmhTQnp3cFNQUDFsQkM1dHZ5R3JRSlBBTHFhTUs5dkMzelJFekUyczBGVlhXbXkzRFNQRkoxWmVSbUNYT0RtWTZlMW1XanpjTExEcDNRaGo4ZHcxY082QmVNenlNWjY3ZnZ6bkgxNWZXeTktSDhUdXMwZUJjdFFGNTlleC1Ia3padk5RQk5qSVdtYXBoWnpRQVBSLXc4VHRaX0Vma9IBsAJBVV95cUxNYmdzLV9tWjJrWXU5Yy04dG5sNHQtMXFBd0Z2Ym1jNWxsUVB3QkNjUy15REtPZEtfRkNad0d0b0pKWVNjX29udHFjWnoxZ2dmSExidDBvaE05aGpINVBtTzVhQmwyekRPR0FaR19xOHJqNjA3RzJDa21zUUZBaXE3UC02Y0lvRmZPay1ISjRsWURQREUtTkwxdExNc2RDdTRXQlU1UDZOWlBPbWFIQVQ2cmhMazJpY1p4eDNzZ011b242SnBYSTg4NmFYMkwycEJCck1SYm5VT2twZ0tZMWxxQTdRN0N2M3hOSFdCVDdRTWVmbmtxRU9OWlU2MnYydUVuWWZsRTlVZ2NyZGpxeVZWWWtHM1BUMEdWWnBKeG1pYzcyNjhrbzNLbUo5Wl9NZmE1?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1798055149.043871,
+   "title": "SpaceX confirms restricting satellite communications used by Ukrainian military drones",
+   "ts": 1798054904.0,
+   "url": "https://seekingalpha.com/news/4686469-spacex-confirms-restricting-satellite-communications-used-by-ukrainian-military-drones?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1208,6 +1208,7 @@
   "520d9cdcd364": 1797926448.873098,
   "522d1b9cb430": 1798049247.316104,
   "526c5da10e2c": 1797882610.99149,
+  "526ddc0cb4be": 1798055149.043871,
   "52dc23516c14": 1797961120.130102,
   "533d0f5f1e0c": 1797937844.96702,
   "541fa3da0dd3": 1797919777.276838,
@@ -1426,6 +1427,7 @@
   "aa7996a31fde": 1797862572.888845,
   "aa94185e5e65": 1798033312.942725,
   "ad0d6437d9db": 1798041053.50026,
+  "ae70dbba52e3": 1798055149.043871,
   "aedf1af76f6d": 1797884137.453481,
   "aeedd3379a3a": 1798038404.036397,
   "af0683ebc95d": 1797956821.84982,
@@ -4613,6 +4615,24 @@
     "être"
    ]
   },
+  "526ddc0cb4be": {
+   "t": 1798055149.043871,
+   "tk": null,
+   "w": [
+    "chiffres",
+    "grâce",
+    "incit",
+    "inflation",
+    "irréguliers",
+    "mais",
+    "nvidia",
+    "progresse",
+    "restent",
+    "street",
+    "wall",
+    "échanges"
+   ]
+  },
   "52dc23516c14": {
    "t": 1797961120.130102,
    "tk": null,
@@ -7676,6 +7696,21 @@
     "treasury",
     "year",
     "yield"
+   ]
+  },
+  "ae70dbba52e3": {
+   "t": 1798055149.043871,
+   "tk": null,
+   "w": [
+    "communications",
+    "confirms",
+    "drones",
+    "military",
+    "restricting",
+    "satellite",
+    "spacex",
+    "ukrainian",
+    "used"
    ]
   },
   "aedf1af76f6d": {
