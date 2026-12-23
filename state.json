@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "Billionaires.Africa",
-   "t": 1797963065.533314,
-   "title": "Indian-American billionaire Jayshree Ullal's Arista stock jumps 19% to record high",
-   "ts": 1797962443.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa2FYbWR6a09QdmZpcHRKS3VRTnlycXo0RHdhaE0tSTZXenJNbUx5N0liM1Q0QzV2djJFbTZWVlFFSVgwWmIyOW81UlVhNGI2a19HVTJvdS1Jb0tYam4yblNWWDZGb3I4bTFENnZrQS1FNENXNlhqNThPUHE4cnhRTE0zMVRYcGktcUdlVFEwTWpoT0k4V1o4M3VwUVY2YWhYSjYzdEJ6SzVvVTVkQWptcGExd0IySEIzSEpseUFETHVSZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "NewsGhana",
    "t": 1797963065.533314,
    "title": "NewGold slides 16% as GSE index sheds 52 points",
@@ -979,6 +970,15 @@
    "title": "Le coffre-fort : Maurgane Nlandu - 2026, le coup d'envoi du marché permanent ? - 23/12",
    "ts": 1798021861.0,
    "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/le-coffre-fort-maurgane-nlandu-2026-le-coup-d-envoi-du-marche-permanent-23-12_EN-202612230312.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1798022726.230067,
+   "title": "Weakest Borrowers Face a $2.1 Trillion Debt Wall They Can’t Escape",
+   "ts": 1798022451.0,
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/weakest-borrowers-face-a-2-1-trillion-debt-wall-they-can-t-escape"
   }
  ],
  "journal": [],
@@ -1430,6 +1430,7 @@
   "fad1df7ad8ff": 1797875445.759884,
   "fb04b4965f6a": 1797938673.11395,
   "fb1e06dfbb1c": 1797933014.385329,
+  "fb8e0a5728dd": 1798022726.230067,
   "fc13ecb184d6": 1797944022.266794,
   "fca9697ea531": 1797924442.540991,
   "fcd2f305bda4": 1797961504.409397,
@@ -7550,6 +7551,23 @@
     "sec",
     "tougher",
     "violators"
+   ]
+  },
+  "fb8e0a5728dd": {
+   "t": 1798022726.230067,
+   "tk": null,
+   "w": [
+    "1",
+    "2",
+    "borrowers",
+    "can",
+    "debt",
+    "escape",
+    "face",
+    "they",
+    "trillion",
+    "wall",
+    "weakest"
    ]
   },
   "fca9697ea531": {
