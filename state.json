@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Kotak Neo",
-   "t": 1798006071.772668,
-   "title": "IREDA Share Price Surges Over 10% After Six Consecutive Sessions of Losses as Trading Volumes More Than Double",
-   "ts": 1798004892.0,
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUlVwYVpvVG9wV09uTW1iRkxPMlpOYnZCaFJ3elFBQVRGcTRhS1MxeWFQTFBfX3FnQU5YVXV5QnVWSlJzZ1d1SDhfRXpSQm52RGhrc3AyUnZwVUFGMWFtS1FaTTlkMFhsOWlXb2ZMaFI4enI3LXZfSHl6dDJKSE9ENnVJUkU1QVJDazZTYnpRZWVUNm9ILWkweFpoaVVoX093ektBR09JV0pSOTlnUGU5bGFzcklwQlZIdEwtY2pyN1o5YW8zbUlsTHktRXdJX3VPWFVZOWM3UUFqRVRlQlpj?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "BFM",
@@ -979,6 +970,15 @@
    "title": "Canadian Stock Market Today: TSX Futures Steady As Oil Driven Inflation Risks Return",
    "ts": 1798031436.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZGZBVjNvZFFfWllXdEl3Qk9UZ2g0OUt5V2ZMNzRWUjNvZnZpalZSVklxU3BEU19tN1E5aVJaY0xMck9hYl9URzZvd0h5eF92czNUZ0Jpb1pXZVpLdERubjZuZUVZMmRtSW9zOXFTUHN3eF84cVEta005d1FLR1lzdjZYNXREengxZGJKWTdzX25ITF8xNEtfLVYybTM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1798035281.430565,
+   "title": "The Fed's Preferred Inflation Gauge Climbed More Than Expected Last Month, Cementing Rate Hike Forecasts",
+   "ts": 1798034065.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGlhYUoyWjlDTTI1VEJRUEp6QkhHOV9KdXVKZlozZlNHai03M21JNEI0WlJ0QzVlNXBIck1jeE5tRWRrR3Q2Y0RPb2N4cGEyMlphdktfZHdjMHFJMlE0cDlWbEFiVDFsb0NjYjFEUGVIaEdoNzFGQkJYeVpsa0xUT2ZQVV9yc3MzN1VYc3pyUVlocUQwZkxtQjVXYjBodkM1aE9UZFJ3?oc=5"
   }
  ],
  "journal": [],
@@ -1288,6 +1288,7 @@
   "86a1c4508d18": 1797927377.80871,
   "86a1ef2e7dd5": 1797959488.358705,
   "86a9bdb9a1aa": 1798017409.750707,
+  "86bb13bec8a3": 1798035281.430565,
   "8869d63e3991": 1797849640.23361,
   "888fa3b0002b": 1798022330.095092,
   "89d77b615b22": 1797929262.538957,
@@ -5586,6 +5587,25 @@
     "rally",
     "volumes",
     "weak"
+   ]
+  },
+  "86bb13bec8a3": {
+   "t": 1798035281.430565,
+   "tk": null,
+   "w": [
+    "cementing",
+    "climbed",
+    "expected",
+    "fed",
+    "forecasts",
+    "gauge",
+    "hike",
+    "inflation",
+    "last",
+    "month",
+    "more",
+    "preferred",
+    "rate"
    ]
   },
   "8869d63e3991": {
