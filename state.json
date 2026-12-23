@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "MarketWatch",
-   "t": 1798037425.657306,
-   "title": "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
-   "ts": 1798036620.0,
-   "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Seeking Alpha",
    "t": 1798037809.173055,
    "title": "iShares Interest Rate Hedged High Yield Bond ETF declares monthly distribution of $0.4339",
@@ -979,11 +970,20 @@
    "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
    "ts": 1798057174.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Guardian",
+   "t": 1798058319.435758,
+   "title": "Top UAE official reportedly offloads 49% stake in Trump family’s World Liberty Financial",
+   "ts": 1798055460.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTU93MTBQR2NDSE5nTGtUU2tpbE8zMjFacHU5VVdvWThQYUhjR2FuRnpFTXlJQzF0d1NQcl9GRjdva2NvZS1BTGdDR3kzQWdVZWFFUW9SbFFJek1mQzdlR3V1cTM0dkJMc0pIVk43dlBpaXA3bW1nSnVNX2dTaVotNmRCR0IzWS1tWDNESUxIWC1GSS16d0JuUTNn?oc=5"
   }
  ],
  "journal": [],
  "levels": {
-  "day|2026-12-23|CSIQ|+": 1
+  "day|2026-12-23|CSIQ|+": 2
  },
  "modes": {
   "date": "2026-12-23",
@@ -1400,6 +1400,7 @@
   "9be59673277e": 1798028497.095241,
   "9be7c750c2bd": 1798044773.318082,
   "9bee90c01c37": 1797946039.015147,
+  "9c7630488bd5": 1798058319.435758,
   "9cbd9516b892": 1797834438.262661,
   "9ceb1720dcd6": 1798032081.021661,
   "9d868033e6bf": 1798028497.095241,
@@ -7289,6 +7290,23 @@
     "prediction",
     "quantum",
     "will"
+   ]
+  },
+  "9c7630488bd5": {
+   "t": 1798058319.435758,
+   "tk": null,
+   "w": [
+    "49",
+    "family",
+    "financial",
+    "liberty",
+    "official",
+    "offloads",
+    "stake",
+    "top",
+    "trump",
+    "uae",
+    "world"
    ]
   },
   "9ceb1720dcd6": {
