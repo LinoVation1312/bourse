@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "The Globe and Mail",
-   "t": 1797966346.746045,
-   "title": "CEO Matthew Murphy Sold $1.1 Million of Marvell Stock Last Week. Today It’s Tumbling 10% Despite a Post-Quantum Security Win",
-   "ts": 1797963097.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOOHhfOWVsTG9PbjJkMjBNLUo0S0wzU3Q4XzVJVWpqcjh5cjdENEtoOUlQWkJHRi1CblNxTUMxTWw3SzNpQmVDNDRtREVVUm5jOUk5T3hWWlBmbHppUUNWcFR2X3JTN0xOYTNQM2lEdjUydnJCMEZNNUY4WE5wNlB4YUdERUZUdGNWR2J6Wl9UTkFZZmRFRDlTb0U1VHFZX3U1ZWZIR19pRW45bmM2UnR6X3g5VmxEZkpDSURIQTlzOVlzNngxZnNydDVPbnRMZlNoblVuOHAwWlRHbHl0QWx0bE1RM1U5d0pZS3lFWTZQeFlvQlFsOU1iX2FsN21QNFZCR1RGRWVkMkRVcFFQZjNpRHI3NjlfdTNkRVp0TGNQaWU5bE5ESzVlYVRZTQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797966346.746045,
-   "title": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna",
-   "ts": 1797966008.0,
-   "url": "https://seekingalpha.com/news/4685916-stock-market-is-pricing-4-5-interest-rate-hikes-totaling-100-125-bps-smbcs-joe-lavorgna?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797966346.746045,
-   "title": "Quantum retreats 9% as technology stocks trade lower (QMCO)",
-   "ts": 1797965927.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT2ZnY0puS3N5YlRyRTFSUzE1NzlQMTRUWlhqQkEwRWhYeEFrTFFocWFOWnh3X2dJSkc2anZjblhDenBXLTFfWHgxUzRCblh4T1ZuMGVucVEyTm9PZXFKXzZ6RW0tTG55RUwyakx5NEs1VC1SMHlRRFBnbGRPZDZuRUhkVW5QSXNna0RYdnFETWJ5MGtmcUM1a0hRaExlUQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "NBC News",
    "t": 1797966346.746045,
@@ -979,6 +952,33 @@
    "title": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
    "ts": 1798024560.0,
    "url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1798025825.945492,
+   "title": "Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets China Chip Exports",
+   "ts": 1798024241.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNekNjeUFsSG9qd1phMHhKX0dOaW1XX1VIVVM1XzFMMm1yR2JQV3doSlcyWHIxeU1Vd0tPeHVRYXctYlZGclRLYklyN2FLR1otWU9IRmE4YnM0Qjd0Nzc0WkRYUk9rQ01NTHc5RWRXc096WHBJbnNMaXBBekM0TFZyTHdHc0RzTTdMTXpMTUdDNXMtUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Reuters",
+   "t": 1798025825.945492,
+   "title": "Gold rises as softer oil offsets caution before key US inflation data - Reuters",
+   "ts": 1798024277.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798025825.945492,
+   "title": "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus",
+   "ts": 1798024130.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdThUOE5fQWxwYncwSkt4alk1UG93anFFMFJkd0Z5cnBhSE9QX0dBcndPZDZjemhSXzFjU0NEbjgtcHVsTlpycU83RVVNdmx6U3AzWDJyeFZhb1F0UFE5dGxVcHlzeE1LQ3NJZzNPQ0NFTGtlNWtBRExxMkdMV2NXcUtTT2NMOVRLbXhnZlh6eU03WjU1TERVV0hR?oc=5"
   }
  ],
  "journal": [],
@@ -1070,6 +1070,7 @@
   "22eb160731dc": 1797875045.340838,
   "22f06f84a3d3": 1798013394.209837,
   "23fda95460b8": 1797867863.348255,
+  "2403e4d51c22": 1798025825.945492,
   "2404e5949cb4": 1797868608.488063,
   "2448715332aa": 1797849251.506327,
   "24d679948111": 1797864731.978444,
@@ -1184,6 +1185,7 @@
   "5f98a5dc8aa5": 1797958486.027028,
   "5fb8db37d38f": 1797887120.575038,
   "5ffd895fb6ad": 1797940587.079783,
+  "600227c12231": 1798025825.945492,
   "6030d91bb96d": 1797867042.419221,
   "60755c9084cd": 1797971673.528001,
   "6191e8a70c89": 1797967689.156483,
@@ -1230,6 +1232,7 @@
   "713fc9f211e7": 1798021949.819748,
   "714ad4b6954d": 1797859672.561501,
   "7185bb8ade40": 1798020534.814104,
+  "71d5e8c09f73": 1798025825.945492,
   "720f918a0ed2": 1797933014.385329,
   "72ac6d06df74": 1797867863.348255,
   "7350c410ba18": 1797884137.453481,
@@ -1424,6 +1427,7 @@
   "ef8ace1af03f": 1797932209.599303,
   "efc0f0eaca92": 1797953413.686078,
   "f1462dddd07c": 1797870265.425915,
+  "f158472fff28": 1798025825.945492,
   "f1cd824b0f48": 1797845686.099903,
   "f23601f73d38": 1797929633.601638,
   "f358c36bd191": 1797880239.856917,
@@ -2330,6 +2334,23 @@
     "unusual",
     "whales",
     "yann"
+   ]
+  },
+  "2403e4d51c22": {
+   "t": 1798025825.945492,
+   "tk": null,
+   "w": [
+    "before",
+    "caution",
+    "data",
+    "gold",
+    "inflation",
+    "key",
+    "offsets",
+    "oil",
+    "reuters",
+    "rises",
+    "softer"
    ]
   },
   "2404e5949cb4": {
@@ -4065,6 +4086,22 @@
     "vgt"
    ]
   },
+  "600227c12231": {
+   "t": 1798025825.945492,
+   "tk": null,
+   "w": [
+    "amd",
+    "china",
+    "chip",
+    "congress",
+    "exports",
+    "lead",
+    "nvidia",
+    "off",
+    "sell",
+    "targets"
+   ]
+  },
   "6030d91bb96d": {
    "t": 1797867042.419221,
    "tk": null,
@@ -4752,6 +4789,18 @@
     "oil",
     "prices",
     "reuters"
+   ]
+  },
+  "71d5e8c09f73": {
+   "t": 1798025825.945492,
+   "tk": "QBTS",
+   "w": [
+    "ionq",
+    "plunged",
+    "rigetti",
+    "tuesday",
+    "wave",
+    "why"
    ]
   },
   "720f918a0ed2": {
@@ -7499,6 +7548,23 @@
     "what",
     "will",
     "world"
+   ]
+  },
+  "f158472fff28": {
+   "t": 1798025825.945492,
+   "tk": null,
+   "w": [
+    "ahead",
+    "ant",
+    "csco",
+    "data",
+    "focus",
+    "futures",
+    "inflation",
+    "key",
+    "mixed",
+    "nvda",
+    "pltr"
    ]
   },
   "f1cd824b0f48": {
