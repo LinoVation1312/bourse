@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Admirals",
-   "t": 1798023122.415893,
-   "title": "Pre-Election Year 2027 Stock Market: Pattern vs the Fed",
-   "ts": 1798022730.0,
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTdUNU9YMmo3REtzQThDZHl5M05mTGZHOXhXSXJTcGthV2dabmdncGQyMFFpSlVyZHhHVkhlRjh1QjF0Zkd1X3lBMzVCTVNSQ29NdDdiZjE2NTY2VWtSZ2R1aWJMS2JDNUp3VE9CRXlrMUhMTWdGTUlhN1VWeE84NVdKWHFWUG5CUG8xcWVB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1798023486.024119,
-   "title": "Three Semis Drive “About 40% of Earnings Growth Next Year,” per Bryn Talkington. Micron, Nvidia and Broadcom Can’t Slip",
-   "ts": 1798020621.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXZSSWtJMXhhOUlnRFlNRm1lQ2MyRGd4YkFqLV9LSlcyd3JDMWY3QUpFcHY5NWk4b3FPM0hUakduTDVXbnd5aGgtanNoYnExelk3TTNOWjNPR2x0elJSQ0wyYzVrTUVvRFJ4Uzd1TzIzMDZnSVJuLUExQmlVZHRxYkJ1b0paaUZMNTRaWHd6YWtlNk5kUDJCU0pR?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "MarketWatch",
    "t": 1798023486.024119,
@@ -979,6 +961,24 @@
    "title": "Final US Inflation Report of 2026 Doesn’t Look Good For Bitcoin and Stocks",
    "ts": 1798040783.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFNMNEpjelpCYXgtWExwTjkxcWNKVnBzQl90YnFlZXJpRU9fX1lKb3VzMjYyQUJqT1hJRVpxc2pPTGliNkZheXpCQXVHODg5Qi1WWVI5WGFLOHF6STJUVDY5ZUJCUEwwUEJyVUw0WVdQWmh3Z0h6ZG1MTUlITkx5YnZSLW5yT0tMUXF2MjZPYzhHZWd2aHRYRzB4NA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "FinanceFeeds",
+   "t": 1798043171.191109,
+   "title": "Why Is SpaceX Stock Up Today? Nvidia Chips, Starship Catch",
+   "ts": 1798042856.0,
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5ODk3N0VXOUNMcEdTTnBuX1ctLVdKSlBfVWFnMFlyZE5YZk5BajE3SzIwdWZidjYyQ25FWDJKSTFNU2ZaX2ZZYU9jTjh5b2lGcHJUM2ZKMjd4UTNuSVFzMVJNZFJMaWRyNjU0Z3JyMA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Globe and Mail",
+   "t": 1798043171.191109,
+   "title": "Blackstone’s Dividend Just Fell 13%. Here’s Why Retirees Who Want Steady Wall Street Income Own BlackRock and Franklin Instead",
+   "ts": 1798039627.0,
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNcDFzOEUweHNvb3JxWjFoa2xoVmdPakFaQkRYQ2xhQUxOa3I0Y0F2ZkxORzBhY0hHRDBwYmI0bzZJOGF3M1ZUaEZVLWpIeFdtSjlDNy1UcGRHVXFTaThuUnVZYWxiOEtLeGhjZXpxWnVaS0xVdkhVU25wQlRUc1ZCZ3ZBWi1sRkZGZmVjRnBna0ZmSUlvU1lHT2FxRmhyR2V2dm9JNzJVSjZXckpwY21sU1c3MmdzUV83dGpJSjc2ajV1NU9jMElZWEVBcXRNeXZ5OXVia3pLcWJ4Zmc1ZjE4eng2MXZoNndXdUdSX0NhZ3NITmp5R2EwVHZiSU95UlJ1ZmtHRjJyS0pVb2VhZ1F5blA3WGRBSzhvMldwaTJ5X2NsVGJJWkZydERPTENrVXc?oc=5"
   }
  ],
  "journal": [],
@@ -1244,6 +1244,7 @@
   "6937871431a1": 1797870265.425915,
   "69a711206cf4": 1797872933.193453,
   "6a0757324710": 1797875791.032129,
+  "6a6d8eacbdd0": 1798043171.191109,
   "6a890f2a7482": 1797956821.84982,
   "6b279b25fe95": 1797834438.262661,
   "6b3f4b2c6c60": 1797867863.348255,
@@ -1332,6 +1333,7 @@
   "8f2a0d420714": 1797875045.340838,
   "8f9523925647": 1797954280.928897,
   "9115f30b6813": 1797839000.538828,
+  "91257e0b3eef": 1798043171.191109,
   "915b77a221b7": 1798018704.146979,
   "918e7d874bfe": 1797884137.453481,
   "91f438d91770": 1797856483.580837,
@@ -5013,6 +5015,30 @@
     "stopped"
    ]
   },
+  "6a6d8eacbdd0": {
+   "t": 1798043171.191109,
+   "tk": null,
+   "w": [
+    "13",
+    "blackrock",
+    "blackstone",
+    "dividend",
+    "fell",
+    "franklin",
+    "here",
+    "income",
+    "instead",
+    "just",
+    "own",
+    "retirees",
+    "steady",
+    "street",
+    "wall",
+    "want",
+    "who",
+    "why"
+   ]
+  },
   "6a890f2a7482": {
    "t": 1797956821.84982,
    "tk": null,
@@ -6262,6 +6288,19 @@
     "revision",
     "rose",
     "summary"
+   ]
+  },
+  "91257e0b3eef": {
+   "t": 1798043171.191109,
+   "tk": null,
+   "w": [
+    "catch",
+    "chips",
+    "nvidia",
+    "spacex",
+    "starship",
+    "today",
+    "why"
    ]
   },
   "915b77a221b7": {
