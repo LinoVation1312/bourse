@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798030120.149443,
-   "title": "Intel Is Down 22% From Highs: Why 2027 Changes the Math",
-   "ts": 1798028237.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRG5uUU1jZlY2MFRmaTh2NU04d0ZjZENfNGd2VEVmbWVkSXJyLUFvQl9FNDVyTHJsRk1KVGdCclNFbGtzMkR3dDFNbFZncWk5Q05HSmZHUkZsTTVVV1QyVUhabUp2T2dyTThLNnhUeHNtNFJlYngzVEZjdG9LSnFzSVowQjdFSmhzQjA0YVVBU095dw?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "BigGo Finance",
@@ -979,6 +970,15 @@
    "title": "Action Ubisoft : +34 % en un mois avec Tencent",
    "ts": 1798048800.0,
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IUDNobmRyVHc2N29GMWNXSGpNaklHSWdPMWdmN3Q4OERtZXN3MGJtNDU3OWJTYVlyZW1aRUUyS1Z1cWdmYmtXTk1kSURiZXBLWWdUYW9FZWZubVpFc2RZQlV3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1798050984.383658,
+   "title": "BoC Meeting Minutes: Governing Council members no longer expected inflation to continue rising in 2026. Ahead of Bank of Canada's Oct 28 rate announcement, GC members reached a clear consensus to raise the policy rate to 2.75% Near-term inflation outlook improved since Oct. MPR report Expects growth to rebound in 2027 after soft 4Q Members focused on whether to raise the policy rate at its Decembe",
+   "ts": 1798050940.0,
+   "url": "https://t.me/FinancialJuice/154772"
   }
  ],
  "journal": [],
@@ -1169,6 +1169,7 @@
   "45ea9c46c7a2": 1797942719.151675,
   "45eef0823220": 1797947666.352618,
   "4604610353e5": 1797881836.781073,
+  "464ed9d4a6be": 1798050984.383658,
   "46daa8f4298c": 1797966346.746045,
   "46e2afa871d7": 1797919777.276838,
   "47a988a5289d": 1797923547.489229,
@@ -3960,6 +3961,52 @@
     "price",
     "spacex",
     "spcx"
+   ]
+  },
+  "464ed9d4a6be": {
+   "t": 1798050984.383658,
+   "tk": null,
+   "w": [
+    "2",
+    "2026",
+    "2027",
+    "28",
+    "75",
+    "ahead",
+    "announcement",
+    "bank",
+    "boc",
+    "canada",
+    "clear",
+    "consensus",
+    "continue",
+    "council",
+    "decembe",
+    "expected",
+    "expects",
+    "focused",
+    "governing",
+    "growth",
+    "improved",
+    "inflation",
+    "longer",
+    "meeting",
+    "members",
+    "minutes",
+    "mpr",
+    "near",
+    "oct",
+    "outlook",
+    "policy",
+    "raise",
+    "rate",
+    "reached",
+    "rebound",
+    "rising",
+    "since",
+    "soft",
+    "term",
+    "whether"
    ]
   },
   "46daa8f4298c": {
