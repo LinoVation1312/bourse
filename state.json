@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1798040611.942614,
-   "title": "General Fusion Group gains 14%, on track for a three-day soaring streak (GFUZ)",
-   "ts": 1798040448.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZjA4RUlDemVqVjNXTDJXV3VzMWZ3LWZvbWdMNkx1cFdicFVUWmFuaWlFeU91dkxlVEZTYXVFWkE0OHRsclM5cnZmYkJJWTVtX25FRlpwTDEzeFFiUzN4dW40NkNtelFfY2dKSFpjSWM1MjhyaG1sZFdlcnR5N2tvdGVwcjdidEhkRFpZZ1BJWGJDMnRiZGxhY2lMaS0zeVV0dVhVX0ZQTmVGTVk?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "BFM",
    "t": 1798040611.942614,
    "title": "L'éco du monde : Indicateur du jour, l'indice PCE américain – 23/12",
@@ -979,6 +970,15 @@
    "title": "‘Big Short’ Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades",
    "ts": 1798062698.0,
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSURVbHZ5QjhnM2c3TVNVZUR0RkRpV0J6UmEteDQ0QnFMcmY4aG4wN3BuWm9YVXhhVXJrUFJQUUhsdFIxY040TDlJTzFBRHduYVdOTS1Jd2JxSnotZGx6ZkZaTW9kUm44Z01xZEI5VnA2d09WaG16eG1FdDVQSE84U1E2RENGRk5PbF9YYTVvV1VVRVZKc2lISEttQTlsQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Crypto Briefing",
+   "t": 1798064847.488596,
+   "title": "Anthropic stock rises roughly 10-11%, recovering from a two-day slide",
+   "ts": 1798064318.0,
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83TUlGd0FuU2dpb0xfZkk4MWFrTjdBNkdrQWQtWnJhRkpDcjFERUpNRjQycWtLbUd4TmJPRHFvUUlPdTZOX1BpUGc2RHJEWU1IWjY5Sjk2bDdXS21QTlBVN185VG9ncWRUbWJpSm5qclJiRkJUWHUyTkhRTkg?oc=5"
   }
  ],
  "journal": [],
@@ -1181,6 +1181,7 @@
   "426d8e7a5488": 1797950989.889003,
   "43a357c965b1": 1798023122.415893,
   "4421337f9784": 1797929996.207753,
+  "44c699a357cd": 1798064847.488596,
   "45a97ec3349a": 1797923547.489229,
   "45cc891a2dc5": 1798020534.814104,
   "45ea9c46c7a2": 1797942719.151675,
@@ -4143,6 +4144,21 @@
     "plans",
     "rode",
     "sell"
+   ]
+  },
+  "44c699a357cd": {
+   "t": 1798064847.488596,
+   "tk": null,
+   "w": [
+    "10",
+    "11",
+    "anthropic",
+    "day",
+    "recovering",
+    "rises",
+    "roughly",
+    "slide",
+    "two"
    ]
   },
   "45a97ec3349a": {
