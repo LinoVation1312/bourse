@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "MarketsMojo",
-   "t": 1798020534.814104,
-   "title": "Sensex Holds Steady Amid Mixed Sectoral Trends; JBM Auto Surges 20%",
-   "ts": 1798018206.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVFJiX00xNVVNUm9rcVFWZG50TFpUb2JRMFhjcEZuX0dxUk82V2M2RWhHVHk0c2RJbDkxYUZyMnl0UmpQa3RFOC1yRGxqWGRTOXpkNW50d2hHWDJ3Z2tnNXRyUThoQUtpQ01CeTJxOXd0ZXJTSGxzRkMzRUZPbldvWE1BRExpSVAtSlg0bVVTbnlSUmc3Y3dlR1RZVE03QmRiRm5RTkF2RlBGWDZaVnU1Tnk5RWlJeUtwMnZ0MkVzdlJsZw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Seattle Post-Intelligencer",
@@ -979,6 +970,15 @@
    "title": "Fed Rate Hike Forecast for 2027 Raises Fresh Concerns Over Wall Street's AI-Driven Stock Market Boom",
    "ts": 1798037755.0,
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnJQbVEzT2xXbllCUkhBNTJFd2tpTElnSE5Iblk4aHRSWVV3VldRNm9QbEZnSkxlTDlMNnlrN2pYclVPeG1xUDNuQUtidU1TQ3pNcVptZW5rZGxiYjBpd3FJRm92aE0ta3ViWjZNVW0yV3B5cV96cXJFVHRKRjBLdG1kSmVXSEtUX0VBVHVOcXNySGFPVUVCNDc5Y1JycEZNZWxXclY4WnZlM04tbG93LV9jdDF1RWY1QndQTmhmMDNzWDA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798041053.50026,
+   "title": "Canadian Solar climbs 5% as shares rebound from recent losses (CSIQ)",
+   "ts": 1798040876.0,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZmZlMk16S25OVTJVdFVSMjBxa1lDN1VnSlVWN1V4ZW83MWZjUmNzOThtblBheEdqR2s5OFRtSi1BeWpHdTV0VXRBVGJRRC1lcEcyQ3kyMFVRT0xpNWlOZFJhdTdLeEhUMXVRZHV4NkIzRVFsWk5xQVhTQVROMThScTdvNFdBWmlORlRWeEFBdXdoQjl6RmtMa1pSMDZ6akJqcmhQRTA0T3Bndw?oc=5"
   }
  ],
  "journal": [],
@@ -1297,6 +1297,7 @@
   "7f973ea19f17": 1797887120.575038,
   "7fb3328a991c": 1798008389.294938,
   "7ff92998febb": 1797866680.849338,
+  "80cf900ba657": 1798041053.50026,
   "826356304740": 1797959488.358705,
   "826f4d3fcd9b": 1797876423.275085,
   "82a1784b37f9": 1798036654.939788,
@@ -1353,6 +1354,7 @@
   "9a957573f0ba": 1797958486.027028,
   "9ac1ed04d8d2": 1797967689.156483,
   "9ad08eaeed04": 1797965410.346118,
+  "9bba9ef5e130": 1798041053.50026,
   "9be59673277e": 1798028497.095241,
   "9bee90c01c37": 1797946039.015147,
   "9cbd9516b892": 1797834438.262661,
@@ -1383,6 +1385,7 @@
   "aa191d5a8a7a": 1797852719.413302,
   "aa7996a31fde": 1797862572.888845,
   "aa94185e5e65": 1798033312.942725,
+  "ad0d6437d9db": 1798041053.50026,
   "aedf1af76f6d": 1797884137.453481,
   "aeedd3379a3a": 1798038404.036397,
   "af0683ebc95d": 1797956821.84982,
@@ -6497,6 +6500,20 @@
     "tech",
     "technology",
     "three"
+   ]
+  },
+  "9bba9ef5e130": {
+   "t": 1798041053.50026,
+   "tk": null,
+   "w": [
+    "5",
+    "canadian",
+    "climbs",
+    "csiq",
+    "losses",
+    "rebound",
+    "recent",
+    "solar"
    ]
   },
   "9be59673277e": {
