@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797958108.719509,
-   "title": "Senator Rochester asks FBI to seize Nvidia's Huang's devices. $NVDA|FJ",
-   "ts": 1797958060.0,
-   "url": "https://t.me/FinancialJuice/154738"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1797958108.719509,
    "title": "This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom)",
@@ -979,6 +970,15 @@
    "title": "Oracle Stock Falls 2.41% To $118.06 In A Chip-Led Tech Selloff — What Tuesday's Close Really Shows Us",
    "ts": 1798014351.0,
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLU80dGdkOF84ekRxREJwTkJDUkl5NmZRWmJXMmlNdENad1NObTgwVVQzZENWV1FjYVB5MzRrUHJjckxSYWQwU1Q2Sm9ZbHUySVV6bUZjN2k0bGJ1N2FDU3BhUXJKTEl4bmlKQl80ZFdTeWxfZlR6ZXNybVdEYTlMMkxfdXRQd0hoc2p0eGwxb081TWREdDZTS3B1Wko3QXFmblA5Mmg0b3FZVkpzTDNEeUpIU0ZKRVpWcVM4emdkZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Business Standard",
+   "t": 1798017409.750707,
+   "title": "JBM Auto, Olectra shares rally up to 19% in a weak market on high volumes",
+   "ts": 1798014360.0,
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcEVyR1k4eS1XREttTGJXLWlOLVZhaWV3SjJyR2RodWZBRTg0LWp6aUFZTnZXdnIweU4zbnEwdWFtMWo0azZpSjFseC1QM2otSVRucVBPcUlTWmxab2wtT2thd0pmOUpTTll4R2p6OEpwUms3RXVWZElpa0ltMFlmcnJBYkFLMS1OdExFSlBiX1JyVFBrZ29HNzZOOHZQSEU3VGhpOTdjZFd1UXhHMnhiNm5KX1NjRG04SFc0WE5tN3JqQXlwS2ZHUlZIOTZpdVlNNTNKOdIB2gFBVV95cUxQQ1hTMnhVaDRtV1RoS0kwNUJtQmdrajYzTWZmOEhQdklmZnBwamZCOEZMeHpUTDQ3TWo0aXQyWEpkLXp1WWNBVW9YaWtBbnZlTzljSkZhMUt0SWxUTVdJWFdSeUJTOXFzZlRtbWI2NllVX3RRSGowUGtTQUJobjVZTkdONDl5dkk1dEJ3aC00dlBCbDhmcVVLTzBreXhMVFlIUWhJWEZxdnBWcHFJbDk1NUV1d01kODJXM0dYSi1wN0hrOGZJS3kybWRocFFuS0dtNnAzT2NtOG45Zw?oc=5"
   }
  ],
  "journal": [],
@@ -1247,6 +1247,7 @@
   "85379f9ae008": 1797841384.747513,
   "86a1c4508d18": 1797927377.80871,
   "86a1ef2e7dd5": 1797959488.358705,
+  "86a9bdb9a1aa": 1798017409.750707,
   "8869d63e3991": 1797849640.23361,
   "89d77b615b22": 1797929262.538957,
   "89f90217b5e7": 1797860136.055797,
@@ -4952,6 +4953,21 @@
     "risks",
     "strong",
     "violations"
+   ]
+  },
+  "86a9bdb9a1aa": {
+   "t": 1798017409.750707,
+   "tk": null,
+   "w": [
+    "19",
+    "auto",
+    "high",
+    "jbm",
+    "market",
+    "olectra",
+    "rally",
+    "volumes",
+    "weak"
    ]
   },
   "8869d63e3991": {
