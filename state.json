@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Investor's Business Daily",
-   "t": 1797967286.996997,
-   "title": "Stock Market Today: Nasdaq Slammed By Chip Export Control News; Cybersecurity Stocks Skid (Live Coverage)",
-   "ts": 1797966360.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMXdjUFMteUpYa2xweHFrTDRuNHBteFhUc05NbndKaTRaT1UxSTBlNEVrb1h3Tnl0OXAyMVZSd1RKVFRVRHlJUnA2TWE2VU1Sdi1KMDRSQ0xTc2pTQXZ1SUVUVWlTWm5NakJka25YLTVfNHBsdDZDVE5tZEcxQXJQM1F3MGM0VkRZTEpWbG9KOG5FSnV2b3RXMUNWRXNxRFVtWEVFbzBCdGx3c3N5OERsdjNIdkRoMkNqWHR1RTBROEFVY2kw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "StockTitan",
-   "t": 1797967689.156483,
-   "title": "S&P Cuts Nvidia (NVDA) Credit Rating From AA to AA-",
-   "ts": 1797965639.0,
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeHVZTFhuTlpSUTBSaFRMWkExTmRiN3dnTmVpbmNLd0RORm5WVXBuWnBOa1c2S01WTjVhaEVsZzA3ZEhvVElhcDFXWVQ1aURpaVZnb1JxVm9PLUVYMzcxanpXMXkwNDVxSTZWVUE2dXFjWHZkbFBUNG1Jckc1QUV2VjMxdXZnVlNaTmlVSGVNYw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "TIKR.com",
-   "t": 1797967689.156483,
-   "title": "IonQ Sinks 10% as U.S. AI Chip Export Bill Drags Quantum Stocks Lower",
-   "ts": 1797966450.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQclZyX1UzemgwVFJEdjNpU2ZUUEx0NDBBdFJsaXgtekljdG1PZVUwRktDcVNNdm9NeWFBWTdXM1VvT1htdzFrQTZYdU5NczRXMEh1S2xhUkt2THZtcUtRZ09nLTJHUlJjVl9HQmpOOGpHZ0p4eVpxTlNSUDdxOFV6ZjJTRV9ud0ZNaFU3dktFelBjaGk1eU5FUA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "FXEmpire",
    "t": 1797967689.156483,
@@ -979,6 +952,33 @@
    "title": "Erste upgrades Broadcom, SpaceX and Inditex, sees positive 2027 for stocks",
    "ts": 1798025989.0,
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT2h4SXBQWThsOUY3RmU0OGQ5eEZYLXltZllsd2lyaDFxaXlla0dTM1NIQndvUUlPLTdGbW1BajVhazdMekMwUkppbThuSTdpMkQ0WDh5SWxicldQaHNrRW83eUhzckxyN3hMMlNNeUI0REVub3JQSG9LQXIzU2RwQ01UcTdZOW9STzNDS0k4X2swSW1vTUFrZWdIdzRCTVpkNE1fV3lUQ2swU19GVncwWkd0bGVYMGFvSzg0UTBNRjBQR3lJVUhGOA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "StockTitan",
+   "t": 1798027702.061111,
+   "title": "Trump Reportedly Says the AI Chip Export Bill Would Likely Cause a Trade War",
+   "ts": 1798026829.0,
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemZ3ejIyOUVhWUVzTC1WaDE1eXlYc0w1Wk16bU9fdEsyMzZaZF9sU2Q1djkzMmMzNFpXRHJ4RnNiT3ZZYjFBUHpxaTllNzRleVRuakxFTm1ScEliaW5JX0J3MkplbG53TllnTHdfOXpQc2Y3UnNySmVLczhybnJDbHNB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1798027702.061111,
+   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+   "ts": 1798027201.0,
+   "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798027702.061111,
+   "title": "Trump signals hesitation over signing chip export control bill",
+   "ts": 1798024425.0,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRG5ndkFpRDZLazdoTGV6elNnZnptV0I5UHp3STdHVXU1dFpzUUtOYl9oNVRJc2tmallWSTg3elVOSHhtTVNpQTlENWV3WFVHYWU4ZEF1TWhrT0RXQ2VtX3MweE5IRU54WGJGeGMzTFowQ2dyNTAtRURhSU1HdUdfMmMxbHlNMHdUTVF1TDJ1dVljdDZJdmZiM29TdnZMUmxxZ1lqSS13WEdqNE9VWkNDeEdEbUlfN0I5OWpv?oc=5"
   }
  ],
  "journal": [],
@@ -1018,6 +1018,7 @@
   "03247a7eb1c0": 1797965410.346118,
   "047075d2e1d4": 1797974990.14985,
   "04adf55fb514": 1797889733.760854,
+  "058698580f6f": 1798027702.061111,
   "0611abb29d4c": 1798014551.862504,
   "067896297e17": 1797858832.334614,
   "06c58d2e3808": 1797929633.601638,
@@ -1121,6 +1122,7 @@
   "41a5e94038d4": 1797876423.275085,
   "41d4609b9427": 1797946506.104227,
   "422af9a7ae74": 1797861360.273641,
+  "4254e419979f": 1798027702.061111,
   "426d8e7a5488": 1797950989.889003,
   "43a357c965b1": 1798023122.415893,
   "4421337f9784": 1797929996.207753,
@@ -1180,6 +1182,7 @@
   "5cfcef73fc65": 1797847948.115311,
   "5deacca63e22": 1797938233.595132,
   "5eb16caef3b9": 1797860951.927459,
+  "5ec8bc3b6b7f": 1798027702.061111,
   "5ee8da90a405": 1797921419.718623,
   "5f611c9251e6": 1797852719.413302,
   "5f7065704d94": 1797874653.882216,
@@ -1548,6 +1551,21 @@
     "nvidia",
     "open",
     "usdc"
+   ]
+  },
+  "058698580f6f": {
+   "t": 1798027702.061111,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "enters",
+    "era",
+    "meta",
+    "openai",
+    "users",
+    "vie",
+    "voice",
+    "win"
    ]
   },
   "0611abb29d4c": {
@@ -3163,6 +3181,20 @@
     "years"
    ]
   },
+  "4254e419979f": {
+   "t": 1798027702.061111,
+   "tk": null,
+   "w": [
+    "bill",
+    "chip",
+    "control",
+    "export",
+    "hesitation",
+    "signals",
+    "signing",
+    "trump"
+   ]
+  },
   "426d8e7a5488": {
    "t": 1797950989.889003,
    "tk": null,
@@ -4001,6 +4033,21 @@
     "nasdaq",
     "pce",
     "week"
+   ]
+  },
+  "5ec8bc3b6b7f": {
+   "t": 1798027702.061111,
+   "tk": null,
+   "w": [
+    "bill",
+    "cause",
+    "chip",
+    "export",
+    "likely",
+    "trade",
+    "trump",
+    "war",
+    "would"
    ]
   },
   "5ee8da90a405": {
