@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797958108.719509,
-   "title": "This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom)",
-   "ts": 1797957121.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHdyelNqQXVxNzZRZDRLSURsOTJBcEJCMXVHcGZEb1RRVC1EamQ4VGhBdHNWNEM5QWJMQjNnS1U1ZmdpUDNpbGNxYUwwSEFhcTFIMkhXOTlONkZULXR5dXJSN1lNbWUya05FUVZOT1BOVmtBVjQ1VzJhdHJIVzdZa2JDX01URzEtRkZnWmszNkoyT2xS?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "The Globe and Mail",
-   "t": 1797958486.027028,
-   "title": "Anthropic’s $17 Billion Nvidia Financing Talks Make the Stock a Risky Chase Above $135",
-   "ts": 1797955265.0,
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMXZJMnJXLWJHSE82OEhsZVlLZFptTEhvTDFVZ05tNUtxZ2lkNEd0YWxoZjBsektuVXh3a1BKaTdPYVJtQS1NbTNiOFRYd1FsTjVjSDFxaktJc0ZvRUxLWkZWb3puUDlyQ2NaNHl6bmVfQWMwVFhjbXVFa3F1T1VjNHBoTEJnRE5GcV95aDNLY2RKb0c2ekE5QUN0RzFBY0lsZmdWYjBPanBYbXFxT0R6cVpqNmMtR1Vkc19JUUxqZ2doMlVtUTh5STRUdjlQaG14VnVGT1FXVFhQeXhIekRvSElzT19xcWZjRmlpUTRiVldRZ0lUUjZlTjh6cTU?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CryptoRank",
-   "t": 1797958486.027028,
-   "title": "Bitcoin Falls 28% Below 2024 Halving Price in Historic First",
-   "ts": 1797955262.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWVlua3NMTE9RUGJ4U0o2amxORmI4WGVqMkF6MG05Wm5zeHdYa1FTN0ZOSEFkUEpFdnNHSDc4WG90dXZNUzNRSVVDS001Tm1oYkpzSlBYVUpuVzU1cHUtYmd3WUZlQWNKTDB2LWNaT1lxRURBR3ppQmdvZEM2VGFvWmVZN1BqaDNwSk1ycC1Hb0ZnWWcxR3JDakRpZ3VZdw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1797959488.358705,
-   "title": "S&P: business and financial fundamentals strong but potential export-control violations, ongoing investigations pose downside credit risks. $NVDA|FJ",
-   "ts": 1797959174.0,
-   "url": "https://t.me/FinancialJuice/154741"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Nasdaq",
    "t": 1797959488.358705,
@@ -979,6 +943,42 @@
    "title": "JBM Auto, Olectra shares rally up to 19% in a weak market on high volumes",
    "ts": 1798014360.0,
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcEVyR1k4eS1XREttTGJXLWlOLVZhaWV3SjJyR2RodWZBRTg0LWp6aUFZTnZXdnIweU4zbnEwdWFtMWo0azZpSjFseC1QM2otSVRucVBPcUlTWmxab2wtT2thd0pmOUpTTll4R2p6OEpwUms3RXVWZElpa0ltMFlmcnJBYkFLMS1OdExFSlBiX1JyVFBrZ29HNzZOOHZQSEU3VGhpOTdjZFd1UXhHMnhiNm5KX1NjRG04SFc0WE5tN3JqQXlwS2ZHUlZIOTZpdVlNNTNKOdIB2gFBVV95cUxQQ1hTMnhVaDRtV1RoS0kwNUJtQmdrajYzTWZmOEhQdklmZnBwamZCOEZMeHpUTDQ3TWo0aXQyWEpkLXp1WWNBVW9YaWtBbnZlTzljSkZhMUt0SWxUTVdJWFdSeUJTOXFzZlRtbWI2NllVX3RRSGowUGtTQUJobjVZTkdONDl5dkk1dEJ3aC00dlBCbDhmcVVLTzBreXhMVFlIUWhJWEZxdnBWcHFJbDk1NUV1d01kODJXM0dYSi1wN0hrOGZJS3kybWRocFFuS0dtNnAzT2NtOG45Zw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798018704.146979,
+   "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+   "ts": 1798018200.0,
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRlI2Z2V1QUR3M2JRczJZbEp6Zk1PZzZpWExlYUdVQXZPZmN3VC1fNThkWGs4aUlRZXB3NER5ejhYSURkaWRiTzNSREhBR3R5YlMzUUJqNzlqYmhsVHB6aHV1ZTFoeHlJUWFrSlA3NkJRdHc4UndKdWlSMk5NU2JWcUVoLXBkMlZIS3NwcnAzS0pDRU0welRrQ3BFMUZqUy13U1Z1QTRUTW5YdkZ6NGJCN2NGeklnRjJuOWdTTm1kM1k1dXp1OW5XeGI0cF8wZWk5N2tSRzNvWl94ejVRSHZXVXRfU2YyeUtiUWhLYUNCY1QzQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1798018704.146979,
+   "title": "Cboe Global Markets: A 30% Rally Seems Just The Beginning",
+   "ts": 1798017994.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOGJsNEhka2I2SkZVZjZrMXlsMm12QjZlRFlVdUwyLVA2cXdkTlF1Mmo1UGJoNGptcE9DQTVoREtqQVBvWmtOSTFTVHdvdUxBX3FQajVGLXUxZHdPT01UUHZLSHVUUG9oSzR5TDAtV2RZMFBOUUQ2S3E5b01lems3Y2FZajhuakktdmtuY2V6aDkxbGRaWlYwMm5FZWtack0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1798018704.146979,
+   "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+   "ts": 1798018568.0,
+   "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798018704.146979,
+   "title": "3 US Industrial Stocks Linked To India Tariff Cuts Led By Deere Stock",
+   "ts": 1798017027.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcjFLbmV0WjlhaGhsU2pxOHg2T0NWWlh5X3R3eXY2ZkVFT05zblI1MFEtSVBhZW1WOF9LNzVrTmQtNlR3UWpQd0VEemU5eS1XSXB3cTQteHdMWHl4bXJyWXJ3S1BrZzZQMTdfTTlSVFNTYlo2TjBKRVdnUVdVNUZMbmF5bnFpX0RZTDhGNW9ObjlGRTRJQVNEZmxn?oc=5"
   }
  ],
  "journal": [],
@@ -1203,6 +1203,7 @@
   "6e710f965da4": 1797963065.533314,
   "6e995d011ec3": 1797971213.166731,
   "6ef9e2b8c9a1": 1797976547.245115,
+  "6efb6024f87c": 1798018704.146979,
   "6f00fdf76f84": 1797942029.798249,
   "6f67be5a61b8": 1797863113.06947,
   "6ff0d527b901": 1797835666.487936,
@@ -1239,6 +1240,7 @@
   "826356304740": 1797959488.358705,
   "826f4d3fcd9b": 1797876423.275085,
   "82eab757703d": 1797958108.719509,
+  "830f3408d774": 1798018704.146979,
   "8357c6770d3f": 1797876423.275085,
   "836bfa13473b": 1797928838.425742,
   "84642574aa5a": 1797878457.351677,
@@ -1260,6 +1262,7 @@
   "8f2a0d420714": 1797875045.340838,
   "8f9523925647": 1797954280.928897,
   "9115f30b6813": 1797839000.538828,
+  "915b77a221b7": 1798018704.146979,
   "918e7d874bfe": 1797884137.453481,
   "91f438d91770": 1797856483.580837,
   "922bd500e046": 1797867863.348255,
@@ -1274,6 +1277,7 @@
   "96565c1cc92a": 1797959488.358705,
   "968059fa5a20": 1797955061.586534,
   "98b5b041dd51": 1797931790.612796,
+  "98bdfb61919a": 1798018704.146979,
   "9a4690ffb7d6": 1797868608.488063,
   "9a957573f0ba": 1797958486.027028,
   "9ac1ed04d8d2": 1797967689.156483,
@@ -4353,6 +4357,20 @@
     "worries"
    ]
   },
+  "6efb6024f87c": {
+   "t": 1798018704.146979,
+   "tk": null,
+   "w": [
+    "3",
+    "cuts",
+    "deere",
+    "india",
+    "industrial",
+    "led",
+    "linked",
+    "tariff"
+   ]
+  },
   "6f00fdf76f84": {
    "t": 1797942029.798249,
    "tk": null,
@@ -4860,6 +4878,21 @@
     "will"
    ]
   },
+  "830f3408d774": {
+   "t": 1798018704.146979,
+   "tk": null,
+   "w": [
+    "ahead",
+    "ceasefire",
+    "debt",
+    "holiday",
+    "imf",
+    "russia",
+    "ukrainian",
+    "unsustainable",
+    "warns"
+   ]
+  },
   "8357c6770d3f": {
    "t": 1797876423.275085,
    "tk": null,
@@ -5157,6 +5190,20 @@
     "summary"
    ]
   },
+  "915b77a221b7": {
+   "t": 1798018704.146979,
+   "tk": null,
+   "w": [
+    "30",
+    "beginning",
+    "cboe",
+    "global",
+    "just",
+    "markets",
+    "rally",
+    "seems"
+   ]
+  },
   "918e7d874bfe": {
    "t": 1797884137.453481,
    "tk": null,
@@ -5327,6 +5374,25 @@
     "musk",
     "spacex",
     "trump"
+   ]
+  },
+  "98bdfb61919a": {
+   "t": 1798018704.146979,
+   "tk": null,
+   "w": [
+    "again",
+    "chase",
+    "dan",
+    "google",
+    "have",
+    "investors",
+    "leaders",
+    "market",
+    "may",
+    "meta",
+    "niles",
+    "rally",
+    "tesla"
    ]
   },
   "9a957573f0ba": {
