@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Business Standard",
-   "t": 1798017409.750707,
-   "title": "JBM Auto, Olectra shares rally up to 19% in a weak market on high volumes",
-   "ts": 1798014360.0,
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcEVyR1k4eS1XREttTGJXLWlOLVZhaWV3SjJyR2RodWZBRTg0LWp6aUFZTnZXdnIweU4zbnEwdWFtMWo0azZpSjFseC1QM2otSVRucVBPcUlTWmxab2wtT2thd0pmOUpTTll4R2p6OEpwUms3RXVWZElpa0ltMFlmcnJBYkFLMS1OdExFSlBiX1JyVFBrZ29HNzZOOHZQSEU3VGhpOTdjZFd1UXhHMnhiNm5KX1NjRG04SFc0WE5tN3JqQXlwS2ZHUlZIOTZpdVlNNTNKOdIB2gFBVV95cUxQQ1hTMnhVaDRtV1RoS0kwNUJtQmdrajYzTWZmOEhQdklmZnBwamZCOEZMeHpUTDQ3TWo0aXQyWEpkLXp1WWNBVW9YaWtBbnZlTzljSkZhMUt0SWxUTVdJWFdSeUJTOXFzZlRtbWI2NllVX3RRSGowUGtTQUJobjVZTkdONDl5dkk1dEJ3aC00dlBCbDhmcVVLTzBreXhMVFlIUWhJWEZxdnBWcHFJbDk1NUV1d01kODJXM0dYSi1wN0hrOGZJS3kybWRocFFuS0dtNnAzT2NtOG45Zw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798018704.146979,
-   "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
-   "ts": 1798018200.0,
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRlI2Z2V1QUR3M2JRczJZbEp6Zk1PZzZpWExlYUdVQXZPZmN3VC1fNThkWGs4aUlRZXB3NER5ejhYSURkaWRiTzNSREhBR3R5YlMzUUJqNzlqYmhsVHB6aHV1ZTFoeHlJUWFrSlA3NkJRdHc4UndKdWlSMk5NU2JWcUVoLXBkMlZIS3NwcnAzS0pDRU0welRrQ3BFMUZqUy13U1Z1QTRUTW5YdkZ6NGJCN2NGeklnRjJuOWdTTm1kM1k1dXp1OW5XeGI0cF8wZWk5N2tSRzNvWl94ejVRSHZXVXRfU2YyeUtiUWhLYUNCY1QzQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1798018704.146979,
-   "title": "Cboe Global Markets: A 30% Rally Seems Just The Beginning",
-   "ts": 1798017994.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOGJsNEhka2I2SkZVZjZrMXlsMm12QjZlRFlVdUwyLVA2cXdkTlF1Mmo1UGJoNGptcE9DQTVoREtqQVBvWmtOSTFTVHdvdUxBX3FQajVGLXUxZHdPT01UUHZLSHVUUG9oSzR5TDAtV2RZMFBOUUQ2S3E5b01lems3Y2FZajhuakktdmtuY2V6aDkxbGRaWlYwMm5FZWtack0?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "CNBC",
    "t": 1798018704.146979,
@@ -979,10 +952,39 @@
    "title": "Microsoft and Alphabet Have 6 Trading Days to Avoid Their First Losing Year Since 2022",
    "ts": 1798038493.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTmdKN1FObkZadHRrM2VGRDlwbk1yTmxlLXhheXJ0bnRvaWljcHM1X3h1ZXNRWndhNjU0bHJTVzlhaWdCTnp3b0E5NF84R2gtMWZCVHFPN1l3ZU1wM3lpMnl4Zm45Qm5RdUJGdkIyVVJPWnFKRXl6WEtTNzNYUkZ2Z2lJQ3Y2ajNybnZxNTRuaHBFd0w2eXhPMEpVMkdHZ1k?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Reuters",
+   "t": 1798040215.451411,
+   "title": "Gold drops as US data bolsters case for Fed rate hikes",
+   "ts": 1798036988.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798040215.451411,
+   "title": "Warren Buffett’s Apple Bet Turned $100,000 Into $1.2 Million. Berkshire’s Stake Was Worth $76 Billion at Last Count",
+   "ts": 1798039328.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbjJQNnVDYmxQLS1LMVotbHM1QlkwMFFBU2dMc0VDOW5JdllLYVV4YTNTVGdXMHVSdmFQd3dudXp4bl9XNVlYODF2bUNIQXptSkFvbWFWRkcwYUoyYVNrc0RLMlpWVGNtdHdVWVdIejdlYXNZZVY2MXR0bkxLM1lEN3dlMW15U185V2JPVFZtZWY5dHpUcGxHSlV6SlE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798040215.451411,
+   "title": "Bitcoin quantum scare: Sell the rallies and look to stocks",
+   "ts": 1798038753.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMUhSTjVuTnhLMXVGNzRBVVN6dzhiaHlrQnBEbHZUd3Z5cUFJVHhENG9saGg2MlRidXk4TGh4eFdOalRRdlI4WG9PdWxoSExWZ2VfdjYxWHFBN0VDQm5yQU11VVVNYlJSYXQ1c3Y5Z3lLVFJDRXU4ZzVoa0pwTjEtd2FCVFVQWXBKeGloVVgyeTl6NnhBaVp1N0MzWkczSDNxaXJ5V2xuNA?oc=5"
   }
  ],
  "journal": [],
- "levels": {},
+ "levels": {
+  "day|2026-12-23|CSIQ|+": 1
+ },
  "modes": {
   "date": "2026-12-23",
   "scores": {
@@ -1111,6 +1113,7 @@
   "2f9f5d924be9": 1798030120.149443,
   "2fb064c0a10a": 1797962278.562905,
   "3044ee53c35e": 1797860951.927459,
+  "308240af9ff4": 1798040215.451411,
   "30abec874a7f": 1798006071.772668,
   "31734e067b9d": 1797868249.691465,
   "318347a5aa0c": 1798020534.814104,
@@ -1128,6 +1131,7 @@
   "37d2d94cd865": 1797973213.636739,
   "38566668fda1": 1797954670.695617,
   "38b66a61ffee": 1797951921.712309,
+  "3bb93c566b68": 1798040215.451411,
   "3c58efb9d1d2": 1797834438.262661,
   "3c5c07219456": 1797869809.414299,
   "3c60c1093b44": 1797881836.781073,
@@ -1504,6 +1508,7 @@
   "f8ab3385990b": 1797864731.978444,
   "f90581732ba1": 1797937844.96702,
   "f938037d6f19": 1797978373.649531,
+  "f99b25e9122e": 1798040215.451411,
   "f9c58993994b": 1798038404.036397,
   "fad1df7ad8ff": 1797875445.759884,
   "fb04b4965f6a": 1797938673.11395,
@@ -3037,6 +3042,20 @@
     "soaring"
    ]
   },
+  "308240af9ff4": {
+   "t": 1798040215.451411,
+   "tk": null,
+   "w": [
+    "bolsters",
+    "case",
+    "data",
+    "drops",
+    "fed",
+    "gold",
+    "hikes",
+    "rate"
+   ]
+  },
   "30abec874a7f": {
    "t": 1798006071.772668,
    "tk": null,
@@ -3315,6 +3334,18 @@
     "spacex",
     "starship",
     "updates"
+   ]
+  },
+  "3bb93c566b68": {
+   "t": 1798040215.451411,
+   "tk": null,
+   "w": [
+    "bitcoin",
+    "look",
+    "quantum",
+    "rallies",
+    "scare",
+    "sell"
    ]
   },
   "3c58efb9d1d2": {
@@ -8731,6 +8762,30 @@
     "threat"
    ]
   },
+  "f99b25e9122e": {
+   "t": 1798040215.451411,
+   "tk": null,
+   "w": [
+    "000",
+    "1",
+    "100",
+    "2",
+    "76",
+    "apple",
+    "berkshire",
+    "bet",
+    "billion",
+    "buffett",
+    "count",
+    "last",
+    "million",
+    "stake",
+    "turned",
+    "warren",
+    "was",
+    "worth"
+   ]
+  },
   "f9c58993994b": {
    "t": 1798038404.036397,
    "tk": null,
@@ -8923,7 +8978,7 @@
  "offset": 125508288,
  "positions": {},
  "sent": {
-  "flash|CSIQ": "2026-12-22T15:38:08+00:00",
+  "flash|CSIQ": "2026-12-23T15:36:55+00:00",
   "flash|QNC": "2026-12-17T15:30:31+00:00",
   "idea|AAPL|capitulation|2026-12-14": "2026-12-14T21:28:48+00:00",
   "idea|AMZN|breakout|2026-12-18": "2026-12-18T21:26:31+00:00",
