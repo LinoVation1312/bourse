@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Nasdaq",
-   "t": 1797959488.358705,
-   "title": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go?",
-   "ts": 1797958860.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1c1OXdldVhCaE9CRDdZblprMXRZd0JDdTJ4QVp1bjN1RmNUdHNsWGNsQU5jeHdYcUIxQ3hVT09Ic3BXX0x4Wm9VNkc0SF96SGVaTXNHdlBxNjItNUpycXhnVXI0WGsxSUhDYmNTbHg1aUtkOURVaEhUdnZOTk41OS1zbTFUSXJiMTNqVWFudnNnMW1ISGw3M0Y1ODViMVExanNfZDdhMEdZOVE3VWtGYWJ6eHROLVdWd3c?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797959488.358705,
-   "title": "❗S&P: Nvidia Corp. rating lowered to 'AA-' on elevated M&G risk $NVDA|FJ",
-   "ts": 1797959173.0,
-   "url": "https://t.me/FinancialJuice/154739"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1797959488.358705,
@@ -979,6 +961,24 @@
    "title": "3 US Industrial Stocks Linked To India Tariff Cuts Led By Deere Stock",
    "ts": 1798017027.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcjFLbmV0WjlhaGhsU2pxOHg2T0NWWlh5X3R3eXY2ZkVFT05zblI1MFEtSVBhZW1WOF9LNzVrTmQtNlR3UWpQd0VEemU5eS1XSXB3cTQteHdMWHl4bXJyWXJ3S1BrZzZQMTdfTTlSVFNTYlo2TjBKRVdnUVdVNUZMbmF5bnFpX0RZTDhGNW9ObjlGRTRJQVNEZmxn?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Moneycontrol.com",
+   "t": 1798019108.422525,
+   "title": "FirstCry arm Swara Baby Products shares jump 6% as Q2 profit rises 35%, revenue surges 46%",
+   "ts": 1798017079.0,
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPU3pqajJmdmN0YUJqRmhtbUt0WkhYanBmVGlScnlIOVZ5QzIwMlNORzRhTVdUWDRHZ0RvZmNkeUNkV3lmVFJTTjl0Wno3cndpd2NGblJDN2tsMk14LS1zNkdjeUFPVFNxYjRTRFh1VVU4UVlyNjFjUS1CX09sLS1nNTlzLXRyYnlRSHZmdmU2X01SYnBkRUpIUzJTendNZ2lVSXRxenl1bUhLNjJLSDJRRlVmbmJLV2tLOTNEQko2WTVIRTh6d1hOTGZiSy1FcXBfbUpaZEZETHphX1RZTmxkVFhBVkE0QdIB6wFBVV95cUxQT0l1MF9Oejd5X2EzeGRianpTWDhVQm5RN21rTWh5c0kxZC1GM2hqMTItOTlreFVGWG92ZjlhVE9jMUlYN1gwb016Nk1PWmk4ZmZONWVDRVlxdUlpLXJTOHY3ek9XeGctSU5Sc0hFU1RsX0JWMTVhb3dqMmZPOU5mY2NvUnFxQkJGVi1WOTEza0RVR1VuR1BfNGU2bW5UUHc0di1GNXBzN1BUbHk3YlhSWkhVSC1CdVl5WGFtWVVubDZVclBtZ1lTTlR2MTlWa0lvUHROalFpd1p4dTBJU1ZERmFtemJMUVRBTmhB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "cwibc.co.id",
+   "t": 1798019108.422525,
+   "title": "Markets Slide as Fed Inflation Report Raises Rate Concerns",
+   "ts": 1798015601.0,
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sdEk2dnZkTDU2cFdXZ0laVFhwaU9sNG5GZm93RG92Nm5GZXZMTnB4U2tTUXo4R3BLWGQ1eC1kTFBBNzNUc3A1NE8xTnpjNWVHZ1pJd1pzOHpTc3FvNmhyc3JZbHhsa3Q1?oc=5"
   }
  ],
  "journal": [],
@@ -1034,6 +1034,7 @@
   "103cb494c8aa": 1797969701.473696,
   "1065a9951e9a": 1797851879.855094,
   "121b129c47b3": 1797867042.419221,
+  "126dc3c01a47": 1798019108.422525,
   "12bd6d2650d4": 1797946886.985652,
   "144c8bab7fd2": 1797949272.747482,
   "146ffd31395c": 1797939428.623759,
@@ -1375,6 +1376,7 @@
   "db55b93b04c8": 1797853475.359995,
   "db6a89c2c261": 1797849640.23361,
   "db794598d9cc": 1797845235.441171,
+  "db838373fdcc": 1798019108.422525,
   "db838a2a62b3": 1797867476.222282,
   "dbe57321240b": 1797956821.84982,
   "dd88a231e46c": 1797969296.624361,
@@ -1765,6 +1767,25 @@
     "price",
     "projections",
     "today"
+   ]
+  },
+  "126dc3c01a47": {
+   "t": 1798019108.422525,
+   "tk": null,
+   "w": [
+    "35",
+    "46",
+    "6",
+    "arm",
+    "baby",
+    "firstcry",
+    "jump",
+    "products",
+    "profit",
+    "revenue",
+    "rises",
+    "surges",
+    "swara"
    ]
   },
   "12bd6d2650d4": {
@@ -6840,6 +6861,19 @@
     "signal",
     "three",
     "times"
+   ]
+  },
+  "db838373fdcc": {
+   "t": 1798019108.422525,
+   "tk": null,
+   "w": [
+    "concerns",
+    "fed",
+    "inflation",
+    "markets",
+    "raises",
+    "rate",
+    "slide"
    ]
   },
   "db838a2a62b3": {
