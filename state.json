@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seattle Post-Intelligencer",
-   "t": 1798020534.814104,
-   "title": "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3%",
-   "ts": 1798019325.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY2xRMmxyR1dxQ1lMTDRSOWVTTDZhbDdMR25ManA1bmp0SXMteU90RUY0SnQtVlFSWndEcy1FeWpPanNTdThBQVpXR2daTGhoaDhqWHVvRDZDVzZrWjFLNHdMM2lLT2VaakR5OHA4alh6aHVwanVGamhTVkVjLUc4UUxWbE5yLU14TDctNFljQ0hYT1pRa2x4Z21kOA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1798021045.93423,
-   "title": "Trump warns China chip export bill could spark trade war - report",
-   "ts": 1798020590.0,
-   "url": "https://seekingalpha.com/news/4686025-trump-warns-china-chip-export-bill-could-spark-trade-war---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1798021045.93423,
-   "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
-   "ts": 1798020392.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Seeking Alpha",
    "t": 1798021949.819748,
    "title": "SpaceX on track to buy $250B Nvidia chips next year",
@@ -979,6 +952,33 @@
    "title": "Canadian Solar climbs 5% as shares rebound from recent losses (CSIQ)",
    "ts": 1798040876.0,
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZmZlMk16S25OVTJVdFVSMjBxa1lDN1VnSlVWN1V4ZW83MWZjUmNzOThtblBheEdqR2s5OFRtSi1BeWpHdTV0VXRBVGJRRC1lcEcyQ3kyMFVRT0xpNWlOZFJhdTdLeEhUMXVRZHV4NkIzRVFsWk5xQVhTQVROMThScTdvNFdBWmlORlRWeEFBdXdoQjl6RmtMa1pSMDZ6akJqcmhQRTA0T3Bndw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1798042191.362001,
+   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "ts": 1798041856.0,
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Invezz",
+   "t": 1798042191.362001,
+   "title": "Dow Jones opens higher as US inflation data clouds Santa Claus rally outlook",
+   "ts": 1798038660.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYmVOV21ySzlvcUdkMmVOd3FmbXoySWhhcS14VTRueVI2THJnczZlQWlPUmN4U1loX3hNam5qT09iM1I1R1ctYk1vb3pHN1ZfUXJOZ0RQQ04xTW1Ea29KdFpLRTltSWg2UkVVYnFGa3Jua0RfRlloWGtWUnZQZ2JrQktIVzY4NjN1ZkFKSTIzVGtSWmNSUkJ6TFdiX05aYXRKYk02anQ3TmRaeGMzX0VKRjNKM2laZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1798042191.362001,
+   "title": "Private Credit Lenders Brace for More Defaults",
+   "ts": 1798041938.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/private-credit-lenders-brace-for-more-defaults-video"
   }
  ],
  "journal": [],
@@ -1179,6 +1179,7 @@
   "4c217b6f804f": 1797933982.80552,
   "4cde8fc61ac9": 1797928434.197099,
   "4cf004332f59": 1797872277.305658,
+  "4d75c62f9ca2": 1798042191.362001,
   "4df4cac206ff": 1797973825.337888,
   "4e1a3815e60f": 1797857326.473436,
   "4e4fe8c0d22c": 1798025020.552431,
@@ -1235,6 +1236,7 @@
   "6658082f6bd4": 1797857718.922097,
   "665ceea106c0": 1797864731.978444,
   "668d75553864": 1797976191.127044,
+  "66a6afd16733": 1798042191.362001,
   "687287ca0496": 1797920663.638669,
   "68e2be371099": 1797857326.473436,
   "6937871431a1": 1797870265.425915,
@@ -1529,6 +1531,7 @@
   "fb8e0a5728dd": 1798022726.230067,
   "fc13ecb184d6": 1797944022.266794,
   "fc5e94a96316": 1798038888.438741,
+  "fc7e8c3d7089": 1798042191.362001,
   "fca9697ea531": 1797924442.540991,
   "fcd2f305bda4": 1797961504.409397,
   "fd0a992ce9c2": 1797946506.104227,
@@ -4049,6 +4052,21 @@
     "warn"
    ]
   },
+  "4d75c62f9ca2": {
+   "t": 1798042191.362001,
+   "tk": null,
+   "w": [
+    "bill",
+    "chip",
+    "control",
+    "export",
+    "leaves",
+    "open",
+    "sign",
+    "trump",
+    "whether"
+   ]
+  },
   "4df4cac206ff": {
    "t": 1797973825.337888,
    "tk": null,
@@ -4844,6 +4862,23 @@
     "market",
     "nvidia",
     "tumble"
+   ]
+  },
+  "66a6afd16733": {
+   "t": 1798042191.362001,
+   "tk": null,
+   "w": [
+    "claus",
+    "clouds",
+    "data",
+    "dow",
+    "higher",
+    "inflation",
+    "jones",
+    "opens",
+    "outlook",
+    "rally",
+    "santa"
    ]
   },
   "687287ca0496": {
@@ -9031,6 +9066,18 @@
     "starship",
     "surged",
     "target"
+   ]
+  },
+  "fc7e8c3d7089": {
+   "t": 1798042191.362001,
+   "tk": null,
+   "w": [
+    "brace",
+    "credit",
+    "defaults",
+    "lenders",
+    "more",
+    "private"
    ]
   },
   "fca9697ea531": {
