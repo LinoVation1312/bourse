@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Coinpedia",
-   "t": 1798024171.830658,
-   "title": "Nvidia Credit Rating Cut to AA- as Governance Concerns and China Export Risks Mount",
-   "ts": 1798023585.0,
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcnRZblRCcWdlMndScGtSUGdVYlpkdUZsTVl3TVQzeFhsSXlCLUlZME9pckQ5YVppMWhNc1JfZnNUM0NWWVM0aXZtWGpET3VtZ0FUMkEzblMzdVNWVWNUM3pFRlU5RGFEbEphdkdYMHl0MTNoTmE4enZCNEl4b3Y2VXc5RUh5dkZlR0czTEprT05LcmphdTg1TFNGMW4tVldSMVpwc0x4UGNfbUF2MWc3UWhKZ19YbU4zcXdsNGxNdHBod2s4aFHSAcYBQVVfeXFMTnJ0WW5UQnFnZTJ3UnBrUlBnVWJaZHVGbE1Zd01UM3hYbEl5Qi1JWTBPaXJEOWFaaTFoTXNSX2ZzVDNDVllTNGl2bVhqRE91bWdBVDJBM25TM3VTVlVjVDN6RUZVOURhRGxKYXZHWDB5dDEzaE5hOHp2QjRJeG92NlV3OUVIeXZGZUdHM0xKa09OS3JqYXU4NUxTRjFuLVZXUjFacHNMeFBjX21BdjFnN1FoSmdfWG1OM3F3bDRsTXRwaHdrOGhR?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "MarketWatch",
    "t": 1798024171.830658,
@@ -979,6 +970,15 @@
    "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
    "ts": 1798043072.0,
    "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1798044006.815193,
+   "title": "Specific change ASML is seeking concerns the company's ability to service its hundred-million-dollar machines - CNBC. $ASML $NVDA|FJ",
+   "ts": 1798043923.0,
+   "url": "https://t.me/FinancialJuice/154764"
   }
  ],
  "journal": [],
@@ -1136,6 +1136,7 @@
   "37d2d94cd865": 1797973213.636739,
   "38566668fda1": 1797954670.695617,
   "38b66a61ffee": 1797951921.712309,
+  "3999b5ab01e5": 1798044006.815193,
   "3bb93c566b68": 1798040215.451411,
   "3c58efb9d1d2": 1797834438.262661,
   "3c5c07219456": 1797869809.414299,
@@ -1422,6 +1423,7 @@
   "ba00c624ab9b": 1798024171.830658,
   "ba8565d29abb": 1797942719.151675,
   "bbbdd9bdf72c": 1797958108.719509,
+  "bbcc3c5dd2fd": 1798044006.815193,
   "bc0d0805fbe8": 1798034128.758259,
   "bc2a9a7a8088": 1797923547.489229,
   "bce65b564862": 1797890515.137584,
@@ -3451,6 +3453,26 @@
     "spacex",
     "starship",
     "updates"
+   ]
+  },
+  "3999b5ab01e5": {
+   "t": 1798044006.815193,
+   "tk": null,
+   "w": [
+    "ability",
+    "asml",
+    "change",
+    "cnbc",
+    "company",
+    "concerns",
+    "dollar",
+    "hundred",
+    "machines",
+    "million",
+    "nvda",
+    "seeking",
+    "service",
+    "specific"
    ]
   },
   "3bb93c566b68": {
