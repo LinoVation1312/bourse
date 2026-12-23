@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "Invezz",
-   "t": 1797966346.746045,
-   "title": "Coherent stock plunges 14% as US chip export curbs trigger AI selloff",
-   "ts": 1797965171.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN3JPOFVHQUNPc25vZWtqM3pBemZfRVk5X3VSWnZlNVdtSkxYZ002NGNBM3JxY00wUGFyN25pZFVPbTR4dW1USzdlWkgybVRxZE1mZWZvMGRpQ0lJMjJuMDhacy1hajRoX1Q3eHU1eVNfNWRHZFhZbXdSeTFVYWNlWU5YYkdxdGhnQTE2ZXR1UmR5TUZ0aTdRLVYtVFl1SkVfc29yOGpJTTJNR3JQeVczQjdySTU?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "The Globe and Mail",
@@ -979,6 +970,15 @@
    "title": "Jindal Drilling shares surge 13% to ₹548.90 on heavy volume",
    "ts": 1798022504.0,
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWUpLd3ZMVU1WaTlWZmpBQmVOblRpVHlWMGZ0aDNWcmJyMHhybzM4UHpENEdFcm56Q1k1b2loVVJDU3VXc25USVZTaFlycG9NcUJuX3dubF8wcXlDUWpPU1BHN0tMVWdpWWxuY0hIX0h4b3ZZOWRjQS1LUzRfbGl5ZHlUSWVZMWlYRzlRdVNmN3NoOHlnTi12bDh6aHpESEJ6ZmJvcC1CY3ktRzFQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "MarketWatch",
+   "t": 1798025020.552431,
+   "title": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+   "ts": 1798024560.0,
+   "url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories"
   }
  ],
  "journal": [],
@@ -1148,6 +1148,7 @@
   "4cf004332f59": 1797872277.305658,
   "4df4cac206ff": 1797973825.337888,
   "4e1a3815e60f": 1797857326.473436,
+  "4e4fe8c0d22c": 1798025020.552431,
   "5070e09b67ee": 1797867863.348255,
   "50eb1ed0b666": 1797866680.849338,
   "5176347d4703": 1798023122.415893,
@@ -3553,6 +3554,27 @@
     "market",
     "nvidia",
     "pce"
+   ]
+  },
+  "4e4fe8c0d22c": {
+   "t": 1798025020.552431,
+   "tk": null,
+   "w": [
+    "500",
+    "55",
+    "days",
+    "decision",
+    "fed",
+    "goldman",
+    "just",
+    "lower",
+    "market",
+    "one",
+    "sachs",
+    "stats",
+    "wildest",
+    "without",
+    "would"
    ]
   },
   "5070e09b67ee": {
