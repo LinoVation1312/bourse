@@ -262,60 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "CoinCodex",
-   "t": 1797949272.747482,
-   "title": "SpaceX Stock Eyes 100% Rally as Morgan Stanley Reaffirms $300 Price Target",
-   "ts": 1797947040.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVBxM01vQ2E5X0pGaXQ4Z2xocUtQODlxV1o4S1lyblZzVUFBdi04UllXY0dUUERlemh2ejNsVEU2Qm1mZ2huUnJ3YzVEZlQtRE9nclE3Nk92ZFhDdVU1Y1gwM291T0ZWSE1jakp0eXd5R1IyTUZYX2plQS1kVVVHcTNRa05fNXkyTVI5bS0zeFp6ZWdabXhyOW13eXN0eWtyek5CcWFqaGlCaWV2MEE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797949272.747482,
-   "title": "Nvidia, Alphabet, and SpaceX turned 2026 into a trillion-dollar soap opera: Chart of the Day",
-   "ts": 1797946869.0,
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcC14OURTQlM1c1A2THB0djFJdC13X2ZfSUE2cVlkSGNibUQ1Uk40TXJ5SElnWlY0cHZmZGNxWnBoNVZuUUM2RFkwTmhIRzZYdi1Obk9RaTdILXZyUC1iN3g4eW1hdjZITTkzSnBQUWZHZWxybkc5TXMtM2diMEY5MWF6cVJoTFlScHBENEdEd0ZhQ0w3OTR1RXFIWDhOY2l5dENGOC1peGNoMU1xUUpjaXVPRGdZVlduNW9MN0pYUks0clg5N284LTVCUTBVTWlmdVRmZ1VoRnE0UjFzaXJB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1797949272.747482,
-   "title": "Flowers Foods: Hestia Capital Management, which owns about 7.2% of the shares, calls for urgent changes to governance, strategy and the board",
-   "ts": 1797946023.0,
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbVJSQUxicHVydXMxclh2MDI3ZzVWVU43U3Z2dUpObjdmX0k3bU5wQlFfSHNDQXFDQnpQbmU1MWc3a3lTUEg5dFlPLXU0alBZWXJVNUdDOExJUC13WElzbXN2ZGFFbmVnZkl3VU1VTXRnRHp1NW9Uc251NlliVVRpZ2tiOUtKM1luOTU0UmJ4SXAydVJIdzdGWjZWcE5vWWtZUlowZUxKc3VxczBvM1NSb1ZhVDJPUWNycEw0TjdsajZacHBOU25sdHkyd2J1VVNsZWNWdVFiZ3JJVGdDNy1MNlFIdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Le Revenu",
-   "t": 1797949728.711293,
-   "title": "Intel profite des difficultés de Nvidia pour s’ouvrir les portes du marché chinois",
-   "ts": 1797949200.0,
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNmJXcjZhbEd2LVV6ajY5OHBkRmxfQzEzc1NnWE8yQVVucmNVSEpHb0RaY3FidmFYTmhiQVNfWk96ei1hdzZnbEZTRW4tRzRoZFRJUlhkOE13MFN3TGFQdzZTUWRFa3Z4YXk2TTNhaWJocnIwWDlVS3Zhb2pnRUcybFVTN0Y0SFlERXVRWnZMUndKM0JKUTZKMWNoeE9vaVBnM0xLYVNUY1NfQ3NCdlZqQ01mSzYzbzM3WV93X1U2Q2dzeFFYOUoyZllKNGxQbmpl?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "cwibc.co.id",
-   "t": 1797950989.889003,
-   "title": "Nvidia Shares Fall 48.5% as China Risks Pressure Stock",
-   "ts": 1797947480.0,
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xaWlBMmN3aWw4OHNXOGhPQm9qZ05PN2ZoclpmeE0tN2dNa2gxR25tOGRVRDZ3T1J5OU5XQ1NFS3JQeGw3bVRRRHd5UnEtWm40QzlyVkRhc0JCTWhFXzVJUThjd0s?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797950989.889003,
-   "title": "US export controls act places rare earth minerals at risk: Ives",
-   "ts": 1797950552.0,
-   "url": "https://seekingalpha.com/news/4685696-us-export-controls-act-places-rare-earth-minerals-at-risk-ives?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "PrimeXBT",
    "t": 1797951364.091876,
@@ -979,14 +925,64 @@
    "title": "Bitcoin Rallies After Anthropic Research on Quantum Threat",
    "ts": 1797976078.0,
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRUhXUWp5TDZNSWZxc2JuNjJNblRQLWJFeE1HbFVIbTUtTUJlb2xYeGRBWEJqLWJNODVhRjdCWW9MOW1uZ1RwbzdWLVljeGNtem52Q3lnSkE0blBwbFBfenM1TFAyYlk3WGltOHdxZmt0UXIzd25ReXNFczFhVTdqZTZ5c1NzbUF2dVR3eGVaNUhSRGhHVE9zclp1cjYxR05LMUd6TjVDdFRGSUR1REZj0gG0AUFVX3lxTE5mTnlVdWRpc3RFdWdkdkJXVGtOZ1pCWWVaRGdWaUVYMm41YnJSUFRHQnlpa181eWl4V3FDNkFBNmtubFdPQndFQ202YTc3cXV1SjB2WXFnMUlzTTd2eS1tMXRkLUoxM04xdzNJTXJsYVhHeXFzT1ZyS09mQy0tNEZLVnZlRkg3LS1XVWl6aUZFWWJKTnVUY1hJeFZrTEtXbTVjZ2ZlRjF0Z2dCaGlHd3NNMVNJYg?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 8,
+   "src": "The Economic Times",
+   "t": 1798006071.772668,
+   "title": "Cochin Shipyard, GRSE, Mazagon Dock shares plunge up to 33% in 2026 but will they rally in 2027? Analysts",
+   "ts": 1798003478.0,
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNcjdMWlFjQ1VxQUR4eFM4cUxNczRONWk0YTRvU1pwMnBBYUwxV3FCN3lIYmZsdnFDT0JKMW1PaDZtZnVSTXZfV1pBZmdkcWFvNHRPcEp2MHpKQkNsWTBzY0VfN3ZDSlI4cXNmblVNNGxPRU9EbFNDZVJaMHk0YUlOY0M4UWN2M2IxeEpYRlNmaFljM2N5SnJCd0Q4YXhPUnNJTHhIWUJRTGVFQjZPWkxBN0F6alFFN0RUbjhCa2k4N0FXenRheERzQWZ3a21yLVlKbEQzbzYzS2tXa3dveFY0bVZ1OUJKdGFJRmpSU3JleEEtM1JmVU4tSkNMWXpTdGNfblYwSjZub3lCZDRqdk1laDZidXIzbmVRY0lfeTRB0gGjAkFVX3lxTFBZNExLa1QzZFRoRlRwM1d5MmQxR2V1QjQ3TjJqWDVGbGNzVXhEOEVSYTQyZEJTb0FjVm5XUDJ4MUc3cWhMWm45T2Fub0xKTzlyY0FCYWxVMEI0NktRakJJUmxYYmtCUW5ZMWdrc3pCYmpDTXJQT18xNW8xWW0wZHlmNk8tMWRiMlBoV2FLOW9lMFc2NUp1SERRaG5tTkRfdmtJNzAwMkw1NGQ5Rkx1QmpQeDdkNUlWTEpOLVFJRXRCbWF6R3BFcy1BaGx2VnVVS29adDdubmRSUHpkeEtkNDNoYWh6YmdCX0FYZ2VyNGVKMGxFY09oTFhWME9DbnZSLW56ckdvNkFNQ2FGU1hybGhKcjVqRzZkZmpUQTlHOHdpdzNKRQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Seeking Alpha",
+   "t": 1798006071.772668,
+   "title": "BOJ minutes back gradual rate hikes, faster ETF sales starting January 2027",
+   "ts": 1798004696.0,
+   "url": "https://seekingalpha.com/news/4685989-boj-minutes-back-gradual-rate-hikes-faster-etf-sales-starting-january-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "CNBC",
+   "t": 1798006071.772668,
+   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+   "ts": 1798005601.0,
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "머니투데이",
+   "t": 1798006071.772668,
+   "title": "Retail investors in overseas stocks, who had weathered an 85% plunge, poured nearly 500 billion won into SOXL this month amid a rebound",
+   "ts": 1798003807.0,
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ob3Q0UzdhaEJqbzlyQnVEMDVCVG1XVnBHWWUxel9fSm9JYzJTQm05cENUNDRQc0VCeENmVThhdzJZQmNIQU0yLXZWUHpRdFlObmd2SERKbnE3amstaXhjcGNId05QS3ZORENfSA?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Kotak Neo",
+   "t": 1798006071.772668,
+   "title": "IREDA Share Price Surges Over 10% After Six Consecutive Sessions of Losses as Trading Volumes More Than Double",
+   "ts": 1798004892.0,
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUlVwYVpvVG9wV09uTW1iRkxPMlpOYnZCaFJ3elFBQVRGcTRhS1MxeWFQTFBfX3FnQU5YVXV5QnVWSlJzZ1d1SDhfRXpSQm52RGhrc3AyUnZwVUFGMWFtS1FaTTlkMFhsOWlXb2ZMaFI4enI3LXZfSHl6dDJKSE9ENnVJUkU1QVJDazZTYnpRZWVUNm9ILWkweFpoaVVoX093ektBR09JV0pSOTlnUGU5bGFzcklwQlZIdEwtY2pyN1o5YW8zbUlsTHktRXdJX3VPWFVZOWM3UUFqRVRlQlpj?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BFM",
+   "t": 1798006071.772668,
+   "title": "Malgré l’embargo, des puces Nvidia de dernière génération auraient été acheminées clandestinement vers l’Iran et retrouvées dans des drones utilisés lors d’attaques contre les forces américaines",
+   "ts": 1798002412.0,
+   "url": "https://www.bfmtv.com/economie/entreprises/defense/malgre-l-embargo-des-puces-nvidia-de-derniere-generation-auraient-ete-acheminees-clandestinement-vers-l-iran-et-retrouvees-dans-des-drones-utilises-lors-d-attaques-contre-les-forces-americaines_AD-202612230042.html"
   }
  ],
  "journal": [],
- "levels": {
-  "day|2026-12-22|CSIQ|-": 1,
-  "day|2026-12-22|NVDA|-": 1,
-  "day|2026-12-22|QBTS|-": 1
- },
+ "levels": {},
  "modes": {
   "date": "2026-12-21",
   "scores": {
@@ -1085,6 +1081,7 @@
   "2f6b178aea9f": 1797977992.606691,
   "2fb064c0a10a": 1797962278.562905,
   "3044ee53c35e": 1797860951.927459,
+  "30abec874a7f": 1798006071.772668,
   "31734e067b9d": 1797868249.691465,
   "31e2d1c9a3ee": 1797880239.856917,
   "33e24a44d66b": 1797885429.767692,
@@ -1242,6 +1239,7 @@
   "89f90217b5e7": 1797860136.055797,
   "8ad6b9f8613a": 1797850049.718146,
   "8b483ca04f8b": 1797842407.04629,
+  "8b4cd09bcb7a": 1798006071.772668,
   "8d66399eccbd": 1797951364.091876,
   "8dc1e6766e2f": 1797874171.820528,
   "8f2a0d420714": 1797875045.340838,
@@ -1272,6 +1270,7 @@
   "a06dd708eb2d": 1797855786.896569,
   "a0a4723d5d8e": 1797945636.669357,
   "a26b6721d805": 1797891170.859377,
+  "a2b0d5857818": 1798006071.772668,
   "a318041d0c6b": 1797973825.337888,
   "a37ced6588b9": 1797963065.533314,
   "a4a5681b076e": 1797965410.346118,
@@ -1287,6 +1286,7 @@
   "b0224f132a89": 1797850826.256597,
   "b076cfeb11f6": 1797955061.586534,
   "b137073e9ae5": 1797954670.695617,
+  "b22ec177df07": 1798006071.772668,
   "b43220421739": 1797872277.305658,
   "b48002e91c67": 1797919777.276838,
   "b48bb944de38": 1797867863.348255,
@@ -1312,7 +1312,6 @@
   "c4952c4daa59": 1797854222.394666,
   "c4ef6e99f276": 1797855043.140948,
   "c50f04927df9": 1797929262.538957,
-  "c8fd10e918bc": 1797632985.324521,
   "c91681294063": 1797949272.747482,
   "c9fc46c71296": 1797837042.046422,
   "ca02f99b377e": 1797925708.711785,
@@ -1360,6 +1359,7 @@
   "e0cba78c8785": 1797869809.414299,
   "e0f0cda8df28": 1797949272.747482,
   "e1322a1bfb39": 1797869263.24656,
+  "e1d60405d587": 1798006071.772668,
   "e1d892d5873b": 1797864731.978444,
   "e44ef11ec66d": 1797948784.212733,
   "e49dc2a20853": 1797976191.127044,
@@ -1379,6 +1379,7 @@
   "f36fa6a686de": 1797961504.409397,
   "f64e6c2e904d": 1797944022.266794,
   "f70dc98ac25a": 1797958108.719509,
+  "f790c5a77baa": 1798006071.772668,
   "f7d05bf2b3ea": 1797919777.276838,
   "f80c4ea99609": 1797963065.533314,
   "f83bb2bb7278": 1797950585.640491,
@@ -2444,6 +2445,26 @@
     "keep",
     "pharma",
     "soaring"
+   ]
+  },
+  "30abec874a7f": {
+   "t": 1798006071.772668,
+   "tk": null,
+   "w": [
+    "2026",
+    "2027",
+    "33",
+    "analysts",
+    "but",
+    "cochin",
+    "dock",
+    "grse",
+    "mazagon",
+    "plunge",
+    "rally",
+    "shipyard",
+    "they",
+    "will"
    ]
   },
   "31734e067b9d": {
@@ -4781,6 +4802,22 @@
     "stake"
    ]
   },
+  "8b4cd09bcb7a": {
+   "t": 1798006071.772668,
+   "tk": null,
+   "w": [
+    "2026",
+    "70",
+    "billion",
+    "chipmaker",
+    "companies",
+    "deepens",
+    "investment",
+    "nvidia",
+    "reliance",
+    "spree"
+   ]
+  },
   "8d66399eccbd": {
    "t": 1797951364.091876,
    "tk": null,
@@ -5162,6 +5199,33 @@
     "warren"
    ]
   },
+  "a2b0d5857818": {
+   "t": 1798006071.772668,
+   "tk": null,
+   "w": [
+    "acheminées",
+    "américaines",
+    "attaques",
+    "auraient",
+    "clandestinement",
+    "contre",
+    "dans",
+    "dernière",
+    "drones",
+    "embargo",
+    "forces",
+    "génération",
+    "iran",
+    "lors",
+    "malgré",
+    "nvidia",
+    "puces",
+    "retrouvées",
+    "utilisés",
+    "vers",
+    "été"
+   ]
+  },
   "a318041d0c6b": {
    "t": 1797973825.337888,
    "tk": null,
@@ -5368,6 +5432,25 @@
     "rally",
     "recent",
     "reverses"
+   ]
+  },
+  "b22ec177df07": {
+   "t": 1798006071.772668,
+   "tk": null,
+   "w": [
+    "10",
+    "consecutive",
+    "double",
+    "ireda",
+    "losses",
+    "more",
+    "price",
+    "sessions",
+    "share",
+    "six",
+    "surges",
+    "trading",
+    "volumes"
    ]
   },
   "b43220421739": {
@@ -5750,21 +5833,6 @@
     "three",
     "yoy",
     "yuanta"
-   ]
-  },
-  "c8fd10e918bc": {
-   "t": 1797632985.324521,
-   "tk": null,
-   "w": [
-    "2027",
-    "analysts",
-    "expect",
-    "goldman",
-    "inflation",
-    "lower",
-    "they",
-    "top",
-    "why"
    ]
   },
   "c91681294063": {
@@ -6438,6 +6506,24 @@
     "sinks"
    ]
   },
+  "e1d60405d587": {
+   "t": 1798006071.772668,
+   "tk": null,
+   "w": [
+    "2027",
+    "back",
+    "boj",
+    "etf",
+    "faster",
+    "gradual",
+    "hikes",
+    "january",
+    "minutes",
+    "rate",
+    "sales",
+    "starting"
+   ]
+  },
   "e44ef11ec66d": {
    "t": 1797948784.212733,
    "tk": null,
@@ -6625,6 +6711,28 @@
     "rochester",
     "seize",
     "senator"
+   ]
+  },
+  "f790c5a77baa": {
+   "t": 1798006071.772668,
+   "tk": null,
+   "w": [
+    "500",
+    "85",
+    "billion",
+    "had",
+    "investors",
+    "month",
+    "nearly",
+    "overseas",
+    "plunge",
+    "poured",
+    "rebound",
+    "retail",
+    "soxl",
+    "weathered",
+    "who",
+    "won"
    ]
   },
   "f7d05bf2b3ea": {
