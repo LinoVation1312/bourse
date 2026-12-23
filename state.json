@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Financial Times",
-   "t": 1798029222.863748,
-   "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
-   "ts": 1798027207.0,
-   "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "www.marketscreener.com",
-   "t": 1798029723.933509,
-   "title": "Milan stock exchange extends gains on banks and Stellantis, awaits U.S. PCE data",
-   "ts": 1798029255.0,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOelVhWFdjVTNCZzVrS0xOMElFeGs1MFRFVWp4RDNqaldYVmFtS0JCWkc1RGxPMURxeExNdjBCN3V1aDJHcUJUb3RLTUhYc0tFZ3BuUFdrRmNld1Y3T3BlZG43Vkt1TFl0SjBQMGFmUVVtVGVBNXZsSGZ2clh2ekRwTWJ6c2pKZjBEc0N4VW9CNzRhekJfaDRLd2VvSDZUQW1wUG5mcHNqVDhDTkxOek1sdXQ5NGh5bFo4OFNBekJVQWRxcmpXTTVZOGJhOA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1798029723.933509,
    "title": "Buy Intel at $57: 3-Tranche Plan From $53 to $75 After a 60% Slide",
@@ -979,6 +961,24 @@
    "title": "European stocks rally ahead of Christmas. Crude oil gives back yesterday's gains",
    "ts": 1798048443.0,
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ1g5ZllZTDVTcVRaYVpqTkFscEtWV2pKR0JRQk16M3lCR0owc2doNlgtZXNYYTdWWFRUQ1FyaWdwSVhLem51a0NmVEp3T2oyMXVHTEZzQUhob1dXR3NsWVlPVFU5MUlqOVFabllCbWliQy0zbFdkN21TcFVWQkJob3U2VjZlZUtjbDd5X3pwMFdTR1Yxa2N2YmJ6Wk9fbEJGU2E3WlEzYkJINEJQU0d1UUk5MA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1798049895.452835,
+   "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+   "ts": 1798049760.0,
+   "url": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Nasdaq",
+   "t": 1798049895.452835,
+   "title": "Tesla, SpaceX, and Rocket Lab Heading Into 2027: Here's the Price Where I'd Buy Each One.",
+   "ts": 1798048140.0,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMEV6NmhHZnNySUJnc0FyQmRNY2JJY2hoaWtiUmxMMTRlTHV3WWpiUDQ5ZXV4eGNEMWY4Vkh5cVJhaXhkbF9LOUpjS1Q0LXpDbS1hRkZybHBsNEJWZFZadTk3eEpKTEJscXRpU25BV3RGTDN1cVRneDVONFpIXzdfUm9URlRLR2ktR19SbGRDa1l0WVhvaDhtV3ppN2pxRjJkaVBVeUpjNkdsdw?oc=5"
   }
  ],
  "journal": [],
@@ -1064,6 +1064,7 @@
   "15dd584d1e6e": 1797857718.922097,
   "16796dad606c": 1797927377.80871,
   "16d1eb3838f2": 1797939040.607495,
+  "174e766bdca8": 1798049895.452835,
   "1769a9dfb115": 1797919777.276838,
   "17df6962f94d": 1797871888.304579,
   "18a880fe5aed": 1797839000.538828,
@@ -1532,6 +1533,7 @@
   "eee1b95c5d3f": 1797868249.691465,
   "ef8ace1af03f": 1797932209.599303,
   "efc0f0eaca92": 1797953413.686078,
+  "f032a4467450": 1798049895.452835,
   "f1462dddd07c": 1797870265.425915,
   "f158472fff28": 1798025825.945492,
   "f1cd824b0f48": 1797845686.099903,
@@ -2300,6 +2302,24 @@
     "nvidia",
     "reuters",
     "wins"
+   ]
+  },
+  "174e766bdca8": {
+   "t": 1798049895.452835,
+   "tk": null,
+   "w": [
+    "2027",
+    "buy",
+    "each",
+    "heading",
+    "here",
+    "lab",
+    "one",
+    "price",
+    "rocket",
+    "spacex",
+    "tesla",
+    "where"
    ]
   },
   "1769a9dfb115": {
@@ -9150,6 +9170,21 @@
     "what",
     "will",
     "world"
+   ]
+  },
+  "f032a4467450": {
+   "t": 1798049895.452835,
+   "tk": null,
+   "w": [
+    "10",
+    "2027",
+    "analysts",
+    "anthropic",
+    "chart",
+    "gains",
+    "jumps",
+    "more",
+    "path"
    ]
   },
   "f158472fff28": {
