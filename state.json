@@ -264,15 +264,6 @@
    "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
-   "t": 1797954670.695617,
-   "title": "Legend Biotech loses 14% as recent rally reverses (LEGN)",
-   "ts": 1797954257.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGhpY0RKTzd5aDdWc1k0WnBBbTUzbk82MnZMWGtNS0RCakJKZE94OVpvNFhsdHNHSUhVRTRiODRqQ0h6SElaYWdYOFNwQ3RlU01zdUIyTGFlSFdWd2hIc3dpOC01OEVOV0V1NDFwV21mbnZhNjNGTjJoWmg2dHh0bUM3bkg0S0tCQnRSTzl6MlVEeHVFdG5KOVlR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
    "t": 1797955061.586534,
    "title": "The tariff payback: Costco plans to selectively lower prices (COST)",
    "ts": 1797954811.0,
@@ -979,6 +970,15 @@
    "title": "Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news",
    "ts": 1798008158.0,
    "url": "https://seekingalpha.com/news/4685988-asia-markets-diverge-nikkei-falls-on-boj-rate-hike-signals-hang-seng-jumps-on-intel-ai-chip-news?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1798008765.649776,
+   "title": "Seychelles Central Bank Holds Key Interest Rate at 1.75% for 1Q",
+   "ts": 1798007570.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/seychelles-central-bank-holds-key-interest-rate-at-1-75-for-1q"
   }
  ],
  "journal": [],
@@ -1142,6 +1142,7 @@
   "541fa3da0dd3": 1797919777.276838,
   "543d24017d47": 1797843206.110496,
   "54b54adfcf1a": 1797885031.071273,
+  "54ba279c72b2": 1798008765.649776,
   "550a16622484": 1797868249.691465,
   "551602525c9b": 1797883558.60695,
   "55d94ba92565": 1797963065.533314,
@@ -3431,6 +3432,21 @@
     "starts",
     "top",
     "trump"
+   ]
+  },
+  "54ba279c72b2": {
+   "t": 1798008765.649776,
+   "tk": null,
+   "w": [
+    "1",
+    "75",
+    "bank",
+    "central",
+    "holds",
+    "interest",
+    "key",
+    "rate",
+    "seychelles"
    ]
   },
   "550a16622484": {
