@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "neg",
-   "score": 9,
-   "src": "Coinpaper",
-   "t": 1797974990.14985,
-   "title": "Nvidia Stock Falls Nearly 5% as S&P Downgrades Its Credit Rating",
-   "ts": 1797973849.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNejRzdEplWkVZLXVNZlJ5M0lZTzdMZ1JGREFqcHdXMjdad2xEQWZSd25NSy16dWx4bGNHTkxTUnl4d0lNR0hGb3hwaVBwaDQ4Vm40RmVHQlF6ZzYwVUtaLTJrTldkZS1IbXN4ck11eEdoY0RhUHV0NW1BOE5Md1JleFVVTmcwMFFlU2F2TDJRM2h0VkF6Y2ROaDV3TQ?oc=5"
-  },
-  {
-   "kind": "neg",
    "score": 10,
    "src": "Investor's Business Daily",
    "t": 1797976191.127044,
@@ -979,6 +970,15 @@
    "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket",
    "ts": 1798030039.0,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkw1cDE1SmR2Z0dCNTNnX3VsQkh3ZHNyTVprN1dranJscmw0RHJfNXI1WktpZWJGMkhkOHZHaXljOUJrWVc2aFRpTmdYTjg2OVljVmtyN01EWU1zS0g4aEtuaUlvcU5DVXlybkxEemx1UWpqZVNfTGNRRjV3SFdRQzlXdEZGcDIyU29iNUMwUWdvN3hGNWYwVEc4Y2xKSXVNMHc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "TIKR.com",
+   "t": 1798031588.968704,
+   "title": "SoftBank Has 64% of Its 13F Stock Portfolio in Intel. Intel Stock Has Dropped 53% Since Sept. 30",
+   "ts": 1798031395.0,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaGYwUXZtYlFUdFpBTGY5LWZnZXQ0U2NYbl9IaTNRbkl0WFMxR0ZnWEJHSVQxWDhacGVIc0I1cGx5SnB1ZlFUMGhRbE9PZTdabk5kc3NkNThxMVRoZXVhaXNEVEhDak1mbmhjYUVDZDdnVHRtazIwVWZEakFjVlo3RGFhcU80djFScjA3RkpFUlViZVo1MTBfMDhxX2ZfQVZLUmhwZTcxXzV2blg0b1BVTThxLV9VSlBhLWlr?oc=5"
   }
  ],
  "journal": [],
@@ -1359,6 +1359,7 @@
   "b48bb944de38": 1797867863.348255,
   "b5fbf2ef05ad": 1797971213.166731,
   "b6b98b94cb9d": 1797923547.489229,
+  "b73860936d98": 1798031588.968704,
   "b7e79571af07": 1797888926.777693,
   "b8443abd8868": 1798030120.149443,
   "b8b9efa73978": 1797961504.409397,
@@ -6586,6 +6587,23 @@
     "plunge",
     "qip",
     "sessions"
+   ]
+  },
+  "b73860936d98": {
+   "t": 1798031588.968704,
+   "tk": null,
+   "w": [
+    "13f",
+    "30",
+    "53",
+    "64",
+    "dropped",
+    "has",
+    "intel",
+    "portfolio",
+    "sept",
+    "since",
+    "softbank"
    ]
   },
   "b8443abd8868": {
