@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "PrimeXBT",
-   "t": 1797957710.510871,
-   "title": "Norway’s crude oil output fell 8.7% year-on-year in November",
-   "ts": 1797955354.0,
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdnlaNmhXTVpGRHJZV0hzcEFhWGtpVzBuYUFvZkF6SDNFYnczd2I3cF9EZ2JrMHhtNEF5OXdsTm1NQ3ZXWTlRZ3hGLUZzV1hRU2NaR2ktcTdobjBxUklZeHJ5ZEF1bWd2amRTRnpkZThaUTNaYUl0X1NNZms4czVmUUhkRmV6Wm1zZ0VvSS13?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 9,
    "src": "Livemint",
    "t": 1797958108.719509,
@@ -979,6 +970,15 @@
    "title": "Coup dur pour les semi-conducteurs, Boa Concept bondit... Le journal de la bourse du mardi 22 décembre 2026",
    "ts": 1798013330.0,
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNR2VhcmFJeWZUT00wSzZIWmNsRGhaYzJqLWZSa2g0cGhaZGp1QWZXc3R4UEZyaU1tTVZXN01rby10ZmRKdzJzNFhoOUNDN0lvYV9GRGp5Smk5bzYtYjVNXzdwaFRaSldabW01ZXNkVWo1RWExaW4yN3BzNU5WV2s0b2tvaE9xNkJTYjhjRlNOQ0NtRldrSkp6akVicGJaNFNXdkxuZWM1a2RnWXBzNWtmMDFpYVBXcnBweGF1cEkzcHMxWHlocGo3Nkd1UGh5WThjN1IzYkI5RzVrcG9ObmtieFZ3VWUtdTA?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Fox Business",
+   "t": 1798015426.29866,
+   "title": "Tesla facing wrongful death lawsuit after Illinois doctor decapitated in Autopilot crash",
+   "ts": 1798009980.0,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaGZCX1BtbDhBS05QREVwR3pjV3RnUzF5b3Y5eG1kMXMyUlhzemdzRmJpTU9BWGVhQzVPTjcwZVhEYTFjMklva1RVTEhSOUFYbHdlalR2YXZzY1h3aWV3elFVYTBaZ1JMUFZsSElhNzdlV3BqclJyS1luMDV0R3hRcVFvWGlzYk5DQ2dQNzBoc3B0WGVXYm9vZHhITmktUk43SHQ0MlhydzZLeld3Zk5mM3RZeGtiSkVzdXptcHJLeFRfZ9IBxwFBVV95cUxQbFhuWFVUeXJ6R2dkVmluQkNsVHROSUlBSXRuUGpkZ0pRbFM2b0RaS0hiSVBINVJLUGxiM1MxV1NHR3Jyd0lRVVByWnlUYW1xbXJfc1Ixa0RyQUdhTW9uTXdKZkNSUDBXR2lybjg4MUlsTnNQVHZWOVNVY1ZfVktJY1JMbWNKeEU4VU9PNFFVd3NKOEI5Y18xMERFWm9qVGVTTDlVSHVSUi1BSGNFYW9kQkVRVndHUm1RaHdvTy1xaE1Jbzh0Vlg0?oc=5"
   }
  ],
  "journal": [],
@@ -1350,6 +1350,7 @@
   "cf8c35be358d": 1797939428.623759,
   "cfa2847161d6": 1797954280.928897,
   "cfe5e25254e3": 1797941268.846805,
+  "d13ecce95e48": 1798015426.29866,
   "d145d89e1b93": 1797927377.80871,
   "d183be67e0ba": 1797892002.215978,
   "d1fc7fdf5fa5": 1797851879.855094,
@@ -6464,6 +6465,22 @@
     "results",
     "trial",
     "tumbles"
+   ]
+  },
+  "d13ecce95e48": {
+   "t": 1798015426.29866,
+   "tk": null,
+   "w": [
+    "autopilot",
+    "crash",
+    "death",
+    "decapitated",
+    "doctor",
+    "facing",
+    "illinois",
+    "lawsuit",
+    "tesla",
+    "wrongful"
    ]
   },
   "d145d89e1b93": {
