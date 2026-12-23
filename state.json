@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798037809.173055,
-   "title": "iShares Interest Rate Hedged High Yield Bond ETF declares monthly distribution of $0.4339",
-   "ts": 1798037679.0,
-   "url": "https://seekingalpha.com/news/4686209-ishares-interest-rate-hedged-high-yield-bond-etf-declares-monthly-distribution-of-04339?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Bloomberg.com",
    "t": 1798038404.036397,
@@ -979,6 +970,15 @@
    "title": "Top UAE official reportedly offloads 49% stake in Trump family’s World Liberty Financial",
    "ts": 1798055460.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTU93MTBQR2NDSE5nTGtUU2tpbE8zMjFacHU5VVdvWThQYUhjR2FuRnpFTXlJQzF0d1NQcl9GRjdva2NvZS1BTGdDR3kzQWdVZWFFUW9SbFFJek1mQzdlR3V1cTM0dkJMc0pIVk43dlBpaXA3bW1nSnVNX2dTaVotNmRCR0IzWS1tWDNESUxIWC1GSS16d0JuUTNn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798058697.139383,
+   "title": "USA Rare Earth (USAR) Default Risk Hangs Over $1.6 Billion Funding Shift",
+   "ts": 1798056429.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdmctNUE4TkU1TkI1WTh3dEk0Smw0RXZWZlQ3ZklUcHJPN3I0Y2g5TWhhRGo2UWZIMW1kMGY5LTlzMm1hMlNoUGJPTzBTVXQwWXQzdURfVGVaeko5eC1rQ1p4SW9NNC1EWkpCc1VnamxWd1JkbkhSUTVwcGVwWFRubUtFeE9LWTZqcThicFlIOHJ1c2VoalNN?oc=5"
   }
  ],
  "journal": [],
@@ -1166,6 +1166,7 @@
   "3f0b4ae6061c": 1797877060.722854,
   "40a7092ea6e0": 1798013394.209837,
   "40d86a2489d1": 1798026623.201995,
+  "416e4d58ada1": 1798058697.139383,
   "41a5e94038d4": 1797876423.275085,
   "41d4609b9427": 1797946506.104227,
   "422af9a7ae74": 1797861360.273641,
@@ -3932,6 +3933,24 @@
     "nearly",
     "valued",
     "vinci"
+   ]
+  },
+  "416e4d58ada1": {
+   "t": 1798058697.139383,
+   "tk": null,
+   "w": [
+    "1",
+    "6",
+    "billion",
+    "default",
+    "earth",
+    "funding",
+    "hangs",
+    "rare",
+    "risk",
+    "shift",
+    "usa",
+    "usar"
    ]
   },
   "41a5e94038d4": {
