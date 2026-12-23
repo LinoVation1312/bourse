@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1797963065.533314,
-   "title": "Treasury WI 20y yield 5.439% before the $13 billion auction|FJ",
-   "ts": 1797962540.0,
-   "url": "https://t.me/FinancialJuice/154743"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Billionaires.Africa",
    "t": 1797963065.533314,
@@ -979,6 +970,15 @@
    "title": "SpaceX on track to buy $250B Nvidia chips next year",
    "ts": 1798021562.0,
    "url": "https://seekingalpha.com/news/4686028-spacex-on-track-to-buy-250b-nvidia-chips-next-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BFM",
+   "t": 1798022330.095092,
+   "title": "Le coffre-fort : Maurgane Nlandu - 2026, le coup d'envoi du marché permanent ? - 23/12",
+   "ts": 1798021861.0,
+   "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/le-coffre-fort-maurgane-nlandu-2026-le-coup-d-envoi-du-marche-permanent-23-12_EN-202612230312.html"
   }
  ],
  "journal": [],
@@ -1259,6 +1259,7 @@
   "86a1ef2e7dd5": 1797959488.358705,
   "86a9bdb9a1aa": 1798017409.750707,
   "8869d63e3991": 1797849640.23361,
+  "888fa3b0002b": 1798022330.095092,
   "89d77b615b22": 1797929262.538957,
   "89f90217b5e7": 1797860136.055797,
   "8ad6b9f8613a": 1797850049.718146,
@@ -5143,6 +5144,23 @@
     "project",
     "team",
     "vistra"
+   ]
+  },
+  "888fa3b0002b": {
+   "t": 1798022330.095092,
+   "tk": null,
+   "w": [
+    "12",
+    "2026",
+    "23",
+    "coffre",
+    "coup",
+    "envoi",
+    "fort",
+    "marché",
+    "maurgane",
+    "nlandu",
+    "permanent"
    ]
   },
   "89d77b615b22": {
