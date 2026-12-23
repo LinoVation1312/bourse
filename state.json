@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 9,
-   "src": "CoinCodex",
-   "t": 1797957323.432667,
-   "title": "Nvidia Stock Slides 5% as Congress Passes Sweeping AI Chip Export Controls",
-   "ts": 1797956700.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYjZxYXd3MnB5Y2pVQUV2LXBzWGZZTUgwWVJzbDZoMjBTeHZWbENicFNEMlNlcDdzS05MaU55cTNsZG1xbm1Yd0NaVlpDc2h4LXBHOWtsZW8yZFFGNFAxaTdUb1pqOGoxU3ZyaERiNno3UlMzSDl5U0VJalZwWjg0RUM5ZEhJVG43NjdmcHVBN2tQb2RVSGdMUnlvM1FRdENybk42eVljZzRSV1dFTkJJ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1797957710.510871,
@@ -979,6 +970,15 @@
    "title": "Eurazeo expects more than €4.6 billion in fundraising, but a 7% to 9% decline in its portfolio",
    "ts": 1798012860.0,
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORDZRQ0NhMExxV3h3MzZPNWcwWW9sWlprUTV2emNqNHlwUlp6MjkxcUR6bE4wTXg0Q3Q5c1F5NDMteU1odmJ0SDNCNURzdHVVcWlQbmU4ckU0MXJZbkhGamllalk1V2dFWDBSVTNmdlBFV2p2ejhQMlNfQVJhdFoxVDl4RlJIOTRxQW5XS3BvUnFCNXRKWXNGRWRIS1dfM2xnSTE4UlF3M2hRRmxXOUx6QVdzUmpqMjg2Zk8yOGRLUERWcE9oVjlKV0xsdjFLTE9CNHVnNHJYYWhSQVRJTFNfOGgtdUJ0MU0?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "The Economic Times",
+   "t": 1798014009.485251,
+   "title": "Intel faces additional company-specific concerns - Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
+   "ts": 1798010940.0,
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQZDVkbzVzWlJia0R6M3lvVXBLQUd0SlRQU2ZTcHdFcEdxY213em5yalZFMkxWTkYzQWFEMklxU01yVTdHUU1pbWwxWnBDb1hybTd5TXhDZXo3dVV4aVdJZkM5NE1xVUtFYmVoamQwb202S1M2RjA1OEJfcE9SYkZ5bk9iT0ZwZEJxdjBzVEpGdUhYNEEwMlZIeU5qUmR2b1FPdEdfaWFMemNQNTdpRThpVnRIMEZJaXNnZUEwVnlCQklJWDNhcGN3SUMxbFdkRFZUXzhzMzc1Rm4xcFR6OXdTWEZuek91Sktkb21QQmNTaXM1c0owamQxdFMtZ3pnSmMyWVpDMW1nZzlDSW1NTnNud0dNR3hXS244RzRKZE15Yw?oc=5"
   }
  ],
  "journal": [],
@@ -1078,6 +1078,7 @@
   "2bf7d9e59027": 1797862572.888845,
   "2c3e037d6c7f": 1797837618.664648,
   "2e0110b78337": 1797841384.747513,
+  "2e549377f273": 1798014009.485251,
   "2ed892c2ed99": 1797929262.538957,
   "2f3774558760": 1798009965.752643,
   "2f6b178aea9f": 1797977992.606691,
@@ -2418,6 +2419,25 @@
     "vedanta",
     "views",
     "wait"
+   ]
+  },
+  "2e549377f273": {
+   "t": 1798014009.485251,
+   "tk": null,
+   "w": [
+    "8",
+    "additional",
+    "amd",
+    "behind",
+    "company",
+    "concerns",
+    "faces",
+    "intel",
+    "off",
+    "sell",
+    "specific",
+    "tumble",
+    "what"
    ]
   },
   "2ed892c2ed99": {
