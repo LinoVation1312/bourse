@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1798036654.939788,
-   "title": "Radiant World Boss Fails to Lift Asset Freeze in Fraud Claim",
-   "ts": 1798036118.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/radiant-world-boss-fails-to-lift-asset-freeze-in-fraud-claim"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798036654.939788,
-   "title": "After Selling Amazon Stock, This Congressman Bought Anthropic and SpaceX",
-   "ts": 1798034823.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMTFEa1hGOFdNeVk0OUtUaHoyRTVXNHhEQ0IwWjN3dWFtVndHbDhHbUpEREV4QmlXLW8wcDJPOFkwQUZUVFluRDJhMXRsaGJnM1RETlFQaUtrTHN2UFB4M1hnR2RHSmVDOEl0d3B0OXlWSDdQMkNyaVptNDZGbjNQSnBObEVST1J4MElzeFNNaS1mWGZIZjBBRGtFVHl1VHNmOTlwUmVXTQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798036654.939788,
-   "title": "Traders bet on further Fed rate hikes in 2027",
-   "ts": 1798033420.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRENWVVFxQzlLX2hWUlVKemxOYVFLcmczWEtTdXJxbVV1R04xNXVycnc3TzI5djRTbG5PMS1FSHBuUl82RlRFSzg3RDdSWHRQZktpSlAxNGlGRkxNNUNTTGdxNUI1WGJEbEE1RzhTQWYwOWNpdDhEMF8teU9jWUROTGdPSWhnYzBxYU5iSTB5UEdPcmhWVFphRw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,6 +952,33 @@
    "title": "Stake in Golden State Warriors parent company being sold for about $11 billion valuation",
    "ts": 1798055299.0,
    "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html"
+  },
+  {
+   "kind": "pos",
+   "score": 8,
+   "src": "bloomingbit",
+   "t": 1798057066.628335,
+   "title": "Nvidia Plans $227 Billion Share Buyback Over Five Quarters, 1.8 Times Apple’s Record Quarterly Pace",
+   "ts": 1798056144.0,
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMaGxpczF5ai1oSE55Mk9LVHQ1WjgwdVZoeDN6bjdRZjFTemR4enR1RWdyenlrMjRxZF91ejBVSUIwb1BlNlFqQU9Mc0F3UHFXLUliVA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798057066.628335,
+   "title": "Dollar gains as inflation, growth data back Fed hike bets",
+   "ts": 1798054960.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0ZYUTNQcEZHQmxJaDVUTmtseTdKZFc3amk1RENQZzk3aUdGQjBNcnhVdXQ1NmIzZGtLRTBickpRMGJjWDNEMC1FYTZPclFvQXZORVdMb0RCR3J1QUpPWmxFUjBRLVVueG9kQXJ6UkdwcTl4b2Y2cExjdXp6OWhFQUQwZENYWVVyeDF1R0xpU3R6NUxraVR5QU52ampJaDg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Reuters",
+   "t": 1798057066.628335,
+   "title": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
+   "ts": 1798054141.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
   }
  ],
  "journal": [],
@@ -1106,6 +1106,7 @@
   "2448715332aa": 1797849251.506327,
   "24d679948111": 1797864731.978444,
   "258c54b57a79": 1797867863.348255,
+  "269e2a01d76c": 1798057066.628335,
   "27521fcf98cc": 1798053125.950639,
   "280eedb3871a": 1798045143.481195,
   "28a7526e8501": 1798036654.939788,
@@ -1158,6 +1159,7 @@
   "3ce8bb0a3ca0": 1798021045.93423,
   "3cf24ef532f3": 1798036654.939788,
   "3dbbbd0c5a18": 1797851486.026959,
+  "3de2d6227a13": 1798057066.628335,
   "3dfe1cb24648": 1797863113.06947,
   "3e71087e4e20": 1797949728.711293,
   "3e78a97d384e": 1798023486.024119,
@@ -1357,6 +1359,7 @@
   "8b483ca04f8b": 1797842407.04629,
   "8b4cd09bcb7a": 1798006071.772668,
   "8bc269bb75dd": 1798013394.209837,
+  "8d1d1f20dfb6": 1798057066.628335,
   "8d66399eccbd": 1797951364.091876,
   "8dc1e6766e2f": 1797874171.820528,
   "8f2a0d420714": 1797875045.340838,
@@ -2994,6 +2997,21 @@
     "yields"
    ]
   },
+  "269e2a01d76c": {
+   "t": 1798057066.628335,
+   "tk": null,
+   "w": [
+    "back",
+    "bets",
+    "data",
+    "dollar",
+    "fed",
+    "gains",
+    "growth",
+    "hike",
+    "inflation"
+   ]
+  },
   "27521fcf98cc": {
    "t": 1798053125.950639,
    "tk": null,
@@ -3809,6 +3827,22 @@
     "sector",
     "strategy",
     "updates"
+   ]
+  },
+  "3de2d6227a13": {
+   "t": 1798057066.628335,
+   "tk": null,
+   "w": [
+    "but",
+    "caution",
+    "choppy",
+    "data",
+    "inflation",
+    "nvidia",
+    "rises",
+    "spurs",
+    "trade",
+    "wall"
    ]
   },
   "3dfe1cb24648": {
@@ -6740,6 +6774,27 @@
     "surge",
     "triggered",
     "what"
+   ]
+  },
+  "8d1d1f20dfb6": {
+   "t": 1798057066.628335,
+   "tk": null,
+   "w": [
+    "1",
+    "227",
+    "8",
+    "apple",
+    "billion",
+    "buyback",
+    "five",
+    "nvidia",
+    "pace",
+    "plans",
+    "quarterly",
+    "quarters",
+    "record",
+    "share",
+    "times"
    ]
   },
   "8d66399eccbd": {
