@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 8,
-   "src": "Seeking Alpha",
-   "t": 1797976547.245115,
-   "title": "Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge",
-   "ts": 1797976345.0,
-   "url": "https://seekingalpha.com/news/4685968-bitcoins-quantum-worries-ease-anthropics-research-sparks-6-surge?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Invezz",
-   "t": 1797977992.606691,
-   "title": "Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks",
-   "ts": 1797975530.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQkpzbFNTNFRDSTlRZXZkbUR4MUsxSHRHdGZyTHBOWk5JZ21qekNxTkFPZzBLWlo1NVJUa3lNZ0x4WUxHZ0Y3UXVoZjIzNWN4RXBQTHlucnFBOFlCSnpZdUhzbzUxdFpTODNfel8yMDVNRUNGVm5HYmxkVjd1T1AwYTZuZ2NQdEhPbVJwMmRxOVh1dkNsZ2RRRkU5X1Zad1NGLUJGSFFXalgwaV9tLXBJ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Livemint",
-   "t": 1797978373.649531,
-   "title": "Bitcoin Rallies After Anthropic Research on Quantum Threat",
-   "ts": 1797976078.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRUhXUWp5TDZNSWZxc2JuNjJNblRQLWJFeE1HbFVIbTUtTUJlb2xYeGRBWEJqLWJNODVhRjdCWW9MOW1uZ1RwbzdWLVljeGNtem52Q3lnSkE0blBwbFBfenM1TFAyYlk3WGltOHdxZmt0UXIzd25ReXNFczFhVTdqZTZ5c1NzbUF2dVR3eGVaNUhSRGhHVE9zclp1cjYxR05LMUd6TjVDdFRGSUR1REZj0gG0AUFVX3lxTE5mTnlVdWRpc3RFdWdkdkJXVGtOZ1pCWWVaRGdWaUVYMm41YnJSUFRHQnlpa181eWl4V3FDNkFBNmtubFdPQndFQ202YTc3cXV1SjB2WXFnMUlzTTd2eS1tMXRkLUoxM04xdzNJTXJsYVhHeXFzT1ZyS09mQy0tNEZLVnZlRkg3LS1XVWl6aUZFWWJKTnVUY1hJeFZrTEtXbTVjZ2ZlRjF0Z2dCaGlHd3NNMVNJYg?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 8,
    "src": "The Economic Times",
@@ -979,6 +952,33 @@
    "title": "Gold holds steady ahead of key US inflation data - Reuters",
    "ts": 1798030200.0,
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "WSJ",
+   "t": 1798033312.942725,
+   "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War",
+   "ts": 1798030680.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1798033312.942725,
+   "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+   "ts": 1798033281.0,
+   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798033312.942725,
+   "title": "Meta Just Gained 11% in a Week as AI Stocks Bounced: Take Profits, or Buy More?",
+   "ts": 1798032360.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTTJfa3diUlFibkxsMnJqby1OQy1XU2NBY1JHRGc5bFdmX0Y4ZXZycGlIdzEza25GM3FqOVoxbzdIRUxvYWwzMGhLOHVCWFplMENWM3lKdHBSai1FdXpBajhGZEVSSFMwNlRGSFFPcnVOd18tNDNTWDdwNkdFa2N2VktYcldlc1ZZeWFFaDFxZ2RiZkU?oc=5"
   }
  ],
  "journal": [],
@@ -1058,6 +1058,7 @@
   "1937cc63721f": 1797849251.506327,
   "1942564770a8": 1797930810.298794,
   "19605e114ac8": 1797862572.888845,
+  "1a247921e1d2": 1798033312.942725,
   "1aef8193a96b": 1797853841.507304,
   "1d5748ae6d0d": 1797848389.292647,
   "1d98b617dc83": 1797948784.212733,
@@ -1314,6 +1315,7 @@
   "9641efa36a65": 1798021949.819748,
   "96565c1cc92a": 1797959488.358705,
   "968059fa5a20": 1797955061.586534,
+  "9719e2bdc2a1": 1798033312.942725,
   "98b5b041dd51": 1797931790.612796,
   "98bdfb61919a": 1798018704.146979,
   "98e65906f24a": 1798024171.830658,
@@ -1346,6 +1348,7 @@
   "aa03b659f8b7": 1797965796.809859,
   "aa191d5a8a7a": 1797852719.413302,
   "aa7996a31fde": 1797862572.888845,
+  "aa94185e5e65": 1798033312.942725,
   "aedf1af76f6d": 1797884137.453481,
   "af0683ebc95d": 1797956821.84982,
   "af748d2469b5": 1797834438.262661,
@@ -2129,6 +2132,22 @@
     "fades",
     "fall",
     "nasdaq"
+   ]
+  },
+  "1a247921e1d2": {
+   "t": 1798033312.942725,
+   "tk": null,
+   "w": [
+    "11",
+    "bounced",
+    "buy",
+    "gained",
+    "just",
+    "meta",
+    "more",
+    "profits",
+    "take",
+    "week"
    ]
   },
   "1aef8193a96b": {
@@ -5927,6 +5946,24 @@
     "trump"
    ]
   },
+  "9719e2bdc2a1": {
+   "t": 1798033312.942725,
+   "tk": null,
+   "w": [
+    "bill",
+    "cause",
+    "china",
+    "chip",
+    "exclusive",
+    "exports",
+    "likely",
+    "restricting",
+    "trade",
+    "trump",
+    "war",
+    "will"
+   ]
+  },
   "98bdfb61919a": {
    "t": 1798018704.146979,
    "tk": null,
@@ -6404,6 +6441,23 @@
     "sachs",
     "santa",
     "year"
+   ]
+  },
+  "aa94185e5e65": {
+   "t": 1798033312.942725,
+   "tk": null,
+   "w": [
+    "02",
+    "10",
+    "5",
+    "above",
+    "elevated",
+    "inflation",
+    "remains",
+    "rises",
+    "treasury",
+    "year",
+    "yield"
    ]
   },
   "aedf1af76f6d": {
