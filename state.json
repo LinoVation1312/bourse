@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1798008389.294938,
-   "title": "Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news",
-   "ts": 1798008158.0,
-   "url": "https://seekingalpha.com/news/4685988-asia-markets-diverge-nikkei-falls-on-boj-rate-hike-signals-hang-seng-jumps-on-intel-ai-chip-news?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Bloomberg",
    "t": 1798008765.649776,
@@ -979,6 +970,15 @@
    "title": "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
    "ts": 1798036620.0,
    "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798037809.173055,
+   "title": "iShares Interest Rate Hedged High Yield Bond ETF declares monthly distribution of $0.4339",
+   "ts": 1798037679.0,
+   "url": "https://seekingalpha.com/news/4686209-ishares-interest-rate-hedged-high-yield-bond-etf-declares-monthly-distribution-of-04339?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1068,6 +1068,7 @@
   "1a247921e1d2": 1798033312.942725,
   "1ae620a6ad2c": 1798035828.788306,
   "1aef8193a96b": 1797853841.507304,
+  "1c16d85dd003": 1798037809.173055,
   "1d5748ae6d0d": 1797848389.292647,
   "1d98b617dc83": 1797948784.212733,
   "1dd3a98dc66e": 1797868608.488063,
@@ -1413,6 +1414,7 @@
   "cb4fcefdd00a": 1797888465.923054,
   "cb6e04d94528": 1797873320.744306,
   "cbc8f429c588": 1797950989.889003,
+  "cca5f836ac93": 1798037809.173055,
   "ccca25e88a22": 1797957710.510871,
   "cccafde70bcf": 1797841384.747513,
   "cccea3add22d": 1797887120.575038,
@@ -2306,6 +2308,18 @@
     "today",
     "tokenized",
     "usd"
+   ]
+  },
+  "1c16d85dd003": {
+   "t": 1798037809.173055,
+   "tk": "NVDA",
+   "w": [
+    "credit",
+    "downgrade",
+    "ignored",
+    "not",
+    "nvidia",
+    "should"
    ]
   },
   "1d5748ae6d0d": {
@@ -7448,6 +7462,25 @@
     "places",
     "rare",
     "risk"
+   ]
+  },
+  "cca5f836ac93": {
+   "t": 1798037809.173055,
+   "tk": null,
+   "w": [
+    "0",
+    "4339",
+    "bond",
+    "declares",
+    "distribution",
+    "etf",
+    "hedged",
+    "high",
+    "interest",
+    "ishares",
+    "monthly",
+    "rate",
+    "yield"
    ]
   },
   "ccca25e88a22": {
