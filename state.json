@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "MarketWatch",
-   "t": 1798028497.095241,
-   "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
-   "ts": 1798028400.0,
-   "url": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Bloomberg",
-   "t": 1798028497.095241,
-   "title": "Mexico’s Inflation Soars More Than Expected in Test for Banxico",
-   "ts": 1798028237.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/mexico-s-inflation-soars-more-than-expected-in-test-for-banxico"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Reuters",
-   "t": 1798029222.863748,
-   "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire - Reuters",
-   "ts": 1798027482.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Financial Times",
    "t": 1798029222.863748,
@@ -979,6 +952,33 @@
    "title": "1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club",
    "ts": 1798046400.0,
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTTV4cnVOM3hha19ydUJMdFJmX3dXREZnT2JyNnB1UE1fOGtNNjFNVWNhcTdDV2xoNFNLc0czSExSQjRaQU1xMEVNUi1oVXZ6djl1Q0Z5Rms2dlE5RmJVUjQ4NUs4RmtaSGpHeWRmT21DTWhQNmpMa05wb01GbTNoTHpjUm1WS3BsT3c0bTdwTUNzbWNaOE91RzBHWGN5c0xLUmotLXdmdFprNUd0WEg1a0RaUEg3dzQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "CNBC",
+   "t": 1798049247.316104,
+   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "ts": 1798048093.0,
+   "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1798049247.316104,
+   "title": "US 5Yr Note Auction High Yield 2.712% Bid-to-Cover 2.62 Sells $24 bln Primary dealers take 4.68% Direct 23.02% Indirect 72.31% Awards 28.36% of bids at high|FJ",
+   "ts": 1798049114.0,
+   "url": "https://t.me/FinancialJuice/154770"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "investingLive",
+   "t": 1798049247.316104,
+   "title": "European stocks rally ahead of Christmas. Crude oil gives back yesterday's gains",
+   "ts": 1798048443.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ1g5ZllZTDVTcVRaYVpqTkFscEtWV2pKR0JRQk16M3lCR0owc2doNlgtZXNYYTdWWFRUQ1FyaWdwSVhLem51a0NmVEp3T2oyMXVHTEZzQUhob1dXR3NsWVlPVFU5MUlqOVFabllCbWliQy0zbFdkN21TcFVWQkJob3U2VjZlZUtjbDd5X3pwMFdTR1Yxa2N2YmJ6Wk9fbEJGU2E3WlEzYkJINEJQU0d1UUk5MA?oc=5"
   }
  ],
  "journal": [],
@@ -1195,6 +1195,7 @@
   "50eb1ed0b666": 1797866680.849338,
   "5176347d4703": 1798023122.415893,
   "520d9cdcd364": 1797926448.873098,
+  "522d1b9cb430": 1798049247.316104,
   "526c5da10e2c": 1797882610.99149,
   "52dc23516c14": 1797961120.130102,
   "533d0f5f1e0c": 1797937844.96702,
@@ -1211,6 +1212,7 @@
   "5626ef8e15a2": 1797926448.873098,
   "56441fe2da56": 1797863113.06947,
   "5692f528e510": 1798030507.807956,
+  "571dab0280d0": 1798049247.316104,
   "57ae869bdd67": 1798024562.133619,
   "5a1df3a5e4af": 1797863936.324677,
   "5a35aadf6b47": 1798007847.322823,
@@ -1435,6 +1437,7 @@
   "b9ce7186b7a5": 1797954670.695617,
   "ba00c624ab9b": 1798024171.830658,
   "ba8565d29abb": 1797942719.151675,
+  "bb648be2d317": 1798049247.316104,
   "bbbdd9bdf72c": 1797958108.719509,
   "bbcc3c5dd2fd": 1798044006.815193,
   "bc0d0805fbe8": 1798034128.758259,
@@ -1488,6 +1491,7 @@
   "d66b95cea91f": 1797964604.65709,
   "d717ecd8b536": 1797855043.140948,
   "d80ffb44a49e": 1797939040.607495,
+  "d8794b896df6": 1798049247.316104,
   "d9455924a20b": 1797861905.382707,
   "da4723ae50da": 1797834438.262661,
   "daeb1fc0f65b": 1797948784.212733,
@@ -4331,6 +4335,40 @@
     "plans",
     "sell",
     "treasury"
+   ]
+  },
+  "522d1b9cb430": {
+   "t": 1798049247.316104,
+   "tk": null,
+   "w": [
+    "02",
+    "2",
+    "23",
+    "24",
+    "28",
+    "31",
+    "36",
+    "4",
+    "5yr",
+    "62",
+    "68",
+    "712",
+    "72",
+    "auction",
+    "awards",
+    "bid",
+    "bids",
+    "bln",
+    "cover",
+    "dealers",
+    "direct",
+    "high",
+    "indirect",
+    "note",
+    "primary",
+    "sells",
+    "take",
+    "yield"
    ]
   },
   "526c5da10e2c": {
@@ -7720,6 +7758,22 @@
     "trump"
    ]
   },
+  "bb648be2d317": {
+   "t": 1798049247.316104,
+   "tk": null,
+   "w": [
+    "ahead",
+    "back",
+    "christmas",
+    "crude",
+    "european",
+    "gains",
+    "gives",
+    "oil",
+    "rally",
+    "yesterday"
+   ]
+  },
   "bbbdd9bdf72c": {
    "t": 1797958108.719509,
    "tk": null,
@@ -8552,6 +8606,27 @@
     "records",
     "surges",
     "xerox"
+   ]
+  },
+  "d8794b896df6": {
+   "t": 1798049247.316104,
+   "tk": null,
+   "w": [
+    "2027",
+    "bitcoin",
+    "challenge",
+    "concerns",
+    "cycle",
+    "demand",
+    "faces",
+    "four",
+    "hikes",
+    "institutional",
+    "major",
+    "quantum",
+    "rate",
+    "test",
+    "year"
    ]
   },
   "d9455924a20b": {
@@ -9565,7 +9640,7 @@
  "offset": 125508288,
  "positions": {},
  "sent": {
-  "flash|CSIQ": "2026-12-23T15:36:55+00:00",
+  "flash|CSIQ": "2026-12-23T18:07:27+00:00",
   "flash|QNC": "2026-12-17T15:30:31+00:00",
   "idea|AAPL|capitulation|2026-12-14": "2026-12-14T21:28:48+00:00",
   "idea|AMZN|breakout|2026-12-18": "2026-12-18T21:26:31+00:00",
