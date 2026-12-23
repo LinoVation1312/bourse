@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 10,
-   "src": "Investor's Business Daily",
-   "t": 1797976191.127044,
-   "title": "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due",
-   "ts": 1797975780.0,
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Stocks Down Under",
-   "t": 1797976191.127044,
-   "title": "Nvidia (NASDAQ:NVDA) Stock Falls Over 4% as S&P Cuts Credit Rating Amid Chip Export Concerns",
-   "ts": 1797975560.0,
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12cmVlWGdrSzVKQnROZ0hLZjBfdlRuVkxxQS1fUmxlR2loaE1VamdBcUtrUF80dng5c01LMDhpWHA1SGg0WEVkRVd3VTlPbWREWmwteHRzNTJveWFCdnA4TUd5WVMxZUdPTFdMWXdFNFk3ZkQ3R2FRZ3FmYw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
@@ -979,6 +961,24 @@
    "title": "SoftBank Has 64% of Its 13F Stock Portfolio in Intel. Intel Stock Has Dropped 53% Since Sept. 30",
    "ts": 1798031395.0,
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaGYwUXZtYlFUdFpBTGY5LWZnZXQ0U2NYbl9IaTNRbkl0WFMxR0ZnWEJHSVQxWDhacGVIc0I1cGx5SnB1ZlFUMGhRbE9PZTdabk5kc3NkNThxMVRoZXVhaXNEVEhDak1mbmhjYUVDZDdnVHRtazIwVWZEakFjVlo3RGFhcU80djFScjA3RkpFUlViZVo1MTBfMDhxX2ZfQVZLUmhwZTcxXzV2blg0b1BVTThxLV9VSlBhLWlr?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Bloomberg",
+   "t": 1798032081.021661,
+   "title": "Mexico Inflation Soars to Two-Year High in Test for Banxico",
+   "ts": 1798028237.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/mexico-s-inflation-soars-more-than-expected-in-test-for-banxico"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "EduBourse",
+   "t": 1798032081.021661,
+   "title": "Bitcoin 2026 : près de -50 %, l'une de ses pires années",
+   "ts": 1798031498.0,
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1QXYtUmhQaG1rVWlVUFI5bXZ1TVJQUENHd3hWcWljQzNGTkppOEczX1RCb2NESmZsdlh6dWdrUjI2Y25iUXBFTDY0UFdfODduMXpBVjVrRGdYdw?oc=5"
   }
  ],
  "journal": [],
@@ -1324,6 +1324,7 @@
   "9be59673277e": 1798028497.095241,
   "9bee90c01c37": 1797946039.015147,
   "9cbd9516b892": 1797834438.262661,
+  "9ceb1720dcd6": 1798032081.021661,
   "9d868033e6bf": 1798028497.095241,
   "9dedd183f886": 1797864731.978444,
   "9e96574a7c6d": 1798023486.024119,
@@ -1436,6 +1437,7 @@
   "e1d60405d587": 1798006071.772668,
   "e1d892d5873b": 1797864731.978444,
   "e2f037268657": 1798007847.322823,
+  "e4336961fc7a": 1798032081.021661,
   "e44ef11ec66d": 1797948784.212733,
   "e49dc2a20853": 1797976191.127044,
   "e6ba4d36a274": 1798019485.294967,
@@ -6037,6 +6039,19 @@
     "will"
    ]
   },
+  "9ceb1720dcd6": {
+   "t": 1798032081.021661,
+   "tk": null,
+   "w": [
+    "2026",
+    "50",
+    "années",
+    "bitcoin",
+    "pires",
+    "près",
+    "ses"
+   ]
+  },
   "9d868033e6bf": {
    "t": 1798028497.095241,
    "tk": null,
@@ -7719,6 +7734,20 @@
     "pakistani",
     "reuters",
     "taliban"
+   ]
+  },
+  "e4336961fc7a": {
+   "t": 1798032081.021661,
+   "tk": null,
+   "w": [
+    "banxico",
+    "high",
+    "inflation",
+    "mexico",
+    "soars",
+    "test",
+    "two",
+    "year"
    ]
   },
   "e44ef11ec66d": {
