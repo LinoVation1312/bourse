@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "Reuters",
-   "t": 1798025825.945492,
-   "title": "Gold rises as softer oil offsets caution before key US inflation data - Reuters",
-   "ts": 1798024277.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798025825.945492,
-   "title": "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus",
-   "ts": 1798024130.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdThUOE5fQWxwYncwSkt4alk1UG93anFFMFJkd0Z5cnBhSE9QX0dBcndPZDZjemhSXzFjU0NEbjgtcHVsTlpycU83RVVNdmx6U3AzWDJyeFZhb1F0UFE5dGxVcHlzeE1LQ3NJZzNPQ0NFTGtlNWtBRExxMkdMV2NXcUtTT2NMOVRLbXhnZlh6eU03WjU1TERVV0hR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "BFM",
    "t": 1798026224.51427,
    "title": "La part la plus élevée au monde: Volodymyr Zelensky approuve le budget 2027 de l'Ukraine qui consacre 43% du PIB à la défense avec des dépenses militaires record",
@@ -979,6 +961,24 @@
    "title": "ProShares Investment Grade—Interest Rate Hedged ETF declares monthly distribution of $0.3485",
    "ts": 1798045569.0,
    "url": "https://seekingalpha.com/news/4686365-proshares-investment-gradeinterest-rate-hedged-etf-declares-monthly-distribution-of-03485?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798046252.632864,
+   "title": "Dan Ives Sees 66% Upside in SpaceX Stock After Historic Double Catch",
+   "ts": 1798045435.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTlBpMzdfNGo5emQ2YWpncjFFdHNwcl81aXhwZmFSeHROVm4zQjNnRERBWnJHTmpzbzc2aTkySGlEUGVSVXd1SHBydUxNTHR5NmQ1Z2lkdUNIVlJhX3dkUmN2dnc0RHNJWTlUMlhfSFVkNW44ektuVFp4ZmdtUm9lNkVkSjNwQXBpejVvR3pvWUVDZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investor's Business Daily",
+   "t": 1798046252.632864,
+   "title": "SpaceX Will Fuel Most Of Nvidia's Growth In 2027",
+   "ts": 1798045440.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0JvZlNKaExMUWlfVFotWU1yZkxibnRhRW42YmhwYWtJUjkzclhweWpQb1poTHo4TGRibVpNcVF0d3FqQjJ3ejdTd041ZGQ1RmhGeHgxT285ZEc5Rml0dV8wNTc3T2M1OVl0UVl5SVNuOFZTMTZleUN0Y0QxNzY4YThzRWJsTF9fOUhCUlE0Z29HOHhPWW9OZHA5dDZlRkxFTUE?oc=5"
   }
  ],
  "journal": [],
@@ -1114,6 +1114,7 @@
   "2e549377f273": 1798014009.485251,
   "2e5e737b050f": 1798037023.372652,
   "2ed892c2ed99": 1797929262.538957,
+  "2ee7037f284b": 1798046252.632864,
   "2f3774558760": 1798009965.752643,
   "2f6b178aea9f": 1797977992.606691,
   "2f9f5d924be9": 1798030120.149443,
@@ -1339,6 +1340,7 @@
   "8f9523925647": 1797954280.928897,
   "9115f30b6813": 1797839000.538828,
   "91257e0b3eef": 1798043171.191109,
+  "9129c1db4236": 1798046252.632864,
   "915b77a221b7": 1798018704.146979,
   "918e7d874bfe": 1797884137.453481,
   "91f438d91770": 1797856483.580837,
@@ -1414,6 +1416,7 @@
   "b43220421739": 1797872277.305658,
   "b48002e91c67": 1797919777.276838,
   "b48bb944de38": 1797867863.348255,
+  "b5af5262cf41": 1798046252.632864,
   "b5d75907bbaf": 1798039771.153733,
   "b5fbf2ef05ad": 1797971213.166731,
   "b688212205b6": 1798043620.610406,
@@ -3097,6 +3100,21 @@
     "remains",
     "year",
     "yield"
+   ]
+  },
+  "2ee7037f284b": {
+   "t": 1798046252.632864,
+   "tk": null,
+   "w": [
+    "66",
+    "catch",
+    "dan",
+    "double",
+    "historic",
+    "ives",
+    "sees",
+    "spacex",
+    "upside"
    ]
   },
   "2f3774558760": {
@@ -7422,6 +7440,19 @@
     "tumble",
     "wipro",
     "year"
+   ]
+  },
+  "b5af5262cf41": {
+   "t": 1798046252.632864,
+   "tk": null,
+   "w": [
+    "2027",
+    "fuel",
+    "growth",
+    "most",
+    "nvidia",
+    "spacex",
+    "will"
    ]
   },
   "b5d75907bbaf": {
