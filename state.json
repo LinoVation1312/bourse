@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Le Revenu",
-   "t": 1797962278.562905,
-   "title": "Wall Street : le Nasdaq recule, Nvidia et Anthropic décrochent",
-   "ts": 1797961860.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObkI4ZTdPZTlSTXlOUWMyaDQ0Y1RXNGthTHFYSUdialJzTEZZd25td1RNdDJKNW5WV1VvZGpHeEo5RTRQV0J2dmtMcWlhY080Y29wbWpZMTlCOWxWdG1vbERYOU9DY05obl9CRDVlbUpPRko2cXdaWjJZakJKLTJlbWlRZ0RlR09OWlVkZDZfMHh3YXNhRVdoMjJLS1paM2dLR2s5cWtR?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "financialjuice (Telegram)",
    "t": 1797963065.533314,
@@ -979,6 +970,15 @@
    "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
    "ts": 1798020392.0,
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798021949.819748,
+   "title": "SpaceX on track to buy $250B Nvidia chips next year",
+   "ts": 1798021562.0,
+   "url": "https://seekingalpha.com/news/4686028-spacex-on-track-to-buy-250b-nvidia-chips-next-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1011,6 +1011,7 @@
   ]
  },
  "news_seen": {
+  "013d01b51493": 1798021949.819748,
   "0201c38479cc": 1797887120.575038,
   "02bc5f1899d1": 1797870265.425915,
   "02da28cd8c8f": 1797834438.262661,
@@ -1217,6 +1218,7 @@
   "70cfcf50aab2": 1797949272.747482,
   "70dc1303b956": 1797922747.841369,
   "71099ecdd0e6": 1797931790.612796,
+  "713fc9f211e7": 1798021949.819748,
   "714ad4b6954d": 1797859672.561501,
   "7185bb8ade40": 1798020534.814104,
   "720f918a0ed2": 1797933014.385329,
@@ -1280,6 +1282,7 @@
   "954fe2be88ce": 1797878851.597978,
   "95ba8d5e8b24": 1797867863.348255,
   "961e2b8ebb57": 1797937844.96702,
+  "9641efa36a65": 1798021949.819748,
   "96565c1cc92a": 1797959488.358705,
   "968059fa5a20": 1797955061.586534,
   "98b5b041dd51": 1797931790.612796,
@@ -4553,6 +4556,20 @@
     "rides",
     "streak",
     "winning"
+   ]
+  },
+  "713fc9f211e7": {
+   "t": 1798021949.819748,
+   "tk": null,
+   "w": [
+    "250b",
+    "buy",
+    "chips",
+    "next",
+    "nvidia",
+    "spacex",
+    "track",
+    "year"
    ]
   },
   "714ad4b6954d": {
