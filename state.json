@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798030507.807956,
-   "title": "Citi sees Anthropic revenue topping $1 trillion by 2031, backs $185 target",
-   "ts": 1798029562.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcUt1VGdsMF9uUnY4M202dnpzWHJVc1FBT25FYnNjWTcxbVdEWHgtZUtweVlTQ2xHcE1KaGZSNmJILTFidjZCZjA0Slp4Yk5MWGxqdWZpdkhDbTBYRFZhRnRkdEN3SG45ZE1YaGRUa2U5Wm9BdFhRSUR4SzZ6ZEZSLUNNYVRlRmFrMHY3UWxJMnctLVhKOHZQUUVMUkl0aUZI?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798030940.417522,
-   "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket",
-   "ts": 1798030039.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkw1cDE1SmR2Z0dCNTNnX3VsQkh3ZHNyTVprN1dranJscmw0RHJfNXI1WktpZWJGMkhkOHZHaXljOUJrWVc2aFRpTmdYTjg2OVljVmtyN01EWU1zS0g4aEtuaUlvcU5DVXlybkxEemx1UWpqZVNfTGNRRjV3SFdRQzlXdEZGcDIyU29iNUMwUWdvN3hGNWYwVEc4Y2xKSXVNMHc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "TIKR.com",
-   "t": 1798031588.968704,
-   "title": "SoftBank Has 64% of Its 13F Stock Portfolio in Intel. Intel Stock Has Dropped 53% Since Sept. 30",
-   "ts": 1798031395.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaGYwUXZtYlFUdFpBTGY5LWZnZXQ0U2NYbl9IaTNRbkl0WFMxR0ZnWEJHSVQxWDhacGVIc0I1cGx5SnB1ZlFUMGhRbE9PZTdabk5kc3NkNThxMVRoZXVhaXNEVEhDak1mbmhjYUVDZDdnVHRtazIwVWZEakFjVlo3RGFhcU80djFScjA3RkpFUlViZVo1MTBfMDhxX2ZfQVZLUmhwZTcxXzV2blg0b1BVTThxLV9VSlBhLWlr?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Bloomberg",
@@ -979,6 +952,33 @@
    "title": "2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off",
    "ts": 1798050300.0,
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONTlOelpwcjFSQU4tQWl0dlFwbFZ1Rk5tTV9teEZuNHBuQ2xMNm8ta1ZyYkJtUG9BQ09sSjR5MVlDLTRzaXlQWVFWRzVXZDJIaXFUN1dCVXhZdk5kSXk0cWMwQjJuUTFFSktVbV95dUF4dEV3dmpuSGQ3WV8yQjFRTnctZFN0Rk9SQmZfU2tkVFAxdFJ5R0JmSVpLTlk3UQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "Stocks Down Under",
+   "t": 1798051766.352979,
+   "title": "Nvidia (NASDAQ:NVDA) Stock Rises as Trump Warns New AI Chip Curbs Could Trigger Trade War",
+   "ts": 1798051533.0,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55WE9KaDQzUjdrN085V25JV0tHaEpvbHRwc21NWkFzM0tZY1Y0WDgxRWJYUlhUZTM3ZGVmbUhWdk9zVTZkZUlPSmhqXzFzSFJ3VnAxUWwzcXhSRjh0NGJwb3h4Um1kNldRU3U1RXRiZzRmeV9lQWp3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Investor's Business Daily",
+   "t": 1798051766.352979,
+   "title": "SpaceX, IBD Stock Of The Day, Stock Pops 5% After Double Catch, Nvidia Report",
+   "ts": 1798050960.0,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcmkzOEpJNHRTdWVGdTZDd1FYWXF2ZkdsTUpqbmp5Mjl1MDE0MGxZZjJBOS1LWWdWLXJhUDBYbngwWHNVbmhBUzV2VTlYS1ZhVE9YXzQ1Rkd5Z2dZdG4tRUpwQ1gtX0NZTFRJUEdwRXhWOERTdFd2WGRtYS0xeHFLOG5vcXhQeFM4a1hmdlQ2anFQVWJiUFBWWkJQR293ZUlZVnNHaWlLV1RmM3FPeU9jaG1sS3lWZkE0bFRXVXZsbEU?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Invezz",
+   "t": 1798051766.352979,
+   "title": "Why Nvidia's credit downgrade is bad news for OpenAI",
+   "ts": 1798049326.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0g2bDktYkNVdmIyQjNDWF9VZjRMSDB5MV9IX2RROHJYeHpDcmR6bnN6MTJMNlpmc1pTb3FLcWpxVUVMNGZvRFFKOUJDaXBSaVNpYkRER2psT0hUZXdqVFlIbVBoOVRkamdQVnl5MFN0OVZpTTcxMF91cWFBU2hWcEVOZTFDS0VfWE5zN3FsaTYzSmQt?oc=5"
   }
  ],
  "journal": [],
@@ -1063,6 +1063,7 @@
   "15ae46e81044": 1797958486.027028,
   "15cc7587a619": 1797840455.306069,
   "15dd584d1e6e": 1797857718.922097,
+  "160980e6fe69": 1798051766.352979,
   "16796dad606c": 1797927377.80871,
   "16d1eb3838f2": 1797939040.607495,
   "174e766bdca8": 1798049895.452835,
@@ -1300,6 +1301,7 @@
   "7799db9f2f36": 1797856926.068426,
   "77d3695cbd45": 1797834438.262661,
   "786bb415429d": 1798047039.566981,
+  "78ccf3797131": 1798051766.352979,
   "791cace24b0f": 1797866680.849338,
   "7930fc46bc65": 1797839771.551046,
   "7ac4055d6add": 1797921419.718623,
@@ -1406,6 +1408,7 @@
   "a6adccb81966": 1797965796.809859,
   "a7a35c1722bb": 1798009965.752643,
   "a7b0af0dfd7d": 1798007847.322823,
+  "a8985c5d1a76": 1798051766.352979,
   "a8dfb7409738": 1797954280.928897,
   "a986a277a544": 1798013394.209837,
   "a99959e48668": 1797888926.777693,
@@ -2303,6 +2306,19 @@
     "msft",
     "palantir",
     "yorkville"
+   ]
+  },
+  "160980e6fe69": {
+   "t": 1798051766.352979,
+   "tk": null,
+   "w": [
+    "bad",
+    "credit",
+    "downgrade",
+    "news",
+    "nvidia",
+    "openai",
+    "why"
    ]
   },
   "16796dad606c": {
@@ -5908,6 +5924,24 @@
     "unprecedented"
    ]
   },
+  "78ccf3797131": {
+   "t": 1798051766.352979,
+   "tk": null,
+   "w": [
+    "chip",
+    "could",
+    "curbs",
+    "nasdaq",
+    "nvda",
+    "nvidia",
+    "rises",
+    "trade",
+    "trigger",
+    "trump",
+    "war",
+    "warns"
+   ]
+  },
   "791cace24b0f": {
    "t": 1797866680.849338,
    "tk": null,
@@ -7368,6 +7402,20 @@
     "street",
     "tech",
     "wall"
+   ]
+  },
+  "a8985c5d1a76": {
+   "t": 1798051766.352979,
+   "tk": null,
+   "w": [
+    "5",
+    "catch",
+    "day",
+    "double",
+    "ibd",
+    "nvidia",
+    "pops",
+    "spacex"
    ]
   },
   "a8dfb7409738": {
