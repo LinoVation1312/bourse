@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "MarketWatch",
-   "t": 1798025020.552431,
-   "title": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
-   "ts": 1798024560.0,
-   "url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1798025825.945492,
-   "title": "Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets China Chip Exports",
-   "ts": 1798024241.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNekNjeUFsSG9qd1phMHhKX0dOaW1XX1VIVVM1XzFMMm1yR2JQV3doSlcyWHIxeU1Vd0tPeHVRYXctYlZGclRLYklyN2FLR1otWU9IRmE4YnM0Qjd0Nzc0WkRYUk9rQ01NTHc5RWRXc096WHBJbnNMaXBBekM0TFZyTHdHc0RzTTdMTXpMTUdDNXMtUQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Reuters",
    "t": 1798025825.945492,
@@ -979,6 +961,24 @@
    "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
    "ts": 1798035896.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRENWVVFxQzlLX2hWUlVKemxOYVFLcmczWEtTdXJxbVV1R04xNXVycnc3TzI5djRTbG5PMS1FSHBuUl82RlRFSzg3RDdSWHRQZktpSlAxNGlGRkxNNUNTTGdxNUI1WGJEbEE1RzhTQWYwOWNpdDhEMF8teU9jWUROTGdPSWhnYzBxYU5iSTB5UEdPcmhWVFphRw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 8,
+   "src": "MarketWatch",
+   "t": 1798045846.700642,
+   "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+   "ts": 1798045140.0,
+   "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798045846.700642,
+   "title": "ProShares Investment Grade—Interest Rate Hedged ETF declares monthly distribution of $0.3485",
+   "ts": 1798045569.0,
+   "url": "https://seekingalpha.com/news/4686365-proshares-investment-gradeinterest-rate-hedged-etf-declares-monthly-distribution-of-03485?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1319,6 +1319,7 @@
   "84c539fe1ae1": 1797878052.509077,
   "84d5969c02cc": 1797939040.607495,
   "85379f9ae008": 1797841384.747513,
+  "8584bfbde90c": 1798045846.700642,
   "86a1c4508d18": 1797927377.80871,
   "86a1ef2e7dd5": 1797959488.358705,
   "86a9bdb9a1aa": 1798017409.750707,
@@ -1364,6 +1365,8 @@
   "9a957573f0ba": 1797958486.027028,
   "9ac1ed04d8d2": 1797967689.156483,
   "9ad08eaeed04": 1797965410.346118,
+  "9af4a120b4a5": 1798045846.700642,
+  "9b708a43b217": 1798045846.700642,
   "9bba9ef5e130": 1798041053.50026,
   "9be59673277e": 1798028497.095241,
   "9be7c750c2bd": 1798044773.318082,
@@ -1385,6 +1388,7 @@
   "a318041d0c6b": 1797973825.337888,
   "a37ced6588b9": 1797963065.533314,
   "a4a5681b076e": 1797965410.346118,
+  "a4be2948e21e": 1798045846.700642,
   "a6154a8956e4": 1798038404.036397,
   "a6adccb81966": 1797965796.809859,
   "a7a35c1722bb": 1798009965.752643,
@@ -6077,6 +6081,24 @@
     "slide"
    ]
   },
+  "8584bfbde90c": {
+   "t": 1798045846.700642,
+   "tk": null,
+   "w": [
+    "0",
+    "3485",
+    "declares",
+    "distribution",
+    "etf",
+    "grade",
+    "hedged",
+    "interest",
+    "investment",
+    "monthly",
+    "proshares",
+    "rate"
+   ]
+  },
   "86a1c4508d18": {
    "t": 1797927377.80871,
    "tk": null,
@@ -6698,6 +6720,24 @@
     "three"
    ]
   },
+  "9b708a43b217": {
+   "t": 1798045846.700642,
+   "tk": null,
+   "w": [
+    "banning",
+    "china",
+    "critical",
+    "earth",
+    "exports",
+    "mineral",
+    "rare",
+    "surge",
+    "threatening",
+    "trade",
+    "war",
+    "weighs"
+   ]
+  },
   "9bba9ef5e130": {
    "t": 1798041053.50026,
    "tk": null,
@@ -7014,6 +7054,22 @@
     "peers",
     "quantumscape",
     "retreats"
+   ]
+  },
+  "a4be2948e21e": {
+   "t": 1798045846.700642,
+   "tk": "SPCX",
+   "w": [
+    "250",
+    "5",
+    "buildout",
+    "dubs",
+    "ives",
+    "landlord",
+    "lifts",
+    "soars",
+    "spacex",
+    "target"
    ]
   },
   "a6154a8956e4": {
