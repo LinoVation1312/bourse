@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797959488.358705,
-   "title": "Salesforce Is Down by 36% in 5 Years. This Is Getting Ridiculous.",
-   "ts": 1797958022.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU01vNXE2Z3poZ0ZvTGFuSklGcno3bXpJTFhYREpqREJGeEpPMnhvdmhoZHloYXM3T3YxWG1rQTMwNzNFdVlwdXdEU3RNelVWZE1UWXpQTlVhNTZ6dVpUcHZYQUlFRFBSWnFfd3ZDdjlmZTVvOExZaHMtLXRncUdoMGZOWmpYUHVJN3VuUGF5WURpVFZrYkE?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Idéal Investisseur",
@@ -979,6 +970,15 @@
    "title": "Indigo Stock Price, HPCL Share Price Fall as Brent Crude Surges 4% to $94.20 Amid West Asia Tensions",
    "ts": 1798018606.0,
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS3g3WVlhSGZyMWlLSmdleVpUVDluY0pHbFlLZHFwenNGcXczSTI3RUFmVWVraklFZVFyX3VfcF80QjFPNm9aUFNnWWhvRWM3czFIQS1XTHE3dFgydk84TklldFRJYzN0WnJrYTFMMkdhU1Z6WTZOSjlBQmljXzBjYzdHVExWQWhKMUs5UGR1VTMtTzcwb3ZjdnJpZ1o2RE5ZY3ZEelZXaWdWYmdLMFZJTVNXaVFCTnZqczVZa0tUelJqeS1OQ1h1Zzljc19acFhP?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Limapagi",
+   "t": 1798019855.473329,
+   "title": "Stock Futures Fall as US Inflation Data Tests Rate Outlook",
+   "ts": 1798016583.0,
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wU21lSHV1R3FlYXlRSHhFVUN6VC1vTnd5LUZyRkQ4UXdCRkhfSHVpaThiQlJYZUN6di1YWU1sVy1XbWNxVWxpRE8ybG1FNU9MWWpiYUlNTmRjdm4wMWdpVTdyMGMtSHBWZXNpSGJBSTc?oc=5"
   }
  ],
  "journal": [],
@@ -1406,6 +1406,7 @@
   "f23601f73d38": 1797929633.601638,
   "f358c36bd191": 1797880239.856917,
   "f36fa6a686de": 1797961504.409397,
+  "f45e9b3a26e3": 1798019855.473329,
   "f64e6c2e904d": 1797944022.266794,
   "f70dc98ac25a": 1797958108.719509,
   "f790c5a77baa": 1798006071.772668,
@@ -7193,6 +7194,19 @@
     "spacex",
     "surge",
     "tvl"
+   ]
+  },
+  "f45e9b3a26e3": {
+   "t": 1798019855.473329,
+   "tk": null,
+   "w": [
+    "data",
+    "fall",
+    "futures",
+    "inflation",
+    "outlook",
+    "rate",
+    "tests"
    ]
   },
   "f64e6c2e904d": {
