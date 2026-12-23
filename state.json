@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1798034128.758259,
-   "title": "Nasdaq futures fall after hot inflation number, chip stock decline puts year-end rally on hold: Live updates",
-   "ts": 1798032909.0,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "Moomoo",
    "t": 1798034615.487374,
@@ -979,6 +970,15 @@
    "title": "Endeavour Silver Corp. Enters into Arrangement Agreement with First Majestic Silver Corp. for Acquisition Valued at approximately US$2.6 billion",
    "ts": 1798051140.0,
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSm15c2F4VEsyYzlMSzJ4M1p6eTVFZS1PUlE1UjhYaVhsVzdkQWh6VkpBU3FYc2s3d1RHZlRkZG5JVzlCMk8wQmZhQUxmcUpibXJHTlNUU2IyRWN6NnlNS1JzTC1YRmpkUW81VVVjS3lQYm9YOFlqXzJQSGg2YmlHVS1maVhvX2VxY2V1ZzVkZEFJd2dZdnROV0E5U0VmMU90ZEhaWjBwNndOYWNSN2NlSURlWkpUVWJYaEo4MVpR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "JournalArta",
+   "t": 1798054401.723395,
+   "title": "Goldman, JPMorgan Solar Bet: $201M of TAN in Two Stocks",
+   "ts": 1798052254.0,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMnFQVDIzOFhsLUExNVNsOHFnMDZkSEoxQkc2SUFWa0h2WmExTU90UUtpS2hIUDJ0Sm41UEZRWHlTLW5ORXVldTRMcC01a3g5dFBQdXVwU1oxZHEzRXRtRGZ0Vm5NRzFBakpwbEUtdjk1dXlGVkR6ZGdUOTBWMXZLSTQ4LUpiaDZVX2ljOWdld3JENDVlbnZUQ0wxaXgzeEZydUU1MVk4bUdFRXRJUmRJWDBEYWowb3MzOHBN?oc=5"
   }
  ],
  "journal": [],
@@ -1329,6 +1329,7 @@
   "82eab757703d": 1797958108.719509,
   "830f3408d774": 1798018704.146979,
   "831adf8de81d": 1798026224.51427,
+  "833054bb7617": 1798054401.723395,
   "8357c6770d3f": 1797876423.275085,
   "836bfa13473b": 1797928838.425742,
   "83b8c548b67a": 1798043620.610406,
@@ -6319,6 +6320,19 @@
     "sees",
     "spacex",
     "upgrades"
+   ]
+  },
+  "833054bb7617": {
+   "t": 1798054401.723395,
+   "tk": null,
+   "w": [
+    "201m",
+    "bet",
+    "goldman",
+    "jpmorgan",
+    "solar",
+    "tan",
+    "two"
    ]
   },
   "8357c6770d3f": {
