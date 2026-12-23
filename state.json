@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1797961504.409397,
-   "title": "Nvidia stock extends losses as S&P cuts chip giant's credit rating",
-   "ts": 1797961129.0,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Bloomberg",
-   "t": 1797961504.409397,
-   "title": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’",
-   "ts": 1797960580.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Le Revenu",
    "t": 1797962278.562905,
@@ -979,6 +961,24 @@
    "title": "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3%",
    "ts": 1798019325.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY2xRMmxyR1dxQ1lMTDRSOWVTTDZhbDdMR25ManA1bmp0SXMteU90RUY0SnQtVlFSWndEcy1FeWpPanNTdThBQVpXR2daTGhoaDhqWHVvRDZDVzZrWjFLNHdMM2lLT2VaakR5OHA4alh6aHVwanVGamhTVkVjLUc4UUxWbE5yLU14TDctNFljQ0hYT1pRa2x4Z21kOA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1798021045.93423,
+   "title": "Trump warns China chip export bill could spark trade war - report",
+   "ts": 1798020590.0,
+   "url": "https://seekingalpha.com/news/4686025-trump-warns-china-chip-export-bill-could-spark-trade-war---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1798021045.93423,
+   "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+   "ts": 1798020392.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5"
   }
  ],
  "journal": [],
@@ -1107,6 +1107,7 @@
   "3c5c07219456": 1797869809.414299,
   "3c60c1093b44": 1797881836.781073,
   "3c808b788df9": 1797932209.599303,
+  "3ce8bb0a3ca0": 1798021045.93423,
   "3dbbbd0c5a18": 1797851486.026959,
   "3dfe1cb24648": 1797863113.06947,
   "3e71087e4e20": 1797949728.711293,
@@ -1290,6 +1291,7 @@
   "9bee90c01c37": 1797946039.015147,
   "9cbd9516b892": 1797834438.262661,
   "9dedd183f886": 1797864731.978444,
+  "9f777914001b": 1798021045.93423,
   "9fc3d97c148e": 1797889733.760854,
   "a06dd708eb2d": 1797855786.896569,
   "a0a4723d5d8e": 1797945636.669357,
@@ -2926,6 +2928,22 @@
     "reit",
     "risk",
     "uncertainty"
+   ]
+  },
+  "3ce8bb0a3ca0": {
+   "t": 1798021045.93423,
+   "tk": null,
+   "w": [
+    "bill",
+    "china",
+    "chip",
+    "could",
+    "export",
+    "spark",
+    "trade",
+    "trump",
+    "war",
+    "warns"
    ]
   },
   "3dbbbd0c5a18": {
@@ -5560,6 +5578,22 @@
     "recovery",
     "surges",
     "week"
+   ]
+  },
+  "9f777914001b": {
+   "t": 1798021045.93423,
+   "tk": null,
+   "w": [
+    "asked",
+    "bill",
+    "chips",
+    "control",
+    "export",
+    "see",
+    "sign",
+    "trump",
+    "when",
+    "will"
    ]
   },
   "9fc3d97c148e": {
