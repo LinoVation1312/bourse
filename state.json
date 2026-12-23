@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1797973825.337888,
-   "title": "Nvidia chips found this year in Iranian drones - NYT.|FJ",
-   "ts": 1797973466.0,
-   "url": "https://t.me/FinancialJuice/154749"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "marketscreener.com",
    "t": 1797973825.337888,
    "title": "US Equity Indexes Fall as Chips Export Control Legislation Knocks Out Semiconductors",
@@ -979,6 +970,15 @@
    "title": "Trump Signals No Immediate Plan to Strike Iran, Oil Prices Retreat and US Stock Futures Surge",
    "ts": 1798026900.0,
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15NFZFcWtUZ050UktQS2ZSYkpNYThTQWNzUElFOUk2ekRwTTBOV0xlejVqWmZNTWYxZUVxRVVVNWFaUUt0ZE9YR2FDMUVHNWRSOVJPaW0tSFhiN1NuR3oxenB0SEhoRk82ancwd0hTd2ljQTVLbkE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798030507.807956,
+   "title": "Citi sees Anthropic revenue topping $1 trillion by 2031, backs $185 target",
+   "ts": 1798029562.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcUt1VGdsMF9uUnY4M202dnpzWHJVc1FBT25FYnNjWTcxbVdEWHgtZUtweVlTQ2xHcE1KaGZSNmJILTFidjZCZjA0Slp4Yk5MWGxqdWZpdkhDbTBYRFZhRnRkdEN3SG45ZE1YaGRUa2U5Wm9BdFhRSUR4SzZ6ZEZSLUNNYVRlRmFrMHY3UWxJMnctLVhKOHZQUUVMUkl0aUZI?oc=5"
   }
  ],
  "journal": [],
@@ -1177,6 +1177,7 @@
   "55e590ba4960": 1797923547.489229,
   "5626ef8e15a2": 1797926448.873098,
   "56441fe2da56": 1797863113.06947,
+  "5692f528e510": 1798030507.807956,
   "57ae869bdd67": 1798024562.133619,
   "5a1df3a5e4af": 1797863936.324677,
   "5a35aadf6b47": 1798007847.322823,
@@ -1285,6 +1286,7 @@
   "888fa3b0002b": 1798022330.095092,
   "89d77b615b22": 1797929262.538957,
   "89f90217b5e7": 1797860136.055797,
+  "8ac2336babbc": 1798030507.807956,
   "8ad6b9f8613a": 1797850049.718146,
   "8b483ca04f8b": 1797842407.04629,
   "8b4cd09bcb7a": 1798006071.772668,
@@ -5543,6 +5545,23 @@
     "rewrote",
     "swings",
     "year"
+   ]
+  },
+  "8ac2336babbc": {
+   "t": 1798030507.807956,
+   "tk": null,
+   "w": [
+    "1",
+    "185",
+    "2031",
+    "anthropic",
+    "backs",
+    "citi",
+    "revenue",
+    "sees",
+    "target",
+    "topping",
+    "trillion"
    ]
   },
   "8ad6b9f8613a": {
