@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Nasdaq",
-   "t": 1797969296.624361,
-   "title": "Prediction: These Will Be SpaceX's and Tesla's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-   "ts": 1797968520.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSzgtOEhzeUFYYU5ETnFMY194VUdwcWJoZmxJby1JYlJwanRwM05FZk1iX3llQWxHNzNaR25hbThWN1dMbEZNdEptUmNhZWhrYm5DTkd6dUdKWE9nR2pjVHRyX216YkZmU2ZhU2s3akR2dG9TelViYWR3T1JnY2cwLXZwMUNMRDlSUGd6eVFKREZiMmtJMmxSNmZRRGtnN0VyYlpGYl9hTml1ZnVMY1VFQ3BlNmVFZnU1bEE?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1797969701.473696,
-   "title": "FMC Corporation: From Earnings Risk To Default Risk (Rating Downgrade) (NYSE:FMC)",
-   "ts": 1797968840.0,
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbnZCWmgxLXZyd1AzUDIyM0VGcUIxOWZkYThaNzdoejk3SWkzTVVWNlBvN1hSckxBdDgyQmdtYU1BUkd3eEk0aE9xYjhHaDlnQng4a2RaSVNaM3I2MXViMUZnYXpXdzhRNDBhdVNDa2t2dE0tVVJ4ZFRDdXlFN21oNU84clN3c1NZVWE1NUt5aENIMG9tMU9IUzd6d0tQMm1oeWQtUnFiX202SFg3ZmloY0tHa2I1Rm55RzFFM3gwYlptUXFtY0xHaC1qV2pNVXZLaEhxbEh3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1797971213.166731,
@@ -979,6 +961,24 @@
    "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
    "ts": 1798027207.0,
    "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "www.marketscreener.com",
+   "t": 1798029723.933509,
+   "title": "Milan stock exchange extends gains on banks and Stellantis, awaits U.S. PCE data",
+   "ts": 1798029255.0,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOelVhWFdjVTNCZzVrS0xOMElFeGs1MFRFVWp4RDNqaldYVmFtS0JCWkc1RGxPMURxeExNdjBCN3V1aDJHcUJUb3RLTUhYc0tFZ3BuUFdrRmNld1Y3T3BlZG43Vkt1TFl0SjBQMGFmUVVtVGVBNXZsSGZ2clh2ekRwTWJ6c2pKZjBEc0N4VW9CNzRhekJfaDRLd2VvSDZUQW1wUG5mcHNqVDhDTkxOek1sdXQ5NGh5bFo4OFNBekJVQWRxcmpXTTVZOGJhOA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798029723.933509,
+   "title": "Buy Intel at $57: 3-Tranche Plan From $53 to $75 After a 60% Slide",
+   "ts": 1798027869.0,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSDB4ZFV3RHgzLVZTUXgwc0dtbmtVS1B2d3FwWHZqZUE0TWhhMFU1eFpSZHNoTkxFeWRuUkNRYmFSSElMaFNUbkJvNnJQSExrc0ZBZkdUbWZScVdBeFZ3V3JaTzZWTXkzUHM1cExiUmhaS0p6eV9QUlExZ01qeVJQa3lBU1ROYjhWRUQ0WmFIWHE?oc=5"
   }
  ],
  "journal": [],
@@ -1303,6 +1303,7 @@
   "952db2f65744": 1797869809.414299,
   "954fe2be88ce": 1797878851.597978,
   "95ba8d5e8b24": 1797867863.348255,
+  "95d5cbd75e30": 1798029723.933509,
   "961e2b8ebb57": 1797937844.96702,
   "9641efa36a65": 1798021949.819748,
   "96565c1cc92a": 1797959488.358705,
@@ -1423,6 +1424,7 @@
   "e0cba78c8785": 1797869809.414299,
   "e0f0cda8df28": 1797949272.747482,
   "e1322a1bfb39": 1797869263.24656,
+  "e1c9d5897bf1": 1798029723.933509,
   "e1d60405d587": 1798006071.772668,
   "e1d892d5873b": 1797864731.978444,
   "e2f037268657": 1798007847.322823,
@@ -5786,6 +5788,22 @@
     "tumbles"
    ]
   },
+  "95d5cbd75e30": {
+   "t": 1798029723.933509,
+   "tk": null,
+   "w": [
+    "3",
+    "53",
+    "57",
+    "60",
+    "75",
+    "buy",
+    "intel",
+    "plan",
+    "slide",
+    "tranche"
+   ]
+  },
   "961e2b8ebb57": {
    "t": 1797937844.96702,
    "tk": null,
@@ -7549,6 +7567,21 @@
     "first",
     "nasdaq",
     "sinks"
+   ]
+  },
+  "e1c9d5897bf1": {
+   "t": 1798029723.933509,
+   "tk": null,
+   "w": [
+    "awaits",
+    "banks",
+    "data",
+    "exchange",
+    "extends",
+    "gains",
+    "milan",
+    "pce",
+    "stellantis"
    ]
   },
   "e1d60405d587": {
