@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Idéal Investisseur",
-   "t": 1798013394.209837,
-   "title": "Eurazeo expects more than €4.6 billion in fundraising, but a 7% to 9% decline in its portfolio",
-   "ts": 1798012860.0,
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORDZRQ0NhMExxV3h3MzZPNWcwWW9sWlprUTV2emNqNHlwUlp6MjkxcUR6bE4wTXg0Q3Q5c1F5NDMteU1odmJ0SDNCNURzdHVVcWlQbmU4ckU0MXJZbkhGamllalk1V2dFWDBSVTNmdlBFV2p2ejhQMlNfQVJhdFoxVDl4RlJIOTRxQW5XS3BvUnFCNXRKWXNGRWRIS1dfM2xnSTE4UlF3M2hRRmxXOUx6QVdzUmpqMjg2Zk8yOGRLUERWcE9oVjlKV0xsdjFLTE9CNHVnNHJYYWhSQVRJTFNfOGgtdUJ0MU0?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "The Economic Times",
@@ -979,6 +970,15 @@
    "title": "Oil prices fall after Trump rules out immediate military action against Iran - Reuters",
    "ts": 1798036595.0,
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "TIKR.com",
+   "t": 1798038888.438741,
+   "title": "Alphabet Holds 29 Stocks, but 95% of Its Stock Portfolio Is One: $84 Billion of SpaceX",
+   "ts": 1798038457.0,
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOb1c3UUJMS2N2TlhMUFphTjk1bWVOcTFkVUVNQjAwSVZ1ZURqZWlBN0cwa2l5d2pnSHJLUjhiY3NOUjYwR29DaFhmWkZRUlFmazJjRGtFZ18xak5nczVndlRtbWloWW1EZUpVS1BGZ2VPRTBnV0hfM2N0Nmd4enNPWVAzQllTdXFXVXl3TENaVXBROGM2QWt2MFZ3dVIzckNmS2Q3RVBpbDViWENvZk8zTWpLSW54ek5ZRWJoRU0wenJhVzNyUDdrSlNOaWh4U0tLOEdZblJHM3NuQ2hENlpYc05pYw?oc=5"
   }
  ],
  "journal": [],
@@ -1439,6 +1439,7 @@
   "d2e59f3a79e6": 1797927377.80871,
   "d318bfd63dea": 1797967689.156483,
   "d3c0a7fa2a14": 1797868249.691465,
+  "d5c8f32d8d40": 1798038888.438741,
   "d5eef292d6ad": 1797847224.717969,
   "d66b95cea91f": 1797964604.65709,
   "d717ecd8b536": 1797855043.140948,
@@ -1505,6 +1506,7 @@
   "fb1e06dfbb1c": 1797933014.385329,
   "fb8e0a5728dd": 1798022726.230067,
   "fc13ecb184d6": 1797944022.266794,
+  "fc5e94a96316": 1798038888.438741,
   "fca9697ea531": 1797924442.540991,
   "fcd2f305bda4": 1797961504.409397,
   "fd0a992ce9c2": 1797946506.104227,
@@ -7852,6 +7854,22 @@
     "unsolicited"
    ]
   },
+  "d5c8f32d8d40": {
+   "t": 1798038888.438741,
+   "tk": null,
+   "w": [
+    "29",
+    "84",
+    "95",
+    "alphabet",
+    "billion",
+    "but",
+    "holds",
+    "one",
+    "portfolio",
+    "spacex"
+   ]
+  },
   "d5eef292d6ad": {
    "t": 1797847224.717969,
    "tk": null,
@@ -8702,6 +8720,30 @@
     "trillion",
     "wall",
     "weakest"
+   ]
+  },
+  "fc5e94a96316": {
+   "t": 1798038888.438741,
+   "tk": "SPCX",
+   "w": [
+    "20",
+    "250",
+    "buildout",
+    "dan",
+    "drove",
+    "first",
+    "full",
+    "has",
+    "his",
+    "ives",
+    "landlord",
+    "month",
+    "recovery",
+    "spacex",
+    "spcx",
+    "starship",
+    "surged",
+    "target"
    ]
   },
   "fca9697ea531": {
