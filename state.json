@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "NBC News",
-   "t": 1797966346.746045,
-   "title": "New export controls put global AI chip industry on edge, rattling markets",
-   "ts": 1797960761.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797966801.423072,
-   "title": "BlackBerry rallies 15% in six sessions, yet Wall Street sticks to hold",
-   "ts": 1797966732.0,
-   "url": "https://seekingalpha.com/news/4685882-blackberry-rallies-15-in-six-sessions-yet-wall-street-sticks-to-hold?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Investor's Business Daily",
    "t": 1797967286.996997,
    "title": "Stock Market Today: Nasdaq Slammed By Chip Export Control News; Cybersecurity Stocks Skid (Live Coverage)",
@@ -979,6 +961,24 @@
    "title": "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus",
    "ts": 1798024130.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdThUOE5fQWxwYncwSkt4alk1UG93anFFMFJkd0Z5cnBhSE9QX0dBcndPZDZjemhSXzFjU0NEbjgtcHVsTlpycU83RVVNdmx6U3AzWDJyeFZhb1F0UFE5dGxVcHlzeE1LQ3NJZzNPQ0NFTGtlNWtBRExxMkdMV2NXcUtTT2NMOVRLbXhnZlh6eU03WjU1TERVV0hR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "BFM",
+   "t": 1798026224.51427,
+   "title": "La part la plus élevée au monde: Volodymyr Zelensky approuve le budget 2027 de l'Ukraine qui consacre 43% du PIB à la défense avec des dépenses militaires record",
+   "ts": 1798025863.0,
+   "url": "https://www.bfmtv.com/economie/la-part-la-plus-elevee-au-monde-volodymyr-zelensky-approuve-le-budget-2027-de-l-ukraine-qui-consacre-43-du-pib-a-la-defense-avec-des-depenses-militaires-record_AD-202612230348.html"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Investing.com",
+   "t": 1798026224.51427,
+   "title": "Erste upgrades Broadcom, SpaceX and Inditex, sees positive 2027 for stocks",
+   "ts": 1798025989.0,
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT2h4SXBQWThsOUY3RmU0OGQ5eEZYLXltZllsd2lyaDFxaXlla0dTM1NIQndvUUlPLTdGbW1BajVhazdMekMwUkppbThuSTdpMkQ0WDh5SWxicldQaHNrRW83eUhzckxyN3hMMlNNeUI0REVub3JQSG9LQXIzU2RwQ01UcTdZOW9STzNDS0k4X2swSW1vTUFrZWdIdzRCTVpkNE1fV3lUQ2swU19GVncwWkd0bGVYMGFvSzg0UTBNRjBQR3lJVUhGOA?oc=5"
   }
  ],
  "journal": [],
@@ -1261,6 +1261,7 @@
   "826f4d3fcd9b": 1797876423.275085,
   "82eab757703d": 1797958108.719509,
   "830f3408d774": 1798018704.146979,
+  "831adf8de81d": 1798026224.51427,
   "8357c6770d3f": 1797876423.275085,
   "836bfa13473b": 1797928838.425742,
   "84642574aa5a": 1797878457.351677,
@@ -1343,6 +1344,7 @@
   "b6b98b94cb9d": 1797923547.489229,
   "b7e79571af07": 1797888926.777693,
   "b8b9efa73978": 1797961504.409397,
+  "b8dc87e189ef": 1798026224.51427,
   "b98d153e7acf": 1797966346.746045,
   "b9b0a75f9ed9": 1797890515.137584,
   "b9ce7186b7a5": 1797954670.695617,
@@ -5212,6 +5214,20 @@
     "warns"
    ]
   },
+  "831adf8de81d": {
+   "t": 1798026224.51427,
+   "tk": null,
+   "w": [
+    "2027",
+    "broadcom",
+    "erste",
+    "inditex",
+    "positive",
+    "sees",
+    "spacex",
+    "upgrades"
+   ]
+  },
   "8357c6770d3f": {
    "t": 1797876423.275085,
    "tk": null,
@@ -6358,6 +6374,31 @@
     "nvidia",
     "rating",
     "senior"
+   ]
+  },
+  "b8dc87e189ef": {
+   "t": 1798026224.51427,
+   "tk": null,
+   "w": [
+    "2027",
+    "43",
+    "approuve",
+    "avec",
+    "budget",
+    "consacre",
+    "défense",
+    "dépenses",
+    "militaires",
+    "monde",
+    "part",
+    "pib",
+    "plus",
+    "qui",
+    "record",
+    "ukraine",
+    "volodymyr",
+    "zelensky",
+    "élevée"
    ]
   },
   "b98d153e7acf": {
