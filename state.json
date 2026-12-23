@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "The Globe and Mail",
-   "t": 1798039771.153733,
-   "title": "‘For Our Shareholders, It’s Gonna Turn Out Fantastic,’ Says Jensen Huang. NVDA Has Jumped 13% in a Week but Is Still Down 27% This Year",
-   "ts": 1798036883.0,
-   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPdldHSUxFejRDX0hYXzF1Sl9fZUo1MVJvdnFRNTBITXN4ZXlWUUhUWVJmR1draFhzakdHc1B0aEpfUlhZWEY1TFZCODR6VWJhdy1GWjBaUVdVaTZGa2RPUVJMNEFnT1Fyb29SeDN0YVg2SjVvaHp1Z0dWSHFhOUJnTEllOG10N1czVGl3LWZBUGVuU0Y1UnpHcm4tOE5YSFpWUHJ6OFdPNm1vRDdOS2F0aWpUejF6N08yanJtZlBXT0Y2QS1VbmxqQ1lJejcyREpRSGwtR1R2T3JZaEl5YXB2YVdPRHd1Y2tMS1ktTkFERGhCQmFENEhoM2JMNkVGS0tPQldLQm9iWmtYbkdQQVFXOXJqR0U3TkpCLXFXckFpTHM3M19fMnFMNHlkdllGbFpCX2RhTFV6dw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798039771.153733,
-   "title": "Microsoft and Alphabet Have 6 Trading Days to Avoid Their First Losing Year Since 2022",
-   "ts": 1798038493.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTmdKN1FObkZadHRrM2VGRDlwbk1yTmxlLXhheXJ0bnRvaWljcHM1X3h1ZXNRWndhNjU0bHJTVzlhaWdCTnp3b0E5NF84R2gtMWZCVHFPN1l3ZU1wM3lpMnl4Zm45Qm5RdUJGdkIyVVJPWnFKRXl6WEtTNzNYUkZ2Z2lJQ3Y2ajNybnZxNTRuaHBFd0w2eXhPMEpVMkdHZ1k?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Reuters",
    "t": 1798040215.451411,
@@ -979,6 +961,24 @@
    "title": "Anthropic finishes higher by 11%, now up 71% over past month (ANT)",
    "ts": 1798060780.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOHVFSGNQOVRSa1B3dmVBN1JVOTktN3NnM1h4ZGhHUGZyVVMzLUZLcWFoLWlUSklkQklUMHliNFhLZkdWelpZcmhPUFQtV0ExUWJNQXpPTElrNk9ydnpNUFN6ZUVJRWV4dVZCX3o1cmpzbzhoSzcyOHJGVTFaQWhIMU5mTHhLWkF6NkM0bF9PUmg5cDFhVVFUV2FQTQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "marketscreener.com",
+   "t": 1798061772.183575,
+   "title": "US Equity Indexes End Higher as November Inflation Cools, Oil Prices Decline",
+   "ts": 1798060878.0,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMURDMTd5d3I4SkFDZWxNai1yeHA3TE1QcVJ1b0FsMUhkcm9BWURPcUhMMi1aOWFqdVVqSmdDaXZodWpYMWVOOUlBeFgzSjBuWFpibmpVREhJd2dpYjRMemtua2RaSDlWNWFGMlJ4QzV4a2NKdlJ6dFdaUk1VZUJMSDNjanl2aU9ERGtIWWhsclFNajVpZUctYVFPTFlqMFJsVHlOYmVuXzZLWDc4QjVvZjB6SmtoTlIyejBDck51X2lDT2ducnl3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance Singapore",
+   "t": 1798061772.183575,
+   "title": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation",
+   "ts": 1798060863.0,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRDE3NkFQVFpabG1KY0l0SFg1SHFvNFdqaHhBRjd0UEpxOTVSTGJMWWRiSk9FYVd1SGlmbkJpdzZ6OXdhTjFTNHlZVEZUVExkeWdmQ21UMzhUekx1X3VsM25aLTNEaWpxeFFWVVJjUDVFTFFUV251N3haZ0U3SkxjY1ZudVl3M3Q0?oc=5"
   }
  ],
  "journal": [],
@@ -1368,6 +1368,7 @@
   "8ac2336babbc": 1798030507.807956,
   "8ad6b9f8613a": 1797850049.718146,
   "8b19ce3054c8": 1798060896.93275,
+  "8b3569debd3b": 1798061772.183575,
   "8b483ca04f8b": 1797842407.04629,
   "8b4cd09bcb7a": 1798006071.772668,
   "8bc269bb75dd": 1798013394.209837,
@@ -1519,6 +1520,7 @@
   "cf28c0473d07": 1798061305.080524,
   "cf2d9301f42b": 1797851879.855094,
   "cf66ec5364b0": 1797933392.149064,
+  "cf7b3b38798f": 1798061772.183575,
   "cf8c35be358d": 1797939428.623759,
   "cfa2847161d6": 1797954280.928897,
   "cfe5e25254e3": 1797941268.846805,
@@ -6871,6 +6873,21 @@
     "what"
    ]
   },
+  "8b3569debd3b": {
+   "t": 1798061772.183575,
+   "tk": null,
+   "w": [
+    "claus",
+    "despite",
+    "high",
+    "hopes",
+    "inflation",
+    "rally",
+    "rise",
+    "santa",
+    "stoking"
+   ]
+  },
   "8b483ca04f8b": {
    "t": 1797842407.04629,
    "tk": null,
@@ -9030,6 +9047,22 @@
     "one",
     "rebound",
     "worldline"
+   ]
+  },
+  "cf7b3b38798f": {
+   "t": 1798061772.183575,
+   "tk": null,
+   "w": [
+    "cools",
+    "decline",
+    "end",
+    "equity",
+    "higher",
+    "indexes",
+    "inflation",
+    "november",
+    "oil",
+    "prices"
    ]
   },
   "cf8c35be358d": {
