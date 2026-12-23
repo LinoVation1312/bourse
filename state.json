@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 8,
-   "src": "The Economic Times",
-   "t": 1798006071.772668,
-   "title": "Cochin Shipyard, GRSE, Mazagon Dock shares plunge up to 33% in 2026 but will they rally in 2027? Analysts",
-   "ts": 1798003478.0,
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNcjdMWlFjQ1VxQUR4eFM4cUxNczRONWk0YTRvU1pwMnBBYUwxV3FCN3lIYmZsdnFDT0JKMW1PaDZtZnVSTXZfV1pBZmdkcWFvNHRPcEp2MHpKQkNsWTBzY0VfN3ZDSlI4cXNmblVNNGxPRU9EbFNDZVJaMHk0YUlOY0M4UWN2M2IxeEpYRlNmaFljM2N5SnJCd0Q4YXhPUnNJTHhIWUJRTGVFQjZPWkxBN0F6alFFN0RUbjhCa2k4N0FXenRheERzQWZ3a21yLVlKbEQzbzYzS2tXa3dveFY0bVZ1OUJKdGFJRmpSU3JleEEtM1JmVU4tSkNMWXpTdGNfblYwSjZub3lCZDRqdk1laDZidXIzbmVRY0lfeTRB0gGjAkFVX3lxTFBZNExLa1QzZFRoRlRwM1d5MmQxR2V1QjQ3TjJqWDVGbGNzVXhEOEVSYTQyZEJTb0FjVm5XUDJ4MUc3cWhMWm45T2Fub0xKTzlyY0FCYWxVMEI0NktRakJJUmxYYmtCUW5ZMWdrc3pCYmpDTXJQT18xNW8xWW0wZHlmNk8tMWRiMlBoV2FLOW9lMFc2NUp1SERRaG5tTkRfdmtJNzAwMkw1NGQ5Rkx1QmpQeDdkNUlWTEpOLVFJRXRCbWF6R3BFcy1BaGx2VnVVS29adDdubmRSUHpkeEtkNDNoYWh6YmdCX0FYZ2VyNGVKMGxFY09oTFhWME9DbnZSLW56ckdvNkFNQ2FGU1hybGhKcjVqRzZkZmpUQTlHOHdpdzNKRQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1798006071.772668,
-   "title": "BOJ minutes back gradual rate hikes, faster ETF sales starting January 2027",
-   "ts": 1798004696.0,
-   "url": "https://seekingalpha.com/news/4685989-boj-minutes-back-gradual-rate-hikes-faster-etf-sales-starting-january-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "CNBC",
@@ -979,6 +961,24 @@
    "title": "Meta Just Gained 11% in a Week as AI Stocks Bounced: Take Profits, or Buy More?",
    "ts": 1798032360.0,
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTTJfa3diUlFibkxsMnJqby1OQy1XU2NBY1JHRGc5bFdmX0Y4ZXZycGlIdzEza25GM3FqOVoxbzdIRUxvYWwzMGhLOHVCWFplMENWM3lKdHBSai1FdXpBajhGZEVSSFMwNlRGSFFPcnVOd18tNDNTWDdwNkdFa2N2VktYcldlc1ZZeWFFaDFxZ2RiZkU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1798034128.758259,
+   "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
+   "ts": 1798025592.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1798034128.758259,
+   "title": "Nasdaq futures fall after hot inflation number, chip stock decline puts year-end rally on hold: Live updates",
+   "ts": 1798032909.0,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5"
   }
  ],
  "journal": [],
@@ -1011,6 +1011,7 @@
   ]
  },
  "news_seen": {
+  "00ca519a99f4": 1798034128.758259,
   "013d01b51493": 1798021949.819748,
   "0201c38479cc": 1797887120.575038,
   "02bc5f1899d1": 1797870265.425915,
@@ -1374,6 +1375,7 @@
   "ba00c624ab9b": 1798024171.830658,
   "ba8565d29abb": 1797942719.151675,
   "bbbdd9bdf72c": 1797958108.719509,
+  "bc0d0805fbe8": 1798034128.758259,
   "bc2a9a7a8088": 1797923547.489229,
   "bce65b564862": 1797890515.137584,
   "bd649fb61dbf": 1797871888.304579,
@@ -1486,6 +1488,27 @@
   "ffe85af24094": 1797875791.032129
  },
  "news_sigs": {
+  "00ca519a99f4": {
+   "t": 1798034128.758259,
+   "tk": null,
+   "w": [
+    "chip",
+    "decline",
+    "end",
+    "fall",
+    "futures",
+    "hold",
+    "hot",
+    "inflation",
+    "live",
+    "nasdaq",
+    "number",
+    "puts",
+    "rally",
+    "updates",
+    "year"
+   ]
+  },
   "0201c38479cc": {
    "t": 1797887120.575038,
    "tk": null,
@@ -6821,6 +6844,20 @@
     "sinks",
     "today",
     "trigger"
+   ]
+  },
+  "bc0d0805fbe8": {
+   "t": 1798034128.758259,
+   "tk": null,
+   "w": [
+    "affirms",
+    "fed",
+    "hikes",
+    "inflation",
+    "outlook",
+    "pce",
+    "steady",
+    "treasuries"
    ]
   },
   "bc2a9a7a8088": {
