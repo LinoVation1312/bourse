@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "NewsGhana",
-   "t": 1797963065.533314,
-   "title": "NewGold slides 16% as GSE index sheds 52 points",
-   "ts": 1797959520.0,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aSUxKYngzaTNudTJwaHota2ZhUjRMZ1p1TzdPWmwxcjZPY2t2dURSekxDZmRpUGVtSU9MOGZsZW9vYW1FWWVXOGdiZUxNWnl5N0l1UjdFcEtnSDdnUHBseXFhVHgxSm5STUVPbE10Vk5NT2xBZVQw?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 4,
    "src": "The Motley Fool",
@@ -979,6 +970,15 @@
    "title": "Weakest Borrowers Face a $2.1 Trillion Debt Wall They Can’t Escape",
    "ts": 1798022451.0,
    "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/weakest-borrowers-face-a-2-1-trillion-debt-wall-they-can-t-escape"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Admirals",
+   "t": 1798023122.415893,
+   "title": "Pre-Election Year 2027 Stock Market: Pattern vs the Fed",
+   "ts": 1798022730.0,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTdUNU9YMmo3REtzQThDZHl5M05mTGZHOXhXSXJTcGthV2dabmdncGQyMFFpSlVyZHhHVkhlRjh1QjF0Zkd1X3lBMzVCTVNSQ29NdDdiZjE2NTY2VWtSZ2R1aWJMS2JDNUp3VE9CRXlrMUhMTWdGTUlhN1VWeE84NVdKWHFWUG5CUG8xcWVB?oc=5"
   }
  ],
  "journal": [],
@@ -1118,6 +1118,7 @@
   "41d4609b9427": 1797946506.104227,
   "422af9a7ae74": 1797861360.273641,
   "426d8e7a5488": 1797950989.889003,
+  "43a357c965b1": 1798023122.415893,
   "4421337f9784": 1797929996.207753,
   "45a97ec3349a": 1797923547.489229,
   "45cc891a2dc5": 1798020534.814104,
@@ -1131,6 +1132,7 @@
   "48c271bd26fd": 1797949272.747482,
   "48eed2e27c1f": 1797956821.84982,
   "48f644c51455": 1797976191.127044,
+  "49468e54d8cd": 1798023122.415893,
   "494b4144b424": 1797868249.691465,
   "49d3a267ad87": 1797966801.423072,
   "49e810befda7": 1797886598.406313,
@@ -1146,6 +1148,7 @@
   "4e1a3815e60f": 1797857326.473436,
   "5070e09b67ee": 1797867863.348255,
   "50eb1ed0b666": 1797866680.849338,
+  "5176347d4703": 1798023122.415893,
   "520d9cdcd364": 1797926448.873098,
   "526c5da10e2c": 1797882610.99149,
   "52dc23516c14": 1797961120.130102,
@@ -3103,6 +3106,19 @@
     "nvidia",
     "pressure",
     "risks"
+   ]
+  },
+  "43a357c965b1": {
+   "t": 1798023122.415893,
+   "tk": null,
+   "w": [
+    "2027",
+    "election",
+    "fed",
+    "market",
+    "pattern",
+    "pre",
+    "year"
    ]
   },
   "4421337f9784": {
