@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Nacionale",
-   "t": 1797965796.809859,
-   "title": "Why did consumer confidence drop in December? Job worries, falling stocks and more Fed rate hikes",
-   "ts": 1797965140.0,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVDE3Zk9uVk9fUUt6VXdnQ09oMWZ0WDk3TGFfMDlCQ282SWxrOEowVG80NmNqdEdnSXRKZWtCOFZja2J6bXlYMnlBOFlVcEd1cjVNSlZTOTdGX1o2bndPM1ZMR1lBNXpMeFdkM3RrQzhEOFg3cDdwaFdwd293U3lUZ293MXp5ZzU0czJaM0JXMEcwZThiUEJmXzdWR2NmWGhRcndOSFRWbG5jcnlrd29odEpkYVNOYUE1dnp2SEc2aw?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "Invezz",
@@ -979,6 +970,15 @@
    "title": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
    "ts": 1798023480.0,
    "url": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Business Upturn",
+   "t": 1798024562.133619,
+   "title": "Jindal Drilling shares surge 13% to ₹548.90 on heavy volume",
+   "ts": 1798022504.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWUpLd3ZMVU1WaTlWZmpBQmVOblRpVHlWMGZ0aDNWcmJyMHhybzM4UHpENEdFcm56Q1k1b2loVVJDU3VXc25USVZTaFlycG9NcUJuX3dubF8wcXlDUWpPU1BHN0tMVWdpWWxuY0hIX0h4b3ZZOWRjQS1LUzRfbGl5ZHlUSWVZMWlYRzlRdVNmN3NoOHlnTi12bDh6aHpESEJ6ZmJvcC1CY3ktRzFQ?oc=5"
   }
  ],
  "journal": [],
@@ -1167,6 +1167,7 @@
   "55e590ba4960": 1797923547.489229,
   "5626ef8e15a2": 1797926448.873098,
   "56441fe2da56": 1797863113.06947,
+  "57ae869bdd67": 1798024562.133619,
   "5a1df3a5e4af": 1797863936.324677,
   "5a35aadf6b47": 1798007847.322823,
   "5a8d6a514f00": 1797889733.760854,
@@ -3823,6 +3824,20 @@
     "suze",
     "touted",
     "week"
+   ]
+  },
+  "57ae869bdd67": {
+   "t": 1798024562.133619,
+   "tk": null,
+   "w": [
+    "13",
+    "548",
+    "90",
+    "drilling",
+    "heavy",
+    "jindal",
+    "surge",
+    "volume"
    ]
   },
   "5a1df3a5e4af": {
