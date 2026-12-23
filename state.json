@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 4,
-   "src": "The Motley Fool",
-   "t": 1797963065.533314,
-   "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
-   "ts": 1797962643.0,
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQc29UNWkwUGw1d2NLWGYtRUJ6X0w1MVkyeHEtbzRmOXA3MmcxUGl0MklDVFB2T18wdUNrZ1RqR3l1dER4RWkwbkJNdGlrbzJVR205cHF4dG9oeUp0QkVBcFY1X3EwYWhHMnhGU05rNW1XNjZpM0tFaXJuYVBJbXI0bmpxOHFrV3BlYUlEeVBnZ0RXNEU1RWNabUdKWVVMMXc0REswWVVLYk9ETWRBWTM1d2lHOFVJQXlIMVZMa3BPcWZvMzhfTlhZbV9QOTlLQ0F1UlZTcXFBSXlwVFJocW80Uy1qWkxDS3U2OUdUbUpWM0hHWVZEa1V0d1ZmaEozb3c?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "The Economic Times",
-   "t": 1797963598.307314,
-   "title": "$500 billion wiped out from US stock market today: Why are Nasdaq, Dow and S&P 500 falling today? Nvidia,",
-   "ts": 1797960174.0,
-   "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOZHU4dEJVZF91X09iRWR3UkNVTE1Uc1JybWxpUGtoTFBnTmZsZlBnYVBmMzdKV3Q0R3gybm95M0E3TmxpS3JnZ09wWUxScjhTdlN0OUJpbVprNzJmWkVuVlhaTEZNb2dwaHhGbGhSbUFJcV93cFZYX2MzTlZmbnZxYWFkX084Uk1wLWhSTmNYenhSRW5LT3M2RWxiV2g1Y3FCRGUwVUFkdExHTDU3ZUhyT191UlhtS3BiYWZJNlE0aVI3eFVWSG5zUVlRZDlVSHAxV3l3a2xHZWNXUU84N1Rtd3VrMzk5bFZrdWdUelFHcU8tY1dZaGVucUVFYUxsbDhTdHRaSTcyVUt6RnBqYXNUUHB2WUJuSmVabFBCZU03XzU5MjNCQ2p5WnI3U25JUFpPVlN5T1dUOEJyMk5sUTdYX185ODZNbUZ6YURJR3hNT05aOEYwelY5ZU50djljeEVmQzVyUlZsSDlKeDktUjRCNmFwT2lmeFNLY25yNVN6TjdWb1ZLcFHSAYsDQVVfeXFMTXpCM1hsdUpialV1cElmTUdfSVRGTFpOYUNwTmtJOUZENjI2LWxpQzhtcXRRM3VwNnZRWHlwbi1FUmI2ODFoRFdBS3pCczUtZ1pTUFpkT1FwTGNVN182NFlLN1BCXzBZSUtaY1NZMXhNWVFkemVjdUMzOFIxQ3U5Q2x6OGZid3dmcDBCUXktVzVUY3hZSHRTWTVHWS0tUE1oM196bVJFZGsyUVA3OXo3YmEtdFFkUmtXdmgxcUVCZ2ttTXVhQ3NKeVIxczJtblRoRGd1bWF1aW15QTIwSEp6OFdhTTFrTlNiODZtMFdBdjh5ZWRsTV8xX0xqdTZrTUcxV0gzenNTdVdkVEF1RlBEaU55UTJ2N1Y3UE1aTzJic3V1ZUROaDV6d1p3aGVVTWNOc0lDdlZJY25MYnNtcktVbWZCcUNQbG4wWXdNTUMwT3FHZnVsSGo0NU5xZjhlX3RBSTI4RDNGRWhLaUNCaXRXLW9UNUgyWGR6U2l2ODRjRWpteUk0WF8tdFp6b2s?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "WSJ",
-   "t": 1797964604.65709,
-   "title": "S&P Lowers Nvidia’s Credit Rating",
-   "ts": 1797961620.0,
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LZ0JpTGxTTnJHS2RDZ2VicUFVWEdmLTBhMmZ4YklyV2k3cFVzT000WFAwRGphMm0tTnh1U2RBaXpnTmNmcnRLMnBBQk1INmNkNU80elhSa0RnYVRXWDZiM1pET0FJXzNBdWxES3hac2xnaXFQTFgzTGFB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1797965410.346118,
-   "title": "Rackspace Technology drops 12% as tech stocks retreat, ending a three-day rally (RXT)",
-   "ts": 1797965036.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVG9xLV8tRTh1bDNuWUwyTktDd2w3aTA5UlBpU0Q5Vy1BTWphcTYyRmtFTUo4TUloWTZCd25VWjNSWEJiVkNGbEh3ay1DTmd0aG9GdkNfY3paV0QwN3BwY0ZXdUc3WjA4Z1pzMm16Q1ZMQ1FsYXVuWG9XTzNnR1lUd3U3RkhNTVB4eFRRSjRBbnlibmFzX21Rc3VDVVpNaTl5bUtOTTFUR196b1BDbEdZR0F3bnE4QQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +943,42 @@
    "title": "Pre-Election Year 2027 Stock Market: Pattern vs the Fed",
    "ts": 1798022730.0,
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTdUNU9YMmo3REtzQThDZHl5M05mTGZHOXhXSXJTcGthV2dabmdncGQyMFFpSlVyZHhHVkhlRjh1QjF0Zkd1X3lBMzVCTVNSQ29NdDdiZjE2NTY2VWtSZ2R1aWJMS2JDNUp3VE9CRXlrMUhMTWdGTUlhN1VWeE84NVdKWHFWUG5CUG8xcWVB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1798023486.024119,
+   "title": "Three Semis Drive “About 40% of Earnings Growth Next Year,” per Bryn Talkington. Micron, Nvidia and Broadcom Can’t Slip",
+   "ts": 1798020621.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXZSSWtJMXhhOUlnRFlNRm1lQ2MyRGd4YkFqLV9LSlcyd3JDMWY3QUpFcHY5NWk4b3FPM0hUakduTDVXbnd5aGgtanNoYnExelk3TTNOWjNPR2x0elJSQ0wyYzVrTUVvRFJ4Uzd1TzIzMDZnSVJuLUExQmlVZHRxYkJ1b0paaUZMNTRaWHd6YWtlNk5kUDJCU0pR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "MarketWatch",
+   "t": 1798023486.024119,
+   "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+   "ts": 1798023180.0,
+   "url": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Investir Les Echos",
+   "t": 1798023486.024119,
+   "title": "L'inflation américaine pourrait encourager le rally de Noël... ou le ruiner",
+   "ts": 1798022822.0,
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPelo4UmFZRVV6RTJGRGphX0FNU1M3TUszNUNRWVpxNGE0WXhvUHZ3MTlRUUVrc3RoRzZYN3FTR3ptS3ozcU5nczBGM1p6NU0wbmVMalo0eTN4YWpPT2JvR3liSGgtbkVWbG9QZjhybEI3VmhJUlhjWGxLcDBaQVA5dE9LTTM5MVJNTElFT2ZMRE1oYmNmNU9FVVJkQWQ0VEp0aXJrdUF1TUVpM2t6WE9DQlhDUmU2eUlaUHpINks1RkkxMkUtTFFDSWVUbUNpdFV3ZXo3NVZPVDgzQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "BigGo Finance",
+   "t": 1798023486.024119,
+   "title": "Southbound Funds Cut Hong Kong Stock Purchases by Nearly HK$1 Trillion This Year; HK$6 Trillion Holdings Turn Into Pricing Force",
+   "ts": 1798021560.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzci1mNm1NTXVuT1dkNnRkSjExVTZrYlU1aGZUdk9hTlFwUkk4NUJsTHFSQkU0c2Z0dXNjSGpjTVhrNl9JYlAzbGF2aDFfYndrSkxtdmpCSkNRX2IzUjlXRXJ0aHNsUUJtd2pQV3JVdm1pXzNOS1E?oc=5"
   }
  ],
  "journal": [],
@@ -1025,6 +1025,7 @@
   "096a2f9c9542": 1797937844.96702,
   "0add4f8e40ce": 1797965410.346118,
   "0c15d2fb81ba": 1797834438.262661,
+  "0cc388cf38f4": 1798023486.024119,
   "0dbd54c74271": 1797931790.612796,
   "0e230d2ed859": 1797966801.423072,
   "0f28e8b027f7": 1797889733.760854,
@@ -1112,6 +1113,7 @@
   "3dbbbd0c5a18": 1797851486.026959,
   "3dfe1cb24648": 1797863113.06947,
   "3e71087e4e20": 1797949728.711293,
+  "3e78a97d384e": 1798023486.024119,
   "3f0b4ae6061c": 1797877060.722854,
   "40a7092ea6e0": 1798013394.209837,
   "41a5e94038d4": 1797876423.275085,
@@ -1160,6 +1162,7 @@
   "550a16622484": 1797868249.691465,
   "551602525c9b": 1797883558.60695,
   "55182ba09c9e": 1798016193.958961,
+  "55c0641370f9": 1798023486.024119,
   "55d94ba92565": 1797963065.533314,
   "55e590ba4960": 1797923547.489229,
   "5626ef8e15a2": 1797926448.873098,
@@ -1298,6 +1301,7 @@
   "9bee90c01c37": 1797946039.015147,
   "9cbd9516b892": 1797834438.262661,
   "9dedd183f886": 1797864731.978444,
+  "9e96574a7c6d": 1798023486.024119,
   "9f777914001b": 1798021045.93423,
   "9fc3d97c148e": 1797889733.760854,
   "a06dd708eb2d": 1797855786.896569,
@@ -1636,6 +1640,19 @@
     "return",
     "rises",
     "since"
+   ]
+  },
+  "0cc388cf38f4": {
+   "t": 1798023486.024119,
+   "tk": null,
+   "w": [
+    "américaine",
+    "encourager",
+    "inflation",
+    "noël",
+    "pourrait",
+    "rally",
+    "ruiner"
    ]
   },
   "0dbd54c74271": {
@@ -3005,6 +3022,28 @@
     "profite"
    ]
   },
+  "3e78a97d384e": {
+   "t": 1798023486.024119,
+   "tk": null,
+   "w": [
+    "bill",
+    "chip",
+    "could",
+    "derail",
+    "export",
+    "here",
+    "how",
+    "large",
+    "scale",
+    "spark",
+    "still",
+    "trade",
+    "trump",
+    "unanimous",
+    "war",
+    "warns"
+   ]
+  },
   "3f0b4ae6061c": {
    "t": 1797877060.722854,
    "tk": null,
@@ -3708,6 +3747,29 @@
     "séance",
     "vise",
     "wall"
+   ]
+  },
+  "55c0641370f9": {
+   "t": 1798023486.024119,
+   "tk": null,
+   "w": [
+    "40",
+    "about",
+    "broadcom",
+    "bryn",
+    "can",
+    "drive",
+    "earnings",
+    "growth",
+    "micron",
+    "next",
+    "nvidia",
+    "per",
+    "semis",
+    "slip",
+    "talkington",
+    "three",
+    "year"
    ]
   },
   "55e590ba4960": {
@@ -5630,6 +5692,27 @@
     "recovery",
     "surges",
     "week"
+   ]
+  },
+  "9e96574a7c6d": {
+   "t": 1798023486.024119,
+   "tk": null,
+   "w": [
+    "1",
+    "6",
+    "cut",
+    "force",
+    "funds",
+    "holdings",
+    "hong",
+    "kong",
+    "nearly",
+    "pricing",
+    "purchases",
+    "southbound",
+    "trillion",
+    "turn",
+    "year"
    ]
   },
   "9f777914001b": {
