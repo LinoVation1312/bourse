@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Bloomberg.com",
-   "t": 1798038404.036397,
-   "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-   "ts": 1798035931.0,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1798038404.036397,
-   "title": "Margin Costs to Tumble on Fed-Rate Bets in US Clearing Revamp",
-   "ts": 1798038000.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/margin-costs-to-tumble-on-fed-rate-bets-in-us-clearing-revamp"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1798038404.036397,
@@ -979,6 +961,24 @@
    "title": "USA Rare Earth (USAR) Default Risk Hangs Over $1.6 Billion Funding Shift",
    "ts": 1798056429.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdmctNUE4TkU1TkI1WTh3dEk0Smw0RXZWZlQ3ZklUcHJPN3I0Y2g5TWhhRGo2UWZIMW1kMGY5LTlzMm1hMlNoUGJPTzBTVXQwWXQzdURfVGVaeko5eC1rQ1p4SW9NNC1EWkpCc1VnamxWd1JkbkhSUTVwcGVwWFRubUtFeE9LWTZqcThicFlIOHJ1c2VoalNN?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1798059085.269061,
+   "title": "Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value",
+   "ts": 1798056227.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOclVERkoxV2VMSGlhX2JLcWtUT2pzUnpIdndyRW1Yc2pfbGpiZnVnVExfTlI1SUNLT0pBdTNadG9XMEpmcEs0UlY1aUxOWEh5ai1XYTloemI0dU9nYUt2UDNOMWc2dWNtclRXUXh2R082bVRwRUNoclB5bUVnM3VESC1vZU5kVUEweWRlZjFVMjhOZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Politico",
+   "t": 1798059085.269061,
+   "title": "White House presses Nvidia over tax breaks for foreign chip sales",
+   "ts": 1798055126.0,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPczlVcGR1bk4xWDdGVkl2OWljcmpGNE5zUk9zTkdzcDZQNHhPd0lOTlRjaGdGS01JVURQOWdjWEM0Y1c5WlQ4WnY3QVNBU0E3dWJFQXJhLU1td0lqVVhrS1dRVTBnSDBmbEE5LTkxM0M1dzBaMlFqaFNoQldqa0YxOG03b3JlaGpaNVM0NGdiM0lDRXBveGRvQjZvV3ZpYmo2dFhrOVNLb0k2NjczaldvSnd3QnA5Rk9SWWJtNVhSQU50VHNaM0NxM2ttZw?oc=5"
   }
  ],
  "journal": [],
@@ -1014,6 +1014,7 @@
  },
  "news_seen": {
   "00ca519a99f4": 1798034128.758259,
+  "01251fa9770f": 1798059085.269061,
   "013d01b51493": 1798021949.819748,
   "0201c38479cc": 1797887120.575038,
   "021e9f541cd9": 1798040611.942614,
@@ -1032,6 +1033,7 @@
   "067896297e17": 1797858832.334614,
   "06c58d2e3808": 1797929633.601638,
   "07aad771bdf0": 1797841384.747513,
+  "07c1d1b50af5": 1798059085.269061,
   "08779717fb7f": 1798034615.487374,
   "096a2f9c9542": 1797937844.96702,
   "0a3e8fa87011": 1798034615.487374,
@@ -1486,6 +1488,7 @@
   "c4efb5292a19": 1798042692.592018,
   "c50f04927df9": 1797929262.538957,
   "c696c1e8f2fa": 1798057515.273347,
+  "c6b0f6544aec": 1798059085.269061,
   "c91681294063": 1797949272.747482,
   "c9fc46c71296": 1797837042.046422,
   "ca02f99b377e": 1797925708.711785,
@@ -1920,6 +1923,21 @@
     "profit",
     "stake",
     "swings"
+   ]
+  },
+  "07c1d1b50af5": {
+   "t": 1798059085.269061,
+   "tk": null,
+   "w": [
+    "41",
+    "above",
+    "amd",
+    "but",
+    "mizuho",
+    "nvidia",
+    "picks",
+    "trade",
+    "value"
    ]
   },
   "08779717fb7f": {
@@ -8578,6 +8596,21 @@
     "three",
     "yoy",
     "yuanta"
+   ]
+  },
+  "c6b0f6544aec": {
+   "t": 1798059085.269061,
+   "tk": null,
+   "w": [
+    "breaks",
+    "chip",
+    "foreign",
+    "house",
+    "nvidia",
+    "presses",
+    "sales",
+    "tax",
+    "white"
    ]
   },
   "c91681294063": {
