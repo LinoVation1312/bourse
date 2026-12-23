@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Reuters",
-   "t": 1798040215.451411,
-   "title": "Gold drops as US data bolsters case for Fed rate hikes",
-   "ts": 1798036988.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1798040215.451411,
@@ -979,6 +970,15 @@
    "title": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation",
    "ts": 1798060863.0,
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRDE3NkFQVFpabG1KY0l0SFg1SHFvNFdqaHhBRjd0UEpxOTVSTGJMWWRiSk9FYVd1SGlmbkJpdzZ6OXdhTjFTNHlZVEZUVExkeWdmQ21UMzhUekx1X3VsM25aLTNEaWpxeFFWVVJjUDVFTFFUV251N3haZ0U3SkxjY1ZudVl3M3Q0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1798062172.942628,
+   "title": "November PCE: The Fed Is Walking Into A Trap (SPX)",
+   "ts": 1798061589.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXZlY1pVQmp4SUJlczdQdF9Ed1hfc1MtTWhxZVAzbGdzc2JlSUYtLUZtU3pRSmVlTkl4M3ZvRGdoUWJaZVFURjM1cm5ENzhXcU14UlJWU1VZVFh3dDIzWGlUeFpBQjM5RFEzTHhQVTRJR0tveU1PT0E3U3p3SEVaR0dnR3BjWnNUZVN0Yw?oc=5"
   }
  ],
  "journal": [],
@@ -1249,6 +1249,7 @@
   "5cfcef73fc65": 1797847948.115311,
   "5deacca63e22": 1797938233.595132,
   "5eb16caef3b9": 1797860951.927459,
+  "5eb7df06b5de": 1798062172.942628,
   "5ec8bc3b6b7f": 1798027702.061111,
   "5ee8da90a405": 1797921419.718623,
   "5f611c9251e6": 1797852719.413302,
@@ -5121,6 +5122,18 @@
     "nasdaq",
     "pce",
     "week"
+   ]
+  },
+  "5eb7df06b5de": {
+   "t": 1798062172.942628,
+   "tk": null,
+   "w": [
+    "fed",
+    "november",
+    "pce",
+    "spx",
+    "trap",
+    "walking"
    ]
   },
   "5ec8bc3b6b7f": {
