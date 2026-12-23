@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 8,
-   "src": "PrimeXBT",
-   "t": 1797951364.091876,
-   "title": "SpaceX finances $43.6 billion of AI chips at 8.28% as spending outruns cash flow",
-   "ts": 1797948222.0,
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRk1Jckt1VmNOZHJHeEhTNUVaNmJwYUpOaXdxY2dzMV9uVnVwWTV1Z1BQZTZzSGNZWEtac2ZPWnF5dndUVmFBUi1UN2syZ2dFcEhuRzZNbjR2Q0IxcnE1c1Zha3Bia00ydldKZC1OTXNsLXh1MUVrMGp1TnFhRXpBRFcyUWRjVzNNRUo1djgzRzZYZGk2VHNtd2U4SldkTUNzWUVoVXZBZTA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Nasdaq",
-   "t": 1797951364.091876,
-   "title": "Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low?",
-   "ts": 1797950220.0,
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTlJURWJBQnVnbUpBekpwUlpyT08yMTJoR29Gc0dMZTVNZjFocDJodDZ5NThyRGNOWkpweFNxMnc2S3JHMEZmWmdzelFVUkJvYzhaYklsd1RINTJvSWhfbjVLMV8zM3RLX3VaQnVGa2JlbExOX3N4NF9SUWxLRlBMc2Y4SGVtdnFKYmc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1797951364.091876,
-   "title": "Nvidia and 2 AI Chip Stocks in Focus After Intel China Orders",
-   "ts": 1797948640.0,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQlozQjQ1MF9nSFNqUktxeUlZMTRvNnRMdVRqRS1qeWNQeGl6bzQzME9zRUQxMjJjd3hVbTZael9xNE5Xd240ZXJaV2JNTlV3SjcxQUlKU3lId1Y1Wmt5RXUyNTZYbzhxRVlUYW9QcWRfbGJtcVFsRDRHX3ZlcG5oMDRETy1ZZ2hOR1RjR0U1Qng?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "CNN",
@@ -979,6 +952,33 @@
    "title": "Malgré l’embargo, des puces Nvidia de dernière génération auraient été acheminées clandestinement vers l’Iran et retrouvées dans des drones utilisés lors d’attaques contre les forces américaines",
    "ts": 1798002412.0,
    "url": "https://www.bfmtv.com/economie/entreprises/defense/malgre-l-embargo-des-puces-nvidia-de-derniere-generation-auraient-ete-acheminees-clandestinement-vers-l-iran-et-retrouvees-dans-des-drones-utilises-lors-d-attaques-contre-les-forces-americaines_AD-202612230042.html"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Kotak Neo",
+   "t": 1798007041.83389,
+   "title": "Why Are Solar Stocks Up Today? Premier Energies, Waaree Energies and IREDA Shares Surge Up to 9% on Key Update",
+   "ts": 1798005934.0,
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQ29Ra0k3VXZZSHdWNG5xclQ4eExEMUtmMW5VYVZMUUJCd3haRENWeVc1VVVXQTRDSVkwQmdmWkU1Z0VJVTBES2h5MkR5NmdKU0FzTXRmZWVlV1dRT0kya1owSk9fWGVvaWNmZUtSWVhZVVhMSlV0T3hIWkcwaXVEUHdzc3FzZEhYaUw4cjZjRXdYZndfZ2hwdlVtcGQ5a3NsU2dVR1JYYTRXOGVBUE9HQzh3SWhaZEZ3RTJqTWNhQ29GVzg2eEo3cmcxdEhWS1QyeGdhMUxRX01FbUNQWFg2RnUwajNoMTlW?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Equitypandit",
+   "t": 1798007041.83389,
+   "title": "Bosch Shares Surge 12% on Stock Split and Bonus Ex-Date",
+   "ts": 1798006004.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN2NtR2wxaUJBWUpwWkI5Mko5VlhzMk14TFRqQnU3NE56QjNkOEY2YVZVYm5oUHBwNUxnNWNzRGlKWWdrUVdMYjJuS1BxMWVfTWhEU2p4N0ZmajF5REliekRoQ29OVjd4eWp0RmVsdDBBcFNGUnVwa3RMTnItZG5wZkd2QmhGbjgxYmVPdA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1798007041.83389,
+   "title": "Afghanistan Says Pakistan Airstrike Kills 12 as Tensions Climb",
+   "ts": 1798005323.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/afghanistan-says-pakistan-airstrike-kills-12-as-tensions-climb"
   }
  ],
  "journal": [],
@@ -1215,6 +1215,7 @@
   "791cace24b0f": 1797866680.849338,
   "7930fc46bc65": 1797839771.551046,
   "7ac4055d6add": 1797921419.718623,
+  "7c0a5e650326": 1798007041.83389,
   "7d3ce5d67be1": 1797966346.746045,
   "7d4a909927b1": 1797853475.359995,
   "7d6d5231cccb": 1797834438.262661,
@@ -1286,7 +1287,9 @@
   "b0224f132a89": 1797850826.256597,
   "b076cfeb11f6": 1797955061.586534,
   "b137073e9ae5": 1797954670.695617,
+  "b1831d70bb46": 1798007041.83389,
   "b22ec177df07": 1798006071.772668,
+  "b30ea35a8090": 1798007041.83389,
   "b43220421739": 1797872277.305658,
   "b48002e91c67": 1797919777.276838,
   "b48bb944de38": 1797867863.348255,
@@ -4471,6 +4474,18 @@
     "years"
    ]
   },
+  "7c0a5e650326": {
+   "t": 1798007041.83389,
+   "tk": null,
+   "w": [
+    "12",
+    "bonus",
+    "bosch",
+    "date",
+    "split",
+    "surge"
+   ]
+  },
   "7d4a909927b1": {
    "t": 1797853475.359995,
    "tk": null,
@@ -5434,6 +5449,19 @@
     "reverses"
    ]
   },
+  "b1831d70bb46": {
+   "t": 1798007041.83389,
+   "tk": null,
+   "w": [
+    "12",
+    "afghanistan",
+    "airstrike",
+    "climb",
+    "kills",
+    "pakistan",
+    "tensions"
+   ]
+  },
   "b22ec177df07": {
    "t": 1798006071.772668,
    "tk": null,
@@ -5451,6 +5479,23 @@
     "surges",
     "trading",
     "volumes"
+   ]
+  },
+  "b30ea35a8090": {
+   "t": 1798007041.83389,
+   "tk": null,
+   "w": [
+    "9",
+    "energies",
+    "ireda",
+    "key",
+    "premier",
+    "solar",
+    "surge",
+    "today",
+    "update",
+    "waaree",
+    "why"
    ]
   },
   "b43220421739": {
