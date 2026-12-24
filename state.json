@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "marketscreener.com",
-   "t": 1798060047.144474,
-   "title": "US Equity Indexes Rise as November Inflation Eases, Oil Prices Decline",
-   "ts": 1798059320.0,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeHlYV01Mc1ZXUXEtWmVkQVI3VUZ0ZGVEd2gwaG93RkFzMC1RamlNcnh0a2V1SW5weG1vR1NFbTZDNkVKVGRFOEN4NU5fSjVLVDJ0MXJ1NHFDenpGVWlHZk13ZmZPemhQMmRmM1VZa0xHVE52dzc0QkRRYlNXZVhlMWpEQXlETHd4Y19yUXF1eThmalFrT3JZNWNsM2VESERSOGZHY3BLT3hxSmdIQkJCZ2E5YnJEM0FxSmFPTWRmdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "Invezz",
    "t": 1798060047.144474,
    "title": "FTAI Aviation stock rises 5% as SpaceX link boosts power business prospects",
@@ -979,6 +970,15 @@
    "title": "Commercial Metals Latest Results: EPS seen at $1.67, revenue at $2.55 billion",
    "ts": 1798118909.0,
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcVFqVlNHX1lPdkRrVUQyWURtZmgzeVhVdVh4SHRjZmRfSEhhdV8yVXA0bTNpdEU0a3lXakZDalhGVmFGLTgxZWxWdFBwTUdVNjNlRWZVdlBaWHFmZF8xNkZHR2pBMjgxTlR0bXY4eTBVYkZTYmZGWlM4eVppZml1MjhFancyN2FaaTJTYXVQWnNNQUNTNU5PSGtlbVl3NkhYekF5RVpiNzN4ZEFsUVQ5Vl9RQ0NORWVISXRhV0l0NEh2UQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "TIKR.com",
+   "t": 1798122764.450519,
+   "title": "A $10 Billion Hedge Fund Has 49% of Its Stock Portfolio in GE Aerospace. It’s Up 14% Since Sept. 30",
+   "ts": 1798122297.0,
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQd3FjRTNmZ2F5WFFPMFFfaWRic2hqUWVTUGRheEpXWjExRGR4alc1XzB0SXpFN2Fyd2xDMzJkWmpUNUZKSHh5SmUxcFhqbzNLUkxiOUZPaUVodDlSZ2h4SmVkZ2FPQ1RLd25QMXZmb3ZXZVlFZ254YnE2T092T01kc3hTM0ltbFZxNDY5MDZ0d0xjZ0JodXc2d2dWbjE3aDdscVkxakFVUUZ2UkwwQVRPVG9selRxeERycnNrVWVJbU9tMi11UkU5YzFub0QxcjJzWW5TQl9ycjN0Y21MeTJCSDQwNWRBUFBVZ1YxU0YyRGI3Zw?oc=5"
   }
  ],
  "journal": [],
@@ -1593,6 +1593,7 @@
   "d0da022fa44c": 1798060047.144474,
   "d13ecce95e48": 1798015426.29866,
   "d145d89e1b93": 1797927377.80871,
+  "d17d86070b38": 1798122764.450519,
   "d183be67e0ba": 1797892002.215978,
   "d1fc7fdf5fa5": 1797851879.855094,
   "d22298fd35e7": 1797970833.131784,
@@ -10338,6 +10339,24 @@
     "house",
     "passes",
     "tightening"
+   ]
+  },
+  "d17d86070b38": {
+   "t": 1798122764.450519,
+   "tk": null,
+   "w": [
+    "10",
+    "14",
+    "30",
+    "49",
+    "aerospace",
+    "billion",
+    "fund",
+    "has",
+    "hedge",
+    "portfolio",
+    "sept",
+    "since"
    ]
   },
   "d183be67e0ba": {
