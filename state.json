@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 7,
-   "src": "finance.biggo.com",
-   "t": 1798105081.757136,
-   "title": "【Single Well Industrial FY2026 Q3 Earnings Call】Non-Operating Investment Income Surges 675%, Lifting EPS to NT$4.85 — Up More Than 10-Fold Year-on-Year; Solar Power to Become the Main Growth Engine for Taiwan's Single Well Industrial",
-   "ts": 1798103640.0,
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wN1BYSW83SGVLdHlhVXU2NjJNdHl0LUs3RlZ2Mms4OThqQk5pMzdOUi1nTUdCUnN4MjZQZk5xTnVmUWVCMElFRE0teVBEZmJWOWM5NE02dHI2V2NuUlZqSnVn?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Invezz",
@@ -979,6 +970,15 @@
    "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
    "ts": 1798139102.0,
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHJmWXAyUVczWGM4OXhndS1uMWlXMHpWa1JVMG5uMmwwSGNBdFdreWJqc1lQcG8tbWhuUzA0d0pPbUNZamNXTnZZWnlLclVja3FQeF8wVnVHbG1tdC1tTmVxeG1PRkRZZWwyd3hkQWlyMUJueUVRSC1nTWh0c2hlb3llSlhlSEFGTGlueWpHVUtFYnJ3M3c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798141404.908094,
+   "title": "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price",
+   "ts": 1798139900.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN3Z3ZVNfcHBUZEhaRWNiTWVhR0c0UEFpUEVEZnpmLVZ2THFxV0huQmxNaURpOXBJTVR4TVpHd3lFMUxFeDVkQzgwcGNyby1URHZPT3d3SDdmWmVzV3BpdGFrcW00M2V6OWEtaVl1SXBoZjBqQ2taQVk1X0JXV1RsVWUtWTROV3Rlby1oMWpyelJiNjIwN1E3TmFDZTBYdw?oc=5"
   }
  ],
  "journal": [],
@@ -1361,6 +1361,7 @@
   "70cfcf50aab2": 1797949272.747482,
   "70dc1303b956": 1797922747.841369,
   "71099ecdd0e6": 1797931790.612796,
+  "710bc48a7e48": 1798141404.908094,
   "713fc9f211e7": 1798021949.819748,
   "714ad4b6954d": 1797859672.561501,
   "7185bb8ade40": 1798020534.814104,
@@ -7001,6 +7002,21 @@
     "rides",
     "streak",
     "winning"
+   ]
+  },
+  "710bc48a7e48": {
+   "t": 1798141404.908094,
+   "tk": null,
+   "w": [
+    "152",
+    "360",
+    "above",
+    "cuts",
+    "nvidia",
+    "price",
+    "still",
+    "target",
+    "tigress"
    ]
   },
   "713fc9f211e7": {
