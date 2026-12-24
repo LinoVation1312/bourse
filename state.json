@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "Zonebourse Suisse",
-   "t": 1798060444.546347,
-   "title": "Wall Street termine en hausse grâce à Nvidia, mais en ordre dispersé, l’inflation incitant à la prudence",
-   "ts": 1798059705.0,
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNd2E2ekRXOWpKTUMyUmlIaHBwQ3R3RnNpYzJ4QVdiaW84YlEtWTNtNm5WQUk1TjFYRlF2VjV3ckVxRldPaWIxOS1yRWxBclBNaDR6SnFUajdhQ09Vc0lvVmoxSGNNUlhiQWVwWkxKTjhvMmFiWmpwTTdmZlNUamhyRC1KOEpud2tZd2l0VjhCVWRVMHgtc3diYzYtZFllM2owYTYwdTlNbmhfNEYtdlZodnVPdGJ3VjN0ZGRqdnh5dzJQYWpCOVR6a011V2RmNmsxLWY1Vy1ieXVwd09Ick1zOXIzSE5BWjR1N2podGxR?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "International Business Times",
@@ -979,6 +970,15 @@
    "title": "'Obsolete in 15 Minutes,' Says Donald Trump of NVIDIA's Blackwell Chips. The Stock Has Surged 15% in a Week as He Pushes Back on a Chip Export Bill",
    "ts": 1798123980.0,
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNS0dmZXRRNjRTeUdnLVkzVjJ4akdGRXlycWNoZ3dLQmtvT3lRTjNVUWtOeUpGU2pIZW1iZkZaS2tFMFVSV3BIdUthSWJaNjVHcWxaeWdlRm12SnJ2MURQY2lvNEdTX1Job2ExUVRVSmNoVEhRZGd5UkMtZjJWMDNfcFhTV1V6MEZqTjJWcXVxRnVHc25ad2dFX2ppWFBmMVZHNVNHSXdDQWdhamZLTHlJTlF0SC04RUJfekNqUjl0TG5OMFh6Qk9JQ2llRFkwemNvM3ZXV3hfSXFrRzJmNTJEbjZzUzJqSEZOcWYxbi1rR1NhLVVYeEFOU2JGWE5NZjRtQzlrQTFiSnFvTTFreV9vZzBJOA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1798125070.311707,
+   "title": "US 4-Week Bill Auction High Yield 4.165% Bid-to-cover 2.89 Sells $90 bln Awards 81.32% of bids at high|FJ",
+   "ts": 1798124623.0,
+   "url": "https://t.me/FinancialJuice/154787"
   }
  ],
  "journal": [],
@@ -1164,6 +1164,7 @@
   "37001c7a61a6": 1797851486.026959,
   "378a81dc7797": 1797880239.856917,
   "379325591016": 1797924012.62064,
+  "37a4213b99ad": 1798125070.311707,
   "37d2d94cd865": 1797973213.636739,
   "38566668fda1": 1797954670.695617,
   "38b66a61ffee": 1797951921.712309,
@@ -1305,6 +1306,7 @@
   "668d75553864": 1797976191.127044,
   "66a6afd16733": 1798042191.362001,
   "67a6027cd4dd": 1798097754.34795,
+  "683aeceb39e4": 1798125070.311707,
   "687287ca0496": 1797920663.638669,
   "68e2be371099": 1797857326.473436,
   "690b677250c5": 1798095568.41742,
@@ -6115,6 +6117,30 @@
     "rare",
     "surge",
     "weighs"
+   ]
+  },
+  "683aeceb39e4": {
+   "t": 1798125070.311707,
+   "tk": null,
+   "w": [
+    "165",
+    "2",
+    "32",
+    "4",
+    "81",
+    "89",
+    "90",
+    "auction",
+    "awards",
+    "bid",
+    "bids",
+    "bill",
+    "bln",
+    "cover",
+    "high",
+    "sells",
+    "week",
+    "yield"
    ]
   },
   "687287ca0496": {
