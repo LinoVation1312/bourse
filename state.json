@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 4,
-   "src": "Invezz",
-   "t": 1798051766.352979,
-   "title": "Why Nvidia's credit downgrade is bad news for OpenAI",
-   "ts": 1798049326.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0g2bDktYkNVdmIyQjNDWF9VZjRMSDB5MV9IX2RROHJYeHpDcmR6bnN6MTJMNlpmc1pTb3FLcWpxVUVMNGZvRFFKOUJDaXBSaVNpYkRER2psT0hUZXdqVFlIbVBoOVRkamdQVnl5MFN0OVZpTTcxMF91cWFBU2hWcEVOZTFDS0VfWE5zN3FsaTYzSmQt?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "BusinessWire",
@@ -979,6 +970,15 @@
    "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
    "ts": 1798111373.0,
    "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798113053.491922,
+   "title": "Anthropic Stock Jumps 10% as Jefferies Sticks With Its Top Pick Call",
+   "ts": 1798112291.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY1ZYQWRpZS13Q3EwQVhpeXJONW5Sd1VJbTVuMWxncmVGWFJEc3BiMnVxY3Rmb05JemZCRWI5RERVZUVUNlJENnVxcC1VS2R1cHllNVp5aVMxVHFTZ1RULUw0a0YwRHQyakJKSjBEQjZxajYzcnZTQk1CTmJBNGR5dEFyRG9sVjRJS2hwUk43a3JfVjZsUDduYzliWmxIb21f?oc=5"
   }
  ],
  "journal": [],
@@ -1086,6 +1086,7 @@
   "1a247921e1d2": 1798033312.942725,
   "1ae620a6ad2c": 1798035828.788306,
   "1aef8193a96b": 1797853841.507304,
+  "1b0ea39fe9ab": 1798113053.491922,
   "1c16d85dd003": 1798037809.173055,
   "1cbe160fc3ae": 1798040611.942614,
   "1d5748ae6d0d": 1797848389.292647,
@@ -2723,6 +2724,20 @@
     "today",
     "tokenized",
     "usd"
+   ]
+  },
+  "1b0ea39fe9ab": {
+   "t": 1798113053.491922,
+   "tk": null,
+   "w": [
+    "10",
+    "anthropic",
+    "call",
+    "jefferies",
+    "jumps",
+    "pick",
+    "sticks",
+    "top"
    ]
   },
   "1c16d85dd003": {
