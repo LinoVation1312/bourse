@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Nasdaq",
-   "t": 1798048222.162932,
-   "title": "Prediction: Nvidia Stock Will Skyrocket in 2027 Thanks to This Incredible News From Micron CEO Sanjay Mehrotra",
-   "ts": 1798046520.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcVkySkpNbDlaQzZ3dlBnaHFxU3pJekFMNm01VTFxS240cW82amZCT0pnbVJXYTBCN1lveHlyeWt4SWJIcVVPVFYtc2hlcEVlSlNwc0lrN0YxRkxtYUxJZGdKcVRVVTh4TENZTEFGd1RRWXJLSHRrZktBaGFmeUZlV1VjRjJjMng4T0ZBZlo4NkJSUVhpUXdwVzNtYWRyUmwtcmhCZEFUY0RKN3VuYTQtYWp2dy00ZW8?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Nasdaq",
    "t": 1798048222.162932,
@@ -979,6 +970,15 @@
    "title": "【Single Well Industrial FY2026 Q3 Earnings Call】Non-Operating Investment Income Surges 675%, Lifting EPS to NT$4.85 — Up More Than 10-Fold Year-on-Year; Solar Power to Become the Main Growth Engine for Taiwan's Single Well Industrial",
    "ts": 1798103640.0,
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wN1BYSW83SGVLdHlhVXU2NjJNdHl0LUs3RlZ2Mms4OThqQk5pMzdOUi1nTUdCUnN4MjZQZk5xTnVmUWVCMElFRE0teVBEZmJWOWM5NE02dHI2V2NuUlZqSnVn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Invezz",
+   "t": 1798106213.193893,
+   "title": "Brent crude oil forecast: Goldman Sachs and Morgan Stanley see lower prices in 2027",
+   "ts": 1798103768.0,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV1B4WkUzWTlwbXlvMUVjN1J5czNaU3FRc1V3bjNJTG5ZSkE0bXEybHBWbjZPQmJRZkFpZWgyQUE1VjdCeWQweUR4c3h1eEtXYlFMRGEwVEpkNklyc2MwMGZlQWxPbFlQWHE5akVUMUFIMWlpTEx6VF9DZ01pcmo2cF9GR1VYbmJFUmdIR3Jja211Y2t5TFJ2TVRsb2lvcU5ob3ZMT0dfcHlvTElGdWphaVFiOWxMMUgtbFZQQ0t3?oc=5"
   }
  ],
  "journal": [],
@@ -1096,6 +1096,7 @@
   "1fe20205dfa8": 1797872277.305658,
   "1fe9ea6c307e": 1798029222.863748,
   "1ff16e26e028": 1797976191.127044,
+  "21131c37f787": 1798106213.193893,
   "22194af07d7d": 1797966346.746045,
   "2231422441ed": 1797947296.036611,
   "225eaf074039": 1797869809.414299,
@@ -2889,6 +2890,24 @@
     "hit",
     "rally",
     "were"
+   ]
+  },
+  "21131c37f787": {
+   "t": 1798106213.193893,
+   "tk": null,
+   "w": [
+    "2027",
+    "brent",
+    "crude",
+    "forecast",
+    "goldman",
+    "lower",
+    "morgan",
+    "oil",
+    "prices",
+    "sachs",
+    "see",
+    "stanley"
    ]
   },
   "22194af07d7d": {
