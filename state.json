@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "머니투데이",
-   "t": 1798099429.033767,
-   "title": "Margin lending shows signs of recovery as forced liquidations plummet; regulators lean toward restoring the '140% rule'",
-   "ts": 1798098519.0,
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pejlvbWtEZHBKdWMwN0kySldJSFlpV05RYmo4bGZ4dTFfenF0WGlFWEdHNWVjTE5ORzhfN1FNc2NfM0RuQ0xNZS1IZ3ExWGdiXzR2Q0VuUkdlT09yVjY3T1hldGR2YzdleG0yOQ?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Business Standard",
-   "t": 1798099429.033767,
-   "title": "Aeroflex Industries shares surge 8% on ₹200.53 crore expansion plan",
-   "ts": 1798098731.0,
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOUVwcVlNZkZBOUpUR0NvVGtTcXFicEFwck5peEhfLWprV3d4S1Vhc3FVT3pmem42RzBwT3pfYy1pQm5XVzlfQWNSalA4blRDNG82bFdvNWFVeF9tOFZpU3l1VXhJVXNIV0lhNV9ocHRQQks2WXBicWxDQzFlNE9ZdDFmeVlYN05pVGtGX0dKNjNYd1J5M3FBb2NLVmIzdnE2MVJCTW42bVlkZUxlTXJPTzZTVlpJQXVqUzNIQVU2aWsxRlVPY25vbWM0eXLSAdIBQVVfeXFMUEtYWU5KVHJjMGp5UzMxeHZKenJMdTNQUnQ1OERRS1U3a3dLclMwRFVIZHNaMlYyY1Q3bXNBTURpNW1SVWNpemphZGtRSUNSelRNWUJzZDJ1dGhpRXJJOVlhT19GbGtqN0k0dUJ0T0xIdkp6clRaLUJrdUlnVUFsT1JabHBxTkNDcEIyU2RBY0RhQmNWM3QyZEpZVk1JVURLUkFRdUNOM0RjSXJXbmlrMEg1MTNQcy1MQzRoT2xlNmxZSDE1YnZzRHczZ3pjTXJneEtn?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Business Standard",
    "t": 1798100914.012051,
@@ -979,6 +961,24 @@
    "title": "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
    "ts": 1798134459.0,
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWWc5YUxjRU5Xd1ZjbUc5OXJ4dXVDLTNGNm1WVVFPYnFpM041Yk5FelpkczYzMmt2WHpHanRPSE1Qb2hfal94ZlVzaEQtVERKaldpZzlXaFhXVWh6WnNXMmhkMVhXZWdTWjRMVEZvWlE3NGpGa2dIR3Q3ZXB4bDFHLTAtTnRHTmpMaEQ4dEhyU3VlMWY1Zmc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Yahoo Finance",
+   "t": 1798136252.703287,
+   "title": "‘We Could See Deal Talks Resume After the New Year,’ Says The Future Fund’s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
+   "ts": 1798134946.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVnhwR2tmeFNxd0V4SkhCRmN4aVZvLXJ4ZE1YQ2t1QTFXLTFwdXdEZ1hBZmFWeGpmWFZpN195a2V0aFgxUF91aDB1RE9FS3ZLRTNvTjZPXzR6VVk2S2FnVTh1cF9xVjhXTk91QV9LQ2JOTzg5dHY1aDR4VFJ4a1ZfakFvMXhtNG1kMm51ZDJha0NyZmp4VEVz?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798136252.703287,
+   "title": "Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap)",
+   "ts": 1798134962.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlM0YWlIM18yVnZoQ04zMGVRY3o1dERlZFRQeFhSbmRleG1pemZ3c0FEdUlfS2E4SVU3QVdpWjZQTnhETThwYU80NTFXazc3UmpCdi03bm5wVVU3aGVTM0JUWWlsWlN0WS1PQlBGNWVOUGtpVjNTOWxWOFBTd0RrNFpOaHJqWTZSSkhGWk9GanQtVkN5WXBSRFRWN01VUE0?oc=5"
   }
  ],
  "journal": [],
@@ -1592,6 +1592,7 @@
   "c50f04927df9": 1797929262.538957,
   "c696c1e8f2fa": 1798057515.273347,
   "c6b0f6544aec": 1798059085.269061,
+  "c77dc1ff697c": 1798136252.703287,
   "c7e5844afbfd": 1798127137.484129,
   "c8b0e29ff27d": 1798060444.546347,
   "c91681294063": 1797949272.747482,
@@ -1646,6 +1647,7 @@
   "d90422d537e0": 1798109203.935069,
   "d9455924a20b": 1797861905.382707,
   "da4723ae50da": 1797834438.262661,
+  "da6ee63c9b68": 1798136252.703287,
   "daeb1fc0f65b": 1797948784.212733,
   "db55b93b04c8": 1797853475.359995,
   "db6a89c2c261": 1797849640.23361,
@@ -10309,6 +10311,26 @@
     "white"
    ]
   },
+  "c77dc1ff697c": {
+   "t": 1798136252.703287,
+   "tk": null,
+   "w": [
+    "alphabet",
+    "anthropic",
+    "cap",
+    "here",
+    "hint",
+    "how",
+    "market",
+    "much",
+    "now",
+    "part",
+    "significant",
+    "spacex",
+    "stake",
+    "worth"
+   ]
+  },
   "c7e5844afbfd": {
    "t": 1798127137.484129,
    "tk": null,
@@ -11190,6 +11212,27 @@
     "trillion",
     "wall",
     "wild"
+   ]
+  },
+  "da6ee63c9b68": {
+   "t": 1798136252.703287,
+   "tk": null,
+   "w": [
+    "9",
+    "black",
+    "could",
+    "deal",
+    "fund",
+    "future",
+    "gary",
+    "merger",
+    "resume",
+    "see",
+    "spacex",
+    "talks",
+    "tesla",
+    "week",
+    "year"
    ]
   },
   "daeb1fc0f65b": {
