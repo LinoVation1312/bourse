@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1798046664.336646,
-   "title": "Senator asks if Nvidia received tax breaks on Megaspeed sales. $NVDA|FJ",
-   "ts": 1798046375.0,
-   "url": "https://t.me/FinancialJuice/154768"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1798047039.566981,
    "title": "SpaceX stock pops after unprecedented Starship 'double catch,' reported Nvidia chip plan",
@@ -979,6 +970,15 @@
    "title": "AI Supply Chain Takes Over Buybacks; S&P 500 Companies' 2026 Repurchases Seen at $1.2 Trillion",
    "ts": 1798102560.0,
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fVHJ0XzB2UU5pNV9Sb3Z4MXpvVl9hSHFhdEZma3pfeHMtaVFzMC11S0pQV0NyQ3RLdGdZSnZTc3pybmYyZmdUdjRxUTFkUVY5MzVyeXBzUFdSMTVOeGlzOVdjWDVjSmR6Rk1zM3AxNXpDU3pLeEE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "AOL.com",
+   "t": 1798104643.760931,
+   "title": "Fed Chair Kevin Warsh Just Took a 7-Word Jab at President Donald Trump Over Interest Rates, and Wall Street Would Be Wise to Pay Attention",
+   "ts": 1798104061.0,
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXRzVUcEIyVE91ZHBPNXRyQ0RaUFR2WjBBbUcwQ3diMTdGeU9oNGRnOHA1M1ZOaERYbC1LdXVHUENEOWJBUTZaN0N2NlZRMHVlSFdoWnJpUHhaZVBCMkMzRmxFb3BwRlhBYUpVM1ExZERkbXZOT0JuQnFB?oc=5"
   }
  ],
  "journal": [],
@@ -1102,6 +1102,7 @@
   "22eb160731dc": 1797875045.340838,
   "22f06f84a3d3": 1798013394.209837,
   "231c9a91bc40": 1798039360.781234,
+  "232229ca92ea": 1798104643.760931,
   "23fda95460b8": 1797867863.348255,
   "2403e4d51c22": 1798025825.945492,
   "2404e5949cb4": 1797868608.488063,
@@ -2981,6 +2982,32 @@
     "space",
     "spcx",
     "technologies"
+   ]
+  },
+  "232229ca92ea": {
+   "t": 1798104643.760931,
+   "tk": null,
+   "w": [
+    "7",
+    "attention",
+    "chair",
+    "donald",
+    "fed",
+    "interest",
+    "jab",
+    "just",
+    "kevin",
+    "pay",
+    "president",
+    "rates",
+    "street",
+    "took",
+    "trump",
+    "wall",
+    "warsh",
+    "wise",
+    "word",
+    "would"
    ]
   },
   "23fda95460b8": {
