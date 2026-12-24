@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "조선일보",
-   "t": 1798044773.318082,
-   "title": "U.S. Tightens Semiconductor Export Controls on China, Prompting Retaliation Warnings and Allied Pushback",
-   "ts": 1798041224.0,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNUdYVWFNUy05RTNZdFUtQkxsMlpIbU1DVTlVcXo2QWdnUG5CLWZwOUZqeTRKZFpKbllranMyckRrNHRmM2VmaGMyLXlDSzViQ0F2SENnOFBoOERqaU1nMGFrMDRVTTlGSDdkVEx3N1p2LWdkUlkzVEMtdjBpUkl4UVlEUWpLMmx2?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1798045143.481195,
    "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
@@ -979,6 +970,15 @@
    "title": "Aeroflex Industries shares surge 8% on ₹200.53 crore expansion plan",
    "ts": 1798098731.0,
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOUVwcVlNZkZBOUpUR0NvVGtTcXFicEFwck5peEhfLWprV3d4S1Vhc3FVT3pmem42RzBwT3pfYy1pQm5XVzlfQWNSalA4blRDNG82bFdvNWFVeF9tOFZpU3l1VXhJVXNIV0lhNV9ocHRQQks2WXBicWxDQzFlNE9ZdDFmeVlYN05pVGtGX0dKNjNYd1J5M3FBb2NLVmIzdnE2MVJCTW42bVlkZUxlTXJPTzZTVlpJQXVqUzNIQVU2aWsxRlVPY25vbWM0eXLSAdIBQVVfeXFMUEtYWU5KVHJjMGp5UzMxeHZKenJMdTNQUnQ1OERRS1U3a3dLclMwRFVIZHNaMlYyY1Q3bXNBTURpNW1SVWNpemphZGtRSUNSelRNWUJzZDJ1dGhpRXJJOVlhT19GbGtqN0k0dUJ0T0xIdkp6clRaLUJrdUlnVUFsT1JabHBxTkNDcEIyU2RBY0RhQmNWM3QyZEpZVk1JVURLUkFRdUNOM0RjSXJXbmlrMEg1MTNQcy1MQzRoT2xlNmxZSDE1YnZzRHczZ3pjTXJneEtn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Business Standard",
+   "t": 1798100914.012051,
+   "title": "Bosch share price slips 11% on huge volume after 34% rally in one month",
+   "ts": 1798100465.0,
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNanUyUmgzcmJDQTN1MlRhNG9KLWp6SHA1UlFCMXBYV1BlNklaUnIyamQ3ZkQ3NzVuc1FJSnEwQVlGeEYyUnZYRXdIb0JuQVBISXRhREJ5MmZaM0UzSEhJeVpwRlVMRDh4bHg4VjNZZXhSVWI1TW1rNlhNR3lBbHBja1hTc0QwbjRfZkNuSmxxRXdnT1kzVTF3aUJncjdkUkRFUXMtN0ZDVWpaNVQxS2JfOUp0eVR3MnRSdmdxa1B2a1FZLURWbUJqZTBLS3BvTlJIRFJ0a0ZB0gHbAUFVX3lxTE5ieDdFNGdFY180ZzhFWS1iTmRrNXVSVUlWWEJJRHpHTHZjMHFLaFo3bHIwR2FkSmF2OHYxNklYZkV3ZHd3R0Yzc1lRMGIySkdwNzh2czJwbmJjSVpVWHR3R284ZHJ3WEZLUnhvNGRZRG9EQ1VFQ2FXUzNTQ2dqRXRUNXV1Sm5USTJtUlRzMEpQeVR4SGNqbHpWcmRNeEJIcXg5X19lOVhrUDVJU1l4RGdoYUJPbzlJR01Sd1BNQkJoVFFadTc1X1NCYXBTWkEzLW9jYVQ2aVMybE1zSQ?oc=5"
   }
  ],
  "journal": [],
@@ -1407,6 +1407,7 @@
   "952db2f65744": 1797869809.414299,
   "954fe2be88ce": 1797878851.597978,
   "95ba8d5e8b24": 1797867863.348255,
+  "95ce36f58f64": 1798100914.012051,
   "95d5cbd75e30": 1798029723.933509,
   "961e2b8ebb57": 1797937844.96702,
   "9641efa36a65": 1798021949.819748,
@@ -7488,6 +7489,23 @@
     "soren",
     "sorn",
     "tumbles"
+   ]
+  },
+  "95ce36f58f64": {
+   "t": 1798100914.012051,
+   "tk": null,
+   "w": [
+    "11",
+    "34",
+    "bosch",
+    "huge",
+    "month",
+    "one",
+    "price",
+    "rally",
+    "share",
+    "slips",
+    "volume"
    ]
   },
   "95d5cbd75e30": {
