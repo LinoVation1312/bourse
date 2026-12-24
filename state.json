@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Reuters",
-   "t": 1798054748.891587,
-   "title": "Gold falls as US rate-hike bets persist despite soft inflation data",
-   "ts": 1798044138.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1798054748.891587,
-   "title": "Zelenskiy: Ukraine has proposed to Trump administration extending Ukraine-Russia ceasefire beyond January 8 - Axios|FJ",
-   "ts": 1798054627.0,
-   "url": "https://t.me/FinancialJuice/154779"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "ETF Database",
    "t": 1798054748.891587,
@@ -979,6 +961,24 @@
    "title": "Ares Fund to Acquire Green Energy Investor XPLR for $1 Billion",
    "ts": 1798117462.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo! Finance Canada",
+   "t": 1798118766.847421,
+   "title": "Canadian Stock Market Today: TSX Futures Edge Higher On Softer US Inflation Signal",
+   "ts": 1798117781.0,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc1FKOGxIamxDTTBXTTZwazk2MzRnVFpwUHpVVG5tV0Q0SGJnNlpWV2JDbkZUUk81dkU2d2hINmR6dHlZazFIWEVxUGhoWEVZeTJEOXBLYzVLNnh2TS1JODlGc3JzcVJPd2Fkb2hHdF9kMkVsVDlNRVBmRVVlLUxLVm5SNUt2RFU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Boursorama",
+   "t": 1798118766.847421,
+   "title": "Les marchés boursiers profitent d'un coup de pouce de Noël grâce à la trêve commerciale entre les États-Unis e",
+   "ts": 1798118215.0,
+   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPOWhWdVVuczJYZ0otZzAzMHJuTDU3VWpNd1NkUno4UUczVVB0VVhjOUtPNHp6WTh0U0JZTlJEbUFOOW5CeUlneXg3Z0NEZGJ6V3QtaGkzT1RWajVoQ1paQUxvRHZQeDNIbUR0N19JZWxOenJCWlBDdndESEowYXhKNWVxdklzVXhGUkpSTUNfYlE4QkdhNFRiSDY2TVkxLTMxZnBubldiTUFhbHk3STFfcjNHYm5NdGdUZTAxVWZVMXZ0UkgzbkRTdW82UExTeDFvZ0pXRnotUk12OEstV1A4RHhHZU9CcVFmb1pLd1JGMEtla3ZqRERHazBFV0Z4ZnVqNTBWZFJuTVVOYjRZb3YwMkZIVlRCd0xULTdOVmkzUlZyYjh1emQ4OWM4Rm1majZ1RzdfWDhNUnJIQkxaZW9BOE4xOFVKR1nSAcwCQVVfeXFMTlNMRDBqR1prMXpUMEhENzd1TzlMRmxGc2tCTVFDWm5SZ1VIUlJaa3VmZUltckEtYllsaXcwU2xOaENaRmNNZzFmMnRjeW1ianR6Y0lKZTBFLV8yRGUxcWRWZGVIX0wya2w2ZzhlamJwOVpZdDc3c1l0T1NBTXVFN0pnaG1lZWFwRXpsdGdTSHlKbHNBSFh6bkRZUmFOd2tBekVZb2VmejFKdmpvMkxDTlc5bjVwWEpzamg1Q3c0c2x6dWRtUmNQWWdOVThDU3JWM2doSE5JMXZkbHFVMnNVTGNPZ0Z0Z0U1RFJuVHVqQmJBR19fWkhtOWc4WmNLNWlWZnZzUVE0SHo4Qms4VW9QajY2ZFNieXgwMkxRWW9tNlJMNE91VUluUGhKdVIwZWNzTW1pX3BCekFtVmRmVk5kdDlWTFRWTllrSG9QZnQ?oc=5"
   }
  ],
  "journal": [],
@@ -1564,6 +1564,7 @@
   "ccca25e88a22": 1797957710.510871,
   "cccafde70bcf": 1797841384.747513,
   "cccea3add22d": 1797887120.575038,
+  "ccda9a64a4da": 1798118766.847421,
   "cd8e7527b633": 1797953888.962759,
   "cdd4bcfc36f5": 1797883558.60695,
   "ce4d950b9416": 1797867476.222282,
@@ -1601,6 +1602,7 @@
   "db794598d9cc": 1797845235.441171,
   "db838373fdcc": 1798019108.422525,
   "db838a2a62b3": 1797867476.222282,
+  "dbaf8a129bc6": 1798118766.847421,
   "dbe57321240b": 1797956821.84982,
   "dca9b66a1eb1": 1798092598.519681,
   "dd4c2dc6fa0f": 1798040611.942614,
@@ -1648,6 +1650,7 @@
   "f331d38f20e4": 1798032459.705725,
   "f358c36bd191": 1797880239.856917,
   "f36fa6a686de": 1797961504.409397,
+  "f3ff31f8fcff": 1798118766.847421,
   "f45e9b3a26e3": 1798019855.473329,
   "f5f366b2e5cd": 1798037425.657306,
   "f616cb575619": 1798117209.437951,
@@ -9853,6 +9856,24 @@
     "selloff"
    ]
   },
+  "ccda9a64a4da": {
+   "t": 1798118766.847421,
+   "tk": null,
+   "w": [
+    "boursiers",
+    "commerciale",
+    "coup",
+    "entre",
+    "grâce",
+    "marchés",
+    "noël",
+    "pouce",
+    "profitent",
+    "trêve",
+    "unis",
+    "états"
+   ]
+  },
   "cd8e7527b633": {
    "t": 1797953888.962759,
    "tk": null,
@@ -11013,6 +11034,22 @@
     "spacex",
     "surge",
     "tvl"
+   ]
+  },
+  "f3ff31f8fcff": {
+   "t": 1798118766.847421,
+   "tk": null,
+   "w": [
+    "canadian",
+    "edge",
+    "futures",
+    "higher",
+    "inflation",
+    "market",
+    "signal",
+    "softer",
+    "today",
+    "tsx"
    ]
   },
   "f45e9b3a26e3": {
