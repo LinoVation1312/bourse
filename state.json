@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798045143.481195,
-   "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
-   "ts": 1798035896.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRENWVVFxQzlLX2hWUlVKemxOYVFLcmczWEtTdXJxbVV1R04xNXVycnc3TzI5djRTbG5PMS1FSHBuUl82RlRFSzg3RDdSWHRQZktpSlAxNGlGRkxNNUNTTGdxNUI1WGJEbEE1RzhTQWYwOWNpdDhEMF8teU9jWUROTGdPSWhnYzBxYU5iSTB5UEdPcmhWVFphRw?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 8,
    "src": "MarketWatch",
@@ -979,6 +970,15 @@
    "title": "Bosch share price slips 11% on huge volume after 34% rally in one month",
    "ts": 1798100465.0,
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNanUyUmgzcmJDQTN1MlRhNG9KLWp6SHA1UlFCMXBYV1BlNklaUnIyamQ3ZkQ3NzVuc1FJSnEwQVlGeEYyUnZYRXdIb0JuQVBISXRhREJ5MmZaM0UzSEhJeVpwRlVMRDh4bHg4VjNZZXhSVWI1TW1rNlhNR3lBbHBja1hTc0QwbjRfZkNuSmxxRXdnT1kzVTF3aUJncjdkUkRFUXMtN0ZDVWpaNVQxS2JfOUp0eVR3MnRSdmdxa1B2a1FZLURWbUJqZTBLS3BvTlJIRFJ0a0ZB0gHbAUFVX3lxTE5ieDdFNGdFY180ZzhFWS1iTmRrNXVSVUlWWEJJRHpHTHZjMHFLaFo3bHIwR2FkSmF2OHYxNklYZkV3ZHd3R0Yzc1lRMGIySkdwNzh2czJwbmJjSVpVWHR3R284ZHJ3WEZLUnhvNGRZRG9EQ1VFQ2FXUzNTQ2dqRXRUNXV1Sm5USTJtUlRzMEpQeVR4SGNqbHpWcmRNeEJIcXg5X19lOVhrUDVJU1l4RGdoYUJPbzlJR01Sd1BNQkJoVFFadTc1X1NCYXBTWkEzLW9jYVQ2aVMybE1zSQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "TradingKey",
+   "t": 1798101376.433206,
+   "title": "CoreWeave Draws Institutional Buying After 75% Stock Plunge, Is a 2027 Rebound Opportunity Emerging?",
+   "ts": 1798101045.0,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeVpPNzVkanYwcFR3NUFVU1NTZzJIeGYxQ3RHUWVZeFNXb0NjNVNZWjB0eElGQ0lsZW41YzBrbC02WC1oN2VZZ0ZrQmRkamJicjNzM1FSa05TczNPMmJlenJ6R2VjSmdrc2h5eVNVUnRlUUhNdFFsODlCckVleEF6alkzcHo0Wjl3d0tDRVlhYkJmNGRWemJwNURTQ0tJQ2hUT0dTemFwaE14dkR3aHUzM0FkS01FM2N0dGk5QkVkYw?oc=5"
   }
  ],
  "journal": [],
@@ -1478,6 +1478,7 @@
   "b22ec177df07": 1798006071.772668,
   "b24aa58cca78": 1798092598.519681,
   "b30ea35a8090": 1798007041.83389,
+  "b3fdf1840387": 1798101376.433206,
   "b43220421739": 1797872277.305658,
   "b48002e91c67": 1797919777.276838,
   "b48bb944de38": 1797867863.348255,
@@ -8502,6 +8503,22 @@
     "update",
     "waaree",
     "why"
+   ]
+  },
+  "b3fdf1840387": {
+   "t": 1798101376.433206,
+   "tk": null,
+   "w": [
+    "2027",
+    "75",
+    "buying",
+    "coreweave",
+    "draws",
+    "emerging",
+    "institutional",
+    "opportunity",
+    "plunge",
+    "rebound"
    ]
   },
   "b43220421739": {
