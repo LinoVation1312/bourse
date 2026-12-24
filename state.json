@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "International Business Times",
-   "t": 1798061305.080524,
-   "title": "Taiwan stocks plunge nearly 1,400 points as Nvidia downgrade hits AI shares",
-   "ts": 1798060686.0,
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QWFdrRlhsQzJ3dGlIV1ZLSmhibUpoS2FTUkdqblZIRUVKYnA4UGhYRDFMZ1RWY0ZXTUU1NWJuSXBlZTZaUzhSU3o4T0RSTVk1Y0ZzMHg3d2Uzb1FSWkNMdFdYUi1Sd2pQelRV?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "US 4-Week Bill Auction High Yield 4.165% Bid-to-cover 2.89 Sells $90 bln Awards 81.32% of bids at high|FJ",
    "ts": 1798124623.0,
    "url": "https://t.me/FinancialJuice/154787"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "AOL.com",
+   "t": 1798125529.50263,
+   "title": "Warren Buffett Said Big Market Declines \"Offer Extraordinary Opportunities.\" Berkshire Hathaway Stock Has Recovered From All 5 of Its 30% Drops Since 1980.",
+   "ts": 1798124702.0,
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRNnNpakY5SG92c0dWV1lCdDJmMnVnYlo2eURYWmp6Zl9CZGFDS09wa1pueHNENlZhWnNQZXFBWWpzMVI2b2RDWnlTbXpPSUJuQmZiNDBKMVpkeERyNE8zSExDRVplLXJYdjFoZGlELW1RUXFtZHVtcjUyRlVxWjA?oc=5"
   }
  ],
  "journal": [],
@@ -1277,6 +1277,7 @@
   "5cfcef73fc65": 1797847948.115311,
   "5db3741e9ffd": 1798092598.519681,
   "5deacca63e22": 1797938233.595132,
+  "5e63011aacc5": 1798125529.50263,
   "5e7356f81884": 1798119176.470428,
   "5eb16caef3b9": 1797860951.927459,
   "5eb7df06b5de": 1798062172.942628,
@@ -5674,6 +5675,30 @@
     "srf",
     "tumble",
     "waaree"
+   ]
+  },
+  "5e63011aacc5": {
+   "t": 1798125529.50263,
+   "tk": null,
+   "w": [
+    "1980",
+    "30",
+    "5",
+    "all",
+    "berkshire",
+    "big",
+    "buffett",
+    "declines",
+    "drops",
+    "extraordinary",
+    "has",
+    "hathaway",
+    "market",
+    "offer",
+    "opportunities",
+    "recovered",
+    "since",
+    "warren"
    ]
   },
   "5e7356f81884": {
