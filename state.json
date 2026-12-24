@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "ET Entrepreneur",
-   "t": 1798093476.471089,
-   "title": "Carlsberg India enters public markets, shares soar 20%",
-   "ts": 1798092896.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmE0QUdoQTZuczV0azVFMDhLbDdUZl9aRXNmV2FkUmNyRXc3Z0t3eU5idHhsSjB5RllUNW9vRnJwOXlaQWE2aWxJeWtFZUdkTmJ0MXhLYkRXZVdQMkJGdkdoNXltS1FfSzdLTlVsdlZrSTBWVmtGNDlFZF84dHB2X29hNnlvTlUyQ3NXYS1MY1VrdTlSWGlnbXlPUFloenJqR0lQOVJtUlc4S2I1UWJRQ0VlbGlLVVR30gG-AUFVX3lxTE9YdTBBN2VtVk1EUklVc3Vqc0Z6bUI5eXM1YmpiVHl5UGgwbkgwMFBSWnJZWHRmakRlMHU3R0RqY1o2ckJ4ODJjNHk1MnhMZXk2UzNNTE15VUJYVklGbkNQY09qSjYydnBYdVlkcTFDWFhSQkJkOVdROTFVVlpJQTFCTk5vanBDbFk3cXBfWlJrOWsxNGhUeW1LRnRXTTBRQmUtT1prT2lLRXE4eWhRVXdwcUZmRGR3Wldwc3hhNlE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "Free Press Journal",
    "t": 1798093476.471089,
    "title": "Hotel Polo Towers Debuts At ₹240, Christmas Eve Listing Leaves IPO Investors Over 10% Poorer",
@@ -979,6 +970,15 @@
    "title": "Stock Market Rises Amid Inflation Data, China Trade News; Anthropic, SpaceX In Focus: Weekly Review",
    "ts": 1798130880.0,
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVVNndHQ4cmd4SXJsSjZvUkpGa3ExWVFxNkh5SDBHaGVaaEJZbDFONko1ZWstM0lXaFBrNndmb3pueXlhZktnUXpOT0c5aGVJZ3JXLVFYV3Jnc3RKbDhjOVBNTmNCMjVVdjNGMVZnTHJFNFRMMlp4RkE5SEl5WmN1eGkzMGo1d3RXQWlQMy04ZzhRMDZfcEZRSFRoY2gyWHAxNk14ZnlYTQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798132237.484239,
+   "title": "Strategy Soars 8% as Bitcoin Rebound Lifts Crypto Stocks",
+   "ts": 1798131074.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZFEtdjdONHRpUm16MEtXcFNVNHVNdk5zcWFqNVNwWDk0c0k0Q2lmbW83M05GNTBCQ29QXzZiMmdRd3FUMk01UU5Pa1l2dnREN1VNaUtsc1pzMG9wVEc1WmE5aFBmbldUOWFHVWl5UHp3dkdFVkNlOV9OS2tDV2dQRE55OWQwTUVVeTUyOWpLdjQtTy1CbTBBSFR4UW5WZw?oc=5"
   }
  ],
  "journal": [],
@@ -1655,6 +1655,7 @@
   "de0fb63cf0e4": 1797840455.306069,
   "df4d9355ea4c": 1797940587.079783,
   "df61fee80d83": 1797839000.538828,
+  "dff513f7f1ad": 1798132237.484239,
   "e0cba78c8785": 1797869809.414299,
   "e0f0cda8df28": 1797949272.747482,
   "e1322a1bfb39": 1797869263.24656,
@@ -11270,6 +11271,19 @@
     "opportunity",
     "top",
     "tourism"
+   ]
+  },
+  "dff513f7f1ad": {
+   "t": 1798132237.484239,
+   "tk": null,
+   "w": [
+    "8",
+    "bitcoin",
+    "crypto",
+    "lifts",
+    "rebound",
+    "soars",
+    "strategy"
    ]
   },
   "e0cba78c8785": {
