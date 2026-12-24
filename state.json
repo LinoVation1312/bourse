@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "ETF Database",
-   "t": 1798054748.891587,
-   "title": "Global ETFs Hit Record $3 Trillion in Inflows as Stocks Slide",
-   "ts": 1798054200.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVkRhYUlFeW9iRk5NaTRLeDZpdU1vZTRMUjhQamNuMGxrOVc0ZDhtYVFqRUNNeHJLUWdzd3BoVDJxaGcxcl9DQTVZdEE0Q0NydlFQT0w2MjhaMEIzM2lQUDNYdktVNGp1MXBOaFVHMnBRbGJKWDh4NF9pXzE3d0Zjaml3eTRiZkotdllZbElKRHk1dUFmSHQwOUw3aE8?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Boursorama",
    "t": 1798055149.043871,
@@ -979,6 +970,15 @@
    "title": "Les marchés boursiers profitent d'un coup de pouce de Noël grâce à la trêve commerciale entre les États-Unis e",
    "ts": 1798118215.0,
    "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPOWhWdVVuczJYZ0otZzAzMHJuTDU3VWpNd1NkUno4UUczVVB0VVhjOUtPNHp6WTh0U0JZTlJEbUFOOW5CeUlneXg3Z0NEZGJ6V3QtaGkzT1RWajVoQ1paQUxvRHZQeDNIbUR0N19JZWxOenJCWlBDdndESEowYXhKNWVxdklzVXhGUkpSTUNfYlE4QkdhNFRiSDY2TVkxLTMxZnBubldiTUFhbHk3STFfcjNHYm5NdGdUZTAxVWZVMXZ0UkgzbkRTdW82UExTeDFvZ0pXRnotUk12OEstV1A4RHhHZU9CcVFmb1pLd1JGMEtla3ZqRERHazBFV0Z4ZnVqNTBWZFJuTVVOYjRZb3YwMkZIVlRCd0xULTdOVmkzUlZyYjh1emQ4OWM4Rm1majZ1RzdfWDhNUnJIQkxaZW9BOE4xOFVKR1nSAcwCQVVfeXFMTlNMRDBqR1prMXpUMEhENzd1TzlMRmxGc2tCTVFDWm5SZ1VIUlJaa3VmZUltckEtYllsaXcwU2xOaENaRmNNZzFmMnRjeW1ianR6Y0lKZTBFLV8yRGUxcWRWZGVIX0wya2w2ZzhlamJwOVpZdDc3c1l0T1NBTXVFN0pnaG1lZWFwRXpsdGdTSHlKbHNBSFh6bkRZUmFOd2tBekVZb2VmejFKdmpvMkxDTlc5bjVwWEpzamg1Q3c0c2x6dWRtUmNQWWdOVThDU3JWM2doSE5JMXZkbHFVMnNVTGNPZ0Z0Z0U1RFJuVHVqQmJBR19fWkhtOWc4WmNLNWlWZnZzUVE0SHo4Qms4VW9QajY2ZFNieXgwMkxRWW9tNlJMNE91VUluUGhKdVIwZWNzTW1pX3BCekFtVmRmVk5kdDlWTFRWTllrSG9QZnQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investor's Business Daily",
+   "t": 1798119176.470428,
+   "title": "Futures Rise Into Holiday Session; Anthropic, Nvidia, SpaceX In Focus",
+   "ts": 1798117860.0,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0wzbDZmVjAyQkkycF9JWXNDcl84eXdxclkxaGVhaG9GZ3F5SGFrVFlUZ2EzM2RZd2ZUV1NCM2wwTk1sb1d3eW5sQmZJOXlmOVJSMGxmRW96Q0hjRWFZYjRfRllIQTJTb1p0WXJJckxHaldwaEdpNC0wMEVKNzNwQ2NFMUpYQnc0ZFozeXgtZ2h4aXRvVzc2T29WNHZtdGF0dFozaXVLMkJpUWY1OU9xQnVXT2txM3Y2M0tOdWF3?oc=5"
   }
  ],
  "journal": [],
@@ -1269,6 +1269,7 @@
   "5cfcef73fc65": 1797847948.115311,
   "5db3741e9ffd": 1798092598.519681,
   "5deacca63e22": 1797938233.595132,
+  "5e7356f81884": 1798119176.470428,
   "5eb16caef3b9": 1797860951.927459,
   "5eb7df06b5de": 1798062172.942628,
   "5ec8bc3b6b7f": 1798027702.061111,
@@ -5533,6 +5534,20 @@
     "srf",
     "tumble",
     "waaree"
+   ]
+  },
+  "5e7356f81884": {
+   "t": 1798119176.470428,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "focus",
+    "futures",
+    "holiday",
+    "nvidia",
+    "rise",
+    "session",
+    "spacex"
    ]
   },
   "5eb16caef3b9": {
