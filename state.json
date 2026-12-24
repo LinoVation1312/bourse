@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "TradingKey",
-   "t": 1798106797.344395,
-   "title": "Amazon Stock Tests $274.71 as Anthropic Stake Tops $296 Billion",
-   "ts": 1798105546.0,
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQUjh1SUxYTHgzdjFNMFFEWDFSYWd5b2dNVzVSd2FiN0Vpd3NHNGpfSTNaN2h2RENXV0JPRTRpVXdkMXBEQlZRV1pCVG1LVlRKYkJPbnU5RnBvYldmckpUZmdleGpzV3QzZGxIWlBnT0tjTTBGTzlNLXl2OHFfM1U4aHlOb0VWZXowa1V4ZnQtNU1vemJ3ZG5nOEVxWUduWVUxTFc3Uy1BZW50SG9uYjF1al9jbHBHNHF0TzRSLXEzalZZcENQa3pCVld4WklhWjVKMmdJNGZnZGJnbGxYQlJkNFRyMDhSQW5nVnV6anVhWGtvcjhzNTY2MGplVUVvMGwxTWttUHFsRHBGYlJ6RlRpblpYYmM2UG1vems2OENtWllUYUZQOEE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "StockTitan",
    "t": 1798107926.043692,
@@ -979,6 +970,15 @@
    "title": "The US Has Refunded $147 Billion in Customs Duties Since May and Still Collects About $25 Billion a Month",
    "ts": 1798141185.0,
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRXRpNDFOalFibWZIN3V6YWJMV3NmWGMyajVYRzNUNUVCcW80R2ktQ0s1QmhmWmxaNnQzOUlxaXoydU1reGRkQmpjRXNrS3l3cVZ0OFJTbUo3TW1yUWRFSHJ0Q3dNc0xmNDI2QnJ1RERLNGlEampPdHMwTGlDRHg4aFpBTXVRZkpi?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bourse Direct",
+   "t": 1798144146.363758,
+   "title": "Bethléem a donné le coup d'envoi des célébrations de Noël",
+   "ts": 1798143795.0,
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSnRLZ2lqZjd1NmF2X1U3WFhZam01OXBnOUw5MkhoME1wck96eGRjbWlnbEdhTllnT2xxanFjRkRDaVRMVWVKRDllQklZVU9WbjUxdFdRdTUxZXNYbW52NlpRbnRiRFR1ZzgxNC0wNmFhUEF0VW92bFpiQzZmaFJTZlk0VDdCSWxnb1pnVHdSRDV0dUljZXJSSnpCNmV2NkM4XzRaajVkR3diOHBaSmxWeG5vaE9BbXlxb3lEaGY1dGxSOThaUmdKY1I1N2xuLUhqaHBEWkpOdWJaZXY0eHY3VnhxYVpETlRheF9INmhZOGRCbmpJNVE?oc=5"
   }
  ],
  "journal": [],
@@ -1722,6 +1722,7 @@
   "f5f366b2e5cd": 1798037425.657306,
   "f616cb575619": 1798117209.437951,
   "f64e6c2e904d": 1797944022.266794,
+  "f65bae8a23e2": 1798144146.363758,
   "f70dc98ac25a": 1797958108.719509,
   "f73bb8c95b22": 1798127137.484129,
   "f76c6d55e590": 1798117932.713015,
@@ -12219,6 +12220,18 @@
     "stakes",
     "their",
     "what"
+   ]
+  },
+  "f65bae8a23e2": {
+   "t": 1798144146.363758,
+   "tk": null,
+   "w": [
+    "bethléem",
+    "coup",
+    "célébrations",
+    "donné",
+    "envoi",
+    "noël"
    ]
   },
   "f70dc98ac25a": {
