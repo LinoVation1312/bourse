@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Livemint",
-   "t": 1798095568.41742,
-   "title": "Why is TVS Supply Chains share price falling today? Stock crashes 7% after large trade, expert decodes technical outlook",
-   "ts": 1798094952.0,
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOYnZMcnhNdE95TEM2c1BVdHk1YXBSREd6TmtaLXBTTW42Y3BGNzFzMmdEdkhvQVRCR3VobGlscTBnODA0MmhXd25WY0hqWXZQdEt4QXZRUjR1MFhUNkpWZDU3ZXdnQUxOdldmTmQ2dk9BTVNsOXdkWmNib3Q1R2o4OEk1VmhmcEYyNVhuOWRCTU9reVc5dThpeUh5RmNUX2VJQXhsU0xjMk83N0l3RFZYbDZfcW85NXJVVWRqc1JNMWpvLWViN3htZmthZzhnOW1HSUQ5aFJwNHhrN2JlN0xQLXF4RFJCdDRzdktPYXlxWG13Y1h0Vy02RVpWQzBCZlVUenVickxZY3FmWGJFVlA3eTFzOHlZZ9IBmwJBVV95cUxOdjJheHA0V1pRckYzUGE1RjZhaE1QTHk2TmZmRE1zVGt0bk1nal9oTVo5ZWRQRExIY0NwUlh1Ujk5T2hfVDVmME5ORlpuM1MxNkpsQnlucElRVTZPakxTLW41SjJUbWlrYWRCSGJ5WXBfbUNLWTBITGE2a3l0UENPSVRsWnhPU3BPQTNad0ZHd1RhTmFBWklhU2VTeEtIdnVoUXY5N2x6ZXRIUnJCUGpnN1E2QVNZXzdMN0xwZmJtMzlTUUVCOVFsN1Azb2IwWThvQWJsVE15Z3lqWXRiRUhaUVhETW1Xd1pPZDFfNGpRSDNmNmIxcFVSbk9UZkwxYS12eWhlWWpwTUpsUFoxZVZaOXZFTFZmODhacWE0?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Business Standard",
    "t": 1798095568.41742,
@@ -979,6 +970,15 @@
    "title": "Aurora Cannabis climbs 8% as shareholders approve Organigram acquisition (ACB)",
    "ts": 1798132167.0,
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPanc0YlJjRUcyWXBQWUxQOGVFVEhrdm1UWE9fbHlBeWZSNjd0VUJLUWpGUjlMYzJQSHZxeWZ5clRLQ3NKZThCTDg2MnctaXRMX2Fpa0hPbUQwSnFPVW5wMlhwUEc3alZhWlFFYml6anVnb18tZ0hWLWxNdHE2WGFhMVZvZ0J0Y180LXJNY1RDUFVqeXNQalVyNW9jUGxmVTVKUUxwdVhxWnpOWUhaZjViRkU0LUFKMk0y?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "TIKR.com",
+   "t": 1798134239.360893,
+   "title": "A $21 Billion Fund Has 45% of Its Stock Portfolio in Alphabet. The Stock Has Slid 15% Since Sept. 30",
+   "ts": 1798134058.0,
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNd00yUVhWUE9YTFlQVXM4MGpBUTNTdnlRMVFwdDhObmg4TWpodGVKUVhjeGhvVm9hZVRrMkRuOTBFVWlxS0EteDBVSVdEcm9VTV9KOXo4eXBHNklBdFlvVVlmNHU3bkFYWHFxVjJYcERmbTl6MDRCZUlWTE1pei1iOUxjUHhqSVBRMDdseE83WlNjeGNiNlBmalc2Rjl2akxEMDFxalRiZzdocGhNRHNONTNUMXl3TGtSVFdLX2J0RHhBY0VCOEI3cWYwTUVXY1RZQTgyNTZHdW52Nm1SMEpxVlRLaWdWM1BMRDlIVHZlLU0wUVZr?oc=5"
   }
  ],
  "journal": [],
@@ -1661,6 +1661,7 @@
   "dff513f7f1ad": 1798132237.484239,
   "e0cba78c8785": 1797869809.414299,
   "e0f0cda8df28": 1797949272.747482,
+  "e10a47b395d8": 1798134239.360893,
   "e1322a1bfb39": 1797869263.24656,
   "e191fbbff7a3": 1798043620.610406,
   "e1c9d5897bf1": 1798029723.933509,
@@ -11351,6 +11352,24 @@
     "spacex",
     "trillion",
     "turned"
+   ]
+  },
+  "e10a47b395d8": {
+   "t": 1798134239.360893,
+   "tk": null,
+   "w": [
+    "15",
+    "21",
+    "30",
+    "45",
+    "alphabet",
+    "billion",
+    "fund",
+    "has",
+    "portfolio",
+    "sept",
+    "since",
+    "slid"
    ]
   },
   "e1322a1bfb39": {
