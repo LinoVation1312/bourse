@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Invezz",
-   "t": 1798106213.193893,
-   "title": "Brent crude oil forecast: Goldman Sachs and Morgan Stanley see lower prices in 2027",
-   "ts": 1798103768.0,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV1B4WkUzWTlwbXlvMUVjN1J5czNaU3FRc1V3bjNJTG5ZSkE0bXEybHBWbjZPQmJRZkFpZWgyQUE1VjdCeWQweUR4c3h1eEtXYlFMRGEwVEpkNklyc2MwMGZlQWxPbFlQWHE5akVUMUFIMWlpTEx6VF9DZ01pcmo2cF9GR1VYbmJFUmdIR3Jja211Y2t5TFJ2TVRsb2lvcU5ob3ZMT0dfcHlvTElGdWphaVFiOWxMMUgtbFZQQ0t3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "TradingKey",
    "t": 1798106797.344395,
@@ -979,6 +970,15 @@
    "title": "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price",
    "ts": 1798139900.0,
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN3Z3ZVNfcHBUZEhaRWNiTWVhR0c0UEFpUEVEZnpmLVZ2THFxV0huQmxNaURpOXBJTVR4TVpHd3lFMUxFeDVkQzgwcGNyby1URHZPT3d3SDdmWmVzV3BpdGFrcW00M2V6OWEtaVl1SXBoZjBqQ2taQVk1X0JXV1RsVWUtWTROV3Rlby1oMWpyelJiNjIwN1E3TmFDZTBYdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "StockTitan",
+   "t": 1798141779.248199,
+   "title": "The US Has Refunded $147 Billion in Customs Duties Since May and Still Collects About $25 Billion a Month",
+   "ts": 1798141185.0,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRXRpNDFOalFibWZIN3V6YWJMV3NmWGMyajVYRzNUNUVCcW80R2ktQ0s1QmhmWmxaNnQzOUlxaXoydU1reGRkQmpjRXNrS3l3cVZ0OFJTbUo3TW1yUWRFSHJ0Q3dNc0xmNDI2QnJ1RERLNGlEampPdHMwTGlDRHg4aFpBTXVRZkpi?oc=5"
   }
  ],
  "journal": [],
@@ -1531,6 +1531,7 @@
   "aa146f46cadb": 1798055522.873251,
   "aa191d5a8a7a": 1797852719.413302,
   "aa7996a31fde": 1797862572.888845,
+  "aa80eb95e98f": 1798141779.248199,
   "aa94185e5e65": 1798033312.942725,
   "ab70600a9709": 1798098536.361927,
   "ab81a56dadb3": 1798107926.043692,
@@ -9421,6 +9422,25 @@
     "sachs",
     "santa",
     "year"
+   ]
+  },
+  "aa80eb95e98f": {
+   "t": 1798141779.248199,
+   "tk": null,
+   "w": [
+    "147",
+    "25",
+    "about",
+    "billion",
+    "collects",
+    "customs",
+    "duties",
+    "has",
+    "may",
+    "month",
+    "refunded",
+    "since",
+    "still"
    ]
   },
   "aa94185e5e65": {
