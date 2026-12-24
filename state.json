@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "JournalArta",
-   "t": 1798053125.950639,
-   "title": "Apple's 26% Rally Meets 23 Estimate Cuts on Memory Costs",
-   "ts": 1798049734.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjc5cXJsZXY3YnY3MWJWUExHamt3TTIwNHpFRXM5bHYtNS1KRGI5cHdfWU1kYXJrSWVaeGFhRF9NWWFwNW1aMDlSdUp1MVIxRGJrNHZETlpETGJKLU1EOHBuMTlEQ2p0NlowYWluQjByY0RaYnFmSjV1NGN5c3gwallKMHk5TWplZmRaVHdiY2VfZndvNDdkX3NTWmZiRDEzVHZtNFBwRkw2YjF1ejVFUHdB?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1798053125.950639,
@@ -979,6 +970,15 @@
    "title": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell Thursday; Nvidia to Decline, SpaceX to Advance",
    "ts": 1798112119.0,
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaUd0MEw3eFZiaDF1MVNjTVdjOVZuMjBSbUFsMkgyTmwwUHRTX3F6QzZqc0pVRVdnVzJsWVU2TWRaaUwtMjdIRVZuZkcxQ01sZ20td1diTkFaNHlkRmxfVmJ5Ulo4NFFhUDVXeVhsRGRKdWlCNjZDeWdKWkxXNkY2ZmIycm9NY0NleDZfUWRDRlJnQTRQMk1YRVFMZ1hkcmUzNzlGMEZ0SVd2TXJGSFdRMXJ5TXJ5N2kxNmZsTVhuUFJVZXAxZnFlUDBtZnRzMTR0Q01fYUZzX2xHWGVKUUJB?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1798116057.453495,
+   "title": "Alpha Modus proposes acquisition of 51% controlling stake in CycleX",
+   "ts": 1798115854.0,
+   "url": "https://seekingalpha.com/news/4686598-alpha-modus-proposes-acquisition-of-51-controlling-stake-in-cyclex?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1196,6 +1196,7 @@
   "45eef0823220": 1797947666.352618,
   "4604610353e5": 1797881836.781073,
   "464ed9d4a6be": 1798050984.383658,
+  "466c39aca6e9": 1798116057.453495,
   "46daa8f4298c": 1797966346.746045,
   "46e2afa871d7": 1797919777.276838,
   "4708c60f6ddd": 1798107926.043692,
@@ -4506,6 +4507,20 @@
     "soft",
     "term",
     "whether"
+   ]
+  },
+  "466c39aca6e9": {
+   "t": 1798116057.453495,
+   "tk": null,
+   "w": [
+    "51",
+    "acquisition",
+    "alpha",
+    "controlling",
+    "cyclex",
+    "modus",
+    "proposes",
+    "stake"
    ]
   },
   "46daa8f4298c": {
