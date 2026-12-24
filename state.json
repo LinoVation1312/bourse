@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Crypto Briefing",
-   "t": 1798064847.488596,
-   "title": "Anthropic stock rises roughly 10-11%, recovering from a two-day slide",
-   "ts": 1798064318.0,
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83TUlGd0FuU2dpb0xfZkk4MWFrTjdBNkdrQWQtWnJhRkpDcjFERUpNRjQycWtLbUd4TmJPRHFvUUlPdTZOX1BpUGc2RHJEWU1IWjY5Sjk2bDdXS21QTlBVN185VG9ncWRUbWJpSm5qclJiRkJUWHUyTkhRTkg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "CNBC TV18",
-   "t": 1798092598.519681,
-   "title": "Telecom tariffs may rise 10% in 6 months; Axis Capital positive on Jio Platforms, Bharti Airtel",
-   "ts": 1798092125.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa3lpNk5oQW5Bcm4xdW11cUd4b3dmMDN6ZHNOZHdZb0t4TGdUeTlVd2ZzaVQ0V1NXN1FrZFdVYVRYM0ExaFQtOF9ZWHlNWmZxRnFMdm9DTzlsMVlGYThBN0tTOTFlTnFEWHJsR3NtSHZkNkF4SW9ISFNRYUk0bjVVXzFWRjZRNlRjZVI3dVFnWEZJR0dISU1GYm83MWpIRWxnUjNSZ1ByclJTWWJoWUp5NDZzeVhNWER3ZHfSAb8BQVVfeXFMUHp5c2RQakg1VG11M3B4RmxDMGIyTmdoeW9uOTlpZlk5YTR1X0wzOVNMbGpRSmJvcEdzOEg2ZU9TaGxEX05zLVkyaVJYQWpUWjN0ZFNXRWJDWDd4Rzd2N21kYnBoQ195UzNPVmlITEJKclBoM2d4ZG03NzdiWDFtR3V5emtVbDYzd3RKSWJhMk1KT1RhR0VmdHN3NkdJdTNSS0RQZURYMUNnODFvcXg4ZlpfdjVvUWNOOTNzamdiWFU?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Livemint",
    "t": 1798092598.519681,
@@ -979,6 +961,24 @@
    "title": "Putin: Ceasefire is being respected as a whole|FJ",
    "ts": 1798128695.0,
    "url": "https://t.me/FinancialJuice/154788"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Yahoo Finance",
+   "t": 1798129624.283281,
+   "title": "Nvidia Made $94 Billion More Than Apple and Is Worth $1.6 Trillion Less",
+   "ts": 1798126649.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0NjVDkwUXRpYmI5cDBrU3N3MVg5QVBjdjNiM1ZmUmtETVJWenYweDdvLTJndG5fSzVtcXVJUHdCQkJ6MG5qZVVDci12WkNRYjd0aXlCcGowX0lKLUxZS28zZS1QTG8wN241WFBsYWtHUVVIaGVoV2xSaDBya3U4eWpKZkF0QTVTa1pCM0RiXzVwNThlSFNJ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798129624.283281,
+   "title": "Meta Platforms (META) Shares Soared Following Launch of Consumer AI Agent Muse",
+   "ts": 1798128804.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0RCdC0xc0RxaGpFdHNSQzMzX01lY29aZkJ0LUZxaGlxYlpLcElPT21CLWJnLVpncUMzaTZYNkUzdFJRcTNLSy13Y0NoZjJNckNEcnJoWHZqRkZaODhldlM5cDkyS3YxZm9JWi1uenZhc1hxM3BKVGMwQ2tka19WR0Y2ZXpfTjRIOFcwUlpFNG9XU21Lb3RrLWtB?oc=5"
   }
  ],
  "journal": [],
@@ -1059,6 +1059,7 @@
   "0fc172b0061f": 1797951364.091876,
   "0fcc3bed8ff1": 1798029222.863748,
   "0fde89ff357d": 1798119574.037311,
+  "101d0f7066c4": 1798129624.283281,
   "102718e3b64d": 1798016813.166843,
   "1036d303a8e5": 1797959488.358705,
   "103cb494c8aa": 1797969701.473696,
@@ -1486,6 +1487,7 @@
   "9dedd183f886": 1797864731.978444,
   "9e55b073b834": 1798040611.942614,
   "9e96574a7c6d": 1798023486.024119,
+  "9f7599c52046": 1798129624.283281,
   "9f777914001b": 1798021045.93423,
   "9fc3d97c148e": 1797889733.760854,
   "a0445325940a": 1798054748.891587,
@@ -2388,6 +2390,20 @@
     "suddenly",
     "tiny",
     "zcash"
+   ]
+  },
+  "101d0f7066c4": {
+   "t": 1798129624.283281,
+   "tk": null,
+   "w": [
+    "agent",
+    "consumer",
+    "following",
+    "launch",
+    "meta",
+    "muse",
+    "platforms",
+    "soared"
    ]
   },
   "102718e3b64d": {
@@ -8679,6 +8695,23 @@
     "trillion",
     "turn",
     "year"
+   ]
+  },
+  "9f7599c52046": {
+   "t": 1798129624.283281,
+   "tk": null,
+   "w": [
+    "1",
+    "6",
+    "94",
+    "apple",
+    "billion",
+    "less",
+    "made",
+    "more",
+    "nvidia",
+    "trillion",
+    "worth"
    ]
   },
   "9f777914001b": {
