@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798045846.700642,
-   "title": "ProShares Investment Grade—Interest Rate Hedged ETF declares monthly distribution of $0.3485",
-   "ts": 1798045569.0,
-   "url": "https://seekingalpha.com/news/4686365-proshares-investment-gradeinterest-rate-hedged-etf-declares-monthly-distribution-of-03485?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
    "t": 1798046252.632864,
@@ -979,6 +970,15 @@
    "title": "Stock Market: OYO Shares Jump 20% After IPO, Hit Record High. What's Driving Rally?",
    "ts": 1798100669.0,
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQWVZNUVMamxRc01xUEdwZzhWcVZqa3VFNHFkQS1sb1NJbXdhdWhnVzlPNG1UeVhzNDk0dHF1ak1YcnZHQTUzaVdsdFc4ckU1UEhrbWYwVEdvbTFjMElacjRkVXRfMzhnYVRKWjZkT0l2RVhHcXI0dGlBOHR0RU42bGhQQTlvUG9PTE0zbjhzb285eEFPNW1lWTVhVW9JeTNVaXpMaHpQUnFKdnlWdUotTXUzdzROZkVrVXY4Vnp30gHGAUFVX3lxTE13YW1SSUtrcmtuUnM4RWI1cEVNTGFralZBQklzQndKbVBkYXJuM1I4YzRvV0xUa3h0TjhLRUlEOHZvaHZpSncteHcxeTdIU2UyYlR2MkJ4YTRHVGZ0bkg3VDRuN0JIenhlMjZ5bzczTlBIaDN6Y3VKa2lmZzBnNGlydHJ1YjVGVi1kT0VKNk5tRTNvOWdkcXRMeTROUVRlQzJLMVYwaUdXYk9jZmxBMmxRTWVNa0RzejU3NU5vaExoM0FteG10Zw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Free Press Journal",
+   "t": 1798102171.258097,
+   "title": "Fading Inflation May Ease US Fed’s Rate Hike Pressure, Morgan Stanley Sees Brighter Markets In 2027",
+   "ts": 1798098598.0,
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcjFNR0ZMOFpvQVVnSTNkeE50NkIzUVNqQTktOXFDem9mMXpYZ0FKSWxQMF81RTVhQUpDdWl6Y1BaeHVxSzNpRzg4VFhCNmg4bHZtcVdlM3hJUFFzSDc0eTY3MmxaNE5ZMzFOdDdwMk0yYjFuWTI0YUxKTVpCbnVfT05XNHBrNjZNS3N2amVseUc1ZlFHUnoyZGowYm40X1V0eERBZ3lqNTJOcHQzeFNodGc4anJTNk5pUk05N2hQazdLTHM1TnhPdVZnWk84d1YyRWpyR9IB2gFBVV95cUxPZnhYYjJMdmsyQllOOGJJV2hrRUJOUUR2QUJVTjFidXB2QWJoS3RvSzQ2UkNqYVdIVk90cDluT21pVTJ4UGRjbFFhdEZIVEhrSS1IY1pqYzV5UXM0dFF3M3h0bThUYzNMakFWckx6bkh3NDh0NW83N0xycUNfYmRyVlJMeE9LUnJQREFBYkNFWkplU2wzRUVud0R5TXVaenlJVW9aOWVMYnlZR0ZsN2l1ekRhLVR4d3BkczdnWTFqUjRqanFkREZUT1paSHc4ZERnNTJkYkJTWno4Zw?oc=5"
   }
  ],
  "journal": [],
@@ -1306,6 +1306,7 @@
   "6dff3950142c": 1797878052.509077,
   "6e710f965da4": 1797963065.533314,
   "6e995d011ec3": 1797971213.166731,
+  "6eae66822f26": 1798102171.258097,
   "6ef9e2b8c9a1": 1797976547.245115,
   "6efb6024f87c": 1798018704.146979,
   "6f00fdf76f84": 1797942029.798249,
@@ -6093,6 +6094,26 @@
     "billion",
     "treasury",
     "yield"
+   ]
+  },
+  "6eae66822f26": {
+   "t": 1798102171.258097,
+   "tk": null,
+   "w": [
+    "2027",
+    "brighter",
+    "ease",
+    "fading",
+    "fed",
+    "hike",
+    "inflation",
+    "markets",
+    "may",
+    "morgan",
+    "pressure",
+    "rate",
+    "sees",
+    "stanley"
    ]
   },
   "6ef9e2b8c9a1": {
