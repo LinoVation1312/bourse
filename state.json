@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Kotak Neo",
-   "t": 1798092598.519681,
-   "title": "US AI Stocks Recover as Trade Tensions Ease and Santa Rally Hopes Lift Anthropic, Nvidia, and Other Tech Shares",
-   "ts": 1798089923.0,
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWh0LVJrcGx4OWgzeThNRDJ1T0VtcWQwWGZ1ZndTX3RXMHQ4R0luVEZLZGRxVUp6enRYejJoNjVPR0g3WjdiMW5fQ0pOLVlaOGx0QUtZWmFpWE95N2JQLVVQZU5BMThoSVVCRzNtaFhhaml4aE1lbWNDQjhpaHppandTaWVkV1F5RS1vSGdEM1JibkZpblBrVDZIWFMyajJVNEFueXdxMkp4dTkzS0JUM0lUOUlia1FBQXdPTTljWWhjUVZ3WEktQXQtVTZTS0FLZXVEc25JSEk4VjVwOGNjMWxTNmFyX1VTMXc4?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Business Standard",
-   "t": 1798092598.519681,
-   "title": "Swara Baby Products shares rally nearly 10% after Q2 profit rises 35% YoY",
-   "ts": 1798091780.0,
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTFdKUDV4YjFYZnZsV3BFN3VrTDJ2LWZuWXpKU2wzTEZxUWZ3eTI5LVVqQkJqaTVwblpXLVFlbjNnVGlGTGswYzYwbEFDYW9ZWnJ6Y0R3eEZWaUw5ei15N0wzVW1nejY0NUotT2VEMEliSEN2YkxwWEEwaE1BaTJkbkh5enFHOXhwSXhueFdicDYtRm1XSlpLbHRjaU9SSlRGQUhzcUhLeXdNcnVFeWVXVk4zTzR0bDhyLVlMaUpheUZFNUNyY19kbUVrdXpEOTd4Ynl3YdIB2gFBVV95cUxNYkxvYnFnMEt0SGZELUdaWG5wdGdidHdzczdpVWNnU2ZmTURmNkNrNmdNbk02X0lVR0lTYkRkZnlkbkhWYmhSeXBWcGd3d0lLR3dYOHNONHI1ZDAxM3R4TUd1NEdWWFAtNG0yZ1JoQ0wtOEJvZG8tb2pnb2hzcTdpaWhtWGRWREo1eXp1X0s1eFRFc1RxRlpHMF9Yb29vU0NuN2N2dEZVc0c0U3JnblZ0WlRHMEhUdEVqalhKZHBkUW5HUURvYTZGbXZaMXR5RFpTMW5rbndjdTdXdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Benzinga",
-   "t": 1798092598.519681,
-   "title": "Trump Turns on the Fed Again, Says US Should Have Lowest Interest Rates in the World: ‘Biggest Problem We",
-   "ts": 1798090383.0,
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQ1ZwaUtHdWJHNGlhNDBEN1pzUUgwRk1kOUxId3cwelZZNTRBVUY2SVJoeFc0UzFCcFdRdWNNTzBDS3Q5WmV6c3ZfMHR4ZUNjVEtEZDBBNFVfcTlidTdOSlFocjZfZEpIOUswOUdFY0poVmkya2NRQ09GNG5abXJqbUNDMjQtRFVOYWdiV1gtMHVhUEk5VlI1b2VjWmR4SlJuMkcwRjFaa1FDeGotQlBaOFlpVDVEZzdtUzdhSjhmeG02ZWhQalgtSUhTYW5wc3RLZG9VVEpvWk9GZlNFSGVhVThCOVFDdmdIejhBV0ZPRHNPV2UwSFFrSi14NkxSNFhBbXNlNFRLNHRWa0dyVDdNQzFR?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1798092598.519681,
@@ -979,6 +952,33 @@
    "title": "FTAI Aviation Stock Jumps 5% as Jefferies Spots SpaceX in a Texas Permit",
    "ts": 1798128766.0,
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BRkFROUExRGsza2xZeHBvajV2a01ia0hkcm04SUJNeFhVMU5ISGxKMlNOdV85b1dfdWJyR0NqT2ZMcGZQdEsyMzV4NWVZUGhTWmNzcHhKYkVLeUx5akx0VE50UjFNY1RrMzcwX0hSZkdLa0FVYk5JTnpzaw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798130446.789678,
+   "title": "Underweight Position in Nvidia Corp. (NVDA) Detracted as Shares Surged on AI Chip Demand",
+   "ts": 1798129655.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3lsMEh0cVhCNnp3bnVhNi1ydTNDSjZZQUo0R2VNNzI2My1Za1VDMktwWVhpYlo2Ti1RVXY0dGItZzZROU5FNnByVnpnWlR5RXVSWW5Wamw5OF9ZU2dYRk9RUVB5VmdjRlF1LTdBNExDblJRdDNyMGpCeUlLOVJ0WHVEdXg3WUo1OVo3SlhTRS1VaG9Rcm1BeENSaWQ3dW5yby1oXw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "CBS News",
+   "t": 1798130446.789678,
+   "title": "Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore",
+   "ts": 1798120020.0,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHlFUnkyMnl4WjYtc3dST09pMkFLS1VVbVNEcGwtRDJ4MlFyRUc4S0d2bFBKd2xGUS1lekgtTWNGczFYOHBqRUdQNEFHY3UxdUNsSzJoaEU3WmpyNE5lVVIzMG9RMGdEdS1PSGFsNmVmNjFrMlJldldFa2plLXo0enB6MEZkMEhGUFlYUFpEMUI?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CryptoRank",
+   "t": 1798130446.789678,
+   "title": "Broadcom Stock Forecast: AVGO Targets $26 Billion in Quarterly AI Chip Revenue",
+   "ts": 1798130294.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdTR6SnNEaGVkNzdLbEMyWmhHTmZ3cVJiYmpyRHZsdTVJdGk2YVpsWm94MExpSG54WGEzb1Raa0JheTVQd2NMbzZ0RjdzdlVoUWtHRVBVVjJ2VXVqOXFzbXFiSEYwbFlsVWdTSXVycTVVOGdvaUZESmpRMk14MUtZNUt0UUhLZHhaUHNlaXJGYnZEZ0NfUXgtNzYtcTRUVlZBUU9Bb01iRURjbjlzS3Y2am52cmg?oc=5"
   }
  ],
  "journal": [],
@@ -1368,6 +1368,7 @@
   "73abae0caa55": 1798099429.033767,
   "73d86414092e": 1798111068.99491,
   "74225ecaf1a5": 1798052611.759219,
+  "7549310b88ad": 1798130446.789678,
   "759b2c443b59": 1797944387.207911,
   "75d38a1e8f83": 1797959866.021639,
   "76957882043a": 1798121919.222419,
@@ -1525,6 +1526,7 @@
   "ac8f01cea5b7": 1798116429.128763,
   "ad0d6437d9db": 1798041053.50026,
   "ae70dbba52e3": 1798055149.043871,
+  "aedf0d268d0f": 1798130446.789678,
   "aedf1af76f6d": 1797884137.453481,
   "aeedd3379a3a": 1798038404.036397,
   "af0683ebc95d": 1797956821.84982,
@@ -1629,6 +1631,7 @@
   "d5eef292d6ad": 1797847224.717969,
   "d66b95cea91f": 1797964604.65709,
   "d717ecd8b536": 1797855043.140948,
+  "d7a9d3a1ca77": 1798130446.789678,
   "d80ffb44a49e": 1797939040.607495,
   "d8794b896df6": 1798049247.316104,
   "d90422d537e0": 1798109203.935069,
@@ -7067,6 +7070,21 @@
     "évolution"
    ]
   },
+  "7549310b88ad": {
+   "t": 1798130446.789678,
+   "tk": null,
+   "w": [
+    "26",
+    "avgo",
+    "billion",
+    "broadcom",
+    "chip",
+    "forecast",
+    "quarterly",
+    "revenue",
+    "targets"
+   ]
+  },
   "759b2c443b59": {
    "t": 1797944387.207911,
    "tk": null,
@@ -9301,6 +9319,20 @@
     "used"
    ]
   },
+  "aedf0d268d0f": {
+   "t": 1798130446.789678,
+   "tk": null,
+   "w": [
+    "chip",
+    "demand",
+    "detracted",
+    "nvda",
+    "nvidia",
+    "position",
+    "surged",
+    "underweight"
+   ]
+  },
   "aedf1af76f6d": {
    "t": 1797884137.453481,
    "tk": null,
@@ -10889,6 +10921,22 @@
     "microsoft",
     "sounds",
     "threat"
+   ]
+  },
+  "d7a9d3a1ca77": {
+   "t": 1798130446.789678,
+   "tk": null,
+   "w": [
+    "charges",
+    "chip",
+    "criminal",
+    "face",
+    "linked",
+    "megaspeed",
+    "nvidia",
+    "probe",
+    "singapore",
+    "smuggling"
    ]
   },
   "d80ffb44a49e": {
