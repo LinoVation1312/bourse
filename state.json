@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "The Globe and Mail",
-   "t": 1798043171.191109,
-   "title": "Blackstone’s Dividend Just Fell 13%. Here’s Why Retirees Who Want Steady Wall Street Income Own BlackRock and Franklin Instead",
-   "ts": 1798039627.0,
-   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNcDFzOEUweHNvb3JxWjFoa2xoVmdPakFaQkRYQ2xhQUxOa3I0Y0F2ZkxORzBhY0hHRDBwYmI0bzZJOGF3M1ZUaEZVLWpIeFdtSjlDNy1UcGRHVXFTaThuUnVZYWxiOEtLeGhjZXpxWnVaS0xVdkhVU25wQlRUc1ZCZ3ZBWi1sRkZGZmVjRnBna0ZmSUlvU1lHT2FxRmhyR2V2dm9JNzJVSjZXckpwY21sU1c3MmdzUV83dGpJSjc2ajV1NU9jMElZWEVBcXRNeXZ5OXVia3pLcWJ4Zmc1ZjE4eng2MXZoNndXdUdSX0NhZ3NITmp5R2EwVHZiSU95UlJ1ZmtHRjJyS0pVb2VhZ1F5blA3WGRBSzhvMldwaTJ5X2NsVGJJWkZydERPTENrVXc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "L'Echo",
    "t": 1798043620.610406,
@@ -979,6 +970,15 @@
    "title": "Symbiotec Pharmalab shares jump 5%, near record high on ₹525-cr block deal",
    "ts": 1798095022.0,
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOV9ZSU1jcHlKal9aNGhac2llbEZVU1Qyc3RLZDlfdWNaeER0S1lHYjlFa2dUTDltOFdGOVVzSWoxc3J2ck5nX2ZxcC1vVDlFZ1Z3UlRfT002b3huemptTEtmSzJISGdQZEZwNERfcnlGRzFscFVvMHN1OFlPekFLWU5mRGY0cmt6eWlJdWM3NTljV1lOQ29PQnhCdjE2VlhwemxHVV9CUWxTMVBSakh1MnFpbzQ2QTI0Z19mWmZjMlZFODZEUk1Sb28yWWNpWnJlUW5aWdIB2gFBVV95cUxQVU5uLVpEVnVUZEdZNGY5d0ctNC1wSFNkWS1sWFlwOC1uamFPcWRjaHdMTTZENmNwVXNjanhMVXhYVEthVzRYZGVYSXlNVkdwdTFhTFVmQS10elc3ZHozRVdtZ09fcTNhYkYxdDRuRnlNX1cxNVhWTEtGYThCSjV1bEMtRkpvV0xQVlB6dlE3VlJpekxUalJra21NWWUzbmQtdTRrMDFIdTQyOHYxQ3V5TnN5cTc4TWZqWjNVRmh3cFFQQXlfOWJVQTFhdkpoNVJQVXZLTVU0Vkd2dw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "The Economic Times",
+   "t": 1798097754.34795,
+   "title": "GMDC shares surge 13% as China weighs new rare earth export curbs over US chip bill",
+   "ts": 1798094214.0,
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPekptR2R6Q01yd0tMVnZnZEh5QUZPM2N1SjJ2TVBqTFUyQ0FlU2RpbHo2SEFza0xxZHJNVS1jWjFQbk5fMjNuMEFIR1ktbWJ4ZWJHejFreFQ3UDAyNExVT2pTV2ZlcnFyem9WeFpSMG1zRE44MWxVUm1NSGxSOVkzMUduYlVKay1Ob1o1NXJTNEFMVGtSVmRzVm5yN2JYeHB1RjhoZmN5emFUYkZXcEV4bk4tRXZnR2dONzRqOXJrOG9xWkZaanlGa1RVa196V0hBRFJHSk1XZmJIOHJuMU9zSTEwQ2gtYTRkYlA5MG56RHh3VXNhR3M0?oc=5"
   }
  ],
  "journal": [],
@@ -1282,6 +1282,7 @@
   "665ceea106c0": 1797864731.978444,
   "668d75553864": 1797976191.127044,
   "66a6afd16733": 1798042191.362001,
+  "67a6027cd4dd": 1798097754.34795,
   "687287ca0496": 1797920663.638669,
   "68e2be371099": 1797857326.473436,
   "690b677250c5": 1798095568.41742,
@@ -5691,6 +5692,23 @@
     "outlook",
     "rally",
     "santa"
+   ]
+  },
+  "67a6027cd4dd": {
+   "t": 1798097754.34795,
+   "tk": null,
+   "w": [
+    "13",
+    "bill",
+    "china",
+    "chip",
+    "curbs",
+    "earth",
+    "export",
+    "gmdc",
+    "rare",
+    "surge",
+    "weighs"
    ]
   },
   "687287ca0496": {
