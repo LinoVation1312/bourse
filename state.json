@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Investor's Business Daily",
-   "t": 1798046252.632864,
-   "title": "SpaceX Will Fuel Most Of Nvidia's Growth In 2027",
-   "ts": 1798045440.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0JvZlNKaExMUWlfVFotWU1yZkxibnRhRW42YmhwYWtJUjkzclhweWpQb1poTHo4TGRibVpNcVF0d3FqQjJ3ejdTd041ZGQ1RmhGeHgxT285ZEc5Rml0dV8wNTc3T2M1OVl0UVl5SVNuOFZTMTZleUN0Y0QxNzY4YThzRWJsTF9fOUhCUlE0Z29HOHhPWW9OZHA5dDZlRkxFTUE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Seeking Alpha",
    "t": 1798046664.336646,
    "title": "My 2027 S&P 500 Market Outlook: Nuclear Powering The Future",
@@ -979,6 +970,15 @@
    "title": "AMD Stock And 2 AI Chip Names Facing Tariff And Supply Pressure",
    "ts": 1798099913.0,
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeHNzNGNrYVVPREVEUHF5UjNhN1dVbWxYOS0wVGtJSlI0VWhtWEZDVTBadll0WmJTRU52OWs0UGNMaGlCLTJWelQ0c25SVmxHQng1UHVuNnVEeDg4WmZjMDl5dF9FZWlVcW45aXFZNnI5OWJBelptWk5Ic1lmdTl4eWE4OHhWWVBZWjY4?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798103145.903537,
+   "title": "Michael Burry calls Broadcom 'natural winner' as Nvidia’s AI dominance fades",
+   "ts": 1798102829.0,
+   "url": "https://seekingalpha.com/news/4686535-michael-burry-calls-broadcom-natural-winner-as-nvidias-ai-dominance-fades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1510,6 +1510,7 @@
   "bd649fb61dbf": 1797871888.304579,
   "be6a27ea19a6": 1798061305.080524,
   "bee48cdadc3f": 1797839398.62435,
+  "bf5fe3f7e31c": 1798103145.903537,
   "bff38d15f396": 1798052611.759219,
   "c074a12be0f2": 1797932626.555557,
   "c1780fcf9cef": 1797960327.875128,
@@ -8983,6 +8984,21 @@
     "rate",
     "renewed",
     "today"
+   ]
+  },
+  "bf5fe3f7e31c": {
+   "t": 1798103145.903537,
+   "tk": null,
+   "w": [
+    "broadcom",
+    "burry",
+    "calls",
+    "dominance",
+    "fades",
+    "michael",
+    "natural",
+    "nvidia",
+    "winner"
    ]
   },
   "bff38d15f396": {
