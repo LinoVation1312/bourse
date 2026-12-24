@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "The Economic Times",
-   "t": 1798053943.634519,
-   "title": "SCHD dividend growth slows to just 0.8% in 2026 despite 21% rally: Is the Schwab ETF losing its income app",
-   "ts": 1798050877.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNZGN6R0xscS1wQ0RUQkRKZGxSXzZFT3Zfdlg3aEpxeFdYNXQ3b1B4WUhCRGlEZy1RSWtmTVhSbUtXWElZaTM0TGNacGRvOWU0YWtpc29zS3RCY1JaaEtUT2ViZjluamMxMmdlZmRSbjQ3NEhBLWk1N3NMdDU5aDVZZ0YxT1Ezek1BZVA0ZFFrckh2VlphM2xidXVRTGNwSmNaZ2dZT1Z4cTVPWWhNX1FMZkpWLU4yV2xCRDFFYW1DQWNRbDVaR24zTGY4VDJydEFOYzN6cDh2OTdObjBBTHowdGUtNm5HOFdpT3dOejlxQ3ZDVkFSSHpYWjRyaEpEeGlKX2lCOVFlelFjbjFMMUVwc3RSbHVzSjludFViMmhwc1BZWUhqc2ZDdm5lQ0xPM3VuV0pic1FRa0tjcFHSAcACQVVfeXFMT2xNRjFuZEJaOWlBQzRDYkNTdHpkcDRrVHJ6QTFtUHd5OHNPZmVwTExjVzhac0RYU2xhTThZdGRWRDZfQjBFRmxSeVRxTnNHRFdZR0RTV2JlV2RaZ3Nmb3JqYjkzeE1vWWxrUmxaSndTdFpyUjFDdkNSMTI1YzRIZEFiODZPS3hxVkZtekNkNlBQZG01QXlwSnVJdkt0QzJoZnZGSkM4OTRYVU1mUnptYU8wUlppWE9VbFUxa2pvS2VsalBXQ05kTFB4NGV6NHAyX0l3azlqQXhILWt0aGN5eUdpU1dvSkRiNldiQ05iOVgzVENSYmlCUEY5dUJoQ3V1MEtuV1RhNGtJTFJsS0xFZ3hjdHd2YU5UZi1ObTdlU2otdm5SVlBiXzFhZU1sOVlYMnJ0VXV5NUdKZ3k5UUdiczM?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Nasdaq",
@@ -979,6 +970,15 @@
    "title": "How Nvidia tumbled from its perch as America’s most valuable company — in one chart",
    "ts": 1798116900.0,
    "url": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 10,
+   "src": "Yahoo Finance",
+   "t": 1798117932.713015,
+   "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
+   "ts": 1798117200.0,
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbGpWQkVvNkxGSHhkT1Z6YnZCMlRHb0QwSDFMNmprQ09qRG1MZ0xGOVluU0lLc19YdWtrUHZMakF1ZDUxOEZ6a2RiZ0Q0c3hzWjc1aEFMVjk5cDF5bkhRRVRveUVhN3E4WWRCdVI1MTM1WnFWb2pwUVp4YUxRcmppU1BSNkFHUEtVUDdJM1F3SnFVRHZiWWR6WEVYWVg3MHBWZ0tzOGNBZkc2SERSQ1RmRlZKcEhCdG9XUFRWM3MtZ1JBZ2Zlb2Y3SENveXVSSEt4cTZ2akw2dVZ6TjlUR3FxcE9iLWozUFVjSk5QcXhLZUVLSkkxcmdYNFZ1dHI?oc=5"
   }
  ],
  "journal": [],
@@ -1650,6 +1650,7 @@
   "f616cb575619": 1798117209.437951,
   "f64e6c2e904d": 1797944022.266794,
   "f70dc98ac25a": 1797958108.719509,
+  "f76c6d55e590": 1798117932.713015,
   "f790c5a77baa": 1798006071.772668,
   "f7d05bf2b3ea": 1797919777.276838,
   "f80c4ea99609": 1797963065.533314,
@@ -11023,6 +11024,27 @@
     "rochester",
     "seize",
     "senator"
+   ]
+  },
+  "f76c6d55e590": {
+   "t": 1798117932.713015,
+   "tk": null,
+   "w": [
+    "1",
+    "2",
+    "2026",
+    "700",
+    "fall",
+    "free",
+    "making",
+    "market",
+    "moderna",
+    "moonshot",
+    "nvidia",
+    "ride",
+    "trillion",
+    "wildest",
+    "years"
    ]
   },
   "f790c5a77baa": {
