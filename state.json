@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798047039.566981,
-   "title": "SpaceX stock pops after unprecedented Starship 'double catch,' reported Nvidia chip plan",
-   "ts": 1798046477.0,
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY1EzVjNIUUhFR0VXZ1ZYc2JkdnpGckE3NGl6SGRmNWNtVkpSRTZtZ00zZWhrbU9CZjlpdHctQlh0cEZaLW1mS203VzVndUFtbG9fdUhHQXA0X1l3SkRUMWtnQkVnWWdkSEJfQnRNMWZFN1NURm9yLV8yanJoVkNGdXRlZVFIZ0JYYzU1RUNXUHdwcVNROXRmU2R4S19CeWduZTd0bFo4dnhDeUJudmNIOTVzWE1SX0Fpdzg2UWpiZ192eExfQThNNkpHYmliUVM2RlROT1IxTTlMTDdmSFlSZ1VpQQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Nasdaq",
    "t": 1798048222.162932,
@@ -979,6 +970,15 @@
    "title": "Fed Chair Kevin Warsh Just Took a 7-Word Jab at President Donald Trump Over Interest Rates, and Wall Street Would Be Wise to Pay Attention",
    "ts": 1798104061.0,
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXRzVUcEIyVE91ZHBPNXRyQ0RaUFR2WjBBbUcwQ3diMTdGeU9oNGRnOHA1M1ZOaERYbC1LdXVHUENEOWJBUTZaN0N2NlZRMHVlSFdoWnJpUHhaZVBCMkMzRmxFb3BwRlhBYUpVM1ExZERkbXZOT0JuQnFB?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 7,
+   "src": "finance.biggo.com",
+   "t": 1798105081.757136,
+   "title": "【Single Well Industrial FY2026 Q3 Earnings Call】Non-Operating Investment Income Surges 675%, Lifting EPS to NT$4.85 — Up More Than 10-Fold Year-on-Year; Solar Power to Become the Main Growth Engine for Taiwan's Single Well Industrial",
+   "ts": 1798103640.0,
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wN1BYSW83SGVLdHlhVXU2NjJNdHl0LUs3RlZ2Mms4OThqQk5pMzdOUi1nTUdCUnN4MjZQZk5xTnVmUWVCMElFRE0teVBEZmJWOWM5NE02dHI2V2NuUlZqSnVn?oc=5"
   }
  ],
  "journal": [],
@@ -1021,6 +1021,7 @@
   "03247a7eb1c0": 1797965410.346118,
   "03af50a7c39c": 1798038404.036397,
   "047075d2e1d4": 1797974990.14985,
+  "047d08325865": 1798105081.757136,
   "04adf55fb514": 1797889733.760854,
   "04d76cf9d624": 1798030940.417522,
   "0584bed5f824": 1798042692.592018,
@@ -1786,6 +1787,39 @@
     "nearly",
     "nvidia",
     "rating"
+   ]
+  },
+  "047d08325865": {
+   "t": 1798105081.757136,
+   "tk": null,
+   "w": [
+    "10",
+    "4",
+    "675",
+    "85",
+    "become",
+    "call",
+    "earnings",
+    "engine",
+    "eps",
+    "fold",
+    "fy2026",
+    "growth",
+    "income",
+    "industrial",
+    "investment",
+    "lifting",
+    "main",
+    "more",
+    "non",
+    "operating",
+    "power",
+    "single",
+    "solar",
+    "surges",
+    "taiwan",
+    "well",
+    "year"
    ]
   },
   "04adf55fb514": {
