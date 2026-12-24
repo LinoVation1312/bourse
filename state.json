@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798057066.628335,
-   "title": "Dollar gains as inflation, growth data back Fed hike bets",
-   "ts": 1798054960.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0ZYUTNQcEZHQmxJaDVUTmtseTdKZFc3amk1RENQZzk3aUdGQjBNcnhVdXQ1NmIzZGtLRTBickpRMGJjWDNEMC1FYTZPclFvQXZORVdMb0RCR3J1QUpPWmxFUjBRLVVueG9kQXJ6UkdwcTl4b2Y2cExjdXp6OWhFQUQwZENYWVVyeDF1R0xpU3R6NUxraVR5QU52ampJaDg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
    "src": "Reuters",
    "t": 1798057066.628335,
    "title": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
@@ -979,6 +970,15 @@
    "title": "Brad Gerstner and Dan Loeb Each Have 10% or More of Their Stock Portfolios in Meta",
    "ts": 1798118447.0,
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVHUwYWpQOUoxWEl0Nk5BektJMUdDX3hNZkItNjJoQzNLNjZrem5WcWF6WDVQTHhQa3R5eVN0YW1vYURneWtpanBlamszT1R0TDRXZ0dmUFktemk5S25Pam9BcjZkbGdrbVV3NWRvMHE4N0lvZFlGZ0xlS2Y2YUVSMDExR3AyTG5uMmlBeTJYbU1md1pSZEw1cVNBb1NvN2pOWlloa3VUajVUTHlM?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "The Globe and Mail",
+   "t": 1798121919.222419,
+   "title": "Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime “Dark Patterns”",
+   "ts": 1798118400.0,
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQa0k5dGJpMndNX1U5MnlNZzNoUTAyRlJFZEdUOHJQTUpfc3dQNkdURDBDMXlHQTRrdnBYU3MzQTA3S3VoZzFFMnY4NVEyLVRHeGNCX1BNam5OZjYyZDZXNzR1Ynl0NWlSMURfbDdDYzZSRVhJMXBCckNlU3BvWmZDV2FUbWdlSVl1TU1VZHpHUHJJQ3ZvZjN5NGFjNmdqX3lGUzYxY0NCclVXNlpybkkzRWk4QllzdW13a0JuUGJwdU5MckkxVGowTnk2MG05elQzaVBScVhlV25xaTd0aDE1TkZaeUNMckxzWjEwbVRPRGNFQm9QVkV2cGxDZFV0cHVnM3ZrUlBDOUxFVzMwWnVZR0VYSG5mUm4xbGVZWUlKbHByQm50eUtsRV9hX3Q?oc=5"
   }
  ],
  "journal": [],
@@ -1350,6 +1350,7 @@
   "74225ecaf1a5": 1798052611.759219,
   "759b2c443b59": 1797944387.207911,
   "75d38a1e8f83": 1797959866.021639,
+  "76957882043a": 1798121919.222419,
   "76aa1e3be07e": 1797887120.575038,
   "76c49c4c48cb": 1797873320.744306,
   "77740ba2b0b5": 1797955061.586534,
@@ -6797,6 +6798,27 @@
     "potential",
     "rating",
     "violations"
+   ]
+  },
+  "76957882043a": {
+   "t": 1798121919.222419,
+   "tk": null,
+   "w": [
+    "37",
+    "alleges",
+    "amazon",
+    "bezos",
+    "billion",
+    "dark",
+    "inflated",
+    "jeff",
+    "lawsuit",
+    "nearly",
+    "patterns",
+    "prices",
+    "prime",
+    "shareholder",
+    "sold"
    ]
   },
   "76aa1e3be07e": {
