@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 8,
-   "src": "bloomingbit",
-   "t": 1798057066.628335,
-   "title": "Nvidia Plans $227 Billion Share Buyback Over Five Quarters, 1.8 Times Apple’s Record Quarterly Pace",
-   "ts": 1798056144.0,
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMaGxpczF5ai1oSE55Mk9LVHQ1WjgwdVZoeDN6bjdRZjFTemR4enR1RWdyenlrMjRxZF91ejBVSUIwb1BlNlFqQU9Mc0F3UHFXLUliVA?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "‘The Most Insanely Bullish News Ever’—Anthropic Reveals Bitcoin Game-Changer As Price Suddenly Soars Along With Tiny Rival Zcash",
    "ts": 1798114440.0,
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ3RGcEZTWi1LZ085MEtMY01tdF9kVEZ4ZWZfYjhMQ0s2TVlvUHFuNUVpQmVVVXZXejRiV2kwTl9FYUtRN1FKVmJZSGdxUGJwUnZMOUR1ZjVmYUFIdmRlNTk0NDJud2E2c01HMEVaVDNkeFNfaUgxTmdiUFdTUmRrbnpWUmtjbS10SmxrLUtjTGYweVp4MmxPRGt6OGtBX2cybE9FVVM0ejVXdUpNMzdvbWYwZkNYRFFkbWh5Yjk2TEVfanBQeHVNeHJzRzMwb2tTMTZKX0FZUkhnTnVwVEdN?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "TIKR.com",
+   "t": 1798119963.364421,
+   "title": "Brad Gerstner and Dan Loeb Each Have 10% or More of Their Stock Portfolios in Meta",
+   "ts": 1798118447.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVHUwYWpQOUoxWEl0Nk5BektJMUdDX3hNZkItNjJoQzNLNjZrem5WcWF6WDVQTHhQa3R5eVN0YW1vYURneWtpanBlamszT1R0TDRXZ0dmUFktemk5S25Pam9BcjZkbGdrbVV3NWRvMHE4N0lvZFlGZ0xlS2Y2YUVSMDExR3AyTG5uMmlBeTJYbU1md1pSZEw1cVNBb1NvN2pOWlloa3VUajVUTHlM?oc=5"
   }
  ],
  "journal": [],
@@ -1399,6 +1399,7 @@
   "86bb13bec8a3": 1798035281.430565,
   "86eddb026279": 1798051370.966676,
   "8869d63e3991": 1797849640.23361,
+  "886fad417ff4": 1798119963.364421,
   "888fa3b0002b": 1798022330.095092,
   "89d77b615b22": 1797929262.538957,
   "89f90217b5e7": 1797860136.055797,
@@ -7467,6 +7468,23 @@
     "project",
     "team",
     "vistra"
+   ]
+  },
+  "886fad417ff4": {
+   "t": 1798119963.364421,
+   "tk": null,
+   "w": [
+    "10",
+    "brad",
+    "dan",
+    "each",
+    "gerstner",
+    "have",
+    "loeb",
+    "meta",
+    "more",
+    "portfolios",
+    "their"
    ]
   },
   "888fa3b0002b": {
