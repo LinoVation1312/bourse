@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798046664.336646,
-   "title": "My 2027 S&P 500 Market Outlook: Nuclear Powering The Future",
-   "ts": 1798046437.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM3BJR1BncFBhMmg2Z2xVR250WERHMW1xWWROMUxfWTJTRFplN0EyVTV6dmRROEFVaUhWbk5fV3RNNUNlNlVrT2JtalBFZWw5QWJLQzJTSG9SRW91V3BTdDZnY1RJUV9BSGo1dlM3MXI0VFBlRG85SUVQOXpYa0FqZHhUMEVJRDBaNzhMaTZsMDg4dUxFM0s0OTdjUmdCaTJFZzU4cVlR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1798046664.336646,
    "title": "Senator asks if Nvidia received tax breaks on Megaspeed sales. $NVDA|FJ",
@@ -979,6 +970,15 @@
    "title": "Michael Burry calls Broadcom 'natural winner' as Nvidia’s AI dominance fades",
    "ts": 1798102829.0,
    "url": "https://seekingalpha.com/news/4686535-michael-burry-calls-broadcom-natural-winner-as-nvidias-ai-dominance-fades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "BigGo Finance",
+   "t": 1798104259.334579,
+   "title": "AI Supply Chain Takes Over Buybacks; S&P 500 Companies' 2026 Repurchases Seen at $1.2 Trillion",
+   "ts": 1798102560.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fVHJ0XzB2UU5pNV9Sb3Z4MXpvVl9hSHFhdEZma3pfeHMtaVFzMC11S0pQV0NyQ3RLdGdZSnZTc3pybmYyZmdUdjRxUTFkUVY5MzVyeXBzUFdSMTVOeGlzOVdjWDVjSmR6Rk1zM3AxNXpDU3pLeEE?oc=5"
   }
  ],
  "journal": [],
@@ -1225,6 +1225,7 @@
   "526c5da10e2c": 1797882610.99149,
   "526ddc0cb4be": 1798055149.043871,
   "52dc23516c14": 1797961120.130102,
+  "52e8ed890365": 1798104259.334579,
   "52f2c1160cc1": 1798060047.144474,
   "533d0f5f1e0c": 1797937844.96702,
   "541fa3da0dd3": 1797919777.276838,
@@ -1519,6 +1520,7 @@
   "c291411af203": 1797971673.528001,
   "c410424923dd": 1797955061.586534,
   "c4952c4daa59": 1797854222.394666,
+  "c4c9894cbe4a": 1798104259.334579,
   "c4ef6e99f276": 1797855043.140948,
   "c4efb5292a19": 1798042692.592018,
   "c50f04927df9": 1797929262.538957,
@@ -9105,6 +9107,24 @@
     "outlook",
     "rate",
     "slips"
+   ]
+  },
+  "c4c9894cbe4a": {
+   "t": 1798104259.334579,
+   "tk": null,
+   "w": [
+    "1",
+    "2",
+    "2026",
+    "500",
+    "buybacks",
+    "chain",
+    "companies",
+    "repurchases",
+    "seen",
+    "supply",
+    "takes",
+    "trillion"
    ]
   },
   "c4ef6e99f276": {
