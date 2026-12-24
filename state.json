@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "AOL.com",
-   "t": 1798104643.760931,
-   "title": "Fed Chair Kevin Warsh Just Took a 7-Word Jab at President Donald Trump Over Interest Rates, and Wall Street Would Be Wise to Pay Attention",
-   "ts": 1798104061.0,
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXRzVUcEIyVE91ZHBPNXRyQ0RaUFR2WjBBbUcwQ3diMTdGeU9oNGRnOHA1M1ZOaERYbC1LdXVHUENEOWJBUTZaN0N2NlZRMHVlSFdoWnJpUHhaZVBCMkMzRmxFb3BwRlhBYUpVM1ExZERkbXZOT0JuQnFB?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 7,
    "src": "finance.biggo.com",
@@ -979,6 +970,15 @@
    "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
    "ts": 1798139820.0,
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPemxEMzhxRDFZZGZDbVNQdXZOYmZMSUxZeGFodEo3UEprWEFmZDFxQ2dXVkZmU2xKUUtKLUhLVGl5d2psT092VHFkRGpXNnhSazFKUVNMM1E3bmJhRDVSUkl2U3AtTTFvVWZMdHJtTVhtekpDSWExbFVZaThXSjJYdTliWmsyV3VYZGVTbHRHN2thODhP?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798140584.099213,
+   "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
+   "ts": 1798139102.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHJmWXAyUVczWGM4OXhndS1uMWlXMHpWa1JVMG5uMmwwSGNBdFdreWJqc1lQcG8tbWhuUzA0d0pPbUNZamNXTnZZWnlLclVja3FQeF8wVnVHbG1tdC1tTmVxeG1PRkRZZWwyd3hkQWlyMUJueUVRSC1nTWh0c2hlb3llSlhlSEFGTGlueWpHVUtFYnJ3M3c?oc=5"
   }
  ],
  "journal": [],
@@ -1714,6 +1714,7 @@
   "f331d38f20e4": 1798032459.705725,
   "f358c36bd191": 1797880239.856917,
   "f36fa6a686de": 1797961504.409397,
+  "f3a2f9263b7c": 1798140584.099213,
   "f3ff31f8fcff": 1798118766.847421,
   "f45e9b3a26e3": 1798019855.473329,
   "f5f366b2e5cd": 1798037425.657306,
@@ -12087,6 +12088,24 @@
     "spacex",
     "surge",
     "tvl"
+   ]
+  },
+  "f3a2f9263b7c": {
+   "t": 1798140584.099213,
+   "tk": null,
+   "w": [
+    "alphabet",
+    "artificial",
+    "cheapest",
+    "chip",
+    "intelligence",
+    "may",
+    "micron",
+    "not",
+    "now",
+    "nvidia",
+    "right",
+    "why"
    ]
   },
   "f3ff31f8fcff": {
