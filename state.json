@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798098536.361927,
-   "title": "China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report",
-   "ts": 1798097985.0,
-   "url": "https://seekingalpha.com/news/4686520-china-accuses-us-of-abusing-trade-remedies-and-export-controls-in-2026-wto-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Univest",
    "t": 1798098536.361927,
    "title": "Adani Group Stocks Rally Up to 6.9%: What Held by Midday",
@@ -979,6 +970,15 @@
    "title": "Billionaire John Paulson Had $1.14 Billion Riding on Just 3 Gold Stocks, and Their Value Climbed $99 Million Without Buying Another Share",
    "ts": 1798133194.0,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTzFkb3BSVlpmaWJRY25aM2xfX29MNHd0RWQ3TThmTm91TnY5NUJFZGZhSldPSTJyY21oTEZscmNkMll4NEZ0Uk0wSzVzV0ZBTHdveWVVTExDQk00WTB0UFFCd19kRFlaZUpNcC1oVWltbTNZWmszb1dFeXRqY1YwSy1YUTh1UV9ILURJYW9mdEQxUmVlWXJ6OW9LemNDVHFHcHc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798135033.237414,
+   "title": "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year?",
+   "ts": 1798134302.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQczhOajdJVDhrcjFDdHJKMVQ3RWJYa3U4NVV6YWRRWGRiakY5M0xhSUs1YWhOVWk2M1dvRnc2eW8xZ2FtU19QaW1IRHBlYzNCMWp2TmlxOFRSeEM4TlVlVFNLbGR1RFpQRnV4SVVmZ3VaZnRSRjlLLVlZREFvLVB6Ym1wV19ETW5CeE4xZTlTOXpfS0RMQmRlM2hIMA?oc=5"
   }
  ],
  "journal": [],
@@ -1558,6 +1558,7 @@
   "b73860936d98": 1798031588.968704,
   "b7e79571af07": 1797888926.777693,
   "b8443abd8868": 1798030120.149443,
+  "b8571344cf13": 1798135033.237414,
   "b8b9efa73978": 1797961504.409397,
   "b8dc87e189ef": 1798026224.51427,
   "b98d153e7acf": 1797966346.746045,
@@ -9791,6 +9792,22 @@
     "strike",
     "surge",
     "trump"
+   ]
+  },
+  "b8571344cf13": {
+   "t": 1798135033.237414,
+   "tk": null,
+   "w": [
+    "2023",
+    "33",
+    "all",
+    "did",
+    "january",
+    "last",
+    "nvidia",
+    "rally",
+    "soared",
+    "year"
    ]
   },
   "b8b9efa73978": {
