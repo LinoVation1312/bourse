@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798050484.427995,
-   "title": "Flowers Foods retreats 6% as six-day rally cools (FLO)",
-   "ts": 1798050224.0,
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaGI0NWdISkdENnhfay1LbXJjZnNQRTRqRE5kdXZKSThwRjVkTU1jY3ZYRlJTdG5wQ3FGaGdUdmNOcUh5alJFLXp4NnZ2ejVickNxS3JLRU9NYzBBV05OV3RrYWNoQURMTmxiUDZxUE96dHYtQXBhSC1xMTVHT1R4SlJ5amJfTi1mMWREbkdR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "EduBourse",
-   "t": 1798050484.427995,
-   "title": "Action Ubisoft : +34 % en un mois avec Tencent",
-   "ts": 1798048800.0,
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IUDNobmRyVHc2N29GMWNXSGpNaklHSWdPMWdmN3Q4OERtZXN3MGJtNDU3OWJTYVlyZW1aRUUyS1Z1cWdmYmtXTk1kSURiZXBLWWdUYW9FZWZubVpFc2RZQlV3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "financialjuice (Telegram)",
    "t": 1798050984.383658,
@@ -979,6 +961,24 @@
    "title": "OYO Stock Skyrockets 18% To Hit Fresh High, Surges 37% Above IPO Price; What’s Driving Rally",
    "ts": 1798106460.0,
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTl96T0tKSUtPVGpWXzlWZ1RONUxWSWR0QWxvXy1fWk1WOElodk5oME9xRnpvdllWRWFXUS1jbWllWlBNTnl1NmlmZUtpeV9QSkUtd1ZZZVVuR1pMUHpvaTI5cmllQzFsT0ZLbl9yMzFXZF8yYUZoNlFNaTNuUXlENmtWUC1sWVBMd2gtUm16Unp5Vl8tSU5qZDdDVkdmU2dJZkNsdjhZNEk4MFNVWXhZU2NLejZtYy16MGtrSm84TkdRWEtVOXJvUlZtOGJaX1N5RUJRSjI0bHNvRVnSAeIBQVVfeXFMT1g2ZUEtd0pKNzlGQ3RpUXpKVjZ6MUxTeG1xSUJXbVB3eEF4LWRGT25xQjNWaUNsaDlQTTJuUjJLV3huOF81UVpDLTJVRnk5aUhPVVcwMEF0UjRTY0ZTZUJaSEJqdkJVRkRSalY0MUthMTFybzlqNVktcUw3LXR5cERmM3BMVWxsV1pnQTlvcm1rNW95cktlZnBhaTdkdnBtMGFCcVF1U2pxek9xbFBaU0MzbUtxMkNSMm5UZ0hCNmR3dDM4b3JSRi1YYXhsRnM5NXd6MmRsbmtBbzFEMWd4bEF4dw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1798109203.935069,
+   "title": "Goldman Sachs to buy 81.5% stake in South Korea's TMAP Mobility in $449M deal (GS)",
+   "ts": 1798108836.0,
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQV0M5dXdsUzI2cUhkM0ZGcWw0YnY4YnEtZWoydjN3M1JXS0dISVhsZFB1YUZSOEFvZkFDU1BBdng1Uk5zQjZpWnJ4a1lQb0VZLWtzZ2RURm9zRUx6a2pjSVIyWkdxalJjMGdFbEJ4N0d1NjVhanJUVzI0dVRxOWI1amNiUG0tTktwRUNpNVlCTGNKa2txOGRaQUttd0kzLWhyWThmc2xENlZBQkNHbElZNHNtSXdVdTFMVFFBWWphRmFlWUcyeDR3aUNncGZYVVM4WWpDMFBoZktuMDFRYXFQRWZGNndoOVpWT21CS1ZCNGlqSFJmNXQ2OEE1SlE2d3NuVmV2MDNCQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Vietnam.vn",
+   "t": 1798109203.935069,
+   "title": "Liquidity decreased by 60% to 70%, but margin debt reached a record high of 460 trillion VND; experts point out two obstacles.",
+   "ts": 1798105616.0,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM0tGWnF2b3Njb1RYV1pFU0tObmU3ZUxmRFRRbXAwVGZTVkJ1dlhKQ0plbXlERzVicmcxdVZJOE11Z3BfaEZINktqMkNZNm0tdkN6a25jOVlIZkpJTHJzakhCOHBWMVh3LXh5MFp0QmdxdjZjUjJoRXY1YnI5Mmwtb3Zidklhay10cVVFMmJza2o1NVEwVG9FRTIxTElubGxTMEE3TEtsUjFjOWZtU20zSms2UFpId2E2bkdjck10YTRiUjdZSjNXTlYxbw?oc=5"
   }
  ],
  "journal": [],
@@ -1024,6 +1024,7 @@
   "047d08325865": 1798105081.757136,
   "04adf55fb514": 1797889733.760854,
   "04d76cf9d624": 1798030940.417522,
+  "055880ec8abf": 1798109203.935069,
   "0584bed5f824": 1798042692.592018,
   "058698580f6f": 1798027702.061111,
   "058a864d8b24": 1798060047.144474,
@@ -1334,6 +1335,7 @@
   "72ac6d06df74": 1797867863.348255,
   "7350c410ba18": 1797884137.453481,
   "736845fccf47": 1797935955.749596,
+  "73a4bcec6308": 1798109203.935069,
   "73abae0caa55": 1798099429.033767,
   "74225ecaf1a5": 1798052611.759219,
   "759b2c443b59": 1797944387.207911,
@@ -1577,6 +1579,7 @@
   "d717ecd8b536": 1797855043.140948,
   "d80ffb44a49e": 1797939040.607495,
   "d8794b896df6": 1798049247.316104,
+  "d90422d537e0": 1798109203.935069,
   "d9455924a20b": 1797861905.382707,
   "da4723ae50da": 1797834438.262661,
   "daeb1fc0f65b": 1797948784.212733,
@@ -6551,6 +6554,24 @@
     "reuters"
    ]
   },
+  "73a4bcec6308": {
+   "t": 1798109203.935069,
+   "tk": null,
+   "w": [
+    "449m",
+    "5",
+    "81",
+    "buy",
+    "deal",
+    "goldman",
+    "korea",
+    "mobility",
+    "sachs",
+    "south",
+    "stake",
+    "tmap"
+   ]
+  },
   "73abae0caa55": {
    "t": 1798099429.033767,
    "tk": null,
@@ -10054,6 +10075,30 @@
     "rate",
     "test",
     "year"
+   ]
+  },
+  "d90422d537e0": {
+   "t": 1798109203.935069,
+   "tk": null,
+   "w": [
+    "460",
+    "60",
+    "70",
+    "but",
+    "debt",
+    "decreased",
+    "experts",
+    "high",
+    "liquidity",
+    "margin",
+    "obstacles",
+    "out",
+    "point",
+    "reached",
+    "record",
+    "trillion",
+    "two",
+    "vnd"
    ]
   },
   "d9455924a20b": {
