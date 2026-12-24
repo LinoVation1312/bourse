@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Invezz",
-   "t": 1798063981.54156,
-   "title": "Nasdaq rises 1.1% as Nvidia leads Wall Street rebound amid rate hike bets",
-   "ts": 1798061002.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNFlnTURZcVp1QU12bk83eEdqV3kyQ0pDd29fR3h0ekg5S3NQLVFYYU5PdzRhOENvUDZRWGVyTWF5REVjdjVyWmFOUTZkQzQ4SzdEVmE5NjlBS3BkTUJxRkRPX1M3S0lPTTdhYWdmX0Vsc3pQMnJlTVF4dnBuRDhHMG1rWTZFSXVObmtpbTlDS2V1RHJtUnYySWtYdFJseEZzNnBSbFFldW1jLWdfZUpMdUpzako0Umw5?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1798063981.54156,
@@ -979,6 +970,15 @@
    "title": "‘A Truce Only Buys Time,’ Says Critical Metals CEO Tony Sage. CRML Just Retreated 7% and MP Fell 5% After Washington Extended Its Trade Pause With Beijing",
    "ts": 1798123577.0,
    "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNalduTHBjLTBxVWlMMmdGLWxMcy1zbWVNTjBtOE1rNDh4Qy1XLTZMQTRUTVBHdUw1X3ZocWpLZTVkMHJkRzlVdk8zQ053SGtlcXVUQWk1SFctdXJ4YlctdmRwTG43OG9IcnUtVzZteW9aWnVTd09KTmJfcUhHNGhzbWRvTnNaUmZOR3ZPcEtXYlQ0RkthLUh3amNRdjExRmdfR3huM1M3VWU4U1FCMkFoVllqZTB5YklxUGZ5Y0h6bUVtaDZFd3h0UVJEWjlmVk9uMnR1YVlhbTQ0bGNEdEhhUl9SczdxM09rNmk1czBXV0JfYlZJbURkZV8xZ2pjbnJndGpPRGpQeGFoOTNQcUIxS2tlZzE0czFwV0Z3Z3pPbGMyOTRSZnhUbnJUR2F3UFZxYlpRY09iSnd1cTNVRFNQRXNoUzJfeUhoZGVtM0MyeUw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "www.marketscreener.com",
+   "t": 1798128689.338497,
+   "title": "US Equity Indexes Rise as Trump Admin Seeks to Avoid Further Tariff Escalation With China",
+   "ts": 1798128491.0,
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSTE0WmhUSHRZdEJvaGlRbTNaQV9HOUNuRE8xNFhRMW15M0tIV0QzZWJBMXJGNnJZQXByY1ZkUE82RVBlQnZKa3JYcEx5VHl5STBIdDVXWjJiNEFBNGdsX3pvLWM2eFpScGp2cDYwSk1mUlE5SHZVUF9Ta1ZjU2dzWFdEN0pwazBlZVZqRExRUG1CcU41d3BMb0s2MUV5eC13ZmFFZEhHRzlRamVZMWszWVNkYkhZb2ZsWWotVDRFNWFUc2hhQzRBQklSRkRPZDNXS3MtWEt5Y1dtdw?oc=5"
   }
  ],
  "journal": [],
@@ -1102,6 +1102,7 @@
   "1dd3a98dc66e": 1797868608.488063,
   "1e71757b64d3": 1797866250.956344,
   "1ed48c4e5f23": 1797947666.352618,
+  "1f0d4fef1279": 1798128689.338497,
   "1f3783c246a2": 1798122341.939198,
   "1fbdfb94fcce": 1797956821.84982,
   "1fe20205dfa8": 1797872277.305658,
@@ -2990,6 +2991,23 @@
     "solutions",
     "tissue",
     "world"
+   ]
+  },
+  "1f0d4fef1279": {
+   "t": 1798128689.338497,
+   "tk": null,
+   "w": [
+    "admin",
+    "avoid",
+    "china",
+    "equity",
+    "escalation",
+    "further",
+    "indexes",
+    "rise",
+    "seeks",
+    "tariff",
+    "trump"
    ]
   },
   "1f3783c246a2": {
