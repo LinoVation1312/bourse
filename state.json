@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798107926.043692,
-   "title": "U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets",
-   "ts": 1798104771.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0JaLTZYSkdwU21ORU9mNXZNbDh5VVRiVFZIWTF5ekZXQjdTUXFZTEtwSjdhNkZBaVdNQVA4ZnFYYVZSVTJLOVE5bXFMTVJQZk9QQkdrRGI1Z0Y4TzczbWZSQTF6UGZtRGQ3cTJOdHI1R2JsNjZ3akFxcXl2dUlyNkx2N1JmYzZidnNGTVBiQkZILWJhZkhWYUFTdVYzeFFSUXNsMQ?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 7,
    "src": "The Daily Jagran",
@@ -979,6 +970,15 @@
    "title": "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead",
    "ts": 1798142686.0,
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVy12VWg3aXgxWEFyNExIdDZNdlZLbF9VV201eWQ0Qmw4dTNQT3hxZUNIZVhYaWlqd1NtbzNBTkJLeEpiUlBMT1Z3SlVra2RRd2RfWlZ3blpYNWRQbGZVVDI3ZkQzWU1yRV9DTGJmOG82THlLZEMyMklpZHNOLXkzc2V0cTRPT3NROWFKbU52dlZoSEJaaHloY08yNzRyZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1798148003.182096,
+   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+   "ts": 1798147417.0,
+   "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
   }
  ],
  "journal": [],
@@ -1737,6 +1737,7 @@
   "f8ab3385990b": 1797864731.978444,
   "f90581732ba1": 1797937844.96702,
   "f938037d6f19": 1797978373.649531,
+  "f97c9d98458b": 1798148003.182096,
   "f99b25e9122e": 1798040215.451411,
   "f9c58993994b": 1798038404.036397,
   "fad1df7ad8ff": 1797875445.759884,
@@ -12484,6 +12485,24 @@
     "threat"
    ]
   },
+  "f97c9d98458b": {
+   "t": 1798148003.182096,
+   "tk": null,
+   "w": [
+    "49",
+    "bank",
+    "crypto",
+    "family",
+    "gives",
+    "proposed",
+    "sheikh",
+    "source",
+    "spy",
+    "stake",
+    "trump",
+    "uae"
+   ]
+  },
   "f99b25e9122e": {
    "t": 1798040215.451411,
    "tk": null,
@@ -12770,14 +12789,11 @@
  "sent": {
   "flash|CSIQ": "2026-12-24T18:08:11+00:00",
   "flash|QNC": "2026-12-17T15:30:31+00:00",
-  "idea|AAPL|capitulation|2026-12-14": "2026-12-14T21:28:48+00:00",
   "idea|AMZN|breakout|2026-12-18": "2026-12-18T21:26:31+00:00",
-  "idea|JPM|capitulation|2026-12-14": "2026-12-14T21:28:48+00:00",
   "idea|LLY|pullback|2026-12-15": "2026-12-15T21:24:39+00:00",
   "idea|MC.PA|capitulation|2026-12-16": "2026-12-16T21:22:33+00:00",
   "idea|PLTR|breakout|2026-12-18": "2026-12-18T21:26:31+00:00",
   "idea|SAN.PA|pullback|2026-12-17": "2026-12-17T21:21:22+00:00",
-  "idea|TTE.PA|capitulation|2026-12-14": "2026-12-14T21:28:48+00:00",
   "idea|TTE.PA|capitulation|2026-12-15": "2026-12-15T21:24:39+00:00"
  },
  "slots": {
