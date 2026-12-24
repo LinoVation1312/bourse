@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Vietnam.vn",
-   "t": 1798109203.935069,
-   "title": "Liquidity decreased by 60% to 70%, but margin debt reached a record high of 460 trillion VND; experts point out two obstacles.",
-   "ts": 1798105616.0,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM0tGWnF2b3Njb1RYV1pFU0tObmU3ZUxmRFRRbXAwVGZTVkJ1dlhKQ0plbXlERzVicmcxdVZJOE11Z3BfaEZINktqMkNZNm0tdkN6a25jOVlIZkpJTHJzakhCOHBWMVh3LXh5MFp0QmdxdjZjUjJoRXY1YnI5Mmwtb3Zidklhay10cVVFMmJza2o1NVEwVG9FRTIxTElubGxTMEE3TEtsUjFjOWZtU20zSms2UFpId2E2bkdjck10YTRiUjdZSjNXTlYxbw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "24/7 Wall St.",
    "t": 1798109583.368901,
@@ -979,6 +970,15 @@
    "title": "This strategist says keep buying stocks unless the Fed hikes rates again",
    "ts": 1798148290.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORkVXMnlnVmJmUWc5ZHk2NmxZSHZ2OS1GS2Z3cWFZNVJQa2FEMGd5amJXMHo2aVZsdkZUNHRkcy0zb3BiS29BSEt3Mks5TWZFTGNsYzBSSGc1dUpzS2tJRnpSN0RaYUJFN2FNTjJkUlR4VnB4dERWMkJLV1V2SnNHVEJ2cENJVEJBemJPQ2lGOW9jbmpwWEMzTnpqc05yWkI3?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "TIKR.com",
+   "t": 1798149525.781396,
+   "title": "Ondas Soars 10% as Drone Stocks Rally and It Confirms Up to $500 Million Army Contract",
+   "ts": 1798149259.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeVk4NVA1MHI5ZWZyZFRDNXV6UVlPX24xVDE2bThLYkJoS2g5X3p3OGRyY0NuN3ZIQUl1VWtMcFAwU0lheHNhU3Y0TE1fTVRlUHdzUXB6Z0hTLVYwVU0zUElmQUR3Nm1tVjRJU01ZRF9yQlE2SG1BTl9RSkszUlBocHR3eUljaTcxU2NPWk5YLUptcnE4ZU5Ca3B6Nk9Da1FjWENSM2NQZGM5UDZDbmU0?oc=5"
   }
  ],
  "journal": [],
@@ -1144,6 +1144,7 @@
   "2e0110b78337": 1797841384.747513,
   "2e549377f273": 1798014009.485251,
   "2e5e737b050f": 1798037023.372652,
+  "2ec7aa13c745": 1798149525.781396,
   "2ed892c2ed99": 1797929262.538957,
   "2ee7037f284b": 1798046252.632864,
   "2f3774558760": 1798009965.752643,
@@ -3717,6 +3718,22 @@
     "today",
     "wall",
     "while"
+   ]
+  },
+  "2ec7aa13c745": {
+   "t": 1798149525.781396,
+   "tk": null,
+   "w": [
+    "10",
+    "500",
+    "army",
+    "confirms",
+    "contract",
+    "drone",
+    "million",
+    "ondas",
+    "rally",
+    "soars"
    ]
   },
   "2ed892c2ed99": {
