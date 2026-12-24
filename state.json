@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798046252.632864,
-   "title": "Dan Ives Sees 66% Upside in SpaceX Stock After Historic Double Catch",
-   "ts": 1798045435.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTlBpMzdfNGo5emQ2YWpncjFFdHNwcl81aXhwZmFSeHROVm4zQjNnRERBWnJHTmpzbzc2aTkySGlEUGVSVXd1SHBydUxNTHR5NmQ1Z2lkdUNIVlJhX3dkUmN2dnc0RHNJWTlUMlhfSFVkNW44ektuVFp4ZmdtUm9lNkVkSjNwQXBpejVvR3pvWUVDZw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Investor's Business Daily",
    "t": 1798046252.632864,
@@ -979,6 +970,15 @@
    "title": "Fading Inflation May Ease US Fed’s Rate Hike Pressure, Morgan Stanley Sees Brighter Markets In 2027",
    "ts": 1798098598.0,
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcjFNR0ZMOFpvQVVnSTNkeE50NkIzUVNqQTktOXFDem9mMXpYZ0FKSWxQMF81RTVhQUpDdWl6Y1BaeHVxSzNpRzg4VFhCNmg4bHZtcVdlM3hJUFFzSDc0eTY3MmxaNE5ZMzFOdDdwMk0yYjFuWTI0YUxKTVpCbnVfT05XNHBrNjZNS3N2amVseUc1ZlFHUnoyZGowYm40X1V0eERBZ3lqNTJOcHQzeFNodGc4anJTNk5pUk05N2hQazdLTHM1TnhPdVZnWk84d1YyRWpyR9IB2gFBVV95cUxPZnhYYjJMdmsyQllOOGJJV2hrRUJOUUR2QUJVTjFidXB2QWJoS3RvSzQ2UkNqYVdIVk90cDluT21pVTJ4UGRjbFFhdEZIVEhrSS1IY1pqYzV5UXM0dFF3M3h0bThUYzNMakFWckx6bkh3NDh0NW83N0xycUNfYmRyVlJMeE9LUnJQREFBYkNFWkplU2wzRUVud0R5TXVaenlJVW9aOWVMYnlZR0ZsN2l1ekRhLVR4d3BkczdnWTFqUjRqanFkREZUT1paSHc4ZERnNTJkYkJTWno4Zw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798102584.406954,
+   "title": "AMD Stock And 2 AI Chip Names Facing Tariff And Supply Pressure",
+   "ts": 1798099913.0,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeHNzNGNrYVVPREVEUHF5UjNhN1dVbWxYOS0wVGtJSlI0VWhtWEZDVTBadll0WmJTRU52OWs0UGNMaGlCLTJWelQ0c25SVmxHQng1UHVuNnVEeDg4WmZjMDl5dF9FZWlVcW45aXFZNnI5OWJBelptWk5Ic1lmdTl4eWE4OHhWWVBZWjY4?oc=5"
   }
  ],
  "journal": [],
@@ -1341,6 +1341,7 @@
   "78ccf3797131": 1798051766.352979,
   "791cace24b0f": 1797866680.849338,
   "7930fc46bc65": 1797839771.551046,
+  "79a56aea3a03": 1798102584.406954,
   "7ac4055d6add": 1797921419.718623,
   "7b0726626089": 1798040611.942614,
   "7c0a5e650326": 1798007041.83389,
@@ -6610,6 +6611,20 @@
     "risk",
     "since",
     "surge"
+   ]
+  },
+  "79a56aea3a03": {
+   "t": 1798102584.406954,
+   "tk": null,
+   "w": [
+    "2",
+    "amd",
+    "chip",
+    "facing",
+    "names",
+    "pressure",
+    "supply",
+    "tariff"
    ]
   },
   "7ac4055d6add": {
