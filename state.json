@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1798062590.821732,
-   "title": "Micron completes $200M equity investment in Wolfspeed; acquires 9.6% of outstanding shares",
-   "ts": 1798062092.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaGZYbU9vY3dqT3p4RnVtYWhxbWhRR3p5aXVETk1EVHJOOUJKWlo1eG0xRmxrX2NUOXlaVjBNNmdDMWZ0QUkzLW1BSF93cUsxU2hUTTJVVHRUbHJPZ0FuRHhGdVdER0NGZFQ1ZjRpM1U3VV9CUHBSaW5uRTRmODJkRXhWYmlfQ3pkYjZwXzlBaFdBSXVETmduS0tmWVhZNkVRMlN1RnNWdERqbzFhRk9WV1ViR2h6Vlk1Undpd3diMTZjeS16?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798062590.821732,
-   "title": "Moderna (MRNA) Skyrockets 755% YTD",
-   "ts": 1798062091.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVmtfdnhRaE1udWxYblEzR1l3MEJ3UGFLd3Q1ZU5BSzdlbU1pUkxiX1NHOXdpSE01MWpLSnUxM3pOV09CY3ZQWThiUUlGNEphVnNXZHdSbmkwWVUtMWNmY1VPYkp1NFl5SnUzMTJwT0txQlZkQlZGeTZfd0pFQlBYQWpVMkQ5ZDBReUduU1NPMWdzN2swTFBuWnF5VTU?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Invezz",
    "t": 1798063981.54156,
@@ -979,6 +961,24 @@
    "title": "Amazon Is Up Nearly 18% This Year and Jim Cramer Still Thinks It’s One of the Cheapest Stocks in the Market",
    "ts": 1798123628.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR3F1a21tYmJEc1hnblNKUUc1MVBTWVBDcmVjUnRCTkV1S19FdUVjdmZkQnZ0bElsdTBOcExUcy1tT3N6bzNTN19WTTFvMmZSTmFXZGc1OTZjU3VaT2tlS0U2d0k5SWlmYk9IeVQ4aFUybW16OEZGSHZ3QUJzWkVOOGstbWpESTd5ZmpVOWxKSm1iV3Rac0hF?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1798127137.484129,
+   "title": "Agility Robotics rallies 21%, extending its monthly gain (AGLT)",
+   "ts": 1798126768.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbHRkdE1QWXd0NXVnMlhwdEtsUURva1JtWG5aQ2hsV3dWclNkUC0zWkFUSVZSQS04eHdzTjhVTlZZSFJHTjF5RlRfdHp5QjVEemw4dVlQUDUxQkNwUmIyM2FMakFGaWpLTlJzUGZHUTRvMnJhLVhCdXVhTi1RalVuUzhGUk1IV3gwUWExQXFEbmxlUE1nbVZR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Globe and Mail",
+   "t": 1798127137.484129,
+   "title": "‘A Truce Only Buys Time,’ Says Critical Metals CEO Tony Sage. CRML Just Retreated 7% and MP Fell 5% After Washington Extended Its Trade Pause With Beijing",
+   "ts": 1798123577.0,
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNalduTHBjLTBxVWlMMmdGLWxMcy1zbWVNTjBtOE1rNDh4Qy1XLTZMQTRUTVBHdUw1X3ZocWpLZTVkMHJkRzlVdk8zQ053SGtlcXVUQWk1SFctdXJ4YlctdmRwTG43OG9IcnUtVzZteW9aWnVTd09KTmJfcUhHNGhzbWRvTnNaUmZOR3ZPcEtXYlQ0RkthLUh3amNRdjExRmdfR3huM1M3VWU4U1FCMkFoVllqZTB5YklxUGZ5Y0h6bUVtaDZFd3h0UVJEWjlmVk9uMnR1YVlhbTQ0bGNEdEhhUl9SczdxM09rNmk1czBXV0JfYlZJbURkZV8xZ2pjbnJndGpPRGpQeGFoOTNQcUIxS2tlZzE0czFwV0Z3Z3pPbGMyOTRSZnhUbnJUR2F3UFZxYlpRY09iSnd1cTNVRFNQRXNoUzJfeUhoZGVtM0MyeUw?oc=5"
   }
  ],
  "journal": [],
@@ -1153,6 +1153,7 @@
   "318347a5aa0c": 1798020534.814104,
   "318a0e9133c6": 1798107926.043692,
   "31a7d507bb3a": 1798092598.519681,
+  "31c5c78d5f58": 1798127137.484129,
   "31e2d1c9a3ee": 1797880239.856917,
   "32bea4a97936": 1798037023.372652,
   "331911822781": 1798054748.891587,
@@ -1575,6 +1576,7 @@
   "c50f04927df9": 1797929262.538957,
   "c696c1e8f2fa": 1798057515.273347,
   "c6b0f6544aec": 1798059085.269061,
+  "c7e5844afbfd": 1798127137.484129,
   "c8b0e29ff27d": 1798060444.546347,
   "c91681294063": 1797949272.747482,
   "c9fc46c71296": 1797837042.046422,
@@ -1687,6 +1689,7 @@
   "f616cb575619": 1798117209.437951,
   "f64e6c2e904d": 1797944022.266794,
   "f70dc98ac25a": 1797958108.719509,
+  "f73bb8c95b22": 1798127137.484129,
   "f76c6d55e590": 1798117932.713015,
   "f790c5a77baa": 1798006071.772668,
   "f7d05bf2b3ea": 1797919777.276838,
@@ -10040,6 +10043,20 @@
     "white"
    ]
   },
+  "c7e5844afbfd": {
+   "t": 1798127137.484129,
+   "tk": null,
+   "w": [
+    "21",
+    "agility",
+    "aglt",
+    "extending",
+    "gain",
+    "monthly",
+    "rallies",
+    "robotics"
+   ]
+  },
   "c8b0e29ff27d": {
    "t": 1798060444.546347,
    "tk": null,
@@ -11642,6 +11659,32 @@
     "rochester",
     "seize",
     "senator"
+   ]
+  },
+  "f73bb8c95b22": {
+   "t": 1798127137.484129,
+   "tk": null,
+   "w": [
+    "5",
+    "7",
+    "beijing",
+    "buys",
+    "ceo",
+    "critical",
+    "crml",
+    "extended",
+    "fell",
+    "just",
+    "metals",
+    "only",
+    "pause",
+    "retreated",
+    "sage",
+    "time",
+    "tony",
+    "trade",
+    "truce",
+    "washington"
    ]
   },
   "f76c6d55e590": {
