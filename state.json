@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 7,
-   "src": "The Daily Jagran",
-   "t": 1798108413.198406,
-   "title": "OYO Stock Skyrockets 18% To Hit Fresh High, Surges 37% Above IPO Price; What’s Driving Rally",
-   "ts": 1798106460.0,
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTl96T0tKSUtPVGpWXzlWZ1RONUxWSWR0QWxvXy1fWk1WOElodk5oME9xRnpvdllWRWFXUS1jbWllWlBNTnl1NmlmZUtpeV9QSkUtd1ZZZVVuR1pMUHpvaTI5cmllQzFsT0ZLbl9yMzFXZF8yYUZoNlFNaTNuUXlENmtWUC1sWVBMd2gtUm16Unp5Vl8tSU5qZDdDVkdmU2dJZkNsdjhZNEk4MFNVWXhZU2NLejZtYy16MGtrSm84TkdRWEtVOXJvUlZtOGJaX1N5RUJRSjI0bHNvRVnSAeIBQVVfeXFMT1g2ZUEtd0pKNzlGQ3RpUXpKVjZ6MUxTeG1xSUJXbVB3eEF4LWRGT25xQjNWaUNsaDlQTTJuUjJLV3huOF81UVpDLTJVRnk5aUhPVVcwMEF0UjRTY0ZTZUJaSEJqdkJVRkRSalY0MUthMTFybzlqNVktcUw3LXR5cERmM3BMVWxsV1pnQTlvcm1rNW95cktlZnBhaTdkdnBtMGFCcVF1U2pxek9xbFBaU0MzbUtxMkNSMm5UZ0hCNmR3dDM4b3JSRi1YYXhsRnM5NXd6MmRsbmtBbzFEMWd4bEF4dw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1798109203.935069,
-   "title": "Goldman Sachs to buy 81.5% stake in South Korea's TMAP Mobility in $449M deal (GS)",
-   "ts": 1798108836.0,
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQV0M5dXdsUzI2cUhkM0ZGcWw0YnY4YnEtZWoydjN3M1JXS0dISVhsZFB1YUZSOEFvZkFDU1BBdng1Uk5zQjZpWnJ4a1lQb0VZLWtzZ2RURm9zRUx6a2pjSVIyWkdxalJjMGdFbEJ4N0d1NjVhanJUVzI0dVRxOWI1amNiUG0tTktwRUNpNVlCTGNKa2txOGRaQUttd0kzLWhyWThmc2xENlZBQkNHbElZNHNtSXdVdTFMVFFBWWphRmFlWUcyeDR3aUNncGZYVVM4WWpDMFBoZktuMDFRYXFQRWZGNndoOVpWT21CS1ZCNGlqSFJmNXQ2OEE1SlE2d3NuVmV2MDNCQQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Vietnam.vn",
@@ -979,6 +961,24 @@
    "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
    "ts": 1798147417.0,
    "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798148775.311707,
+   "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+   "ts": 1798147202.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmcyUW9NOHRyOXgxeS1fdGRrWGhLczhEMHhqQVVSMy1nMjgtSHVldW4tRFdBT3ozU2oxdHkyT01yRXg1MS11ZEh5YWpncms4bGhhd0lBWDBCTkRTTUVaYUlzMWFGTmJVT24tNWNMSDIwTy1oVER4SVRINjZ0UXBOeDRVaTN4bi1CTmFhTGtsNGZGZ181aklxaw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798148775.311707,
+   "title": "This strategist says keep buying stocks unless the Fed hikes rates again",
+   "ts": 1798148290.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORkVXMnlnVmJmUWc5ZHk2NmxZSHZ2OS1GS2Z3cWFZNVJQa2FEMGd5amJXMHo2aVZsdkZUNHRkcy0zb3BiS29BSEt3Mks5TWZFTGNsYzBSSGc1dUpzS2tJRnpSN0RaYUJFN2FNTjJkUlR4VnB4dERWMkJLV1V2SnNHVEJ2cENJVEJBemJPQ2lGOW9jbmpwWEMzTnpqc05yWkI3?oc=5"
   }
  ],
  "journal": [],
@@ -1232,6 +1232,7 @@
   "49e810befda7": 1797886598.406313,
   "49f4319b11f6": 1797856483.580837,
   "4a763c7cb922": 1797864731.978444,
+  "4abe15cd0d24": 1798148775.311707,
   "4ae282dce084": 1797857718.922097,
   "4b0fd87d30fe": 1797869809.414299,
   "4b58203d8e24": 1798046664.336646,
@@ -1449,6 +1450,7 @@
   "8d1d1f20dfb6": 1798057066.628335,
   "8d66399eccbd": 1797951364.091876,
   "8dc1e6766e2f": 1797874171.820528,
+  "8dc43aa6083b": 1798148775.311707,
   "8e2a737431a0": 1798144624.558733,
   "8f2a0d420714": 1797875045.340838,
   "8f9523925647": 1797954280.928897,
@@ -5045,6 +5047,21 @@
     "two"
    ]
   },
+  "4abe15cd0d24": {
+   "t": 1798148775.311707,
+   "tk": null,
+   "w": [
+    "broadcom",
+    "chip",
+    "either",
+    "gets",
+    "not",
+    "nvidia",
+    "paid",
+    "war",
+    "way"
+   ]
+  },
   "4ae282dce084": {
    "t": 1797857718.922097,
    "tk": null,
@@ -8305,6 +8322,20 @@
     "tumble",
     "volatility",
     "year"
+   ]
+  },
+  "8dc43aa6083b": {
+   "t": 1798148775.311707,
+   "tk": null,
+   "w": [
+    "again",
+    "buying",
+    "fed",
+    "hikes",
+    "keep",
+    "rates",
+    "strategist",
+    "unless"
    ]
   },
   "8e2a737431a0": {
