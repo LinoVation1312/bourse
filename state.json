@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1798050984.383658,
-   "title": "BoC Meeting Minutes: Governing Council members no longer expected inflation to continue rising in 2026. Ahead of Bank of Canada's Oct 28 rate announcement, GC members reached a clear consensus to raise the policy rate to 2.75% Near-term inflation outlook improved since Oct. MPR report Expects growth to rebound in 2027 after soft 4Q Members focused on whether to raise the policy rate at its Decembe",
-   "ts": 1798050940.0,
-   "url": "https://t.me/FinancialJuice/154772"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798051370.966676,
-   "title": "2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off",
-   "ts": 1798050300.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONTlOelpwcjFSQU4tQWl0dlFwbFZ1Rk5tTV9teEZuNHBuQ2xMNm8ta1ZyYkJtUG9BQ09sSjR5MVlDLTRzaXlQWVFWRzVXZDJIaXFUN1dCVXhZdk5kSXk0cWMwQjJuUTFFSktVbV95dUF4dEV3dmpuSGQ3WV8yQjFRTnctZFN0Rk9SQmZfU2tkVFAxdFJ5R0JmSVpLTlk3UQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 9,
    "src": "Stocks Down Under",
    "t": 1798051766.352979,
@@ -979,6 +961,24 @@
    "title": "Liquidity decreased by 60% to 70%, but margin debt reached a record high of 460 trillion VND; experts point out two obstacles.",
    "ts": 1798105616.0,
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM0tGWnF2b3Njb1RYV1pFU0tObmU3ZUxmRFRRbXAwVGZTVkJ1dlhKQ0plbXlERzVicmcxdVZJOE11Z3BfaEZINktqMkNZNm0tdkN6a25jOVlIZkpJTHJzakhCOHBWMVh3LXh5MFp0QmdxdjZjUjJoRXY1YnI5Mmwtb3Zidklhay10cVVFMmJza2o1NVEwVG9FRTIxTElubGxTMEE3TEtsUjFjOWZtU20zSms2UFpId2E2bkdjck10YTRiUjdZSjNXTlYxbw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "24/7 Wall St.",
+   "t": 1798109583.368901,
+   "title": "Elon Musk Just Said 'Doesn't Sound Like the Humans Are Fully in Control' About Anthropic's AI Agents. The Stock Added $200 Billion the Next Day, and Anthropic Has Agreed to Pay His SpaceX About $3 Billion a Month",
+   "ts": 1798108980.0,
+   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNQjN5b01HN0lRRE9ZNllFbGx6NTVDWm96Rm5nVHhXQWhqNV9LLTV3NENpUGh3SGhsWG9KckQwZDlPRkgwODNrNlg0SGNyRzdvbWxkSzdaZXliRFd2dGlLWEV3VmNTbUpHY1FuU2ltdVBfV3NiTGs2VzZRRFRXMi1sRVBNWGsySFRRaEo2eHRnMVhyRFV4WWlWXzZQNlhuX1J3eFNtb2N0RzRCdWFRaG1uTU5jTmJpUlRFYkpfX09Ud1NhSWJtVHhHd3gwZmRuM25JR2d2RnlqdEhkRTJKT1BRQnZXQmI5bU5HRm0zRGJueGtjOUVsdWhVaXJ2VmE4N1dFcHNmSHZxcmVqUjRaZ3M1YVJkcjRNUUpJZWNsdFhBdlBVVFN1QlFHTmlqZnlOMm84NkFabkItZ1B5bXlFcmhXcVU0RE9reU1QaUVzOWNnNmRjQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798109583.368901,
+   "title": "Prediction: Berkshire Hathaway Stock Rises at Least 20% by the End of 2028",
+   "ts": 1798108682.0,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeERPaUZvSHk1VmxiaENBQVNDVjJnbk1DN2Vwd1BRUmpaUWpESTVPdWJfTWJSemFGbEV0bHktM3g4dGR1RUQyX0xuNS1xZUxoYU9UdHl3YWdqdTBDTDhyNTN2UFFTTnV5bVYzRzUwU1Y4RHNZc0xiNkw5eDlnTnVZcGdqTmI1Ykk3bklUQjB4MkZ4T2hObGVyNFF2QzJYY0tQVWV0eWxrZFNYQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1308,6 +1308,7 @@
   "6c311741480c": 1798007847.322823,
   "6c665ac48ef9": 1797875445.759884,
   "6c7a558fc073": 1798024171.830658,
+  "6cb7ff2e8009": 1798109583.368901,
   "6daee1572474": 1797957710.510871,
   "6db6016cff97": 1797959488.358705,
   "6dec3b3fc90a": 1797963065.533314,
@@ -1563,6 +1564,7 @@
   "cf8c35be358d": 1797939428.623759,
   "cfa2847161d6": 1797954280.928897,
   "cfe5e25254e3": 1797941268.846805,
+  "d06eff2a27e2": 1798109583.368901,
   "d0d95f00689b": 1798039771.153733,
   "d0da022fa44c": 1798060047.144474,
   "d13ecce95e48": 1798015426.29866,
@@ -6173,6 +6175,20 @@
     "survive"
    ]
   },
+  "6cb7ff2e8009": {
+   "t": 1798109583.368901,
+   "tk": null,
+   "w": [
+    "20",
+    "2028",
+    "berkshire",
+    "end",
+    "hathaway",
+    "least",
+    "prediction",
+    "rises"
+   ]
+  },
   "6daee1572474": {
    "t": 1797957710.510871,
    "tk": null,
@@ -9815,6 +9831,36 @@
     "results",
     "trial",
     "tumbles"
+   ]
+  },
+  "d06eff2a27e2": {
+   "t": 1798109583.368901,
+   "tk": null,
+   "w": [
+    "200",
+    "3",
+    "about",
+    "added",
+    "agents",
+    "agreed",
+    "anthropic",
+    "billion",
+    "control",
+    "day",
+    "doesn",
+    "elon",
+    "fully",
+    "has",
+    "his",
+    "humans",
+    "just",
+    "like",
+    "month",
+    "musk",
+    "next",
+    "pay",
+    "sound",
+    "spacex"
    ]
   },
   "d0d95f00689b": {
