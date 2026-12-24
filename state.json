@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Univest",
-   "t": 1798098536.361927,
-   "title": "Adani Group Stocks Rally Up to 6.9%: What Held by Midday",
-   "ts": 1798095120.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYVU4QW1qeXRYVjBjU3dHYjV0bEhZSV9WUHU0QXVJWmZfd1pNN0FnVEVHTFpDVHhRSkl1ejlONHBUblJSdWJwMWVHZUtPYkF3MTFMRllxa3VrSXRreWtPQTZOQWxnYUxUZEY4STlrWGh1UFg2MU1rT1BER3Y4YUsySVU4WjlLMmNLMTdHd2NuRUk5NHJQVGc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "머니투데이",
    "t": 1798099429.033767,
@@ -979,6 +970,15 @@
    "title": "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year?",
    "ts": 1798134302.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQczhOajdJVDhrcjFDdHJKMVQ3RWJYa3U4NVV6YWRRWGRiakY5M0xhSUs1YWhOVWk2M1dvRnc2eW8xZ2FtU19QaW1IRHBlYzNCMWp2TmlxOFRSeEM4TlVlVFNLbGR1RFpQRnV4SVVmZ3VaZnRSRjlLLVlZREFvLVB6Ym1wV19ETW5CeE4xZTlTOXpfS0RMQmRlM2hIMA?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798135691.202708,
+   "title": "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
+   "ts": 1798134459.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWWc5YUxjRU5Xd1ZjbUc5OXJ4dXVDLTNGNm1WVVFPYnFpM041Yk5FelpkczYzMmt2WHpHanRPSE1Qb2hfal94ZlVzaEQtVERKaldpZzlXaFhXVWh6WnNXMmhkMVhXZWdTWjRMVEZvWlE3NGpGa2dIR3Q3ZXB4bDFHLTAtTnRHTmpMaEQ4dEhyU3VlMWY1Zmc?oc=5"
   }
  ],
  "journal": [],
@@ -1274,6 +1274,7 @@
   "5626ef8e15a2": 1797926448.873098,
   "56441fe2da56": 1797863113.06947,
   "5692f528e510": 1798030507.807956,
+  "56cd3918c544": 1798135691.202708,
   "571dab0280d0": 1798049247.316104,
   "57ae869bdd67": 1798024562.133619,
   "5a1df3a5e4af": 1797863936.324677,
@@ -5646,6 +5647,23 @@
     "suze",
     "touted",
     "week"
+   ]
+  },
+  "56cd3918c544": {
+   "t": 1798135691.202708,
+   "tk": null,
+   "w": [
+    "2",
+    "2026",
+    "4",
+    "73",
+    "but",
+    "cisco",
+    "dividend",
+    "grew",
+    "has",
+    "just",
+    "surged"
    ]
   },
   "57ae869bdd67": {
@@ -12460,7 +12478,7 @@
  "offset": 125508288,
  "positions": {},
  "sent": {
-  "flash|CSIQ": "2026-12-24T15:33:17+00:00",
+  "flash|CSIQ": "2026-12-24T18:08:11+00:00",
   "flash|QNC": "2026-12-17T15:30:31+00:00",
   "idea|AAPL|capitulation|2026-12-14": "2026-12-14T21:28:48+00:00",
   "idea|AMZN|breakout|2026-12-18": "2026-12-18T21:26:31+00:00",
