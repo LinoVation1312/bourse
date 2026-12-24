@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "marketscreener.com",
-   "t": 1798061772.183575,
-   "title": "US Equity Indexes End Higher as November Inflation Cools, Oil Prices Decline",
-   "ts": 1798060878.0,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMURDMTd5d3I4SkFDZWxNai1yeHA3TE1QcVJ1b0FsMUhkcm9BWURPcUhMMi1aOWFqdVVqSmdDaXZodWpYMWVOOUlBeFgzSjBuWFpibmpVREhJd2dpYjRMemtua2RaSDlWNWFGMlJ4QzV4a2NKdlJ6dFdaUk1VZUJMSDNjanl2aU9ERGtIWWhsclFNajVpZUctYVFPTFlqMFJsVHlOYmVuXzZLWDc4QjVvZjB6SmtoTlIyejBDck51X2lDT2ducnl3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "Yahoo Finance Singapore",
    "t": 1798061772.183575,
    "title": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation",
@@ -979,10 +970,21 @@
    "title": "Broadcom: The $50 Billion Red Flag Doesn't Scare Me (NASDAQ:AVGO)",
    "ts": 1798125393.0,
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTlFOExmYlNaV1FPMFo0TTE4dFJ5SlFJWE9Bd0s5RDdaaTBvY2pqbUFqVEhncXdGRVlyN21pX215TDFTQ0lMRjcwN1pGbUNMamlCcDdHbUx5Q3hYWEdJdUJPT19ObzdDd2lzSXdHdXRaSWM3S3JkVVlTSy12R0lvVFFkUUxVUUZnWTAwNUQwbFQ3NDg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "AOL.com",
+   "t": 1798126397.885478,
+   "title": "Jim Cramer Called Anthropic ‘One of the Top Stocks You Consider for Your Kids.’ Today It’s Climbing 3% and Is Up 80% in a Month",
+   "ts": 1798123976.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObFFMWk9WV3c4b2QydldRc3d1bFFNUVRxNVRTdFFPaU56bmRSa0ZoejVQMWNsTnZHd1UzNWRJVi0weHpqckFJa0lYcS03amZPYkhTUW1TaXhsdzluODI3bWQ4SDc1YXNJR2RYNEdlS1UxY2JTOFUyTUxvWTdZVTRodA?oc=5"
   }
  ],
  "journal": [],
- "levels": {},
+ "levels": {
+  "day|2026-12-24|CSIQ|+": 1
+ },
  "modes": {
   "date": "2026-12-23",
   "scores": {
@@ -1298,6 +1300,7 @@
   "627e0be8128c": 1797957323.432667,
   "630a30a110ef": 1798092598.519681,
   "633190af6b80": 1797860951.927459,
+  "634ea9753554": 1798126397.885478,
   "637ffe25a227": 1797945191.822883,
   "64652fd6d841": 1798048222.162932,
   "648dd0d05580": 1797939804.606693,
@@ -5983,6 +5986,27 @@
     "risk",
     "sachs",
     "undervaluation"
+   ]
+  },
+  "634ea9753554": {
+   "t": 1798126397.885478,
+   "tk": null,
+   "w": [
+    "3",
+    "80",
+    "anthropic",
+    "called",
+    "climbing",
+    "consider",
+    "cramer",
+    "jim",
+    "kids",
+    "month",
+    "one",
+    "today",
+    "top",
+    "you",
+    "your"
    ]
   },
   "637ffe25a227": {
@@ -12013,7 +12037,7 @@
  "offset": 125508288,
  "positions": {},
  "sent": {
-  "flash|CSIQ": "2026-12-23T18:07:27+00:00",
+  "flash|CSIQ": "2026-12-24T15:33:17+00:00",
   "flash|QNC": "2026-12-17T15:30:31+00:00",
   "idea|AAPL|capitulation|2026-12-14": "2026-12-14T21:28:48+00:00",
   "idea|AMZN|breakout|2026-12-18": "2026-12-18T21:26:31+00:00",
