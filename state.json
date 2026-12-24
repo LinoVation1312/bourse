@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 9,
-   "src": "Stocks Down Under",
-   "t": 1798051766.352979,
-   "title": "Nvidia (NASDAQ:NVDA) Stock Rises as Trump Warns New AI Chip Curbs Could Trigger Trade War",
-   "ts": 1798051533.0,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55WE9KaDQzUjdrN085V25JV0tHaEpvbHRwc21NWkFzM0tZY1Y0WDgxRWJYUlhUZTM3ZGVmbUhWdk9zVTZkZUlPSmhqXzFzSFJ3VnAxUWwzcXhSRjh0NGJwb3h4Um1kNldRU3U1RXRiZzRmeV9lQWp3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Investor's Business Daily",
    "t": 1798051766.352979,
@@ -979,6 +970,15 @@
    "title": "Prediction: Berkshire Hathaway Stock Rises at Least 20% by the End of 2028",
    "ts": 1798108682.0,
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeERPaUZvSHk1VmxiaENBQVNDVjJnbk1DN2Vwd1BRUmpaUWpESTVPdWJfTWJSemFGbEV0bHktM3g4dGR1RUQyX0xuNS1xZUxoYU9UdHl3YWdqdTBDTDhyNTN2UFFTTnV5bVYzRzUwU1Y4RHNZc0xiNkw5eDlnTnVZcGdqTmI1Ykk3bklUQjB4MkZ4T2hObGVyNFF2QzJYY0tQVWV0eWxrZFNYQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "XTB.com",
+   "t": 1798111068.99491,
+   "title": "Actions du luxe : LVMH, Hermès et Kering perdent plus de 40 % en 2026",
+   "ts": 1798110660.0,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVEpUdU9SbzNhMG5HNEg4U2lXLWdfQWxLWWNSd1B4WklSd1NsQlNFeUxubzRCcC1xV0Q5NHFTV0MzaXkyTFRhVTdMdHJYQmlPSllTUlY1SXg4bEtCR190QzJxTGZIR21wbVdmOWNZUEVYTTA4QW9jOXFqSVBXS2pVSjF6c1VmMDg5emc?oc=5"
   }
  ],
  "journal": [],
@@ -1338,6 +1338,7 @@
   "736845fccf47": 1797935955.749596,
   "73a4bcec6308": 1798109203.935069,
   "73abae0caa55": 1798099429.033767,
+  "73d86414092e": 1798111068.99491,
   "74225ecaf1a5": 1798052611.759219,
   "759b2c443b59": 1797944387.207911,
   "75d38a1e8f83": 1797959866.021639,
@@ -6601,6 +6602,21 @@
     "industries",
     "plan",
     "surge"
+   ]
+  },
+  "73d86414092e": {
+   "t": 1798111068.99491,
+   "tk": null,
+   "w": [
+    "2026",
+    "40",
+    "actions",
+    "hermès",
+    "kering",
+    "luxe",
+    "lvmh",
+    "perdent",
+    "plus"
    ]
   },
   "74225ecaf1a5": {
