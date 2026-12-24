@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Livemint",
-   "t": 1798092598.519681,
-   "title": "Small-cap metal stock rallies 18% today defying stock market trend | More steam left? Expert views",
-   "ts": 1798091540.0,
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTmNOYUUzc2l3MFBtWWZhWFBmc3lwc1RMVW5kY0dQVmg0Q2dUZVE2Y3RpMUtsOEFNbDYteVlUS3dxU092dS1tQ3VUNU8zTHp4a3lteDhkUjhzQmZGaXZGX1hPOFN1cWQ0STdJNVRiVmJUQW9rdURrODk2eUdyU3hidTFjN1BKQlF3c2hsbzNNalhDYUQxeFVUMGFVTzFOV1VQUGI5UkpxekRZdTBnOTloT3BUOXRxeml3SW4tSElRdEd4TG4wWTZocDhhX1hSblV6d1FybC1PWDZaMU5VaXNtbTZxM09EQXREQk1Da09ZbFhlNkc1Tlc1OFJUYkF5UdIBgwJBVV95cUxPRW1SaGVEMmtEQnlJOWlZZUFKSnh0ZGwtMXdWY3A0ekoxU0ZYOGxnazExRUxETGh4dW55a29zZTRMaFVFREpkVUpseFM3andvMVpXeUhQb2JEcVJOZW5hOVYtWjgtNjhPZzIyb2RwNGZGdnFmUXZlZEFWTG9FYWFWZHJPWFJ1TVpmSzZRWFRhMGpJMHpIVHBqNVEyVWZ1MmhaSFcySFoxd2lpX0JhenkwUDVZOXJHdlR3YzdRY2FsU1VSQ0xmZEFRdTZWTlBjbEp1T192clZGZ0dqU3VXM2JLcC0wSzVzWEZpc3pmb2hKQ3FXUTU2QzVFenYyalNDUzhkSW00?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Kotak Neo",
    "t": 1798092598.519681,
@@ -979,6 +970,15 @@
    "title": "Meta Platforms (META) Shares Soared Following Launch of Consumer AI Agent Muse",
    "ts": 1798128804.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0RCdC0xc0RxaGpFdHNSQzMzX01lY29aZkJ0LUZxaGlxYlpLcElPT21CLWJnLVpncUMzaTZYNkUzdFJRcTNLSy13Y0NoZjJNckNEcnJoWHZqRkZaODhldlM5cDkyS3YxZm9JWi1uenZhc1hxM3BKVGMwQ2tka19WR0Y2ZXpfTjRIOFcwUlpFNG9XU21Lb3RrLWtB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "AOL.com",
+   "t": 1798130073.75784,
+   "title": "FTAI Aviation Stock Jumps 5% as Jefferies Spots SpaceX in a Texas Permit",
+   "ts": 1798128766.0,
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BRkFROUExRGsza2xZeHBvajV2a01ia0hkcm04SUJNeFhVMU5ISGxKMlNOdV85b1dfdWJyR0NqT2ZMcGZQdEsyMzV4NWVZUGhTWmNzcHhKYkVLeUx5akx0VE50UjFNY1RrMzcwX0hSZkdLa0FVYk5JTnpzaw?oc=5"
   }
  ],
  "journal": [],
@@ -1055,6 +1055,7 @@
   "0dbd54c74271": 1797931790.612796,
   "0e230d2ed859": 1797966801.423072,
   "0f28e8b027f7": 1797889733.760854,
+  "0f81ec5cd9b5": 1798130073.75784,
   "0fc0b2190bb1": 1797966346.746045,
   "0fc172b0061f": 1797951364.091876,
   "0fcc3bed8ff1": 1798029222.863748,
@@ -2322,6 +2323,21 @@
     "street",
     "wall",
     "yet"
+   ]
+  },
+  "0f81ec5cd9b5": {
+   "t": 1798130073.75784,
+   "tk": null,
+   "w": [
+    "5",
+    "aviation",
+    "ftai",
+    "jefferies",
+    "jumps",
+    "permit",
+    "spacex",
+    "spots",
+    "texas"
    ]
   },
   "0fc0b2190bb1": {
