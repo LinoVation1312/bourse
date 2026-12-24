@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798053125.950639,
-   "title": "Micron, SanDisk, and SK hynix Are Rebounding in Pre-Market After Export-Bill Sell-Off — Here’s Why",
-   "ts": 1798052050.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2NsYVdnRTJkOUlzQk1aaGc4NGE5RGVQTWJBQlFyM3pqTWdhdngtbHJJS1ctU0V1OXYxLVNGS2VpajRqY1VHVkotNFZ5MDJ6NzMyTkVJbGRuWENGenhjRjU5MV9pUjcwMTE2b18zQjNUbUl5SGxHeXFMei1ELWRvbGs3dDliWEc0cGt4a1FDVmhZQkY4cVlQLVJqZXhBSThx?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "AOL.com",
    "t": 1798053523.016029,
@@ -979,6 +970,15 @@
    "title": "Alpha Modus proposes acquisition of 51% controlling stake in CycleX",
    "ts": 1798115854.0,
    "url": "https://seekingalpha.com/news/4686598-alpha-modus-proposes-acquisition-of-51-controlling-stake-in-cyclex?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798116429.128763,
+   "title": "Mark Zuckerberg cut Eduardo Saverin's Facebook stake to 10% — that shrunk holding is now worth $40.4 billion",
+   "ts": 1798115400.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYXhvYkEwU1VMcmhVOGt4MXViXzdtWjBTLU5CRHBxWmZmaFU4elZsWlFUc3pwZTFfTUljQmlKb0dKOWFfOTNzVFVNWmEyR3FCcEpkREdOSnpJSGxUSmNzU1JDU25WX0JReGI0dFNxWXh1V1RpNmd6OVZ5cDhCTXNoV1RMTkZQcEZweEVWemNPRGtoY3JWR054WmtXN1V1NGQ5SFRR?oc=5"
   }
  ],
  "journal": [],
@@ -1487,6 +1487,7 @@
   "ab70600a9709": 1798098536.361927,
   "ab81a56dadb3": 1798107926.043692,
   "abb26a38eadc": 1798101773.296977,
+  "ac8f01cea5b7": 1798116429.128763,
   "ad0d6437d9db": 1798041053.50026,
   "ae70dbba52e3": 1798055149.043871,
   "aedf1af76f6d": 1797884137.453481,
@@ -8713,6 +8714,27 @@
     "rally",
     "record",
     "what"
+   ]
+  },
+  "ac8f01cea5b7": {
+   "t": 1798116429.128763,
+   "tk": null,
+   "w": [
+    "10",
+    "4",
+    "40",
+    "billion",
+    "cut",
+    "eduardo",
+    "facebook",
+    "holding",
+    "mark",
+    "now",
+    "saverin",
+    "shrunk",
+    "stake",
+    "worth",
+    "zuckerberg"
    ]
   },
   "ae70dbba52e3": {
