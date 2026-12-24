@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "BusinessWire",
-   "t": 1798052146.786583,
-   "title": "Standard Communities Surpasses $8 Billion AUM With $800M Multifamily Portfolio Acquisition",
-   "ts": 1798050120.0,
-   "url": "http://www.businesswire.com/news/home/20261223240260/en/Standard-Communities-Surpasses-8-Billion-AUM-With-800M-Multifamily-Portfolio-Acquisition/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Boursorama",
@@ -979,6 +970,15 @@
    "title": "Anthropic Stock Jumps 10% as Jefferies Sticks With Its Top Pick Call",
    "ts": 1798112291.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY1ZYQWRpZS13Q3EwQVhpeXJONW5Sd1VJbTVuMWxncmVGWFJEc3BiMnVxY3Rmb05JemZCRWI5RERVZUVUNlJENnVxcC1VS2R1cHllNVp5aVMxVHFTZ1RULUw0a0YwRHQyakJKSjBEQjZxajYzcnZTQk1CTmJBNGR5dEFyRG9sVjRJS2hwUk43a3JfVjZsUDduYzliWmxIb21f?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798113424.566305,
+   "title": "Five Financial Characteristics That Can Help Companies Withstand Rising Costs and Interest Rates",
+   "ts": 1798110600.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVWF2MkhlcEtCM2xhYThNVlNEVUQtbVNWaFF3RFhCV1NjRFBrcWdQVGlIa0g0eDRSY1dFY19jaDZlQ0RZeVJjX2tUOXJucmZOMllkdmV1aC13bmpVWE9Hd0J4VWRKNU5qODFwR0NzLW5rdkdkeEZaeWpjLVhhallFOUlqbi15aDlwOVhMVk9VWWszLVpTQmk4eHZjSkNiRUluZ21WeXowVkZweEw1NVIw?oc=5"
   }
  ],
  "journal": [],
@@ -1407,6 +1407,7 @@
   "8dc1e6766e2f": 1797874171.820528,
   "8f2a0d420714": 1797875045.340838,
   "8f9523925647": 1797954280.928897,
+  "90a693c6bb2c": 1798113424.566305,
   "9115f30b6813": 1797839000.538828,
   "91257e0b3eef": 1798043171.191109,
   "9129c1db4236": 1798046252.632864,
@@ -7590,6 +7591,23 @@
     "plunge",
     "prices",
     "supply"
+   ]
+  },
+  "90a693c6bb2c": {
+   "t": 1798113424.566305,
+   "tk": null,
+   "w": [
+    "can",
+    "characteristics",
+    "companies",
+    "costs",
+    "financial",
+    "five",
+    "help",
+    "interest",
+    "rates",
+    "rising",
+    "withstand"
    ]
   },
   "9115f30b6813": {
