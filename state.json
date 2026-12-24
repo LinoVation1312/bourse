@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 8,
-   "src": "MarketWatch",
-   "t": 1798045846.700642,
-   "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
-   "ts": 1798045140.0,
-   "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "CoreWeave Draws Institutional Buying After 75% Stock Plunge, Is a 2027 Rebound Opportunity Emerging?",
    "ts": 1798101045.0,
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeVpPNzVkanYwcFR3NUFVU1NTZzJIeGYxQ3RHUWVZeFNXb0NjNVNZWjB0eElGQ0lsZW41YzBrbC02WC1oN2VZZ0ZrQmRkamJicjNzM1FSa05TczNPMmJlenJ6R2VjSmdrc2h5eVNVUnRlUUhNdFFsODlCckVleEF6alkzcHo0Wjl3d0tDRVlhYkJmNGRWemJwNURTQ0tJQ2hUT0dTemFwaE14dkR3aHUzM0FkS01FM2N0dGk5QkVkYw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "NDTV",
+   "t": 1798101773.296977,
+   "title": "Stock Market: OYO Shares Jump 20% After IPO, Hit Record High. What's Driving Rally?",
+   "ts": 1798100669.0,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQWVZNUVMamxRc01xUEdwZzhWcVZqa3VFNHFkQS1sb1NJbXdhdWhnVzlPNG1UeVhzNDk0dHF1ak1YcnZHQTUzaVdsdFc4ckU1UEhrbWYwVEdvbTFjMElacjRkVXRfMzhnYVRKWjZkT0l2RVhHcXI0dGlBOHR0RU42bGhQQTlvUG9PTE0zbjhzb285eEFPNW1lWTVhVW9JeTNVaXpMaHpQUnFKdnlWdUotTXUzdzROZkVrVXY4Vnp30gHGAUFVX3lxTE13YW1SSUtrcmtuUnM4RWI1cEVNTGFralZBQklzQndKbVBkYXJuM1I4YzRvV0xUa3h0TjhLRUlEOHZvaHZpSncteHcxeTdIU2UyYlR2MkJ4YTRHVGZ0bkg3VDRuN0JIenhlMjZ5bzczTlBIaDN6Y3VKa2lmZzBnNGlydHJ1YjVGVi1kT0VKNk5tRTNvOWdkcXRMeTROUVRlQzJLMVYwaUdXYk9jZmxBMmxRTWVNa0RzejU3NU5vaExoM0FteG10Zw?oc=5"
   }
  ],
  "journal": [],
@@ -1465,6 +1465,7 @@
   "aa7996a31fde": 1797862572.888845,
   "aa94185e5e65": 1798033312.942725,
   "ab70600a9709": 1798098536.361927,
+  "abb26a38eadc": 1798101773.296977,
   "ad0d6437d9db": 1798041053.50026,
   "ae70dbba52e3": 1798055149.043871,
   "aedf1af76f6d": 1797884137.453481,
@@ -8328,6 +8329,23 @@
     "held",
     "midday",
     "rally",
+    "what"
+   ]
+  },
+  "abb26a38eadc": {
+   "t": 1798101773.296977,
+   "tk": null,
+   "w": [
+    "20",
+    "driving",
+    "high",
+    "hit",
+    "ipo",
+    "jump",
+    "market",
+    "oyo",
+    "rally",
+    "record",
     "what"
    ]
   },
