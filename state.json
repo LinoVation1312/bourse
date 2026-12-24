@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Invezz",
-   "t": 1798060047.144474,
-   "title": "FTAI Aviation stock rises 5% as SpaceX link boosts power business prospects",
-   "ts": 1798059303.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR2lfdU1vZlpUWm9aeWtXMHFrWGp3Qk8wUTc0ejlQVjNmX1BaY3JMSk1aNGxMZl9XY1RXQ2YwWFB4MFJjQTdPQ2dWR3F3Vlo2T0R6Yl90aWZKRUZKRFFRbUpHZjcxUUVuYVdJeTlUNzAzdGhDV2U4MWtGZEp4WUVKN0NscUJ5T1JKVTd6OGlyOE9ha0N3NTNLTS00R2xpM1hUV19BdjA4Z3NhQmdZeGhN?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "L'Echo",
    "t": 1798060444.546347,
@@ -979,6 +970,15 @@
    "title": "A $10 Billion Hedge Fund Has 49% of Its Stock Portfolio in GE Aerospace. It’s Up 14% Since Sept. 30",
    "ts": 1798122297.0,
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQd3FjRTNmZ2F5WFFPMFFfaWRic2hqUWVTUGRheEpXWjExRGR4alc1XzB0SXpFN2Fyd2xDMzJkWmpUNUZKSHh5SmUxcFhqbzNLUkxiOUZPaUVodDlSZ2h4SmVkZ2FPQ1RLd25QMXZmb3ZXZVlFZ254YnE2T092T01kc3hTM0ltbFZxNDY5MDZ0d0xjZ0JodXc2d2dWbjE3aDdscVkxakFVUUZ2UkwwQVRPVG9selRxeERycnNrVWVJbU9tMi11UkU5YzFub0QxcjJzWW5TQl9ycjN0Y21MeTJCSDQwNWRBUFBVZ1YxU0YyRGI3Zw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798123176.263633,
+   "title": "XPLR Infrastructure shares surge 97% on $11-a-share take-private deal",
+   "ts": 1798122000.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVWZDSHJFX3FuQm02dFZtSlQ4ZlhyQ3Z3TTZPMG9QcFlQWXdERFFrZnpJX3dSdXFoUWsxb3o1S2d1UXVPNlNOV2xqdUNtTURTczhEVGZCSHRFMEJ0NGxySjFoMnJaSVBiTVJPRGx1ZHplSGFvR2VVQ3BMa3NmZWJrNmFkVEhoZzVKdWR1bUp6WDBHNXhIUE1ZVDZpZFdlNEE5Snc?oc=5"
   }
  ],
  "journal": [],
@@ -1222,6 +1222,7 @@
   "4b0fd87d30fe": 1797869809.414299,
   "4b58203d8e24": 1798046664.336646,
   "4b87620454d0": 1798007847.322823,
+  "4bbbd43f35bf": 1798123176.263633,
   "4c217b6f804f": 1797933982.80552,
   "4cde8fc61ac9": 1797928434.197099,
   "4cf004332f59": 1797872277.305658,
@@ -1433,6 +1434,7 @@
   "92484ee16207": 1797939804.606693,
   "9499e52d8af2": 1797919777.276838,
   "94b5e05cdfbc": 1797890101.668295,
+  "94c45a2b995a": 1798123176.263633,
   "94e2af559e7f": 1798029222.863748,
   "952db2f65744": 1797869809.414299,
   "954fe2be88ce": 1797878851.597978,
@@ -4897,6 +4899,20 @@
     "vedanta"
    ]
   },
+  "4bbbd43f35bf": {
+   "t": 1798123176.263633,
+   "tk": "META",
+   "w": [
+    "66",
+    "alphabet",
+    "ate",
+    "billion",
+    "buybacks",
+    "meta",
+    "went",
+    "zero"
+   ]
+  },
   "4c217b6f804f": {
    "t": 1797933982.80552,
    "tk": null,
@@ -7965,6 +7981,21 @@
     "risk",
     "usa",
     "warns"
+   ]
+  },
+  "94c45a2b995a": {
+   "t": 1798123176.263633,
+   "tk": null,
+   "w": [
+    "11",
+    "97",
+    "deal",
+    "infrastructure",
+    "private",
+    "share",
+    "surge",
+    "take",
+    "xplr"
    ]
   },
   "952db2f65744": {
