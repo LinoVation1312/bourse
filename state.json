@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798061305.080524,
-   "title": "Anthropic finishes higher by 11%, now up 71% over past month (ANT)",
-   "ts": 1798060780.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOHVFSGNQOVRSa1B3dmVBN1JVOTktN3NnM1h4ZGhHUGZyVVMzLUZLcWFoLWlUSklkQklUMHliNFhLZkdWelpZcmhPUFQtV0ExUWJNQXpPTElrNk9ydnpNUFN6ZUVJRWV4dVZCX3o1cmpzbzhoSzcyOHJGVTFaQWhIMU5mTHhLWkF6NkM0bF9PUmg5cDFhVVFUV2FQTQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "marketscreener.com",
    "t": 1798061772.183575,
@@ -979,6 +970,15 @@
    "title": "Warren Buffett Said Big Market Declines \"Offer Extraordinary Opportunities.\" Berkshire Hathaway Stock Has Recovered From All 5 of Its 30% Drops Since 1980.",
    "ts": 1798124702.0,
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRNnNpakY5SG92c0dWV1lCdDJmMnVnYlo2eURYWmp6Zl9CZGFDS09wa1pueHNENlZhWnNQZXFBWWpzMVI2b2RDWnlTbXpPSUJuQmZiNDBKMVpkeERyNE8zSExDRVplLXJYdjFoZGlELW1RUXFtZHVtcjUyRlVxWjA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798125949.525893,
+   "title": "Broadcom: The $50 Billion Red Flag Doesn't Scare Me (NASDAQ:AVGO)",
+   "ts": 1798125393.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTlFOExmYlNaV1FPMFo0TTE4dFJ5SlFJWE9Bd0s5RDdaaTBvY2pqbUFqVEhncXdGRVlyN21pX215TDFTQ0lMRjcwN1pGbUNMamlCcDdHbUx5Q3hYWEdJdUJPT19ObzdDd2lzSXdHdXRaSWM3S3JkVVlTSy12R0lvVFFkUUxVUUZnWTAwNUQwbFQ3NDg?oc=5"
   }
  ],
  "journal": [],
@@ -1409,6 +1409,7 @@
   "86a9bdb9a1aa": 1798017409.750707,
   "86bb13bec8a3": 1798035281.430565,
   "86eddb026279": 1798051370.966676,
+  "882dab0cf854": 1798125949.525893,
   "8869d63e3991": 1797849640.23361,
   "886fad417ff4": 1798119963.364421,
   "888fa3b0002b": 1798022330.095092,
@@ -7658,6 +7659,21 @@
     "off",
     "sell",
     "tailwinds"
+   ]
+  },
+  "882dab0cf854": {
+   "t": 1798125949.525893,
+   "tk": null,
+   "w": [
+    "50",
+    "avgo",
+    "billion",
+    "broadcom",
+    "doesn",
+    "flag",
+    "nasdaq",
+    "red",
+    "scare"
    ]
   },
   "8869d63e3991": {
