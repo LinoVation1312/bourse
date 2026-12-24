@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "Investor's Business Daily",
-   "t": 1798051766.352979,
-   "title": "SpaceX, IBD Stock Of The Day, Stock Pops 5% After Double Catch, Nvidia Report",
-   "ts": 1798050960.0,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcmkzOEpJNHRTdWVGdTZDd1FYWXF2ZkdsTUpqbmp5Mjl1MDE0MGxZZjJBOS1LWWdWLXJhUDBYbngwWHNVbmhBUzV2VTlYS1ZhVE9YXzQ1Rkd5Z2dZdG4tRUpwQ1gtX0NZTFRJUEdwRXhWOERTdFd2WGRtYS0xeHFLOG5vcXhQeFM4a1hmdlQ2anFQVWJiUFBWWkJQR293ZUlZVnNHaWlLV1RmM3FPeU9jaG1sS3lWZkE0bFRXVXZsbEU?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 4,
    "src": "Invezz",
@@ -979,6 +970,15 @@
    "title": "Actions du luxe : LVMH, Hermès et Kering perdent plus de 40 % en 2026",
    "ts": 1798110660.0,
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVEpUdU9SbzNhMG5HNEg4U2lXLWdfQWxLWWNSd1B4WklSd1NsQlNFeUxubzRCcC1xV0Q5NHFTV0MzaXkyTFRhVTdMdHJYQmlPSllTUlY1SXg4bEtCR190QzJxTGZIR21wbVdmOWNZUEVYTTA4QW9jOXFqSVBXS2pVSjF6c1VmMDg5emc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "BBC",
+   "t": 1798111829.667156,
+   "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
+   "ts": 1798111373.0,
+   "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
   }
  ],
  "journal": [],
@@ -1020,6 +1020,7 @@
   "02da28cd8c8f": 1797834438.262661,
   "03247a7eb1c0": 1797965410.346118,
   "03af50a7c39c": 1798038404.036397,
+  "03b6ede2527a": 1798111829.667156,
   "047075d2e1d4": 1797974990.14985,
   "047d08325865": 1798105081.757136,
   "04adf55fb514": 1797889733.760854,
@@ -1787,6 +1788,21 @@
     "monthly",
     "rate",
     "term"
+   ]
+  },
+  "03b6ede2527a": {
+   "t": 1798111829.667156,
+   "tk": null,
+   "w": [
+    "30bn",
+    "brands",
+    "giant",
+    "imperial",
+    "leave",
+    "london",
+    "set",
+    "takeover",
+    "tobacco"
    ]
   },
   "047075d2e1d4": {
