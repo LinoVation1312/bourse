@@ -262,69 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Reuters",
-   "t": 1798057066.628335,
-   "title": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
-   "ts": 1798054141.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1798057925.773715,
-   "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
-   "ts": 1798057174.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "The Guardian",
-   "t": 1798058319.435758,
-   "title": "Top UAE official reportedly offloads 49% stake in Trump family’s World Liberty Financial",
-   "ts": 1798055460.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTU93MTBQR2NDSE5nTGtUU2tpbE8zMjFacHU5VVdvWThQYUhjR2FuRnpFTXlJQzF0d1NQcl9GRjdva2NvZS1BTGdDR3kzQWdVZWFFUW9SbFFJek1mQzdlR3V1cTM0dkJMc0pIVk43dlBpaXA3bW1nSnVNX2dTaVotNmRCR0IzWS1tWDNESUxIWC1GSS16d0JuUTNn?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798058697.139383,
-   "title": "USA Rare Earth (USAR) Default Risk Hangs Over $1.6 Billion Funding Shift",
-   "ts": 1798056429.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdmctNUE4TkU1TkI1WTh3dEk0Smw0RXZWZlQ3ZklUcHJPN3I0Y2g5TWhhRGo2UWZIMW1kMGY5LTlzMm1hMlNoUGJPTzBTVXQwWXQzdURfVGVaeko5eC1rQ1p4SW9NNC1EWkpCc1VnamxWd1JkbkhSUTVwcGVwWFRubUtFeE9LWTZqcThicFlIOHJ1c2VoalNN?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1798059085.269061,
-   "title": "Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value",
-   "ts": 1798056227.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOclVERkoxV2VMSGlhX2JLcWtUT2pzUnpIdndyRW1Yc2pfbGpiZnVnVExfTlI1SUNLT0pBdTNadG9XMEpmcEs0UlY1aUxOWEh5ai1XYTloemI0dU9nYUt2UDNOMWc2dWNtclRXUXh2R082bVRwRUNoclB5bUVnM3VESC1vZU5kVUEweWRlZjFVMjhOZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Politico",
-   "t": 1798059085.269061,
-   "title": "White House presses Nvidia over tax breaks for foreign chip sales",
-   "ts": 1798055126.0,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPczlVcGR1bk4xWDdGVkl2OWljcmpGNE5zUk9zTkdzcDZQNHhPd0lOTlRjaGdGS01JVURQOWdjWEM0Y1c5WlQ4WnY3QVNBU0E3dWJFQXJhLU1td0lqVVhrS1dRVTBnSDBmbEE5LTkxM0M1dzBaMlFqaFNoQldqa0YxOG03b3JlaGpaNVM0NGdiM0lDRXBveGRvQjZvV3ZpYmo2dFhrOVNLb0k2NjczaldvSnd3QnA5Rk9SWWJtNVhSQU50VHNaM0NxM2ttZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "PrimeXBT",
-   "t": 1798060047.144474,
-   "title": "Nvidia stock rallies 3.6% as Trump voices reservations on chip export bill",
-   "ts": 1798059739.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHAzZE00LVdLenJ2QWlCV0Z1bHJGUlkwR3A2TVoydFRxX1lLLXBoODBDWVEtTi1xcnoyMXJxcWtzNjU2YmRPNzlNbk8xNWNETlZFMjZxeGdFb0pFWGF3bV9HOGh1dTA3ZEh6THVyWlVrcDlDcG1oVkh3eHA2OFgwV2lvdjhFWmdmT3pOR1UtaGwwbElyb01DdVB2SUhCVUJDaEE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "marketscreener.com",
    "t": 1798060047.144474,
@@ -979,6 +916,69 @@
    "title": "Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime “Dark Patterns”",
    "ts": 1798118400.0,
    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQa0k5dGJpMndNX1U5MnlNZzNoUTAyRlJFZEdUOHJQTUpfc3dQNkdURDBDMXlHQTRrdnBYU3MzQTA3S3VoZzFFMnY4NVEyLVRHeGNCX1BNam5OZjYyZDZXNzR1Ynl0NWlSMURfbDdDYzZSRVhJMXBCckNlU3BvWmZDV2FUbWdlSVl1TU1VZHpHUHJJQ3ZvZjN5NGFjNmdqX3lGUzYxY0NCclVXNlpybkkzRWk4QllzdW13a0JuUGJwdU5MckkxVGowTnk2MG05elQzaVBScVhlV25xaTd0aDE1TkZaeUNMckxzWjEwbVRPRGNFQm9QVkV2cGxDZFV0cHVnM3ZrUlBDOUxFVzMwWnVZR0VYSG5mUm4xbGVZWUlKbHByQm50eUtsRV9hX3Q?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1798122341.939198,
+   "title": "Michael Burry buys Broadcom, says it is 'natural winner' as Nvidia's reign fades - CNBC. $AVGO $NVDA|FJ",
+   "ts": 1798122150.0,
+   "url": "https://t.me/FinancialJuice/154786"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CoinCodex",
+   "t": 1798122341.939198,
+   "title": "Nvidia Stock Slips as China Chip Restrictions Weigh on Shares Despite SpaceX Demand",
+   "ts": 1798121820.0,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUnhReUoyOWhnQXFQaE4zRHI4Nk9vNmJwWUhFVGRfank3TEViV3VZZUQzQTNkLTdOOWo4MFVoWWJrVGlVZ3R3YUtMYk1iLVhRR2ZUdzhVamRSUVo4UXI1Y3puZnU3bkJmVm84ZGR6MVhoa2tDOGUyZ0FScGVoQmdGZXB2Yi1ObFpRcmhjWUEtc2ZFODJLZEdVeWV5cXBad3ZvUFZPazVucDFwTnM5LUlSaEY3cmQwUXF0MzBGcw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798122341.939198,
+   "title": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron",
+   "ts": 1798121400.0,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ3poQy05NWtvT0lwcUN0YUlNa05kQkFTengzaXN1cDJFNHluZTFCM2Y0dkh2QTkzVUNXcmVhVTBtVV94NFpNSTMwQWdidWgyWXkycjloWGVSUXlVNkhKSXFRbVFZbHlBQjJaRDJMaFl5R0IxdkluYmlnZDc0bjlQLUZXTU5ZWk9neXJfY0xfTUF4MC1PVWNFMDZkN2FtLV84WUdqTDRrZ0FaUXpaYWlzM0F0TEZFODY4QUdTTC1OcEZ2QQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798122341.939198,
+   "title": "SpaceX’s Moat Is “100x the Nvidia Moat,” per Sequoia’s Shaun Maguire. Yet SpaceX Reportedly Is Nvidia’s Biggest Buyer",
+   "ts": 1798120621.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQzFUaDFyVXpYdElYZ0J1anlkYTQwOUhaQ0FyYTd2VDZTVDFiMGs2QlF3SEVQSm14YXRDRDZ6MWRIVFFPeXdFTk9XbWtMS1dZUjBqZVVxbzQyRzdnSlI5cm9YaVhJVzhDOGNlTkxsVkdRY2Y4X01pSG5ab19LSFpkZjhNR3FBT2tOa25XRElIWmtMTXFEd1otZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investing.com",
+   "t": 1798122341.939198,
+   "title": "Bitcoin rally lifts Coinbase, Strategy and Robinhood shares",
+   "ts": 1798120118.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdDQtUHVmUDlkN2ZiR0QxdW1Gck1hMzREQjdrUWc1ZGRZYjJBSWgta1lqRWpzdkxTZ1RaRkR4amRNX3pLeXQwMW5mLU5nQlV4c0twSlp2Ujlxc2xUX2R6TFNGcjgtMmg3X1ljUXdpR0FIQjhyTEgyaHc2UWQzRGtLWGxTX1RROS1Zam1aSERwWWNjSzNGbEZJVHlYQmRDV01tdGs0R3cwSzN3TUQ3WksxUVZ5MUNqQQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Investing.com",
+   "t": 1798122341.939198,
+   "title": "XPLR Infrastructure stock soars on Ares acquisition deal at $11 per unit",
+   "ts": 1798119749.0,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb2tITktUNlJqQy1vTmZaZ2IzdE9ZZ1BSeXJ4b0R5ekxKWmFkMTc4WTV3NU8tVjhKM1pPVGd2M2tKRGNZWEVXcjR6SmhaZURwTkViZjl4RkhVdFdzc1U1bU9Rb2RXYThDX2ZVZ29iNF9OWVNfRGRZVnRMMS1yQkYxc3ZUVHF5ZFNXUkdlM3kxR2kxQVEzLUZGS3VQRnBHbVVocTVLMElSdUpScTgxbng4eUpZRGZwUmdyUGl4MGZURy1ZRmlnMlgw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "scanx.trade",
+   "t": 1798122341.939198,
+   "title": "Commercial Metals Latest Results: EPS seen at $1.67, revenue at $2.55 billion",
+   "ts": 1798118909.0,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcVFqVlNHX1lPdkRrVUQyWURtZmgzeVhVdVh4SHRjZmRfSEhhdV8yVXA0bTNpdEU0a3lXakZDalhGVmFGLTgxZWxWdFBwTUdVNjNlRWZVdlBaWHFmZF8xNkZHR2pBMjgxTlR0bXY4eTBVYkZTYmZGWlM4eVppZml1MjhFancyN2FaaTJTYXVQWnNNQUNTNU5PSGtlbVl3NkhYekF5RVpiNzN4ZEFsUVQ5Vl9RQ0NORWVISXRhV0l0NEh2UQ?oc=5"
   }
  ],
  "journal": [],
@@ -1097,6 +1097,7 @@
   "1dd3a98dc66e": 1797868608.488063,
   "1e71757b64d3": 1797866250.956344,
   "1ed48c4e5f23": 1797947666.352618,
+  "1f3783c246a2": 1798122341.939198,
   "1fbdfb94fcce": 1797956821.84982,
   "1fe20205dfa8": 1797872277.305658,
   "1fe9ea6c307e": 1798029222.863748,
@@ -1158,12 +1159,14 @@
   "35ac87f22a29": 1798060047.144474,
   "3659131758db": 1797944022.266794,
   "36ee02da5419": 1797954280.928897,
+  "36fe2917b080": 1798122341.939198,
   "37001c7a61a6": 1797851486.026959,
   "378a81dc7797": 1797880239.856917,
   "379325591016": 1797924012.62064,
   "37d2d94cd865": 1797973213.636739,
   "38566668fda1": 1797954670.695617,
   "38b66a61ffee": 1797951921.712309,
+  "38bf64ba0f83": 1798122341.939198,
   "38c5eff18760": 1798060444.546347,
   "3999b5ab01e5": 1798044006.815193,
   "3bb93c566b68": 1798040215.451411,
@@ -1402,6 +1405,7 @@
   "8869d63e3991": 1797849640.23361,
   "886fad417ff4": 1798119963.364421,
   "888fa3b0002b": 1798022330.095092,
+  "88f069adbefc": 1798122341.939198,
   "89d77b615b22": 1797929262.538957,
   "89f90217b5e7": 1797860136.055797,
   "8ac2336babbc": 1798030507.807956,
@@ -1410,6 +1414,7 @@
   "8b3569debd3b": 1798061772.183575,
   "8b483ca04f8b": 1797842407.04629,
   "8b4cd09bcb7a": 1798006071.772668,
+  "8b7bbe07027a": 1798122341.939198,
   "8bc269bb75dd": 1798013394.209837,
   "8d1d1f20dfb6": 1798057066.628335,
   "8d66399eccbd": 1797951364.091876,
@@ -1473,6 +1478,7 @@
   "a2b0d5857818": 1798006071.772668,
   "a318041d0c6b": 1797973825.337888,
   "a37ced6588b9": 1797963065.533314,
+  "a3b90d996fdc": 1798122341.939198,
   "a4a5681b076e": 1797965410.346118,
   "a4be2948e21e": 1798045846.700642,
   "a53752e088f5": 1798062590.821732,
@@ -1562,6 +1568,7 @@
   "cb48b4f253a2": 1797834438.262661,
   "cb4fcefdd00a": 1797888465.923054,
   "cb6e04d94528": 1797873320.744306,
+  "cb9d14f21078": 1798122341.939198,
   "cbc8f429c588": 1797950989.889003,
   "cc6d45b46ccc": 1798093476.471089,
   "cc9488aee551": 1798099429.033767,
@@ -2916,6 +2923,21 @@
     "world"
    ]
   },
+  "1f3783c246a2": {
+   "t": 1798122341.939198,
+   "tk": null,
+   "w": [
+    "11",
+    "acquisition",
+    "ares",
+    "deal",
+    "infrastructure",
+    "per",
+    "soars",
+    "unit",
+    "xplr"
+   ]
+  },
   "1fbdfb94fcce": {
    "t": 1797956821.84982,
    "tk": null,
@@ -3918,6 +3940,23 @@
     "éco"
    ]
   },
+  "36fe2917b080": {
+   "t": 1798122341.939198,
+   "tk": null,
+   "w": [
+    "100x",
+    "biggest",
+    "buyer",
+    "maguire",
+    "moat",
+    "nvidia",
+    "per",
+    "sequoia",
+    "shaun",
+    "spacex",
+    "yet"
+   ]
+  },
   "37001c7a61a6": {
    "t": 1797851486.026959,
    "tk": null,
@@ -4005,6 +4044,21 @@
     "spacex",
     "starship",
     "updates"
+   ]
+  },
+  "38bf64ba0f83": {
+   "t": 1798122341.939198,
+   "tk": null,
+   "w": [
+    "china",
+    "chip",
+    "demand",
+    "despite",
+    "nvidia",
+    "restrictions",
+    "slips",
+    "spacex",
+    "weigh"
    ]
   },
   "3999b5ab01e5": {
@@ -7526,6 +7580,21 @@
     "permanent"
    ]
   },
+  "88f069adbefc": {
+   "t": 1798122341.939198,
+   "tk": null,
+   "w": [
+    "biggest",
+    "buying",
+    "dip",
+    "fans",
+    "keep",
+    "micron",
+    "nvidia",
+    "pros",
+    "turn"
+   ]
+  },
   "89d77b615b22": {
    "t": 1797929262.538957,
    "tk": null,
@@ -7656,6 +7725,18 @@
     "nvidia",
     "reliance",
     "spree"
+   ]
+  },
+  "8b7bbe07027a": {
+   "t": 1798122341.939198,
+   "tk": null,
+   "w": [
+    "bitcoin",
+    "coinbase",
+    "lifts",
+    "rally",
+    "robinhood",
+    "strategy"
    ]
   },
   "8bc269bb75dd": {
@@ -8522,6 +8603,24 @@
     "restrictions",
     "street",
     "wall"
+   ]
+  },
+  "a3b90d996fdc": {
+   "t": 1798122341.939198,
+   "tk": null,
+   "w": [
+    "1",
+    "2",
+    "55",
+    "67",
+    "billion",
+    "commercial",
+    "eps",
+    "latest",
+    "metals",
+    "results",
+    "revenue",
+    "seen"
    ]
   },
   "a4a5681b076e": {
@@ -9837,6 +9936,24 @@
     "guidance",
     "hike",
     "surged"
+   ]
+  },
+  "cb9d14f21078": {
+   "t": 1798122341.939198,
+   "tk": null,
+   "w": [
+    "avgo",
+    "broadcom",
+    "burry",
+    "buys",
+    "cnbc",
+    "fades",
+    "michael",
+    "natural",
+    "nvda",
+    "nvidia",
+    "reign",
+    "winner"
    ]
   },
   "cbc8f429c588": {
