@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "NDTV",
-   "t": 1798101773.296977,
-   "title": "Stock Market: OYO Shares Jump 20% After IPO, Hit Record High. What's Driving Rally?",
-   "ts": 1798100669.0,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQWVZNUVMamxRc01xUEdwZzhWcVZqa3VFNHFkQS1sb1NJbXdhdWhnVzlPNG1UeVhzNDk0dHF1ak1YcnZHQTUzaVdsdFc4ckU1UEhrbWYwVEdvbTFjMElacjRkVXRfMzhnYVRKWjZkT0l2RVhHcXI0dGlBOHR0RU42bGhQQTlvUG9PTE0zbjhzb285eEFPNW1lWTVhVW9JeTNVaXpMaHpQUnFKdnlWdUotTXUzdzROZkVrVXY4Vnp30gHGAUFVX3lxTE13YW1SSUtrcmtuUnM4RWI1cEVNTGFralZBQklzQndKbVBkYXJuM1I4YzRvV0xUa3h0TjhLRUlEOHZvaHZpSncteHcxeTdIU2UyYlR2MkJ4YTRHVGZ0bkg3VDRuN0JIenhlMjZ5bzczTlBIaDN6Y3VKa2lmZzBnNGlydHJ1YjVGVi1kT0VKNk5tRTNvOWdkcXRMeTROUVRlQzJLMVYwaUdXYk9jZmxBMmxRTWVNa0RzejU3NU5vaExoM0FteG10Zw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Free Press Journal",
    "t": 1798102171.258097,
@@ -979,6 +970,15 @@
    "title": "Trump will sign sweeping export controls bill despite reservations",
    "ts": 1798133910.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Investor's Business Daily",
+   "t": 1798137605.667563,
+   "title": "This Healthcare Stock Funds Are Buying Eyes Entry Amid 35% Rally",
+   "ts": 1798136940.0,
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ1NfYWZ5OU84MVVvZi15djhSWGpmRnp4Ti1oVGZZc19NTVN6RkVra094djFtaEVzTHB2ODhQd04tbmhjZTd4SjJ5WndKSkp3Nm1PMEtiajI4WTJHR1lzX0pCN3FZTVVLcXBIVUVudU1oQ056WVhqUTc4RFl3R2tIUnJLdGdIOFVXc21wOFhEVHNqeWc4WWRfRE9LOUNSRXZBcTJYVjFIUEVZdmk2cm53MVdYM2NmbTJMdE13SkJhNEZZZkpJQkE?oc=5"
   }
  ],
  "journal": [],
@@ -1514,6 +1514,7 @@
   "a53752e088f5": 1798062590.821732,
   "a6154a8956e4": 1798038404.036397,
   "a6adccb81966": 1797965796.809859,
+  "a73272ff546c": 1798137605.667563,
   "a7a35c1722bb": 1798009965.752643,
   "a7b0af0dfd7d": 1798007847.322823,
   "a7b983bb0aaf": 1798132643.334048,
@@ -9171,6 +9172,19 @@
     "three",
     "uamy",
     "united"
+   ]
+  },
+  "a73272ff546c": {
+   "t": 1798137605.667563,
+   "tk": null,
+   "w": [
+    "35",
+    "buying",
+    "entry",
+    "eyes",
+    "funds",
+    "healthcare",
+    "rally"
    ]
   },
   "a7a35c1722bb": {
