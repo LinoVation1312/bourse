@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798063981.54156,
-   "title": "‘Big Short’ Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades",
-   "ts": 1798062698.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSURVbHZ5QjhnM2c3TVNVZUR0RkRpV0J6UmEteDQ0QnFMcmY4aG4wN3BuWm9YVXhhVXJrUFJQUUhsdFIxY040TDlJTzFBRHduYVdOTS1Jd2JxSnotZGx6ZkZaTW9kUm44Z01xZEI5VnA2d09WaG16eG1FdDVQSE84U1E2RENGRk5PbF9YYTVvV1VVRVZKc2lISEttQTlsQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Crypto Briefing",
    "t": 1798064847.488596,
    "title": "Anthropic stock rises roughly 10-11%, recovering from a two-day slide",
@@ -979,6 +970,15 @@
    "title": "US Equity Indexes Rise as Trump Admin Seeks to Avoid Further Tariff Escalation With China",
    "ts": 1798128491.0,
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSTE0WmhUSHRZdEJvaGlRbTNaQV9HOUNuRE8xNFhRMW15M0tIV0QzZWJBMXJGNnJZQXByY1ZkUE82RVBlQnZKa3JYcEx5VHl5STBIdDVXWjJiNEFBNGdsX3pvLWM2eFpScGp2cDYwSk1mUlE5SHZVUF9Ta1ZjU2dzWFdEN0pwazBlZVZqRExRUG1CcU41d3BMb0s2MUV5eC13ZmFFZEhHRzlRamVZMWszWVNkYkhZb2ZsWWotVDRFNWFUc2hhQzRBQklSRkRPZDNXS3MtWEt5Y1dtdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1798129130.111464,
+   "title": "Putin: Ceasefire is being respected as a whole|FJ",
+   "ts": 1798128695.0,
+   "url": "https://t.me/FinancialJuice/154788"
   }
  ],
  "journal": [],
@@ -1193,6 +1193,7 @@
   "3e78a97d384e": 1798023486.024119,
   "3f0b4ae6061c": 1797877060.722854,
   "3f28eca86f64": 1798061305.080524,
+  "3feee7ae7d78": 1798129130.111464,
   "40a7092ea6e0": 1798013394.209837,
   "40d86a2489d1": 1798026623.201995,
   "416e4d58ada1": 1798058697.139383,
@@ -1415,6 +1416,7 @@
   "86a1c4508d18": 1797927377.80871,
   "86a1ef2e7dd5": 1797959488.358705,
   "86a9bdb9a1aa": 1798017409.750707,
+  "86abc2bc99e4": 1798129130.111464,
   "86bb13bec8a3": 1798035281.430565,
   "86eddb026279": 1798051370.966676,
   "882dab0cf854": 1798125949.525893,
@@ -4404,6 +4406,17 @@
     "month",
     "now",
     "past"
+   ]
+  },
+  "3feee7ae7d78": {
+   "t": 1798129130.111464,
+   "tk": null,
+   "w": [
+    "being",
+    "ceasefire",
+    "putin",
+    "respected",
+    "whole"
    ]
   },
   "40a7092ea6e0": {
@@ -7718,6 +7731,19 @@
     "rally",
     "volumes",
     "weak"
+   ]
+  },
+  "86abc2bc99e4": {
+   "t": 1798129130.111464,
+   "tk": "NVDA",
+   "w": [
+    "buy",
+    "downgrade",
+    "not",
+    "now",
+    "nvidia",
+    "right",
+    "time"
    ]
   },
   "86bb13bec8a3": {
