@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "scanx.trade",
-   "t": 1798122341.939198,
-   "title": "Commercial Metals Latest Results: EPS seen at $1.67, revenue at $2.55 billion",
-   "ts": 1798118909.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcVFqVlNHX1lPdkRrVUQyWURtZmgzeVhVdVh4SHRjZmRfSEhhdV8yVXA0bTNpdEU0a3lXakZDalhGVmFGLTgxZWxWdFBwTUdVNjNlRWZVdlBaWHFmZF8xNkZHR2pBMjgxTlR0bXY4eTBVYkZTYmZGWlM4eVppZml1MjhFancyN2FaaTJTYXVQWnNNQUNTNU5PSGtlbVl3NkhYekF5RVpiNzN4ZEFsUVQ5Vl9RQ0NORWVISXRhV0l0NEh2UQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "TIKR.com",
    "t": 1798122764.450519,
@@ -979,6 +970,15 @@
    "title": "SpaceX Stock $155: Nvidia-Report Gain Holds Into Christmas",
    "ts": 1798204845.0,
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRFRhSUgxeHNzZ1B4dS1yWFBySUctVUZYZVpyWElCUmVNZXN6aUJ3dzZmRmpURjdSMFRFNFJheHFwMmQtM2J3ZXZvcW5RYUZvZVZSRTlTUXlaeFlJZW8tbXVNclczc3BxdmRsTE9sdnY3UjNNYUtON09pYzVCckxrQmpkeDk2UV95V01IVXpmcEJoQlQy?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TIKR.com",
+   "t": 1798205515.427995,
+   "title": "Amazon Is Seth Klarman’s Biggest Position: $933 Million, 18% of His Stock Portfolio",
+   "ts": 1798205121.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWxsaHY4cHdFejRvOUgwMGRYU2JOMHUtc0F5aUNPUmNuWWFFYmpZWHJtVFNzUnJYYXVaNEVXN0FSakZNSjdreEJFNFZDc05WaVNIT2VTMjRpdDlhVTc0V3pCMlpTaU5qa0ZZT2taQ1ZXVzRWWWlOSDZ5cGN0VmNDbEpRaGNmczlFTnV3WHYwQXU1QTBweWoxOGRJVXJEbG1CNGI1SVdJTnM?oc=5"
   }
  ],
  "journal": [],
@@ -1171,6 +1171,7 @@
   "38bf64ba0f83": 1798122341.939198,
   "38c5eff18760": 1798060444.546347,
   "3999b5ab01e5": 1798044006.815193,
+  "3a3d26bc6c67": 1798205515.427995,
   "3bb93c566b68": 1798040215.451411,
   "3c5c07219456": 1797869809.414299,
   "3c60c1093b44": 1797881836.781073,
@@ -1352,7 +1353,6 @@
   "71099ecdd0e6": 1797931790.612796,
   "710bc48a7e48": 1798141404.908094,
   "713fc9f211e7": 1798021949.819748,
-  "714ad4b6954d": 1797859672.561501,
   "7185bb8ade40": 1798020534.814104,
   "71d5e8c09f73": 1798025825.945492,
   "720f918a0ed2": 1797933014.385329,
@@ -4103,6 +4103,22 @@
     "seeking",
     "service",
     "specific"
+   ]
+  },
+  "3a3d26bc6c67": {
+   "t": 1798205515.427995,
+   "tk": null,
+   "w": [
+    "18",
+    "933",
+    "amazon",
+    "biggest",
+    "his",
+    "klarman",
+    "million",
+    "portfolio",
+    "position",
+    "seth"
    ]
   },
   "3bb93c566b68": {
@@ -6866,29 +6882,6 @@
     "spacex",
     "track",
     "year"
-   ]
-  },
-  "714ad4b6954d": {
-   "t": 1797859672.561501,
-   "tk": null,
-   "w": [
-    "000",
-    "15",
-    "2027",
-    "anthropic",
-    "between",
-    "end",
-    "evenly",
-    "investment",
-    "much",
-    "now",
-    "nvidia",
-    "prediction",
-    "right",
-    "spacex",
-    "split",
-    "will",
-    "worth"
    ]
   },
   "7185bb8ade40": {
