@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1798126762.909132,
-   "title": "Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group",
-   "ts": 1798126098.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798126762.909132,
-   "title": "Amazon Is Up Nearly 18% This Year and Jim Cramer Still Thinks It’s One of the Cheapest Stocks in the Market",
-   "ts": 1798123628.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR3F1a21tYmJEc1hnblNKUUc1MVBTWVBDcmVjUnRCTkV1S19FdUVjdmZkQnZ0bElsdTBOcExUcy1tT3N6bzNTN19WTTFvMmZSTmFXZGc1OTZjU3VaT2tlS0U2d0k5SWlmYk9IeVQ4aFUybW16OEZGSHZ3QUJzWkVOOGstbWpESTd5ZmpVOWxKSm1iV3Rac0hF?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1798127137.484129,
@@ -979,6 +961,24 @@
    "title": "The 1 Nuclear Energy Stock I'd Add to a Long-Term Portfolio Right Now",
    "ts": 1798216770.0,
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYnNMWHVSYmpGWEd2WHd0WkZ4dXFPeFQ4Nm5CNENYZUJId0FOQVItSWJNRGxNT1B0LUl6YWhLYzJxZUJDXzA4dWJZNHdOX2ZISFlHX2VDc0RvZ1NpZi1RcnptLTBCUjB6VC1rdHFuY29qTGVuNXpyNmdNRTNoaHZDdk9uVzJZaWZnUXYwREt2M25NdGlJNmZJWFNzUnFhWnZ6MElqZERYOXc3RkNkMzV6RU9QLXd6TFl5VXRIYURoeXpHQjdSaExkVWZyRzFRcjAxOXJvU1puTGx2V3RGcUFuOVhXcnFSZ0xK?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CryptoRank",
+   "t": 1798222381.903022,
+   "title": "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap",
+   "ts": 1798222198.0,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOTJRTzd6Rmk1YTVGSTlFX2ZuMmd4R2dtMG9SUzdsVk85ZDUyVG5lZVJEajI1VURubHVaZHNraGtzSkxfaGYtZWZ1YmVYN2ZMODZ6TFVkSFNFbDNSVllqZ19YMmFqYThIdFd5dm43SW5hQ2wzNVRINGlLaUMxNG1nS0JhTGxzRmpyLUEzb3lKVjVHMWhUd0dKM3hIQVJHZlpxQkRJVzZTeVNuMmVyeElvTXlEMzV6QUtQS0RiQ0tn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Globe and Mail",
+   "t": 1798222381.903022,
+   "title": "Did the Santa Rally Come Early? The S&P 500 Is Up 6.6% Since Dec. 15.",
+   "ts": 1798219230.0,
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSU9Sd21zbFFycnRJSHBHaXBfWlBMS3ZGR2lpbWRyX2I4QW1DZXlEQ0VIMFROSG1wdE5sYWNFZ21Pd2lDdkJFTFdsN3Rpa2swNHpNUEFuT0ZKQmxEeDl3SmF2MXByZWljU0VxR21iR2J2cG0wTVZRU1JKNWVSa1ZiQnd5YU94T1BsWUZnM0k2Mm5BZVRGUVhibUg4cTFJZmtTcnlWZXBWV1NITkJYdll3X2ZLRDJqbmlIM2IzcWVWMlNyeHBJVGc0UTdVX1VqU1lHeThodDdPdVQwSDlRci1waENB?oc=5"
   }
  ],
  "journal": [],
@@ -1169,7 +1169,6 @@
   "40a7092ea6e0": 1798013394.209837,
   "40d86a2489d1": 1798026623.201995,
   "416e4d58ada1": 1798058697.139383,
-  "41a5e94038d4": 1797876423.275085,
   "41d4609b9427": 1797946506.104227,
   "4200bab79bcf": 1798093476.471089,
   "4254e419979f": 1798027702.061111,
@@ -1328,6 +1327,7 @@
   "76aa1e3be07e": 1797887120.575038,
   "77740ba2b0b5": 1797955061.586534,
   "77880ecfa9f1": 1798039771.153733,
+  "77ba0af55866": 1798222381.903022,
   "782a30476af1": 1798132643.334048,
   "786bb415429d": 1798047039.566981,
   "78ccf3797131": 1798051766.352979,
@@ -1348,14 +1348,12 @@
   "7fb3328a991c": 1798008389.294938,
   "80cf900ba657": 1798041053.50026,
   "826356304740": 1797959488.358705,
-  "826f4d3fcd9b": 1797876423.275085,
   "82a1784b37f9": 1798036654.939788,
   "82da70ff72eb": 1798057925.773715,
   "82eab757703d": 1797958108.719509,
   "830f3408d774": 1798018704.146979,
   "831adf8de81d": 1798026224.51427,
   "833054bb7617": 1798054401.723395,
-  "8357c6770d3f": 1797876423.275085,
   "836bfa13473b": 1797928838.425742,
   "838bd864356d": 1798124304.502614,
   "83b8c548b67a": 1798043620.610406,
@@ -1612,6 +1610,7 @@
   "ef8ace1af03f": 1797932209.599303,
   "efc0f0eaca92": 1797953413.686078,
   "f032a4467450": 1798049895.452835,
+  "f07085ae5c96": 1798222381.903022,
   "f0e6c0377a6c": 1798062950.161859,
   "f158472fff28": 1798025825.945492,
   "f17484c974b8": 1798057925.773715,
@@ -3938,25 +3937,6 @@
     "shift",
     "usa",
     "usar"
-   ]
-  },
-  "41a5e94038d4": {
-   "t": 1797876423.275085,
-   "tk": null,
-   "w": [
-    "100",
-    "11",
-    "anthropic",
-    "biggest",
-    "day",
-    "decline",
-    "drops",
-    "first",
-    "intraday",
-    "ipo",
-    "nasdaq",
-    "risks",
-    "since"
    ]
   },
   "41d4609b9427": {
@@ -6406,6 +6386,23 @@
     "steady"
    ]
   },
+  "77ba0af55866": {
+   "t": 1798222381.903022,
+   "tk": null,
+   "w": [
+    "bitcoin",
+    "breach",
+    "christmas",
+    "coinbase",
+    "comeback",
+    "push",
+    "quantum",
+    "recap",
+    "security",
+    "weekly",
+    "xrp"
+   ]
+  },
   "786bb415429d": {
    "t": 1798047039.566981,
    "tk": null,
@@ -6671,21 +6668,6 @@
     "week"
    ]
   },
-  "826f4d3fcd9b": {
-   "t": 1797876423.275085,
-   "tk": null,
-   "w": [
-    "500",
-    "ahead",
-    "data",
-    "extend",
-    "inflation",
-    "market",
-    "nasdaq",
-    "rally",
-    "today"
-   ]
-  },
   "82a1784b37f9": {
    "t": 1798036654.939788,
    "tk": null,
@@ -6765,20 +6747,6 @@
     "solar",
     "tan",
     "two"
-   ]
-  },
-  "8357c6770d3f": {
-   "t": 1797876423.275085,
-   "tk": null,
-   "w": [
-    "0",
-    "3415",
-    "declares",
-    "dividend",
-    "etf",
-    "nuclear",
-    "themes",
-    "uranium"
    ]
   },
   "838bd864356d": {
@@ -10638,6 +10606,22 @@
     "jumps",
     "more",
     "path"
+   ]
+  },
+  "f07085ae5c96": {
+   "t": 1798222381.903022,
+   "tk": null,
+   "w": [
+    "15",
+    "500",
+    "6",
+    "come",
+    "dec",
+    "did",
+    "early",
+    "rally",
+    "santa",
+    "since"
    ]
   },
   "f158472fff28": {
