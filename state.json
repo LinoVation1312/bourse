@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "TIKR.com",
-   "t": 1798119963.364421,
-   "title": "Brad Gerstner and Dan Loeb Each Have 10% or More of Their Stock Portfolios in Meta",
-   "ts": 1798118447.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVHUwYWpQOUoxWEl0Nk5BektJMUdDX3hNZkItNjJoQzNLNjZrem5WcWF6WDVQTHhQa3R5eVN0YW1vYURneWtpanBlamszT1R0TDRXZ0dmUFktemk5S25Pam9BcjZkbGdrbVV3NWRvMHE4N0lvZFlGZ0xlS2Y2YUVSMDExR3AyTG5uMmlBeTJYbU1md1pSZEw1cVNBb1NvN2pOWlloa3VUajVUTHlM?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "The Globe and Mail",
@@ -979,6 +970,15 @@
    "title": "Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion",
    "ts": 1798197240.0,
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSDlGbXpINm5TV0hzTVBxdGR0M280SktabmJhWTN4SEIzb09WXzJhaVZQdEFXd1RsTnp4ZGJ0QlRuaGFYZmVEb1piRGg3UXd1WjhIbUJlRnVISFd6RDlpVHBndm5HWjRwVE9hTWFHVGZKZ09uYXhtWG1yLU56c0Q4X1d0dlllWVhpTDdNWW02Qm1kN3M?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Le Revenu",
+   "t": 1798200589.375825,
+   "title": "États-Unis : Meta, Google, OpenAI et SpaceX sous pression sur la protection des lanceurs d’alerte",
+   "ts": 1798200000.0,
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSGljR19VRmV0NXZrSW9CQTdxM01lSTA1V25lQ1Y4VUJYN1k1R2RUOW5hRWl3MDg1THpCYXdrVTY4ODBoc21DTUJPSXE5dklCWmFYRVdYTV9RbVFleS0xOS0tZEsxU3E2T3poTDNvc3Fmd1RVNXZyX1RQNFRBbDJGMkZTT0d0aDZYTVEyaTRRa3dMVjUxazhKcWN0SThleDFLeHdsSWphZ2Z2NGlBdDI3dm53QTQwZi1XVldyMDRuWFFuMVdYTk1fRDVrNFhTdXcyd0J3LVYyaERUWlBpVWRN?oc=5"
   }
  ],
  "journal": [],
@@ -1074,6 +1074,7 @@
   "15ae46e81044": 1797958486.027028,
   "15dd584d1e6e": 1797857718.922097,
   "160980e6fe69": 1798051766.352979,
+  "16760dbfb386": 1798200589.375825,
   "16796dad606c": 1797927377.80871,
   "16d1eb3838f2": 1797939040.607495,
   "174e766bdca8": 1798049895.452835,
@@ -2622,6 +2623,23 @@
     "nvidia",
     "openai",
     "why"
+   ]
+  },
+  "16760dbfb386": {
+   "t": 1798200589.375825,
+   "tk": null,
+   "w": [
+    "alerte",
+    "google",
+    "lanceurs",
+    "meta",
+    "openai",
+    "pression",
+    "protection",
+    "sous",
+    "spacex",
+    "unis",
+    "états"
    ]
   },
   "16796dad606c": {
