@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "24/7 Wall St.",
-   "t": 1798124304.502614,
-   "title": "'Obsolete in 15 Minutes,' Says Donald Trump of NVIDIA's Blackwell Chips. The Stock Has Surged 15% in a Week as He Pushes Back on a Chip Export Bill",
-   "ts": 1798123980.0,
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNS0dmZXRRNjRTeUdnLVkzVjJ4akdGRXlycWNoZ3dLQmtvT3lRTjNVUWtOeUpGU2pIZW1iZkZaS2tFMFVSV3BIdUthSWJaNjVHcWxaeWdlRm12SnJ2MURQY2lvNEdTX1Job2ExUVRVSmNoVEhRZGd5UkMtZjJWMDNfcFhTV1V6MEZqTjJWcXVxRnVHc25ad2dFX2ppWFBmMVZHNVNHSXdDQWdhamZLTHlJTlF0SC04RUJfekNqUjl0TG5OMFh6Qk9JQ2llRFkwemNvM3ZXV3hfSXFrRzJmNTJEbjZzUzJqSEZOcWYxbi1rR1NhLVVYeEFOU2JGWE5NZjRtQzlrQTFiSnFvTTFreV9vZzBJOA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1798125070.311707,
-   "title": "US 4-Week Bill Auction High Yield 4.165% Bid-to-cover 2.89 Sells $90 bln Awards 81.32% of bids at high|FJ",
-   "ts": 1798124623.0,
-   "url": "https://t.me/FinancialJuice/154787"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "AOL.com",
@@ -979,6 +961,24 @@
    "title": "Hyperliquid Price Eyes Further Gains After 176% Rally in 2026",
    "ts": 1798207286.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY0JHVmd4clBtVDBqZHU2YkVZbm1OWkxiNldfdzdib0lKa3RzMXYxNVREZWhuXzhvLUdzbmY1eWp0eGJPbEE2ZmpldDV3bll2ZUF1X2lQeGVPXy1GU1VtMnpubHR6S0stV19xaGt3Z3BwZGhJNlJPcWlyRVlpR1pFY3dFQzl2cWxEb2dtOXlkZWVuY2Z6U1B0MWZhOVQ2V0E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "24/7 Wall St.",
+   "t": 1798208691.683399,
+   "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
+   "ts": 1798208520.0,
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQT3MwZU1UYmN3NFhObjdtc29sa2FHSDdndDBaVlBHYnF3OGlfVTRWVE5wTzFUaXlvOHdVcEtzcjJiZGlJSkMwLWJObnFfZnBUbVBWcENBSzFyYzUzME4wWXZEb2N0OGZhTklGQTJ6blBZTGs4cW9FOTJ6QjBLOXctUXhRLVZ6dXlBVlczUGhRX2dDSjQwRGN0Ym5QVmJQQ0pGVTYzLTBucWhpc1JuNTY1MDhSZ2h2WUdUOFRIdG84YTlXOHVUdmJTblBDeDFKbVVoUi1RYUlFSkh5eWt6MlZTWC1xODAwLVp3bGdn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798208691.683399,
+   "title": "Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math",
+   "ts": 1798207653.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTTRzY295NjFqYnM1Z0l1aURVcVNkS3BFNEk1ZkFoYktoLW9pS2U4b1U2cDhWVUVYN3A2d3Z1WXQtbFNzNXBSTlJrTzBqaE04WTZRd255ZWJPYmxxdmVWUGRTdjBsS25fV1VweHYyTEFaNHUtT29KZXNxZjY3amxyMjJyM2xqMDduMkNDN3hlQVVjTUlmcUE?oc=5"
   }
  ],
  "journal": [],
@@ -1443,6 +1443,7 @@
   "952db2f65744": 1797869809.414299,
   "954fe2be88ce": 1797878851.597978,
   "95ba8d5e8b24": 1797867863.348255,
+  "95c55a74561b": 1798208691.683399,
   "95ce36f58f64": 1798100914.012051,
   "95d5cbd75e30": 1798029723.933509,
   "95f3f8eb7eb0": 1798202711.104652,
@@ -1567,6 +1568,7 @@
   "c25451f31a0a": 1797969296.624361,
   "c279d764fde7": 1797866680.849338,
   "c291411af203": 1797971673.528001,
+  "c2ece438866c": 1798208691.683399,
   "c410424923dd": 1797955061.586534,
   "c4c9894cbe4a": 1798104259.334579,
   "c4e6161cbff3": 1798118337.292006,
@@ -8139,6 +8141,21 @@
     "tumbles"
    ]
   },
+  "95c55a74561b": {
+   "t": 1798208691.683399,
+   "tk": null,
+   "w": [
+    "364",
+    "alphabet",
+    "anthropic",
+    "billion",
+    "buy",
+    "get",
+    "spacex",
+    "thrown",
+    "you"
+   ]
+  },
   "95ce36f58f64": {
    "t": 1798100914.012051,
    "tk": null,
@@ -9972,6 +9989,21 @@
     "heat",
     "meta",
     "whatsapp"
+   ]
+  },
+  "c2ece438866c": {
+   "t": 1798208691.683399,
+   "tk": null,
+   "w": [
+    "2027",
+    "dan",
+    "explains",
+    "has",
+    "ives",
+    "math",
+    "shot",
+    "spacex",
+    "tesla"
    ]
   },
   "c410424923dd": {
