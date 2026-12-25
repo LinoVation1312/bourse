@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "The Globe and Mail",
-   "t": 1798127137.484129,
-   "title": "‘A Truce Only Buys Time,’ Says Critical Metals CEO Tony Sage. CRML Just Retreated 7% and MP Fell 5% After Washington Extended Its Trade Pause With Beijing",
-   "ts": 1798123577.0,
-   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNalduTHBjLTBxVWlMMmdGLWxMcy1zbWVNTjBtOE1rNDh4Qy1XLTZMQTRUTVBHdUw1X3ZocWpLZTVkMHJkRzlVdk8zQ053SGtlcXVUQWk1SFctdXJ4YlctdmRwTG43OG9IcnUtVzZteW9aWnVTd09KTmJfcUhHNGhzbWRvTnNaUmZOR3ZPcEtXYlQ0RkthLUh3amNRdjExRmdfR3huM1M3VWU4U1FCMkFoVllqZTB5YklxUGZ5Y0h6bUVtaDZFd3h0UVJEWjlmVk9uMnR1YVlhbTQ0bGNEdEhhUl9SczdxM09rNmk1czBXV0JfYlZJbURkZV8xZ2pjbnJndGpPRGpQeGFoOTNQcUIxS2tlZzE0czFwV0Z3Z3pPbGMyOTRSZnhUbnJUR2F3UFZxYlpRY09iSnd1cTNVRFNQRXNoUzJfeUhoZGVtM0MyeUw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "www.marketscreener.com",
    "t": 1798128689.338497,
@@ -979,6 +970,15 @@
    "title": "Oracle Faces $95 Billion AI Spending but Strong Cloud Earnings Help ORCL Stock Recover",
    "ts": 1798227774.0,
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUXJsVnFPbG4wZ2tMZWpWS090SXYxRWlnWDZzcFJMdWxiRHhOVHMwZTZGbkE0Sm4wVmRFUnhzcFZvdUU5WTFHSldoS0gwQXp4RHlYVkRMUFJnenE1Z0J2aXVVcDBRSFMxdFRaNjdjbm14bC1UWjdETmVXTE53eTIxS1VTNVJpaGp0OHJvRFFDUUFmdXI3YTRCanY4b0NLRzlkMTJqUC13YktNNXpnekhzUTdoQzh4MENOeFJWZTRCdG9lc2cwTHRn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "Business Upturn",
+   "t": 1798230270.242147,
+   "title": "48 leveraged ETFs lose more than 90% in 2026: How AI, quantum and nuclear bets wiped out investors",
+   "ts": 1798229940.0,
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcE91aGNyN0llc3phMHh1T25aN1ZNSG1lY2RPYmVHMEJTV3hocW5VdER2bzk2SzcxM0VOaUxNcU5YeG5ld29iMHFtX2FTMkZrZDZOQzROSFBBRWpzSlB5QXEyY3BHWUtiRHJUS1dvZk5Qb0ROWGI4OUxiYXRWYmg5bzk0TXhnOEs5TS16YnBuNU5tRGdHMGtmMmlrZkt4LXQwdnpXZ1Q5TUpFR3Y3bWp2ck9fRmFDS09TVVdVdC1XcGNfZUhDcXB1T3RNRW9yVHAwR0c4WjMxbmRtRk1HUk1ENUJn?oc=5"
   }
  ],
  "journal": [],
@@ -1354,6 +1354,7 @@
   "86a1ef2e7dd5": 1797959488.358705,
   "86a9bdb9a1aa": 1798017409.750707,
   "86abc2bc99e4": 1798129130.111464,
+  "86ba5034cd71": 1798230270.242147,
   "86bb13bec8a3": 1798035281.430565,
   "86eddb026279": 1798051370.966676,
   "882dab0cf854": 1798125949.525893,
@@ -6711,6 +6712,26 @@
     "nvidia",
     "right",
     "time"
+   ]
+  },
+  "86ba5034cd71": {
+   "t": 1798230270.242147,
+   "tk": null,
+   "w": [
+    "2026",
+    "48",
+    "90",
+    "bets",
+    "etfs",
+    "how",
+    "investors",
+    "leveraged",
+    "lose",
+    "more",
+    "nuclear",
+    "out",
+    "quantum",
+    "wiped"
    ]
   },
   "86bb13bec8a3": {
