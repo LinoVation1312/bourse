@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798123176.263633,
-   "title": "XPLR Infrastructure shares surge 97% on $11-a-share take-private deal",
-   "ts": 1798122000.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVWZDSHJFX3FuQm02dFZtSlQ4ZlhyQ3Z3TTZPMG9QcFlQWXdERFFrZnpJX3dSdXFoUWsxb3o1S2d1UXVPNlNOV2xqdUNtTURTczhEVGZCSHRFMEJ0NGxySjFoMnJaSVBiTVJPRGx1ZHplSGFvR2VVQ3BMa3NmZWJrNmFkVEhoZzVKdWR1bUp6WDBHNXhIUE1ZVDZpZFdlNEE5Snc?oc=5"
-  },
-  {
-   "kind": "pos",
    "score": 4,
    "src": "24/7 Wall St.",
    "t": 1798124304.502614,
@@ -979,6 +970,15 @@
    "title": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect",
    "ts": 1798205830.0,
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQLUJVM2F4dlNDNlk4S0VrN1FKLV9uaXdyMkt6X1k0anREOFFlNXdYazJiaklkZFJScU1YTzU4OEkyV3JvdmU0c3Z5bFFaOFlXMHRiRkp5QjRONkxxeTZ0SzYtSEhhZ3Izb1I1N1hYMFItazFvd1RRODZ1alVULVRzLWRGUTBLOWV5dkx3Q09PaEczeVRYSFV3REdEZzBMYTlWakE0Z2NaRVMxcjlNNk0ybXhvcjNDSGs0elA0bWh5dkxlRDZUa1Rzb0N6T0s4eTVzOXd5aDFVNC1GckFKcVh4dXNNUTZUaE5TMkRORVc2TGtXeXBVR1I0TExpTlF0TlJw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CryptoRank",
+   "t": 1798207844.685761,
+   "title": "Hyperliquid Price Eyes Further Gains After 176% Rally in 2026",
+   "ts": 1798207286.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY0JHVmd4clBtVDBqZHU2YkVZbm1OWkxiNldfdzdib0lKa3RzMXYxNVREZWhuXzhvLUdzbmY1eWp0eGJPbEE2ZmpldDV3bll2ZUF1X2lQeGVPXy1GU1VtMnpubHR6S0stV19xaGt3Z3BwZGhJNlJPcWlyRVlpR1pFY3dFQzl2cWxEb2dtOXlkZWVuY2Z6U1B0MWZhOVQ2V0E?oc=5"
   }
  ],
  "journal": [],
@@ -1624,7 +1624,7 @@
   "d8794b896df6": 1798049247.316104,
   "d8af692cea7e": 1798205109.084739,
   "d90422d537e0": 1798109203.935069,
-  "d9455924a20b": 1797861905.382707,
+  "d9068d424497": 1798207844.685761,
   "da6ee63c9b68": 1798136252.703287,
   "daeb1fc0f65b": 1797948784.212733,
   "db838373fdcc": 1798019108.422525,
@@ -10924,19 +10924,18 @@
     "vnd"
    ]
   },
-  "d9455924a20b": {
-   "t": 1797861905.382707,
+  "d9068d424497": {
+   "t": 1798207844.685761,
    "tk": null,
    "w": [
-    "banks",
-    "concerns",
-    "defy",
-    "expansion",
-    "iran",
-    "jpm",
-    "large",
-    "uae",
-    "war"
+    "176",
+    "2026",
+    "eyes",
+    "further",
+    "gains",
+    "hyperliquid",
+    "price",
+    "rally"
    ]
   },
   "da6ee63c9b68": {
