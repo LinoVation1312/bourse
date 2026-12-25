@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Coinpedia",
-   "t": 1798118337.292006,
-   "title": "Santa Rally or Year-End Sell-Off? What Lies Ahead for US Stocks",
-   "ts": 1798115057.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVUw3YU1SZHRGMW92a0MwZFEwa3R2NTUtRHF0a2tFNnVjeWNsc1JVYWZWMk5iX2dva3ctOTBDNG5VWmVLT2ZxUHVKNDRyckFnOGlJZUVjWXlpOVVYWnpDbEFiQVFVM2ZwbWNRT25wMG44VFNVSGk5UmNLdzJpWVBNSGN2eDFsU1FoWFRvVFh4UkJBUU9hRkU0VjlYWDhBZ01VS0syWjNn0gGrAUFVX3lxTFAwekZlZUdMY3pVandmZmd5M3RBZllFbkVuRnIwMkJmVHBnNjFNOGxaWFIzTEtKSVBudWlxeHRsUnlnVWZQTGFySjJsejFHNngyTWl5UEQ1V203ZjJfcHFITjExejVtMmh4Nnp1RklTYS1CZVB2dUZ4cnhOSzVTRVkzMWZNV1dCSDVWUS1BblZUOHZqbjdyME1ZVkpEcTBtUnlTMGw0UDdYYkFzaw?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Bloomberg",
@@ -979,6 +970,15 @@
    "title": "Nvidia Stock Down 25% as Revenue Nearly Doubles: Shay Boloor Says Investors Pay '60% Less' Per Revenue Dollar Than at Start of 2026",
    "ts": 1798186705.0,
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHdGhRY3VRV3VnU1hjeXR0RHR0RmQ0b3pOeGhrTDNXVkVoMG1YNWpiQVVtLWZMUWJaSUJ6LUI3T0FYd1hRRDZ1Nm56RFZpYjhLRll4V2tWRVNBVW9vcFlQZWdIb2pxTEpicDNfUEdya1cxRzZHeC1aS0pZd3c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "BigGo Finance",
+   "t": 1798188577.778918,
+   "title": "Anthropic's Market Cap Hits $2.099 Trillion, Just $8 Billion Behind SpaceX — Eyeing No. 6 Worldwide",
+   "ts": 1798187100.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxNGpzb1gtUzlKeWhNb080ejlSLUpXd1FuUHpxY1YtMHpGV2ZwdW5UcFFWZDUtNEYyckVFOWF3OVZXWm5BVFZpbEpMaEN2YnpCWlNVQXUwaUdzc0c1cVJpWGhtWEdxS1VvWG9xYUFoYjI5bjMtTEE?oc=5"
   }
  ],
  "journal": [],
@@ -1126,6 +1126,7 @@
   "269e2a01d76c": 1798057066.628335,
   "27521fcf98cc": 1798053125.950639,
   "280eedb3871a": 1798045143.481195,
+  "282c46d06dad": 1798188577.778918,
   "28a7526e8501": 1798036654.939788,
   "2907d9e63420": 1798042692.592018,
   "292f14d91fda": 1797948068.692863,
@@ -3441,6 +3442,27 @@
     "rate",
     "sticky",
     "track"
+   ]
+  },
+  "282c46d06dad": {
+   "t": 1798188577.778918,
+   "tk": null,
+   "w": [
+    "099",
+    "2",
+    "6",
+    "8",
+    "anthropic",
+    "behind",
+    "billion",
+    "cap",
+    "eyeing",
+    "hits",
+    "just",
+    "market",
+    "spacex",
+    "trillion",
+    "worldwide"
    ]
   },
   "28a7526e8501": {
