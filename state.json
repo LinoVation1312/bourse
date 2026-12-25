@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "The Globe and Mail",
-   "t": 1798121919.222419,
-   "title": "Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime “Dark Patterns”",
-   "ts": 1798118400.0,
-   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQa0k5dGJpMndNX1U5MnlNZzNoUTAyRlJFZEdUOHJQTUpfc3dQNkdURDBDMXlHQTRrdnBYU3MzQTA3S3VoZzFFMnY4NVEyLVRHeGNCX1BNam5OZjYyZDZXNzR1Ynl0NWlSMURfbDdDYzZSRVhJMXBCckNlU3BvWmZDV2FUbWdlSVl1TU1VZHpHUHJJQ3ZvZjN5NGFjNmdqX3lGUzYxY0NCclVXNlpybkkzRWk4QllzdW13a0JuUGJwdU5MckkxVGowTnk2MG05elQzaVBScVhlV25xaTd0aDE1TkZaeUNMckxzWjEwbVRPRGNFQm9QVkV2cGxDZFV0cHVnM3ZrUlBDOUxFVzMwWnVZR0VYSG5mUm4xbGVZWUlKbHByQm50eUtsRV9hX3Q?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
@@ -979,6 +970,15 @@
    "title": "États-Unis : Meta, Google, OpenAI et SpaceX sous pression sur la protection des lanceurs d’alerte",
    "ts": 1798200000.0,
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSGljR19VRmV0NXZrSW9CQTdxM01lSTA1V25lQ1Y4VUJYN1k1R2RUOW5hRWl3MDg1THpCYXdrVTY4ODBoc21DTUJPSXE5dklCWmFYRVdYTV9RbVFleS0xOS0tZEsxU3E2T3poTDNvc3Fmd1RVNXZyX1RQNFRBbDJGMkZTT0d0aDZYTVEyaTRRa3dMVjUxazhKcWN0SThleDFLeHdsSWphZ2Z2NGlBdDI3dm53QTQwZi1XVldyMDRuWFFuMVdYTk1fRDVrNFhTdXcyd0J3LVYyaERUWlBpVWRN?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1798201900.954717,
+   "title": "Tech Tops 40% of the Market, Craig Johnson Says. That’s “Only Happened One Other Time.” Nvidia and Apple Should Worry",
+   "ts": 1798200425.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORHhBNDFVUEh3SjN6QlFwVHlSUnFpd00zS3IxWWZLRk02SHpQVFp6dXdhSDVaT3VpZG1LY3dSUXZVZ21jWjcxQW1LNDN0bThHYzN6bnJaWUtfMXg5OS0wZXh0bkhYT1htcU5KQjdEbWQ5MUQzZkRRYnBuQ3A0bFJTVjA0b3NzWnlqNlN0a2owbkFOLUw1?oc=5"
   }
  ],
  "journal": [],
@@ -1494,7 +1494,6 @@
   "9ff27f5ab8bf": 1798132643.334048,
   "a0445325940a": 1798054748.891587,
   "a04fb9ab2ee1": 1798040611.942614,
-  "a06dd708eb2d": 1797855786.896569,
   "a0a4723d5d8e": 1797945636.669357,
   "a1050ca76642": 1798040611.942614,
   "a183affb7b3c": 1798057925.773715,
@@ -1645,6 +1644,7 @@
   "dd4c2dc6fa0f": 1798040611.942614,
   "dd7abfaf489c": 1798048222.162932,
   "dd88a231e46c": 1797969296.624361,
+  "dda3520b1b6b": 1798201900.954717,
   "df4d9355ea4c": 1797940587.079783,
   "dff513f7f1ad": 1798132237.484239,
   "e0cba78c8785": 1797869809.414299,
@@ -8878,30 +8878,6 @@
     "substantially"
    ]
   },
-  "a06dd708eb2d": {
-   "t": 1797855786.896569,
-   "tk": null,
-   "w": [
-    "100",
-    "3",
-    "ant",
-    "bitcoin",
-    "charts",
-    "claus",
-    "faces",
-    "inflation",
-    "join",
-    "nasdaq",
-    "rally",
-    "santa",
-    "street",
-    "test",
-    "trails",
-    "wall",
-    "watch",
-    "week"
-   ]
-  },
   "a0a4723d5d8e": {
    "t": 1797945636.669357,
    "tk": null,
@@ -11230,6 +11206,27 @@
     "plus",
     "setback",
     "what"
+   ]
+  },
+  "dda3520b1b6b": {
+   "t": 1798201900.954717,
+   "tk": null,
+   "w": [
+    "40",
+    "apple",
+    "craig",
+    "happened",
+    "johnson",
+    "market",
+    "nvidia",
+    "one",
+    "only",
+    "other",
+    "should",
+    "tech",
+    "time",
+    "tops",
+    "worry"
    ]
   },
   "dff513f7f1ad": {
