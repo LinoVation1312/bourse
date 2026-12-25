@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1798118337.292006,
-   "title": "Ares Fund to Acquire Green Energy Investor XPLR for $1 Billion",
-   "ts": 1798117462.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Yahoo! Finance Canada",
@@ -979,6 +970,15 @@
    "title": "Anthropic's Market Cap Hits $2.099 Trillion, Just $8 Billion Behind SpaceX — Eyeing No. 6 Worldwide",
    "ts": 1798187100.0,
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxNGpzb1gtUzlKeWhNb080ejlSLUpXd1FuUHpxY1YtMHpGV2ZwdW5UcFFWZDUtNEYyckVFOWF3OVZXWm5BVFZpbEpMaEN2YnpCWlNVQXUwaUdzc0c1cVJpWGhtWEdxS1VvWG9xYUFoYjI5bjMtTEE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798191449.214745,
+   "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
+   "ts": 1798190762.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5"
   }
  ],
  "journal": [],
@@ -1573,6 +1573,7 @@
   "b9ce7186b7a5": 1797954670.695617,
   "ba00c624ab9b": 1798024171.830658,
   "ba8565d29abb": 1797942719.151675,
+  "bb2f9b3945e2": 1798191449.214745,
   "bb648be2d317": 1798049247.316104,
   "bbbdd9bdf72c": 1797958108.719509,
   "bbcc3c5dd2fd": 1798044006.815193,
@@ -1700,7 +1701,6 @@
   "f1462dddd07c": 1797870265.425915,
   "f158472fff28": 1798025825.945492,
   "f17484c974b8": 1798057925.773715,
-  "f1cd824b0f48": 1797845686.099903,
   "f23601f73d38": 1797929633.601638,
   "f28e6024f149": 1798040611.942614,
   "f331d38f20e4": 1798032459.705725,
@@ -10084,6 +10084,28 @@
     "trump"
    ]
   },
+  "bb2f9b3945e2": {
+   "t": 1798191449.214745,
+   "tk": null,
+   "w": [
+    "2",
+    "3",
+    "biggest",
+    "but",
+    "donald",
+    "drivers",
+    "economists",
+    "fed",
+    "have",
+    "inflation",
+    "just",
+    "linked",
+    "president",
+    "there",
+    "told",
+    "trump"
+   ]
+  },
   "bb648be2d317": {
    "t": 1798049247.316104,
    "tk": null,
@@ -11974,21 +11996,6 @@
     "spacex",
     "target",
     "upgrades"
-   ]
-  },
-  "f1cd824b0f48": {
-   "t": 1797845686.099903,
-   "tk": null,
-   "w": [
-    "366",
-    "7",
-    "9",
-    "drop",
-    "earnings",
-    "micron",
-    "sales",
-    "surge",
-    "why"
    ]
   },
   "f28e6024f149": {
