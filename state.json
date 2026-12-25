@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo! Finance Canada",
-   "t": 1798118766.847421,
-   "title": "Canadian Stock Market Today: TSX Futures Edge Higher On Softer US Inflation Signal",
-   "ts": 1798117781.0,
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc1FKOGxIamxDTTBXTTZwazk2MzRnVFpwUHpVVG5tV0Q0SGJnNlpWV2JDbkZUUk81dkU2d2hINmR6dHlZazFIWEVxUGhoWEVZeTJEOXBLYzVLNnh2TS1JODlGc3JzcVJPd2Fkb2hHdF9kMkVsVDlNRVBmRVVlLUxLVm5SNUt2RFU?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Boursorama",
    "t": 1798118766.847421,
@@ -979,6 +970,15 @@
    "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
    "ts": 1798190762.0,
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Economic Times",
+   "t": 1798192247.417696,
+   "title": "Vijay Kedia gives AI warning to cybersecurity stock investors after 72% rally in a month",
+   "ts": 1798190257.0,
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTkJpc0Y0dzFUazZmUXVOelVpOFpxVFVKb1RMcmpqN0NFeDViN1owSmNrTS12ZE1SalB5bUhtcmc0OXU1ZTZFdUdOOG1rRlFoUC15T3NIRzhNbzJ4MUNocWozMDZlai15V1ZtVWpiTENnYWRiRGllLUJYRmJoRXROS2tyNXlaNkxaQmgxeXRWcHFfRkhPd2Jkc0tEb1RlaXdkREFxVnBFUmktaDgtQ1VVN2xtbjJRdmJrSEJYVUZFWkxOUm1Jd1B6RUdidGJPQXZuSTBPd2JsSHltUkM2bHpzT282aDkyX1h3bWNsOEhmckUzSU3SAfgBQVVfeXFMTkw5UTQzTW9sS2E1Mm5XdlJGMWRVOXR5emdlVzBuamlGOTVXaXd3bjM4TzlUZC1OZDIzRWRERWR4THZoQWotaTFRMDl3M0ZTbUI4dE0zd2JPUllZWjBndlN6TUlJVF9XZHdmOG13Z1VXeHFSTi1xekhGbkNmLUNTc2VqRkJneC1OZGZuZTdkUU41OUpTRXdrZWMydl82a2ZReEJDRlhxSXF3SENxdXdCLWdtZ1h2eWtNRkFJbGJuX2FHSERpWGlEbW5nU005bWhGOVVDVDhhLWUwTDNzN1JmYmtmbnk3cXZ1eXhKeUlMakxOU2FWZVNVakU?oc=5"
   }
  ],
  "journal": [],
@@ -1248,6 +1248,7 @@
   "4e30144c66ef": 1798131597.396398,
   "4e4fe8c0d22c": 1798025020.552431,
   "4ed5ce96be44": 1798134657.807233,
+  "4ef5de5f95df": 1798192247.417696,
   "50008bd4365a": 1798056673.161171,
   "5070e09b67ee": 1797867863.348255,
   "50eb1ed0b666": 1797866680.849338,
@@ -5295,6 +5296,21 @@
     "their",
     "value",
     "without"
+   ]
+  },
+  "4ef5de5f95df": {
+   "t": 1798192247.417696,
+   "tk": null,
+   "w": [
+    "72",
+    "cybersecurity",
+    "gives",
+    "investors",
+    "kedia",
+    "month",
+    "rally",
+    "vijay",
+    "warning"
    ]
   },
   "5070e09b67ee": {
