@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "AOL.com",
-   "t": 1798125529.50263,
-   "title": "Warren Buffett Said Big Market Declines \"Offer Extraordinary Opportunities.\" Berkshire Hathaway Stock Has Recovered From All 5 of Its 30% Drops Since 1980.",
-   "ts": 1798124702.0,
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRNnNpakY5SG92c0dWV1lCdDJmMnVnYlo2eURYWmp6Zl9CZGFDS09wa1pueHNENlZhWnNQZXFBWWpzMVI2b2RDWnlTbXpPSUJuQmZiNDBKMVpkeERyNE8zSExDRVplLXJYdjFoZGlELW1RUXFtZHVtcjUyRlVxWjA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Seeking Alpha",
    "t": 1798125949.525893,
    "title": "Broadcom: The $50 Billion Red Flag Doesn't Scare Me (NASDAQ:AVGO)",
@@ -979,6 +970,15 @@
    "title": "Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math",
    "ts": 1798207653.0,
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTTRzY295NjFqYnM1Z0l1aURVcVNkS3BFNEk1ZkFoYktoLW9pS2U4b1U2cDhWVUVYN3A2d3Z1WXQtbFNzNXBSTlJrTzBqaE04WTZRd255ZWJPYmxxdmVWUGRTdjBsS25fV1VweHYyTEFaNHUtT29KZXNxZjY3amxyMjJyM2xqMDduMkNDN3hlQVVjTUlmcUE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Financial Times",
+   "t": 1798209454.551313,
+   "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+   "ts": 1798207208.0,
+   "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1"
   }
  ],
  "journal": [],
@@ -1397,6 +1397,7 @@
   "84642574aa5a": 1797878457.351677,
   "84c539fe1ae1": 1797878052.509077,
   "84d5969c02cc": 1797939040.607495,
+  "84dc6ba4f0aa": 1798209454.551313,
   "8584bfbde90c": 1798045846.700642,
   "86a1c4508d18": 1797927377.80871,
   "86a1ef2e7dd5": 1797959488.358705,
@@ -7481,6 +7482,24 @@
     "house",
     "semiconductor",
     "slide"
+   ]
+  },
+  "84dc6ba4f0aa": {
+   "t": 1798209454.551313,
+   "tk": null,
+   "w": [
+    "2027",
+    "banks",
+    "end",
+    "gold",
+    "off",
+    "recover",
+    "savage",
+    "say",
+    "sell",
+    "street",
+    "wall",
+    "year"
    ]
   },
   "8584bfbde90c": {
