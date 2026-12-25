@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 10,
-   "src": "Yahoo Finance",
-   "t": 1798117932.713015,
-   "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-   "ts": 1798117200.0,
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbGpWQkVvNkxGSHhkT1Z6YnZCMlRHb0QwSDFMNmprQ09qRG1MZ0xGOVluU0lLc19YdWtrUHZMakF1ZDUxOEZ6a2RiZ0Q0c3hzWjc1aEFMVjk5cDF5bkhRRVRveUVhN3E4WWRCdVI1MTM1WnFWb2pwUVp4YUxRcmppU1BSNkFHUEtVUDdJM1F3SnFVRHZiWWR6WEVYWVg3MHBWZ0tzOGNBZkc2SERSQ1RmRlZKcEhCdG9XUFRWM3MtZ1JBZ2Zlb2Y3SENveXVSSEt4cTZ2akw2dVZ6TjlUR3FxcE9iLWozUFVjSk5QcXhLZUVLSkkxcmdYNFZ1dHI?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "富途牛牛",
    "t": 1798118337.292006,
@@ -979,6 +970,15 @@
    "title": "Ajax Engineering eyes $15.1 bn market after Veerya acquisition; Nuvama sees 24% upside",
    "ts": 1798182642.0,
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUVN0OXZvOGwzTncxcXVvaHdrWDVSUDJ1RVdoSzg2TW9TMy12bFc0eVFqN0dwTDZ4eEZJZFRqV2tEVEM3UFJtR1hYQVFPY19HRU9iVkFOYm1raENHMEs5T3p5MWhxWG1oSTNFdEotWmJraWxpa2JDd3ZXM3RVck9tLXZGb3ZKNDVDZ2hwR24xYmFjdG9naEEycndQaEotMVdMNm93UW1RU3dPcUxxaUxxbVJMemxjeWlGcldZNnd2aGN6NnNJM3pON0NpaU3SAdMBQVVfeXFMT1k5SmxpZkxSN2Q1dTVybjlmV3NDbW5LWTE2NGtfVkVNOTk5clJyeVlEcDRVVE5kOEg2Z19hczc2OVY3ajJ3OGVPM1RJelVsRjRNQ0dsUkhQZFpQVkFranRJSV9HNExKZFBza0pIMlRLb19xMXFyQjdNbl9Fcy1PaXp2a1I3NTlsekkydU5rQVVkd3BGMnZNLV9oeWJUSUxZR1o5OWZFQzNabFlNN01Va3dQcTh2b0pFTi0xSnVZdE8wVEdjcVFad3RQQ0g4Sl9nMHBHbw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "毎日新聞",
+   "t": 1798187327.415751,
+   "title": "Tokyo stocks fall on prospect of tighter US chip export controls",
+   "ts": 1798187147.0,
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PVWtoWU1FdktZMHZqQTZhSmVYdTVGMmNibU5QZkJhZV9DTWN5alR5eGhnSVE1Q1RYa1l6Rk9sUHFHNUhDOVdfWWJLZ1c2TVhVaVhOLXRmMm1neWdNNV9NRUlsZUpPN0dNSk9hY1EyRmVCQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1037,7 +1037,6 @@
   "061fd180be26": 1798034615.487374,
   "067896297e17": 1797858832.334614,
   "06c58d2e3808": 1797929633.601638,
-  "07aad771bdf0": 1797841384.747513,
   "07c1d1b50af5": 1798059085.269061,
   "07e137b05b6e": 1798123533.642293,
   "08779717fb7f": 1798034615.487374,
@@ -1137,7 +1136,6 @@
   "2b45e64e0b68": 1798036208.686811,
   "2bf7d9e59027": 1797862572.888845,
   "2c0a89761bf4": 1798046664.336646,
-  "2e0110b78337": 1797841384.747513,
   "2e549377f273": 1798014009.485251,
   "2e5e737b050f": 1798037023.372652,
   "2ec7aa13c745": 1798149525.781396,
@@ -1418,7 +1416,6 @@
   "84642574aa5a": 1797878457.351677,
   "84c539fe1ae1": 1797878052.509077,
   "84d5969c02cc": 1797939040.607495,
-  "85379f9ae008": 1797841384.747513,
   "8584bfbde90c": 1798045846.700642,
   "86a1c4508d18": 1797927377.80871,
   "86a1ef2e7dd5": 1797959488.358705,
@@ -1453,6 +1450,7 @@
   "9129c1db4236": 1798046252.632864,
   "915b77a221b7": 1798018704.146979,
   "918e7d874bfe": 1797884137.453481,
+  "91c6d557a657": 1798187327.415751,
   "91f438d91770": 1797856483.580837,
   "922bd500e046": 1797867863.348255,
   "9237afc43423": 1797954670.695617,
@@ -1615,7 +1613,6 @@
   "cc9488aee551": 1798099429.033767,
   "cca5f836ac93": 1798037809.173055,
   "ccca25e88a22": 1797957710.510871,
-  "cccafde70bcf": 1797841384.747513,
   "cccea3add22d": 1797887120.575038,
   "ccda9a64a4da": 1798118766.847421,
   "cd8e7527b633": 1797953888.962759,
@@ -2143,20 +2140,6 @@
     "position",
     "reopens",
     "short"
-   ]
-  },
-  "07aad771bdf0": {
-   "t": 1797841384.747513,
-   "tk": null,
-   "w": [
-    "300",
-    "amazon",
-    "anthropic",
-    "billion",
-    "now",
-    "profit",
-    "stake",
-    "swings"
    ]
   },
   "07c1d1b50af5": {
@@ -3590,27 +3573,6 @@
     "nuclear",
     "outlook",
     "powering"
-   ]
-  },
-  "2e0110b78337": {
-   "t": 1797841384.747513,
-   "tk": null,
-   "w": [
-    "6",
-    "agarwal",
-    "anil",
-    "buy",
-    "crashes",
-    "dip",
-    "experts",
-    "gas",
-    "more",
-    "oil",
-    "opportunity",
-    "owned",
-    "vedanta",
-    "views",
-    "wait"
    ]
   },
   "2e549377f273": {
@@ -8340,6 +8302,19 @@
     "trump"
    ]
   },
+  "91c6d557a657": {
+   "t": 1798187327.415751,
+   "tk": null,
+   "w": [
+    "chip",
+    "controls",
+    "export",
+    "fall",
+    "prospect",
+    "tighter",
+    "tokyo"
+   ]
+  },
   "922bd500e046": {
    "t": 1797867863.348255,
    "tk": null,
@@ -10747,27 +10722,6 @@
     "oil",
     "output",
     "year"
-   ]
-  },
-  "cccafde70bcf": {
-   "t": 1797841384.747513,
-   "tk": null,
-   "w": [
-    "225",
-    "fall",
-    "hang",
-    "kospi",
-    "market",
-    "nifty",
-    "nikkei",
-    "rally",
-    "rise",
-    "seng",
-    "sensex",
-    "street",
-    "today",
-    "wall",
-    "world"
    ]
   },
   "cccea3add22d": {
