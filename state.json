@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798115593.613953,
-   "title": "Michael Burry Bets on Broadcom After Exiting Nvidia",
-   "ts": 1798112459.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcUpzZGt6ZWVEbkxWdUt2ME40cEUxTnlxaS1oc3Q1WDFPMzZ6UmJhaXluaXNPd1lwcmczbm1lMjlCUEk5Y2xfV1ZCMURUNFhGLUN1UUQ5MWFnZkFRc0J3ai01OHNUYWtBaUJaOU1IbmM2UDZSQVE4XzNpWWZuaUVtYUh0SjJmVEpiLTJVdk5XSnJvcWpEamthUWVfdDg0RzVtVGc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1798115593.613953,
-   "title": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell Thursday; Nvidia to Decline, SpaceX to Advance",
-   "ts": 1798112119.0,
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaUd0MEw3eFZiaDF1MVNjTVdjOVZuMjBSbUFsMkgyTmwwUHRTX3F6QzZqc0pVRVdnVzJsWVU2TWRaaUwtMjdIRVZuZkcxQ01sZ20td1diTkFaNHlkRmxfVmJ5Ulo4NFFhUDVXeVhsRGRKdWlCNjZDeWdKWkxXNkY2ZmIycm9NY0NleDZfUWRDRlJnQTRQMk1YRVFMZ1hkcmUzNzlGMEZ0SVd2TXJGSFdRMXJ5TXJ5N2kxNmZsTVhuUFJVZXAxZnFlUDBtZnRzMTR0Q01fYUZzX2xHWGVKUUJB?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Seeking Alpha",
@@ -979,6 +961,24 @@
    "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
    "ts": 1798174818.0,
    "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "bloomingbit",
+   "t": 1798181735.63799,
+   "title": "Metaplanet Major Shareholder CRMC Sells Down Stake to Below 10%",
+   "ts": 1798181455.0,
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EbWhqRVg5U212Q1QzeXBSaXc0TmlIOWptMWdWWktFak9BMHhsaXpsR2dVQUU0TjFONVl5UG9BU3dsdkZPMmRtV0RSZVo5MGRmbnlBZQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Kotak Neo",
+   "t": 1798181735.63799,
+   "title": "Xerox Shares Surge 127% and Kodak Gains 43% as AI Cybersecurity Fears Revive Interest in Paper Records",
+   "ts": 1798180897.0,
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQ1Nzd1picVVrMzA0RS1IeV94RTBkaTFJdF9jOFQ3R09uMjIyV3poT2p5YklfNDZ2aVZhNE5NUDFMSGZxeVJHWllGRTBDVjRrUjZzNTBYcXBScjZfYWtra3FqN3FVWjJPLThvT21zOTNiRGM3X25ZNWt1LUZYdndkYm5CekdjWEp5aHJvc1dkRG5GVjRzcm5Ya2tKRHE3b3BnNEhnejE0Rjh6VVhseEV3QWVycEhTcnNkclFiT2p3UHNWZ0VqU1k3akpodEstTm95NF9sdVFuNERpQV8yU0doUlNoWmtHYmZJdHc?oc=5"
   }
  ],
  "journal": [],
@@ -1204,6 +1204,7 @@
   "422af9a7ae74": 1797861360.273641,
   "4254e419979f": 1798027702.061111,
   "426d8e7a5488": 1797950989.889003,
+  "42c19f67a12a": 1798181735.63799,
   "43a357c965b1": 1798023122.415893,
   "4421337f9784": 1797929996.207753,
   "44c699a357cd": 1798064847.488596,
@@ -1550,6 +1551,7 @@
   "b1831d70bb46": 1798007041.83389,
   "b22ec177df07": 1798006071.772668,
   "b24aa58cca78": 1798092598.519681,
+  "b29081abc4b6": 1798181735.63799,
   "b30ea35a8090": 1798007041.83389,
   "b3fdf1840387": 1798101376.433206,
   "b43220421739": 1797872277.305658,
@@ -4627,6 +4629,24 @@
     "nvidia",
     "pressure",
     "risks"
+   ]
+  },
+  "42c19f67a12a": {
+   "t": 1798181735.63799,
+   "tk": null,
+   "w": [
+    "127",
+    "43",
+    "cybersecurity",
+    "fears",
+    "gains",
+    "interest",
+    "kodak",
+    "paper",
+    "records",
+    "revive",
+    "surge",
+    "xerox"
    ]
   },
   "43a357c965b1": {
@@ -9753,6 +9773,20 @@
     "rise",
     "tariffs",
     "telecom"
+   ]
+  },
+  "b29081abc4b6": {
+   "t": 1798181735.63799,
+   "tk": null,
+   "w": [
+    "10",
+    "below",
+    "crmc",
+    "major",
+    "metaplanet",
+    "sells",
+    "shareholder",
+    "stake"
    ]
   },
   "b30ea35a8090": {
