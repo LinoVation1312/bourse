@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798116429.128763,
-   "title": "Mark Zuckerberg cut Eduardo Saverin's Facebook stake to 10% — that shrunk holding is now worth $40.4 billion",
-   "ts": 1798115400.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYXhvYkEwU1VMcmhVOGt4MXViXzdtWjBTLU5CRHBxWmZmaFU4elZsWlFUc3pwZTFfTUljQmlKb0dKOWFfOTNzVFVNWmEyR3FCcEpkREdOSnpJSGxUSmNzU1JDU25WX0JReGI0dFNxWXh1V1RpNmd6OVZ5cDhCTXNoV1RMTkZQcEZweEVWemNPRGtoY3JWR054WmtXN1V1NGQ5SFRR?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "MarketWatch",
-   "t": 1798117209.437951,
-   "title": "How Nvidia tumbled from its perch as America’s most valuable company — in one chart",
-   "ts": 1798116900.0,
-   "url": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
    "score": 10,
    "src": "Yahoo Finance",
    "t": 1798117932.713015,
@@ -979,6 +961,24 @@
    "title": "Michael Burry discloses a Broadcom stake after selling his Nvidia calls",
    "ts": 1798182153.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaFRGSk5mN2ZDWWEzU2xUcHdERFhuenN2c1M1Ty1OaU1aOEF0Njd4ZXE1a2lGMXNwOWp1Ym9QRkZoLUEzMWFmdk9MOFduUjY3WXl4d1JWOVFSTWRWX20tWno3TEdfNWdrZkprRklydTlhZzhEUXpsUDdqQ3VYOWtzajJKR0ZfUVFKcm5iQ1lvLWd0eXhpLWdpbGlxZEg0a2s?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "JournalArta",
+   "t": 1798183397.733858,
+   "title": "Nvidia Stock Gains 0.72% on $250 Billion SpaceX Spending Report",
+   "ts": 1798183099.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZFRNTnREQ1g4YlVhVU5Yd0c1b0x3SWhsMWM5dHNPTXFQZTVnbm82cTdPZF9WWjZQdE5IYV9sUVBNb0J2bnowNFAwZVJIWW1uUGdmbEdIWlBFQWZqblVZc1ppdm1HNFhKWm9GblZtOFhKLVFSU1M2M3pFSzR6NmUxMnhIYVB4VktaRlFWamFDeUFMV1pVUjFvZUhaSTBzLU5aTUQ2WlRSSFhyQ19kVVB3VmdIZ3VSdw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 8,
+   "src": "The Financial Express",
+   "t": 1798183397.733858,
+   "title": "Ajax Engineering eyes $15.1 bn market after Veerya acquisition; Nuvama sees 24% upside",
+   "ts": 1798182642.0,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUVN0OXZvOGwzTncxcXVvaHdrWDVSUDJ1RVdoSzg2TW9TMy12bFc0eVFqN0dwTDZ4eEZJZFRqV2tEVEM3UFJtR1hYQVFPY19HRU9iVkFOYm1raENHMEs5T3p5MWhxWG1oSTNFdEotWmJraWxpa2JDd3ZXM3RVck9tLXZGb3ZKNDVDZ2hwR24xYmFjdG9naEEycndQaEotMVdMNm93UW1RU3dPcUxxaUxxbVJMemxjeWlGcldZNnd2aGN6NnNJM3pON0NpaU3SAdMBQVVfeXFMT1k5SmxpZkxSN2Q1dTVybjlmV3NDbW5LWTE2NGtfVkVNOTk5clJyeVlEcDRVVE5kOEg2Z19hczc2OVY3ajJ3OGVPM1RJelVsRjRNQ0dsUkhQZFpQVkFranRJSV9HNExKZFBza0pIMlRLb19xMXFyQjdNbl9Fcy1PaXp2a1I3NTlsekkydU5rQVVkd3BGMnZNLV9oeWJUSUxZR1o5OWZFQzNabFlNN01Va3dQcTh2b0pFTi0xSnVZdE8wVEdjcVFad3RQQ0g4Sl9nMHBHbw?oc=5"
   }
  ],
  "journal": [],
@@ -1138,7 +1138,6 @@
   "2b45e64e0b68": 1798036208.686811,
   "2bf7d9e59027": 1797862572.888845,
   "2c0a89761bf4": 1798046664.336646,
-  "2c3e037d6c7f": 1797837618.664648,
   "2e0110b78337": 1797841384.747513,
   "2e549377f273": 1798014009.485251,
   "2e5e737b050f": 1798037023.372652,
@@ -1308,6 +1307,7 @@
   "600227c12231": 1798025825.945492,
   "6030d91bb96d": 1797867042.419221,
   "60755c9084cd": 1797971673.528001,
+  "6108fca5cd25": 1798183397.733858,
   "6191e8a70c89": 1797967689.156483,
   "61a3ba62c4ae": 1797939804.606693,
   "61e64b8a63fc": 1797971213.166731,
@@ -1694,6 +1694,7 @@
   "e86c073a6227": 1797890101.668295,
   "e8734abf7220": 1797974220.673465,
   "e8eb2a57dca5": 1798118337.292006,
+  "e972278f9205": 1798183397.733858,
   "e9f4b89f8956": 1798037425.657306,
   "eb4693240d94": 1798119574.037311,
   "ebddf9a47761": 1797935955.749596,
@@ -3632,21 +3633,6 @@
     "nuclear",
     "outlook",
     "powering"
-   ]
-  },
-  "2c3e037d6c7f": {
-   "t": 1797837618.664648,
-   "tk": null,
-   "w": [
-    "1",
-    "2",
-    "30",
-    "billion",
-    "impairment",
-    "kering",
-    "stake",
-    "takes",
-    "valentino"
    ]
   },
   "2e0110b78337": {
@@ -6196,6 +6182,20 @@
     "holding",
     "indian",
     "tariffs"
+   ]
+  },
+  "6108fca5cd25": {
+   "t": 1798183397.733858,
+   "tk": null,
+   "w": [
+    "0",
+    "250",
+    "72",
+    "billion",
+    "gains",
+    "nvidia",
+    "spacex",
+    "spending"
    ]
   },
   "6191e8a70c89": {
@@ -11919,6 +11919,24 @@
     "trading",
     "trump",
     "veto"
+   ]
+  },
+  "e972278f9205": {
+   "t": 1798183397.733858,
+   "tk": null,
+   "w": [
+    "1",
+    "15",
+    "24",
+    "acquisition",
+    "ajax",
+    "engineering",
+    "eyes",
+    "market",
+    "nuvama",
+    "sees",
+    "upside",
+    "veerya"
    ]
   },
   "e9f4b89f8956": {
