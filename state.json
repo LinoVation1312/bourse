@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "CoinCodex",
-   "t": 1798122341.939198,
-   "title": "Nvidia Stock Slips as China Chip Restrictions Weigh on Shares Despite SpaceX Demand",
-   "ts": 1798121820.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUnhReUoyOWhnQXFQaE4zRHI4Nk9vNmJwWUhFVGRfank3TEViV3VZZUQzQTNkLTdOOWo4MFVoWWJrVGlVZ3R3YUtMYk1iLVhRR2ZUdzhVamRSUVo4UXI1Y3puZnU3bkJmVm84ZGR6MVhoa2tDOGUyZ0FScGVoQmdGZXB2Yi1ObFpRcmhjWUEtc2ZFODJLZEdVeWV5cXBad3ZvUFZPazVucDFwTnM5LUlSaEY3cmQwUXF0MzBGcw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1798122341.939198,
    "title": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron",
@@ -979,6 +970,15 @@
    "title": "China Commerce Ministry: Firmly opposes US 2026 Export Control Modernization Act, will take resolute countermeasures If implemented, legislation will cause huge shocks and chaos in global supply chains|FJ",
    "ts": 1798202470.0,
    "url": "https://t.me/FinancialJuice/154796"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798203498.74645,
+   "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027",
+   "ts": 1798202221.0,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzFYSGlGbHlDblhMMGJnMVd6VTBZVDFZT1kxS0hhWGpjYXk0enJiSDRobEpiOVpaeXZDczRXeHRCT05iZElhYjVYZEd1a01CRnE2cnVwUUlKNkFDdS1rVUt6YW5mTVljU3pBMHFxZ1g0ZWhJSWZmRktnMG1FSE01Y1R4Q09RQjJILVhjRWV4VWQ?oc=5"
   }
  ],
  "journal": [],
@@ -1072,7 +1072,6 @@
   "1584f444ce2c": 1798187779.826674,
   "15a818ad8171": 1797863113.06947,
   "15ae46e81044": 1797958486.027028,
-  "15dd584d1e6e": 1797857718.922097,
   "160980e6fe69": 1798051766.352979,
   "16760dbfb386": 1798200589.375825,
   "16796dad606c": 1797927377.80871,
@@ -1225,7 +1224,6 @@
   "4a763c7cb922": 1797864731.978444,
   "4a81f93053e5": 1798199447.840678,
   "4abe15cd0d24": 1798148775.311707,
-  "4ae282dce084": 1797857718.922097,
   "4b0fd87d30fe": 1797869809.414299,
   "4b58203d8e24": 1798046664.336646,
   "4b5b7a5a1970": 1798140221.384534,
@@ -1312,7 +1310,6 @@
   "64652fd6d841": 1798048222.162932,
   "648dd0d05580": 1797939804.606693,
   "65da8f5c7c59": 1797947296.036611,
-  "6658082f6bd4": 1797857718.922097,
   "665ceea106c0": 1797864731.978444,
   "668d75553864": 1797976191.127044,
   "66a6afd16733": 1798042191.362001,
@@ -1420,6 +1417,7 @@
   "886fad417ff4": 1798119963.364421,
   "888fa3b0002b": 1798022330.095092,
   "88f069adbefc": 1798122341.939198,
+  "899003ae0e1c": 1798203498.74645,
   "89d77b615b22": 1797929262.538957,
   "89f90217b5e7": 1797860136.055797,
   "8ac2336babbc": 1798030507.807956,
@@ -2589,21 +2587,6 @@
     "sharp",
     "surge",
     "validates"
-   ]
-  },
-  "15dd584d1e6e": {
-   "t": 1797857718.922097,
-   "tk": null,
-   "w": [
-    "2027",
-    "among",
-    "apple",
-    "favorite",
-    "ives",
-    "microsoft",
-    "msft",
-    "palantir",
-    "yorkville"
    ]
   },
   "160980e6fe69": {
@@ -4917,20 +4900,6 @@
     "way"
    ]
   },
-  "4ae282dce084": {
-   "t": 1797857718.922097,
-   "tk": null,
-   "w": [
-    "12",
-    "6",
-    "big",
-    "jump",
-    "nvidia",
-    "rally",
-    "tech",
-    "tesla"
-   ]
-  },
   "4b0fd87d30fe": {
    "t": 1797869809.414299,
    "tk": null,
@@ -6231,25 +6200,6 @@
     "reasonable",
     "run",
     "still"
-   ]
-  },
-  "6658082f6bd4": {
-   "t": 1797857718.922097,
-   "tk": null,
-   "w": [
-    "46",
-    "52",
-    "crash",
-    "energy",
-    "hit",
-    "low",
-    "months",
-    "renewable",
-    "six",
-    "suzlon",
-    "week",
-    "weighing",
-    "what"
    ]
   },
   "665ceea106c0": {
@@ -7870,6 +7820,20 @@
     "nvidia",
     "pros",
     "turn"
+   ]
+  },
+  "899003ae0e1c": {
+   "t": 1798203498.74645,
+   "tk": null,
+   "w": [
+    "1",
+    "2027",
+    "amd",
+    "better",
+    "buy",
+    "metric",
+    "nvidia",
+    "shows"
    ]
   },
   "89d77b615b22": {
