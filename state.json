@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1798116057.453495,
-   "title": "Alpha Modus proposes acquisition of 51% controlling stake in CycleX",
-   "ts": 1798115854.0,
-   "url": "https://seekingalpha.com/news/4686598-alpha-modus-proposes-acquisition-of-51-controlling-stake-in-cyclex?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Xerox Shares Surge 127% and Kodak Gains 43% as AI Cybersecurity Fears Revive Interest in Paper Records",
    "ts": 1798180897.0,
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQ1Nzd1picVVrMzA0RS1IeV94RTBkaTFJdF9jOFQ3R09uMjIyV3poT2p5YklfNDZ2aVZhNE5NUDFMSGZxeVJHWllGRTBDVjRrUjZzNTBYcXBScjZfYWtra3FqN3FVWjJPLThvT21zOTNiRGM3X25ZNWt1LUZYdndkYm5CekdjWEp5aHJvc1dkRG5GVjRzcm5Ya2tKRHE3b3BnNEhnejE0Rjh6VVhseEV3QWVycEhTcnNkclFiT2p3UHNWZ0VqU1k3akpodEstTm95NF9sdVFuNERpQV8yU0doUlNoWmtHYmZJdHc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "PrimeXBT",
+   "t": 1798182897.41247,
+   "title": "Michael Burry discloses a Broadcom stake after selling his Nvidia calls",
+   "ts": 1798182153.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaFRGSk5mN2ZDWWEzU2xUcHdERFhuenN2c1M1Ty1OaU1aOEF0Njd4ZXE1a2lGMXNwOWp1Ym9QRkZoLUEzMWFmdk9MOFduUjY3WXl4d1JWOVFSTWRWX20tWno3TEdfNWdrZkprRklydTlhZzhEUXpsUDdqQ3VYOWtzajJKR0ZfUVFKcm5iQ1lvLWd0eXhpLWdpbGlxZEg0a2s?oc=5"
   }
  ],
  "journal": [],
@@ -1607,7 +1607,6 @@
   "c8b0e29ff27d": 1798060444.546347,
   "c903c5bd36b4": 1798139403.002747,
   "c91681294063": 1797949272.747482,
-  "c9fc46c71296": 1797837042.046422,
   "ca02f99b377e": 1797925708.711785,
   "ca9aea74c6c7": 1797868608.488063,
   "cac82e43d5a2": 1798131215.017745,
@@ -1751,6 +1750,7 @@
   "fcd2f305bda4": 1797961504.409397,
   "fd0a992ce9c2": 1797946506.104227,
   "fd463fb3c6d7": 1798053943.634519,
+  "fe84dcc979e6": 1798182897.41247,
   "fef665493c80": 1797871485.983992,
   "ff27484b66d5": 1797967286.996997,
   "ffd574587554": 1798050484.427995,
@@ -10621,22 +10621,6 @@
     "which"
    ]
   },
-  "c9fc46c71296": {
-   "t": 1797837042.046422,
-   "tk": null,
-   "w": [
-    "57",
-    "emmvee",
-    "energies",
-    "jefferies",
-    "one",
-    "photovoltaic",
-    "premier",
-    "sees",
-    "solar",
-    "upside"
-   ]
-  },
   "ca02f99b377e": {
    "t": 1797925708.711785,
    "tk": null,
@@ -12738,6 +12722,21 @@
     "majestic",
     "silver",
     "valued"
+   ]
+  },
+  "fe84dcc979e6": {
+   "t": 1798182897.41247,
+   "tk": null,
+   "w": [
+    "broadcom",
+    "burry",
+    "calls",
+    "discloses",
+    "his",
+    "michael",
+    "nvidia",
+    "selling",
+    "stake"
    ]
   },
   "fef665493c80": {
