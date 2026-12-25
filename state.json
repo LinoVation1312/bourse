@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Investor's Business Daily",
-   "t": 1798119176.470428,
-   "title": "Futures Rise Into Holiday Session; Anthropic, Nvidia, SpaceX In Focus",
-   "ts": 1798117860.0,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0wzbDZmVjAyQkkycF9JWXNDcl84eXdxclkxaGVhaG9GZ3F5SGFrVFlUZ2EzM2RZd2ZUV1NCM2wwTk1sb1d3eW5sQmZJOXlmOVJSMGxmRW96Q0hjRWFZYjRfRllIQTJTb1p0WXJJckxHaldwaEdpNC0wMEVKNzNwQ2NFMUpYQnc0ZFozeXgtZ2h4aXRvVzc2T29WNHZtdGF0dFozaXVLMkJpUWY1OU9xQnVXT2txM3Y2M0tOdWF3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Seeking Alpha",
    "t": 1798119574.037311,
    "title": "Anthropic: Wall Street's 64% Market Share Math Doesn't Add Up (Sell) (NASDAQ:ANT)",
@@ -979,6 +970,15 @@
    "title": "Why Is Anthropic Stock Up 14% in Two Days? What Claude Opus 5.6 Costs to Run",
    "ts": 1798191694.0,
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR1gzWkRHUFFFdkVfN3gyTWFNZjdhSFc3eTdzblZiVEtxcUhnVndIQnNNcjgtd1J2NmVXejhfaDJJUGVkUlE0bXB3X2d1N2QyQ3BSOTR2dDdOZHpjQUtLNUdTdlZNTlU0dzZvXzJmSktmRnFCSVoza1VFR3NYSk42NVNkbS11QXF5STVDODE0LXpMUzlTNzN6MF93SkYxN0RnYkZnak1veW9QM0RsdS1uVnhPR3NvYjFXbEwtQXZDMTM?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "BigGo Finance",
+   "t": 1798195946.721195,
+   "title": "Goodbaby International's Privatization Plan Rejected: HK$1.5 Per Share Offer Fails to Clear Threshold, Shares Plunge 28% in a Single Day",
+   "ts": 1798194300.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EWjRBYkNES3JSNV96dWpFTko0TE9WVUIyVEZPd2ZHMVRPMDVvcDNXaW1aWERObWtMVF9VZ2JmMG1Sa0pueFJMUzFvblB3RG1kNjdlbW1YbnR3U29pVnN5SEdBTndoOWhwd0U1RXAzdzdHNmdMUUE?oc=5"
   }
  ],
  "journal": [],
@@ -1430,7 +1430,6 @@
   "89d77b615b22": 1797929262.538957,
   "89f90217b5e7": 1797860136.055797,
   "8ac2336babbc": 1798030507.807956,
-  "8ad6b9f8613a": 1797850049.718146,
   "8b19ce3054c8": 1798060896.93275,
   "8b3569debd3b": 1798061772.183575,
   "8b4cd09bcb7a": 1798006071.772668,
@@ -1479,6 +1478,7 @@
   "9ac1ed04d8d2": 1797967689.156483,
   "9ad08eaeed04": 1797965410.346118,
   "9af4a120b4a5": 1798045846.700642,
+  "9b622cc61b39": 1798195946.721195,
   "9b708a43b217": 1798045846.700642,
   "9bba9ef5e130": 1798041053.50026,
   "9be59673277e": 1798028497.095241,
@@ -8035,28 +8035,6 @@
     "trillion"
    ]
   },
-  "8ad6b9f8613a": {
-   "t": 1797850049.718146,
-   "tk": null,
-   "w": [
-    "approves",
-    "chip",
-    "controls",
-    "dow",
-    "experimental",
-    "export",
-    "futures",
-    "halts",
-    "jones",
-    "model",
-    "nasdaq",
-    "openai",
-    "rise",
-    "senate",
-    "street",
-    "wall"
-   ]
-  },
   "8b19ce3054c8": {
    "t": 1798060896.93275,
    "tk": "NVDA",
@@ -8669,6 +8647,29 @@
     "tech",
     "technology",
     "three"
+   ]
+  },
+  "9b622cc61b39": {
+   "t": 1798195946.721195,
+   "tk": null,
+   "w": [
+    "1",
+    "28",
+    "5",
+    "clear",
+    "day",
+    "fails",
+    "goodbaby",
+    "international",
+    "offer",
+    "per",
+    "plan",
+    "plunge",
+    "privatization",
+    "rejected",
+    "share",
+    "single",
+    "threshold"
    ]
   },
   "9b708a43b217": {
