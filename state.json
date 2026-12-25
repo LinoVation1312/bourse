@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "www.marketscreener.com",
-   "t": 1798128689.338497,
-   "title": "US Equity Indexes Rise as Trump Admin Seeks to Avoid Further Tariff Escalation With China",
-   "ts": 1798128491.0,
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSTE0WmhUSHRZdEJvaGlRbTNaQV9HOUNuRE8xNFhRMW15M0tIV0QzZWJBMXJGNnJZQXByY1ZkUE82RVBlQnZKa3JYcEx5VHl5STBIdDVXWjJiNEFBNGdsX3pvLWM2eFpScGp2cDYwSk1mUlE5SHZVUF9Ta1ZjU2dzWFdEN0pwazBlZVZqRExRUG1CcU41d3BMb0s2MUV5eC13ZmFFZEhHRzlRamVZMWszWVNkYkhZb2ZsWWotVDRFNWFUc2hhQzRBQklSRkRPZDNXS3MtWEt5Y1dtdw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1798129130.111464,
@@ -979,6 +970,15 @@
    "title": "48 leveraged ETFs lose more than 90% in 2026: How AI, quantum and nuclear bets wiped out investors",
    "ts": 1798229940.0,
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcE91aGNyN0llc3phMHh1T25aN1ZNSG1lY2RPYmVHMEJTV3hocW5VdER2bzk2SzcxM0VOaUxNcU5YeG5ld29iMHFtX2FTMkZrZDZOQzROSFBBRWpzSlB5QXEyY3BHWUtiRHJUS1dvZk5Qb0ROWGI4OUxiYXRWYmg5bzk0TXhnOEs5TS16YnBuNU5tRGdHMGtmMmlrZkt4LXQwdnpXZ1Q5TUpFR3Y3bWp2ck9fRmFDS09TVVdVdC1XcGNfZUhDcXB1T3RNRW9yVHAwR0c4WjMxbmRtRk1HUk1ENUJn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Stocks Down Under",
+   "t": 1798235232.24426,
+   "title": "Could the AI Stock Bubble Burst in 2027? RBC Warning Puts Nvidia and AMD Stocks in Focus",
+   "ts": 1798234771.0,
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3bnlaX18tY2l1bXNrRUxxc2NWbFNaZ010ODlmWWJncHdnV0VOcEJyWmtUZUVmSWJxcDV4c05xRjUtajRrV3F2NVlxMW1BYVdIMmtvOFNrY2lOUHJmbmFHNjI0bnZ3Rmp0MWtfWnF6Ql9wTHNLdFFqQ2loakY?oc=5"
   }
  ],
  "journal": [],
@@ -1315,6 +1315,7 @@
   "782a30476af1": 1798132643.334048,
   "786bb415429d": 1798047039.566981,
   "78ccf3797131": 1798051766.352979,
+  "7918c594bc76": 1798235232.24426,
   "79269d36ef52": 1798119574.037311,
   "79a56aea3a03": 1798102584.406954,
   "7ac4055d6add": 1797921419.718623,
@@ -1607,7 +1608,6 @@
   "f7d05bf2b3ea": 1797919777.276838,
   "f80c4ea99609": 1797963065.533314,
   "f83bb2bb7278": 1797950585.640491,
-  "f84a334b609b": 1797889316.326201,
   "f90581732ba1": 1797937844.96702,
   "f938037d6f19": 1797978373.649531,
   "f97c9d98458b": 1798148003.182096,
@@ -6148,6 +6148,22 @@
     "warns"
    ]
   },
+  "7918c594bc76": {
+   "t": 1798235232.24426,
+   "tk": null,
+   "w": [
+    "2027",
+    "amd",
+    "bubble",
+    "burst",
+    "could",
+    "focus",
+    "nvidia",
+    "puts",
+    "rbc",
+    "warning"
+   ]
+  },
   "79269d36ef52": {
    "t": 1798119574.037311,
    "tk": null,
@@ -10497,21 +10513,6 @@
     "resurgence",
     "session",
     "uber"
-   ]
-  },
-  "f84a334b609b": {
-   "t": 1797889316.326201,
-   "tk": null,
-   "w": [
-    "170",
-    "back",
-    "can",
-    "jensen",
-    "nvdu",
-    "nvidia",
-    "rally",
-    "top",
-    "why"
    ]
   },
   "f90581732ba1": {
