@@ -265,15 +265,6 @@
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1798119574.037311,
-   "title": "Anthropic: Wall Street's 64% Market Share Math Doesn't Add Up (Sell) (NASDAQ:ANT)",
-   "ts": 1798119000.0,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWd4N21LaUdZUDhLSm9RT3h6UXZJN0dOMU54MnZyYjcwSjhKdVpSWEtIWS1HemE1ZGhLNHVoYkk2ZDVieVQzQWxtZjQ1OEdNUndqQm1KZ0ltNGkxQUJDdUJ5elFjVzcxT3k0WENUaXpXaURiSmpUUnFZOFRfeVo3Yk1ZUVlINm9ySkJZUWN1WGsweERkZVV4MWNEaGU0TXAyWVd3cHZ3QlYzR2pMN0x3Ug?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798119574.037311,
    "title": "How Higher Interest Rates Are Reshaping Investment Opportunities",
    "ts": 1798119000.0,
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVXl4Ql9rRE5semtVdTQxM1lXaFhoVzhIeUcwUEhzSkJ6WTN2aWpSMGNLaFg4QzBFc0lXY0JQUHhRUzFYOEVqalRmakxjYW5JWGs3aG5HMm1kVmJ4N3FFdW1KUnJYYlk0bHc5S2U3NllLR3MyUUxOWUZKcFM2ejNUS0NhM29KXzAzc0VEV29JdVZQdTdwYXBMaENJVm1nWEUwczJv?oc=5"
@@ -979,6 +970,15 @@
    "title": "Goodbaby International's Privatization Plan Rejected: HK$1.5 Per Share Offer Fails to Clear Threshold, Shares Plunge 28% in a Single Day",
    "ts": 1798194300.0,
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EWjRBYkNES3JSNV96dWpFTko0TE9WVUIyVEZPd2ZHMVRPMDVvcDNXaW1aWERObWtMVF9VZ2JmMG1Sa0pueFJMUzFvblB3RG1kNjdlbW1YbnR3U29pVnN5SEdBTndoOWhwd0U1RXAzdzdHNmdMUUE?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Investing.com India",
+   "t": 1798197017.766031,
+   "title": "InvestingPro’s Fair Value flagged TOP Financial’s 56% plunge one month early By Investing.com",
+   "ts": 1798196790.0,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkNrSVVRdC1fQ0l1d3hOUXFGSUtfM1dpSDdmb3NKMlNvOXBSVTRJTUt1cnEtYzFWc0FRejZFTmp5UGtOaUYzcEZROEtvTkxYNk9OMWhhZ0xQZVdRUlgzdW1SaEpkUVk2SEVqNDh1NGR0S0xzcU5sNm1rVXBhaEtsWFhneHQxQmV1MGUyaEtEZDRZdnBrQlZQcHBkZzExZVlPSGNDZ1ZHbktseGxjSzdzVzBoOVh3a1FEUFY4b3MxcE40N2xabWRnSWNtUXgzU1k?oc=5"
   }
  ],
  "journal": [],
@@ -1537,7 +1537,6 @@
   "aedf1af76f6d": 1797884137.453481,
   "aeedd3379a3a": 1798038404.036397,
   "af0683ebc95d": 1797956821.84982,
-  "b0224f132a89": 1797850826.256597,
   "b06e3f87c4c4": 1798139403.002747,
   "b076cfeb11f6": 1797955061.586534,
   "b137073e9ae5": 1797954670.695617,
@@ -1662,6 +1661,7 @@
   "e0f0cda8df28": 1797949272.747482,
   "e10a47b395d8": 1798134239.360893,
   "e1322a1bfb39": 1797869263.24656,
+  "e14fa7273086": 1798197017.766031,
   "e191fbbff7a3": 1798043620.610406,
   "e1c9d5897bf1": 1798029723.933509,
   "e1d60405d587": 1798006071.772668,
@@ -9562,22 +9562,6 @@
     "wiped"
    ]
   },
-  "b0224f132a89": {
-   "t": 1797850826.256597,
-   "tk": null,
-   "w": [
-    "700",
-    "added",
-    "argument",
-    "billion",
-    "bulls",
-    "days",
-    "have",
-    "just",
-    "nvidia",
-    "six"
-   ]
-  },
   "b06e3f87c4c4": {
    "t": 1798139403.002747,
    "tk": null,
@@ -11484,6 +11468,25 @@
     "first",
     "nasdaq",
     "sinks"
+   ]
+  },
+  "e14fa7273086": {
+   "t": 1798197017.766031,
+   "tk": null,
+   "w": [
+    "56",
+    "com",
+    "early",
+    "fair",
+    "financial",
+    "flagged",
+    "investing",
+    "investingpro",
+    "month",
+    "one",
+    "plunge",
+    "top",
+    "value"
    ]
   },
   "e191fbbff7a3": {
