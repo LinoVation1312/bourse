@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1798122341.939198,
-   "title": "Michael Burry buys Broadcom, says it is 'natural winner' as Nvidia's reign fades - CNBC. $AVGO $NVDA|FJ",
-   "ts": 1798122150.0,
-   "url": "https://t.me/FinancialJuice/154786"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "CoinCodex",
    "t": 1798122341.939198,
@@ -979,6 +970,15 @@
    "title": "Tech Tops 40% of the Market, Craig Johnson Says. That’s “Only Happened One Other Time.” Nvidia and Apple Should Worry",
    "ts": 1798200425.0,
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORHhBNDFVUEh3SjN6QlFwVHlSUnFpd00zS3IxWWZLRk02SHpQVFp6dXdhSDVaT3VpZG1LY3dSUXZVZ21jWjcxQW1LNDN0bThHYzN6bnJaWUtfMXg5OS0wZXh0bkhYT1htcU5KQjdEbWQ5MUQzZkRRYnBuQ3A0bFJTVjA0b3NzWnlqNlN0a2owbkFOLUw1?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1798202711.104652,
+   "title": "China Commerce Ministry: Firmly opposes US 2026 Export Control Modernization Act, will take resolute countermeasures If implemented, legislation will cause huge shocks and chaos in global supply chains|FJ",
+   "ts": 1798202470.0,
+   "url": "https://t.me/FinancialJuice/154796"
   }
  ],
  "journal": [],
@@ -1375,7 +1375,6 @@
   "76c49c4c48cb": 1797873320.744306,
   "77740ba2b0b5": 1797955061.586534,
   "77880ecfa9f1": 1798039771.153733,
-  "7799db9f2f36": 1797856926.068426,
   "782a30476af1": 1798132643.334048,
   "786bb415429d": 1798047039.566981,
   "78ccf3797131": 1798051766.352979,
@@ -1456,6 +1455,7 @@
   "95ba8d5e8b24": 1797867863.348255,
   "95ce36f58f64": 1798100914.012051,
   "95d5cbd75e30": 1798029723.933509,
+  "95f3f8eb7eb0": 1798202711.104652,
   "95fa8ff6f1b1": 1798108413.198406,
   "961e2b8ebb57": 1797937844.96702,
   "9641efa36a65": 1798021949.819748,
@@ -7238,20 +7238,6 @@
     "steady"
    ]
   },
-  "7799db9f2f36": {
-   "t": 1797856926.068426,
-   "tk": null,
-   "w": [
-    "960mw",
-    "amazon",
-    "energy",
-    "nuclear",
-    "partners",
-    "project",
-    "rockets",
-    "vistra"
-   ]
-  },
   "786bb415429d": {
    "t": 1798047039.566981,
    "tk": null,
@@ -8369,6 +8355,35 @@
     "plan",
     "slide",
     "tranche"
+   ]
+  },
+  "95f3f8eb7eb0": {
+   "t": 1798202711.104652,
+   "tk": null,
+   "w": [
+    "2026",
+    "act",
+    "cause",
+    "chains",
+    "chaos",
+    "china",
+    "commerce",
+    "control",
+    "countermeasures",
+    "export",
+    "firmly",
+    "global",
+    "huge",
+    "implemented",
+    "legislation",
+    "ministry",
+    "modernization",
+    "opposes",
+    "resolute",
+    "shocks",
+    "supply",
+    "take",
+    "will"
    ]
   },
   "95fa8ff6f1b1": {
