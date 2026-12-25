@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "TIKR.com",
-   "t": 1798122764.450519,
-   "title": "A $10 Billion Hedge Fund Has 49% of Its Stock Portfolio in GE Aerospace. It’s Up 14% Since Sept. 30",
-   "ts": 1798122297.0,
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQd3FjRTNmZ2F5WFFPMFFfaWRic2hqUWVTUGRheEpXWjExRGR4alc1XzB0SXpFN2Fyd2xDMzJkWmpUNUZKSHh5SmUxcFhqbzNLUkxiOUZPaUVodDlSZ2h4SmVkZ2FPQ1RLd25QMXZmb3ZXZVlFZ254YnE2T092T01kc3hTM0ltbFZxNDY5MDZ0d0xjZ0JodXc2d2dWbjE3aDdscVkxakFVUUZ2UkwwQVRPVG9selRxeERycnNrVWVJbU9tMi11UkU5YzFub0QxcjJzWW5TQl9ycjN0Y21MeTJCSDQwNWRBUFBVZ1YxU0YyRGI3Zw?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Amazon Is Seth Klarman’s Biggest Position: $933 Million, 18% of His Stock Portfolio",
    "ts": 1798205121.0,
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWxsaHY4cHdFejRvOUgwMGRYU2JOMHUtc0F5aUNPUmNuWWFFYmpZWHJtVFNzUnJYYXVaNEVXN0FSakZNSjdreEJFNFZDc05WaVNIT2VTMjRpdDlhVTc0V3pCMlpTaU5qa0ZZT2taQ1ZXVzRWWWlOSDZ5cGN0VmNDbEpRaGNmczlFTnV3WHYwQXU1QTBweWoxOGRJVXJEbG1CNGI1SVdJTnM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Globe and Mail",
+   "t": 1798207097.462175,
+   "title": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect",
+   "ts": 1798205830.0,
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQLUJVM2F4dlNDNlk4S0VrN1FKLV9uaXdyMkt6X1k0anREOFFlNXdYazJiaklkZFJScU1YTzU4OEkyV3JvdmU0c3Z5bFFaOFlXMHRiRkp5QjRONkxxeTZ0SzYtSEhhZ3Izb1I1N1hYMFItazFvd1RRODZ1alVULVRzLWRGUTBLOWV5dkx3Q09PaEczeVRYSFV3REdEZzBMYTlWakE0Z2NaRVMxcjlNNk0ybXhvcjNDSGs0elA0bWh5dkxlRDZUa1Rzb0N6T0s4eTVzOXd5aDFVNC1GckFKcVh4dXNNUTZUaE5TMkRORVc2TGtXeXBVR1I0TExpTlF0TlJw?oc=5"
   }
  ],
  "journal": [],
@@ -1190,7 +1190,6 @@
   "41a5e94038d4": 1797876423.275085,
   "41d4609b9427": 1797946506.104227,
   "4200bab79bcf": 1798093476.471089,
-  "422af9a7ae74": 1797861360.273641,
   "4254e419979f": 1798027702.061111,
   "426d8e7a5488": 1797950989.889003,
   "42c19f67a12a": 1798181735.63799,
@@ -1202,6 +1201,7 @@
   "45ea9c46c7a2": 1797942719.151675,
   "45eef0823220": 1797947666.352618,
   "4604610353e5": 1797881836.781073,
+  "4606e1366274": 1798207097.462175,
   "464ed9d4a6be": 1798050984.383658,
   "466c39aca6e9": 1798116057.453495,
   "46daa8f4298c": 1797966346.746045,
@@ -4359,25 +4359,6 @@
     "towers"
    ]
   },
-  "422af9a7ae74": {
-   "t": 1797861360.273641,
-   "tk": null,
-   "w": [
-    "000",
-    "10",
-    "3",
-    "5",
-    "54",
-    "95",
-    "just",
-    "lost",
-    "micron",
-    "months",
-    "sandisk",
-    "turned",
-    "years"
-   ]
-  },
   "4254e419979f": {
    "t": 1798027702.061111,
    "tk": null,
@@ -4548,6 +4529,24 @@
     "price",
     "spacex",
     "spcx"
+   ]
+  },
+  "4606e1366274": {
+   "t": 1798207097.462175,
+   "tk": null,
+   "w": [
+    "1",
+    "2026",
+    "39",
+    "billion",
+    "director",
+    "his",
+    "nearly",
+    "nvidia",
+    "perfect",
+    "sold",
+    "timing",
+    "was"
    ]
   },
   "464ed9d4a6be": {
