@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "富途牛牛",
-   "t": 1798118337.292006,
-   "title": "U.S. Stock Preview | Midday trading on Christmas Eve sees slight gains in the three major stock index futures; Trump may veto the MATCH Act, pushing market-implied probability of a veto to 66%; cryptocurrency-related stocks rally in pre-market trading, with St",
-   "ts": 1798117738.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYmtEVkdPN1EzTlRQVjJKV0JTMkZLVlF2eWZ0YXVhTXZrZDRfdzd1SmhpYW5vdlAxdGdCRDg1bEx0TlBPbGRzLUtJM21nUHZqaUpnMGpvS0I2ZGNzOEJkdlFDZGlZXzdwbVhCclF1WTV2V1ZFMkJSLUVseEVzM2g1RmM1ZElmNC1zWFVvWk5zVmc5VnU3dUFqWVZyRTdDZzA2T1ZveWJB?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Coinpedia",
    "t": 1798118337.292006,
@@ -979,6 +970,15 @@
    "title": "Tokyo stocks fall on prospect of tighter US chip export controls",
    "ts": 1798187147.0,
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PVWtoWU1FdktZMHZqQTZhSmVYdTVGMmNibU5QZkJhZV9DTWN5alR5eGhnSVE1Q1RYa1l6Rk9sUHFHNUhDOVdfWWJLZ1c2TVhVaVhOLXRmMm1neWdNNV9NRUlsZUpPN0dNSk9hY1EyRmVCQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "AOL.com",
+   "t": 1798187779.826674,
+   "title": "Nvidia Stock Down 25% as Revenue Nearly Doubles: Shay Boloor Says Investors Pay '60% Less' Per Revenue Dollar Than at Start of 2026",
+   "ts": 1798186705.0,
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHdGhRY3VRV3VnU1hjeXR0RHR0RmQ0b3pOeGhrTDNXVkVoMG1YNWpiQVVtLWZMUWJaSUJ6LUI3T0FYd1hRRDZ1Nm56RFZpYjhLRll4V2tWRVNBVW9vcFlQZWdIb2pxTEpicDNfUEdya1cxRzZHeC1aS0pZd3c?oc=5"
   }
  ],
  "journal": [],
@@ -1070,6 +1070,7 @@
   "146ffd31395c": 1797939428.623759,
   "14985502f702": 1798050484.427995,
   "14b016feedcb": 1797947666.352618,
+  "1584f444ce2c": 1798187779.826674,
   "15a818ad8171": 1797863113.06947,
   "15ae46e81044": 1797958486.027028,
   "15dd584d1e6e": 1797857718.922097,
@@ -2590,6 +2591,27 @@
     "nvidia",
     "premarket",
     "sciences"
+   ]
+  },
+  "1584f444ce2c": {
+   "t": 1798187779.826674,
+   "tk": null,
+   "w": [
+    "2026",
+    "25",
+    "60",
+    "boloor",
+    "dollar",
+    "doubles",
+    "investors",
+    "less",
+    "nearly",
+    "nvidia",
+    "pay",
+    "per",
+    "revenue",
+    "shay",
+    "start"
    ]
   },
   "15ae46e81044": {
