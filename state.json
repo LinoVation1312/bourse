@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798122341.939198,
-   "title": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron",
-   "ts": 1798121400.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ3poQy05NWtvT0lwcUN0YUlNa05kQkFTengzaXN1cDJFNHluZTFCM2Y0dkh2QTkzVUNXcmVhVTBtVV94NFpNSTMwQWdidWgyWXkycjloWGVSUXlVNkhKSXFRbVFZbHlBQjJaRDJMaFl5R0IxdkluYmlnZDc0bjlQLUZXTU5ZWk9neXJfY0xfTUF4MC1PVWNFMDZkN2FtLV84WUdqTDRrZ0FaUXpaYWlzM0F0TEZFODY4QUdTTC1OcEZ2QQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798122341.939198,
-   "title": "SpaceX’s Moat Is “100x the Nvidia Moat,” per Sequoia’s Shaun Maguire. Yet SpaceX Reportedly Is Nvidia’s Biggest Buyer",
-   "ts": 1798120621.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQzFUaDFyVXpYdElYZ0J1anlkYTQwOUhaQ0FyYTd2VDZTVDFiMGs2QlF3SEVQSm14YXRDRDZ6MWRIVFFPeXdFTk9XbWtMS1dZUjBqZVVxbzQyRzdnSlI5cm9YaVhJVzhDOGNlTkxsVkdRY2Y4X01pSG5ab19LSFpkZjhNR3FBT2tOa25XRElIWmtMTXFEd1otZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Investing.com",
    "t": 1798122341.939198,
    "title": "Bitcoin rally lifts Coinbase, Strategy and Robinhood shares",
@@ -979,6 +961,24 @@
    "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027",
    "ts": 1798202221.0,
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzFYSGlGbHlDblhMMGJnMVd6VTBZVDFZT1kxS0hhWGpjYXk0enJiSDRobEpiOVpaeXZDczRXeHRCT05iZElhYjVYZEd1a01CRnE2cnVwUUlKNkFDdS1rVUt6YW5mTVljU3pBMHFxZ1g0ZWhJSWZmRktnMG1FSE01Y1R4Q09RQjJILVhjRWV4VWQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "EduBourse",
+   "t": 1798204634.5186,
+   "title": "Action Anthropic : record à 157 $, +89 % depuis l'IPO",
+   "ts": 1798204198.0,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hSkxvR3loSWdHUWxhOGQyNUx1VHhRWDhWRXBhb3lwZmh0clVsbHRSRlRLTXZTanExdVMxVnoyaExOTDhtQWZBZDN1MGhsSjhkYlhVclVJOWpMVl9zZEU0T2VRMUtnN1U?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Globe and Mail",
+   "t": 1798204634.5186,
+   "title": "Salesforce’s 15% One Month Drop Caps a Volatile Year: Guggenheim Predicts 90% Returns in 12 Months",
+   "ts": 1798201963.0,
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNemhuSDAtYU5MRHdrRGNQeWRQSEhlalZ4dzNrNjlXbTRwTnJockgzWHNaanNRWnFwbEx4Q3hEMmREcS02MUUzRWRaUzJWbkJVRnpMTndEVThndkt0aDdFWlhXLUFwbWxLdUF6RmUxbE1HTkEtVk9lZmVfWURUUWFMYVhTdlpfZ3BIZWk3S2lvdkhLOGdGUHVrZlJYc3VNNGFWU3k4RXBSbDZkYW5uNHBYb1liaFYzblVmdHZIRW9WWEM3QjlWMW9heF9HbHNTUmkxRS0yemdQSFdKUVRlT0oxcUFTQTdqbHZDZTc1LXRfZHM2UEY3bHdiUjlRQUFHNUZPT2tLaVhhWTRoUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1035,7 +1035,6 @@
   "05c848dab6d6": 1798043620.610406,
   "0611abb29d4c": 1798014551.862504,
   "061fd180be26": 1798034615.487374,
-  "067896297e17": 1797858832.334614,
   "06c58d2e3808": 1797929633.601638,
   "07c1d1b50af5": 1798059085.269061,
   "07e137b05b6e": 1798123533.642293,
@@ -1211,6 +1210,7 @@
   "46e2afa871d7": 1797919777.276838,
   "4708c60f6ddd": 1798107926.043692,
   "47a988a5289d": 1797923547.489229,
+  "483077963814": 1798204634.5186,
   "489b4fa89284": 1797890515.137584,
   "48a2c979046d": 1798030120.149443,
   "48aacfbae290": 1798060444.546347,
@@ -1302,6 +1302,7 @@
   "61a3ba62c4ae": 1797939804.606693,
   "61e64b8a63fc": 1797971213.166731,
   "62590e2e1dce": 1797946886.985652,
+  "627bbedfba6b": 1798204634.5186,
   "627e0be8128c": 1797957323.432667,
   "630a30a110ef": 1798092598.519681,
   "633190af6b80": 1797860951.927459,
@@ -2084,25 +2085,6 @@
     "spcx",
     "trading",
     "worth"
-   ]
-  },
-  "067896297e17": {
-   "t": 1797858832.334614,
-   "tk": null,
-   "w": [
-    "attacked",
-    "chip",
-    "controls",
-    "end",
-    "export",
-    "hopes",
-    "passes",
-    "port",
-    "rally",
-    "rise",
-    "saudi",
-    "senate",
-    "year"
    ]
   },
   "06c58d2e3808": {
@@ -4734,6 +4716,26 @@
     "qoq"
    ]
   },
+  "483077963814": {
+   "t": 1798204634.5186,
+   "tk": null,
+   "w": [
+    "12",
+    "15",
+    "90",
+    "caps",
+    "drop",
+    "guggenheim",
+    "month",
+    "months",
+    "one",
+    "predicts",
+    "returns",
+    "salesforce",
+    "volatile",
+    "year"
+   ]
+  },
   "489b4fa89284": {
    "t": 1797890515.137584,
    "tk": null,
@@ -6057,6 +6059,19 @@
     "semiconductor",
     "tariff",
     "urges"
+   ]
+  },
+  "627bbedfba6b": {
+   "t": 1798204634.5186,
+   "tk": null,
+   "w": [
+    "157",
+    "89",
+    "action",
+    "anthropic",
+    "depuis",
+    "ipo",
+    "record"
    ]
   },
   "627e0be8128c": {
