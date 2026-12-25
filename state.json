@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1798127137.484129,
-   "title": "Agility Robotics rallies 21%, extending its monthly gain (AGLT)",
-   "ts": 1798126768.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbHRkdE1QWXd0NXVnMlhwdEtsUURva1JtWG5aQ2hsV3dWclNkUC0zWkFUSVZSQS04eHdzTjhVTlZZSFJHTjF5RlRfdHp5QjVEemw4dVlQUDUxQkNwUmIyM2FMakFGaWpLTlJzUGZHUTRvMnJhLVhCdXVhTi1RalVuUzhGUk1IV3gwUWExQXFEbmxlUE1nbVZR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "The Globe and Mail",
    "t": 1798127137.484129,
    "title": "‘A Truce Only Buys Time,’ Says Critical Metals CEO Tony Sage. CRML Just Retreated 7% and MP Fell 5% After Washington Extended Its Trade Pause With Beijing",
@@ -979,6 +970,15 @@
    "title": "Did the Santa Rally Come Early? The S&P 500 Is Up 6.6% Since Dec. 15.",
    "ts": 1798219230.0,
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSU9Sd21zbFFycnRJSHBHaXBfWlBMS3ZGR2lpbWRyX2I4QW1DZXlEQ0VIMFROSG1wdE5sYWNFZ21Pd2lDdkJFTFdsN3Rpa2swNHpNUEFuT0ZKQmxEeDl3SmF2MXByZWljU0VxR21iR2J2cG0wTVZRU1JKNWVSa1ZiQnd5YU94T1BsWUZnM0k2Mm5BZVRGUVhibUg4cTFJZmtTcnlWZXBWV1NITkJYdll3X2ZLRDJqbmlIM2IzcWVWMlNyeHBJVGc0UTdVX1VqU1lHeThodDdPdVQwSDlRci1waENB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "FXLeaders",
+   "t": 1798228352.422742,
+   "title": "Oracle Faces $95 Billion AI Spending but Strong Cloud Earnings Help ORCL Stock Recover",
+   "ts": 1798227774.0,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUXJsVnFPbG4wZ2tMZWpWS090SXYxRWlnWDZzcFJMdWxiRHhOVHMwZTZGbkE0Sm4wVmRFUnhzcFZvdUU5WTFHSldoS0gwQXp4RHlYVkRMUFJnenE1Z0J2aXVVcDBRSFMxdFRaNjdjbm14bC1UWjdETmVXTE53eTIxS1VTNVJpaGp0OHJvRFFDUUFmdXI3YTRCanY4b0NLRzlkMTJqUC13YktNNXpnekhzUTdoQzh4MENOeFJWZTRCdG9lc2cwTHRn?oc=5"
   }
  ],
  "journal": [],
@@ -1214,7 +1214,6 @@
   "5176347d4703": 1798023122.415893,
   "520d9cdcd364": 1797926448.873098,
   "522d1b9cb430": 1798049247.316104,
-  "526c5da10e2c": 1797882610.99149,
   "526ddc0cb4be": 1798055149.043871,
   "52dc23516c14": 1797961120.130102,
   "52e8ed890365": 1798104259.334579,
@@ -1402,6 +1401,7 @@
   "9719e2bdc2a1": 1798033312.942725,
   "974644d92d1b": 1798179114.82449,
   "98096db56d80": 1798123533.642293,
+  "989fee1823b4": 1798228352.422742,
   "98b5b041dd51": 1797931790.612796,
   "98bdfb61919a": 1798018704.146979,
   "98e65906f24a": 1798024171.830658,
@@ -4658,38 +4658,6 @@
     "yield"
    ]
   },
-  "526c5da10e2c": {
-   "t": 1797882610.99149,
-   "tk": null,
-   "w": [
-    "2020",
-    "2028",
-    "75",
-    "777",
-    "9",
-    "américain",
-    "annonce",
-    "attendre",
-    "avionneur",
-    "avoir",
-    "boeing",
-    "bord",
-    "certification",
-    "devait",
-    "dès",
-    "faudra",
-    "gros",
-    "lancé",
-    "mais",
-    "monter",
-    "porteur",
-    "réalisé",
-    "son",
-    "sûrement",
-    "vols",
-    "être"
-   ]
-  },
   "526ddc0cb4be": {
    "t": 1798055149.043871,
    "tk": null,
@@ -7420,6 +7388,24 @@
     "should",
     "why",
     "you"
+   ]
+  },
+  "989fee1823b4": {
+   "t": 1798228352.422742,
+   "tk": null,
+   "w": [
+    "95",
+    "billion",
+    "but",
+    "cloud",
+    "earnings",
+    "faces",
+    "help",
+    "oracle",
+    "orcl",
+    "recover",
+    "spending",
+    "strong"
    ]
   },
   "98bdfb61919a": {
