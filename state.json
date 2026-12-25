@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "Forbes",
-   "t": 1798119574.037311,
-   "title": "‘The Most Insanely Bullish News Ever’—Anthropic Reveals Bitcoin Game-Changer As Price Suddenly Soars Along With Tiny Rival Zcash",
-   "ts": 1798114440.0,
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ3RGcEZTWi1LZ085MEtMY01tdF9kVEZ4ZWZfYjhMQ0s2TVlvUHFuNUVpQmVVVXZXejRiV2kwTl9FYUtRN1FKVmJZSGdxUGJwUnZMOUR1ZjVmYUFIdmRlNTk0NDJud2E2c01HMEVaVDNkeFNfaUgxTmdiUFdTUmRrbnpWUmtjbS10SmxrLUtjTGYweVp4MmxPRGt6OGtBX2cybE9FVVM0ejVXdUpNMzdvbWYwZkNYRFFkbWh5Yjk2TEVfanBQeHVNeHJzRzMwb2tTMTZKX0FZUkhnTnVwVEdN?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "TIKR.com",
@@ -979,6 +970,15 @@
    "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
    "ts": 1798197006.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798199447.840678,
+   "title": "Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion",
+   "ts": 1798197240.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSDlGbXpINm5TV0hzTVBxdGR0M280SktabmJhWTN4SEIzb09WXzJhaVZQdEFXd1RsTnp4ZGJ0QlRuaGFYZmVEb1piRGg3UXd1WjhIbUJlRnVISFd6RDlpVHBndm5HWjRwVE9hTWFHVGZKZ09uYXhtWG1yLU56c0Q4X1d0dlllWVhpTDdNWW02Qm1kN3M?oc=5"
   }
  ],
  "journal": [],
@@ -1090,7 +1090,6 @@
   "1a247921e1d2": 1798033312.942725,
   "1add6dc9ffa5": 1798116832.858414,
   "1ae620a6ad2c": 1798035828.788306,
-  "1aef8193a96b": 1797853841.507304,
   "1b0ea39fe9ab": 1798113053.491922,
   "1c16d85dd003": 1798037809.173055,
   "1cbe160fc3ae": 1798040611.942614,
@@ -1224,6 +1223,7 @@
   "49e810befda7": 1797886598.406313,
   "49f4319b11f6": 1797856483.580837,
   "4a763c7cb922": 1797864731.978444,
+  "4a81f93053e5": 1798199447.840678,
   "4abe15cd0d24": 1798148775.311707,
   "4ae282dce084": 1797857718.922097,
   "4b0fd87d30fe": 1797869809.414299,
@@ -1388,7 +1388,6 @@
   "7c73abe5b844": 1798040611.942614,
   "7ca4734679e6": 1798193253.214699,
   "7d3ce5d67be1": 1797966346.746045,
-  "7d4a909927b1": 1797853475.359995,
   "7e0d7897f44e": 1798144624.558733,
   "7e75bd9c60c0": 1797961120.130102,
   "7e8eff6992ad": 1797967689.156483,
@@ -1640,7 +1639,6 @@
   "d9455924a20b": 1797861905.382707,
   "da6ee63c9b68": 1798136252.703287,
   "daeb1fc0f65b": 1797948784.212733,
-  "db55b93b04c8": 1797853475.359995,
   "db838373fdcc": 1798019108.422525,
   "db838a2a62b3": 1797867476.222282,
   "dbaf8a129bc6": 1798118766.847421,
@@ -2836,24 +2834,6 @@
     "november",
     "rate",
     "rises"
-   ]
-  },
-  "1aef8193a96b": {
-   "t": 1797853841.507304,
-   "tk": null,
-   "w": [
-    "cap",
-    "chart",
-    "coinbase",
-    "live",
-    "market",
-    "news",
-    "price",
-    "spacex",
-    "spcxc",
-    "today",
-    "tokenized",
-    "usd"
    ]
   },
   "1b0ea39fe9ab": {
@@ -4905,6 +4885,26 @@
     "portfolio",
     "tech",
     "two"
+   ]
+  },
+  "4a81f93053e5": {
+   "t": 1798199447.840678,
+   "tk": null,
+   "w": [
+    "138",
+    "6",
+    "billion",
+    "cash",
+    "combined",
+    "face",
+    "growing",
+    "holdings",
+    "interest",
+    "investor",
+    "majors",
+    "oil",
+    "projects",
+    "reach"
    ]
   },
   "4abe15cd0d24": {
@@ -7398,18 +7398,6 @@
     "two",
     "what",
     "why"
-   ]
-  },
-  "7d4a909927b1": {
-   "t": 1797853475.359995,
-   "tk": null,
-   "w": [
-    "29bn",
-    "brands",
-    "imperial",
-    "offer",
-    "receives",
-    "takeover"
    ]
   },
   "7e0d7897f44e": {
@@ -11183,24 +11171,6 @@
     "quantum",
     "receives",
     "security"
-   ]
-  },
-  "db55b93b04c8": {
-   "t": 1797853475.359995,
-   "tk": null,
-   "w": [
-    "75",
-    "8",
-    "altria",
-    "brands",
-    "falls",
-    "imperial",
-    "linked",
-    "logista",
-    "market",
-    "offer",
-    "rejecting",
-    "takeover"
    ]
   },
   "db838373fdcc": {
