@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Investing.com",
-   "t": 1798122341.939198,
-   "title": "Bitcoin rally lifts Coinbase, Strategy and Robinhood shares",
-   "ts": 1798120118.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdDQtUHVmUDlkN2ZiR0QxdW1Gck1hMzREQjdrUWc1ZGRZYjJBSWgta1lqRWpzdkxTZ1RaRkR4amRNX3pLeXQwMW5mLU5nQlV4c0twSlp2Ujlxc2xUX2R6TFNGcjgtMmg3X1ljUXdpR0FIQjhyTEgyaHc2UWQzRGtLWGxTX1RROS1Zam1aSERwWWNjSzNGbEZJVHlYQmRDV01tdGs0R3cwSzN3TUQ3WksxUVZ5MUNqQQ?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Investing.com",
-   "t": 1798122341.939198,
-   "title": "XPLR Infrastructure stock soars on Ares acquisition deal at $11 per unit",
-   "ts": 1798119749.0,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb2tITktUNlJqQy1vTmZaZ2IzdE9ZZ1BSeXJ4b0R5ekxKWmFkMTc4WTV3NU8tVjhKM1pPVGd2M2tKRGNZWEVXcjR6SmhaZURwTkViZjl4RkhVdFdzc1U1bU9Rb2RXYThDX2ZVZ29iNF9OWVNfRGRZVnRMMS1yQkYxc3ZUVHF5ZFNXUkdlM3kxR2kxQVEzLUZGS3VQRnBHbVVocTVLMElSdUpScTgxbng4eUpZRGZwUmdyUGl4MGZURy1ZRmlnMlgw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "scanx.trade",
    "t": 1798122341.939198,
    "title": "Commercial Metals Latest Results: EPS seen at $1.67, revenue at $2.55 billion",
@@ -979,6 +961,24 @@
    "title": "Salesforce’s 15% One Month Drop Caps a Volatile Year: Guggenheim Predicts 90% Returns in 12 Months",
    "ts": 1798201963.0,
    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNemhuSDAtYU5MRHdrRGNQeWRQSEhlalZ4dzNrNjlXbTRwTnJockgzWHNaanNRWnFwbEx4Q3hEMmREcS02MUUzRWRaUzJWbkJVRnpMTndEVThndkt0aDdFWlhXLUFwbWxLdUF6RmUxbE1HTkEtVk9lZmVfWURUUWFMYVhTdlpfZ3BIZWk3S2lvdkhLOGdGUHVrZlJYc3VNNGFWU3k4RXBSbDZkYW5uNHBYb1liaFYzblVmdHZIRW9WWEM3QjlWMW9heF9HbHNTUmkxRS0yemdQSFdKUVRlT0oxcUFTQTdqbHZDZTc1LXRfZHM2UEY3bHdiUjlRQUFHNUZPT2tLaVhhWTRoUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "FinanceFeeds",
+   "t": 1798205109.084739,
+   "title": "Why Is Meta Stock Up? A 12% Run in Seven Sessions Into Christmas",
+   "ts": 1798204648.0,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tallGM0NUZGlLZFpTWGJiVGhSQnVISENlaDcwdlh1OXVCQXpuSTdKTVl5R2ljUEZCblVNMWlfOEs3czFDeG93dHN0LXc2d0xjUWVXVnpwMWRhek52UkhvelVQbUVoUW5KQmRKYnRPQ1lvbFJ0dXhJ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "FinanceFeeds",
+   "t": 1798205109.084739,
+   "title": "SpaceX Stock $155: Nvidia-Report Gain Holds Into Christmas",
+   "ts": 1798204845.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRFRhSUgxeHNzZ1B4dS1yWFBySUctVUZYZVpyWElCUmVNZXN6aUJ3dzZmRmpURjdSMFRFNFJheHFwMmQtM2J3ZXZvcW5RYUZvZVZSRTlTUXlaeFlJZW8tbXVNclczc3BxdmRsTE9sdnY3UjNNYUtON09pYzVCckxrQmpkeDk2UV95V01IVXpmcEJoQlQy?oc=5"
   }
  ],
  "journal": [],
@@ -1275,6 +1275,7 @@
   "5a35aadf6b47": 1798007847.322823,
   "5a63461ceb71": 1798092598.519681,
   "5a8d6a514f00": 1797889733.760854,
+  "5aaf357f5f37": 1798205109.084739,
   "5ae3e447751f": 1797890515.137584,
   "5b0c1e38f233": 1798020534.814104,
   "5b9abc9ef9f5": 1798062590.821732,
@@ -1627,6 +1628,7 @@
   "d7a9d3a1ca77": 1798130446.789678,
   "d80ffb44a49e": 1797939040.607495,
   "d8794b896df6": 1798049247.316104,
+  "d8af692cea7e": 1798205109.084739,
   "d90422d537e0": 1798109203.935069,
   "d9455924a20b": 1797861905.382707,
   "da6ee63c9b68": 1798136252.703287,
@@ -5678,6 +5680,18 @@
     "one",
     "session",
     "trillion"
+   ]
+  },
+  "5aaf357f5f37": {
+   "t": 1798205109.084739,
+   "tk": null,
+   "w": [
+    "155",
+    "christmas",
+    "gain",
+    "holds",
+    "nvidia",
+    "spacex"
    ]
   },
   "5b0c1e38f233": {
@@ -10982,6 +10996,19 @@
     "rate",
     "test",
     "year"
+   ]
+  },
+  "d8af692cea7e": {
+   "t": 1798205109.084739,
+   "tk": null,
+   "w": [
+    "12",
+    "christmas",
+    "meta",
+    "run",
+    "sessions",
+    "seven",
+    "why"
    ]
   },
   "d90422d537e0": {
