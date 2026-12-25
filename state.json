@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1798129130.111464,
-   "title": "Putin: Ceasefire is being respected as a whole|FJ",
-   "ts": 1798128695.0,
-   "url": "https://t.me/FinancialJuice/154788"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "Yahoo Finance",
    "t": 1798129624.283281,
@@ -979,6 +970,15 @@
    "title": "Could the AI Stock Bubble Burst in 2027? RBC Warning Puts Nvidia and AMD Stocks in Focus",
    "ts": 1798234771.0,
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3bnlaX18tY2l1bXNrRUxxc2NWbFNaZ010ODlmWWJncHdnV0VOcEJyWmtUZUVmSWJxcDV4c05xRjUtajRrV3F2NVlxMW1BYVdIMmtvOFNrY2lOUHJmbmFHNjI0bnZ3Rmp0MWtfWnF6Ql9wTHNLdFFqQ2loakY?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "TIKR.com",
+   "t": 1798235984.003219,
+   "title": "A $12 Billion Fund Has 22% of Its Stock Portfolio in Mastercard. Shares Have Climbed 24% Since Sept. 30",
+   "ts": 1798235775.0,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdXRmT0lBcXgwSWwtQzNBT0htcldtODNFczdsRnh2d0tYMzVyYnY5WXdidEswdWswTmJMdko2NW53YVM1U0VOb0pNR3NUb09Xb2NTUG1IOFRlNkp5a3ZmMzNXeWZqazRUVjZuUWFjR3dUTm9lLTNKeHFLbW42WUZHVTlablB3aDU1VzRJUzFOcmlpZXdYLXluWXEwcUtCa3piQWl1X3haSU5lZmt6ZjBCRFYxSG9BdGp4V2Jjcjd2WWVZZw?oc=5"
   }
  ],
  "journal": [],
@@ -1328,6 +1328,7 @@
   "7f4d99154781": 1798029222.863748,
   "7fb3328a991c": 1798008389.294938,
   "80cf900ba657": 1798041053.50026,
+  "81c34fdc3c65": 1798235984.003219,
   "826356304740": 1797959488.358705,
   "82a1784b37f9": 1798036654.939788,
   "82da70ff72eb": 1798057925.773715,
@@ -1374,7 +1375,6 @@
   "9237afc43423": 1797954670.695617,
   "92484ee16207": 1797939804.606693,
   "9499e52d8af2": 1797919777.276838,
-  "94b5e05cdfbc": 1797890101.668295,
   "94c45a2b995a": 1798123176.263633,
   "94e2af559e7f": 1798029222.863748,
   "95c55a74561b": 1798208691.683399,
@@ -1569,7 +1569,6 @@
   "e696e89e01ea": 1798134657.807233,
   "e6ba4d36a274": 1798019485.294967,
   "e73bbb3ca6f9": 1798032931.187473,
-  "e86c073a6227": 1797890101.668295,
   "e8734abf7220": 1797974220.673465,
   "e8eb2a57dca5": 1798118337.292006,
   "e972278f9205": 1798183397.733858,
@@ -6322,6 +6321,25 @@
     "signals"
    ]
   },
+  "81c34fdc3c65": {
+   "t": 1798235984.003219,
+   "tk": null,
+   "w": [
+    "12",
+    "22",
+    "24",
+    "30",
+    "billion",
+    "climbed",
+    "fund",
+    "has",
+    "have",
+    "mastercard",
+    "portfolio",
+    "sept",
+    "since"
+   ]
+  },
   "826356304740": {
    "t": 1797959488.358705,
    "tk": null,
@@ -6977,21 +6995,6 @@
     "route",
     "surges",
     "take"
-   ]
-  },
-  "94b5e05cdfbc": {
-   "t": 1797890101.668295,
-   "tk": null,
-   "w": [
-    "1",
-    "default",
-    "earth",
-    "government",
-    "package",
-    "rare",
-    "risk",
-    "usa",
-    "warns"
    ]
   },
   "94c45a2b995a": {
