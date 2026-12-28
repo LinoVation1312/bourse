@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798130446.789678,
-   "title": "Underweight Position in Nvidia Corp. (NVDA) Detracted as Shares Surged on AI Chip Demand",
-   "ts": 1798129655.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3lsMEh0cVhCNnp3bnVhNi1ydTNDSjZZQUo0R2VNNzI2My1Za1VDMktwWVhpYlo2Ti1RVXY0dGItZzZROU5FNnByVnpnWlR5RXVSWW5Wamw5OF9ZU2dYRk9RUVB5VmdjRlF1LTdBNExDblJRdDNyMGpCeUlLOVJ0WHVEdXg3WUo1OVo3SlhTRS1VaG9Rcm1BeENSaWQ3dW5yby1oXw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
-   "src": "CBS News",
-   "t": 1798130446.789678,
-   "title": "Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore",
-   "ts": 1798120020.0,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHlFUnkyMnl4WjYtc3dST09pMkFLS1VVbVNEcGwtRDJ4MlFyRUc4S0d2bFBKd2xGUS1lekgtTWNGczFYOHBqRUdQNEFHY3UxdUNsSzJoaEU3WmpyNE5lVVIzMG9RMGdEdS1PSGFsNmVmNjFrMlJldldFa2plLXo0enB6MEZkMEhGUFlYUFpEMUI?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "CryptoRank",
@@ -979,6 +961,24 @@
    "title": "Why Did Cyient DLM Shares Crash 20% in Today’s Trading Session?",
    "ts": 1798435932.0,
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUTlxYW1yeHpZZHUxSjRTUXZ4Sklnd0ZhVnVIc2FEZExfck1xMVlmNjh6SVRvdzVScnhWRm5UakZKY2ZDNEc2bTkzZU1rYWRLeHZRR3NzZEU0Q3QtU3lxUE5zYVpSa2hwZHJaVVRIS2V4LTd0R2ZxbEZzRmVMelpVb0JKblFILXhnNWRIaEJsbFc2NG05UHFmNlV0MFp3dTR4a2c1VlpnU0pyeEU?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "富途牛牛",
+   "t": 1798441277.567358,
+   "title": "Year-End Review | Top Gainers Among High-Yield Hong Kong Stocks Revealed! Haimeng International Soars Nearly 86%, While China National Heavy Duty Truck Group and COSCO Shipping Holdings Offer Both Capital Gains and Dividends",
+   "ts": 1798440503.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMnJKT2U0WkRoMmZRMHk4Y0F3ZjBoQVFEVFJMN0ZGdEtWdTVkVzVCS3I4Smhia2FmU0NkOGNfQ0xrS195Q19ZUTZLM21YX1dTaHhsSDFYLWJQbkUzdGs4dGVMZ3RzQVJLdXVtcGgzeG5vdC1hMXNjdUhUWGl4Sk9UVzE4c0QyZVhVbHA1Wmczcm5GRGJDZ2pxSktsdmJnZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Financial Express",
+   "t": 1798441277.567358,
+   "title": "Govt eyes 49% FPI limit in PSU banks: Jefferies maps impact on SBI and other lenders",
+   "ts": 1798438984.0,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREtBT240TWV0dHJhT1VQbkpkb2ZpRXA2U211LTJxemQzb01hN0gzelQ0RUtMVVlrZDJEcTFaOS16ZXZ0Rk9BRHdCNkQxR3Atdi12YjZxdTd1Vl80NHh0WnA5TTR2dGg0WGhDb05CNk1uSERDRjFNTTJSZ0JDRzVPT2VmdWtXckZwN0NRbTNhWmdmamd2bzJySHVWZm1yWWQ4LThkcFV4TW5ybDQ4LVBBVy1hd0I3QURhUmFBQ2k0VGIwOFg2UnJhWEY2d9IB0gFBVV95cUxPMlZFR3RjNjRIR0JPYTFLUnNIRmU5UHJrLTR6NUJDZDlOamJHZUtVSWVmY0JGVVJUaHhDQmRSNUl2TWdpX1AzS245ZzVlcEZGWXNYclI2c3phTlZDNzUtZTJRMlJLWFZZM1pzQ2VnM2FMRWNiQUkwRC13OEZLcW5COHpXUElhRk5lcmd3eldRcU5FODY0X1VmdUY2OXJIakFiNE5yU3ZYUUtIMXptZ2lPTlRpRUl0ekJwTkpLaEZhOW1qZHFZSkp5NmZ2OEhfSWV3Znc?oc=5"
   }
  ],
  "journal": [],
@@ -1029,6 +1029,7 @@
   "192aca2f09fa": 1798179114.82449,
   "1add6dc9ffa5": 1798116832.858414,
   "1b0ea39fe9ab": 1798113053.491922,
+  "1be61b563091": 1798441277.567358,
   "1f0d4fef1279": 1798128689.338497,
   "1f3783c246a2": 1798122341.939198,
   "21131c37f787": 1798106213.193893,
@@ -1067,6 +1068,7 @@
   "5a0b1c85dc54": 1798150219.04191,
   "5aaf357f5f37": 1798205109.084739,
   "5b774a539e21": 1798439314.066546,
+  "5dd2d1c7e15b": 1798441277.567358,
   "5e63011aacc5": 1798125529.50263,
   "5e7356f81884": 1798119176.470428,
   "5effa4e9f011": 1798197407.107107,
@@ -1075,7 +1077,6 @@
   "634ea9753554": 1798126397.885478,
   "67a6027cd4dd": 1798097754.34795,
   "683aeceb39e4": 1798125070.311707,
-  "690b677250c5": 1798095568.41742,
   "6a025f861f76": 1798115593.613953,
   "6cb7ff2e8009": 1798109583.368901,
   "6eae66822f26": 1798102171.258097,
@@ -1178,7 +1179,6 @@
   "f76c6d55e590": 1798117932.713015,
   "f97c9d98458b": 1798148003.182096,
   "f9cf5b76328e": 1798150219.04191,
-  "fb867482f326": 1798095568.41742,
   "fe84dcc979e6": 1798182897.41247
  },
  "news_sigs": {
@@ -1445,6 +1445,43 @@
     "pick",
     "sticks",
     "top"
+   ]
+  },
+  "1be61b563091": {
+   "t": 1798441277.567358,
+   "tk": null,
+   "w": [
+    "86",
+    "among",
+    "both",
+    "capital",
+    "china",
+    "cosco",
+    "dividends",
+    "duty",
+    "end",
+    "gainers",
+    "gains",
+    "group",
+    "haimeng",
+    "heavy",
+    "high",
+    "holdings",
+    "hong",
+    "international",
+    "kong",
+    "national",
+    "nearly",
+    "offer",
+    "revealed",
+    "review",
+    "shipping",
+    "soars",
+    "top",
+    "truck",
+    "while",
+    "year",
+    "yield"
    ]
   },
   "1f0d4fef1279": {
@@ -2046,6 +2083,25 @@
     "while"
    ]
   },
+  "5dd2d1c7e15b": {
+   "t": 1798441277.567358,
+   "tk": null,
+   "w": [
+    "49",
+    "banks",
+    "eyes",
+    "fpi",
+    "govt",
+    "impact",
+    "jefferies",
+    "lenders",
+    "limit",
+    "maps",
+    "other",
+    "psu",
+    "sbi"
+   ]
+  },
   "5e63011aacc5": {
    "t": 1798125529.50263,
    "tk": null,
@@ -2185,22 +2241,6 @@
     "sells",
     "week",
     "yield"
-   ]
-  },
-  "690b677250c5": {
-   "t": 1798095568.41742,
-   "tk": null,
-   "w": [
-    "5",
-    "525",
-    "block",
-    "deal",
-    "high",
-    "jump",
-    "near",
-    "pharmalab",
-    "record",
-    "symbiotec"
    ]
   },
   "6a025f861f76": {
@@ -3898,28 +3938,6 @@
     "spending",
     "spree",
     "today"
-   ]
-  },
-  "fb867482f326": {
-   "t": 1798095568.41742,
-   "tk": null,
-   "w": [
-    "7",
-    "chains",
-    "crashes",
-    "decodes",
-    "expert",
-    "falling",
-    "large",
-    "outlook",
-    "price",
-    "share",
-    "supply",
-    "technical",
-    "today",
-    "trade",
-    "tvs",
-    "why"
    ]
   },
   "fe84dcc979e6": {
