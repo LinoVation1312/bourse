@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "MarketsMojo",
-   "t": 1798444494.381376,
-   "title": "Markets Rally, But Premier Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off",
-   "ts": 1798441521.0,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVAxS0JKT1dBRmJFSjg2LU1GYTQ0QVE2RW03OHJSY2lxRVk3NFVnQlNuOVExNXdmVlo4Z09uVWhWRGU4V2FjN0lnbU9rUzVOY1ZiMFJCOFlRVlNXZ0o1d2tzd1BLbnMwZGhtOEI5cEM5S1ZuemdueW5TTFZkek1TdFRVSjBYLWVZOXN6enctN0xUSkNUS0pfOHJ4bTRWNE16RklyV0oyZXg1YmRtY3Z4YXA3MzVzRmZKMmpTdE53?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "AOL.com",
-   "t": 1798444928.847371,
-   "title": "Not Micron. Not AMD. The Hottest Stock in the S&P 500 Is a COVID-19 Darling Now Up Roughly 750% This Year",
-   "ts": 1798444080.0,
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sQjNsWU9mT1JQWE9DUmplbkoyTjR0Y3o2el9YaE5QQkxKUU5GUUlZT1doRjlzWVMzUFM0ODFxempzNUNOTklMRU80MVlDOVBiMlhPaG9SZGxUYmJJX1VTZ1UxOFp6Tk8zWTB3TU9iZVJGUzdTODNlWVdR?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 10,
    "src": "Seeking Alpha",
    "t": 1798445952.912823,
@@ -979,6 +961,24 @@
    "title": "'Starship Will Enable Radical Breakthroughs in Understanding the Universe,' Says Elon Musk. SpaceX Stock Has Surged 22% in a Month",
    "ts": 1798480260.0,
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSW1zakN6MFFRTXljRTZrV2tpdmxWVkhWZVlDM2tvRGRsVXFzUEpiMWZfVkRHNGF6VXpTakJ1YjNnTktEaFJ0dmRmYzZCR0JkVmlWSVRKdWxxekpSdzk4SUVwSk43QXBReHFVS3hVWV85TzRMank3d0J1VjlMNjl6MlM3Uk1CUGl2eWNQd2poTTRsV0FUYjRmTDZYakpqVHZ6TFpnbjhWbVlNc253UXF6MGJIWXh0b0dIQTkwb2R4c3psa0ZJUUJ3b2Y0UUlEYVpvcGhZSmJFbmU3Q1RRVy0wSTZab29XUXhla09jbTh3Y0pzT2RzdU1aX2M5VzhTdw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "PrimeXBT",
+   "t": 1798482410.709667,
+   "title": "Caterpillar Stock Plunged Nearly 8% as Nscale Paused a Data Center Project",
+   "ts": 1798480987.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPajVhRHFRUjFQZmpqaHJFM3lCUGRIM3h2Wm04QnJMcEtCSjhfSWRfOUd2SHlXSE1wVWlVVjJ2T0J4enhTd1kxaDRtZWtlQklrVmp5clI1dTRKUEQyWTJuMnl3VnJLOFo5UlJIcVpKdE94UTRuN1NfMThMS3FKMHN6WnV3X2dfM05lWHVJUmF6bjJKeG01d2pzVHVHUVpqYW4wcVE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798482410.709667,
+   "title": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide",
+   "ts": 1798480417.0,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTFJtT0RxOXdDakxGdHhnVDE3UmFvb0ZFRzZFOGJMQkF6d0g2MEdXMnNOTktqY010QWVOYmZPSlB6Y2Y1SHJVanZVaDNLdElQMjJzV3lDN1ZGeGxMQzlPQzJHWnB6Z09mYURTTGl1aTM5M3hCQVpob1BNYlo1bnQ1QzhsRTJxUHJSU1RvVnNR?oc=5"
   }
  ],
  "journal": [],
@@ -1011,7 +1011,6 @@
   ]
  },
  "news_seen": {
-  "02a5366239eb": 1798136793.600301,
   "02eb01de233b": 1798477560.617182,
   "03db77a081f7": 1798471154.464923,
   "0811a59d5f0d": 1798481087.998774,
@@ -1100,6 +1099,7 @@
   "789382d577e1": 1798453617.652037,
   "7918c594bc76": 1798235232.24426,
   "7ca4734679e6": 1798193253.214699,
+  "7d7d5a51e15e": 1798482410.709667,
   "7e0d7897f44e": 1798144624.558733,
   "7fb026103b3b": 1798477560.617182,
   "80f8bc7ba4cf": 1798466227.987169,
@@ -1108,6 +1108,7 @@
   "85cb35648eb4": 1798469208.110612,
   "85d632559694": 1798465065.056275,
   "86ba5034cd71": 1798230270.242147,
+  "880e7f7931b8": 1798482410.709667,
   "899003ae0e1c": 1798203498.74645,
   "8a87782cab01": 1798443704.698053,
   "8c3e1043af50": 1798445952.912823,
@@ -1153,7 +1154,6 @@
   "c251eda4a16b": 1798443704.698053,
   "c2ece438866c": 1798208691.683399,
   "c6bbcf1bf6bc": 1798455594.212419,
-  "c77dc1ff697c": 1798136252.703287,
   "c903c5bd36b4": 1798139403.002747,
   "ce915df24b97": 1798475794.569379,
   "cfaa12c78d07": 1798447530.222882,
@@ -1163,7 +1163,6 @@
   "d83ad7c8027b": 1798476994.775347,
   "d8af692cea7e": 1798205109.084739,
   "d9068d424497": 1798207844.685761,
-  "da6ee63c9b68": 1798136252.703287,
   "dc13826bf623": 1798453617.652037,
   "dda3520b1b6b": 1798201900.954717,
   "de59356cd96a": 1798450527.817245,
@@ -1171,7 +1170,6 @@
   "e14fa7273086": 1798197017.766031,
   "e5f5d081f4cf": 1798439314.066546,
   "e972278f9205": 1798183397.733858,
-  "ed2bde2d581b": 1798136793.600301,
   "eee15c77b790": 1798459084.14048,
   "efb5bd77aa1f": 1798470737.996515,
   "f07085ae5c96": 1798222381.903022,
@@ -1186,21 +1184,6 @@
   "fe84dcc979e6": 1798182897.41247
  },
  "news_sigs": {
-  "02a5366239eb": {
-   "t": 1798136793.600301,
-   "tk": null,
-   "w": [
-    "bill",
-    "controls",
-    "despite",
-    "export",
-    "reservations",
-    "sign",
-    "sweeping",
-    "trump",
-    "will"
-   ]
-  },
   "02eb01de233b": {
    "t": 1798477560.617182,
    "tk": null,
@@ -2562,6 +2545,21 @@
     "why"
    ]
   },
+  "7d7d5a51e15e": {
+   "t": 1798482410.709667,
+   "tk": null,
+   "w": [
+    "8",
+    "caterpillar",
+    "center",
+    "data",
+    "nearly",
+    "nscale",
+    "paused",
+    "plunged",
+    "project"
+   ]
+  },
   "7e0d7897f44e": {
    "t": 1798144624.558733,
    "tk": null,
@@ -2697,6 +2695,27 @@
     "out",
     "quantum",
     "wiped"
+   ]
+  },
+  "880e7f7931b8": {
+   "t": 1798482410.709667,
+   "tk": null,
+   "w": [
+    "120",
+    "16",
+    "7",
+    "amd",
+    "ceo",
+    "despite",
+    "earlier",
+    "lisa",
+    "million",
+    "month",
+    "slide",
+    "sold",
+    "still",
+    "weekly",
+    "year"
    ]
   },
   "899003ae0e1c": {
@@ -3390,26 +3409,6 @@
     "top"
    ]
   },
-  "c77dc1ff697c": {
-   "t": 1798136252.703287,
-   "tk": null,
-   "w": [
-    "alphabet",
-    "anthropic",
-    "cap",
-    "here",
-    "hint",
-    "how",
-    "market",
-    "much",
-    "now",
-    "part",
-    "significant",
-    "spacex",
-    "stake",
-    "worth"
-   ]
-  },
   "c903c5bd36b4": {
    "t": 1798139403.002747,
    "tk": null,
@@ -3538,27 +3537,6 @@
     "rally"
    ]
   },
-  "da6ee63c9b68": {
-   "t": 1798136252.703287,
-   "tk": null,
-   "w": [
-    "9",
-    "black",
-    "could",
-    "deal",
-    "fund",
-    "future",
-    "gary",
-    "merger",
-    "resume",
-    "see",
-    "spacex",
-    "talks",
-    "tesla",
-    "week",
-    "year"
-   ]
-  },
   "dc13826bf623": {
    "t": 1798453617.652037,
    "tk": null,
@@ -3663,19 +3641,6 @@
     "sees",
     "upside",
     "veerya"
-   ]
-  },
-  "ed2bde2d581b": {
-   "t": 1798136793.600301,
-   "tk": null,
-   "w": [
-    "bill",
-    "bipartisan",
-    "controls",
-    "export",
-    "plans",
-    "sign",
-    "trump"
    ]
   },
   "eee15c77b790": {
