@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1798444109.057824,
-   "title": "Japan's November oil imports rise 5.3% y/y as US shipments surge",
-   "ts": 1798442136.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUjF3TUo4cE1mRmJjYTg1MjVtR0RlS29GMFAxXzBGMVBvejl1VkNTbndERnR5akhDdGVlT3hjQ2RTVFJQY0xGU1FaVldzckR6dmlrQmZBczF4V05WakkwS1NtTnI0VC1rTVpLaXNmYjRFd1hWemRGUUc5SDh3ZURBQTlLQkFTYVdrWkhSdjdKNmtocnZGYUFMcUJOVWJfQ1RJQ0Vsd2NmYUdJRk1oUElDYmFkb2VBSlE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Multibagg AI",
-   "t": 1798444109.057824,
-   "title": "Sharvaya Metals Ltd Promoters Acquire 11,31,375 Allotted Shares",
-   "ts": 1798441197.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONW1JN0ZyNlhKWmtvNXlJeExzODhVSjZVbWliWmFJc1BwN0J3Y3VJY3c2aE14ekM1NXE4YlZXR2ZOUTVjQm53Y2FCeFBiYzhfQ20tajFkUF9lRVJaOG42Mml3UWxfSllmZDh3dk5BZ21zb1ZKQ3Ezbml4QzM0TDVCdzJOazJLVk1TUWlDek5vSldjNXdNaElMemVB?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "MarketsMojo",
@@ -979,6 +961,24 @@
    "title": "USA Rare Earth Surges 30% in Five Trading Sessions as China Weighs Export Restrictions. The Rare Earths Ex-China ETF Gains 12%",
    "ts": 1798478628.0,
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUElVeEhlb2w3cGxjdWRuMFAwb0p0VVRCNUdFd2c3RVExTk91aWxnNXFxVkYwUWRRV1NfbHNUZlY1UkFXU2hoY0VJQmgwMlZBajBKUWsybWVKUDBOQjFyTkhBX1hYS3RfdzdWZGhaekU5bVpoMWI4MW1PVTBhQVVLOTM4blB6S05VdjNLVXA2X2k5WVE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1798481087.998774,
+   "title": "Treasury WI 5-year yield 4.880% before $70 billion auction.|FJ",
+   "ts": 1798480840.0,
+   "url": "https://t.me/FinancialJuice/154888"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "24/7 Wall St.",
+   "t": 1798481087.998774,
+   "title": "'Starship Will Enable Radical Breakthroughs in Understanding the Universe,' Says Elon Musk. SpaceX Stock Has Surged 22% in a Month",
+   "ts": 1798480260.0,
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSW1zakN6MFFRTXljRTZrV2tpdmxWVkhWZVlDM2tvRGRsVXFzUEpiMWZfVkRHNGF6VXpTakJ1YjNnTktEaFJ0dmRmYzZCR0JkVmlWSVRKdWxxekpSdzk4SUVwSk43QXBReHFVS3hVWV85TzRMank3d0J1VjlMNjl6MlM3Uk1CUGl2eWNQd2poTTRsV0FUYjRmTDZYakpqVHZ6TFpnbjhWbVlNc253UXF6MGJIWXh0b0dIQTkwb2R4c3psa0ZJUUJ3b2Y0UUlEYVpvcGhZSmJFbmU3Q1RRVy0wSTZab29XUXhla09jbTh3Y0pzT2RzdU1aX2M5VzhTdw?oc=5"
   }
  ],
  "journal": [],
@@ -1014,6 +1014,7 @@
   "02a5366239eb": 1798136793.600301,
   "02eb01de233b": 1798477560.617182,
   "03db77a081f7": 1798471154.464923,
+  "0811a59d5f0d": 1798481087.998774,
   "084be9b0da0b": 1798476212.597588,
   "0851b495a0e0": 1798445952.912823,
   "0a7e450a4c4c": 1798445952.912823,
@@ -1145,7 +1146,6 @@
   "b29081abc4b6": 1798181735.63799,
   "b63bc822b369": 1798144624.558733,
   "b687570657b1": 1798179114.82449,
-  "b8571344cf13": 1798135033.237414,
   "b899562c174c": 1798464125.909236,
   "bb2f9b3945e2": 1798191449.214745,
   "bb4af22c7d3f": 1798460925.0286,
@@ -1178,6 +1178,7 @@
   "f3a2f9263b7c": 1798140584.099213,
   "f6403bdec069": 1798439314.066546,
   "f65bae8a23e2": 1798144146.363758,
+  "f90185f31c12": 1798481087.998774,
   "f938fc0edd80": 1798459084.14048,
   "f97c9d98458b": 1798148003.182096,
   "f9cf5b76328e": 1798150219.04191,
@@ -1228,6 +1229,22 @@
     "viktor",
     "war",
     "world"
+   ]
+  },
+  "0811a59d5f0d": {
+   "t": 1798481087.998774,
+   "tk": null,
+   "w": [
+    "4",
+    "5",
+    "70",
+    "880",
+    "auction",
+    "before",
+    "billion",
+    "treasury",
+    "year",
+    "yield"
    ]
   },
   "084be9b0da0b": {
@@ -3283,22 +3300,6 @@
     "paid"
    ]
   },
-  "b8571344cf13": {
-   "t": 1798135033.237414,
-   "tk": null,
-   "w": [
-    "2023",
-    "33",
-    "all",
-    "did",
-    "january",
-    "last",
-    "nvidia",
-    "rally",
-    "soared",
-    "year"
-   ]
-  },
   "b899562c174c": {
    "t": 1798464125.909236,
    "tk": null,
@@ -3793,6 +3794,26 @@
     "donné",
     "envoi",
     "noël"
+   ]
+  },
+  "f90185f31c12": {
+   "t": 1798481087.998774,
+   "tk": null,
+   "w": [
+    "22",
+    "breakthroughs",
+    "elon",
+    "enable",
+    "has",
+    "month",
+    "musk",
+    "radical",
+    "spacex",
+    "starship",
+    "surged",
+    "understanding",
+    "universe",
+    "will"
    ]
   },
   "f938fc0edd80": {
