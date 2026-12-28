@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798179114.82449,
-   "title": "Japan's unemployment rate rises to 2.5% in November",
-   "ts": 1798177196.0,
-   "url": "https://seekingalpha.com/news/4686700-japan-unemployment-rate-rises-to-25-in-november?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Invezz",
    "t": 1798179114.82449,
    "title": "Why oil prices face a supply-versus-war test in 2027",
@@ -979,6 +970,15 @@
    "title": "Ubisoft shares fall 2% but remain up 46.5% over one month following Tencent's entry",
    "ts": 1798459080.0,
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeWFnY0hUQlFrZGlvZXZjbzMyc3k1WW5zY2xzZ2ZsMGNsVldYelFwdm9UQ2cySDdyWDFGdlBqQm96Um03TjhqdHpPZWhvOWN5d0tydEltWVRsUndzRmM5V0tkYlQ4ZHhRekJHWmhlUW1xM1ZvaHZBQllPQXNJUnA4QldoTDNHRm8zMkFyY3ZCMGxYWnRMUzhBOC1HckJVdzRyVklwZlhNSVBfQlFZNGQycjJ5cWJPdm1YaUhHZWpGWGljLWtndGE1Y3VFbjE2SEJIUElMVW13RQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Idéal Investisseur",
+   "t": 1798460925.0286,
+   "title": "L'action Ubisoft cède 2 % et conserve +46,5 % sur un mois après l'entrée de Tencent",
+   "ts": 1798459080.0,
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSlF1UC1uWmg4MWt1MlgtN0FiLVQ5YWFwa2llN2hlcUZZNkl2MmU5ME1CajdBOXQ5dm1OYjRsZVotaFZMQS1yREVEZkdPYzI1UVJBNFgxM2RjeTJJdlhoaTVsUEsxdjVLV0ZoRVVsRzhBUFpuNlBib1hqc2gwbktEb1FiRF9UTmhJYUtnNkdNRkdQdEpod3BueFppZ3Y2eTQ5VXpRUEYzOFNLM2VFYTB2SlFzYkxMcnFBQ3RPckNsTEoxV1dKSFRvVTR3?oc=5"
   }
  ],
  "journal": [],
@@ -1080,6 +1080,7 @@
   "627bbedfba6b": 1798204634.5186,
   "633bb991c96b": 1798446640.884696,
   "634ea9753554": 1798126397.885478,
+  "667c88f76177": 1798460925.0286,
   "683aeceb39e4": 1798125070.311707,
   "689d96daf146": 1798454076.485898,
   "6a025f861f76": 1798115593.613953,
@@ -1142,6 +1143,7 @@
   "b72beae984f2": 1798118337.292006,
   "b8571344cf13": 1798135033.237414,
   "bb2f9b3945e2": 1798191449.214745,
+  "bb4af22c7d3f": 1798460925.0286,
   "c251eda4a16b": 1798443704.698053,
   "c2ece438866c": 1798208691.683399,
   "c4e6161cbff3": 1798118337.292006,
@@ -2294,6 +2296,23 @@
     "top",
     "you",
     "your"
+   ]
+  },
+  "667c88f76177": {
+   "t": 1798460925.0286,
+   "tk": null,
+   "w": [
+    "2",
+    "46",
+    "5",
+    "action",
+    "après",
+    "conserve",
+    "cède",
+    "entrée",
+    "mois",
+    "tencent",
+    "ubisoft"
    ]
   },
   "683aeceb39e4": {
