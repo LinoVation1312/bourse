@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Financial Times",
-   "t": 1798209454.551313,
-   "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
-   "ts": 1798207208.0,
-   "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Crypto Briefing",
@@ -979,6 +970,15 @@
    "title": "Europe's unexpected AI winners: 3 cybersecurity stocks that soared by up to 288%",
    "ts": 1798471766.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcmIwYzlqdlhhX0Z3S19sbVpaLWNhVk1KM3dfQW5HUUMxelMzLUVtSE94bzUtQXEtbXViNUVCQW9PNGZiY1p1b2FkNVZPdUUxelYxbjdINnlXVTNHTWpDdFd1dUFtZDlpUW9XOFZ0dzlPYlN3M0lfWVp4VW5PMmR2bzN3ZVBaeGo2ZTZOdDM0bWxaQndjR3dvT1Y0TQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1798473198.606916,
+   "title": "Anthropic stock has been soaring, while OpenAI has a $20 billion problem",
+   "ts": 1798472676.0,
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjRRbm5aVVVlck5HbWI4SFh0MmRNdnliR2RQSWNLNHEtLUtwbUhmaXctYWJaaEp5UzVERzNmTkNaRExJY0lwWXFST2toQjRlTzNNamNYYV9EcTNILW1aNlFQQXYwdWFhaTVOVHBXY3k0TWtaR09QSENTSVlEQlk5V24xbEJKMExLVGM3dWQ2WmxrZS1VM3ZFVy1IYlFNU09UaVpBdnJQR1dSN2dOSnZlRnkyQ25Ob2F0ZlhYRUJDN1BGZnZuVElKU3JR?oc=5"
   }
  ],
  "journal": [],
@@ -1091,6 +1091,7 @@
   "7703f045876d": 1798471154.464923,
   "77b1bf3edbca": 1798467958.38416,
   "77ba0af55866": 1798222381.903022,
+  "77c27fb370ea": 1798473198.606916,
   "77f5074820fa": 1798450924.683684,
   "782a30476af1": 1798132643.334048,
   "789382d577e1": 1798453617.652037,
@@ -2444,6 +2445,21 @@
     "security",
     "weekly",
     "xrp"
+   ]
+  },
+  "77c27fb370ea": {
+   "t": 1798473198.606916,
+   "tk": null,
+   "w": [
+    "20",
+    "anthropic",
+    "been",
+    "billion",
+    "has",
+    "openai",
+    "problem",
+    "soaring",
+    "while"
    ]
   },
   "77f5074820fa": {
