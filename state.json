@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Reuters",
-   "t": 1798144624.558733,
-   "title": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
-   "ts": 1798142513.0,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1798144624.558733,
@@ -979,6 +970,15 @@
    "title": "Cupid shares crash 8%, multibagger stock still up 260% in 2026; Key support, resistance levels to watch | Outlook ahead",
    "ts": 1798453347.0,
    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaUtGZFUtbUk2OHBCZ1lkMDZzTVpVWW95MHFTTXpOR2tpZzQwR052MDltcGlYSEFDR0djamJsUFlkc2N5UkR2U3FSLTltaUY2UFBPY1lsYlBrb19qM0ljNlU0R3BtcllZM2VJaVNtUVh0blVCQ1ZYczBLRDQ1NzhhUHhpX3ZvaTRxVlJJMVJHV3ByS21ZcEd1Y1pvc2NXZDBvb2pXcDg4LWxNRUlLTml4WnVlZWlYcjNodlRSN1dZNl9mRS01S0RacVlaM2VNeTlPYUhUNDBad1o0UHJWZE9tU2gzaWs0bXhtWFJ4MzRsWmFnbTE2UW96b25jam00dm5SM2o5RnQxd1JPbzRRUE930gGUAkFVX3lxTE9LaldnUFNsOTU1Q0g4bEFsSHVNWXhnU0NJQlZCU2VjczBpZzlBREFWc3FGOHF4SVVQR3ZJUjhnQWxCUW1pMWVYTVVzUE81ZGVFNVhqQnhYY1JlTXRrdVNzRWNpV2wwOU12RWNWUWhGMkRjRnlITjdiazdGVE0wZ0pWV3JNX3czdzZJdVpBSzNNTDYyQy0wOXFJTy1nYm5CdV9hUFloQU5WYUxsM3N5UHdBd01MbzNWQWc1VjQ4YmlKT3JkeG5fYVNyUTNxQjBmczhjR25HN0NlX25Bb01VQkVNc0V0SmRKMkpxRVdhUVZSTGhweDd3aUxTV09WbUw4MDJhZGZtVWZOaEZnLUFtREZnM09ZdA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1798455594.212419,
+   "title": "China’s top state banks to boost 2027 cybersecurity budgets by up to 15% as AI hacking fears mount",
+   "ts": 1798455244.0,
+   "url": "https://seekingalpha.com/news/4686803-chinas-top-state-banks-to-boost-2027-cybersecurity-budgets-by-up-to-15-as-ai-hacking-fears-mount?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1143,6 +1143,7 @@
   "c251eda4a16b": 1798443704.698053,
   "c2ece438866c": 1798208691.683399,
   "c4e6161cbff3": 1798118337.292006,
+  "c6bbcf1bf6bc": 1798455594.212419,
   "c77dc1ff697c": 1798136252.703287,
   "c7e5844afbfd": 1798127137.484129,
   "c903c5bd36b4": 1798139403.002747,
@@ -3260,6 +3261,24 @@
     "green",
     "investor",
     "xplr"
+   ]
+  },
+  "c6bbcf1bf6bc": {
+   "t": 1798455594.212419,
+   "tk": null,
+   "w": [
+    "15",
+    "2027",
+    "banks",
+    "boost",
+    "budgets",
+    "china",
+    "cybersecurity",
+    "fears",
+    "hacking",
+    "mount",
+    "state",
+    "top"
    ]
   },
   "c77dc1ff697c": {
