@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798208691.683399,
-   "title": "Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math",
-   "ts": 1798207653.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTTRzY295NjFqYnM1Z0l1aURVcVNkS3BFNEk1ZkFoYktoLW9pS2U4b1U2cDhWVUVYN3A2d3Z1WXQtbFNzNXBSTlJrTzBqaE04WTZRd255ZWJPYmxxdmVWUGRTdjBsS25fV1VweHYyTEFaNHUtT29KZXNxZjY3amxyMjJyM2xqMDduMkNDN3hlQVVjTUlmcUE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Financial Times",
    "t": 1798209454.551313,
@@ -979,6 +970,15 @@
    "title": "Snowflake Stock and Other US Software Names in Focus as Rate Cut Calls Grow",
    "ts": 1798470639.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQejl6RGFfQmg5MHNqMC1na3NJZ1c4STFlbkMyUjNvNnEwaXcxRkFHSVh1bU1kTXctUlNqMC1Yamx2bGEtc3JnZ1NQbTBHQ1ZNUGFsMURleHYxT0Zlc2NGWFhoR0F6cmp3THdtNkF1T0JoY25XaGwwR2hJTm1fRjA4LXJlUWRKNGx0amhQUjlUUU9MSDNKb2dwcFZRa1B4ME0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798472833.152388,
+   "title": "Europe's unexpected AI winners: 3 cybersecurity stocks that soared by up to 288%",
+   "ts": 1798471766.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcmIwYzlqdlhhX0Z3S19sbVpaLWNhVk1KM3dfQW5HUUMxelMzLUVtSE94bzUtQXEtbXViNUVCQW9PNGZiY1p1b2FkNVZPdUUxelYxbjdINnlXVTNHTWpDdFd1dUFtZDlpUW9XOFZ0dzlPYlN3M0lfWVp4VW5PMmR2bzN3ZVBaeGo2ZTZOdDM0bWxaQndjR3dvT1Y0TQ?oc=5"
   }
  ],
  "journal": [],
@@ -1018,6 +1018,7 @@
   "0a9f38ce9ee7": 1798219986.493041,
   "0b4e60eddf39": 1798470737.996515,
   "0c7876f1f307": 1798186007.438083,
+  "0e78025aeddc": 1798472833.152388,
   "0f81ec5cd9b5": 1798130073.75784,
   "101d0f7066c4": 1798129624.283281,
   "119d733c1f9a": 1798465065.056275,
@@ -1041,7 +1042,6 @@
   "2ec7aa13c745": 1798149525.781396,
   "2f5163179c2c": 1798450924.683684,
   "2f94d9ba70d0": 1798468811.386404,
-  "31c5c78d5f58": 1798127137.484129,
   "330e1e92d115": 1798466227.987169,
   "34505271b1cd": 1798450527.817245,
   "3723c41f6edf": 1798472011.73675,
@@ -1152,7 +1152,6 @@
   "c2ece438866c": 1798208691.683399,
   "c6bbcf1bf6bc": 1798455594.212419,
   "c77dc1ff697c": 1798136252.703287,
-  "c7e5844afbfd": 1798127137.484129,
   "c903c5bd36b4": 1798139403.002747,
   "cac82e43d5a2": 1798131215.017745,
   "cfaa12c78d07": 1798447530.222882,
@@ -1180,7 +1179,6 @@
   "f3a2f9263b7c": 1798140584.099213,
   "f6403bdec069": 1798439314.066546,
   "f65bae8a23e2": 1798144146.363758,
-  "f73bb8c95b22": 1798127137.484129,
   "f938fc0edd80": 1798459084.14048,
   "f97c9d98458b": 1798148003.182096,
   "f9cf5b76328e": 1798150219.04191,
@@ -1263,6 +1261,19 @@
     "keep",
     "microsoft",
     "will"
+   ]
+  },
+  "0e78025aeddc": {
+   "t": 1798472833.152388,
+   "tk": null,
+   "w": [
+    "288",
+    "3",
+    "cybersecurity",
+    "europe",
+    "soared",
+    "unexpected",
+    "winners"
    ]
   },
   "0f81ec5cd9b5": {
@@ -3364,20 +3375,6 @@
     "worth"
    ]
   },
-  "c7e5844afbfd": {
-   "t": 1798127137.484129,
-   "tk": null,
-   "w": [
-    "21",
-    "agility",
-    "aglt",
-    "extending",
-    "gain",
-    "monthly",
-    "rallies",
-    "robotics"
-   ]
-  },
   "c903c5bd36b4": {
    "t": 1798139403.002747,
    "tk": null,
@@ -3801,32 +3798,6 @@
     "donné",
     "envoi",
     "noël"
-   ]
-  },
-  "f73bb8c95b22": {
-   "t": 1798127137.484129,
-   "tk": null,
-   "w": [
-    "5",
-    "7",
-    "beijing",
-    "buys",
-    "ceo",
-    "critical",
-    "crml",
-    "extended",
-    "fell",
-    "just",
-    "metals",
-    "only",
-    "pause",
-    "retreated",
-    "sage",
-    "time",
-    "tony",
-    "trade",
-    "truce",
-    "washington"
    ]
   },
   "f938fc0edd80": {
