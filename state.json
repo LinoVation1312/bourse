@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Livemint",
-   "t": 1798449991.342079,
-   "title": "AJAX Engineering Share Price: Stock gains 37% in 6 months; What is fuelling the rally? Check brokerage target price",
-   "ts": 1798446838.0,
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNV3RES0dxYldoZ0I2cjdwN215dDU3NnFsRzhMTEgwcVZ4S0NyV1BrMWlrNkoxbVpfVVRoY2JaclZpaGNYZXBCWnk3VDczNmRrUzZEMDlCYVd0RDlQclF2SG90ZjIwUWJEZHdnbmFCZy16ckY3b3RPRjl3eDhrQzJmdEtialRaRWx2UkZmLUZLYUZlU1plYjdkY0pWS1lyNTNNYjdTb18tU2dHOE1PRFJIdi12TkZmdHF2OTcxSmFhQXNkMGduWGtNLVFnTGpEZDRWOVVHcFkxejVrRE51WlpQMDJXTUczTGw1Y2xjRjVIckhXMlBVeXNfemhwMjJySFd6U3ppSDNFc1gtbG0yMkxMUkQtb9IBkwJBVV95cUxNV3RES0dxYldoZ0I2cjdwN215dDU3NnFsRzhMTEgwcVZ4S0NyV1BrMWlrNkoxbVpfVVRoY2JaclZpaGNYZXBCWnk3VDczNmRrUzZEMDlCYVd0RDlQclF2SG90ZjIwUWJEZHdnbmFCZy16ckY3b3RPRjl3eDhrQzJmdEtialRaRWx2UkZmLUZLYUZlU1plYjdkY0pWS1lyNTNNYjdTb18tU2dHOE1PRFJIdi12TkZmdHF2OTcxSmFhQXNkMGduWGtNLVFnTGpEZDRWOVVHcFkxejVrRE51WlpQMDJXTUczTGw1Y2xjRjVIckhXMlBVeXNfemhwMjJySFd6U3ppSDNFc1gtbG0yMkxMUkQtbw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798450527.817245,
-   "title": "Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front.",
-   "ts": 1798449962.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcEdRTG5UNGs0ckJqSVRDTDlWZ3kwN2RhZVRUckRJUGh2djlEQUh1N0pJd3dmMEI0aUpKT0ctalVEbThnQzdEdDdaRm9vd0luV2g1a2pWNjlfY2tZTFF3UmNHVExjYXNDTUdlYWxGUElRZmRQMVV4X2hJX3BwTjU3UU1POHpWNi1RVl9ZeE5zRWJOTDdmN0ktbndqbHFpQU5CQmc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Reuters",
    "t": 1798450924.683684,
@@ -979,6 +961,24 @@
    "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why",
    "ts": 1798487765.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "MarketWatch",
+   "t": 1798491810.423637,
+   "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+   "ts": 1798491540.0,
+   "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798491810.423637,
+   "title": "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It.",
+   "ts": 1798490342.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEtxcmQ3bmhPSThJWGlXeldvWUsxek43dkNmUmdvRkZ0SFhfckh2UTBtclhyaEx3WE5URy1hYnNONUNHY0RBWUlLTWdJVkw4eDljNGEwRXdPakNWVklIOWdJdlVyWUVscmNpVlE2VDFhQWVvQkF3NHlIWThQWDVUNlZWaUlva0RqSExyOHg4RXNNWk9icHc?oc=5"
   }
  ],
  "journal": [],
@@ -1034,6 +1034,7 @@
   "1b6b4e2bc207": 1798468811.386404,
   "1be61b563091": 1798441277.567358,
   "1e7aa9cbe146": 1798486999.544013,
+  "202777c8ad11": 1798491810.423637,
   "232918b7843b": 1798472418.013204,
   "2357a6a4d9b8": 1798480542.923405,
   "24213a7a8388": 1798460071.802103,
@@ -1067,6 +1068,7 @@
   "48c536edbad3": 1798469593.11158,
   "4a81f93053e5": 1798199447.840678,
   "4abe15cd0d24": 1798148775.311707,
+  "4dd944c176cb": 1798491810.423637,
   "4ef5de5f95df": 1798192247.417696,
   "4f1f07058187": 1798219986.493041,
   "58a836a75ac7": 1798449991.342079,
@@ -1502,6 +1504,26 @@
     "share",
     "stance",
     "underweight"
+   ]
+  },
+  "202777c8ad11": {
+   "t": 1798491810.423637,
+   "tk": null,
+   "w": [
+    "1",
+    "20",
+    "30",
+    "about",
+    "change",
+    "could",
+    "gained",
+    "has",
+    "here",
+    "meta",
+    "mind",
+    "nov",
+    "number",
+    "since"
    ]
   },
   "232918b7843b": {
@@ -2027,6 +2049,24 @@
     "paid",
     "war",
     "way"
+   ]
+  },
+  "4dd944c176cb": {
+   "t": 1798491810.423637,
+   "tk": null,
+   "w": [
+    "america",
+    "biggest",
+    "calls",
+    "can",
+    "enemy",
+    "fed",
+    "here",
+    "hikes",
+    "rate",
+    "stop",
+    "trump",
+    "why"
    ]
   },
   "4ef5de5f95df": {
