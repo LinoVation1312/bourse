@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798134657.807233,
-   "title": "Billionaire John Paulson Had $1.14 Billion Riding on Just 3 Gold Stocks, and Their Value Climbed $99 Million Without Buying Another Share",
-   "ts": 1798133194.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTzFkb3BSVlpmaWJRY25aM2xfX29MNHd0RWQ3TThmTm91TnY5NUJFZGZhSldPSTJyY21oTEZscmNkMll4NEZ0Uk0wSzVzV0ZBTHdveWVVTExDQk00WTB0UFFCd19kRFlaZUpNcC1oVWltbTNZWmszb1dFeXRqY1YwSy1YUTh1UV9ILURJYW9mdEQxUmVlWXJ6OW9LemNDVHFHcHc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
    "t": 1798135033.237414,
@@ -979,6 +970,15 @@
    "title": "OYO Shares Jump 10%, Extend Rally After Stock Market Debut",
    "ts": 1798443998.0,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0wxWlhmR0FveWpzVmJ6a2tCcjU3RHF5N0dwMFhqMFZHUDlXNFdtcktncG0yakNQVzFxcW82eEVCVzI1czVkTm1BVmNReTRDeTAwSGc2eDd2c0RKeFFjWklXa29XbWtRMEZsNlAyaDZQRm1zNlhjbkhibzVUZU5mSDZGUm8xWE5FUXRaZkk2N0VzWHRGVVROSmpxR3pQcUVfMXfSAaoBQVVfeXFMTUtGVVJtanp5RGV3T1ZLZlFQalRsZWhHOEo0WWoxbzFkMkRrS2FidXZvY0VrdFk5YVJib1lrUkFXS21kczRNdzhNS2RWRk1pZ3lfY1RPZF9VQzVxNE9kMExEeFY5bjZHbExQZnpwUjlSZWVkRk5fT3lvQm1feGFMZFRIWTVHdGNvSFppWjZmNkhKZUhUNm9JV3NpUHdhMnJwaGgxeDlZUVpyOFE?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "MarketsMojo",
+   "t": 1798447530.222882,
+   "title": "Federal-Mogul Goetze (India) Ltd Surges 7.96% to Day's High",
+   "ts": 1798444087.0,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzVEZWZhRjJwM1lhMnZ3eENNaTZaRTlaVUNnNEV5ZENnSHRRdFV5SDVsU29jMlhpT3VLTWRiSjA3U0xlcFlLVDdYejhBSDMzM1BZZ0pmYW80ZVZ5TXdJTnRHaFdOeURPSlRaSzhfci05cENuVG41YTllR2ItNVo5bzBRY1IwOHpqN1VPMnR5RHd6VjdmR0RWYzR3bXdwR3R4bDIxNFdGbEdhSG15YUVITnp4MGtaeDd5b3Jya2VLTQ?oc=5"
   }
  ],
  "journal": [],
@@ -1130,7 +1130,6 @@
   "a7b983bb0aaf": 1798132643.334048,
   "aa80eb95e98f": 1798141779.248199,
   "ab81a56dadb3": 1798107926.043692,
-  "abb26a38eadc": 1798101773.296977,
   "ac8f01cea5b7": 1798116429.128763,
   "ae1b55205c87": 1798131597.396398,
   "aedf0d268d0f": 1798130446.789678,
@@ -1153,6 +1152,7 @@
   "cb9d14f21078": 1798122341.939198,
   "cc93d9861ff4": 1798123533.642293,
   "ccda9a64a4da": 1798118766.847421,
+  "cfaa12c78d07": 1798447530.222882,
   "d06eff2a27e2": 1798109583.368901,
   "d17d86070b38": 1798122764.450519,
   "d7a9d3a1ca77": 1798130446.789678,
@@ -3044,23 +3044,6 @@
     "what"
    ]
   },
-  "abb26a38eadc": {
-   "t": 1798101773.296977,
-   "tk": null,
-   "w": [
-    "20",
-    "driving",
-    "high",
-    "hit",
-    "ipo",
-    "jump",
-    "market",
-    "oyo",
-    "rally",
-    "record",
-    "what"
-   ]
-  },
   "ac8f01cea5b7": {
    "t": 1798116429.128763,
    "tk": null,
@@ -3449,6 +3432,22 @@
     "trêve",
     "unis",
     "états"
+   ]
+  },
+  "cfaa12c78d07": {
+   "t": 1798447530.222882,
+   "tk": null,
+   "w": [
+    "7",
+    "96",
+    "day",
+    "federal",
+    "goetze",
+    "high",
+    "india",
+    "ltd",
+    "mogul",
+    "surges"
    ]
   },
   "d06eff2a27e2": {
