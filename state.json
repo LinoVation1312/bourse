@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798191449.214745,
-   "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
-   "ts": 1798190762.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "The Economic Times",
-   "t": 1798192247.417696,
-   "title": "Vijay Kedia gives AI warning to cybersecurity stock investors after 72% rally in a month",
-   "ts": 1798190257.0,
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTkJpc0Y0dzFUazZmUXVOelVpOFpxVFVKb1RMcmpqN0NFeDViN1owSmNrTS12ZE1SalB5bUhtcmc0OXU1ZTZFdUdOOG1rRlFoUC15T3NIRzhNbzJ4MUNocWozMDZlai15V1ZtVWpiTENnYWRiRGllLUJYRmJoRXROS2tyNXlaNkxaQmgxeXRWcHFfRkhPd2Jkc0tEb1RlaXdkREFxVnBFUmktaDgtQ1VVN2xtbjJRdmJrSEJYVUZFWkxOUm1Jd1B6RUdidGJPQXZuSTBPd2JsSHltUkM2bHpzT282aDkyX1h3bWNsOEhmckUzSU3SAfgBQVVfeXFMTkw5UTQzTW9sS2E1Mm5XdlJGMWRVOXR5emdlVzBuamlGOTVXaXd3bjM4TzlUZC1OZDIzRWRERWR4THZoQWotaTFRMDl3M0ZTbUI4dE0zd2JPUllZWjBndlN6TUlJVF9XZHdmOG13Z1VXeHFSTi1xekhGbkNmLUNTc2VqRkJneC1OZGZuZTdkUU41OUpTRXdrZWMydl82a2ZReEJDRlhxSXF3SENxdXdCLWdtZ1h2eWtNRkFJbGJuX2FHSERpWGlEbW5nU005bWhGOVVDVDhhLWUwTDNzN1JmYmtmbnk3cXZ1eXhKeUlMakxOU2FWZVNVakU?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "MEXC",
-   "t": 1798193253.214699,
-   "title": "Why Is Anthropic Stock Up 14% in Two Days? What Claude Opus 5.6 Costs to Run",
-   "ts": 1798191694.0,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR1gzWkRHUFFFdkVfN3gyTWFNZjdhSFc3eTdzblZiVEtxcUhnVndIQnNNcjgtd1J2NmVXejhfaDJJUGVkUlE0bXB3X2d1N2QyQ3BSOTR2dDdOZHpjQUtLNUdTdlZNTlU0dzZvXzJmSktmRnFCSVoza1VFR3NYSk42NVNkbS11QXF5STVDODE0LXpMUzlTNzN6MF93SkYxN0RnYkZnak1veW9QM0RsdS1uVnhPR3NvYjFXbEwtQXZDMTM?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "BigGo Finance",
@@ -979,6 +952,33 @@
    "title": "Nvidia, Critical Metals, MSTR, Coinbase, Carnival, and More Stocks That Explain Today’s Market",
    "ts": 1798466460.0,
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14NHRLcFg0aGlrMEEyc3lyVFJyRm9QQTJBUWZXOGR1R3ZELVlGbUtQTjhpcFpfNUk3eGV3T2g4YUI5XzVmSnZ3N0wyLUgyUHpVZEU3LTlhanVRRXJOd3lISjJBa1Q?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1798467958.38416,
+   "title": "Trump says he will let export control bill become law without his signature",
+   "ts": 1798467673.0,
+   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798467958.38416,
+   "title": "VYM: A Diversified Dividend Anchor As Rate Hikes Test The Market (NYSEARCA:VYM)",
+   "ts": 1798467535.0,
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSFhreFlES2lNSlFJVG1DNklxWGx0Y1JpQVR5NDlQWXVjSFlQdWY4RFpRWTFpUk1SU1FCY1AzYUxEQThnTXBYa3ZIc0NOSUtQb1FySm1KX3hKYkwtRnlMTF9jM0NFUWY4bGZqYVc0TGZNWXZJb0x4VUhoZmxKN09BUHdTNzBGNUdscURqTjRpNEZ5NWZJUUl3SUNUMmxSOUN3WTdTZnJGaWhoSmUyWG54ZnlSX2FQanpTTjJIMTFaZDdGdmIzTEtxWV9xenBudw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Economic Times",
+   "t": 1798467958.38416,
+   "title": "Apple - From Apple to Nvidia: How MagSeven companies fared in 2026",
+   "ts": 1798464692.0,
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU0tHYllaSXVSWkIzMHJKczRZaG11bl9IbFFWS01xdERNZTA3bzRBWDgwVVFqM0l6WWpGVkU2NGQyVzRQLTcwS3FzelBFMUIxbGdURzk0bG5vSzJkVEVieW1ocUtwZGZ0QkVFVXU4WlU4Ukpja081LTRKdzBYR1V2SWVXQWZ1TGxCTUxuLUxDRTVrcUZCVGtManNLTS1BZ19kTHMweXFGQy0zam1Sa08zeGdSd0RoNUZVclphQ3J3NWRqd3RhRFdmV0EwakplbFRVeThKbEJvZGplSll4eEt0RW9YcHFNUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1029,7 +1029,6 @@
   "19cd2aed82f7": 1798453617.652037,
   "1be61b563091": 1798441277.567358,
   "1f0d4fef1279": 1798128689.338497,
-  "1f3783c246a2": 1798122341.939198,
   "24213a7a8388": 1798460071.802103,
   "282c46d06dad": 1798188577.778918,
   "2c5fea8a1641": 1798464125.909236,
@@ -1041,9 +1040,7 @@
   "330e1e92d115": 1798466227.987169,
   "34505271b1cd": 1798450527.817245,
   "36250db19393": 1798126762.909132,
-  "36fe2917b080": 1798122341.939198,
   "37a4213b99ad": 1798125070.311707,
-  "38bf64ba0f83": 1798122341.939198,
   "3a3d26bc6c67": 1798205515.427995,
   "3b8c119df365": 1798444928.847371,
   "3d978f70b3b5": 1798123533.642293,
@@ -1087,7 +1084,7 @@
   "72a2a662d42e": 1798444109.057824,
   "72b4cc6f2ebe": 1798451317.307967,
   "7549310b88ad": 1798130446.789678,
-  "76957882043a": 1798121919.222419,
+  "77b1bf3edbca": 1798467958.38416,
   "77ba0af55866": 1798222381.903022,
   "77f5074820fa": 1798450924.683684,
   "782a30476af1": 1798132643.334048,
@@ -1103,10 +1100,8 @@
   "86abc2bc99e4": 1798129130.111464,
   "86ba5034cd71": 1798230270.242147,
   "882dab0cf854": 1798125949.525893,
-  "88f069adbefc": 1798122341.939198,
   "899003ae0e1c": 1798203498.74645,
   "8a87782cab01": 1798443704.698053,
-  "8b7bbe07027a": 1798122341.939198,
   "8c3e1043af50": 1798445952.912823,
   "8dc43aa6083b": 1798148775.311707,
   "8e2a737431a0": 1798144624.558733,
@@ -1129,10 +1124,10 @@
   "9ff27f5ab8bf": 1798132643.334048,
   "a00890d5f590": 1798465065.056275,
   "a21f32aab0ab": 1798450924.683684,
-  "a3b90d996fdc": 1798122341.939198,
   "a73272ff546c": 1798137605.667563,
   "a77116df583b": 1798463597.55267,
   "a7b983bb0aaf": 1798132643.334048,
+  "a8f8b53be8fe": 1798467958.38416,
   "aa80eb95e98f": 1798141779.248199,
   "ae1b55205c87": 1798131597.396398,
   "aedf0d268d0f": 1798130446.789678,
@@ -1145,6 +1140,7 @@
   "b899562c174c": 1798464125.909236,
   "bb2f9b3945e2": 1798191449.214745,
   "bb4af22c7d3f": 1798460925.0286,
+  "c0d3ccab756a": 1798467958.38416,
   "c251eda4a16b": 1798443704.698053,
   "c2ece438866c": 1798208691.683399,
   "c6bbcf1bf6bc": 1798455594.212419,
@@ -1152,7 +1148,6 @@
   "c7e5844afbfd": 1798127137.484129,
   "c903c5bd36b4": 1798139403.002747,
   "cac82e43d5a2": 1798131215.017745,
-  "cb9d14f21078": 1798122341.939198,
   "cc93d9861ff4": 1798123533.642293,
   "cfaa12c78d07": 1798447530.222882,
   "d1618147da73": 1798461553.370907,
@@ -1472,21 +1467,6 @@
     "trump"
    ]
   },
-  "1f3783c246a2": {
-   "t": 1798122341.939198,
-   "tk": null,
-   "w": [
-    "11",
-    "acquisition",
-    "ares",
-    "deal",
-    "infrastructure",
-    "per",
-    "soars",
-    "unit",
-    "xplr"
-   ]
-  },
   "24213a7a8388": {
    "t": 1798460071.802103,
    "tk": null,
@@ -1654,38 +1634,6 @@
     "still",
     "thinks",
     "year"
-   ]
-  },
-  "36fe2917b080": {
-   "t": 1798122341.939198,
-   "tk": null,
-   "w": [
-    "100x",
-    "biggest",
-    "buyer",
-    "maguire",
-    "moat",
-    "nvidia",
-    "per",
-    "sequoia",
-    "shaun",
-    "spacex",
-    "yet"
-   ]
-  },
-  "38bf64ba0f83": {
-   "t": 1798122341.939198,
-   "tk": null,
-   "w": [
-    "china",
-    "chip",
-    "demand",
-    "despite",
-    "nvidia",
-    "restrictions",
-    "slips",
-    "spacex",
-    "weigh"
    ]
   },
   "3a3d26bc6c67": {
@@ -2424,25 +2372,21 @@
     "targets"
    ]
   },
-  "76957882043a": {
-   "t": 1798121919.222419,
+  "77b1bf3edbca": {
+   "t": 1798467958.38416,
    "tk": null,
    "w": [
-    "37",
-    "alleges",
-    "amazon",
-    "bezos",
-    "billion",
-    "dark",
-    "inflated",
-    "jeff",
-    "lawsuit",
-    "nearly",
-    "patterns",
-    "prices",
-    "prime",
-    "shareholder",
-    "sold"
+    "become",
+    "bill",
+    "control",
+    "export",
+    "his",
+    "law",
+    "let",
+    "signature",
+    "trump",
+    "will",
+    "without"
    ]
   },
   "77ba0af55866": {
@@ -2665,21 +2609,6 @@
     "scare"
    ]
   },
-  "88f069adbefc": {
-   "t": 1798122341.939198,
-   "tk": null,
-   "w": [
-    "biggest",
-    "buying",
-    "dip",
-    "fans",
-    "keep",
-    "micron",
-    "nvidia",
-    "pros",
-    "turn"
-   ]
-  },
   "899003ae0e1c": {
    "t": 1798203498.74645,
    "tk": null,
@@ -2711,18 +2640,6 @@
     "rattle",
     "shocks",
     "watch"
-   ]
-  },
-  "8b7bbe07027a": {
-   "t": 1798122341.939198,
-   "tk": null,
-   "w": [
-    "bitcoin",
-    "coinbase",
-    "lifts",
-    "rally",
-    "robinhood",
-    "strategy"
    ]
   },
   "8dc43aa6083b": {
@@ -3035,24 +2952,6 @@
     "under"
    ]
   },
-  "a3b90d996fdc": {
-   "t": 1798122341.939198,
-   "tk": null,
-   "w": [
-    "1",
-    "2",
-    "55",
-    "67",
-    "billion",
-    "commercial",
-    "eps",
-    "latest",
-    "metals",
-    "results",
-    "revenue",
-    "seen"
-   ]
-  },
   "a73272ff546c": {
    "t": 1798137605.667563,
    "tk": null,
@@ -3093,6 +2992,19 @@
     "soars",
     "unit",
     "xplr"
+   ]
+  },
+  "a8f8b53be8fe": {
+   "t": 1798467958.38416,
+   "tk": null,
+   "w": [
+    "2026",
+    "apple",
+    "companies",
+    "fared",
+    "how",
+    "magseven",
+    "nvidia"
    ]
   },
   "aa80eb95e98f": {
@@ -3289,6 +3201,21 @@
     "trump"
    ]
   },
+  "c0d3ccab756a": {
+   "t": 1798467958.38416,
+   "tk": null,
+   "w": [
+    "anchor",
+    "diversified",
+    "dividend",
+    "hikes",
+    "market",
+    "nysearca",
+    "rate",
+    "test",
+    "vym"
+   ]
+  },
   "c251eda4a16b": {
    "t": 1798443704.698053,
    "tk": null,
@@ -3414,24 +3341,6 @@
     "tesla",
     "vehicle",
     "year"
-   ]
-  },
-  "cb9d14f21078": {
-   "t": 1798122341.939198,
-   "tk": null,
-   "w": [
-    "avgo",
-    "broadcom",
-    "burry",
-    "buys",
-    "cnbc",
-    "fades",
-    "michael",
-    "natural",
-    "nvda",
-    "nvidia",
-    "reign",
-    "winner"
    ]
   },
   "cc93d9861ff4": {
