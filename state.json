@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "scanx.trade",
-   "t": 1798451317.307967,
-   "title": "OP Chains promoter Satish Kumar Goyal to acquire 17.78% stake via inter-se transfer",
-   "ts": 1798448265.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcmpNSXdsVlMySkNiZUk2dmRfX2hPVzZ3WjZiMDdQUTRDWm1ZNlRCTEh1TXkzOU50LW1sNEVKdVg1Um1XRzR0ZWFLaUpqYjE5amdEeEtNT0locVQ5c1V6QnBJU2tlRjZYekhMUU54OVM1UmlVYW5PN1JscmRKSE5DcGRNelAxTmhqdE9mSm9OWEl3RWhQUnc4TUJ2YzlXZ2swaGxmZENQdDlkOTVSTGdhZzFVT1UxR2t0cHpRLUVqaDdrdw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Benzinga",
@@ -979,6 +970,15 @@
    "title": "Most Shoppers Won’t Ever See These 30 Deals Hiding in Amazon’s Overstock Outlet—from $9 and Up to 76% Off",
    "ts": 1798493776.0,
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYWNjYzY1MFdLTjdDc2ZvRVFSX3NQMU9ra2xsUFM2SV9CNHd4R3ZDQ2ZBMElyWG9OU3N5eHN2elBRQWpSbE5HN1U3UzlaR3NtRjdjdlFob0NEVWo1elJ4bkFTdkk5QV9TTm9ETEtPYUJRYTRfZkpwVkZBT3ZHZ1IzR1Nn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investor's Business Daily",
+   "t": 1798495778.730685,
+   "title": "Dow Jones Futures: Trump's Cuba Airstrikes Spark Stock Market Losses",
+   "ts": 1798495380.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObHBzdXBOQVZRZThVYmVqZFBxY3hpS1ZaU0ZXMkx2ZDdHNGtuRU53UVlCdnBHaTduVlpIcHZVWlFSN1NhRTIwN0swamZVNzBxbFhxb2Vmdi1LR1lUaG02NmFzLXNpekRZUHNVNUZ5aHRubEFGanY1REwtNnM2OU14S3JkRTdSQkhUUkFhZjRHUkkwaDladEFjRmtYRnAtb0xmZ2c?oc=5"
   }
  ],
  "journal": [],
@@ -1048,7 +1048,6 @@
   "2dd9bc4f42e7": 1798470737.996515,
   "2e0c13696d91": 1798451317.307967,
   "2e3ae8883762": 1798464125.909236,
-  "2ec7aa13c745": 1798149525.781396,
   "2f5163179c2c": 1798450924.683684,
   "2f94d9ba70d0": 1798468811.386404,
   "330e1e92d115": 1798466227.987169,
@@ -1169,6 +1168,7 @@
   "de59356cd96a": 1798450527.817245,
   "df1b28f8fd6d": 1798444494.381376,
   "e14fa7273086": 1798197017.766031,
+  "e25e7ce6a9a8": 1798495778.730685,
   "e5f5d081f4cf": 1798439314.066546,
   "e972278f9205": 1798183397.733858,
   "eee15c77b790": 1798459084.14048,
@@ -1766,22 +1766,6 @@
     "rates",
     "reserve",
     "trump"
-   ]
-  },
-  "2ec7aa13c745": {
-   "t": 1798149525.781396,
-   "tk": null,
-   "w": [
-    "10",
-    "500",
-    "army",
-    "confirms",
-    "contract",
-    "drone",
-    "million",
-    "ondas",
-    "rally",
-    "soars"
    ]
   },
   "2f5163179c2c": {
@@ -3610,6 +3594,21 @@
     "plunge",
     "top",
     "value"
+   ]
+  },
+  "e25e7ce6a9a8": {
+   "t": 1798495778.730685,
+   "tk": null,
+   "w": [
+    "airstrikes",
+    "cuba",
+    "dow",
+    "futures",
+    "jones",
+    "losses",
+    "market",
+    "spark",
+    "trump"
    ]
   },
   "e5f5d081f4cf": {
