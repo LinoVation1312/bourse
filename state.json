@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 10,
-   "src": "Seeking Alpha",
-   "t": 1798445952.912823,
-   "title": "Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO (ANT)",
-   "ts": 1798444939.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdE9DOFA4U2FuWnFtY1lSdGw1YThhMEpCaWV3cktfZUMtNEdKOVdFOHg1RXlOaTAtRkhEMVRhb2t6N0Zscl8xQnR3UVV0bUlmZnZFY2p3Z2RsbWNVTW12dmpWS3dsdXJNTzh0cm16OHNsSXd2cHdGZEhhTE1zWk42Ukx5YzhmT05kWkliQVJ5WUU3RVcxclpZelVyVl9MSlNOWlRBa0lad2k3WDhRQW95X3BzQ2ZsYjBDT2Ztd1p0N29CNlI4?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "NDTV",
    "t": 1798446640.884696,
@@ -979,6 +970,15 @@
    "title": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide",
    "ts": 1798480417.0,
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTFJtT0RxOXdDakxGdHhnVDE3UmFvb0ZFRzZFOGJMQkF6d0g2MEdXMnNOTktqY010QWVOYmZPSlB6Y2Y1SHJVanZVaDNLdElQMjJzV3lDN1ZGeGxMQzlPQzJHWnB6Z09mYURTTGl1aTM5M3hCQVpob1BNYlo1bnQ1QzhsRTJxUHJSU1RvVnNR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798484029.243315,
+   "title": "Trump Media slides to a new all-time low following nuclear fusion pivot (DJT)",
+   "ts": 1798483619.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV2hpN05LRDlocHpQS1kwdFR4RFE1VzJVV3djTVVKcVFYVjJFcV9FQU5zR2dpaGJ6UzIwTmVyR3Y2NGhDSjlDSEZqSzVYQzZRUEhaRnV5akJ2ZkF5QWRqMzBkVS1ockQyZ00xSjhPYTE3RXd6S2ZLSWNNaFdNUGFFMzEzNHBPZFF2VUZBTEJ4VDcxU0h6dk1XY3RFanVoNm5jRlJ0QU43WG4wLVFwUmc?oc=5"
   }
  ],
  "journal": [],
@@ -1013,6 +1013,7 @@
  "news_seen": {
   "02eb01de233b": 1798477560.617182,
   "03db77a081f7": 1798471154.464923,
+  "05bd3d21e106": 1798484029.243315,
   "0811a59d5f0d": 1798481087.998774,
   "084be9b0da0b": 1798476212.597588,
   "0851b495a0e0": 1798445952.912823,
@@ -1175,6 +1176,7 @@
   "f3a2f9263b7c": 1798140584.099213,
   "f6403bdec069": 1798439314.066546,
   "f65bae8a23e2": 1798144146.363758,
+  "f70a25ece809": 1798484029.243315,
   "f90185f31c12": 1798481087.998774,
   "f938fc0edd80": 1798459084.14048,
   "f97c9d98458b": 1798148003.182096,
@@ -1211,6 +1213,23 @@
     "viktor",
     "war",
     "world"
+   ]
+  },
+  "05bd3d21e106": {
+   "t": 1798484029.243315,
+   "tk": null,
+   "w": [
+    "all",
+    "djt",
+    "following",
+    "fusion",
+    "low",
+    "media",
+    "nuclear",
+    "pivot",
+    "slides",
+    "time",
+    "trump"
    ]
   },
   "0811a59d5f0d": {
