@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "FinanceFeeds",
-   "t": 1798205109.084739,
-   "title": "Why Is Meta Stock Up? A 12% Run in Seven Sessions Into Christmas",
-   "ts": 1798204648.0,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tallGM0NUZGlLZFpTWGJiVGhSQnVISENlaDcwdlh1OXVCQXpuSTdKTVl5R2ljUEZCblVNMWlfOEs3czFDeG93dHN0LXc2d0xjUWVXVnpwMWRhek52UkhvelVQbUVoUW5KQmRKYnRPQ1lvbFJ0dXhJ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "FinanceFeeds",
-   "t": 1798205109.084739,
-   "title": "SpaceX Stock $155: Nvidia-Report Gain Holds Into Christmas",
-   "ts": 1798204845.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRFRhSUgxeHNzZ1B4dS1yWFBySUctVUZYZVpyWElCUmVNZXN6aUJ3dzZmRmpURjdSMFRFNFJheHFwMmQtM2J3ZXZvcW5RYUZvZVZSRTlTUXlaeFlJZW8tbXVNclczc3BxdmRsTE9sdnY3UjNNYUtON09pYzVCckxrQmpkeDk2UV95V01IVXpmcEJoQlQy?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "TIKR.com",
    "t": 1798205515.427995,
@@ -979,6 +961,24 @@
    "title": "AAPL : Apple pourrait atteindre 6 000 milliards de dollars en Bourse dès 2027, avant Nvidia et Google",
    "ts": 1798468831.0,
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZkw5eGxkVVFVSVkwOTJ5bm1JdjhsX3BFbGpBQWNHeHFQV00tRDhPZzdHaF9zSTVYaG5UdWtpMm1RX1o4QTc3WlAyMUV3Y2ZBZ0tZa0x4c1hqZm1KUGt0dmxMUWwyekV4bXNabGJnNXhSN3Foc0F0ZUN6Qk5xcC1BTXRxUHhOeGd4cW9mWGcwSDN2dEZOdG5sVjUwUU52R2hCcThUTjMzbXFFU29NRThxR1hHdXljRnNQc2tPaQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1798471154.464923,
+   "title": "Viktor Shvets on Investing in a World at War",
+   "ts": 1798470902.0,
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/viktor-shvets-on-investing-in-a-world-at-war"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798471154.464923,
+   "title": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
+   "ts": 1798462649.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTmpTT2w0WTI4SUpWeFNQYmJ1ODQyeXljQWN4X0JoLWlPM0g2YUtZcC1GLU1pbUhXZkxPOU14Yk1LY1E0cERPUUtKWHl4VEJUaWRZMlkybnNEVTVQNG8tZnM1dzlLb1dkYzNEOFZYc240Y3FYZVJlQ3NKMmtaUGVucVMyR29QNWdXQUhQSGZHcFJ5bHI5WWhJdGF2Q196UnE2QVE?oc=5"
   }
  ],
  "journal": [],
@@ -1014,6 +1014,7 @@
   "008edabec915": 1798126762.909132,
   "02a5366239eb": 1798136793.600301,
   "02fa52e88447": 1798126762.909132,
+  "03db77a081f7": 1798471154.464923,
   "0851b495a0e0": 1798445952.912823,
   "0a7e450a4c4c": 1798445952.912823,
   "0a9f38ce9ee7": 1798219986.493041,
@@ -1072,7 +1073,6 @@
   "5c6d81adde4a": 1798460071.802103,
   "5c91c90e8b21": 1798449315.476303,
   "5dd2d1c7e15b": 1798441277.567358,
-  "5e63011aacc5": 1798125529.50263,
   "5effa4e9f011": 1798197407.107107,
   "609572778394": 1798458318.313893,
   "6108fca5cd25": 1798183397.733858,
@@ -1087,6 +1087,7 @@
   "72a2a662d42e": 1798444109.057824,
   "72b4cc6f2ebe": 1798451317.307967,
   "7549310b88ad": 1798130446.789678,
+  "7703f045876d": 1798471154.464923,
   "77b1bf3edbca": 1798467958.38416,
   "77ba0af55866": 1798222381.903022,
   "77f5074820fa": 1798450924.683684,
@@ -1227,6 +1228,17 @@
     "india",
     "ipo",
     "quest"
+   ]
+  },
+  "03db77a081f7": {
+   "t": 1798471154.464923,
+   "tk": null,
+   "w": [
+    "investing",
+    "shvets",
+    "viktor",
+    "war",
+    "world"
    ]
   },
   "0a7e450a4c4c": {
@@ -2168,30 +2180,6 @@
     "sbi"
    ]
   },
-  "5e63011aacc5": {
-   "t": 1798125529.50263,
-   "tk": null,
-   "w": [
-    "1980",
-    "30",
-    "5",
-    "all",
-    "berkshire",
-    "big",
-    "buffett",
-    "declines",
-    "drops",
-    "extraordinary",
-    "has",
-    "hathaway",
-    "market",
-    "offer",
-    "opportunities",
-    "recovered",
-    "since",
-    "warren"
-   ]
-  },
   "5effa4e9f011": {
    "t": 1798197407.107107,
    "tk": null,
@@ -2411,6 +2399,21 @@
     "quarterly",
     "revenue",
     "targets"
+   ]
+  },
+  "7703f045876d": {
+   "t": 1798471154.464923,
+   "tk": null,
+   "w": [
+    "earth",
+    "fall",
+    "jumps",
+    "micron",
+    "movers",
+    "nvidia",
+    "premarket",
+    "rare",
+    "usa"
    ]
   },
   "77b1bf3edbca": {
