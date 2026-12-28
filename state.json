@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "TIKR.com",
-   "t": 1798205515.427995,
-   "title": "Amazon Is Seth Klarman’s Biggest Position: $933 Million, 18% of His Stock Portfolio",
-   "ts": 1798205121.0,
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWxsaHY4cHdFejRvOUgwMGRYU2JOMHUtc0F5aUNPUmNuWWFFYmpZWHJtVFNzUnJYYXVaNEVXN0FSakZNSjdreEJFNFZDc05WaVNIT2VTMjRpdDlhVTc0V3pCMlpTaU5qa0ZZT2taQ1ZXVzRWWWlOSDZ5cGN0VmNDbEpRaGNmczlFTnV3WHYwQXU1QTBweWoxOGRJVXJEbG1CNGI1SVdJTnM?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "The Globe and Mail",
-   "t": 1798207097.462175,
-   "title": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect",
-   "ts": 1798205830.0,
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQLUJVM2F4dlNDNlk4S0VrN1FKLV9uaXdyMkt6X1k0anREOFFlNXdYazJiaklkZFJScU1YTzU4OEkyV3JvdmU0c3Z5bFFaOFlXMHRiRkp5QjRONkxxeTZ0SzYtSEhhZ3Izb1I1N1hYMFItazFvd1RRODZ1alVULVRzLWRGUTBLOWV5dkx3Q09PaEczeVRYSFV3REdEZzBMYTlWakE0Z2NaRVMxcjlNNk0ybXhvcjNDSGs0elA0bWh5dkxlRDZUa1Rzb0N6T0s4eTVzOXd5aDFVNC1GckFKcVh4dXNNUTZUaE5TMkRORVc2TGtXeXBVR1I0TExpTlF0TlJw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "CryptoRank",
    "t": 1798207844.685761,
@@ -979,6 +961,24 @@
    "title": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
    "ts": 1798462649.0,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTmpTT2w0WTI4SUpWeFNQYmJ1ODQyeXljQWN4X0JoLWlPM0g2YUtZcC1GLU1pbUhXZkxPOU14Yk1LY1E0cERPUUtKWHl4VEJUaWRZMlkybnNEVTVQNG8tZnM1dzlLb1dkYzNEOFZYc240Y3FYZVJlQ3NKMmtaUGVucVMyR29QNWdXQUhQSGZHcFJ5bHI5WWhJdGF2Q196UnE2QVE?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 8,
+   "src": "Seeking Alpha",
+   "t": 1798472011.73675,
+   "title": "Oak Hill Bio tumbles 22%, reversing some of last week's rally (OAKH)",
+   "ts": 1798471568.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTHktQUNxMWVrcEp0V0pLOWlQUW1velFlckotdEdkYk1QclM5eE95bWhKQXNKa09VMDFQcWlfdzlWbjd4cTM0QWNabk16VFVWa19MUEM1RDRvRE5sSGRZcFkwLWhjZ2VOdzBuQWNLeGk1UTJjQ2lBR0lKWE1OWUpNZDdCZVB3LXNtdUNEWnRLaXJSLXl5Uy1nOWp2WE8?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1798472011.73675,
+   "title": "Gold X2 Mining climbs 14% as it looks to keep its momentum (AUXX)",
+   "ts": 1798471774.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR2NpUW9nRm1CVkVpeHNvd0RpdTZja2tPTm5qSHhsMDJEMVJqTTVpbGJzMXFabTFOeWloWmZPR2VsZ2hRNEszOGpqeXJPV1JOcmZWLTY1X19CT0dBTXFxRkt4Rlc4Z3JjNEVnelVQRkZDcDFoY3l1eDlxTDdyYjNFM1NoWklLcXBoQ084M2wyanFHN3FGWEc4bkx3TQ?oc=5"
   }
  ],
  "journal": [],
@@ -1034,6 +1034,7 @@
   "24213a7a8388": 1798460071.802103,
   "248ab1009901": 1798469968.05694,
   "282c46d06dad": 1798188577.778918,
+  "2bd881c7af8e": 1798472011.73675,
   "2c5fea8a1641": 1798464125.909236,
   "2dd9bc4f42e7": 1798470737.996515,
   "2e0c13696d91": 1798451317.307967,
@@ -1045,6 +1046,7 @@
   "330e1e92d115": 1798466227.987169,
   "34505271b1cd": 1798450527.817245,
   "36250db19393": 1798126762.909132,
+  "3723c41f6edf": 1798472011.73675,
   "39ddf9a7b836": 1798470737.996515,
   "3a3d26bc6c67": 1798205515.427995,
   "3b8c119df365": 1798444928.847371,
@@ -1077,8 +1079,8 @@
   "609572778394": 1798458318.313893,
   "6108fca5cd25": 1798183397.733858,
   "627bbedfba6b": 1798204634.5186,
+  "62d3d729e82d": 1798472011.73675,
   "633bb991c96b": 1798446640.884696,
-  "634ea9753554": 1798126397.885478,
   "646d3a5dbb79": 1798469968.05694,
   "667c88f76177": 1798460925.0286,
   "689d96daf146": 1798454076.485898,
@@ -1086,6 +1088,7 @@
   "710bc48a7e48": 1798141404.908094,
   "72a2a662d42e": 1798444109.057824,
   "72b4cc6f2ebe": 1798451317.307967,
+  "74b69d99e2e5": 1798472011.73675,
   "7549310b88ad": 1798130446.789678,
   "7703f045876d": 1798471154.464923,
   "77b1bf3edbca": 1798467958.38416,
@@ -1547,6 +1550,23 @@
     "spacex",
     "trillion",
     "worldwide"
+   ]
+  },
+  "2bd881c7af8e": {
+   "t": 1798472011.73675,
+   "tk": null,
+   "w": [
+    "22",
+    "bio",
+    "hill",
+    "last",
+    "oak",
+    "oakh",
+    "rally",
+    "reversing",
+    "some",
+    "tumbles",
+    "week"
    ]
   },
   "2c5fea8a1641": {
@@ -2245,27 +2265,6 @@
     "rally"
    ]
   },
-  "634ea9753554": {
-   "t": 1798126397.885478,
-   "tk": null,
-   "w": [
-    "3",
-    "80",
-    "anthropic",
-    "called",
-    "climbing",
-    "consider",
-    "cramer",
-    "jim",
-    "kids",
-    "month",
-    "one",
-    "today",
-    "top",
-    "you",
-    "your"
-   ]
-  },
   "646d3a5dbb79": {
    "t": 1798469968.05694,
    "tk": null,
@@ -2383,6 +2382,20 @@
     "stake",
     "transfer",
     "via"
+   ]
+  },
+  "74b69d99e2e5": {
+   "t": 1798472011.73675,
+   "tk": null,
+   "w": [
+    "14",
+    "auxx",
+    "climbs",
+    "gold",
+    "keep",
+    "looks",
+    "mining",
+    "momentum"
    ]
   },
   "7549310b88ad": {
@@ -3911,7 +3924,7 @@
  "offset": 125508288,
  "positions": {},
  "sent": {
-  "flash|CSIQ": "2026-12-24T18:08:11+00:00",
+  "flash|CSIQ": "2026-12-28T15:33:31+00:00",
   "idea|AMZN|breakout|2026-12-18": "2026-12-18T21:26:31+00:00",
   "idea|PLTR|breakout|2026-12-18": "2026-12-18T21:26:31+00:00",
   "warn|data": "2026-12-25T14:44:04+00:00"
