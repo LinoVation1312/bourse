@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "毎日新聞",
-   "t": 1798187327.415751,
-   "title": "Tokyo stocks fall on prospect of tighter US chip export controls",
-   "ts": 1798187147.0,
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PVWtoWU1FdktZMHZqQTZhSmVYdTVGMmNibU5QZkJhZV9DTWN5alR5eGhnSVE1Q1RYa1l6Rk9sUHFHNUhDOVdfWWJLZ1c2TVhVaVhOLXRmMm1neWdNNV9NRUlsZUpPN0dNSk9hY1EyRmVCQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "AOL.com",
-   "t": 1798187779.826674,
-   "title": "Nvidia Stock Down 25% as Revenue Nearly Doubles: Shay Boloor Says Investors Pay '60% Less' Per Revenue Dollar Than at Start of 2026",
-   "ts": 1798186705.0,
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHdGhRY3VRV3VnU1hjeXR0RHR0RmQ0b3pOeGhrTDNXVkVoMG1YNWpiQVVtLWZMUWJaSUJ6LUI3T0FYd1hRRDZ1Nm56RFZpYjhLRll4V2tWRVNBVW9vcFlQZWdIb2pxTEpicDNfUEdya1cxRzZHeC1aS0pZd3c?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "BigGo Finance",
    "t": 1798188577.778918,
@@ -979,6 +961,24 @@
    "title": "World reacts to US military strikes on Cuba - Reuters",
    "ts": 1798460818.0,
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmVYNVFNdGxFY1oxZkZ6R2w0MlFkaFRjUjBWblVVbDdER2o4eWZtZmpNcmRNY0Z1cE5uTEYyTzRnX18ydTlNaEU2eXVERWc5bTdldnhNRFhRNktsSnJWalJIdHNaZHY1VmZhMHZPY3BySXBSbndwQUxSTnpKTFhQNV9CTHI1aERqZXVKNlM5a1RUa1c0Q2JKNW1uaWZySW1NV0tyNjNZQlJkSWY2Znc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CBS News",
+   "t": 1798466227.987169,
+   "title": "Stock futures sink after U.S. airstrikes against Cuba",
+   "ts": 1798465803.0,
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "RealMoney Pro",
+   "t": 1798466227.987169,
+   "title": "U.S. Strikes Cuba, Trump’s Chip Export Control Move: 8 Key Items Shaping the Stock Market Monday",
+   "ts": 1798463520.0,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOVBodGxndVM2cmNfN0dndm41bmtmRVFIZkZMVWRsY0Z0VmV6bExxUDktb0x2a3lFZ0R6RkVsU2ZQTDVkVGtRcDBqMmJYR1paV1dyZDdXM1IzS29sSWRUX1ZGQ2taMG4wWHVjLUlXcUZCS3ZRTXdvajZMb2pqSTdJUGpBU0xLQnN4SWludERKOEZWLUVXSmllRlU0aFFuZ0ttSGtKWTI2UlZiYXpCVWFtRTJyX2c4SFpQb2xTeW5BUUt6V3JYNFBB?oc=5"
   }
  ],
  "journal": [],
@@ -1038,6 +1038,7 @@
   "2ec7aa13c745": 1798149525.781396,
   "2f5163179c2c": 1798450924.683684,
   "31c5c78d5f58": 1798127137.484129,
+  "330e1e92d115": 1798466227.987169,
   "34505271b1cd": 1798450527.817245,
   "36250db19393": 1798126762.909132,
   "36fe2917b080": 1798122341.939198,
@@ -1094,6 +1095,7 @@
   "7918c594bc76": 1798235232.24426,
   "7ca4734679e6": 1798193253.214699,
   "7e0d7897f44e": 1798144624.558733,
+  "80f8bc7ba4cf": 1798466227.987169,
   "81c34fdc3c65": 1798235984.003219,
   "838bd864356d": 1798124304.502614,
   "84dc6ba4f0aa": 1798209454.551313,
@@ -1604,6 +1606,17 @@
     "listing",
     "nse",
     "premium"
+   ]
+  },
+  "330e1e92d115": {
+   "t": 1798466227.987169,
+   "tk": null,
+   "w": [
+    "against",
+    "airstrikes",
+    "cuba",
+    "futures",
+    "sink"
    ]
   },
   "34505271b1cd": {
@@ -2508,6 +2521,25 @@
     "reuters",
     "set",
     "steady"
+   ]
+  },
+  "80f8bc7ba4cf": {
+   "t": 1798466227.987169,
+   "tk": null,
+   "w": [
+    "8",
+    "chip",
+    "control",
+    "cuba",
+    "export",
+    "items",
+    "key",
+    "market",
+    "monday",
+    "move",
+    "shaping",
+    "strikes",
+    "trump"
    ]
   },
   "81c34fdc3c65": {
