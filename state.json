@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "FXLeaders",
-   "t": 1798228352.422742,
-   "title": "Oracle Faces $95 Billion AI Spending but Strong Cloud Earnings Help ORCL Stock Recover",
-   "ts": 1798227774.0,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUXJsVnFPbG4wZ2tMZWpWS090SXYxRWlnWDZzcFJMdWxiRHhOVHMwZTZGbkE0Sm4wVmRFUnhzcFZvdUU5WTFHSldoS0gwQXp4RHlYVkRMUFJnenE1Z0J2aXVVcDBRSFMxdFRaNjdjbm14bC1UWjdETmVXTE53eTIxS1VTNVJpaGp0OHJvRFFDUUFmdXI3YTRCanY4b0NLRzlkMTJqUC13YktNNXpnekhzUTdoQzh4MENOeFJWZTRCdG9lc2cwTHRn?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 9,
-   "src": "Business Upturn",
-   "t": 1798230270.242147,
-   "title": "48 leveraged ETFs lose more than 90% in 2026: How AI, quantum and nuclear bets wiped out investors",
-   "ts": 1798229940.0,
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcE91aGNyN0llc3phMHh1T25aN1ZNSG1lY2RPYmVHMEJTV3hocW5VdER2bzk2SzcxM0VOaUxNcU5YeG5ld29iMHFtX2FTMkZrZDZOQzROSFBBRWpzSlB5QXEyY3BHWUtiRHJUS1dvZk5Qb0ROWGI4OUxiYXRWYmg5bzk0TXhnOEs5TS16YnBuNU5tRGdHMGtmMmlrZkt4LXQwdnpXZ1Q5TUpFR3Y3bWp2ck9fRmFDS09TVVdVdC1XcGNfZUhDcXB1T3RNRW9yVHAwR0c4WjMxbmRtRk1HUk1ENUJn?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Stocks Down Under",
    "t": 1798235232.24426,
    "title": "Could the AI Stock Bubble Burst in 2027? RBC Warning Puts Nvidia and AMD Stocks in Focus",
@@ -979,6 +961,24 @@
    "title": "Walmart Stock Climbs 1.10% as Digital Margins Top 12%",
    "ts": 1798471838.0,
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdHZ4dnU5Ump0M2Z6Nm1wS2t3eFF4R2owSU4tMUdFM1pwR19WaHFXd3BGZ2JVbl9KTDRwRVY1UE8xMkVrSmxqcTkxYXRSOTdNVjJGeUZVUVBjZnBkTEtVTjBzT0NhUURpVWp1SjF6RGZoQXFVOXBqSkstLXBwaktJa1Fjajg4Y25kOWUxeVhfLUJkNV9RaHZSbTYzVWF5X3BxQ1ZjdnJhdmduYldJYVpiS3JRaXMxeDA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1798475794.569379,
+   "title": "Treasury WI 2-year yield about 4.86% before $69 billion auction.|FJ",
+   "ts": 1798475474.0,
+   "url": "https://t.me/FinancialJuice/154882"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798475794.569379,
+   "title": "Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years",
+   "ts": 1798474322.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0ZSZGR4Q0RabDdwYjdBVTBQTk9WUC1ta2c0TU9xRVdBS01hSTZiR2RJTl8tS2RodTNEelJ5QlhIWllvSFZYNGdfV2pqQUx5aTZ3U1RoQzdxbXZEMFFPY05wVzNsczZjWmZHYlpEai1HRTZqREtFbnJxS016Yl80bVF2ZVF5RTFBeWpKdTVrbGsxNWstTXJxbXNzWndnTk94N3Q3UFpn?oc=5"
   }
  ],
  "journal": [],
@@ -1019,7 +1019,6 @@
   "0b4e60eddf39": 1798470737.996515,
   "0c7876f1f307": 1798186007.438083,
   "0e78025aeddc": 1798472833.152388,
-  "0f81ec5cd9b5": 1798130073.75784,
   "119d733c1f9a": 1798465065.056275,
   "1584f444ce2c": 1798187779.826674,
   "16760dbfb386": 1798200589.375825,
@@ -1044,6 +1043,7 @@
   "330e1e92d115": 1798466227.987169,
   "34505271b1cd": 1798450527.817245,
   "350c6c2b4bca": 1798473573.431765,
+  "36ec29f9babc": 1798475794.569379,
   "3723c41f6edf": 1798472011.73675,
   "39ddf9a7b836": 1798470737.996515,
   "3a3d26bc6c67": 1798205515.427995,
@@ -1156,6 +1156,7 @@
   "c77dc1ff697c": 1798136252.703287,
   "c903c5bd36b4": 1798139403.002747,
   "cac82e43d5a2": 1798131215.017745,
+  "ce915df24b97": 1798475794.569379,
   "cfaa12c78d07": 1798447530.222882,
   "d1618147da73": 1798461553.370907,
   "d48d087b9da5": 1798450924.683684,
@@ -1276,21 +1277,6 @@
     "soared",
     "unexpected",
     "winners"
-   ]
-  },
-  "0f81ec5cd9b5": {
-   "t": 1798130073.75784,
-   "tk": null,
-   "w": [
-    "5",
-    "aviation",
-    "ftai",
-    "jefferies",
-    "jumps",
-    "permit",
-    "spacex",
-    "spots",
-    "texas"
    ]
   },
   "119d733c1f9a": {
@@ -1717,6 +1703,22 @@
     "streamer",
     "subs",
     "time"
+   ]
+  },
+  "36ec29f9babc": {
+   "t": 1798475794.569379,
+   "tk": null,
+   "w": [
+    "5",
+    "500",
+    "beat",
+    "comfort",
+    "every",
+    "forget",
+    "nvidia",
+    "palantir",
+    "systems",
+    "years"
    ]
   },
   "3a3d26bc6c67": {
@@ -3457,6 +3459,23 @@
     "tesla",
     "vehicle",
     "year"
+   ]
+  },
+  "ce915df24b97": {
+   "t": 1798475794.569379,
+   "tk": null,
+   "w": [
+    "2",
+    "4",
+    "69",
+    "86",
+    "about",
+    "auction",
+    "before",
+    "billion",
+    "treasury",
+    "year",
+    "yield"
    ]
   },
   "cfaa12c78d07": {
