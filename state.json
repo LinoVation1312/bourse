@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "BigGo Finance",
-   "t": 1798188577.778918,
-   "title": "Anthropic's Market Cap Hits $2.099 Trillion, Just $8 Billion Behind SpaceX — Eyeing No. 6 Worldwide",
-   "ts": 1798187100.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxNGpzb1gtUzlKeWhNb080ejlSLUpXd1FuUHpxY1YtMHpGV2ZwdW5UcFFWZDUtNEYyckVFOWF3OVZXWm5BVFZpbEpMaEN2YnpCWlNVQXUwaUdzc0c1cVJpWGhtWEdxS1VvWG9xYUFoYjI5bjMtTEE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
    "t": 1798191449.214745,
@@ -979,6 +970,15 @@
    "title": "U.S. Strikes Cuba, Trump’s Chip Export Control Move: 8 Key Items Shaping the Stock Market Monday",
    "ts": 1798463520.0,
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOVBodGxndVM2cmNfN0dndm41bmtmRVFIZkZMVWRsY0Z0VmV6bExxUDktb0x2a3lFZ0R6RkVsU2ZQTDVkVGtRcDBqMmJYR1paV1dyZDdXM1IzS29sSWRUX1ZGQ2taMG4wWHVjLUlXcUZCS3ZRTXdvajZMb2pqSTdJUGpBU0xLQnN4SWludERKOEZWLUVXSmllRlU0aFFuZ0ttSGtKWTI2UlZiYXpCVWFtRTJyX2c4SFpQb2xTeW5BUUt6V3JYNFBB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Barron's",
+   "t": 1798466913.086058,
+   "title": "Nvidia, Critical Metals, MSTR, Coinbase, Carnival, and More Stocks That Explain Today’s Market",
+   "ts": 1798466460.0,
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14NHRLcFg0aGlrMEEyc3lyVFJyRm9QQTJBUWZXOGR1R3ZELVlGbUtQTjhpcFpfNUk3eGV3T2g4YUI5XzVmSnZ3N0wyLUgyUHpVZEU3LTlhanVRRXJOd3lISjJBa1Q?oc=5"
   }
  ],
  "journal": [],
@@ -1111,8 +1111,10 @@
   "8dc43aa6083b": 1798148775.311707,
   "8e2a737431a0": 1798144624.558733,
   "8fce72128ef9": 1798219986.493041,
+  "91221dd94b8d": 1798466913.086058,
   "91c6d557a657": 1798187327.415751,
   "94c45a2b995a": 1798123176.263633,
+  "94ec77d9bec6": 1798466913.086058,
   "959ec694a359": 1798445952.912823,
   "95c55a74561b": 1798208691.683399,
   "95f3f8eb7eb0": 1798202711.104652,
@@ -2765,6 +2767,22 @@
     "term"
    ]
   },
+  "91221dd94b8d": {
+   "t": 1798466913.086058,
+   "tk": null,
+   "w": [
+    "carnival",
+    "coinbase",
+    "critical",
+    "explain",
+    "market",
+    "metals",
+    "more",
+    "mstr",
+    "nvidia",
+    "today"
+   ]
+  },
   "91c6d557a657": {
    "t": 1798187327.415751,
    "tk": null,
@@ -2791,6 +2809,20 @@
     "surge",
     "take",
     "xplr"
+   ]
+  },
+  "94ec77d9bec6": {
+   "t": 1798466913.086058,
+   "tk": "NVDA",
+   "w": [
+    "chip",
+    "export",
+    "law",
+    "not",
+    "nvidia",
+    "own",
+    "probes",
+    "watch"
    ]
   },
   "95c55a74561b": {
