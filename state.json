@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Bloomberg",
-   "t": 1798197407.107107,
-   "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
-   "ts": 1798197006.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1798199447.840678,
@@ -979,6 +970,15 @@
    "title": "Not Nvidia. Not Broadcom. This Is the AI Chip Stock I Would Buy and Hold for the Next 10 Years",
    "ts": 1798467602.0,
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMlVvaFlKUV8xRGpwRFN6UWtkd1BWVk8xUXQzeldDTUFFRzRWa0lsZHZyUk5RM0tRcjc3R0ZZSzNzWDc3N0QwTG1zcEw0R2VXOS0zVDhQcEloZHQyRlE3SVgtUHBvbXZYTDdfNXJ2aGppb1QzZ095UXEzU05tRXNIMmFzdmRld2ZGZ2dBTmFNM3RCdHd3?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "BigGo Finance",
+   "t": 1798469593.11158,
+   "title": "Palantir Stock Surges 20.9% in a Month as Valuation Debate Intensifies",
+   "ts": 1798468500.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15OEVLeTE3UTdDSmJ3eUNseHBsWE5DTk1IckNDWXlkVC0xbkRDS0sxOVo0aXhhUExNdFI2aXJWVHphR1VINWlvMTNLWUdWNmdpcXhZcXpkOWNaNnFQZV9RNTgzS0FOU0pPdjJxTGRZdHRvZjNTdWc?oc=5"
   }
  ],
  "journal": [],
@@ -1052,6 +1052,7 @@
   "42fe936de653": 1798460071.802103,
   "4606e1366274": 1798207097.462175,
   "483077963814": 1798204634.5186,
+  "48c536edbad3": 1798469593.11158,
   "4a81f93053e5": 1798199447.840678,
   "4abe15cd0d24": 1798148775.311707,
   "4b5b7a5a1970": 1798140221.384534,
@@ -1798,6 +1799,20 @@
     "salesforce",
     "volatile",
     "year"
+   ]
+  },
+  "48c536edbad3": {
+   "t": 1798469593.11158,
+   "tk": null,
+   "w": [
+    "20",
+    "9",
+    "debate",
+    "intensifies",
+    "month",
+    "palantir",
+    "surges",
+    "valuation"
    ]
   },
   "4a81f93053e5": {
