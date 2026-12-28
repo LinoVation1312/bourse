@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Kotak Neo",
-   "t": 1798443704.698053,
-   "title": "OYO Shares Rally 7%, Extend Gains to 43% Above IPO Price as Parent Prism Starts Major Debt Repayment",
-   "ts": 1798441484.0,
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMy1UNWJjRU1sbFF3Sk4wbmIzVi1rZy16b0F4TVRxSVJDV3M3T0ZLR2JrcW9vUF9GM1I0YWhIdXVOay1pOFNXd3NBTk1pY2dzT0tZNzBMTFFmblk2eHAtNEEzeTB5aGRMbFhLZHNzMVpicFh4TEdUbk9lc3p5Z1JuUVE3OUZaUnM5eGhnY3lJY01OaGI4dkg2RnlkbVI5Zm5oTE52RWNqQ2NwOW9oUjhWcjhYMW5BZlVMYXV0QXJQb015Z3o5ckxGNFZHeUl1LUhNM2s3NTJqYmNxYUFpYWlfMzg1T29wZw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "International Business Times Australia",
    "t": 1798443704.698053,
@@ -979,6 +970,15 @@
    "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
    "ts": 1798477101.0,
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVQ5NzFndXpUb2pTS2lpamtzYTdLT2thbmRTM0JsVnliN1RBZEhrSGpiMTF5akFId0puUlFOcWx2c2VDM0NVMWlvY0ZBa3RUSFlfSWppdXZ1eFJGQnRyT3hsZk1pa3lEWUlUdV9POG01UU1lTVg3eDJMSkJuVmVPRkEwSklaOG1abVNmM0hlQ29JU29URzdsUVJMMmE5b1REWGlxeGdMMGszV0xKTUVTWGlKcjBKZzViUFJzVA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Stocks Down Under",
+   "t": 1798480180.271376,
+   "title": "Nvidia, AMD and Micron Stocks in Focus as OpenAI Revenue Shortfall Fuels AI Spending Concerns",
+   "ts": 1798479989.0,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MQkZfYy1XVmN5SEh5bzRIdy13X1hpOW5vUHRGcURiSWJUNTdJRXNsQS1yVFNXTGpZejFicGVwN255clVnUkRBbGRkZkh0MHFmV0hwRnFxc0hmaTVNMVVMcGpLTjhOWDhkOFZyb3hjeDYwYVBqc2hZ?oc=5"
   }
  ],
  "journal": [],
@@ -1130,6 +1130,7 @@
   "9fdb901299e6": 1798139403.002747,
   "a00890d5f590": 1798465065.056275,
   "a0e93e044a6f": 1798478058.257048,
+  "a1877063bc54": 1798480180.271376,
   "a21f32aab0ab": 1798450924.683684,
   "a73272ff546c": 1798137605.667563,
   "a77116df583b": 1798463597.55267,
@@ -1167,7 +1168,6 @@
   "dda3520b1b6b": 1798201900.954717,
   "de59356cd96a": 1798450527.817245,
   "df1b28f8fd6d": 1798444494.381376,
-  "e10a47b395d8": 1798134239.360893,
   "e14fa7273086": 1798197017.766031,
   "e5f5d081f4cf": 1798439314.066546,
   "e696e89e01ea": 1798134657.807233,
@@ -3039,6 +3039,22 @@
     "why"
    ]
   },
+  "a1877063bc54": {
+   "t": 1798480180.271376,
+   "tk": null,
+   "w": [
+    "amd",
+    "concerns",
+    "focus",
+    "fuels",
+    "micron",
+    "nvidia",
+    "openai",
+    "revenue",
+    "shortfall",
+    "spending"
+   ]
+  },
   "a21f32aab0ab": {
    "t": 1798450924.683684,
    "tk": null,
@@ -3617,24 +3633,6 @@
     "sinks",
     "specific",
     "week"
-   ]
-  },
-  "e10a47b395d8": {
-   "t": 1798134239.360893,
-   "tk": null,
-   "w": [
-    "15",
-    "21",
-    "30",
-    "45",
-    "alphabet",
-    "billion",
-    "fund",
-    "has",
-    "portfolio",
-    "sept",
-    "since",
-    "slid"
    ]
   },
   "e14fa7273086": {
