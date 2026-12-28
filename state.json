@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Business Standard",
-   "t": 1798450924.683684,
-   "title": "Tenneco Clean Air shares rally over 14%, amid heavy trading volume",
-   "ts": 1798447610.0,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVUpMYlJVcGxUcHFqaE9fSE4wMDVaek5rbHRXUU9fbVJUUkZsZldmZjZLQ3gtd2wwLUpSdXhiYWkycjdHcW9GX1JHZE9Yc1dOd1JWMnF3ZE5kUW0zcHRCdzF5NzJVMjZCdHlSLVZ5VWRYS3lzN19Tb1NJZERXbWdSLVdDWThaQmtqdURwLVhOR1Q0cnZ5dEs5VVM2bE5fRVVuLTE1TllCR2FVWGtrRGlRbVJJc19XS2dqVGxWS2llamdlRjZZRDgwamZTRdIB0AFBVV95cUxPQzN1VnV2Xzh6SjlRdkhwUFJVLXRxX09ZdENjaEhCN2tocHg2RnpZeXlkT3RncHpOb281MW9mdlNudThOcUktOTdzQUtvbGFRQkxzNzNpOUZJU1F3T3BnSTloc0NSVHRaYWxtNC0tbGEzYmdiSm93UFlsNTZTSlg5c2ZZV1NTVzZOSzlwNGJ5RXFCTnEtSHhUZ3FMSFpTQk5LaC1kVUtvdTZTOFM4T0RwTXJaWW9MajVYTmdPalFNR1dvV2Y3Z1c5b1ViZ3BMU1Q5?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "scanx.trade",
@@ -979,6 +970,15 @@
    "title": "Nvidia, Anthropic, MSTR, Coinbase, Generac, and More Stocks That Explain Today’s Market",
    "ts": 1798491752.0,
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSXo3VkE3a2tPQ18yYWFVNnc2TnlleUNlOGVvZXNvUW9sVVFUeHBOWmRJb2Zwbkh2QXgwSGMzTDZUME9aRkFBWGFOc3NhQnR2Z3FHOVR5Uy1qc01xSkJ4VVIzLVBJV0l1MERYeWk1djBwWUlKSk9mc1N5TFBRbTRrUElMdUg3TC1kSmdZVWVDelJpQkRyXzJUZl91d1FIWXZzRmJqSVpJT3dhQ01GcExibWZPbXU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Real Simple",
+   "t": 1798494716.512231,
+   "title": "Most Shoppers Won’t Ever See These 30 Deals Hiding in Amazon’s Overstock Outlet—from $9 and Up to 76% Off",
+   "ts": 1798493776.0,
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYWNjYzY1MFdLTjdDc2ZvRVFSX3NQMU9ra2xsUFM2SV9CNHd4R3ZDQ2ZBMElyWG9OU3N5eHN2elBRQWpSbE5HN1U3UzlaR3NtRjdjdlFob0NEVWo1elJ4bkFTdkk5QV9TTm9ETEtPYUJRYTRfZkpwVkZBT3ZHZ1IzR1Nn?oc=5"
   }
  ],
  "journal": [],
@@ -1016,6 +1016,7 @@
   "02eb01de233b": 1798477560.617182,
   "03db77a081f7": 1798471154.464923,
   "05bd3d21e106": 1798484029.243315,
+  "0638fbcf33f4": 1798494716.512231,
   "0811a59d5f0d": 1798481087.998774,
   "084be9b0da0b": 1798476212.597588,
   "0851b495a0e0": 1798445952.912823,
@@ -1069,7 +1070,6 @@
   "483077963814": 1798204634.5186,
   "48c536edbad3": 1798469593.11158,
   "4a81f93053e5": 1798199447.840678,
-  "4abe15cd0d24": 1798148775.311707,
   "4bd72c763f90": 1798492740.086297,
   "4dd944c176cb": 1798491810.423637,
   "4ef5de5f95df": 1798192247.417696,
@@ -1120,7 +1120,6 @@
   "899003ae0e1c": 1798203498.74645,
   "8a87782cab01": 1798443704.698053,
   "8c3e1043af50": 1798445952.912823,
-  "8dc43aa6083b": 1798148775.311707,
   "8fce72128ef9": 1798219986.493041,
   "91221dd94b8d": 1798466913.086058,
   "91c6d557a657": 1798187327.415751,
@@ -1230,6 +1229,27 @@
     "slides",
     "time",
     "trump"
+   ]
+  },
+  "0638fbcf33f4": {
+   "t": 1798494716.512231,
+   "tk": null,
+   "w": [
+    "30",
+    "76",
+    "9",
+    "amazon",
+    "deals",
+    "ever",
+    "hiding",
+    "most",
+    "off",
+    "outlet",
+    "overstock",
+    "see",
+    "shoppers",
+    "these",
+    "won"
    ]
   },
   "0811a59d5f0d": {
@@ -2073,21 +2093,6 @@
     "reach"
    ]
   },
-  "4abe15cd0d24": {
-   "t": 1798148775.311707,
-   "tk": null,
-   "w": [
-    "broadcom",
-    "chip",
-    "either",
-    "gets",
-    "not",
-    "nvidia",
-    "paid",
-    "war",
-    "way"
-   ]
-  },
   "4bd72c763f90": {
    "t": 1798492740.086297,
    "tk": null,
@@ -2846,20 +2851,6 @@
     "rattle",
     "shocks",
     "watch"
-   ]
-  },
-  "8dc43aa6083b": {
-   "t": 1798148775.311707,
-   "tk": null,
-   "w": [
-    "again",
-    "buying",
-    "fed",
-    "hikes",
-    "keep",
-    "rates",
-    "strategist",
-    "unless"
    ]
   },
   "8fce72128ef9": {
