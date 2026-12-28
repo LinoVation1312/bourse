@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798135033.237414,
-   "title": "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year?",
-   "ts": 1798134302.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQczhOajdJVDhrcjFDdHJKMVQ3RWJYa3U4NVV6YWRRWGRiakY5M0xhSUs1YWhOVWk2M1dvRnc2eW8xZ2FtU19QaW1IRHBlYzNCMWp2TmlxOFRSeEM4TlVlVFNLbGR1RFpQRnV4SVVmZ3VaZnRSRjlLLVlZREFvLVB6Ym1wV19ETW5CeE4xZTlTOXpfS0RMQmRlM2hIMA?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Federal-Mogul Goetze (India) Ltd Surges 7.96% to Day's High",
    "ts": 1798444087.0,
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzVEZWZhRjJwM1lhMnZ3eENNaTZaRTlaVUNnNEV5ZENnSHRRdFV5SDVsU29jMlhpT3VLTWRiSjA3U0xlcFlLVDdYejhBSDMzM1BZZ0pmYW80ZVZ5TXdJTnRHaFdOeURPSlRaSzhfci05cENuVG41YTllR2ItNVo5bzBRY1IwOHpqN1VPMnR5RHd6VjdmR0RWYzR3bXdwR3R4bDIxNFdGbEdhSG15YUVITnp4MGtaeDd5b3Jya2VLTQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Livemint",
+   "t": 1798449315.476303,
+   "title": "Stock market outlook for 2027: Will crude oil at $70 trigger a broader rally? Axis MF bets on these sectors",
+   "ts": 1798446377.0,
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSVhCX0JScGFTWmdHRHZuYXB6bFJ6WVh3UWxVT1JrUEZVOXJOV01uS0xlREpWd1lIOVdoM1pTR2hITXBBQlNjaUJ5RHBya0NBY3dndlRUN1FHVDJzRG93SW5FRFJsemQ5NmM3SnVMdWd3LXlHaHVxVHdFMVdVaW41U00wZWpjd2RKNlV1Umo5Q21ZUnlnVnJFR2FiNEg4MGVSanVXSHAyaHBuNmRGZ0NjY0pCc3hPeURqc1JvaTg5dFpMeFRzNXpkMlNCWnAwZVNRWUNfOEJZdklOVkREWi02RWhDLXZvZ2V6eFhlbERpU0hlVzZFZmFsMEQtVUthcUtmVml6bW9WbjdBUdIBjwJBVV95cUxNX2pIdlBoSEN1Q09kWXNNS0twdko5TTZ2X1RvUzl3M1pRT0FBTDBoWHVDMXA3OVptVmZ6c3dxay1tbVBsTzdZaGlWeHBpWmIzUG82QU1aVXJhczlua0tlNF9UNVY1QzlpekctU25EMVVHVHVYdEVYem1yTTJFSUFpOWt3RnVPLURWd3ZBekRmd1dWWXlEZkQybmhKbVNvQkRXbldNc0RTMElrOVVfejdWaXNicDdpY01kcVhNWXM0d3ZoZ0cwU3Vyb3ZLVGRLNHBRWGVQYkZFWUFzZHc3ODFwRDRiYzlXRHJCcGxpNEpmaEdWLTJoa3BLeEU4dWhMWkViRHBkUFRwdVQ0dDkxaklv?oc=5"
   }
  ],
  "journal": [],
@@ -1071,6 +1071,7 @@
   "5a0b1c85dc54": 1798150219.04191,
   "5aaf357f5f37": 1798205109.084739,
   "5b774a539e21": 1798439314.066546,
+  "5c91c90e8b21": 1798449315.476303,
   "5dd2d1c7e15b": 1798441277.567358,
   "5e63011aacc5": 1798125529.50263,
   "5e7356f81884": 1798119176.470428,
@@ -1138,7 +1139,6 @@
   "b72beae984f2": 1798118337.292006,
   "b8571344cf13": 1798135033.237414,
   "bb2f9b3945e2": 1798191449.214745,
-  "bf5fe3f7e31c": 1798103145.903537,
   "c251eda4a16b": 1798443704.698053,
   "c2ece438866c": 1798208691.683399,
   "c4c9894cbe4a": 1798104259.334579,
@@ -2121,6 +2121,26 @@
     "summary",
     "urging",
     "while"
+   ]
+  },
+  "5c91c90e8b21": {
+   "t": 1798449315.476303,
+   "tk": null,
+   "w": [
+    "2027",
+    "70",
+    "axis",
+    "bets",
+    "broader",
+    "crude",
+    "market",
+    "oil",
+    "outlook",
+    "rally",
+    "sectors",
+    "these",
+    "trigger",
+    "will"
    ]
   },
   "5dd2d1c7e15b": {
@@ -3180,21 +3200,6 @@
     "there",
     "told",
     "trump"
-   ]
-  },
-  "bf5fe3f7e31c": {
-   "t": 1798103145.903537,
-   "tk": null,
-   "w": [
-    "broadcom",
-    "burry",
-    "calls",
-    "dominance",
-    "fades",
-    "michael",
-    "natural",
-    "nvidia",
-    "winner"
    ]
   },
   "c251eda4a16b": {
