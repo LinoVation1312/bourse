@@ -262,51 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "BigGo Finance",
-   "t": 1798139403.002747,
-   "title": "Vietnam's GDP Grew Nearly 10% Yet Still Can't Hold Foreign Capital; Net Selling of $5.2 Billion This Year Marks Fourth Straight Year of Outflows",
-   "ts": 1798136160.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43V1ZGZC1VX1R0R2JMazVsT3R1WGF1X1JhSmVSWTVmLVRmMUdEMDNoXy1XemlUalhVV1c0ZENRSGpKSFI2MHlYaHFocFZnYk1lQXdVOFRxM1dTNllSMkxoa3NDSnN2b012UDdhVzY1b1c3NjVlOFE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "BigGo Finance",
-   "t": 1798139403.002747,
-   "title": "Osaic Strategist Sees 10-15% S&P 500 Gain in 2027, Says Two More Fed Hikes Would Force a Rethink",
-   "ts": 1798139100.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxMFNWVGZ2aGUwSEE3ZnFiV05Id0ZSSG41bkx4ZEt2bXpqZWdKTk1pNmxTaTRRRVRUZVNLYlctdHJRRmFkSWt4eEVObkw5RnFhOFlkLUhHVGVTLUJiZVdwSi01ZlY4Q3VSbzR4Vzl3QXNIT2s2UWc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1798139403.002747,
-   "title": "Xanadu Quantum Technologies advances 13%, bouncing back from recent slide (XNDU)",
-   "ts": 1798138880.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmN4UFgyS1hNNXowUnBoMTY5bTRCUEZtRG05UjJPNzJmSl9KUndCZGVYejhDNlZXbGtYcnRVdkxJWUVBd0hRMDd1UmIwaEEyZnI2akFoSlYyOXR1by1JUTZGZkJWcUJDMWIzdVFIYWJJOEtvLWhudWZaU21XLVlJQ3QtUFcwTFhkRjZxVW0zRjc5dmMwTTM3aFg0N2xRcXc1WXd5dnhkQThsTzFtTEE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "TheStreet",
-   "t": 1798140221.384534,
-   "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
-   "ts": 1798139820.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPemxEMzhxRDFZZGZDbVNQdXZOYmZMSUxZeGFodEo3UEprWEFmZDFxQ2dXVkZmU2xKUUtKLUhLVGl5d2psT092VHFkRGpXNnhSazFKUVNMM1E3bmJhRDVSUkl2U3AtTTFvVWZMdHJtTVhtekpDSWExbFVZaThXSjJYdTliWmsyV3VYZGVTbHRHN2thODhP?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798140584.099213,
-   "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
-   "ts": 1798139102.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHJmWXAyUVczWGM4OXhndS1uMWlXMHpWa1JVMG5uMmwwSGNBdFdreWJqc1lQcG8tbWhuUzA0d0pPbUNZamNXTnZZWnlLclVja3FQeF8wVnVHbG1tdC1tTmVxeG1PRkRZZWwyd3hkQWlyMUJueUVRSC1nTWh0c2hlb3llSlhlSEFGTGlueWpHVUtFYnJ3M3c?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
    "t": 1798141404.908094,
@@ -979,6 +934,51 @@
    "title": "Tenneco Clean Air shares rally over 14%, amid heavy trading volume",
    "ts": 1798447610.0,
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVUpMYlJVcGxUcHFqaE9fSE4wMDVaek5rbHRXUU9fbVJUUkZsZldmZjZLQ3gtd2wwLUpSdXhiYWkycjdHcW9GX1JHZE9Yc1dOd1JWMnF3ZE5kUW0zcHRCdzF5NzJVMjZCdHlSLVZ5VWRYS3lzN19Tb1NJZERXbWdSLVdDWThaQmtqdURwLVhOR1Q0cnZ5dEs5VVM2bE5fRVVuLTE1TllCR2FVWGtrRGlRbVJJc19XS2dqVGxWS2llamdlRjZZRDgwamZTRdIB0AFBVV95cUxPQzN1VnV2Xzh6SjlRdkhwUFJVLXRxX09ZdENjaEhCN2tocHg2RnpZeXlkT3RncHpOb281MW9mdlNudThOcUktOTdzQUtvbGFRQkxzNzNpOUZJU1F3T3BnSTloc0NSVHRaYWxtNC0tbGEzYmdiSm93UFlsNTZTSlg5c2ZZV1NTVzZOSzlwNGJ5RXFCTnEtSHhUZ3FMSFpTQk5LaC1kVUtvdTZTOFM4T0RwTXJaWW9MajVYTmdPalFNR1dvV2Y3Z1c5b1ViZ3BMU1Q5?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "scanx.trade",
+   "t": 1798451317.307967,
+   "title": "OP Chains promoter Satish Kumar Goyal to acquire 17.78% stake via inter-se transfer",
+   "ts": 1798448265.0,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcmpNSXdsVlMySkNiZUk2dmRfX2hPVzZ3WjZiMDdQUTRDWm1ZNlRCTEh1TXkzOU50LW1sNEVKdVg1Um1XRzR0ZWFLaUpqYjE5amdEeEtNT0locVQ5c1V6QnBJU2tlRjZYekhMUU54OVM1UmlVYW5PN1JscmRKSE5DcGRNelAxTmhqdE9mSm9OWEl3RWhQUnc4TUJ2YzlXZ2swaGxmZENQdDlkOTVSTGdhZzFVT1UxR2t0cHpRLUVqaDdrdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Benzinga",
+   "t": 1798451317.307967,
+   "title": "American Companies Got $130 Billion Back From Trump's Tariffs, But Just 11 of 69 Plan to Pass Any of Thei",
+   "ts": 1798450272.0,
+   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOS1RsQVZTU1ZKSzZjemVWSmtoSHVWUWZwMVJHSnRoS2Jsd01YdHhfMFVka3N0bTRTNGVadXFQcl9ybHVUYnZyZWdyOGhkSFVEaVdXYVlPTktBVndKTjdPOHY2UC1GaFlqTU1uQS04NXlBdFB0NWw1TUxXclpSV2FSRGZmc3JmMGJDZFZ3N2hWTG00Q21VZERsY2M5OGtzbkkzRGdYdkluS1YzRXQ5TzdOYWJsX25wWGZVRVV4V0N5TFlnNW1Cdm1renBaNHhLSHFJX1VLbW1wMy1YMEdmZW50clJIWWlZRDhFLUNBMU9xMHE4SVFGcFZnWnphQmpjaVpvVXJNSEpNNnNRQjlORmhxajc1enk2cU8tZDBGcVU0Yk1VcHVoaTc0Z1o4TGc4RElEUW5iQ2d0bHA2NzFjWDFicVB1QTkxZ1ZLeDZN?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798451317.307967,
+   "title": "SMFG plans $8.1bn acquisition of Yes Bank – report",
+   "ts": 1798450211.0,
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01VGMxNURzdy1seW1yWG1yRENONFlDQ04zNWlCRVJISXVvSXFQM3BZSXNvcnVyT1Z5RjRwRmpyTURkSG1vMFpjbGJMaHhDRjJXWkFMVTVvRUZxZGlfTV9iUld5V1VfSVpSUmhvTEx3cHdDTEthY0UxMFRWc0xZNDQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798451317.307967,
+   "title": "CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target",
+   "ts": 1798448697.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMVlGQkVSTlF6b2RJNU9jdm5ESm5wdm4yN2pBMTc1aTFvSU03T25QeHlocVlkcFMtOFp1R0Z3Tkx4bTV4dFlVSlNvQUJwYy14ZmkzbHdyOWRZaTF6MERKWmNWcDBmNDV2S3FpbmxVV3gzQm5OSUtsT3pHbmh0ZE12ZDRkU0d1U19HeUxXVFZuNjBaZ0pnNUlpTEpLbEM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Vietnam Investment Review - VIR",
+   "t": 1798451317.307967,
+   "title": "Experts weigh investment prospects as high interest rates cloud 2027 outlook",
+   "ts": 1798447957.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmhnSHVDWVdoZkFzMC14amVodXBVMVA5MnphRWJyNFZsSXhEYjA3SXBoZ1hXQXFlMG5mN21nZnZ0b0JpLVlGOERRM1FQd1hYdElDdmg0OUM5LTZiUmJBQjNMeEs2c1A1bVBpb3pxVGZXSndJa1dMRmRDWi1IYTd4QnVHcUZXUGNRWWRjdHk1WTRBM2VidFh2MHIzZUkyc280WjJjYTF5OXhxZGM?oc=5"
   }
  ],
  "journal": [],
@@ -1035,6 +1035,7 @@
   "1f3783c246a2": 1798122341.939198,
   "21131c37f787": 1798106213.193893,
   "282c46d06dad": 1798188577.778918,
+  "2e0c13696d91": 1798451317.307967,
   "2ec7aa13c745": 1798149525.781396,
   "2f5163179c2c": 1798450924.683684,
   "318a0e9133c6": 1798107926.043692,
@@ -1050,6 +1051,7 @@
   "3d978f70b3b5": 1798123533.642293,
   "3df919714d95": 1798444109.057824,
   "3e60027d2f87": 1798191041.490341,
+  "3f4d164a95a1": 1798451317.307967,
   "3feee7ae7d78": 1798129130.111464,
   "42c19f67a12a": 1798181735.63799,
   "4606e1366274": 1798207097.462175,
@@ -1085,6 +1087,7 @@
   "6cb7ff2e8009": 1798109583.368901,
   "710bc48a7e48": 1798141404.908094,
   "72a2a662d42e": 1798444109.057824,
+  "72b4cc6f2ebe": 1798451317.307967,
   "73a4bcec6308": 1798109203.935069,
   "73d86414092e": 1798111068.99491,
   "7549310b88ad": 1798130446.789678,
@@ -1122,6 +1125,7 @@
   "98096db56d80": 1798123533.642293,
   "989fee1823b4": 1798228352.422742,
   "9b622cc61b39": 1798195946.721195,
+  "9bac5e8fef3c": 1798451317.307967,
   "9f7599c52046": 1798129624.283281,
   "9fdb901299e6": 1798139403.002747,
   "9ff27f5ab8bf": 1798132643.334048,
@@ -1155,6 +1159,7 @@
   "d06eff2a27e2": 1798109583.368901,
   "d17d86070b38": 1798122764.450519,
   "d48d087b9da5": 1798450924.683684,
+  "d60fc18d1d32": 1798451317.307967,
   "d7a9d3a1ca77": 1798130446.789678,
   "d8af692cea7e": 1798205109.084739,
   "d90422d537e0": 1798109203.935069,
@@ -1547,6 +1552,22 @@
     "worldwide"
    ]
   },
+  "2e0c13696d91": {
+   "t": 1798451317.307967,
+   "tk": null,
+   "w": [
+    "2027",
+    "cloud",
+    "experts",
+    "high",
+    "interest",
+    "investment",
+    "outlook",
+    "prospects",
+    "rates",
+    "weigh"
+   ]
+  },
   "2ec7aa13c745": {
    "t": 1798149525.781396,
    "tk": null,
@@ -1743,6 +1764,28 @@
     "rise",
     "shipments",
     "surge"
+   ]
+  },
+  "3f4d164a95a1": {
+   "t": 1798451317.307967,
+   "tk": null,
+   "w": [
+    "11",
+    "130",
+    "69",
+    "american",
+    "any",
+    "back",
+    "billion",
+    "but",
+    "companies",
+    "got",
+    "just",
+    "pass",
+    "plan",
+    "tariffs",
+    "thei",
+    "trump"
    ]
   },
   "3feee7ae7d78": {
@@ -2352,6 +2395,24 @@
     "sharvaya"
    ]
   },
+  "72b4cc6f2ebe": {
+   "t": 1798451317.307967,
+   "tk": null,
+   "w": [
+    "17",
+    "78",
+    "acquire",
+    "chains",
+    "goyal",
+    "inter",
+    "kumar",
+    "promoter",
+    "satish",
+    "stake",
+    "transfer",
+    "via"
+   ]
+  },
   "73a4bcec6308": {
    "t": 1798109203.935069,
    "tk": null,
@@ -2924,6 +2985,23 @@
     "threshold"
    ]
   },
+  "9bac5e8fef3c": {
+   "t": 1798451317.307967,
+   "tk": null,
+   "w": [
+    "crwv",
+    "internal",
+    "lab",
+    "misses",
+    "nbis",
+    "openai",
+    "orcl",
+    "plunge",
+    "premarket",
+    "suppliers",
+    "target"
+   ]
+  },
   "9f7599c52046": {
    "t": 1798129624.283281,
    "tk": null,
@@ -3486,6 +3564,19 @@
     "tenneco",
     "trading",
     "volume"
+   ]
+  },
+  "d60fc18d1d32": {
+   "t": 1798451317.307967,
+   "tk": null,
+   "w": [
+    "1bn",
+    "8",
+    "acquisition",
+    "bank",
+    "plans",
+    "smfg",
+    "yes"
    ]
   },
   "d7a9d3a1ca77": {
