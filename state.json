@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "Yahoo Finance",
-   "t": 1798136252.703287,
-   "title": "‘We Could See Deal Talks Resume After the New Year,’ Says The Future Fund’s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
-   "ts": 1798134946.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVnhwR2tmeFNxd0V4SkhCRmN4aVZvLXJ4ZE1YQ2t1QTFXLTFwdXdEZ1hBZmFWeGpmWFZpN195a2V0aFgxUF91aDB1RE9FS3ZLRTNvTjZPXzR6VVk2S2FnVTh1cF9xVjhXTk91QV9LQ2JOTzg5dHY1aDR4VFJ4a1ZfakFvMXhtNG1kMm51ZDJha0NyZmp4VEVz?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1798136252.703287,
@@ -979,6 +970,15 @@
    "title": "AJAX Engineering Share Price: Stock gains 37% in 6 months; What is fuelling the rally? Check brokerage target price",
    "ts": 1798446838.0,
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNV3RES0dxYldoZ0I2cjdwN215dDU3NnFsRzhMTEgwcVZ4S0NyV1BrMWlrNkoxbVpfVVRoY2JaclZpaGNYZXBCWnk3VDczNmRrUzZEMDlCYVd0RDlQclF2SG90ZjIwUWJEZHdnbmFCZy16ckY3b3RPRjl3eDhrQzJmdEtialRaRWx2UkZmLUZLYUZlU1plYjdkY0pWS1lyNTNNYjdTb18tU2dHOE1PRFJIdi12TkZmdHF2OTcxSmFhQXNkMGduWGtNLVFnTGpEZDRWOVVHcFkxejVrRE51WlpQMDJXTUczTGw1Y2xjRjVIckhXMlBVeXNfemhwMjJySFd6U3ppSDNFc1gtbG0yMkxMUkQtb9IBkwJBVV95cUxNV3RES0dxYldoZ0I2cjdwN215dDU3NnFsRzhMTEgwcVZ4S0NyV1BrMWlrNkoxbVpfVVRoY2JaclZpaGNYZXBCWnk3VDczNmRrUzZEMDlCYVd0RDlQclF2SG90ZjIwUWJEZHdnbmFCZy16ckY3b3RPRjl3eDhrQzJmdEtialRaRWx2UkZmLUZLYUZlU1plYjdkY0pWS1lyNTNNYjdTb18tU2dHOE1PRFJIdi12TkZmdHF2OTcxSmFhQXNkMGduWGtNLVFnTGpEZDRWOVVHcFkxejVrRE51WlpQMDJXTUczTGw1Y2xjRjVIckhXMlBVeXNfemhwMjJySFd6U3ppSDNFc1gtbG0yMkxMUkQtbw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798450527.817245,
+   "title": "Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front.",
+   "ts": 1798449962.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcEdRTG5UNGs0ckJqSVRDTDlWZ3kwN2RhZVRUckRJUGh2djlEQUh1N0pJd3dmMEI0aUpKT0ctalVEbThnQzdEdDdaRm9vd0luV2g1a2pWNjlfY2tZTFF3UmNHVExjYXNDTUdlYWxGUElRZmRQMVV4X2hJX3BwTjU3UU1POHpWNi1RVl9ZeE5zRWJOTDdmN0ktbndqbHFpQU5CQmc?oc=5"
   }
  ],
  "journal": [],
@@ -1035,12 +1035,12 @@
   "1f0d4fef1279": 1798128689.338497,
   "1f3783c246a2": 1798122341.939198,
   "21131c37f787": 1798106213.193893,
-  "232229ca92ea": 1798104643.760931,
   "282c46d06dad": 1798188577.778918,
   "2ec7aa13c745": 1798149525.781396,
   "318a0e9133c6": 1798107926.043692,
   "31c5c78d5f58": 1798127137.484129,
   "33cdfe679a05": 1798106797.344395,
+  "34505271b1cd": 1798450527.817245,
   "36250db19393": 1798126762.909132,
   "36fe2917b080": 1798122341.939198,
   "37a4213b99ad": 1798125070.311707,
@@ -1159,6 +1159,7 @@
   "da6ee63c9b68": 1798136252.703287,
   "dbaf8a129bc6": 1798118766.847421,
   "dda3520b1b6b": 1798201900.954717,
+  "de59356cd96a": 1798450527.817245,
   "df1b28f8fd6d": 1798444494.381376,
   "dff513f7f1ad": 1798132237.484239,
   "e10a47b395d8": 1798134239.360893,
@@ -1555,32 +1556,6 @@
     "stanley"
    ]
   },
-  "232229ca92ea": {
-   "t": 1798104643.760931,
-   "tk": null,
-   "w": [
-    "7",
-    "attention",
-    "chair",
-    "donald",
-    "fed",
-    "interest",
-    "jab",
-    "just",
-    "kevin",
-    "pay",
-    "president",
-    "rates",
-    "street",
-    "took",
-    "trump",
-    "wall",
-    "warsh",
-    "wise",
-    "word",
-    "would"
-   ]
-  },
   "282c46d06dad": {
    "t": 1798188577.778918,
    "tk": null,
@@ -1653,6 +1628,24 @@
     "stake",
     "tests",
     "tops"
+   ]
+  },
+  "34505271b1cd": {
+   "t": 1798450527.817245,
+   "tk": null,
+   "w": [
+    "chair",
+    "fed",
+    "forget",
+    "front",
+    "have",
+    "inflation",
+    "kevin",
+    "street",
+    "trumpflation",
+    "wall",
+    "warsh",
+    "worry"
    ]
   },
   "36250db19393": {
