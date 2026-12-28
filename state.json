@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "Bloomberg",
-   "t": 1798450924.683684,
-   "title": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
-   "ts": 1798450669.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-charged-in-singapore-probe-of-nvidia-diversion-video"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "EBC Financial Group",
@@ -979,6 +970,15 @@
    "title": "U.S. Airstrike on Cuba: Impact on Stocks, Oil and Retirement",
    "ts": 1798492358.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFFDMUZ1a0VmMVVVT3Z0NFBuU2tVd2d6UmZ5eHN2cDVKX1hXb0NHZ1pRRi1CRE9qSDZXellfY3BUQ0R1NUt0OVBNWmY5aHhjb1hZNTdkRmY1UzlXQmNlSXNZTlZycDJvMTV1VVVJWTV4NjN4WWNsNjZfVzhxbVdLQWh4UjE2cTZTX1o0RGxmWHZNcFpiNWlZR0tuZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "InsuranceNewsNet",
+   "t": 1798493552.085094,
+   "title": "Stock Market Update: Asian Stocks Rally as Bank of Japan Raises Rates to 1.5%",
+   "ts": 1798493111.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0dyN0U4RDc0WGljNFJSbXFTVjVGbUhWRnZHQWp1VEF6Mzg4ZFpQTk9CU0xkT3E1S2QwajR2YjhnY3hDVXZRNUFHUy1GbXJWUGxyRWtwZnZ2ZVhLSlpZc2plYnp4UFdCVjdqemRwbHRjR1F2SF85YlFzNGRiN3VOUTNQNVZaVkxDcURleUhmTHB4b0MwZXJDVXF0ZlYzczlyZlYwSU5GNnVfUjNBVE90SDlaNA?oc=5"
   }
  ],
  "journal": [],
@@ -1180,6 +1180,7 @@
   "f938fc0edd80": 1798459084.14048,
   "f97c9d98458b": 1798148003.182096,
   "f9cf5b76328e": 1798150219.04191,
+  "fc9e09778a9f": 1798493552.085094,
   "fd2d65e2b187": 1798469208.110612,
   "fe84dcc979e6": 1798182897.41247
  },
@@ -3777,6 +3778,22 @@
     "today"
    ]
   },
+  "fc9e09778a9f": {
+   "t": 1798493552.085094,
+   "tk": null,
+   "w": [
+    "1",
+    "5",
+    "asian",
+    "bank",
+    "japan",
+    "market",
+    "raises",
+    "rally",
+    "rates",
+    "update"
+   ]
+  },
   "fd2d65e2b187": {
    "t": 1798469208.110612,
    "tk": "NVDA",
@@ -3813,8 +3830,6 @@
  "sent": {
   "flash|CSIQ": "2026-12-28T15:33:31+00:00",
   "flash|QNC": "2026-12-28T20:43:30+00:00",
-  "idea|AMZN|breakout|2026-12-18": "2026-12-18T21:26:31+00:00",
-  "idea|PLTR|breakout|2026-12-18": "2026-12-18T21:26:31+00:00",
   "idea|WPEA.PA|breakout|2026-12-28": "2026-12-28T21:25:48+00:00",
   "warn|data": "2026-12-25T14:44:04+00:00"
  },
