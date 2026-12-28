@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798148775.311707,
-   "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
-   "ts": 1798147202.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmcyUW9NOHRyOXgxeS1fdGRrWGhLczhEMHhqQVVSMy1nMjgtSHVldW4tRFdBT3ozU2oxdHkyT01yRXg1MS11ZEh5YWpncms4bGhhd0lBWDBCTkRTTUVaYUlzMWFGTmJVT24tNWNMSDIwTy1oVER4SVRINjZ0UXBOeDRVaTN4bi1CTmFhTGtsNGZGZ181aklxaw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798148775.311707,
-   "title": "This strategist says keep buying stocks unless the Fed hikes rates again",
-   "ts": 1798148290.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORkVXMnlnVmJmUWc5ZHk2NmxZSHZ2OS1GS2Z3cWFZNVJQa2FEMGd5amJXMHo2aVZsdkZUNHRkcy0zb3BiS29BSEt3Mks5TWZFTGNsYzBSSGc1dUpzS2tJRnpSN0RaYUJFN2FNTjJkUlR4VnB4dERWMkJLV1V2SnNHVEJ2cENJVEJBemJPQ2lGOW9jbmpwWEMzTnpqc05yWkI3?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "TIKR.com",
-   "t": 1798149525.781396,
-   "title": "Ondas Soars 10% as Drone Stocks Rally and It Confirms Up to $500 Million Army Contract",
-   "ts": 1798149259.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeVk4NVA1MHI5ZWZyZFRDNXV6UVlPX24xVDE2bThLYkJoS2g5X3p3OGRyY0NuN3ZIQUl1VWtMcFAwU0lheHNhU3Y0TE1fTVRlUHdzUXB6Z0hTLVYwVU0zUElmQUR3Nm1tVjRJU01ZRF9yQlE2SG1BTl9RSkszUlBocHR3eUljaTcxU2NPWk5YLUptcnE4ZU5Ca3B6Nk9Da1FjWENSM2NQZGM5UDZDbmU0?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "PrimeXBT",
    "t": 1798150219.04191,
@@ -979,6 +952,33 @@
    "title": "Samsung Electronics Stock Drops 50% From June Peak",
    "ts": 1798455060.0,
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZFdsSndTOE54ZjlmU29keTBOMHZpX1NmdEVtLWwxM2RwT29CalJuREpKcmtzMUNneUVMeXJYZDM5eFNfcEgzVTJjcF84dFEyS05YUUFLbGdlcnBLSE4wbTZWcUk5QTBpUHFKMzVLOFdxLUtWQTlfbmhSNDJwZlpPZFVsdG9udlU?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Livemint",
+   "t": 1798459084.14048,
+   "title": "Tenneco Clean Air India share price jumps 14%: What's driving the surge? Check growth triggers and key levels to watch",
+   "ts": 1798456454.0,
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQTldqTWNOV3VSdkd4cTBmZ1p3YXE0dEJsSWsyRXlvaXhyTXU3UjVsUHhPbkk0amc1U1ZBYmMyNU5WYy02UGY1S3FhT2dFcW1VeF9XNWFteHJuVUcwSUpFZ21mZS04WWxaZENjeDZQcVllV1M2VjVRQVJkUWhZNjg2cUN5a3VoMmVnRDhvRElLNjVrdWNLN0o5MzZBWEhfLV9xODdydkt3dk13VllySmhMQjZSVmV6QkZaWEFXTnFJZGJiTXFSMkE5RUYtbDJtUzJ3S1ZpTTAwMFc5X3RmSU1TMXdJek1WYzlFWUZqSEFFYTJtalNobHdUajJ1LUJfb002b0NaUGdPTklFaTJsOWU0djk4Qm5SdGPSAZcCQVVfeXFMUE5Xak1jTld1UnZHeHEwZmdad2FxNHRCbElrMkV5b2l4ck11N1I1bFB4T25JNGpnNVNWQWJjMjVOVmMtNlBmNUtxYU9nRXFtVXhfVzVhbXhyblVHMElKRWdtZmUtOFlsWmRDY3g2UHFZZVdTNlY1UUFSZFFoWTY4NnFDeWt1aDJlZ0Q4b0RJSzY1a3VjSzdKOTM2QVhIXy1fcTg3cnZLd3ZNd1ZZckpoTEI2UlZlekJGWlhBV05xSWRiYk1xUjJBOUVGLWwybVMyd0tWaU0wMDBXOV90ZklNUzF3SXpNVmM5RVlGakhBRWEybWpTaGx3VGoydS1CX29NNm9DWlBnT05JRWkybDllNHY5OEJuUnRj?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Finbold",
+   "t": 1798459084.14048,
+   "title": "Coinbase stock crashes below $100 amid hack fears",
+   "ts": 1798458337.0,
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85MW82X0tfR0UwSFE0dlVxLS1RTV9GXzBzQUFQYjh4ZUpQem1tQXEwVTliU25sU3J5WF9vbGczY0lfRUJjdjlWczlvVHpnY3ZHanluVXMyRFU1RTN4MUo3OGRPeTBwY2NkWEtEQ3FjUHVDVTMwRGg1dg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investor's Business Daily",
+   "t": 1798459084.14048,
+   "title": "Dow Jones Futures Fall As Trump Launches 'Precision Strike' Vs. Cuba; Amazon, SpaceX, Visa Near Buy Points",
+   "ts": 1798458300.0,
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONFFNQmhlTkw4ODJmaGU2aEs4ekd4Rk5lTnVWX2xRU3F2ZENHeHNZa21TeTE0Q01ydnBNTkFhaElYQXlSQnEyeDBCU0VialBxa3ZXUlhTQ1VDVTR0c1hQSWE4OHRTbUdnN2k5SUVtLWlQazE5a29rR2RBLURjOFhUZXNTalRTNXZXUVcxVWZ5TTlHU1BoTWwtRzlzelBNYzJ1YkU1TDZHUDZWcElsMk5rNGg4d284cDl0T3l5NVltdkhfMDZnUmc?oc=5"
   }
  ],
  "journal": [],
@@ -1109,7 +1109,6 @@
   "8dc43aa6083b": 1798148775.311707,
   "8e2a737431a0": 1798144624.558733,
   "8fce72128ef9": 1798219986.493041,
-  "90a693c6bb2c": 1798113424.566305,
   "91c6d557a657": 1798187327.415751,
   "94c45a2b995a": 1798123176.263633,
   "959ec694a359": 1798445952.912823,
@@ -1133,6 +1132,7 @@
   "ae1b55205c87": 1798131597.396398,
   "aedf0d268d0f": 1798130446.789678,
   "b06e3f87c4c4": 1798139403.002747,
+  "b08f06a0e66b": 1798459084.14048,
   "b29081abc4b6": 1798181735.63799,
   "b63bc822b369": 1798144624.558733,
   "b687570657b1": 1798179114.82449,
@@ -1172,6 +1172,7 @@
   "e972278f9205": 1798183397.733858,
   "eb4693240d94": 1798119574.037311,
   "ed2bde2d581b": 1798136793.600301,
+  "eee15c77b790": 1798459084.14048,
   "f07085ae5c96": 1798222381.903022,
   "f3a2f9263b7c": 1798140584.099213,
   "f3ff31f8fcff": 1798118766.847421,
@@ -1180,6 +1181,7 @@
   "f65bae8a23e2": 1798144146.363758,
   "f73bb8c95b22": 1798127137.484129,
   "f76c6d55e590": 1798117932.713015,
+  "f938fc0edd80": 1798459084.14048,
   "f97c9d98458b": 1798148003.182096,
   "f9cf5b76328e": 1798150219.04191,
   "fe84dcc979e6": 1798182897.41247
@@ -2714,23 +2716,6 @@
     "term"
    ]
   },
-  "90a693c6bb2c": {
-   "t": 1798113424.566305,
-   "tk": null,
-   "w": [
-    "can",
-    "characteristics",
-    "companies",
-    "costs",
-    "financial",
-    "five",
-    "help",
-    "interest",
-    "rates",
-    "rising",
-    "withstand"
-   ]
-  },
   "91c6d557a657": {
    "t": 1798187327.415751,
    "tk": null,
@@ -3095,6 +3080,27 @@
     "strategist",
     "two",
     "would"
+   ]
+  },
+  "b08f06a0e66b": {
+   "t": 1798459084.14048,
+   "tk": null,
+   "w": [
+    "amazon",
+    "buy",
+    "cuba",
+    "dow",
+    "fall",
+    "futures",
+    "jones",
+    "launches",
+    "near",
+    "points",
+    "precision",
+    "spacex",
+    "strike",
+    "trump",
+    "visa"
    ]
   },
   "b29081abc4b6": {
@@ -3732,6 +3738,29 @@
     "trump"
    ]
   },
+  "eee15c77b790": {
+   "t": 1798459084.14048,
+   "tk": null,
+   "w": [
+    "14",
+    "air",
+    "check",
+    "clean",
+    "driving",
+    "growth",
+    "india",
+    "jumps",
+    "key",
+    "levels",
+    "price",
+    "share",
+    "surge",
+    "tenneco",
+    "triggers",
+    "watch",
+    "what"
+   ]
+  },
   "f07085ae5c96": {
    "t": 1798222381.903022,
    "tk": null,
@@ -3870,6 +3899,18 @@
     "trillion",
     "wildest",
     "years"
+   ]
+  },
+  "f938fc0edd80": {
+   "t": 1798459084.14048,
+   "tk": null,
+   "w": [
+    "100",
+    "below",
+    "coinbase",
+    "crashes",
+    "fears",
+    "hack"
    ]
   },
   "f97c9d98458b": {
