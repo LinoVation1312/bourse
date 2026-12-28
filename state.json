@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "Reuters",
-   "t": 1798450924.683684,
-   "title": "Firm dollar, Fed rate hike bets keep gold under pressure",
-   "ts": 1798444025.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "Bloomberg",
@@ -979,6 +970,15 @@
    "title": "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It.",
    "ts": 1798490342.0,
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEtxcmQ3bmhPSThJWGlXeldvWUsxek43dkNmUmdvRkZ0SFhfckh2UTBtclhyaEx3WE5URy1hYnNONUNHY0RBWUlLTWdJVkw4eDljNGEwRXdPakNWVklIOWdJdlVyWUVscmNpVlE2VDFhQWVvQkF3NHlIWThQWDVUNlZWaUlva0RqSExyOHg4RXNNWk9icHc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MoneyLion",
+   "t": 1798492740.086297,
+   "title": "U.S. Airstrike on Cuba: Impact on Stocks, Oil and Retirement",
+   "ts": 1798492358.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFFDMUZ1a0VmMVVVT3Z0NFBuU2tVd2d6UmZ5eHN2cDVKX1hXb0NHZ1pRRi1CRE9qSDZXellfY3BUQ0R1NUt0OVBNWmY5aHhjb1hZNTdkRmY1UzlXQmNlSXNZTlZycDJvMTV1VVVJWTV4NjN4WWNsNjZfVzhxbVdLQWh4UjE2cTZTX1o0RGxmWHZNcFpiNWlZR0tuZw?oc=5"
   }
  ],
  "journal": [],
@@ -1068,6 +1068,7 @@
   "48c536edbad3": 1798469593.11158,
   "4a81f93053e5": 1798199447.840678,
   "4abe15cd0d24": 1798148775.311707,
+  "4bd72c763f90": 1798492740.086297,
   "4dd944c176cb": 1798491810.423637,
   "4ef5de5f95df": 1798192247.417696,
   "4f1f07058187": 1798219986.493041,
@@ -2049,6 +2050,17 @@
     "paid",
     "war",
     "way"
+   ]
+  },
+  "4bd72c763f90": {
+   "t": 1798492740.086297,
+   "tk": null,
+   "w": [
+    "airstrike",
+    "cuba",
+    "impact",
+    "oil",
+    "retirement"
    ]
   },
   "4dd944c176cb": {
