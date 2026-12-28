@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Financial Times",
-   "t": 1798179114.82449,
-   "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
-   "ts": 1798174818.0,
-   "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "bloomingbit",
-   "t": 1798181735.63799,
-   "title": "Metaplanet Major Shareholder CRMC Sells Down Stake to Below 10%",
-   "ts": 1798181455.0,
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EbWhqRVg5U212Q1QzeXBSaXc0TmlIOWptMWdWWktFak9BMHhsaXpsR2dVQUU0TjFONVl5UG9BU3dsdkZPMmRtV0RSZVo5MGRmbnlBZQ?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "Kotak Neo",
-   "t": 1798181735.63799,
-   "title": "Xerox Shares Surge 127% and Kodak Gains 43% as AI Cybersecurity Fears Revive Interest in Paper Records",
-   "ts": 1798180897.0,
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQ1Nzd1picVVrMzA0RS1IeV94RTBkaTFJdF9jOFQ3R09uMjIyV3poT2p5YklfNDZ2aVZhNE5NUDFMSGZxeVJHWllGRTBDVjRrUjZzNTBYcXBScjZfYWtra3FqN3FVWjJPLThvT21zOTNiRGM3X25ZNWt1LUZYdndkYm5CekdjWEp5aHJvc1dkRG5GVjRzcm5Ya2tKRHE3b3BnNEhnejE0Rjh6VVhseEV3QWVycEhTcnNkclFiT2p3UHNWZ0VqU1k3akpodEstTm95NF9sdVFuNERpQV8yU0doUlNoWmtHYmZJdHc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "PrimeXBT",
    "t": 1798182897.41247,
    "title": "Michael Burry discloses a Broadcom stake after selling his Nvidia calls",
@@ -979,6 +952,33 @@
    "title": "US Stock Futures Today: Alphabet, Coinbase, Lockheed Martin, Nvidia",
    "ts": 1798462092.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-today-alphabet-coinbase-lockheed-martin-nvidia"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "CNBC",
+   "t": 1798464125.909236,
+   "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+   "ts": 1798462841.0,
+   "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1798464125.909236,
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "ts": 1798463725.0,
+   "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798464125.909236,
+   "title": "NVIDIA Fell Nearly 24% in 2026 While Its Revenue Nearly Doubled. Is It the Bargain of 2027?",
+   "ts": 1798463054.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcUszVGZzUGRpNENwUC1ocWl6R3JQUFZiM1hoaXdlc0Z6cUtCV3JQY0RNdXFZY2JWZE1uZHN4SDMxZXVsTUUxbTQzbll0S3QtQnMycHgtMlQ0UHlwU0dLbkUtWTZzaHdaN1Z4YWxTZFVfVFBqTGhJQzN1dkU5b3U4RXgyanZMb21WVGdjUUZRWFJkR01pMHc?oc=5"
   }
  ],
  "journal": [],
@@ -1032,7 +1032,9 @@
   "1f3783c246a2": 1798122341.939198,
   "24213a7a8388": 1798460071.802103,
   "282c46d06dad": 1798188577.778918,
+  "2c5fea8a1641": 1798464125.909236,
   "2e0c13696d91": 1798451317.307967,
+  "2e3ae8883762": 1798464125.909236,
   "2ec7aa13c745": 1798149525.781396,
   "2f5163179c2c": 1798450924.683684,
   "31c5c78d5f58": 1798127137.484129,
@@ -1136,13 +1138,12 @@
   "b29081abc4b6": 1798181735.63799,
   "b63bc822b369": 1798144624.558733,
   "b687570657b1": 1798179114.82449,
-  "b72beae984f2": 1798118337.292006,
   "b8571344cf13": 1798135033.237414,
+  "b899562c174c": 1798464125.909236,
   "bb2f9b3945e2": 1798191449.214745,
   "bb4af22c7d3f": 1798460925.0286,
   "c251eda4a16b": 1798443704.698053,
   "c2ece438866c": 1798208691.683399,
-  "c4e6161cbff3": 1798118337.292006,
   "c6bbcf1bf6bc": 1798455594.212419,
   "c77dc1ff697c": 1798136252.703287,
   "c7e5844afbfd": 1798127137.484129,
@@ -1170,7 +1171,6 @@
   "e14fa7273086": 1798197017.766031,
   "e5f5d081f4cf": 1798439314.066546,
   "e696e89e01ea": 1798134657.807233,
-  "e8eb2a57dca5": 1798118337.292006,
   "e972278f9205": 1798183397.733858,
   "eb4693240d94": 1798119574.037311,
   "ed2bde2d581b": 1798136793.600301,
@@ -1540,6 +1540,23 @@
     "worldwide"
    ]
   },
+  "2c5fea8a1641": {
+   "t": 1798464125.909236,
+   "tk": null,
+   "w": [
+    "1",
+    "50",
+    "auto",
+    "canadian",
+    "could",
+    "hike",
+    "jan",
+    "parts",
+    "tariffs",
+    "trump",
+    "vehicles"
+   ]
+  },
   "2e0c13696d91": {
    "t": 1798451317.307967,
    "tk": null,
@@ -1554,6 +1571,21 @@
     "prospects",
     "rates",
     "weigh"
+   ]
+  },
+  "2e3ae8883762": {
+   "t": 1798464125.909236,
+   "tk": null,
+   "w": [
+    "calling",
+    "dangerous",
+    "enemy",
+    "federal",
+    "lower",
+    "most",
+    "rates",
+    "reserve",
+    "trump"
    ]
   },
   "2ec7aa13c745": {
@@ -3175,21 +3207,6 @@
     "paid"
    ]
   },
-  "b72beae984f2": {
-   "t": 1798118337.292006,
-   "tk": null,
-   "w": [
-    "ahead",
-    "end",
-    "lies",
-    "off",
-    "rally",
-    "santa",
-    "sell",
-    "what",
-    "year"
-   ]
-  },
   "b8571344cf13": {
    "t": 1798135033.237414,
    "tk": null,
@@ -3204,6 +3221,22 @@
     "rally",
     "soared",
     "year"
+   ]
+  },
+  "b899562c174c": {
+   "t": 1798464125.909236,
+   "tk": null,
+   "w": [
+    "2026",
+    "2027",
+    "24",
+    "bargain",
+    "doubled",
+    "fell",
+    "nearly",
+    "nvidia",
+    "revenue",
+    "while"
    ]
   },
   "bb2f9b3945e2": {
@@ -3262,21 +3295,6 @@
     "shot",
     "spacex",
     "tesla"
-   ]
-  },
-  "c4e6161cbff3": {
-   "t": 1798118337.292006,
-   "tk": null,
-   "w": [
-    "1",
-    "acquire",
-    "ares",
-    "billion",
-    "energy",
-    "fund",
-    "green",
-    "investor",
-    "xplr"
    ]
   },
   "c6bbcf1bf6bc": {
@@ -3699,38 +3717,6 @@
     "ives",
     "sees",
     "upside"
-   ]
-  },
-  "e8eb2a57dca5": {
-   "t": 1798118337.292006,
-   "tk": null,
-   "w": [
-    "66",
-    "act",
-    "christmas",
-    "cryptocurrency",
-    "eve",
-    "futures",
-    "gains",
-    "implied",
-    "index",
-    "major",
-    "market",
-    "match",
-    "may",
-    "midday",
-    "pre",
-    "preview",
-    "probability",
-    "pushing",
-    "rally",
-    "related",
-    "sees",
-    "slight",
-    "three",
-    "trading",
-    "trump",
-    "veto"
    ]
   },
   "e972278f9205": {
