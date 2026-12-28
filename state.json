@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Crypto Briefing",
-   "t": 1798219986.493041,
-   "title": "US equity sales outpace buybacks at a rate rarely seen in a century, led by Anthropic, SpaceX and Alphabet",
-   "ts": 1798216447.0,
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzMjVsc0xJWXotQXE4bkI5R3U1UVhuajN6MTZsUFdQNl9XbDBsdUN6RmdQQkItcGZOVUlFdDBzRXpQMHhJb2FCZ2JXNUdGRGMtbnF6cVBmWDgyenlKZnJwNTNZMkNLZDU1RVJDbVl3NW8?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "The Globe and Mail",
-   "t": 1798219986.493041,
-   "title": "Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027?",
-   "ts": 1798219279.0,
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNc3ZRWjg4S3o0UmpXbDljMWo5ckhYbkV4VjJ4S3Z5MzB2WVlfaU1ROUhoOU94bFp2WTkwNTJ1d1V4VmtKbExHcXFlU3FnRkRvcGM4eHVUclk2SHB6OHE3TWFyVzc0OXBoUnFqZXpPQlBTWjZYdHloN0YySDNVYU51SnJ3Q0VhZ3FKbGNLNl9xeXJST1BUSTN5eGRJTUpVcFpuLUNjMUpha1JvNUI0V2wwOFFELW1BSGdaUVBqNzVqcF81XzBiNHU2b1NVSV9oTlVDX2k1cWppdy1ncnBMSEJTVEtwQ3hhMmhNZmxsQkhmd1c0Z3lLckFQeDR4Q1AtNXJVdDhtaVo3X3B6Y2VRVTZJSW1DQm5CNkxoblphN0l3?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "The Globe and Mail",
@@ -979,6 +961,24 @@
    "title": "Anthropic stock has been soaring, while OpenAI has a $20 billion problem",
    "ts": 1798472676.0,
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjRRbm5aVVVlck5HbWI4SFh0MmRNdnliR2RQSWNLNHEtLUtwbUhmaXctYWJaaEp5UzVERzNmTkNaRExJY0lwWXFST2toQjRlTzNNamNYYV9EcTNILW1aNlFQQXYwdWFhaTVOVHBXY3k0TWtaR09QSENTSVlEQlk5V24xbEJKMExLVGM3dWQ2WmxrZS1VM3ZFVy1IYlFNU09UaVpBdnJQR1dSN2dOSnZlRnkyQ25Ob2F0ZlhYRUJDN1BGZnZuVElKU3JR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "marketscreener.com",
+   "t": 1798473573.431765,
+   "title": "Chip Stocks Fall, Rare Earth Shares Rally as Trump Plans to Let Export Control Bill Become Law Without Signature",
+   "ts": 1798470971.0,
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcjBmTXM2ejZobHlYbktyQVZiTlREcWFSb1BjZV9lVklzdXN2YWdabzZiaE4wa05KMlNkM2c5ZVN6WlZIWlZlSGJUeTFHNS1VMzRITVFRRV9Fb0xPY1dGMjVKMnJJN0pSQVBsRmFnMVRTSkZPWld4THhNbHBzNVNyWHJfZTJjVXY1NW9hWG9OM29ORlBjWnJPTHFGcjRwWWk3bFpiaXVhZHI0bzI5Y211a0VrM3JpaVdGcnh6UEJUNzRuS0Q2dFVNa3MtdW5jMXE0WjFwM0FqMk1NdnNYWmhhWUFmTTlqM2s?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798473573.431765,
+   "title": "Spotify Crossed 300M Subs and Got Punished 26%—Time to Dump Netflix’s $317B Crown for the Cheaper Streamer",
+   "ts": 1798472045.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZWlsVWFtTlE3dnRMYkItMWxhSnBNa2hIRFl2a2duTE81NmFCNmE1M1ptZVE5dGMxY0xkTkVBUkFHbU1QZzFxR0tZVW8waThVYWNfMF9KcUh2aVB2OEluMWNzNktGdzdiNlp2dXlEYkNGZXl5ZGRtN3FHc0dDTUdKclB3cGJQZ1NqRTRpUTFmUkgzcmxZazJYeEJR?oc=5"
   }
  ],
  "journal": [],
@@ -1044,6 +1044,7 @@
   "2f94d9ba70d0": 1798468811.386404,
   "330e1e92d115": 1798466227.987169,
   "34505271b1cd": 1798450527.817245,
+  "350c6c2b4bca": 1798473573.431765,
   "3723c41f6edf": 1798472011.73675,
   "39ddf9a7b836": 1798470737.996515,
   "3a3d26bc6c67": 1798205515.427995,
@@ -1080,6 +1081,7 @@
   "62d3d729e82d": 1798472011.73675,
   "633bb991c96b": 1798446640.884696,
   "646d3a5dbb79": 1798469968.05694,
+  "64b6d19ca625": 1798473573.431765,
   "667c88f76177": 1798460925.0286,
   "689d96daf146": 1798454076.485898,
   "6bfae885e629": 1798456334.3048,
@@ -1715,6 +1717,26 @@
     "worry"
    ]
   },
+  "350c6c2b4bca": {
+   "t": 1798473573.431765,
+   "tk": null,
+   "w": [
+    "26",
+    "300m",
+    "317b",
+    "cheaper",
+    "crossed",
+    "crown",
+    "dump",
+    "got",
+    "netflix",
+    "punished",
+    "spotify",
+    "streamer",
+    "subs",
+    "time"
+   ]
+  },
   "3a3d26bc6c67": {
    "t": 1798205515.427995,
    "tk": null,
@@ -2264,6 +2286,27 @@
     "may",
     "nasdaq",
     "why"
+   ]
+  },
+  "64b6d19ca625": {
+   "t": 1798473573.431765,
+   "tk": null,
+   "w": [
+    "become",
+    "bill",
+    "chip",
+    "control",
+    "earth",
+    "export",
+    "fall",
+    "law",
+    "let",
+    "plans",
+    "rally",
+    "rare",
+    "signature",
+    "trump",
+    "without"
    ]
   },
   "667c88f76177": {
