@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Invezz",
-   "t": 1798179114.82449,
-   "title": "Why oil prices face a supply-versus-war test in 2027",
-   "ts": 1798176942.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTDBDaDg3cDJ1ZkFTcV9jWFhsN1M1VHI2NXczVWxoTHc5Ql8yVU1DLWdwa0VabkktLVdlRC1rSDBOLU4zSjJTLUtqMG1WUUJ4SGZuWWFNS05JaFEyanQ4Z3VGQ3JjelAtMTJlbkxEdEVqUGZ1dmxjdG9VbFRhOXhZWUhuVTV6TW55WVI4R1FmaTY1enpuM19ZbHZR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Financial Times",
    "t": 1798179114.82449,
    "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
@@ -979,6 +970,15 @@
    "title": "L'action Ubisoft cède 2 % et conserve +46,5 % sur un mois après l'entrée de Tencent",
    "ts": 1798459080.0,
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSlF1UC1uWmg4MWt1MlgtN0FiLVQ5YWFwa2llN2hlcUZZNkl2MmU5ME1CajdBOXQ5dm1OYjRsZVotaFZMQS1yREVEZkdPYzI1UVJBNFgxM2RjeTJJdlhoaTVsUEsxdjVLV0ZoRVVsRzhBUFpuNlBib1hqc2gwbktEb1FiRF9UTmhJYUtnNkdNRkdQdEpod3BueFppZ3Y2eTQ5VXpRUEYzOFNLM2VFYTB2SlFzYkxMcnFBQ3RPckNsTEoxV1dKSFRvVTR3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1798463597.55267,
+   "title": "US Stock Futures Today: Alphabet, Coinbase, Lockheed Martin, Nvidia",
+   "ts": 1798462092.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-today-alphabet-coinbase-lockheed-martin-nvidia"
   }
  ],
  "journal": [],
@@ -1126,6 +1126,7 @@
   "a21f32aab0ab": 1798450924.683684,
   "a3b90d996fdc": 1798122341.939198,
   "a73272ff546c": 1798137605.667563,
+  "a77116df583b": 1798463597.55267,
   "a7b983bb0aaf": 1798132643.334048,
   "aa80eb95e98f": 1798141779.248199,
   "ae1b55205c87": 1798131597.396398,
@@ -1177,11 +1178,9 @@
   "f07085ae5c96": 1798222381.903022,
   "f3a2f9263b7c": 1798140584.099213,
   "f3ff31f8fcff": 1798118766.847421,
-  "f616cb575619": 1798117209.437951,
   "f6403bdec069": 1798439314.066546,
   "f65bae8a23e2": 1798144146.363758,
   "f73bb8c95b22": 1798127137.484129,
-  "f76c6d55e590": 1798117932.713015,
   "f938fc0edd80": 1798459084.14048,
   "f97c9d98458b": 1798148003.182096,
   "f9cf5b76328e": 1798150219.04191,
@@ -3007,6 +3006,19 @@
     "rally"
    ]
   },
+  "a77116df583b": {
+   "t": 1798463597.55267,
+   "tk": null,
+   "w": [
+    "alphabet",
+    "coinbase",
+    "futures",
+    "lockheed",
+    "martin",
+    "nvidia",
+    "today"
+   ]
+  },
   "a7b983bb0aaf": {
    "t": 1798132643.334048,
    "tk": null,
@@ -3838,22 +3850,6 @@
     "tsx"
    ]
   },
-  "f616cb575619": {
-   "t": 1798117209.437951,
-   "tk": null,
-   "w": [
-    "america",
-    "chart",
-    "company",
-    "how",
-    "most",
-    "nvidia",
-    "one",
-    "perch",
-    "tumbled",
-    "valuable"
-   ]
-  },
   "f6403bdec069": {
    "t": 1798439314.066546,
    "tk": null,
@@ -3905,27 +3901,6 @@
     "trade",
     "truce",
     "washington"
-   ]
-  },
-  "f76c6d55e590": {
-   "t": 1798117932.713015,
-   "tk": null,
-   "w": [
-    "1",
-    "2",
-    "2026",
-    "700",
-    "fall",
-    "free",
-    "making",
-    "market",
-    "moderna",
-    "moonshot",
-    "nvidia",
-    "ride",
-    "trillion",
-    "wildest",
-    "years"
    ]
   },
   "f938fc0edd80": {
