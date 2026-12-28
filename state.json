@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "The Globe and Mail",
-   "t": 1798219986.493041,
-   "title": "The 1 Nuclear Energy Stock I'd Add to a Long-Term Portfolio Right Now",
-   "ts": 1798216770.0,
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYnNMWHVSYmpGWEd2WHd0WkZ4dXFPeFQ4Nm5CNENYZUJId0FOQVItSWJNRGxNT1B0LUl6YWhLYzJxZUJDXzA4dWJZNHdOX2ZISFlHX2VDc0RvZ1NpZi1RcnptLTBCUjB6VC1rdHFuY29qTGVuNXpyNmdNRTNoaHZDdk9uVzJZaWZnUXYwREt2M25NdGlJNmZJWFNzUnFhWnZ6MElqZERYOXc3RkNkMzV6RU9QLXd6TFl5VXRIYURoeXpHQjdSaExkVWZyRzFRcjAxOXJvU1puTGx2V3RGcUFuOVhXcnFSZ0xK?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "CryptoRank",
    "t": 1798222381.903022,
    "title": "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap",
@@ -979,6 +970,15 @@
    "title": "Spotify Crossed 300M Subs and Got Punished 26%—Time to Dump Netflix’s $317B Crown for the Cheaper Streamer",
    "ts": 1798472045.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZWlsVWFtTlE3dnRMYkItMWxhSnBNa2hIRFl2a2duTE81NmFCNmE1M1ptZVE5dGMxY0xkTkVBUkFHbU1QZzFxR0tZVW8waThVYWNfMF9KcUh2aVB2OEluMWNzNktGdzdiNlp2dXlEYkNGZXl5ZGRtN3FHc0dDTUdKclB3cGJQZ1NqRTRpUTFmUkgzcmxZazJYeEJR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "AOL.com",
+   "t": 1798474381.988384,
+   "title": "SentinelOne Is Up 130% in 2026 and Still Below Its 2021 IPO Price",
+   "ts": 1798473207.0,
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbVdjSm1PMU80SHhEQ2drQWdNa0tXUXNYRlNIbVYwaXVpNmpFMnRnSUVfbW1aVDNUcERLNlJDTEo0WG9LN0R0NEJoaHFBWVNiamR6N0NmcjJ1MGxGREhtaTJKWGE5a2JyUXNBSDJoY2VLVzdVWXNzeFJBT2FFak43cm1R?oc=5"
   }
  ],
  "journal": [],
@@ -1029,7 +1029,6 @@
   "19cd2aed82f7": 1798453617.652037,
   "1b6b4e2bc207": 1798468811.386404,
   "1be61b563091": 1798441277.567358,
-  "1f0d4fef1279": 1798128689.338497,
   "232918b7843b": 1798472418.013204,
   "24213a7a8388": 1798460071.802103,
   "248ab1009901": 1798469968.05694,
@@ -1126,6 +1125,7 @@
   "998f24b098a6": 1798472418.013204,
   "9b622cc61b39": 1798195946.721195,
   "9bac5e8fef3c": 1798451317.307967,
+  "9d422bdbd159": 1798474381.988384,
   "9f7599c52046": 1798129624.283281,
   "9fdb901299e6": 1798139403.002747,
   "9ff27f5ab8bf": 1798132643.334048,
@@ -1137,6 +1137,7 @@
   "a8f8b53be8fe": 1798467958.38416,
   "aa5f6d97de32": 1798470737.996515,
   "aa80eb95e98f": 1798141779.248199,
+  "abcf8fb61ddf": 1798474381.988384,
   "abea2ca1a3dc": 1798469208.110612,
   "ae1b55205c87": 1798131597.396398,
   "aedf0d268d0f": 1798130446.789678,
@@ -1459,23 +1460,6 @@
     "while",
     "year",
     "yield"
-   ]
-  },
-  "1f0d4fef1279": {
-   "t": 1798128689.338497,
-   "tk": null,
-   "w": [
-    "admin",
-    "avoid",
-    "china",
-    "equity",
-    "escalation",
-    "further",
-    "indexes",
-    "rise",
-    "seeks",
-    "tariff",
-    "trump"
    ]
   },
   "232918b7843b": {
@@ -2980,6 +2964,23 @@
     "target"
    ]
   },
+  "9d422bdbd159": {
+   "t": 1798474381.988384,
+   "tk": "NVDA",
+   "w": [
+    "charges",
+    "chips",
+    "congress",
+    "continue",
+    "megaspeed",
+    "nvidia",
+    "probe",
+    "singapore",
+    "unravel",
+    "why",
+    "will"
+   ]
+  },
   "9f7599c52046": {
    "t": 1798129624.283281,
    "tk": null,
@@ -3125,6 +3126,20 @@
     "month",
     "refunded",
     "since",
+    "still"
+   ]
+  },
+  "abcf8fb61ddf": {
+   "t": 1798474381.988384,
+   "tk": null,
+   "w": [
+    "130",
+    "2021",
+    "2026",
+    "below",
+    "ipo",
+    "price",
+    "sentinelone",
     "still"
    ]
   },
