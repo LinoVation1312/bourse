@@ -984,13 +984,13 @@
  "journal": [],
  "levels": {},
  "modes": {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "scores": {
    "Banques": 5.1,
    "Crypto": -3.2,
    "Cybersécurité": 35.2,
-   "Défense & drones": 17.6,
-   "IA & semi-conducteurs": 5.6,
+   "Défense & drones": 18.0,
+   "IA & semi-conducteurs": 4.4,
    "Logiciels IA": 2.4,
    "Nucléaire & uranium": -0.7,
    "Obésité & biotech": -2.9,
@@ -3966,7 +3966,7 @@
  },
  "slots": {
   "matin": "2026-11-24",
-  "modes": "2026-12-25",
+  "modes": "2026-12-28",
   "ouverture": "2026-12-24",
   "soir": "2026-12-25"
  },
