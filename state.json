@@ -265,15 +265,6 @@
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1798134657.807233,
-   "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
-   "ts": 1798133924.0,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU1ZuWnZPcy1QczhKSEJ0RVZMbTBfTG1ZSHU3SGFCZ2NFTTl1WVdtRFJ0OFNuYnB3aHJJT3NlQzlveEdFQWxKXzFtME1PZmlhcnJ3TmJQd3VmMlNUM09WMkdDWFVPbWdOaTNFZ2xHalpYWmdMRXZ2bHFydW54MGJYcDZJeVFJMXVpbHJJZjlyZXc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798134657.807233,
    "title": "Billionaire John Paulson Had $1.14 Billion Riding on Just 3 Gold Stocks, and Their Value Climbed $99 Million Without Buying Another Share",
    "ts": 1798133194.0,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTzFkb3BSVlpmaWJRY25aM2xfX29MNHd0RWQ3TThmTm91TnY5NUJFZGZhSldPSTJyY21oTEZscmNkMll4NEZ0Uk0wSzVzV0ZBTHdveWVVTExDQk00WTB0UFFCd19kRFlaZUpNcC1oVWltbTNZWmszb1dFeXRqY1YwSy1YUTh1UV9ILURJYW9mdEQxUmVlWXJ6OW9LemNDVHFHcHc?oc=5"
@@ -979,6 +970,15 @@
    "title": "Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO (ANT)",
    "ts": 1798444939.0,
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdE9DOFA4U2FuWnFtY1lSdGw1YThhMEpCaWV3cktfZUMtNEdKOVdFOHg1RXlOaTAtRkhEMVRhb2t6N0Zscl8xQnR3UVV0bUlmZnZFY2p3Z2RsbWNVTW12dmpWS3dsdXJNTzh0cm16OHNsSXd2cHdGZEhhTE1zWk42Ukx5YzhmT05kWkliQVJ5WUU3RVcxclpZelVyVl9MSlNOWlRBa0lad2k3WDhRQW95X3BzQ2ZsYjBDT2Ztd1p0N29CNlI4?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "NDTV",
+   "t": 1798446640.884696,
+   "title": "OYO Shares Jump 10%, Extend Rally After Stock Market Debut",
+   "ts": 1798443998.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0wxWlhmR0FveWpzVmJ6a2tCcjU3RHF5N0dwMFhqMFZHUDlXNFdtcktncG0yakNQVzFxcW82eEVCVzI1czVkTm1BVmNReTRDeTAwSGc2eDd2c0RKeFFjWklXa29XbWtRMEZsNlAyaDZQRm1zNlhjbkhibzVUZU5mSDZGUm8xWE5FUXRaZkk2N0VzWHRGVVROSmpxR3pQcUVfMXfSAaoBQVVfeXFMTUtGVVJtanp5RGV3T1ZLZlFQalRsZWhHOEo0WWoxbzFkMkRrS2FidXZvY0VrdFk5YVJib1lrUkFXS21kczRNdzhNS2RWRk1pZ3lfY1RPZF9VQzVxNE9kMExEeFY5bjZHbExQZnpwUjlSZWVkRk5fT3lvQm1feGFMZFRIWTVHdGNvSFppWjZmNkhKZUhUNm9JV3NpUHdhMnJwaGgxeDlZUVpyOFE?oc=5"
   }
  ],
  "journal": [],
@@ -1077,6 +1077,7 @@
   "5effa4e9f011": 1798197407.107107,
   "6108fca5cd25": 1798183397.733858,
   "627bbedfba6b": 1798204634.5186,
+  "633bb991c96b": 1798446640.884696,
   "634ea9753554": 1798126397.885478,
   "683aeceb39e4": 1798125070.311707,
   "6a025f861f76": 1798115593.613953,
@@ -1115,7 +1116,6 @@
   "94c45a2b995a": 1798123176.263633,
   "959ec694a359": 1798445952.912823,
   "95c55a74561b": 1798208691.683399,
-  "95ce36f58f64": 1798100914.012051,
   "95f3f8eb7eb0": 1798202711.104652,
   "95fa8ff6f1b1": 1798108413.198406,
   "974644d92d1b": 1798179114.82449,
@@ -2224,6 +2224,19 @@
     "record"
    ]
   },
+  "633bb991c96b": {
+   "t": 1798446640.884696,
+   "tk": null,
+   "w": [
+    "10",
+    "debut",
+    "extend",
+    "jump",
+    "market",
+    "oyo",
+    "rally"
+   ]
+  },
   "634ea9753554": {
    "t": 1798126397.885478,
    "tk": null,
@@ -2798,23 +2811,6 @@
     "spacex",
     "thrown",
     "you"
-   ]
-  },
-  "95ce36f58f64": {
-   "t": 1798100914.012051,
-   "tk": null,
-   "w": [
-    "11",
-    "34",
-    "bosch",
-    "huge",
-    "month",
-    "one",
-    "price",
-    "rally",
-    "share",
-    "slips",
-    "volume"
    ]
   },
   "95f3f8eb7eb0": {
