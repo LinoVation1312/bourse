@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798135691.202708,
-   "title": "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
-   "ts": 1798134459.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWWc5YUxjRU5Xd1ZjbUc5OXJ4dXVDLTNGNm1WVVFPYnFpM041Yk5FelpkczYzMmt2WHpHanRPSE1Qb2hfal94ZlVzaEQtVERKaldpZzlXaFhXVWh6WnNXMmhkMVhXZWdTWjRMVEZvWlE3NGpGa2dIR3Q3ZXB4bDFHLTAtTnRHTmpMaEQ4dEhyU3VlMWY1Zmc?oc=5"
-  },
-  {
    "kind": "info",
    "score": 8,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Stock market outlook for 2027: Will crude oil at $70 trigger a broader rally? Axis MF bets on these sectors",
    "ts": 1798446377.0,
    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSVhCX0JScGFTWmdHRHZuYXB6bFJ6WVh3UWxVT1JrUEZVOXJOV01uS0xlREpWd1lIOVdoM1pTR2hITXBBQlNjaUJ5RHBya0NBY3dndlRUN1FHVDJzRG93SW5FRFJsemQ5NmM3SnVMdWd3LXlHaHVxVHdFMVdVaW41U00wZWpjd2RKNlV1Umo5Q21ZUnlnVnJFR2FiNEg4MGVSanVXSHAyaHBuNmRGZ0NjY0pCc3hPeURqc1JvaTg5dFpMeFRzNXpkMlNCWnAwZVNRWUNfOEJZdklOVkREWi02RWhDLXZvZ2V6eFhlbERpU0hlVzZFZmFsMEQtVUthcUtmVml6bW9WbjdBUdIBjwJBVV95cUxNX2pIdlBoSEN1Q09kWXNNS0twdko5TTZ2X1RvUzl3M1pRT0FBTDBoWHVDMXA3OVptVmZ6c3dxay1tbVBsTzdZaGlWeHBpWmIzUG82QU1aVXJhczlua0tlNF9UNVY1QzlpekctU25EMVVHVHVYdEVYem1yTTJFSUFpOWt3RnVPLURWd3ZBekRmd1dWWXlEZkQybmhKbVNvQkRXbldNc0RTMElrOVVfejdWaXNicDdpY01kcVhNWXM0d3ZoZ0cwU3Vyb3ZLVGRLNHBRWGVQYkZFWUFzZHc3ODFwRDRiYzlXRHJCcGxpNEpmaEdWLTJoa3BLeEU4dWhMWkViRHBkUFRwdVQ0dDkxaklv?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Livemint",
+   "t": 1798449991.342079,
+   "title": "AJAX Engineering Share Price: Stock gains 37% in 6 months; What is fuelling the rally? Check brokerage target price",
+   "ts": 1798446838.0,
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNV3RES0dxYldoZ0I2cjdwN215dDU3NnFsRzhMTEgwcVZ4S0NyV1BrMWlrNkoxbVpfVVRoY2JaclZpaGNYZXBCWnk3VDczNmRrUzZEMDlCYVd0RDlQclF2SG90ZjIwUWJEZHdnbmFCZy16ckY3b3RPRjl3eDhrQzJmdEtialRaRWx2UkZmLUZLYUZlU1plYjdkY0pWS1lyNTNNYjdTb18tU2dHOE1PRFJIdi12TkZmdHF2OTcxSmFhQXNkMGduWGtNLVFnTGpEZDRWOVVHcFkxejVrRE51WlpQMDJXTUczTGw1Y2xjRjVIckhXMlBVeXNfemhwMjJySFd6U3ppSDNFc1gtbG0yMkxMUkQtb9IBkwJBVV95cUxNV3RES0dxYldoZ0I2cjdwN215dDU3NnFsRzhMTEgwcVZ4S0NyV1BrMWlrNkoxbVpfVVRoY2JaclZpaGNYZXBCWnk3VDczNmRrUzZEMDlCYVd0RDlQclF2SG90ZjIwUWJEZHdnbmFCZy16ckY3b3RPRjl3eDhrQzJmdEtialRaRWx2UkZmLUZLYUZlU1plYjdkY0pWS1lyNTNNYjdTb18tU2dHOE1PRFJIdi12TkZmdHF2OTcxSmFhQXNkMGduWGtNLVFnTGpEZDRWOVVHcFkxejVrRE51WlpQMDJXTUczTGw1Y2xjRjVIckhXMlBVeXNfemhwMjJySFd6U3ppSDNFc1gtbG0yMkxMUkQtbw?oc=5"
   }
  ],
  "journal": [],
@@ -1064,9 +1064,9 @@
   "4ed5ce96be44": 1798134657.807233,
   "4ef5de5f95df": 1798192247.417696,
   "4f1f07058187": 1798219986.493041,
-  "52e8ed890365": 1798104259.334579,
   "542bacc39484": 1798115593.613953,
   "56cd3918c544": 1798135691.202708,
+  "58a836a75ac7": 1798449991.342079,
   "592c22142549": 1798139403.002747,
   "5a0b1c85dc54": 1798150219.04191,
   "5aaf357f5f37": 1798205109.084739,
@@ -1141,7 +1141,6 @@
   "bb2f9b3945e2": 1798191449.214745,
   "c251eda4a16b": 1798443704.698053,
   "c2ece438866c": 1798208691.683399,
-  "c4c9894cbe4a": 1798104259.334579,
   "c4e6161cbff3": 1798118337.292006,
   "c77dc1ff697c": 1798136252.703287,
   "c7e5844afbfd": 1798127137.484129,
@@ -2047,6 +2046,26 @@
     "has",
     "just",
     "surged"
+   ]
+  },
+  "58a836a75ac7": {
+   "t": 1798449991.342079,
+   "tk": null,
+   "w": [
+    "37",
+    "6",
+    "ajax",
+    "brokerage",
+    "check",
+    "engineering",
+    "fuelling",
+    "gains",
+    "months",
+    "price",
+    "rally",
+    "share",
+    "target",
+    "what"
    ]
   },
   "592c22142549": {
@@ -3236,24 +3255,6 @@
     "shot",
     "spacex",
     "tesla"
-   ]
-  },
-  "c4c9894cbe4a": {
-   "t": 1798104259.334579,
-   "tk": null,
-   "w": [
-    "1",
-    "2",
-    "2026",
-    "500",
-    "buybacks",
-    "chain",
-    "companies",
-    "repurchases",
-    "seen",
-    "supply",
-    "takes",
-    "trillion"
    ]
   },
   "c4e6161cbff3": {
