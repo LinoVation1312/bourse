@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "International Business Times Australia",
-   "t": 1798443704.698053,
-   "title": "10 Stock Markets to Watch in 2027 as AI Jitters, Higher Interest Rates and Oil Shocks Rattle Global Investors",
-   "ts": 1798442363.0,
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTTg3YVNzZzRlSGxkTDNQMTdtZHo0LWhoaFFqU0JMYTJ1dWVCMFVWVW5LQlJXdU1RLVdXenJEWlk0S0VZdS0yN0lKZW5jYjlfYkV5S2JlcWpYVEg1eHNBT1FMcHNveXI4UzVud2NtU2t4NnZSakRiWUdCRU1QWmNSYkN5MHBwUQ?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "marketscreener.com",
@@ -979,6 +970,15 @@
    "title": "Nvidia, AMD and Micron Stocks in Focus as OpenAI Revenue Shortfall Fuels AI Spending Concerns",
    "ts": 1798479989.0,
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MQkZfYy1XVmN5SEh5bzRIdy13X1hpOW5vUHRGcURiSWJUNTdJRXNsQS1yVFNXTGpZejFicGVwN255clVnUkRBbGRkZkh0MHFmV0hwRnFxc0hmaTVNMVVMcGpLTjhOWDhkOFZyb3hjeDYwYVBqc2hZ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798480542.923405,
+   "title": "USA Rare Earth Surges 30% in Five Trading Sessions as China Weighs Export Restrictions. The Rare Earths Ex-China ETF Gains 12%",
+   "ts": 1798478628.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUElVeEhlb2w3cGxjdWRuMFAwb0p0VVRCNUdFd2c3RVExTk91aWxnNXFxVkYwUWRRV1NfbHNUZlY1UkFXU2hoY0VJQmgwMlZBajBKUWsybWVKUDBOQjFyTkhBX1hYS3RfdzdWZGhaekU5bVpoMWI4MW1PVTBhQVVLOTM4blB6S05VdjNLVXA2X2k5WVE?oc=5"
   }
  ],
  "journal": [],
@@ -1031,6 +1031,7 @@
   "1b6b4e2bc207": 1798468811.386404,
   "1be61b563091": 1798441277.567358,
   "232918b7843b": 1798472418.013204,
+  "2357a6a4d9b8": 1798480542.923405,
   "24213a7a8388": 1798460071.802103,
   "248ab1009901": 1798469968.05694,
   "282c46d06dad": 1798188577.778918,
@@ -1063,7 +1064,6 @@
   "4a81f93053e5": 1798199447.840678,
   "4abe15cd0d24": 1798148775.311707,
   "4b5b7a5a1970": 1798140221.384534,
-  "4ed5ce96be44": 1798134657.807233,
   "4ef5de5f95df": 1798192247.417696,
   "4f1f07058187": 1798219986.493041,
   "56cd3918c544": 1798135691.202708,
@@ -1170,7 +1170,6 @@
   "df1b28f8fd6d": 1798444494.381376,
   "e14fa7273086": 1798197017.766031,
   "e5f5d081f4cf": 1798439314.066546,
-  "e696e89e01ea": 1798134657.807233,
   "e972278f9205": 1798183397.733858,
   "ed2bde2d581b": 1798136793.600301,
   "eee15c77b790": 1798459084.14048,
@@ -1494,6 +1493,28 @@
     "strike",
     "trade",
     "usar"
+   ]
+  },
+  "2357a6a4d9b8": {
+   "t": 1798480542.923405,
+   "tk": null,
+   "w": [
+    "12",
+    "30",
+    "china",
+    "earth",
+    "earths",
+    "etf",
+    "export",
+    "five",
+    "gains",
+    "rare",
+    "restrictions",
+    "sessions",
+    "surges",
+    "trading",
+    "usa",
+    "weighs"
    ]
   },
   "24213a7a8388": {
@@ -1992,32 +2013,6 @@
     "nvidia",
     "splits",
     "warning"
-   ]
-  },
-  "4ed5ce96be44": {
-   "t": 1798134657.807233,
-   "tk": null,
-   "w": [
-    "1",
-    "14",
-    "3",
-    "99",
-    "another",
-    "billion",
-    "billionaire",
-    "buying",
-    "climbed",
-    "gold",
-    "had",
-    "john",
-    "just",
-    "million",
-    "paulson",
-    "riding",
-    "share",
-    "their",
-    "value",
-    "without"
    ]
   },
   "4ef5de5f95df": {
@@ -3666,20 +3661,6 @@
     "playbook",
     "rates",
     "trade"
-   ]
-  },
-  "e696e89e01ea": {
-   "t": 1798134657.807233,
-   "tk": null,
-   "w": [
-    "38",
-    "alphabet",
-    "chip",
-    "dan",
-    "growth",
-    "ives",
-    "sees",
-    "upside"
    ]
   },
   "e972278f9205": {
