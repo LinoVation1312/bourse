@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "EBC Financial Group",
-   "t": 1798450924.683684,
-   "title": "Anjali LabTech IPO Listing: Shares Debut at 49.8% Premium on NSE",
-   "ts": 1798450094.0,
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZSndFZVZyNzM1RjVrYnVvQjJHa01kQ2NZRldqUkQwellkMEM5WkV6YVFXYi0tQ0d4SE1EdE9UdzRCZHN5WmJfd3JnVWZ6WUxoSVdSY2JEa1p4WVVsWVVHZldpbzNiZG0tenNNM09Jb1dpalhY?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "Business Standard",
    "t": 1798450924.683684,
    "title": "Tenneco Clean Air shares rally over 14%, amid heavy trading volume",
@@ -979,6 +970,15 @@
    "title": "Stock Market Update: Asian Stocks Rally as Bank of Japan Raises Rates to 1.5%",
    "ts": 1798493111.0,
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0dyN0U4RDc0WGljNFJSbXFTVjVGbUhWRnZHQWp1VEF6Mzg4ZFpQTk9CU0xkT3E1S2QwajR2YjhnY3hDVXZRNUFHUy1GbXJWUGxyRWtwZnZ2ZVhLSlpZc2plYnp4UFdCVjdqemRwbHRjR1F2SF85YlFzNGRiN3VOUTNQNVZaVkxDcURleUhmTHB4b0MwZXJDVXF0ZlYzczlyZlYwSU5GNnVfUjNBVE90SDlaNA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Barron's",
+   "t": 1798493943.008602,
+   "title": "Nvidia, Anthropic, MSTR, Coinbase, Generac, and More Stocks That Explain Today’s Market",
+   "ts": 1798491752.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSXo3VkE3a2tPQ18yYWFVNnc2TnlleUNlOGVvZXNvUW9sVVFUeHBOWmRJb2Zwbkh2QXgwSGMzTDZUME9aRkFBWGFOc3NhQnR2Z3FHOVR5Uy1qc01xSkJ4VVIzLVBJV0l1MERYeWk1djBwWUlKSk9mc1N5TFBRbTRrUElMdUg3TC1kSmdZVWVDelJpQkRyXzJUZl91d1FIWXZzRmJqSVpJT3dhQ01GcExibWZPbXU?oc=5"
   }
  ],
  "journal": [],
@@ -1110,6 +1110,7 @@
   "7fb026103b3b": 1798477560.617182,
   "80f8bc7ba4cf": 1798466227.987169,
   "81c34fdc3c65": 1798235984.003219,
+  "82435d1560bb": 1798493943.008602,
   "84dc6ba4f0aa": 1798209454.551313,
   "85cb35648eb4": 1798469208.110612,
   "85d632559694": 1798465065.056275,
@@ -1178,7 +1179,6 @@
   "f70a25ece809": 1798484029.243315,
   "f90185f31c12": 1798481087.998774,
   "f938fc0edd80": 1798459084.14048,
-  "f97c9d98458b": 1798148003.182096,
   "f9cf5b76328e": 1798150219.04191,
   "fc9e09778a9f": 1798493552.085094,
   "fd2d65e2b187": 1798469208.110612,
@@ -2693,6 +2693,21 @@
     "since"
    ]
   },
+  "82435d1560bb": {
+   "t": 1798493943.008602,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "coinbase",
+    "explain",
+    "generac",
+    "market",
+    "more",
+    "mstr",
+    "nvidia",
+    "today"
+   ]
+  },
   "84dc6ba4f0aa": {
    "t": 1798209454.551313,
    "tk": null,
@@ -3739,24 +3754,6 @@
     "crashes",
     "fears",
     "hack"
-   ]
-  },
-  "f97c9d98458b": {
-   "t": 1798148003.182096,
-   "tk": null,
-   "w": [
-    "49",
-    "bank",
-    "crypto",
-    "family",
-    "gives",
-    "proposed",
-    "sheikh",
-    "source",
-    "spy",
-    "stake",
-    "trump",
-    "uae"
    ]
   },
   "f9cf5b76328e": {
