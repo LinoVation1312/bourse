@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798144624.558733,
-   "title": "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead",
-   "ts": 1798142686.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVy12VWg3aXgxWEFyNExIdDZNdlZLbF9VV201eWQ0Qmw4dTNQT3hxZUNIZVhYaWlqd1NtbzNBTkJLeEpiUlBMT1Z3SlVra2RRd2RfWlZ3blpYNWRQbGZVVDI3ZkQzWU1yRV9DTGJmOG82THlLZEMyMklpZHNOLXkzc2V0cTRPT3NROWFKbU52dlZoSEJaaHloY08yNzRyZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "CNBC",
    "t": 1798148003.182096,
    "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -979,6 +970,15 @@
    "title": "China’s top state banks to boost 2027 cybersecurity budgets by up to 15% as AI hacking fears mount",
    "ts": 1798455244.0,
    "url": "https://seekingalpha.com/news/4686803-chinas-top-state-banks-to-boost-2027-cybersecurity-budgets-by-up-to-15-as-ai-hacking-fears-mount?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Business Upturn",
+   "t": 1798456334.3048,
+   "title": "JPMorgan Chase earnings forecast points to 25% profit growth as January 14 results approach",
+   "ts": 1798455780.0,
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOTNEd2dXckwzcGtjcXhXR20yODlweFJlNnhZLVZvQURwcjZ1V3Z4SDNrOHNYMDdwR2U5RmlmZEhuZFgxMkc1RzdlVjZ0a3hOSk00Smk0UTNtd2pfVGdOcjlQUFdmYTZHRlgxb1FPOGVaa09zdTBZZ2JEU00wSmVGTmRMX2xhMTlvS1QtYnJ1Z0RmdVBBaVJ4SzJaSTRwVVBrLVJvd2NoY3QxcmkzUmJmU0pldlBmdjJpV1B5MWhJelk5TDFBUG95Sm9NQVEyTzMyVkk1LTBuS1I2Q0U?oc=5"
   }
  ],
  "journal": [],
@@ -1081,6 +1081,7 @@
   "683aeceb39e4": 1798125070.311707,
   "689d96daf146": 1798454076.485898,
   "6a025f861f76": 1798115593.613953,
+  "6bfae885e629": 1798456334.3048,
   "710bc48a7e48": 1798141404.908094,
   "72a2a662d42e": 1798444109.057824,
   "72b4cc6f2ebe": 1798451317.307967,
@@ -2304,6 +2305,24 @@
     "exiting",
     "michael",
     "nvidia"
+   ]
+  },
+  "6bfae885e629": {
+   "t": 1798456334.3048,
+   "tk": null,
+   "w": [
+    "14",
+    "25",
+    "approach",
+    "chase",
+    "earnings",
+    "forecast",
+    "growth",
+    "january",
+    "jpmorgan",
+    "points",
+    "profit",
+    "results"
    ]
   },
   "710bc48a7e48": {
