@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "MarketsMojo",
-   "t": 1798447530.222882,
-   "title": "Federal-Mogul Goetze (India) Ltd Surges 7.96% to Day's High",
-   "ts": 1798444087.0,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzVEZWZhRjJwM1lhMnZ3eENNaTZaRTlaVUNnNEV5ZENnSHRRdFV5SDVsU29jMlhpT3VLTWRiSjA3U0xlcFlLVDdYejhBSDMzM1BZZ0pmYW80ZVZ5TXdJTnRHaFdOeURPSlRaSzhfci05cENuVG41YTllR2ItNVo5bzBRY1IwOHpqN1VPMnR5RHd6VjdmR0RWYzR3bXdwR3R4bDIxNFdGbEdhSG15YUVITnp4MGtaeDd5b3Jya2VLTQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Livemint",
@@ -979,6 +970,15 @@
    "title": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally",
    "ts": 1798486397.0,
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZjFYTGFWU1FvOU9nbGY5bHcwRzNFQjhubWt4LWhib1RjZGRjRHVQS0RtWkl6UkZlR3BKNl9MMjlZNUs2UEdwTjFSOGNSMFJ1TWxVVjJRSTVkREh5RkFJV05CNmdSMjRUNzRLSGp2R0lRRV9xdmoyRVFWMWVMU2JRaXJtSjFXZFJyT2thRWdlblUtQV9JMnJ1Vk1qWkpfdWowNkdQa0U3Zw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Globe and Mail",
+   "t": 1798487781.513823,
+   "title": "Rocket Lab Is Down 23% This Year Even After Winning FCC Approval for Its $8 Billion Iridium Deal. Can RKLB Hit $100 by 2029?",
+   "ts": 1798484223.0,
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOZGpfYlRXTGRuamwtVU5yaEZVcTBkR2EyMjY1S2Znc0s1cS1yZHhsbFBCSWpSYmMzYXVqc1hpaVNncHdJVk5jd3NHc0pLSENiR3p5S3VTRUt5RElhci13d3IwamVYaG9HSG9GcWdCSnhNSVJjUmdHWHg1Um1vcTU1SXRMTE1vaklCWTM1TGo2dFgzdjNCMndSSlFsa0YyVEJvaWFvYTUwLUNzVE16UnV0cEdwdTM0MTBlTHVBNGEyZnJRQi1BZ3k1RWFGRVM3Q292c2VoeDYwWUtlZFpVbHVfcm5QU241Y2dTN1pwSTVDVkZLNkMySGRTell2U3FuNXE1Z0ZDUy1oMTZzdVdsWTlPb0oxUDRQM1RKR2lGbFBXUXRXOGduWHEyWDlpRDY?oc=5"
   }
  ],
  "journal": [],
@@ -1086,6 +1086,7 @@
   "689d96daf146": 1798454076.485898,
   "6bfae885e629": 1798456334.3048,
   "6e80af834e3c": 1798481814.801495,
+  "7251656e4da1": 1798487781.513823,
   "72a2a662d42e": 1798444109.057824,
   "72b4cc6f2ebe": 1798451317.307967,
   "747390d8c845": 1798475332.72276,
@@ -2344,6 +2345,29 @@
     "points",
     "profit",
     "results"
+   ]
+  },
+  "7251656e4da1": {
+   "t": 1798487781.513823,
+   "tk": null,
+   "w": [
+    "100",
+    "2029",
+    "23",
+    "8",
+    "approval",
+    "billion",
+    "can",
+    "deal",
+    "even",
+    "fcc",
+    "hit",
+    "iridium",
+    "lab",
+    "rklb",
+    "rocket",
+    "winning",
+    "year"
    ]
   },
   "72a2a662d42e": {
