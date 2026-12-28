@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798132643.334048,
-   "title": "Aurora Cannabis climbs 8% as shareholders approve Organigram acquisition (ACB)",
-   "ts": 1798132167.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPanc0YlJjRUcyWXBQWUxQOGVFVEhrdm1UWE9fbHlBeWZSNjd0VUJLUWpGUjlMYzJQSHZxeWZ5clRLQ3NKZThCTDg2MnctaXRMX2Fpa0hPbUQwSnFPVW5wMlhwUEc3alZhWlFFYml6anVnb18tZ0hWLWxNdHE2WGFhMVZvZ0J0Y180LXJNY1RDUFVqeXNQalVyNW9jUGxmVTVKUUxwdVhxWnpOWUhaZjViRkU0LUFKMk0y?oc=5"
-  },
-  {
    "kind": "info",
    "score": 7,
    "src": "TIKR.com",
@@ -979,6 +970,15 @@
    "title": "Markets Rally, But Premier Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off",
    "ts": 1798441521.0,
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVAxS0JKT1dBRmJFSjg2LU1GYTQ0QVE2RW03OHJSY2lxRVk3NFVnQlNuOVExNXdmVlo4Z09uVWhWRGU4V2FjN0lnbU9rUzVOY1ZiMFJCOFlRVlNXZ0o1d2tzd1BLbnMwZGhtOEI5cEM5S1ZuemdueW5TTFZkek1TdFRVSjBYLWVZOXN6enctN0xUSkNUS0pfOHJ4bTRWNE16RklyV0oyZXg1YmRtY3Z4YXA3MzVzRmZKMmpTdE53?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "AOL.com",
+   "t": 1798444928.847371,
+   "title": "Not Micron. Not AMD. The Hottest Stock in the S&P 500 Is a COVID-19 Darling Now Up Roughly 750% This Year",
+   "ts": 1798444080.0,
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sQjNsWU9mT1JQWE9DUmplbkoyTjR0Y3o2el9YaE5QQkxKUU5GUUlZT1doRjlzWVMzUFM0ODFxempzNUNOTklMRU80MVlDOVBiMlhPaG9SZGxUYmJJX1VTZ1UxOFp6Tk8zWTB3TU9iZVJGUzdTODNlWVdR?oc=5"
   }
  ],
  "journal": [],
@@ -1044,6 +1044,7 @@
   "37a4213b99ad": 1798125070.311707,
   "38bf64ba0f83": 1798122341.939198,
   "3a3d26bc6c67": 1798205515.427995,
+  "3b8c119df365": 1798444928.847371,
   "3d978f70b3b5": 1798123533.642293,
   "3df919714d95": 1798444109.057824,
   "3e60027d2f87": 1798191041.490341,
@@ -1699,6 +1700,24 @@
     "portfolio",
     "position",
     "seth"
+   ]
+  },
+  "3b8c119df365": {
+   "t": 1798444928.847371,
+   "tk": null,
+   "w": [
+    "19",
+    "500",
+    "750",
+    "amd",
+    "covid",
+    "darling",
+    "hottest",
+    "micron",
+    "not",
+    "now",
+    "roughly",
+    "year"
    ]
   },
   "3d978f70b3b5": {
