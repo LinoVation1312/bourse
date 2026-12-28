@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Bourse Direct",
-   "t": 1798144146.363758,
-   "title": "Bethléem a donné le coup d'envoi des célébrations de Noël",
-   "ts": 1798143795.0,
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSnRLZ2lqZjd1NmF2X1U3WFhZam01OXBnOUw5MkhoME1wck96eGRjbWlnbEdhTllnT2xxanFjRkRDaVRMVWVKRDllQklZVU9WbjUxdFdRdTUxZXNYbW52NlpRbnRiRFR1ZzgxNC0wNmFhUEF0VW92bFpiQzZmaFJTZlk0VDdCSWxnb1pnVHdSRDV0dUljZXJSSnpCNmV2NkM4XzRaajVkR3diOHBaSmxWeG5vaE9BbXlxb3lEaGY1dGxSOThaUmdKY1I1N2xuLUhqaHBEWkpOdWJaZXY0eHY3VnhxYVpETlRheF9INmhZOGRCbmpJNVE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Caspian Post",
-   "t": 1798144624.558733,
-   "title": "Bitcoin Rallies on Falling Oil Prices and Tech Stock Recovery",
-   "ts": 1798144150.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRzI3Qm0tZElOVVpNMWJLeDNoVW1NLV80WkZVQWxhQlF6LWIxTU1Gb2NOTVBsdGJxbzNlMnFrV0RGbTlhNHNielJhR0pvWldGeWpZU1g3UkNvYzlNd2M3SGJTYTU4ZDlQeUhTV2VkOWNsVVo2VGNRWHY1ajJ6WnZDODhQT0JOdm0tMkV5S3AtUFA3Sm05ZVlJU2xXOA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Reuters",
    "t": 1798144624.558733,
@@ -979,6 +961,24 @@
    "title": "Stock Market Investors Just Got a $130 Billion Warning About President Trump's Economy",
    "ts": 1798452481.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVm1CSjJyR3RIRXppVnhyaDZLX0JnZDZ1YjQ1a3VGWF9wR1JxOG5uMERVVGtmTHVkZ2xobUdnNlJMNlRpRVU3eERWNGRwMGFhT0ZNOXJoYWZJSThvQWZkYjRoN3VydW1QOTNoVWtoanVpNnlGWVhBcW5qd29YSFFPMmNyQUp4RTFjU05fQmYxLUN6OGhKRDgtM0doSEQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 8,
+   "src": "BusinessLine",
+   "t": 1798454076.485898,
+   "title": "Cyient DLM shares tumble 20%; hit lower circuit limit on Q3 FY27 revenue growth guidance cut",
+   "ts": 1798451897.0,
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSmN4SUxmSXJUUHNpSFNfVFhlZHFudGZqdWdCckZWcGlDblFaaC0zUFJRMm1CdkVkUFExQ0xfYzhBYXFLWnFnMjZDdFhNVkRzYlA1Y1JBblJManFncFBsRjdDY1YzU0hYUGxnbUF1UExENkJjTkc4enpNX0JBYVdkTUhIUDkta2lHX0FyTm5xWTdWUDRVaHBPaUgwV0hjY1lTTzZLWnVLYmg5Uy0yMG8xZ3NfM3dzRC1Yd2N2WlExWXdvaHZQRGE2eDBOS18tNlNESU82cGRMWXd5bEV3ZkluMUtNUHh2cjhXejc0X0RwaGxaVW5pa19obTMxeG9jUdIBhAJBVV95cUxNOW5iRE13eTlWa3hkdUE4azlWTXBBdnBlaHBEcno1OVc3eTJFVC1lMXZyVG8wVC1mT3NyTFVsWS1SZDZuQmtodFFBU3ZYYTRKOUtoelFDbEpKeUNOX09CVVYtampub0dONHc4bG10UDdLOVRmN2lvaFZOYmJUbm1NNS1RcUd6eV9BaVdONnA4VzNpQjlWVDJ5VFlmTzQ5OHdXZGRWajdINy1Fbm5CQkM5MV9zZ1ByM3F1MmlLQzFhSEw2dk5LWkphZWszVlRzS2xMOExOQVgxemYwanRNYjl4OVgzSDJmTzZoMk40Ull5emwxX3ViOXlfY2ZEOUhGRjY3eDFkag?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Livemint",
+   "t": 1798454076.485898,
+   "title": "Cupid shares crash 8%, multibagger stock still up 260% in 2026; Key support, resistance levels to watch | Outlook ahead",
+   "ts": 1798453347.0,
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaUtGZFUtbUk2OHBCZ1lkMDZzTVpVWW95MHFTTXpOR2tpZzQwR052MDltcGlYSEFDR0djamJsUFlkc2N5UkR2U3FSLTltaUY2UFBPY1lsYlBrb19qM0ljNlU0R3BtcllZM2VJaVNtUVh0blVCQ1ZYczBLRDQ1NzhhUHhpX3ZvaTRxVlJJMVJHV3ByS21ZcEd1Y1pvc2NXZDBvb2pXcDg4LWxNRUlLTml4WnVlZWlYcjNodlRSN1dZNl9mRS01S0RacVlaM2VNeTlPYUhUNDBad1o0UHJWZE9tU2gzaWs0bXhtWFJ4MzRsWmFnbTE2UW96b25jam00dm5SM2o5RnQxd1JPbzRRUE930gGUAkFVX3lxTE9LaldnUFNsOTU1Q0g4bEFsSHVNWXhnU0NJQlZCU2VjczBpZzlBREFWc3FGOHF4SVVQR3ZJUjhnQWxCUW1pMWVYTVVzUE81ZGVFNVhqQnhYY1JlTXRrdVNzRWNpV2wwOU12RWNWUWhGMkRjRnlITjdiazdGVE0wZ0pWV3JNX3czdzZJdVpBSzNNTDYyQy0wOXFJTy1nYm5CdV9hUFloQU5WYUxsM3N5UHdBd01MbzNWQWc1VjQ4YmlKT3JkeG5fYVNyUTNxQjBmczhjR25HN0NlX25Bb01VQkVNc0V0SmRKMkpxRVdhUVZSTGhweDd3aUxTV09WbUw4MDJhZGZtVWZOaEZnLUFtREZnM09ZdA?oc=5"
   }
  ],
  "journal": [],
@@ -1080,6 +1080,7 @@
   "633bb991c96b": 1798446640.884696,
   "634ea9753554": 1798126397.885478,
   "683aeceb39e4": 1798125070.311707,
+  "689d96daf146": 1798454076.485898,
   "6a025f861f76": 1798115593.613953,
   "6cb7ff2e8009": 1798109583.368901,
   "710bc48a7e48": 1798141404.908094,
@@ -1118,7 +1119,7 @@
   "959ec694a359": 1798445952.912823,
   "95c55a74561b": 1798208691.683399,
   "95f3f8eb7eb0": 1798202711.104652,
-  "95fa8ff6f1b1": 1798108413.198406,
+  "95fbb1a70f2e": 1798454076.485898,
   "974644d92d1b": 1798179114.82449,
   "98096db56d80": 1798123533.642293,
   "989fee1823b4": 1798228352.422742,
@@ -2277,6 +2278,26 @@
     "yield"
    ]
   },
+  "689d96daf146": {
+   "t": 1798454076.485898,
+   "tk": null,
+   "w": [
+    "2026",
+    "260",
+    "8",
+    "ahead",
+    "crash",
+    "cupid",
+    "key",
+    "levels",
+    "multibagger",
+    "outlook",
+    "resistance",
+    "still",
+    "support",
+    "watch"
+   ]
+  },
   "6a025f861f76": {
    "t": 1798115593.613953,
    "tk": null,
@@ -2833,24 +2854,23 @@
     "will"
    ]
   },
-  "95fa8ff6f1b1": {
-   "t": 1798108413.198406,
+  "95fbb1a70f2e": {
+   "t": 1798454076.485898,
    "tk": null,
    "w": [
-    "18",
-    "37",
-    "above",
-    "driving",
-    "fresh",
-    "high",
+    "20",
+    "circuit",
+    "cut",
+    "cyient",
+    "dlm",
+    "fy27",
+    "growth",
+    "guidance",
     "hit",
-    "ipo",
-    "oyo",
-    "price",
-    "rally",
-    "skyrockets",
-    "surges",
-    "what"
+    "limit",
+    "lower",
+    "revenue",
+    "tumble"
    ]
   },
   "974644d92d1b": {
