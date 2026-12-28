@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "NDTV",
-   "t": 1798446640.884696,
-   "title": "OYO Shares Jump 10%, Extend Rally After Stock Market Debut",
-   "ts": 1798443998.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0wxWlhmR0FveWpzVmJ6a2tCcjU3RHF5N0dwMFhqMFZHUDlXNFdtcktncG0yakNQVzFxcW82eEVCVzI1czVkTm1BVmNReTRDeTAwSGc2eDd2c0RKeFFjWklXa29XbWtRMEZsNlAyaDZQRm1zNlhjbkhibzVUZU5mSDZGUm8xWE5FUXRaZkk2N0VzWHRGVVROSmpxR3pQcUVfMXfSAaoBQVVfeXFMTUtGVVJtanp5RGV3T1ZLZlFQalRsZWhHOEo0WWoxbzFkMkRrS2FidXZvY0VrdFk5YVJib1lrUkFXS21kczRNdzhNS2RWRk1pZ3lfY1RPZF9VQzVxNE9kMExEeFY5bjZHbExQZnpwUjlSZWVkRk5fT3lvQm1feGFMZFRIWTVHdGNvSFppWjZmNkhKZUhUNm9JV3NpUHdhMnJwaGgxeDlZUVpyOFE?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "MarketsMojo",
@@ -979,6 +970,15 @@
    "title": "Trump Media slides to a new all-time low following nuclear fusion pivot (DJT)",
    "ts": 1798483619.0,
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV2hpN05LRDlocHpQS1kwdFR4RFE1VzJVV3djTVVKcVFYVjJFcV9FQU5zR2dpaGJ6UzIwTmVyR3Y2NGhDSjlDSEZqSzVYQzZRUEhaRnV5akJ2ZkF5QWRqMzBkVS1ockQyZ00xSjhPYTE3RXd6S2ZLSWNNaFdNUGFFMzEzNHBPZFF2VUZBTEJ4VDcxU0h6dk1XY3RFanVoNm5jRlJ0QU43WG4wLVFwUmc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798486999.544013,
+   "title": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally",
+   "ts": 1798486397.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZjFYTGFWU1FvOU9nbGY5bHcwRzNFQjhubWt4LWhib1RjZGRjRHVQS0RtWkl6UkZlR3BKNl9MMjlZNUs2UEdwTjFSOGNSMFJ1TWxVVjJRSTVkREh5RkFJV05CNmdSMjRUNzRLSGp2R0lRRV9xdmoyRVFWMWVMU2JRaXJtSjFXZFJyT2thRWdlblUtQV9JMnJ1Vk1qWkpfdWowNkdQa0U3Zw?oc=5"
   }
  ],
  "journal": [],
@@ -1031,6 +1031,7 @@
   "19cd2aed82f7": 1798453617.652037,
   "1b6b4e2bc207": 1798468811.386404,
   "1be61b563091": 1798441277.567358,
+  "1e7aa9cbe146": 1798486999.544013,
   "232918b7843b": 1798472418.013204,
   "2357a6a4d9b8": 1798480542.923405,
   "24213a7a8388": 1798460071.802103,
@@ -1486,6 +1487,22 @@
     "while",
     "year",
     "yield"
+   ]
+  },
+  "1e7aa9cbe146": {
+   "t": 1798486999.544013,
+   "tk": null,
+   "w": [
+    "demand",
+    "detracts",
+    "fuels",
+    "infrastructure",
+    "nvda",
+    "nvidia",
+    "rally",
+    "share",
+    "stance",
+    "underweight"
    ]
   },
   "232918b7843b": {
