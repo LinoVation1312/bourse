@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798141404.908094,
-   "title": "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price",
-   "ts": 1798139900.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN3Z3ZVNfcHBUZEhaRWNiTWVhR0c0UEFpUEVEZnpmLVZ2THFxV0huQmxNaURpOXBJTVR4TVpHd3lFMUxFeDVkQzgwcGNyby1URHZPT3d3SDdmWmVzV3BpdGFrcW00M2V6OWEtaVl1SXBoZjBqQ2taQVk1X0JXV1RsVWUtWTROV3Rlby1oMWpyelJiNjIwN1E3TmFDZTBYdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "StockTitan",
-   "t": 1798141779.248199,
-   "title": "The US Has Refunded $147 Billion in Customs Duties Since May and Still Collects About $25 Billion a Month",
-   "ts": 1798141185.0,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRXRpNDFOalFibWZIN3V6YWJMV3NmWGMyajVYRzNUNUVCcW80R2ktQ0s1QmhmWmxaNnQzOUlxaXoydU1reGRkQmpjRXNrS3l3cVZ0OFJTbUo3TW1yUWRFSHJ0Q3dNc0xmNDI2QnJ1RERLNGlEampPdHMwTGlDRHg4aFpBTXVRZkpi?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Bourse Direct",
    "t": 1798144146.363758,
@@ -979,6 +961,24 @@
    "title": "Experts weigh investment prospects as high interest rates cloud 2027 outlook",
    "ts": 1798447957.0,
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmhnSHVDWVdoZkFzMC14amVodXBVMVA5MnphRWJyNFZsSXhEYjA3SXBoZ1hXQXFlMG5mN21nZnZ0b0JpLVlGOERRM1FQd1hYdElDdmg0OUM5LTZiUmJBQjNMeEs2c1A1bVBpb3pxVGZXSndJa1dMRmRDWi1IYTd4QnVHcUZXUGNRWWRjdHk1WTRBM2VidFh2MHIzZUkyc280WjJjYTF5OXhxZGM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798453617.652037,
+   "title": "Chip stocks under pressure as Trump allows export control bill to advance (SOX)",
+   "ts": 1798453277.0,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaFVFMG0yQ0tXNEhLWGlFa1J4dG1SNDJlV0NGQXRNOGllTzk2ZDdHeE5lWUZlcUZtQlFTaEQ3a0ZYTFd1b0NKQUF4SmNnUEVfcHhiRmpzVW5iX0g0WTl1U3c1TjlrZU9JMVRXTklXNmIyR2IzNjFidWZzSE1WTkE1V3ExX0tNdVhycXlVbHdrTEF3SzRnSVZBXzdGM1h0NXBaU2ZFR29tdmhhZk1IUVhCQg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798453617.652037,
+   "title": "Stock Market Investors Just Got a $130 Billion Warning About President Trump's Economy",
+   "ts": 1798452481.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVm1CSjJyR3RIRXppVnhyaDZLX0JnZDZ1YjQ1a3VGWF9wR1JxOG5uMERVVGtmTHVkZ2xobUdnNlJMNlRpRVU3eERWNGRwMGFhT0ZNOXJoYWZJSThvQWZkYjRoN3VydW1QOTNoVWtoanVpNnlGWVhBcW5qd29YSFFPMmNyQUp4RTFjU05fQmYxLUN6OGhKRDgtM0doSEQ?oc=5"
   }
  ],
  "journal": [],
@@ -1028,6 +1028,7 @@
   "16760dbfb386": 1798200589.375825,
   "1925a8789c16": 1798179114.82449,
   "192aca2f09fa": 1798179114.82449,
+  "19cd2aed82f7": 1798453617.652037,
   "1add6dc9ffa5": 1798116832.858414,
   "1b0ea39fe9ab": 1798113053.491922,
   "1be61b563091": 1798441277.567358,
@@ -1037,7 +1038,6 @@
   "2e0c13696d91": 1798451317.307967,
   "2ec7aa13c745": 1798149525.781396,
   "2f5163179c2c": 1798450924.683684,
-  "318a0e9133c6": 1798107926.043692,
   "31c5c78d5f58": 1798127137.484129,
   "34505271b1cd": 1798450527.817245,
   "36250db19393": 1798126762.909132,
@@ -1054,7 +1054,6 @@
   "42c19f67a12a": 1798181735.63799,
   "4606e1366274": 1798207097.462175,
   "466c39aca6e9": 1798116057.453495,
-  "4708c60f6ddd": 1798107926.043692,
   "483077963814": 1798204634.5186,
   "4a81f93053e5": 1798199447.840678,
   "4abe15cd0d24": 1798148775.311707,
@@ -1093,6 +1092,7 @@
   "77ba0af55866": 1798222381.903022,
   "77f5074820fa": 1798450924.683684,
   "782a30476af1": 1798132643.334048,
+  "789382d577e1": 1798453617.652037,
   "7918c594bc76": 1798235232.24426,
   "79269d36ef52": 1798119574.037311,
   "7ca4734679e6": 1798193253.214699,
@@ -1132,7 +1132,6 @@
   "a73272ff546c": 1798137605.667563,
   "a7b983bb0aaf": 1798132643.334048,
   "aa80eb95e98f": 1798141779.248199,
-  "ab81a56dadb3": 1798107926.043692,
   "ac8f01cea5b7": 1798116429.128763,
   "ae1b55205c87": 1798131597.396398,
   "aedf0d268d0f": 1798130446.789678,
@@ -1164,6 +1163,7 @@
   "d9068d424497": 1798207844.685761,
   "da6ee63c9b68": 1798136252.703287,
   "dbaf8a129bc6": 1798118766.847421,
+  "dc13826bf623": 1798453617.652037,
   "dda3520b1b6b": 1798201900.954717,
   "de59356cd96a": 1798450527.817245,
   "df1b28f8fd6d": 1798444494.381376,
@@ -1171,7 +1171,6 @@
   "e10a47b395d8": 1798134239.360893,
   "e14fa7273086": 1798197017.766031,
   "e5f5d081f4cf": 1798439314.066546,
-  "e6177801b141": 1798107926.043692,
   "e696e89e01ea": 1798134657.807233,
   "e8eb2a57dca5": 1798118337.292006,
   "e972278f9205": 1798183397.733858,
@@ -1428,6 +1427,23 @@
     "unemployment"
    ]
   },
+  "19cd2aed82f7": {
+   "t": 1798453617.652037,
+   "tk": null,
+   "w": [
+    "130",
+    "about",
+    "billion",
+    "economy",
+    "got",
+    "investors",
+    "just",
+    "market",
+    "president",
+    "trump",
+    "warning"
+   ]
+  },
   "1b0ea39fe9ab": {
    "t": 1798113053.491922,
    "tk": null,
@@ -1577,28 +1593,6 @@
     "listing",
     "nse",
     "premium"
-   ]
-  },
-  "318a0e9133c6": {
-   "t": 1798107926.043692,
-   "tk": null,
-   "w": [
-    "2027",
-    "343",
-    "4",
-    "56",
-    "abel",
-    "berkshire",
-    "billion",
-    "buffett",
-    "entering",
-    "greg",
-    "hathaway",
-    "portfolio",
-    "proven",
-    "successor",
-    "warren",
-    "winners"
    ]
   },
   "34505271b1cd": {
@@ -1812,27 +1806,6 @@
     "modus",
     "proposes",
     "stake"
-   ]
-  },
-  "4708c60f6ddd": {
-   "t": 1798107926.043692,
-   "tk": null,
-   "w": [
-    "335",
-    "6",
-    "606",
-    "64",
-    "9",
-    "allied",
-    "announces",
-    "buyback",
-    "capital",
-    "corporation",
-    "equity",
-    "gold",
-    "issued",
-    "representing",
-    "share"
    ]
   },
   "483077963814": {
@@ -3081,21 +3054,6 @@
     "still"
    ]
   },
-  "ab81a56dadb3": {
-   "t": 1798107926.043692,
-   "tk": null,
-   "w": [
-    "beijing",
-    "extended",
-    "inflation",
-    "markets",
-    "moving",
-    "sticky",
-    "truce",
-    "washington",
-    "what"
-   ]
-  },
   "ac8f01cea5b7": {
    "t": 1798116429.128763,
    "tk": null,
@@ -3632,6 +3590,22 @@
     "year"
    ]
   },
+  "dc13826bf623": {
+   "t": 1798453617.652037,
+   "tk": null,
+   "w": [
+    "advance",
+    "allows",
+    "bill",
+    "chip",
+    "control",
+    "export",
+    "pressure",
+    "sox",
+    "trump",
+    "under"
+   ]
+  },
   "dda3520b1b6b": {
    "t": 1798201900.954717,
    "tk": null,
@@ -3733,18 +3707,6 @@
     "playbook",
     "rates",
     "trade"
-   ]
-  },
-  "e6177801b141": {
-   "t": 1798107926.043692,
-   "tk": null,
-   "w": [
-    "10",
-    "acquires",
-    "blockchain",
-    "dynamite",
-    "stake",
-    "subt3rra"
    ]
   },
   "e696e89e01ea": {
