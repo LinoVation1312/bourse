@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1798148003.182096,
-   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-   "ts": 1798147417.0,
-   "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
    "t": 1798148775.311707,
@@ -979,6 +970,15 @@
    "title": "JPMorgan Chase earnings forecast points to 25% profit growth as January 14 results approach",
    "ts": 1798455780.0,
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOTNEd2dXckwzcGtjcXhXR20yODlweFJlNnhZLVZvQURwcjZ1V3Z4SDNrOHNYMDdwR2U5RmlmZEhuZFgxMkc1RzdlVjZ0a3hOSk00Smk0UTNtd2pfVGdOcjlQUFdmYTZHRlgxb1FPOGVaa09zdTBZZ2JEU00wSmVGTmRMX2xhMTlvS1QtYnJ1Z0RmdVBBaVJ4SzJaSTRwVVBrLVJvd2NoY3QxcmkzUmJmU0pldlBmdjJpV1B5MWhJelk5TDFBUG95Sm9NQVEyTzMyVkk1LTBuS1I2Q0U?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "JournalArta",
+   "t": 1798458318.313893,
+   "title": "Samsung Electronics Stock Drops 50% From June Peak",
+   "ts": 1798455060.0,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZFdsSndTOE54ZjlmU29keTBOMHZpX1NmdEVtLWwxM2RwT29CalJuREpKcmtzMUNneUVMeXJYZDM5eFNfcEgzVTJjcF84dFEyS05YUUFLbGdlcnBLSE4wbTZWcUk5QTBpUHFKMzVLOFdxLUtWQTlfbmhSNDJwZlpPZFVsdG9udlU?oc=5"
   }
  ],
  "journal": [],
@@ -1073,6 +1073,7 @@
   "5e63011aacc5": 1798125529.50263,
   "5e7356f81884": 1798119176.470428,
   "5effa4e9f011": 1798197407.107107,
+  "609572778394": 1798458318.313893,
   "6108fca5cd25": 1798183397.733858,
   "627bbedfba6b": 1798204634.5186,
   "633bb991c96b": 1798446640.884696,
@@ -2171,6 +2172,18 @@
     "prices",
     "runaway",
     "year"
+   ]
+  },
+  "609572778394": {
+   "t": 1798458318.313893,
+   "tk": null,
+   "w": [
+    "50",
+    "drops",
+    "electronics",
+    "june",
+    "peak",
+    "samsung"
    ]
   },
   "6108fca5cd25": {
