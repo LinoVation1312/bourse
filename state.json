@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "BigGo Finance",
-   "t": 1798195946.721195,
-   "title": "Goodbaby International's Privatization Plan Rejected: HK$1.5 Per Share Offer Fails to Clear Threshold, Shares Plunge 28% in a Single Day",
-   "ts": 1798194300.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EWjRBYkNES3JSNV96dWpFTko0TE9WVUIyVEZPd2ZHMVRPMDVvcDNXaW1aWERObWtMVF9VZ2JmMG1Sa0pueFJMUzFvblB3RG1kNjdlbW1YbnR3U29pVnN5SEdBTndoOWhwd0U1RXAzdzdHNmdMUUE?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "Investing.com India",
-   "t": 1798197017.766031,
-   "title": "InvestingPro’s Fair Value flagged TOP Financial’s 56% plunge one month early By Investing.com",
-   "ts": 1798196790.0,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkNrSVVRdC1fQ0l1d3hOUXFGSUtfM1dpSDdmb3NKMlNvOXBSVTRJTUt1cnEtYzFWc0FRejZFTmp5UGtOaUYzcEZROEtvTkxYNk9OMWhhZ0xQZVdRUlgzdW1SaEpkUVk2SEVqNDh1NGR0S0xzcU5sNm1rVXBhaEtsWFhneHQxQmV1MGUyaEtEZDRZdnBrQlZQcHBkZzExZVlPSGNDZ1ZHbktseGxjSzdzVzBoOVh3a1FEUFY4b3MxcE40N2xabWRnSWNtUXgzU1k?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Bloomberg",
@@ -979,6 +961,24 @@
    "title": "Apple - From Apple to Nvidia: How MagSeven companies fared in 2026",
    "ts": 1798464692.0,
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU0tHYllaSXVSWkIzMHJKczRZaG11bl9IbFFWS01xdERNZTA3bzRBWDgwVVFqM0l6WWpGVkU2NGQyVzRQLTcwS3FzelBFMUIxbGdURzk0bG5vSzJkVEVieW1ocUtwZGZ0QkVFVXU4WlU4Ukpja081LTRKdzBYR1V2SWVXQWZ1TGxCTUxuLUxDRTVrcUZCVGtManNLTS1BZ19kTHMweXFGQy0zam1Sa08zeGdSd0RoNUZVclphQ3J3NWRqd3RhRFdmV0EwakplbFRVeThKbEJvZGplSll4eEt0RW9YcHFNUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798468811.386404,
+   "title": "How Moderna stock soared 750% to become the S&P 500's top performer",
+   "ts": 1798468035.0,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWtPMTZuRERxMDQyMk5ocFdBS1VVMUptRncyRDBXaUNvNG9QdlhKUDNKeWRoYmRjRUVlX1FGMVdCanNtZFM0ai1vQWR3QW1jNHZzT05aWTM0eC13TXZxZkhsVjVTU0ZGSkpLZzNlWEFhd0NIYWR2YzdsRFFpcWs0SUhfdlpyblB2QjU2a1BleEpmdC1teDVHbWhIX2dEakNDaFhQYThUd0JudXFSX3hJU3FvWGRUS3VnWWFzYUtrSkZJMFFhMHpj?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798468811.386404,
+   "title": "Not Nvidia. Not Broadcom. This Is the AI Chip Stock I Would Buy and Hold for the Next 10 Years",
+   "ts": 1798467602.0,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMlVvaFlKUV8xRGpwRFN6UWtkd1BWVk8xUXQzeldDTUFFRzRWa0lsZHZyUk5RM0tRcjc3R0ZZSzNzWDc3N0QwTG1zcEw0R2VXOS0zVDhQcEloZHQyRlE3SVgtUHBvbXZYTDdfNXJ2aGppb1QzZ095UXEzU05tRXNIMmFzdmRld2ZGZ2dBTmFNM3RCdHd3?oc=5"
   }
  ],
  "journal": [],
@@ -1027,6 +1027,7 @@
   "1925a8789c16": 1798179114.82449,
   "192aca2f09fa": 1798179114.82449,
   "19cd2aed82f7": 1798453617.652037,
+  "1b6b4e2bc207": 1798468811.386404,
   "1be61b563091": 1798441277.567358,
   "1f0d4fef1279": 1798128689.338497,
   "24213a7a8388": 1798460071.802103,
@@ -1036,6 +1037,7 @@
   "2e3ae8883762": 1798464125.909236,
   "2ec7aa13c745": 1798149525.781396,
   "2f5163179c2c": 1798450924.683684,
+  "2f94d9ba70d0": 1798468811.386404,
   "31c5c78d5f58": 1798127137.484129,
   "330e1e92d115": 1798466227.987169,
   "34505271b1cd": 1798450527.817245,
@@ -1055,7 +1057,6 @@
   "4a81f93053e5": 1798199447.840678,
   "4abe15cd0d24": 1798148775.311707,
   "4b5b7a5a1970": 1798140221.384534,
-  "4bbbd43f35bf": 1798123176.263633,
   "4e30144c66ef": 1798131597.396398,
   "4ed5ce96be44": 1798134657.807233,
   "4ef5de5f95df": 1798192247.417696,
@@ -1108,7 +1109,6 @@
   "8fce72128ef9": 1798219986.493041,
   "91221dd94b8d": 1798466913.086058,
   "91c6d557a657": 1798187327.415751,
-  "94c45a2b995a": 1798123176.263633,
   "94ec77d9bec6": 1798466913.086058,
   "959ec694a359": 1798445952.912823,
   "95c55a74561b": 1798208691.683399,
@@ -1412,6 +1412,20 @@
     "warning"
    ]
   },
+  "1b6b4e2bc207": {
+   "t": 1798468811.386404,
+   "tk": null,
+   "w": [
+    "500",
+    "750",
+    "become",
+    "how",
+    "moderna",
+    "performer",
+    "soared",
+    "top"
+   ]
+  },
   "1be61b563091": {
    "t": 1798441277.567358,
    "tk": null,
@@ -1587,6 +1601,22 @@
     "listing",
     "nse",
     "premium"
+   ]
+  },
+  "2f94d9ba70d0": {
+   "t": 1798468811.386404,
+   "tk": null,
+   "w": [
+    "10",
+    "broadcom",
+    "buy",
+    "chip",
+    "hold",
+    "next",
+    "not",
+    "nvidia",
+    "would",
+    "years"
    ]
   },
   "330e1e92d115": {
@@ -1852,20 +1882,6 @@
     "nvidia",
     "splits",
     "warning"
-   ]
-  },
-  "4bbbd43f35bf": {
-   "t": 1798123176.263633,
-   "tk": "META",
-   "w": [
-    "66",
-    "alphabet",
-    "ate",
-    "billion",
-    "buybacks",
-    "meta",
-    "went",
-    "zero"
    ]
   },
   "4e30144c66ef": {
@@ -2710,21 +2726,6 @@
     "prospect",
     "tighter",
     "tokyo"
-   ]
-  },
-  "94c45a2b995a": {
-   "t": 1798123176.263633,
-   "tk": null,
-   "w": [
-    "11",
-    "97",
-    "deal",
-    "infrastructure",
-    "private",
-    "share",
-    "surge",
-    "take",
-    "xplr"
    ]
   },
   "94ec77d9bec6": {
