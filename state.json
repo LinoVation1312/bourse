@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "CryptoRank",
-   "t": 1798207844.685761,
-   "title": "Hyperliquid Price Eyes Further Gains After 176% Rally in 2026",
-   "ts": 1798207286.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY0JHVmd4clBtVDBqZHU2YkVZbm1OWkxiNldfdzdib0lKa3RzMXYxNVREZWhuXzhvLUdzbmY1eWp0eGJPbEE2ZmpldDV3bll2ZUF1X2lQeGVPXy1GU1VtMnpubHR6S0stV19xaGt3Z3BwZGhJNlJPcWlyRVlpR1pFY3dFQzl2cWxEb2dtOXlkZWVuY2Z6U1B0MWZhOVQ2V0E?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "24/7 Wall St.",
-   "t": 1798208691.683399,
-   "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
-   "ts": 1798208520.0,
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQT3MwZU1UYmN3NFhObjdtc29sa2FHSDdndDBaVlBHYnF3OGlfVTRWVE5wTzFUaXlvOHdVcEtzcjJiZGlJSkMwLWJObnFfZnBUbVBWcENBSzFyYzUzME4wWXZEb2N0OGZhTklGQTJ6blBZTGs4cW9FOTJ6QjBLOXctUXhRLVZ6dXlBVlczUGhRX2dDSjQwRGN0Ym5QVmJQQ0pGVTYzLTBucWhpc1JuNTY1MDhSZ2h2WUdUOFRIdG84YTlXOHVUdmJTblBDeDFKbVVoUi1RYUlFSkh5eWt6MlZTWC1xODAwLVp3bGdn?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1798208691.683399,
@@ -979,6 +961,24 @@
    "title": "Gold X2 Mining climbs 14% as it looks to keep its momentum (AUXX)",
    "ts": 1798471774.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR2NpUW9nRm1CVkVpeHNvd0RpdTZja2tPTm5qSHhsMDJEMVJqTTVpbGJzMXFabTFOeWloWmZPR2VsZ2hRNEszOGpqeXJPV1JOcmZWLTY1X19CT0dBTXFxRkt4Rlc4Z3JjNEVnelVQRkZDcDFoY3l1eDlxTDdyYjNFM1NoWklLcXBoQ084M2wyanFHN3FGWEc4bkx3TQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798472418.013204,
+   "title": "US Stocks Fall In Morning Trade – NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike",
+   "ts": 1798470682.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObnNvZ2loU2ZSTWNxRzk5TlVyWVRyeUUzWGtWRXBWWUhHdG5RMjhfRmpwM3RocGlyblIyMUFMcElEcTZHOUtPWHBKUmVhenJ3Z2dBSDg0ak1MZUxQR0d6NVE5QmtRTFZRN25RMDFxM1ZzRnp2eGQtRmJPa1h0dlNleW9XTTNyV1FTNU5vcmp1bmtSVS1NdkQ1Yw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798472418.013204,
+   "title": "Snowflake Stock and Other US Software Names in Focus as Rate Cut Calls Grow",
+   "ts": 1798470639.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQejl6RGFfQmg5MHNqMC1na3NJZ1c4STFlbkMyUjNvNnEwaXcxRkFHSVh1bU1kTXctUlNqMC1Yamx2bGEtc3JnZ1NQbTBHQ1ZNUGFsMURleHYxT0Zlc2NGWFhoR0F6cmp3THdtNkF1T0JoY25XaGwwR2hJTm1fRjA4LXJlUWRKNGx0amhQUjlUUU9MSDNKb2dwcFZRa1B4ME0?oc=5"
   }
  ],
  "journal": [],
@@ -1011,9 +1011,7 @@
   ]
  },
  "news_seen": {
-  "008edabec915": 1798126762.909132,
   "02a5366239eb": 1798136793.600301,
-  "02fa52e88447": 1798126762.909132,
   "03db77a081f7": 1798471154.464923,
   "0851b495a0e0": 1798445952.912823,
   "0a7e450a4c4c": 1798445952.912823,
@@ -1031,6 +1029,7 @@
   "1b6b4e2bc207": 1798468811.386404,
   "1be61b563091": 1798441277.567358,
   "1f0d4fef1279": 1798128689.338497,
+  "232918b7843b": 1798472418.013204,
   "24213a7a8388": 1798460071.802103,
   "248ab1009901": 1798469968.05694,
   "282c46d06dad": 1798188577.778918,
@@ -1045,7 +1044,6 @@
   "31c5c78d5f58": 1798127137.484129,
   "330e1e92d115": 1798466227.987169,
   "34505271b1cd": 1798450527.817245,
-  "36250db19393": 1798126762.909132,
   "3723c41f6edf": 1798472011.73675,
   "39ddf9a7b836": 1798470737.996515,
   "3a3d26bc6c67": 1798205515.427995,
@@ -1122,6 +1120,7 @@
   "95fbb1a70f2e": 1798454076.485898,
   "974644d92d1b": 1798179114.82449,
   "989fee1823b4": 1798228352.422742,
+  "998f24b098a6": 1798472418.013204,
   "9b622cc61b39": 1798195946.721195,
   "9bac5e8fef3c": 1798451317.307967,
   "9f7599c52046": 1798129624.283281,
@@ -1189,17 +1188,6 @@
   "fe84dcc979e6": 1798182897.41247
  },
  "news_sigs": {
-  "008edabec915": {
-   "t": 1798126762.909132,
-   "tk": null,
-   "w": [
-    "broadcom",
-    "nvidia",
-    "race",
-    "seen",
-    "winner"
-   ]
-  },
   "02a5366239eb": {
    "t": 1798136793.600301,
    "tk": null,
@@ -1213,23 +1201,6 @@
     "sweeping",
     "trump",
     "will"
-   ]
-  },
-  "02fa52e88447": {
-   "t": 1798126762.909132,
-   "tk": null,
-   "w": [
-    "1",
-    "2",
-    "backed",
-    "billion",
-    "carlyle",
-    "files",
-    "global",
-    "group",
-    "india",
-    "ipo",
-    "quest"
    ]
   },
   "03db77a081f7": {
@@ -1493,6 +1464,25 @@
     "trump"
    ]
   },
+  "232918b7843b": {
+   "t": 1798472418.013204,
+   "tk": null,
+   "w": [
+    "chip",
+    "control",
+    "crml",
+    "cuba",
+    "export",
+    "fall",
+    "focus",
+    "intc",
+    "morning",
+    "nvda",
+    "strike",
+    "trade",
+    "usar"
+   ]
+  },
   "24213a7a8388": {
    "t": 1798460071.802103,
    "tk": null,
@@ -1711,23 +1701,6 @@
     "wall",
     "warsh",
     "worry"
-   ]
-  },
-  "36250db19393": {
-   "t": 1798126762.909132,
-   "tk": null,
-   "w": [
-    "18",
-    "amazon",
-    "cheapest",
-    "cramer",
-    "jim",
-    "market",
-    "nearly",
-    "one",
-    "still",
-    "thinks",
-    "year"
    ]
   },
   "3a3d26bc6c67": {
@@ -2880,6 +2853,21 @@
     "recover",
     "spending",
     "strong"
+   ]
+  },
+  "998f24b098a6": {
+   "t": 1798472418.013204,
+   "tk": null,
+   "w": [
+    "calls",
+    "cut",
+    "focus",
+    "grow",
+    "names",
+    "other",
+    "rate",
+    "snowflake",
+    "software"
    ]
   },
   "9b622cc61b39": {
