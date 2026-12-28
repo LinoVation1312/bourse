@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "TIKR.com",
-   "t": 1798134239.360893,
-   "title": "A $21 Billion Fund Has 45% of Its Stock Portfolio in Alphabet. The Stock Has Slid 15% Since Sept. 30",
-   "ts": 1798134058.0,
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNd00yUVhWUE9YTFlQVXM4MGpBUTNTdnlRMVFwdDhObmg4TWpodGVKUVhjeGhvVm9hZVRrMkRuOTBFVWlxS0EteDBVSVdEcm9VTV9KOXo4eXBHNklBdFlvVVlmNHU3bkFYWHFxVjJYcERmbTl6MDRCZUlWTE1pei1iOUxjUHhqSVBRMDdseE83WlNjeGNiNlBmalc2Rjl2akxEMDFxalRiZzdocGhNRHNONTNUMXl3TGtSVFdLX2J0RHhBY0VCOEI3cWYwTUVXY1RZQTgyNTZHdW52Nm1SMEpxVlRLaWdWM1BMRDlIVHZlLU0wUVZr?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1798134657.807233,
@@ -979,6 +970,15 @@
    "title": "Not Micron. Not AMD. The Hottest Stock in the S&P 500 Is a COVID-19 Darling Now Up Roughly 750% This Year",
    "ts": 1798444080.0,
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sQjNsWU9mT1JQWE9DUmplbkoyTjR0Y3o2el9YaE5QQkxKUU5GUUlZT1doRjlzWVMzUFM0ODFxempzNUNOTklMRU80MVlDOVBiMlhPaG9SZGxUYmJJX1VTZ1UxOFp6Tk8zWTB3TU9iZVJGUzdTODNlWVdR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 10,
+   "src": "Seeking Alpha",
+   "t": 1798445952.912823,
+   "title": "Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO (ANT)",
+   "ts": 1798444939.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdE9DOFA4U2FuWnFtY1lSdGw1YThhMEpCaWV3cktfZUMtNEdKOVdFOHg1RXlOaTAtRkhEMVRhb2t6N0Zscl8xQnR3UVV0bUlmZnZFY2p3Z2RsbWNVTW12dmpWS3dsdXJNTzh0cm16OHNsSXd2cHdGZEhhTE1zWk42Ukx5YzhmT05kWkliQVJ5WUU3RVcxclpZelVyVl9MSlNOWlRBa0lad2k3WDhRQW95X3BzQ2ZsYjBDT2Ztd1p0N29CNlI4?oc=5"
   }
  ],
  "journal": [],
@@ -1018,6 +1018,8 @@
   "047d08325865": 1798105081.757136,
   "055880ec8abf": 1798109203.935069,
   "07e137b05b6e": 1798123533.642293,
+  "0851b495a0e0": 1798445952.912823,
+  "0a7e450a4c4c": 1798445952.912823,
   "0a9f38ce9ee7": 1798219986.493041,
   "0c7876f1f307": 1798186007.438083,
   "0f81ec5cd9b5": 1798130073.75784,
@@ -1083,7 +1085,6 @@
   "710bc48a7e48": 1798141404.908094,
   "72a2a662d42e": 1798444109.057824,
   "73a4bcec6308": 1798109203.935069,
-  "73abae0caa55": 1798099429.033767,
   "73d86414092e": 1798111068.99491,
   "7549310b88ad": 1798130446.789678,
   "76957882043a": 1798121919.222419,
@@ -1105,12 +1106,14 @@
   "899003ae0e1c": 1798203498.74645,
   "8a87782cab01": 1798443704.698053,
   "8b7bbe07027a": 1798122341.939198,
+  "8c3e1043af50": 1798445952.912823,
   "8dc43aa6083b": 1798148775.311707,
   "8e2a737431a0": 1798144624.558733,
   "8fce72128ef9": 1798219986.493041,
   "90a693c6bb2c": 1798113424.566305,
   "91c6d557a657": 1798187327.415751,
   "94c45a2b995a": 1798123176.263633,
+  "959ec694a359": 1798445952.912823,
   "95c55a74561b": 1798208691.683399,
   "95ce36f58f64": 1798100914.012051,
   "95f3f8eb7eb0": 1798202711.104652,
@@ -1150,7 +1153,6 @@
   "cac82e43d5a2": 1798131215.017745,
   "cb9d14f21078": 1798122341.939198,
   "cc93d9861ff4": 1798123533.642293,
-  "cc9488aee551": 1798099429.033767,
   "ccda9a64a4da": 1798118766.847421,
   "d06eff2a27e2": 1798109583.368901,
   "d17d86070b38": 1798122764.450519,
@@ -1294,6 +1296,26 @@
     "musk",
     "spacex",
     "workweeks"
+   ]
+  },
+  "0a7e450a4c4c": {
+   "t": 1798445952.912823,
+   "tk": null,
+   "w": [
+    "2027",
+    "amazon",
+    "ant",
+    "claude",
+    "fed",
+    "forecast",
+    "hikes",
+    "ipo",
+    "layoffs",
+    "odds",
+    "openai",
+    "puts",
+    "rate",
+    "viral"
    ]
   },
   "0a9f38ce9ee7": {
@@ -2339,21 +2361,6 @@
     "south",
     "stake",
     "tmap"
-   ]
-  },
-  "73abae0caa55": {
-   "t": 1798099429.033767,
-   "tk": null,
-   "w": [
-    "200",
-    "53",
-    "8",
-    "aeroflex",
-    "crore",
-    "expansion",
-    "industries",
-    "plan",
-    "surge"
    ]
   },
   "73d86414092e": {
@@ -3445,26 +3452,6 @@
     "truth",
     "ukraine",
     "war"
-   ]
-  },
-  "cc9488aee551": {
-   "t": 1798099429.033767,
-   "tk": null,
-   "w": [
-    "140",
-    "forced",
-    "lean",
-    "lending",
-    "liquidations",
-    "margin",
-    "plummet",
-    "recovery",
-    "regulators",
-    "restoring",
-    "rule",
-    "shows",
-    "signs",
-    "toward"
    ]
   },
   "ccda9a64a4da": {
