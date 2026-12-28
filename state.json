@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Livemint",
-   "t": 1798449315.476303,
-   "title": "Stock market outlook for 2027: Will crude oil at $70 trigger a broader rally? Axis MF bets on these sectors",
-   "ts": 1798446377.0,
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSVhCX0JScGFTWmdHRHZuYXB6bFJ6WVh3UWxVT1JrUEZVOXJOV01uS0xlREpWd1lIOVdoM1pTR2hITXBBQlNjaUJ5RHBya0NBY3dndlRUN1FHVDJzRG93SW5FRFJsemQ5NmM3SnVMdWd3LXlHaHVxVHdFMVdVaW41U00wZWpjd2RKNlV1Umo5Q21ZUnlnVnJFR2FiNEg4MGVSanVXSHAyaHBuNmRGZ0NjY0pCc3hPeURqc1JvaTg5dFpMeFRzNXpkMlNCWnAwZVNRWUNfOEJZdklOVkREWi02RWhDLXZvZ2V6eFhlbERpU0hlVzZFZmFsMEQtVUthcUtmVml6bW9WbjdBUdIBjwJBVV95cUxNX2pIdlBoSEN1Q09kWXNNS0twdko5TTZ2X1RvUzl3M1pRT0FBTDBoWHVDMXA3OVptVmZ6c3dxay1tbVBsTzdZaGlWeHBpWmIzUG82QU1aVXJhczlua0tlNF9UNVY1QzlpekctU25EMVVHVHVYdEVYem1yTTJFSUFpOWt3RnVPLURWd3ZBekRmd1dWWXlEZkQybmhKbVNvQkRXbldNc0RTMElrOVVfejdWaXNicDdpY01kcVhNWXM0d3ZoZ0cwU3Vyb3ZLVGRLNHBRWGVQYkZFWUFzZHc3ODFwRDRiYzlXRHJCcGxpNEpmaEdWLTJoa3BLeEU4dWhMWkViRHBkUFRwdVQ0dDkxaklv?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Livemint",
    "t": 1798449991.342079,
@@ -979,6 +970,15 @@
    "title": "Rocket Lab Is Down 23% This Year Even After Winning FCC Approval for Its $8 Billion Iridium Deal. Can RKLB Hit $100 by 2029?",
    "ts": 1798484223.0,
    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOZGpfYlRXTGRuamwtVU5yaEZVcTBkR2EyMjY1S2Znc0s1cS1yZHhsbFBCSWpSYmMzYXVqc1hpaVNncHdJVk5jd3NHc0pLSENiR3p5S3VTRUt5RElhci13d3IwamVYaG9HSG9GcWdCSnhNSVJjUmdHWHg1Um1vcTU1SXRMTE1vaklCWTM1TGo2dFgzdjNCMndSSlFsa0YyVEJvaWFvYTUwLUNzVE16UnV0cEdwdTM0MTBlTHVBNGEyZnJRQi1BZ3k1RWFGRVM3Q292c2VoeDYwWUtlZFpVbHVfcm5QU241Y2dTN1pwSTVDVkZLNkMySGRTell2U3FuNXE1Z0ZDUy1oMTZzdVdsWTlPb0oxUDRQM1RKR2lGbFBXUXRXOGduWHEyWDlpRDY?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798488864.298134,
+   "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why",
+   "ts": 1798487765.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5"
   }
  ],
  "journal": [],
@@ -1109,6 +1109,7 @@
   "85d632559694": 1798465065.056275,
   "86ba5034cd71": 1798230270.242147,
   "880e7f7931b8": 1798482410.709667,
+  "886af3bf7556": 1798488864.298134,
   "899003ae0e1c": 1798203498.74645,
   "8a87782cab01": 1798443704.698053,
   "8c3e1043af50": 1798445952.912823,
@@ -2712,6 +2713,22 @@
     "still",
     "weekly",
     "year"
+   ]
+  },
+  "886af3bf7556": {
+   "t": 1798488864.298134,
+   "tk": null,
+   "w": [
+    "amd",
+    "chip",
+    "falling",
+    "here",
+    "micron",
+    "nvidia",
+    "premarket",
+    "sandisk",
+    "today",
+    "why"
    ]
   },
   "899003ae0e1c": {
