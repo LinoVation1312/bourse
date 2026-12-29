@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798472418.013204,
-   "title": "US Stocks Fall In Morning Trade – NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike",
-   "ts": 1798470682.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObnNvZ2loU2ZSTWNxRzk5TlVyWVRyeUUzWGtWRXBWWUhHdG5RMjhfRmpwM3RocGlyblIyMUFMcElEcTZHOUtPWHBKUmVhenJ3Z2dBSDg0ak1MZUxQR0d6NVE5QmtRTFZRN25RMDFxM1ZzRnp2eGQtRmJPa1h0dlNleW9XTTNyV1FTNU5vcmp1bmtSVS1NdkQ1Yw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1798472418.013204,
@@ -979,6 +970,15 @@
    "title": "US REDBOOK YOY ACTUAL 12.1% (FORECAST , PREVIOUS 11.6%) $MACRO|FJ",
    "ts": 1798552561.0,
    "url": "https://t.me/FinancialJuice/154962"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1798553880.300768,
+   "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
+   "ts": 1798553526.0,
+   "url": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html"
   }
  ],
  "journal": [],
@@ -1106,6 +1106,7 @@
   "789382d577e1": 1798453617.652037,
   "7918c594bc76": 1798235232.24426,
   "79ecf573b633": 1798544926.501306,
+  "7d0afeb81492": 1798553880.300768,
   "7d7d5a51e15e": 1798482410.709667,
   "7fb026103b3b": 1798477560.617182,
   "80f8bc7ba4cf": 1798466227.987169,
@@ -2725,6 +2726,26 @@
     "some",
     "street",
     "wall"
+   ]
+  },
+  "7d0afeb81492": {
+   "t": 1798553880.300768,
+   "tk": null,
+   "w": [
+    "178",
+    "avoid",
+    "billion",
+    "corporate",
+    "finds",
+    "gift",
+    "heirs",
+    "insiders",
+    "least",
+    "pass",
+    "study",
+    "tax",
+    "trusts",
+    "used"
    ]
   },
   "7d7d5a51e15e": {
