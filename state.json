@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798472418.013204,
-   "title": "Snowflake Stock and Other US Software Names in Focus as Rate Cut Calls Grow",
-   "ts": 1798470639.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQejl6RGFfQmg5MHNqMC1na3NJZ1c4STFlbkMyUjNvNnEwaXcxRkFHSVh1bU1kTXctUlNqMC1Yamx2bGEtc3JnZ1NQbTBHQ1ZNUGFsMURleHYxT0Zlc2NGWFhoR0F6cmp3THdtNkF1T0JoY25XaGwwR2hJTm1fRjA4LXJlUWRKNGx0amhQUjlUUU9MSDNKb2dwcFZRa1B4ME0?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1798472833.152388,
@@ -979,6 +970,15 @@
    "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
    "ts": 1798553526.0,
    "url": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "AOL.com",
+   "t": 1798554718.642758,
+   "title": "IonQ Climbs 7% as S&P Adds the Quantum Stock to the MidCap 400. After a 29% Slide This Year, Here’s What Forced Index Buying Could Mean",
+   "ts": 1798553389.0,
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3T0M0QlFnM0JzOE4wb0NRcHJKbG9jN3VsM3dtTGgwTS10VHRuXzBmU2R4dzdETVhtaFRnZEowaEJvT0FqN1Q1YWZ5R3IxS3UzeVJabXYxS0VLa0hobFl4TDFtRHBLY1BVMTI0aVZCZnFXUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1140,6 +1140,7 @@
   "a153f3a1f240": 1798533039.670862,
   "a1877063bc54": 1798480180.271376,
   "a21f32aab0ab": 1798450924.683684,
+  "a52a7b3fb767": 1798554718.642758,
   "a5318dd74e93": 1798533450.571339,
   "a77116df583b": 1798463597.55267,
   "a8f8b53be8fe": 1798467958.38416,
@@ -3264,6 +3265,29 @@
     "pressure",
     "rate",
     "under"
+   ]
+  },
+  "a52a7b3fb767": {
+   "t": 1798554718.642758,
+   "tk": null,
+   "w": [
+    "29",
+    "400",
+    "7",
+    "adds",
+    "buying",
+    "climbs",
+    "could",
+    "forced",
+    "here",
+    "index",
+    "ionq",
+    "mean",
+    "midcap",
+    "quantum",
+    "slide",
+    "what",
+    "year"
    ]
   },
   "a5318dd74e93": {
