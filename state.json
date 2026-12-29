@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "JournalArta",
-   "t": 1798476212.597588,
-   "title": "Dell Stock Falls 4.4%, Its Sharpest Drop Since Dec. 11, Despite $132 Billion AI Backlog",
-   "ts": 1798472920.0,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUUFKSU9ZZ01Db19mOGxySDhMQWJmSzhrRGo5bGc3UGJrZTZDSTBKUWxNb3poRVQ3d1B6c0JxdjcxSHNnS2lIN00wc2g2RTJuSUFKR1NiNFRsWHpQc184V1dPZEpWMXZkRjZSdDlnQVJCekJ0aFA4enF1b3l1TjRmRTVGN01nX2lGQk1LcXdTSXZzblJSZlpsQnZCZ0M4LXRPOWFOTllwS3Q3V3dsR00wa1V1dFBueHRFeVBqWXlR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CBS News",
-   "t": 1798476994.775347,
-   "title": "Stock market sinks after U.S. airstrikes against Cuba",
-   "ts": 1798476454.0,
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
    "t": 1798477560.617182,
@@ -979,6 +961,24 @@
    "title": "Sandisk Spent $5 Billion on Buybacks Last Quarter, About 5% of Its Value. Holders’ Slice Grows Fast at That Pace",
    "ts": 1798555859.0,
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQODNELVM0LVR2YXFlcTZTQTNjZlNHeUtId3ZfVjZ5YmE3Z3BORzg4c3czNHlpYUczQkZ5MEEtM3cwcFctY0ZxNTcyWjRibURCQjdNcTN2TV9HR0VaeFpZWW5acjR3UHlRWjZmY3ZPYlh5Y1ZVSldxR0xuRVJHQ09sSzM2Qmk0N1pFSHRGNGgtS0VWeTZfMkd2T0FRMmdEQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "TradingView",
+   "t": 1798559458.316106,
+   "title": "Gold steady as market waits on Fed minutes",
+   "ts": 1798549243.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmRpZ3cweUszOTlLSlFTdkJjdDNOOHJwOGUzYXlRS1hqbXgzampTaWpOMXJ1ekRzOFRhVUxZMXRXak9pRHJYbXhzUG8yeEoyREZNbDMwVjVYQS1KQ04zd3FZZ1ZIQlZ1d1pRQmpYNncyS1BvY3N5ZjNGN2RReFd4VDl2ejRrVHZlU00zWjNrcUs1N2tTQWpKem8xay1DVDczMkt1NDAyX0NzTm8tbGdUdEdR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798559458.316106,
+   "title": "TSMC: Critical AI-Chip Maker A Bargain After Irrational Sell-Off (NYSE:TSM)",
+   "ts": 1798556638.0,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3drcHhkZDU2ZHB6Zjg2cl96S1lKTXJmTkhTM2VjeFFYWEpoc2tRTjlhcWlIQnktRzVxd0hhLVhFcldDZFduaWtVc2dsUlFRTUJhelF6WGtsc2thbDVKcnBLNDVLTTA2VU4tdWEyNUZfYndodTVnYlJ0c0JCR1RMVHB3VVN1NVlPcnZJaGxKc0xBOHY3ZDQyZWlBSzZXUWlvY0szQlhJSQ?oc=5"
   }
  ],
  "journal": [],
@@ -1107,12 +1107,14 @@
   "765d3e7f74d6": 1798525219.547813,
   "76b1851cc46f": 1798525219.547813,
   "76cab9fd1118": 1798535272.583913,
+  "76ef5f95d068": 1798559458.316106,
   "7703f045876d": 1798471154.464923,
   "77b1bf3edbca": 1798467958.38416,
   "77ba0af55866": 1798222381.903022,
   "77c27fb370ea": 1798473198.606916,
   "77f5074820fa": 1798450924.683684,
   "789382d577e1": 1798453617.652037,
+  "790719f90713": 1798559458.316106,
   "7918c594bc76": 1798235232.24426,
   "79ecf573b633": 1798544926.501306,
   "7d0afeb81492": 1798553880.300768,
@@ -2762,6 +2764,22 @@
     "why"
    ]
   },
+  "76ef5f95d068": {
+   "t": 1798559458.316106,
+   "tk": null,
+   "w": [
+    "bargain",
+    "chip",
+    "critical",
+    "irrational",
+    "maker",
+    "nyse",
+    "off",
+    "sell",
+    "tsm",
+    "tsmc"
+   ]
+  },
   "7703f045876d": {
    "t": 1798471154.464923,
    "tk": null,
@@ -2836,6 +2854,18 @@
     "nvidia",
     "probe",
     "singapore"
+   ]
+  },
+  "790719f90713": {
+   "t": 1798559458.316106,
+   "tk": null,
+   "w": [
+    "fed",
+    "gold",
+    "market",
+    "minutes",
+    "steady",
+    "waits"
    ]
   },
   "7918c594bc76": {
