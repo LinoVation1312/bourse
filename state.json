@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "marketscreener.com",
-   "t": 1798473573.431765,
-   "title": "Chip Stocks Fall, Rare Earth Shares Rally as Trump Plans to Let Export Control Bill Become Law Without Signature",
-   "ts": 1798470971.0,
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcjBmTXM2ejZobHlYbktyQVZiTlREcWFSb1BjZV9lVklzdXN2YWdabzZiaE4wa05KMlNkM2c5ZVN6WlZIWlZlSGJUeTFHNS1VMzRITVFRRV9Fb0xPY1dGMjVKMnJJN0pSQVBsRmFnMVRTSkZPWld4THhNbHBzNVNyWHJfZTJjVXY1NW9hWG9OM29ORlBjWnJPTHFGcjRwWWk3bFpiaXVhZHI0bzI5Y211a0VrM3JpaVdGcnh6UEJUNzRuS0Q2dFVNa3MtdW5jMXE0WjFwM0FqMk1NdnNYWmhhWUFmTTlqM2s?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1798473573.431765,
@@ -979,6 +970,15 @@
    "title": "Gold could bottom well before the Fed stops raising rates — if it hasn’t already",
    "ts": 1798555260.0,
    "url": "https://www.marketwatch.com/story/gold-could-bottom-well-before-the-fed-stops-raising-rates-if-it-hasnt-already-b78d6126?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1798556255.498759,
+   "title": "Trump’s Next Steps in Question Following Cuban Airstrikes",
+   "ts": 1798555878.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-next-steps-in-question-after-cuban-airstrikes-video"
   }
  ],
  "journal": [],
@@ -1052,6 +1052,7 @@
   "33ae27f5cb96": 1798476212.597588,
   "34505271b1cd": 1798450527.817245,
   "350c6c2b4bca": 1798473573.431765,
+  "35f20ba39ba9": 1798556255.498759,
   "36ad6d779a3a": 1798525219.547813,
   "36ec29f9babc": 1798475794.569379,
   "3723c41f6edf": 1798472011.73675,
@@ -1885,6 +1886,19 @@
     "streamer",
     "subs",
     "time"
+   ]
+  },
+  "35f20ba39ba9": {
+   "t": 1798556255.498759,
+   "tk": null,
+   "w": [
+    "airstrikes",
+    "cuban",
+    "following",
+    "next",
+    "question",
+    "steps",
+    "trump"
    ]
   },
   "36ad6d779a3a": {
