@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798472833.152388,
-   "title": "Europe's unexpected AI winners: 3 cybersecurity stocks that soared by up to 288%",
-   "ts": 1798471766.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcmIwYzlqdlhhX0Z3S19sbVpaLWNhVk1KM3dfQW5HUUMxelMzLUVtSE94bzUtQXEtbXViNUVCQW9PNGZiY1p1b2FkNVZPdUUxelYxbjdINnlXVTNHTWpDdFd1dUFtZDlpUW9XOFZ0dzlPYlN3M0lfWVp4VW5PMmR2bzN3ZVBaeGo2ZTZOdDM0bWxaQndjR3dvT1Y0TQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Yahoo Finance",
    "t": 1798473198.606916,
@@ -979,6 +970,15 @@
    "title": "IonQ Climbs 7% as S&P Adds the Quantum Stock to the MidCap 400. After a 29% Slide This Year, Here’s What Forced Index Buying Could Mean",
    "ts": 1798553389.0,
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3T0M0QlFnM0JzOE4wb0NRcHJKbG9jN3VsM3dtTGgwTS10VHRuXzBmU2R4dzdETVhtaFRnZEowaEJvT0FqN1Q1YWZ5R3IxS3UzeVJabXYxS0VLa0hobFl4TDFtRHBLY1BVMTI0aVZCZnFXUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1798555087.799174,
+   "title": "FIGS: Still Attractive After A Nearly 100% Rally (NYSE:FIGS)",
+   "ts": 1798554554.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSHR3WmZHem1BeUJ3N2VpNllaYVB1YUNPalJsZnItci1VYjJDY1ZUZFE0Wll0MUhUOW8yQTJPby1iQnI4QXJfcVZhNGEydTBUSWlzQnMwRXJteXpRVmVzXzVCZV8xalBxNHVaVmYwek9MQzA1M3NhcVVIOVI3MkhsUW94czFGdWJxZUJld3h3NFdWRGtVUXJEdFNybw?oc=5"
   }
  ],
  "journal": [],
@@ -1084,6 +1084,7 @@
   "646d3a5dbb79": 1798469968.05694,
   "64b6d19ca625": 1798473573.431765,
   "667c88f76177": 1798460925.0286,
+  "68406b2df51a": 1798555087.799174,
   "689d96daf146": 1798454076.485898,
   "691dfa579f24": 1798550769.806785,
   "6bfae885e629": 1798456334.3048,
@@ -1112,7 +1113,6 @@
   "80f8bc7ba4cf": 1798466227.987169,
   "81c34fdc3c65": 1798235984.003219,
   "82435d1560bb": 1798493943.008602,
-  "84dc6ba4f0aa": 1798209454.551313,
   "859b451c1304": 1798535272.583913,
   "85cb35648eb4": 1798469208.110612,
   "85d632559694": 1798465065.056275,
@@ -1157,6 +1157,7 @@
   "bb73537b3516": 1798549162.801552,
   "c0d3ccab756a": 1798467958.38416,
   "c0d83d878667": 1798527566.549687,
+  "c1b10b5b8def": 1798555087.799174,
   "c251eda4a16b": 1798443704.698053,
   "c6bbcf1bf6bc": 1798455594.212419,
   "c724bdad7f38": 1798525219.547813,
@@ -2388,6 +2389,19 @@
     "ubisoft"
    ]
   },
+  "68406b2df51a": {
+   "t": 1798555087.799174,
+   "tk": null,
+   "w": [
+    "100",
+    "attractive",
+    "figs",
+    "nearly",
+    "nyse",
+    "rally",
+    "still"
+   ]
+  },
   "689d96daf146": {
    "t": 1798454076.485898,
    "tk": null,
@@ -2825,24 +2839,6 @@
     "mstr",
     "nvidia",
     "today"
-   ]
-  },
-  "84dc6ba4f0aa": {
-   "t": 1798209454.551313,
-   "tk": null,
-   "w": [
-    "2027",
-    "banks",
-    "end",
-    "gold",
-    "off",
-    "recover",
-    "savage",
-    "say",
-    "sell",
-    "street",
-    "wall",
-    "year"
    ]
   },
   "859b451c1304": {
