@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798471154.464923,
-   "title": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
-   "ts": 1798462649.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTmpTT2w0WTI4SUpWeFNQYmJ1ODQyeXljQWN4X0JoLWlPM0g2YUtZcC1GLU1pbUhXZkxPOU14Yk1LY1E0cERPUUtKWHl4VEJUaWRZMlkybnNEVTVQNG8tZnM1dzlLb1dkYzNEOFZYc240Y3FYZVJlQ3NKMmtaUGVucVMyR29QNWdXQUhQSGZHcFJ5bHI5WWhJdGF2Q196UnE2QVE?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 8,
-   "src": "Seeking Alpha",
-   "t": 1798472011.73675,
-   "title": "Oak Hill Bio tumbles 22%, reversing some of last week's rally (OAKH)",
-   "ts": 1798471568.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTHktQUNxMWVrcEp0V0pLOWlQUW1velFlckotdEdkYk1QclM5eE95bWhKQXNKa09VMDFQcWlfdzlWbjd4cTM0QWNabk16VFVWa19MUEM1RDRvRE5sSGRZcFkwLWhjZ2VOdzBuQWNLeGk1UTJjQ2lBR0lKWE1OWUpNZDdCZVB3LXNtdUNEWnRLaXJSLXl5Uy1nOWp2WE8?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1798472011.73675,
@@ -979,6 +961,24 @@
    "title": "SpaceX Stock $154: Musk Says No Special Nvidia Chip Price",
    "ts": 1798550322.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZmk0QTktUF9mLXk2NmtfcF94TTBVRldoaUdZalRVS3RpYWVCWFZfZllhOVpHenpDbFZtZ1hJOHlHcmFBc1Fub2dqQjJ3QjNtWjhDTUlfZDRDcjZlZnZXNVFiOTJENHZFVldlWFVXYkUydTZmU213Sk9VbEpKM0ZldjFhZDVDN21XWVpKQWRLYUhzb2x1Z241WA?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "The Business Standard",
+   "t": 1798551941.846029,
+   "title": "Cyber risks, political uncertainty drag stocks lower as turnover plunges 28%",
+   "ts": 1798548735.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPclV0QURyS1pfQ21xZTNpNFlBRjRXMnRqbkNtdGRUV3pjR2dXTkIwaEZqb19CVjZUQmZvZVBvcnpLMW9VVzRESEszRW5udWpNQ1Y2REdFc21Mcl96Z1AyWndUck5TQ0FrNVltWlp1UVdfajZCRVotNjdwTThpNlgyMl96MkVHSVRsVU1uVFZqdm00eDN0QTVZcGdHWUpudzJ5ODhMRndMVUE1TElfdEtlTWRjal9sS2pyYUE?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Financial Express",
+   "t": 1798551941.846029,
+   "title": "Chip stocks stumble, but semiconductor ETFs deliver up to 41% returns",
+   "ts": 1798548360.0,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQamVYU29iQkljR05rSDdId0xFWWt2SXBTZVdIRzBfa21DdTItOUlucDFNZWRmSnFQSFFjNkJvMmpVSkdOQWFKNDBQV0MxaHZhMjdCUDRlYVBlYTV3QlBldnBCblhNbEwxQThlUjVNMlp3dTJ5YklXU09XSGhpTU1sZXNrZGVPbkh3REJmazV2emdyaWJSWTgzOUhvWDZMbjhoUm9BdXpEVmF0blYtLXZxR3ZJTWswZUFqQzNyMXV6cFh6R0ljWktockt1bEJpVHhwc1E?oc=5"
   }
  ],
  "journal": [],
@@ -1047,6 +1047,7 @@
   "2f5163179c2c": 1798450924.683684,
   "2f94d9ba70d0": 1798468811.386404,
   "3051398c377f": 1798528369.818522,
+  "307bd9f1e6a2": 1798551941.846029,
   "330e1e92d115": 1798466227.987169,
   "33ae27f5cb96": 1798476212.597588,
   "34505271b1cd": 1798450527.817245,
@@ -1070,6 +1071,7 @@
   "4dd944c176cb": 1798491810.423637,
   "4f1f07058187": 1798219986.493041,
   "4f58f5f8a87d": 1798544165.752392,
+  "53a22f47ac89": 1798551941.846029,
   "5640d7df486f": 1798525219.547813,
   "58a836a75ac7": 1798449991.342079,
   "5b774a539e21": 1798439314.066546,
@@ -1801,6 +1803,20 @@
     "skyrocket"
    ]
   },
+  "307bd9f1e6a2": {
+   "t": 1798551941.846029,
+   "tk": null,
+   "w": [
+    "41",
+    "but",
+    "chip",
+    "deliver",
+    "etfs",
+    "returns",
+    "semiconductor",
+    "stumble"
+   ]
+  },
   "330e1e92d115": {
    "t": 1798466227.987169,
    "tk": null,
@@ -2160,6 +2176,21 @@
     "pre",
     "session",
     "today"
+   ]
+  },
+  "53a22f47ac89": {
+   "t": 1798551941.846029,
+   "tk": null,
+   "w": [
+    "28",
+    "cyber",
+    "drag",
+    "lower",
+    "plunges",
+    "political",
+    "risks",
+    "turnover",
+    "uncertainty"
    ]
   },
   "5640d7df486f": {
