@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "JournalArta",
-   "t": 1798475332.72276,
-   "title": "Walmart Stock Climbs 1.10% as Digital Margins Top 12%",
-   "ts": 1798471838.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdHZ4dnU5Ump0M2Z6Nm1wS2t3eFF4R2owSU4tMUdFM1pwR19WaHFXd3BGZ2JVbl9KTDRwRVY1UE8xMkVrSmxqcTkxYXRSOTdNVjJGeUZVUVBjZnBkTEtVTjBzT0NhUURpVWp1SjF6RGZoQXFVOXBqSkstLXBwaktJa1Fjajg4Y25kOWUxeVhfLUJkNV9RaHZSbTYzVWF5X3BxQ1ZjdnJhdmduYldJYVpiS3JRaXMxeDA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1798475794.569379,
-   "title": "Treasury WI 2-year yield about 4.86% before $69 billion auction.|FJ",
-   "ts": 1798475474.0,
-   "url": "https://t.me/FinancialJuice/154882"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798475794.569379,
-   "title": "Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years",
-   "ts": 1798474322.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0ZSZGR4Q0RabDdwYjdBVTBQTk9WUC1ta2c0TU9xRVdBS01hSTZiR2RJTl8tS2RodTNEelJ5QlhIWllvSFZYNGdfV2pqQUx5aTZ3U1RoQzdxbXZEMFFPY05wVzNsczZjWmZHYlpEai1HRTZqREtFbnJxS016Yl80bVF2ZVF5RTFBeWpKdTVrbGsxNWstTXJxbXNzWndnTk94N3Q3UFpn?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 6,
    "src": "marketscreener.com",
@@ -979,6 +952,33 @@
    "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
    "ts": 1798552802.0,
    "url": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Seeking Alpha",
+   "t": 1798558665.830611,
+   "title": "Quantum Corporation advances 14%, extending its one-month rally (QMCO)",
+   "ts": 1798558190.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUTB2S1JOQnJHdEtuallDY2tSb0ZoWVk0SXB4SXFoV20xU2locG1PM3dPLUdxVzFpeFBFXzBJbXlwY2RPRFp2X01RTjNQbTFiNTZ5Qm5OUVNQczcwUWQ5cUdNOTdfSk1xWFQyQ0xidXVfczVEU1VlemhwV2tMOElvakh4TmhJbVlEZEJpYWp0LXNtOTlwR3cyd1VMeXM4Z2xjSHc1YVBMRkJ4TEk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1798558665.830611,
+   "title": "Maase craters 36% as one-month rally reverses",
+   "ts": 1798558486.0,
+   "url": "https://seekingalpha.com/news/4687264-maase-craters-36-percent-as-one-month-rally-reverses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1798558665.830611,
+   "title": "Arqit Quantum climbs 11% as peers trade higher, extending monthly gains (ARQQ)",
+   "ts": 1798558273.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZW95UjBDWlhRLTlVdmdlN0FVQ1QxTTM1ZzRyeWoxckpIZUpTZ3N4OFAwR1N5OEVHUW90dmVIOGVrQXZmaklJeElIRkFXazJ4UjdvdUxVMEJrSUtXa2hjSGwwdzVGbXhlT2pySjhIaWY1elRodFhiaTFoR2JwdkdfUFB0aThTdG1EaDV3SGMxWDNYdlFBT2xmMGg5aFRHQWtFRjFYZ3RCN1dqbUVJaWtlWDZNWXZlQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1025,6 +1025,7 @@
   "0b4e60eddf39": 1798470737.996515,
   "0e042b012d16": 1798525219.547813,
   "0e78025aeddc": 1798472833.152388,
+  "0ee8781fe764": 1798558665.830611,
   "119d733c1f9a": 1798465065.056275,
   "12ab19898640": 1798544926.501306,
   "18f0be04aa08": 1798475332.72276,
@@ -1072,6 +1073,7 @@
   "4dd944c176cb": 1798491810.423637,
   "4f1f07058187": 1798219986.493041,
   "4f58f5f8a87d": 1798544165.752392,
+  "513dd2d3fa3f": 1798558665.830611,
   "539a2154aa75": 1798555485.640161,
   "53a22f47ac89": 1798551941.846029,
   "5640d7df486f": 1798525219.547813,
@@ -1139,6 +1141,7 @@
   "989fee1823b4": 1798228352.422742,
   "998f24b098a6": 1798472418.013204,
   "9bac5e8fef3c": 1798451317.307967,
+  "9c77b0e60170": 1798558665.830611,
   "9d0f8f6a6382": 1798539960.70423,
   "9d422bdbd159": 1798474381.988384,
   "9f4070721338": 1798555873.227981,
@@ -1159,6 +1162,7 @@
   "afaaa4c8bee0": 1798470737.996515,
   "b08f06a0e66b": 1798459084.14048,
   "b68c06d6605b": 1798487410.161198,
+  "b7692d9a3970": 1798558665.830611,
   "b899562c174c": 1798464125.909236,
   "bb4af22c7d3f": 1798460925.0286,
   "bb73537b3516": 1798549162.801552,
@@ -1193,6 +1197,7 @@
   "efb5bd77aa1f": 1798470737.996515,
   "f07085ae5c96": 1798222381.903022,
   "f6403bdec069": 1798439314.066546,
+  "f6851c91d386": 1798558665.830611,
   "f70a25ece809": 1798484029.243315,
   "f90185f31c12": 1798481087.998774,
   "f91f2f69e9e6": 1798525219.547813,
@@ -2194,6 +2199,19 @@
     "pre",
     "session",
     "today"
+   ]
+  },
+  "513dd2d3fa3f": {
+   "t": 1798558665.830611,
+   "tk": null,
+   "w": [
+    "36",
+    "craters",
+    "maase",
+    "month",
+    "one",
+    "rally",
+    "reverses"
    ]
   },
   "539a2154aa75": {
@@ -3269,6 +3287,21 @@
     "target"
    ]
   },
+  "9c77b0e60170": {
+   "t": 1798558665.830611,
+   "tk": null,
+   "w": [
+    "14",
+    "advances",
+    "corporation",
+    "extending",
+    "month",
+    "one",
+    "qmco",
+    "quantum",
+    "rally"
+   ]
+  },
   "9d0f8f6a6382": {
    "t": 1798539960.70423,
    "tk": null,
@@ -3590,6 +3623,23 @@
     "msft",
     "spending",
     "surged"
+   ]
+  },
+  "b7692d9a3970": {
+   "t": 1798558665.830611,
+   "tk": null,
+   "w": [
+    "11",
+    "arqit",
+    "arqq",
+    "climbs",
+    "extending",
+    "gains",
+    "higher",
+    "monthly",
+    "peers",
+    "quantum",
+    "trade"
    ]
   },
   "b899562c174c": {
