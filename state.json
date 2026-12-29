@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "The Globe and Mail",
-   "t": 1798487781.513823,
-   "title": "Rocket Lab Is Down 23% This Year Even After Winning FCC Approval for Its $8 Billion Iridium Deal. Can RKLB Hit $100 by 2029?",
-   "ts": 1798484223.0,
-   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOZGpfYlRXTGRuamwtVU5yaEZVcTBkR2EyMjY1S2Znc0s1cS1yZHhsbFBCSWpSYmMzYXVqc1hpaVNncHdJVk5jd3NHc0pLSENiR3p5S3VTRUt5RElhci13d3IwamVYaG9HSG9GcWdCSnhNSVJjUmdHWHg1Um1vcTU1SXRMTE1vaklCWTM1TGo2dFgzdjNCMndSSlFsa0YyVEJvaWFvYTUwLUNzVE16UnV0cEdwdTM0MTBlTHVBNGEyZnJRQi1BZ3k1RWFGRVM3Q292c2VoeDYwWUtlZFpVbHVfcm5QU241Y2dTN1pwSTVDVkZLNkMySGRTell2U3FuNXE1Z0ZDUy1oMTZzdVdsWTlPb0oxUDRQM1RKR2lGbFBXUXRXOGduWHEyWDlpRDY?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798488864.298134,
-   "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why",
-   "ts": 1798487765.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "MarketWatch",
    "t": 1798491810.423637,
@@ -979,6 +961,24 @@
    "title": "SpaceX stock jumps as it seeks approval for satellite network to bring internet to the Moon (SPCX)",
    "ts": 1798563122.0,
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN2RTRzBnZEJ0SFQ4ZXh6Tkx3dXk3V203MG11c0JkcDZnYzlQQjZzQjJOWEdZU2JxRXY4S2U1T2JxdHFuajdwNFZuOXlIeUV6Qm5aY1ZkNXJfemJjdDVlaGVPRXF2ZkRuZ094VzRKT3FSNmZnTkRNd3YtRFFPeFJHMlQ3djk1UDgzZHdGRklROWN0TWwxaFV3WnBOU3hKYmhyc3JiSDdnRW5zOVlwcWJtWUlGVHp5TXo2MkVOUU81cG5JY0ZHZUVGVQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1798564231.963615,
+   "title": "Nvidia chip customers increasingly willing to discuss Google and Advanced Micro Devices as alternatives - Source. $NVDA $AMD $GOOGL|FJ",
+   "ts": 1798563703.0,
+   "url": "https://t.me/FinancialJuice/154974"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1798564231.963615,
+   "title": "Alphabet's Google expects to match Nvidia chip production volumes in 2027 - Sources. $GOOGL $NVDA|FJ",
+   "ts": 1798563687.0,
+   "url": "https://t.me/FinancialJuice/154973"
   }
  ],
  "journal": [],
@@ -1089,6 +1089,7 @@
   "5c91c90e8b21": 1798449315.476303,
   "5d6e187fc59b": 1798542852.741815,
   "5dd2d1c7e15b": 1798441277.567358,
+  "5e895e595e8a": 1798564231.963615,
   "5e8e9abc4d8c": 1798561067.929834,
   "609572778394": 1798458318.313893,
   "62d3d729e82d": 1798472011.73675,
@@ -1145,6 +1146,7 @@
   "8fce72128ef9": 1798219986.493041,
   "90836a23cc72": 1798560482.51133,
   "91221dd94b8d": 1798466913.086058,
+  "922caf417382": 1798564231.963615,
   "94ec77d9bec6": 1798466913.086058,
   "95513d1d1787": 1798470737.996515,
   "959ec694a359": 1798445952.912823,
@@ -2501,6 +2503,27 @@
     "sbi"
    ]
   },
+  "5e895e595e8a": {
+   "t": 1798564231.963615,
+   "tk": null,
+   "w": [
+    "advanced",
+    "alternatives",
+    "amd",
+    "chip",
+    "customers",
+    "devices",
+    "discuss",
+    "googl",
+    "google",
+    "increasingly",
+    "micro",
+    "nvda",
+    "nvidia",
+    "source",
+    "willing"
+   ]
+  },
   "5e8e9abc4d8c": {
    "t": 1798561067.929834,
    "tk": null,
@@ -3368,6 +3391,24 @@
     "mstr",
     "nvidia",
     "today"
+   ]
+  },
+  "922caf417382": {
+   "t": 1798564231.963615,
+   "tk": null,
+   "w": [
+    "2027",
+    "alphabet",
+    "chip",
+    "expects",
+    "googl",
+    "google",
+    "match",
+    "nvda",
+    "nvidia",
+    "production",
+    "sources",
+    "volumes"
    ]
   },
   "94ec77d9bec6": {
