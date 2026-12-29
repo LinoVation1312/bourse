@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "The Economic Times",
-   "t": 1798467958.38416,
-   "title": "Apple - From Apple to Nvidia: How MagSeven companies fared in 2026",
-   "ts": 1798464692.0,
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU0tHYllaSXVSWkIzMHJKczRZaG11bl9IbFFWS01xdERNZTA3bzRBWDgwVVFqM0l6WWpGVkU2NGQyVzRQLTcwS3FzelBFMUIxbGdURzk0bG5vSzJkVEVieW1ocUtwZGZ0QkVFVXU4WlU4Ukpja081LTRKdzBYR1V2SWVXQWZ1TGxCTUxuLUxDRTVrcUZCVGtManNLTS1BZ19kTHMweXFGQy0zam1Sa08zeGdSd0RoNUZVclphQ3J3NWRqd3RhRFdmV0EwakplbFRVeThKbEJvZGplSll4eEt0RW9YcHFNUQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1798468811.386404,
@@ -979,6 +970,15 @@
    "title": "Taiwan Stock Market Year-End Rally in Sight? Taiwan Weighted Index Rose in 80% of Years in the 20 Days After Christmas Over the Past 15 Years",
    "ts": 1798540500.0,
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tNElEak9CZFpZZVpkSFhUZnFsT2ZZR1FOMnZzMS1DQTdQSmFKcWU0YnNrRHk3WW1XdHR1aDJUQjFsbk1Rc2praVktOWRCSTdPaW41dlp0WnJvYUZvR3MyUTRuSzY3ZmtudS1wZW1zb0lxa2JFUWc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1798542852.741815,
+   "title": "Tusk: drone that crashed in Poland was Russian Polish Premier Tusk addresses audience in Warsaw|FJ",
+   "ts": 1798542627.0,
+   "url": "https://t.me/FinancialJuice/154949"
   }
  ],
  "journal": [],
@@ -1076,6 +1076,7 @@
   "5b774a539e21": 1798439314.066546,
   "5c6d81adde4a": 1798460071.802103,
   "5c91c90e8b21": 1798449315.476303,
+  "5d6e187fc59b": 1798542852.741815,
   "5dd2d1c7e15b": 1798441277.567358,
   "5effa4e9f011": 1798197407.107107,
   "609572778394": 1798458318.313893,
@@ -1176,7 +1177,6 @@
   "de59356cd96a": 1798450527.817245,
   "df1b28f8fd6d": 1798444494.381376,
   "df6ec2e06196": 1798525219.547813,
-  "e14fa7273086": 1798197017.766031,
   "e25e7ce6a9a8": 1798495778.730685,
   "e5f5d081f4cf": 1798439314.066546,
   "ede56c82399c": 1798541374.960256,
@@ -2277,6 +2277,23 @@
     "these",
     "trigger",
     "will"
+   ]
+  },
+  "5d6e187fc59b": {
+   "t": 1798542852.741815,
+   "tk": null,
+   "w": [
+    "addresses",
+    "audience",
+    "crashed",
+    "drone",
+    "poland",
+    "polish",
+    "premier",
+    "russian",
+    "tusk",
+    "warsaw",
+    "was"
    ]
   },
   "5dd2d1c7e15b": {
@@ -3815,25 +3832,6 @@
     "three",
     "together",
     "years"
-   ]
-  },
-  "e14fa7273086": {
-   "t": 1798197017.766031,
-   "tk": null,
-   "w": [
-    "56",
-    "com",
-    "early",
-    "fair",
-    "financial",
-    "flagged",
-    "investing",
-    "investingpro",
-    "month",
-    "one",
-    "plunge",
-    "top",
-    "value"
    ]
   },
   "e25e7ce6a9a8": {
