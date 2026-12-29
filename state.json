@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Bourse Direct",
-   "t": 1798475332.72276,
-   "title": "Taïwan rejette des propos attribués à Trump sur une potentielle invasion chinoise",
-   "ts": 1798471860.0,
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdVRzc1BIMFNVUlR3ZFJfbUFEQXRaWmlJRDI0bVlKdjhtMnVva3FhY0VnOUdzWDN4MndKdXQ1NnFXSUhuNFl3NXEwRURaLTdCaGtTalp6NEpLbTJ2TVZvVFpNZVFfUFFxWlozeHMxMDMwRFREODQ5aTY4eEpxN1luRWQ5akNEamdFelVRX1dXWGxlQzBTa21zUW05RVFaTkl6bkJRdWNoOVcxMG5TckxPNFM3SHEwSUwzUGMyUEJaeXRiUGlvdFRfempmcVl2TXpRaTJFeWF2U0NGeFB5SmloWEYyTndYN3FGNmxsQW45RXFpektPbDFFSEFpUUNjbGxuZG1yNEJ5R2JaT0E1cUJpNUZwNHFDdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "JournalArta",
    "t": 1798475332.72276,
    "title": "Walmart Stock Climbs 1.10% as Digital Margins Top 12%",
@@ -979,6 +970,15 @@
    "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
    "ts": 1798547818.0,
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3hkNG1kZHdIZHlrd3NXZEpnNm5HWVlSQXZzMjhDUHRXcThDZldDdXZYZUsxc0lHaTlYcUl3cTlBczJQZHlsN3RWUTRtVW5mdEpseGxMZEFZdjJOemszbmhhVExIOS1RZFNMQmdMU1JRSGhIb2ltWTIxVnFrczlLNEtJbXhEeDZIcXkwR3R1NHNRbFZMa2VlSVFleE9VZWhqeGdqSjIzOVVac0tlMXFTOTFaWjI0TXBrTGNoSHhWMWg4X3RlU09RUm9teGxoQXhq?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Financial Times",
+   "t": 1798558282.870026,
+   "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
+   "ts": 1798552802.0,
+   "url": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1"
   }
  ],
  "journal": [],
@@ -1118,6 +1118,7 @@
   "80f8bc7ba4cf": 1798466227.987169,
   "81c34fdc3c65": 1798235984.003219,
   "82435d1560bb": 1798493943.008602,
+  "830d1bd330a5": 1798558282.870026,
   "859b451c1304": 1798535272.583913,
   "85cb35648eb4": 1798469208.110612,
   "85d632559694": 1798465065.056275,
@@ -2936,6 +2937,22 @@
     "today"
    ]
   },
+  "830d1bd330a5": {
+   "t": 1798558282.870026,
+   "tk": null,
+   "w": [
+    "banks",
+    "bonanza",
+    "fee",
+    "ipo",
+    "off",
+    "shrug",
+    "street",
+    "trading",
+    "wall",
+    "weakness"
+   ]
+  },
   "859b451c1304": {
    "t": 1798535272.583913,
    "tk": null,
@@ -4164,7 +4181,7 @@
  "offset": 125508288,
  "positions": {},
  "sent": {
-  "flash|CSIQ": "2026-12-28T15:33:31+00:00",
+  "flash|CSIQ": "2026-12-29T15:31:22+00:00",
   "flash|QNC": "2026-12-28T20:43:30+00:00",
   "idea|WPEA.PA|breakout|2026-12-28": "2026-12-28T21:25:48+00:00",
   "warn|data": "2026-12-25T14:44:04+00:00"
