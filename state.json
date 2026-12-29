@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Finbold",
-   "t": 1798459084.14048,
-   "title": "Coinbase stock crashes below $100 amid hack fears",
-   "ts": 1798458337.0,
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85MW82X0tfR0UwSFE0dlVxLS1RTV9GXzBzQUFQYjh4ZUpQem1tQXEwVTliU25sU3J5WF9vbGczY0lfRUJjdjlWczlvVHpnY3ZHanluVXMyRFU1RTN4MUo3OGRPeTBwY2NkWEtEQ3FjUHVDVTMwRGg1dg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Investor's Business Daily",
    "t": 1798459084.14048,
    "title": "Dow Jones Futures Fall As Trump Launches 'Precision Strike' Vs. Cuba; Amazon, SpaceX, Visa Near Buy Points",
@@ -979,6 +970,15 @@
    "title": "Ola Electric Shares Rally 7%, Meesho and Welspun Corp Gain as NSE Announces Seven New F&O Stocks From 27 January",
    "ts": 1798522024.0,
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMUFkSWRkS0FCajdjNGt4eDBsc09PWjlLUTZQeHZKOURGQzRVcnlPM0VlVVdHSjllRVd5b2d2SkZRZ1dJR19KZ2tqTkNOQ3lScDNzZzNsb3V2SlM4MVR1bzdXam5pVE1iakstYWRZQ0wyNk9FTjZCb0c5R3BEeDBIX0MxMHJ0Wk5Mem5SbnpLRGltUjU5U3ZOemhTaXZfaEZkaC1WbnpCZ0hFS1RVeWp3OVlnclZQX0I1c0R0RFl2MHhHQkRiaVV4aDR0WXBTakJibUNvcVRtdTNRY1Boc1BZWWpTUzJQUDdxZktQOXNabnk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "IOL",
+   "t": 1798527566.549687,
+   "title": "Global equity markets hit $157.8 trillion with Wall Street leading the race",
+   "ts": 1798526616.0,
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMkZScVloMUUyT2hhdGhFUldVWnJKSTlwYmJpVGE4TWd5YlRpMnphXzIwT1VhZ3dDaTRjT1BRVEp4aUxHRFlkRTNNQ3dFX0dXRlRVM1VZNmpUdzl5VERwZUYyMkVsQ0JwOFA0WGJFZDA3bnNJMmpTekd5QUdaS1pXYXd4QkVpX0hlRGVfQzItVHk1UFNEUEpsWl9idi1scnRZcVlWU291YWtDR2hVZ1htMUFvY09PYzVSZVVGUjdDSHJKN1JoblE?oc=5"
   }
  ],
  "journal": [],
@@ -1062,7 +1062,6 @@
   "3e60027d2f87": 1798191041.490341,
   "3ef93ae413fc": 1798476212.597588,
   "3f4d164a95a1": 1798451317.307967,
-  "42c19f67a12a": 1798181735.63799,
   "42fe936de653": 1798460071.802103,
   "4606e1366274": 1798207097.462175,
   "483077963814": 1798204634.5186,
@@ -1147,12 +1146,12 @@
   "ae4f3d32a156": 1798525219.547813,
   "afaaa4c8bee0": 1798470737.996515,
   "b08f06a0e66b": 1798459084.14048,
-  "b29081abc4b6": 1798181735.63799,
   "b68c06d6605b": 1798487410.161198,
   "b899562c174c": 1798464125.909236,
   "bb2f9b3945e2": 1798191449.214745,
   "bb4af22c7d3f": 1798460925.0286,
   "c0d3ccab756a": 1798467958.38416,
+  "c0d83d878667": 1798527566.549687,
   "c251eda4a16b": 1798443704.698053,
   "c2ece438866c": 1798208691.683399,
   "c6bbcf1bf6bc": 1798455594.212419,
@@ -1989,24 +1988,6 @@
     "tariffs",
     "thei",
     "trump"
-   ]
-  },
-  "42c19f67a12a": {
-   "t": 1798181735.63799,
-   "tk": null,
-   "w": [
-    "127",
-    "43",
-    "cybersecurity",
-    "fears",
-    "gains",
-    "interest",
-    "kodak",
-    "paper",
-    "records",
-    "revive",
-    "surge",
-    "xerox"
    ]
   },
   "42fe936de653": {
@@ -3342,20 +3323,6 @@
     "visa"
    ]
   },
-  "b29081abc4b6": {
-   "t": 1798181735.63799,
-   "tk": null,
-   "w": [
-    "10",
-    "below",
-    "crmc",
-    "major",
-    "metaplanet",
-    "sells",
-    "shareholder",
-    "stake"
-   ]
-  },
   "b68c06d6605b": {
    "t": 1798487410.161198,
    "tk": "MSFT",
@@ -3421,6 +3388,23 @@
     "rate",
     "test",
     "vym"
+   ]
+  },
+  "c0d83d878667": {
+   "t": 1798527566.549687,
+   "tk": null,
+   "w": [
+    "157",
+    "8",
+    "equity",
+    "global",
+    "hit",
+    "leading",
+    "markets",
+    "race",
+    "street",
+    "trillion",
+    "wall"
    ]
   },
   "c251eda4a16b": {
