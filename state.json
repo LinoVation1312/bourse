@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "MarketWatch",
-   "t": 1798470737.996515,
-   "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
-   "ts": 1798470060.0,
-   "url": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories"
-  },
-  {
    "kind": "pos",
    "score": 5,
    "src": "AOL.com",
@@ -979,6 +970,15 @@
    "title": "EO2 shares soar 9.5% after returning to a half-year profit",
    "ts": 1798543860.0,
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVloxQkJYTUZWdDBvNHU4eHpjVDFLRVp6VkJWc2N2UlpTV193SVEzcDY3Vm8zWGtqaTQ5bHFxVUN2Tld2bkI1N0ZZcDVRN0VLOGJhX203UkJwd1BQSHhwNjczSXZBVDJ1bzBuSnVKWGhqOE05ZmJ6M2pfQmJWeEVrWDc2NU8tSlYyZDdadXRnaGd2YmtRYkdvMl9Md0tLdDBDYXlWVjI1MnEyRTl2ZGZ2bmZrTkt6WlE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798547995.448714,
+   "title": "Meta Or Alphabet? Media Fund XLC's Biggest Stock Changed 15 Times Since 2019",
+   "ts": 1798545656.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNnk2MzFteF9SQkVkWWJZVld3aGlfUnF0ZDBhcVEyR3pEemlxY21RczlUUGhkVk8tcGU1N19xaUpNVjhEMVlNTmhmSWFwT3V6aWdSQXY3TFdXSHlnWWdldFlueXE5T3k5Wnc2WHh2U0tEdkZQM1Y4S0hfTkJIVW1lOFdUb2RPTmlGUlJTNC0ySUhOZjlhemtCQTV3?oc=5"
   }
  ],
  "journal": [],
@@ -1121,6 +1121,7 @@
   "880e7f7931b8": 1798482410.709667,
   "886af3bf7556": 1798488864.298134,
   "899003ae0e1c": 1798203498.74645,
+  "8a857ef7d77c": 1798547995.448714,
   "8a87782cab01": 1798443704.698053,
   "8c3e1043af50": 1798445952.912823,
   "8d44885cf523": 1798532420.90272,
@@ -1174,7 +1175,6 @@
   "d9068d424497": 1798207844.685761,
   "db50d111b750": 1798535272.583913,
   "dc13826bf623": 1798453617.652037,
-  "dda3520b1b6b": 1798201900.954717,
   "de08d002489c": 1798540466.522659,
   "de59356cd96a": 1798450527.817245,
   "df1b28f8fd6d": 1798444494.381376,
@@ -2980,6 +2980,23 @@
     "shows"
    ]
   },
+  "8a857ef7d77c": {
+   "t": 1798547995.448714,
+   "tk": null,
+   "w": [
+    "15",
+    "2019",
+    "alphabet",
+    "biggest",
+    "changed",
+    "fund",
+    "media",
+    "meta",
+    "since",
+    "times",
+    "xlc"
+   ]
+  },
   "8a87782cab01": {
    "t": 1798443704.698053,
    "tk": null,
@@ -3799,27 +3816,6 @@
     "sox",
     "trump",
     "under"
-   ]
-  },
-  "dda3520b1b6b": {
-   "t": 1798201900.954717,
-   "tk": null,
-   "w": [
-    "40",
-    "apple",
-    "craig",
-    "happened",
-    "johnson",
-    "market",
-    "nvidia",
-    "one",
-    "only",
-    "other",
-    "should",
-    "tech",
-    "time",
-    "tops",
-    "worry"
    ]
   },
   "de08d002489c": {
