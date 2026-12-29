@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798478058.257048,
-   "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
-   "ts": 1798477101.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVQ5NzFndXpUb2pTS2lpamtzYTdLT2thbmRTM0JsVnliN1RBZEhrSGpiMTF5akFId0puUlFOcWx2c2VDM0NVMWlvY0ZBa3RUSFlfSWppdXZ1eFJGQnRyT3hsZk1pa3lEWUlUdV9POG01UU1lTVg3eDJMSkJuVmVPRkEwSklaOG1abVNmM0hlQ29JU29URzdsUVJMMmE5b1REWGlxeGdMMGszV0xKTUVTWGlKcjBKZzViUFJzVA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Stocks Down Under",
    "t": 1798480180.271376,
@@ -979,6 +970,15 @@
    "title": "IonQ shares surge as quantum computing company set to join S&P MidCap 400",
    "ts": 1798559751.0,
    "url": "https://seekingalpha.com/news/4687177-ionq-shares-surge-as-quantum-computing-company-set-to-join-sp-midcap-400?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TOKENPOST",
+   "t": 1798560482.51133,
+   "title": "Gemini Shares Jump Nearly 29% as Crypto-Linked Stocks Trade Mixed",
+   "ts": 1798559207.0,
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01dGVtNUY3WEtiNTZNVUxmVUxGTlZ0U1R3UC1ibE1ydlNSSmlQY3hVcFhFbEZVYlN0Mnk2a1J3X1NlbENVZzhQbXhnY2lpUldBdDhic01oanAwQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1137,6 +1137,7 @@
   "8c3e1043af50": 1798445952.912823,
   "8d44885cf523": 1798532420.90272,
   "8fce72128ef9": 1798219986.493041,
+  "90836a23cc72": 1798560482.51133,
   "91221dd94b8d": 1798466913.086058,
   "94ec77d9bec6": 1798466913.086058,
   "95513d1d1787": 1798470737.996515,
@@ -3228,6 +3229,20 @@
     "portfolio",
     "right",
     "term"
+   ]
+  },
+  "90836a23cc72": {
+   "t": 1798560482.51133,
+   "tk": null,
+   "w": [
+    "29",
+    "crypto",
+    "gemini",
+    "jump",
+    "linked",
+    "mixed",
+    "nearly",
+    "trade"
    ]
   },
   "91221dd94b8d": {
