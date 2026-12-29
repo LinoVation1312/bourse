@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "CBS News",
-   "t": 1798466227.987169,
-   "title": "Stock futures sink after U.S. airstrikes against Cuba",
-   "ts": 1798465803.0,
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "RealMoney Pro",
    "t": 1798466227.987169,
    "title": "U.S. Strikes Cuba, Trump’s Chip Export Control Move: 8 Key Items Shaping the Stock Market Monday",
@@ -979,6 +970,15 @@
    "title": "PSEi ends 2026 down 5.42% despite four-day rally",
    "ts": 1798537380.0,
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX085MUgwSmZHRXdmbG9jelJfUWNFNEs1S1VoQWNIbUdiRHlWS3RxX0hZV0FuMWNlejB4NE9BZVlvMEZKbE4zX05qdmVBd0QweWdiRmwzU2VYVWU3ZnhpcjlNNHI0MFN5dURiTjhvQmVHSXdiamNwNENjb2JOV04wMXRnVXFHR3BkVE5LetIBkgFBVV95cUxQLTQ5VG9idFdGSXM1X21rV0dwbzRGSFc0eTVlNUppZjNIdk5HckdYWmgwWlpfRUdtRGRRSlpRZ1E0aDlLSEx5bGkzYk5EaWc4akh0bk5FVEEtUmVNRkszTTdvRVF3eTN6TjlpWkxiVm5zc29GYlB4TWQ1Z2NBMndZSmUwRXJLZ0cxWFFhTEVtR1FNQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1798540466.522659,
+   "title": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha - Reuters",
+   "ts": 1798539623.0,
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5"
   }
  ],
  "journal": [],
@@ -1170,6 +1170,7 @@
   "db50d111b750": 1798535272.583913,
   "dc13826bf623": 1798453617.652037,
   "dda3520b1b6b": 1798201900.954717,
+  "de08d002489c": 1798540466.522659,
   "de59356cd96a": 1798450527.817245,
   "df1b28f8fd6d": 1798444494.381376,
   "df6ec2e06196": 1798525219.547813,
@@ -3728,6 +3729,21 @@
     "time",
     "tops",
     "worry"
+   ]
+  },
+  "de08d002489c": {
+   "t": 1798540466.522659,
+   "tk": null,
+   "w": [
+    "28",
+    "airstrike",
+    "houthis",
+    "kills",
+    "mocha",
+    "reuters",
+    "saudi",
+    "say",
+    "yemen"
    ]
   },
   "df1b28f8fd6d": {
