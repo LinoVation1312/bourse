@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1798473198.606916,
-   "title": "Anthropic stock has been soaring, while OpenAI has a $20 billion problem",
-   "ts": 1798472676.0,
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjRRbm5aVVVlck5HbWI4SFh0MmRNdnliR2RQSWNLNHEtLUtwbUhmaXctYWJaaEp5UzVERzNmTkNaRExJY0lwWXFST2toQjRlTzNNamNYYV9EcTNILW1aNlFQQXYwdWFhaTVOVHBXY3k0TWtaR09QSENTSVlEQlk5V24xbEJKMExLVGM3dWQ2WmxrZS1VM3ZFVy1IYlFNU09UaVpBdnJQR1dSN2dOSnZlRnkyQ25Ob2F0ZlhYRUJDN1BGZnZuVElKU3JR?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "marketscreener.com",
    "t": 1798473573.431765,
@@ -979,6 +970,15 @@
    "title": "FIGS: Still Attractive After A Nearly 100% Rally (NYSE:FIGS)",
    "ts": 1798554554.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSHR3WmZHem1BeUJ3N2VpNllaYVB1YUNPalJsZnItci1VYjJDY1ZUZFE0Wll0MUhUOW8yQTJPby1iQnI4QXJfcVZhNGEydTBUSWlzQnMwRXJteXpRVmVzXzVCZV8xalBxNHVaVmYwek9MQzA1M3NhcVVIOVI3MkhsUW94czFGdWJxZUJld3h3NFdWRGtVUXJEdFNybw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "MarketWatch",
+   "t": 1798555873.227981,
+   "title": "Gold could bottom well before the Fed stops raising rates — if it hasn’t already",
+   "ts": 1798555260.0,
+   "url": "https://www.marketwatch.com/story/gold-could-bottom-well-before-the-fed-stops-raising-rates-if-it-hasnt-already-b78d6126?mod=mw_rss_topstories"
   }
  ],
  "journal": [],
@@ -1137,6 +1137,7 @@
   "9bac5e8fef3c": 1798451317.307967,
   "9d0f8f6a6382": 1798539960.70423,
   "9d422bdbd159": 1798474381.988384,
+  "9f4070721338": 1798555873.227981,
   "a00890d5f590": 1798465065.056275,
   "a0e93e044a6f": 1798478058.257048,
   "a153f3a1f240": 1798533039.670862,
@@ -3232,6 +3233,23 @@
     "unravel",
     "why",
     "will"
+   ]
+  },
+  "9f4070721338": {
+   "t": 1798555873.227981,
+   "tk": null,
+   "w": [
+    "already",
+    "before",
+    "bottom",
+    "could",
+    "fed",
+    "gold",
+    "hasn",
+    "raising",
+    "rates",
+    "stops",
+    "well"
    ]
   },
   "a00890d5f590": {
