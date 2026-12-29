@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "Livemint",
-   "t": 1798525219.547813,
-   "title": "101% return in 6 months: Divi’s Laboratories shares hit 52-week high - What's fuelling the pharma stock rally? Outlook",
-   "ts": 1798524541.0,
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQMlA4clhsWDNfeHhORm1kN0NqX0ZOTHBhekZ6UEc0ZW1neUFqRnZ0TGRIX2xLTkNLVldEMDlqWmFra3E5MUVybW1GeTk1d0psdWhpVFcxYTVua3ZVU3k4YlByMTZjTXFTVTFoaEJFSzktV2lTaElqdFRSLThaT0ZFaXF6dzVmQlVfdjhfdWQzRFp4dHcxM1lmN0hVcDcwckR2REJueXVRMUZzT3NFOXByU1ZYRGdabGFqYXA5cHVpbzFGdGMzT0VJRW8yS1JCY0Rqa3I4OGFYSUxMcDF6Y2RjOFVJci1mcXhmTlBzYXl0T0VNckVWUlYyUkVyM2J2NFNDZlpPb21OWlRKUXU5b3Yw0gGUAkFVX3lxTE9uamRrNTdVeHVfWVVOaWFxbE43ZHZZUXBraG52dnZJUnNsU2xWSGRvRDFJbUlyTWMydURqTGs5Z200MlhST0w1WnptZDBKZkpMYWcxN1pra2g3OW5qeWNPOXdsNWIxVS14WUhud2VxU0RuT241c1VlYnp3eTJMemFaSTlMUU1hNmEtbkFWMzFObzZ4Y3BOeFdyQVQyUEpTNmktNnRHa0hBVXFmd3RCdVlxMU5OR0JSeUoxcGJwcjdkeWxQeFZJaUszUXlKd19tNFE1bzd6RkVSblhBRG94UDlBZ3hGQ1piVXBfU3NZS2M4WUcyMVhnMGRBamhHN2hlNzE2dFoyR0lfWmdMSF82WmVPdHRxUA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "Kotak Neo",
    "t": 1798525219.547813,
    "title": "Pharma Stocks Rally Over 35% in 2026; Outperform Nifty as Divi's Labs, Laurus Labs and Gland Pharma Lead Gains",
@@ -979,6 +970,15 @@
    "title": "Jim Cramer drops stunning verdict on SpaceX, Anthropic stocks",
    "ts": 1798564380.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMldMMFdZR09vRnNZc3RjNTNHdzQ0WHRsWE1wWkRYOWZiaHFzLWxQblo4b3o2cEdSSV9lRHZ5b1p0Z1hwVEJXVzF6REZ4OUNzaVg4RzRJU1h4OFp6Q0ZtWnRDSVczWXB0cjlkVHV3TXNrVk5ySjFTRVJxTGdLMmtvLUxudEsxcWRLWlZrQmNCak84V053bGFFZU93?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798566199.22385,
+   "title": "Salesforce Is Down Roughly 40% This Year but Has Raised Its Dividend Twice Since 2024",
+   "ts": 1798564635.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSkRnUlI0bTlQSjI2c0xoMXM5dlg3WHRvQ2RBYXlXMlNRQjdQV0toMXBkZ0dqMkVBUmU0RXFNYlhOcmprWVpPWG01VXFsRUlUYkt0UVhZOGZkRmJ5SHM2VUphMzJQcWtRZlhzWjJiMS02Q2pRa05jYk12QVZ1NlB6QjlOMkVxSVE2cFVuc21mYkY0bWFPQ0R5cjNrNllZS0k?oc=5"
   }
  ],
  "journal": [],
@@ -1219,6 +1219,7 @@
   "e25e7ce6a9a8": 1798495778.730685,
   "e27070236877": 1798563560.102032,
   "e5f5d081f4cf": 1798439314.066546,
+  "e7306014489c": 1798566199.22385,
   "ede56c82399c": 1798541374.960256,
   "eee15c77b790": 1798459084.14048,
   "efb5bd77aa1f": 1798470737.996515,
@@ -4484,6 +4485,23 @@
     "playbook",
     "rates",
     "trade"
+   ]
+  },
+  "e7306014489c": {
+   "t": 1798566199.22385,
+   "tk": null,
+   "w": [
+    "2024",
+    "40",
+    "but",
+    "dividend",
+    "has",
+    "raised",
+    "roughly",
+    "salesforce",
+    "since",
+    "twice",
+    "year"
    ]
   },
   "ede56c82399c": {
