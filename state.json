@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1798463597.55267,
-   "title": "US Stock Futures Today: Alphabet, Coinbase, Lockheed Martin, Nvidia",
-   "ts": 1798462092.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-today-alphabet-coinbase-lockheed-martin-nvidia"
-  },
-  {
-   "kind": "info",
    "score": 9,
    "src": "CNBC",
    "t": 1798464125.909236,
@@ -979,6 +970,15 @@
    "title": "Claude’s newest AI model predicts Trump impeachment, OpenAI IPO in 2027. What does it see for Bitcoin and",
    "ts": 1798531600.0,
    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNOHM5MjNJUHIxVndMU2NrbnVfcXFKSHp0aTB1b245T2VYbENxSElWdVNxeXpMYlVwclhwdGZXbnRKZnNRcllHM1YwWU5CUnpycW0zbEU2MFJKNlM3MkhGdElPWmwtbThLenpyQUZNeElfVkNTY2dfaTFocDlMZGY0eHBqRnFNZ0NfQXFDMHhMTGZuSTNpRWRLbjlCTm00TkRmWU41ZmtLNXlqMjYxd1FTakpGUHdpRWxKQ3R6Z2NtTFhOV1ZFb09Qck1uMVdnUHJwUmNpSXRZM1h1NE1NVnNvTW84TWQwTVNYUk1KeURCT2RQM2NnNFZxT3k2TDBvN3prLVpNQzNrbW0xNlBFaUZqcUxzcmZVLUhtQmRORFFyblBkQkk5RUxoOTZxZmJGWXRpZDVV0gG4AkFVX3lxTE81SDQ1dEpqUXFYS1pVdklncDkwZFl2UmFQUUF5blphYjJ5QWIwMFE0Yi15WV9FVVJUTEhoSFBiQWpiMHE0VmxpRU5JYmE1di00TFMxVE5kUkN3c2hTNHJsckZEcVBlaElEZ2tiNENVaHIxNEU1Vm1FTGpzeGlqdHVmRGlTYWJHdGE0SDNpT3R6TE9lcW5HSmZ1WFZCck12bWNpSzROYXgtaEFMVVZmbmF3RG56bDRnWXEtcEhlNTNvUmFJYjNNRUVWamFZemVWZ01laHh5ZWdIVWpqczZYU2prQ2o5OHZGek9hVTY5Zk5oOUd5TU13NlVHRllnclNQSDVlaHlDRTZkaTRzcVBIREhVZmNmcnYwNTNXWmotWUotb2NaOEZkWjJRdC1jTTlxZzhzZ3NfWnl6eA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bourse Direct",
+   "t": 1798533039.670862,
+   "title": "TotalEnergies SE : Prises de bénéfices sur le turbo CALL Vontobel FW49V (+32.23%) (FW49V)",
+   "ts": 1798531500.0,
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOLXZRdmZsNm9MUGllVFdBSWhmWFVUSWJubXFLRy1Cd1libVBHLWh0XzNpTEMyUnRlenJfU2pGSGtjaTM3Vi1YTWdremJ1SGJjT255Q1BaZUpZN25oN1lvbzBNRllUVWJIN2tZSENBYjRHVmtqRDJ2NDQ5X1pRbDF6eUlfZXhQR0hZSFhRTk1STWFIRDRPbldrOWFvbDRGOUZ0RDhiUTY2aG5FY1ZnMGp3RUN6RUtsZTI0R01UY2wtdHRONHhFdVBnbWVBVUVNbHphVHh2UU5aSms1OVNyTE1PUGEyc1ptaWNfVHJRb0swVkxhYUlmNHpQUlJCZ3hfWEZuZm45WHJFR2MyemJmMTdtSVV5RUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1123,7 +1123,6 @@
   "8d44885cf523": 1798532420.90272,
   "8fce72128ef9": 1798219986.493041,
   "91221dd94b8d": 1798466913.086058,
-  "91c6d557a657": 1798187327.415751,
   "94ec77d9bec6": 1798466913.086058,
   "95513d1d1787": 1798470737.996515,
   "959ec694a359": 1798445952.912823,
@@ -1137,6 +1136,7 @@
   "9d422bdbd159": 1798474381.988384,
   "a00890d5f590": 1798465065.056275,
   "a0e93e044a6f": 1798478058.257048,
+  "a153f3a1f240": 1798533039.670862,
   "a1877063bc54": 1798480180.271376,
   "a21f32aab0ab": 1798450924.683684,
   "a77116df583b": 1798463597.55267,
@@ -2975,19 +2975,6 @@
     "today"
    ]
   },
-  "91c6d557a657": {
-   "t": 1798187327.415751,
-   "tk": null,
-   "w": [
-    "chip",
-    "controls",
-    "export",
-    "fall",
-    "prospect",
-    "tighter",
-    "tokyo"
-   ]
-  },
   "94ec77d9bec6": {
    "t": 1798466913.086058,
    "tk": "NVDA",
@@ -3202,6 +3189,21 @@
     "standoff",
     "ugly",
     "why"
+   ]
+  },
+  "a153f3a1f240": {
+   "t": 1798533039.670862,
+   "tk": null,
+   "w": [
+    "23",
+    "32",
+    "bénéfices",
+    "call",
+    "fw49v",
+    "prises",
+    "totalenergies",
+    "turbo",
+    "vontobel"
    ]
   },
   "a1877063bc54": {
