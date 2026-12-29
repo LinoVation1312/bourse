@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Idéal Investisseur",
-   "t": 1798537959.789659,
-   "title": "Vopak Shares Hit a Record High at €61.40, Up 27.5% in Three Months",
-   "ts": 1798537260.0,
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYVl5M2JLR2pHOTByQ1cwQTUxZDlvSFFmS3dLYmxaWFFBRUdGVnVjSWM0VUxreHNSZk5MV1AyQjVMOWdKVXF1SmpGRDk5RTRQQXE4SGtDeWIzVVg2cG5HdHpjVlB1LUxxOHlYbTgtb3hHcVFhU0dwY0k3b1NGWWVvc1pNZkU3ZGxfaEN5MlJOWFlpYTNFdWF4ZVNJWjExd2VCbU9PV2I3OVpTLVRSMVdyXzdnd0UwSUg3Z0M0eWUtdWhyMFU?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Inquirer.net",
    "t": 1798539960.70423,
@@ -979,6 +970,15 @@
    "title": "US Stock Market Today: Dow, S&P 500 and Nasdaq Fall as Weak US$44 Billion Treasury Auction Fuels Rate Concerns",
    "ts": 1798579452.0,
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WdFpiQ2FpU3hUcElyZXVYU3JTR3JOWjEwUVhsY0lXbGRmUE9lVnNFRXVpLWZ4UjR3TzJILXZzZUNfVnJyV2FpcHBQd1VhRWVTd3NqVzFyaXpjRy1Jd1Z4VDltNXhUWW5fNndJYWlkczh3bl80aVR0NDhyTjdFZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "StockTitan",
+   "t": 1798580629.722308,
+   "title": "Alphabet, Nvidia and Micron Drag the US Stock Market Lower",
+   "ts": 1798580025.0,
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGpzWE1MUlNaZjRMeDFJY1pmSDU2TkJaVXpXdnJZQWdQd055SmNRREhuTVkzX2pIbnNRWFlRa0hVSUVQdFRCOHM4RWtnM0o4NTl2QmJ0QmNiOUJvM21RN1lmaGZKVkdxMTlzemx0Y2o5a1JjZk05YlZzSzFTOUVCRjBn?oc=5"
   }
  ],
  "journal": [],
@@ -1247,6 +1247,7 @@
   "eee15c77b790": 1798459084.14048,
   "efb5bd77aa1f": 1798470737.996515,
   "f258778b4334": 1798575195.811693,
+  "f4ad5be6a2de": 1798580629.722308,
   "f6403bdec069": 1798439314.066546,
   "f6851c91d386": 1798558665.830611,
   "f70a25ece809": 1798484029.243315,
@@ -4864,6 +4865,18 @@
     "surprise",
     "then",
     "two"
+   ]
+  },
+  "f4ad5be6a2de": {
+   "t": 1798580629.722308,
+   "tk": null,
+   "w": [
+    "alphabet",
+    "drag",
+    "lower",
+    "market",
+    "micron",
+    "nvidia"
    ]
   },
   "f6403bdec069": {
