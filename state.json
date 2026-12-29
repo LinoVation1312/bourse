@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "marketscreener.com",
-   "t": 1798476212.597588,
-   "title": "Eagle Nuclear Energy to Acquire Noble Plains Uranium in All-Stock Deal",
-   "ts": 1798475352.0,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU2E4cllrQkdtYjJjYnZ1Qkx2ZnduVjA2NzhPb3FONUtkLTNKcmJyaFhDMnR4ME9rSGxBNFNxWk9TWnQ2RVFUWkZfdEZ4QllDLXBDZlNKMFpXVnlRak9UQ1U2c0s5T2VIb3FmTGVpZE9MRVRFa0x4Vmw0VWwtTVE1NWJiTVNLc1VaSU50QlQ2Nm1DVVhneVJ1cFNKemNfNTV3OTVNOHVob05YM1l2SjFWX3oxaG9KQ0NId3c4el9OeFo?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Barron's",
-   "t": 1798476212.597588,
-   "title": "Missiles Hit Havana, and the Stock Market Barely Blinked. Why the Rally Is Still at Risk.",
-   "ts": 1798475820.0,
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXdyVEQ3MlVKdTRuVTR3c1ZCdXcxalZvd01fejRuQ1EwTEttRUs1RWxLcGZSeVE4NzFOcTc0bGdIYWxEWHhZSTZSMHYzREVrMFBCbWRQcDJRSEUyNWo4aFlWMDZPSFB3YkFCUU9oSHMySHRGbllOQll4d1pGUWRUX19seVBqUQ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "JournalArta",
@@ -979,6 +961,24 @@
    "title": "Arqit Quantum climbs 11% as peers trade higher, extending monthly gains (ARQQ)",
    "ts": 1798558273.0,
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZW95UjBDWlhRLTlVdmdlN0FVQ1QxTTM1ZzRyeWoxckpIZUpTZ3N4OFAwR1N5OEVHUW90dmVIOGVrQXZmaklJeElIRkFXazJ4UjdvdUxVMEJrSUtXa2hjSGwwdzVGbXhlT2pySjhIaWY1elRodFhiaTFoR2JwdkdfUFB0aThTdG1EaDV3SGMxWDNYdlFBT2xmMGg5aFRHQWtFRjFYZ3RCN1dqbUVJaWtlWDZNWXZlQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "AOL.com",
+   "t": 1798559059.96488,
+   "title": "Alibaba Stock Just Erased Its Entire 73% Rally of 2025",
+   "ts": 1798557824.0,
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWFh2VFJsZkxqVFdRVXdPX0trbzduOVF2MTVhZXhtTlB6UEVZdnY5RlpSMzBiby1Qa2pMZnQtS2Nhc0pnZDhJbk1rVFdsUHdFUTBTVlJCMGpqYmt1X3pMTDhnRUVFUGNNNU9vNVRPLUVqb1VDdGJxNlI1b245MHFDd09n?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798559059.96488,
+   "title": "Sandisk Spent $5 Billion on Buybacks Last Quarter, About 5% of Its Value. Holders’ Slice Grows Fast at That Pace",
+   "ts": 1798555859.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQODNELVM0LVR2YXFlcTZTQTNjZlNHeUtId3ZfVjZ5YmE3Z3BORzg4c3czNHlpYUczQkZ5MEEtM3cwcFctY0ZxNTcyWjRibURCQjdNcTN2TV9HR0VaeFpZWW5acjR3UHlRWjZmY3ZPYlh5Y1ZVSldxR0xuRVJHQ09sSzM2Qmk0N1pFSHRGNGgtS0VWeTZfMkd2T0FRMmdEQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1023,6 +1023,7 @@
   "0a7e450a4c4c": 1798445952.912823,
   "0a9f38ce9ee7": 1798219986.493041,
   "0b4e60eddf39": 1798470737.996515,
+  "0b8b2ff32235": 1798559059.96488,
   "0e042b012d16": 1798525219.547813,
   "0e78025aeddc": 1798472833.152388,
   "0ee8781fe764": 1798558665.830611,
@@ -1120,6 +1121,7 @@
   "80f8bc7ba4cf": 1798466227.987169,
   "81c34fdc3c65": 1798235984.003219,
   "82435d1560bb": 1798493943.008602,
+  "8300a401c667": 1798559059.96488,
   "830d1bd330a5": 1798558282.870026,
   "859b451c1304": 1798535272.583913,
   "85cb35648eb4": 1798469208.110612,
@@ -1179,6 +1181,7 @@
   "ce915df24b97": 1798475794.569379,
   "cfaa12c78d07": 1798447530.222882,
   "d0150d2d5609": 1798549162.801552,
+  "d0aa04f9cd25": 1798559059.96488,
   "d1618147da73": 1798461553.370907,
   "d3568f468b85": 1798540902.699856,
   "d48d087b9da5": 1798450924.683684,
@@ -1392,6 +1395,19 @@
     "keep",
     "microsoft",
     "will"
+   ]
+  },
+  "0b8b2ff32235": {
+   "t": 1798559059.96488,
+   "tk": null,
+   "w": [
+    "2025",
+    "73",
+    "alibaba",
+    "entire",
+    "erased",
+    "just",
+    "rally"
    ]
   },
   "0e042b012d16": {
@@ -2953,6 +2969,26 @@
     "mstr",
     "nvidia",
     "today"
+   ]
+  },
+  "8300a401c667": {
+   "t": 1798559059.96488,
+   "tk": null,
+   "w": [
+    "5",
+    "about",
+    "billion",
+    "buybacks",
+    "fast",
+    "grows",
+    "holders",
+    "last",
+    "pace",
+    "quarter",
+    "sandisk",
+    "slice",
+    "spent",
+    "value"
    ]
   },
   "830d1bd330a5": {
