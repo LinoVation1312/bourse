@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "InsuranceNewsNet",
-   "t": 1798493552.085094,
-   "title": "Stock Market Update: Asian Stocks Rally as Bank of Japan Raises Rates to 1.5%",
-   "ts": 1798493111.0,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0dyN0U4RDc0WGljNFJSbXFTVjVGbUhWRnZHQWp1VEF6Mzg4ZFpQTk9CU0xkT3E1S2QwajR2YjhnY3hDVXZRNUFHUy1GbXJWUGxyRWtwZnZ2ZVhLSlpZc2plYnp4UFdCVjdqemRwbHRjR1F2SF85YlFzNGRiN3VOUTNQNVZaVkxDcURleUhmTHB4b0MwZXJDVXF0ZlYzczlyZlYwSU5GNnVfUjNBVE90SDlaNA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Barron's",
    "t": 1798493943.008602,
@@ -979,6 +970,15 @@
    "title": "Broadcom CEO Hock Tan Sold $17 Million of Stock Last Week. The Shares Have Surged 29% in a Month. Should Investors Worry?",
    "ts": 1798563751.0,
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHWVZzTGpyZVBnVkZvVlh3NlFkS2JwRUNxWGFZOUxLSy0zU1lVekJ4VjhDbjZCQmgwMUkxOUJONXBkTC1ybjJwQ1Q2QXZlMS1DVXByM3gxODV5dWtDOUtHVVNwaDEzWDhUa0IwUEpWVUtXdktBRjZmMFV3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798565077.619555,
+   "title": "19.6% of Families Told the Fed They’d Paid a Loan Late, Up From 12.2% in 2022. Payday Borrowing Rose Too",
+   "ts": 1798564333.0,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ3FUNDRxelgtQUttdmQ2aHM0eC03RnZUbkhIVUgyNEdqTHgyQUktS2JtRnRtNE1vdFUyTURSNzZ5eUZfaWt5UXQzazVrdnQxOF9henJjWGlnUDQxa1I5dXNiRkk4bDhIdnBLWm1YalpTaGxUSmEyQTlQNWt2YW5MTjVkTmVRT28?oc=5"
   }
  ],
  "journal": [],
@@ -1107,6 +1107,7 @@
   "6bfae885e629": 1798456334.3048,
   "6e80af834e3c": 1798481814.801495,
   "6f780035bd62": 1798531643.246588,
+  "717e73fd832e": 1798565077.619555,
   "7251656e4da1": 1798487781.513823,
   "72a2a662d42e": 1798444109.057824,
   "72b4cc6f2ebe": 1798451317.307967,
@@ -2784,6 +2785,28 @@
     "share",
     "surges",
     "trend"
+   ]
+  },
+  "717e73fd832e": {
+   "t": 1798565077.619555,
+   "tk": null,
+   "w": [
+    "12",
+    "19",
+    "2",
+    "2022",
+    "6",
+    "borrowing",
+    "families",
+    "fed",
+    "late",
+    "loan",
+    "paid",
+    "payday",
+    "rose",
+    "they",
+    "told",
+    "too"
    ]
   },
   "7251656e4da1": {
