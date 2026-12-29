@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 6,
-   "src": "TradingKey",
-   "t": 1798535272.583913,
-   "title": "Goldman Sachs Stock Forecast: What the Fed Minutes Mean for GS in 2027",
-   "ts": 1798534904.0,
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxORndIeXQ2QmlBQ3ZxbUxnZnZsOG5vSUQ5TldBSWlpTDZZNFRwOUJhOGJsVEZPalpEZklqOUNqNmRzUHpTeFNSWkNVTW1fdUxoLWJkQlpjRFB4VVBtQ1dZRldPOTM3LVVGQjBGZ1JLUlVWLVd1dHktdGlXYUN1U1lTcGI5TDA4WUtnLTJlNDVFb1RKZWliLXgzazJhWWhKWi1nekJTSkpoQ2hDNDRvYmlsMUljWF81NkVvdW9oOHZ0OEdTMkUwaDU5bi1VZzhyN0dhQ3p4TzNlWEg3S1FlZTZZdWt5eVJpVERvQ3BWOUVfX0lPY3ZGbkwzY0FXdlNDaEcxTWF5MkJrWUdsWnNQODFLNVFDbENyWTZ2OWRXcU44VnRMTU1KZGJJTTI4S2s1RmhiTWkw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
    "src": "Livemint",
    "t": 1798535272.583913,
    "title": "Cyient DLM shares have crashed over 35% in the past three trading sessions…lets understand why and what lies ahead.",
@@ -979,6 +970,15 @@
    "title": "Sterlington Advises Varonis CEO on $6.3 Billion Acquisition by Proofpoint",
    "ts": 1798575480.0,
    "url": "http://www.businesswire.com/news/home/20261229508116/en/Sterlington-Advises-Varonis-CEO-on-6.3-Billion-Acquisition-by-Proofpoint/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investing.com France",
+   "t": 1798578679.94325,
+   "title": "Nvidia face une concurrence croissante alors que ses clients évaluent Google et AMD",
+   "ts": 1798578000.0,
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV0hWUnZQRHNhdS16YXFSMTd0c2Job3YzS1dsX09tbURWYjgzRkp2WUl3VjdnMkhQb3JhWTJ1M3BkS1Bhdjg0T2ZzZ1ZoY24zT0U4UVNyMmZJeURHQXAzVFRvLWdOR2ZjNUhHV081eFdZNVNHWF9OblhTOVpqdmVBOEdDRGdUYU51TFZJcW14V0tpTDkxWm5XalFYN2xZVVpOVWJjNnpiaWczVjc2bmtDUlYzTFU5c29IX0VtMFRBTElzMlpfNGFzbFU3LVJjamF2RlNhLVFn?oc=5"
   }
  ],
  "journal": [],
@@ -1140,6 +1140,7 @@
   "7d7d5a51e15e": 1798482410.709667,
   "7fb026103b3b": 1798477560.617182,
   "7ffa3c9d285e": 1798571668.893774,
+  "8087246154d3": 1798578679.94325,
   "80f8bc7ba4cf": 1798466227.987169,
   "81c34fdc3c65": 1798235984.003219,
   "82435d1560bb": 1798493943.008602,
@@ -3258,6 +3259,23 @@
     "skyrockets",
     "street",
     "wall"
+   ]
+  },
+  "8087246154d3": {
+   "t": 1798578679.94325,
+   "tk": null,
+   "w": [
+    "alors",
+    "amd",
+    "clients",
+    "concurrence",
+    "croissante",
+    "face",
+    "google",
+    "nvidia",
+    "que",
+    "ses",
+    "évaluent"
    ]
   },
   "80f8bc7ba4cf": {
