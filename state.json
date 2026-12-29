@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "iPhoneAddict.fr",
-   "t": 1798470737.996515,
-   "title": "AAPL : Apple pourrait atteindre 6 000 milliards de dollars en Bourse dès 2027, avant Nvidia et Google",
-   "ts": 1798468831.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZkw5eGxkVVFVSVkwOTJ5bm1JdjhsX3BFbGpBQWNHeHFQV00tRDhPZzdHaF9zSTVYaG5UdWtpMm1RX1o4QTc3WlAyMUV3Y2ZBZ0tZa0x4c1hqZm1KUGt0dmxMUWwyekV4bXNabGJnNXhSN3Foc0F0ZUN6Qk5xcC1BTXRxUHhOeGd4cW9mWGcwSDN2dEZOdG5sVjUwUU52R2hCcThUTjMzbXFFU29NRThxR1hHdXljRnNQc2tPaQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Bloomberg",
    "t": 1798471154.464923,
    "title": "Viktor Shvets on Investing in a World at War",
@@ -979,6 +970,15 @@
    "title": "Amazon’s Anthropic Stake Could Lose $110 Billion",
    "ts": 1798546799.0,
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb3NjUGFKUUV4SVk2MEJjSEZoS1hpMWlDYXQ2WXJSazhzaEpvSF9FMms4YW9Ra18zNUJxRWtOZ0Q1bERKNDMxeHZXdGEtcmZXWVJoZTNOaUVWWmhDaF90TEZXaDVLLVFhVTgzZGlpNU03Z3BvaVBaZVcwSlk3d2V1VEZzSGhpS3ctVUcyakViWDJ4c2FLRHViVlF2YUVpc3RiS2JjVzlqdnhjVktG?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1798549941.461706,
+   "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+   "ts": 1798549784.0,
+   "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
   }
  ],
  "journal": [],
@@ -1131,6 +1131,7 @@
   "959ec694a359": 1798445952.912823,
   "95c55a74561b": 1798208691.683399,
   "95fbb1a70f2e": 1798454076.485898,
+  "988b0d78e823": 1798549941.461706,
   "989fee1823b4": 1798228352.422742,
   "998f24b098a6": 1798472418.013204,
   "9bac5e8fef3c": 1798451317.307967,
@@ -3123,6 +3124,26 @@
     "lower",
     "revenue",
     "tumble"
+   ]
+  },
+  "988b0d78e823": {
+   "t": 1798549941.461706,
+   "tk": null,
+   "w": [
+    "10",
+    "5",
+    "above",
+    "ahead",
+    "fed",
+    "investors",
+    "leaving",
+    "look",
+    "minutes",
+    "rise",
+    "treasury",
+    "year",
+    "yield",
+    "yields"
    ]
   },
   "989fee1823b4": {
