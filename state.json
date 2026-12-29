@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798525219.547813,
-   "title": "China to cut import tariffs on 936 goods starting Jan. 1, 2027",
-   "ts": 1798523213.0,
-   "url": "https://seekingalpha.com/news/4687062-china-to-cut-import-tariffs-on-936-goods-starting-jan-1-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "inkl",
    "t": 1798525219.547813,
    "title": "Stocks Edge Lower After U.S. Airstrikes on Cuba, China Chip Export Curbs",
@@ -979,6 +970,15 @@
    "title": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In?",
    "ts": 1798566773.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPek5Sbl82QzlEaGozNmdfT3Rqci0zUUtxQ0NSU2dwUFFleVlSTURXVGh4TXQtelRoeEFrdDRyYnI5RzB0M0ZKVDBmdV9RV2RkUGNWbEhhSWlCc0JqTFlZMHpwWXFhLXUxU3JwLTVhTmlHNWJ1dlBXM0FVcHdXZkthVVdjMFZ6enBjT1dRTHV1QWJMTjNqSjVj?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798569496.340758,
+   "title": "TSMC: Upgrading To Buy After 38% P/E Compression (NYSE:TSM)",
+   "ts": 1798568830.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVE3Zk1Pa1BBNlpoOTJmc3BzbTZYeTdUQjk4dThub183WGllSVpaWWxaamJwX0x0SWlJam5LV0NiQmF2aEF2ejJCbDg2Tldaa0M4XzUwREthVmZVemIyaU9JUkhFOFFVcmJVaFFaVGpDZFEyZWRmVEFyOUI2ZXVwQm1ZOFVoenVmNXNBa1B1SDZOd3cya2gtaDVn?oc=5"
   }
  ],
  "journal": [],
@@ -1110,6 +1110,7 @@
   "6e80af834e3c": 1798481814.801495,
   "6f780035bd62": 1798531643.246588,
   "717e73fd832e": 1798565077.619555,
+  "724830d905b0": 1798569496.340758,
   "7251656e4da1": 1798487781.513823,
   "72a2a662d42e": 1798444109.057824,
   "72b4cc6f2ebe": 1798451317.307967,
@@ -2825,6 +2826,19 @@
     "they",
     "told",
     "too"
+   ]
+  },
+  "724830d905b0": {
+   "t": 1798569496.340758,
+   "tk": null,
+   "w": [
+    "38",
+    "buy",
+    "compression",
+    "nyse",
+    "tsm",
+    "tsmc",
+    "upgrading"
    ]
   },
   "7251656e4da1": {
