@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Investor's Business Daily",
-   "t": 1798459084.14048,
-   "title": "Dow Jones Futures Fall As Trump Launches 'Precision Strike' Vs. Cuba; Amazon, SpaceX, Visa Near Buy Points",
-   "ts": 1798458300.0,
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONFFNQmhlTkw4ODJmaGU2aEs4ekd4Rk5lTnVWX2xRU3F2ZENHeHNZa21TeTE0Q01ydnBNTkFhaElYQXlSQnEyeDBCU0VialBxa3ZXUlhTQ1VDVTR0c1hQSWE4OHRTbUdnN2k5SUVtLWlQazE5a29rR2RBLURjOFhUZXNTalRTNXZXUVcxVWZ5TTlHU1BoTWwtRzlzelBNYzJ1YkU1TDZHUDZWcElsMk5rNGg4d284cDl0T3l5NVltdkhfMDZnUmc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Nasdaq",
    "t": 1798460071.802103,
@@ -979,6 +970,15 @@
    "title": "Global equity markets hit $157.8 trillion with Wall Street leading the race",
    "ts": 1798526616.0,
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMkZScVloMUUyT2hhdGhFUldVWnJKSTlwYmJpVGE4TWd5YlRpMnphXzIwT1VhZ3dDaTRjT1BRVEp4aUxHRFlkRTNNQ3dFX0dXRlRVM1VZNmpUdzl5VERwZUYyMkVsQ0JwOFA0WGJFZDA3bnNJMmpTekd5QUdaS1pXYXd4QkVpX0hlRGVfQzItVHk1UFNEUEpsWl9idi1scnRZcVlWU291YWtDR2hVZ1htMUFvY09PYzVSZVVGUjdDSHJKN1JoblE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Business Standard",
+   "t": 1798528369.818522,
+   "title": "PNGS Reva Diamond Jewellery shares skyrocket 17% on ₹25 crore block deal",
+   "ts": 1798526511.0,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbXM3Znk4cDZWUHAwYW9sNEpOWUVTNGZvNXIwRHNmcjNxemFkVkpaZ3ZyNExZYjBBUV93SEV6RE1PNXl4aDB0azh4UGlNNXV2dzR1MC1CNVJsdUY4Q2dBQldEUVRMczdlRFdydXJQRS1BQTFrVnNJZjFBYVJqRjJiRmVsenhFYVdiNV9CRzdxbkVydDVnQXVqUC1CTmNYSk9KejFhSC1vb0VMd291eXd4VXphb0plMkRzekl0MDd2WVZMdGRhSkh0RTJHWHpYUHBUSTFJ0gHYAUFVX3lxTE1sbTNLUjgzU1JQUUptcVBUX3I2bHJTSlNITzg5OTVydWktSUNzYVVJZm1nQzRlTE1kcExBMWdRa3ExRWt1TGd1T0FJYUEtUDFjblJOU2xIVUhpRWhpUlBYQnFjeDlyek13c0ZzdFRWNE93ejhEN1pnYWNQc0tuUGo3MlJiNWpfYl9LOUhJZjd3aHlPWTgyY1BFZVh2NFdqcXhNUGRXdDhMc1hUdTBYcDhhMnRmbjdHekF1dHI5c0ZYT0xjTUNJVDFRODNMZE9FdWFCSjBuX05BMg?oc=5"
   }
  ],
  "journal": [],
@@ -1047,6 +1047,7 @@
   "2e3ae8883762": 1798464125.909236,
   "2f5163179c2c": 1798450924.683684,
   "2f94d9ba70d0": 1798468811.386404,
+  "3051398c377f": 1798528369.818522,
   "330e1e92d115": 1798466227.987169,
   "33ae27f5cb96": 1798476212.597588,
   "34505271b1cd": 1798450527.817245,
@@ -1786,6 +1787,22 @@
     "nvidia",
     "would",
     "years"
+   ]
+  },
+  "3051398c377f": {
+   "t": 1798528369.818522,
+   "tk": null,
+   "w": [
+    "17",
+    "25",
+    "block",
+    "crore",
+    "deal",
+    "diamond",
+    "jewellery",
+    "pngs",
+    "reva",
+    "skyrocket"
    ]
   },
   "330e1e92d115": {
