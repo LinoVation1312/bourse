@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 9,
-   "src": "CNBC",
-   "t": 1798464125.909236,
-   "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
-   "ts": 1798462841.0,
-   "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "CNBC",
    "t": 1798464125.909236,
@@ -979,6 +970,15 @@
    "title": "TotalEnergies SE : Prises de bénéfices sur le turbo CALL Vontobel FW49V (+32.23%) (FW49V)",
    "ts": 1798531500.0,
    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOLXZRdmZsNm9MUGllVFdBSWhmWFVUSWJubXFLRy1Cd1libVBHLWh0XzNpTEMyUnRlenJfU2pGSGtjaTM3Vi1YTWdremJ1SGJjT255Q1BaZUpZN25oN1lvbzBNRllUVWJIN2tZSENBYjRHVmtqRDJ2NDQ5X1pRbDF6eUlfZXhQR0hZSFhRTk1STWFIRDRPbldrOWFvbDRGOUZ0RDhiUTY2aG5FY1ZnMGp3RUN6RUtsZTI0R01UY2wtdHRONHhFdVBnbWVBVUVNbHphVHh2UU5aSms1OVNyTE1PUGEyc1ptaWNfVHJRb0swVkxhYUlmNHpQUlJCZ3hfWEZuZm45WHJFR2MyemJmMTdtSVV5RUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Vietnam.vn",
+   "t": 1798533450.571339,
+   "title": "Dragon Capital: Don't bet on interest rates, the opportunity lies in selecting quality stocks.",
+   "ts": 1798529940.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGRCWDFFbXRrYWtYS3Bsd05OQnJpWnZuVWVBOElnVS1YOUVOTTMydGhDTEFGNmFkaExia0EtWUlBN3p2a0JSbmVGZTVyNFZRa2pZeF9NM041VjNDb2RwX1M1RzIzbkZIU3pjM1FkLXNwYm9sc3BWMHFNeV9rTElwN0Z5YkdFZXRwYU1jYnY2NkhpNXlRanViNnBrb1RacmNzdXRHZHlmR1VmVzkzRXM4?oc=5"
   }
  ],
  "journal": [],
@@ -1024,7 +1024,6 @@
   "0e042b012d16": 1798525219.547813,
   "0e78025aeddc": 1798472833.152388,
   "119d733c1f9a": 1798465065.056275,
-  "1584f444ce2c": 1798187779.826674,
   "16760dbfb386": 1798200589.375825,
   "18f0be04aa08": 1798475332.72276,
   "19cd2aed82f7": 1798453617.652037,
@@ -1139,6 +1138,7 @@
   "a153f3a1f240": 1798533039.670862,
   "a1877063bc54": 1798480180.271376,
   "a21f32aab0ab": 1798450924.683684,
+  "a5318dd74e93": 1798533450.571339,
   "a77116df583b": 1798463597.55267,
   "a8f8b53be8fe": 1798467958.38416,
   "a9bfa57090c8": 1798525219.547813,
@@ -1382,27 +1382,6 @@
     "nvidia",
     "slashed",
     "still"
-   ]
-  },
-  "1584f444ce2c": {
-   "t": 1798187779.826674,
-   "tk": null,
-   "w": [
-    "2026",
-    "25",
-    "60",
-    "boloor",
-    "dollar",
-    "doubles",
-    "investors",
-    "less",
-    "nearly",
-    "nvidia",
-    "pay",
-    "per",
-    "revenue",
-    "shay",
-    "start"
    ]
   },
   "16760dbfb386": {
@@ -3236,6 +3215,22 @@
     "pressure",
     "rate",
     "under"
+   ]
+  },
+  "a5318dd74e93": {
+   "t": 1798533450.571339,
+   "tk": null,
+   "w": [
+    "bet",
+    "capital",
+    "don",
+    "dragon",
+    "interest",
+    "lies",
+    "opportunity",
+    "quality",
+    "rates",
+    "selecting"
    ]
   },
   "a77116df583b": {
