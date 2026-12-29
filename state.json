@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "MarketWatch",
-   "t": 1798491810.423637,
-   "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-   "ts": 1798491540.0,
-   "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798491810.423637,
-   "title": "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It.",
-   "ts": 1798490342.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEtxcmQ3bmhPSThJWGlXeldvWUsxek43dkNmUmdvRkZ0SFhfckh2UTBtclhyaEx3WE5URy1hYnNONUNHY0RBWUlLTWdJVkw4eDljNGEwRXdPakNWVklIOWdJdlVyWUVscmNpVlE2VDFhQWVvQkF3NHlIWThQWDVUNlZWaUlva0RqSExyOHg4RXNNWk9icHc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "MoneyLion",
-   "t": 1798492740.086297,
-   "title": "U.S. Airstrike on Cuba: Impact on Stocks, Oil and Retirement",
-   "ts": 1798492358.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFFDMUZ1a0VmMVVVT3Z0NFBuU2tVd2d6UmZ5eHN2cDVKX1hXb0NHZ1pRRi1CRE9qSDZXellfY3BUQ0R1NUt0OVBNWmY5aHhjb1hZNTdkRmY1UzlXQmNlSXNZTlZycDJvMTV1VVVJWTV4NjN4WWNsNjZfVzhxbVdLQWh4UjE2cTZTX1o0RGxmWHZNcFpiNWlZR0tuZw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "InsuranceNewsNet",
    "t": 1798493552.085094,
@@ -979,6 +952,33 @@
    "title": "Alphabet's Google expects to match Nvidia chip production volumes in 2027 - Sources. $GOOGL $NVDA|FJ",
    "ts": 1798563687.0,
    "url": "https://t.me/FinancialJuice/154973"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1798564623.404779,
+   "title": "2027 Market Outlook: Rate Hikes, AI Bubble, And War Could Flatten S&P 500 (SP500)",
+   "ts": 1798564366.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS3FoUm9HNUp6MzlhT19iOVY1YWZrdDhKeEE0MllLZGhEZmJQd1lRWDBacXdyNmdIYTZiR25jQVRQSk16SmhCM09OMnRBWDhMc21VbGVGenUzRjFkNXB5Qi0yRDZyaklGSVlDbUFjU0E3c0hHUDBzdjNUUHM2Y1VQVW5wbi1DYU5LMDRpWnMwT0FfbHZqZzhvVnVlUGhJS252dkx1cDAtaUpITkZwNzlWaHBqa3g3dw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "FinanceFeeds",
+   "t": 1798564623.404779,
+   "title": "Wall Street’s Biggest Stock Bets for 2027: Amazon, Alphabet, Microsoft, Meta and Broadcom",
+   "ts": 1798564379.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSTFUdjdxUjVVVzJ3blZ5SW84WENnTzJGNE9fVG5sd3Zrb2hING1YTnRoTVFHYUF0TUFpV2ZITWNqSmhid2duT0VzendDX0oxSXdCTG8wNXZ3NHBhLVN3VFk5eXV6NWVNMGREWmlKS09OVHRITzhvTjRRZzMxWlVaZzdqb0VGVUk3MVpRaXJGX2dEZzB2dU9HaEpadWVlbVhrRUlTRE5reXJ4OEdIaGVZ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "AOL.com",
+   "t": 1798564623.404779,
+   "title": "Broadcom CEO Hock Tan Sold $17 Million of Stock Last Week. The Shares Have Surged 29% in a Month. Should Investors Worry?",
+   "ts": 1798563751.0,
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHWVZzTGpyZVBnVkZvVlh3NlFkS2JwRUNxWGFZOUxLSy0zU1lVekJ4VjhDbjZCQmgwMUkxOUJONXBkTC1ybjJwQ1Q2QXZlMS1DVXByM3gxODV5dWtDOUtHVVNwaDEzWDhUa0IwUEpWVUtXdktBRjZmMFV3?oc=5"
   }
  ],
  "journal": [],
@@ -1037,6 +1037,7 @@
   "1be61b563091": 1798441277.567358,
   "1e7aa9cbe146": 1798486999.544013,
   "202777c8ad11": 1798491810.423637,
+  "20f974edca79": 1798564623.404779,
   "20fe52429f32": 1798493148.8263,
   "232918b7843b": 1798472418.013204,
   "2335d00d2f26": 1798493148.8263,
@@ -1091,6 +1092,7 @@
   "5dd2d1c7e15b": 1798441277.567358,
   "5e895e595e8a": 1798564231.963615,
   "5e8e9abc4d8c": 1798561067.929834,
+  "606d350b529a": 1798564623.404779,
   "609572778394": 1798458318.313893,
   "62d3d729e82d": 1798472011.73675,
   "633bb991c96b": 1798446640.884696,
@@ -1154,6 +1156,7 @@
   "988b0d78e823": 1798549941.461706,
   "989fee1823b4": 1798228352.422742,
   "998f24b098a6": 1798472418.013204,
+  "9a2ce16134ac": 1798564623.404779,
   "9bac5e8fef3c": 1798451317.307967,
   "9c77b0e60170": 1798558665.830611,
   "9c79f0b4f72f": 1798563560.102032,
@@ -1187,6 +1190,7 @@
   "c0d83d878667": 1798527566.549687,
   "c1b10b5b8def": 1798555087.799174,
   "c251eda4a16b": 1798443704.698053,
+  "c4e4f7e7a224": 1798564623.404779,
   "c6bbcf1bf6bc": 1798455594.212419,
   "c724bdad7f38": 1798525219.547813,
   "c77015645fba": 1798525219.547813,
@@ -1635,6 +1639,30 @@
     "nov",
     "number",
     "since"
+   ]
+  },
+  "20f974edca79": {
+   "t": 1798564623.404779,
+   "tk": "NVDA",
+   "w": [
+    "000",
+    "200",
+    "24",
+    "65",
+    "cramer",
+    "everyone",
+    "has",
+    "here",
+    "jim",
+    "loss",
+    "means",
+    "nvda",
+    "nvidia",
+    "old",
+    "tax",
+    "tumbled",
+    "what",
+    "year"
    ]
   },
   "20fe52429f32": {
@@ -2537,6 +2565,28 @@
     "seeking",
     "spacex",
     "starlink"
+   ]
+  },
+  "606d350b529a": {
+   "t": 1798564623.404779,
+   "tk": null,
+   "w": [
+    "17",
+    "29",
+    "broadcom",
+    "ceo",
+    "have",
+    "hock",
+    "investors",
+    "last",
+    "million",
+    "month",
+    "should",
+    "sold",
+    "surged",
+    "tan",
+    "week",
+    "worry"
    ]
   },
   "609572778394": {
@@ -3519,6 +3569,23 @@
     "software"
    ]
   },
+  "9a2ce16134ac": {
+   "t": 1798564623.404779,
+   "tk": null,
+   "w": [
+    "2027",
+    "500",
+    "bubble",
+    "could",
+    "flatten",
+    "hikes",
+    "market",
+    "outlook",
+    "rate",
+    "sp500",
+    "war"
+   ]
+  },
   "9bac5e8fef3c": {
    "t": 1798451317.307967,
    "tk": null,
@@ -4012,6 +4079,22 @@
     "rally",
     "repayment",
     "starts"
+   ]
+  },
+  "c4e4f7e7a224": {
+   "t": 1798564623.404779,
+   "tk": null,
+   "w": [
+    "2027",
+    "alphabet",
+    "amazon",
+    "bets",
+    "biggest",
+    "broadcom",
+    "meta",
+    "microsoft",
+    "street",
+    "wall"
    ]
   },
   "c6bbcf1bf6bc": {
