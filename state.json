@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798467958.38416,
-   "title": "VYM: A Diversified Dividend Anchor As Rate Hikes Test The Market (NYSEARCA:VYM)",
-   "ts": 1798467535.0,
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSFhreFlES2lNSlFJVG1DNklxWGx0Y1JpQVR5NDlQWXVjSFlQdWY4RFpRWTFpUk1SU1FCY1AzYUxEQThnTXBYa3ZIc0NOSUtQb1FySm1KX3hKYkwtRnlMTF9jM0NFUWY4bGZqYVc0TGZNWXZJb0x4VUhoZmxKN09BUHdTNzBGNUdscURqTjRpNEZ5NWZJUUl3SUNUMmxSOUN3WTdTZnJGaWhoSmUyWG54ZnlSX2FQanpTTjJIMTFaZDdGdmIzTEtxWV9xenBudw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "The Economic Times",
    "t": 1798467958.38416,
    "title": "Apple - From Apple to Nvidia: How MagSeven companies fared in 2026",
@@ -979,6 +970,15 @@
    "title": "PBF Energy: Fairly Valued After A 33.2% Sell-Off (NYSE:PBF)",
    "ts": 1798541071.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMVZEVjNZYU9raVlyelJKRGYxQkV4YVg3UHlsNXJyZlE5dmpNT1Q3ODZrOUNfWVR5OTRiTU1HcWJ4cTcyUVBQVUoxX3VMOE9PUmhTM3I0TEtiWlRFVzhwWmpVRXpMREE5cnFQaFhCZGhKZEdiWVRmYXZwOUVXQnkwb19ia1A3aFNDb0Y3RHRqU3ZLMkJFLUc1ckRydFNPa1ZG?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "BigGo Finance",
+   "t": 1798542279.450994,
+   "title": "Taiwan Stock Market Year-End Rally in Sight? Taiwan Weighted Index Rose in 80% of Years in the 20 Days After Christmas Over the Past 15 Years",
+   "ts": 1798540500.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tNElEak9CZFpZZVpkSFhUZnFsT2ZZR1FOMnZzMS1DQTdQSmFKcWU0YnNrRHk3WW1XdHR1aDJUQjFsbk1Rc2praVktOWRCSTdPaW41dlp0WnJvYUZvR3MyUTRuSzY3ZmtudS1wZW1zb0lxa2JFUWc?oc=5"
   }
  ],
  "journal": [],
@@ -1062,6 +1062,7 @@
   "3ef93ae413fc": 1798476212.597588,
   "3f4d164a95a1": 1798451317.307967,
   "42fe936de653": 1798460071.802103,
+  "439f8e83b411": 1798542279.450994,
   "4606e1366274": 1798207097.462175,
   "483077963814": 1798204634.5186,
   "48c536edbad3": 1798469593.11158,
@@ -2022,6 +2023,28 @@
     "target",
     "traders",
     "weekly"
+   ]
+  },
+  "439f8e83b411": {
+   "t": 1798542279.450994,
+   "tk": null,
+   "w": [
+    "15",
+    "20",
+    "80",
+    "christmas",
+    "days",
+    "end",
+    "index",
+    "market",
+    "past",
+    "rally",
+    "rose",
+    "sight",
+    "taiwan",
+    "weighted",
+    "year",
+    "years"
    ]
   },
   "4606e1366274": {
