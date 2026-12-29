@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798473573.431765,
-   "title": "Spotify Crossed 300M Subs and Got Punished 26%—Time to Dump Netflix’s $317B Crown for the Cheaper Streamer",
-   "ts": 1798472045.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZWlsVWFtTlE3dnRMYkItMWxhSnBNa2hIRFl2a2duTE81NmFCNmE1M1ptZVE5dGMxY0xkTkVBUkFHbU1QZzFxR0tZVW8waThVYWNfMF9KcUh2aVB2OEluMWNzNktGdzdiNlp2dXlEYkNGZXl5ZGRtN3FHc0dDTUdKclB3cGJQZ1NqRTRpUTFmUkgzcmxZazJYeEJR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "AOL.com",
-   "t": 1798474381.988384,
-   "title": "SentinelOne Is Up 130% in 2026 and Still Below Its 2021 IPO Price",
-   "ts": 1798473207.0,
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbVdjSm1PMU80SHhEQ2drQWdNa0tXUXNYRlNIbVYwaXVpNmpFMnRnSUVfbW1aVDNUcERLNlJDTEo0WG9LN0R0NEJoaHFBWVNiamR6N0NmcjJ1MGxGREhtaTJKWGE5a2JyUXNBSDJoY2VLVzdVWXNzeFJBT2FFak43cm1R?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Bourse Direct",
    "t": 1798475332.72276,
    "title": "Taïwan rejette des propos attribués à Trump sur une potentielle invasion chinoise",
@@ -979,6 +961,24 @@
    "title": "Trump’s Next Steps in Question Following Cuban Airstrikes",
    "ts": 1798555878.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-next-steps-in-question-after-cuban-airstrikes-video"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "NDTV Profit",
+   "t": 1798557901.193812,
+   "title": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open",
+   "ts": 1798555178.0,
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcTNWaEFJczJqa1QwdmdFUHd1eUE3OHg5M2NCbUNsSFRlYkxQNjk1RUcteWtKX3lNOE14WG9NVGdRR3BGd1lBV09rNGQ5dmpCX1QyeWwtMVVuLXJucEZPaWlmUXdWdEM2SDFwbFRJaC1uMUtUSFRoMTVtU2ZmYUhtdkR6dWVhMEdCdVJwbmdmMEpFbklWekV2Znl0cmxvWWlycEFENjRiU3BxeHJVMTBNdGItM3l3MWdKbUlpdlR6cDRYWE9ta3c3Ti130gHSAUFVX3lxTE55SWxpdGdWbFZwUDBSWmhmSXFtUktoNDhYQzdCaGUxLXEtWl9JNmViLWtuWUQ0V3F5bnRnYmk5eWR3WjVBTVZMMS1XVHlLTUtXZ1BQMGtaY3o2SnFydG5DNDNGcHJXU1dJbnFNZk1Odi1Vb1pkbGRDd2pjZTRkLW5ZTFV1c0hManhyaXBPVi00RlhGb3dpdm1hNFVkQmNwSFFXaVZKUjBDX1cyb0I0ellzbTc3ZFEtRUlCYTZEQnVpQTlBWHczN0ZKbk1DOUxzRW9xZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798557901.193812,
+   "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+   "ts": 1798547818.0,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3hkNG1kZHdIZHlrd3NXZEpnNm5HWVlSQXZzMjhDUHRXcThDZldDdXZYZUsxc0lHaTlYcUl3cTlBczJQZHlsN3RWUTRtVW5mdEpseGxMZEFZdjJOemszbmhhVExIOS1RZFNMQmdMU1JRSGhIb2ltWTIxVnFrczlLNEtJbXhEeDZIcXkwR3R1NHNRbFZMa2VlSVFleE9VZWhqeGdqSjIzOVVac0tlMXFTOTFaWjI0TXBrTGNoSHhWMWg4X3RlU09RUm9teGxoQXhq?oc=5"
   }
  ],
  "journal": [],
@@ -1040,6 +1040,7 @@
   "24213a7a8388": 1798460071.802103,
   "248ab1009901": 1798469968.05694,
   "2bd881c7af8e": 1798472011.73675,
+  "2bfffeb00aab": 1798557901.193812,
   "2c5fea8a1641": 1798464125.909236,
   "2dd9bc4f42e7": 1798470737.996515,
   "2e0c13696d91": 1798451317.307967,
@@ -1086,6 +1087,7 @@
   "633bb991c96b": 1798446640.884696,
   "646d3a5dbb79": 1798469968.05694,
   "64b6d19ca625": 1798473573.431765,
+  "661685763d49": 1798557901.193812,
   "667c88f76177": 1798460925.0286,
   "68406b2df51a": 1798555087.799174,
   "689d96daf146": 1798454076.485898,
@@ -1690,6 +1692,22 @@
     "some",
     "tumbles",
     "week"
+   ]
+  },
+  "2bfffeb00aab": {
+   "t": 1798557901.193812,
+   "tk": null,
+   "w": [
+    "chips",
+    "elon",
+    "else",
+    "everyone",
+    "musk",
+    "nvidia",
+    "pays",
+    "price",
+    "same",
+    "spacex"
    ]
   },
   "2c5fea8a1641": {
@@ -2430,6 +2448,23 @@
     "signature",
     "trump",
     "without"
+   ]
+  },
+  "661685763d49": {
+   "t": 1798557901.193812,
+   "tk": null,
+   "w": [
+    "500",
+    "barely",
+    "bounces",
+    "but",
+    "dow",
+    "market",
+    "move",
+    "nvidia",
+    "open",
+    "selloff",
+    "today"
    ]
   },
   "667c88f76177": {
