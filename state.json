@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 7,
-   "src": "Livemint",
-   "t": 1798525219.547813,
-   "title": "PNGS Reva Diamond Jewellery shares jump 17%, rally 58% from IPO price; can the surge continue? Key levels",
-   "ts": 1798523674.0,
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPODh1Uzd5R2NZVGVVLUVWYkpLVkJoMFd5aFNHSm5Ucml0OXpSVkJUTFB5ZDRrbnI1d21rQnRNMVBaLUt5ZG1yajZ1WmUzN0hmMm5XUWdHUmpqRjZraWtwR3lWaV9aSk5LV0c0SG14Q0tSdGdPeFNEejlZc0VoS1JfNjFsTDhIeUs5bFpGeFo1a0UtSW5BbVpTYWtSdkZBSXV4VHZzMThrZ0VsNkRDSEMxdWI1a1NQUGFrQ1FaUi1RV2FmUkt1ckFxX2R2a0JXMnFHOHFpQ0lsNTJWVENWRS16R1pqREZQOGFhWlJ5Z2daOU5RaG9ld0hIb21KV0tCVW_SAYQCQVVfeXFMTU9tTjdndjhZeEdTemxPbVlTQkNZeExyOWtHQnprQVFDZVE5Tk54eG5xMWNOYTl5U1FXb2dNZmZESW90SnpKY1NQVllJUG04R2ltT0RLSExpYmxaUWhfd3dmRXBYM0FmcTd1b0l1ei13Z0hZQVR6NVhsSjhvZmRGUEViRnpja0h1TjZNTG0xcFVkX0thRFBJT3Vhenl5ZElySzZuazlnNTUxdmJkOUtCMERnUmwwNnRiUW9VRElJWkU2eGNLV3hpMnJJbVUxSFlIYTJhSnZMd3V5YXZRWEpET3Y2NWY5b0lkUXduUkp3SHhHcGc3dWpFcTVLQmh0cEJZZTJUTDE?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "Livemint",
@@ -979,6 +970,15 @@
    "title": "Anthropic: The IPO Rally Could End Badly (NASDAQ:ANT)",
    "ts": 1798564967.0,
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORDNtR012VTFIWndtSldNV1VZM2huN2pTV3c2V2tiVE1KWmdONkw2V1pBYllRQnA2V0g2MkNUdFZDSGZCWl9QX1E2UHNFZ1NvNEdXTkY5U29tTzd4aFVHZ2t6Q0FGQUNLbHFObnBUXzZpcFZ4OTdITDF0TjFKdVhkTVhuUjVBekk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "TheStreet",
+   "t": 1798565821.995816,
+   "title": "Jim Cramer drops stunning verdict on SpaceX, Anthropic stocks",
+   "ts": 1798564380.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMldMMFdZR09vRnNZc3RjNTNHdzQ0WHRsWE1wWkRYOWZiaHFzLWxQblo4b3o2cEdSSV9lRHZ5b1p0Z1hwVEJXVzF6REZ4OUNzaVg4RzRJU1h4OFp6Q0ZtWnRDSVczWXB0cjlkVHV3TXNrVk5ySjFTRVJxTGdLMmtvLUxudEsxcWRLWlZrQmNCak84V053bGFFZU93?oc=5"
   }
  ],
  "journal": [],
@@ -1022,7 +1022,6 @@
   "0851b495a0e0": 1798445952.912823,
   "08977f5396b3": 1798537959.789659,
   "0a7e450a4c4c": 1798445952.912823,
-  "0a9f38ce9ee7": 1798219986.493041,
   "0b4e60eddf39": 1798470737.996515,
   "0b8b2ff32235": 1798559059.96488,
   "0e042b012d16": 1798525219.547813,
@@ -1077,7 +1076,6 @@
   "49d5fb3308cb": 1798544926.501306,
   "4bd72c763f90": 1798492740.086297,
   "4dd944c176cb": 1798491810.423637,
-  "4f1f07058187": 1798219986.493041,
   "4f58f5f8a87d": 1798544165.752392,
   "513dd2d3fa3f": 1798558665.830611,
   "539a2154aa75": 1798555485.640161,
@@ -1105,6 +1103,7 @@
   "689d96daf146": 1798454076.485898,
   "691dfa579f24": 1798550769.806785,
   "6bfae885e629": 1798456334.3048,
+  "6e2aa9550a9a": 1798565821.995816,
   "6e80af834e3c": 1798481814.801495,
   "6f780035bd62": 1798531643.246588,
   "717e73fd832e": 1798565077.619555,
@@ -1147,7 +1146,6 @@
   "8a87782cab01": 1798443704.698053,
   "8c3e1043af50": 1798445952.912823,
   "8d44885cf523": 1798532420.90272,
-  "8fce72128ef9": 1798219986.493041,
   "90836a23cc72": 1798560482.51133,
   "91221dd94b8d": 1798466913.086058,
   "922caf417382": 1798564231.963615,
@@ -1407,24 +1405,6 @@
     "puts",
     "rate",
     "viral"
-   ]
-  },
-  "0a9f38ce9ee7": {
-   "t": 1798219986.493041,
-   "tk": null,
-   "w": [
-    "alphabet",
-    "anthropic",
-    "buybacks",
-    "century",
-    "equity",
-    "led",
-    "outpace",
-    "rarely",
-    "rate",
-    "sales",
-    "seen",
-    "spacex"
    ]
   },
   "0b4e60eddf39": {
@@ -2289,26 +2269,6 @@
     "why"
    ]
   },
-  "4f1f07058187": {
-   "t": 1798219986.493041,
-   "tk": null,
-   "w": [
-    "144",
-    "2027",
-    "250",
-    "bloom",
-    "calls",
-    "can",
-    "catalyst",
-    "energy",
-    "hit",
-    "jefferies",
-    "key",
-    "power",
-    "spacex",
-    "year"
-   ]
-  },
   "4f58f5f8a87d": {
    "t": 1798544165.752392,
    "tk": null,
@@ -2766,6 +2726,19 @@
     "points",
     "profit",
     "results"
+   ]
+  },
+  "6e2aa9550a9a": {
+   "t": 1798565821.995816,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "cramer",
+    "drops",
+    "jim",
+    "spacex",
+    "stunning",
+    "verdict"
    ]
   },
   "6f780035bd62": {
@@ -3436,21 +3409,6 @@
     "since",
     "surge",
     "xerox"
-   ]
-  },
-  "8fce72128ef9": {
-   "t": 1798219986.493041,
-   "tk": null,
-   "w": [
-    "1",
-    "add",
-    "energy",
-    "long",
-    "now",
-    "nuclear",
-    "portfolio",
-    "right",
-    "term"
    ]
   },
   "90836a23cc72": {
