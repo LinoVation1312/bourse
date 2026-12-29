@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Bloomberg",
-   "t": 1798471154.464923,
-   "title": "Viktor Shvets on Investing in a World at War",
-   "ts": 1798470902.0,
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/viktor-shvets-on-investing-in-a-world-at-war"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1798471154.464923,
    "title": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
@@ -979,6 +970,15 @@
    "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
    "ts": 1798549784.0,
    "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "FinanceFeeds",
+   "t": 1798550769.806785,
+   "title": "SpaceX Stock $154: Musk Says No Special Nvidia Chip Price",
+   "ts": 1798550322.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZmk0QTktUF9mLXk2NmtfcF94TTBVRldoaUdZalRVS3RpYWVCWFZfZllhOVpHenpDbFZtZ1hJOHlHcmFBc1Fub2dqQjJ3QjNtWjhDTUlfZDRDcjZlZnZXNVFiOTJENHZFVldlWFVXYkUydTZmU213Sk9VbEpKM0ZldjFhZDVDN21XWVpKQWRLYUhzb2x1Z241WA?oc=5"
   }
  ],
  "journal": [],
@@ -1073,7 +1073,6 @@
   "4f58f5f8a87d": 1798544165.752392,
   "5640d7df486f": 1798525219.547813,
   "58a836a75ac7": 1798449991.342079,
-  "5aaf357f5f37": 1798205109.084739,
   "5b774a539e21": 1798439314.066546,
   "5c6d81adde4a": 1798460071.802103,
   "5c91c90e8b21": 1798449315.476303,
@@ -1086,6 +1085,7 @@
   "64b6d19ca625": 1798473573.431765,
   "667c88f76177": 1798460925.0286,
   "689d96daf146": 1798454076.485898,
+  "691dfa579f24": 1798550769.806785,
   "6bfae885e629": 1798456334.3048,
   "6e80af834e3c": 1798481814.801495,
   "6f780035bd62": 1798531643.246588,
@@ -1171,7 +1171,6 @@
   "d48d087b9da5": 1798450924.683684,
   "d60fc18d1d32": 1798451317.307967,
   "d83ad7c8027b": 1798476994.775347,
-  "d8af692cea7e": 1798205109.084739,
   "d9068d424497": 1798207844.685761,
   "db50d111b750": 1798535272.583913,
   "dc13826bf623": 1798453617.652037,
@@ -2221,18 +2220,6 @@
     "what"
    ]
   },
-  "5aaf357f5f37": {
-   "t": 1798205109.084739,
-   "tk": null,
-   "w": [
-    "155",
-    "christmas",
-    "gain",
-    "holds",
-    "nvidia",
-    "spacex"
-   ]
-  },
   "5b774a539e21": {
    "t": 1798439314.066546,
    "tk": null,
@@ -2424,6 +2411,19 @@
     "still",
     "support",
     "watch"
+   ]
+  },
+  "691dfa579f24": {
+   "t": 1798550769.806785,
+   "tk": null,
+   "w": [
+    "154",
+    "chip",
+    "musk",
+    "nvidia",
+    "price",
+    "spacex",
+    "special"
    ]
   },
   "6bfae885e629": {
@@ -3750,19 +3750,6 @@
     "cuba",
     "market",
     "sinks"
-   ]
-  },
-  "d8af692cea7e": {
-   "t": 1798205109.084739,
-   "tk": null,
-   "w": [
-    "12",
-    "christmas",
-    "meta",
-    "run",
-    "sessions",
-    "seven",
-    "why"
    ]
   },
   "d9068d424497": {
