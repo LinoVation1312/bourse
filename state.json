@@ -264,15 +264,6 @@
    "kind": "info",
    "score": 5,
    "src": "Business Standard",
-   "t": 1798528369.818522,
-   "title": "PNGS Reva Diamond Jewellery shares skyrocket 17% on ₹25 crore block deal",
-   "ts": 1798526511.0,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbXM3Znk4cDZWUHAwYW9sNEpOWUVTNGZvNXIwRHNmcjNxemFkVkpaZ3ZyNExZYjBBUV93SEV6RE1PNXl4aDB0azh4UGlNNXV2dzR1MC1CNVJsdUY4Q2dBQldEUVRMczdlRFdydXJQRS1BQTFrVnNJZjFBYVJqRjJiRmVsenhFYVdiNV9CRzdxbkVydDVnQXVqUC1CTmNYSk9KejFhSC1vb0VMd291eXd4VXphb0plMkRzekl0MDd2WVZMdGRhSkh0RTJHWHpYUHBUSTFJ0gHYAUFVX3lxTE1sbTNLUjgzU1JQUUptcVBUX3I2bHJTSlNITzg5OTVydWktSUNzYVVJZm1nQzRlTE1kcExBMWdRa3ExRWt1TGd1T0FJYUEtUDFjblJOU2xIVUhpRWhpUlBYQnFjeDlyek13c0ZzdFRWNE93ejhEN1pnYWNQc0tuUGo3MlJiNWpfYl9LOUhJZjd3aHlPWTgyY1BFZVh2NFdqcXhNUGRXdDhMc1hUdTBYcDhhMnRmbjdHekF1dHI5c0ZYT0xjTUNJVDFRODNMZE9FdWFCSjBuX05BMg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Business Standard",
    "t": 1798531643.246588,
    "title": "Bajaj Healthcare shares rally 10% to 52-week high on high volumes",
    "ts": 1798531167.0,
@@ -979,6 +970,15 @@
    "title": "IonQ stock skyrockets 16% after major Wall Street milestone",
    "ts": 1798570980.0,
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONW55QzdqQ2JaRFJRc2o2SEJoN3lhc25DUV9kYmQ5czc3Zk9Qbks3OVBqR2FXUnZKd0FRVWVyTmhCNkhSZGxYRmtWTHJrN1lSbkJ2YnZQaEtBaE5SNWZFYnh3Skp2QXB5VW5yS04wMEV3TWZXZzB1cG9TRWNVeFRfR1dGSk16SmRzdGF2Qlpsc1FzMUpLc3lUVW1jUkUxWkF5ckVr?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798574105.428567,
+   "title": "World Acceptance retreats 9% amid S&P SmallCap 600 removal (WRLD)",
+   "ts": 1798573768.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRnVfbVZWZEFtbnA5VFFIM09XQUl3dHRHczBSSFdBWFMxcURwVzZyQmpWLVp2SUNZQWVPVVpMb2NrOUZmTG50T3FuYXhfNFNNczd6YmNTSGd3cHhaZjJmalR1R05LT3REa3BYbzM3Vk80RS1LaUsyMXN5LVF3aGJqOFdTdXhiVWVoOUNyUC1sMmJKQ2RpSWsyRjRB?oc=5"
   }
  ],
  "journal": [],
@@ -1118,6 +1118,7 @@
   "7251656e4da1": 1798487781.513823,
   "72a2a662d42e": 1798444109.057824,
   "72b4cc6f2ebe": 1798451317.307967,
+  "745779c1dcbe": 1798574105.428567,
   "747390d8c845": 1798475332.72276,
   "74b69d99e2e5": 1798472011.73675,
   "75f109d0551c": 1798531643.246588,
@@ -1165,7 +1166,6 @@
   "975e9d4c8dea": 1798571668.893774,
   "97da7de27605": 1798568275.076709,
   "988b0d78e823": 1798549941.461706,
-  "989fee1823b4": 1798228352.422742,
   "99404a823ff0": 1798568275.076709,
   "998f24b098a6": 1798472418.013204,
   "9a2ce16134ac": 1798564623.404779,
@@ -1195,6 +1195,7 @@
   "b08f06a0e66b": 1798459084.14048,
   "b122bbcf1848": 1798559813.688893,
   "b39a2542642b": 1798561067.929834,
+  "b4aa0d54a74a": 1798574105.428567,
   "b68c06d6605b": 1798487410.161198,
   "b7692d9a3970": 1798558665.830611,
   "b899562c174c": 1798464125.909236,
@@ -3655,24 +3656,6 @@
     "yields"
    ]
   },
-  "989fee1823b4": {
-   "t": 1798228352.422742,
-   "tk": null,
-   "w": [
-    "95",
-    "billion",
-    "but",
-    "cloud",
-    "earnings",
-    "faces",
-    "help",
-    "oracle",
-    "orcl",
-    "recover",
-    "spending",
-    "strong"
-   ]
-  },
   "99404a823ff0": {
    "t": 1798568275.076709,
    "tk": null,
@@ -4133,6 +4116,20 @@
     "restrictions",
     "took",
     "watch"
+   ]
+  },
+  "b4aa0d54a74a": {
+   "t": 1798574105.428567,
+   "tk": null,
+   "w": [
+    "600",
+    "9",
+    "acceptance",
+    "removal",
+    "retreats",
+    "smallcap",
+    "world",
+    "wrld"
    ]
   },
   "b68c06d6605b": {
