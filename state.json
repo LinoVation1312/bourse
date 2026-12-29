@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1798472011.73675,
-   "title": "Gold X2 Mining climbs 14% as it looks to keep its momentum (AUXX)",
-   "ts": 1798471774.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR2NpUW9nRm1CVkVpeHNvd0RpdTZja2tPTm5qSHhsMDJEMVJqTTVpbGJzMXFabTFOeWloWmZPR2VsZ2hRNEszOGpqeXJPV1JOcmZWLTY1X19CT0dBTXFxRkt4Rlc4Z3JjNEVnelVQRkZDcDFoY3l1eDlxTDdyYjNFM1NoWklLcXBoQ084M2wyanFHN3FGWEc4bkx3TQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
    "t": 1798472418.013204,
@@ -979,6 +970,15 @@
    "title": "Chip stocks stumble, but semiconductor ETFs deliver up to 41% returns",
    "ts": 1798548360.0,
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQamVYU29iQkljR05rSDdId0xFWWt2SXBTZVdIRzBfa21DdTItOUlucDFNZWRmSnFQSFFjNkJvMmpVSkdOQWFKNDBQV0MxaHZhMjdCUDRlYVBlYTV3QlBldnBCblhNbEwxQThlUjVNMlp3dTJ5YklXU09XSGhpTU1sZXNrZGVPbkh3REJmazV2emdyaWJSWTgzOUhvWDZMbjhoUm9BdXpEVmF0blYtLXZxR3ZJTWswZUFqQzNyMXV6cFh6R0ljWktockt1bEJpVHhwc1E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1798552694.947765,
+   "title": "US REDBOOK YOY ACTUAL 12.1% (FORECAST , PREVIOUS 11.6%) $MACRO|FJ",
+   "ts": 1798552561.0,
+   "url": "https://t.me/FinancialJuice/154962"
   }
  ],
  "journal": [],
@@ -1163,6 +1163,7 @@
   "c724bdad7f38": 1798525219.547813,
   "c77015645fba": 1798525219.547813,
   "c8ad424d8f38": 1798532420.90272,
+  "ca1590b96d3f": 1798552694.947765,
   "cb5e683b44c2": 1798548792.185133,
   "ce915df24b97": 1798475794.569379,
   "cfaa12c78d07": 1798447530.222882,
@@ -3634,6 +3635,22 @@
     "see",
     "trump",
     "what"
+   ]
+  },
+  "ca1590b96d3f": {
+   "t": 1798552694.947765,
+   "tk": null,
+   "w": [
+    "1",
+    "11",
+    "12",
+    "6",
+    "actual",
+    "forecast",
+    "macro",
+    "previous",
+    "redbook",
+    "yoy"
    ]
   },
   "cb5e683b44c2": {
