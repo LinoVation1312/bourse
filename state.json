@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "AOL.com",
-   "t": 1798470737.996515,
-   "title": "Mizuho’s Jordan Klein Named Bloom Energy His Top Long Idea for 2027. The Stock Has Already Surged 142% This Year",
-   "ts": 1798469440.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWWdWWHpnYXQyQmRienJNVThMeWZ5R1MtYXBqWkJiNzByVkRWdlBGLXVmc0ZJQXJMM1Bzc3YtdUI2cjMtNzA0Wm9CYnhHNUxXdDZEeEhsMGdYUUhheFZTdGt6aHJPNGh5b1M2QXBpY0k1bk1TNzAwM3A3dHlzU2VpNA?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "Meta Or Alphabet? Media Fund XLC's Biggest Stock Changed 15 Times Since 2019",
    "ts": 1798545656.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNnk2MzFteF9SQkVkWWJZVld3aGlfUnF0ZDBhcVEyR3pEemlxY21RczlUUGhkVk8tcGU1N19xaUpNVjhEMVlNTmhmSWFwT3V6aWdSQXY3TFdXSHlnWWdldFlueXE5T3k5Wnc2WHh2U0tEdkZQM1Y4S0hfTkJIVW1lOFdUb2RPTmlGUlJTNC0ySUhOZjlhemtCQTV3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798548792.185133,
+   "title": "Is Elon Musk’s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch",
+   "ts": 1798545851.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEhLQzg2UHMyWXUxekRhbVF3eFJqRG9MOUwzd05YWmlTbUdibUhVcjRXZEluQ1pzcWNab1pheTJtWFVSMFAtRzdTODZGNG12bnNNQ3VFTGgyd25LYVR5VnNKc2lvbjQtVTZLTURQZGxqa2xUdXdnZkF0YmEyOWp3alJKdkFxVVJ1UXBqLWF4TGFwMUNVdnh2Vg?oc=5"
   }
  ],
  "journal": [],
@@ -1163,6 +1163,7 @@
   "c724bdad7f38": 1798525219.547813,
   "c77015645fba": 1798525219.547813,
   "c8ad424d8f38": 1798532420.90272,
+  "cb5e683b44c2": 1798548792.185133,
   "ce915df24b97": 1798475794.569379,
   "cfaa12c78d07": 1798447530.222882,
   "d1618147da73": 1798461553.370907,
@@ -3629,6 +3630,23 @@
     "see",
     "trump",
     "what"
+   ]
+  },
+  "cb5e683b44c2": {
+   "t": 1798548792.185133,
+   "tk": null,
+   "w": [
+    "10",
+    "48",
+    "billion",
+    "catch",
+    "denial",
+    "elon",
+    "good",
+    "musk",
+    "news",
+    "nvda",
+    "nvidia"
    ]
   },
   "ce915df24b97": {
