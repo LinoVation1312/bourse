@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Vietnam.vn",
-   "t": 1798533450.571339,
-   "title": "Dragon Capital: Don't bet on interest rates, the opportunity lies in selecting quality stocks.",
-   "ts": 1798529940.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGRCWDFFbXRrYWtYS3Bsd05OQnJpWnZuVWVBOElnVS1YOUVOTTMydGhDTEFGNmFkaExia0EtWUlBN3p2a0JSbmVGZTVyNFZRa2pZeF9NM041VjNDb2RwX1M1RzIzbkZIU3pjM1FkLXNwYm9sc3BWMHFNeV9rTElwN0Z5YkdFZXRwYU1jYnY2NkhpNXlRanViNnBrb1RacmNzdXRHZHlmR1VmVzkzRXM4?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "TradingKey",
    "t": 1798535272.583913,
@@ -979,6 +970,15 @@
    "title": "Todd Boehly Subpoenaed in Fight Over $25 Billion Endeavor Deal",
    "ts": 1798575028.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHNxZkkwamx4Qi1nUXRGUlJNaVNHdDVfdzRoYnZUcDdZOURROFVvRmVTeC1VcXVZRHlsdkNqSllEcFdlQ242eEJkcERXWE82ZF8tUXk0RmF6dFZVTDZqRXFCTkc5R0dDektzb3FTSnRoNi1UVVFET2R3S0Q0Rmh0bE11OWhtdF9NWUFwZ3BrN0hrSHRTNTNXWjNfb0hGQms?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "BusinessWire",
+   "t": 1798577716.14939,
+   "title": "Sterlington Advises Varonis CEO on $6.3 Billion Acquisition by Proofpoint",
+   "ts": 1798575480.0,
+   "url": "http://www.businesswire.com/news/home/20261229508116/en/Sterlington-Advises-Varonis-CEO-on-6.3-Billion-Acquisition-by-Proofpoint/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
   }
  ],
  "journal": [],
@@ -1215,6 +1215,7 @@
   "c8ad424d8f38": 1798532420.90272,
   "ca1590b96d3f": 1798552694.947765,
   "cb5e683b44c2": 1798548792.185133,
+  "cc57e0238341": 1798577716.14939,
   "cdf88e282561": 1798559813.688893,
   "ce915df24b97": 1798475794.569379,
   "cf85b75375d2": 1798562801.54745,
@@ -4427,6 +4428,21 @@
     "news",
     "nvda",
     "nvidia"
+   ]
+  },
+  "cc57e0238341": {
+   "t": 1798577716.14939,
+   "tk": null,
+   "w": [
+    "3",
+    "6",
+    "acquisition",
+    "advises",
+    "billion",
+    "ceo",
+    "proofpoint",
+    "sterlington",
+    "varonis"
    ]
   },
   "cdf88e282561": {
