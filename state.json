@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798468811.386404,
-   "title": "How Moderna stock soared 750% to become the S&P 500's top performer",
-   "ts": 1798468035.0,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWtPMTZuRERxMDQyMk5ocFdBS1VVMUptRncyRDBXaUNvNG9QdlhKUDNKeWRoYmRjRUVlX1FGMVdCanNtZFM0ai1vQWR3QW1jNHZzT05aWTM0eC13TXZxZkhsVjVTU0ZGSkpLZzNlWEFhd0NIYWR2YzdsRFFpcWs0SUhfdlpyblB2QjU2a1BleEpmdC1teDVHbWhIX2dEakNDaFhQYThUd0JudXFSX3hJU3FvWGRUS3VnWWFzYUtrSkZJMFFhMHpj?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798468811.386404,
-   "title": "Not Nvidia. Not Broadcom. This Is the AI Chip Stock I Would Buy and Hold for the Next 10 Years",
-   "ts": 1798467602.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMlVvaFlKUV8xRGpwRFN6UWtkd1BWVk8xUXQzeldDTUFFRzRWa0lsZHZyUk5RM0tRcjc3R0ZZSzNzWDc3N0QwTG1zcEw0R2VXOS0zVDhQcEloZHQyRlE3SVgtUHBvbXZYTDdfNXJ2aGppb1QzZ095UXEzU05tRXNIMmFzdmRld2ZGZ2dBTmFNM3RCdHd3?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 6,
    "src": "BigGo Finance",
@@ -979,6 +961,24 @@
    "title": "Tusk: drone that crashed in Poland was Russian Polish Premier Tusk addresses audience in Warsaw|FJ",
    "ts": 1798542627.0,
    "url": "https://t.me/FinancialJuice/154949"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Livemint",
+   "t": 1798544165.752392,
+   "title": "Saudi Prince Alwaleed’s Kingdom Holding sells $2 billion in global stocks, trims stakes in Meta, Uber, Citigroup",
+   "ts": 1798543637.0,
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNnN2aHBManZkS1N2SVNhV0d3MkVhN0VyZXZaX3d1NXI4V25kemwzX2doQ0EtQVpNSFAzbnd1Tkp0QjdsQWNyT1J2cVhqejQ4YmhvUWNVRzFUdnRITHloUXZnYW1LY0txdXNIRkdxV3hjbzJFT1NnalRYZnlCVWNxankxLVpMX1NFbkN2bFpBUVJLNUU3dkE4UDBwam5XTFFHYk0tbmdiV01UMXlZU2xzUXZHZEs0LXVIMmxhVmt3NXloVVctOS1PaGtMTW43RkpfUmhncFg4YTZjY05qM1VKSWwwYVJYM1BOQUJUMzZLX0xvZ9IB9wFBVV95cUxOc3ZGOW81Z0RqVmJEeHF2R01aT0pwU2UyUE1KMVE3QTRsY2dVNnNydi1LNTFkbF9oRll4NVBWazR3Vk91TWRqMEptTjRRNHg1eV9EZVBRWE5xNjF3cDMzLU5PUU0zeEhqY29LTjcxX2FqUVF6X3hFMHFoemlTVUNJR1Rja0FVaERwU3l6eUZsWTU1andWWDdPd2I5R3hRa0Z3RlhMdzI1bmp2UU1pbEVUVEVxLTUwRUxIT1dZLWlCWjFRVURoSU5rbV9xcnpscHByRTFXblVBb2Z4RURJVkd5emlOSnVEaGtuaUJLaGxib3p3X3prNmNF?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Livemint",
+   "t": 1798544165.752392,
+   "title": "US markets today: Meta shares fall continues in pre-market session; Facebook parent doubles AI investment opting layoffs",
+   "ts": 1798540633.0,
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN29qdzdXUU1QR0ptVnJGcER3cVJQb1N5ZjVZbUJMckx2R2V6RHQtVER3aDRiVktMVXBzM3VaWktVQk9GQXpyUDlsVzRBcURzNWRVUG1hTEV0YkI5VFhUSnFCNkFJUV82ZUQxR2FsWkRKNGxSRlBScGlwUTRXQy1wUmtvU0hKckRZUHhTVF9CZTJ3MUh5QTZuamxka2hpNzJER3ZHd0V2RmtGcWxaSGhUNGFFOEd0UkM5UkN1SkcxMVkta1ptQ0lHM1VnRUwtNXZZbE81aEVfT01qQmduTzI2UnBHV2RaOW1mLXFOWDZXT0w4c3ZsYXAtNE5XclBua1HSAYQCQVVfeXFMTkFwWEJUSmw2dGhuaWY5Q0M3S05zZFlSQnJGSXA3SWtWRjd6ZEY3SkctRE4ta0FXSTlMbVVHaHdVVmx6eU1kSDJ5Z2JldjJqcW0zQkduc3E2dnF2RnpmemIyT1k5bmRHRmNEbFFyM2NZV183Z0hvX09hczhGbERYUTRBWE81NFhaUy1XY3dkd0xKdDdCejNvTU9iZHNWYjI3VDNlYm9IOU9MQmRIeU4yRTQ3ZTUyel9NbThpem84ejVYX0Z5Z2VzVmNIMFhaOGNoN0FqMDlZcktCdlFuLWtJZEdpcUJkM05yalV6MmVZRUFiTmJwdGRqZ2RhWVN0eGlYS2xfMWw?oc=5"
   }
  ],
  "journal": [],
@@ -1055,6 +1055,7 @@
   "36ec29f9babc": 1798475794.569379,
   "3723c41f6edf": 1798472011.73675,
   "39b3bd377298": 1798525219.547813,
+  "39bf87c6a109": 1798544165.752392,
   "39ddf9a7b836": 1798470737.996515,
   "3a3d26bc6c67": 1798205515.427995,
   "3b8c119df365": 1798444928.847371,
@@ -1070,6 +1071,7 @@
   "4bd72c763f90": 1798492740.086297,
   "4dd944c176cb": 1798491810.423637,
   "4f1f07058187": 1798219986.493041,
+  "4f58f5f8a87d": 1798544165.752392,
   "5640d7df486f": 1798525219.547813,
   "58a836a75ac7": 1798449991.342079,
   "5aaf357f5f37": 1798205109.084739,
@@ -1919,6 +1921,26 @@
     "why"
    ]
   },
+  "39bf87c6a109": {
+   "t": 1798544165.752392,
+   "tk": null,
+   "w": [
+    "2",
+    "alwaleed",
+    "billion",
+    "citigroup",
+    "global",
+    "holding",
+    "kingdom",
+    "meta",
+    "prince",
+    "saudi",
+    "sells",
+    "stakes",
+    "trims",
+    "uber"
+   ]
+  },
   "3a3d26bc6c67": {
    "t": 1798205515.427995,
    "tk": null,
@@ -2165,6 +2187,26 @@
     "power",
     "spacex",
     "year"
+   ]
+  },
+  "4f58f5f8a87d": {
+   "t": 1798544165.752392,
+   "tk": null,
+   "w": [
+    "continues",
+    "doubles",
+    "facebook",
+    "fall",
+    "investment",
+    "layoffs",
+    "market",
+    "markets",
+    "meta",
+    "opting",
+    "parent",
+    "pre",
+    "session",
+    "today"
    ]
   },
   "5640d7df486f": {
