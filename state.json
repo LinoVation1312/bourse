@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798486999.544013,
-   "title": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally",
-   "ts": 1798486397.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZjFYTGFWU1FvOU9nbGY5bHcwRzNFQjhubWt4LWhib1RjZGRjRHVQS0RtWkl6UkZlR3BKNl9MMjlZNUs2UEdwTjFSOGNSMFJ1TWxVVjJRSTVkREh5RkFJV05CNmdSMjRUNzRLSGp2R0lRRV9xdmoyRVFWMWVMU2JRaXJtSjFXZFJyT2thRWdlblUtQV9JMnJ1Vk1qWkpfdWowNkdQa0U3Zw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "The Globe and Mail",
    "t": 1798487781.513823,
@@ -979,6 +970,15 @@
    "title": "Marelli moves closer to Chapter 11 exit after court approval (KKR)",
    "ts": 1798562191.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeTZ1T3pPTXoxbUlkdV9QNlk5dHBJdnZmVk1wSUhIcXlFNXRaaUJWNUhhbmRDN19OU1RmWDRteW9XQXV5dzVFZmJBbmJIZnE1VXNmZDVSVmwwbXIwUm8zNTNsbHRZV1M4bEV3S2g0ZEJMMHN6M21YUEY0R0NzaDZWanUtWXhUNEhHbnVYMXRUSUdCeUp3SkJOcHRkWjBaN2M?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798563560.102032,
+   "title": "SpaceX stock jumps as it seeks approval for satellite network to bring internet to the Moon (SPCX)",
+   "ts": 1798563122.0,
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN2RTRzBnZEJ0SFQ4ZXh6Tkx3dXk3V203MG11c0JkcDZnYzlQQjZzQjJOWEdZU2JxRXY4S2U1T2JxdHFuajdwNFZuOXlIeUV6Qm5aY1ZkNXJfemJjdDVlaGVPRXF2ZkRuZ094VzRKT3FSNmZnTkRNd3YtRFFPeFJHMlQ3djk1UDgzZHdGRklROWN0TWwxaFV3WnBOU3hKYmhyc3JiSDdnRW5zOVlwcWJtWUlGVHp5TXo2MkVOUU81cG5JY0ZHZUVGVQ?oc=5"
   }
  ],
  "journal": [],
@@ -1154,6 +1154,7 @@
   "998f24b098a6": 1798472418.013204,
   "9bac5e8fef3c": 1798451317.307967,
   "9c77b0e60170": 1798558665.830611,
+  "9c79f0b4f72f": 1798563560.102032,
   "9d0f8f6a6382": 1798539960.70423,
   "9d422bdbd159": 1798474381.988384,
   "9f4070721338": 1798555873.227981,
@@ -1208,6 +1209,7 @@
   "df1b28f8fd6d": 1798444494.381376,
   "df6ec2e06196": 1798525219.547813,
   "e25e7ce6a9a8": 1798495778.730685,
+  "e27070236877": 1798563560.102032,
   "e5f5d081f4cf": 1798439314.066546,
   "ede56c82399c": 1798541374.960256,
   "eee15c77b790": 1798459084.14048,
@@ -4299,6 +4301,22 @@
     "market",
     "spark",
     "trump"
+   ]
+  },
+  "e27070236877": {
+   "t": 1798563560.102032,
+   "tk": null,
+   "w": [
+    "approval",
+    "bring",
+    "internet",
+    "jumps",
+    "moon",
+    "network",
+    "satellite",
+    "seeks",
+    "spacex",
+    "spcx"
    ]
   },
   "e5f5d081f4cf": {
