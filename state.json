@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "IOL",
-   "t": 1798527566.549687,
-   "title": "Global equity markets hit $157.8 trillion with Wall Street leading the race",
-   "ts": 1798526616.0,
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMkZScVloMUUyT2hhdGhFUldVWnJKSTlwYmJpVGE4TWd5YlRpMnphXzIwT1VhZ3dDaTRjT1BRVEp4aUxHRFlkRTNNQ3dFX0dXRlRVM1VZNmpUdzl5VERwZUYyMkVsQ0JwOFA0WGJFZDA3bnNJMmpTekd5QUdaS1pXYXd4QkVpX0hlRGVfQzItVHk1UFNEUEpsWl9idi1scnRZcVlWU291YWtDR2hVZ1htMUFvY09PYzVSZVVGUjdDSHJKN1JoblE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Business Standard",
    "t": 1798528369.818522,
@@ -979,6 +970,15 @@
    "title": "Dow Jones Tech Titan Apple Stock, Elon Musk-Led SpaceX Approach New Buy Points",
    "ts": 1798570800.0,
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGxJa3NXeElUNmZybzVZdWp4Qjc3OWFIUDc5aVhGMnBIZG8tN1FNTVZjOGthNUNNTm4yZkkzTzhrYVZ3Y0s2MmI1MjlYZGdESldMb3cyTjhzZkdIbEVZQmxHakpFMkh6WURieEpiS29laGVPdG1zMjZzUWxYajZUaGRwdGNMWHgxSTMtdmVhTzEzcHBkNlZXVTJGOUFsZWRQQUd2TE1MWEk4dw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "TheStreet",
+   "t": 1798571668.893774,
+   "title": "IonQ stock skyrockets 16% after major Wall Street milestone",
+   "ts": 1798570980.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONW55QzdqQ2JaRFJRc2o2SEJoN3lhc25DUV9kYmQ5czc3Zk9Qbks3OVBqR2FXUnZKd0FRVWVyTmhCNkhSZGxYRmtWTHJrN1lSbkJ2YnZQaEtBaE5SNWZFYnh3Skp2QXB5VW5yS04wMEV3TWZXZzB1cG9TRWNVeFRfR1dGSk16SmRzdGF2Qlpsc1FzMUpLc3lUVW1jUkUxWkF5ckVr?oc=5"
   }
  ],
  "journal": [],
@@ -1136,6 +1136,7 @@
   "7d0afeb81492": 1798553880.300768,
   "7d7d5a51e15e": 1798482410.709667,
   "7fb026103b3b": 1798477560.617182,
+  "7ffa3c9d285e": 1798571668.893774,
   "80f8bc7ba4cf": 1798466227.987169,
   "81c34fdc3c65": 1798235984.003219,
   "82435d1560bb": 1798493943.008602,
@@ -1161,6 +1162,7 @@
   "95513d1d1787": 1798470737.996515,
   "959ec694a359": 1798445952.912823,
   "95fbb1a70f2e": 1798454076.485898,
+  "975e9d4c8dea": 1798571668.893774,
   "97da7de27605": 1798568275.076709,
   "988b0d78e823": 1798549941.461706,
   "989fee1823b4": 1798228352.422742,
@@ -3200,6 +3202,19 @@
     "surgical",
     "tries",
     "unitedhealth"
+   ]
+  },
+  "7ffa3c9d285e": {
+   "t": 1798571668.893774,
+   "tk": null,
+   "w": [
+    "16",
+    "ionq",
+    "major",
+    "milestone",
+    "skyrockets",
+    "street",
+    "wall"
    ]
   },
   "80f8bc7ba4cf": {
