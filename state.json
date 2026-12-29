@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798470737.996515,
-   "title": "WisdomTree Interest Rate Hedged U.S. Aggregate Bond Fund declares monthly distribution of $0.0800",
-   "ts": 1798470212.0,
-   "url": "https://seekingalpha.com/news/4686924-wisdomtree-interest-rate-hedged-us-aggregate-bond-fund-declares-monthly-distribution-of-00800?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "AMBCrypto",
-   "t": 1798470737.996515,
-   "title": "Crypto stocks lose 50% in 2026 as investors pivot to AI – The biggest losers are…",
-   "ts": 1798470056.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdXhLSWtDcW1ObG9mQVdvTjloZUpWQ1paUFlfaU1CUlMtZ2ZWVDQwcFotbVpaMkVmQTlQam1jeGdCY2UwZi02SzdLMHJESXh4cEs5RnZnajRFYW12azZ5Ul9Kc2xJLXRyMDdQN0ZncUhyTFlIV3l3UFNuRHVwVzZxZ1RhTW04VzhrUmFBbTdwalBuZFFsd3EzTG1iY1hRNmJEN1E?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "iPhoneAddict.fr",
    "t": 1798470737.996515,
    "title": "AAPL : Apple pourrait atteindre 6 000 milliards de dollars en Bourse dès 2027, avant Nvidia et Google",
@@ -979,6 +961,24 @@
    "title": "Is Elon Musk’s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch",
    "ts": 1798545851.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEhLQzg2UHMyWXUxekRhbVF3eFJqRG9MOUwzd05YWmlTbUdibUhVcjRXZEluQ1pzcWNab1pheTJtWFVSMFAtRzdTODZGNG12bnNNQ3VFTGgyd25LYVR5VnNKc2lvbjQtVTZLTURQZGxqa2xUdXdnZkF0YmEyOWp3alJKdkFxVVJ1UXBqLWF4TGFwMUNVdnh2Vg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1798549162.801552,
+   "title": "Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift",
+   "ts": 1798547555.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYVp4N0hxby1SbVRqQW5XY2lSaVJjeHJfY0lueUdGcU4wODZoeEExT3NPM2VTOElndnhpSEhpZUVBYWZBbTFXQW9KYWZ1ZVVDbUVqMkY4aThSbzZMWGtSMmMzUDBLYXhJZ2x3bGNIYmV0aFRmQWw0dlhqbXd3VzNNZVc1YjRXeVQ5b1A0TXg1SHJvQmFWc0VPbnBvX08?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Trefis",
+   "t": 1798549162.801552,
+   "title": "Amazon’s Anthropic Stake Could Lose $110 Billion",
+   "ts": 1798546799.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb3NjUGFKUUV4SVk2MEJjSEZoS1hpMWlDYXQ2WXJSazhzaEpvSF9FMms4YW9Ra18zNUJxRWtOZ0Q1bERKNDMxeHZXdGEtcmZXWVJoZTNOaUVWWmhDaF90TEZXaDVLLVFhVTgzZGlpNU03Z3BvaVBaZVcwSlk3d2V1VEZzSGhpS3ctVUcyakViWDJ4c2FLRHViVlF2YUVpc3RiS2JjVzlqdnhjVktG?oc=5"
   }
  ],
  "journal": [],
@@ -1120,7 +1120,6 @@
   "86ba5034cd71": 1798230270.242147,
   "880e7f7931b8": 1798482410.709667,
   "886af3bf7556": 1798488864.298134,
-  "899003ae0e1c": 1798203498.74645,
   "8a857ef7d77c": 1798547995.448714,
   "8a87782cab01": 1798443704.698053,
   "8c3e1043af50": 1798445952.912823,
@@ -1155,6 +1154,7 @@
   "b68c06d6605b": 1798487410.161198,
   "b899562c174c": 1798464125.909236,
   "bb4af22c7d3f": 1798460925.0286,
+  "bb73537b3516": 1798549162.801552,
   "c0d3ccab756a": 1798467958.38416,
   "c0d83d878667": 1798527566.549687,
   "c251eda4a16b": 1798443704.698053,
@@ -1166,6 +1166,7 @@
   "cb5e683b44c2": 1798548792.185133,
   "ce915df24b97": 1798475794.569379,
   "cfaa12c78d07": 1798447530.222882,
+  "d0150d2d5609": 1798549162.801552,
   "d1618147da73": 1798461553.370907,
   "d3568f468b85": 1798540902.699856,
   "d48d087b9da5": 1798450924.683684,
@@ -2966,20 +2967,6 @@
     "why"
    ]
   },
-  "899003ae0e1c": {
-   "t": 1798203498.74645,
-   "tk": null,
-   "w": [
-    "1",
-    "2027",
-    "amd",
-    "better",
-    "buy",
-    "metric",
-    "nvidia",
-    "shows"
-   ]
-  },
   "8a857ef7d77c": {
    "t": 1798547995.448714,
    "tk": null,
@@ -3487,6 +3474,23 @@
     "while"
    ]
   },
+  "bb73537b3516": {
+   "t": 1798549162.801552,
+   "tk": null,
+   "w": [
+    "115",
+    "126",
+    "billion",
+    "family",
+    "gift",
+    "holds",
+    "huang",
+    "jensen",
+    "million",
+    "nvidia",
+    "still"
+   ]
+  },
   "c0d3ccab756a": {
    "t": 1798467958.38416,
    "tk": null,
@@ -3680,6 +3684,19 @@
     "ltd",
     "mogul",
     "surges"
+   ]
+  },
+  "d0150d2d5609": {
+   "t": 1798549162.801552,
+   "tk": null,
+   "w": [
+    "110",
+    "amazon",
+    "anthropic",
+    "billion",
+    "could",
+    "lose",
+    "stake"
    ]
   },
   "d1618147da73": {
