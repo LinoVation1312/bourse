@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Livemint",
-   "t": 1798535272.583913,
-   "title": "Cyient DLM shares have crashed over 35% in the past three trading sessions…lets understand why and what lies ahead.",
-   "ts": 1798531879.0,
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNSldpdHNkbEZ5UFNBS2Yxb2hyM2g2dzJPOGhnRGFMMi1SZWNqWnhwMWc3YnY2dDREa2pVXzFZUTZ3Z3FjaVJsRFV1TmNOQURBakVIWGVuQllSNWhsMVFiWTEyOWpDeUpnZ2pfek90MGl3TFFGclI1MW5Nd3pWQVptN2RKRndIY1V6QVQyRVVBQkhYOVRCNDFMUURXaXFudXNxakkzTTBXWFlWU2NFY051U2xRM0dyTWo1TDRDUjJvdmFyNkhHZTJoa0RuSHhBTUtVakNQbTFYaHNhQWhkNnZPLTNFT3lzekstQXZrSGR0al9jYUwzTUNHV2ZJb2IzZ0x2M2lEMHN0UTVyblpfMDN6SdIBlgJBVV95cUxPOTZYZllMcWk5YW5lemExWlpPMlNhTElfeHBhTDlQTG1xRy1JMXdEeF82TFFMS0FBTWdLM3c1SWNlM2NkTnBqeVF4dklxdk9ZSDJGc0RWTmUyT0tlcHF2dkZtTlJ5V0ZwbFFSVUd5ekxVVnFLSENCeWlDQjgweE9FS2JJLXM3cUdrbXdsekFuY0lNdW9hNlBLeTRTUXViZHVTdDN6enNkS1ZiMkhmdzhZaC1tNDNXRjZ4ZHV3bmVHdHZ6dGhtb0RfU0dObTlMTHZMRS1jdzUwQVAyNzFHcnkwcVRrUUd5STNSRlNfQkNPY05PckJLdkx3SlhFRG5KTS1sbnlLdVB1XzcyZzYwZkUyem41NHpkQQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Trefis",
    "t": 1798535272.583913,
@@ -979,6 +970,15 @@
    "title": "Nvidia face une concurrence croissante alors que ses clients évaluent Google et AMD",
    "ts": 1798578000.0,
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV0hWUnZQRHNhdS16YXFSMTd0c2Job3YzS1dsX09tbURWYjgzRkp2WUl3VjdnMkhQb3JhWTJ1M3BkS1Bhdjg0T2ZzZ1ZoY24zT0U4UVNyMmZJeURHQXAzVFRvLWdOR2ZjNUhHV081eFdZNVNHWF9OblhTOVpqdmVBOEdDRGdUYU51TFZJcW14V0tpTDkxWm5XalFYN2xZVVpOVWJjNnpiaWczVjc2bmtDUlYzTFU5c29IX0VtMFRBTElzMlpfNGFzbFU3LVJjamF2RlNhLVFn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Independent",
+   "t": 1798579079.849976,
+   "title": "Trump suggests stock market motive behind his military strikes: ‘Cuba rally?’",
+   "ts": 1798578600.0,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRDRExVTzBtSWRIWFBXaDF4eEEyVW44YnFSbWVmakFEMjdycTFtMHR3ekY4MXVnNnFQU1F6WWpzbnptTU9iNDJPX1E3Q285ODRnMVRwQllLUGZPcGhUNjBXZmpJNGlyNjl3bEJCUUgzeFZ5M1NyRUppa2ZRRzdxSmFhUXZHbWNCQnBoTndXTXVlZUV6MVl1Z1AxZEhReW9Idkd5NWdzem1ndw?oc=5"
   }
  ],
  "journal": [],
@@ -1076,6 +1076,7 @@
   "3df919714d95": 1798444109.057824,
   "3ef93ae413fc": 1798476212.597588,
   "3f4d164a95a1": 1798451317.307967,
+  "402a50f50b01": 1798579079.849976,
   "42fe936de653": 1798460071.802103,
   "439f8e83b411": 1798542279.450994,
   "48c536edbad3": 1798469593.11158,
@@ -2241,6 +2242,22 @@
     "plan",
     "tariffs",
     "thei",
+    "trump"
+   ]
+  },
+  "402a50f50b01": {
+   "t": 1798579079.849976,
+   "tk": null,
+   "w": [
+    "behind",
+    "cuba",
+    "his",
+    "market",
+    "military",
+    "motive",
+    "rally",
+    "strikes",
+    "suggests",
     "trump"
    ]
   },
