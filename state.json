@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Inquirer.net",
-   "t": 1798539960.70423,
-   "title": "PSEi ends 2026 down 5.42% despite four-day rally",
-   "ts": 1798537380.0,
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX085MUgwSmZHRXdmbG9jelJfUWNFNEs1S1VoQWNIbUdiRHlWS3RxX0hZV0FuMWNlejB4NE9BZVlvMEZKbE4zX05qdmVBd0QweWdiRmwzU2VYVWU3ZnhpcjlNNHI0MFN5dURiTjhvQmVHSXdiamNwNENjb2JOV04wMXRnVXFHR3BkVE5LetIBkgFBVV95cUxQLTQ5VG9idFdGSXM1X21rV0dwbzRGSFc0eTVlNUppZjNIdk5HckdYWmgwWlpfRUdtRGRRSlpRZ1E0aDlLSEx5bGkzYk5EaWc4akh0bk5FVEEtUmVNRkszTTdvRVF3eTN6TjlpWkxiVm5zc29GYlB4TWQ1Z2NBMndZSmUwRXJLZ0cxWFFhTEVtR1FNQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Reuters",
    "t": 1798540466.522659,
    "title": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha - Reuters",
@@ -979,6 +970,15 @@
    "title": "Alphabet, Nvidia and Micron Drag the US Stock Market Lower",
    "ts": 1798580025.0,
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGpzWE1MUlNaZjRMeDFJY1pmSDU2TkJaVXpXdnJZQWdQd055SmNRREhuTVkzX2pIbnNRWFlRa0hVSUVQdFRCOHM4RWtnM0o4NTl2QmJ0QmNiOUJvM21RN1lmaGZKVkdxMTlzemx0Y2o5a1JjZk05YlZzSzFTOUVCRjBn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798582403.320835,
+   "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+   "ts": 1798580340.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQODZuMHRpVUhDNVJQOGU0OGZibU9VOS1QWFV2RWRiMGZ5aGNCRHVPQkJTQXdMcXM2c3U0aTg2NFY3VnJSbVBDVnJ5ZGMyLTFXM2ZaMEV2SFkzQWZHN2phOUdWRkJsNHZXTU1uaWZtbXYzNlNkWWE5M2E1S0o3ZHMwSF9HSmxxbDdyZnRrQWw3UHNiTUs2UXhQeFNVUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1089,6 +1089,7 @@
   "539a2154aa75": 1798555485.640161,
   "53a22f47ac89": 1798551941.846029,
   "55f5116e3071": 1798575195.811693,
+  "55fa511be03b": 1798582403.320835,
   "5640d7df486f": 1798525219.547813,
   "56e82311a1e9": 1798567544.385513,
   "57e1cc31e711": 1798555485.640161,
@@ -2465,6 +2466,20 @@
     "spacex",
     "talk",
     "year"
+   ]
+  },
+  "55fa511be03b": {
+   "t": 1798582403.320835,
+   "tk": null,
+   "w": [
+    "2027",
+    "bloom",
+    "energy",
+    "micron",
+    "mizuho",
+    "nvidia",
+    "picks",
+    "top"
    ]
   },
   "5640d7df486f": {
