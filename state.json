@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "PrimeXBT",
-   "t": 1798482410.709667,
-   "title": "Caterpillar Stock Plunged Nearly 8% as Nscale Paused a Data Center Project",
-   "ts": 1798480987.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPajVhRHFRUjFQZmpqaHJFM3lCUGRIM3h2Wm04QnJMcEtCSjhfSWRfOUd2SHlXSE1wVWlVVjJ2T0J4enhTd1kxaDRtZWtlQklrVmp5clI1dTRKUEQyWTJuMnl3VnJLOFo5UlJIcVpKdE94UTRuN1NfMThMS3FKMHN6WnV3X2dfM05lWHVJUmF6bjJKeG01d2pzVHVHUVpqYW4wcVE?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "SpaceX stock rises after seeking approval to bring Starlink-like network to the moon",
    "ts": 1798560604.0,
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTC1YejJMWVE1djFJUzVRWC11Rkc2SWttMjEyWXJYNUNYV283NHdUeXJKR0JmMm4xMjFVVVo3SnFXNmdQQWgxME0yeHNxM01EUFRXY21Pdm5LZWZmMVBvTzc3VHc3MURIVDU3dnFfVi0wSlJYbnFSMDdxQUI0SEE4TTk4dTBveGJnaXcycjQzTVdodXJyOGtZSTR6Z2JBbk5od1RaVy11cURIaktHM0RZbk5MUjVUWW1UcS1EV01sSlYtek5nS21GN2tqM0doS0d6enAzN21FdnVQUmdY?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1798561560.4527,
+   "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+   "ts": 1798560960.0,
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html"
   }
  ],
  "journal": [],
@@ -1054,6 +1054,7 @@
   "3051398c377f": 1798528369.818522,
   "307bd9f1e6a2": 1798551941.846029,
   "330e1e92d115": 1798466227.987169,
+  "335013349979": 1798561560.4527,
   "33ae27f5cb96": 1798476212.597588,
   "34505271b1cd": 1798450527.817245,
   "350c6c2b4bca": 1798473573.431765,
@@ -1912,6 +1913,21 @@
     "cuba",
     "futures",
     "sink"
+   ]
+  },
+  "335013349979": {
+   "t": 1798561560.4527,
+   "tk": null,
+   "w": [
+    "alphabet",
+    "anthropic",
+    "breach",
+    "cyber",
+    "moves",
+    "next",
+    "our",
+    "plus",
+    "spacex"
    ]
   },
   "33ae27f5cb96": {
