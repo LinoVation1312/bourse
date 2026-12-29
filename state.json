@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "CNBC",
-   "t": 1798467958.38416,
-   "title": "Trump says he will let export control bill become law without his signature",
-   "ts": 1798467673.0,
-   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Seeking Alpha",
    "t": 1798467958.38416,
    "title": "VYM: A Diversified Dividend Anchor As Rate Hikes Test The Market (NYSEARCA:VYM)",
@@ -979,6 +970,15 @@
    "title": "Banks lead losses in Indian shares; elevated oil prices dent sentiment",
    "ts": 1798539492.0,
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcXBpb0xaeGhGVnRXUFJ5SDlmQy1VVmF6aFEzMmtUVnYxUjc2ZTcwbXdhM2NHRzZxOXlENnZhV2VJWm5EbkdaOEE0VHlwTU80UXNvT1dCU0xlTF9TR3dsdHBycDJsdk0xYURpT2J4VF9Cdm1YbE9IZ05jWS1tUmNjbk1ReThOU0Vfc3Q3NUdfTFd5OXhtN2lGcHZXR2dGQ2M3cC1pOHk4RktlTWxyVlBrNGdRYmpIVG1wbFFfNHpoZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1798541374.960256,
+   "title": "PBF Energy: Fairly Valued After A 33.2% Sell-Off (NYSE:PBF)",
+   "ts": 1798541071.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMVZEVjNZYU9raVlyelJKRGYxQkV4YVg3UHlsNXJyZlE5dmpNT1Q3ODZrOUNfWVR5OTRiTU1HcWJ4cTcyUVBQVUoxX3VMOE9PUmhTM3I0TEtiWlRFVzhwWmpVRXpMREE5cnFQaFhCZGhKZEdiWVRmYXZwOUVXQnkwb19ia1A3aFNDb0Y3RHRqU3ZLMkJFLUc1ckRydFNPa1ZG?oc=5"
   }
  ],
  "journal": [],
@@ -1179,6 +1179,7 @@
   "e14fa7273086": 1798197017.766031,
   "e25e7ce6a9a8": 1798495778.730685,
   "e5f5d081f4cf": 1798439314.066546,
+  "ede56c82399c": 1798541374.960256,
   "eee15c77b790": 1798459084.14048,
   "efb5bd77aa1f": 1798470737.996515,
   "f07085ae5c96": 1798222381.903022,
@@ -3863,6 +3864,21 @@
     "playbook",
     "rates",
     "trade"
+   ]
+  },
+  "ede56c82399c": {
+   "t": 1798541374.960256,
+   "tk": null,
+   "w": [
+    "2",
+    "33",
+    "energy",
+    "fairly",
+    "nyse",
+    "off",
+    "pbf",
+    "sell",
+    "valued"
    ]
   },
   "eee15c77b790": {
