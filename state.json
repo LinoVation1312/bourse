@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798482410.709667,
-   "title": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide",
-   "ts": 1798480417.0,
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTFJtT0RxOXdDakxGdHhnVDE3UmFvb0ZFRzZFOGJMQkF6d0g2MEdXMnNOTktqY010QWVOYmZPSlB6Y2Y1SHJVanZVaDNLdElQMjJzV3lDN1ZGeGxMQzlPQzJHWnB6Z09mYURTTGl1aTM5M3hCQVpob1BNYlo1bnQ1QzhsRTJxUHJSU1RvVnNR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Seeking Alpha",
    "t": 1798484029.243315,
    "title": "Trump Media slides to a new all-time low following nuclear fusion pivot (DJT)",
@@ -979,6 +970,15 @@
    "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
    "ts": 1798560960.0,
    "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798562388.140419,
+   "title": "Elon Musk Expands SpaceX Stock Giveaway After $2.8 Billion Gift",
+   "ts": 1798561218.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWEJMbjJfa01xbUtNd29Gd2U5bXZib1BySEZBOWg5azdDTHFDaTlWdk1ybElxeDdyZVBjdUYzZERycFg3eDdTTUVjUTVyTWtFRURvT2dNUEFXcm91MVNKZk5uWEJUd0lJczhmdnZDODJ0VkJOcmE5WGItWVZhWjVGYk9zQ3UzVEM1UFFfYXc0dVJrQTVKWklfdGhLbw?oc=5"
   }
  ],
  "journal": [],
@@ -1047,6 +1047,7 @@
   "2bfffeb00aab": 1798557901.193812,
   "2c5fea8a1641": 1798464125.909236,
   "2dd9bc4f42e7": 1798470737.996515,
+  "2de885a63c36": 1798562388.140419,
   "2e0c13696d91": 1798451317.307967,
   "2e3ae8883762": 1798464125.909236,
   "2f5163179c2c": 1798450924.683684,
@@ -1810,6 +1811,21 @@
     "milliards",
     "nvidia",
     "pourrait"
+   ]
+  },
+  "2de885a63c36": {
+   "t": 1798562388.140419,
+   "tk": null,
+   "w": [
+    "2",
+    "8",
+    "billion",
+    "elon",
+    "expands",
+    "gift",
+    "giveaway",
+    "musk",
+    "spacex"
    ]
   },
   "2e0c13696d91": {
