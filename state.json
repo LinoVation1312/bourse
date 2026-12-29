@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798484029.243315,
-   "title": "Trump Media slides to a new all-time low following nuclear fusion pivot (DJT)",
-   "ts": 1798483619.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV2hpN05LRDlocHpQS1kwdFR4RFE1VzJVV3djTVVKcVFYVjJFcV9FQU5zR2dpaGJ6UzIwTmVyR3Y2NGhDSjlDSEZqSzVYQzZRUEhaRnV5akJ2ZkF5QWRqMzBkVS1ockQyZ00xSjhPYTE3RXd6S2ZLSWNNaFdNUGFFMzEzNHBPZFF2VUZBTEJ4VDcxU0h6dk1XY3RFanVoNm5jRlJ0QU43WG4wLVFwUmc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1798486999.544013,
@@ -979,6 +970,15 @@
    "title": "Elon Musk Expands SpaceX Stock Giveaway After $2.8 Billion Gift",
    "ts": 1798561218.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWEJMbjJfa01xbUtNd29Gd2U5bXZib1BySEZBOWg5azdDTHFDaTlWdk1ybElxeDdyZVBjdUYzZERycFg3eDdTTUVjUTVyTWtFRURvT2dNUEFXcm91MVNKZk5uWEJUd0lJczhmdnZDODJ0VkJOcmE5WGItWVZhWjVGYk9zQ3UzVEM1UFFfYXc0dVJrQTVKWklfdGhLbw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798562801.54745,
+   "title": "Marelli moves closer to Chapter 11 exit after court approval (KKR)",
+   "ts": 1798562191.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeTZ1T3pPTXoxbUlkdV9QNlk5dHBJdnZmVk1wSUhIcXlFNXRaaUJWNUhhbmRDN19OU1RmWDRteW9XQXV5dzVFZmJBbmJIZnE1VXNmZDVSVmwwbXIwUm8zNTNsbHRZV1M4bEV3S2g0ZEJMMHN6M21YUEY0R0NzaDZWanUtWXhUNEhHbnVYMXRUSUdCeUp3SkJOcHRkWjBaN2M?oc=5"
   }
  ],
  "journal": [],
@@ -1093,6 +1093,7 @@
   "609572778394": 1798458318.313893,
   "62d3d729e82d": 1798472011.73675,
   "633bb991c96b": 1798446640.884696,
+  "6370688168b5": 1798562801.54745,
   "646d3a5dbb79": 1798469968.05694,
   "64b6d19ca625": 1798473573.431765,
   "661685763d49": 1798557901.193812,
@@ -1191,6 +1192,7 @@
   "cb5e683b44c2": 1798548792.185133,
   "cdf88e282561": 1798559813.688893,
   "ce915df24b97": 1798475794.569379,
+  "cf85b75375d2": 1798562801.54745,
   "cfaa12c78d07": 1798447530.222882,
   "d0150d2d5609": 1798549162.801552,
   "d0aa04f9cd25": 1798559059.96488,
@@ -2535,6 +2537,21 @@
     "market",
     "oyo",
     "rally"
+   ]
+  },
+  "6370688168b5": {
+   "t": 1798562801.54745,
+   "tk": null,
+   "w": [
+    "11",
+    "approval",
+    "chapter",
+    "closer",
+    "court",
+    "exit",
+    "kkr",
+    "marelli",
+    "moves"
    ]
   },
   "646d3a5dbb79": {
