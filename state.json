@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "BigGo Finance",
-   "t": 1798469593.11158,
-   "title": "Palantir Stock Surges 20.9% in a Month as Valuation Debate Intensifies",
-   "ts": 1798468500.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15OEVLeTE3UTdDSmJ3eUNseHBsWE5DTk1IckNDWXlkVC0xbkRDS0sxOVo0aXhhUExNdFI2aXJWVHphR1VINWlvMTNLWUdWNmdpcXhZcXpkOWNaNnFQZV9RNTgzS0FOU0pPdjJxTGRZdHRvZjNTdWc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Reuters",
-   "t": 1798469968.05694,
-   "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
-   "ts": 1798460545.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Invezz",
-   "t": 1798469968.05694,
-   "title": "Anthropic stock has jumped after its Nasdaq 100 entry: why it may crash in 2027",
-   "ts": 1798467217.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdGc4eE1jYUhJTnZzMEZBR2RuVWdid2hJN1JOWFBzSVNrRUVrNFdraHVTQUFFdERzREphM1pkbWdPRXl1M095S2Jjd2VmWktJRFlxYXNaRlFYZnJxS1F2Y0Y2Q3JRdjVKR2dNeW5Wb0dTbGg2WFYtaUl6QXg4VW9BTXRDZ0dIbm93RVZrWDhvM3d5eExUbXFXT20wWXpOWlE5STNUWDZ5U2xzTC16VXRIOUtiQkZUWkdi?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "MarketWatch",
@@ -979,6 +952,33 @@
    "title": "US markets today: Meta shares fall continues in pre-market session; Facebook parent doubles AI investment opting layoffs",
    "ts": 1798540633.0,
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN29qdzdXUU1QR0ptVnJGcER3cVJQb1N5ZjVZbUJMckx2R2V6RHQtVER3aDRiVktMVXBzM3VaWktVQk9GQXpyUDlsVzRBcURzNWRVUG1hTEV0YkI5VFhUSnFCNkFJUV82ZUQxR2FsWkRKNGxSRlBScGlwUTRXQy1wUmtvU0hKckRZUHhTVF9CZTJ3MUh5QTZuamxka2hpNzJER3ZHd0V2RmtGcWxaSGhUNGFFOEd0UkM5UkN1SkcxMVkta1ptQ0lHM1VnRUwtNXZZbE81aEVfT01qQmduTzI2UnBHV2RaOW1mLXFOWDZXT0w4c3ZsYXAtNE5XclBua1HSAYQCQVVfeXFMTkFwWEJUSmw2dGhuaWY5Q0M3S05zZFlSQnJGSXA3SWtWRjd6ZEY3SkctRE4ta0FXSTlMbVVHaHdVVmx6eU1kSDJ5Z2JldjJqcW0zQkduc3E2dnF2RnpmemIyT1k5bmRHRmNEbFFyM2NZV183Z0hvX09hczhGbERYUTRBWE81NFhaUy1XY3dkd0xKdDdCejNvTU9iZHNWYjI3VDNlYm9IOU9MQmRIeU4yRTQ3ZTUyel9NbThpem84ejVYX0Z5Z2VzVmNIMFhaOGNoN0FqMDlZcktCdlFuLWtJZEdpcUJkM05yalV6MmVZRUFiTmJwdGRqZ2RhWVN0eGlYS2xfMWw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Opening Bell Daily",
+   "t": 1798544926.501306,
+   "title": "Critical Metals is up 19.4% as rare earth stocks rally",
+   "ts": 1798544846.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONEE1czJKVTczLUJsYkdzTE94dXZKZFdHT1ZfNzNDRmZpM1E4a1hpNHUyV3FZVDhTVTM0LXp2cFVaRHFmM2RYd0Y5R2l1ZzE5SzhvUFZCUExaOWZoemo5V0RtZ0o3UGl2dzdvaGM2RVVmM25PaUFVODFUM0tlel9ubGhZT1U3N3FsOEtqLQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1798544926.501306,
+   "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
+   "ts": 1798544459.0,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOFlhMi15QjNGNGtzc19Mck8xczQyY0c5V2F4alEzblh1Y0xHSExPb3ZiQmN2d19NX1JyODFkd0pERmxQRU5lZm45VUp6WnZuOTlkY0UwOEU4a05HUU9LRkxaemZhdzJuVTB6N1pMMW1LOGlzOHM0SV82UmVXLUZGYm52czZsbVFRdnpn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Idéal Investisseur",
+   "t": 1798544926.501306,
+   "title": "EO2 shares soar 9.5% after returning to a half-year profit",
+   "ts": 1798543860.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVloxQkJYTUZWdDBvNHU4eHpjVDFLRVp6VkJWc2N2UlpTV193SVEzcDY3Vm8zWGtqaTQ5bHFxVUN2Tld2bkI1N0ZZcDVRN0VLOGJhX203UkJwd1BQSHhwNjczSXZBVDJ1bzBuSnVKWGhqOE05ZmJ6M2pfQmJWeEVrWDc2NU8tSlYyZDdadXRnaGd2YmtRYkdvMl9Md0tLdDBDYXlWVjI1MnEyRTl2ZGZ2bmZrTkt6WlE?oc=5"
   }
  ],
  "journal": [],
@@ -1026,6 +1026,7 @@
   "0e042b012d16": 1798525219.547813,
   "0e78025aeddc": 1798472833.152388,
   "119d733c1f9a": 1798465065.056275,
+  "12ab19898640": 1798544926.501306,
   "16760dbfb386": 1798200589.375825,
   "18f0be04aa08": 1798475332.72276,
   "19cd2aed82f7": 1798453617.652037,
@@ -1067,6 +1068,7 @@
   "4606e1366274": 1798207097.462175,
   "483077963814": 1798204634.5186,
   "48c536edbad3": 1798469593.11158,
+  "49d5fb3308cb": 1798544926.501306,
   "4a81f93053e5": 1798199447.840678,
   "4bd72c763f90": 1798492740.086297,
   "4dd944c176cb": 1798491810.423637,
@@ -1107,6 +1109,7 @@
   "77f5074820fa": 1798450924.683684,
   "789382d577e1": 1798453617.652037,
   "7918c594bc76": 1798235232.24426,
+  "79ecf573b633": 1798544926.501306,
   "7d7d5a51e15e": 1798482410.709667,
   "7fb026103b3b": 1798477560.617182,
   "80f8bc7ba4cf": 1798466227.987169,
@@ -1425,6 +1428,19 @@
     "nvidia",
     "slashed",
     "still"
+   ]
+  },
+  "12ab19898640": {
+   "t": 1798544926.501306,
+   "tk": null,
+   "w": [
+    "19",
+    "4",
+    "critical",
+    "earth",
+    "metals",
+    "rally",
+    "rare"
    ]
   },
   "16760dbfb386": {
@@ -2120,6 +2136,20 @@
     "valuation"
    ]
   },
+  "49d5fb3308cb": {
+   "t": 1798544926.501306,
+   "tk": null,
+   "w": [
+    "5",
+    "9",
+    "eo2",
+    "half",
+    "profit",
+    "returning",
+    "soar",
+    "year"
+   ]
+  },
   "4a81f93053e5": {
    "t": 1798199447.840678,
    "tk": null,
@@ -2755,6 +2785,23 @@
     "puts",
     "rbc",
     "warning"
+   ]
+  },
+  "79ecf573b633": {
+   "t": 1798544926.501306,
+   "tk": null,
+   "w": [
+    "2027",
+    "amazon",
+    "analysts",
+    "favorite",
+    "heading",
+    "look",
+    "meta",
+    "shopify",
+    "some",
+    "street",
+    "wall"
    ]
   },
   "7d7d5a51e15e": {
