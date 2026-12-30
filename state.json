@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Bloomberg",
-   "t": 1798640897.755088,
-   "title": "How Cuba Fallout Can Impact US-Canada Tariff Negotiations",
-   "ts": 1798640350.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-30/how-cuba-fallout-can-impact-us-canada-tariff-talks-video"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798642120.553511,
-   "title": "Apple Handed Shareholders $102.1 Billion in Fiscal 2026",
-   "ts": 1798641302.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS3RIdWN1VHVKOGlRcVVZWkJTWVNPa1FtdjVFOC1yeHhqQjZOWEpMbjFYX2ZpdVNVSnIweFdfSkJuSlJwQWV5SC0xWXk3QVdEbEwyRlJGSTBpXzlVaXd3a2FOcmI0M0tCN1NDYzhzODB4RXpTbmxvLXFQamFSOFFLWHFGeGl1eHUwbTg1ZmZFazlzNFNsbmNrYlVOYnc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "XTB.com",
    "t": 1798642120.553511,
    "title": "Bilan Bourse 2026 : Nikkei +21 %, pétrole +40 %, bitcoin -45 %",
@@ -979,6 +961,24 @@
    "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
    "ts": 1798656659.0,
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMks4NmpJbFZZMW5td0VfQVdXNmZONlNHeG1PZm9wV3U5Y05BaE9rcnA1Rm5qcE5YMkFVazZwblAzR2JqRHo1eUwtQy0xTWNVVUhfSjBMaXJfTFZZRVI1QmxwVDcwcVplX0xtWnV6MmhvT2pRUHJsOEgybkFfYkxLZlViNEE1eHo0enJlOEFJXzZZRzZTZHJoTjBHYnpjOGo2UXFmeFVfRXpsV29HbFc2Vm10elYzUktoQ2YwQWJFckhoLTFiaFhnYm1lVktoc0pSMGZxcGw5NW16aWxZdGppek1sVkZGNU5ITDlNNy02TGU3UjdBTXc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1798663822.257001,
+   "title": "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027",
+   "ts": 1798660573.0,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV0VzWE1ZWjh0OTFxYkd3S2UtbnVoZXJLbF9HZi1BVk0wS3BCRUFOM1RhSjlESi1QMjRRSl9FSnJJd25ZTzBJM2U1dTZxdWtYR1ZtMnQySF8yUmEtcWhqeVc2cVhyWGIxNl9reWpvQmNhNFJpc19WMFQ5R2hOQ3RkQ3hGb2w1bmhXYVhJbXotNFZyZkszQ09RUTVkMkJuSUtEYmF0U0NLS0VoVjZ1RGV6VzNwd0hiNlNjWlRQZDU4ZThJZVlWTVJGVFZxS25pWHZJ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Livemint",
+   "t": 1798663822.257001,
+   "title": "Gold Wavers as Traders Look to Fed Minutes for Clues on Rates",
+   "ts": 1798660713.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaHNWSjVKOFRmVDB4UWdicTZwUmI0TFVxUXJTeFhncWpUbjFpZkliSXFNd0dwRmdMY1d3b0FnUVJWSVpsR3dWTl9rQ1ZmMVE3cWdHS2x0VnlyU08zbzV6a1dTVVVRa3oxZndPR2NkN09VaGE0TUEweDVuVTg0NE9SNWprdE5sMk5oSkwwVDlaWDVKMnUzcHlhdGZRMWlMbngwRWdxLTlna0dlaEpGWEZuRlluY9IBuAFBVV95cUxQcVRaazVVVXg0Rkt2Z0tkMWJvR0J1aTUySHprR01ibHVQWkdLc21pcUdIWkN3bnFadjZQenlMcTM4Ny1KaWJ6ajdyTFRYeUFIVGpxM195VDhkbkdaSHc5MTNpZ1Vwb0lXVXFlZGF0S3V0UVJhdXZHa3FmTzdYdm0wbV90XzZQWlRlV1k4a2xTV21YNHF4RU9mVHAyTVp1ajdZSnBBRXRISmw3TmVFd09pYlhrNUF4a2t5?oc=5"
   }
  ],
  "journal": [],
@@ -1414,6 +1414,7 @@
   "e25e7ce6a9a8": 1798495778.730685,
   "e27070236877": 1798563560.102032,
   "e3ee59551fc3": 1798615763.021135,
+  "e3f6283b3eb9": 1798663822.257001,
   "e5f5d081f4cf": 1798439314.066546,
   "e64511f0264a": 1798645350.674647,
   "e7306014489c": 1798566199.22385,
@@ -1428,8 +1429,10 @@
   "ef61529e06ea": 1798611875.666196,
   "ef99615c7a5e": 1798623172.468122,
   "efb5bd77aa1f": 1798470737.996515,
+  "efef1bfe7dd2": 1798663822.257001,
   "f1b5c4e07859": 1798619427.667342,
   "f258778b4334": 1798575195.811693,
+  "f26c79c2098e": 1798663822.257001,
   "f380c3627237": 1798636160.901874,
   "f3d9001ef757": 1798617382.626315,
   "f400fe773b0e": 1798659461.107114,
@@ -7514,6 +7517,20 @@
     "spurs"
    ]
   },
+  "e3f6283b3eb9": {
+   "t": 1798663822.257001,
+   "tk": null,
+   "w": [
+    "clues",
+    "fed",
+    "gold",
+    "look",
+    "minutes",
+    "rates",
+    "traders",
+    "wavers"
+   ]
+  },
   "e5f5d081f4cf": {
    "t": 1798439314.066546,
    "tk": null,
@@ -7761,6 +7778,22 @@
     "return",
     "today",
     "what"
+   ]
+  },
+  "f26c79c2098e": {
+   "t": 1798663822.257001,
+   "tk": null,
+   "w": [
+    "2027",
+    "but",
+    "fed",
+    "gradual",
+    "hikes",
+    "jumbo",
+    "officials",
+    "rate",
+    "see",
+    "table"
    ]
   },
   "f380c3627237": {
