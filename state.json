@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1798645350.674647,
-   "title": "Allot climbs 11%, extending its one-month rally (ALLT)",
-   "ts": 1798645183.0,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN0kwb1B6RllWUkhzYVJlYmRacUhKblJQbXJtazl1N01lWjdWeFlIVG0zMDlreTRZWURGczgxWko0b095TENmc1dXUk4zYk1YTlh5ekEtNzFpNnphRmVnWWtselVMbTBRZTV6WVJvRVJOOGJRVjBWUlh3SU10VWhpU2NEQnNNZ1Y1MXFVNEdseXhSOE01VkE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1798645778.09055,
-   "title": "MKS Inc.: Trading Under 5x 2031 EPS Targets After A 57% Sell-Off In 2026 (NASDAQ:MKSI)",
-   "ts": 1798645120.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUnhZd2djNEJueXlmdWJIMURnYUtwYkwyNVZKUmdTUnhxTmIxcEZiWjQwNG93SDgwTXJsNUQyRXJIR19hTEtRakhaTnRxWS1YYTZ4TFlIeHkwSmhzLWw1amRQR0VOY0llN0FUdlFXcFJJUU1KMmpvcUMtMjFuNEFJdGh4UDNMc1czMmV4Q3NTbUtxaS11dXdLdnNGTlpfQV9wMG85RzRXSnBLR010QWNmbGFUb2h3bDVwc2c?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1798645778.09055,
@@ -979,6 +961,24 @@
    "title": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
    "ts": 1798663745.0,
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Rolling Out",
+   "t": 1798669282.235734,
+   "title": "Fed warns of more painful rate hikes: What to do now",
+   "ts": 1798665786.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeW9saDFSbC0zUjR4TFhTRWVRSmpGd2lMX1ZMdDkxb1BFYldGUGk4ci0xWHhhQ3lEaGJsbWxTcUl1OTY5dDhDeDdKX3phOVdta09oR0xVYjNCTkNmNTFoVUN5TS03TDVNRG11MlI1bXprOFhZSDlvUF84UHZhZXhPTg?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "USA Today",
+   "t": 1798669282.235734,
+   "title": "Hyundai, Lincoln plunge in car brand rankings as Toyota misses top 10",
+   "ts": 1798663980.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTzlBRVZKQ3JXanQtelJGQ0cxVzNOU1A4ODl2TzlFVW9hTVQyN20yaGF0SjJoUHJBSVNkTUc0Z1owa0d3VExHYlljTEpDZWhVb3ZRUUUxdHhhNlM2QjVMMS1EOHlIVkRtRTM3a1lOejhfcEktX2xTTnhMYk84NzN4Q2lsbzVhQUsxM2pFSDFBWjlFZnRrSE1lY1hTTktNNlZhRmJXTXdNc3BhY1NKYVVkTjhVMDZpSUJsbENWQ3ZTN1ItMk91?oc=5"
   }
  ],
  "journal": [],
@@ -1053,6 +1053,7 @@
   "12ab19898640": 1798544926.501306,
   "1372f4152616": 1798657857.739971,
   "13ce181ea572": 1798668820.968668,
+  "14b7745d2bd0": 1798669282.235734,
   "1762dd8b13e3": 1798633787.980407,
   "17743bbdebec": 1798616631.42201,
   "186959783670": 1798567544.385513,
@@ -1454,6 +1455,7 @@
   "f6833b27c7cd": 1798623921.362992,
   "f6851c91d386": 1798558665.830611,
   "f70a25ece809": 1798484029.243315,
+  "f7225d536f5b": 1798669282.235734,
   "f7eb3bf10bd9": 1798629638.972568,
   "f90185f31c12": 1798481087.998774,
   "f91f2f69e9e6": 1798525219.547813,
@@ -2094,6 +2096,20 @@
     "musk",
     "restored",
     "spacex"
+   ]
+  },
+  "14b7745d2bd0": {
+   "t": 1798669282.235734,
+   "tk": null,
+   "w": [
+    "fed",
+    "hikes",
+    "more",
+    "now",
+    "painful",
+    "rate",
+    "warns",
+    "what"
    ]
   },
   "1762dd8b13e3": {
@@ -8094,6 +8110,22 @@
     "traders",
     "two",
     "western"
+   ]
+  },
+  "f7225d536f5b": {
+   "t": 1798669282.235734,
+   "tk": null,
+   "w": [
+    "10",
+    "brand",
+    "car",
+    "hyundai",
+    "lincoln",
+    "misses",
+    "plunge",
+    "rankings",
+    "top",
+    "toyota"
    ]
   },
   "f7eb3bf10bd9": {
