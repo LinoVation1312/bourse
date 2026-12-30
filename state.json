@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798559458.316106,
-   "title": "TSMC: Critical AI-Chip Maker A Bargain After Irrational Sell-Off (NYSE:TSM)",
-   "ts": 1798556638.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3drcHhkZDU2ZHB6Zjg2cl96S1lKTXJmTkhTM2VjeFFYWEpoc2tRTjlhcWlIQnktRzVxd0hhLVhFcldDZFduaWtVc2dsUlFRTUJhelF6WGtsc2thbDVKcnBLNDVLTTA2VU4tdWEyNUZfYndodTVnYlJ0c0JCR1RMVHB3VVN1NVlPcnZJaGxKc0xBOHY3ZDQyZWlBSzZXUWlvY0szQlhJSQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "The Business Standard",
    "t": 1798559813.688893,
@@ -979,6 +970,15 @@
    "title": "Micron Technology Stock Extends A 7-Day Losing Streak To A 17% Loss",
    "ts": 1798620106.0,
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM2o3M3lCZmhlZkUxTy01YTVScEQzYnJKOFlFa0JjbE43SVQtWTRlOHJRa1BlRWRZZUhSeWM0OGprRXZyenpSeE5XcEJ5ZVpTWnlPTzJnckt6VnpuVUFudjMxNjBkRE1vbm5hY2tOa0R0bDE1cWQ2eEZ0YmQyUnNaQWJnUlNuZ2dTRWlvb0lTVlNUcUkxMHJ1cVp6SXJqbWxoQUxfa0tuTlQ0dGtORUF0YUZkNTU2cVVFR0M3TjR4RnpTVjA?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Livemint",
+   "t": 1798622752.49821,
+   "title": "Patanjali Foods shares: What's behind mega 27% stock crash? At 52-week low ahead of board meeting for buyback",
+   "ts": 1798619950.0,
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMmc0RHNIdjhwZ1Eyb1RrWnltQlNOeWVydWJzMVhWZHRrSEMtbXdXcWFzbzZrbTZLSjVmWXlVOUdhV2hSYk5HVDc0S1k0S0hEOG10bVBuUzh4VGZ0bWRKVmotbzdaLUZBcEVpV2ptMFBFV3l4VGpOQzY3cEo0TjBRZ0I5MnZxcGhhaVBjTFJ3RVN6a0xqYjlSa0kyWWVrcVdYVG52dEZRc2NtM2FuOUdkNjk5NldTTy0wdVpNb2ZVY2JxYzRDSkhjcURNMS0xMHo0SnpxcEp1NUNlMVNUMWhSVjV4Z1AzcGZvaU5KVGhhd2ZGUEVOOEc0UHpVMUQ2QjFkS0F1dFpB0gGLAkFVX3lxTE85ZGlDblZxaVJrWi1Sam93TkZHc1d2QjVqOU5LTzVBWVQwQ2toUlVtamczVEVMRDh3bHoxZlJ5LUpjZ3E1R1BQNE5zSTladVNMUUNHMjFXbU5yalBHYkZlNnZrRGVPY1J6OTNpaVRWZWNrRDA2cXJacm1XR1VrNlZVWWZRclozTFdDUHdCWGRfS0M4aWpRdmdaSXlsZlZQb2VFbnZTRms1RXc1Rm91UXc2RFNWYTFiOUJXdUJkQTR1bmtjSU5HMlJvR0s3WDMwOG1Pd1ZCajFkVWd3cC1ja0JudTRDSEVuajA1Ri1yR3plZFp1dDZScm90NVlsemIzR2NMX213b2dBa1FzVQ?oc=5"
   }
  ],
  "journal": [],
@@ -1232,6 +1232,7 @@
   "b899562c174c": 1798464125.909236,
   "bb4af22c7d3f": 1798460925.0286,
   "bb73537b3516": 1798549162.801552,
+  "bd7ca9e250a4": 1798622752.49821,
   "c0d3ccab756a": 1798467958.38416,
   "c0d83d878667": 1798527566.549687,
   "c1b10b5b8def": 1798555087.799174,
@@ -4767,6 +4768,26 @@
     "million",
     "nvidia",
     "still"
+   ]
+  },
+  "bd7ca9e250a4": {
+   "t": 1798622752.49821,
+   "tk": null,
+   "w": [
+    "27",
+    "52",
+    "ahead",
+    "behind",
+    "board",
+    "buyback",
+    "crash",
+    "foods",
+    "low",
+    "meeting",
+    "mega",
+    "patanjali",
+    "week",
+    "what"
    ]
   },
   "c0d3ccab756a": {
