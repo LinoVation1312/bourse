@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Économie Matin",
-   "t": 1798634368.142394,
-   "title": "En 2026, 75 fusions-acquisitions pèsent à elles seules près de 40 % du marché mondial",
-   "ts": 1798633800.0,
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0xYM3YzMnJqNUZHbDl5bDlScHBlWGdTQXBOZnFOcmNFSlU1ZDdJTXNiUlktNWFhczh5NVFZek1XUllKS1AwRlRqbVZ3MkNVZ0xqX0NJSk54NXZWUlZ6WThVUkQzSkw1WmpCRGlFTXI1NzBLanVYdTJnNkRFVFVaSlpSOWtHRk5VWDBJ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "TradingKey",
-   "t": 1798634727.24878,
-   "title": "US Stock Futures Edge Higher as Markets Await Fed Minutes for Guidance",
-   "ts": 1798634369.0,
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS1V0TEQ5YTVFWDR4bUpKTXItbXBLVnJWZEZSUjU4U2NsY1dXYWhhcmlXRmpFLWhvaTZ0MUdXQlpyM1lWRWRPa0d6Wm9RWnRnQW83Y2V2R2lDVWJabElMN21nUjg3Y2RweDlHc2xBejdINjJDYThWZUlNM1o0VTRITGQtNkg4aUpJeUdUSHRObldLYjBJRWVOOGZCZkxDRllWbWw2UEg5YjU3cUZSaXp6OVZTQlBQV1BkT0xaUjlRT3ZuVWRGOXc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "MarketWatch",
-   "t": 1798635109.477349,
-   "title": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
-   "ts": 1798631220.0,
-   "url": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +952,33 @@
    "title": "Fed Minutes: A number of participants noted cybersecurity incidents could exacerbate downside risks|FJ",
    "ts": 1798657306.0,
    "url": "https://t.me/FinancialJuice/155082"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "CNBC",
+   "t": 1798658283.72722,
+   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "ts": 1798658000.0,
+   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "MarketWatch",
+   "t": 1798658283.72722,
+   "title": "Fed officials backed December rate hike and signaled support for future increases after inflation ’stalled,’ minutes show",
+   "ts": 1798657800.0,
+   "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investing.com",
+   "t": 1798658283.72722,
+   "title": "Musk denies Anthropic blocked SpaceX and Tesla, calls relationship \"very good\"",
+   "ts": 1798657360.0,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVC1xNVNkOFRJbTVEUU1mcUs5QUd2U3dKQUFEWDMwNU5TeUFTWHNnRVRYNGVva3RkYzZCNEU1X2NETDZXcmZIRElUczVLWW1lTTZRbm96MENmYW5IeWtTUDgwTm9qVUFQcW9XYm9ZVWdjOEJUYnQ1MzI1QS1EOUk4M3lzT3RIbkRsVTZfYlQxYTJ3VXhEQUJfUlhaa2VqeWJ5aWFmVVpKZjBjaHZ6ZGxpSmVKaFRMUEIyXzZlMDl4TVlmZw?oc=5"
   }
  ],
  "journal": [],
@@ -1065,7 +1065,9 @@
   "1e7aa9cbe146": 1798486999.544013,
   "1edc46e147ad": 1798634368.142394,
   "1f0aa96fd7ce": 1798625369.214513,
+  "1f67c1895266": 1798658283.72722,
   "202777c8ad11": 1798491810.423637,
+  "20ac999ec968": 1798658283.72722,
   "20be818b976e": 1798629638.972568,
   "20f974edca79": 1798564623.404779,
   "20fe52429f32": 1798493148.8263,
@@ -1399,6 +1401,7 @@
   "e64511f0264a": 1798645350.674647,
   "e7306014489c": 1798566199.22385,
   "e984f17e06a9": 1798641735.248305,
+  "ea2997b0b7f8": 1798658283.72722,
   "eaa796573072": 1798639065.197023,
   "eae9c3e2bd2a": 1798637075.114074,
   "ede56c82399c": 1798541374.960256,
@@ -2271,6 +2274,25 @@
     "surge"
    ]
   },
+  "1f67c1895266": {
+   "t": 1798658283.72722,
+   "tk": null,
+   "w": [
+    "ahead",
+    "bigger",
+    "fed",
+    "hikes",
+    "minutes",
+    "more",
+    "moves",
+    "officials",
+    "open",
+    "rate",
+    "see",
+    "show",
+    "some"
+   ]
+  },
   "202777c8ad11": {
    "t": 1798491810.423637,
    "tk": null,
@@ -2289,6 +2311,22 @@
     "nov",
     "number",
     "since"
+   ]
+  },
+  "20ac999ec968": {
+   "t": 1798658283.72722,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "blocked",
+    "calls",
+    "denies",
+    "good",
+    "musk",
+    "relationship",
+    "spacex",
+    "tesla",
+    "very"
    ]
   },
   "20f974edca79": {
@@ -7305,6 +7343,26 @@
     "spcx",
     "targets",
     "week"
+   ]
+  },
+  "ea2997b0b7f8": {
+   "t": 1798658283.72722,
+   "tk": null,
+   "w": [
+    "backed",
+    "december",
+    "fed",
+    "future",
+    "hike",
+    "increases",
+    "inflation",
+    "minutes",
+    "officials",
+    "rate",
+    "show",
+    "signaled",
+    "stalled",
+    "support"
    ]
   },
   "eaa796573072": {
