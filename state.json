@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1798565448.558822,
-   "title": "The Stock Market Faces A Steep Decline In 2027 As The Fed Fights Inflation",
-   "ts": 1798564702.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR2l2RVByNHFaV2VPdWxHTE41a0JKcktPaVlYRmZ5R0VnVndqaGJfcWxVdlNfY3BPcHFLV3ZHdE9UUE9Dd2FGRDZOMFJVZWE4MUNFNVRBVHJRenpJQWNMRE9SeWtOU1Jka3BhQWJZWEEyd2NwanJkTXFjU1dNN3kxa2FNdV9NRHJKVV9OalhuVkl3MUcwZklKekE1NjE3N2lzc0ZaZFBmc2hjbmxILW9INS1jTHV6dw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798565448.558822,
-   "title": "US Airstrike on Cuba Could Affect Stocks, Oil Prices and Retirement Accounts - What Experts Say",
-   "ts": 1798563640.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc1VQYTB4aEVyTzlscFdYQVY3UjY5WnJPMERnbXhITEttTFFiejdtLVlEMjFDQjQ1dXRfTElpMC1qYld6TVJZN3VEb1d5QkNpQjZ5VGFvVlc5TVhzUmxGaFRsTUFnRU4zb1BBN3NjX0ZvSnY3dU15OHVkcDBaZTJjTDlfejhORVdmUTZZZXZPcFhZODg1UTFpOXM0dw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1798565448.558822,
@@ -979,6 +961,24 @@
    "title": "Sherritt and Antilles Gold soar on the stock market amid a possible regime change in Cuba",
    "ts": 1798629331.0,
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYXBEcWdjOW9aeVZQakV3UVdzZlhxZk5GMXpZZ0FJd3VIeWRvVmE0bUdSTHJGUGtfUEFBYWdTR0U4V2ZlcUwwOFlWVUxqU0YwQWdOVnFSTlNPRk1RVlk1TGJETmtMRXRJcnNJTW5ZR3pQU21pQkx4WjhCWEFhOVVpeUlHSzI5SURlWDF4dU5xbzE4OEFiUnpSaGJyOXBXenh0RHBYN244Z0hKWTlVUy1QXzVSd2xnN0tVZXZ5cXVWTHQ4bVU?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "TradingKey",
+   "t": 1798631281.402977,
+   "title": "Samsung, SK Hynix Shares Plunge Over 30% in Q4 as Memory Chip Industry Faces 2027 Earnings Downside Risk",
+   "ts": 1798631242.0,
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ1JmWFhVQ0k5aVZhVXJjZG5zemtPb3k0TDhkNjBRMEVzbUUwTDdsX0U1VHh4YzZLTzlvMmZlcjNXU29iaXBPT2dpTnQzU1lrck1VUm9jVi1fMEx0SUtWMFJlLWdEMFJLQzZxRXprNURKZ0kxNXBrY0x5YnBMSXdTa1Zpa3RhRlRxY3R4ZDZnZlJ6R3REdDBpdE5fd25YNFZSdUxKY1RySUduMXpwMktfZDdtRkN1T2Z4bzNjbmVfRlowUTVNU2FVXw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "tastylive",
+   "t": 1798631281.402977,
+   "title": "The Stock Selloff Spread Beyond Tech. Could Fed Minutes Fuel It?",
+   "ts": 1798628307.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV2JKcVNrclo2ZTFTS2s5Q3IwZExENlJVbGhyeWQ4bER6NGwyYjA1em42OVlXZmp0V2JaNmQwd0hWS0t0R0ljR181MzJ6eGxpVF9YS0RDOGRxc2dOWEwwTnoxWFM5VnpvSjR5enlsVmtCTE96NlJLYWtVQ29GNmlFYld0dVJOeW5icXR2RlYxdEdqamMyTU1Wb0ZpVmcyRDdYQVBLeQ?oc=5"
   }
  ],
  "journal": [],
@@ -1101,6 +1101,7 @@
   "471385a55100": 1798627417.822671,
   "48c536edbad3": 1798469593.11158,
   "49d5fb3308cb": 1798544926.501306,
+  "4ac27b4f85ed": 1798631281.402977,
   "4ba3ded2b20d": 1798571170.745158,
   "4bd72c763f90": 1798492740.086297,
   "4dd944c176cb": 1798491810.423637,
@@ -1279,6 +1280,7 @@
   "da472f42ee9a": 1798565448.558822,
   "da587b509c94": 1798576543.340263,
   "daddb660ccca": 1798626619.959577,
+  "db13e65fef6c": 1798631281.402977,
   "db50d111b750": 1798535272.583913,
   "dc13826bf623": 1798453617.652037,
   "de08d002489c": 1798540466.522659,
@@ -2746,6 +2748,24 @@
     "returning",
     "soar",
     "year"
+   ]
+  },
+  "4ac27b4f85ed": {
+   "t": 1798631281.402977,
+   "tk": null,
+   "w": [
+    "2027",
+    "30",
+    "chip",
+    "downside",
+    "earnings",
+    "faces",
+    "hynix",
+    "industry",
+    "memory",
+    "plunge",
+    "risk",
+    "samsung"
    ]
   },
   "4ba3ded2b20d": {
@@ -5476,6 +5496,20 @@
     "rate",
     "took",
     "trillion"
+   ]
+  },
+  "db13e65fef6c": {
+   "t": 1798631281.402977,
+   "tk": null,
+   "w": [
+    "beyond",
+    "could",
+    "fed",
+    "fuel",
+    "minutes",
+    "selloff",
+    "spread",
+    "tech"
    ]
   },
   "db50d111b750": {
