@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798557901.193812,
-   "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
-   "ts": 1798547818.0,
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3hkNG1kZHdIZHlrd3NXZEpnNm5HWVlSQXZzMjhDUHRXcThDZldDdXZYZUsxc0lHaTlYcUl3cTlBczJQZHlsN3RWUTRtVW5mdEpseGxMZEFZdjJOemszbmhhVExIOS1RZFNMQmdMU1JRSGhIb2ltWTIxVnFrczlLNEtJbXhEeDZIcXkwR3R1NHNRbFZMa2VlSVFleE9VZWhqeGdqSjIzOVVac0tlMXFTOTFaWjI0TXBrTGNoSHhWMWg4X3RlU09RUm9teGxoQXhq?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Financial Times",
-   "t": 1798558282.870026,
-   "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
-   "ts": 1798552802.0,
-   "url": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Seeking Alpha",
    "t": 1798558665.830611,
@@ -979,6 +961,24 @@
    "title": "Laurus Labs shares crash 9%: What's driving pharma stock lower today after multibagger return of 135% in 2026?",
    "ts": 1798616377.0,
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSXl2SmpYMWxCUGo4VGZILVdtYy1qZ3RKZkZvdnBSUmdxaktkZDE5R2VobXZEWUxrUXlVdlowSjlldmpDYWVaaXVQVHJCY3JDMVN0UEVnQ09UZ2pKa3JWc3hxSFlqdThycmtQYWJKdG44Rml6eVh5YV9PcFhxcjZqN192bnZkakVCNkpkLVhoNEZocjRocFh1dkJMUzgtdy10SmpHQmsxc2ZiUF9KTWtHVnFiX2J3MFM4eFVnUlQ5VnEzZWpfQmZleXdkY3lhQ0pNV29DYUxzczE0b1NKdkFZaWEyaENnenFBbFdHVUxfTVF4ZXdLbmgzcG5zRVpnaWZVOHZHa0JR0gGLAkFVX3lxTFA2Qm55WkZOVmRGRmxuTDZXc1hGWlF4SFlrN1lmZ1dwX3RvR3JyVnBCZkcwVzQ4b2FORHhldXp2Z0NZeU5kVHBrUEZQYndBdklESlhyeEpycG85cExoZV9PcHRuY2Q0QVFfYkd1YnpxZmxjaDNXY1VHUmVuU2tGUEtFU29xTWlCWFpuMlZvWkxFa2FSX3ByNlR0anJHU1ZEV29WUnZhVU85anMxNXZTYWhISno0SXpwdjlEaXFETGtqVk43Q3drTXhPSmJzck9MOHhMeHc5MUFYYkxaNVlocGZobFNrVXQwcGVvS0ZJZG1lSURGX2t6YmktMkxyb0lOakpsdUpnR21ieEcyYw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "JournalArta",
+   "t": 1798619845.891071,
+   "title": "D.R. Horton Shares Drop 10.3% as Rate Buydowns Hit Margins",
+   "ts": 1798618793.0,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRFc1TS02U3B3MGttSkZCUUlBQVh1QUUzRTlkdk9jSUFCUzJtejdYSDlzRmh2REh5MTdhY08tVk11OU9HV1JhWXFVcnA5Mkc5VFdQY0RDZVV3Ql9paFRLLVFNYzZWNGNiTW1LcFV4YWlVRHdJN2xUaDVhcGdCVlhua2h5V2UzM29PMWtmV1h1SlNsVTF2dFhZTldYeFNiQmxQWjVWWTlpM3Bidw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1798619845.891071,
+   "title": "SpaceX seeks US approval for Lunarlink satellite network around moon - Reuters",
+   "ts": 1798615110.0,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTRSMnZlZkt2WGdEMkVpQ25yWkVxUUQ4emtZRE9IUF8xTmllR1BHOGZjVUdXcVVNZGFOby1qWEp3RHhWWFVTV1hmUVVtWm1OLTZfTFBuMmRLZVExQ25TU2NDeHh5cndkWFVjNjBkUlh5MFFmN0ZlWUtOZFh2a2sxRzI5aW9KbE1PWHhEWk5fZmMxM25HOFpSdW5CZ2lhSVpnZzJBVjY3emZaQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1176,6 +1176,7 @@
   "91221dd94b8d": 1798466913.086058,
   "922caf417382": 1798564231.963615,
   "94ec77d9bec6": 1798466913.086058,
+  "954f1ab08c39": 1798619845.891071,
   "95513d1d1787": 1798470737.996515,
   "959ec694a359": 1798445952.912823,
   "95fbb1a70f2e": 1798454076.485898,
@@ -1248,6 +1249,7 @@
   "d33f3aceb22c": 1798617001.647197,
   "d3568f468b85": 1798540902.699856,
   "d48d087b9da5": 1798450924.683684,
+  "d4bb7db734b2": 1798619845.891071,
   "d60fc18d1d32": 1798451317.307967,
   "d83ad7c8027b": 1798476994.775347,
   "da472f42ee9a": 1798565448.558822,
@@ -3936,6 +3938,20 @@
     "watch"
    ]
   },
+  "954f1ab08c39": {
+   "t": 1798619845.891071,
+   "tk": null,
+   "w": [
+    "10",
+    "3",
+    "buydowns",
+    "drop",
+    "hit",
+    "horton",
+    "margins",
+    "rate"
+   ]
+  },
   "95513d1d1787": {
    "t": 1798470737.996515,
    "tk": null,
@@ -5002,6 +5018,21 @@
     "tenneco",
     "trading",
     "volume"
+   ]
+  },
+  "d4bb7db734b2": {
+   "t": 1798619845.891071,
+   "tk": null,
+   "w": [
+    "approval",
+    "around",
+    "lunarlink",
+    "moon",
+    "network",
+    "reuters",
+    "satellite",
+    "seeks",
+    "spacex"
    ]
   },
   "d60fc18d1d32": {
