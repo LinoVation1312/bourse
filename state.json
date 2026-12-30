@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1798540466.522659,
-   "title": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha - Reuters",
-   "ts": 1798539623.0,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Livemint",
-   "t": 1798540902.699856,
-   "title": "HUDCO share price jumps 7%, still down 32% in 2026: Relief rally or fresh uptrend? Check support and resistance levels",
-   "ts": 1798537645.0,
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPdWhfVGZJNldhclF0TTZqckw5NndHcnRCZXcwMzNWZGhVR1RXT0p6VTgwN3NTYUhUQU1Pak5BUkdnWWNEc2VEUVJFQmRYdXZUM1RFUklMTFdUaFE4NGY0cmFITWkwNmIxUWZwU3dsSUIwdGR3X2J1TEZmanR0ZkVKYWYySVc3eWsyZlNvdTJOSlR5S0xjM2xpVnp6d28wMUE3SXhGNjZlZmpBdmtlUzRQLUZ1NnlMNXBsV1cxYmZoVlAtVFVnb1E1T1NFSDY1QkxCdExOYW5VemNySFZ5SjJwNEFiX0hsZEVmRnpyS0JXS1hqWUZvUVRCS2FaaUV4NmhlU2RyWTBrSlB6T3dnZkJ0U9IBlgJBVV95cUxPaWhDNUdXa0Jqc2d1MEttWV9ZOV9YNy1LSWpCWldwSEJvS05peVdCOFdrRjh6ZHFab0x1eEV1Q2FkeGYwbjYzY2pSLWlXWmgyNE44elZpeUFjRG9kZHVXUWp4ei03WmtuUlUzUWE5V0I0VWZYaE9RU0xnRUJtQ0wtSDFvTllIcVBWOUp3M3FxWGlPRU9tZUpyaE0yTWdhQWJJOXVzWkJ6X1o4NWhYZnFtUXdqa3BqVGtkd084WHZ6RkRzTllwaGtzTDdmVndNamRiNkxMcksyUG12cFc2cF8xanBXTjJSSklsVVZjMzMxemVsWFkzOG1ua1VMVmlpSFZ6Vnc3NnNPS2d3UGw3Z19iekZZMWtIQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1798540902.699856,
-   "title": "Banks lead losses in Indian shares; elevated oil prices dent sentiment",
-   "ts": 1798539492.0,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcXBpb0xaeGhGVnRXUFJ5SDlmQy1VVmF6aFEzMmtUVnYxUjc2ZTcwbXdhM2NHRzZxOXlENnZhV2VJWm5EbkdaOEE0VHlwTU80UXNvT1dCU0xlTF9TR3dsdHBycDJsdk0xYURpT2J4VF9Cdm1YbE9IZ05jWS1tUmNjbk1ReThOU0Vfc3Q3NUdfTFd5OXhtN2lGcHZXR2dGQ2M3cC1pOHk4RktlTWxyVlBrNGdRYmpIVG1wbFFfNHpoZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1798541374.960256,
-   "title": "PBF Energy: Fairly Valued After A 33.2% Sell-Off (NYSE:PBF)",
-   "ts": 1798541071.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMVZEVjNZYU9raVlyelJKRGYxQkV4YVg3UHlsNXJyZlE5dmpNT1Q3ODZrOUNfWVR5OTRiTU1HcWJ4cTcyUVBQVUoxX3VMOE9PUmhTM3I0TEtiWlRFVzhwWmpVRXpMREE5cnFQaFhCZGhKZEdiWVRmYXZwOUVXQnkwb19ia1A3aFNDb0Y3RHRqU3ZLMkJFLUc1ckRydFNPa1ZG?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "BigGo Finance",
    "t": 1798542279.450994,
@@ -979,12 +943,46 @@
    "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
    "ts": 1798580340.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQODZuMHRpVUhDNVJQOGU0OGZibU9VOS1QWFV2RWRiMGZ5aGNCRHVPQkJTQXdMcXM2c3U0aTg2NFY3VnJSbVBDVnJ5ZGMyLTFXM2ZaMEV2SFkzQWZHN2phOUdWRkJsNHZXTU1uaWZtbXYzNlNkWWE5M2E1S0o3ZHMwSF9HSmxxbDdyZnRrQWw3UHNiTUs2UXhQeFNVUQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "The Economic Times",
+   "t": 1798610890.373272,
+   "title": "Explained: Why Dixon Tech, Cyient DLM, Kaynes, other EMS stocks crashed up to 33% in 3 days. Should you bu",
+   "ts": 1798607760.0,
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQUjd6X1hKZEdfRjQwenFmUDJicGc5c3ZYOF9uZGdCb0NuUTFFc2l5VEVrVUxEcWRTSDhFTWF0Q2JTaW1XQ2g2amE5MWo2dWxiZEt0RTRzbTdhZnBNX1VTb2VVYnlkYnhjdXI5LThCRFEwMGNoRFZHdlVyVXNKWExMVzRKYV85Y2ItMk1RUDlfUzhWMlNjU2dfOFZZTVVvUVV4aUc2MEtIc2N1Z3RCUzRlaEpKU3VGYmU4RV8xSUJsTXVXZjg2ZXdDaWhELXRKajIwVDR0OFo5QS1EeDVzYXNpMmxyekdFc0lodE1iWDhrOHM2NmxMdXdiZGNkdHhnM21YRkNhUHpWVFV6VjZIVWVhQUdhbHhJQdIBlgJBVV95cUxQUjd6X1hKZEdfRjQwenFmUDJicGc5c3ZYOF9uZGdCb0NuUTFFc2l5VEVrVUxEcWRTSDhFTWF0Q2JTaW1XQ2g2amE5MWo2dWxiZEt0RTRzbTdhZnBNX1VTb2VVYnlkYnhjdXI5LThCRFEwMGNoRFZHdlVyVXNKWExMVzRKYV85Y2ItMk1RUDlfUzhWMlNjU2dfOFZZTVVvUVV4aUc2MEtIc2N1Z3RCUzRlaEpKU3VGYmU4RV8xSUJsTXVXZjg2ZXdDaWhELXRKajIwVDR0OFo5QS1EeDVzYXNpMmxyekdFc0lodE1iWDhrOHM2NmxMdXdiZGNkdHhnM21YRkNhUHpWVFV6VjZIVWVhQUdhbHhJQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Livemint",
+   "t": 1798610890.373272,
+   "title": "Expiring IPO Lockups Trigger 40% Drops for Three HK Stocks",
+   "ts": 1798609783.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVUgyU3c4SEJzNkI1amIwazVVUWJ2WHdxNmUya3cyZE5wU1lvdThteXdybXVuV0hsNlVuVnRRNkdkQkp5TWhDTmNKamFNWXlIN21Oa0VqLWIyR19SYjFTbnhxeXk0N0RjbnJHVmc0SV9heGhlMVdRaTNtYmVBMUhDMUJHZGs2TXJ6bV91OHZ3WHhCUDFPNFRlYVB6Njh0a1NENmJhUzJlcVo2MzdoYlHSAbMBQVVfeXFMT3V6V3pKQ2djQnRKTFlyc0dkX0FsSXdxTTJmYWVrS1NlQVhGZ3BEZ05YYWlmc19MY1NBOUJBSmV1bDRhVnowX1Qxb0h6cHZqWndXbkxESVJMdnk0R2tUMkVRTThIdlZyeGN0eXJYcWR0eFYxWHVkQzlvZ0g3QUhubHVVLTl2ZHdYeFRjd2FmWmo0aEt3RjV0VlI2SDFKN2p5RV9IMDFfenQzcDk5dWx6NzBSd3c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Reuters",
+   "t": 1798610890.373272,
+   "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters",
+   "ts": 1798602506.0,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1798610890.373272,
+   "title": "Finnish November GDP rises 0.4% year on year: Statistics Finland|FJ",
+   "ts": 1798610447.0,
+   "url": "https://t.me/FinancialJuice/155029"
   }
  ],
  "journal": [],
- "levels": {
-  "day|2026-12-29|CSIQ|-": 1
- },
+ "levels": {},
  "modes": {
   "date": "2026-12-28",
   "scores": {
@@ -1052,6 +1050,7 @@
   "2bd881c7af8e": 1798472011.73675,
   "2bfffeb00aab": 1798557901.193812,
   "2c5fea8a1641": 1798464125.909236,
+  "2c6db0156091": 1798610890.373272,
   "2dd9bc4f42e7": 1798470737.996515,
   "2de885a63c36": 1798562388.140419,
   "2e0c13696d91": 1798451317.307967,
@@ -1065,6 +1064,7 @@
   "33ae27f5cb96": 1798476212.597588,
   "34505271b1cd": 1798450527.817245,
   "350c6c2b4bca": 1798473573.431765,
+  "357ed580e3b7": 1798610890.373272,
   "35f20ba39ba9": 1798556255.498759,
   "36ad6d779a3a": 1798525219.547813,
   "36ec29f9babc": 1798475794.569379,
@@ -1085,6 +1085,7 @@
   "4bd72c763f90": 1798492740.086297,
   "4dd944c176cb": 1798491810.423637,
   "4f58f5f8a87d": 1798544165.752392,
+  "51067450720b": 1798610890.373272,
   "513dd2d3fa3f": 1798558665.830611,
   "539a2154aa75": 1798555485.640161,
   "53a22f47ac89": 1798551941.846029,
@@ -1253,6 +1254,7 @@
   "f90185f31c12": 1798481087.998774,
   "f91f2f69e9e6": 1798525219.547813,
   "f938fc0edd80": 1798459084.14048,
+  "fa2ea591f1ec": 1798610890.373272,
   "fc9e09778a9f": 1798493552.085094,
   "fd2d65e2b187": 1798469208.110612,
   "fd805bf379f3": 1798568275.076709
@@ -1886,6 +1888,19 @@
     "vehicles"
    ]
   },
+  "2c6db0156091": {
+   "t": 1798610890.373272,
+   "tk": null,
+   "w": [
+    "40",
+    "drops",
+    "expiring",
+    "ipo",
+    "lockups",
+    "three",
+    "trigger"
+   ]
+  },
   "2dd9bc4f42e7": {
    "t": 1798470737.996515,
    "tk": null,
@@ -2093,6 +2108,22 @@
     "streamer",
     "subs",
     "time"
+   ]
+  },
+  "357ed580e3b7": {
+   "t": 1798610890.373272,
+   "tk": null,
+   "w": [
+    "16",
+    "billion",
+    "borrowing",
+    "buy",
+    "chips",
+    "information",
+    "jalapeño",
+    "openai",
+    "oracle",
+    "reuters"
    ]
   },
   "35f20ba39ba9": {
@@ -2393,6 +2424,27 @@
     "pre",
     "session",
     "today"
+   ]
+  },
+  "51067450720b": {
+   "t": 1798610890.373272,
+   "tk": null,
+   "w": [
+    "3",
+    "33",
+    "crashed",
+    "cyient",
+    "days",
+    "dixon",
+    "dlm",
+    "ems",
+    "explained",
+    "kaynes",
+    "other",
+    "should",
+    "tech",
+    "why",
+    "you"
    ]
   },
   "513dd2d3fa3f": {
@@ -4923,6 +4975,21 @@
     "crashes",
     "fears",
     "hack"
+   ]
+  },
+  "fa2ea591f1ec": {
+   "t": 1798610890.373272,
+   "tk": null,
+   "w": [
+    "0",
+    "4",
+    "finland",
+    "finnish",
+    "gdp",
+    "november",
+    "rises",
+    "statistics",
+    "year"
    ]
   },
   "fc9e09778a9f": {
