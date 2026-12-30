@@ -12,7 +12,8 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
    ],
    "regimes": {
     "2026-12-15": "oscillant",
@@ -24,14 +25,15 @@
     "2026-12-23": "calme",
     "2026-12-24": "calme",
     "2026-12-28": "calme",
-    "2026-12-29": "calme"
+    "2026-12-29": "calme",
+    "2026-12-30": "baisse"
    },
    "strategies": {
     "orb": {
      "nom": "Cassure du range d'ouverture",
      "famille": "tendance",
      "base": "orb",
-     "equity": 1000.9408950140787,
+     "equity": 1003.8432888063281,
      "courbe": [
       [
        "2026-12-15",
@@ -72,6 +74,10 @@
       [
        "2026-12-29",
        1000.94
+      ],
+      [
+       "2026-12-30",
+       1003.84
       ]
      ],
      "trades": [
@@ -214,6 +220,20 @@
        "r": -0.4,
        "motif_entree": "cassure basse",
        "motif_sortie": "fin de séance"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 10:30:00-05:00",
+       "sortie": "2026-12-30 11:45:00-05:00",
+       "sens": -1,
+       "qte": 1.3616,
+       "prix_entree": 735.1029,
+       "prix_sortie": 731.5025,
+       "pnl": 2.9,
+       "r": 1.14,
+       "motif_entree": "cassure basse",
+       "motif_sortie": "objectif"
       }
      ]
     },
@@ -221,7 +241,7 @@
      "nom": "Croisement EMA 9/21",
      "famille": "tendance",
      "base": "ema",
-     "equity": 978.5094184288079,
+     "equity": 981.7483619394962,
      "courbe": [
       [
        "2026-12-15",
@@ -262,6 +282,10 @@
       [
        "2026-12-29",
        978.51
+      ],
+      [
+       "2026-12-30",
+       981.75
       ]
      ],
      "trades": [
@@ -460,6 +484,34 @@
        "r": -2.24,
        "motif_entree": "croisement haussier",
        "motif_sortie": "fin de séance"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 10:30:00-05:00",
+       "sortie": "2026-12-30 15:40:00-05:00",
+       "sens": -1,
+       "qte": 1.3311,
+       "prix_entree": 735.1029,
+       "prix_sortie": 729.9459,
+       "pnl": 4.86,
+       "r": 3.94,
+       "motif_entree": "croisement baissier",
+       "motif_sortie": "signal"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 15:40:00-05:00",
+       "sortie": "2026-12-30 15:55:00-05:00",
+       "sens": 1,
+       "qte": 1.3471,
+       "prix_entree": 729.9459,
+       "prix_sortie": 730.2239,
+       "pnl": -1.63,
+       "r": -1.06,
+       "motif_entree": "croisement haussier",
+       "motif_sortie": "fin de séance"
       }
      ]
     },
@@ -467,7 +519,7 @@
      "nom": "Retour à la moyenne (Bollinger/RSI/VWAP)",
      "famille": "oscillant",
      "base": "retour_moyenne",
-     "equity": 950.2897993854461,
+     "equity": 939.6192678619518,
      "courbe": [
       [
        "2026-12-15",
@@ -508,6 +560,10 @@
       [
        "2026-12-29",
        950.29
+      ],
+      [
+       "2026-12-30",
+       939.62
       ]
      ],
      "trades": [
@@ -748,6 +804,48 @@
        "r": -0.37,
        "motif_entree": "excès baissier",
        "motif_sortie": "objectif"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 10:40:00-05:00",
+       "sortie": "2026-12-30 10:40:00-05:00",
+       "sens": 1,
+       "qte": 1.2943,
+       "prix_entree": 734.1668,
+       "prix_sortie": 732.9535,
+       "pnl": -3.57,
+       "r": -2.59,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 10:45:00-05:00",
+       "sortie": "2026-12-30 11:15:00-05:00",
+       "sens": 1,
+       "qte": 1.291,
+       "prix_entree": 733.2967,
+       "prix_sortie": 732.0368,
+       "pnl": -3.63,
+       "r": -2.52,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 12:45:00-05:00",
+       "sortie": "2026-12-30 12:50:00-05:00",
+       "sens": 1,
+       "qte": 1.2902,
+       "prix_entree": 730.9662,
+       "prix_sortie": 729.824,
+       "pnl": -3.47,
+       "r": -2.91,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
       }
      ]
     },
@@ -755,7 +853,7 @@
      "nom": "Adaptative (selon le régime)",
      "famille": "adaptative",
      "base": "adaptative",
-     "equity": 969.858045448753,
+     "equity": 959.091223777462,
      "courbe": [
       [
        "2026-12-15",
@@ -796,6 +894,10 @@
       [
        "2026-12-29",
        969.86
+      ],
+      [
+       "2026-12-30",
+       959.09
       ]
      ],
      "trades": [
@@ -980,6 +1082,48 @@
        "r": -3.54,
        "motif_entree": "excès haussier",
        "motif_sortie": "stop"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 10:40:00-05:00",
+       "sortie": "2026-12-30 10:40:00-05:00",
+       "sens": 1,
+       "qte": 1.321,
+       "prix_entree": 734.1668,
+       "prix_sortie": 732.9535,
+       "pnl": -3.6,
+       "r": -2.56,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 10:45:00-05:00",
+       "sortie": "2026-12-30 11:15:00-05:00",
+       "sens": 1,
+       "qte": 1.3176,
+       "prix_entree": 733.2967,
+       "prix_sortie": 732.0368,
+       "pnl": -3.66,
+       "r": -2.49,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 12:45:00-05:00",
+       "sortie": "2026-12-30 12:50:00-05:00",
+       "sens": 1,
+       "qte": 1.3168,
+       "prix_entree": 730.9662,
+       "prix_sortie": 729.824,
+       "pnl": -3.5,
+       "r": -2.88,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
       }
      ]
     },
@@ -987,7 +1131,7 @@
      "nom": "Cassure du range, 15 min",
      "famille": "tendance",
      "base": "orb",
-     "equity": 998.9900067141183,
+     "equity": 1001.5936561489034,
      "courbe": [
       [
        "2026-12-15",
@@ -1028,6 +1172,10 @@
       [
        "2026-12-29",
        998.99
+      ],
+      [
+       "2026-12-30",
+       1001.59
       ]
      ],
      "trades": [
@@ -1170,6 +1318,20 @@
        "r": -0.4,
        "motif_entree": "cassure basse",
        "motif_sortie": "fin de séance"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 10:30:00-05:00",
+       "sortie": "2026-12-30 11:45:00-05:00",
+       "sens": -1,
+       "qte": 1.3589,
+       "prix_entree": 735.1029,
+       "prix_sortie": 731.7152,
+       "pnl": 2.6,
+       "r": 1.08,
+       "motif_entree": "cassure basse",
+       "motif_sortie": "objectif"
       }
      ]
     },
@@ -1177,7 +1339,7 @@
      "nom": "Cassure du range, 60 min, objectif 3 R",
      "famille": "tendance",
      "base": "orb",
-     "equity": 985.9434526115423,
+     "equity": 989.0547410056,
      "courbe": [
       [
        "2026-12-15",
@@ -1218,6 +1380,10 @@
       [
        "2026-12-29",
        985.94
+      ],
+      [
+       "2026-12-30",
+       989.05
       ]
      ],
      "trades": [
@@ -1360,6 +1526,20 @@
        "r": -0.54,
        "motif_entree": "cassure basse",
        "motif_sortie": "fin de séance"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 10:35:00-05:00",
+       "sortie": "2026-12-30 15:55:00-05:00",
+       "sens": -1,
+       "qte": 1.3426,
+       "prix_entree": 734.3231,
+       "prix_sortie": 730.5161,
+       "pnl": 3.11,
+       "r": 0.87,
+       "motif_entree": "cassure basse",
+       "motif_sortie": "fin de séance"
       }
      ]
     },
@@ -1367,7 +1547,7 @@
      "nom": "Croisement EMA 20/50, 1 trade par jour",
      "famille": "tendance",
      "base": "ema",
-     "equity": 998.4788872290711,
+     "equity": 995.1235069128525,
      "courbe": [
       [
        "2026-12-15",
@@ -1408,6 +1588,10 @@
       [
        "2026-12-29",
        998.48
+      ],
+      [
+       "2026-12-30",
+       995.12
       ]
      ],
      "trades": [
@@ -1466,6 +1650,20 @@
        "r": -0.66,
        "motif_entree": "croisement baissier",
        "motif_sortie": "fin de séance"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 09:45:00-05:00",
+       "sortie": "2026-12-30 09:50:00-05:00",
+       "sens": 1,
+       "qte": 1.355,
+       "prix_entree": 736.8673,
+       "prix_sortie": 735.867,
+       "pnl": -3.36,
+       "r": -2.9,
+       "motif_entree": "croisement haussier",
+       "motif_sortie": "stop"
       }
      ]
     },
@@ -1473,7 +1671,7 @@
      "nom": "Retour à la moyenne, stop large (RSI 25/75, stop 2,5 ATR)",
      "famille": "oscillant",
      "base": "retour_moyenne",
-     "equity": 980.0331572565252,
+     "equity": 972.0481465968066,
      "courbe": [
       [
        "2026-12-15",
@@ -1514,6 +1712,10 @@
       [
        "2026-12-29",
        980.03
+      ],
+      [
+       "2026-12-30",
+       972.05
       ]
      ],
      "trades": [
@@ -1600,6 +1802,34 @@
        "r": -0.25,
        "motif_entree": "excès baissier",
        "motif_sortie": "signal"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 10:45:00-05:00",
+       "sortie": "2026-12-30 11:45:00-05:00",
+       "sens": 1,
+       "qte": 1.3364,
+       "prix_entree": 733.2967,
+       "prix_sortie": 731.3925,
+       "pnl": -4.54,
+       "r": -1.93,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 12:50:00-05:00",
+       "sortie": "2026-12-30 13:50:00-05:00",
+       "sens": 1,
+       "qte": 1.336,
+       "prix_entree": 730.116,
+       "prix_sortie": 729.0379,
+       "pnl": -3.44,
+       "r": -2.76,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
       }
      ]
     },
@@ -1607,7 +1837,7 @@
      "nom": "Adaptative, achats seulement",
      "famille": "adaptative",
      "base": "adaptative",
-     "equity": 1000.5761466869799,
+     "equity": 989.6579623984084,
      "courbe": [
       [
        "2026-12-15",
@@ -1648,6 +1878,10 @@
       [
        "2026-12-29",
        1000.58
+      ],
+      [
+       "2026-12-30",
+       989.66
       ]
      ],
      "trades": [
@@ -1692,6 +1926,48 @@
        "r": -0.49,
        "motif_entree": "suivi de tendance (hausse)",
        "motif_sortie": "signal"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 10:40:00-05:00",
+       "sortie": "2026-12-30 10:40:00-05:00",
+       "sens": 1,
+       "qte": 1.3628,
+       "prix_entree": 734.1668,
+       "prix_sortie": 732.9535,
+       "pnl": -3.65,
+       "r": -2.51,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 10:45:00-05:00",
+       "sortie": "2026-12-30 11:15:00-05:00",
+       "sens": 1,
+       "qte": 1.3595,
+       "prix_entree": 733.2967,
+       "prix_sortie": 732.0368,
+       "pnl": -3.71,
+       "r": -2.45,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 12:45:00-05:00",
+       "sortie": "2026-12-30 12:50:00-05:00",
+       "sens": 1,
+       "qte": 1.3587,
+       "prix_entree": 730.9662,
+       "prix_sortie": 729.824,
+       "pnl": -3.55,
+       "r": -2.83,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
       }
      ]
     }
@@ -1739,6 +2015,10 @@
      [
       "2026-12-29",
       1048.74
+     ],
+     [
+      "2026-12-30",
+      1039.24
      ]
     ]
    },
@@ -1757,7 +2037,7 @@
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
-      "jours": 10,
+      "jours": 11,
       "capital_final": 1000.0
      },
      "par_regime": {
@@ -1773,6 +2053,16 @@
       },
       "calme": {
        "jours": 6,
+       "pnl": 0.0,
+       "jours_positifs": 0,
+       "trades": 0,
+       "gagnants": 0,
+       "rendement": 0.0,
+       "pnl_moyen_jour": 0.0,
+       "taux_reussite": null
+      },
+      "baisse": {
+       "jours": 1,
        "pnl": 0.0,
        "jours_positifs": 0,
        "trades": 0,
@@ -1821,6 +2111,10 @@
       ],
       [
        "2026-12-29",
+       1000.0
+      ],
+      [
+       "2026-12-30",
        1000.0
       ]
      ],
@@ -1842,7 +2136,7 @@
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
-      "jours": 10,
+      "jours": 11,
       "capital_final": 1000.0
      },
      "par_regime": {
@@ -1858,6 +2152,16 @@
       },
       "calme": {
        "jours": 6,
+       "pnl": 0.0,
+       "jours_positifs": 0,
+       "trades": 0,
+       "gagnants": 0,
+       "rendement": 0.0,
+       "pnl_moyen_jour": 0.0,
+       "taux_reussite": null
+      },
+      "baisse": {
+       "jours": 1,
        "pnl": 0.0,
        "jours_positifs": 0,
        "trades": 0,
@@ -1906,6 +2210,10 @@
       ],
       [
        "2026-12-29",
+       1000.0
+      ],
+      [
+       "2026-12-30",
        1000.0
       ]
      ],
@@ -1927,7 +2235,7 @@
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
-      "jours": 10,
+      "jours": 11,
       "capital_final": 1000.0
      },
      "par_regime": {
@@ -1943,6 +2251,16 @@
       },
       "calme": {
        "jours": 6,
+       "pnl": 0.0,
+       "jours_positifs": 0,
+       "trades": 0,
+       "gagnants": 0,
+       "rendement": 0.0,
+       "pnl_moyen_jour": 0.0,
+       "taux_reussite": null
+      },
+      "baisse": {
+       "jours": 1,
        "pnl": 0.0,
        "jours_positifs": 0,
        "trades": 0,
@@ -1992,6 +2310,10 @@
       [
        "2026-12-29",
        1000.0
+      ],
+      [
+       "2026-12-30",
+       1000.0
       ]
      ],
      "trades": [],
@@ -2004,16 +2326,16 @@
      "description": "Chaque lundi à l'ouverture, achat si la semaine précédente a monté et que le cours est au-dessus de sa moyenne 50 j ; revente le vendredi à la clôture. Stop 2 ATR.",
      "base": "sem_elan",
      "metriques": {
-      "rendement": -0.0010900000000000354,
-      "rendement_annuel": -0.028051861152302293,
-      "drawdown_max": -0.0010900000000000354,
-      "sharpe": -7.4827399061515445,
+      "rendement": -0.0024699999999999722,
+      "rendement_annuel": -0.05844159704859475,
+      "drawdown_max": -0.0024699999999999722,
+      "sharpe": -8.07073345754099,
       "taux_reussite": null,
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
-      "jours": 10,
-      "capital_final": 998.91
+      "jours": 11,
+      "capital_final": 997.53
      },
      "par_regime": {
       "oscillant": {
@@ -2034,6 +2356,16 @@
        "gagnants": 0,
        "rendement": -0.00109,
        "pnl_moyen_jour": -0.18,
+       "taux_reussite": null
+      },
+      "baisse": {
+       "jours": 1,
+       "pnl": -1.38,
+       "jours_positifs": 0,
+       "trades": 0,
+       "gagnants": 0,
+       "rendement": -0.00138,
+       "pnl_moyen_jour": -1.38,
        "taux_reussite": null
       }
      },
@@ -2077,6 +2409,10 @@
       [
        "2026-12-29",
        998.91
+      ],
+      [
+       "2026-12-30",
+       997.53
       ]
      ],
      "trades": [],
@@ -2093,16 +2429,16 @@
      "description": "Élan de la semaine avec une position de 2 fois le capital ; la moitié empruntée coûte 6 % par an.",
      "base": "sem_elan",
      "metriques": {
-      "rendement": -0.0024899999999999922,
-      "rendement_annuel": -0.06297314265010567,
-      "drawdown_max": -0.006404765225013542,
-      "sharpe": -1.5694484935126247,
+      "rendement": -0.02039000000000002,
+      "rendement_annuel": -0.3944560645370385,
+      "drawdown_max": -0.024234516006932716,
+      "sharpe": -5.04614958373222,
       "taux_reussite": null,
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
-      "jours": 10,
-      "capital_final": 997.51
+      "jours": 11,
+      "capital_final": 979.61
      },
      "par_regime": {
       "oscillant": {
@@ -2123,6 +2459,16 @@
        "gagnants": 0,
        "rendement": -0.00249,
        "pnl_moyen_jour": -0.42,
+       "taux_reussite": null
+      },
+      "baisse": {
+       "jours": 1,
+       "pnl": -17.9,
+       "jours_positifs": 0,
+       "trades": 0,
+       "gagnants": 0,
+       "rendement": -0.0179,
+       "pnl_moyen_jour": -17.9,
        "taux_reussite": null
       }
      },
@@ -2166,6 +2512,10 @@
       [
        "2026-12-29",
        997.51
+      ],
+      [
+       "2026-12-30",
+       979.61
       ]
      ],
      "trades": [],
@@ -2182,16 +2532,16 @@
      "description": "Chaque lundi à l'ouverture, achat si la semaine précédente a monté et que le cours est au-dessus de sa moyenne 50 j ; revente le vendredi à la clôture. Stop 2 ATR.",
      "base": "sem_elan",
      "metriques": {
-      "rendement": -0.0013600000000000279,
-      "rendement_annuel": -0.034882649055832826,
-      "drawdown_max": -0.0019488501783947454,
-      "sharpe": -3.251359075692005,
+      "rendement": -0.006870000000000043,
+      "rendement_annuel": -0.15452930200187676,
+      "drawdown_max": -0.007455601195294759,
+      "sharpe": -5.701817643242978,
       "taux_reussite": null,
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
-      "jours": 10,
-      "capital_final": 998.64
+      "jours": 11,
+      "capital_final": 993.13
      },
      "par_regime": {
       "oscillant": {
@@ -2212,6 +2562,16 @@
        "gagnants": 0,
        "rendement": -0.00136,
        "pnl_moyen_jour": -0.23,
+       "taux_reussite": null
+      },
+      "baisse": {
+       "jours": 1,
+       "pnl": -5.51,
+       "jours_positifs": 0,
+       "trades": 0,
+       "gagnants": 0,
+       "rendement": -0.00551,
+       "pnl_moyen_jour": -5.51,
        "taux_reussite": null
       }
      },
@@ -2255,6 +2615,10 @@
       [
        "2026-12-29",
        998.64
+      ],
+      [
+       "2026-12-30",
+       993.13
       ]
      ],
      "trades": [],
@@ -2279,7 +2643,7 @@
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
-      "jours": 10,
+      "jours": 11,
       "capital_final": 1000.0
      },
      "par_regime": {
@@ -2295,6 +2659,16 @@
       },
       "calme": {
        "jours": 6,
+       "pnl": 0.0,
+       "jours_positifs": 0,
+       "trades": 0,
+       "gagnants": 0,
+       "rendement": 0.0,
+       "pnl_moyen_jour": 0.0,
+       "taux_reussite": null
+      },
+      "baisse": {
+       "jours": 1,
        "pnl": 0.0,
        "jours_positifs": 0,
        "trades": 0,
@@ -2343,6 +2717,10 @@
       ],
       [
        "2026-12-29",
+       1000.0
+      ],
+      [
+       "2026-12-30",
        1000.0
       ]
      ],
@@ -2364,7 +2742,7 @@
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
-      "jours": 10,
+      "jours": 11,
       "capital_final": 1000.0
      },
      "par_regime": {
@@ -2380,6 +2758,16 @@
       },
       "calme": {
        "jours": 6,
+       "pnl": 0.0,
+       "jours_positifs": 0,
+       "trades": 0,
+       "gagnants": 0,
+       "rendement": 0.0,
+       "pnl_moyen_jour": 0.0,
+       "taux_reussite": null
+      },
+      "baisse": {
+       "jours": 1,
        "pnl": 0.0,
        "jours_positifs": 0,
        "trades": 0,
@@ -2429,6 +2817,10 @@
       [
        "2026-12-29",
        1000.0
+      ],
+      [
+       "2026-12-30",
+       1000.0
       ]
      ],
      "trades": [],
@@ -2448,7 +2840,8 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
    ],
    "regimes": {
     "2026-12-15": "oscillant",
@@ -2460,14 +2853,15 @@
     "2026-12-23": "calme",
     "2026-12-24": "calme",
     "2026-12-28": "calme",
-    "2026-12-29": "calme"
+    "2026-12-29": "calme",
+    "2026-12-30": "baisse"
    },
    "strategies": {
     "orb": {
      "nom": "Cassure du range d'ouverture",
      "famille": "tendance",
      "base": "orb",
-     "equity": 984.2561442035561,
+     "equity": 985.718943468052,
      "courbe": [
       [
        "2026-12-15",
@@ -2508,6 +2902,10 @@
       [
        "2026-12-29",
        984.26
+      ],
+      [
+       "2026-12-30",
+       985.72
       ]
      ],
      "trades": [
@@ -2650,6 +3048,20 @@
        "r": 0.04,
        "motif_entree": "cassure basse",
        "motif_sortie": "fin de séance"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 10:35:00-05:00",
+       "sortie": "2026-12-30 15:55:00-05:00",
+       "sens": -1,
+       "qte": 1.1275,
+       "prix_entree": 673.5553,
+       "prix_sortie": 670.484,
+       "pnl": 1.46,
+       "r": 0.3,
+       "motif_entree": "cassure basse",
+       "motif_sortie": "fin de séance"
       }
      ]
     },
@@ -2657,7 +3069,7 @@
      "nom": "Croisement EMA 9/21",
      "famille": "tendance",
      "base": "ema",
-     "equity": 946.0033011746664,
+     "equity": 948.9886715209226,
      "courbe": [
       [
        "2026-12-15",
@@ -2698,6 +3110,10 @@
       [
        "2026-12-29",
        946.0
+      ],
+      [
+       "2026-12-30",
+       948.99
       ]
      ],
      "trades": [
@@ -2966,6 +3382,34 @@
        "r": 1.22,
        "motif_entree": "croisement baissier",
        "motif_sortie": "signal"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 10:40:00-05:00",
+       "sortie": "2026-12-30 15:35:00-05:00",
+       "sens": -1,
+       "qte": 1.4048,
+       "prix_entree": 673.3953,
+       "prix_sortie": 669.3238,
+       "pnl": 3.72,
+       "r": 1.58,
+       "motif_entree": "croisement baissier",
+       "motif_sortie": "signal"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 15:35:00-05:00",
+       "sortie": "2026-12-30 15:55:00-05:00",
+       "sens": 1,
+       "qte": 1.4189,
+       "prix_entree": 669.3238,
+       "prix_sortie": 670.2159,
+       "pnl": -0.73,
+       "r": -0.38,
+       "motif_entree": "croisement haussier",
+       "motif_sortie": "fin de séance"
       }
      ]
     },
@@ -2973,7 +3417,7 @@
      "nom": "Retour à la moyenne (Bollinger/RSI/VWAP)",
      "famille": "oscillant",
      "base": "retour_moyenne",
-     "equity": 956.8586946101782,
+     "equity": 947.6657550581632,
      "courbe": [
       [
        "2026-12-15",
@@ -3014,6 +3458,10 @@
       [
        "2026-12-29",
        956.86
+      ],
+      [
+       "2026-12-30",
+       947.67
       ]
      ],
      "trades": [
@@ -3170,6 +3618,48 @@
        "r": -2.51,
        "motif_entree": "excès baissier",
        "motif_sortie": "stop"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 09:50:00-05:00",
+       "sortie": "2026-12-30 10:05:00-05:00",
+       "sens": -1,
+       "qte": 1.4128,
+       "prix_entree": 677.2445,
+       "prix_sortie": 676.223,
+       "pnl": -0.56,
+       "r": -0.29,
+       "motif_entree": "excès haussier",
+       "motif_sortie": "objectif"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 10:45:00-05:00",
+       "sortie": "2026-12-30 11:45:00-05:00",
+       "sens": 1,
+       "qte": 1.4225,
+       "prix_entree": 672.2294,
+       "prix_sortie": 670.4143,
+       "pnl": -4.58,
+       "r": -1.92,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 12:55:00-05:00",
+       "sortie": "2026-12-30 13:10:00-05:00",
+       "sens": 1,
+       "qte": 1.4214,
+       "prix_entree": 669.5489,
+       "prix_sortie": 668.1036,
+       "pnl": -4.05,
+       "r": -2.17,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
       }
      ]
     },
@@ -3177,7 +3667,7 @@
      "nom": "Adaptative (selon le régime)",
      "famille": "adaptative",
      "base": "adaptative",
-     "equity": 979.6517551859815,
+     "equity": 966.8157090336417,
      "courbe": [
       [
        "2026-12-15",
@@ -3218,6 +3708,10 @@
       [
        "2026-12-29",
        979.65
+      ],
+      [
+       "2026-12-30",
+       966.82
       ]
      ],
      "trades": [
@@ -3374,6 +3868,48 @@
        "r": 1.89,
        "motif_entree": "suivi de tendance (hausse)",
        "motif_sortie": "fin de séance"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 10:45:00-05:00",
+       "sortie": "2026-12-30 11:45:00-05:00",
+       "sens": 1,
+       "qte": 1.4573,
+       "prix_entree": 672.2294,
+       "prix_sortie": 670.4143,
+       "pnl": -4.65,
+       "r": -1.9,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 12:55:00-05:00",
+       "sortie": "2026-12-30 13:10:00-05:00",
+       "sens": 1,
+       "qte": 1.4562,
+       "prix_entree": 669.5489,
+       "prix_sortie": 668.1036,
+       "pnl": -4.1,
+       "r": -2.15,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 13:15:00-05:00",
+       "sortie": "2026-12-30 14:20:00-05:00",
+       "sens": 1,
+       "qte": 1.4529,
+       "prix_entree": 668.2386,
+       "prix_sortie": 666.8026,
+       "pnl": -4.09,
+       "r": -2.16,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
       }
      ]
     },
@@ -3381,7 +3917,7 @@
      "nom": "Cassure du range, 15 min",
      "famille": "tendance",
      "base": "orb",
-     "equity": 996.5379304095001,
+     "equity": 990.566095784134,
      "courbe": [
       [
        "2026-12-15",
@@ -3422,6 +3958,10 @@
       [
        "2026-12-29",
        996.54
+      ],
+      [
+       "2026-12-30",
+       990.57
       ]
      ],
      "trades": [
@@ -3564,6 +4104,20 @@
        "r": 0.04,
        "motif_entree": "cassure basse",
        "motif_sortie": "fin de séance"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 09:50:00-05:00",
+       "sortie": "2026-12-30 10:30:00-05:00",
+       "sens": 1,
+       "qte": 1.4708,
+       "prix_entree": 677.5155,
+       "prix_sortie": 674.815,
+       "pnl": -5.97,
+       "r": -1.58,
+       "motif_entree": "cassure haute",
+       "motif_sortie": "stop"
       }
      ]
     },
@@ -3571,7 +4125,7 @@
      "nom": "Cassure du range, 60 min, objectif 3 R",
      "famille": "tendance",
      "base": "orb",
-     "equity": 982.0147166711306,
+     "equity": 983.4695307665908,
      "courbe": [
       [
        "2026-12-15",
@@ -3612,6 +4166,10 @@
       [
        "2026-12-29",
        982.01
+      ],
+      [
+       "2026-12-30",
+       983.47
       ]
      ],
      "trades": [
@@ -3740,6 +4298,20 @@
        "r": 0.04,
        "motif_entree": "cassure basse",
        "motif_sortie": "fin de séance"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 10:35:00-05:00",
+       "sortie": "2026-12-30 15:55:00-05:00",
+       "sens": -1,
+       "qte": 1.1249,
+       "prix_entree": 673.5553,
+       "prix_sortie": 670.484,
+       "pnl": 1.45,
+       "r": 0.3,
+       "motif_entree": "cassure basse",
+       "motif_sortie": "fin de séance"
       }
      ]
     },
@@ -3747,7 +4319,7 @@
      "nom": "Croisement EMA 20/50, 1 trade par jour",
      "famille": "tendance",
      "base": "ema",
-     "equity": 985.0481214401265,
+     "equity": 980.7482144360239,
      "courbe": [
       [
        "2026-12-15",
@@ -3788,6 +4360,10 @@
       [
        "2026-12-29",
        985.05
+      ],
+      [
+       "2026-12-30",
+       980.75
       ]
      ],
      "trades": [
@@ -3846,6 +4422,20 @@
        "r": 1.54,
        "motif_entree": "croisement baissier",
        "motif_sortie": "fin de séance"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 10:00:00-05:00",
+       "sortie": "2026-12-30 10:25:00-05:00",
+       "sens": 1,
+       "qte": 1.4547,
+       "prix_entree": 677.1354,
+       "prix_sortie": 675.5544,
+       "pnl": -4.3,
+       "r": -2.04,
+       "motif_entree": "croisement haussier",
+       "motif_sortie": "stop"
       }
      ]
     },
@@ -3853,7 +4443,7 @@
      "nom": "Retour à la moyenne, stop large (RSI 25/75, stop 2,5 ATR)",
      "famille": "oscillant",
      "base": "retour_moyenne",
-     "equity": 981.4878966098458,
+     "equity": 980.1030371730747,
      "courbe": [
       [
        "2026-12-15",
@@ -3894,6 +4484,10 @@
       [
        "2026-12-29",
        981.49
+      ],
+      [
+       "2026-12-30",
+       980.1
       ]
      ],
      "trades": [
@@ -3980,6 +4574,34 @@
        "r": -0.1,
        "motif_entree": "excès baissier",
        "motif_sortie": "objectif"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 13:15:00-05:00",
+       "sortie": "2026-12-30 14:25:00-05:00",
+       "sens": 1,
+       "qte": 1.4687,
+       "prix_entree": 668.2386,
+       "prix_sortie": 666.0167,
+       "pnl": -5.26,
+       "r": -1.72,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 14:30:00-05:00",
+       "sortie": "2026-12-30 15:55:00-05:00",
+       "sens": 1,
+       "qte": 1.4653,
+       "prix_entree": 666.2041,
+       "prix_sortie": 670.2159,
+       "pnl": 3.88,
+       "r": 1.36,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "fin de séance"
       }
      ]
     },
@@ -3987,7 +4609,7 @@
      "nom": "Adaptative, achats seulement",
      "famille": "adaptative",
      "base": "adaptative",
-     "equity": 1006.6479491557997,
+     "equity": 993.6232922440652,
      "courbe": [
       [
        "2026-12-15",
@@ -4028,6 +4650,10 @@
       [
        "2026-12-29",
        1006.65
+      ],
+      [
+       "2026-12-30",
+       993.62
       ]
      ],
      "trades": [
@@ -4086,6 +4712,48 @@
        "r": 1.91,
        "motif_entree": "suivi de tendance (hausse)",
        "motif_sortie": "fin de séance"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 10:45:00-05:00",
+       "sortie": "2026-12-30 11:45:00-05:00",
+       "sens": 1,
+       "qte": 1.4974,
+       "prix_entree": 672.2294,
+       "prix_sortie": 670.4143,
+       "pnl": -4.72,
+       "r": -1.87,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 12:55:00-05:00",
+       "sortie": "2026-12-30 13:10:00-05:00",
+       "sens": 1,
+       "qte": 1.4964,
+       "prix_entree": 669.5489,
+       "prix_sortie": 668.1036,
+       "pnl": -4.16,
+       "r": -2.12,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
+      },
+      {
+       "jour": "2026-12-30",
+       "regime": "baisse",
+       "entree": "2026-12-30 13:15:00-05:00",
+       "sortie": "2026-12-30 14:20:00-05:00",
+       "sens": 1,
+       "qte": 1.4931,
+       "prix_entree": 668.2386,
+       "prix_sortie": 666.8026,
+       "pnl": -4.14,
+       "r": -2.13,
+       "motif_entree": "excès baissier",
+       "motif_sortie": "stop"
       }
      ]
     }
@@ -4133,6 +4801,10 @@
      [
       "2026-12-29",
       1057.27
+     ],
+     [
+      "2026-12-30",
+      1049.26
      ]
     ]
    },
@@ -4151,7 +4823,7 @@
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
-      "jours": 10,
+      "jours": 11,
       "capital_final": 1000.0
      },
      "par_regime": {
@@ -4167,6 +4839,16 @@
       },
       "calme": {
        "jours": 6,
+       "pnl": 0.0,
+       "jours_positifs": 0,
+       "trades": 0,
+       "gagnants": 0,
+       "rendement": 0.0,
+       "pnl_moyen_jour": 0.0,
+       "taux_reussite": null
+      },
+      "baisse": {
+       "jours": 1,
        "pnl": 0.0,
        "jours_positifs": 0,
        "trades": 0,
@@ -4215,6 +4897,10 @@
       ],
       [
        "2026-12-29",
+       1000.0
+      ],
+      [
+       "2026-12-30",
        1000.0
       ]
      ],
@@ -4236,7 +4922,7 @@
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
-      "jours": 10,
+      "jours": 11,
       "capital_final": 1000.0
      },
      "par_regime": {
@@ -4252,6 +4938,16 @@
       },
       "calme": {
        "jours": 6,
+       "pnl": 0.0,
+       "jours_positifs": 0,
+       "trades": 0,
+       "gagnants": 0,
+       "rendement": 0.0,
+       "pnl_moyen_jour": 0.0,
+       "taux_reussite": null
+      },
+      "baisse": {
+       "jours": 1,
        "pnl": 0.0,
        "jours_positifs": 0,
        "trades": 0,
@@ -4300,6 +4996,10 @@
       ],
       [
        "2026-12-29",
+       1000.0
+      ],
+      [
+       "2026-12-30",
        1000.0
       ]
      ],
@@ -4321,7 +5021,7 @@
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
-      "jours": 10,
+      "jours": 11,
       "capital_final": 1000.0
      },
      "par_regime": {
@@ -4337,6 +5037,16 @@
       },
       "calme": {
        "jours": 6,
+       "pnl": 0.0,
+       "jours_positifs": 0,
+       "trades": 0,
+       "gagnants": 0,
+       "rendement": 0.0,
+       "pnl_moyen_jour": 0.0,
+       "taux_reussite": null
+      },
+      "baisse": {
+       "jours": 1,
        "pnl": 0.0,
        "jours_positifs": 0,
        "trades": 0,
@@ -4386,6 +5096,10 @@
       [
        "2026-12-29",
        1000.0
+      ],
+      [
+       "2026-12-30",
+       1000.0
       ]
      ],
      "trades": [],
@@ -4398,16 +5112,16 @@
      "description": "Chaque lundi à l'ouverture, achat si la semaine précédente a monté et que le cours est au-dessus de sa moyenne 50 j ; revente le vendredi à la clôture. Stop 2 ATR.",
      "base": "sem_elan",
      "metriques": {
-      "rendement": -0.0012499999999999734,
-      "rendement_annuel": -0.032105326892078456,
-      "drawdown_max": -0.0012499999999999734,
-      "sharpe": -7.529662314700972,
+      "rendement": -0.0020599999999999508,
+      "rendement_annuel": -0.04897291556937411,
+      "drawdown_max": -0.0020599999999999508,
+      "sharpe": -9.166663121863381,
       "taux_reussite": null,
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
-      "jours": 10,
-      "capital_final": 998.75
+      "jours": 11,
+      "capital_final": 997.94
      },
      "par_regime": {
       "oscillant": {
@@ -4428,6 +5142,16 @@
        "gagnants": 0,
        "rendement": -0.00125,
        "pnl_moyen_jour": -0.21,
+       "taux_reussite": null
+      },
+      "baisse": {
+       "jours": 1,
+       "pnl": -0.81,
+       "jours_positifs": 0,
+       "trades": 0,
+       "gagnants": 0,
+       "rendement": -0.0008100000000000001,
+       "pnl_moyen_jour": -0.81,
        "taux_reussite": null
       }
      },
@@ -4471,6 +5195,10 @@
       [
        "2026-12-29",
        998.75
+      ],
+      [
+       "2026-12-30",
+       997.94
       ]
      ],
      "trades": [],
@@ -4487,16 +5215,16 @@
      "description": "Élan de la semaine avec une position de 2 fois le capital ; la moitié empruntée coûte 6 % par an.",
      "base": "sem_elan",
      "metriques": {
-      "rendement": -0.006080000000000085,
-      "rendement_annuel": -0.1470949358911452,
-      "drawdown_max": -0.011782017757539065,
-      "sharpe": -2.2057131656610545,
+      "rendement": -0.021299999999999986,
+      "rendement_annuel": -0.40800576759300633,
+      "drawdown_max": -0.026914702168487792,
+      "sharpe": -5.09212637161204,
       "taux_reussite": null,
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
-      "jours": 10,
-      "capital_final": 993.92
+      "jours": 11,
+      "capital_final": 978.7
      },
      "par_regime": {
       "oscillant": {
@@ -4517,6 +5245,16 @@
        "gagnants": 0,
        "rendement": -0.00608,
        "pnl_moyen_jour": -1.01,
+       "taux_reussite": null
+      },
+      "baisse": {
+       "jours": 1,
+       "pnl": -15.22,
+       "jours_positifs": 0,
+       "trades": 0,
+       "gagnants": 0,
+       "rendement": -0.015220000000000001,
+       "pnl_moyen_jour": -15.22,
        "taux_reussite": null
       }
      },
@@ -4560,6 +5298,10 @@
       [
        "2026-12-29",
        993.92
+      ],
+      [
+       "2026-12-30",
+       978.7
       ]
      ],
      "trades": [],
@@ -4576,16 +5318,16 @@
      "description": "Chaque lundi à l'ouverture, achat si la semaine précédente a monté et que le cours est au-dessus de sa moyenne 50 j ; revente le vendredi à la clôture. Stop 2 ATR.",
      "base": "sem_elan",
      "metriques": {
-      "rendement": -0.0020200000000000218,
-      "rendement_annuel": -0.051386331290006804,
-      "drawdown_max": -0.002498800575723603,
-      "sharpe": -3.9033128508900847,
+      "rendement": -0.005240000000000022,
+      "rendement_annuel": -0.12008456146166802,
+      "drawdown_max": -0.005717255717255787,
+      "sharpe": -6.311688299206403,
       "taux_reussite": null,
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
-      "jours": 10,
-      "capital_final": 997.98
+      "jours": 11,
+      "capital_final": 994.76
      },
      "par_regime": {
       "oscillant": {
@@ -4606,6 +5348,16 @@
        "gagnants": 0,
        "rendement": -0.00202,
        "pnl_moyen_jour": -0.34,
+       "taux_reussite": null
+      },
+      "baisse": {
+       "jours": 1,
+       "pnl": -3.22,
+       "jours_positifs": 0,
+       "trades": 0,
+       "gagnants": 0,
+       "rendement": -0.00322,
+       "pnl_moyen_jour": -3.22,
        "taux_reussite": null
       }
      },
@@ -4649,6 +5401,10 @@
       [
        "2026-12-29",
        997.98
+      ],
+      [
+       "2026-12-30",
+       994.76
       ]
      ],
      "trades": [],
@@ -4673,7 +5429,7 @@
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
-      "jours": 10,
+      "jours": 11,
       "capital_final": 1000.0
      },
      "par_regime": {
@@ -4689,6 +5445,16 @@
       },
       "calme": {
        "jours": 6,
+       "pnl": 0.0,
+       "jours_positifs": 0,
+       "trades": 0,
+       "gagnants": 0,
+       "rendement": 0.0,
+       "pnl_moyen_jour": 0.0,
+       "taux_reussite": null
+      },
+      "baisse": {
+       "jours": 1,
        "pnl": 0.0,
        "jours_positifs": 0,
        "trades": 0,
@@ -4737,6 +5503,10 @@
       ],
       [
        "2026-12-29",
+       1000.0
+      ],
+      [
+       "2026-12-30",
        1000.0
       ]
      ],
@@ -4758,7 +5528,7 @@
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
-      "jours": 10,
+      "jours": 11,
       "capital_final": 1000.0
      },
      "par_regime": {
@@ -4774,6 +5544,16 @@
       },
       "calme": {
        "jours": 6,
+       "pnl": 0.0,
+       "jours_positifs": 0,
+       "trades": 0,
+       "gagnants": 0,
+       "rendement": 0.0,
+       "pnl_moyen_jour": 0.0,
+       "taux_reussite": null
+      },
+      "baisse": {
+       "jours": 1,
        "pnl": 0.0,
        "jours_positifs": 0,
        "trades": 0,
@@ -4822,6 +5602,10 @@
       ],
       [
        "2026-12-29",
+       1000.0
+      ],
+      [
+       "2026-12-30",
        1000.0
       ]
      ],
