@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1798643582.770539,
-   "title": "Kremlin: Russia's aim is not a short-term ceasefire, but a comprehensive settlement.|FJ",
-   "ts": 1798643333.0,
-   "url": "https://t.me/FinancialJuice/155065"
-  },
-  {
-   "kind": "info",
-   "score": 6,
    "src": "Yahoo Finance",
    "t": 1798643582.770539,
    "title": "‘That Could Be Very Bad for Anthropic,’ Says Ed Yardeni. The Stock Has Soared 67% in a Month. Here’s the New Threat He Sees",
@@ -979,6 +970,15 @@
    "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
    "ts": 1798663802.0,
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdTNMblBYV3U1Z2hhTFlGT3AyM0V4eGR1REJwSEdQRmZHZTZJQmNDTGNEcjVfWHhKT2szOUJDVnh3MlVuUVNxbzFlSjFVeS03UVdKOFh4NXRLbHB6VWVGUGE4T2pXYzJrTUdJM1pmV3ZNZDdwY0VFYVFDcFNjd2kxWHFDRm9CemZmRk9RVlNn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1798666105.045546,
+   "title": "Fed minutes signal more rate hikes ahead in 2027",
+   "ts": 1798660200.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRzI0VUNUbVRBbkJjM1JtQXRpWThuRmIwRnFOZ2Y2aEVGcEJLXzRZeGxEQXNTN0x3S2RDVTdWQkZBZGtfbTd4QVdHMEdIb1VEMWlHOE9YLVlTMnNBZlBITG5sNmNqbHd4NTNPSzlYSWRHcEloWGlndk1vNkpKV2ZoUTBmUmFBMjlQT0F2eDlIeU9NRjdxdFItTA?oc=5"
   }
  ],
  "journal": [],
@@ -1345,6 +1345,7 @@
   "b784fcd0b127": 1798656924.512596,
   "b8224bc16cd2": 1798619427.667342,
   "b899562c174c": 1798464125.909236,
+  "babcfb9b7a87": 1798666105.045546,
   "bb4af22c7d3f": 1798460925.0286,
   "bb73537b3516": 1798549162.801552,
   "bd3596f3cdff": 1798640362.91291,
@@ -6572,6 +6573,20 @@
     "nvidia",
     "revenue",
     "while"
+   ]
+  },
+  "babcfb9b7a87": {
+   "t": 1798666105.045546,
+   "tk": null,
+   "w": [
+    "2027",
+    "ahead",
+    "fed",
+    "hikes",
+    "minutes",
+    "more",
+    "rate",
+    "signal"
    ]
   },
   "bb73537b3516": {
