@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "BigGo Finance",
-   "t": 1798542279.450994,
-   "title": "Taiwan Stock Market Year-End Rally in Sight? Taiwan Weighted Index Rose in 80% of Years in the 20 Days After Christmas Over the Past 15 Years",
-   "ts": 1798540500.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tNElEak9CZFpZZVpkSFhUZnFsT2ZZR1FOMnZzMS1DQTdQSmFKcWU0YnNrRHk3WW1XdHR1aDJUQjFsbk1Rc2praVktOWRCSTdPaW41dlp0WnJvYUZvR3MyUTRuSzY3ZmtudS1wZW1zb0lxa2JFUWc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1798542852.741815,
-   "title": "Tusk: drone that crashed in Poland was Russian Polish Premier Tusk addresses audience in Warsaw|FJ",
-   "ts": 1798542627.0,
-   "url": "https://t.me/FinancialJuice/154949"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "Livemint",
    "t": 1798544165.752392,
    "title": "Saudi Prince Alwaleed’s Kingdom Holding sells $2 billion in global stocks, trims stakes in Meta, Uber, Citigroup",
@@ -979,6 +961,24 @@
    "title": "Finnish November GDP rises 0.4% year on year: Statistics Finland|FJ",
    "ts": 1798610447.0,
    "url": "https://t.me/FinancialJuice/155029"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Kotak Neo",
+   "t": 1798611875.666196,
+   "title": "Dixon Share Price Hit 10% Lower Circuit as HKC Terminates Display Manufacturing JV, Triggering Sharp Sell-Off",
+   "ts": 1798609921.0,
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeHRJdHRETzNkMmp1VmIwX2ZDYmNCbVByQ2ZYSWpORUJUNmVWb0VqeE1nTXRQNXdTeWFHNTVwQkdfNDNFc09GWWxvVWoteDBUSUhQUG15cXpCWmFjRDFiMzRuOEtqZVJUQ2M4eG14a0lXSi1zRUVLai15dDIzUUFVLTdXSFo0WjgtVmljMXZYbFE3Tl94Z2w2aGRndlRBQzhqN1VqZXhzQlZqVlV4REl3Q2lPaXRmMnFzNC1oUVZCT19UcjFnR285N2dIZVk1WVl4RFdfRW04cmRqSDJu?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798611875.666196,
+   "title": "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES",
+   "ts": 1798610760.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTW1kZHhoZGVuSzBjN2ZDd2JaMnROX3drek1QQ0JGbEk5cWZ2cVM3STMxVVg2eUVCd0JNaTBlLUprZWVDUkpjZFNjQ1dKX1FCTk92X0JoSFk4TjJDV3drRXh1SnlGbGk5eXFyZkhITkliMXZmT01fUTJLc1ZCRlUtcWhwZFZQSVZ3UnZqWHcwQ092aHczUFRZeC16TzdUbTFhaHc?oc=5"
   }
  ],
  "journal": [],
@@ -1042,6 +1042,7 @@
   "202777c8ad11": 1798491810.423637,
   "20f974edca79": 1798564623.404779,
   "20fe52429f32": 1798493148.8263,
+  "2137b9ae509f": 1798611875.666196,
   "232918b7843b": 1798472418.013204,
   "2335d00d2f26": 1798493148.8263,
   "2357a6a4d9b8": 1798480542.923405,
@@ -1174,6 +1175,7 @@
   "99404a823ff0": 1798568275.076709,
   "998f24b098a6": 1798472418.013204,
   "9a2ce16134ac": 1798564623.404779,
+  "9a7014d6248a": 1798611875.666196,
   "9bac5e8fef3c": 1798451317.307967,
   "9c77b0e60170": 1798558665.830611,
   "9c79f0b4f72f": 1798563560.102032,
@@ -1245,6 +1247,7 @@
   "e7306014489c": 1798566199.22385,
   "ede56c82399c": 1798541374.960256,
   "eee15c77b790": 1798459084.14048,
+  "ef61529e06ea": 1798611875.666196,
   "efb5bd77aa1f": 1798470737.996515,
   "f258778b4334": 1798575195.811693,
   "f4ad5be6a2de": 1798580629.722308,
@@ -1742,6 +1745,26 @@
     "reveal",
     "upgrade",
     "what"
+   ]
+  },
+  "2137b9ae509f": {
+   "t": 1798611875.666196,
+   "tk": null,
+   "w": [
+    "2026",
+    "bets",
+    "blackberry",
+    "canada",
+    "ces",
+    "crown",
+    "eyes",
+    "market",
+    "nvidia",
+    "powered",
+    "rally",
+    "retail",
+    "street",
+    "wall"
    ]
   },
   "232918b7843b": {
@@ -4878,6 +4901,27 @@
     "triggers",
     "watch",
     "what"
+   ]
+  },
+  "ef61529e06ea": {
+   "t": 1798611875.666196,
+   "tk": null,
+   "w": [
+    "10",
+    "circuit",
+    "display",
+    "dixon",
+    "hit",
+    "hkc",
+    "lower",
+    "manufacturing",
+    "off",
+    "price",
+    "sell",
+    "share",
+    "sharp",
+    "terminates",
+    "triggering"
    ]
   },
   "efb5bd77aa1f": {
