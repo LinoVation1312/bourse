@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "AOL.com",
-   "t": 1798564623.404779,
-   "title": "Broadcom CEO Hock Tan Sold $17 Million of Stock Last Week. The Shares Have Surged 29% in a Month. Should Investors Worry?",
-   "ts": 1798563751.0,
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHWVZzTGpyZVBnVkZvVlh3NlFkS2JwRUNxWGFZOUxLSy0zU1lVekJ4VjhDbjZCQmgwMUkxOUJONXBkTC1ybjJwQ1Q2QXZlMS1DVXByM3gxODV5dWtDOUtHVVNwaDEzWDhUa0IwUEpWVUtXdktBRjZmMFV3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798565077.619555,
-   "title": "19.6% of Families Told the Fed They’d Paid a Loan Late, Up From 12.2% in 2022. Payday Borrowing Rose Too",
-   "ts": 1798564333.0,
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ3FUNDRxelgtQUttdmQ2aHM0eC03RnZUbkhIVUgyNEdqTHgyQUktS2JtRnRtNE1vdFUyTURSNzZ5eUZfaWt5UXQzazVrdnQxOF9henJjWGlnUDQxa1I5dXNiRkk4bDhIdnBLWm1YalpTaGxUSmEyQTlQNWt2YW5MTjVkTmVRT28?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "Seeking Alpha",
@@ -979,6 +961,24 @@
    "title": "ECB's Kocher: No reason to consider emergency measures, Euro zone governments that are in too much debt need to do their homework|FJ",
    "ts": 1798629649.0,
    "url": "https://t.me/FinancialJuice/155055"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "TIKR.com",
+   "t": 1798630487.022108,
+   "title": "A $50 Billion Hedge Fund Has 30% of Its Stock Portfolio in GE Aerospace. It’s Climbed 14% Since Sept. 30",
+   "ts": 1798630327.0,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS1lKbG9QdmJtbFVWYm02cWg3UHZyMlpuMDRsQU9ZZHlvcXhBUUJQaTN2U2V3bnNsc0RIV0xzbUFmMEw3cXVWNXNnbm1QcXhyY05GZnFjNkNtd2E1MVU2Ym9MMDh3Mi1Rd0xtZkRDTWNYMnRHT3pQRndKX2VQdDVCT0RsSEEzdk1mbEJ1YUVrcUxid1d0ak9sZW9ESVRGR2cxVFFIMU5hNVY0NmJGUzVnTUlVcG1Ia01MX29jZ0xIWmpsZWc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CiberCuba",
+   "t": 1798630487.022108,
+   "title": "Sherritt and Antilles Gold soar on the stock market amid a possible regime change in Cuba",
+   "ts": 1798629331.0,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYXBEcWdjOW9aeVZQakV3UVdzZlhxZk5GMXpZZ0FJd3VIeWRvVmE0bUdSTHJGUGtfUEFBYWdTR0U4V2ZlcUwwOFlWVUxqU0YwQWdOVnFSTlNPRk1RVlk1TGJETmtMRXRJcnNJTW5ZR3pQU21pQkx4WjhCWEFhOVVpeUlHSzI5SURlWDF4dU5xbzE4OEFiUnpSaGJyOXBXenh0RHBYN244Z0hKWTlVUy1QXzVSd2xnN0tVZXZ5cXVWTHQ4bVU?oc=5"
   }
  ],
  "journal": [],
@@ -1104,6 +1104,7 @@
   "4ba3ded2b20d": 1798571170.745158,
   "4bd72c763f90": 1798492740.086297,
   "4dd944c176cb": 1798491810.423637,
+  "4f3394aa6e66": 1798630487.022108,
   "4f58f5f8a87d": 1798544165.752392,
   "51067450720b": 1798610890.373272,
   "513dd2d3fa3f": 1798558665.830611,
@@ -1169,6 +1170,7 @@
   "7ffa3c9d285e": 1798571668.893774,
   "8087246154d3": 1798578679.94325,
   "80f8bc7ba4cf": 1798466227.987169,
+  "81e9b808d1da": 1798630487.022108,
   "82435d1560bb": 1798493943.008602,
   "82534192cc4f": 1798561067.929834,
   "82cd31e8650e": 1798565448.558822,
@@ -2790,6 +2792,24 @@
     "why"
    ]
   },
+  "4f3394aa6e66": {
+   "t": 1798630487.022108,
+   "tk": null,
+   "w": [
+    "14",
+    "30",
+    "50",
+    "aerospace",
+    "billion",
+    "climbed",
+    "fund",
+    "has",
+    "hedge",
+    "portfolio",
+    "sept",
+    "since"
+   ]
+  },
   "4f58f5f8a87d": {
    "t": 1798544165.752392,
    "tk": null,
@@ -3814,6 +3834,21 @@
     "shaping",
     "strikes",
     "trump"
+   ]
+  },
+  "81e9b808d1da": {
+   "t": 1798630487.022108,
+   "tk": null,
+   "w": [
+    "antilles",
+    "change",
+    "cuba",
+    "gold",
+    "market",
+    "possible",
+    "regime",
+    "sherritt",
+    "soar"
    ]
   },
   "82435d1560bb": {
