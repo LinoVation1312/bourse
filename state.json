@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1798627020.627874,
-   "title": "RBI report: predicts 46 banks’ capital to risk-weighted assets ratio at 15.6% in March 2028 under baseline scenario|FJ",
-   "ts": 1798626720.0,
-   "url": "https://t.me/FinancialJuice/155049"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Reuters",
    "t": 1798627417.822671,
@@ -979,6 +970,15 @@
    "title": "Wall Street Sees 40% Upside in Amazon. Here’s Why.",
    "ts": 1798651991.0,
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNnM5ZjhQRXV5bTFnYnVsLTdxSHJpY2dHcVRlT09BQ19xaTZZNnQ3eU1obW9tbDN0Wkw0RFViLTMzbktCT3IzMnhkVDZtMjAtRzB0dUZfUWlTcHl1bXg3MVF5VXdHcW55cjdhbjdGRDFRdFE2TGhWZTA4bHR2SGJKYlczTFZsQ1l3NkVUWDZiRjM0TTQ2MEE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1798655215.225007,
+   "title": "Musk: I was the one who briefly cut Anthropic usage off at SpaceX and Tesla over \"tainted data\" dispute. $TSLA $SPCX $ANT|FJ",
+   "ts": 1798654715.0,
+   "url": "https://t.me/FinancialJuice/155075"
   }
  ],
  "journal": [],
@@ -1339,6 +1339,7 @@
   "ce915df24b97": 1798475794.569379,
   "cf85b75375d2": 1798562801.54745,
   "cfaa12c78d07": 1798447530.222882,
+  "cfd9c3f38332": 1798655215.225007,
   "d0150d2d5609": 1798549162.801552,
   "d0875ffd2801": 1798617382.626315,
   "d08ad2d7b8c9": 1798643582.770539,
@@ -1361,6 +1362,7 @@
   "db13e65fef6c": 1798631281.402977,
   "db50d111b750": 1798535272.583913,
   "dc13826bf623": 1798453617.652037,
+  "dd55b84fb603": 1798655215.225007,
   "de08d002489c": 1798540466.522659,
   "de59356cd96a": 1798450527.817245,
   "df0759fe318b": 1798626271.858423,
@@ -6726,6 +6728,29 @@
     "sox",
     "trump",
     "under"
+   ]
+  },
+  "dd55b84fb603": {
+   "t": 1798655215.225007,
+   "tk": null,
+   "w": [
+    "ant",
+    "anthropic",
+    "briefly",
+    "cut",
+    "data",
+    "dispute",
+    "musk",
+    "off",
+    "one",
+    "spacex",
+    "spcx",
+    "tainted",
+    "tesla",
+    "tsla",
+    "usage",
+    "was",
+    "who"
    ]
   },
   "de08d002489c": {
