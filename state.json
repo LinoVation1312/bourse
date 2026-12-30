@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798635109.477349,
-   "title": "Bloom Energy Is Up 28% in a Month. Is SpaceX’s 4.3 GW Permit Filing Really That Good?",
-   "ts": 1798632983.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVHZiOFZMVGNkSEJrTTFiQ3oxN3N2UHRJc2prM3R4aEtkOGllQkY5SXhXUXVjQm96T1EtVkIzQXV2RG01VC1FRl80LWlmRUpTLTQtdm1Jdm80RVdCaDdrdlNmVUJkWVFsYXZ2RnFBRUVQbXJnRndIeXJ1OW5xS1B4Yjg3OXhVbXdXY1NWbzFScEFfMF9jdGY2Rg?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1798635470.295451,
@@ -979,6 +970,15 @@
    "title": "HEICO (HEI-A) Gained 19.16% but Trailed Berkshire by $35.70 on a $1,000 Investment",
    "ts": 1798657731.0,
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkdRZXUyQ3ZDazdEV19vUTItUGpRcmhxYzMwQ2hWM0RrdGI3OUlqb2c1aWVvcDllVG5GLTUtdkN6M2pzWTdORlBHbE1IVnBZYzFveXZiZXBaZGhaVHphQkFXXzM0NUFNZldwV0xYbEV0TnJ1SkpNVGNNLS1ucVcxWUlJdHNjNDV5ZG1iS2ZjaUg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1798659084.596111,
+   "title": "FOMC minutes show 'almost all' —but not all — officials see inflation risks tilted to upside",
+   "ts": 1798658762.0,
+   "url": "https://seekingalpha.com/news/4687699-fomc-minutes-show-almost-all-but-not-all-officials-see-inflation-risks-tilted-to-upside?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1283,6 +1283,7 @@
   "99fb0567f18d": 1798629638.972568,
   "9a2ce16134ac": 1798564623.404779,
   "9a7014d6248a": 1798611875.666196,
+  "9b38195b01ed": 1798659084.596111,
   "9b3e7767d6e7": 1798641735.248305,
   "9bac5e8fef3c": 1798451317.307967,
   "9c13829bda70": 1798613334.695617,
@@ -5620,6 +5621,25 @@
     "rate",
     "sp500",
     "war"
+   ]
+  },
+  "9b38195b01ed": {
+   "t": 1798659084.596111,
+   "tk": null,
+   "w": [
+    "all",
+    "almost",
+    "but",
+    "fomc",
+    "inflation",
+    "minutes",
+    "not",
+    "officials",
+    "risks",
+    "see",
+    "show",
+    "tilted",
+    "upside"
    ]
   },
   "9b3e7767d6e7": {
