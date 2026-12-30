@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Prashant News",
-   "t": 1798629638.972568,
-   "title": "Patanjali Foods shares crash over 23%, wipe out thousands of crores in investor wealth",
-   "ts": 1798626600.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOVh6VFRSV0FmUGptYTFFOTVLakEzSFNwV2hGQXo5bEI3WVphZThqMU1pdXM1T0RFMzk2MWgzd2w3cEtVcDI5ajV6MkJIOFpfanpyT1pYV0pQOTRNMkZmeEhaWWtpcmlCZEZVckdBTVpPSzdLbm5lSUFKSFpVWVpmbnhlV0V4UWdKUUZVN081ZWl0d3lycS1xNXBzaldXdjNUcUU3SWJtdzU3Vm9iLW9tYy04cUg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1798629638.972568,
-   "title": "ECB's Kocher: Markets are now somewhat calmer on French bonds|FJ",
-   "ts": 1798629490.0,
-   "url": "https://t.me/FinancialJuice/155054"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1798629638.972568,
@@ -979,6 +961,24 @@
    "title": "SpaceX shares fall over 3% after Anthropic blocks access to AI models",
    "ts": 1798654620.0,
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQXhiVDlwM1pYQkN5WDhZZDU0SFdGTS12QmRXYzByRE4zTlkwbTgxRnFOMVp3VXV4eU5tRmpXU0l0QUJlUE9ZOXhuLW9aRlltc1pFTmJhTXZBYXBrdTNtUjRVY0pvbXRnRWxsX1BvZUdqbmVnSkl3ZHo5S1JrZVd2MEhLaWpKVzlXQXZXaVZGVExKUUE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1798656924.512596,
+   "title": "Qualys adds 6% amid cybersecurity stock rally after reported Google breach (QLYS)",
+   "ts": 1798656568.0,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOE81MEpod2NXb0tUTTVNNU1xV3VFbmg2a1BQV2dlcl92YVBScmN2UUtzdmJ0NkF3TmlmNTZYaWdzeVNncjR1amRYSmhtQ0RFODNUNUhlNjlkV1hfY29tYkVZTEttdWgyTVBOdHhVdzQ2a3ZTcktQdzh6Sjg1RmZLR1Y2YUFVd0tkdDVkTWp4dURFdlNkRlBmX0FQdTl0UGtiRkM5YnpueWgwd1F4V19WTUY0SVRBenFCME9B?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798656924.512596,
+   "title": "Musk says he, not Anthropic, cut off SpaceX, Tesla access to AI models (SPCX)",
+   "ts": 1798656624.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX1p6WGlIdERjY3VJbVRwR0NBQ3VjcWxTTVV0TjhIS2lDZmVGd2RuejY4dFVfSy01LWtjMFo2MUNMdzRicHFKQTVfNkgxZUt3LUE1YmxLVC1YWG81Rm52cDZKZ21URC1weWRlSnhENWZNaG1yc3lpQlJ3UHM4UVRRY0tfUGZCQVJnV2hVTmlJX1d5OFBxUHMxcEtVU2RiM2EzSGltTVNXWDY?oc=5"
   }
  ],
  "journal": [],
@@ -1100,6 +1100,7 @@
   "335013349979": 1798561560.4527,
   "33ae27f5cb96": 1798476212.597588,
   "34505271b1cd": 1798450527.817245,
+  "34cd74b7924a": 1798656924.512596,
   "350c6c2b4bca": 1798473573.431765,
   "357ed580e3b7": 1798610890.373272,
   "35ed58bae141": 1798621026.926825,
@@ -1108,6 +1109,7 @@
   "36ad6d779a3a": 1798525219.547813,
   "36ec29f9babc": 1798475794.569379,
   "3723c41f6edf": 1798472011.73675,
+  "37773557a272": 1798656924.512596,
   "38dcece04316": 1798644972.438266,
   "39b3bd377298": 1798525219.547813,
   "39bf87c6a109": 1798544165.752392,
@@ -1167,6 +1169,7 @@
   "609572778394": 1798458318.313893,
   "61d6a2f81563": 1798621694.364495,
   "62d3d729e82d": 1798472011.73675,
+  "6323f764c21e": 1798656924.512596,
   "633bb991c96b": 1798446640.884696,
   "6370688168b5": 1798562801.54745,
   "646d3a5dbb79": 1798469968.05694,
@@ -1310,6 +1313,7 @@
   "b5e3ef1a6344": 1798653887.836765,
   "b68c06d6605b": 1798487410.161198,
   "b7692d9a3970": 1798558665.830611,
+  "b784fcd0b127": 1798656924.512596,
   "b8224bc16cd2": 1798619427.667342,
   "b899562c174c": 1798464125.909236,
   "bb4af22c7d3f": 1798460925.0286,
@@ -2733,6 +2737,21 @@
     "worry"
    ]
   },
+  "34cd74b7924a": {
+   "t": 1798656924.512596,
+   "tk": null,
+   "w": [
+    "6",
+    "adds",
+    "breach",
+    "cybersecurity",
+    "google",
+    "qlys",
+    "qualys",
+    "rally",
+    "reported"
+   ]
+  },
   "350c6c2b4bca": {
    "t": 1798473573.431765,
    "tk": null,
@@ -2847,6 +2866,22 @@
     "palantir",
     "systems",
     "years"
+   ]
+  },
+  "37773557a272": {
+   "t": 1798656924.512596,
+   "tk": null,
+   "w": [
+    "access",
+    "anthropic",
+    "cut",
+    "models",
+    "musk",
+    "not",
+    "off",
+    "spacex",
+    "spcx",
+    "tesla"
    ]
   },
   "38dcece04316": {
