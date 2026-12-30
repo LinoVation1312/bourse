@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798547995.448714,
-   "title": "Meta Or Alphabet? Media Fund XLC's Biggest Stock Changed 15 Times Since 2019",
-   "ts": 1798545656.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNnk2MzFteF9SQkVkWWJZVld3aGlfUnF0ZDBhcVEyR3pEemlxY21RczlUUGhkVk8tcGU1N19xaUpNVjhEMVlNTmhmSWFwT3V6aWdSQXY3TFdXSHlnWWdldFlueXE5T3k5Wnc2WHh2U0tEdkZQM1Y4S0hfTkJIVW1lOFdUb2RPTmlGUlJTNC0ySUhOZjlhemtCQTV3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Yahoo Finance",
    "t": 1798548792.185133,
@@ -979,6 +970,15 @@
    "title": "Bitcoin Rises Ahead of Fed Minutes",
    "ts": 1798613171.0,
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOTVhaDlETk9TQjIybWRMdE5FVDdvbEdwTjNvZ0tsbVNDVVZ2TnRjclFPOE00NjBqNlBSUWtneVZfaWplczV1dl9kWG9QaWVfbWJrLVA2UzNja2ttVHpJcjVwZDVQZHgyc0FkOWVxOXFrNUFrR20xSFllMGlKTEFrZUxoUVBrWE1KRzlfSU9tNEI?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "EduBourse",
+   "t": 1798614892.783816,
+   "title": "Bitcoin 2026 : -45 %, deuxième année de baisse d’affilée",
+   "ts": 1798614385.0,
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iS2Z1elFCLU02Tk1sb0xoZDVYZGNfa0xrLUV5aWdDVVliWjBQZzBqdFlvOENUa1g3eHNxa1ktazVSVzNBWXhJTEhqRVFEZUtodm9nTlVvNWtRVmdkcktnRWtUbUZhNVNCSG8tbTA5b0w?oc=5"
   }
  ],
  "journal": [],
@@ -1019,6 +1019,7 @@
   "05bd3d21e106": 1798484029.243315,
   "0638fbcf33f4": 1798494716.512231,
   "071eff8a0510": 1798540902.699856,
+  "07940ea230a4": 1798614892.783816,
   "0811a59d5f0d": 1798481087.998774,
   "084be9b0da0b": 1798476212.597588,
   "0851b495a0e0": 1798445952.912823,
@@ -1404,6 +1405,19 @@
     "still",
     "support",
     "uptrend"
+   ]
+  },
+  "07940ea230a4": {
+   "t": 1798614892.783816,
+   "tk": null,
+   "w": [
+    "2026",
+    "45",
+    "affilée",
+    "année",
+    "baisse",
+    "bitcoin",
+    "deuxième"
    ]
   },
   "0811a59d5f0d": {
