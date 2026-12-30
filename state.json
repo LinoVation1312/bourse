@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Livemint",
-   "t": 1798544165.752392,
-   "title": "US markets today: Meta shares fall continues in pre-market session; Facebook parent doubles AI investment opting layoffs",
-   "ts": 1798540633.0,
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN29qdzdXUU1QR0ptVnJGcER3cVJQb1N5ZjVZbUJMckx2R2V6RHQtVER3aDRiVktMVXBzM3VaWktVQk9GQXpyUDlsVzRBcURzNWRVUG1hTEV0YkI5VFhUSnFCNkFJUV82ZUQxR2FsWkRKNGxSRlBScGlwUTRXQy1wUmtvU0hKckRZUHhTVF9CZTJ3MUh5QTZuamxka2hpNzJER3ZHd0V2RmtGcWxaSGhUNGFFOEd0UkM5UkN1SkcxMVkta1ptQ0lHM1VnRUwtNXZZbE81aEVfT01qQmduTzI2UnBHV2RaOW1mLXFOWDZXT0w4c3ZsYXAtNE5XclBua1HSAYQCQVVfeXFMTkFwWEJUSmw2dGhuaWY5Q0M3S05zZFlSQnJGSXA3SWtWRjd6ZEY3SkctRE4ta0FXSTlMbVVHaHdVVmx6eU1kSDJ5Z2JldjJqcW0zQkduc3E2dnF2RnpmemIyT1k5bmRHRmNEbFFyM2NZV183Z0hvX09hczhGbERYUTRBWE81NFhaUy1XY3dkd0xKdDdCejNvTU9iZHNWYjI3VDNlYm9IOU9MQmRIeU4yRTQ3ZTUyel9NbThpem84ejVYX0Z5Z2VzVmNIMFhaOGNoN0FqMDlZcktCdlFuLWtJZEdpcUJkM05yalV6MmVZRUFiTmJwdGRqZ2RhWVN0eGlYS2xfMWw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Opening Bell Daily",
    "t": 1798544926.501306,
@@ -979,6 +970,15 @@
    "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
    "ts": 1798611791.0,
    "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798613334.695617,
+   "title": "SPY, QQQ, DIA Slip As Santa Claus Rally Hopes Fade, But This Asian Market Has Bucked The Global Sell-Off Trend",
+   "ts": 1798610668.0,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUmFVc1p2c2RFSnB5N3BOSVlMTl9aQk9JbHU2MWotOHZyS01WallCUWNnRi02bnVFeERQOENaNEhsVWxFdjAzY29ZUlFZcVBnQXl3Zi00YWtPUUxFMkMtX2NIalZCNVhKTEJHTVVyUk83eElzaXd2MVFYRE9jN2VuSXpDQkIzNXNlLTliREJ2TDg?oc=5"
   }
  ],
  "journal": [],
@@ -1178,6 +1178,7 @@
   "9a2ce16134ac": 1798564623.404779,
   "9a7014d6248a": 1798611875.666196,
   "9bac5e8fef3c": 1798451317.307967,
+  "9c13829bda70": 1798613334.695617,
   "9c77b0e60170": 1798558665.830611,
   "9c79f0b4f72f": 1798563560.102032,
   "9d0f8f6a6382": 1798539960.70423,
@@ -3891,6 +3892,30 @@
     "premarket",
     "suppliers",
     "target"
+   ]
+  },
+  "9c13829bda70": {
+   "t": 1798613334.695617,
+   "tk": null,
+   "w": [
+    "asian",
+    "bucked",
+    "but",
+    "claus",
+    "dia",
+    "fade",
+    "global",
+    "has",
+    "hopes",
+    "market",
+    "off",
+    "qqq",
+    "rally",
+    "santa",
+    "sell",
+    "slip",
+    "spy",
+    "trend"
    ]
   },
   "9c77b0e60170": {
