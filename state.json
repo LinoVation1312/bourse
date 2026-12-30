@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "The Business Standard",
-   "t": 1798559813.688893,
-   "title": "Stocks rally on renewed investor confidence, turnover jumps 23% to Tk1,087cr",
-   "ts": 1798559100.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV0xqSDBGaE91Z3ZlR2pzNEw0dzMzS2pGaFpKZmtOY3dMWVRQeFh5M3hwX1dzYlRKbnhtY3JtNGRTOU9GdUxIYU1rUEJJOTEzb0ZzdVZnTTJOdUVwclJYcTRPNnJraFZFWDk5S2FDbkIzY3l5MmIwTVJYazE4dWtLMkoxcHRZSGdkNmc0S0ozdUhsMmgzSE4wODJfUGYwZ1NPQUM5dVctT1BtSUJCTjk5dEd0R2w?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "Patanjali Foods shares: What's behind mega 27% stock crash? At 52-week low ahead of board meeting for buyback",
    "ts": 1798619950.0,
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMmc0RHNIdjhwZ1Eyb1RrWnltQlNOeWVydWJzMVhWZHRrSEMtbXdXcWFzbzZrbTZLSjVmWXlVOUdhV2hSYk5HVDc0S1k0S0hEOG10bVBuUzh4VGZ0bWRKVmotbzdaLUZBcEVpV2ptMFBFV3l4VGpOQzY3cEo0TjBRZ0I5MnZxcGhhaVBjTFJ3RVN6a0xqYjlSa0kyWWVrcVdYVG52dEZRc2NtM2FuOUdkNjk5NldTTy0wdVpNb2ZVY2JxYzRDSkhjcURNMS0xMHo0SnpxcEp1NUNlMVNUMWhSVjV4Z1AzcGZvaU5KVGhhd2ZGUEVOOEc0UHpVMUQ2QjFkS0F1dFpB0gGLAkFVX3lxTE85ZGlDblZxaVJrWi1Sam93TkZHc1d2QjVqOU5LTzVBWVQwQ2toUlVtamczVEVMRDh3bHoxZlJ5LUpjZ3E1R1BQNE5zSTladVNMUUNHMjFXbU5yalBHYkZlNnZrRGVPY1J6OTNpaVRWZWNrRDA2cXJacm1XR1VrNlZVWWZRclozTFdDUHdCWGRfS0M4aWpRdmdaSXlsZlZQb2VFbnZTRms1RXc1Rm91UXc2RFNWYTFiOUJXdUJkQTR1bmtjSU5HMlJvR0s3WDMwOG1Pd1ZCajFkVWd3cC1ja0JudTRDSEVuajA1Ri1yR3plZFp1dDZScm90NVlsemIzR2NMX213b2dBa1FzVQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "The Globe and Mail",
+   "t": 1798623172.468122,
+   "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
+   "ts": 1798622779.0,
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbTlNOFVsbzJUUDdQZ1d0ZUJ5c2c2MkZRN1kxZlZ1ellubURwMU9sbU52RGpRLW9lMDYwOUxBdkpIclFnQTZjTU1FYzlBMUpnYWN1LU0zUl9aaTBZUnRfM2g0b0EzT3FxZ29uVFZzeEt5VGItcm1McWhRS2Z0MjZNQzlGNFU1RnpmWEg4SmlVdFNhNERfcHdsUnNBV0hKcnR1enctZGhIV3Y4TTdvRU92RHF1SmNpNWNJS3dYYWFzT252ZDV4UFplQXJUX3Fib2lwMjJXWFp3Rll4UjNzV3dFMkNESlA4ejJzcW9QZDB4OUJRQnlKQ0JjTElQR0J2WmhkamM1dWxjWF9XcUlfQlBMaThn?oc=5"
   }
  ],
  "journal": [],
@@ -1126,6 +1126,7 @@
   "64b6d19ca625": 1798473573.431765,
   "661685763d49": 1798557901.193812,
   "667c88f76177": 1798460925.0286,
+  "67c25457947a": 1798623172.468122,
   "68406b2df51a": 1798555087.799174,
   "689d96daf146": 1798454076.485898,
   "691dfa579f24": 1798550769.806785,
@@ -1277,6 +1278,7 @@
   "ede56c82399c": 1798541374.960256,
   "eee15c77b790": 1798459084.14048,
   "ef61529e06ea": 1798611875.666196,
+  "ef99615c7a5e": 1798623172.468122,
   "efb5bd77aa1f": 1798470737.996515,
   "f1b5c4e07859": 1798619427.667342,
   "f258778b4334": 1798575195.811693,
@@ -5434,6 +5436,24 @@
     "sharp",
     "terminates",
     "triggering"
+   ]
+  },
+  "ef99615c7a5e": {
+   "t": 1798623172.468122,
+   "tk": null,
+   "w": [
+    "2027",
+    "buckle",
+    "fed",
+    "fomc",
+    "forecasting",
+    "here",
+    "hikes",
+    "how",
+    "investors",
+    "many",
+    "polymarket",
+    "rate"
    ]
   },
   "efb5bd77aa1f": {
