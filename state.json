@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Nasdaq",
-   "t": 1798642120.553511,
-   "title": "Is Tesla Stock a Buy Below $400 Without a SpaceX Deal? Here's My Honest Take.",
-   "ts": 1798639500.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWmhQazE5cVlCX1pkOGtROExSMDViN19sdVZmeU8wTUlLUHZBRjFCUElZekJDdWFBelFoT2NTOUFoTnNUUU5hWDFON1RyVmJKZi1FMU9WdncxaHFzMFhDVkRXd3VJaVZYSTVqX3oxY3FKQzh4ZW5TVmxORUNlam9ZVHVCOWlFU2N3UGxaaFNXaHktdGVjRVE0SjcwaHdUV1E?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "CNBC",
@@ -979,6 +970,15 @@
    "title": "The S&P 500 just flashed a ‘death cross’ for the first time since Trump’s tariff Liberation Day",
    "ts": 1798663140.0,
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVm9iY3lsLWxSTnFRZDQtS01TOEVGU04xWmQtX2JwWmg0NzdNNDdHa25hemQxSktoRkphQXNERVF5TG0tbmptbjdPWmxrZGdSTGtScWdqdGVLcHFDQmU3Rnp3MTIteEczd3pYd3Q0U2RxOFJtYXp2YnFQR01XYTBERFBaTHNCTDI0OU01aUl3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Financial Times",
+   "t": 1798664746.698205,
+   "title": "US stocks slip after Fed minutes hint at further rate rises",
+   "ts": 1798663805.0,
+   "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1"
   }
  ],
  "journal": [],
@@ -1418,6 +1418,7 @@
   "e3f6283b3eb9": 1798663822.257001,
   "e5f5d081f4cf": 1798439314.066546,
   "e64511f0264a": 1798645350.674647,
+  "e704d1f2e90e": 1798664746.698205,
   "e7306014489c": 1798566199.22385,
   "e984f17e06a9": 1798641735.248305,
   "ea2997b0b7f8": 1798658283.72722,
@@ -7562,6 +7563,19 @@
     "playbook",
     "rates",
     "trade"
+   ]
+  },
+  "e704d1f2e90e": {
+   "t": 1798664746.698205,
+   "tk": null,
+   "w": [
+    "fed",
+    "further",
+    "hint",
+    "minutes",
+    "rate",
+    "rises",
+    "slip"
    ]
   },
   "e7306014489c": {
