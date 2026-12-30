@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "The Independent",
-   "t": 1798579079.849976,
-   "title": "Trump suggests stock market motive behind his military strikes: ‘Cuba rally?’",
-   "ts": 1798578600.0,
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRDRExVTzBtSWRIWFBXaDF4eEEyVW44YnFSbWVmakFEMjdycTFtMHR3ekY4MXVnNnFQU1F6WWpzbnptTU9iNDJPX1E3Q285ODRnMVRwQllLUGZPcGhUNjBXZmpJNGlyNjl3bEJCUUgzeFZ5M1NyRUppa2ZRRzdxSmFhUXZHbWNCQnBoTndXTXVlZUV6MVl1Z1AxZEhReW9Idkd5NWdzem1ndw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Stocks Down Under",
-   "t": 1798579842.958075,
-   "title": "US Stock Market Today: Dow, S&P 500 and Nasdaq Fall as Weak US$44 Billion Treasury Auction Fuels Rate Concerns",
-   "ts": 1798579452.0,
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WdFpiQ2FpU3hUcElyZXVYU3JTR3JOWjEwUVhsY0lXbGRmUE9lVnNFRXVpLWZ4UjR3TzJILXZzZUNfVnJyV2FpcHBQd1VhRWVTd3NqVzFyaXpjRy1Jd1Z4VDltNXhUWW5fNndJYWlkczh3bl80aVR0NDhyTjdFZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "StockTitan",
    "t": 1798580629.722308,
    "title": "Alphabet, Nvidia and Micron Drag the US Stock Market Lower",
@@ -979,6 +961,24 @@
    "title": "Amazon Stock Up 5.9% in 20 Sessions; AWS Growth at 39.3%",
    "ts": 1798635600.0,
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNU5WMUZWS3ZpZFI4RDBySHVMdVBTN091anRxeUtqS2NwcWEyQzMxZ2lJNDNMYkpLakpDUHJxRmxidHU0NzdMSVpPVHRINlV1NmE2RmotY084QzQ2X0I1T1BPMjNWV01YYzhhWEFOQ3B2VHBoalNpc3UtLTBIY0xlem1TMURqSThmbVdKeWk2Q09sQzFZX0pRMmNuOS13V0RBU2kwcVM3eE9RRXV2Zm53TUxLNGE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1798640362.91291,
+   "title": "Mozambique Vows to Bolster Security After Deadly Terror Attacks",
+   "ts": 1798639288.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/mozambique-vows-to-bolster-security-after-deadly-terror-attacks"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798640362.91291,
+   "title": "Palantir Is Up 17% in 2026 After an “Otherworldly” Quarter: Take Profits, or Buy More?",
+   "ts": 1798638786.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdTlZenc4Rmd2Zzg3Mm5JTGZNbjlHNVNqbTdpQUF2aVdfb2dRYzFCazVpeFBfMmtzMlNybFNTNHdLYmNEalZfS0dzVmtUWFVOX1VxcG90WmpKMGFlZXhBQVdXaUFsaGZoRjlVNWt1dnItSEtNSTdQT3UwbktnZVd5Z1ZFNWNOTlJyVy1pT1BQSWVzZUpPemhIZ0FVTklqUVhrSFBDLQ?oc=5"
   }
  ],
  "journal": [],
@@ -1097,6 +1097,7 @@
   "3ef93ae413fc": 1798476212.597588,
   "3f4d164a95a1": 1798451317.307967,
   "3f4d77fed417": 1798629638.972568,
+  "3f7aa8d947fc": 1798640362.91291,
   "3fc24ce82d6c": 1798635470.295451,
   "402a50f50b01": 1798579079.849976,
   "4139b3aeb512": 1798612743.338584,
@@ -1266,6 +1267,7 @@
   "b899562c174c": 1798464125.909236,
   "bb4af22c7d3f": 1798460925.0286,
   "bb73537b3516": 1798549162.801552,
+  "bd3596f3cdff": 1798640362.91291,
   "bd7ca9e250a4": 1798622752.49821,
   "c0d3ccab756a": 1798467958.38416,
   "c0d83d878667": 1798527566.549687,
@@ -2684,6 +2686,21 @@
     "radio",
     "reduced",
     "term"
+   ]
+  },
+  "3f7aa8d947fc": {
+   "t": 1798640362.91291,
+   "tk": null,
+   "w": [
+    "17",
+    "2026",
+    "buy",
+    "more",
+    "otherworldly",
+    "palantir",
+    "profits",
+    "quarter",
+    "take"
    ]
   },
   "3fc24ce82d6c": {
@@ -5316,6 +5333,19 @@
     "million",
     "nvidia",
     "still"
+   ]
+  },
+  "bd3596f3cdff": {
+   "t": 1798640362.91291,
+   "tk": null,
+   "w": [
+    "attacks",
+    "bolster",
+    "deadly",
+    "mozambique",
+    "security",
+    "terror",
+    "vows"
    ]
   },
   "bd7ca9e250a4": {
