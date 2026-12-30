@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1798575195.811693,
-   "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year",
-   "ts": 1798574144.0,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLVR6M2QyTVljOVRvMkZxMWdCSnRvdXJQYmdBWm05UTM1SzJHeTJQdWYzS2dJUUdqYmVTWUpiQTNTd01nTWlQWllaMlN1d2FLdmhJbHJ0bjhpdmg5R2daZGVDVTIwdzFkVHJ1VTlVSVZvR2Jad3ROa1N0ZVJxbGdkc0k4MHlMN01QbURfOU9VUDdmVU8xMG1kQ0RBeHVVUHk4OGRJZWFlRQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Moneycontrol.com",
    "t": 1798575195.811693,
@@ -979,6 +970,15 @@
    "title": "Dow Jones Futures Rise, No. 1 Cybersecurity Group Keeps Running; SpaceX, Amazon, Meta Near Buy Points",
    "ts": 1798635600.0,
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnVGWWdoZ3VDRDY0S2tEU1pqeW56QjNUN1hmQl9USjBDdGN2S19zWnZ0Nkk5YWRzUXQxbEwzRTQ0X3Qtb3p2RUhlNlNYUmpkeHBYdTctRERTdEFiS1pZbFFKcUQ5ZE5pdHR3bi1PN0QzZGt5bDl5Sjl1MHE0U3RTeUJLd185SXVIdFk1SFpXZ282QzFhZnZjM3F0STRHYTh0ZmhseGhaVVdoWGZHTEx5UW5n?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "LEADERSHIP Newspapers",
+   "t": 1798637075.114074,
+   "title": "Dangote Allots, Lists 5.33bn Shares After 271.88% Oversubscribed IPO",
+   "ts": 1798634663.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUE1XenN2MHEwbWNxeEk2MFM5Tk5UMHh3LU9iR0NDSkQxTXBWM01kaFRBaFQ2c0RWd0tqWWl0NkRRakNMQzZqTkJ3am0xRUZVZnZKU3paSjY4aWNvVFhzSmpYaS03aVV6dG52ZXNDMU1KblNRRWZyQVZWaDhlQWVRVWxJeU9uT0twNE5nMzBwUWlwSzA?oc=5"
   }
  ],
  "journal": [],
@@ -1017,6 +1017,7 @@
   "04303a908a54": 1798571170.745158,
   "04b2dccdab96": 1798561067.929834,
   "05bd3d21e106": 1798484029.243315,
+  "05ff51ff250d": 1798637075.114074,
   "0638fbcf33f4": 1798494716.512231,
   "071eff8a0510": 1798540902.699856,
   "07940ea230a4": 1798614892.783816,
@@ -1309,6 +1310,7 @@
   "e3ee59551fc3": 1798615763.021135,
   "e5f5d081f4cf": 1798439314.066546,
   "e7306014489c": 1798566199.22385,
+  "eae9c3e2bd2a": 1798637075.114074,
   "ede56c82399c": 1798541374.960256,
   "eebadf8adeb6": 1798632009.163301,
   "eee15c77b790": 1798459084.14048,
@@ -5943,6 +5945,21 @@
     "since",
     "twice",
     "year"
+   ]
+  },
+  "eae9c3e2bd2a": {
+   "t": 1798637075.114074,
+   "tk": null,
+   "w": [
+    "271",
+    "33bn",
+    "5",
+    "88",
+    "allots",
+    "dangote",
+    "ipo",
+    "lists",
+    "oversubscribed"
    ]
   },
   "ede56c82399c": {
