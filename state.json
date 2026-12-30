@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1798642531.539172,
-   "title": "Restaurant bankruptcies hit record high in 2026",
-   "ts": 1798641776.0,
-   "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798642975.904703,
-   "title": "Stock market today: Dow, S&P 500, Nasdaq waver with Fed minutes, Santa Claus rally in focus",
-   "ts": 1798641363.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnM3Y2M4cGZmVGRMXzdaUUNHNktqRGoxazVmTGUtS0FMOGhqeGlRSG1pNUw1NnVkZEJmZklHV2N3bTdQUmZfaUJmRmtVTHZNVDM4UlZaOFRQcU4ydU1OQ01LZ3JiSlFDZ1UyNVVWR0dudzlzYnhoMGN4aUxCRU43eVZRVXVrckxnaEk5dEZQcUhENWpPejJNeVBSYU96M3hQMzYwdGJSSzBMckV3YnU3VVZn?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "financialjuice (Telegram)",
@@ -979,6 +961,24 @@
    "title": "US stocks slip after Fed minutes hint at further rate rises",
    "ts": 1798663805.0,
    "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Beinsure",
+   "t": 1798665233.189544,
+   "title": "US stock market today: Dow Jones and S&P 500 declined as Fed signals more rate hikes in 2027",
+   "ts": 1798664953.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU0hfcXpmYkt4TjNBTXNycFlMQjJZamJ5bHFydWpvOW9MMHUzTlp0Yk4wdGtCNHFyQTFCZlhWUWItQ29XeTFUNW9DSy1oSUxRYlNUb09VdGVxb1h5Y1FTRzJkc0ZJV1JxcGhYVXVaem0tLWx1ZnBJWkJQeDBNNXRoTmN0QjRkY2FRMjlRa0pLRloyWTVmLTZjbmpGdnRiNlE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798665233.189544,
+   "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
+   "ts": 1798663802.0,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdTNMblBYV3U1Z2hhTFlGT3AyM0V4eGR1REJwSEdQRmZHZTZJQmNDTGNEcjVfWHhKT2szOUJDVnh3MlVuUVNxbzFlSjFVeS03UVdKOFh4NXRLbHB6VWVGUGE4T2pXYzJrTUdJM1pmV3ZNZDdwY0VFYVFDcFNjd2kxWHFDRm9CemZmRk9RVlNn?oc=5"
   }
  ],
  "journal": [],
@@ -1062,6 +1062,7 @@
   "1be61b563091": 1798441277.567358,
   "1be85fd2b2ea": 1798648631.667767,
   "1c490decdc5d": 1798661274.897993,
+  "1c80599aefcb": 1798665233.189544,
   "1c95ed94ce55": 1798614218.365729,
   "1cdeb5b7c9ef": 1798568924.082756,
   "1e7aa9cbe146": 1798486999.544013,
@@ -1369,6 +1370,7 @@
   "c9211e18bbfc": 1798654632.986916,
   "ca0582f78b2a": 1798640897.755088,
   "ca1590b96d3f": 1798552694.947765,
+  "cb5a0e845ca4": 1798665233.189544,
   "cb5e683b44c2": 1798548792.185133,
   "cc125634b897": 1798637918.284432,
   "cc39041d9914": 1798663423.251828,
@@ -2266,6 +2268,24 @@
     "tesla",
     "win",
     "year"
+   ]
+  },
+  "1c80599aefcb": {
+   "t": 1798665233.189544,
+   "tk": null,
+   "w": [
+    "2027",
+    "500",
+    "declined",
+    "dow",
+    "fed",
+    "hikes",
+    "jones",
+    "market",
+    "more",
+    "rate",
+    "signals",
+    "today"
    ]
   },
   "1c95ed94ce55": {
@@ -6933,6 +6953,18 @@
     "previous",
     "redbook",
     "yoy"
+   ]
+  },
+  "cb5a0e845ca4": {
+   "t": 1798665233.189544,
+   "tk": null,
+   "w": [
+    "2027",
+    "amd",
+    "computing",
+    "eyeing",
+    "not",
+    "nvidia"
    ]
   },
   "cb5e683b44c2": {
