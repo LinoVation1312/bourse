@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "BusinessWire",
-   "t": 1798577716.14939,
-   "title": "Sterlington Advises Varonis CEO on $6.3 Billion Acquisition by Proofpoint",
-   "ts": 1798575480.0,
-   "url": "http://www.businesswire.com/news/home/20261229508116/en/Sterlington-Advises-Varonis-CEO-on-6.3-Billion-Acquisition-by-Proofpoint/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA=="
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Investing.com France",
-   "t": 1798578679.94325,
-   "title": "Nvidia face une concurrence croissante alors que ses clients évaluent Google et AMD",
-   "ts": 1798578000.0,
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV0hWUnZQRHNhdS16YXFSMTd0c2Job3YzS1dsX09tbURWYjgzRkp2WUl3VjdnMkhQb3JhWTJ1M3BkS1Bhdjg0T2ZzZ1ZoY24zT0U4UVNyMmZJeURHQXAzVFRvLWdOR2ZjNUhHV081eFdZNVNHWF9OblhTOVpqdmVBOEdDRGdUYU51TFZJcW14V0tpTDkxWm5XalFYN2xZVVpOVWJjNnpiaWczVjc2bmtDUlYzTFU5c29IX0VtMFRBTElzMlpfNGFzbFU3LVJjamF2RlNhLVFn?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "The Independent",
@@ -979,6 +961,24 @@
    "title": "Hycroft Mining: The $10 Billion Study Value Used May's Metal Prices - Sell (NASDAQ:HYMC)",
    "ts": 1798638149.0,
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM0EtT2FydlBqM1NDekN5QTJEcnFHZU5BSlI3THNCREFuaGFFV3p2NUtQUmYzTENfcEVRRkRYSHdwQmE2ZnVGdGtsWVFjandLVkxOeGVvUnlaT2hNYXlvUTNURXltMXcxUGpjaTNCQUFIdlJ0dy1GTW1rNS1hTnhPVW9vbThZN2RzT01uLUMwa0VRNDMtWXIyUHRPeGYzTnRwVjktTnRNSGNHODFOVkE5dW1Wbl9QMXVXalV5OWxZek9LeF9lV1dhMXFmZW9CLXRrUUg1Uw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1798639065.197023,
+   "title": "Apple agrees to pay Samsung 30% more for mobile memory chips: report (AAPL)",
+   "ts": 1798638873.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQci1wVldiLU1hbFpDY1VMLTFnRU9jX3VERTd5WXlBYzhpTW5OMDNFbmNtRjRNUkl5UkVPcDFTOTRnSkV1a3FFVXp5cGxXNjF1N2xsUk5CTGtWSU1maVQ4djdBNnU1c1htdVBZRk9idnByeVRUQU9ObVM0ZkhKSUNFbWttN0RISFptS2d1UUx6UTVjbDg3Y1NKSVZPUzFtY3BWRE82YkEtTjNkbnJKdmRRZmp3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "JournalArta",
+   "t": 1798639065.197023,
+   "title": "Amazon Stock Up 5.9% in 20 Sessions; AWS Growth at 39.3%",
+   "ts": 1798635600.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNU5WMUZWS3ZpZFI4RDBySHVMdVBTN091anRxeUtqS2NwcWEyQzMxZ2lJNDNMYkpLakpDUHJxRmxidHU0NzdMSVpPVHRINlV1NmE2RmotY084QzQ2X0I1T1BPMjNWV01YYzhhWEFOQ3B2VHBoalNpc3UtLTBIY0xlem1TMURqSThmbVdKeWk2Q09sQzFZX0pRMmNuOS13V0RBU2kwcVM3eE9RRXV2Zm53TUxLNGE?oc=5"
   }
  ],
  "journal": [],
@@ -1016,6 +1016,7 @@
   "03db77a081f7": 1798471154.464923,
   "04303a908a54": 1798571170.745158,
   "04b2dccdab96": 1798561067.929834,
+  "053dc2049b78": 1798639065.197023,
   "05bd3d21e106": 1798484029.243315,
   "05ff51ff250d": 1798637075.114074,
   "0638fbcf33f4": 1798494716.512231,
@@ -1055,6 +1056,7 @@
   "20f974edca79": 1798564623.404779,
   "20fe52429f32": 1798493148.8263,
   "2137b9ae509f": 1798611875.666196,
+  "21acd4ed771f": 1798639065.197023,
   "232918b7843b": 1798472418.013204,
   "2335d00d2f26": 1798493148.8263,
   "2357a6a4d9b8": 1798480542.923405,
@@ -1204,6 +1206,7 @@
   "9085cd7f9383": 1798575195.811693,
   "908e8f0715c7": 1798638310.142333,
   "91221dd94b8d": 1798466913.086058,
+  "917398d19125": 1798639065.197023,
   "91c75e50d080": 1798624681.891045,
   "922caf417382": 1798564231.963615,
   "93f0d66e983c": 1798631643.668976,
@@ -1313,6 +1316,7 @@
   "e3ee59551fc3": 1798615763.021135,
   "e5f5d081f4cf": 1798439314.066546,
   "e7306014489c": 1798566199.22385,
+  "eaa796573072": 1798639065.197023,
   "eae9c3e2bd2a": 1798637075.114074,
   "ede56c82399c": 1798541374.960256,
   "eebadf8adeb6": 1798632009.163301,
@@ -1431,6 +1435,23 @@
     "was",
     "worst",
     "year"
+   ]
+  },
+  "053dc2049b78": {
+   "t": 1798639065.197023,
+   "tk": "META",
+   "w": [
+    "credit",
+    "downgrade",
+    "first",
+    "hits",
+    "meta",
+    "oracle",
+    "risk",
+    "spender",
+    "wall",
+    "warning",
+    "which"
    ]
   },
   "05bd3d21e106": {
@@ -4397,6 +4418,21 @@
     "today"
    ]
   },
+  "917398d19125": {
+   "t": 1798639065.197023,
+   "tk": null,
+   "w": [
+    "20",
+    "3",
+    "39",
+    "5",
+    "9",
+    "amazon",
+    "aws",
+    "growth",
+    "sessions"
+   ]
+  },
   "91c75e50d080": {
    "t": 1798624681.891045,
    "tk": null,
@@ -5997,6 +6033,22 @@
     "since",
     "twice",
     "year"
+   ]
+  },
+  "eaa796573072": {
+   "t": 1798639065.197023,
+   "tk": null,
+   "w": [
+    "30",
+    "aapl",
+    "agrees",
+    "apple",
+    "chips",
+    "memory",
+    "mobile",
+    "more",
+    "pay",
+    "samsung"
    ]
   },
   "eae9c3e2bd2a": {
