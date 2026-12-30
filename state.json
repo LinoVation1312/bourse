@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "TheStreet",
-   "t": 1798565821.995816,
-   "title": "Jim Cramer drops stunning verdict on SpaceX, Anthropic stocks",
-   "ts": 1798564380.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMldMMFdZR09vRnNZc3RjNTNHdzQ0WHRsWE1wWkRYOWZiaHFzLWxQblo4b3o2cEdSSV9lRHZ5b1p0Z1hwVEJXVzF6REZ4OUNzaVg4RzRJU1h4OFp6Q0ZtWnRDSVczWXB0cjlkVHV3TXNrVk5ySjFTRVJxTGdLMmtvLUxudEsxcWRLWlZrQmNCak84V053bGFFZU93?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1798566199.22385,
    "title": "Salesforce Is Down Roughly 40% This Year but Has Raised Its Dividend Twice Since 2024",
@@ -979,6 +970,15 @@
    "title": "UBS Lowers Global Equity and S&P 500 Targets for 2027 as Earnings and Interest Rate Uncertainty Increases",
    "ts": 1798629540.0,
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUwzRl81QWNaMHp4RzBPZzZfU25PaTljWUpFaENFRE12cWJ2aHpTMlVCTUlrQldXaXZCeXBCMWxObGRYZ2tKYk8tUVQxR3hka2c0d2tlNEN1QnhVdE1nQ1oyZUw2MjA4UEJqVXZkbTdBS1U1WlVtdXRmLUdHZjZRSUctVlZYRzJHSlA5aGZlMmFqR3NUcmc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "DT Next",
+   "t": 1798632009.163301,
+   "title": "Markets fall for 2nd day amid bank stock sell-off, US Fed rate hike fears; Sensex down 635 points",
+   "ts": 1798628779.0,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU2M1NHRuaEp2MDhNT0lhWkRKY2hKT3JvbXkzWVVHSE5lNGt4eXBjU3p1WEl6Y2l5YXY1WWFGWGlnZVJvS2RjV2FtT2Q0amsxYnZibkJYZ0lfeFF4WEFzbXBFX05MZ0o0RzZaa2tWV2c5dDFjRnlCczJzOE5NR3o3S1ZFRDZnR2tyVmFPOFFpVGYwWGZkeWI5SHprVHlWQkRoQWhSSHY5SUpSdjlibmtnb0xDSndQNWEwcXZoTVhZVXBaT0tCUjFzbHlGZ9IB2AFBVV95cUxQQ2JBVXFsUFFXUVZmRHNheEhhTEhjYTBmd2hnSHl5TGRsVGhHTDI5Z3Yzd2lUbWlacU9JdnpibGVkaTdnSU42N3N1VVlNVldFUlVscTFzM09HYWxrOENJa1h6UFRJU0dkOHdraEdtVDV3UnBZU1dtYVZtc0hzbXhDbm1WUm1KWExGYkZhalowUDZlTGlhZGdhU0hmZlFNTTRtUFlNek1MM3kxMV9kQm8tYWFleFhPUlV0eEhiMEVxa0tRVWszMm5RQlU3UUFheHFxVXJLM25ReFQ?oc=5"
   }
  ],
  "journal": [],
@@ -1295,6 +1295,7 @@
   "e5f5d081f4cf": 1798439314.066546,
   "e7306014489c": 1798566199.22385,
   "ede56c82399c": 1798541374.960256,
+  "eebadf8adeb6": 1798632009.163301,
   "eee15c77b790": 1798459084.14048,
   "ef61529e06ea": 1798611875.666196,
   "ef99615c7a5e": 1798623172.468122,
@@ -5698,6 +5699,26 @@
     "pbf",
     "sell",
     "valued"
+   ]
+  },
+  "eebadf8adeb6": {
+   "t": 1798632009.163301,
+   "tk": null,
+   "w": [
+    "2nd",
+    "635",
+    "bank",
+    "day",
+    "fall",
+    "fears",
+    "fed",
+    "hike",
+    "markets",
+    "off",
+    "points",
+    "rate",
+    "sell",
+    "sensex"
    ]
   },
   "eee15c77b790": {
