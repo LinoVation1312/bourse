@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 11,
-   "src": "TheStreet",
-   "t": 1798575195.811693,
-   "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
-   "ts": 1798574820.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORHRKTkV3VTdLcDB4WUg0ZDA3eGtaQXh6aTdhTUJxMTRlX2xhNWVvZ2lYZFN6dzlXYlpYRlBadFF4VGxzZlhDdm9nUDBJSGlMYkxXLXE1YWc2QldLU1VsRmZrbTFUUU1yMThOVF9YUjBmZlhuaWZtTFl1SDE4ZTNYb1NkT3ZTNk1UTU5XMEJJOFFfVldzUDc0bkZXWllXOVU?oc=5"
-  },
-  {
    "kind": "info",
    "score": 7,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "$10,000 Invested in Tesla the Day SpaceX Went Public Is Worth This Much Today",
    "ts": 1798634882.0,
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ2JYckllbGlteDJyNWthYUIyakstY05OUjFHTFJTY2ZSRGxMZDdqak1Yb2lFOUpRcXE3Q1kzWGFZRTlCUnVUTEx4cUxHU1RGU00zd1pvaUozaVotazdvTl9FUkJidkViWnJycHVwTTk5WTc5LTh3VDQwMFpZd2FUZGRKdWFyemxoc1lrbG5oTmVZbXB0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investor's Business Daily",
+   "t": 1798636160.901874,
+   "title": "Dow Jones Futures Rise, No. 1 Cybersecurity Group Keeps Running; SpaceX, Amazon, Meta Near Buy Points",
+   "ts": 1798635600.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnVGWWdoZ3VDRDY0S2tEU1pqeW56QjNUN1hmQl9USjBDdGN2S19zWnZ0Nkk5YWRzUXQxbEwzRTQ0X3Qtb3p2RUhlNlNYUmpkeHBYdTctRERTdEFiS1pZbFFKcUQ5ZE5pdHR3bi1PN0QzZGt5bDl5Sjl1MHE0U3RTeUJLd185SXVIdFk1SFpXZ282QzFhZnZjM3F0STRHYTh0ZmhseGhaVVdoWGZHTEx5UW5n?oc=5"
   }
  ],
  "journal": [],
@@ -1318,6 +1318,7 @@
   "efb5bd77aa1f": 1798470737.996515,
   "f1b5c4e07859": 1798619427.667342,
   "f258778b4334": 1798575195.811693,
+  "f380c3627237": 1798636160.901874,
   "f3d9001ef757": 1798617382.626315,
   "f4ad5be6a2de": 1798580629.722308,
   "f6403bdec069": 1798439314.066546,
@@ -6088,6 +6089,27 @@
     "return",
     "today",
     "what"
+   ]
+  },
+  "f380c3627237": {
+   "t": 1798636160.901874,
+   "tk": null,
+   "w": [
+    "1",
+    "amazon",
+    "buy",
+    "cybersecurity",
+    "dow",
+    "futures",
+    "group",
+    "jones",
+    "keeps",
+    "meta",
+    "near",
+    "points",
+    "rise",
+    "running",
+    "spacex"
    ]
   },
   "f3d9001ef757": {
