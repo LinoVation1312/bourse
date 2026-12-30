@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 11,
-   "src": "financialjuice (Telegram)",
-   "t": 1798626619.959577,
-   "title": "ECB: banks took €174 million at marginal rate ECB: banks parked €1.9 trillion with it overnight|FJ",
-   "ts": 1798626343.0,
-   "url": "https://t.me/FinancialJuice/155043"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "financialjuice (Telegram)",
-   "t": 1798626619.959577,
-   "title": "ECB: 174 million euros borrowed through overnight loan facility, 1.85 trillion euros deposited|FJ",
-   "ts": 1798626353.0,
-   "url": "https://t.me/FinancialJuice/155044"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "financialjuice (Telegram)",
    "t": 1798627020.627874,
@@ -979,6 +961,24 @@
    "title": "SpaceX stock falls 3% as Anthropic cuts off Grok AI training access",
    "ts": 1798650402.0,
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQkxRQjdweFV5Q0UwaFZBT0tISkpPVzI3d09IZkNXc29CQjVHU01EUHJUcXowUk42Tms2TU04Z1BfbTRNcGZzZVBSSGxURUZBT2oweTloa243SkhFc2ltLXZWVE1fZXZ4WDB5cW53LXdlTTl6TGY1cjJpWGRXY0trMGMxYklaMzREVl8wbHBna1prSkNnQ01RMHZVYUtCZ3JpQzFISmdnYmd2cnpDemRwcjN3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bourse Direct",
+   "t": 1798654632.986916,
+   "title": "La justice américaine donne un coup de frein à la révolution des dérivés",
+   "ts": 1798653060.0,
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQQ1duVGdDV1kwNF9iSThmYnNYUHlTRVFIQ0pldnFJN0FhUEc4em91ZGNsdl9OYVlLNVN3Nmx2c0dnM0Y3SlJRcmtKd194Rkk1RHBjaWJJQ3E1MlF6dVlaSmRfdHZPZ2FwRWwydGpaamxobjFIZGQ3YVUydnBYUHE4VzJLb3RPVnlsSlBWU3JRVDY2cnAtSF9yRDYtYlZDV09QR1lBc1RfV0VwRjA4N3MzQ0lURmlIRjZFcUZlRmJjQ2gtcHkwN1FHR3YycGlUWkhJSkNtUmRVZEdLckl1WE83cnU2VFlUTkZzb2ZyUlZPc0xXckc2TWZvTEZJcDM2LXBBTFhTM2QwblhHY3ZqNWVJWDc2ODVkQUNtc0s5d25vd3Fhb3pRMnJB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798654632.986916,
+   "title": "Wall Street Sees 40% Upside in Amazon. Here’s Why.",
+   "ts": 1798651991.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNnM5ZjhQRXV5bTFnYnVsLTdxSHJpY2dHcVRlT09BQ19xaTZZNnQ3eU1obW9tbDN0Wkw0RFViLTMzbktCT3IzMnhkVDZtMjAtRzB0dUZfUWlTcHl1bXg3MVF5VXdHcW55cjdhbjdGRDFRdFE2TGhWZTA4bHR2SGJKYlczTFZsQ1l3NkVUWDZiRjM0TTQ2MEE?oc=5"
   }
  ],
  "journal": [],
@@ -1032,6 +1032,7 @@
   "0851b495a0e0": 1798445952.912823,
   "08977f5396b3": 1798537959.789659,
   "0934e73c8946": 1798621694.364495,
+  "0a0807eac90a": 1798654632.986916,
   "0a7e450a4c4c": 1798445952.912823,
   "0b2b5ce46948": 1798648631.667767,
   "0b4e60eddf39": 1798470737.996515,
@@ -1326,6 +1327,7 @@
   "c77015645fba": 1798525219.547813,
   "c8439df548f9": 1798635109.477349,
   "c8ad424d8f38": 1798532420.90272,
+  "c9211e18bbfc": 1798654632.986916,
   "ca0582f78b2a": 1798640897.755088,
   "ca1590b96d3f": 1798552694.947765,
   "cb5e683b44c2": 1798548792.185133,
@@ -1691,6 +1693,19 @@
     "record",
     "should",
     "what"
+   ]
+  },
+  "0a0807eac90a": {
+   "t": 1798654632.986916,
+   "tk": null,
+   "w": [
+    "américaine",
+    "coup",
+    "donne",
+    "dérivés",
+    "frein",
+    "justice",
+    "révolution"
    ]
   },
   "0a7e450a4c4c": {
@@ -6249,6 +6264,20 @@
     "see",
     "trump",
     "what"
+   ]
+  },
+  "c9211e18bbfc": {
+   "t": 1798654632.986916,
+   "tk": null,
+   "w": [
+    "40",
+    "amazon",
+    "here",
+    "sees",
+    "street",
+    "upside",
+    "wall",
+    "why"
    ]
   },
   "ca1590b96d3f": {
