@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1798558665.830611,
-   "title": "Quantum Corporation advances 14%, extending its one-month rally (QMCO)",
-   "ts": 1798558190.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUTB2S1JOQnJHdEtuallDY2tSb0ZoWVk0SXB4SXFoV20xU2locG1PM3dPLUdxVzFpeFBFXzBJbXlwY2RPRFp2X01RTjNQbTFiNTZ5Qm5OUVNQczcwUWQ5cUdNOTdfSk1xWFQyQ0xidXVfczVEU1VlemhwV2tMOElvakh4TmhJbVlEZEJpYWp0LXNtOTlwR3cyd1VMeXM4Z2xjSHc1YVBMRkJ4TEk?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1798558665.830611,
@@ -979,6 +970,15 @@
    "title": "SpaceX seeks US approval for Lunarlink satellite network around moon - Reuters",
    "ts": 1798615110.0,
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTRSMnZlZkt2WGdEMkVpQ25yWkVxUUQ4emtZRE9IUF8xTmllR1BHOGZjVUdXcVVNZGFOby1qWEp3RHhWWFVTV1hmUVVtWm1OLTZfTFBuMmRLZVExQ25TU2NDeHh5cndkWFVjNjBkUlh5MFFmN0ZlWUtOZFh2a2sxRzI5aW9KbE1PWHhEWk5fZmMxM25HOFpSdW5CZ2lhSVpnZzJBVjY3emZaQQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Moneycontrol.com",
+   "t": 1798621026.926825,
+   "title": "Laurus Labs shares plunge 9%, Ather Energy falls 3% after NSE places both under long-term ASM-I; what it...",
+   "ts": 1798617693.0,
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNUG41NWYxbGtKMm1LdzNwSzRJQnZZRVJheVpBMl8yYjBlVXNVa0N1cV9EUjRGUmxmOUtkM3JMeW1rU2dwazMtVHJjOFY2dDhZVmpQVXVCZTE2dWFhNG5SMEFhT19OSlV4dC1CUzZ2Mkg5UTljR1pNSzR2NlcyRUhncjhpaFE2M24tQXNJdkV2Z0ZvUUxSM0F4eldBTmtxaEN1NnBOcHF0d0lKN1d3YmY2WTZrZ0R4QzZsbHloeDNIZVpUYlp0clRwbldXdzZXcW5lMGlTb2lkWEZOVFFMcXZoR3B6S0ZZWFE1LXVnejlTUnNyWTZmQW9rb2lyQUpLNnBQaGpuVUJuVnJPcEZYbnFuY1ZIcFdaRWRtSFpEN9IBogJBVV95cUxOVmktSVFQN283NloyUXJaNjg2ekUxV3JWNWNBOWF1RjktelhDVWh2V19pQ0JYb3V0Y0VVM1d5MlV2SzVDXy1Bc0hFYjN1bDBJYTNKRllUS1lKYjNndmNwRnlUNTFiak5XNFNFc2ZvRUNPTHpKWFp4bGtTZnd0bF9peW5aTjBKSjNKSG1kbFlNX3pZLWpqc3JGVGRMeGlFeVp5OFpFTDNLUWNfZGFKUUxDRkFmVjlaZG12LV82QTFYTFI2ZGtwVzVFZ3p1cjRDUFJ1REdpS0pBbWt2aXpfZ3NBLWE2RHYySzlmZEtYZU83aUQyUEpHa1BEQVVMRkcweG9nU0JVTzc2MWRFSG5tS2JWRVhXOFM5dzRNNE9WTUZFdXYtdw?oc=5"
   }
  ],
  "journal": [],
@@ -1073,6 +1073,7 @@
   "34505271b1cd": 1798450527.817245,
   "350c6c2b4bca": 1798473573.431765,
   "357ed580e3b7": 1798610890.373272,
+  "35ed58bae141": 1798621026.926825,
   "35f20ba39ba9": 1798556255.498759,
   "36ad6d779a3a": 1798525219.547813,
   "36ec29f9babc": 1798475794.569379,
@@ -2294,6 +2295,28 @@
     "openai",
     "oracle",
     "reuters"
+   ]
+  },
+  "35ed58bae141": {
+   "t": 1798621026.926825,
+   "tk": null,
+   "w": [
+    "3",
+    "9",
+    "asm",
+    "ather",
+    "both",
+    "energy",
+    "falls",
+    "labs",
+    "laurus",
+    "long",
+    "nse",
+    "places",
+    "plunge",
+    "term",
+    "under",
+    "what"
    ]
   },
   "35f20ba39ba9": {
