@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Kotak Neo",
-   "t": 1798611875.666196,
-   "title": "Dixon Share Price Hit 10% Lower Circuit as HKC Terminates Display Manufacturing JV, Triggering Sharp Sell-Off",
-   "ts": 1798609921.0,
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeHRJdHRETzNkMmp1VmIwX2ZDYmNCbVByQ2ZYSWpORUJUNmVWb0VqeE1nTXRQNXdTeWFHNTVwQkdfNDNFc09GWWxvVWoteDBUSUhQUG15cXpCWmFjRDFiMzRuOEtqZVJUQ2M4eG14a0lXSi1zRUVLai15dDIzUUFVLTdXSFo0WjgtVmljMXZYbFE3Tl94Z2w2aGRndlRBQzhqN1VqZXhzQlZqVlV4REl3Q2lPaXRmMnFzNC1oUVZCT19UcjFnR285N2dIZVk1WVl4RFdfRW04cmRqSDJu?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798611875.666196,
-   "title": "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES",
-   "ts": 1798610760.0,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTW1kZHhoZGVuSzBjN2ZDd2JaMnROX3drek1QQ0JGbEk5cWZ2cVM3STMxVVg2eUVCd0JNaTBlLUprZWVDUkpjZFNjQ1dKX1FCTk92X0JoSFk4TjJDV3drRXh1SnlGbGk5eXFyZkhITkliMXZmT01fUTJLc1ZCRlUtcWhwZFZQSVZ3UnZqWHcwQ092aHczUFRZeC16TzdUbTFhaHc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1798612743.338584,
-   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-   "ts": 1798611791.0,
-   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1798613334.695617,
@@ -979,6 +952,33 @@
    "title": "Stock market today: Dow, S&P 500, Nasdaq waver with Fed minutes, Santa Claus rally in focus",
    "ts": 1798641363.0,
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnM3Y2M4cGZmVGRMXzdaUUNHNktqRGoxazVmTGUtS0FMOGhqeGlRSG1pNUw1NnVkZEJmZklHV2N3bTdQUmZfaUJmRmtVTHZNVDM4UlZaOFRQcU4ydU1OQ01LZ3JiSlFDZ1UyNVVWR0dudzlzYnhoMGN4aUxCRU43eVZRVXVrckxnaEk5dEZQcUhENWpPejJNeVBSYU96M3hQMzYwdGJSSzBMckV3YnU3VVZn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1798643582.770539,
+   "title": "Kremlin: Russia's aim is not a short-term ceasefire, but a comprehensive settlement.|FJ",
+   "ts": 1798643333.0,
+   "url": "https://t.me/FinancialJuice/155065"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798643582.770539,
+   "title": "‘That Could Be Very Bad for Anthropic,’ Says Ed Yardeni. The Stock Has Soared 67% in a Month. Here’s the New Threat He Sees",
+   "ts": 1798640270.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZlhTNl9xbUR6d244V3Y5d0xqY0VkN0xoTW1fc3lmemFWSGJESDYyajAxQ0xjUDJqUUc4ZTM2UkN2Yk9Oa3lNXzB0QjFCWVlOQU1iM0J4QktNNWI5Q1dVMW1tR2tXM2NtOURBWEJNV1VNNWszN0tQX0ZodVkxUHI5ZFFZRFViZnNVS3ZxVzMxLW5jY1c2TzhCcEd3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798643582.770539,
+   "title": "Nvidia “Has Been Losing Market Share,” per Dan Niles. Evercore Sees Its Share Above 65% in 2028. Who’s Right?",
+   "ts": 1798641469.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0hwQS1Yd2NvdDhVSWZlVlJRR3FpaVo2eGFsQV9PVDJSWFQ5X3lfWU0zTWpucDdHM3JuNmxCUjJOa3ZqZTU1d3ZqZVZvM0ZMbDBwbU9VblN4eW1nWGxBcTlqekFqUi1ZakFFOGw4RUtXSTBjMXlsdGh3d2NCMnBPYmRNMlk4UUZiX1RSTnZveTcyNTV5dTRkcFZsMA?oc=5"
   }
  ],
  "journal": [],
@@ -1075,6 +1075,7 @@
   "2e0c13696d91": 1798451317.307967,
   "2e3ae8883762": 1798464125.909236,
   "2f5163179c2c": 1798450924.683684,
+  "2f6256271a12": 1798643582.770539,
   "2f94d9ba70d0": 1798468811.386404,
   "3051398c377f": 1798528369.818522,
   "307bd9f1e6a2": 1798551941.846029,
@@ -1215,6 +1216,7 @@
   "91c75e50d080": 1798624681.891045,
   "922caf417382": 1798564231.963615,
   "93f0d66e983c": 1798631643.668976,
+  "93fe270c95ff": 1798643582.770539,
   "94ec77d9bec6": 1798466913.086058,
   "954f1ab08c39": 1798619845.891071,
   "95513d1d1787": 1798470737.996515,
@@ -1266,6 +1268,7 @@
   "b122bbcf1848": 1798559813.688893,
   "b39a2542642b": 1798561067.929834,
   "b3ec2331bb54": 1798615763.021135,
+  "b44eca3d09f6": 1798643582.770539,
   "b4aa0d54a74a": 1798574105.428567,
   "b68c06d6605b": 1798487410.161198,
   "b7692d9a3970": 1798558665.830611,
@@ -1297,6 +1300,7 @@
   "cfaa12c78d07": 1798447530.222882,
   "d0150d2d5609": 1798549162.801552,
   "d0875ffd2801": 1798617382.626315,
+  "d08ad2d7b8c9": 1798643582.770539,
   "d0aa04f9cd25": 1798559059.96488,
   "d1618147da73": 1798461553.370907,
   "d2a628b1606a": 1798618031.962797,
@@ -4570,6 +4574,24 @@
     "uncertainty"
    ]
   },
+  "93fe270c95ff": {
+   "t": 1798643582.770539,
+   "tk": null,
+   "w": [
+    "67",
+    "anthropic",
+    "bad",
+    "could",
+    "has",
+    "here",
+    "month",
+    "sees",
+    "soared",
+    "threat",
+    "very",
+    "yardeni"
+   ]
+  },
   "94ec77d9bec6": {
    "t": 1798466913.086058,
    "tk": "NVDA",
@@ -5337,6 +5359,22 @@
     "yearly"
    ]
   },
+  "b44eca3d09f6": {
+   "t": 1798643582.770539,
+   "tk": null,
+   "w": [
+    "aim",
+    "but",
+    "ceasefire",
+    "comprehensive",
+    "kremlin",
+    "not",
+    "russia",
+    "settlement",
+    "short",
+    "term"
+   ]
+  },
   "b4aa0d54a74a": {
    "t": 1798574105.428567,
    "tk": null,
@@ -5778,6 +5816,28 @@
     "gold",
     "minutes",
     "trades"
+   ]
+  },
+  "d08ad2d7b8c9": {
+   "t": 1798643582.770539,
+   "tk": null,
+   "w": [
+    "2028",
+    "65",
+    "above",
+    "been",
+    "dan",
+    "evercore",
+    "has",
+    "losing",
+    "market",
+    "niles",
+    "nvidia",
+    "per",
+    "right",
+    "sees",
+    "share",
+    "who"
    ]
   },
   "d1618147da73": {
