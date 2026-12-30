@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798613334.695617,
-   "title": "SPY, QQQ, DIA Slip As Santa Claus Rally Hopes Fade, But This Asian Market Has Bucked The Global Sell-Off Trend",
-   "ts": 1798610668.0,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUmFVc1p2c2RFSnB5N3BOSVlMTl9aQk9JbHU2MWotOHZyS01WallCUWNnRi02bnVFeERQOENaNEhsVWxFdjAzY29ZUlFZcVBnQXl3Zi00YWtPUUxFMkMtX2NIalZCNVhKTEJHTVVyUk83eElzaXd2MVFYRE9jN2VuSXpDQkIzNXNlLTliREJ2TDg?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Businessfront",
    "t": 1798614218.365729,
@@ -979,6 +970,15 @@
    "title": "Nvidia “Has Been Losing Market Share,” per Dan Niles. Evercore Sees Its Share Above 65% in 2028. Who’s Right?",
    "ts": 1798641469.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0hwQS1Yd2NvdDhVSWZlVlJRR3FpaVo2eGFsQV9PVDJSWFQ5X3lfWU0zTWpucDdHM3JuNmxCUjJOa3ZqZTU1d3ZqZVZvM0ZMbDBwbU9VblN4eW1nWGxBcTlqekFqUi1ZakFFOGw4RUtXSTBjMXlsdGh3d2NCMnBPYmRNMlk4UUZiX1RSTnZveTcyNTV5dTRkcFZsMA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "International Business Times",
+   "t": 1798644048.658254,
+   "title": "China Is Taking On America In AI. But Its Tech Stocks Have Crashed 36% As Asian Rivals Soar.",
+   "ts": 1798643356.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNGVJLUgtbWFUMGduOFZfenBXc0F6RWVpS3lIMloxMGltZ2d4VFFFRTlEX3Y4RGdNRGc5TkFsRWNIWHFwZHIxZFN0RU50TmlHTzB2OGlLR3R0TmQwYkwyN2FDaENTUXgyeGloblZSc3B6eVdlaFV1d1BuU2NnbDVMMw?oc=5"
   }
  ],
  "journal": [],
@@ -1225,6 +1225,7 @@
   "96c617de69ab": 1798621694.364495,
   "975e9d4c8dea": 1798571668.893774,
   "97da7de27605": 1798568275.076709,
+  "980bc179e142": 1798644048.658254,
   "988b0d78e823": 1798549941.461706,
   "99404a823ff0": 1798568275.076709,
   "998f24b098a6": 1798472418.013204,
@@ -4673,6 +4674,23 @@
     "perpetual",
     "single",
     "trading"
+   ]
+  },
+  "980bc179e142": {
+   "t": 1798644048.658254,
+   "tk": null,
+   "w": [
+    "36",
+    "america",
+    "asian",
+    "but",
+    "china",
+    "crashed",
+    "have",
+    "rivals",
+    "soar",
+    "taking",
+    "tech"
    ]
   },
   "988b0d78e823": {
