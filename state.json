@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Reuters",
-   "t": 1798610890.373272,
-   "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters",
-   "ts": 1798602506.0,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1798610890.373272,
@@ -979,6 +970,15 @@
    "title": "Is Tesla Stock a Buy Below $400 Without a SpaceX Deal? Here's My Honest Take.",
    "ts": 1798639500.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWmhQazE5cVlCX1pkOGtROExSMDViN19sdVZmeU8wTUlLUHZBRjFCUElZekJDdWFBelFoT2NTOUFoTnNUUU5hWDFON1RyVmJKZi1FMU9WdncxaHFzMFhDVkRXd3VJaVZYSTVqX3oxY3FKQzh4ZW5TVmxORUNlam9ZVHVCOWlFU2N3UGxaaFNXaHktdGVjRVE0SjcwaHdUV1E?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1798642531.539172,
+   "title": "Restaurant bankruptcies hit record high in 2026",
+   "ts": 1798641776.0,
+   "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
   }
  ],
  "journal": [],
@@ -1243,6 +1243,7 @@
   "a153f3a1f240": 1798533039.670862,
   "a1877063bc54": 1798480180.271376,
   "a21f32aab0ab": 1798450924.683684,
+  "a321f114f0f9": 1798642531.539172,
   "a32274419565": 1798575195.811693,
   "a52a7b3fb767": 1798554718.642758,
   "a5318dd74e93": 1798533450.571339,
@@ -4939,6 +4940,18 @@
     "pressure",
     "rate",
     "under"
+   ]
+  },
+  "a321f114f0f9": {
+   "t": 1798642531.539172,
+   "tk": null,
+   "w": [
+    "2026",
+    "bankruptcies",
+    "high",
+    "hit",
+    "record",
+    "restaurant"
    ]
   },
   "a32274419565": {
