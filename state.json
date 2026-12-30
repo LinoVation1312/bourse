@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "XTB.com",
-   "t": 1798642120.553511,
-   "title": "Bilan Bourse 2026 : Nikkei +21 %, pétrole +40 %, bitcoin -45 %",
-   "ts": 1798641600.0,
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMk53cl9RV01mR0c2R2l4eERURHdjQ3VUdS1pVllSX09XbWZYekp5c2JWSTl6bWN4VEEtYWtlOHdDckZOYW1WSjE5MldRSG8wczdmU3psb0pTNVZBdVFvajQzREc5VVJ4dHdMTlZ5eTA5ZXRFU25feTcwWjBFLUZVcDJxX0Z3OEFHb2xz?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Nasdaq",
    "t": 1798642120.553511,
    "title": "Is Tesla Stock a Buy Below $400 Without a SpaceX Deal? Here's My Honest Take.",
@@ -979,6 +970,15 @@
    "title": "Gold Wavers as Traders Look to Fed Minutes for Clues on Rates",
    "ts": 1798660713.0,
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaHNWSjVKOFRmVDB4UWdicTZwUmI0TFVxUXJTeFhncWpUbjFpZkliSXFNd0dwRmdMY1d3b0FnUVJWSVpsR3dWTl9rQ1ZmMVE3cWdHS2x0VnlyU08zbzV6a1dTVVVRa3oxZndPR2NkN09VaGE0TUEweDVuVTg0NE9SNWprdE5sMk5oSkwwVDlaWDVKMnUzcHlhdGZRMWlMbngwRWdxLTlna0dlaEpGWEZuRlluY9IBuAFBVV95cUxQcVRaazVVVXg0Rkt2Z0tkMWJvR0J1aTUySHprR01ibHVQWkdLc21pcUdIWkN3bnFadjZQenlMcTM4Ny1KaWJ6ajdyTFRYeUFIVGpxM195VDhkbkdaSHc5MTNpZ1Vwb0lXVXFlZGF0S3V0UVJhdXZHa3FmTzdYdm0wbV90XzZQWlRlV1k4a2xTV21YNHF4RU9mVHAyTVp1ajdZSnBBRXRISmw3TmVFd09pYlhrNUF4a2t5?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Fortune",
+   "t": 1798664195.977759,
+   "title": "The S&P 500 just flashed a ‘death cross’ for the first time since Trump’s tariff Liberation Day",
+   "ts": 1798663140.0,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVm9iY3lsLWxSTnFRZDQtS01TOEVGU04xWmQtX2JwWmg0NzdNNDdHa25hemQxSktoRkphQXNERVF5TG0tbmptbjdPWmxrZGdSTGtScWdqdGVLcHFDQmU3Rnp3MTIteEczd3pYd3Q0U2RxOFJtYXp2YnFQR01XYTBERFBaTHNCTDI0OU01aUl3?oc=5"
   }
  ],
  "journal": [],
@@ -1396,6 +1396,7 @@
   "d60fc18d1d32": 1798451317.307967,
   "d69e5864125a": 1798639816.610956,
   "d83ad7c8027b": 1798476994.775347,
+  "d8c6a7388ed3": 1798664195.977759,
   "d9d779beaf24": 1798633003.939172,
   "da38a3e4871a": 1798642120.553511,
   "da472f42ee9a": 1798565448.558822,
@@ -7261,6 +7262,24 @@
     "cuba",
     "market",
     "sinks"
+   ]
+  },
+  "d8c6a7388ed3": {
+   "t": 1798664195.977759,
+   "tk": null,
+   "w": [
+    "500",
+    "cross",
+    "day",
+    "death",
+    "first",
+    "flashed",
+    "just",
+    "liberation",
+    "since",
+    "tariff",
+    "time",
+    "trump"
    ]
   },
   "d9d779beaf24": {
