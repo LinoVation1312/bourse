@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1798639065.197023,
-   "title": "Apple agrees to pay Samsung 30% more for mobile memory chips: report (AAPL)",
-   "ts": 1798638873.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQci1wVldiLU1hbFpDY1VMLTFnRU9jX3VERTd5WXlBYzhpTW5OMDNFbmNtRjRNUkl5UkVPcDFTOTRnSkV1a3FFVXp5cGxXNjF1N2xsUk5CTGtWSU1maVQ4djdBNnU1c1htdVBZRk9idnByeVRUQU9ObVM0ZkhKSUNFbWttN0RISFptS2d1UUx6UTVjbDg3Y1NKSVZPUzFtY3BWRE82YkEtTjNkbnJKdmRRZmp3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "JournalArta",
-   "t": 1798639065.197023,
-   "title": "Amazon Stock Up 5.9% in 20 Sessions; AWS Growth at 39.3%",
-   "ts": 1798635600.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNU5WMUZWS3ZpZFI4RDBySHVMdVBTN091anRxeUtqS2NwcWEyQzMxZ2lJNDNMYkpLakpDUHJxRmxidHU0NzdMSVpPVHRINlV1NmE2RmotY084QzQ2X0I1T1BPMjNWV01YYzhhWEFOQ3B2VHBoalNpc3UtLTBIY0xlem1TMURqSThmbVdKeWk2Q09sQzFZX0pRMmNuOS13V0RBU2kwcVM3eE9RRXV2Zm53TUxLNGE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Bloomberg",
    "t": 1798640362.91291,
@@ -979,6 +961,24 @@
    "title": "Musk affirme avoir coupé l’accès à Anthropic chez SpaceX et Tesla en raison d’un différend sur des “données en",
    "ts": 1798660020.0,
    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOanF5TFVxWHdIamxRdTIzMVlSQVQ3Z1B2VDY4OVRrWTJ6VmhCVkx2MTAzNnNoWU1ia1dMcWNseDdYUW5IUk9sTkVwTEtaUHEyU19tRjhZekVXYkpmWkczZ25QOXFJUlBpQnJvbGJ4YndaNU80ZUJCcWZJX04yZ3Vqb295LVp2d1ViWXlzRGlZdUdzOWY3Y3NUZ1FRWGpJd1JRTkFWVVZJX2YtYjd0VE5CVVBMUnJLaW1WamlqYi05UHk0V0o1WkpfeVlfY1huMDNoZFVCX0haWmxOX3VpRjlNaTV5WGVNRFZPSlZ5eHFHbi1aYVk4U3VJNDh5VjZBbzFrc2Nic3MxdmM3YTlNejFGYkFRRWVyUFd1VEJuY3pkQdIBpAJBVV95cUxORnNtdjlTYzJEVHVGVzlCRmcwSDcycjZqbzFJNWcyd2txc25VLTRSZlhQaVRfU1p2VkppWGdtakkwU3lBeEt0MHJTbWlBeFJYdFlINDhvM1RRbzZVV2JGMU9zZUItWjZKRklCZ0hNTDdMQjVMU3EzWGJneE1oNmpOeEZkSHVIcC1ITUVrSWJCa1BiMU5wNmRsRC1tbWZoblJRYUdWSXdGUFpPWFp0d2ZNNDV3N0RoRUtUYmwwRTBPRmNLeGFGSmlSOFFZUVRJTlNKclUtQ1dmYS1oNU01dE9RQTgwVVcyUS1JOEFlcUo0eE5iVUNsR2JubkE3a2pGNHZhWUFLRS1fUVVMSlpQTTVoQ0o4eUxheXA3bE44XzJqRGw0RVRt?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798661780.427541,
+   "title": "Don’t wait: Buy these stocks before a 10–15% rally",
+   "ts": 1798659679.0,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YTkVTZllLRkJvTFRFWEFyTklYSTg1eVRNZGZFNndPN1F2ZU10cE8wLS1uUTRscEhNT2pydU9ERXBuOWxqdjNic3BOVzY3MlpPMm9vdGxKaWNNYUpZVkY0UFZHNDd2TXdDWUczeWM4ZUo4OTRjSWZv?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1798661780.427541,
+   "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+   "ts": 1798660116.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5"
   }
  ],
  "journal": [],
@@ -1324,6 +1324,7 @@
   "abcf8fb61ddf": 1798474381.988384,
   "abea2ca1a3dc": 1798469208.110612,
   "ac6cfb75f0b4": 1798635109.477349,
+  "ad29f7a50c41": 1798661780.427541,
   "ae4f3d32a156": 1798525219.547813,
   "afaaa4c8bee0": 1798470737.996515,
   "b045d5bce6af": 1798633787.980407,
@@ -1350,6 +1351,7 @@
   "c0d83d878667": 1798527566.549687,
   "c15bbf7317f2": 1798644972.438266,
   "c1b10b5b8def": 1798555087.799174,
+  "c23e801f5da8": 1798661780.427541,
   "c251eda4a16b": 1798443704.698053,
   "c25f121f6d02": 1798644972.438266,
   "c43f52bc7e93": 1798661274.897993,
@@ -6239,6 +6241,20 @@
     "why"
    ]
   },
+  "ad29f7a50c41": {
+   "t": 1798661780.427541,
+   "tk": null,
+   "w": [
+    "10",
+    "15",
+    "before",
+    "buy",
+    "don",
+    "rally",
+    "these",
+    "wait"
+   ]
+  },
   "ae4f3d32a156": {
    "t": 1798525219.547813,
    "tk": null,
@@ -6640,6 +6656,21 @@
     "spcx",
     "tesla",
     "tsla"
+   ]
+  },
+  "c23e801f5da8": {
+   "t": 1798661780.427541,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "cut",
+    "data",
+    "dispute",
+    "musk",
+    "off",
+    "spacex",
+    "tainted",
+    "tesla"
    ]
   },
   "c251eda4a16b": {
