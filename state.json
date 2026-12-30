@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Quantisnow",
-   "t": 1798567544.385513,
-   "title": "Bank Nova Scotia Halifax Pfd 3 (BNS): Scotia notes linked to Anthropic stock, 50% downside buffer",
-   "ts": 1798565688.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzVfMDJaZ1NleExSYjdkVzhnMXFPUzNwTjk3enJjLXVUU0pQR2tKc3RVdmNfMmdwRDlxdzF4UzdNaDM1SHdvWUhpb0hGbUt4WXZ1THhvbTMxRnVqVWNIai1oSHpTaW1JOFZobExkVklsYm9ZM1JKUVFjUS1LY01kRnZIYVVFN0Y3clY1bUx0VnpnNU9YNl9TVQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1798568275.076709,
-   "title": "14% Dividend Yield Plummets Into A Strong Buy From Chimera Preferred Share (NYSE:CIM.PR.C)",
-   "ts": 1798567795.0,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONmlJdG10TXdUNXk4LVFUMDhoU0R1SHdWcWx6XzB0WW9tMnhncms2OG1yNE95ZW1aakc0MHNKdEtNMEZic09RVVpPUlNZM0xiUmpjVFFWSmF3VFUtSFZhM2tOSlNTaVlhWG1aNk8zUWdnbVFnMUY4U2paSWctVF84ekZmRnlUUnB3TkQ0MTAyUUFJaV96bldnNk15TEJNTmphb0JyRHFsVGNKRU5mRFF4LW1IbEY3YjJZMDFCaEZoWQ?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 4,
    "src": "marketscreener.com",
@@ -979,6 +961,24 @@
    "title": "Wall Street looks for clues on next rate hike",
    "ts": 1798631000.0,
    "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Livemint",
+   "t": 1798634368.142394,
+   "title": "Arrow Greentech share price ends 1.4% higher despite market sell-off; 453% return in 5 years | Check technical targets",
+   "ts": 1798631303.0,
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQQnV2UTRqcGM4Q21xTC0zQ1BLTjZTdjZJWGpJV2oyMWxXTTIxTlZJVE5HSXZqd2JRdmMzTzhzNzJKc3p0U3NLT0xHVkZ4YlBGYnhhaTZzdDE3UzFJaUI2ZlRfQTBHczQ0N1h5MDRDT1dhV0hrbVhUTWQyNVFTSjBrRVFuT2JPdU9WYndJX3lhYTZaN1prOEJ5Z3gtLTJrYV94c3RxQ3FWWVg3c1FOSkFLVENtX2xfbUd0T2RjM0x1SFp3SFVpNV9yU2tQRTU1QldIeUdzSGRpTGR3RXduLWlkSmVWXzhiOEJWMl9nbWIwWTZFR3hRZ25mMG5sSWI1Y1k3SkRMZHRXejNObVk?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Économie Matin",
+   "t": 1798634368.142394,
+   "title": "En 2026, 75 fusions-acquisitions pèsent à elles seules près de 40 % du marché mondial",
+   "ts": 1798633800.0,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0xYM3YzMnJqNUZHbDl5bDlScHBlWGdTQXBOZnFOcmNFSlU1ZDdJTXNiUlktNWFhczh5NVFZek1XUllKS1AwRlRqbVZ3MkNVZ0xqX0NJSk54NXZWUlZ6WThVUkQzSkw1WmpCRGlFTXI1NzBLanVYdTJnNkRFVFVaSlpSOWtHRk5VWDBJ?oc=5"
   }
  ],
  "journal": [],
@@ -1047,6 +1047,7 @@
   "1c95ed94ce55": 1798614218.365729,
   "1cdeb5b7c9ef": 1798568924.082756,
   "1e7aa9cbe146": 1798486999.544013,
+  "1edc46e147ad": 1798634368.142394,
   "1f0aa96fd7ce": 1798625369.214513,
   "202777c8ad11": 1798491810.423637,
   "20be818b976e": 1798629638.972568,
@@ -1117,6 +1118,7 @@
   "5640d7df486f": 1798525219.547813,
   "56e82311a1e9": 1798567544.385513,
   "57e1cc31e711": 1798555485.640161,
+  "588e6dea490d": 1798634368.142394,
   "58a836a75ac7": 1798449991.342079,
   "5b774a539e21": 1798439314.066546,
   "5c6d81adde4a": 1798460071.802103,
@@ -1158,6 +1160,7 @@
   "76cab9fd1118": 1798535272.583913,
   "76ef5f95d068": 1798559458.316106,
   "7703f045876d": 1798471154.464923,
+  "772b80393953": 1798634368.142394,
   "77b1bf3edbca": 1798467958.38416,
   "77c27fb370ea": 1798473198.606916,
   "77f5074820fa": 1798450924.683684,
@@ -1896,6 +1899,31 @@
     "share",
     "stance",
     "underweight"
+   ]
+  },
+  "1edc46e147ad": {
+   "t": 1798634368.142394,
+   "tk": null,
+   "w": [
+    "1",
+    "4",
+    "453",
+    "5",
+    "arrow",
+    "check",
+    "despite",
+    "ends",
+    "greentech",
+    "higher",
+    "market",
+    "off",
+    "price",
+    "return",
+    "sell",
+    "share",
+    "targets",
+    "technical",
+    "years"
    ]
   },
   "1f0aa96fd7ce": {
@@ -3040,6 +3068,23 @@
     "spacex",
     "steve",
     "why"
+   ]
+  },
+  "588e6dea490d": {
+   "t": 1798634368.142394,
+   "tk": null,
+   "w": [
+    "2026",
+    "40",
+    "75",
+    "acquisitions",
+    "elles",
+    "fusions",
+    "marché",
+    "mondial",
+    "près",
+    "pèsent",
+    "seules"
    ]
   },
   "58a836a75ac7": {
