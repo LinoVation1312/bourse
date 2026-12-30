@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "StockTitan",
-   "t": 1798580629.722308,
-   "title": "Alphabet, Nvidia and Micron Drag the US Stock Market Lower",
-   "ts": 1798580025.0,
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGpzWE1MUlNaZjRMeDFJY1pmSDU2TkJaVXpXdnJZQWdQd055SmNRREhuTVkzX2pIbnNRWFlRa0hVSUVQdFRCOHM4RWtnM0o4NTl2QmJ0QmNiOUJvM21RN1lmaGZKVkdxMTlzemx0Y2o5a1JjZk05YlZzSzFTOUVCRjBn?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1798582403.320835,
    "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
@@ -979,6 +970,15 @@
    "title": "Palantir Is Up 17% in 2026 After an “Otherworldly” Quarter: Take Profits, or Buy More?",
    "ts": 1798638786.0,
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdTlZenc4Rmd2Zzg3Mm5JTGZNbjlHNVNqbTdpQUF2aVdfb2dRYzFCazVpeFBfMmtzMlNybFNTNHdLYmNEalZfS0dzVmtUWFVOX1VxcG90WmpKMGFlZXhBQVdXaUFsaGZoRjlVNWt1dnItSEtNSTdQT3UwbktnZVd5Z1ZFNWNOTlJyVy1pT1BQSWVzZUpPemhIZ0FVTklqUVhrSFBDLQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1798640897.755088,
+   "title": "How Cuba Fallout Can Impact US-Canada Tariff Negotiations",
+   "ts": 1798640350.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-30/how-cuba-fallout-can-impact-us-canada-tariff-talks-video"
   }
  ],
  "journal": [],
@@ -1057,6 +1057,7 @@
   "20fe52429f32": 1798493148.8263,
   "2137b9ae509f": 1798611875.666196,
   "21acd4ed771f": 1798639065.197023,
+  "22f0f553b436": 1798640897.755088,
   "232918b7843b": 1798472418.013204,
   "2335d00d2f26": 1798493148.8263,
   "2357a6a4d9b8": 1798480542.923405,
@@ -1279,6 +1280,7 @@
   "c77015645fba": 1798525219.547813,
   "c8439df548f9": 1798635109.477349,
   "c8ad424d8f38": 1798532420.90272,
+  "ca0582f78b2a": 1798640897.755088,
   "ca1590b96d3f": 1798552694.947765,
   "cb5e683b44c2": 1798548792.185133,
   "cc125634b897": 1798637918.284432,
@@ -2061,6 +2063,20 @@
     "retail",
     "street",
     "wall"
+   ]
+  },
+  "22f0f553b436": {
+   "t": 1798640897.755088,
+   "tk": null,
+   "w": [
+    "can",
+    "canada",
+    "cuba",
+    "fallout",
+    "how",
+    "impact",
+    "negotiations",
+    "tariff"
    ]
   },
   "232918b7843b": {
