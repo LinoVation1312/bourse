@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "FinanceFeeds",
-   "t": 1798550769.806785,
-   "title": "SpaceX Stock $154: Musk Says No Special Nvidia Chip Price",
-   "ts": 1798550322.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZmk0QTktUF9mLXk2NmtfcF94TTBVRldoaUdZalRVS3RpYWVCWFZfZllhOVpHenpDbFZtZ1hJOHlHcmFBc1Fub2dqQjJ3QjNtWjhDTUlfZDRDcjZlZnZXNVFiOTJENHZFVldlWFVXYkUydTZmU213Sk9VbEpKM0ZldjFhZDVDN21XWVpKQWRLYUhzb2x1Z241WA?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "The Business Standard",
@@ -979,6 +970,15 @@
    "title": "OneSpaWorld (OSW) Stock Still Looks Like A Bargain After A 196% Run",
    "ts": 1798614539.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWk1UcWRLMGZCWG1ncHVtc1RYclJwMHMtSzJUSmxtTW54V05vVkpwVW5DSUZmdW9PaEFaQmhqSTJGT1pRTy11Qm01aGpPVzhCeDBtTVJ1YkY4RWJqa3hfYk1vdndkdXBWWWd2Q1JZVmlHcHNQQ1U1Sy1PRUE3amZsdFJkcE1VMi1CUmZDX3o0WDdFX1cyamlxbzhmSHpSdFE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1798617001.647197,
+   "title": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+   "ts": 1798608203.0,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5"
   }
  ],
  "journal": [],
@@ -1237,6 +1237,7 @@
   "d0150d2d5609": 1798549162.801552,
   "d0aa04f9cd25": 1798559059.96488,
   "d1618147da73": 1798461553.370907,
+  "d33f3aceb22c": 1798617001.647197,
   "d3568f468b85": 1798540902.699856,
   "d48d087b9da5": 1798450924.683684,
   "d60fc18d1d32": 1798451317.307967,
@@ -4801,6 +4802,24 @@
     "server",
     "transfers",
     "widens"
+   ]
+  },
+  "d33f3aceb22c": {
+   "t": 1798617001.647197,
+   "tk": null,
+   "w": [
+    "brace",
+    "fed",
+    "futures",
+    "higher",
+    "live",
+    "minutes",
+    "rally",
+    "santa",
+    "slightly",
+    "traders",
+    "updates",
+    "wavers"
    ]
   },
   "d3568f468b85": {
