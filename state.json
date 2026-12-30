@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Bloomberg",
-   "t": 1798640362.91291,
-   "title": "Mozambique Vows to Bolster Security After Deadly Terror Attacks",
-   "ts": 1798639288.0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/mozambique-vows-to-bolster-security-after-deadly-terror-attacks"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1798640362.91291,
    "title": "Palantir Is Up 17% in 2026 After an “Otherworldly” Quarter: Take Profits, or Buy More?",
@@ -979,6 +970,15 @@
    "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
    "ts": 1798660116.0,
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Seeking Alpha",
+   "t": 1798662245.019189,
+   "title": "Hawkish Fed minutes reinforce case for more rate hikes (US10Y)",
+   "ts": 1798661999.0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXFSSUFXOFM5bnVrOFZTWFV2dFRBZWpzTk1fc194R3NkUzhhdi02OXFmazZSNk1tVnR1TXRVVU10Q0lCcmltTmxWZzUxVW94bGQxVlpOb1F6SVhLb0wyLTdMQVBxbndVUjBnM09UcDhGN0ZERnNFNzF0Um1xcUtmTFFtVTZ5dUE2clhtUUVLbUVlal8zVFVB?oc=5"
   }
  ],
  "journal": [],
@@ -1254,6 +1254,7 @@
   "886af3bf7556": 1798488864.298134,
   "89bbb892d971": 1798646142.202547,
   "8a2778811ccb": 1798621694.364495,
+  "8a80584ac162": 1798662245.019189,
   "8a857ef7d77c": 1798547995.448714,
   "8a87782cab01": 1798443704.698053,
   "8c3e1043af50": 1798445952.912823,
@@ -1356,6 +1357,7 @@
   "c25f121f6d02": 1798644972.438266,
   "c43f52bc7e93": 1798661274.897993,
   "c4e4f7e7a224": 1798564623.404779,
+  "c5d14067b9dc": 1798662245.019189,
   "c65105051905": 1798645778.09055,
   "c6bbcf1bf6bc": 1798455594.212419,
   "c724bdad7f38": 1798525219.547813,
@@ -6746,6 +6748,21 @@
     "microsoft",
     "street",
     "wall"
+   ]
+  },
+  "c5d14067b9dc": {
+   "t": 1798662245.019189,
+   "tk": null,
+   "w": [
+    "case",
+    "fed",
+    "hawkish",
+    "hikes",
+    "minutes",
+    "more",
+    "rate",
+    "reinforce",
+    "us10y"
    ]
   },
   "c65105051905": {
