@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Trefis",
-   "t": 1798549162.801552,
-   "title": "Amazon’s Anthropic Stake Could Lose $110 Billion",
-   "ts": 1798546799.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb3NjUGFKUUV4SVk2MEJjSEZoS1hpMWlDYXQ2WXJSazhzaEpvSF9FMms4YW9Ra18zNUJxRWtOZ0Q1bERKNDMxeHZXdGEtcmZXWVJoZTNOaUVWWmhDaF90TEZXaDVLLVFhVTgzZGlpNU03Z3BvaVBaZVcwSlk3d2V1VEZzSGhpS3ctVUcyakViWDJ4c2FLRHViVlF2YUVpc3RiS2JjVzlqdnhjVktG?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "CNBC",
-   "t": 1798549941.461706,
-   "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-   "ts": 1798549784.0,
-   "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "FinanceFeeds",
    "t": 1798550769.806785,
@@ -979,6 +961,24 @@
    "title": "Japan's Nikkei rises, set for yearly gain of more than 20% as oil prices ease",
    "ts": 1798612969.0,
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNblM5Z08yQmRmZlZlUFpmTXZLM09DZG1PYXlWV2w2ZTlpV2ZGcHNqWUZJTUJYaFdkSmlwTHlpbkVPdldhRkxTcWxPUlE4RDJsOVpIc1VDMjhCd1VrTmZvMjZqV3ZWY01INlY4NXdjZ1ZZQ0lYRHl6NGl2WHVZUVhTZHhDTUtoOC1ZTjNyUElHZ1JwZmE0dEJVQnVqZ25SWVV6dEViVjE0MmdUNnVRMm96MnhVVlHSAVZBVV95cUxPSHRpN0NVZkkzOWxybjRFLTAyYkJLR21JZGN6WUNFaHE3dUVCUzhHRnVaZUhYdUZNWjJUOFF6c0c3bFhVVDRVdUlfM3p3bVVvOWNHd0RYQQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "Yahoo Finance UK",
+   "t": 1798616631.42201,
+   "title": "Nvidia shares have plunged 40% since October. Should I invest now?",
+   "ts": 1798615260.0,
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTDI3NUFaaHJXVUY2MXFJc2ZIbTZ2NWR6Szd5Z0ttcG1BVm9yblVwSmZyTTdyN0hPUFczVy1Ja1ZKWC1BYzl3bmVqcXZKUDM5QlpwNTVfc2gyLWo4SUdObGxqb0l0TkRvZ1FFUjdnbXdzUWlOYTVZdVFES0NmZG1ROE5VdTBWZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798616631.42201,
+   "title": "OneSpaWorld (OSW) Stock Still Looks Like A Bargain After A 196% Run",
+   "ts": 1798614539.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWk1UcWRLMGZCWG1ncHVtc1RYclJwMHMtSzJUSmxtTW54V05vVkpwVW5DSUZmdW9PaEFaQmhqSTJGT1pRTy11Qm01aGpPVzhCeDBtTVJ1YkY4RWJqa3hfYk1vdndkdXBWWWd2Q1JZVmlHcHNQQ1U1Sy1PRUE3amZsdFJkcE1VMi1CUmZDX3o0WDdFX1cyamlxbzhmSHpSdFE?oc=5"
   }
  ],
  "journal": [],
@@ -1032,6 +1032,7 @@
   "0ee8781fe764": 1798558665.830611,
   "119d733c1f9a": 1798465065.056275,
   "12ab19898640": 1798544926.501306,
+  "17743bbdebec": 1798616631.42201,
   "186959783670": 1798567544.385513,
   "189cb3756dc0": 1798559813.688893,
   "18f0be04aa08": 1798475332.72276,
@@ -1062,6 +1063,7 @@
   "2f94d9ba70d0": 1798468811.386404,
   "3051398c377f": 1798528369.818522,
   "307bd9f1e6a2": 1798551941.846029,
+  "3158fdb4bdf3": 1798616631.42201,
   "330e1e92d115": 1798466227.987169,
   "335013349979": 1798561560.4527,
   "33ae27f5cb96": 1798476212.597588,
@@ -1593,6 +1595,20 @@
     "rare"
    ]
   },
+  "17743bbdebec": {
+   "t": 1798616631.42201,
+   "tk": null,
+   "w": [
+    "196",
+    "bargain",
+    "like",
+    "looks",
+    "onespaworld",
+    "osw",
+    "run",
+    "still"
+   ]
+  },
   "186959783670": {
    "t": 1798567544.385513,
    "tk": null,
@@ -2100,6 +2116,21 @@
     "returns",
     "semiconductor",
     "stumble"
+   ]
+  },
+  "3158fdb4bdf3": {
+   "t": 1798616631.42201,
+   "tk": null,
+   "w": [
+    "40",
+    "have",
+    "invest",
+    "now",
+    "nvidia",
+    "october",
+    "plunged",
+    "should",
+    "since"
    ]
   },
   "330e1e92d115": {
