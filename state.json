@@ -262,51 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "AOL.com",
-   "t": 1798554718.642758,
-   "title": "IonQ Climbs 7% as S&P Adds the Quantum Stock to the MidCap 400. After a 29% Slide This Year, Here’s What Forced Index Buying Could Mean",
-   "ts": 1798553389.0,
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3T0M0QlFnM0JzOE4wb0NRcHJKbG9jN3VsM3dtTGgwTS10VHRuXzBmU2R4dzdETVhtaFRnZEowaEJvT0FqN1Q1YWZ5R3IxS3UzeVJabXYxS0VLa0hobFl4TDFtRHBLY1BVMTI0aVZCZnFXUQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1798555087.799174,
-   "title": "FIGS: Still Attractive After A Nearly 100% Rally (NYSE:FIGS)",
-   "ts": 1798554554.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSHR3WmZHem1BeUJ3N2VpNllaYVB1YUNPalJsZnItci1VYjJDY1ZUZFE0Wll0MUhUOW8yQTJPby1iQnI4QXJfcVZhNGEydTBUSWlzQnMwRXJteXpRVmVzXzVCZV8xalBxNHVaVmYwek9MQzA1M3NhcVVIOVI3MkhsUW94czFGdWJxZUJld3h3NFdWRGtVUXJEdFNybw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 9,
-   "src": "MarketWatch",
-   "t": 1798555873.227981,
-   "title": "Gold could bottom well before the Fed stops raising rates — if it hasn’t already",
-   "ts": 1798555260.0,
-   "url": "https://www.marketwatch.com/story/gold-could-bottom-well-before-the-fed-stops-raising-rates-if-it-hasnt-already-b78d6126?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1798556255.498759,
-   "title": "Trump’s Next Steps in Question Following Cuban Airstrikes",
-   "ts": 1798555878.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-next-steps-in-question-after-cuban-airstrikes-video"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "NDTV Profit",
-   "t": 1798557901.193812,
-   "title": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open",
-   "ts": 1798555178.0,
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcTNWaEFJczJqa1QwdmdFUHd1eUE3OHg5M2NCbUNsSFRlYkxQNjk1RUcteWtKX3lNOE14WG9NVGdRR3BGd1lBV09rNGQ5dmpCX1QyeWwtMVVuLXJucEZPaWlmUXdWdEM2SDFwbFRJaC1uMUtUSFRoMTVtU2ZmYUhtdkR6dWVhMEdCdVJwbmdmMEpFbklWekV2Znl0cmxvWWlycEFENjRiU3BxeHJVMTBNdGItM3l3MWdKbUlpdlR6cDRYWE9ta3c3Ti130gHSAUFVX3lxTE55SWxpdGdWbFZwUDBSWmhmSXFtUktoNDhYQzdCaGUxLXEtWl9JNmViLWtuWUQ0V3F5bnRnYmk5eWR3WjVBTVZMMS1XVHlLTUtXZ1BQMGtaY3o2SnFydG5DNDNGcHJXU1dJbnFNZk1Odi1Vb1pkbGRDd2pjZTRkLW5ZTFV1c0hManhyaXBPVi00RlhGb3dpdm1hNFVkQmNwSFFXaVZKUjBDX1cyb0I0ellzbTc3ZFEtRUlCYTZEQnVpQTlBWHczN0ZKbk1DOUxzRW9xZw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1798557901.193812,
@@ -979,6 +934,51 @@
    "title": "Kaynes Technology share price crashes 10% to 52-week low; stock down 40% in 2026 | What's weighing on the stock?",
    "ts": 1798615920.0,
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNQnB4Vkc1THh1eEprdjZOekVYMXd3dGRUY20wTzFjS2Q2enYzdFg5LXNqQkN4c0o2c0tIQlh4YllCLUpKZlVrRzlMRllSV1RWaHNaa1lrN3BDNzQwT2x6cXhuOGF0UF9pSWlWaDhTSUhidTkxTFRHY3N2WGl3T0ptcG5YaXRaTndRNnNCSGZoZ2hCcnJ2Q2hqbkVRb2JPV3I3U2xZMVBUZDBCSDRaZ0dSeEpYckRnMDVzd0pSZEhHOFdENHdSLWlDbkdib05BTHV5cVM4c2diUFN5NUpFbjVDQlBuQmhBaWZKNjF6SWl6R0xWN0wyU0wwMFVyWlpydlJBMDhwT3ZR0gGLAkFVX3lxTE5KQkZRR3NDVjdqT1ZCQXRuNkZ0MWpfWms4T0hPa2JBNjkyZnZ1bWVIbFFFSk1idGZFYzBqWjdQdVlPRnhtc3MxT2FnRC1NRXJzZFdPdjgzT0tuM2tDMS10a0h6QzdmUlRGSkNWME5DakxrVTlwRlpWTERONTZQUFIydmxOVlc4VTdSN2hyNXFJNHlKemMtOXQtalpVT3NXTy1nSVVHVGtGOVNMOHpQVHRZajJTeHJSRzRNSmNNN2l1OVpaakdPeURCUmxmWVpPVmgwZVZMRnAyN25vSXlEQ1VMMEFpRnl3a1puQkx0THdhVHV0R1MySi1PcnVMVDJoLU1VM2FIT1c0TWJpMA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "PrimeXBT",
+   "t": 1798619427.667342,
+   "title": "Baird keeps Neutral rating and $375 target on Tesla after SpaceX merger talks end",
+   "ts": 1798617764.0,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1YwcDdzci1aLTBTSWkxWFVYV1hZQnR3bC1DbjdFam1DYm1VRkY3SS1fdTdERjVwcXZMMXUwUVBGWEp4TU5JT2lTYmVtU19QUEN4MUtWT2xJSGlyeldUYldtYkpoVmt1M25xM1ZLdWtJM0sySW5LQlBCSl93dy04WEJCVkdtalZIMlNpRXMxUFEybjYwWE92YVB0X1BzLWpWNG40REVINjd6aGs?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "CryptoTicker.io",
+   "t": 1798619427.667342,
+   "title": "Crypto market December 30, 2026: Bitcoin at $48,000, stock perps halted, slashing pause",
+   "ts": 1798619101.0,
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IcU5ZdUxFU18wclhPdFZxalFXQmxmQUtqWlY5Zjl2ZldnVm9UX01WN09kYUlsRWM3TnRfUWRaaHJ3Y2hkNndHU2NscDVjZUhTTmdBVmo1WDhfOWpTcEhONWdCQUdpMjJrMWc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investing.com Nigeria",
+   "t": 1798619427.667342,
+   "title": "Stellantis agrees to sell 49% of StarPlus Energy to Samsung SDI; shares climb",
+   "ts": 1798618216.0,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNFZpYzlmYjcxRkNlUFhUeUUyWFE3VWF6STBVaUFyVHM4czJoRThNTFJmTUJBSkp2S2ZoeFBLaHBxVGxMTm9udmhNek9IcjZ3aHk3ZVpveDR6c1RtZHhKZy1PcUw2d2VVX3JJRUpDWk80VDFKb01iZWFSbHlSN3NNVkl3Q3lfWWJDWDZxYVJmUnhqM1lBNEVNUF9CUnd2T0IzV213Z0dLMFFxWGZ2aVNRYm5JNEFPeHBQRV9DZnRpNlpqN1Z2WWxlRjN4RQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Kalkine",
+   "t": 1798619427.667342,
+   "title": "Gilmore Metals Directors McIntosh and Rogers Acquire Shares in 30 December 2026 Placement",
+   "ts": 1798618136.0,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORTV1WTZDOFlpbjZQT0t3N01HV3RDN1hrOGEtQjlueUQ5dlVfeTVWWkNvRDVMT1FaYUItSUZ4RC1leGVHR0dMaHJ0QV9KeGNSOFVMZ3F4cS1GNDZ2aTJlVGgyczhmYWlHR3dxYlFCNGFJUGpOVGlaSW1sTTF2Y3hwOFRDcXlDajJEbVpLbUcwOGJubnEzb1J5a0dZOXhxa2MzckJ1MU9rUWJUZnJLcmVCeFlDTUlOR0hHVVFQTXExeFJMbTUyTllKU0dLaw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Livemint",
+   "t": 1798619427.667342,
+   "title": "Laurus Labs shares crash 9%: What's driving pharma stock lower today after multibagger return of 135% in 2026?",
+   "ts": 1798616377.0,
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSXl2SmpYMWxCUGo4VGZILVdtYy1qZ3RKZkZvdnBSUmdxaktkZDE5R2VobXZEWUxrUXlVdlowSjlldmpDYWVaaXVQVHJCY3JDMVN0UEVnQ09UZ2pKa3JWc3hxSFlqdThycmtQYWJKdG44Rml6eVh5YV9PcFhxcjZqN192bnZkakVCNkpkLVhoNEZocjRocFh1dkJMUzgtdy10SmpHQmsxc2ZiUF9KTWtHVnFiX2J3MFM4eFVnUlQ5VnEzZWpfQmZleXdkY3lhQ0pNV29DYUxzczE0b1NKdkFZaWEyaENnenFBbFdHVUxfTVF4ZXdLbmgzcG5zRVpnaWZVOHZHa0JR0gGLAkFVX3lxTFA2Qm55WkZOVmRGRmxuTDZXc1hGWlF4SFlrN1lmZ1dwX3RvR3JyVnBCZkcwVzQ4b2FORHhldXp2Z0NZeU5kVHBrUEZQYndBdklESlhyeEpycG85cExoZV9PcHRuY2Q0QVFfYkd1YnpxZmxjaDNXY1VHUmVuU2tGUEtFU29xTWlCWFpuMlZvWkxFa2FSX3ByNlR0anJHU1ZEV29WUnZhVU85anMxNXZTYWhISno0SXpwdjlEaXFETGtqVk43Q3drTXhPSmJzck9MOHhMeHc5MUFYYkxaNVlocGZobFNrVXQwcGVvS0ZJZG1lSURGX2t6YmktMkxyb0lOakpsdUpnR21ieEcyYw?oc=5"
   }
  ],
  "journal": [],
@@ -1012,6 +1012,7 @@
  "news_seen": {
   "01d13e4b399d": 1798576543.340263,
   "02eb01de233b": 1798477560.617182,
+  "0374de1ad5bd": 1798619427.667342,
   "03db77a081f7": 1798471154.464923,
   "04303a908a54": 1798571170.745158,
   "04b2dccdab96": 1798561067.929834,
@@ -1052,6 +1053,7 @@
   "24213a7a8388": 1798460071.802103,
   "24291ffa0a41": 1798618031.962797,
   "248ab1009901": 1798469968.05694,
+  "27934f11073c": 1798619427.667342,
   "2bd881c7af8e": 1798472011.73675,
   "2bfffeb00aab": 1798557901.193812,
   "2c5fea8a1641": 1798464125.909236,
@@ -1203,6 +1205,7 @@
   "a5318dd74e93": 1798533450.571339,
   "a5b38701855c": 1798565448.558822,
   "a77116df583b": 1798463597.55267,
+  "a7de68e35d7e": 1798619427.667342,
   "a8f8b53be8fe": 1798467958.38416,
   "a9bfa57090c8": 1798525219.547813,
   "aa5f6d97de32": 1798470737.996515,
@@ -1217,6 +1220,7 @@
   "b4aa0d54a74a": 1798574105.428567,
   "b68c06d6605b": 1798487410.161198,
   "b7692d9a3970": 1798558665.830611,
+  "b8224bc16cd2": 1798619427.667342,
   "b899562c174c": 1798464125.909236,
   "bb4af22c7d3f": 1798460925.0286,
   "bb73537b3516": 1798549162.801552,
@@ -1263,6 +1267,7 @@
   "eee15c77b790": 1798459084.14048,
   "ef61529e06ea": 1798611875.666196,
   "efb5bd77aa1f": 1798470737.996515,
+  "f1b5c4e07859": 1798619427.667342,
   "f258778b4334": 1798575195.811693,
   "f3d9001ef757": 1798617382.626315,
   "f4ad5be6a2de": 1798580629.722308,
@@ -1308,6 +1313,21 @@
     "short",
     "soared",
     "would"
+   ]
+  },
+  "0374de1ad5bd": {
+   "t": 1798619427.667342,
+   "tk": null,
+   "w": [
+    "49",
+    "agrees",
+    "climb",
+    "energy",
+    "samsung",
+    "sdi",
+    "sell",
+    "starplus",
+    "stellantis"
    ]
   },
   "03db77a081f7": {
@@ -1951,6 +1971,24 @@
     "slides",
     "strong",
     "weigh"
+   ]
+  },
+  "27934f11073c": {
+   "t": 1798619427.667342,
+   "tk": null,
+   "w": [
+    "000",
+    "2026",
+    "30",
+    "48",
+    "bitcoin",
+    "crypto",
+    "december",
+    "halted",
+    "market",
+    "pause",
+    "perps",
+    "slashing"
    ]
   },
   "2bd881c7af8e": {
@@ -4316,6 +4354,23 @@
     "today"
    ]
   },
+  "a7de68e35d7e": {
+   "t": 1798619427.667342,
+   "tk": null,
+   "w": [
+    "375",
+    "baird",
+    "end",
+    "keeps",
+    "merger",
+    "neutral",
+    "rating",
+    "spacex",
+    "talks",
+    "target",
+    "tesla"
+   ]
+  },
   "a8f8b53be8fe": {
    "t": 1798467958.38416,
    "tk": null,
@@ -4547,6 +4602,22 @@
     "peers",
     "quantum",
     "trade"
+   ]
+  },
+  "b8224bc16cd2": {
+   "t": 1798619427.667342,
+   "tk": null,
+   "w": [
+    "2026",
+    "30",
+    "acquire",
+    "december",
+    "directors",
+    "gilmore",
+    "mcintosh",
+    "metals",
+    "placement",
+    "rogers"
    ]
   },
   "b899562c174c": {
@@ -5213,6 +5284,25 @@
     "surprise",
     "then",
     "two"
+   ]
+  },
+  "f1b5c4e07859": {
+   "t": 1798619427.667342,
+   "tk": null,
+   "w": [
+    "135",
+    "2026",
+    "9",
+    "crash",
+    "driving",
+    "labs",
+    "laurus",
+    "lower",
+    "multibagger",
+    "pharma",
+    "return",
+    "today",
+    "what"
    ]
   },
   "f3d9001ef757": {
