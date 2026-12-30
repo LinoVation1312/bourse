@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798643582.770539,
-   "title": "‘That Could Be Very Bad for Anthropic,’ Says Ed Yardeni. The Stock Has Soared 67% in a Month. Here’s the New Threat He Sees",
-   "ts": 1798640270.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZlhTNl9xbUR6d244V3Y5d0xqY0VkN0xoTW1fc3lmemFWSGJESDYyajAxQ0xjUDJqUUc4ZTM2UkN2Yk9Oa3lNXzB0QjFCWVlOQU1iM0J4QktNNWI5Q1dVMW1tR2tXM2NtOURBWEJNV1VNNWszN0tQX0ZodVkxUHI5ZFFZRFViZnNVS3ZxVzMxLW5jY1c2TzhCcEd3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1798643582.770539,
@@ -979,6 +970,15 @@
    "title": "Fed minutes signal more rate hikes ahead in 2027",
    "ts": 1798660200.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRzI0VUNUbVRBbkJjM1JtQXRpWThuRmIwRnFOZ2Y2aEVGcEJLXzRZeGxEQXNTN0x3S2RDVTdWQkZBZGtfbTd4QVdHMEdIb1VEMWlHOE9YLVlTMnNBZlBITG5sNmNqbHd4NTNPSzlYSWRHcEloWGlndk1vNkpKV2ZoUTBmUmFBMjlQT0F2eDlIeU9NRjdxdFItTA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "www.marketscreener.com",
+   "t": 1798666567.695894,
+   "title": "US Equity Indexes End Lower as Fed Minutes Signal Further Rate Increases",
+   "ts": 1798666215.0,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVMyUXNYUVd4b2h6cEVoRXkxRTBITmxPNE1zeHBXb1BxTzNYaGVXZ196XzVPdlJHR1l3aWczamdaODJtY3IxZ2hjbGZ6LXNiSWNfVUtkYWtIa1gtLVphUWdFSW90Q0JEZnI1WkwxalE3cWtRRXdGOVRCZzlfRk1EWEVfMXpTLWxiY1hQc2d2RlhnWEE0dzYyaVJFaUR6V3hfQVROTlZaMFZBa3JrbHlLVVZLbnMxY3VfN0czVEtVdjhrZjQ?oc=5"
   }
  ],
  "journal": [],
@@ -1415,6 +1415,7 @@
   "df1b28f8fd6d": 1798444494.381376,
   "df6ec2e06196": 1798525219.547813,
   "dfdab2a529b9": 1798635470.295451,
+  "e00be9924e9d": 1798666567.695894,
   "e25e7ce6a9a8": 1798495778.730685,
   "e27070236877": 1798563560.102032,
   "e3ee59551fc3": 1798615763.021135,
@@ -7536,6 +7537,22 @@
     "tech",
     "unis",
     "états"
+   ]
+  },
+  "e00be9924e9d": {
+   "t": 1798666567.695894,
+   "tk": null,
+   "w": [
+    "end",
+    "equity",
+    "fed",
+    "further",
+    "increases",
+    "indexes",
+    "lower",
+    "minutes",
+    "rate",
+    "signal"
    ]
   },
   "e25e7ce6a9a8": {
