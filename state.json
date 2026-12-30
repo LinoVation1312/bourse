@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1798610890.373272,
-   "title": "Finnish November GDP rises 0.4% year on year: Statistics Finland|FJ",
-   "ts": 1798610447.0,
-   "url": "https://t.me/FinancialJuice/155029"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Kotak Neo",
    "t": 1798611875.666196,
@@ -979,6 +970,15 @@
    "title": "Restaurant bankruptcies hit record high in 2026",
    "ts": 1798641776.0,
    "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798642975.904703,
+   "title": "Stock market today: Dow, S&P 500, Nasdaq waver with Fed minutes, Santa Claus rally in focus",
+   "ts": 1798641363.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnM3Y2M4cGZmVGRMXzdaUUNHNktqRGoxazVmTGUtS0FMOGhqeGlRSG1pNUw1NnVkZEJmZklHV2N3bTdQUmZfaUJmRmtVTHZNVDM4UlZaOFRQcU4ydU1OQ01LZ3JiSlFDZ1UyNVVWR0dudzlzYnhoMGN4aUxCRU43eVZRVXVrckxnaEk5dEZQcUhENWpPejJNeVBSYU96M3hQMzYwdGJSSzBMckV3YnU3VVZn?oc=5"
   }
  ],
  "journal": [],
@@ -1146,6 +1146,7 @@
   "661685763d49": 1798557901.193812,
   "6668a94935ad": 1798642120.553511,
   "667c88f76177": 1798460925.0286,
+  "66d32ab1c02d": 1798642975.904703,
   "67c25457947a": 1798623172.468122,
   "68406b2df51a": 1798555087.799174,
   "689d96daf146": 1798454076.485898,
@@ -3519,6 +3520,24 @@
     "mois",
     "tencent",
     "ubisoft"
+   ]
+  },
+  "66d32ab1c02d": {
+   "t": 1798642975.904703,
+   "tk": null,
+   "w": [
+    "500",
+    "claus",
+    "dow",
+    "fed",
+    "focus",
+    "market",
+    "minutes",
+    "nasdaq",
+    "rally",
+    "santa",
+    "today",
+    "waver"
    ]
   },
   "68406b2df51a": {
