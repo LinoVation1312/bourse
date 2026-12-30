@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Reuters",
-   "t": 1798627417.822671,
-   "title": "World stocks, dollar steady ahead of Fed minutes",
-   "ts": 1798626489.0,
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1798629199.384228,
@@ -979,6 +970,15 @@
    "title": "Musk: I was the one who briefly cut Anthropic usage off at SpaceX and Tesla over \"tainted data\" dispute. $TSLA $SPCX $ANT|FJ",
    "ts": 1798654715.0,
    "url": "https://t.me/FinancialJuice/155075"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1798655739.829996,
+   "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports - Reuters",
+   "ts": 1798652385.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5"
   }
  ],
  "journal": [],
@@ -1120,6 +1120,7 @@
   "3f7aa8d947fc": 1798640362.91291,
   "3fc24ce82d6c": 1798635470.295451,
   "402a50f50b01": 1798579079.849976,
+  "40c28b675c38": 1798655739.829996,
   "4139b3aeb512": 1798612743.338584,
   "41a53e9d7647": 1798618031.962797,
   "42fe936de653": 1798460071.802103,
@@ -3036,6 +3037,21 @@
     "strikes",
     "suggests",
     "trump"
+   ]
+  },
+  "40c28b675c38": {
+   "t": 1798655739.829996,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "covertly",
+    "grok",
+    "reuters",
+    "spacex",
+    "times",
+    "train",
+    "used",
+    "york"
    ]
   },
   "4139b3aeb512": {
