@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798635109.477349,
-   "title": "Google expects AI chip production to match Nvidia's volume next year: report (GOOG)",
-   "ts": 1798634787.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1Q5ZTdfZUczWDhsN3dLN2R0MFlub1VYZS1UZ0ZPc2taaUJ5UW50dHRscW9RQ1oyNGRqYTZOZDhjS2ZLQ0oxc0ktNVBXSG9Wd0ZPWE50d1g3OHBqaWFjeVVxdFZCM2xoSVJTYmtfY0hoZWt6WUxVN3lZVjNxdDA1TFRROTNkUnJNMjZrQklIdTNjeXJNMWk3WHRSaDZkSjFEU25YY2tNVEFqSktJOExFXzBn?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1798635109.477349,
    "title": "Bloom Energy Is Up 28% in a Month. Is SpaceX’s 4.3 GW Permit Filing Really That Good?",
@@ -979,6 +970,15 @@
    "title": "Musk denies Anthropic blocked SpaceX and Tesla, calls relationship \"very good\"",
    "ts": 1798657360.0,
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVC1xNVNkOFRJbTVEUU1mcUs5QUd2U3dKQUFEWDMwNU5TeUFTWHNnRVRYNGVva3RkYzZCNEU1X2NETDZXcmZIRElUczVLWW1lTTZRbm96MENmYW5IeWtTUDgwTm9qVUFQcW9XYm9ZVWdjOEJUYnQ1MzI1QS1EOUk4M3lzT3RIbkRsVTZfYlQxYTJ3VXhEQUJfUlhaa2VqeWJ5aWFmVVpKZjBjaHZ6ZGxpSmVKaFRMUEIyXzZlMDl4TVlmZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798658689.052705,
+   "title": "HEICO (HEI-A) Gained 19.16% but Trailed Berkshire by $35.70 on a $1,000 Investment",
+   "ts": 1798657731.0,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkdRZXUyQ3ZDazdEV19vUTItUGpRcmhxYzMwQ2hWM0RrdGI3OUlqb2c1aWVvcDllVG5GLTUtdkN6M2pzWTdORlBHbE1IVnBZYzFveXZiZXBaZGhaVHphQkFXXzM0NUFNZldwV0xYbEV0TnJ1SkpNVGNNLS1ucVcxWUlJdHNjNDV5ZG1iS2ZjaUg?oc=5"
   }
  ],
  "journal": [],
@@ -1239,6 +1239,7 @@
   "8300a401c667": 1798559059.96488,
   "830d1bd330a5": 1798558282.870026,
   "84000a7fd670": 1798657317.814391,
+  "848c8723105a": 1798658689.052705,
   "859b451c1304": 1798535272.583913,
   "85cb35648eb4": 1798469208.110612,
   "85d632559694": 1798465065.056275,
@@ -4964,6 +4965,25 @@
     "progress",
     "rate",
     "show"
+   ]
+  },
+  "848c8723105a": {
+   "t": 1798658689.052705,
+   "tk": null,
+   "w": [
+    "000",
+    "1",
+    "16",
+    "19",
+    "35",
+    "70",
+    "berkshire",
+    "but",
+    "gained",
+    "hei",
+    "heico",
+    "investment",
+    "trailed"
    ]
   },
   "859b451c1304": {
