@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1798561560.4527,
-   "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
-   "ts": 1798560960.0,
-   "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1798562388.140419,
@@ -979,6 +970,15 @@
    "title": "RBI report: predicts 46 banks’ capital to risk-weighted assets ratio at 15.6% in March 2028 under baseline scenario|FJ",
    "ts": 1798626720.0,
    "url": "https://t.me/FinancialJuice/155049"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Reuters",
+   "t": 1798627417.822671,
+   "title": "World stocks, dollar steady ahead of Fed minutes",
+   "ts": 1798626489.0,
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5"
   }
  ],
  "journal": [],
@@ -1096,6 +1096,7 @@
   "42fe936de653": 1798460071.802103,
   "433eae6351ed": 1798614218.365729,
   "439f8e83b411": 1798542279.450994,
+  "471385a55100": 1798627417.822671,
   "48c536edbad3": 1798469593.11158,
   "49d5fb3308cb": 1798544926.501306,
   "4ba3ded2b20d": 1798571170.745158,
@@ -2678,6 +2679,18 @@
     "weighted",
     "year",
     "years"
+   ]
+  },
+  "471385a55100": {
+   "t": 1798627417.822671,
+   "tk": null,
+   "w": [
+    "ahead",
+    "dollar",
+    "fed",
+    "minutes",
+    "steady",
+    "world"
    ]
   },
   "48c536edbad3": {
