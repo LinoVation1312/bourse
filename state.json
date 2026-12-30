@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1798564231.963615,
-   "title": "Alphabet's Google expects to match Nvidia chip production volumes in 2027 - Sources. $GOOGL $NVDA|FJ",
-   "ts": 1798563687.0,
-   "url": "https://t.me/FinancialJuice/154973"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1798564623.404779,
-   "title": "2027 Market Outlook: Rate Hikes, AI Bubble, And War Could Flatten S&P 500 (SP500)",
-   "ts": 1798564366.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS3FoUm9HNUp6MzlhT19iOVY1YWZrdDhKeEE0MllLZGhEZmJQd1lRWDBacXdyNmdIYTZiR25jQVRQSk16SmhCM09OMnRBWDhMc21VbGVGenUzRjFkNXB5Qi0yRDZyaklGSVlDbUFjU0E3c0hHUDBzdjNUUHM2Y1VQVW5wbi1DYU5LMDRpWnMwT0FfbHZqZzhvVnVlUGhJS252dkx1cDAtaUpITkZwNzlWaHBqa3g3dw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "FinanceFeeds",
-   "t": 1798564623.404779,
-   "title": "Wall Street’s Biggest Stock Bets for 2027: Amazon, Alphabet, Microsoft, Meta and Broadcom",
-   "ts": 1798564379.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSTFUdjdxUjVVVzJ3blZ5SW84WENnTzJGNE9fVG5sd3Zrb2hING1YTnRoTVFHYUF0TUFpV2ZITWNqSmhid2duT0VzendDX0oxSXdCTG8wNXZ3NHBhLVN3VFk5eXV6NWVNMGREWmlKS09OVHRITzhvTjRRZzMxWlVaZzdqb0VGVUk3MVpRaXJGX2dEZzB2dU9HaEpadWVlbVhrRUlTRE5reXJ4OEdIaGVZ?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "AOL.com",
@@ -979,6 +952,33 @@
    "title": "ECB's Kocher: Over the longer term, the French government's deficit needs to be reduced - ORF Radio|FJ",
    "ts": 1798629431.0,
    "url": "https://t.me/FinancialJuice/155053"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "marketscreener.com",
+   "t": 1798630033.210099,
+   "title": "Oil Prices, Fed Minutes Cap Wall Street Pre-Bell; Asia, Europe Up",
+   "ts": 1798629372.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaW9mTHF5eDVSUFdfRm5ramVHU2lkNlVuZ2dMakhhSFVGbUFza3ZNSFl4RFFHWlhYX0NzamdOVDlFQkc3RE95dkJMekpfY3FtWjhOV0xRZnFpcmloeGhKaGhUUWVYczVCQjVsOThIcU02MTFDcGp0NDh6SUZiNFJldVYtZ3Y1ZnpxaV9uQXJMd2pzbmRLak1mdWtkZ0lTNVJJLUdCbF9mQmpGM0dBaXhDc1h4YWJrZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1798630033.210099,
+   "title": "ECB's Kocher: Cutting deficits is the primary solution to bond jitters|FJ",
+   "ts": 1798629662.0,
+   "url": "https://t.me/FinancialJuice/155056"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1798630033.210099,
+   "title": "ECB's Kocher: No reason to consider emergency measures, Euro zone governments that are in too much debt need to do their homework|FJ",
+   "ts": 1798629649.0,
+   "url": "https://t.me/FinancialJuice/155055"
   }
  ],
  "journal": [],
@@ -1161,6 +1161,8 @@
   "789382d577e1": 1798453617.652037,
   "790719f90713": 1798559458.316106,
   "79ecf573b633": 1798544926.501306,
+  "7a9b50e4e5c6": 1798630033.210099,
+  "7b33ce494419": 1798630033.210099,
   "7d0afeb81492": 1798553880.300768,
   "7d7d5a51e15e": 1798482410.709667,
   "7fb026103b3b": 1798477560.617182,
@@ -1184,6 +1186,7 @@
   "8c3e1043af50": 1798445952.912823,
   "8cc6362dfdc7": 1798579842.958075,
   "8d44885cf523": 1798532420.90272,
+  "8f79d8118497": 1798630033.210099,
   "90836a23cc72": 1798560482.51133,
   "9085cd7f9383": 1798575195.811693,
   "91221dd94b8d": 1798466913.086058,
@@ -3686,6 +3689,37 @@
     "wall"
    ]
   },
+  "7a9b50e4e5c6": {
+   "t": 1798630033.210099,
+   "tk": null,
+   "w": [
+    "asia",
+    "bell",
+    "cap",
+    "europe",
+    "fed",
+    "minutes",
+    "oil",
+    "pre",
+    "prices",
+    "street",
+    "wall"
+   ]
+  },
+  "7b33ce494419": {
+   "t": 1798630033.210099,
+   "tk": null,
+   "w": [
+    "bond",
+    "cutting",
+    "deficits",
+    "ecb",
+    "jitters",
+    "kocher",
+    "primary",
+    "solution"
+   ]
+  },
   "7d0afeb81492": {
    "t": 1798553880.300768,
    "tk": null,
@@ -4058,6 +4092,27 @@
     "since",
     "surge",
     "xerox"
+   ]
+  },
+  "8f79d8118497": {
+   "t": 1798630033.210099,
+   "tk": null,
+   "w": [
+    "consider",
+    "debt",
+    "ecb",
+    "emergency",
+    "euro",
+    "governments",
+    "homework",
+    "kocher",
+    "measures",
+    "much",
+    "need",
+    "reason",
+    "their",
+    "too",
+    "zone"
    ]
   },
   "90836a23cc72": {
