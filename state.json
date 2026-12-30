@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798635470.295451,
-   "title": "$10,000 Invested in Tesla the Day SpaceX Went Public Is Worth This Much Today",
-   "ts": 1798634882.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ2JYckllbGlteDJyNWthYUIyakstY05OUjFHTFJTY2ZSRGxMZDdqak1Yb2lFOUpRcXE3Q1kzWGFZRTlCUnVUTEx4cUxHU1RGU00zd1pvaUozaVotazdvTl9FUkJidkViWnJycHVwTTk5WTc5LTh3VDQwMFpZd2FUZGRKdWFyemxoc1lrbG5oTmVZbXB0?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Investor's Business Daily",
-   "t": 1798636160.901874,
-   "title": "Dow Jones Futures Rise, No. 1 Cybersecurity Group Keeps Running; SpaceX, Amazon, Meta Near Buy Points",
-   "ts": 1798635600.0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnVGWWdoZ3VDRDY0S2tEU1pqeW56QjNUN1hmQl9USjBDdGN2S19zWnZ0Nkk5YWRzUXQxbEwzRTQ0X3Qtb3p2RUhlNlNYUmpkeHBYdTctRERTdEFiS1pZbFFKcUQ5ZE5pdHR3bi1PN0QzZGt5bDl5Sjl1MHE0U3RTeUJLd185SXVIdFk1SFpXZ282QzFhZnZjM3F0STRHYTh0ZmhseGhaVVdoWGZHTEx5UW5n?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "LEADERSHIP Newspapers",
    "t": 1798637075.114074,
@@ -979,6 +961,24 @@
    "title": "Fed minutes: Almost all participants see further rate hikes as appropriate",
    "ts": 1798657530.0,
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ2txeDZHZVRJSy1ON25DSHFfaHFxanJtMDljSVZkd1A2MGo0N0d4N0RJRy1wcE5nb0Y0c0RENDFQZG81YTE2XzhxMnBpdUZRNlhVaHN3V2tSN05DZmhFbU5TV2x1aVFYZXg3b2tYRjd6UWRnWGgxaFhYTmwxTWJ3NkZfOF85cHdaV0R4VkJrT3ROeVVCdEtTV25uaTFxdU1mVmVGamNYT2FsQUY0TkxiVy03NWU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Invezz",
+   "t": 1798660246.008687,
+   "title": "Evening digest: Cybersecurity stocks rally, Fed Minutes signals rate hikes for 2027",
+   "ts": 1798660018.0,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM1FnZzlLOUtlLVdlM2dpRDByZWtfMEZ1dGhIYzZBRlZlN3VReDZuNFMtS2lfdVdBb3c2TGY3amt3OEo4YWNPM2VEdEM1OEdtOGFFZjJHNWFlZlVyRmRRUFNFNlpnX2pjRWhNMWxObXlrcWk5bk4ycGN4UG54M0lhYTA3V2JlVDJFckg2N2tMamx2SDJJUXpNdGdSR1dfMFYwa3hKSUo1alhxVGw0NUdKM2FfSGJ1cDRWeEdGRA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "marketscreener.com",
+   "t": 1798660246.008687,
+   "title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
+   "ts": 1798659807.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcUhiVnhGVjhqT0RkenJ3M09Kb29HMVdHcG5NQTYyTHU3aDVkNk5CdHJLVGNXR1pwRFhVNVc1MmFVNjFXU0ZUMDZMS2FyS3EyZk0xM2NxMWFqZktIWThWSDRHY2h5YWdhTFdPaGNrWTg0dlo3dV9qalhrT0FMaXlVelJuOVA2YjZVT185RDRmWnNMNnV2UVJLei1zLW1rREhpbFN5WjhHeG8wazhTbl83MmREYVdfTkZ3SjRHU1ZpWTctX204?oc=5"
   }
  ],
  "journal": [],
@@ -1116,6 +1116,7 @@
   "36ec29f9babc": 1798475794.569379,
   "3723c41f6edf": 1798472011.73675,
   "37773557a272": 1798656924.512596,
+  "37fb5cb0eb22": 1798660246.008687,
   "38dcece04316": 1798644972.438266,
   "39b3bd377298": 1798525219.547813,
   "39bf87c6a109": 1798544165.752392,
@@ -1280,6 +1281,7 @@
   "980bc179e142": 1798644048.658254,
   "988b0d78e823": 1798549941.461706,
   "99404a823ff0": 1798568275.076709,
+  "99554335107d": 1798660246.008687,
   "998f24b098a6": 1798472418.013204,
   "99fb0567f18d": 1798629638.972568,
   "9a2ce16134ac": 1798564623.404779,
@@ -1301,6 +1303,7 @@
   "a0e93e044a6f": 1798478058.257048,
   "a153f3a1f240": 1798533039.670862,
   "a1877063bc54": 1798480180.271376,
+  "a1a751877921": 1798660246.008687,
   "a21f32aab0ab": 1798450924.683684,
   "a307a9759079": 1798657317.814391,
   "a321f114f0f9": 1798642531.539172,
@@ -5596,6 +5599,22 @@
     "you"
    ]
   },
+  "99554335107d": {
+   "t": 1798660246.008687,
+   "tk": null,
+   "w": [
+    "2027",
+    "cybersecurity",
+    "digest",
+    "evening",
+    "fed",
+    "hikes",
+    "minutes",
+    "rally",
+    "rate",
+    "signals"
+   ]
+  },
   "998f24b098a6": {
    "t": 1798472418.013204,
    "tk": null,
@@ -5864,6 +5883,20 @@
     "revenue",
     "shortfall",
     "spending"
+   ]
+  },
+  "a1a751877921": {
+   "t": 1798660246.008687,
+   "tk": null,
+   "w": [
+    "drops",
+    "fed",
+    "inventories",
+    "minutes",
+    "oil",
+    "rise",
+    "stay",
+    "world"
    ]
   },
   "a21f32aab0ab": {
