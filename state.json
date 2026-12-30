@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798644972.438266,
-   "title": "Micropolis Robotics, Orbital Gridworks to develop nuclear power systems for autonomous robotics",
-   "ts": 1798644714.0,
-   "url": "https://seekingalpha.com/news/4687580-micropolis-robotics-orbital-gridworks-to-develop-nuclear-power-systems-for-autonomous-robotics?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1798645350.674647,
@@ -979,6 +970,15 @@
    "title": "Stocks slide for third straight day as Fed minutes confirm 2027 rate-hike path",
    "ts": 1798666528.0,
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSC1nS1VnMEN5c3FjNTRQT2R1aUVfUjQtM05IWWZVOUdrOXVETlMxMjZSb2d2alhpb0pKdVNyTkMzaUFZTlRwMjFHVGFIM0ZWRTZVVzdQT0JPLTY1VWJOd2NhUF9ITWxILUl0RElPQ1E0aVhrcVEyeXNwU2hmWlY1NnByVEpFZHc2UENDdlpBcXVpUDZaT0tGcG9fVlctXzdDTFJR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1798668820.968668,
+   "title": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+   "ts": 1798663745.0,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5"
   }
  ],
  "journal": [],
@@ -1052,6 +1052,7 @@
   "121065f5c115": 1798627020.627874,
   "12ab19898640": 1798544926.501306,
   "1372f4152616": 1798657857.739971,
+  "13ce181ea572": 1798668820.968668,
   "1762dd8b13e3": 1798633787.980407,
   "17743bbdebec": 1798616631.42201,
   "186959783670": 1798567544.385513,
@@ -2080,6 +2081,19 @@
     "somewhat",
     "tightened",
     "were"
+   ]
+  },
+  "13ce181ea572": {
+   "t": 1798668820.968668,
+   "tk": null,
+   "w": [
+    "access",
+    "anthropic",
+    "dispute",
+    "elon",
+    "musk",
+    "restored",
+    "spacex"
    ]
   },
   "1762dd8b13e3": {
