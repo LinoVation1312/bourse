@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798640362.91291,
-   "title": "Palantir Is Up 17% in 2026 After an “Otherworldly” Quarter: Take Profits, or Buy More?",
-   "ts": 1798638786.0,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdTlZenc4Rmd2Zzg3Mm5JTGZNbjlHNVNqbTdpQUF2aVdfb2dRYzFCazVpeFBfMmtzMlNybFNTNHdLYmNEalZfS0dzVmtUWFVOX1VxcG90WmpKMGFlZXhBQVdXaUFsaGZoRjlVNWt1dnItSEtNSTdQT3UwbktnZVd5Z1ZFNWNOTlJyVy1pT1BQSWVzZUpPemhIZ0FVTklqUVhrSFBDLQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Bloomberg",
    "t": 1798640897.755088,
    "title": "How Cuba Fallout Can Impact US-Canada Tariff Negotiations",
@@ -979,6 +970,15 @@
    "title": "Hawkish Fed minutes reinforce case for more rate hikes (US10Y)",
    "ts": 1798661999.0,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXFSSUFXOFM5bnVrOFZTWFV2dFRBZWpzTk1fc194R3NkUzhhdi02OXFmazZSNk1tVnR1TXRVVU10Q0lCcmltTmxWZzUxVW94bGQxVlpOb1F6SVhLb0wyLTdMQVBxbndVUjBnM09UcDhGN0ZERnNFNzF0Um1xcUtmTFFtVTZ5dUE2clhtUUVLbUVlal8zVFVB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798663423.251828,
+   "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
+   "ts": 1798656659.0,
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMks4NmpJbFZZMW5td0VfQVdXNmZONlNHeG1PZm9wV3U5Y05BaE9rcnA1Rm5qcE5YMkFVazZwblAzR2JqRHo1eUwtQy0xTWNVVUhfSjBMaXJfTFZZRVI1QmxwVDcwcVplX0xtWnV6MmhvT2pRUHJsOEgybkFfYkxLZlViNEE1eHo0enJlOEFJXzZZRzZTZHJoTjBHYnpjOGo2UXFmeFVfRXpsV29HbFc2Vm10elYzUktoQ2YwQWJFckhoLTFiaFhnYm1lVktoc0pSMGZxcGw5NW16aWxZdGppek1sVkZGNU5ITDlNNy02TGU3UjdBTXc?oc=5"
   }
  ],
  "journal": [],
@@ -1356,6 +1356,7 @@
   "c23e801f5da8": 1798661780.427541,
   "c251eda4a16b": 1798443704.698053,
   "c25f121f6d02": 1798644972.438266,
+  "c2a0f6243c02": 1798663423.251828,
   "c43f52bc7e93": 1798661274.897993,
   "c4e4f7e7a224": 1798564623.404779,
   "c5d14067b9dc": 1798662245.019189,
@@ -1370,6 +1371,7 @@
   "ca1590b96d3f": 1798552694.947765,
   "cb5e683b44c2": 1798548792.185133,
   "cc125634b897": 1798637918.284432,
+  "cc39041d9914": 1798663423.251828,
   "cc57e0238341": 1798577716.14939,
   "cd9ede797303": 1798637918.284432,
   "cdf88e282561": 1798559813.688893,
@@ -6716,6 +6718,24 @@
     "tsla",
     "used",
     "work"
+   ]
+  },
+  "c2a0f6243c02": {
+   "t": 1798663423.251828,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "deal",
+    "grok",
+    "long",
+    "musk",
+    "reveals",
+    "secretly",
+    "spacex",
+    "term",
+    "tesla",
+    "train",
+    "used"
    ]
   },
   "c43f52bc7e93": {
