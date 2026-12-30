@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "The Business Standard",
-   "t": 1798551941.846029,
-   "title": "Cyber risks, political uncertainty drag stocks lower as turnover plunges 28%",
-   "ts": 1798548735.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPclV0QURyS1pfQ21xZTNpNFlBRjRXMnRqbkNtdGRUV3pjR2dXTkIwaEZqb19CVjZUQmZvZVBvcnpLMW9VVzRESEszRW5udWpNQ1Y2REdFc21Mcl96Z1AyWndUck5TQ0FrNVltWlp1UVdfajZCRVotNjdwTThpNlgyMl96MkVHSVRsVU1uVFZqdm00eDN0QTVZcGdHWUpudzJ5ODhMRndMVUE1TElfdEtlTWRjal9sS2pyYUE?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "Financial Express",
-   "t": 1798551941.846029,
-   "title": "Chip stocks stumble, but semiconductor ETFs deliver up to 41% returns",
-   "ts": 1798548360.0,
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQamVYU29iQkljR05rSDdId0xFWWt2SXBTZVdIRzBfa21DdTItOUlucDFNZWRmSnFQSFFjNkJvMmpVSkdOQWFKNDBQV0MxaHZhMjdCUDRlYVBlYTV3QlBldnBCblhNbEwxQThlUjVNMlp3dTJ5YklXU09XSGhpTU1sZXNrZGVPbkh3REJmazV2emdyaWJSWTgzOUhvWDZMbjhoUm9BdXpEVmF0blYtLXZxR3ZJTWswZUFqQzNyMXV6cFh6R0ljWktockt1bEJpVHhwc1E?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
@@ -979,6 +961,24 @@
    "title": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
    "ts": 1798608203.0,
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Free Press Journal",
+   "t": 1798617382.626315,
+   "title": "Cupid Shares Crash 26% On NSE F&O Debut Despite Strong Earnings Growth",
+   "ts": 1798614459.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWWE2enozRjUtX3RhX1ZHT2RoTWlySWVNY1FiSXBJQXYzbnB5UkxLZXFwNVlMV1V1OVc4bVZvcENxQ251WFJhVi1DYWh6ZUQyQzlGY3JNQTRYMzZ4YldtM3RXeWduVThqTnRvSFVyTWJvbHpwa1ZlazNNTlk3YzNUd3NVUDFsdU9GV2VoR1A4WkowdGNtcEtPMUtpc0o4NFpHMHk2VlpoamlHZVRlZGfSAbMBQVVfeXFMUGZFdEpkalVwd09jUFh0TUJMRG52aHEyQnZsWFhJVDBhSWlLSDVqdEFHZVJ2Z0FPWXhvM3R6ajRZYTk2R3NYeF85VEI0SXpubXdUcGRDZlFBVk01WTVpWS1lNHVCRUQ4MmZ1WGxoS1pjR1M5Sld4TUM4RWF6b3l1cHhYdjNocnp2MEM3SWt6cmgyNFlDZE51N25vU2JDQlljeFJFem1NaUZKZ2FlY2dOV24xSWc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Investify",
+   "t": 1798617382.626315,
+   "title": "Gold trades below $3,600 as Fed minutes awaited",
+   "ts": 1798615450.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdHVJSlYwaVd1WGx4UXM3dWlYNllsSlhqcU1UM1NER1pDUnFhWmE3VnpkMVhZU0JfSnF2a1JiQjNlSTgzTjM1blNOVWFfa3hNTGNVRGs3ZXB4My1MeW9heHVfTExZdUdzd0xSRDJCOE5Ydkhha01pRVA2Zl84elVqRzVleVJ4RXFmUUNHXzZxLUVZOHM?oc=5"
   }
  ],
  "journal": [],
@@ -1235,6 +1235,7 @@
   "cf85b75375d2": 1798562801.54745,
   "cfaa12c78d07": 1798447530.222882,
   "d0150d2d5609": 1798549162.801552,
+  "d0875ffd2801": 1798617382.626315,
   "d0aa04f9cd25": 1798559059.96488,
   "d1618147da73": 1798461553.370907,
   "d33f3aceb22c": 1798617001.647197,
@@ -1260,6 +1261,7 @@
   "ef61529e06ea": 1798611875.666196,
   "efb5bd77aa1f": 1798470737.996515,
   "f258778b4334": 1798575195.811693,
+  "f3d9001ef757": 1798617382.626315,
   "f4ad5be6a2de": 1798580629.722308,
   "f6403bdec069": 1798439314.066546,
   "f6851c91d386": 1798558665.830611,
@@ -4790,6 +4792,20 @@
     "stake"
    ]
   },
+  "d0875ffd2801": {
+   "t": 1798617382.626315,
+   "tk": null,
+   "w": [
+    "3",
+    "600",
+    "awaited",
+    "below",
+    "fed",
+    "gold",
+    "minutes",
+    "trades"
+   ]
+  },
   "d1618147da73": {
    "t": 1798461553.370907,
    "tk": "NVDA",
@@ -5131,6 +5147,21 @@
     "surprise",
     "then",
     "two"
+   ]
+  },
+  "f3d9001ef757": {
+   "t": 1798617382.626315,
+   "tk": null,
+   "w": [
+    "26",
+    "crash",
+    "cupid",
+    "debut",
+    "despite",
+    "earnings",
+    "growth",
+    "nse",
+    "strong"
    ]
   },
   "f4ad5be6a2de": {
