@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798548792.185133,
-   "title": "Is Elon Musk’s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch",
-   "ts": 1798545851.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEhLQzg2UHMyWXUxekRhbVF3eFJqRG9MOUwzd05YWmlTbUdibUhVcjRXZEluQ1pzcWNab1pheTJtWFVSMFAtRzdTODZGNG12bnNNQ3VFTGgyd25LYVR5VnNKc2lvbjQtVTZLTURQZGxqa2xUdXdnZkF0YmEyOWp3alJKdkFxVVJ1UXBqLWF4TGFwMUNVdnh2Vg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1798549162.801552,
-   "title": "Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift",
-   "ts": 1798547555.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYVp4N0hxby1SbVRqQW5XY2lSaVJjeHJfY0lueUdGcU4wODZoeEExT3NPM2VTOElndnhpSEhpZUVBYWZBbTFXQW9KYWZ1ZVVDbUVqMkY4aThSbzZMWGtSMmMzUDBLYXhJZ2x3bGNIYmV0aFRmQWw0dlhqbXd3VzNNZVc1YjRXeVQ5b1A0TXg1SHJvQmFWc0VPbnBvX08?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
    "src": "Trefis",
    "t": 1798549162.801552,
    "title": "Amazon’s Anthropic Stake Could Lose $110 Billion",
@@ -979,6 +961,24 @@
    "title": "Bitcoin 2026 : -45 %, deuxième année de baisse d’affilée",
    "ts": 1798614385.0,
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iS2Z1elFCLU02Tk1sb0xoZDVYZGNfa0xrLUV5aWdDVVliWjBQZzBqdFlvOENUa1g3eHNxa1ktazVSVzNBWXhJTEhqRVFEZUtodm9nTlVvNWtRVmdkcktnRWtUbUZhNVNCSG8tbTA5b0w?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Bloomberg",
+   "t": 1798615763.021135,
+   "title": "Cupid Stock Plunges 26% as India Derivatives Debut Spurs Bearish Bets",
+   "ts": 1798615191.0,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/cupid-stock-plunges-26-as-india-derivatives-debut-spurs-bearish-bets"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Business Recorder",
+   "t": 1798615763.021135,
+   "title": "Japan's Nikkei rises, set for yearly gain of more than 20% as oil prices ease",
+   "ts": 1798612969.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNblM5Z08yQmRmZlZlUFpmTXZLM09DZG1PYXlWV2w2ZTlpV2ZGcHNqWUZJTUJYaFdkSmlwTHlpbkVPdldhRkxTcWxPUlE4RDJsOVpIc1VDMjhCd1VrTmZvMjZqV3ZWY01INlY4NXdjZ1ZZQ0lYRHl6NGl2WHVZUVhTZHhDTUtoOC1ZTjNyUElHZ1JwZmE0dEJVQnVqZ25SWVV6dEViVjE0MmdUNnVRMm96MnhVVlHSAVZBVV95cUxPSHRpN0NVZkkzOWxybjRFLTAyYkJLR21JZGN6WUNFaHE3dUVCUzhHRnVaZUhYdUZNWjJUOFF6c0c3bFhVVDRVdUlfM3p3bVVvOWNHd0RYQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1210,6 +1210,7 @@
   "b08f06a0e66b": 1798459084.14048,
   "b122bbcf1848": 1798559813.688893,
   "b39a2542642b": 1798561067.929834,
+  "b3ec2331bb54": 1798615763.021135,
   "b4aa0d54a74a": 1798574105.428567,
   "b68c06d6605b": 1798487410.161198,
   "b7692d9a3970": 1798558665.830611,
@@ -1249,6 +1250,7 @@
   "df6ec2e06196": 1798525219.547813,
   "e25e7ce6a9a8": 1798495778.730685,
   "e27070236877": 1798563560.102032,
+  "e3ee59551fc3": 1798615763.021135,
   "e5f5d081f4cf": 1798439314.066546,
   "e7306014489c": 1798566199.22385,
   "ede56c82399c": 1798541374.960256,
@@ -4407,6 +4409,23 @@
     "watch"
    ]
   },
+  "b3ec2331bb54": {
+   "t": 1798615763.021135,
+   "tk": null,
+   "w": [
+    "20",
+    "ease",
+    "gain",
+    "japan",
+    "more",
+    "nikkei",
+    "oil",
+    "prices",
+    "rises",
+    "set",
+    "yearly"
+   ]
+  },
   "b4aa0d54a74a": {
    "t": 1798574105.428567,
    "tk": null,
@@ -4941,6 +4960,21 @@
     "seeks",
     "spacex",
     "spcx"
+   ]
+  },
+  "e3ee59551fc3": {
+   "t": 1798615763.021135,
+   "tk": null,
+   "w": [
+    "26",
+    "bearish",
+    "bets",
+    "cupid",
+    "debut",
+    "derivatives",
+    "india",
+    "plunges",
+    "spurs"
    ]
   },
   "e5f5d081f4cf": {
