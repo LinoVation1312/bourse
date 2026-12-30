@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Moneycontrol.com",
-   "t": 1798575195.811693,
-   "title": "US stocks slide as AI regulation fears, Google Gemini code breach and Fed rate hike bets weigh on tech...",
-   "ts": 1798572981.0,
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZ1JpT0wxWU5zaHB1S1BKOWxpLTZ4S3UydXU0bWVzdHVNMFR0ajJORlBJaVNCWjRyV1N2NVdWWDZqaFZ2WnpTd1hTbjFOaE92WkluSXMtYW5VbkppMUVaTVZNTWxSLWZYRThxeXNBTDZaZlJZM3pEZkZhTUtjSC11Sy0xUU1sd1FNYjExVl9hRTZ6SDV5RFpEeFczVHVoOG1jdDVxVjBqQUE0VjVFREVIUGktaDA2bVYwNFFjSEl0aWUydEtyc3hGUGdIN1ZCRVZhdk5JYU5xV2JtS0k2a0o2bWxVOXNiZUJISzZOVFFJR1pkZXdHZ2FVRkxxdkxid9IB_gFBVV95cUxPZ1JpT0wxWU5zaHB1S1BKOWxpLTZ4S3UydXU0bWVzdHVNMFR0ajJORlBJaVNCWjRyV1N2NVdWWDZqaFZ2WnpTd1hTbjFOaE92WkluSXMtYW5VbkppMUVaTVZNTWxSLWZYRThxeXNBTDZaZlJZM3pEZkZhTUtjSC11Sy0xUU1sd1FNYjExVl9hRTZ6SDV5RFpEeFczVHVoOG1jdDVxVjBqQUE0VjVFREVIUGktaDA2bVYwNFFjSEl0aWUydEtyc3hGUGdIN1ZCRVZhdk5JYU5xV2JtS0k2a0o2bWxVOXNiZUJISzZOVFFJR1pkZXdHZ2FVRkxxdkxidw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "Longbridge",
-   "t": 1798576543.340263,
-   "title": "AST SpaceMobile Stock Has Plunged 80% From Its 2026 High —…",
-   "ts": 1798573558.0,
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wa1RWLTgyRFBqVjR5OXVuQ0pqMUNHaUdNRHZjVE5TZHFRNk1wb3hpTUFabEFCNjVUVUhWMEo5VThubkNNUmpWbkhNS0FCRkxxUHc?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "Yahoo Finance",
@@ -979,6 +961,24 @@
    "title": "Dangote Allots, Lists 5.33bn Shares After 271.88% Oversubscribed IPO",
    "ts": 1798634663.0,
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUE1XenN2MHEwbWNxeEk2MFM5Tk5UMHh3LU9iR0NDSkQxTXBWM01kaFRBaFQ2c0RWd0tqWWl0NkRRakNMQzZqTkJ3am0xRUZVZnZKU3paSjY4aWNvVFhzSmpYaS03aVV6dG52ZXNDMU1KblNRRWZyQVZWaDhlQWVRVWxJeU9uT0twNE5nMzBwUWlwSzA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1798637918.284432,
+   "title": "TSMC Could Spend $85 Billion in 2027, and Chip Equipment Stocks Are Crashing Anyway",
+   "ts": 1798636952.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbHF5OTBscnNWWTdmUkI2ZkJOcmlRMGhlbEczY0JhdzV6Y2ZuTFpacENVeVI2X2x6UFE0Q3dQWGZTel9OT1MtRUdvWWNIb2RWcEU5RHpRWEFhZmltRFhnZmJ0U0I1OTBqeEVtR2dOVElwczZtZEJoZ05NNngySzg2U0cxZVFHeUp5OTUxdllybGhKQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Invezz",
+   "t": 1798637918.284432,
+   "title": "Nvidia to cause new problems for Anthropic and OpenAI, says Ed Yardeni: here’s how",
+   "ts": 1798637882.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY2NfOWE1WWRra19JMVp5OHRSd2lqUE5oaWZxVUxSSFBhR0U5MXFia3ctZVVpSS1CX0RBdEJ0bzBPcFdrcTVUbE8xVHV5RTJ0YmFjbVpSRndsWk40WmZEcnlZUzFjRWhJalpvRFZReUotT2l2WEZMOEsxRDVQU1h4ek82TWxFSVB5Y0R2QXJlM0dxMW0zb1NwbE41NkZlMEpsUWx4UjNUTWtMSmoyamVUNUNnNC1vbWV6THc?oc=5"
   }
  ],
  "journal": [],
@@ -1275,7 +1275,9 @@
   "c8ad424d8f38": 1798532420.90272,
   "ca1590b96d3f": 1798552694.947765,
   "cb5e683b44c2": 1798548792.185133,
+  "cc125634b897": 1798637918.284432,
   "cc57e0238341": 1798577716.14939,
+  "cd9ede797303": 1798637918.284432,
   "cdf88e282561": 1798559813.688893,
   "ce915df24b97": 1798475794.569379,
   "cf85b75375d2": 1798562801.54745,
@@ -5475,6 +5477,22 @@
     "nvidia"
    ]
   },
+  "cc125634b897": {
+   "t": 1798637918.284432,
+   "tk": null,
+   "w": [
+    "2027",
+    "85",
+    "anyway",
+    "billion",
+    "chip",
+    "could",
+    "crashing",
+    "equipment",
+    "spend",
+    "tsmc"
+   ]
+  },
   "cc57e0238341": {
    "t": 1798577716.14939,
    "tk": null,
@@ -5488,6 +5506,20 @@
     "proofpoint",
     "sterlington",
     "varonis"
+   ]
+  },
+  "cd9ede797303": {
+   "t": 1798637918.284432,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "cause",
+    "here",
+    "how",
+    "nvidia",
+    "openai",
+    "problems",
+    "yardeni"
    ]
   },
   "cdf88e282561": {
