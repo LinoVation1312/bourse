@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1798568275.076709,
-   "title": "Single-Stock Perpetual Trading on Coinbase, Kalshi Halted by Federal Judge",
-   "ts": 1798567871.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaHRhcmgzVkRoRXRKV3hIRXlPNi1fU3pHdDRvbEZsdEtEVDl3U1ctNXZLN3dWTEp5TWF0Nlh6RHRrZHBuT25Cc0FXeU9BVGtNMjViN2wxYkZvMVRnWTNYOFBHaHVmNG1hLVRoMEZFSkY4ak5NaC1vZEJFSmI0WGQ0OGNqc3NQdkRDY3ZOZVBWNHY0Z1hCUXB4ZEVSUnNzeHBnLXFaSEctSUtaZUV3TWRBSUNpV0xCOVJLb1REclJpY2FNV0Ft?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "En 2026, 75 fusions-acquisitions pèsent à elles seules près de 40 % du marché mondial",
    "ts": 1798633800.0,
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0xYM3YzMnJqNUZHbDl5bDlScHBlWGdTQXBOZnFOcmNFSlU1ZDdJTXNiUlktNWFhczh5NVFZek1XUllKS1AwRlRqbVZ3MkNVZ0xqX0NJSk54NXZWUlZ6WThVUkQzSkw1WmpCRGlFTXI1NzBLanVYdTJnNkRFVFVaSlpSOWtHRk5VWDBJ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "TradingKey",
+   "t": 1798634727.24878,
+   "title": "US Stock Futures Edge Higher as Markets Await Fed Minutes for Guidance",
+   "ts": 1798634369.0,
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS1V0TEQ5YTVFWDR4bUpKTXItbXBLVnJWZEZSUjU4U2NsY1dXYWhhcmlXRmpFLWhvaTZ0MUdXQlpyM1lWRWRPa0d6Wm9RWnRnQW83Y2V2R2lDVWJabElMN21nUjg3Y2RweDlHc2xBejdINjJDYThWZUlNM1o0VTRITGQtNkg4aUpJeUdUSHRObldLYjBJRWVOOGZCZkxDRllWbWw2UEg5YjU3cUZSaXp6OVZTQlBQV1BkT0xaUjlRT3ZuVWRGOXc?oc=5"
   }
  ],
  "journal": [],
@@ -1103,6 +1103,7 @@
   "471385a55100": 1798627417.822671,
   "48c536edbad3": 1798469593.11158,
   "49d5fb3308cb": 1798544926.501306,
+  "4a807372afd9": 1798634727.24878,
   "4ac27b4f85ed": 1798631281.402977,
   "4ba3ded2b20d": 1798571170.745158,
   "4bd72c763f90": 1798492740.086297,
@@ -2802,6 +2803,20 @@
     "returning",
     "soar",
     "year"
+   ]
+  },
+  "4a807372afd9": {
+   "t": 1798634727.24878,
+   "tk": null,
+   "w": [
+    "await",
+    "edge",
+    "fed",
+    "futures",
+    "guidance",
+    "higher",
+    "markets",
+    "minutes"
    ]
   },
   "4ac27b4f85ed": {
