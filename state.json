@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1798565448.558822,
-   "title": "Anthropic: The IPO Rally Could End Badly (NASDAQ:ANT)",
-   "ts": 1798564967.0,
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORDNtR012VTFIWndtSldNV1VZM2huN2pTV3c2V2tiVE1KWmdONkw2V1pBYllRQnA2V0g2MkNUdFZDSGZCWl9QX1E2UHNFZ1NvNEdXTkY5U29tTzd4aFVHZ2t6Q0FGQUNLbHFObnBUXzZpcFZ4OTdITDF0TjFKdVhkTVhuUjVBekk?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "TheStreet",
    "t": 1798565821.995816,
@@ -979,6 +970,15 @@
    "title": "The Stock Selloff Spread Beyond Tech. Could Fed Minutes Fuel It?",
    "ts": 1798628307.0,
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV2JKcVNrclo2ZTFTS2s5Q3IwZExENlJVbGhyeWQ4bER6NGwyYjA1em42OVlXZmp0V2JaNmQwd0hWS0t0R0ljR181MzJ6eGxpVF9YS0RDOGRxc2dOWEwwTnoxWFM5VnpvSjR5enlsVmtCTE96NlJLYWtVQ29GNmlFYld0dVJOeW5icXR2RlYxdEdqamMyTU1Wb0ZpVmcyRDdYQVBLeQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798631643.668976,
+   "title": "UBS Lowers Global Equity and S&P 500 Targets for 2027 as Earnings and Interest Rate Uncertainty Increases",
+   "ts": 1798629540.0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUwzRl81QWNaMHp4RzBPZzZfU25PaTljWUpFaENFRE12cWJ2aHpTMlVCTUlrQldXaXZCeXBCMWxObGRYZ2tKYk8tUVQxR3hka2c0d2tlNEN1QnhVdE1nQ1oyZUw2MjA4UEJqVXZkbTdBS1U1WlVtdXRmLUdHZjZRSUctVlZYRzJHSlA5aGZlMmFqR3NUcmc?oc=5"
   }
  ],
  "journal": [],
@@ -1195,6 +1195,7 @@
   "91221dd94b8d": 1798466913.086058,
   "91c75e50d080": 1798624681.891045,
   "922caf417382": 1798564231.963615,
+  "93f0d66e983c": 1798631643.668976,
   "94ec77d9bec6": 1798466913.086058,
   "954f1ab08c39": 1798619845.891071,
   "95513d1d1787": 1798470737.996515,
@@ -4248,6 +4249,24 @@
     "production",
     "sources",
     "volumes"
+   ]
+  },
+  "93f0d66e983c": {
+   "t": 1798631643.668976,
+   "tk": null,
+   "w": [
+    "2027",
+    "500",
+    "earnings",
+    "equity",
+    "global",
+    "increases",
+    "interest",
+    "lowers",
+    "rate",
+    "targets",
+    "ubs",
+    "uncertainty"
    ]
   },
   "94ec77d9bec6": {
