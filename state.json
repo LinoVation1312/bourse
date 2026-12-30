@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798561067.929834,
-   "title": "The Last Time Nvidia Stock Was the Magnificent Seven’s Worst, It Gained 76% the Next Year",
-   "ts": 1798559621.0,
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXgxWGsyd3VJV0M4WmF3a2x2RWpiQk0zQl91ZG5nWkpZQzN0aEtNNmM0SzdZUS1DQ2Zmd0U4aUdkeEpZWURDR1NGMmZMejh1MUhnejZqQXJrWTY0Q3M5aUFISHJXU0ZiWDFkNjFkekpJQndBNnJMNWloVnd6YmduZGx6blNVSFk?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Yahoo Finance",
    "t": 1798561067.929834,
@@ -979,6 +970,15 @@
    "title": "Japan Stocks Rise Wednesday, Capping a 21% Annual Rally",
    "ts": 1798621444.0,
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjM0czQUFFQlN0WE5zeVdqMlJLY0txa1dLYjhyMkJFeWZwNXFzQ0hFUTFZalliVlAwSW9OTnNzWTMtclU4amQ0dHZHLUxSa1JQUGV1MQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 7,
+   "src": "联合早报",
+   "t": 1798625369.214513,
+   "title": "Retail investors’ net purchases of Singapore stocks surge 196% to S$7.7 billion so far in 2026",
+   "ts": 1798624321.0,
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaWg0c05GaWVidVN5a2RrUGE3ODhGRWc3VV9jNG5SVDdPOWxueUlVeWNKakd2MmpkbGpCSHdWN3J6UjZ0eGtuV2lkSVdDWmhTZDBVWTNYWDl0LThwZThCYVNZd2gyaXZ4Ni1oV2Z5NnFYNnM3T2dBRU90bVRnRE9kNTFWdVZCTzkzVm9LVDZqQ0p5emtvdUhqcDFKWlBUYXdGbmlab2hYUl9PX2pJX1FOZ3lERGVZMDdMWUk2OWtGTHR6ejNqTUl5Sg?oc=5"
   }
  ],
  "journal": [],
@@ -1044,6 +1044,7 @@
   "1c95ed94ce55": 1798614218.365729,
   "1cdeb5b7c9ef": 1798568924.082756,
   "1e7aa9cbe146": 1798486999.544013,
+  "1f0aa96fd7ce": 1798625369.214513,
   "202777c8ad11": 1798491810.423637,
   "20f974edca79": 1798564623.404779,
   "20fe52429f32": 1798493148.8263,
@@ -1811,6 +1812,23 @@
     "share",
     "stance",
     "underweight"
+   ]
+  },
+  "1f0aa96fd7ce": {
+   "t": 1798625369.214513,
+   "tk": null,
+   "w": [
+    "196",
+    "2026",
+    "7",
+    "billion",
+    "far",
+    "investors",
+    "net",
+    "purchases",
+    "retail",
+    "singapore",
+    "surge"
    ]
   },
   "202777c8ad11": {
