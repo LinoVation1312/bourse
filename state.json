@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798559813.688893,
-   "title": "IonQ shares surge as quantum computing company set to join S&P MidCap 400",
-   "ts": 1798559751.0,
-   "url": "https://seekingalpha.com/news/4687177-ionq-shares-surge-as-quantum-computing-company-set-to-join-sp-midcap-400?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "TOKENPOST",
@@ -979,6 +970,15 @@
    "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
    "ts": 1798622779.0,
    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbTlNOFVsbzJUUDdQZ1d0ZUJ5c2c2MkZRN1kxZlZ1ellubURwMU9sbU52RGpRLW9lMDYwOUxBdkpIclFnQTZjTU1FYzlBMUpnYWN1LU0zUl9aaTBZUnRfM2g0b0EzT3FxZ29uVFZzeEt5VGItcm1McWhRS2Z0MjZNQzlGNFU1RnpmWEg4SmlVdFNhNERfcHdsUnNBV0hKcnR1enctZGhIV3Y4TTdvRU92RHF1SmNpNWNJS3dYYWFzT252ZDV4UFplQXJUX3Fib2lwMjJXWFp3Rll4UjNzV3dFMkNESlA4ejJzcW9QZDB4OUJRQnlKQ0JjTElQR0J2WmhkamM1dWxjWF9XcUlfQlBMaThn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1798623921.362992,
+   "title": "Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.|FJ",
+   "ts": 1798623665.0,
+   "url": "https://t.me/FinancialJuice/155040"
   }
  ],
  "journal": [],
@@ -1285,6 +1285,7 @@
   "f3d9001ef757": 1798617382.626315,
   "f4ad5be6a2de": 1798580629.722308,
   "f6403bdec069": 1798439314.066546,
+  "f6833b27c7cd": 1798623921.362992,
   "f6851c91d386": 1798558665.830611,
   "f70a25ece809": 1798484029.243315,
   "f90185f31c12": 1798481087.998774,
@@ -5532,6 +5533,24 @@
     "today",
     "trading",
     "why"
+   ]
+  },
+  "f6833b27c7cd": {
+   "t": 1798623921.362992,
+   "tk": null,
+   "w": [
+    "10",
+    "december",
+    "decline",
+    "expected",
+    "exports",
+    "january",
+    "oil",
+    "ports",
+    "russia",
+    "traders",
+    "two",
+    "western"
    ]
   },
   "f90185f31c12": {
