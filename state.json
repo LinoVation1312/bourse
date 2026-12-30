@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1798552694.947765,
-   "title": "US REDBOOK YOY ACTUAL 12.1% (FORECAST , PREVIOUS 11.6%) $MACRO|FJ",
-   "ts": 1798552561.0,
-   "url": "https://t.me/FinancialJuice/154962"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1798553880.300768,
-   "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
-   "ts": 1798553526.0,
-   "url": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "AOL.com",
    "t": 1798554718.642758,
@@ -979,6 +961,24 @@
    "title": "Gold trades below $3,600 as Fed minutes awaited",
    "ts": 1798615450.0,
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdHVJSlYwaVd1WGx4UXM3dWlYNllsSlhqcU1UM1NER1pDUnFhWmE3VnpkMVhZU0JfSnF2a1JiQjNlSTgzTjM1blNOVWFfa3hNTGNVRGs3ZXB4My1MeW9heHVfTExZdUdzd0xSRDJCOE5Ydkhha01pRVA2Zl84elVqRzVleVJ4RXFmUUNHXzZxLUVZOHM?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "Livemint",
+   "t": 1798618031.962797,
+   "title": "BSE shares plunge 4% to one-week low, but remain on track for fourth annual gain, up 55% in 2026: What drove the rally?",
+   "ts": 1798616628.0,
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNeXJDUnlta0xMV3FtM2ZidFpkc1NveEctMnZMekRSaDVOdUg5NkxzaWRfSkxVRnhxXzlrcWxSblJRMy1jZUttam13b3l3d3RZdTVyQ2ZnS2hlaTJPUmFDVEg0cWxxSEFZd0F5QWVFVDJtUDlVVldnNnZORFM2a09XVTBrOHJkWUtNbzZGR200OVo0TVd5UTJ3R2xYWEJvZUE1RGU3M01Za1I4TjQ2MGpXSjdxMXlpUl9IV3B3MTRjVVFqaUg2MWUwUHB6Mk1rX25JQVNBNDBtd19MVUEwN2dOcTVWOGZNckRyZXdKR1FqeXBTVkxENEFKdEtsWXFia0wtbFNnLUNQRGdUVTE3dE9MUg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Livemint",
+   "t": 1798618031.962797,
+   "title": "Kaynes Technology share price crashes 10% to 52-week low; stock down 40% in 2026 | What's weighing on the stock?",
+   "ts": 1798615920.0,
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNQnB4Vkc1THh1eEprdjZOekVYMXd3dGRUY20wTzFjS2Q2enYzdFg5LXNqQkN4c0o2c0tIQlh4YllCLUpKZlVrRzlMRllSV1RWaHNaa1lrN3BDNzQwT2x6cXhuOGF0UF9pSWlWaDhTSUhidTkxTFRHY3N2WGl3T0ptcG5YaXRaTndRNnNCSGZoZ2hCcnJ2Q2hqbkVRb2JPV3I3U2xZMVBUZDBCSDRaZ0dSeEpYckRnMDVzd0pSZEhHOFdENHdSLWlDbkdib05BTHV5cVM4c2diUFN5NUpFbjVDQlBuQmhBaWZKNjF6SWl6R0xWN0wyU0wwMFVyWlpydlJBMDhwT3ZR0gGLAkFVX3lxTE5KQkZRR3NDVjdqT1ZCQXRuNkZ0MWpfWms4T0hPa2JBNjkyZnZ1bWVIbFFFSk1idGZFYzBqWjdQdVlPRnhtc3MxT2FnRC1NRXJzZFdPdjgzT0tuM2tDMS10a0h6QzdmUlRGSkNWME5DakxrVTlwRlpWTERONTZQUFIydmxOVlc4VTdSN2hyNXFJNHlKemMtOXQtalpVT3NXTy1nSVVHVGtGOVNMOHpQVHRZajJTeHJSRzRNSmNNN2l1OVpaakdPeURCUmxmWVpPVmgwZVZMRnAyN25vSXlEQ1VMMEFpRnl3a1puQkx0THdhVHV0R1MySi1PcnVMVDJoLU1VM2FIT1c0TWJpMA?oc=5"
   }
  ],
  "journal": [],
@@ -1050,6 +1050,7 @@
   "2335d00d2f26": 1798493148.8263,
   "2357a6a4d9b8": 1798480542.923405,
   "24213a7a8388": 1798460071.802103,
+  "24291ffa0a41": 1798618031.962797,
   "248ab1009901": 1798469968.05694,
   "2bd881c7af8e": 1798472011.73675,
   "2bfffeb00aab": 1798557901.193812,
@@ -1083,6 +1084,7 @@
   "3f4d164a95a1": 1798451317.307967,
   "402a50f50b01": 1798579079.849976,
   "4139b3aeb512": 1798612743.338584,
+  "41a53e9d7647": 1798618031.962797,
   "42fe936de653": 1798460071.802103,
   "433eae6351ed": 1798614218.365729,
   "439f8e83b411": 1798542279.450994,
@@ -1238,6 +1240,7 @@
   "d0875ffd2801": 1798617382.626315,
   "d0aa04f9cd25": 1798559059.96488,
   "d1618147da73": 1798461553.370907,
+  "d2a628b1606a": 1798618031.962797,
   "d33f3aceb22c": 1798617001.647197,
   "d3568f468b85": 1798540902.699856,
   "d48d087b9da5": 1798450924.683684,
@@ -1916,6 +1919,25 @@
     "yield"
    ]
   },
+  "24291ffa0a41": {
+   "t": 1798618031.962797,
+   "tk": null,
+   "w": [
+    "10",
+    "2026",
+    "40",
+    "52",
+    "crashes",
+    "kaynes",
+    "low",
+    "price",
+    "share",
+    "technology",
+    "week",
+    "weighing",
+    "what"
+   ]
+  },
   "248ab1009901": {
    "t": 1798469968.05694,
    "tk": null,
@@ -2414,6 +2436,29 @@
     "lines",
     "openai",
     "oracle"
+   ]
+  },
+  "41a53e9d7647": {
+   "t": 1798618031.962797,
+   "tk": null,
+   "w": [
+    "2026",
+    "4",
+    "55",
+    "annual",
+    "bse",
+    "but",
+    "drove",
+    "fourth",
+    "gain",
+    "low",
+    "one",
+    "plunge",
+    "rally",
+    "remain",
+    "track",
+    "week",
+    "what"
    ]
   },
   "42fe936de653": {
@@ -4818,6 +4863,27 @@
     "server",
     "transfers",
     "widens"
+   ]
+  },
+  "d2a628b1606a": {
+   "t": 1798618031.962797,
+   "tk": "NVDA",
+   "w": [
+    "2027",
+    "ahead",
+    "black",
+    "blackwell",
+    "ces",
+    "china",
+    "cloud",
+    "dan",
+    "flags",
+    "ives",
+    "more",
+    "nvda",
+    "path",
+    "probes",
+    "sees"
    ]
   },
   "d33f3aceb22c": {
