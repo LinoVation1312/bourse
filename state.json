@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Investify",
-   "t": 1798617382.626315,
-   "title": "Gold trades below $3,600 as Fed minutes awaited",
-   "ts": 1798615450.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdHVJSlYwaVd1WGx4UXM3dWlYNllsSlhqcU1UM1NER1pDUnFhWmE3VnpkMVhZU0JfSnF2a1JiQjNlSTgzTjM1blNOVWFfa3hNTGNVRGs3ZXB4My1MeW9heHVfTExZdUdzd0xSRDJCOE5Ydkhha01pRVA2Zl84elVqRzVleVJ4RXFmUUNHXzZxLUVZOHM?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "Livemint",
@@ -979,6 +970,15 @@
    "title": "Anthropic cuts off SpaceX, Tesla access to AI models over alleged misuse: report",
    "ts": 1798645997.0,
    "url": "https://seekingalpha.com/news/4687601-anthropic-cuts-off-spacex-tesla-access-to-ai-models-over-alleged-misuse-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "재경일보",
+   "t": 1798647307.511282,
+   "title": "Julong Holding Limited Stock Surges 28.70% to Reach $13.90 in Active Session",
+   "ts": 1798643880.0,
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2N0dGenFTY2lQcmpCdHkzMC1TVU4wd2dEVjVVM2U4MG9KMWNBRHdQZ09HOVF3UVFFc0RWNTlENHhTdkNwUGJkdDZ3OUVoQ3hGMHpYZnVvWmx0dWtRV0VPWW53?oc=5"
   }
  ],
  "journal": [],
@@ -1018,6 +1018,7 @@
   "03db77a081f7": 1798471154.464923,
   "04303a908a54": 1798571170.745158,
   "04b2dccdab96": 1798561067.929834,
+  "05101bc925eb": 1798647307.511282,
   "053dc2049b78": 1798639065.197023,
   "05bd3d21e106": 1798484029.243315,
   "05ff51ff250d": 1798637075.114074,
@@ -1468,6 +1469,23 @@
     "was",
     "worst",
     "year"
+   ]
+  },
+  "05101bc925eb": {
+   "t": 1798647307.511282,
+   "tk": null,
+   "w": [
+    "13",
+    "28",
+    "70",
+    "90",
+    "active",
+    "holding",
+    "julong",
+    "limited",
+    "reach",
+    "session",
+    "surges"
    ]
   },
   "053dc2049b78": {
