@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 5,
-   "src": "Business Recorder",
-   "t": 1798615763.021135,
-   "title": "Japan's Nikkei rises, set for yearly gain of more than 20% as oil prices ease",
-   "ts": 1798612969.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNblM5Z08yQmRmZlZlUFpmTXZLM09DZG1PYXlWV2w2ZTlpV2ZGcHNqWUZJTUJYaFdkSmlwTHlpbkVPdldhRkxTcWxPUlE4RDJsOVpIc1VDMjhCd1VrTmZvMjZqV3ZWY01INlY4NXdjZ1ZZQ0lYRHl6NGl2WHVZUVhTZHhDTUtoOC1ZTjNyUElHZ1JwZmE0dEJVQnVqZ25SWVV6dEViVjE0MmdUNnVRMm96MnhVVlHSAVZBVV95cUxPSHRpN0NVZkkzOWxybjRFLTAyYkJLR21JZGN6WUNFaHE3dUVCUzhHRnVaZUhYdUZNWjJUOFF6c0c3bFhVVDRVdUlfM3p3bVVvOWNHd0RYQQ?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "Yahoo Finance UK",
-   "t": 1798616631.42201,
-   "title": "Nvidia shares have plunged 40% since October. Should I invest now?",
-   "ts": 1798615260.0,
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTDI3NUFaaHJXVUY2MXFJc2ZIbTZ2NWR6Szd5Z0ttcG1BVm9yblVwSmZyTTdyN0hPUFczVy1Ja1ZKWC1BYzl3bmVqcXZKUDM5QlpwNTVfc2gyLWo4SUdObGxqb0l0TkRvZ1FFUjdnbXdzUWlOYTVZdVFES0NmZG1ROE5VdTBWZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
    "src": "Yahoo Finance",
    "t": 1798616631.42201,
    "title": "OneSpaWorld (OSW) Stock Still Looks Like A Bargain After A 196% Run",
@@ -979,6 +961,24 @@
    "title": "Allot climbs 11%, extending its one-month rally (ALLT)",
    "ts": 1798645183.0,
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN0kwb1B6RllWUkhzYVJlYmRacUhKblJQbXJtazl1N01lWjdWeFlIVG0zMDlreTRZWURGczgxWko0b095TENmc1dXUk4zYk1YTlh5ekEtNzFpNnphRmVnWWtselVMbTBRZTV6WVJvRVJOOGJRVjBWUlh3SU10VWhpU2NEQnNNZ1Y1MXFVNEdseXhSOE01VkE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1798645778.09055,
+   "title": "MKS Inc.: Trading Under 5x 2031 EPS Targets After A 57% Sell-Off In 2026 (NASDAQ:MKSI)",
+   "ts": 1798645120.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUnhZd2djNEJueXlmdWJIMURnYUtwYkwyNVZKUmdTUnhxTmIxcEZiWjQwNG93SDgwTXJsNUQyRXJIR19hTEtRakhaTnRxWS1YYTZ4TFlIeHkwSmhzLWw1amRQR0VOY0llN0FUdlFXcFJJUU1KMmpvcUMtMjFuNEFJdGh4UDNMc1czMmV4Q3NTbUtxaS11dXdLdnNGTlpfQV9wMG85RzRXSnBLR010QWNmbGFUb2h3bDVwc2c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798645778.09055,
+   "title": "Morgan Stanley Says Oracle Would Crack First if AI Spending Stops. Our Model Still Sees 44% Upside",
+   "ts": 1798644879.0,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObGhWYVIyV0plWHlxMnY5eTZJVzNkNGx3WTBYVExNSUQ4V1lfeFY1LXg2bDN5cUJRSjdrRnoyVW5Iai1fTE9Yb21wNjlIS28wWm00NFc3emp1ekNBNHVOUXpndVlGZFJId0l5UlJMVDZCbzZZRzhaUkg0dU80MnBjYWdjLU5OcTlsdkc3b1BSODktOGR2WnlSeDl1VUh1QQ?oc=5"
   }
  ],
  "journal": [],
@@ -1063,6 +1063,7 @@
   "2357a6a4d9b8": 1798480542.923405,
   "24213a7a8388": 1798460071.802103,
   "24291ffa0a41": 1798618031.962797,
+  "248a1ee11902": 1798645778.09055,
   "248ab1009901": 1798469968.05694,
   "24f7d3bf2b2a": 1798645350.674647,
   "27934f11073c": 1798619427.667342,
@@ -1291,6 +1292,7 @@
   "c251eda4a16b": 1798443704.698053,
   "c25f121f6d02": 1798644972.438266,
   "c4e4f7e7a224": 1798564623.404779,
+  "c65105051905": 1798645778.09055,
   "c6bbcf1bf6bc": 1798455594.212419,
   "c724bdad7f38": 1798525219.547813,
   "c77015645fba": 1798525219.547813,
@@ -2195,6 +2197,24 @@
     "week",
     "weighing",
     "what"
+   ]
+  },
+  "248a1ee11902": {
+   "t": 1798645778.09055,
+   "tk": null,
+   "w": [
+    "2026",
+    "2031",
+    "57",
+    "eps",
+    "mks",
+    "mksi",
+    "nasdaq",
+    "off",
+    "sell",
+    "targets",
+    "trading",
+    "under"
    ]
   },
   "248ab1009901": {
@@ -5693,6 +5713,26 @@
     "microsoft",
     "street",
     "wall"
+   ]
+  },
+  "c65105051905": {
+   "t": 1798645778.09055,
+   "tk": null,
+   "w": [
+    "44",
+    "crack",
+    "first",
+    "model",
+    "morgan",
+    "oracle",
+    "our",
+    "sees",
+    "spending",
+    "stanley",
+    "still",
+    "stops",
+    "upside",
+    "would"
    ]
   },
   "c6bbcf1bf6bc": {
