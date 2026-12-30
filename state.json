@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798576543.340263,
-   "title": "Todd Boehly Subpoenaed in Fight Over $25 Billion Endeavor Deal",
-   "ts": 1798575028.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHNxZkkwamx4Qi1nUXRGUlJNaVNHdDVfdzRoYnZUcDdZOURROFVvRmVTeC1VcXVZRHlsdkNqSllEcFdlQ242eEJkcERXWE82ZF8tUXk0RmF6dFZVTDZqRXFCTkc5R0dDektzb3FTSnRoNi1UVVFET2R3S0Q0Rmh0bE11OWhtdF9NWUFwZ3BrN0hrSHRTNTNXWjNfb0hGQms?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "BusinessWire",
@@ -979,6 +970,15 @@
    "title": "Nvidia to cause new problems for Anthropic and OpenAI, says Ed Yardeni: here’s how",
    "ts": 1798637882.0,
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY2NfOWE1WWRra19JMVp5OHRSd2lqUE5oaWZxVUxSSFBhR0U5MXFia3ctZVVpSS1CX0RBdEJ0bzBPcFdrcTVUbE8xVHV5RTJ0YmFjbVpSRndsWk40WmZEcnlZUzFjRWhJalpvRFZReUotT2l2WEZMOEsxRDVQU1h4ek82TWxFSVB5Y0R2QXJlM0dxMW0zb1NwbE41NkZlMEpsUWx4UjNUTWtMSmoyamVUNUNnNC1vbWV6THc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1798638310.142333,
+   "title": "Hycroft Mining: The $10 Billion Study Value Used May's Metal Prices - Sell (NASDAQ:HYMC)",
+   "ts": 1798638149.0,
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM0EtT2FydlBqM1NDekN5QTJEcnFHZU5BSlI3THNCREFuaGFFV3p2NUtQUmYzTENfcEVRRkRYSHdwQmE2ZnVGdGtsWVFjandLVkxOeGVvUnlaT2hNYXlvUTNURXltMXcxUGpjaTNCQUFIdlJ0dy1GTW1rNS1hTnhPVW9vbThZN2RzT01uLUMwa0VRNDMtWXIyUHRPeGYzTnRwVjktTnRNSGNHODFOVkE5dW1Wbl9QMXVXalV5OWxZek9LeF9lV1dhMXFmZW9CLXRrUUg1Uw?oc=5"
   }
  ],
  "journal": [],
@@ -1202,6 +1202,7 @@
   "8f79d8118497": 1798630033.210099,
   "90836a23cc72": 1798560482.51133,
   "9085cd7f9383": 1798575195.811693,
+  "908e8f0715c7": 1798638310.142333,
   "91221dd94b8d": 1798466913.086058,
   "91c75e50d080": 1798624681.891045,
   "922caf417382": 1798564231.963615,
@@ -4359,6 +4360,25 @@
     "slide",
     "tech",
     "weigh"
+   ]
+  },
+  "908e8f0715c7": {
+   "t": 1798638310.142333,
+   "tk": null,
+   "w": [
+    "10",
+    "billion",
+    "hycroft",
+    "hymc",
+    "may",
+    "metal",
+    "mining",
+    "nasdaq",
+    "prices",
+    "sell",
+    "study",
+    "used",
+    "value"
    ]
   },
   "91221dd94b8d": {
