@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798635470.295451,
-   "title": "Amazon Just Locked Up 20 Years of Nuclear Power. Here’s the Stock to Research Before Investing More in AMZN",
-   "ts": 1798634037.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUEVxbGV0WHVRLUxCS0ZQT0ZCaS1FcFprWE1MZERhNU5iWjhlR2NJaEZHdGZLRUxIXzZwbEM5S2txVldaTzNLUnRxUHJBa2t3MS1TNHdBR1E2eUtFa2FpVjlmMk5TdU5IWmo2em5OYlNrTEtFaG9ldWpBYjVyZjZjSm5HSU5ob3ZkLTZjeF9Jd25JRTVoRWNz?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Le Revenu",
-   "t": 1798635470.295451,
-   "title": "États-Unis / Tech : les patrons d'OpenAI, Google, Meta et SpaceX convoqués au Congrès",
-   "ts": 1798635060.0,
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYXVFUS01LWV2Tmp3bW5yTmh0QmRnTVRGQjNyV2Q0dE01SlIxYklwcGoxRm9tRzI2Z3hha1JIWGlTcnBYSFYzQWIwU0JONzM1b3U4WGpzbGVMZ1N4ZDNYRExhYzIxM3Q5YnRrQ0Ywekp1dHB6SzBYV1RXWTY2M0g4TFhJZWhqV0tkbG1hNVctTElDTFdtRGFvVXBQN3BqSGp5THprcWlYN3pCSXIxdUZubU1POFJrbDk5bUcwQ1VRQTZmclVOUjNxdk15Z0M?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1798635470.295451,
@@ -979,6 +961,24 @@
    "title": "FOMC minutes show 'almost all' —but not all — officials see inflation risks tilted to upside",
    "ts": 1798658762.0,
    "url": "https://seekingalpha.com/news/4687699-fomc-minutes-show-almost-all-but-not-all-officials-see-inflation-risks-tilted-to-upside?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Bloomberg",
+   "t": 1798659461.107114,
+   "title": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show",
+   "ts": 1798659023.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "investingLive",
+   "t": 1798659461.107114,
+   "title": "Fed minutes: Almost all participants see further rate hikes as appropriate",
+   "ts": 1798657530.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ2txeDZHZVRJSy1ON25DSHFfaHFxanJtMDljSVZkd1A2MGo0N0d4N0RJRy1wcE5nb0Y0c0RENDFQZG81YTE2XzhxMnBpdUZRNlhVaHN3V2tSN05DZmhFbU5TV2x1aVFYZXg3b2tYRjd6UWRnWGgxaFhYTmwxTWJ3NkZfOF85cHdaV0R4VkJrT3ROeVVCdEtTV25uaTFxdU1mVmVGamNYT2FsQUY0TkxiVy03NWU?oc=5"
   }
  ],
  "journal": [],
@@ -1108,6 +1108,7 @@
   "34cd74b7924a": 1798656924.512596,
   "350c6c2b4bca": 1798473573.431765,
   "357ed580e3b7": 1798610890.373272,
+  "35b190f34988": 1798659461.107114,
   "35ed58bae141": 1798621026.926825,
   "35f20ba39ba9": 1798556255.498759,
   "36a437a6e94d": 1798642120.553511,
@@ -1370,6 +1371,7 @@
   "d0875ffd2801": 1798617382.626315,
   "d08ad2d7b8c9": 1798643582.770539,
   "d0aa04f9cd25": 1798559059.96488,
+  "d0f208cb883b": 1798659461.107114,
   "d1618147da73": 1798461553.370907,
   "d2973236a0b4": 1798657857.739971,
   "d2a628b1606a": 1798618031.962797,
@@ -1417,6 +1419,7 @@
   "f258778b4334": 1798575195.811693,
   "f380c3627237": 1798636160.901874,
   "f3d9001ef757": 1798617382.626315,
+  "f400fe773b0e": 1798659461.107114,
   "f4ad5be6a2de": 1798580629.722308,
   "f6403bdec069": 1798439314.066546,
   "f6833b27c7cd": 1798623921.362992,
@@ -2901,6 +2904,22 @@
     "openai",
     "oracle",
     "reuters"
+   ]
+  },
+  "35b190f34988": {
+   "t": 1798659461.107114,
+   "tk": null,
+   "w": [
+    "all",
+    "almost",
+    "appropriate",
+    "fed",
+    "further",
+    "hikes",
+    "minutes",
+    "participants",
+    "rate",
+    "see"
    ]
   },
   "35ed58bae141": {
@@ -7616,6 +7635,22 @@
     "growth",
     "nse",
     "strong"
+   ]
+  },
+  "f400fe773b0e": {
+   "t": 1798659461.107114,
+   "tk": null,
+   "w": [
+    "all",
+    "december",
+    "fed",
+    "fomc",
+    "hike",
+    "minutes",
+    "officials",
+    "rate",
+    "show",
+    "supported"
    ]
   },
   "f4ad5be6a2de": {
