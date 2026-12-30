@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "The Globe and Mail",
-   "t": 1798623172.468122,
-   "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
-   "ts": 1798622779.0,
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbTlNOFVsbzJUUDdQZ1d0ZUJ5c2c2MkZRN1kxZlZ1ellubURwMU9sbU52RGpRLW9lMDYwOUxBdkpIclFnQTZjTU1FYzlBMUpnYWN1LU0zUl9aaTBZUnRfM2g0b0EzT3FxZ29uVFZzeEt5VGItcm1McWhRS2Z0MjZNQzlGNFU1RnpmWEg4SmlVdFNhNERfcHdsUnNBV0hKcnR1enctZGhIV3Y4TTdvRU92RHF1SmNpNWNJS3dYYWFzT252ZDV4UFplQXJUX3Fib2lwMjJXWFp3Rll4UjNzV3dFMkNESlA4ejJzcW9QZDB4OUJRQnlKQ0JjTElQR0J2WmhkamM1dWxjWF9XcUlfQlBMaThn?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1798623921.362992,
@@ -979,6 +970,15 @@
    "title": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models: NYT",
    "ts": 1798646330.0,
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investor's Business Daily",
+   "t": 1798652156.554874,
+   "title": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models",
+   "ts": 1798651680.0,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzZ4MWVHbDZPUTdqRUxWVVR4Q2xPWFFUUmZPRnJoRWJfQVU3bjQ2RDVmcXNtem93SFdMZ1I1eUM3emQ3Z2w4RnZOaHc0TGxGZEg3aUZhSnBSVHEtbUtxOUREZ1lTWGVYSGQxRGkwUk14UldFcU1McTRDT2hMSlY5RW9WTU9qZHRN?oc=5"
   }
  ],
  "journal": [],
@@ -1078,6 +1078,7 @@
   "24f7d3bf2b2a": 1798645350.674647,
   "268cedccd2f0": 1798649040.477533,
   "27934f11073c": 1798619427.667342,
+  "292283635d2e": 1798652156.554874,
   "2a5b398dab7e": 1798646643.19407,
   "2b24ee374a9c": 1798621694.364495,
   "2bd881c7af8e": 1798472011.73675,
@@ -1270,6 +1271,7 @@
   "9edc31cd097e": 1798579483.727949,
   "9f4070721338": 1798555873.227981,
   "a00890d5f590": 1798465065.056275,
+  "a0cd35d8bb3a": 1798652156.554874,
   "a0e93e044a6f": 1798478058.257048,
   "a153f3a1f240": 1798533039.670862,
   "a1877063bc54": 1798480180.271376,
@@ -2427,6 +2429,19 @@
     "pause",
     "perps",
     "slashing"
+   ]
+  },
+  "292283635d2e": {
+   "t": 1798652156.554874,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "cut",
+    "models",
+    "off",
+    "skids",
+    "spacex",
+    "staff"
    ]
   },
   "2bd881c7af8e": {
