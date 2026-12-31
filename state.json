@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "Bloomberg",
-   "t": 1798697553.403441,
-   "title": "US to Impose 15% Tariff on Refined Copper Imports",
-   "ts": 1798695629.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-video"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Kotak Neo",
-   "t": 1798697553.403441,
-   "title": "Hindustan Copper Shares Jump 10% as Trump Announces 15% Tariff on Refined Copper Imports From January 2027",
-   "ts": 1798694115.0,
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWU5YaFhXUUlhdzBJNTZZbGdlazFGTGl0YWRQMUhqN1NmdEtrMFlMOUJhdS1WT3UzZkhTQ3BBNTF6OVFOMS1vNUpwcWVnWlIwc0xvcmNnc0EyTmd0TEhSTEZPLVRieERIOTlzVXItbVN6RGpyUk4tWHV3Vk9EZENVajR3Mlh0RTFiekY4c3lDUlptMTdwUE1PMXV3NVItTUJ5ZWJQTVN6cDQ4SWllQ2REeFdzWEMtNzFUTnFVaWQ0OHo5ZEE3c0k4bkFPcUNuODZRRmFaTm1YbHc4Z3RJb3NLamVnRFoxZm4tcmNXR3l3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Invezz",
-   "t": 1798697553.403441,
-   "title": "Trump’s surprise copper tariffs send mining stocks soaring",
-   "ts": 1798696933.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc3JDRDBiNHZrQjBVajRhN1hzeDRnV2RGRUJCX2V3WkEyOHFpelI4c1dWVFFHbTFrSXI4aEFFZjZfQWJIaEdHaHFob25kaFhEeDVxWThJQWhJcUpuSmo3NlpNUnEyaG5GaGc5T1F4c0dnT0VvWmJja1RNRDUydEJZVml6ZEl4ODlhMDJJMjZBNzR6SmxjTE4wLThGYjY?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 6,
    "src": "Business Standard",
@@ -979,6 +952,33 @@
    "title": "Wall Street stays bullish on Micron for 2027 after its stock fell 42% from June highs",
    "ts": 1798722126.0,
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOEJ5VnVGdjNkOEpEU3p0eXZ1OUswMVEtZTRTYTljQjlzTlA2SUdjX0NoV19QRXlRUDc0NTFZNmxqRklwNGdhZEpkVUwtc0tDSmIyXzBCYjVlbU9NWTZEUXcxczFQN2JOOTE0cTUxMFVtRjA0WGJIWmR1SXVHNnpRYmFlS3pIQnp2dzNxWkZrTkx4U3hOYUdMZE1xRW5qNWtTa0xEQ3FDdjRDclhDdnlz?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1798723530.863475,
+   "title": "The Fed Expects To Miss Its Target Until 2029 - Why Wait To Raise Rates?",
+   "ts": 1798722300.0,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMmxuTDZ3WGNGaW50NExoN2YzV1B5UGd6Y1ZQZk10M0lYS0h6b2dlM241NkJOQUVRdlBRa0tJTU1ZN01UOEREdk9iNE5ZZ2ZXTUZORFRfUmU3aEVaY005aGFleVhjZlB2QXRSY2sxQ2g1aS1oRE52M0taTVgzRGl6Y2hXeGpMc3UxN1dJNlkwb21veDhyM0hSeGd2dFZtcHVFandHV2ZQUEM3dw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "RealMoney Pro",
+   "t": 1798723530.863475,
+   "title": "Trump’s ‘Surprise’ Copper Tariff: 8 Key Items Shaping the Stock Market Thursday",
+   "ts": 1798722960.0,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTlsWlZCM3RxaWQtVkJWQWNlUW1EaFlYLS1tSEtrd2dydUJQU3QwMGdIUjZsVGNuZmJhQ25WdFpJT1doNmJxZ2J5bExndkhBZGFXS25FdC1naWhENkFCdmJDbVVkamVyMFdhTldpbzRMUEp6YXlMSkMwN0FMa1ZkZDk2TWQzOUFKSVh4aENhMzloV1Bxd1pPSDRheDNTX2hDX2V1MTlGa0lsNTBpM05rZA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798723530.863475,
+   "title": "Is a Stock Market Crash Coming After the Nasdaq's 16% Slide?",
+   "ts": 1798722302.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb2tRTVl0RktWUjEwYjJ4anh5Q1hJMTNvR2dCLVktcE9GWEY1bHRWMmRlOGZMWUdQcDVudkNpLWw1cUlVR0UtSkpja0hzLVgtaUxQX1ZnWV9rZWNEMGZoc2tSRHVaNy1IaHlwdWF3ZFRtZ0piMUFlXzNZNEFadTl6WHJhSjE2TWZlbGhmTXp2REJNWERQdnNNbFJwV3B5UGc?oc=5"
   }
  ],
  "journal": [],
@@ -1227,6 +1227,7 @@
   "5dd2d1c7e15b": 1798441277.567358,
   "5e895e595e8a": 1798564231.963615,
   "5e8e9abc4d8c": 1798561067.929834,
+  "5e90f1fba25c": 1798723530.863475,
   "5f6acbd230ee": 1798707621.033795,
   "5fe49b03d91a": 1798719468.526534,
   "60524d382ea0": 1798697553.403441,
@@ -1339,6 +1340,7 @@
   "917398d19125": 1798639065.197023,
   "91c75e50d080": 1798624681.891045,
   "922caf417382": 1798564231.963615,
+  "9330fc7bd029": 1798723530.863475,
   "93f0d66e983c": 1798631643.668976,
   "93fe270c95ff": 1798643582.770539,
   "94ec77d9bec6": 1798466913.086058,
@@ -1450,6 +1452,7 @@
   "c65105051905": 1798645778.09055,
   "c6bbcf1bf6bc": 1798455594.212419,
   "c724bdad7f38": 1798525219.547813,
+  "c727f7581349": 1798723530.863475,
   "c77015645fba": 1798525219.547813,
   "c8439df548f9": 1798635109.477349,
   "c85514c6d0ea": 1798713424.099763,
@@ -4894,6 +4897,22 @@
     "starlink"
    ]
   },
+  "5e90f1fba25c": {
+   "t": 1798723530.863475,
+   "tk": null,
+   "w": [
+    "2029",
+    "expects",
+    "fed",
+    "miss",
+    "raise",
+    "rates",
+    "target",
+    "until",
+    "wait",
+    "why"
+   ]
+  },
   "5f6acbd230ee": {
    "t": 1798707621.033795,
    "tk": null,
@@ -6550,6 +6569,18 @@
     "production",
     "sources",
     "volumes"
+   ]
+  },
+  "9330fc7bd029": {
+   "t": 1798723530.863475,
+   "tk": null,
+   "w": [
+    "16",
+    "coming",
+    "crash",
+    "market",
+    "nasdaq",
+    "slide"
    ]
   },
   "93f0d66e983c": {
@@ -8212,6 +8243,22 @@
     "target",
     "today",
     "what"
+   ]
+  },
+  "c727f7581349": {
+   "t": 1798723530.863475,
+   "tk": null,
+   "w": [
+    "8",
+    "copper",
+    "items",
+    "key",
+    "market",
+    "shaping",
+    "surprise",
+    "tariff",
+    "thursday",
+    "trump"
    ]
   },
   "c77015645fba": {
