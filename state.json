@@ -265,15 +265,6 @@
    "score": 7,
    "src": "financialjuice (Telegram)",
    "t": 1798657857.739971,
-   "title": "Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflation goal may be associated with softening labor market conditions|FJ",
-   "ts": 1798657304.0,
-   "url": "https://t.me/FinancialJuice/155081"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1798657857.739971,
    "title": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation Fed minutes: Participants also noted downside risks from a reassessment of tech-sector prospects, financial market volatility, and geopolitical developments|FJ",
    "ts": 1798657284.0,
    "url": "https://t.me/FinancialJuice/155080"
@@ -979,6 +970,15 @@
    "title": "Interest rates shape the outlook for the stock market in 2027",
    "ts": 1798704871.0,
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTnlOaUcwOWZxaVBuQzFFQW5fSGJFYUtVQXYtbVViM1d2NmJiVkNwbExUQ1hPT0d0N2ZoZTBTUVZ6aGZMTUNjc0lrLTN4cW50NlBZcmFwd1dHSTZIUTB0OVl0OHRKTWdlV1R3SDhhem5Sb3hMVXgtQl9yR1pGT2VUNUU2MTA3TDBqVlNvajFUblRURFdhUUJmbFliSlRjVTNJdVlJdVp4cEtTWmVI?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1798708417.064427,
+   "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+   "ts": 1798707545.0,
+   "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
   }
  ],
  "journal": [],
@@ -1204,6 +1204,7 @@
   "60524d382ea0": 1798697553.403441,
   "606d350b529a": 1798564623.404779,
   "609572778394": 1798458318.313893,
+  "60b59a180eb6": 1798708417.064427,
   "61d6a2f81563": 1798621694.364495,
   "62d3d729e82d": 1798472011.73675,
   "6323f764c21e": 1798656924.512596,
@@ -4528,6 +4529,23 @@
     "june",
     "peak",
     "samsung"
+   ]
+  },
+  "60b59a180eb6": {
+   "t": 1798708417.064427,
+   "tk": null,
+   "w": [
+    "1",
+    "10",
+    "5",
+    "above",
+    "iran",
+    "jumps",
+    "oil",
+    "rallies",
+    "treasury",
+    "year",
+    "yield"
    ]
   },
   "61d6a2f81563": {
