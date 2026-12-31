@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798727541.638704,
-   "title": "The Traditional 60/40 Portfolio Is Back; Too Many Rate Hikes Priced In For 2027 (SPY)",
-   "ts": 1798727065.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWXhmRC1UQ2FGZ1pLVWU5VFFscnNfcWFFS05seVBJVXp0djUyWjhRSEZzRTNUa21TNnZ6cDhMUUxzMW5MRHJqTDVGdTczNWRNRk05YS1JYjM1ekF5NUZIMjk2RXdNTXJuTDhiNTRLQVVJa2tyZ1JUWjBMTFI1MlpocXI5TURVNW1MS1ZKWVZNQk1KUDVPN3dSVDgyUDlPc0ljYUJjMVNfVjV2aG1GNnBXVHlXa1oyX2ZjRnc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1798727914.655763,
-   "title": "US-listed shares of copper miners jump after US President Trump imposes 15% import duty on refined copper · 09:36 ET Metal · US Stocks|FJ",
-   "ts": 1798727792.0,
-   "url": "https://t.me/FinancialJuice/155182"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1798727914.655763,
@@ -979,6 +961,24 @@
    "title": "10-year Treasury yield hits 5.17%, highest since 2001, as Iran war fears rattle Wall Street",
    "ts": 1798748734.0,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0pDZHBkcGQ5Y2kzUWV2OWFIeElYMTJtQ0k3cDF3dDhnOW1SdF9ncEpwbWpxSFlTVHZRTy0wUWQzZ2I3S1A4UXRmbHFVYkZhZ0E0aktzSlhNN2VGS2gxNUgwT0p0ejJJV2FkcE5KZE0zbld4el9RWndNYUlNaGtoRER1MXhqWUJTYzJXaWhucWF5ZXo4c05XcGZIaS1Nc0h0eWc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Investing.com France",
+   "t": 1798751555.800573,
+   "title": "Nvidia clôture 2026 en baisse de 28%, effaçant 1.300 milliards $ de valeur",
+   "ts": 1798751280.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZkhJbUxqMV9WSzM3bk00YVYyLTRNdVNVVUZQTkpEbjg0MS04RmFFVDJPcjZxY0w3WXNDMTB2QUxrV0thVFJXV3VFblBJdl9pZTl3ME9tbjZDd09zUDVjSFlsTjBYV2dPV3dUX0FPRWFURF8yVTdrek5oQmp1NG0wVXl1THJYQ0FLZ2NxUnM5eFQ5eXdzTXB2dXR4SVgybW11QmhITzI2UVVVOWF5N1VQLUpJMWtoUC15UGVlN3Q5YXJMOW41?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "富途牛牛",
+   "t": 1798751555.800573,
+   "title": "Major reshuffle of winners and losers in the U.S. stock market in 2026: Energy stocks surge 40% to lead, AI trade fades, and value stocks make a comeback.",
+   "ts": 1798749960.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQanVIM0ZvR1VVTHcwc19mVV85NzVMUmd2WmstQkw5UV85UTlGTTBKcTVVOHFfYzNsQVZhd0VlWVVjS29ERkoycFpCaUZqRW5iSk1fcTFnUTY4UTUzODZZZHd1QThpYWtydTdXWGJhTDJhcW9hZlJqbEVCSGkwOC1DUTNUYjRlRHJBRDRrLUNXS2tDZ3NWVWR6a3Z6Ukc?oc=5"
   }
  ],
  "journal": [],
@@ -1050,6 +1050,7 @@
   "0d4d090d52f7": 1798712083.247916,
   "0e042b012d16": 1798525219.547813,
   "0e0a32e796e1": 1798614218.365729,
+  "0e71614d794c": 1798751555.800573,
   "0e747e94553f": 1798668269.082416,
   "0e78025aeddc": 1798472833.152388,
   "0ee8781fe764": 1798558665.830611,
@@ -1410,6 +1411,7 @@
   "9330fc7bd029": 1798723530.863475,
   "93f0d66e983c": 1798631643.668976,
   "93fe270c95ff": 1798643582.770539,
+  "9404b87246b7": 1798751555.800573,
   "94ec77d9bec6": 1798466913.086058,
   "954f1ab08c39": 1798619845.891071,
   "95513d1d1787": 1798470737.996515,
@@ -1627,6 +1629,7 @@
   "e27070236877": 1798563560.102032,
   "e3ee59551fc3": 1798615763.021135,
   "e3f6283b3eb9": 1798663822.257001,
+  "e4d7893f4425": 1798751555.800573,
   "e5298f089c21": 1798741016.599079,
   "e57b1565dfd0": 1798736928.290976,
   "e5f5d081f4cf": 1798439314.066546,
@@ -2260,6 +2263,22 @@
     "rule",
     "stake",
     "under"
+   ]
+  },
+  "0e71614d794c": {
+   "t": 1798751555.800573,
+   "tk": null,
+   "w": [
+    "1",
+    "2026",
+    "28",
+    "300",
+    "baisse",
+    "clôture",
+    "effaçant",
+    "milliards",
+    "nvidia",
+    "valeur"
    ]
   },
   "0e747e94553f": {
@@ -10695,6 +10714,27 @@
     "rates",
     "traders",
     "wavers"
+   ]
+  },
+  "e4d7893f4425": {
+   "t": 1798751555.800573,
+   "tk": null,
+   "w": [
+    "2026",
+    "40",
+    "comeback",
+    "energy",
+    "fades",
+    "lead",
+    "losers",
+    "major",
+    "make",
+    "market",
+    "reshuffle",
+    "surge",
+    "trade",
+    "value",
+    "winners"
    ]
   },
   "e5298f089c21": {
