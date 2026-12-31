@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "Bloomberg.com",
-   "t": 1798707621.033795,
-   "title": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
-   "ts": 1798707431.0,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Share Talk",
-   "t": 1798707621.033795,
-   "title": "FTSE 100 rallies as Trump’s copper tariffs lift mining shares",
-   "ts": 1798705468.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbFNVZ3dYQmpDYVBVTXFpSEVhZm1pWk5aV1JneDNZSnFXSUxFZUNEeDl0RDBCR3J2M0IxUUNDS09rV294ZzVuNUNpRHpFOWJrMHBHenAtMDhXU3JtcTdENlhPV3RZWFdwbnlCUXhEaDNkdFBXTFN1UWtwdDgzVU9FTzFJdnNpcS1XVTc0YTVVNXladw?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Business Standard",
-   "t": 1798707621.033795,
-   "title": "UGRO Capital soars up to 8% on venturing into insurance premium financing",
-   "ts": 1798705259.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVTA3WUNMbG5tdUF5Q3RTMTNJRHpMaFd6djFBSHZXRmpNREtrOFk4Z2I5VUZFZDhsSmI0eHRXQ2NvQkNibFN3c251MkNzNE16Rkptdk9CU2lPc1NkQTg1YWM2RHc4SllCM0pMcTNvSktNWnFWemh2NUFvbHpFaGlVNjkxVVJpTG81OUgzbUtPbFg2R0FqdDR3eHVpREtBMi14d09rdVg5QTZ0cWN4WEUyRVdpSlNtUC1wY3UzZzdqRU40OGxk0gHKAUFVX3lxTE94OXlXN3BoMkdJaGJET1BoeFpJNC0zWVUxWDZWOVJYOUpMQkpycGI5clJMMGUzaHRyMDJNU2ZVZ3hvYmNnSHliWlc5VVdUR2hSSnVCN3Y1MmFhWjBpRllxeWwxbVZNQVQzV1RJckZqYkJLM1BnRElrRFdjMERQdkNfOUphX2VFdHQ2QW5LY1ZEc212cDJveVk0WVlDRm9JSEEyMEQxRV9ZOVYyd1NFVmZRVkJOM2thN2lPbldHa1B4RTdhUDhULW5ORlE?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Laodong.vn",
@@ -979,6 +952,33 @@
    "title": "🇺🇸 US 4-Week Bill Bid-to-Cover · 10:01 ET Actual: 2.99 Forecast: - Previous: 2.89 🇺🇸 US 4-Week Bill High Yield · 10:01 ET Actual: 4.18% Forecast: - Previous: 4.165% US 4-Week Bill Auction: High rate 4.180%; Bid-to-cover 2.99 (prev. 2.89); Awarded at high 99.23%; Primary dealers 30.9%; Direct 2.8% · 10:02 ET US Bonds Hassett: Trump has faith that Warsh can herd cats at the Fed · 10:10 ET US Bonds ·",
    "ts": 1798730137.0,
    "url": "https://t.me/FinancialJuice/155186"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798731035.229153,
+   "title": "Oracle’s Larry Ellison and Bernard Arnault Shed an Estimated $169 Billion in 2026",
+   "ts": 1798729983.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3U0VlozcVg3bEQwemNSbERzbjZqTnhrSGRPaXVqd1VPWlZ5cExqZE03TG8tOVBBV1QtZndLS3hQeXlMZXFNZTB1MG42UF9OSnh0TEw3ODh1T2dpbnlJZGozdF9wRHdnbkFuRHRuT0RlZmc3dnF4Z0FCVE1nQzZHWFlhRUJPWXBaenluMzNIZEpXdTh4bDhRZHVPbEY5UnNGN0VR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "GhanaWeb",
+   "t": 1798731035.229153,
+   "title": "Nigerian billionaire recounts losing 184 houses, bank shares after oil price crash",
+   "ts": 1798727865.0,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRDFNeTNSS1duNU1LaXprNGhxcEc0WjZ1Nm5vSHFnT2Zsem00QjJ6aHpGYzNvdHFBY0NFOEFVS1VuUUE0ZVNISWU1ak84bFFUYmYwX2g4cnZLR1kxZEtLb1ZfM2dWZUFqYVQzUnJOWWNMbG1GQWdNQlBBNXRaNlRIUUliVmNUQXFLNDVSeU1BZ2lzYV9INXVIc0t1dVBWanVGV2FZaEdwVVFNbUxFbDkzRGxyaTFsTEx3M0xxYzc4bFB0MC1neGlfX1ZpM0gtUTJBVGVV?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798731035.229153,
+   "title": "JetBlue Airways retreats 9% amid rising oil prices and airline pressure (JBLU)",
+   "ts": 1798730669.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUdCTmRlZ3pKT3ZFOTVua2ZrNEtjWmJKVzUtVk1OYXVJUEIwSGRONHVnZHZ1ODRWcTk4bTQ1ZTJFLUFDQnd0S2x0MXdLakNJVGpxUkx1dVF0cXEzQ2hGZnAwWk1pT2l4MmN0UjI3azZ0Zzl6NmxfcVZjSmlYU20zTWowdjdTSjdOR1ZPZ3hzRlJIbWMxMnNlZ2ZBTk5LY29IaVdlV29zR1ZNclM5dkczX3hkazZwTWc?oc=5"
   }
  ],
  "journal": [],
@@ -1013,6 +1013,7 @@
   "00433d460217": 1798710976.045665,
   "0098ef0d778b": 1798706088.432906,
   "00c75bf38405": 1798650390.029714,
+  "0155231c6003": 1798731035.229153,
   "01d13e4b399d": 1798576543.340263,
   "02eb01de233b": 1798477560.617182,
   "0374de1ad5bd": 1798619427.667342,
@@ -1159,6 +1160,7 @@
   "39bf87c6a109": 1798544165.752392,
   "39ddf9a7b836": 1798470737.996515,
   "3accd709886f": 1798719468.526534,
+  "3ae746a11e51": 1798731035.229153,
   "3b8c119df365": 1798444928.847371,
   "3df919714d95": 1798444109.057824,
   "3ef93ae413fc": 1798476212.597588,
@@ -1245,6 +1247,7 @@
   "5e90f1fba25c": 1798723530.863475,
   "5f6acbd230ee": 1798707621.033795,
   "5fe49b03d91a": 1798719468.526534,
+  "60028e04514d": 1798731035.229153,
   "60524d382ea0": 1798697553.403441,
   "606d350b529a": 1798564623.404779,
   "609572778394": 1798458318.313893,
@@ -1256,6 +1259,7 @@
   "62fcf9921120": 1798729640.317954,
   "6323f764c21e": 1798656924.512596,
   "633bb991c96b": 1798446640.884696,
+  "633f0e7f8406": 1798731035.229153,
   "6370688168b5": 1798562801.54745,
   "63c39b8c3a5f": 1798727541.638704,
   "646d3a5dbb79": 1798469968.05694,
@@ -1378,6 +1382,7 @@
   "980bc179e142": 1798644048.658254,
   "988aa165ff18": 1798704122.882183,
   "988b0d78e823": 1798549941.461706,
+  "98c39149cdbe": 1798731035.229153,
   "99404a823ff0": 1798568275.076709,
   "99554335107d": 1798660246.008687,
   "998f24b098a6": 1798472418.013204,
@@ -1634,6 +1639,22 @@
     "jitters",
     "oil",
     "shocks"
+   ]
+  },
+  "0155231c6003": {
+   "t": 1798731035.229153,
+   "tk": null,
+   "w": [
+    "169",
+    "2026",
+    "arnault",
+    "bernard",
+    "billion",
+    "ellison",
+    "estimated",
+    "larry",
+    "oracle",
+    "shed"
    ]
   },
   "01d13e4b399d": {
@@ -5324,6 +5345,22 @@
     "rally"
    ]
   },
+  "633f0e7f8406": {
+   "t": 1798731035.229153,
+   "tk": null,
+   "w": [
+    "184",
+    "bank",
+    "billionaire",
+    "crash",
+    "houses",
+    "losing",
+    "nigerian",
+    "oil",
+    "price",
+    "recounts"
+   ]
+  },
   "6370688168b5": {
    "t": 1798562801.54745,
    "tk": null,
@@ -7198,6 +7235,22 @@
     "year",
     "yield",
     "yields"
+   ]
+  },
+  "98c39149cdbe": {
+   "t": 1798731035.229153,
+   "tk": null,
+   "w": [
+    "9",
+    "airline",
+    "airways",
+    "jblu",
+    "jetblue",
+    "oil",
+    "pressure",
+    "prices",
+    "retreats",
+    "rising"
    ]
   },
   "99404a823ff0": {
