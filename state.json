@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798653887.836765,
-   "title": "BlackBerry Soars 12% as Google’s Gemini Code Theft Lifts Cyber Stocks: Google Urges “Collective Defense”",
-   "ts": 1798652850.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORXcteFBZTEdlNUM0b3cycE9Ja1NvektVcFlIM3dNSjV6US01eDVNRGV6dlBkRVEwY0ptMDQwQmVrcEdrX3lXM1JtQnpHSmIxdHh0SkhaMmozQ2dlMnlCa3BrZzVkcld4NkRuQktwYlZwTElXWll3Rnl2SjlqT3I2UzJtaDZWQ2RCdzZtTGRHRmwtVTBnRlc2MVFEalZjRk0?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Invezz",
@@ -979,6 +970,15 @@
    "title": "Voltas Share Price Falls 6% in Early Trade as US Copper Tariff Raises Cost Concerns for Air Conditioner Makers Ahead of 2027",
    "ts": 1798699473.0,
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVWhSVVRuN0R3YlJ6SzVpbGhoZUpUOV9wR0ttNU5mWE9ZQnBBYzEyaFVhamoxYXRlQmRSUTE0dlFuZy1VY0tYa01YTm1iVTFRQ0pkdnhQUjY1c3R6bUh4VHVfUnNXWk42N0JIRUpWeEVzQkE3TXhyakg4UUNRXzFQcE9mU3RuYnFaVGx0VUNvNENrcmhjaW5VLVF3cWt0UWE0aVhJTnZSRDBha0c5ZFNnMDVYOXNLVGZ4MWVOZU1BendiQmVoUk9ScGtaVzNZcmRjMlFIQXdEN1F0cFdPd0lYa3RNS3lGLWdRNDcyOVRxUzJ3MG4tbVpFalFNREF6dw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "scanx.trade",
+   "t": 1798702051.823435,
+   "title": "Mid Market Update: Nifty Flat at 25,093 as Metals Rally, Pharma Slides",
+   "ts": 1798698995.0,
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPOWVIUFlycnQ5bXR2QkxfbFpWU0FEN1A2R01VenlzVXQydTAzSXg4ekhyWXRTWEJmYzRiU2FJeC1aQVRER2ZWdGo3WmNwY0JnYUFTX0ZTV1hDVjFFMFVnQk9zaGNwbGdVTmZDaHB1MXpCU0tfdExBQVlOTm90ckZnY2dxdTlwLTFxeU5ua0ZVX1UxdkdtQjhXNnRFb1FsWDBMa2ZPd1hGLTdpX2N5RkR0VXVEQm02cTlob2J5emNZM19xTXRudGFaOGVOUFNOTHFMZ1BYeGQzZEliMGVldWZ0aHhGbk91ZlJNWVhZRTVJY3FUclhBYXVfcm9UVGRUdw?oc=5"
   }
  ],
  "journal": [],
@@ -1315,6 +1315,7 @@
   "9d0f8f6a6382": 1798539960.70423,
   "9d2ce2836461": 1798567544.385513,
   "9d422bdbd159": 1798474381.988384,
+  "9edadc742b38": 1798702051.823435,
   "9edc31cd097e": 1798579483.727949,
   "9f4070721338": 1798555873.227981,
   "9f89365966a5": 1798657317.814391,
@@ -6178,6 +6179,23 @@
     "unravel",
     "why",
     "will"
+   ]
+  },
+  "9edadc742b38": {
+   "t": 1798702051.823435,
+   "tk": null,
+   "w": [
+    "093",
+    "25",
+    "flat",
+    "market",
+    "metals",
+    "mid",
+    "nifty",
+    "pharma",
+    "rally",
+    "slides",
+    "update"
    ]
   },
   "9edc31cd097e": {
