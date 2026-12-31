@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "BigGo Finance",
-   "t": 1798701182.010846,
-   "title": "Taiwan Stocks End Year Down 240 Points on Final Trading Day, but Still Surge 9,871 Points for the Year; TSMC Rises Nearly 39%",
-   "ts": 1798698300.0,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SX19ZY0tHSW1nTWVnLWZ3ZnFjTlhZSUdBaXFHVzV2OWVuMmlvYVRLd3hLVjE1bWRwV3p4OHphRHhUc3hnVTRUbTNIODBfMVp5ZjFPQ2h5Rkg2dGVaZWJNbzRvRjBFYXJ5ZUFnR0Q1S2QzZXhvM2c?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1798701182.010846,
-   "title": "S. Korea FX authorities purchased net $18 billion in market in 3Q|FJ",
-   "ts": 1798700569.0,
-   "url": "https://t.me/FinancialJuice/155145"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
@@ -979,6 +961,24 @@
    "title": "HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlook By 4% On Lower-Than-Expected Crypto Volumes",
    "ts": 1798725988.0,
    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOVHN5TURpeklwU1JiNXlzOXhvaGJ3dXZZMjgwYUZPZnh6ck5fMjktc2VRcFVGeDFuTmZCSEdVZTVjUVh3T0JJT0ZEYzdTN0JacXRvU05kRmh1enZoSWFzcFlPQ1E5dXZIdGhpdUJJNTZOaHlRd2tMQ2Y0aEx5RXcyclRfU09iWk0ySmg3VDZKNHZNV0NNQlVqOGRsSU81ZjNIYnUzYkZtSUl4M3h2eWM5eWQ2dzQzT0VVZ1ktMXhiWTFYbmNCVnM4RVowNjBFSi1aNmVrV215YlAxblhqVHBkdlUzOEd3RlZ1VFJBS2JvZmV5aE5Mdks3MEN4ZExGVWJqWTlzbmgxTVhsc3ZaUFpwSWJLdjJUc040T1dRbDRmamxlajVoTm5Z?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 8,
+   "src": "financialjuice (Telegram)",
+   "t": 1798727541.638704,
+   "title": "Freeport shares surge 12% at open; Southern Copper gains 6.3% · 09:31 ET Metal · US Stocks|FJ",
+   "ts": 1798727476.0,
+   "url": "https://t.me/FinancialJuice/155178"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798727541.638704,
+   "title": "The Traditional 60/40 Portfolio Is Back; Too Many Rate Hikes Priced In For 2027 (SPY)",
+   "ts": 1798727065.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWXhmRC1UQ2FGZ1pLVWU5VFFscnNfcWFFS05seVBJVXp0djUyWjhRSEZzRTNUa21TNnZ6cDhMUUxzMW5MRHJqTDVGdTczNWRNRk05YS1JYjM1ekF5NUZIMjk2RXdNTXJuTDhiNTRLQVVJa2tyZ1JUWjBMTFI1MlpocXI5TURVNW1MS1ZKWVZNQk1KUDVPN3dSVDgyUDlPc0ljYUJjMVNfVjV2aG1GNnBXVHlXa1oyX2ZjRnc?oc=5"
   }
  ],
  "journal": [],
@@ -1249,6 +1249,7 @@
   "6323f764c21e": 1798656924.512596,
   "633bb991c96b": 1798446640.884696,
   "6370688168b5": 1798562801.54745,
+  "63c39b8c3a5f": 1798727541.638704,
   "646d3a5dbb79": 1798469968.05694,
   "64b6d19ca625": 1798473573.431765,
   "661685763d49": 1798557901.193812,
@@ -1265,6 +1266,7 @@
   "6a9724a383e3": 1798720734.597107,
   "6bfae885e629": 1798456334.3048,
   "6ca6c8374433": 1798721529.642623,
+  "6d2e81946f10": 1798727541.638704,
   "6d69fffb2cbb": 1798621694.364495,
   "6e08af736adb": 1798650390.029714,
   "6e2aa9550a9a": 1798565821.995816,
@@ -5234,6 +5236,24 @@
     "moves"
    ]
   },
+  "63c39b8c3a5f": {
+   "t": 1798727541.638704,
+   "tk": null,
+   "w": [
+    "2027",
+    "40",
+    "60",
+    "back",
+    "hikes",
+    "many",
+    "portfolio",
+    "priced",
+    "rate",
+    "spy",
+    "too",
+    "traditional"
+   ]
+  },
   "646d3a5dbb79": {
    "t": 1798469968.05694,
    "tk": null,
@@ -5478,6 +5498,24 @@
     "rises",
     "salesforce",
     "while"
+   ]
+  },
+  "6d2e81946f10": {
+   "t": 1798727541.638704,
+   "tk": null,
+   "w": [
+    "09",
+    "12",
+    "3",
+    "31",
+    "6",
+    "copper",
+    "freeport",
+    "gains",
+    "metal",
+    "open",
+    "southern",
+    "surge"
    ]
   },
   "6d69fffb2cbb": {
