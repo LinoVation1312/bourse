@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "CEO Economy",
-   "t": 1798668269.082416,
-   "title": "Stocks slide for third straight day as Fed minutes confirm 2027 rate-hike path",
-   "ts": 1798666528.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSC1nS1VnMEN5c3FjNTRQT2R1aUVfUjQtM05IWWZVOUdrOXVETlMxMjZSb2d2alhpb0pKdVNyTkMzaUFZTlRwMjFHVGFIM0ZWRTZVVzdQT0JPLTY1VWJOd2NhUF9ITWxILUl0RElPQ1E0aVhrcVEyeXNwU2hmWlY1NnByVEpFZHc2UENDdlpBcXVpUDZaT0tGcG9fVlctXzdDTFJR?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Bloomberg",
    "t": 1798668820.968668,
    "title": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
@@ -979,6 +970,15 @@
    "title": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
    "ts": 1798720200.0,
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSE9HdndBaFZmWFVGbklpclpXcjkwNU5rNjFIZVVka295YXlEYUVMb3BqZXFpYmdkX2JxcmxsV2VRSVFiUm1YdEoxSkd0VDFqRVliNHlhOVhQSVBKSUpyajFnZjNPaDRhZU16X2tnczl1OTRGYTN6bjdlWW54ZWEtZTM1a1F1RHNnMk9MaTBtcFFpSTREQTZYVm9HcXVyRndhMVpEMmV3eGVsemV0WTZmRW5HNy1NMzBzYXFkblRjZzRuSVMtM0pOLVk5c3k?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Opening Bell Daily",
+   "t": 1798721529.642623,
+   "title": "Salesforce is down 21% in December while IBM rises",
+   "ts": 1798721325.0,
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWU1aDdVVm9ZMzFVYTZYeFhieEdHMHVhUHp0MWJVamNOQ1BQS3drNTd2RHZEc2dPOE1hR1ROd3NFZ3NQWkVDZXhzNXlHdzdkbTlVM0o4TVBaeVlydmw3SDlrc1piQmlNYmsxQ05WdzRwRWpMNVI3SUsteGszbndzNDRR?oc=5"
   }
  ],
  "journal": [],
@@ -1251,6 +1251,7 @@
   "6a3ea9ca2568": 1798707621.033795,
   "6a9724a383e3": 1798720734.597107,
   "6bfae885e629": 1798456334.3048,
+  "6ca6c8374433": 1798721529.642623,
   "6d69fffb2cbb": 1798621694.364495,
   "6e08af736adb": 1798650390.029714,
   "6e2aa9550a9a": 1798565821.995816,
@@ -5217,6 +5218,18 @@
     "points",
     "profit",
     "results"
+   ]
+  },
+  "6ca6c8374433": {
+   "t": 1798721529.642623,
+   "tk": null,
+   "w": [
+    "21",
+    "december",
+    "ibm",
+    "rises",
+    "salesforce",
+    "while"
    ]
   },
   "6d69fffb2cbb": {
