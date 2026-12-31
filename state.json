@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 7,
-   "src": "MarketWatch",
-   "t": 1798719468.526534,
-   "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
-   "ts": 1798718400.0,
-   "url": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 7,
    "src": "Livemint",
    "t": 1798719468.526534,
    "title": "RR Kabel shares rally 5% after Trump’s tariff order- Can copper rally revive the stock after 37% slump in 3 months?",
@@ -979,6 +970,15 @@
    "title": "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices",
    "ts": 1798741178.0,
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXBRWUxwZ1JycFF5TW5KS3ZJWU9BQ2JqR3RuUVRWbGNuN0ZRSWc2U3l5Y21hcDgzbXk5M0lvTjE5YU5NQWZiaU0zMzZueUJQZkN4Wmt1YUs2NHNpaXlGYlZNN19sRHRpV1dTMS13ZDlYdkRtRHEwUWVZOUNidkhqcVh6MkV1OGlzN1N3TmhfY1NZS3ZlTDVVYlc5STVwWGFBWGZRaHVTeGxRa2xMMmYw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798742010.226531,
+   "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
+   "ts": 1798741396.0,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGladVIxdVhlTVNTWjFzdG1yRUsydXFPeGgzVlZNd0tjMVZadHdZLUhPMlBGN2NmM2U4VGdHVG56Q3ZqanpKVjdLaS1BRVdJZ0hCdnBfT1kwd1U4UnBxY2lpWmotQUdmaE4xa2xmdlZ3RWMtaXM4Tm03V3JnYm55a25uXzI4ZXFjVGFvSmVHUmtIZ0ktdVMzcEpn?oc=5"
   }
  ],
  "journal": [],
@@ -1600,6 +1600,7 @@
   "e704d1f2e90e": 1798664746.698205,
   "e71874579268": 1798697553.403441,
   "e7306014489c": 1798566199.22385,
+  "e7b682cf696f": 1798742010.226531,
   "e8249698c8dc": 1798735516.325391,
   "e984f17e06a9": 1798641735.248305,
   "ea2997b0b7f8": 1798658283.72722,
@@ -10330,6 +10331,22 @@
     "since",
     "twice",
     "year"
+   ]
+  },
+  "e7b682cf696f": {
+   "t": 1798742010.226531,
+   "tk": null,
+   "w": [
+    "expect",
+    "fed",
+    "hikes",
+    "inflation",
+    "june",
+    "rate",
+    "rise",
+    "risks",
+    "three",
+    "traders"
    ]
   },
   "e8249698c8dc": {
