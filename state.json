@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "TIKR.com",
-   "t": 1798726263.088146,
-   "title": "A $9.3 Billion Fund Has 16% of Its Stock Portfolio in Alphabet. The Stock Has Fallen 18% Since Sept. 30",
-   "ts": 1798725804.0,
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMVkyVUVKV3NTOVZoQ3FmOTl6a2tSc2hVcGVTWWNjODFvWWR0V2d3UU54SjJSY0dUQmlWLTZuek90NHRaX1ZNR3BOdWJoSUVvcmktVlJBTi0tV1RIbEVxM2UzMXBTdnVXVy1yN3VvcHNpbkVNRnlOUDJQNDJXZGJNbWdES1NDbVI3akZFdDd4TzVMTk1zLTFmcGg0cGJsQ2F3Nk5kekNsZkVpckNyMm9ERDF1aVlzckpjcXZoTDF6bTlJam8zbDdiX1JIbnpxclNIR3RiV01rTVluSGVnS2o2R3JoY0xnLXFqNDQzVm1LV1NLODlxUWpoSw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1798726263.088146,
@@ -979,6 +970,15 @@
    "title": "GreensKeeper Flags Visa Stablecoin Push as Stock Gains 23.5%",
    "ts": 1798742629.0,
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYjZ4QkRoZGxxajluZHZWa0FRdERPQXBJWFVvNDV0NUFzVkptWXRXbkUtMFdqeHh1MXlpakJlMXNnYTRsdkdfTEV5c3locUExSmZwRFpBc0VaSUpiZ1p6dWY5TTh3emsxLWZqdTdrT1hLRGtOTkRSaWY5TFh5ODB4eFFWU1h5RXJOM0NmSnl0eWhIWkxlRzRKUGN6OFFUUmFOQXVCcjhValNBcHItY0x1bEQ2T01UWTd2V193dE9VRHctdnN5WlRvS2RzU1I3TkpJRmliTg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "NewsCord",
+   "t": 1798746602.116887,
+   "title": "Trump Imposes 15% Tariff on Refined Copper Imports: 40 outlets compared",
+   "ts": 1798745854.0,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0h5S0Zzd1NLdnF4MklaYjFncnN5NUVkWXpLU0V5a0lHOUd5MFNPZVE0alZxby15Sk5tbU9YVVM4T202anp5VUFpaHh5Z1dUejFYNVlSaGtrUWRyNDVMS1J6TUYtQ0N2dkUzUTM0cGM2ZkFPeXk3a21KNjVqWTRZamFBT0stREd6anZzWUxKbERON0ZuYlNRVVp0YlQzaWoxZlVFRXlB?oc=5"
   }
  ],
  "journal": [],
@@ -1237,6 +1237,7 @@
   "51729f78b74a": 1798650390.029714,
   "51ebebb3714f": 1798716912.929997,
   "51f1a5f14160": 1798644972.438266,
+  "52848ccaee08": 1798746602.116887,
   "533457924ebd": 1798712083.247916,
   "538ec154b6c1": 1798650874.48603,
   "539a2154aa75": 1798555485.640161,
@@ -5042,6 +5043,22 @@
     "power",
     "robotics",
     "systems"
+   ]
+  },
+  "52848ccaee08": {
+   "t": 1798746602.116887,
+   "tk": null,
+   "w": [
+    "15",
+    "40",
+    "compared",
+    "copper",
+    "imports",
+    "imposes",
+    "outlets",
+    "refined",
+    "tariff",
+    "trump"
    ]
   },
   "533457924ebd": {
