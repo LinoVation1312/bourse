@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Limapagi",
-   "t": 1798722625.845576,
-   "title": "Copper Tariffs Lift Freeport McMoRan Shares",
-   "ts": 1798719270.0,
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGdENNVEl5R3Z0VG04R243clZzckFlUF92RWNhS3ozaWdZMjJvUjZxb1lRcXJwSzMxM0w4N3VROTBBUmNtY2tHTGtzel9SV1FURTFzVDV0VUxmRkV0eHRhQ0dCbmFMcEJHbUw4Q3Q2dw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "PrimeXBT",
    "t": 1798723042.260974,
    "title": "Wall Street stays bullish on Micron for 2027 after its stock fell 42% from June highs",
@@ -979,6 +970,15 @@
    "title": "Le rival de Starlink chez Amazon prend du retard et s’envole sur une fusée SpaceX",
    "ts": 1798744560.0,
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNU1NLXhGdHhPZkxPVll3aG5DSFhvaC1lQ3BNUUtfZGloY3pGZXVYbk90ZUZNcUFfbTFZZGhScEFLakc1R05wWm5BOUZqUE5XMmc0R3U1UG5POElnemRpMncwX1RsNDM0UXRxbXJtZnA4TzgtNXJLV0Z6LW5wRE1WVF9EcjI1cmE0TDVNSE5ia1BzOURvLW9TNXpDR1hqRUNWQzlwYVMyVHBQc1JmNnRMYkNlVDRtUTlGMDVOYVdJVkhpZ3BOUXZkOHVKd3ZvMWM1cFE?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Stocks Down Under",
+   "t": 1798745398.083554,
+   "title": "Why Is the US Stock Market Falling Today? Dow Drops 600 Points as Oil Prices Surge on Iran Tensions",
+   "ts": 1798744886.0,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdE5xLVh6Z3A3YWFRdHZJcC1zaDBjeDk5Uzk0Y2hfNkJlX3RyN29fQThtajBHNGRoT093cUVjdktvc1RJR2x2aVJkZVptTURQM2tncDh1NWNsLTNIcXpnZVpTSFdHV3lWZXk4WHpybUJXLWtWTE9tU2UyaXdha3FoMQ?oc=5"
   }
  ],
  "journal": [],
@@ -1408,6 +1408,7 @@
   "95f9d07b7abd": 1798745010.754433,
   "95fbb1a70f2e": 1798454076.485898,
   "96c617de69ab": 1798621694.364495,
+  "96d21cc6483c": 1798745398.083554,
   "975e9d4c8dea": 1798571668.893774,
   "97da7de27605": 1798568275.076709,
   "980bc179e142": 1798644048.658254,
@@ -1590,6 +1591,7 @@
   "db13e65fef6c": 1798631281.402977,
   "db50d111b750": 1798535272.583913,
   "dba920cac17c": 1798726263.088146,
+  "dbb6ff7cba63": 1798745398.083554,
   "dbecec42f4b8": 1798668269.082416,
   "dc13826bf623": 1798453617.652037,
   "dd55b84fb603": 1798655215.225007,
@@ -7623,6 +7625,25 @@
     "lower",
     "revenue",
     "tumble"
+   ]
+  },
+  "96d21cc6483c": {
+   "t": 1798745398.083554,
+   "tk": null,
+   "w": [
+    "600",
+    "dow",
+    "drops",
+    "falling",
+    "iran",
+    "market",
+    "oil",
+    "points",
+    "prices",
+    "surge",
+    "tensions",
+    "today",
+    "why"
    ]
   },
   "97da7de27605": {
