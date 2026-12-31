@@ -261,42 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 9,
-   "src": "CNBC",
-   "t": 1798721915.520624,
-   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-   "ts": 1798721538.0,
-   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "FinanceFeeds",
-   "t": 1798721915.520624,
-   "title": "Palantir Stock Hits $216.19 High After 26% December Rally",
-   "ts": 1798718463.0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQkdELTFuQUlaWWZieDJnang1RGluYkpmcmZ0OEE0RnMyalFLRk5QOF80Vl90aFJMWGxpc3l1YmtldFFCY1B2NWl0X2VNVzFzcmVXRUVKVVJSWEZFWHE0OFFvc19ZWmllN0toZHZNbjdTdjFuTm1lUWotcXhvWGNBU1ZTZXlWMjFVeENYOUFLWW1uX0NfYXZIUHZMYlZSQkhnVS1fWlBMWmgydWYtcWc?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Investor's Business Daily",
-   "t": 1798722625.845576,
-   "title": "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed",
-   "ts": 1798722000.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVpuOGR6V3BsUmlOOUFVaVpjMGFtd0V6aE1lbVFRN213WVBRUFpjUDYzdUkyeDMzcEFmczdqLUE5QU1VUnVlZDZKeHF6MGM4R05DVEhwZnk2aGZpck9BNzltZzJXcWYxcGF4SlU2NWF1Nkg5NWE0X3ZnTVlEX0lSNWZEMXBPUTVGcWQySll0Sk45UzRVVjB5clJ0bw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "International Business Times",
-   "t": 1798722625.845576,
-   "title": "Indonesia’s IHSG Plunges 40% in 2026 as Oil and Global Stocks Deliver Strong Returns",
-   "ts": 1798721657.0,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHdlZNLV8ydG9qdm5IRU9xSFlWQU15Z2kwSE5NUzEybURtYUdDb21WZncza3BRa3lpX2VaYmo0WmhVWjBESGVBSlZBVV9Sa1lXMms0NE5GMXRBTHpYTjd6Y3VrdVFQaktCMEJfOHVBRmtyMWdBSVVJ?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Limapagi",
@@ -979,6 +943,42 @@
    "title": "Philippine billionaire Sy family's mining stocks soar up to 690% in 2026",
    "ts": 1798744099.0,
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaWtDQXFGOFlUREhQUFhaUWRxbG1tM2FOLU81Y2FxbHR2X2NWd2FzRkhERWlkdWRhOXVKdkVWTmRoX3VlbGlVSS00SzFDNm1vNGpoMm1ZeFc5NGFZOHZKYVNWblp6SWVjRGVfMGtBdm5JdXZHQXFJbUFPY20xWHhsUndTbmNuTnlUb3MyWnFuaXctak9uZ0FDZzQtUzRKUXVmd1RCVmJrX0JUM2hWOXF5dm9JSUE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "CNBC",
+   "t": 1798745010.754433,
+   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+   "ts": 1798744891.0,
+   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "StreetInsider",
+   "t": 1798745010.754433,
+   "title": "Carnival stock drops as oil prices surge on Iran fears",
+   "ts": 1798744901.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWHd5LUkzRFFBLWNUM3lJQ29jMEl4ckxYQW8zemJkN3ZMVVdjYTJ0enAxX0lrQUtZcFNtSEYxVHJoRUtYY0VtNGMtTDFNcVhtanNBcmRzdllCNUtKQVNhZk9nTEJ0aVkwU2tsOUF5RzhLanZTdzBsV08tX0U3MFVQWGNQY2E5OTVQdldBMGlGU1RCQ3R0ZlMtdGVMY1Utd05Rbi1zQlpVcjhPVGps?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "StreetInsider",
+   "t": 1798745010.754433,
+   "title": "Frontier Group shares drop as oil prices surge on Iran fears",
+   "ts": 1798744811.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTjlQTnMyZjNTdEZDZnBxcDRraVNoQnVDNE5Ed1Q5QlJDRXRSTGxzSEhUc0p4bXZmdUF1ZFkwLTk0REpTZmJQWVk3VDZsMXdYc2hNbFJPX3pSakpwT1Q1Y0ptdmE0WWM4cC1GZmprazBVbzdkbFdnUHVWbDlkaUp5MXRYUTRuaVdibm4wdTB5VGVWREY5TnI1eTBjQnJwaXFNNmFyYlpnTGxwMFVHd1QxcVdsaEI?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investing.com France",
+   "t": 1798745010.754433,
+   "title": "Le rival de Starlink chez Amazon prend du retard et s’envole sur une fusée SpaceX",
+   "ts": 1798744560.0,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNU1NLXhGdHhPZkxPVll3aG5DSFhvaC1lQ3BNUUtfZGloY3pGZXVYbk90ZUZNcUFfbTFZZGhScEFLakc1R05wWm5BOUZqUE5XMmc0R3U1UG5POElnemRpMncwX1RsNDM0UXRxbXJtZnA4TzgtNXJLV0Z6LW5wRE1WVF9EcjI1cmE0TDVNSE5ia1BzOURvLW9TNXpDR1hqRUNWQzlwYVMyVHBQc1JmNnRMYkNlVDRtUTlGMDVOYVdJVkhpZ3BOUXZkOHVKd3ZvMWM1cFE?oc=5"
   }
  ],
  "journal": [],
@@ -1174,6 +1174,7 @@
   "3b8c119df365": 1798444928.847371,
   "3cce1a446c84": 1798741016.599079,
   "3df919714d95": 1798444109.057824,
+  "3e267ac84851": 1798745010.754433,
   "3ef93ae413fc": 1798476212.597588,
   "3f4d164a95a1": 1798451317.307967,
   "3f4d77fed417": 1798629638.972568,
@@ -1316,6 +1317,7 @@
   "745779c1dcbe": 1798574105.428567,
   "747390d8c845": 1798475332.72276,
   "74b69d99e2e5": 1798472011.73675,
+  "756d7379d149": 1798745010.754433,
   "75f109d0551c": 1798531643.246588,
   "76138886f8bf": 1798733186.071124,
   "765d3e7f74d6": 1798525219.547813,
@@ -1331,6 +1333,7 @@
   "780047f9acc6": 1798733814.045459,
   "7808146ec9bf": 1798633003.939172,
   "789382d577e1": 1798453617.652037,
+  "789c09d67546": 1798745010.754433,
   "790719f90713": 1798559458.316106,
   "792792fd486c": 1798702540.564644,
   "795d4de71363": 1798709338.986564,
@@ -1402,6 +1405,7 @@
   "954f1ab08c39": 1798619845.891071,
   "95513d1d1787": 1798470737.996515,
   "959ec694a359": 1798445952.912823,
+  "95f9d07b7abd": 1798745010.754433,
   "95fbb1a70f2e": 1798454076.485898,
   "96c617de69ab": 1798621694.364495,
   "975e9d4c8dea": 1798571668.893774,
@@ -1467,6 +1471,7 @@
   "aa4a26b9e56f": 1798629199.384228,
   "aa5f6d97de32": 1798470737.996515,
   "aaaac540dd1a": 1798719468.526534,
+  "aba1c611d3a7": 1798745010.754433,
   "abcf8fb61ddf": 1798474381.988384,
   "abea2ca1a3dc": 1798469208.110612,
   "ac6cfb75f0b4": 1798635109.477349,
@@ -4024,6 +4029,22 @@
     "surge"
    ]
   },
+  "3e267ac84851": {
+   "t": 1798745010.754433,
+   "tk": null,
+   "w": [
+    "15",
+    "2025",
+    "copper",
+    "july",
+    "jump",
+    "most",
+    "prices",
+    "since",
+    "tariff",
+    "trump"
+   ]
+  },
   "3ef93ae413fc": {
    "t": 1798476212.597588,
    "tk": null,
@@ -6243,6 +6264,20 @@
     "momentum"
    ]
   },
+  "756d7379d149": {
+   "t": 1798745010.754433,
+   "tk": null,
+   "w": [
+    "drop",
+    "fears",
+    "frontier",
+    "group",
+    "iran",
+    "oil",
+    "prices",
+    "surge"
+   ]
+  },
   "75f109d0551c": {
    "t": 1798531643.246588,
    "tk": null,
@@ -6464,6 +6499,21 @@
     "take",
     "worth",
     "year"
+   ]
+  },
+  "789c09d67546": {
+   "t": 1798745010.754433,
+   "tk": null,
+   "w": [
+    "amazon",
+    "chez",
+    "envole",
+    "fusée",
+    "prend",
+    "retard",
+    "rival",
+    "spacex",
+    "starlink"
    ]
   },
   "790719f90713": {
@@ -7541,6 +7591,19 @@
     "surged",
     "top",
     "year"
+   ]
+  },
+  "95f9d07b7abd": {
+   "t": 1798745010.754433,
+   "tk": null,
+   "w": [
+    "carnival",
+    "drops",
+    "fears",
+    "iran",
+    "oil",
+    "prices",
+    "surge"
    ]
   },
   "95fbb1a70f2e": {
