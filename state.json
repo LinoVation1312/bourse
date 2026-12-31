@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "www.marketscreener.com",
-   "t": 1798713424.099763,
-   "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
-   "ts": 1798713096.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZjVpbTYwdEhmX1NacjR1dURiS191aFd6OGRvUE15TDhzTXZpcXk4bEwySE9FRXY2dHhhc1pKcjhKa2h1RVJtM3BYQTJmWnBpbkliYWZkTXhmVElUVUpQNEJldnZxbjlQTExwNnN4WEp6ZVdwekxQMFpaQ2FvQVN5QlVNTFkxUzVEeFhhYzhwRmU3Y2h1eGl5WWp6NUJjdFdBVUxJWG5iaVVwRHJScjM0S05mX2ZwcEZUbUlVWUFrZ21XZw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 9,
    "src": "Seeking Alpha",
    "t": 1798713811.782811,
@@ -979,6 +970,15 @@
    "title": "Ero Copper Stock Soars After Trump’s 15% Copper Tariff Announcement",
    "ts": 1798734134.0,
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZGdfYUEzaW1NbmwyRGhadTFLbDJuRTZyZl9KaGN6TjJ1NXVXV0FNaENlZ2RqeXcydWx5QWJvSkRRTjJVY25YdS1hVTJDblFZLTJDSm5zYTc1ZG9OZGNablYtZXM3SDU4N2MzY1hId1BZSEdFekxJX1U1WkhGOHdzbXFDLXpjSm8wMk5ESlBqOEVTZ216SVR1c3RGaGZXN0h6MHE2SzlONG5hT1NVLURFRUQwWk9Ed0dzZkxnUzBlZXhScHg1?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798735118.914285,
+   "title": "Midday Need to Know: Oil prices spike, copper surges & more",
+   "ts": 1798734623.0,
+   "url": "https://seekingalpha.com/news/4687853-midday-need-to-know-oil-prices-spike-copper-surges-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "journal": [],
@@ -1403,6 +1403,7 @@
   "9a2ce16134ac": 1798564623.404779,
   "9a7014d6248a": 1798611875.666196,
   "9abb0c0c61f0": 1798706088.432906,
+  "9ad7d409353a": 1798735118.914285,
   "9b32da315ca4": 1798733814.045459,
   "9b38195b01ed": 1798659084.596111,
   "9b3e7767d6e7": 1798641735.248305,
@@ -1546,6 +1547,7 @@
   "d60fc18d1d32": 1798451317.307967,
   "d6173961a2cf": 1798716912.929997,
   "d69e5864125a": 1798639816.610956,
+  "d7c3b02e70ec": 1798735118.914285,
   "d83ad7c8027b": 1798476994.775347,
   "d8c6a7388ed3": 1798664195.977759,
   "d9d779beaf24": 1798633003.939172,
@@ -7525,6 +7527,21 @@
     "rate",
     "sp500",
     "war"
+   ]
+  },
+  "9ad7d409353a": {
+   "t": 1798735118.914285,
+   "tk": null,
+   "w": [
+    "copper",
+    "know",
+    "midday",
+    "more",
+    "need",
+    "oil",
+    "prices",
+    "spike",
+    "surges"
    ]
   },
   "9b32da315ca4": {
