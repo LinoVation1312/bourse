@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 9,
-   "src": "Seeking Alpha",
-   "t": 1798714212.352498,
-   "title": "Copper futures jump nearly 10% as miners rally on tariff outlook (HG1:COM)",
-   "ts": 1798713655.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT0ZJQWVRMElreHdxZWVWelgtVU9rdGZ1SGJES3JHRU9KeUVZdk1ZVWh2LXctaFlmajlSU0JJcl9RbHRVMmZ1OTZZTHVYZjVGNVVvU0JaTVpnQjZKbTlGaUpVSE5NWTE4clJQMDNNeDd2LTU5eFVvODRUUnAxekZGY2VzSmFkbzhBX1g2Zy1lekp0ekNFY3RrVUNqWHZsTkxqellUMVY3ZXN4UTZk?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1798714212.352498,
@@ -979,6 +970,15 @@
    "title": "Dow tumbles 500 points during final session, S&P 500 2026 gain cut to less than 6%: Live updates",
    "ts": 1798734300.0,
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Bloomberg",
+   "t": 1798735881.946999,
+   "title": "Trump Announces 15% Tariff on Refined Copper",
+   "ts": 1798735392.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-announces-15-tariff-on-refined-copper-video"
   }
  ],
  "journal": [],
@@ -1516,6 +1516,7 @@
   "c9211e18bbfc": 1798654632.986916,
   "ca0582f78b2a": 1798640897.755088,
   "ca1590b96d3f": 1798552694.947765,
+  "ca8ac998aab5": 1798735881.946999,
   "cb5a0e845ca4": 1798665233.189544,
   "cb5e683b44c2": 1798548792.185133,
   "cc125634b897": 1798637918.284432,
@@ -9209,6 +9210,18 @@
     "previous",
     "redbook",
     "yoy"
+   ]
+  },
+  "ca8ac998aab5": {
+   "t": 1798735881.946999,
+   "tk": null,
+   "w": [
+    "15",
+    "announces",
+    "copper",
+    "refined",
+    "tariff",
+    "trump"
    ]
   },
   "cb5a0e845ca4": {
