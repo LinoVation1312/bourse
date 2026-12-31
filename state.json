@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798663423.251828,
-   "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
-   "ts": 1798656659.0,
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMks4NmpJbFZZMW5td0VfQVdXNmZONlNHeG1PZm9wV3U5Y05BaE9rcnA1Rm5qcE5YMkFVazZwblAzR2JqRHo1eUwtQy0xTWNVVUhfSjBMaXJfTFZZRVI1QmxwVDcwcVplX0xtWnV6MmhvT2pRUHJsOEgybkFfYkxLZlViNEE1eHo0enJlOEFJXzZZRzZTZHJoTjBHYnpjOGo2UXFmeFVfRXpsV29HbFc2Vm10elYzUktoQ2YwQWJFckhoLTFiaFhnYm1lVktoc0pSMGZxcGw5NW16aWxZdGppek1sVkZGNU5ITDlNNy02TGU3UjdBTXc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Yahoo Finance",
    "t": 1798663822.257001,
@@ -979,6 +970,15 @@
    "title": "Jim Cramer Has a 4-Word Investing Rule That Helped Nvidia Investors Capture an 800% Rally",
    "ts": 1798715820.0,
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYWh6Wkt0WDYzTTg5MGxLbWM5TS00WmVEY1RIU0tzMHJRcE1UbWNDZ0lMb3laRWowQU91OXZCOC1NLXJxNWNfOHE2UTRaRWhUbVF6LUFraXo5Ty1qYjVXalNRQkctd2tYOGNYd3BzSHVlemJDal9aeG90RkpENjhIc3oyRV9LM1lVSm1xcV9mdlpqeEkwUkNFeDJjdHJOaFZCMmNiMUJOc2JidkQ2OTZ2X0tlcHdJazhULW5ObmhteUtsMXcyQmd3X3BhTTA?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "TipRanks",
+   "t": 1798716451.493507,
+   "title": "Freeport-McMoRan Stock (FCX) Soars on Trump’s 15% Tariff on Refined Copper Imports",
+   "ts": 1798716149.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObjV5OXRCU1pPVDJoMXQ0RnhBRU9qZGdqVG5FYjVCZlpVRTlVNzZfQmttWUJaUmdxZ29FampSLXV0bWw4YldIcVNuX04tTUowcGRWR2FmZ3FHeDJseDdRZEo3RUtVd3RIY0JxVThVZXdkSEwtMGhreTBTRTRUMEdqSEdzLWFfZlppbWFxdmVGdlFBdU56YVpRcU01eFBVYlplWFI0RHFETDZ3b0VO?oc=5"
   }
  ],
  "journal": [],
@@ -1208,6 +1208,7 @@
   "5a3f575323fb": 1798707621.033795,
   "5a5705b2a71c": 1798657857.739971,
   "5b774a539e21": 1798439314.066546,
+  "5bc7d3cf4924": 1798716451.493507,
   "5c6d81adde4a": 1798460071.802103,
   "5c91c90e8b21": 1798449315.476303,
   "5cb69f875f71": 1798711512.978879,
@@ -4587,6 +4588,22 @@
     "summary",
     "urging",
     "while"
+   ]
+  },
+  "5bc7d3cf4924": {
+   "t": 1798716451.493507,
+   "tk": null,
+   "w": [
+    "15",
+    "copper",
+    "fcx",
+    "freeport",
+    "imports",
+    "mcmoran",
+    "refined",
+    "soars",
+    "tariff",
+    "trump"
    ]
   },
   "5c6d81adde4a": {
