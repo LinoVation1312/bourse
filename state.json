@@ -265,24 +265,6 @@
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1798657857.739971,
-   "title": "FOMC Meeting Minutes December Meeting https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf|FJ",
-   "ts": 1798657397.0,
-   "url": "https://t.me/FinancialJuice/155087"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "www.marketscreener.com",
-   "t": 1798657857.739971,
-   "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-   "ts": 1798657350.0,
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOT01SVUx1cFRaTERSZWFqdmZxdS1vb2lSTVBPYy15MzdLTnlpUmFnRTQtN0R2MEZWRkVGVl8tWEc2dXlTWDZzNVBJb2paYkFuaEg3cnVfTVpTZTczUlRScGxGTXd1ckN5WnY2UkV2SlFnbC1JM3MwdWVYczJEUXJ5N0h2ODJrQllWZngwU2VMMktNVDFuOXFINWdES3p2LXFac3RmS1ZUVGdmcWp6SHEwTzd0azQwUG9GR240ZnlpemRYQUV6Zk4tT0JMTzMybHRBR0tJSHJKNmNGQzYxNkN3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1798657857.739971,
    "title": "Fed staff inflation forecast was higher than the one prepared for October meeting; outlook for GDP growth in 2026 and 2027 was a little stronger|FJ",
    "ts": 1798657345.0,
    "url": "https://t.me/FinancialJuice/155086"
@@ -979,6 +961,24 @@
    "title": "Iraq Stock Exchange trading volume surges 116% in 2026",
    "ts": 1798710156.0,
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUjlDS0VWRU1JOTB2Y2lMekpvUVM3S1p4bWlMMXVzOHE2VWNudHd6RXFpSEdFd2pKSzZmTUxCRDEwSWhUN0JRV0NmUWY0Mkhic3pNYWZMam9jNmN6LWl4WEc3V08zWk1FTkNEM1lnUG5DYmhPaGxDMEFfRnlQaHJVNjd2VlhnUkg1WUhIWVNB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798710976.045665,
+   "title": "Biggest stock movers Thursday: CAI, VEEA, and copper tariff lifts FCX, HBM",
+   "ts": 1798710651.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLXVYNnhTQW5oU3pNcC1VYXF2aklGMUc5U1VPRzkxOVJrQ0h6WUJCNkpKQjJDdzgyeUk0aEE1WmJhYUdoR2dBU1h0NTY5WTc5azFSV2JwSk1sT0pldmVLT3lsWVk1Ymhsb1prWXhjaFhCZ19PQ3dockZEMkFJWVhpb2tJVl82cTBnVDE3TERCeTk3YzBHRExZbjJNakpscHE5UWRmd3pQcE9IWFFG?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Le Revenu",
+   "t": 1798710976.045665,
+   "title": "SpaceX : l'affaire Grok-Anthropic refroidit les investisseurs",
+   "ts": 1798710420.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSG4tTnZTaHFyM2xiZndubkYzUW9tWGZfNkF0NldKbVpMeDZ1R201OVZNb3hXM016YnA3ZmYzaHZjUWpBdXhwZEhQbGhiM25iNW15M091akszemFVLWQyZkM2MW9taHhDM2NYLUpMR2hMYmp1bUlXNTktZHktWi0zdlRsYUpGelBKRXFUU2lqZ2tmQTdQbVQzZ1lxZ1htYzRkR1FGVHZNdk80UW56TE16Y01vY1B5SjZKaEE?oc=5"
   }
  ],
  "journal": [],
@@ -1010,6 +1010,7 @@
   ]
  },
  "news_seen": {
+  "00433d460217": 1798710976.045665,
   "0098ef0d778b": 1798706088.432906,
   "00c75bf38405": 1798650390.029714,
   "01d13e4b399d": 1798576543.340263,
@@ -1161,6 +1162,7 @@
   "48c486462d1c": 1798668269.082416,
   "48c536edbad3": 1798469593.11158,
   "49d5fb3308cb": 1798544926.501306,
+  "4a0ecd94c380": 1798710976.045665,
   "4a46556106c7": 1798646142.202547,
   "4a5d6a8682f6": 1798657317.814391,
   "4a807372afd9": 1798634727.24878,
@@ -1516,6 +1518,22 @@
   "ff61e824ee09": 1798661274.897993
  },
  "news_sigs": {
+  "00433d460217": {
+   "t": 1798710976.045665,
+   "tk": null,
+   "w": [
+    "biggest",
+    "cai",
+    "copper",
+    "fcx",
+    "hbm",
+    "lifts",
+    "movers",
+    "tariff",
+    "thursday",
+    "veea"
+   ]
+  },
   "00c75bf38405": {
    "t": 1798650390.029714,
    "tk": null,
@@ -3791,6 +3809,18 @@
     "returning",
     "soar",
     "year"
+   ]
+  },
+  "4a0ecd94c380": {
+   "t": 1798710976.045665,
+   "tk": null,
+   "w": [
+    "affaire",
+    "anthropic",
+    "grok",
+    "investisseurs",
+    "refroidit",
+    "spacex"
    ]
   },
   "4a46556106c7": {
