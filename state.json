@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 7,
-   "src": "CNBC",
-   "t": 1798658283.72722,
-   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "ts": 1798658000.0,
-   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
-  },
-  {
-   "kind": "info",
-   "score": 7,
    "src": "MarketWatch",
    "t": 1798658283.72722,
    "title": "Fed officials backed December rate hike and signaled support for future increases after inflation ’stalled,’ minutes show",
@@ -979,6 +970,15 @@
    "title": "No Santa rally in 2026: NIFTY50, SENSEX fall 4% in December amid rate hike, rising oil prices, and cyberattacks",
    "ts": 1798711164.0,
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRnNjZGZHcWZMQkFwd2pUS3FRdWlzWjR4RUhsYzFkZVhQZ3otTDcxMGR6dnFsRGFEUDdKU283a0dHM1JoQjg2dENxaTZTT1VTaTd0bGQ1RGNxdlZVWXN5N1NOQUJpdTVTMFFuRW5FYzJ5SkNoZ3FLeG5xWENmbm5aRjZVb29odnI1WjRyNnNqNVYtUUpaWnRNbWpyTVVrckF6NHZjcC1aekFLUnhDdWM1WEN5TXJHemh6OEZiYnlodkM0cmNxM3RVUmdjdTZmT2tJU3BqOE1HcVQxdFBtWEl1OWhJTFRrd2dYMDJ1dnBqTktkTU1xZnlKVk5B?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Equitypandit",
+   "t": 1798712567.494536,
+   "title": "PG Electroplast Shares Fall 4% as US Copper Tariffs Trigger Selling",
+   "ts": 1798710087.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMmZ3ZHZ6QTlIcmF3TU0xV0plQVRFYmJySmpuOVQ5SWRTX0NQb2xZbW1oNmJ6YmVjd2JydmJZX1Q5d3dKLXlYUUFRLTZyYzBJWVIwZ1V6Sml4YUVCX214am8wcjF5TTZBWU1EeEdRVmFZTjdsRnB5VzlGQUZWcHlPb3RyaVZhdWZZZ0dneDlOQ2lmdG4xUExIcXJMbGQ?oc=5"
   }
  ],
  "journal": [],
@@ -1282,6 +1282,7 @@
   "82435d1560bb": 1798493943.008602,
   "82534192cc4f": 1798561067.929834,
   "82cd31e8650e": 1798565448.558822,
+  "82e0f9dd3a27": 1798712567.494536,
   "8300a401c667": 1798559059.96488,
   "830d1bd330a5": 1798558282.870026,
   "84000a7fd670": 1798657317.814391,
@@ -5651,6 +5652,19 @@
     "ipo",
     "nasdaq",
     "rally"
+   ]
+  },
+  "82e0f9dd3a27": {
+   "t": 1798712567.494536,
+   "tk": null,
+   "w": [
+    "4",
+    "copper",
+    "electroplast",
+    "fall",
+    "selling",
+    "tariffs",
+    "trigger"
    ]
   },
   "8300a401c667": {
