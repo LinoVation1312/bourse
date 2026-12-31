@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1798661274.897993,
-   "title": "Elon Musk Says ‘Tesla Owners Are the Happiest’ After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets",
-   "ts": 1798660335.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMFAtRVNvdU1naFFXY0t6QTB0OS1uX29OdWNDN25FMGx1LW9ncGpyMmdGSHRYbnNaX0Y2UFpxRndmbWxDYkdnZE1HbmJJTHdvN0dhVWdsVzIwUHJ2ckEweVJpNHhfcUpGYUVja29NOVloYWlLaGc5ZE1peUNVYkZlWXpoREtIWUluSUo2TXgzaUwzWVRMazRB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
    "src": "MarketWatch",
    "t": 1798661274.897993,
    "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
@@ -979,6 +970,15 @@
    "title": "Bitcoin Climbs Back Above $51,000 Hours After Fed Minutes Point to More Rate Hikes",
    "ts": 1798713915.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdE5NNzNLSS1LdEpmN2RHOWg0WEtwdUVCM1VDWGI5UWxUTFZHeTFBLUk3Y2NybnhBbFowYWZLSlQ5S3hmZGxiVmJwYThubXhaVFRBVTNwVjB5eXJmRFlBUGRDUWxLRTZFLWt5MGZUd0VsQm16N2lwYTlvdXBJR0hmYWlTSC1sdDIwZGg0OXlaYmtlQkZMTDNSRA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Dailyhunt",
+   "t": 1798715130.146299,
+   "title": "Cupid shares crash over 44% in two days, stock hits 5-month low after F&O debut - explained",
+   "ts": 1798711741.0,
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZGlCT0o3ZU50aHJHMm9xMm9YcW1vN0U5WlV5VFUzY3JyMHVpelNMTHhmNllXeEZUX3E3amtuNVNNNENSUEktMXJHbTMzdkdGeGVUT09YS0xIVEVpM1pzd2wxZ0xzYWo5Y3huVXNMVWprNTBOaGlLMlBOQW8yd2hVRTBHSjVnNlg5ejN6NGdPcDI0QklBUEVSaUljSkduRmpkLVdVX1I4YXhvX1AzSXdLbUZTT1R5SjYzZm5jYTRzOE40MGdVYWY5RDBPVU5vdmJYQlgzVXVnUWFaVEI5SkpiclBZNU1vS0d4RDEzazYyeURrNXFpVmVOZTF3?oc=5"
   }
  ],
  "journal": [],
@@ -1055,6 +1055,7 @@
   "1372f4152616": 1798657857.739971,
   "13ce181ea572": 1798668820.968668,
   "14b7745d2bd0": 1798669282.235734,
+  "1737b2d6f646": 1798715130.146299,
   "1762dd8b13e3": 1798633787.980407,
   "17743bbdebec": 1798616631.42201,
   "182e235a65cc": 1798707621.033795,
@@ -2214,6 +2215,23 @@
     "rate",
     "warns",
     "what"
+   ]
+  },
+  "1737b2d6f646": {
+   "t": 1798715130.146299,
+   "tk": null,
+   "w": [
+    "44",
+    "5",
+    "crash",
+    "cupid",
+    "days",
+    "debut",
+    "explained",
+    "hits",
+    "low",
+    "month",
+    "two"
    ]
   },
   "1762dd8b13e3": {
