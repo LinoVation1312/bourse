@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 7,
-   "src": "CoinCodex",
-   "t": 1798719468.526534,
-   "title": "Stock Market Today: Dow, S&P 500 and Nasdaq Futures Fall as Fed Minutes Signal More Rate Hikes in 2027",
-   "ts": 1798718580.0,
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR2xDVEtuV0RmYVpERmN2clM1ZDNUZFJMU3dDRE5Na1ZJT1B5Vlk3YThVM3JlRm55Nm1vVjktc2hTRWFrak1QNFNNVUgzTmoweEZWT3I4anAwc0hXbVVHVFF4cVR5XzhWcTN4a2JXdEZ0eEtSNHZmWXRxcThDb1ZBdG96M2N5U2s0ZTVqalI3bVp3M0FhRDRyaUNKWjRwdE4tOEF0RzhoVksxYmVJWTVLRW9UbjRfZVhhb2VBZDNhbGdseFF3d01tdnF5R0NSZjROdVE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
    "src": "MarketWatch",
    "t": 1798719468.526534,
    "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
@@ -979,6 +970,15 @@
    "title": "US stocks fall on final trading day of 2026 as oil prices surge amid Iran tensions",
    "ts": 1798740060.0,
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeXRSN29DemJ0Qlhab19hOS1IOWdPczVVWWtpYTlsbXVtR3lKYXRJb1UwVHRaWmtqcldnNkdLRnNiOUViSjVnSnNqQ2JaMTkzQlNDd2JtYjNESjhER0JnTUZPY0R2ZEEwd3phenEydmlJYUM4SGdONFBJdnpQUUI1MXp5a3phT0R4M2F3NlpEVkhQakV1SndpeWxnU25CVkRIalpBdmp2OGRvcFdZRFRIV2NiV1JkMGhlZ1BFeTdwOThmT0tYWFh3?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1798741581.665914,
+   "title": "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices",
+   "ts": 1798741178.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXBRWUxwZ1JycFF5TW5KS3ZJWU9BQ2JqR3RuUVRWbGNuN0ZRSWc2U3l5Y21hcDgzbXk5M0lvTjE5YU5NQWZiaU0zMzZueUJQZkN4Wmt1YUs2NHNpaXlGYlZNN19sRHRpV1dTMS13ZDlYdkRtRHEwUWVZOUNidkhqcVh6MkV1OGlzN1N3TmhfY1NZS3ZlTDVVYlc5STVwWGFBWGZRaHVTeGxRa2xMMmYw?oc=5"
   }
  ],
  "journal": [],
@@ -1489,6 +1489,7 @@
   "b8224bc16cd2": 1798619427.667342,
   "b899562c174c": 1798464125.909236,
   "b8e87250d76a": 1798720170.207861,
+  "b9e728fd5fc0": 1798741581.665914,
   "babcfb9b7a87": 1798666105.045546,
   "bb4af22c7d3f": 1798460925.0286,
   "bb4c4ba38259": 1798733186.071124,
@@ -8830,6 +8831,22 @@
     "surge",
     "tariffs",
     "trump"
+   ]
+  },
+  "b9e728fd5fc0": {
+   "t": 1798741581.665914,
+   "tk": null,
+   "w": [
+    "2026",
+    "declining",
+    "economic",
+    "egg",
+    "fed",
+    "hikes",
+    "inflation",
+    "prices",
+    "sticky",
+    "takeaways"
    ]
   },
   "babcfb9b7a87": {
