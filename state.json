@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1798655739.829996,
-   "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports - Reuters",
-   "ts": 1798652385.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798656119.426727,
-   "title": "SpaceX shares fall over 3% after Anthropic blocks access to AI models",
-   "ts": 1798654620.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQXhiVDlwM1pYQkN5WDhZZDU0SFdGTS12QmRXYzByRE4zTlkwbTgxRnFOMVp3VXV4eU5tRmpXU0l0QUJlUE9ZOXhuLW9aRlltc1pFTmJhTXZBYXBrdTNtUjRVY0pvbXRnRWxsX1BvZUdqbmVnSkl3ZHo5S1JrZVd2MEhLaWpKVzlXQXZXaVZGVExKUUE?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1798656924.512596,
@@ -979,6 +961,24 @@
    "title": "Tejas Networks shares surge 6% after signing 4G telecom equipment supply deal with international customer",
    "ts": 1798699620.0,
    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOV0V2VnpkWW9wdEE5Ti1UV08tZDVYNkxDU3NqWGhuUFZrQ2hxU0FfMlZ3NmhMWWptUmVYTFFCMkMwRHlPTlQydG1ONzNPS0h0MWFQSkdIbDBvbHdCUmdUTnk2aXRUVTRUUWE3aVNoMHVoVW1QWG41UXAwbDJSLWJ6M2dwcEdkY3dweW5IM0F4dHlRbkFfT0xkeXJzc1g0cDZYMXB0U2ZQTWk4djYySDBBckZwM055c0VFeTlXSGdVNGRGeDU5cVVUazM5TVdaR0RUSGg0Q2kxRXpWT3R3RmpmbnlUOEZNVVBFWDcxMG9ZakN3VUlBWjUzSFgtVXhQY2FuRGNwbmlydnRQSzBsR1Vj0gGPAkFVX3lxTE5XRXZWemRZb3B0QTlOLVRXTy1kNVg2TENTc2pYaG5QVmtDaHFTQV8yVnc2aExZam1SZVhMUUIyQzBEeU9OVDJ0bU43M09LSHQxYVBKR0hsMG9sd0JSZ1ROeTZpdFRVNFRRYTdpU2gwdWhVbVBYbjVRcDBsMlItYnozZ3BwR2Rjd3B5bkgzQXh0eVFuQV9PTGR5cnNzWDRwNlgxcHRTZlBNaTh2NjJIMEFyRnAzTnlzRUV5OVdIZ1U0ZEZ4NTlxVVRrMzlNV1pHRFRIaDRDaTFFelZPdHdGamZueVQ4Rk1VUEVYNzEwb1lqQ3dVSUFaNTNIWC1VeFBjYW5EY3BuaXJ2dFBLMGxHVWM?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "BigGo Finance",
+   "t": 1798704122.882183,
+   "title": "Taiwan's 33% Surge Leads Global Stocks in 2026 as AI Funding Fears Cloud 2027",
+   "ts": 1798701900.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xckRvOW01OEFWM0VMT0tfb0ZNMTE2T0ZZei1rVTRSMlNKU2tZbjZ5SGpHV0pKN0REcmlscHNqN2RuQ2hDM2JmcVJOdS1DcHNFX192YjFldE9VSzRmMnc1SFFBNF83RFVhNjZjRHMyeXlmcXJVZkE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Dailyhunt",
+   "t": 1798704122.882183,
+   "title": "Why are Hindustan Copper, Polycab, and KEI shares rising today? Trump's tariff move explained",
+   "ts": 1798700937.0,
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPajlvdlJHQzVob0FETGNRcGZKMzl4d1JTZExKVnM1N2pBM3E3c1FyVTVnNFpUX21WN19ON1RHLS1KZ2ZkTmpVVkJWS3lZci1WSGZoWEFUY3ZYa2RPNGUxbTVwSHQ4bVZETHJLSE9ZcnpFR2Iydk1nWkhYeFBZRzFWZnlJMUJ2NHNsQzZvLWlJX08yMlZ1SXlKWkV1dlJGMDNUeHNOV2NZMnd2SGYyOXNQTFQ3eDV2M0VUNFZ5SlpVUHNxY3d3Z21nRUJab2xHRFFESU1CUVFWMFUzWk9WVmgwYTFkOXRkaWhXcUpHMFg4VVJIcGppU2VLX1BRcVc1QWc?oc=5"
   }
  ],
  "journal": [],
@@ -1150,6 +1150,7 @@
   "433eae6351ed": 1798614218.365729,
   "439f8e83b411": 1798542279.450994,
   "441a06048776": 1798645350.674647,
+  "444245a874ae": 1798704122.882183,
   "44c9e0e1f328": 1798702924.590019,
   "46f19b771290": 1798653887.836765,
   "471385a55100": 1798627417.822671,
@@ -1211,6 +1212,7 @@
   "67c25457947a": 1798623172.468122,
   "68406b2df51a": 1798555087.799174,
   "689d96daf146": 1798454076.485898,
+  "68f4230f1106": 1798704122.882183,
   "691dfa579f24": 1798550769.806785,
   "6bfae885e629": 1798456334.3048,
   "6d69fffb2cbb": 1798621694.364495,
@@ -1303,6 +1305,7 @@
   "975e9d4c8dea": 1798571668.893774,
   "97da7de27605": 1798568275.076709,
   "980bc179e142": 1798644048.658254,
+  "988aa165ff18": 1798704122.882183,
   "988b0d78e823": 1798549941.461706,
   "99404a823ff0": 1798568275.076709,
   "99554335107d": 1798660246.008687,
@@ -3621,6 +3624,22 @@
     "wyoming"
    ]
   },
+  "444245a874ae": {
+   "t": 1798704122.882183,
+   "tk": null,
+   "w": [
+    "2026",
+    "2027",
+    "33",
+    "cloud",
+    "fears",
+    "funding",
+    "global",
+    "leads",
+    "surge",
+    "taiwan"
+   ]
+  },
   "44c9e0e1f328": {
    "t": 1798702924.590019,
    "tk": null,
@@ -4608,6 +4627,23 @@
     "still",
     "support",
     "watch"
+   ]
+  },
+  "68f4230f1106": {
+   "t": 1798704122.882183,
+   "tk": null,
+   "w": [
+    "copper",
+    "explained",
+    "hindustan",
+    "kei",
+    "move",
+    "polycab",
+    "rising",
+    "tariff",
+    "today",
+    "trump",
+    "why"
    ]
   },
   "691dfa579f24": {
@@ -5980,6 +6016,29 @@
     "soar",
     "taking",
     "tech"
+   ]
+  },
+  "988aa165ff18": {
+   "t": 1798704122.882183,
+   "tk": "NVDA",
+   "w": [
+    "2",
+    "5",
+    "alleged",
+    "billion",
+    "bribes",
+    "cash",
+    "china",
+    "chips",
+    "lawsuit",
+    "lid",
+    "lifts",
+    "micro",
+    "nvidia",
+    "restricted",
+    "scheme",
+    "smuggling",
+    "super"
    ]
   },
   "988b0d78e823": {
