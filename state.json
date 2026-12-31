@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1798659084.596111,
-   "title": "FOMC minutes show 'almost all' —but not all — officials see inflation risks tilted to upside",
-   "ts": 1798658762.0,
-   "url": "https://seekingalpha.com/news/4687699-fomc-minutes-show-almost-all-but-not-all-officials-see-inflation-risks-tilted-to-upside?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Bloomberg",
-   "t": 1798659461.107114,
-   "title": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show",
-   "ts": 1798659023.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "investingLive",
    "t": 1798659461.107114,
@@ -979,6 +961,24 @@
    "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
    "ts": 1798713096.0,
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZjVpbTYwdEhmX1NacjR1dURiS191aFd6OGRvUE15TDhzTXZpcXk4bEwySE9FRXY2dHhhc1pKcjhKa2h1RVJtM3BYQTJmWnBpbkliYWZkTXhmVElUVUpQNEJldnZxbjlQTExwNnN4WEp6ZVdwekxQMFpaQ2FvQVN5QlVNTFkxUzVEeFhhYzhwRmU3Y2h1eGl5WWp6NUJjdFdBVUxJWG5iaVVwRHJScjM0S05mX2ZwcEZUbUlVWUFrZ21XZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "Seeking Alpha",
+   "t": 1798713811.782811,
+   "title": "Copper jumps nearly 10% as miners rally on tariff outlookCopper futures",
+   "ts": 1798713655.0,
+   "url": "https://seekingalpha.com/news/4687800-copper-jumps-nearly-10-as-miners-rally-on-tariff-outlookcopper-futures?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investing.com India",
+   "t": 1798713811.782811,
+   "title": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm By Investing.com",
+   "ts": 1798710246.0,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVjA2RkdCVkxZYU9UUktjMHdGYkxBYUpMY29KSnlYODBVRGhqZUlTd085LWQtNnY4ZEthMmdmanpWbllUWGEyZUwwMU5vcmM3WW5XRXBEbVVNMDlVZ2RlUTZWZGUzMmZzcHp1bzY1VGl4aTJHbllVQXJaNkJpUG93eFR1enlTd0ptMlFSSjJKR3VGSkRxcEJ3OU1pLUhjWVFlT3RVTUZVMkZTYmlZOVVsbFdYWXVubmFiRWVEVUJKWUtqYVd1WHB0a3RPTQ?oc=5"
   }
  ],
  "journal": [],
@@ -1063,6 +1063,7 @@
   "18f0be04aa08": 1798475332.72276,
   "19cd2aed82f7": 1798453617.652037,
   "1a682dbf871c": 1798648113.062205,
+  "1a9177322769": 1798713811.782811,
   "1b6b4e2bc207": 1798468811.386404,
   "1be61b563091": 1798441277.567358,
   "1be85fd2b2ea": 1798648631.667767,
@@ -1137,6 +1138,7 @@
   "37773557a272": 1798656924.512596,
   "37fb5cb0eb22": 1798660246.008687,
   "38dcece04316": 1798644972.438266,
+  "398b49fa1902": 1798713811.782811,
   "39b3bd377298": 1798525219.547813,
   "39bf87c6a109": 1798544165.752392,
   "39ddf9a7b836": 1798470737.996515,
@@ -2336,6 +2338,22 @@
     "surge"
    ]
   },
+  "1a9177322769": {
+   "t": 1798713811.782811,
+   "tk": null,
+   "w": [
+    "alarm",
+    "anthropic",
+    "com",
+    "cybersecurity",
+    "extend",
+    "google",
+    "incidents",
+    "investing",
+    "rally",
+    "spark"
+   ]
+  },
   "1b6b4e2bc207": {
    "t": 1798468811.386404,
    "tk": null,
@@ -3424,6 +3442,21 @@
     "rally",
     "sets",
     "week"
+   ]
+  },
+  "398b49fa1902": {
+   "t": 1798713811.782811,
+   "tk": null,
+   "w": [
+    "10",
+    "copper",
+    "futures",
+    "jumps",
+    "miners",
+    "nearly",
+    "outlookcopper",
+    "rally",
+    "tariff"
    ]
   },
   "39b3bd377298": {
