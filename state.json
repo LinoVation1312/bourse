@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "MarketWatch",
-   "t": 1798716912.929997,
-   "title": "Quantum of solace? Bitcoin’s year end rally bursts through $50,000 on cryptography hopes",
-   "ts": 1798716480.0,
-   "url": "https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "marketscreener.com",
    "t": 1798716912.929997,
@@ -979,6 +970,15 @@
    "title": "NSE 2026: Indian Capital Markets Cross $5 Trillion Mark; Investor Base Exceeds 14 Crore",
    "ts": 1798736814.0,
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMEo2RmxJV0JtckY0ejNrdVNZLW9WVDR1WVotV0NRaFVIZUJhZ0dtaE0yUXJHX3FqSWw5eU5hV3BSdHBHTnJIMXNhRVZlek9IODBmbVByUzdrWHR4OEdNSHVGa1VmWXlReDdaZVlnV3lNdG5oRFA4Nl8zSUdjTUFvLTQtSnRrME1Xa1c0NFduQ2NFdS1Sa3JrVm93aGFIZV91N3l3UmhyMTA0b0lRcTZpaGNNdnNqdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "AOL.com",
+   "t": 1798740338.88006,
+   "title": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
+   "ts": 1798738327.0,
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96ejByWEQwOGUwZWNOTWxNai1BTmVyTHZXZ1lPYTBNUzVjYllzY1hhNVMweldvSEJNUzNkWjBBbE1NQ0lhU0h6UlBRSm5VaGRUeXpRQml3SDZMMXVnQkFhYkUzUFJ5Mk5KZW9HRk1qOWtlb1l5ZWJibg?oc=5"
   }
  ],
  "journal": [],
@@ -1510,6 +1510,7 @@
   "c39fad39e674": 1798736928.290976,
   "c43f52bc7e93": 1798661274.897993,
   "c4e4f7e7a224": 1798564623.404779,
+  "c5c8b48e23d8": 1798740338.88006,
   "c5d14067b9dc": 1798662245.019189,
   "c60acae26a0d": 1798707621.033795,
   "c65105051905": 1798645778.09055,
@@ -9127,6 +9128,21 @@
     "microsoft",
     "street",
     "wall"
+   ]
+  },
+  "c5c8b48e23d8": {
+   "t": 1798740338.88006,
+   "tk": null,
+   "w": [
+    "27",
+    "economy",
+    "fed",
+    "lists",
+    "now",
+    "nvidia",
+    "pullback",
+    "risk",
+    "spending"
    ]
   },
   "c5d14067b9dc": {
