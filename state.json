@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 7,
-   "src": "Reuters",
-   "t": 1798697553.403441,
-   "title": "Trump imposes 15% tariff on refined copper imports from January 1",
-   "ts": 1798696853.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
    "src": "Bloomberg",
    "t": 1798697553.403441,
    "title": "US to Impose 15% Tariff on Refined Copper Imports",
@@ -979,6 +970,15 @@
    "title": "Copper Tariffs Lift Freeport McMoRan Shares",
    "ts": 1798719270.0,
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGdENNVEl5R3Z0VG04R243clZzckFlUF92RWNhS3ozaWdZMjJvUjZxb1lRcXJwSzMxM0w4N3VROTBBUmNtY2tHTGtzel9SV1FURTFzVDV0VUxmRkV0eHRhQ0dCbmFMcEJHbUw4Q3Q2dw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "PrimeXBT",
+   "t": 1798723042.260974,
+   "title": "Wall Street stays bullish on Micron for 2027 after its stock fell 42% from June highs",
+   "ts": 1798722126.0,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOEJ5VnVGdjNkOEpEU3p0eXZ1OUswMVEtZTRTYTljQjlzTlA2SUdjX0NoV19QRXlRUDc0NTFZNmxqRklwNGdhZEpkVUwtc0tDSmIyXzBCYjVlbU9NWTZEUXcxczFQN2JOOTE0cTUxMFVtRjA0WGJIWmR1SXVHNnpRYmFlS3pIQnp2dzNxWkZrTkx4U3hOYUdMZE1xRW5qNWtTa0xEQ3FDdjRDclhDdnlz?oc=5"
   }
  ],
  "journal": [],
@@ -1098,6 +1098,7 @@
   "24f7d3bf2b2a": 1798645350.674647,
   "251aa66cc36e": 1798697553.403441,
   "2578f0e98d78": 1798697553.403441,
+  "25b372f71c85": 1798723042.260974,
   "268cedccd2f0": 1798649040.477533,
   "27934f11073c": 1798619427.667342,
   "292283635d2e": 1798652156.554874,
@@ -2949,6 +2950,22 @@
     "since",
     "worst",
     "year"
+   ]
+  },
+  "25b372f71c85": {
+   "t": 1798723042.260974,
+   "tk": null,
+   "w": [
+    "2027",
+    "42",
+    "bullish",
+    "fell",
+    "highs",
+    "june",
+    "micron",
+    "stays",
+    "street",
+    "wall"
    ]
   },
   "268cedccd2f0": {
