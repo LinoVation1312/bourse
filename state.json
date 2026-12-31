@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798701182.010846,
-   "title": "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One",
-   "ts": 1798699800.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWUN0Tjg4TC0yVE1UbHduelBqRDVjSnFBd1hhZ1FPSk43b3NRM2ZkWUswbWo4b21KX3dhcVpUaDZCYk1TUncxZDJveS10RlFiX003bnp2WmVUNjBlSi15Yjg3LVJ4Qnk2WV9iMXROeEMtenhvVHZ3QmpBVXR2aFVLNzZRaDUxaDQ1Qk81M0lrSlBWbWp4SnVsMUZXOEZLZG9B?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Kotak Neo",
-   "t": 1798701655.14876,
-   "title": "Voltas Share Price Falls 6% in Early Trade as US Copper Tariff Raises Cost Concerns for Air Conditioner Makers Ahead of 2027",
-   "ts": 1798699473.0,
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVWhSVVRuN0R3YlJ6SzVpbGhoZUpUOV9wR0ttNU5mWE9ZQnBBYzEyaFVhamoxYXRlQmRSUTE0dlFuZy1VY0tYa01YTm1iVTFRQ0pkdnhQUjY1c3R6bUh4VHVfUnNXWk42N0JIRUpWeEVzQkE3TXhyakg4UUNRXzFQcE9mU3RuYnFaVGx0VUNvNENrcmhjaW5VLVF3cWt0UWE0aVhJTnZSRDBha0c5ZFNnMDVYOXNLVGZ4MWVOZU1BendiQmVoUk9ScGtaVzNZcmRjMlFIQXdEN1F0cFdPd0lYa3RNS3lGLWdRNDcyOVRxUzJ3MG4tbVpFalFNREF6dw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "scanx.trade",
-   "t": 1798702051.823435,
-   "title": "Mid Market Update: Nifty Flat at 25,093 as Metals Rally, Pharma Slides",
-   "ts": 1798698995.0,
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPOWVIUFlycnQ5bXR2QkxfbFpWU0FEN1A2R01VenlzVXQydTAzSXg4ekhyWXRTWEJmYzRiU2FJeC1aQVRER2ZWdGo3WmNwY0JnYUFTX0ZTV1hDVjFFMFVnQk9zaGNwbGdVTmZDaHB1MXpCU0tfdExBQVlOTm90ckZnY2dxdTlwLTFxeU5ua0ZVX1UxdkdtQjhXNnRFb1FsWDBMa2ZPd1hGLTdpX2N5RkR0VXVEQm02cTlob2J5emNZM19xTXRudGFaOGVOUFNOTHFMZ1BYeGQzZEliMGVldWZ0aHhGbk91ZlJNWVhZRTVJY3FUclhBYXVfcm9UVGRUdw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "Seeking Alpha",
    "t": 1798702540.564644,
@@ -979,6 +952,33 @@
    "title": "Coinbase Global up 5.2% and Strategy up 6.9% · 09:33 ET US Stocks · Crypto|FJ",
    "ts": 1798727605.0,
    "url": "https://t.me/FinancialJuice/155179"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "MarketWatch",
+   "t": 1798728655.041102,
+   "title": "Stock Market Today: Dow, S&P 500 and Nasdaq to open lower in final session of 2026 as concerns about Fed's inflation fight and rising oil prices push up Treasury yields: live updates",
+   "ts": 1798722540.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUDNnbVVFVnhCdHNocG51b1JmMnpLM2h2NVlwSzRBOC1pWTBSck1XV0pfSXVPZFFGUXVPUVFvUDR6Z0R4M056OUQxNVV5d1pTT2ZCdHIzdTNCVUxjaWJDaHBCb1hlbFhYamltRTdrTlN4ZUlVemNPZ3ptalBBbGo2dThDd191eUVqWFFZN3VEcFMtcEwwdWFlQ0xzc2JMZl9jRWx4Ti10dHVsTzVjd3BZaUNRS2pia0x5?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798728655.041102,
+   "title": "Bank of America sees $1.6 trillion in S&P 500 passive fund outflows by 2030 — and names sectors to buy instead",
+   "ts": 1798727400.0,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeUVYYjNidWdQSGtTVk83a2pvVDlmT040RjNGS1J6WTE2MXFoZXhlLWpjWW1YQUgzenVCRWphOEFuMjI1YWo1cnRSYnFGN25lWjIxajY4RWtpN2VYZVh0Z0hfT2IyRGo3bVc0VDdaZzlOTENMSWlqNFRBWkhyNUo0a3dvTE12MG9CLTR3bEFLcw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798728655.041102,
+   "title": "SpaceX: The Anthropic Fallout Could Get Ugly (NASDAQ:SPCX)",
+   "ts": 1798727400.0,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN1dZb0JGc2F5Y0p0QnlLdEdUaHB4NFkwU1NsWW1tWE5HQXMxQ2R1Z3kxRGw2VUpjdTNnWFJ5Umc1akFoY0ZXemZJaVhUZUhNTlYzTXd5TDNJMTRxRm9TV3JrcmFydGdLZmlrMzFFNXgxT3lBNVdtZGszdmpyRWg0ZzR3RGpCVUU?oc=5"
   }
  ],
  "journal": [],
@@ -1051,6 +1051,7 @@
   "0fb657173657": 1798649040.477533,
   "101900143e46": 1798650874.48603,
   "119d733c1f9a": 1798465065.056275,
+  "11b6e428d514": 1798728655.041102,
   "11d8337dff31": 1798626619.959577,
   "121065f5c115": 1798627020.627874,
   "12ab19898640": 1798544926.501306,
@@ -1108,6 +1109,7 @@
   "296638165196": 1798701182.010846,
   "29fef99a3bcd": 1798663024.664993,
   "2a5b398dab7e": 1798646643.19407,
+  "2a7da6643eec": 1798728655.041102,
   "2b24ee374a9c": 1798621694.364495,
   "2bd881c7af8e": 1798472011.73675,
   "2bdac9c3b4bc": 1798697553.403441,
@@ -1434,6 +1436,7 @@
   "b4aa0d54a74a": 1798574105.428567,
   "b52f96757e64": 1798645350.674647,
   "b5e3ef1a6344": 1798653887.836765,
+  "b5edc5b38f81": 1798728655.041102,
   "b6876b67af55": 1798715628.16765,
   "b68c06d6605b": 1798487410.161198,
   "b7105227d985": 1798716912.929997,
@@ -1528,6 +1531,7 @@
   "df0759fe318b": 1798626271.858423,
   "df1b28f8fd6d": 1798444494.381376,
   "df6ec2e06196": 1798525219.547813,
+  "df8eaa132ede": 1798728655.041102,
   "dfdab2a529b9": 1798635470.295451,
   "e00be9924e9d": 1798666567.695894,
   "e25e7ce6a9a8": 1798495778.730685,
@@ -3082,6 +3086,27 @@
     "nov",
     "november",
     "turkey"
+   ]
+  },
+  "2a7da6643eec": {
+   "t": 1798728655.041102,
+   "tk": null,
+   "w": [
+    "1",
+    "2030",
+    "500",
+    "6",
+    "america",
+    "bank",
+    "buy",
+    "fund",
+    "instead",
+    "names",
+    "outflows",
+    "passive",
+    "sectors",
+    "sees",
+    "trillion"
    ]
   },
   "2bd881c7af8e": {
@@ -8020,6 +8045,20 @@
     "training"
    ]
   },
+  "b5edc5b38f81": {
+   "t": 1798728655.041102,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "could",
+    "fallout",
+    "get",
+    "nasdaq",
+    "spacex",
+    "spcx",
+    "ugly"
+   ]
+  },
   "b6876b67af55": {
    "t": 1798715628.16765,
    "tk": null,
@@ -9289,6 +9328,35 @@
     "three",
     "together",
     "years"
+   ]
+  },
+  "df8eaa132ede": {
+   "t": 1798728655.041102,
+   "tk": null,
+   "w": [
+    "2026",
+    "500",
+    "about",
+    "concerns",
+    "dow",
+    "fed",
+    "fight",
+    "final",
+    "inflation",
+    "live",
+    "lower",
+    "market",
+    "nasdaq",
+    "oil",
+    "open",
+    "prices",
+    "push",
+    "rising",
+    "session",
+    "today",
+    "treasury",
+    "updates",
+    "yields"
    ]
   },
   "dfdab2a529b9": {
