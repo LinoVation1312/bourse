@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "Yahoo Finance",
-   "t": 1798653887.836765,
-   "title": "‘We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,’ Says Elon Musk. NVIDIA Is Down 26% This Year. Here’s What It Means for a 62-Year-Old With $200,000 in NVIDIA",
-   "ts": 1798653152.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaEQ2TGxwa2xpb0JQUFY5UVdCS3V2RmpJaENSMEJSbC1wdVllZDdFVmF0TW9RNVlCcW1YRHdSeWhpekxGSmlzTGFjMnpKQlcxVG9zU2RNcFZxdTVucnFsc2pYdjcxTlZjdktpNFF3Znc0N25waHpBWjUxZXhtUDJodm4xQkMxdnhJNExJN1A3c0Q3b1k?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 6,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One",
    "ts": 1798699800.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWUN0Tjg4TC0yVE1UbHduelBqRDVjSnFBd1hhZ1FPSk43b3NRM2ZkWUswbWo4b21KX3dhcVpUaDZCYk1TUncxZDJveS10RlFiX003bnp2WmVUNjBlSi15Yjg3LVJ4Qnk2WV9iMXROeEMtenhvVHZ3QmpBVXR2aFVLNzZRaDUxaDQ1Qk81M0lrSlBWbWp4SnVsMUZXOEZLZG9B?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Kotak Neo",
+   "t": 1798701655.14876,
+   "title": "Voltas Share Price Falls 6% in Early Trade as US Copper Tariff Raises Cost Concerns for Air Conditioner Makers Ahead of 2027",
+   "ts": 1798699473.0,
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVWhSVVRuN0R3YlJ6SzVpbGhoZUpUOV9wR0ttNU5mWE9ZQnBBYzEyaFVhamoxYXRlQmRSUTE0dlFuZy1VY0tYa01YTm1iVTFRQ0pkdnhQUjY1c3R6bUh4VHVfUnNXWk42N0JIRUpWeEVzQkE3TXhyakg4UUNRXzFQcE9mU3RuYnFaVGx0VUNvNENrcmhjaW5VLVF3cWt0UWE0aVhJTnZSRDBha0c5ZFNnMDVYOXNLVGZ4MWVOZU1BendiQmVoUk9ScGtaVzNZcmRjMlFIQXdEN1F0cFdPd0lYa3RNS3lGLWdRNDcyOVRxUzJ3MG4tbVpFalFNREF6dw?oc=5"
   }
  ],
  "journal": [],
@@ -1320,6 +1320,7 @@
   "9f89365966a5": 1798657317.814391,
   "a00890d5f590": 1798465065.056275,
   "a0cd35d8bb3a": 1798652156.554874,
+  "a0d16e09e74b": 1798701655.14876,
   "a0e93e044a6f": 1798478058.257048,
   "a153f3a1f240": 1798533039.670862,
   "a1877063bc54": 1798480180.271376,
@@ -6220,6 +6221,29 @@
     "reuters",
     "strikes",
     "world"
+   ]
+  },
+  "a0d16e09e74b": {
+   "t": 1798701655.14876,
+   "tk": null,
+   "w": [
+    "2027",
+    "6",
+    "ahead",
+    "air",
+    "concerns",
+    "conditioner",
+    "copper",
+    "cost",
+    "early",
+    "falls",
+    "makers",
+    "price",
+    "raises",
+    "share",
+    "tariff",
+    "trade",
+    "voltas"
    ]
   },
   "a0e93e044a6f": {
