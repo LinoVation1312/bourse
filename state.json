@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Investing.com",
-   "t": 1798668269.082416,
-   "title": "Canadian yields drop as hawkish Fed minutes, equity losses spur move to bonds",
-   "ts": 1798667802.0,
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSUMzTHlTN3Nud3o3aUZ2RG1PZHNOTlh2bHdQdldMbWtrQW91bzYtdVhtN3pHUzJnd25jV2I4b0dmSmNSZVloUkNfbmt2RlFlMXIzdG1yNERtOXRaSGh6dXJmUVE4TUdpeWpOSDhKdVp0Q2RNTG9VMHN0c2RjRVNlZFRqd0VVblVCMEprU0lpbXh3cHJRWEhNd1R3OHAyRjNacVRTdHZYU3ZSRndESkJkTVM5ZVlVaUJhTXRjYXhzNWRTY2FBUkNKcTJKWkkyZw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "CEO Economy",
    "t": 1798668269.082416,
@@ -979,6 +970,15 @@
    "title": "Copper Is Next. Here’s What Tariffs Did to Steel and Aluminum Stocks",
    "ts": 1798718523.0,
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWkN1MGJSTnZvZ1hWdnFlOG1qeFN0T3gwZS1OUk8zcENQeFBubU4tTFFJOThfTF9pWWdRUWM2bFdQTVk2bFBRZWZpcFA4cGVyLXRHTXFTMU9fYkU3QWlEUXZWN0hFaXZ6cUdwaG1KNWpud2U5Y3VEcHdZSWtlLTdzV3psdUpPZVZKWE04UlVLYTZFckR5R2UzN3pjZENpLS1m?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1798720734.597107,
+   "title": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
+   "ts": 1798720200.0,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSE9HdndBaFZmWFVGbklpclpXcjkwNU5rNjFIZVVka295YXlEYUVMb3BqZXFpYmdkX2JxcmxsV2VRSVFiUm1YdEoxSkd0VDFqRVliNHlhOVhQSVBKSUpyajFnZjNPaDRhZU16X2tnczl1OTRGYTN6bjdlWW54ZWEtZTM1a1F1RHNnMk9MaTBtcFFpSTREQTZYVm9HcXVyRndhMVpEMmV3eGVsemV0WTZmRW5HNy1NMzBzYXFkblRjZzRuSVMtM0pOLVk5c3k?oc=5"
   }
  ],
  "journal": [],
@@ -1249,6 +1249,7 @@
   "68f4230f1106": 1798704122.882183,
   "691dfa579f24": 1798550769.806785,
   "6a3ea9ca2568": 1798707621.033795,
+  "6a9724a383e3": 1798720734.597107,
   "6bfae885e629": 1798456334.3048,
   "6d69fffb2cbb": 1798621694.364495,
   "6e08af736adb": 1798650390.029714,
@@ -5181,6 +5182,23 @@
     "tariffs",
     "washington",
     "zijin"
+   ]
+  },
+  "6a9724a383e3": {
+   "t": 1798720734.597107,
+   "tk": null,
+   "w": [
+    "2027",
+    "brutal",
+    "end",
+    "micron",
+    "mojo",
+    "regaining",
+    "sees",
+    "selloff",
+    "street",
+    "wall",
+    "year"
    ]
   },
   "6bfae885e629": {
