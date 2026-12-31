@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798726263.088146,
-   "title": "28 Funds Dumped Alphabet While 14 Piled Into Meta—Quit Buying the Loser’s Dip",
-   "ts": 1798724744.0,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaGR6RWtZNTBRcS1RSFpMd1B5Vy1SM19YN1M2UTVwb29SNjJPX0F3SkRZZkFsdFVpaS1Oc09Dc3BWLUdNUFdtZ2hpcEFER0N3UXBIMU1zeE9mTTA2N1p5X3UxeklZRjNOQVJNVzlrWmJKMXpNUEZnMkNXRGN1d1lrWXF6WTVyNWxsVG4ta3VVZ2MyRGtqaGxIbnBDUQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798726263.088146,
-   "title": "One Mystery Customer Accounts for 68% of What Broadcom Is Owed",
-   "ts": 1798724279.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ0Jra3N0R2hIVXFMQzZCUnEwSDJGRVZjcEI0MXBGVkZXTzFSbGp1YW5rdlNKM3VDVEx2WDh0c1hLd0dacTYtRjlMaUM5akEySXp0eHRkd3AwWGRaaXJMV3pZbzVFSnRrZXdCOFl3WGg4Y0dBNmNpMGlPYkVHSnk5WHRxWkIxZ0h4SUM4MFlwNDB3ZUhEczAwTnNEVUc3Zw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Seeking Alpha",
    "t": 1798727131.492115,
@@ -979,6 +961,24 @@
    "title": "Stock Market declines amidst oil price surge and Iran tensions",
    "ts": 1798745949.0,
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcmt0YWN0dlJTQlExTVR3RWJDcWxqWVdGUHh3Q0FYczRPUVhmM1hKTDRFTUNFajYtaW9NODQ5N2tRZGhyLXh0U2x6emVlVXJwV3R4ZS1nT0RjWGthc2prTkN4OFJCSkR3UlR1MVV6bUdxMDI5M281RElJVmlvOGxBREQtZThXX2p1ZVpwUWVUNkF6UkNXUXp2aXVsNDhSalA0Wl9wekdIemNESTZNWnBEdDVMZGExekQ5TFhNVVFRUFoyY3JhaFZUdWtLNno?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1798747567.544159,
+   "title": "Equities stumble towards their weakest year since 2022 as AI worries, rate hikes weigh",
+   "ts": 1798746817.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDJlWWFFX19ta2tYOUZJM1pwbzJwVGtfWGE3aXMybi13ejFsYlA1S1JoeTJGY0d6RkFodWpNM05nRThmZUs3cVkwMzRrRWFhNUVzTEw0cG9VUE15cUtWcUN3dHAxUUNYLUMzUjVhZEl2cnpMck55VVBxanYzcnNaU3h2d3Z4dXk4Tk81UDk0R2pma2JwZDJFXw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1798747567.544159,
+   "title": "South Korean President Lee: We will pursue nuclear fuel talks with us for nuclear-powered submarines. |FJ",
+   "ts": 1798747289.0,
+   "url": "https://t.me/FinancialJuice/155212"
   }
  ],
  "journal": [],
@@ -1197,6 +1197,7 @@
   "4410248979cf": 1798736928.290976,
   "441a06048776": 1798645350.674647,
   "444245a874ae": 1798704122.882183,
+  "446365936065": 1798747567.544159,
   "44c9e0e1f328": 1798702924.590019,
   "46665b5fad2b": 1798715628.16765,
   "46b947958fac": 1798713424.099763,
@@ -1566,6 +1567,7 @@
   "ce915df24b97": 1798475794.569379,
   "cf165a3f5563": 1798697553.403441,
   "cf85b75375d2": 1798562801.54745,
+  "cf932ccdea43": 1798747567.544159,
   "cfaa12c78d07": 1798447530.222882,
   "cfd9c3f38332": 1798655215.225007,
   "d0150d2d5609": 1798549162.801552,
@@ -1669,6 +1671,7 @@
   "f7225d536f5b": 1798669282.235734,
   "f7eb3bf10bd9": 1798629638.972568,
   "f8b94b225c4e": 1798722625.845576,
+  "f8ba12d01875": 1798747567.544159,
   "f90185f31c12": 1798481087.998774,
   "f91f2f69e9e6": 1798525219.547813,
   "f938fc0edd80": 1798459084.14048,
@@ -4411,6 +4414,24 @@
     "leads",
     "surge",
     "taiwan"
+   ]
+  },
+  "446365936065": {
+   "t": 1798747567.544159,
+   "tk": null,
+   "w": [
+    "2022",
+    "equities",
+    "hikes",
+    "rate",
+    "since",
+    "stumble",
+    "their",
+    "towards",
+    "weakest",
+    "weigh",
+    "worries",
+    "year"
    ]
   },
   "44c9e0e1f328": {
@@ -11331,6 +11352,23 @@
     "market",
     "outlook",
     "rests"
+   ]
+  },
+  "f8ba12d01875": {
+   "t": 1798747567.544159,
+   "tk": null,
+   "w": [
+    "fuel",
+    "korean",
+    "lee",
+    "nuclear",
+    "powered",
+    "president",
+    "pursue",
+    "south",
+    "submarines",
+    "talks",
+    "will"
    ]
   },
   "f90185f31c12": {
