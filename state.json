@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 6,
-   "src": "Business Standard",
-   "t": 1798697553.403441,
-   "title": "SBI Card share price tumbles 40% in 2026; quotes near record low",
-   "ts": 1798695598.0,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ0ZiTVoybXdWNjY3LVFsX0hYcURrWTIzYm9GZGpKN0xLb2VEY1lqX2pwdlJqb3FkQUpWbU4ybkRmM3d0Z21Hd3F3UlptdVR6VHhzYXBzZE9LZExNQUNiR1VfcUZwcUszSE1UZ0lxQUNieWpEczd6VUYxbkJiaEc3QXd5VVNMS1k3Tm5rNHNCQ0NwN2dTRjhnelZwanRpenpCZDdHUnJQZ2xmMlE3OVNFQXE1OVhDUVI3Vms0eHpIZ29aSzJLcFFveNIBzgFBVV95cUxPaFd3S0ZnVVVndlp2bDhSYWxtVzBsdTZUSk1KaVU0emtjY1R0clB5VTY5OWV2YmlSMS1sTFFEQms0TzlvVDVBcXhBOG15SVFIeXZRdFh6QzFxa21mU0RIZHJfSnJQbzhLU2lpQjJJUlhZS21yQ2dzbHg3R041M2tERFIyOXNoY2JTX0xnMFR6RnFqVDNFcktvQmlxYnF5Yk14aVptNXNEVVlnRVU4U2FpUHNObHZjTzExVlQ4c2Q5RUswOHVORHVXOVNoTG9fZw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 6,
    "src": "financialjuice (Telegram)",
@@ -979,6 +970,15 @@
    "title": "Is a Stock Market Crash Coming After the Nasdaq's 16% Slide?",
    "ts": 1798722302.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb2tRTVl0RktWUjEwYjJ4anh5Q1hJMTNvR2dCLVktcE9GWEY1bHRWMmRlOGZMWUdQcDVudkNpLWw1cUlVR0UtSkpja0hzLVgtaUxQX1ZnWV9rZWNEMGZoc2tSRHVaNy1IaHlwdWF3ZFRtZ0piMUFlXzNZNEFadTl6WHJhSjE2TWZlbGhmTXp2REJNWERQdnNNbFJwV3B5UGc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798723956.372394,
+   "title": "Canadian Stock Market Today: TSX Futures Dip On Rising Yields And Copper Tariff Shock",
+   "ts": 1798722457.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTNDbmJhdEtvRXdtWnBvcGVwSnVDNnBiSlRUdXlWNWV2OG80VWxyMWZjTVJoZ0s5dmRDT2F6TWZsRFVaZExLUXZhTk1BTVdkSk5XVkMyTktqbGJXMV9xd2lBRnd5OTFRa0lrUEpTWjM2RWswdGhUcW9EWW4xVXJDUjJCTEZDRjZjUE9qekZyRkJQQW5ha3hEMXp4RlM?oc=5"
   }
  ],
  "journal": [],
@@ -1084,6 +1084,7 @@
   "20f974edca79": 1798564623.404779,
   "20fe52429f32": 1798493148.8263,
   "2137b9ae509f": 1798611875.666196,
+  "21ab7f7c61dc": 1798723956.372394,
   "21acd4ed771f": 1798639065.197023,
   "22f0f553b436": 1798640897.755088,
   "2328b94de5dd": 1798706865.775704,
@@ -2741,6 +2742,23 @@
     "retail",
     "street",
     "wall"
+   ]
+  },
+  "21ab7f7c61dc": {
+   "t": 1798723956.372394,
+   "tk": null,
+   "w": [
+    "canadian",
+    "copper",
+    "dip",
+    "futures",
+    "market",
+    "rising",
+    "shock",
+    "tariff",
+    "today",
+    "tsx",
+    "yields"
    ]
   },
   "22f0f553b436": {
