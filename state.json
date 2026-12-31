@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1798716912.929997,
-   "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
-   "ts": 1798716257.0,
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNai0tZ05rMXRteHNoOGJpOUkwUEEzWlF4NjB2TFJwYzFvc3pMbE5GbW5qSGhHTVEtN1RWVGJtMHRIbWF4NlZKWjBoSHltS25vMkJrTUdZYWZzMUtYdzI1aFZqLTBQVEl3WU5xYnhsN3JBQWE0ZFRzLS1QQkxUeVlmOHhVVEE5Mmw2ZW1INlljeFRJWjhLQmduV3UwNV9pQ216cWVwbW4yTXZiZFhlSElHNFoxRmROcVVjLVUtcUtxRGx2TDJtQVFEZHNSTEVaQQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798716912.929997,
-   "title": "3 US Insurance Stocks That Could Benefit Most From Higher Interest Rates",
-   "ts": 1798715260.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQzRVTVc5aUhJQW1Ha1pVekQ4RUJZUnBPdkZoWHlBMXV0TFQtck9GM1dCRjEwM2hQWTRzX2M3aWRBV0hoMzU3WjlBLTVRckNHSjhuUlFRZTJVZTVwRjhkOXFyQTJLWnFqbF9MWkI3ZFU2eENMUUFuVWtVTGc2cHFaTmpBelFMajlTcXJ1cy00NENUeDN5U0I4?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "CoinCodex",
    "t": 1798719468.526534,
@@ -979,6 +961,24 @@
    "title": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
    "ts": 1798738327.0,
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96ejByWEQwOGUwZWNOTWxNai1BTmVyTHZXZ1lPYTBNUzVjYllzY1hhNVMweldvSEJNUzNkWjBBbE1NQ0lhU0h6UlBRSm5VaGRUeXpRQml3SDZMMXVnQkFhYkUzUFJ5Mk5KZW9HRk1qOWtlb1l5ZWJibg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Seeking Alpha",
+   "t": 1798741016.599079,
+   "title": "Wall Street Fears The Memory Cycle, But Micron Just Locked In $172 Billion (NASDAQ:MU)",
+   "ts": 1798740615.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWlDVEkyb3d4OGRHeUtJblNzRFQxMTVwTW0ydmRhY1dzOG9kUFhKX0xHSDhNZm5UdkZYR1hwX0pEWnNRMmdobHR4c0g4bjlNNWJPYlNILUljOHAzM2FOXzY0ajJzYUt5X3AtOHZvSDdvS0xYRHdMcFc3OUZOZmRQOW05WWtFdmVYMWQzMUZvNHV6MkZoT01XNzh6aXpyNl9hSlZPSW51YUY4elBlYXRUNDRTdw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Big News Network.com",
+   "t": 1798741016.599079,
+   "title": "US stocks fall on final trading day of 2026 as oil prices surge amid Iran tensions",
+   "ts": 1798740060.0,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeXRSN29DemJ0Qlhab19hOS1IOWdPczVVWWtpYTlsbXVtR3lKYXRJb1UwVHRaWmtqcldnNkdLRnNiOUViSjVnSnNqQ2JaMTkzQlNDd2JtYjNESjhER0JnTUZPY0R2ZEEwd3phenEydmlJYUM4SGdONFBJdnpQUUI1MXp5a3phT0R4M2F3NlpEVkhQakV1SndpeWxnU25CVkRIalpBdmp2OGRvcFdZRFRIV2NiV1JkMGhlZ1BFeTdwOThmT0tYWFh3?oc=5"
   }
  ],
  "journal": [],
@@ -1169,6 +1169,7 @@
   "3accd709886f": 1798719468.526534,
   "3ae746a11e51": 1798731035.229153,
   "3b8c119df365": 1798444928.847371,
+  "3cce1a446c84": 1798741016.599079,
   "3df919714d95": 1798444109.057824,
   "3ef93ae413fc": 1798476212.597588,
   "3f4d164a95a1": 1798451317.307967,
@@ -1377,6 +1378,7 @@
   "8d44885cf523": 1798532420.90272,
   "8d690f71a640": 1798646142.202547,
   "8e687fe80227": 1798657317.814391,
+  "8e747a51a8cc": 1798741016.599079,
   "8f79d8118497": 1798630033.210099,
   "90836a23cc72": 1798560482.51133,
   "9085cd7f9383": 1798575195.811693,
@@ -1588,6 +1590,7 @@
   "e27070236877": 1798563560.102032,
   "e3ee59551fc3": 1798615763.021135,
   "e3f6283b3eb9": 1798663822.257001,
+  "e5298f089c21": 1798741016.599079,
   "e57b1565dfd0": 1798736928.290976,
   "e5f5d081f4cf": 1798439314.066546,
   "e64511f0264a": 1798645350.674647,
@@ -3953,6 +3956,22 @@
     "now",
     "roughly",
     "year"
+   ]
+  },
+  "3cce1a446c84": {
+   "t": 1798741016.599079,
+   "tk": null,
+   "w": [
+    "2026",
+    "day",
+    "fall",
+    "final",
+    "iran",
+    "oil",
+    "prices",
+    "surge",
+    "tensions",
+    "trading"
    ]
   },
   "3df919714d95": {
@@ -10162,6 +10181,24 @@
     "rates",
     "traders",
     "wavers"
+   ]
+  },
+  "e5298f089c21": {
+   "t": 1798741016.599079,
+   "tk": null,
+   "w": [
+    "172",
+    "billion",
+    "but",
+    "cycle",
+    "fears",
+    "just",
+    "locked",
+    "memory",
+    "micron",
+    "nasdaq",
+    "street",
+    "wall"
    ]
   },
   "e57b1565dfd0": {
