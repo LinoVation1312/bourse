@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1798697553.403441,
-   "title": "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028|FJ",
-   "ts": 1798688641.0,
-   "url": "https://t.me/FinancialJuice/155134"
-  },
-  {
-   "kind": "info",
-   "score": 6,
    "src": "Reuters",
    "t": 1798697553.403441,
    "title": "Gold heads for worst year since 2013 as rate hikes dim its shine - Reuters",
@@ -979,6 +970,15 @@
    "title": "Canadian Stock Market Today: TSX Futures Dip On Rising Yields And Copper Tariff Shock",
    "ts": 1798722457.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTNDbmJhdEtvRXdtWnBvcGVwSnVDNnBiSlRUdXlWNWV2OG80VWxyMWZjTVJoZ0s5dmRDT2F6TWZsRFVaZExLUXZhTk1BTVdkSk5XVkMyTktqbGJXMV9xd2lBRnd5OTFRa0lrUEpTWjM2RWswdGhUcW9EWW4xVXJDUjJCTEZDRjZjUE9qekZyRkJQQW5ha3hEMXp4RlM?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798724719.340089,
+   "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+   "ts": 1798724246.0,
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb2Q2eTAyRWQzZWFqX1BuQ2s5S1VYT0QxQ24yUnlOcklZZDRVcDRfMmVtbEthQlpXQUR6UTVyaHVIODdTV0tickZpNVAzMlJqRWFyX0J4OV9FcjNySTl2am4yOFdtZlJ0SDdMN0c3NW5id3RWdW9VTzdPelpCbkh5eU9rN0p1WFE3NmtGZXJ0aF80bEg2QkJyc1Y3OXZYVHctUnFweXM1RVdkSTlxeW1yME9GeHRHa2xzaUItOW5YRENtLUNxU3VqRng4bUdOdGFUQ01zdHdfdWMzYlRrNlRHd2pZS1JPV252RUx4MQ?oc=5"
   }
  ],
  "journal": [],
@@ -1167,6 +1167,7 @@
   "41a53e9d7647": 1798618031.962797,
   "421f637f3e9b": 1798656119.426727,
   "42fe936de653": 1798460071.802103,
+  "4306bff5d8b7": 1798724719.340089,
   "433eae6351ed": 1798614218.365729,
   "439f8e83b411": 1798542279.450994,
   "441a06048776": 1798645350.674647,
@@ -1556,6 +1557,7 @@
   "f6403bdec069": 1798439314.066546,
   "f6833b27c7cd": 1798623921.362992,
   "f6851c91d386": 1798558665.830611,
+  "f687ebba1743": 1798724719.340089,
   "f70a25ece809": 1798484029.243315,
   "f7225d536f5b": 1798669282.235734,
   "f7eb3bf10bd9": 1798629638.972568,
@@ -3921,6 +3923,24 @@
     "target",
     "traders",
     "weekly"
+   ]
+  },
+  "4306bff5d8b7": {
+   "t": 1798724719.340089,
+   "tk": "NVDA",
+   "w": [
+    "centers",
+    "claims",
+    "data",
+    "inspector",
+    "lawsuit",
+    "micro",
+    "nvidia",
+    "off",
+    "paid",
+    "pass",
+    "super",
+    "was"
    ]
   },
   "433eae6351ed": {
@@ -9659,6 +9679,22 @@
     "traders",
     "two",
     "western"
+   ]
+  },
+  "f687ebba1743": {
+   "t": 1798724719.340089,
+   "tk": null,
+   "w": [
+    "2026",
+    "alphabet",
+    "amazon",
+    "aws",
+    "comeback",
+    "crushes",
+    "fuels",
+    "meta",
+    "microsoft",
+    "oracle"
    ]
   },
   "f7225d536f5b": {
