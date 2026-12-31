@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1798655215.225007,
-   "title": "Musk: I was the one who briefly cut Anthropic usage off at SpaceX and Tesla over \"tainted data\" dispute. $TSLA $SPCX $ANT|FJ",
-   "ts": 1798654715.0,
-   "url": "https://t.me/FinancialJuice/155075"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Reuters",
    "t": 1798655739.829996,
@@ -979,6 +970,15 @@
    "title": "Chinese Holdings of Overseas Debt Climb 7% to New All-Time High",
    "ts": 1798701831.0,
    "url": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-holdings-of-overseas-debt-climb-7-to-new-all-time-high"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "The Economic Times",
+   "t": 1798702924.590019,
+   "title": "Tejas Networks shares surge 6% after signing 4G telecom equipment supply deal with international customer",
+   "ts": 1798699620.0,
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOV0V2VnpkWW9wdEE5Ti1UV08tZDVYNkxDU3NqWGhuUFZrQ2hxU0FfMlZ3NmhMWWptUmVYTFFCMkMwRHlPTlQydG1ONzNPS0h0MWFQSkdIbDBvbHdCUmdUTnk2aXRUVTRUUWE3aVNoMHVoVW1QWG41UXAwbDJSLWJ6M2dwcEdkY3dweW5IM0F4dHlRbkFfT0xkeXJzc1g0cDZYMXB0U2ZQTWk4djYySDBBckZwM055c0VFeTlXSGdVNGRGeDU5cVVUazM5TVdaR0RUSGg0Q2kxRXpWT3R3RmpmbnlUOEZNVVBFWDcxMG9ZakN3VUlBWjUzSFgtVXhQY2FuRGNwbmlydnRQSzBsR1Vj0gGPAkFVX3lxTE5XRXZWemRZb3B0QTlOLVRXTy1kNVg2TENTc2pYaG5QVmtDaHFTQV8yVnc2aExZam1SZVhMUUIyQzBEeU9OVDJ0bU43M09LSHQxYVBKR0hsMG9sd0JSZ1ROeTZpdFRVNFRRYTdpU2gwdWhVbVBYbjVRcDBsMlItYnozZ3BwR2Rjd3B5bkgzQXh0eVFuQV9PTGR5cnNzWDRwNlgxcHRTZlBNaTh2NjJIMEFyRnAzTnlzRUV5OVdIZ1U0ZEZ4NTlxVVRrMzlNV1pHRFRIaDRDaTFFelZPdHdGamZueVQ4Rk1VUEVYNzEwb1lqQ3dVSUFaNTNIWC1VeFBjYW5EY3BuaXJ2dFBLMGxHVWM?oc=5"
   }
  ],
  "journal": [],
@@ -1100,6 +1100,7 @@
   "2bfffeb00aab": 1798557901.193812,
   "2c5fea8a1641": 1798464125.909236,
   "2c6db0156091": 1798610890.373272,
+  "2daf24cd4c4b": 1798702924.590019,
   "2dd9bc4f42e7": 1798470737.996515,
   "2de885a63c36": 1798562388.140419,
   "2e0c13696d91": 1798451317.307967,
@@ -1149,6 +1150,7 @@
   "433eae6351ed": 1798614218.365729,
   "439f8e83b411": 1798542279.450994,
   "441a06048776": 1798645350.674647,
+  "44c9e0e1f328": 1798702924.590019,
   "46f19b771290": 1798653887.836765,
   "471385a55100": 1798627417.822671,
   "48c486462d1c": 1798668269.082416,
@@ -3617,6 +3619,23 @@
     "state",
     "wang",
     "wyoming"
+   ]
+  },
+  "44c9e0e1f328": {
+   "t": 1798702924.590019,
+   "tk": null,
+   "w": [
+    "6",
+    "customer",
+    "deal",
+    "equipment",
+    "international",
+    "networks",
+    "signing",
+    "supply",
+    "surge",
+    "tejas",
+    "telecom"
    ]
   },
   "46f19b771290": {
