@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Reuters",
-   "t": 1798661780.427541,
-   "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
-   "ts": 1798660116.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1798662245.019189,
-   "title": "Hawkish Fed minutes reinforce case for more rate hikes (US10Y)",
-   "ts": 1798661999.0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXFSSUFXOFM5bnVrOFZTWFV2dFRBZWpzTk1fc194R3NkUzhhdi02OXFmazZSNk1tVnR1TXRVVU10Q0lCcmltTmxWZzUxVW94bGQxVlpOb1F6SVhLb0wyLTdMQVBxbndVUjBnM09UcDhGN0ZERnNFNzF0Um1xcUtmTFFtVTZ5dUE2clhtUUVLbUVlal8zVFVB?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1798663423.251828,
    "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
@@ -979,6 +961,24 @@
    "title": "Traders boost ECB rate bets, favour two more 25bps hikes in 2027|FJ",
    "ts": 1798715384.0,
    "url": "https://t.me/FinancialJuice/155172"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Kotak Neo",
+   "t": 1798716070.26493,
+   "title": "PANW Stock Price Today Hits All-Time High as Alphabet's AI Breach Fuels Cybersecurity Focus; Shares Climb 187% in 2026",
+   "ts": 1798713397.0,
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPS1ZNdTRwQV9FYzhFbFBtYUlaUzZXWVZYYlR0OC01Q2hDOFRGTUltV0E4dk44M191am5FUHdud3IwY1JvbDVpWmF4WVYteERrYnM2cnZRdkhONFI4empQSlg5N3A1TGxndVZ1TnN4UEtJbGlQT1JwSktWSGp1RGNQTmdKWkl4Z1JPbFZGbnBSVXpKQno1a011T0NteW9Kc1NIaVNRN3Qtd0k4eXhjTU82UjNEeXFwcUNHSkc1aklEbGxYZldBS3lMYW5UY1U3S0Q1X3JhT1RxTWFRRVZZYy1MbWVtUzJYc01QVV92c25ERlU2YUtXY01TaW5oNFQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "24/7 Wall St.",
+   "t": 1798716070.26493,
+   "title": "Jim Cramer Has a 4-Word Investing Rule That Helped Nvidia Investors Capture an 800% Rally",
+   "ts": 1798715820.0,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYWh6Wkt0WDYzTTg5MGxLbWM5TS00WmVEY1RIU0tzMHJRcE1UbWNDZ0lMb3laRWowQU91OXZCOC1NLXJxNWNfOHE2UTRaRWhUbVF6LUFraXo5Ty1qYjVXalNRQkctd2tYOGNYd3BzSHVlemJDal9aeG90RkpENjhIc3oyRV9LM1lVSm1xcV9mdlpqeEkwUkNFeDJjdHJOaFZCMmNiMUJOc2JidkQ2OTZ2X0tlcHdJazhULW5ObmhteUtsMXcyQmd3X3BhTTA?oc=5"
   }
  ],
  "journal": [],
@@ -1117,6 +1117,7 @@
   "2f94d9ba70d0": 1798468811.386404,
   "3051398c377f": 1798528369.818522,
   "307bd9f1e6a2": 1798551941.846029,
+  "3158e832b296": 1798716070.26493,
   "3158fdb4bdf3": 1798616631.42201,
   "32014d4634f6": 1798713424.099763,
   "32dde0be14d8": 1798701182.010846,
@@ -1514,6 +1515,7 @@
   "efb5bd77aa1f": 1798470737.996515,
   "efdaa45fabb6": 1798701182.010846,
   "efef1bfe7dd2": 1798663822.257001,
+  "f104e8939973": 1798716070.26493,
   "f1b5c4e07859": 1798619427.667342,
   "f258778b4334": 1798575195.811693,
   "f26c79c2098e": 1798663822.257001,
@@ -1537,6 +1539,7 @@
   "fc9e09778a9f": 1798493552.085094,
   "fd2d65e2b187": 1798469208.110612,
   "fd805bf379f3": 1798568275.076709,
+  "fd9af5f8b96f": 1798716070.26493,
   "ff61e824ee09": 1798661274.897993
  },
  "news_sigs": {
@@ -3145,6 +3148,25 @@
     "returns",
     "semiconductor",
     "stumble"
+   ]
+  },
+  "3158e832b296": {
+   "t": 1798716070.26493,
+   "tk": null,
+   "w": [
+    "4",
+    "800",
+    "capture",
+    "cramer",
+    "has",
+    "helped",
+    "investing",
+    "investors",
+    "jim",
+    "nvidia",
+    "rally",
+    "rule",
+    "word"
    ]
   },
   "3158fdb4bdf3": {
@@ -9066,6 +9088,27 @@
     "trading",
     "tsmc",
     "year"
+   ]
+  },
+  "f104e8939973": {
+   "t": 1798716070.26493,
+   "tk": null,
+   "w": [
+    "187",
+    "2026",
+    "all",
+    "alphabet",
+    "breach",
+    "climb",
+    "cybersecurity",
+    "focus",
+    "fuels",
+    "high",
+    "hits",
+    "panw",
+    "price",
+    "time",
+    "today"
    ]
   },
   "f1b5c4e07859": {
