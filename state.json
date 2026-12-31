@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "TOKENPOST",
-   "t": 1798719468.526534,
-   "title": "Oil Tops $100 as Fed Rate Hikes and AI Fears Shape 2026 Markets",
-   "ts": 1798717042.0,
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42eXk1MmZVWFRlRUk1ZF9RcURwWVFqQ2ctOEpEN0Y3dl9KTWhERkp4SmNEUnpuQ0xQU0YxNTZwN2ZQNEFSbWJ0ZEY0QkVTN3pUSzVSYk51ek02dw?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 8,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "Spot Gold is set to fall more than 16% in 2026, its worst year since 2013 |FJ",
    "ts": 1798742098.0,
    "url": "https://t.me/FinancialJuice/155200"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798742772.850135,
+   "title": "Why More Fed Rate Hikes Don't Derail My Bullish 2027 Outlook (SP500)",
+   "ts": 1798742407.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcDhYT29fWUdIMWRLYVBPMEpOMDBDZ2pPSG1sS2hINU96MWZhbGx1Slk5UXlVeHZpb1EtOXllSlpNa3M1UG5xaU1iMUZGVzcwOUVxaUZzYzZfQWtGQW9PWDFRWkRWOFZrQlowU19nS3BfMWJPSnZyWHVRbDY2dmJIZEZ0WkZBSnZuS0VpUUxPWTMyTkdCV0oxejQ1XzRqaU5WU2c?oc=5"
   }
  ],
  "journal": [],
@@ -1453,6 +1453,7 @@
   "a5621670ad2f": 1798635109.477349,
   "a5b38701855c": 1798565448.558822,
   "a667d2454bea": 1798730145.097951,
+  "a69e023b9e61": 1798742772.850135,
   "a756ff63e6a3": 1798722625.845576,
   "a77116df583b": 1798463597.55267,
   "a7de68e35d7e": 1798619427.667342,
@@ -8265,6 +8266,23 @@
     "essilorluxottica",
     "one",
     "year"
+   ]
+  },
+  "a69e023b9e61": {
+   "t": 1798742772.850135,
+   "tk": null,
+   "w": [
+    "2027",
+    "bullish",
+    "derail",
+    "don",
+    "fed",
+    "hikes",
+    "more",
+    "outlook",
+    "rate",
+    "sp500",
+    "why"
    ]
   },
   "a77116df583b": {
