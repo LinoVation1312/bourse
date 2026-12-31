@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 8,
-   "src": "financialjuice (Telegram)",
-   "t": 1798727541.638704,
-   "title": "Freeport shares surge 12% at open; Southern Copper gains 6.3% · 09:31 ET Metal · US Stocks|FJ",
-   "ts": 1798727476.0,
-   "url": "https://t.me/FinancialJuice/155178"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +970,15 @@
    "title": "US Equity Indexes Fall Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban",
    "ts": 1798748834.0,
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa09DRHVpblZ5bGNCY2JJX3lDMXhNN1d1VURVWGhfVEpBcTVUMGVHVE5WWXV4VXRKNGdHMGludkpqMjZOck1PS1ZMSW9KMDI0VkQxY1FocF9VekRRd2RwU1lodThLZWZLaWU1aXlXZHB5VmVHRDhiVVFQTHVtTUZwOFN3LWE1WVJtQ2RzSGY1Qkxsd2pWX2ozY2VxblNrTVhjZlFUTGxndTB3bFNEb1ZFaXVUSXNlUDU3QnM4S2pQMmZKUm95Sml2MFhIdFk5b1k?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CEO Economy",
+   "t": 1798749775.692983,
+   "title": "10-year Treasury yield hits 5.17%, highest since 2001, as Iran war fears rattle Wall Street",
+   "ts": 1798748734.0,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0pDZHBkcGQ5Y2kzUWV2OWFIeElYMTJtQ0k3cDF3dDhnOW1SdF9ncEpwbWpxSFlTVHZRTy0wUWQzZ2I3S1A4UXRmbHFVYkZhZ0E0aktzSlhNN2VGS2gxNUgwT0p0ejJJV2FkcE5KZE0zbld4el9RWndNYUlNaGtoRER1MXhqWUJTYzJXaWhucWF5ZXo4c05XcGZIaS1Nc0h0eWc?oc=5"
   }
  ],
  "journal": [],
@@ -1500,6 +1500,7 @@
   "b3ec2331bb54": 1798615763.021135,
   "b44eca3d09f6": 1798643582.770539,
   "b46791f14ad7": 1798709807.934376,
+  "b495a2a008fa": 1798749775.692983,
   "b4aa0d54a74a": 1798574105.428567,
   "b52f96757e64": 1798645350.674647,
   "b5e3ef1a6344": 1798653887.836765,
@@ -1563,6 +1564,7 @@
   "cc125634b897": 1798637918.284432,
   "cc39041d9914": 1798663423.251828,
   "cc57e0238341": 1798577716.14939,
+  "cd6a11ca008f": 1798749775.692983,
   "cd9ede797303": 1798637918.284432,
   "cdd9d56bf433": 1798730145.097951,
   "cdf88e282561": 1798559813.688893,
@@ -9900,6 +9902,28 @@
     "proofpoint",
     "sterlington",
     "varonis"
+   ]
+  },
+  "cd6a11ca008f": {
+   "t": 1798749775.692983,
+   "tk": null,
+   "w": [
+    "10",
+    "17",
+    "2001",
+    "5",
+    "fears",
+    "highest",
+    "hits",
+    "iran",
+    "rattle",
+    "since",
+    "street",
+    "treasury",
+    "wall",
+    "war",
+    "year",
+    "yield"
    ]
   },
   "cd9ede797303": {
