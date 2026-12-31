@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "MarketWatch",
-   "t": 1798658283.72722,
-   "title": "Fed officials backed December rate hike and signaled support for future increases after inflation ’stalled,’ minutes show",
-   "ts": 1798657800.0,
-   "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Investing.com",
-   "t": 1798658283.72722,
-   "title": "Musk denies Anthropic blocked SpaceX and Tesla, calls relationship \"very good\"",
-   "ts": 1798657360.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVC1xNVNkOFRJbTVEUU1mcUs5QUd2U3dKQUFEWDMwNU5TeUFTWHNnRVRYNGVva3RkYzZCNEU1X2NETDZXcmZIRElUczVLWW1lTTZRbm96MENmYW5IeWtTUDgwTm9qVUFQcW9XYm9ZVWdjOEJUYnQ1MzI1QS1EOUk4M3lzT3RIbkRsVTZfYlQxYTJ3VXhEQUJfUlhaa2VqeWJ5aWFmVVpKZjBjaHZ6ZGxpSmVKaFRMUEIyXzZlMDl4TVlmZw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798658689.052705,
-   "title": "HEICO (HEI-A) Gained 19.16% but Trailed Berkshire by $35.70 on a $1,000 Investment",
-   "ts": 1798657731.0,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkdRZXUyQ3ZDazdEV19vUTItUGpRcmhxYzMwQ2hWM0RrdGI3OUlqb2c1aWVvcDllVG5GLTUtdkN6M2pzWTdORlBHbE1IVnBZYzFveXZiZXBaZGhaVHphQkFXXzM0NUFNZldwV0xYbEV0TnJ1SkpNVGNNLS1ucVcxWUlJdHNjNDV5ZG1iS2ZjaUg?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Seeking Alpha",
    "t": 1798659084.596111,
@@ -979,6 +952,33 @@
    "title": "PG Electroplast Shares Fall 4% as US Copper Tariffs Trigger Selling",
    "ts": 1798710087.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMmZ3ZHZ6QTlIcmF3TU0xV0plQVRFYmJySmpuOVQ5SWRTX0NQb2xZbW1oNmJ6YmVjd2JydmJZX1Q5d3dKLXlYUUFRLTZyYzBJWVIwZ1V6Sml4YUVCX214am8wcjF5TTZBWU1EeEdRVmFZTjdsRnB5VzlGQUZWcHlPb3RyaVZhdWZZZ0dneDlOQ2lmdG4xUExIcXJMbGQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Reuters",
+   "t": 1798713424.099763,
+   "title": "Trump hits refined copper imports with 15% import tariff",
+   "ts": 1798712026.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1798713424.099763,
+   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "ts": 1798713264.0,
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "www.marketscreener.com",
+   "t": 1798713424.099763,
+   "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
+   "ts": 1798713096.0,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZjVpbTYwdEhmX1NacjR1dURiS191aFd6OGRvUE15TDhzTXZpcXk4bEwySE9FRXY2dHhhc1pKcjhKa2h1RVJtM3BYQTJmWnBpbkliYWZkTXhmVElUVUpQNEJldnZxbjlQTExwNnN4WEp6ZVdwekxQMFpaQ2FvQVN5QlVNTFkxUzVEeFhhYzhwRmU3Y2h1eGl5WWp6NUJjdFdBVUxJWG5iaVVwRHJScjM0S05mX2ZwcEZUbUlVWUFrZ21XZw?oc=5"
   }
  ],
  "journal": [],
@@ -1116,6 +1116,7 @@
   "3051398c377f": 1798528369.818522,
   "307bd9f1e6a2": 1798551941.846029,
   "3158fdb4bdf3": 1798616631.42201,
+  "32014d4634f6": 1798713424.099763,
   "32dde0be14d8": 1798701182.010846,
   "330e1e92d115": 1798466227.987169,
   "335013349979": 1798561560.4527,
@@ -1158,6 +1159,7 @@
   "441a06048776": 1798645350.674647,
   "444245a874ae": 1798704122.882183,
   "44c9e0e1f328": 1798702924.590019,
+  "46b947958fac": 1798713424.099763,
   "46f19b771290": 1798653887.836765,
   "471385a55100": 1798627417.822671,
   "48bf4636024e": 1798705020.372308,
@@ -1420,6 +1422,7 @@
   "c724bdad7f38": 1798525219.547813,
   "c77015645fba": 1798525219.547813,
   "c8439df548f9": 1798635109.477349,
+  "c85514c6d0ea": 1798713424.099763,
   "c8ad424d8f38": 1798532420.90272,
   "c8cfe4619a8c": 1798705020.372308,
   "c9211e18bbfc": 1798654632.986916,
@@ -3114,6 +3117,27 @@
     "since"
    ]
   },
+  "32014d4634f6": {
+   "t": 1798713424.099763,
+   "tk": null,
+   "w": [
+    "5",
+    "6",
+    "annual",
+    "biggest",
+    "gain",
+    "heads",
+    "iran",
+    "jump",
+    "major",
+    "oil",
+    "prices",
+    "strikes",
+    "trump",
+    "weighing",
+    "years"
+   ]
+  },
   "32dde0be14d8": {
    "t": 1798701182.010846,
    "tk": null,
@@ -3766,6 +3790,20 @@
     "surge",
     "tejas",
     "telecom"
+   ]
+  },
+  "46b947958fac": {
+   "t": 1798713424.099763,
+   "tk": null,
+   "w": [
+    "15",
+    "copper",
+    "hits",
+    "import",
+    "imports",
+    "refined",
+    "tariff",
+    "trump"
    ]
   },
   "46f19b771290": {
@@ -7754,6 +7792,20 @@
     "permit",
     "really",
     "spacex"
+   ]
+  },
+  "c85514c6d0ea": {
+   "t": 1798713424.099763,
+   "tk": null,
+   "w": [
+    "announces",
+    "copper",
+    "imports",
+    "miners",
+    "refined",
+    "rise",
+    "tariffs",
+    "trump"
    ]
   },
   "c8ad424d8f38": {
