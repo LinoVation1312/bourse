@@ -263,33 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "PrimeXBT",
-   "t": 1798723042.260974,
-   "title": "Wall Street stays bullish on Micron for 2027 after its stock fell 42% from June highs",
-   "ts": 1798722126.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOEJ5VnVGdjNkOEpEU3p0eXZ1OUswMVEtZTRTYTljQjlzTlA2SUdjX0NoV19QRXlRUDc0NTFZNmxqRklwNGdhZEpkVUwtc0tDSmIyXzBCYjVlbU9NWTZEUXcxczFQN2JOOTE0cTUxMFVtRjA0WGJIWmR1SXVHNnpRYmFlS3pIQnp2dzNxWkZrTkx4U3hOYUdMZE1xRW5qNWtTa0xEQ3FDdjRDclhDdnlz?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1798723530.863475,
-   "title": "The Fed Expects To Miss Its Target Until 2029 - Why Wait To Raise Rates?",
-   "ts": 1798722300.0,
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMmxuTDZ3WGNGaW50NExoN2YzV1B5UGd6Y1ZQZk10M0lYS0h6b2dlM241NkJOQUVRdlBRa0tJTU1ZN01UOEREdk9iNE5ZZ2ZXTUZORFRfUmU3aEVaY005aGFleVhjZlB2QXRSY2sxQ2g1aS1oRE52M0taTVgzRGl6Y2hXeGpMc3UxN1dJNlkwb21veDhyM0hSeGd2dFZtcHVFandHV2ZQUEM3dw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "RealMoney Pro",
-   "t": 1798723530.863475,
-   "title": "Trump’s ‘Surprise’ Copper Tariff: 8 Key Items Shaping the Stock Market Thursday",
-   "ts": 1798722960.0,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTlsWlZCM3RxaWQtVkJWQWNlUW1EaFlYLS1tSEtrd2dydUJQU3QwMGdIUjZsVGNuZmJhQ25WdFpJT1doNmJxZ2J5bExndkhBZGFXS25FdC1naWhENkFCdmJDbVVkamVyMFdhTldpbzRMUEp6YXlMSkMwN0FMa1ZkZDk2TWQzOUFKSVh4aENhMzloV1Bxd1pPSDRheDNTX2hDX2V1MTlGa0lsNTBpM05rZA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1798723530.863475,
    "title": "Is a Stock Market Crash Coming After the Nasdaq's 16% Slide?",
@@ -979,6 +952,33 @@
    "title": "Why Is the US Stock Market Falling Today? Dow Drops 600 Points as Oil Prices Surge on Iran Tensions",
    "ts": 1798744886.0,
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdE5xLVh6Z3A3YWFRdHZJcC1zaDBjeDk5Uzk0Y2hfNkJlX3RyN29fQThtajBHNGRoT093cUVjdktvc1RJR2x2aVJkZVptTURQM2tncDh1NWNsLTNIcXpnZVpTSFdHV3lWZXk4WHpybUJXLWtWTE9tU2UyaXdha3FoMQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1798745819.113685,
+   "title": "NYMEX WTI crude futures settle at $80.87 a barrel, up $4.51, 5.91% |FJ",
+   "ts": 1798745489.0,
+   "url": "https://t.me/FinancialJuice/155202"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1798745819.113685,
+   "title": "US natural gas futures fall around 27% in 2026, its worst year since 2023 |FJ",
+   "ts": 1798745639.0,
+   "url": "https://t.me/FinancialJuice/155206"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1798745819.113685,
+   "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
+   "ts": 1798738699.0,
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5"
   }
  ],
  "journal": [],
@@ -1082,6 +1082,7 @@
   "1be61b563091": 1798441277.567358,
   "1be85fd2b2ea": 1798648631.667767,
   "1c490decdc5d": 1798661274.897993,
+  "1c4fee3f8372": 1798745819.113685,
   "1c80599aefcb": 1798665233.189544,
   "1c95ed94ce55": 1798614218.365729,
   "1cdeb5b7c9ef": 1798568924.082756,
@@ -1507,6 +1508,7 @@
   "bb4af22c7d3f": 1798460925.0286,
   "bb4c4ba38259": 1798733186.071124,
   "bb73537b3516": 1798549162.801552,
+  "bbf16f05fa8a": 1798745819.113685,
   "bc03160efdc3": 1798725502.077126,
   "bc7a742b4c63": 1798735516.325391,
   "bd3596f3cdff": 1798640362.91291,
@@ -1532,6 +1534,7 @@
   "c60acae26a0d": 1798707621.033795,
   "c65105051905": 1798645778.09055,
   "c6bbcf1bf6bc": 1798455594.212419,
+  "c6f35db228b6": 1798745819.113685,
   "c724bdad7f38": 1798525219.547813,
   "c727f7581349": 1798723530.863475,
   "c77015645fba": 1798525219.547813,
@@ -2741,6 +2744,23 @@
     "rattle",
     "tesla",
     "win",
+    "year"
+   ]
+  },
+  "1c4fee3f8372": {
+   "t": 1798745819.113685,
+   "tk": null,
+   "w": [
+    "2023",
+    "2026",
+    "27",
+    "around",
+    "fall",
+    "futures",
+    "gas",
+    "natural",
+    "since",
+    "worst",
     "year"
    ]
   },
@@ -9077,6 +9097,21 @@
     "still"
    ]
   },
+  "bbf16f05fa8a": {
+   "t": 1798745819.113685,
+   "tk": null,
+   "w": [
+    "back",
+    "copper",
+    "imposes",
+    "jump",
+    "oil",
+    "pull",
+    "reuters",
+    "tariffs",
+    "trump"
+   ]
+  },
   "bc03160efdc3": {
    "t": 1798725502.077126,
    "tk": null,
@@ -9442,6 +9477,24 @@
     "mount",
     "state",
     "top"
+   ]
+  },
+  "c6f35db228b6": {
+   "t": 1798745819.113685,
+   "tk": null,
+   "w": [
+    "4",
+    "5",
+    "51",
+    "80",
+    "87",
+    "91",
+    "barrel",
+    "crude",
+    "futures",
+    "nymex",
+    "settle",
+    "wti"
    ]
   },
   "c724bdad7f38": {
