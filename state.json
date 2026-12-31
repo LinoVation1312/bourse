@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 7,
-   "src": "financialjuice (Telegram)",
-   "t": 1798657857.739971,
-   "title": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation Fed minutes: Participants also noted downside risks from a reassessment of tech-sector prospects, financial market volatility, and geopolitical developments|FJ",
-   "ts": 1798657284.0,
-   "url": "https://t.me/FinancialJuice/155080"
-  },
-  {
-   "kind": "info",
-   "score": 7,
    "src": "Seeking Alpha",
    "t": 1798657857.739971,
    "title": "SpaceX: A $2 Trillion Losing Bet On The AI Bubble (NASDAQ:SPCX)",
@@ -979,6 +970,15 @@
    "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
    "ts": 1798707545.0,
    "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance UK",
+   "t": 1798709807.934376,
+   "title": "Brokers forecast Nvidia stock will rocket 60% in 2027. Are they mad?",
+   "ts": 1798707240.0,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3RnNVlBUDJndnFZQWdvSjNhWDB1cnhuMkZzc3hmWjlYVGxjRzM3VFF0UEJ1RUxwTlpiVFpwMkhZRkJNelM0YmozYUpmOFdqX1RVTFVvUmlHWWM1bVpKcloycW5rYjdtOFdLVzNJMF9uZDBfNGdaRHlhZ1ROT1pMS2pNeXhzcVl5bUx4Z0tB?oc=5"
   }
  ],
  "journal": [],
@@ -1377,6 +1377,7 @@
   "b39a2542642b": 1798561067.929834,
   "b3ec2331bb54": 1798615763.021135,
   "b44eca3d09f6": 1798643582.770539,
+  "b46791f14ad7": 1798709807.934376,
   "b4aa0d54a74a": 1798574105.428567,
   "b52f96757e64": 1798645350.674647,
   "b5e3ef1a6344": 1798653887.836765,
@@ -7124,6 +7125,21 @@
     "settlement",
     "short",
     "term"
+   ]
+  },
+  "b46791f14ad7": {
+   "t": 1798709807.934376,
+   "tk": null,
+   "w": [
+    "2027",
+    "60",
+    "brokers",
+    "forecast",
+    "mad",
+    "nvidia",
+    "rocket",
+    "they",
+    "will"
    ]
   },
   "b4aa0d54a74a": {
