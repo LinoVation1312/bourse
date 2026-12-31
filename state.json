@@ -262,60 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798714212.352498,
-   "title": "SOLAI agrees to sell 95% stake in Ethiopia crypto mining data center for $800K",
-   "ts": 1798714013.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS2Q4M3dkaC1kdElCRUdFOUFFM3pnQ2JHVXE4U0NQWWt0ZnVzY3ZVT3NLNlFIeGEybHZUQ0V4d1o1NXlDOTRwWk1hQWQ1WmZQNnYzZUpfZjNTSkpPZFpuVjlmTnRncjZid3ZTc1Nzamtad0ZEQlE3OWN1bW5JWHZhZE9Jb2V3emFZSXBZX0RzeHQ0bmZ3aEFraFVwc3VLRHFpYXN0S0pKZTk1bk90ZmcxdkxTOTY?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "Yahoo Finance",
-   "t": 1798714590.550642,
-   "title": "Bitcoin Climbs Back Above $51,000 Hours After Fed Minutes Point to More Rate Hikes",
-   "ts": 1798713915.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdE5NNzNLSS1LdEpmN2RHOWg0WEtwdUVCM1VDWGI5UWxUTFZHeTFBLUk3Y2NybnhBbFowYWZLSlQ5S3hmZGxiVmJwYThubXhaVFRBVTNwVjB5eXJmRFlBUGRDUWxLRTZFLWt5MGZUd0VsQm16N2lwYTlvdXBJR0hmYWlTSC1sdDIwZGg0OXlaYmtlQkZMTDNSRA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Dailyhunt",
-   "t": 1798715130.146299,
-   "title": "Cupid shares crash over 44% in two days, stock hits 5-month low after F&O debut - explained",
-   "ts": 1798711741.0,
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZGlCT0o3ZU50aHJHMm9xMm9YcW1vN0U5WlV5VFUzY3JyMHVpelNMTHhmNllXeEZUX3E3amtuNVNNNENSUEktMXJHbTMzdkdGeGVUT09YS0xIVEVpM1pzd2wxZ0xzYWo5Y3huVXNMVWprNTBOaGlLMlBOQW8yd2hVRTBHSjVnNlg5ejN6NGdPcDI0QklBUEVSaUljSkduRmpkLVdVX1I4YXhvX1AzSXdLbUZTT1R5SjYzZm5jYTRzOE40MGdVYWY5RDBPVU5vdmJYQlgzVXVnUWFaVEI5SkpiclBZNU1vS0d4RDEzazYyeURrNXFpVmVOZTF3?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1798715628.16765,
-   "title": "AM Markets Need to Know: Fed minutes, copper tariffs, and more",
-   "ts": 1798715444.0,
-   "url": "https://seekingalpha.com/news/4687801-am-markets-need-to-know-fed-minutes-copper-tariffs-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "marketscreener.com",
-   "t": 1798715628.16765,
-   "title": "Copper Stocks Rise Pre-Bell After Trump Imposes 15% Tariff on Refined Copper Imports",
-   "ts": 1798715001.0,
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcG55T1pONFBWX1ByV2hLTkxtUVV2ajJmUzFaYTMtX2xvN3ZGTE5tS0dsQm1FQ3dUXzhhREZYTTNuTzdMajNMbWVGVGVuNHF6U083WmhpTi1xd2RCR0RFdXd5NmlvUjlNMGFuNXBBQWhhQnNsMUpvSWp4WFRVbmprckw2VW1IS3JGN0dTOVltajFZY0VwczFjajdkMndKdjIxNjdnTjQtQjc5V05hTmlYcHJCdWt3WUp0WVpmV0ZQRnRGbm84elNVMjVhNDFmV1BackE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1798715628.16765,
-   "title": "China’s President Xi: China oil prices and CPI remain basically stable|FJ",
-   "ts": 1798715371.0,
-   "url": "https://t.me/FinancialJuice/155171"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
    "t": 1798715628.16765,
@@ -979,6 +925,60 @@
    "title": "Trump Announces 15% Tariff on Refined Copper",
    "ts": 1798735392.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-announces-15-tariff-on-refined-copper-video"
+  },
+  {
+   "kind": "neg",
+   "score": 7,
+   "src": "Bloomberg",
+   "t": 1798736928.290976,
+   "title": "Crude Rises, Yields Surge, and Stocks Stumble Ahead of Final Trading Day for 2026",
+   "ts": 1798734264.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/bloomberg-surveillance-12-31-2026-video"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Schaeffer's Investment Research",
+   "t": 1798736928.290976,
+   "title": "Middle East Tensions, Surging Crude Trigger Stock Market Stumble",
+   "ts": 1798736653.0,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckFRTXg4M256bVVZZjF1aWN4eE9jN3BwY1ZTeXJzXy1MZ2lnQm0zWEsxTVIwUHNIVHJfNFJvMjMzWUhJWFlwamh0UG1nU29oNW9jQnpob2pFSlZwYmd0Y3VtbmxIbS15OE5hdUdBb3AtV0hkQ3YwME4tenoybzBYYkFnMXltZzFsTENOUkppOE04aDA1bkd6Zl8tUVpIRGo0MmFHcEJSNzRvS1pZc3otRDhwaEFobTQ2LXdHTDZDR0FhQQ?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798736928.290976,
+   "title": "Red Cat Slides 5% as a Shareholder Lawsuit Deadline Nears, Leaving the Drone Maker Down 73% in 2026",
+   "ts": 1798736072.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaHh0bTllVm4wdEY2c0hlQ09qbWZVWXlPLWkwVHBrVmkyaDY4MGxCUzZsNTdFSEZOcUlDUDZkY3dpWktyLVFQSkxKYkZjdUZpSXM2b3ZDUG85QlNhMFI1Rm1DVVJJeUpGdHJzdWtnZGVITmt3ZkVvZWY4bFV3SmtNRVcwclJsWmtuazZZcHU3WU9ucmFBZzAxTg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "financialjuice (Telegram)",
+   "t": 1798736928.290976,
+   "title": "US 30-yr fixed rate mortgage averages 7.25% in Dec 31 week vs 7.21% prior week - Freddie Mac |FJ",
+   "ts": 1798736447.0,
+   "url": "https://t.me/FinancialJuice/155195"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798736928.290976,
+   "title": "China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives",
+   "ts": 1798736157.0,
+   "url": "https://seekingalpha.com/news/4687856-chinas-response-to-export-controls-is-a-wild-card-but-ai-demand-unchanged-ives?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Financial Express",
+   "t": 1798736928.290976,
+   "title": "Why are Anthropic shares falling? SpaceX-Grok controversy, hacking fears weigh on AI firm",
+   "ts": 1798734040.0,
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbHNuOUlpODR0em53QmpDc2E0WHk0ZDk3c01RdTJ5LWgzUTRxQmJTVVRoa1lmOGdER25KUmZSa19ZTDRJNGRxdXpKMzdva2tYd21lMlNJUUdUOXdrTUVmLU03dXV3aEY0NFVyQlZ3d3lKVER5T1V0aXQwSVU4emxJUEtnLXJmTlY0aGM0bTU0ZHZfSGtMMFVZVmxHMGlqSmhscXR6bDVZNExBV1BWNTFEVzE3c2JWdzdTNGt1R1VVeDRiZjlQUEtlUVFEUFhSTDBET0NGWjlNLXFxSjN4LVY1aDRjWDlDQdIB7AFBVV95cUxOeXRYbm1icTd4SmtUZlQwQUNHTlNoRGFwX0xxOEdxcTZORXcwamN4b1IzWFg4d2pveXZtN2dUd3Z3ZkZadEs4VmN4Z2ItTkpTb2VBRURkcndDemx4MWhiRTBmR0NpOGNUQW1uYnpKMnhHaEFLZDVIWUZrMG9MWDkwLXNtMk1UWTYtUlFHeXNKTHU5QWdUZnlGX2JMLXdpRzkwSUxmZ3BOVnZhVUgyQV9ZNG1WVlc3c3RjWl8zTkQ3UmQ2VnpvTGpaTGxtSGZSa3Y3eThZM2drTjc4MFQzTGdXaWxkRUE5NWR4c2doaA?oc=5"
   }
  ],
  "journal": [],
@@ -1115,6 +1115,7 @@
   "292283635d2e": 1798652156.554874,
   "296638165196": 1798701182.010846,
   "29fef99a3bcd": 1798663024.664993,
+  "2a55a5b67eb8": 1798736928.290976,
   "2a5b398dab7e": 1798646643.19407,
   "2a7da6643eec": 1798728655.041102,
   "2acd3bc5984f": 1798730145.097951,
@@ -1186,6 +1187,7 @@
   "4306bff5d8b7": 1798724719.340089,
   "433eae6351ed": 1798614218.365729,
   "439f8e83b411": 1798542279.450994,
+  "4410248979cf": 1798736928.290976,
   "441a06048776": 1798645350.674647,
   "444245a874ae": 1798704122.882183,
   "44c9e0e1f328": 1798702924.590019,
@@ -1336,6 +1338,7 @@
   "7d88468bd556": 1798706088.432906,
   "7e5c4f67b628": 1798657857.739971,
   "7e7c22f3c183": 1798697553.403441,
+  "7e7c76531aab": 1798736928.290976,
   "7fb026103b3b": 1798477560.617182,
   "7ffa3c9d285e": 1798571668.893774,
   "8087246154d3": 1798578679.94325,
@@ -1433,6 +1436,7 @@
   "a1a751877921": 1798660246.008687,
   "a20931029dbc": 1798714590.550642,
   "a21f32aab0ab": 1798450924.683684,
+  "a27f3eaf4cce": 1798736928.290976,
   "a307a9759079": 1798657317.814391,
   "a321f114f0f9": 1798642531.539172,
   "a32274419565": 1798575195.811693,
@@ -1500,6 +1504,7 @@
   "c251eda4a16b": 1798443704.698053,
   "c25f121f6d02": 1798644972.438266,
   "c2a0f6243c02": 1798663423.251828,
+  "c39fad39e674": 1798736928.290976,
   "c43f52bc7e93": 1798661274.897993,
   "c4e4f7e7a224": 1798564623.404779,
   "c5d14067b9dc": 1798662245.019189,
@@ -1578,6 +1583,7 @@
   "e27070236877": 1798563560.102032,
   "e3ee59551fc3": 1798615763.021135,
   "e3f6283b3eb9": 1798663822.257001,
+  "e57b1565dfd0": 1798736928.290976,
   "e5f5d081f4cf": 1798439314.066546,
   "e64511f0264a": 1798645350.674647,
   "e65ddcac5db6": 1798697553.403441,
@@ -1606,6 +1612,7 @@
   "efef1bfe7dd2": 1798663822.257001,
   "f104e8939973": 1798716070.26493,
   "f1b5c4e07859": 1798619427.667342,
+  "f1cee084b979": 1798736928.290976,
   "f258778b4334": 1798575195.811693,
   "f26c79c2098e": 1798663822.257001,
   "f2a9c7142ae9": 1798697553.403441,
@@ -3219,6 +3226,22 @@
     "nov",
     "november",
     "turkey"
+   ]
+  },
+  "2a55a5b67eb8": {
+   "t": 1798736928.290976,
+   "tk": null,
+   "w": [
+    "but",
+    "card",
+    "china",
+    "controls",
+    "demand",
+    "export",
+    "ives",
+    "response",
+    "unchanged",
+    "wild"
    ]
   },
   "2a7da6643eec": {
@@ -6541,6 +6564,25 @@
     "trump"
    ]
   },
+  "7e7c76531aab": {
+   "t": 1798736928.290976,
+   "tk": null,
+   "w": [
+    "2026",
+    "5",
+    "73",
+    "cat",
+    "deadline",
+    "drone",
+    "lawsuit",
+    "leaving",
+    "maker",
+    "nears",
+    "red",
+    "shareholder",
+    "slides"
+   ]
+  },
   "7fb026103b3b": {
    "t": 1798477560.617182,
    "tk": null,
@@ -7952,6 +7994,22 @@
     "under"
    ]
   },
+  "a27f3eaf4cce": {
+   "t": 1798736928.290976,
+   "tk": null,
+   "w": [
+    "2026",
+    "ahead",
+    "crude",
+    "day",
+    "final",
+    "rises",
+    "stumble",
+    "surge",
+    "trading",
+    "yields"
+   ]
+  },
   "a307a9759079": {
    "t": 1798657317.814391,
    "tk": null,
@@ -8961,6 +9019,26 @@
     "tesla",
     "train",
     "used"
+   ]
+  },
+  "c39fad39e674": {
+   "t": 1798736928.290976,
+   "tk": null,
+   "w": [
+    "21",
+    "25",
+    "30",
+    "31",
+    "7",
+    "averages",
+    "dec",
+    "fixed",
+    "freddie",
+    "mac",
+    "mortgage",
+    "prior",
+    "rate",
+    "week"
    ]
   },
   "c43f52bc7e93": {
@@ -10015,6 +10093,20 @@
     "wavers"
    ]
   },
+  "e57b1565dfd0": {
+   "t": 1798736928.290976,
+   "tk": null,
+   "w": [
+    "crude",
+    "east",
+    "market",
+    "middle",
+    "stumble",
+    "surging",
+    "tensions",
+    "trigger"
+   ]
+  },
   "e5f5d081f4cf": {
    "t": 1798439314.066546,
    "tk": null,
@@ -10471,6 +10563,22 @@
     "return",
     "today",
     "what"
+   ]
+  },
+  "f1cee084b979": {
+   "t": 1798736928.290976,
+   "tk": null,
+   "w": [
+    "anthropic",
+    "controversy",
+    "falling",
+    "fears",
+    "firm",
+    "grok",
+    "hacking",
+    "spacex",
+    "weigh",
+    "why"
    ]
   },
   "f26c79c2098e": {
