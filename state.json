@@ -262,42 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "www.marketscreener.com",
-   "t": 1798666567.695894,
-   "title": "US Equity Indexes End Lower as Fed Minutes Signal Further Rate Increases",
-   "ts": 1798666215.0,
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVMyUXNYUVd4b2h6cEVoRXkxRTBITmxPNE1zeHBXb1BxTzNYaGVXZ196XzVPdlJHR1l3aWczamdaODJtY3IxZ2hjbGZ6LXNiSWNfVUtkYWtIa1gtLVphUWdFSW90Q0JEZnI1WkwxalE3cWtRRXdGOVRCZzlfRk1EWEVfMXpTLWxiY1hQc2d2RlhnWEE0dzYyaVJFaUR6V3hfQVROTlZaMFZBa3JrbHlLVVZLbnMxY3VfN0czVEtVdjhrZjQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Around Prague",
-   "t": 1798668269.082416,
-   "title": "Fed Minutes: Almost All Officials See More Rate Hikes Likely, a Couple Weighed a Half Point",
-   "ts": 1798664915.0,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQzlJc254YmZteU1lOUNzQU9jSE9BWDVIM1M1cU9Oa2RaNFFuMUE2Nll6NDNMdUlpTklRZXppN0NJeXU0cTdVN20yRHhHcnRoS1FiN09hMHRMLTRjMXJIVHdQcDJFV3NxNjZGSEVucVVUUFQ2dEVfZ0FicmhLSEItR0NkVXI3ZVE2TTMwMjBGVDBLcnk2d3FDcTBJRloxd2RIbVJYcTJUZXNNNUkzeWhhYUUzQQ?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1798668269.082416,
-   "title": "NIST issues guidance on migrating to post-quantum cryptography|FJ",
-   "ts": 1798668094.0,
-   "url": "https://t.me/FinancialJuice/155096"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Investor's Business Daily",
-   "t": 1798668269.082416,
-   "title": "Dow Jones Futures: Market Rally At Critical Stage; SpaceX Falls On Anthropic Report, Palantir Breaks Out",
-   "ts": 1798667880.0,
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOTBWYXNNV1dPak03QzlWR25xc0hvMTE2OHNfVDFjR0RxMDhyWFk1ZGJXLUt4SzFnbzhVQ0tRWm5Gd3ByU281eTJKczdOcUI3cWFUNnNxUV9HMFNGSGdlRGhGT1pyVkpvS1Y5dGgtUmJTT0JST2RMU2xwemFOTDZlT2U2UjJSRXBmNXJxaTJ0Tjg4VW9Gcl9WbnVtSHA1VHdmZ2djeG1qMURKc0tMczdib0xlS1JHczRlN29iWDhPVzd5THEyeEU3bEhn?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Investing.com",
    "t": 1798668269.082416,
@@ -979,6 +943,42 @@
    "title": "Oil Tops $100 as Fed Rate Hikes and AI Fears Shape 2026 Markets",
    "ts": 1798717042.0,
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42eXk1MmZVWFRlRUk1ZF9RcURwWVFqQ2ctOEpEN0Y3dl9KTWhERkp4SmNEUnpuQ0xQU0YxNTZwN2ZQNEFSbWJ0ZEY0QkVTN3pUSzVSYk51ek02dw?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 8,
+   "src": "Seeking Alpha",
+   "t": 1798720170.207861,
+   "title": "Three copper stocks earn bullish Quant ratings as metal futures surge on tariff outlook (CPER)",
+   "ts": 1798719638.0,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeHRyUlh5Qk5ta1B6dUt6Yy1hOFJwVnp6U3ZlYU5kaVFFVEJZaTRGdEVDZlNadDBsVFM3WEV3YXhXaXBWbWdjRlFrSDFtUC1YWmtFOW5NOEF3R0N2amhUbGZVQ3F6dG5yV2gxM1E0aFhuQ2ZSbzRtLVVyWURkSlpZbHFBTHJEWkpHZkU3Z1I5aDY0LXJzMDJXYkRnTzJ0aGp4OTQwcmVxVW9NUXFOM3p2YXg0QnYzeUVETUlrOVJNVnBsYkk?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "Investing.com India",
+   "t": 1798720170.207861,
+   "title": "BMO Capital comments on Trump administration copper tariffs and price surge",
+   "ts": 1798718084.0,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONHVnQjBPbTdpdU5RcHM3NnJBT1RyLXlIS1g1NV8wazY1cXk4RjdLU292a2dQNVNWckJ4VnNyck5sbklGNXRxZG5vYWRGQU5VaFpkVnF2anBTZDRDRlN5Yl9zUjJJQ2xndDhyVEg3aThJTmR5RktBdldqeGlyRG1QOHEydVhpcUU1eF9SUi1LTGJoWHRFN2tma0IxYVRLenkyakRURmNjb1BQQVVUZXhJNDAwWWpOMEV5dDN6S19zdUVmRE1SMldXYTIzdGJ6VXFqY0E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Le Revenu",
+   "t": 1798720170.207861,
+   "title": "SpaceX et Anthropic : Musk annonce la fin du différend autour de Grok",
+   "ts": 1798719660.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYkVGQW1ZdWNKYnJNYks5MFByOGFEbmwyNzNpZmgwaGVIaFRReVl2TmU5di1kdndyeHA3U3Zua0huZDRUMkJHVEIyLS1SWWM2eGV2aklsUUlsbnBqTXZQelhuVkR3dkY0a3pvYVdVSUF6aDZ6SXBHNXV6NTBwc2R2alVFSmpteUU3ZnZfU2J3ZjVhaW1LQVNoc2Q2Q3RUR2RjQ0Q5UEp3bEZ0bUl0eHhCQXFveDRxd0lOc0R0SGstYVNaaWt4?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798720170.207861,
+   "title": "Copper Is Next. Here’s What Tariffs Did to Steel and Aluminum Stocks",
+   "ts": 1798718523.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWkN1MGJSTnZvZ1hWdnFlOG1qeFN0T3gwZS1OUk8zcENQeFBubU4tTFFJOThfTF9pWWdRUWM2bFdQTVk2bFBRZWZpcFA4cGVyLXRHTXFTMU9fYkU3QWlEUXZWN0hFaXZ6cUdwaG1KNWpud2U5Y3VEcHdZSWtlLTdzV3psdUpPZVZKWE04UlVLYTZFckR5R2UzN3pjZENpLS1m?oc=5"
   }
  ],
  "journal": [],
@@ -1032,6 +1032,7 @@
   "084be9b0da0b": 1798476212.597588,
   "0851b495a0e0": 1798445952.912823,
   "08977f5396b3": 1798537959.789659,
+  "08da7c092fe9": 1798720170.207861,
   "0933532a599b": 1798657857.739971,
   "0934e73c8946": 1798621694.364495,
   "0a0807eac90a": 1798654632.986916,
@@ -1121,6 +1122,7 @@
   "307bd9f1e6a2": 1798551941.846029,
   "3158e832b296": 1798716070.26493,
   "3158fdb4bdf3": 1798616631.42201,
+  "3195457c793f": 1798720170.207861,
   "32014d4634f6": 1798713424.099763,
   "32dde0be14d8": 1798701182.010846,
   "330e1e92d115": 1798466227.987169,
@@ -1141,6 +1143,7 @@
   "3723c41f6edf": 1798472011.73675,
   "37773557a272": 1798656924.512596,
   "37fb5cb0eb22": 1798660246.008687,
+  "38bb40fa28ac": 1798720170.207861,
   "38dcece04316": 1798644972.438266,
   "398b49fa1902": 1798713811.782811,
   "39b3bd377298": 1798525219.547813,
@@ -1184,6 +1187,7 @@
   "4c03a82f4805": 1798653887.836765,
   "4ca388b4ec03": 1798697553.403441,
   "4cd8b86f2b52": 1798705020.372308,
+  "4d41c63e1fc7": 1798720170.207861,
   "4d71c535b561": 1798657857.739971,
   "4dd944c176cb": 1798491810.423637,
   "4f3394aa6e66": 1798630487.022108,
@@ -1416,6 +1420,7 @@
   "b784fcd0b127": 1798656924.512596,
   "b8224bc16cd2": 1798619427.667342,
   "b899562c174c": 1798464125.909236,
+  "b8e87250d76a": 1798720170.207861,
   "babcfb9b7a87": 1798666105.045546,
   "bb4af22c7d3f": 1798460925.0286,
   "bb73537b3516": 1798549162.801552,
@@ -1858,6 +1863,20 @@
     "record",
     "three",
     "vopak"
+   ]
+  },
+  "08da7c092fe9": {
+   "t": 1798720170.207861,
+   "tk": null,
+   "w": [
+    "annonce",
+    "anthropic",
+    "autour",
+    "différend",
+    "fin",
+    "grok",
+    "musk",
+    "spacex"
    ]
   },
   "0933532a599b": {
@@ -3504,6 +3523,24 @@
     "tesla"
    ]
   },
+  "38bb40fa28ac": {
+   "t": 1798720170.207861,
+   "tk": null,
+   "w": [
+    "bullish",
+    "copper",
+    "cper",
+    "earn",
+    "futures",
+    "metal",
+    "outlook",
+    "quant",
+    "ratings",
+    "surge",
+    "tariff",
+    "three"
+   ]
+  },
   "38dcece04316": {
    "t": 1798644972.438266,
    "tk": null,
@@ -4163,6 +4200,20 @@
     "street",
     "wall",
     "wrap"
+   ]
+  },
+  "4d41c63e1fc7": {
+   "t": 1798720170.207861,
+   "tk": null,
+   "w": [
+    "aluminum",
+    "copper",
+    "did",
+    "here",
+    "next",
+    "steel",
+    "tariffs",
+    "what"
    ]
   },
   "4d71c535b561": {
@@ -7710,6 +7761,21 @@
     "nvidia",
     "revenue",
     "while"
+   ]
+  },
+  "b8e87250d76a": {
+   "t": 1798720170.207861,
+   "tk": null,
+   "w": [
+    "administration",
+    "bmo",
+    "capital",
+    "comments",
+    "copper",
+    "price",
+    "surge",
+    "tariffs",
+    "trump"
    ]
   },
   "babcfb9b7a87": {
