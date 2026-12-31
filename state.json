@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Kotak Neo",
-   "t": 1798716070.26493,
-   "title": "PANW Stock Price Today Hits All-Time High as Alphabet's AI Breach Fuels Cybersecurity Focus; Shares Climb 187% in 2026",
-   "ts": 1798713397.0,
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPS1ZNdTRwQV9FYzhFbFBtYUlaUzZXWVZYYlR0OC01Q2hDOFRGTUltV0E4dk44M191am5FUHdud3IwY1JvbDVpWmF4WVYteERrYnM2cnZRdkhONFI4empQSlg5N3A1TGxndVZ1TnN4UEtJbGlQT1JwSktWSGp1RGNQTmdKWkl4Z1JPbFZGbnBSVXpKQno1a011T0NteW9Kc1NIaVNRN3Qtd0k4eXhjTU82UjNEeXFwcUNHSkc1aklEbGxYZldBS3lMYW5UY1U3S0Q1X3JhT1RxTWFRRVZZYy1MbWVtUzJYc01QVV92c25ERlU2YUtXY01TaW5oNFQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "24/7 Wall St.",
    "t": 1798716070.26493,
@@ -979,6 +970,15 @@
    "title": "Mining Veteran Discusses Fallout From Trump's Copper Tariffs",
    "ts": 1798737721.0,
    "url": "https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "NBC News",
+   "t": 1798738605.278997,
+   "title": "Trump shocks markets with copper tariffs, weighing on last trading day of 2026",
+   "ts": 1798729617.0,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5"
   }
  ],
  "journal": [],
@@ -1299,6 +1299,7 @@
   "6f849b684ea3": 1798707250.025343,
   "7021b92dc632": 1798648631.667767,
   "70710b6afec9": 1798730649.860913,
+  "71504953fb7b": 1798738605.278997,
   "717e73fd832e": 1798565077.619555,
   "71ed709cf5ac": 1798735516.325391,
   "724830d905b0": 1798569496.340758,
@@ -5984,6 +5985,22 @@
     "warsh",
     "week",
     "yield"
+   ]
+  },
+  "71504953fb7b": {
+   "t": 1798738605.278997,
+   "tk": null,
+   "w": [
+    "2026",
+    "copper",
+    "day",
+    "last",
+    "markets",
+    "shocks",
+    "tariffs",
+    "trading",
+    "trump",
+    "weighing"
    ]
   },
   "717e73fd832e": {
