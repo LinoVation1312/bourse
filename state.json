@@ -265,15 +265,6 @@
    "score": 8,
    "src": "financialjuice (Telegram)",
    "t": 1798657317.814391,
-   "title": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%|FJ",
-   "ts": 1798657266.0,
-   "url": "https://t.me/FinancialJuice/155079"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "financialjuice (Telegram)",
-   "t": 1798657317.814391,
    "title": "Fed Minutes: Some participants raised their rate path outlook relative to September projections, citing stronger economic activity, broader and more persistent inflation, and upside risks to inflation|FJ",
    "ts": 1798657258.0,
    "url": "https://t.me/FinancialJuice/155078"
@@ -979,6 +970,15 @@
    "title": "Google, Meta and TikTok lose bid to block California's youth social media law (GOOG)",
    "ts": 1798705428.0,
    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxON3paWndzREZBXzhjV3JVaVlYczdDdVJ5dGV5VlR3VXJobHVVMl9seml0cm13b0JvU0dnX2tNTk9fSG9BTXgtUmtiTnBCNW9RMGRLR0wzYjNlQjlVUS1Vek9VQ0p3c3MxUnNXRDNicFNwTi1JbHZoa0stV1RMUURaZDhqLTFxWDk2cjV6cnB4aUtRSDB0TTdvd0xORDQ3d3FaUHNwVEJQbHZfUjNYM2ZDVVVsVExvWFNOd2R5TXZTQncxN3Z2Si0tYzIwdEVGb2otX1ZQZXZiaThlUGxDcEFVMTQ5ZjZEMjFLZ1RpUUJMMWpGVm0zd2ZDYmFNeTQ5Qy1pdVpfU0tEUWdyQQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 12,
+   "src": "The Economic Times",
+   "t": 1798707250.025343,
+   "title": "Nvidia stock forecast 2027: Can AI chip demand drive a 47% NVDA rally and restore its $5 trillion market c",
+   "ts": 1798704139.0,
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNVjFTUzNzeWVBNXhTQmNPamx4cFRZeTYwbDc1QmpzamlpaTBYOTZTeS14NV9lSk1DZmRtUVA5VHJaUVlzZ0NWNUl4WmRhMWJsSV9GZHpBMlZ0ejExUmkzM2FXcFhrVkN2RnBBRElyRngyYU9aM1oxRzU3SFpSVVl2bWhxMFRRVGlGSDNnSXRreUxBb3d1ckFZemVOdkdfUXpEYzRsckJCeGJYaVBhTkFuSEk3QVhRRzZyT3JrN3hpRjNQWDY3UmFYXzc4RDQ5enMyM3JKQndNdDI1R0dMTHRkR01FMkUtajhTQzZjYVpZckhiWkw5S0JtUVBVSE9XZDJhM0NaVlduUmhaeWNueklQX3B2ay1YcnpfM2s3TEFOaU8yREt0RW5uMFl30gGvAkFVX3lxTFBmTU9ibUk0RnhWcFNIWTZiUC1fWXhWbENwSzI3Mm05dzZkLU5ocnhNSklBMzBFTHc2cl82OEE2TkpkVkh2TzVIY2NOVm4tQnYzWjhOT2YyMERyM2VfVV9jR3ZtWXFpM2Q4SGswWkVTN0k3bUNwMFd2WmNkMGtaNTVRcHRld1VRSl9jZVR5a1VHZGl1eXBUSHhyQllXSW16T3JxZ3NTNk12bmtQeVBJOTJ5Rk9hZHpJM1FmYTg5ZFlnQm9IUkh1WnJMU1o2b0VxbFAyYTNJTFdJeFV6TG9rUm1OMlF1NkljMjlIcjE5bkxpdGVtQm5KWG56YWM1VThFWkJLQk9oVXdVSlNaRjROOTdNeHpnOHQ4R3FjVkt0aDlMaEhDNjAyVjJma0ZNdmx2VQ?oc=5"
   }
  ],
  "journal": [],
@@ -1224,6 +1224,7 @@
   "6e2aa9550a9a": 1798565821.995816,
   "6e80af834e3c": 1798481814.801495,
   "6f780035bd62": 1798531643.246588,
+  "6f849b684ea3": 1798707250.025343,
   "7021b92dc632": 1798648631.667767,
   "717e73fd832e": 1798565077.619555,
   "724830d905b0": 1798569496.340758,
@@ -4794,6 +4795,26 @@
     "share",
     "surges",
     "trend"
+   ]
+  },
+  "6f849b684ea3": {
+   "t": 1798707250.025343,
+   "tk": null,
+   "w": [
+    "2027",
+    "47",
+    "5",
+    "can",
+    "chip",
+    "demand",
+    "drive",
+    "forecast",
+    "market",
+    "nvda",
+    "nvidia",
+    "rally",
+    "restore",
+    "trillion"
    ]
   },
   "717e73fd832e": {
