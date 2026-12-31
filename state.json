@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1798715628.16765,
-   "title": "Traders boost ECB rate bets, favour two more 25bps hikes in 2027|FJ",
-   "ts": 1798715384.0,
-   "url": "https://t.me/FinancialJuice/155172"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Kotak Neo",
    "t": 1798716070.26493,
@@ -979,6 +970,15 @@
    "title": "Why are Anthropic shares falling? SpaceX-Grok controversy, hacking fears weigh on AI firm",
    "ts": 1798734040.0,
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbHNuOUlpODR0em53QmpDc2E0WHk0ZDk3c01RdTJ5LWgzUTRxQmJTVVRoa1lmOGdER25KUmZSa19ZTDRJNGRxdXpKMzdva2tYd21lMlNJUUdUOXdrTUVmLU03dXV3aEY0NFVyQlZ3d3lKVER5T1V0aXQwSVU4emxJUEtnLXJmTlY0aGM0bTU0ZHZfSGtMMFVZVmxHMGlqSmhscXR6bDVZNExBV1BWNTFEVzE3c2JWdzdTNGt1R1VVeDRiZjlQUEtlUVFEUFhSTDBET0NGWjlNLXFxSjN4LVY1aDRjWDlDQdIB7AFBVV95cUxOeXRYbm1icTd4SmtUZlQwQUNHTlNoRGFwX0xxOEdxcTZORXcwamN4b1IzWFg4d2pveXZtN2dUd3Z3ZkZadEs4VmN4Z2ItTkpTb2VBRURkcndDemx4MWhiRTBmR0NpOGNUQW1uYnpKMnhHaEFLZDVIWUZrMG9MWDkwLXNtMk1UWTYtUlFHeXNKTHU5QWdUZnlGX2JMLXdpRzkwSUxmZ3BOVnZhVUgyQV9ZNG1WVlc3c3RjWl8zTkQ3UmQ2VnpvTGpaTGxtSGZSa3Y3eThZM2drTjc4MFQzTGdXaWxkRUE5NWR4c2doaA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1798738157.405905,
+   "title": "Mining Veteran Discusses Fallout From Trump's Copper Tariffs",
+   "ts": 1798737721.0,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video"
   }
  ],
  "journal": [],
@@ -1641,6 +1641,7 @@
   "fd805bf379f3": 1798568275.076709,
   "fd9af5f8b96f": 1798716070.26493,
   "fda22318cccd": 1798717302.870911,
+  "fec9ba277e52": 1798738157.405905,
   "ff61e824ee09": 1798661274.897993
  },
  "news_sigs": {
@@ -10902,6 +10903,19 @@
     "share",
     "strong",
     "yield"
+   ]
+  },
+  "fec9ba277e52": {
+   "t": 1798738157.405905,
+   "tk": null,
+   "w": [
+    "copper",
+    "discusses",
+    "fallout",
+    "mining",
+    "tariffs",
+    "trump",
+    "veteran"
    ]
   },
   "ff61e824ee09": {
