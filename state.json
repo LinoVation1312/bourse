@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1798657857.739971,
-   "title": "Fed Minutes: Several participants noted that recent price pressures had become more widespread across sectors|FJ",
-   "ts": 1798657331.0,
-   "url": "https://t.me/FinancialJuice/155084"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1798657857.739971,
-   "title": "Fed Minutes: A number of participants noted cybersecurity incidents could exacerbate downside risks|FJ",
-   "ts": 1798657306.0,
-   "url": "https://t.me/FinancialJuice/155082"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "CNBC",
    "t": 1798658283.72722,
@@ -979,6 +961,24 @@
    "title": "Oil prices up 5% after report that US is weighing new Iran strikes - Reuters",
    "ts": 1798707971.0,
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Motley Fool",
+   "t": 1798712083.247916,
+   "title": "Warren Buffett's Successor, Greg Abel, Enters 2027 With 61% of Berkshire Hathaway's $352 Billion Portfolio in 5 Unstoppable Stocks",
+   "ts": 1798711562.0,
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNckp0d3RZUWo2MkZlTFdfMUNYa3ZmcExCc1BrTW9CYVJCRloxdFI0NXJRWDdIdGRET0ZCdjN2R1BUTTI5MGF0eGQtMjVVNmVWd0tBZWJOY01iNE52dVVpMVFMMW5jeGw3Qm5ZT2l2YjFmZlZMaFNUSWVtQm02WUNaYjFnc0J4QV9id2lXbzlvSHFHUVpfQUtrbEs5Rzg1eUNKS3p0SXF2V1BGencwWkExVDEwZFh3T3JYeXI1Z1VMUTZ4MUhZaEVUMWd3YjZNLVRpYm91dzJkNGt5OFBiR2Q1U1M3MVhseG9BeGlFcGEyQmw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 4,
+   "src": "Upstox",
+   "t": 1798712083.247916,
+   "title": "No Santa rally in 2026: NIFTY50, SENSEX fall 4% in December amid rate hike, rising oil prices, and cyberattacks",
+   "ts": 1798711164.0,
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRnNjZGZHcWZMQkFwd2pUS3FRdWlzWjR4RUhsYzFkZVhQZ3otTDcxMGR6dnFsRGFEUDdKU283a0dHM1JoQjg2dENxaTZTT1VTaTd0bGQ1RGNxdlZVWXN5N1NOQUJpdTVTMFFuRW5FYzJ5SkNoZ3FLeG5xWENmbm5aRjZVb29odnI1WjRyNnNqNVYtUUpaWnRNbWpyTVVrckF6NHZjcC1aekFLUnhDdWM1WEN5TXJHemh6OEZiYnlodkM0cmNxM3RVUmdjdTZmT2tJU3BqOE1HcVQxdFBtWEl1OWhJTFRrd2dYMDJ1dnBqTktkTU1xZnlKVk5B?oc=5"
   }
  ],
  "journal": [],
@@ -1040,6 +1040,7 @@
   "0b2b5ce46948": 1798648631.667767,
   "0b4e60eddf39": 1798470737.996515,
   "0b8b2ff32235": 1798559059.96488,
+  "0d4d090d52f7": 1798712083.247916,
   "0e042b012d16": 1798525219.547813,
   "0e0a32e796e1": 1798614218.365729,
   "0e747e94553f": 1798668269.082416,
@@ -1183,6 +1184,7 @@
   "513dd2d3fa3f": 1798558665.830611,
   "51729f78b74a": 1798650390.029714,
   "51f1a5f14160": 1798644972.438266,
+  "533457924ebd": 1798712083.247916,
   "538ec154b6c1": 1798650874.48603,
   "539a2154aa75": 1798555485.640161,
   "53a22f47ac89": 1798551941.846029,
@@ -1958,6 +1960,27 @@
     "erased",
     "just",
     "rally"
+   ]
+  },
+  "0d4d090d52f7": {
+   "t": 1798712083.247916,
+   "tk": null,
+   "w": [
+    "2027",
+    "352",
+    "5",
+    "61",
+    "abel",
+    "berkshire",
+    "billion",
+    "buffett",
+    "enters",
+    "greg",
+    "hathaway",
+    "portfolio",
+    "successor",
+    "unstoppable",
+    "warren"
    ]
   },
   "0e042b012d16": {
@@ -4153,6 +4176,26 @@
     "power",
     "robotics",
     "systems"
+   ]
+  },
+  "533457924ebd": {
+   "t": 1798712083.247916,
+   "tk": null,
+   "w": [
+    "2026",
+    "4",
+    "cyberattacks",
+    "december",
+    "fall",
+    "hike",
+    "nifty50",
+    "oil",
+    "prices",
+    "rally",
+    "rate",
+    "rising",
+    "santa",
+    "sensex"
    ]
   },
   "538ec154b6c1": {
