@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798650390.029714,
-   "title": "Cipher Digital COO Patrick Kelly Sold About $750,000 of Stock Last Week. Today Cipher Is Falling 5% as Its Anthropic Rally Fades",
-   "ts": 1798649535.0,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdlVUZTIxM2k4UC1hNkZvTFBJbmFhcmFfVy1XZVhKVXd6S3I2VVBzRy1fVUM2WmtEN19tU2N2SmhMWG9XaGxhLUZ3TDJuUHdYSHg4RUNUTHJ4MVFQRWRhVnJFRHpXd05UQXFmUWxRUElnYk5BMVE0YTZySkNqOFJtQ2ZGYkkzQ240blE2clhJTUxMN1A4Uzc2WEdCdUNqQQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Boursorama",
    "t": 1798650390.029714,
@@ -979,6 +970,15 @@
    "title": "Copper jumps after Trump imposes new tariff",
    "ts": 1798691206.0,
    "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "JournalArta",
+   "t": 1798698575.774285,
+   "title": "US Treasury Yield Nears First Year-End Above 5% Since 2001 After Two Fed Hikes",
+   "ts": 1798697692.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeDI2WWZQOERyX2U1M1JnazlFdk5yV1hpMGdEQWFlQWc5cGgwaDRyQ3EydEpLS1hfWVhMTk5UNFlzUFZOSUw3YTVFaUtBTWQyUElYSXBLQVo4QTZsS3Q1TFJrLXBNVXNPd2NjcUh1c3c4bVZ2WTR0NlRUanI2UE5FX0pZOXZDN0kzVEptR2pMUXRGQTZSaG1MWkpzazl6UVdyQU1hRDVHeXUxX0x3ZTJJVVZ3MGFOM3c?oc=5"
   }
  ],
  "journal": [],
@@ -1449,6 +1449,7 @@
   "eae9c3e2bd2a": 1798637075.114074,
   "ede56c82399c": 1798541374.960256,
   "eebadf8adeb6": 1798632009.163301,
+  "eec1a10caf09": 1798698575.774285,
   "eee15c77b790": 1798459084.14048,
   "eeeab204f940": 1798633787.980407,
   "ef61529e06ea": 1798611875.666196,
@@ -8109,6 +8110,25 @@
     "rate",
     "sell",
     "sensex"
+   ]
+  },
+  "eec1a10caf09": {
+   "t": 1798698575.774285,
+   "tk": null,
+   "w": [
+    "2001",
+    "5",
+    "above",
+    "end",
+    "fed",
+    "first",
+    "hikes",
+    "nears",
+    "since",
+    "treasury",
+    "two",
+    "year",
+    "yield"
    ]
   },
   "eee15c77b790": {
