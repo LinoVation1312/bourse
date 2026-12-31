@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1798668820.968668,
-   "title": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
-   "ts": 1798663745.0,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Rolling Out",
-   "t": 1798669282.235734,
-   "title": "Fed warns of more painful rate hikes: What to do now",
-   "ts": 1798665786.0,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeW9saDFSbC0zUjR4TFhTRWVRSmpGd2lMX1ZMdDkxb1BFYldGUGk4ci0xWHhhQ3lEaGJsbWxTcUl1OTY5dDhDeDdKX3phOVdta09oR0xVYjNCTkNmNTFoVUN5TS03TDVNRG11MlI1bXprOFhZSDlvUF84UHZhZXhPTg?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 4,
    "src": "USA Today",
@@ -979,6 +961,24 @@
    "title": "Salesforce is down 21% in December while IBM rises",
    "ts": 1798721325.0,
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWU1aDdVVm9ZMzFVYTZYeFhieEdHMHVhUHp0MWJVamNOQ1BQS3drNTd2RHZEc2dPOE1hR1ROd3NFZ3NQWkVDZXhzNXlHdzdkbTlVM0o4TVBaeVlydmw3SDlrc1piQmlNYmsxQ05WdzRwRWpMNVI3SUsteGszbndzNDRR?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 9,
+   "src": "CNBC",
+   "t": 1798721915.520624,
+   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "ts": 1798721538.0,
+   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "FinanceFeeds",
+   "t": 1798721915.520624,
+   "title": "Palantir Stock Hits $216.19 High After 26% December Rally",
+   "ts": 1798718463.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQkdELTFuQUlaWWZieDJnang1RGluYkpmcmZ0OEE0RnMyalFLRk5QOF80Vl90aFJMWGxpc3l1YmtldFFCY1B2NWl0X2VNVzFzcmVXRUVKVVJSWEZFWHE0OFFvc19ZWmllN0toZHZNbjdTdjFuTm1lUWotcXhvWGNBU1ZTZXlWMjFVeENYOUFLWW1uX0NfYXZIUHZMYlZSQkhnVS1fWlBMWmgydWYtcWc?oc=5"
   }
  ],
  "journal": [],
@@ -1187,6 +1187,7 @@
   "4c03a82f4805": 1798653887.836765,
   "4ca388b4ec03": 1798697553.403441,
   "4cd8b86f2b52": 1798705020.372308,
+  "4ce44aa54f48": 1798721915.520624,
   "4d41c63e1fc7": 1798720170.207861,
   "4d71c535b561": 1798657857.739971,
   "4dd944c176cb": 1798491810.423637,
@@ -1435,6 +1436,7 @@
   "c15bbf7317f2": 1798644972.438266,
   "c1b10b5b8def": 1798555087.799174,
   "c23e801f5da8": 1798661780.427541,
+  "c2421af5a72b": 1798721915.520624,
   "c251eda4a16b": 1798443704.698053,
   "c25f121f6d02": 1798644972.438266,
   "c2a0f6243c02": 1798663423.251828,
@@ -4202,6 +4204,21 @@
     "street",
     "wall",
     "wrap"
+   ]
+  },
+  "4ce44aa54f48": {
+   "t": 1798721915.520624,
+   "tk": null,
+   "w": [
+    "15",
+    "copper",
+    "prices",
+    "product",
+    "puts",
+    "refined",
+    "surge",
+    "tariff",
+    "trump"
    ]
   },
   "4d41c63e1fc7": {
@@ -7966,6 +7983,20 @@
     "spacex",
     "tainted",
     "tesla"
+   ]
+  },
+  "c2421af5a72b": {
+   "t": 1798721915.520624,
+   "tk": null,
+   "w": [
+    "19",
+    "216",
+    "26",
+    "december",
+    "high",
+    "hits",
+    "palantir",
+    "rally"
    ]
   },
   "c251eda4a16b": {
