@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "The Motley Fool",
-   "t": 1798712083.247916,
-   "title": "Warren Buffett's Successor, Greg Abel, Enters 2027 With 61% of Berkshire Hathaway's $352 Billion Portfolio in 5 Unstoppable Stocks",
-   "ts": 1798711562.0,
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNckp0d3RZUWo2MkZlTFdfMUNYa3ZmcExCc1BrTW9CYVJCRloxdFI0NXJRWDdIdGRET0ZCdjN2R1BUTTI5MGF0eGQtMjVVNmVWd0tBZWJOY01iNE52dVVpMVFMMW5jeGw3Qm5ZT2l2YjFmZlZMaFNUSWVtQm02WUNaYjFnc0J4QV9id2lXbzlvSHFHUVpfQUtrbEs5Rzg1eUNKS3p0SXF2V1BGencwWkExVDEwZFh3T3JYeXI1Z1VMUTZ4MUhZaEVUMWd3YjZNLVRpYm91dzJkNGt5OFBiR2Q1U1M3MVhseG9BeGlFcGEyQmw?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "Upstox",
-   "t": 1798712083.247916,
-   "title": "No Santa rally in 2026: NIFTY50, SENSEX fall 4% in December amid rate hike, rising oil prices, and cyberattacks",
-   "ts": 1798711164.0,
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRnNjZGZHcWZMQkFwd2pUS3FRdWlzWjR4RUhsYzFkZVhQZ3otTDcxMGR6dnFsRGFEUDdKU283a0dHM1JoQjg2dENxaTZTT1VTaTd0bGQ1RGNxdlZVWXN5N1NOQUJpdTVTMFFuRW5FYzJ5SkNoZ3FLeG5xWENmbm5aRjZVb29odnI1WjRyNnNqNVYtUUpaWnRNbWpyTVVrckF6NHZjcC1aekFLUnhDdWM1WEN5TXJHemh6OEZiYnlodkM0cmNxM3RVUmdjdTZmT2tJU3BqOE1HcVQxdFBtWEl1OWhJTFRrd2dYMDJ1dnBqTktkTU1xZnlKVk5B?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Equitypandit",
    "t": 1798712567.494536,
    "title": "PG Electroplast Shares Fall 4% as US Copper Tariffs Trigger Selling",
@@ -979,6 +961,24 @@
    "title": "Micron (NASDAQ:MU) Stock Falls 42% From Its Peak, but Wall Street Sees 91% Potential Upside in 2027",
    "ts": 1798732303.0,
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ndXRSamdEd2NCbzc1NlNWdHQzNEl3MlBaaUhIeGowR3Q0R0NqM3BtY3FYMGZRSFpLaXcwQ3dHa1lGSTMyMENPUkY1OVo0aFVqbVNJMnRhTV9KdkYyX2NVbjdUSDh4Y0d5ZlU5ZjBoRjNhQVQwNDYwck5RLTZobEE?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 7,
+   "src": "Benzinga",
+   "t": 1798733814.045459,
+   "title": "Trekor Metals Stock Surges As Trump's 15% Copper Tariff Takes Effect January 1",
+   "ts": 1798730272.0,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMHZ5OEZWVDZaZGpLcGZfM3UzNHZIczQyaW9oM0RqeXhqTEpFRHlMam9hSHJmRHVfbWlSV0lFWXY2SERUclQ1Q1ZlU1NJY1pkSWRRa1ptYmQzZll1b3g5N1BqTmp5MmpjMUFGR0VoalZTZHFjd1c5dDFsX2NlZGs1S3ZxcG9xLVF0cWR5MFdhV2YwNXdzSnZJOHhfZHRicEVPLTYzXzdlcTdNcDRVRmFIaXlhUV9BU0dlaDR4dUdZbDBaTFU3Q3hPMlpLeE42NFdzU0Fn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Barron's",
+   "t": 1798733814.045459,
+   "title": "Freeport Stock and More Winners and Losers From Trump’s Copper Tariffs Bombshell",
+   "ts": 1798730580.0,
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOF9uZ3pORFV1X2FpZDhDS292M0xCakxDS0RnSE92UW8xLWxWOUg5dWpuT2M1bjZma20tbGdWa0dVWUhiSE9kc0dRNl9YZGhJWFItak0yWkhra0xkQ0MxTTdGZWtTM1NSRGl0UlNWNDdlYmJOTUExRDkwQlo2ZHJ2azFTZw?oc=5"
   }
  ],
  "journal": [],
@@ -1314,6 +1314,7 @@
   "77b1bf3edbca": 1798467958.38416,
   "77c27fb370ea": 1798473198.606916,
   "77f5074820fa": 1798450924.683684,
+  "780047f9acc6": 1798733814.045459,
   "7808146ec9bf": 1798633003.939172,
   "789382d577e1": 1798453617.652037,
   "790719f90713": 1798559458.316106,
@@ -1397,6 +1398,7 @@
   "9a2ce16134ac": 1798564623.404779,
   "9a7014d6248a": 1798611875.666196,
   "9abb0c0c61f0": 1798706088.432906,
+  "9b32da315ca4": 1798733814.045459,
   "9b38195b01ed": 1798659084.596111,
   "9b3e7767d6e7": 1798641735.248305,
   "9bac5e8fef3c": 1798451317.307967,
@@ -6219,6 +6221,20 @@
     "singapore"
    ]
   },
+  "780047f9acc6": {
+   "t": 1798733814.045459,
+   "tk": null,
+   "w": [
+    "bombshell",
+    "copper",
+    "freeport",
+    "losers",
+    "more",
+    "tariffs",
+    "trump",
+    "winners"
+   ]
+  },
   "7808146ec9bf": {
    "t": 1798633003.939172,
    "tk": null,
@@ -7453,6 +7469,23 @@
     "rate",
     "sp500",
     "war"
+   ]
+  },
+  "9b32da315ca4": {
+   "t": 1798733814.045459,
+   "tk": null,
+   "w": [
+    "1",
+    "15",
+    "copper",
+    "effect",
+    "january",
+    "metals",
+    "surges",
+    "takes",
+    "tariff",
+    "trekor",
+    "trump"
    ]
   },
   "9b38195b01ed": {
