@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1798701182.010846,
-   "title": "Turkey November imports increase 14.6% y/y Turkey Nov. exports increase 9.1% y/y|FJ",
-   "ts": 1798700456.0,
-   "url": "https://t.me/FinancialJuice/155142"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798701182.010846,
-   "title": "JPMorgan Inflation Managed Bond ETF declares monthly distribution of $0.1560",
-   "ts": 1798700227.0,
-   "url": "https://seekingalpha.com/news/4687761-jpmorgan-inflation-managed-bond-etf-declares-monthly-distribution-of-01560?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance",
    "t": 1798701182.010846,
    "title": "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One",
@@ -979,6 +961,24 @@
    "title": "The Traditional 60/40 Portfolio Is Back; Too Many Rate Hikes Priced In For 2027 (SPY)",
    "ts": 1798727065.0,
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWXhmRC1UQ2FGZ1pLVWU5VFFscnNfcWFFS05seVBJVXp0djUyWjhRSEZzRTNUa21TNnZ6cDhMUUxzMW5MRHJqTDVGdTczNWRNRk05YS1JYjM1ekF5NUZIMjk2RXdNTXJuTDhiNTRLQVVJa2tyZ1JUWjBMTFI1MlpocXI5TURVNW1MS1ZKWVZNQk1KUDVPN3dSVDgyUDlPc0ljYUJjMVNfVjV2aG1GNnBXVHlXa1oyX2ZjRnc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1798727914.655763,
+   "title": "US-listed shares of copper miners jump after US President Trump imposes 15% import duty on refined copper · 09:36 ET Metal · US Stocks|FJ",
+   "ts": 1798727792.0,
+   "url": "https://t.me/FinancialJuice/155182"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1798727914.655763,
+   "title": "Coinbase Global up 5.2% and Strategy up 6.9% · 09:33 ET US Stocks · Crypto|FJ",
+   "ts": 1798727605.0,
+   "url": "https://t.me/FinancialJuice/155179"
   }
  ],
  "journal": [],
@@ -1092,6 +1092,7 @@
   "232918b7843b": 1798472418.013204,
   "2335d00d2f26": 1798493148.8263,
   "2357a6a4d9b8": 1798480542.923405,
+  "23a7c886e55d": 1798727914.655763,
   "24213a7a8388": 1798460071.802103,
   "24291ffa0a41": 1798618031.962797,
   "248a1ee11902": 1798645778.09055,
@@ -1322,6 +1323,7 @@
   "8300a401c667": 1798559059.96488,
   "830d1bd330a5": 1798558282.870026,
   "84000a7fd670": 1798657317.814391,
+  "84461127ff49": 1798727914.655763,
   "848c8723105a": 1798658689.052705,
   "859b451c1304": 1798535272.583913,
   "85cb35648eb4": 1798469208.110612,
@@ -1543,6 +1545,7 @@
   "eaa796573072": 1798639065.197023,
   "eae9c3e2bd2a": 1798637075.114074,
   "eb7a478df418": 1798722625.845576,
+  "ebbd8546966a": 1798727914.655763,
   "ed715e8865b2": 1798699504.023143,
   "ede56c82399c": 1798541374.960256,
   "eebadf8adeb6": 1798632009.163301,
@@ -6344,6 +6347,26 @@
     "show"
    ]
   },
+  "84461127ff49": {
+   "t": 1798727914.655763,
+   "tk": null,
+   "w": [
+    "09",
+    "15",
+    "36",
+    "copper",
+    "duty",
+    "import",
+    "imposes",
+    "jump",
+    "listed",
+    "metal",
+    "miners",
+    "president",
+    "refined",
+    "trump"
+   ]
+  },
   "848c8723105a": {
    "t": 1798658689.052705,
    "tk": null,
@@ -9532,6 +9555,22 @@
     "plunges",
     "returns",
     "strong"
+   ]
+  },
+  "ebbd8546966a": {
+   "t": 1798727914.655763,
+   "tk": null,
+   "w": [
+    "09",
+    "2",
+    "33",
+    "5",
+    "6",
+    "9",
+    "coinbase",
+    "crypto",
+    "global",
+    "strategy"
    ]
   },
   "ed715e8865b2": {
