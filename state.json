@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798656924.512596,
-   "title": "Musk says he, not Anthropic, cut off SpaceX, Tesla access to AI models (SPCX)",
-   "ts": 1798656624.0,
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX1p6WGlIdERjY3VJbVRwR0NBQ3VjcWxTTVV0TjhIS2lDZmVGd2RuejY4dFVfSy01LWtjMFo2MUNMdzRicHFKQTVfNkgxZUt3LUE1YmxLVC1YWG81Rm52cDZKZ21URC1weWRlSnhENWZNaG1yc3lpQlJ3UHM4UVRRY0tfUGZCQVJnV2hVTmlJX1d5OFBxUHMxcEtVU2RiM2EzSGltTVNXWDY?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "financialjuice (Telegram)",
    "t": 1798657317.814391,
@@ -979,6 +970,15 @@
    "title": "Nvidia stock faces an uncomfortable reality buried in the Fed minutes",
    "ts": 1798704989.0,
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOFpRdmQtLV9nSW9GOHB4X00zSERzYmhZbjdjMTFfLXR4aUREYUpCTlFNZXA3eEZDMElzdF8tNG1qZkxYREVuNHZnSnI0Mzk4WENGMy1qNnc0OU5LTW1wLUZsYVlxSDlrSmNlcTVXQWNpRG9YQTVSQ3EydnJlVWNmU3hHaEtySFBoTHRxZ24yTTRjQmpjTGEyOXdYa09ETFBZRWFkM1EtY2c0dHNX?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798706088.432906,
+   "title": "Google, Meta and TikTok lose bid to block California's youth social media law (GOOG)",
+   "ts": 1798705428.0,
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxON3paWndzREZBXzhjV3JVaVlYczdDdVJ5dGV5VlR3VXJobHVVMl9seml0cm13b0JvU0dnX2tNTk9fSG9BTXgtUmtiTnBCNW9RMGRLR0wzYjNlQjlVUS1Vek9VQ0p3c3MxUnNXRDNicFNwTi1JbHZoa0stV1RMUURaZDhqLTFxWDk2cjV6cnB4aUtRSDB0TTdvd0xORDQ3d3FaUHNwVEJQbHZfUjNYM2ZDVVVsVExvWFNOd2R5TXZTQncxN3Z2Si0tYzIwdEVGb2otX1ZQZXZiaThlUGxDcEFVMTQ5ZjZEMjFLZ1RpUUJMMWpGVm0zd2ZDYmFNeTQ5Qy1pdVpfU0tEUWdyQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1010,6 +1010,7 @@
   ]
  },
  "news_seen": {
+  "0098ef0d778b": 1798706088.432906,
   "00c75bf38405": 1798650390.029714,
   "01d13e4b399d": 1798576543.340263,
   "02eb01de233b": 1798477560.617182,
@@ -1253,6 +1254,7 @@
   "7cd172ffc5ed": 1798697553.403441,
   "7d0afeb81492": 1798553880.300768,
   "7d7d5a51e15e": 1798482410.709667,
+  "7d88468bd556": 1798706088.432906,
   "7e5c4f67b628": 1798657857.739971,
   "7e7c22f3c183": 1798697553.403441,
   "7fb026103b3b": 1798477560.617182,
@@ -1315,6 +1317,7 @@
   "99fb0567f18d": 1798629638.972568,
   "9a2ce16134ac": 1798564623.404779,
   "9a7014d6248a": 1798611875.666196,
+  "9abb0c0c61f0": 1798706088.432906,
   "9b38195b01ed": 1798659084.596111,
   "9b3e7767d6e7": 1798641735.248305,
   "9bac5e8fef3c": 1798451317.307967,
@@ -5207,6 +5210,24 @@
     "paused",
     "plunged",
     "project"
+   ]
+  },
+  "7d88468bd556": {
+   "t": 1798706088.432906,
+   "tk": null,
+   "w": [
+    "bid",
+    "block",
+    "california",
+    "goog",
+    "google",
+    "law",
+    "lose",
+    "media",
+    "meta",
+    "social",
+    "tiktok",
+    "youth"
    ]
   },
   "7e5c4f67b628": {
