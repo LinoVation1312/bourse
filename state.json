@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Laodong.vn",
-   "t": 1798707621.033795,
-   "title": "Interest rates shape the outlook for the stock market in 2027",
-   "ts": 1798704871.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTnlOaUcwOWZxaVBuQzFFQW5fSGJFYUtVQXYtbVViM1d2NmJiVkNwbExUQ1hPT0d0N2ZoZTBTUVZ6aGZMTUNjc0lrLTN4cW50NlBZcmFwd1dHSTZIUTB0OVl0OHRKTWdlV1R3SDhhem5Sb3hMVXgtQl9yR1pGT2VUNUU2MTA3TDBqVlNvajFUblRURFdhUUJmbFliSlRjVTNJdVlJdVp4cEtTWmVI?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "CNBC",
-   "t": 1798708417.064427,
-   "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-   "ts": 1798707545.0,
-   "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Yahoo Finance UK",
    "t": 1798709807.934376,
    "title": "Brokers forecast Nvidia stock will rocket 60% in 2027. Are they mad?",
@@ -979,6 +961,24 @@
    "title": "JetBlue Airways retreats 9% amid rising oil prices and airline pressure (JBLU)",
    "ts": 1798730669.0,
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUdCTmRlZ3pKT3ZFOTVua2ZrNEtjWmJKVzUtVk1OYXVJUEIwSGRONHVnZHZ1ODRWcTk4bTQ1ZTJFLUFDQnd0S2x0MXdLakNJVGpxUkx1dVF0cXEzQ2hGZnAwWk1pT2l4MmN0UjI3azZ0Zzl6NmxfcVZjSmlYU20zTWowdjdTSjdOR1ZPZ3hzRlJIbWMxMnNlZ2ZBTk5LY29IaVdlV29zR1ZNclM5dkczX3hkazZwTWc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "Seeking Alpha",
+   "t": 1798731433.734493,
+   "title": "Trekor Metals leaps 26% amid refined-copper tariff attention (TGB)",
+   "ts": 1798730930.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYXhkLXV2eG0xM0k0VWNMMVdXbGcwdWxtbU5SLTBNVFN4RFVBVHdPQS1vMl92elpPMmxZNUdPbC1oWXBIbWJ4NFVzbVlmMnZ3WWU4WTZVS0dGV1R6UkNaUURTeWo4QnpWZ1FOZl9XcXhZTmszd2g4WEJBdmkwZm51c1JrNEprR2pkOEljVFhhejBDWUt0aXR0aXV0X0trUDk0bG5GemVfc1M?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1798731433.734493,
+   "title": "Wall St headed for weakest year since 2022 as AI jitters, rate hikes dent appetite - Reuters",
+   "ts": 1798729324.0,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5"
   }
  ],
  "journal": [],
@@ -1071,6 +1071,7 @@
   "1a90dc5c1586": 1798719468.526534,
   "1a9177322769": 1798713811.782811,
   "1b6b4e2bc207": 1798468811.386404,
+  "1b9d4d28953e": 1798731433.734493,
   "1be61b563091": 1798441277.567358,
   "1be85fd2b2ea": 1798648631.667767,
   "1c490decdc5d": 1798661274.897993,
@@ -1169,6 +1170,7 @@
   "3f72276ea63c": 1798702540.564644,
   "3f7aa8d947fc": 1798640362.91291,
   "3fc24ce82d6c": 1798635470.295451,
+  "40235126bab2": 1798731433.734493,
   "402a50f50b01": 1798579079.849976,
   "40c28b675c38": 1798655739.829996,
   "4139b3aeb512": 1798612743.338584,
@@ -1470,6 +1472,7 @@
   "bd3596f3cdff": 1798640362.91291,
   "bd7ca9e250a4": 1798622752.49821,
   "bde29c2b2821": 1798715628.16765,
+  "be9a437f7426": 1798731433.734493,
   "c0625e9e159b": 1798657857.739971,
   "c0d3ccab756a": 1798467958.38416,
   "c0d83d878667": 1798527566.549687,
@@ -1586,6 +1589,7 @@
   "f258778b4334": 1798575195.811693,
   "f26c79c2098e": 1798663822.257001,
   "f2a9c7142ae9": 1798697553.403441,
+  "f3322f7099ec": 1798731433.734493,
   "f380c3627237": 1798636160.901874,
   "f3d9001ef757": 1798617382.626315,
   "f400fe773b0e": 1798659461.107114,
@@ -2525,6 +2529,24 @@
     "performer",
     "soared",
     "top"
+   ]
+  },
+  "1b9d4d28953e": {
+   "t": 1798731433.734493,
+   "tk": null,
+   "w": [
+    "2022",
+    "appetite",
+    "dent",
+    "headed",
+    "hikes",
+    "jitters",
+    "rate",
+    "reuters",
+    "since",
+    "wall",
+    "weakest",
+    "year"
    ]
   },
   "1be61b563091": {
@@ -3945,6 +3967,21 @@
     "power",
     "research",
     "years"
+   ]
+  },
+  "40235126bab2": {
+   "t": 1798731433.734493,
+   "tk": null,
+   "w": [
+    "26",
+    "attention",
+    "copper",
+    "leaps",
+    "metals",
+    "refined",
+    "tariff",
+    "tgb",
+    "trekor"
    ]
   },
   "402a50f50b01": {
