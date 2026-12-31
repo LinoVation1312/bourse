@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "TradingView",
-   "t": 1798727131.492115,
-   "title": "HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlook By 4% On Lower-Than-Expected Crypto Volumes",
-   "ts": 1798725988.0,
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOVHN5TURpeklwU1JiNXlzOXhvaGJ3dXZZMjgwYUZPZnh6ck5fMjktc2VRcFVGeDFuTmZCSEdVZTVjUVh3T0JJT0ZEYzdTN0JacXRvU05kRmh1enZoSWFzcFlPQ1E5dXZIdGhpdUJJNTZOaHlRd2tMQ2Y0aEx5RXcyclRfU09iWk0ySmg3VDZKNHZNV0NNQlVqOGRsSU81ZjNIYnUzYkZtSUl4M3h2eWM5eWQ2dzQzT0VVZ1ktMXhiWTFYbmNCVnM4RVowNjBFSi1aNmVrV215YlAxblhqVHBkdlUzOEd3RlZ1VFJBS2JvZmV5aE5Mdks3MEN4ZExGVWJqWTlzbmgxTVhsc3ZaUFpwSWJLdjJUc040T1dRbDRmamxlajVoTm5Z?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 8,
    "src": "financialjuice (Telegram)",
@@ -979,6 +970,15 @@
    "title": "Au-delà de Nvidia et Anthropic : 6 actions à surveiller en 2027",
    "ts": 1798746120.0,
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOalFydWJkTFJ1a0VTYnR2WWJsdzBtTHgwbWV2a2N6SHkzV09EQ0RsUEJuZ0FpcE1yN0dId2szSEZmdDFOdTBEcEdLSVFpR05SQkIxOFpaTG1FUlhJUTdyNllhSmhDSXpFRGxESjQzOVppdG5McVdnS2xYclBxUnFlLWFSbDk0ekxRRERsT0d2MUhINEtoMmdkRTNIU3FmTVZXUllKYlFJemZZR1FWczhHSXFZa1ZLTEt6?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "marketscreener.com",
+   "t": 1798749391.513833,
+   "title": "US Equity Indexes Fall Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban",
+   "ts": 1798748834.0,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa09DRHVpblZ5bGNCY2JJX3lDMXhNN1d1VURVWGhfVEpBcTVUMGVHVE5WWXV4VXRKNGdHMGludkpqMjZOck1PS1ZMSW9KMDI0VkQxY1FocF9VekRRd2RwU1lodThLZWZLaWU1aXlXZHB5VmVHRDhiVVFQTHVtTUZwOFN3LWE1WVJtQ2RzSGY1Qkxsd2pWX2ozY2VxblNrTVhjZlFUTGxndTB3bFNEb1ZFaXVUSXNlUDU3QnM4S2pQMmZKUm95Sml2MFhIdFk5b1k?oc=5"
   }
  ],
  "journal": [],
@@ -1239,6 +1239,7 @@
   "51729f78b74a": 1798650390.029714,
   "51ebebb3714f": 1798716912.929997,
   "51f1a5f14160": 1798644972.438266,
+  "524488b02cee": 1798749391.513833,
   "52848ccaee08": 1798746602.116887,
   "533457924ebd": 1798712083.247916,
   "538ec154b6c1": 1798650874.48603,
@@ -5080,6 +5081,23 @@
     "power",
     "robotics",
     "systems"
+   ]
+  },
+  "524488b02cee": {
+   "t": 1798749391.513833,
+   "tk": null,
+   "w": [
+    "ban",
+    "china",
+    "equity",
+    "fall",
+    "indexes",
+    "oil",
+    "price",
+    "surge",
+    "tensions",
+    "trade",
+    "vehicle"
    ]
   },
   "52848ccaee08": {
