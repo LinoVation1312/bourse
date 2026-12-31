@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Opening Bell Daily",
-   "t": 1798721529.642623,
-   "title": "Salesforce is down 21% in December while IBM rises",
-   "ts": 1798721325.0,
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWU1aDdVVm9ZMzFVYTZYeFhieEdHMHVhUHp0MWJVamNOQ1BQS3drNTd2RHZEc2dPOE1hR1ROd3NFZ3NQWkVDZXhzNXlHdzdkbTlVM0o4TVBaeVlydmw3SDlrc1piQmlNYmsxQ05WdzRwRWpMNVI3SUsteGszbndzNDRR?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 9,
    "src": "CNBC",
@@ -979,10 +970,21 @@
    "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
    "ts": 1798736316.0,
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Billionaires.Africa",
+   "t": 1798744554.415827,
+   "title": "Philippine billionaire Sy family's mining stocks soar up to 690% in 2026",
+   "ts": 1798744099.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaWtDQXFGOFlUREhQUFhaUWRxbG1tM2FOLU81Y2FxbHR2X2NWd2FzRkhERWlkdWRhOXVKdkVWTmRoX3VlbGlVSS00SzFDNm1vNGpoMm1ZeFc5NGFZOHZKYVNWblp6SWVjRGVfMGtBdm5JdXZHQXFJbUFPY20xWHhsUndTbmNuTnlUb3MyWnFuaXctak9uZ0FDZzQtUzRKUXVmd1RCVmJrX0JUM2hWOXF5dm9JSUE?oc=5"
   }
  ],
  "journal": [],
- "levels": {},
+ "levels": {
+  "day|2026-12-31|CSIQ|-": 1
+ },
  "modes": {
   "date": "2026-12-30",
   "scores": {
@@ -1207,6 +1209,7 @@
   "4a5d6a8682f6": 1798657317.814391,
   "4a807372afd9": 1798634727.24878,
   "4ac27b4f85ed": 1798631281.402977,
+  "4ac51afcca57": 1798744554.415827,
   "4ba3ded2b20d": 1798571170.745158,
   "4bd72c763f90": 1798492740.086297,
   "4c03a82f4805": 1798653887.836765,
@@ -4536,6 +4539,19 @@
     "plunge",
     "risk",
     "samsung"
+   ]
+  },
+  "4ac51afcca57": {
+   "t": 1798744554.415827,
+   "tk": null,
+   "w": [
+    "2026",
+    "690",
+    "billionaire",
+    "family",
+    "mining",
+    "philippine",
+    "soar"
    ]
   },
   "4ba3ded2b20d": {
