@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798731814.631834,
-   "title": "Billionaire George Soros’ Fund Bought 3.6 Million Shares of a Power Company Just Months Before a $10.7 Billion Buyout Closed",
-   "ts": 1798730825.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSnJBRU4tNVNDejFvdld4R3d4eS14S0ZUUG8tQXdtOGxSR0p6YTBXY2Vsa29BcHhwdjlLRXVYaWFWQm9XNnZYOEV1NVdLUHNEVG9abDlWUFpxbUsxemwwcXZOb2NtaTg2dE1UZnlqeTRvbEVYeHZNbHNDc2dkZnk0TlkxbndVVGVCUzVkTVEwVUpLUzBiMWhYNHB5b1QzeTJBVGNj?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798731814.631834,
-   "title": "Fed could hike rates again in January before giving the stock market a break",
-   "ts": 1798731492.0,
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWV9yQVJfeDlKVFdKdU8weXZwcTA4S1hkMmR5a0ZyazBBLXhmUU5ocmtpR1UxRGlYd0tXRkhYVlZyd05iNmoybjNjTE50SDJ4MW85LXNqRks0SkU2Y25sT0RGdnoyMTVFXzIzZ2lCRldEc1pDWnlwcVMwbnNjRlJMREdyTzdmdm9DVDk2VGoyX29vYmxyTXpQS3I0SzQ0Sk93aDVwVkN2bERkV1NScER6Sm9ONUdqQmFfdk1fWV96S3VBY19jdmgzUzdST0t0QQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "www.tokenpost.com",
    "t": 1798731814.631834,
@@ -979,6 +961,24 @@
    "title": "La semaine à venir à Wall Street-Les chiffres de l'emploi pourraient donner un coup de fouet aux actions améri",
    "ts": 1798753986.0,
    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOSVlvX193cHNvZVpZNWdtUFBZTE9fUEVvblNieTFYd0tzS2ZxUXNQVTNraVdVMjhQaUQ0SU9kQnpWZEowdTN3bXpXakwwMEZOcmxuWk1PclRqTUxXRTh1Tl9JX0lIejFWNjhDaUJWMWNDZDJJejRFTURRMzFpMV92eVBmZG9jcmlWakhtdmNkX0JLQ0o3TDBYX2lkNzFreWdhOHNwVEZzZzNmcE5ZdDFWQ2tza1dDYTg3U0pUdGR2UDZxSXZ0X1FCZGhDa3dDWURDeV9Ga2JkNTM4RmpUdHg2U0lWaHJ6ekVmeFRWSm9ueVNOYlNZMWY1Rlh6dUY5dFdjcndOVlB1SXRRODhRR2tuaHNwMk1qUEgwMS1tYUtfaHBYbUJYQzRiWmxoem4xd9IBswJBVV95cUxNeWRPYk15M0QxOTFpMDEydW1HaVhYLXFFMGs4a2wtUmVXVzBlMkNMZERIVWlMQU9IelJRYnFDZ3pNY0NVR2R4eF9iVEMwWkRNUElfT3hDR2stQW9BSUh5RW1PZVY4WXJqc192SzFIS0VLM01PbTZuN09ocUk2ZkZIUk9pMEV4LW9pNTZENkpaNDlpMXdsYVh4dVoxUm95cklxVUVYbHNvRDllNWkwajlPY3ZXQlVhVEt3M0xCd05zYkJXWkw1ZkhxQ1F1cmF5a0Q0STFiRllrMFpwMmdfYXNqWGxpT3hkUzRCc0NJRThyV09Ld3dCc3ZOdG81S1JDcXBBVFRLQ25MenB6Z3B2cGV4SFdjbTB1LUI2Skh2T05MY1FPVnN1V1FoQy1CXzNuUjZyc3kw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "NBC News",
+   "t": 1798755838.247781,
+   "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
+   "ts": 1798753680.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "AFP.com",
+   "t": 1798755838.247781,
+   "title": "Stocks end tumultuous year on a low note, oil surges on Iran war fears",
+   "ts": 1798755530.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHhuVFRPdF9WNGJvalZXeXYzTWhLYUEycDc4Y25LbV9tVlNBb0hQUlJqaFhEYlRvWk5XWmRDQUo4OURDYzM4eGxzWHVoZEtoYjdsQmk2eVVOX2dROXJ4Z1RmOGdmRlBDRkJSY3VyS1gzenFtZEFSNlM5OFF0ekE4SGlSTFFQMDRoUXBPeA?oc=5"
   }
  ],
  "journal": [],
@@ -1087,6 +1087,7 @@
   "1be61b563091": 1798441277.567358,
   "1be85fd2b2ea": 1798648631.667767,
   "1c490decdc5d": 1798661274.897993,
+  "1c4cdfa15697": 1798755838.247781,
   "1c4fee3f8372": 1798745819.113685,
   "1c80599aefcb": 1798665233.189544,
   "1c95ed94ce55": 1798614218.365729,
@@ -1500,6 +1501,7 @@
   "a7de68e35d7e": 1798619427.667342,
   "a8f8b53be8fe": 1798467958.38416,
   "a9bfa57090c8": 1798525219.547813,
+  "aa258d230e5f": 1798755838.247781,
   "aa4a26b9e56f": 1798629199.384228,
   "aa5f6d97de32": 1798470737.996515,
   "aaaac540dd1a": 1798719468.526534,
@@ -2877,6 +2879,20 @@
     "tesla",
     "win",
     "year"
+   ]
+  },
+  "1c4cdfa15697": {
+   "t": 1798755838.247781,
+   "tk": null,
+   "w": [
+    "35",
+    "auto",
+    "canadian",
+    "cars",
+    "parts",
+    "slap",
+    "tariff",
+    "trump"
    ]
   },
   "1c4fee3f8372": {
@@ -8989,6 +9005,22 @@
     "edge",
     "export",
     "lower"
+   ]
+  },
+  "aa258d230e5f": {
+   "t": 1798755838.247781,
+   "tk": null,
+   "w": [
+    "end",
+    "fears",
+    "iran",
+    "low",
+    "note",
+    "oil",
+    "surges",
+    "tumultuous",
+    "war",
+    "year"
    ]
   },
   "aa4a26b9e56f": {
