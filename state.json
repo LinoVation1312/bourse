@@ -265,24 +265,6 @@
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1798657857.739971,
-   "title": "Fed staff inflation forecast was higher than the one prepared for October meeting; outlook for GDP growth in 2026 and 2027 was a little stronger|FJ",
-   "ts": 1798657345.0,
-   "url": "https://t.me/FinancialJuice/155086"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1798657857.739971,
-   "title": "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand|FJ",
-   "ts": 1798657338.0,
-   "url": "https://t.me/FinancialJuice/155085"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1798657857.739971,
    "title": "Fed Minutes: Several participants noted that recent price pressures had become more widespread across sectors|FJ",
    "ts": 1798657331.0,
    "url": "https://t.me/FinancialJuice/155084"
@@ -979,6 +961,24 @@
    "title": "SpaceX : l'affaire Grok-Anthropic refroidit les investisseurs",
    "ts": 1798710420.0,
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSG4tTnZTaHFyM2xiZndubkYzUW9tWGZfNkF0NldKbVpMeDZ1R201OVZNb3hXM016YnA3ZmYzaHZjUWpBdXhwZEhQbGhiM25iNW15M091akszemFVLWQyZkM2MW9taHhDM2NYLUpMR2hMYmp1bUlXNTktZHktWi0zdlRsYUpGelBKRXFUU2lqZ2tmQTdQbVQzZ1lxZ1htYzRkR1FGVHZNdk80UW56TE16Y01vY1B5SjZKaEE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "MarketWatch",
+   "t": 1798711512.978879,
+   "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
+   "ts": 1798711140.0,
+   "url": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1798711512.978879,
+   "title": "Oil prices up 5% after report that US is weighing new Iran strikes - Reuters",
+   "ts": 1798707971.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5"
   }
  ],
  "journal": [],
@@ -1122,6 +1122,7 @@
   "34505271b1cd": 1798450527.817245,
   "34cd74b7924a": 1798656924.512596,
   "350c6c2b4bca": 1798473573.431765,
+  "3559c62aba18": 1798711512.978879,
   "357ed580e3b7": 1798610890.373272,
   "3586181d8b1e": 1798701182.010846,
   "35b190f34988": 1798659461.107114,
@@ -1187,6 +1188,7 @@
   "53a22f47ac89": 1798551941.846029,
   "55f162a7050b": 1798650874.48603,
   "55f5116e3071": 1798575195.811693,
+  "55fa14513d26": 1798711512.978879,
   "55fa511be03b": 1798582403.320835,
   "5640d7df486f": 1798525219.547813,
   "56e82311a1e9": 1798567544.385513,
@@ -1198,6 +1200,7 @@
   "5b774a539e21": 1798439314.066546,
   "5c6d81adde4a": 1798460071.802103,
   "5c91c90e8b21": 1798449315.476303,
+  "5cb69f875f71": 1798711512.978879,
   "5d6e187fc59b": 1798542852.741815,
   "5dd2d1c7e15b": 1798441277.567358,
   "5e895e595e8a": 1798564231.963615,
@@ -1208,6 +1211,7 @@
   "609572778394": 1798458318.313893,
   "60b59a180eb6": 1798708417.064427,
   "61d6a2f81563": 1798621694.364495,
+  "61d747e46a55": 1798711512.978879,
   "62d3d729e82d": 1798472011.73675,
   "6323f764c21e": 1798656924.512596,
   "633bb991c96b": 1798446640.884696,
@@ -3199,6 +3203,19 @@
     "time"
    ]
   },
+  "3559c62aba18": {
+   "t": 1798711512.978879,
+   "tk": null,
+   "w": [
+    "5",
+    "iran",
+    "oil",
+    "prices",
+    "reuters",
+    "strikes",
+    "weighing"
+   ]
+  },
   "357ed580e3b7": {
    "t": 1798610890.373272,
    "tk": null,
@@ -4427,6 +4444,22 @@
     "these",
     "trigger",
     "will"
+   ]
+  },
+  "5cb69f875f71": {
+   "t": 1798711512.978879,
+   "tk": null,
+   "w": [
+    "action",
+    "copper",
+    "here",
+    "latest",
+    "losers",
+    "prices",
+    "surging",
+    "tariff",
+    "trump",
+    "winners"
    ]
   },
   "5d6e187fc59b": {
