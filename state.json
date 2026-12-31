@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 8,
-   "src": "Seeking Alpha",
-   "t": 1798702540.564644,
-   "title": "Trump imposes 15% tariff on refined copper, with rate doubling in 2028 (SPY)",
-   "ts": 1798702274.0,
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQd0prSjFBVW9ZVHRSVzNVQkI2UGJIcWFSb0NhcTRWeE0zZW1nMWxGU0JBWDdOUTdTTENLYlRjVE1yV25oVkFLbVpLN20yaDBXanEzbHlJWl9FTnplMmhZNTRUaDFEZmU5RDVhMWRNWHlpbjZiQnhOd0dSWWtrQmQxV0JVcThydDJFRi1TR2JPLXZ5blBpWWQtaXEwdk9vcWZ3akxzMGFGOG5WelhwUU8tSGJPQzNZdzFUNGZDN1FjYWo3aVd1dnZGYU1semxyZ2VEU2xtdHNUZDQwcWp0UlU1TFMtcExBaDY0eWlDb3pHR1VlRlhHTzAxLU1lTjRPQ2tu?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "Israel Hayom",
-   "t": 1798702540.564644,
-   "title": "Iran war fears send oil prices soaring",
-   "ts": 1798701504.0,
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOekN6UUU3RjFseHE2MGdlRlBmR2VqVWxEYk9WeWhNWDVGRGttY3dPMHloNkhhVDRlWGhBWXRZb19WTS1HVFUxRGJ1MEpBZGpOWklHU3B2dVBvNFVxOXB4c29HRkxMNlJmNTl2YURjU0Y3dkpuaWozX0ZJcWt3TkV4R3NMYUk?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Bloomberg",
    "t": 1798702540.564644,
@@ -979,6 +961,24 @@
    "title": "SpaceX: The Anthropic Fallout Could Get Ugly (NASDAQ:SPCX)",
    "ts": 1798727400.0,
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN1dZb0JGc2F5Y0p0QnlLdEdUaHB4NFkwU1NsWW1tWE5HQXMxQ2R1Z3kxRGw2VUpjdTNnWFJ5Umc1akFoY0ZXemZJaVhUZUhNTlYzTXd5TDNJMTRxRm9TV3JrcmFydGdLZmlrMzFFNXgxT3lBNVdtZGszdmpyRWg0ZzR3RGpCVUU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "The Globe and Mail",
+   "t": 1798729022.522324,
+   "title": "Dan Ives Sees Up to 51% Upside in Microsoft From Here",
+   "ts": 1798726355.0,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdDNiMHl5SlFUOEZBR3lBZ3U0SUtZRGdIMi1JaW9zVFo1VjB1bThmdUdFVHVTcnhUOTRJVnVlTk90NkZUT3VIUDRjRk40M3gtU1VYc0ZuMWgxcHpWZDMtczNLWkwzU1Azc0RIaU0zYlVFRm5JTkZpWDdzakZJVjBhNXo0QmZXbXR3R1pndkFFUGZwaDdGWVZKdVc1Q0loQXdRcmNtM1NTckNKRzlXR1k5a3Zrd0ZmcC1IRmFzQU1IcWV4ZERhNEV5MWdKRk4xVTRTRGYw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Quiver Quantitative",
+   "t": 1798729022.522324,
+   "title": "Freeport-McMoRan Jumps as New U.S. Copper Tariffs Lift Domestic Producer Outlook",
+   "ts": 1798728300.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXBHbld6RGdrUmFnUVdfZ0xwYjRPZHQzRnBmV3dRNDRoNmFFOGZOVFU3WmJRS0pYSEU0aFR6SGNBV1BJYlN6VVItZE8tc1VQdzhYRDctRzc4bWlBM1NJdlB2bmt5X2FBUXB6TGhlVjMyOGdWd3dVRklkbnJpeTZFTVJYTjdLN3FkRGJ0bXA2Ykl0Y3hrRUJ4TE9uSFpqZjVFMmpnOXUwYlJCd1F5V3N2Z3dzVQ?oc=5"
   }
  ],
  "journal": [],
@@ -1203,6 +1203,7 @@
   "4d41c63e1fc7": 1798720170.207861,
   "4d71c535b561": 1798657857.739971,
   "4dd944c176cb": 1798491810.423637,
+  "4df98e7eda81": 1798729022.522324,
   "4e5ee8bdfee3": 1798727131.492115,
   "4f3394aa6e66": 1798630487.022108,
   "4f5152ef231f": 1798657857.739971,
@@ -1380,6 +1381,7 @@
   "9b3e7767d6e7": 1798641735.248305,
   "9bac5e8fef3c": 1798451317.307967,
   "9c13829bda70": 1798613334.695617,
+  "9c1dfd11745f": 1798729022.522324,
   "9c77b0e60170": 1798558665.830611,
   "9c79f0b4f72f": 1798563560.102032,
   "9cb02b50b35a": 1798728285.587542,
@@ -4472,6 +4474,21 @@
     "why"
    ]
   },
+  "4df98e7eda81": {
+   "t": 1798729022.522324,
+   "tk": null,
+   "w": [
+    "copper",
+    "domestic",
+    "freeport",
+    "jumps",
+    "lift",
+    "mcmoran",
+    "outlook",
+    "producer",
+    "tariffs"
+   ]
+  },
   "4e5ee8bdfee3": {
    "t": 1798727131.492115,
    "tk": null,
@@ -7183,6 +7200,19 @@
     "slip",
     "spy",
     "trend"
+   ]
+  },
+  "9c1dfd11745f": {
+   "t": 1798729022.522324,
+   "tk": null,
+   "w": [
+    "51",
+    "dan",
+    "here",
+    "ives",
+    "microsoft",
+    "sees",
+    "upside"
    ]
   },
   "9c77b0e60170": {
