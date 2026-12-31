@@ -261,33 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 4,
-   "src": "USA Today",
-   "t": 1798669282.235734,
-   "title": "Hyundai, Lincoln plunge in car brand rankings as Toyota misses top 10",
-   "ts": 1798663980.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTzlBRVZKQ3JXanQtelJGQ0cxVzNOU1A4ODl2TzlFVW9hTVQyN20yaGF0SjJoUHJBSVNkTUc0Z1owa0d3VExHYlljTEpDZWhVb3ZRUUUxdHhhNlM2QjVMMS1EOHlIVkRtRTM3a1lOejhfcEktX2xTTnhMYk84NzN4Q2lsbzVhQUsxM2pFSDFBWjlFZnRrSE1lY1hTTktNNlZhRmJXTXdNc3BhY1NKYVVkTjhVMDZpSUJsbENWQ3ZTN1ItMk91?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 8,
-   "src": "Investing.com India",
-   "t": 1798697553.403441,
-   "title": "Chinese copper stocks surge as U.S. tariff decision lifts metal prices",
-   "ts": 1798695831.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZEU4aFQxeVZ5eW9Dc2lRUlotbEY5OC1haGlFV2wybUJjU1pSd3N2VkhSU1ctNTlqYmlJbEctTTRjaEFRbFdXNldWRXFRdFFFNWRrTUxscUpaNEd3REFoY1dOTUxyWGx6Tml6OTZ2Z1dja0pBZzRud1c3alZVSTdaV0E1Q2t2U240V3haOU1VOF9KN3NSeUVUNUNQaXNPVWNvd1BwRkZVcmhvX3NRQ0JmSFdxRUpjYkRianppME4wMXNpdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1798697553.403441,
-   "title": "Asian markets trade mixed on final day of 2026 as China PMI stabilizes; Trump sets 15% copper tariff",
-   "ts": 1798697336.0,
-   "url": "https://seekingalpha.com/news/4687728-asian-markets-trade-mixed-on-final-day-of-2026-as-china-pmi-stabilizes-trump-sets-15-copper-tariff?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "info",
    "score": 7,
    "src": "Reuters",
@@ -979,6 +952,33 @@
    "title": "Palantir Stock Hits $216.19 High After 26% December Rally",
    "ts": 1798718463.0,
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQkdELTFuQUlaWWZieDJnang1RGluYkpmcmZ0OEE0RnMyalFLRk5QOF80Vl90aFJMWGxpc3l1YmtldFFCY1B2NWl0X2VNVzFzcmVXRUVKVVJSWEZFWHE0OFFvc19ZWmllN0toZHZNbjdTdjFuTm1lUWotcXhvWGNBU1ZTZXlWMjFVeENYOUFLWW1uX0NfYXZIUHZMYlZSQkhnVS1fWlBMWmgydWYtcWc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Investor's Business Daily",
+   "t": 1798722625.845576,
+   "title": "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed",
+   "ts": 1798722000.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVpuOGR6V3BsUmlOOUFVaVpjMGFtd0V6aE1lbVFRN213WVBRUFpjUDYzdUkyeDMzcEFmczdqLUE5QU1VUnVlZDZKeHF6MGM4R05DVEhwZnk2aGZpck9BNzltZzJXcWYxcGF4SlU2NWF1Nkg5NWE0X3ZnTVlEX0lSNWZEMXBPUTVGcWQySll0Sk45UzRVVjB5clJ0bw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 6,
+   "src": "International Business Times",
+   "t": 1798722625.845576,
+   "title": "Indonesia’s IHSG Plunges 40% in 2026 as Oil and Global Stocks Deliver Strong Returns",
+   "ts": 1798721657.0,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHdlZNLV8ydG9qdm5IRU9xSFlWQU15Z2kwSE5NUzEybURtYUdDb21WZncza3BRa3lpX2VaYmo0WmhVWjBESGVBSlZBVV9Sa1lXMms0NE5GMXRBTHpYTjd6Y3VrdVFQaktCMEJfOHVBRmtyMWdBSVVJ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Limapagi",
+   "t": 1798722625.845576,
+   "title": "Copper Tariffs Lift Freeport McMoRan Shares",
+   "ts": 1798719270.0,
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGdENNVEl5R3Z0VG04R243clZzckFlUF92RWNhS3ozaWdZMjJvUjZxb1lRcXJwSzMxM0w4N3VROTBBUmNtY2tHTGtzel9SV1FURTFzVDV0VUxmRkV0eHRhQ0dCbmFMcEJHbUw4Q3Q2dw?oc=5"
   }
  ],
  "journal": [],
@@ -1094,6 +1094,7 @@
   "24291ffa0a41": 1798618031.962797,
   "248a1ee11902": 1798645778.09055,
   "248ab1009901": 1798469968.05694,
+  "248c1344f71c": 1798722625.845576,
   "24f7d3bf2b2a": 1798645350.674647,
   "251aa66cc36e": 1798697553.403441,
   "2578f0e98d78": 1798697553.403441,
@@ -1390,6 +1391,7 @@
   "a53d55fdb276": 1798650390.029714,
   "a5621670ad2f": 1798635109.477349,
   "a5b38701855c": 1798565448.558822,
+  "a756ff63e6a3": 1798722625.845576,
   "a77116df583b": 1798463597.55267,
   "a7de68e35d7e": 1798619427.667342,
   "a8f8b53be8fe": 1798467958.38416,
@@ -1475,6 +1477,7 @@
   "d0f208cb883b": 1798659461.107114,
   "d1618147da73": 1798461553.370907,
   "d1b200dc4a1e": 1798668269.082416,
+  "d25a0cd62516": 1798722625.845576,
   "d2973236a0b4": 1798657857.739971,
   "d2a628b1606a": 1798618031.962797,
   "d33f3aceb22c": 1798617001.647197,
@@ -1521,6 +1524,7 @@
   "ea2997b0b7f8": 1798658283.72722,
   "eaa796573072": 1798639065.197023,
   "eae9c3e2bd2a": 1798637075.114074,
+  "eb7a478df418": 1798722625.845576,
   "ed715e8865b2": 1798699504.023143,
   "ede56c82399c": 1798541374.960256,
   "eebadf8adeb6": 1798632009.163301,
@@ -1550,6 +1554,7 @@
   "f70a25ece809": 1798484029.243315,
   "f7225d536f5b": 1798669282.235734,
   "f7eb3bf10bd9": 1798629638.972568,
+  "f8b94b225c4e": 1798722625.845576,
   "f90185f31c12": 1798481087.998774,
   "f91f2f69e9e6": 1798525219.547813,
   "f938fc0edd80": 1798459084.14048,
@@ -2898,6 +2903,17 @@
     "slides",
     "strong",
     "weigh"
+   ]
+  },
+  "248c1344f71c": {
+   "t": 1798722625.845576,
+   "tk": null,
+   "w": [
+    "copper",
+    "freeport",
+    "lift",
+    "mcmoran",
+    "tariffs"
    ]
   },
   "251aa66cc36e": {
@@ -9166,6 +9182,22 @@
     "oversubscribed"
    ]
   },
+  "eb7a478df418": {
+   "t": 1798722625.845576,
+   "tk": null,
+   "w": [
+    "2026",
+    "40",
+    "deliver",
+    "global",
+    "ihsg",
+    "indonesia",
+    "oil",
+    "plunges",
+    "returns",
+    "strong"
+   ]
+  },
   "ed715e8865b2": {
    "t": 1798699504.023143,
    "tk": null,
@@ -9577,6 +9609,21 @@
     "thousands",
     "wealth",
     "wipe"
+   ]
+  },
+  "f8b94b225c4e": {
+   "t": 1798722625.845576,
+   "tk": null,
+   "w": [
+    "2027",
+    "course",
+    "earnings",
+    "fed",
+    "inflation",
+    "largely",
+    "market",
+    "outlook",
+    "rests"
    ]
   },
   "f90185f31c12": {
