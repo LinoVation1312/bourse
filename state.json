@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Seeking Alpha",
-   "t": 1798657857.739971,
-   "title": "SpaceX: A $2 Trillion Losing Bet On The AI Bubble (NASDAQ:SPCX)",
-   "ts": 1798657156.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVUVxRjNRQ1RBQ1V3Z19kaXhFMTVHb2dzaDVqNE0yeGdjaTZ6U1NkdWRUeE12M2hXZTJIbGJ1WElNWl9ZNjAxa3d1NzF5V29PTEcwTEJ5OEY5X3VPYnZTWW82TS1ST1psRFhYcFEtOE9WQ0ZJVEQ4aEU5eVo4Y1U3VkoxS05NbEMzVl93QXBrYUZmQQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1798657857.739971,
@@ -979,6 +970,15 @@
    "title": "Brokers forecast Nvidia stock will rocket 60% in 2027. Are they mad?",
    "ts": 1798707240.0,
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3RnNVlBUDJndnFZQWdvSjNhWDB1cnhuMkZzc3hmWjlYVGxjRzM3VFF0UEJ1RUxwTlpiVFpwMkhZRkJNelM0YmozYUpmOFdqX1RVTFVvUmlHWWM1bVpKcloycW5rYjdtOFdLVzNJMF9uZDBfNGdaRHlhZ1ROT1pMS2pNeXhzcVl5bUx4Z0tB?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "IraqiNews",
+   "t": 1798710596.390488,
+   "title": "Iraq Stock Exchange trading volume surges 116% in 2026",
+   "ts": 1798710156.0,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUjlDS0VWRU1JOTB2Y2lMekpvUVM3S1p4bWlMMXVzOHE2VWNudHd6RXFpSEdFd2pKSzZmTUxCRDEwSWhUN0JRV0NmUWY0Mkhic3pNYWZMam9jNmN6LWl4WEc3V08zWk1FTkNEM1lnUG5DYmhPaGxDMEFfRnlQaHJVNjd2VlhnUkg1WUhIWVNB?oc=5"
   }
  ],
  "journal": [],
@@ -1332,6 +1332,7 @@
   "9c13829bda70": 1798613334.695617,
   "9c77b0e60170": 1798558665.830611,
   "9c79f0b4f72f": 1798563560.102032,
+  "9cf351b1480c": 1798710596.390488,
   "9d0f8f6a6382": 1798539960.70423,
   "9d2ce2836461": 1798567544.385513,
   "9d422bdbd159": 1798474381.988384,
@@ -6401,6 +6402,19 @@
     "qmco",
     "quantum",
     "rally"
+   ]
+  },
+  "9cf351b1480c": {
+   "t": 1798710596.390488,
+   "tk": null,
+   "w": [
+    "116",
+    "2026",
+    "exchange",
+    "iraq",
+    "surges",
+    "trading",
+    "volume"
    ]
   },
   "9d0f8f6a6382": {
