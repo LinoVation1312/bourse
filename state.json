@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "24/7 Wall St.",
-   "t": 1798727131.492115,
-   "title": "Chamath Palihapitiya Says Micron CEO Sanjay Mehrotra Made Investors Almost $600 Billion. Shares Are Down 11% in a Week as TrendForce Warns of Weaker Gadget Demand",
-   "ts": 1798726680.0,
-   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQaXB3RkJJX1NVSkQ0M0lPRjg3cU05NURHRTVzeDZnVUNKUnpPMlBFSXdzaVNZblREZWowem1pdTdad1NndjhDd29qVkJpbUhwTDJlaXlkeUx0TFd6OFdGbU12OGJ2OVdIbEs2NlF6UVNBbjZRRm1hQlc3UjkwYm5Xbm1NdlN1S1U5by1XSmZiZF9vb1JmbTIxT3Njcnpnei1ReWc3NFhxZXVrbXR5bkh5aERpekpJNFJtMDBqUWQ4WkVYd0daVG9rZHZUVGVVNjhvRUdYR0w3ZkxsMk01d3ZTS3JRdGg2c2lMRUNmMEVxQ0VJZmxTNFJzMkxhOEpXM19xUk1hREs4bng4U0JKR1diQU9uUlBMZlNzQV9ReFI1V1ozUmYtNVZZOE1tNA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "TradingView",
    "t": 1798727131.492115,
    "title": "HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlook By 4% On Lower-Than-Expected Crypto Volumes",
@@ -979,6 +970,15 @@
    "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
    "ts": 1798746151.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSlE4SXdrUWpZSkJtcWNRY25MbFhTdFlySGx3WWwyR0JRMHYtajZVa2FLUERsZFdJdVByMWxmOUQtNVN6aUYyNTR0NmRjZ05QRFpXUF9ocGFJRFlqSHVpX2F0YVA4UGxNQ3kwejJSNm9UTGtOVENzdUg3OFEwSU41TVdXa3VaZlkwT2VEWlVldE1KYXNKcWRRd05vbGlDREU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Investing.com France",
+   "t": 1798748958.809535,
+   "title": "Au-delà de Nvidia et Anthropic : 6 actions à surveiller en 2027",
+   "ts": 1798746120.0,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOalFydWJkTFJ1a0VTYnR2WWJsdzBtTHgwbWV2a2N6SHkzV09EQ0RsUEJuZ0FpcE1yN0dId2szSEZmdDFOdTBEcEdLSVFpR05SQkIxOFpaTG1FUlhJUTdyNllhSmhDSXpFRGxESjQzOVppdG5McVdnS2xYclBxUnFlLWFSbDk0ekxRRERsT0d2MUhINEtoMmdkRTNIU3FmTVZXUllKYlFJemZZR1FWczhHSXFZa1ZLTEt6?oc=5"
   }
  ],
  "journal": [],
@@ -1104,6 +1104,7 @@
   "2335d00d2f26": 1798493148.8263,
   "2357a6a4d9b8": 1798480542.923405,
   "23a7c886e55d": 1798727914.655763,
+  "23d68de214b3": 1798748958.809535,
   "24213a7a8388": 1798460071.802103,
   "24291ffa0a41": 1798618031.962797,
   "248a1ee11902": 1798645778.09055,
@@ -3086,6 +3087,19 @@
     "trading",
     "usa",
     "weighs"
+   ]
+  },
+  "23d68de214b3": {
+   "t": 1798748958.809535,
+   "tk": null,
+   "w": [
+    "2027",
+    "6",
+    "actions",
+    "anthropic",
+    "delà",
+    "nvidia",
+    "surveiller"
    ]
   },
   "24213a7a8388": {
