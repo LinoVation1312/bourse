@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1798727131.492115,
-   "title": "U.S. 10-year yield rises above 5.15% on new copper import tariff",
-   "ts": 1798726436.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORXFmQ2NvUjd5NW5ZOEpRVmxhZk9WWEZfREVQQUFGMlJqb00yT3hTSEw3eXhtcmRsR1hmVWhlVWdjZk54UEVyMWdxRWV5WjU1cnFtWHVxaThibEg0NTk2OEJoNEo3LUVfS1pmQUNFdTc0SGpORFNyclpMdW1NRDNQMXdzaVJWcS12bnAxRWwxdjFiRVhOdDhsa1hLRVdsSTg?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "24/7 Wall St.",
    "t": 1798727131.492115,
@@ -979,6 +970,15 @@
    "title": "South Korean President Lee: We will pursue nuclear fuel talks with us for nuclear-powered submarines. |FJ",
    "ts": 1798747289.0,
    "url": "https://t.me/FinancialJuice/155212"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798748099.028005,
+   "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
+   "ts": 1798746151.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSlE4SXdrUWpZSkJtcWNRY25MbFhTdFlySGx3WWwyR0JRMHYtajZVa2FLUERsZFdJdVByMWxmOUQtNVN6aUYyNTR0NmRjZ05QRFpXUF9ocGFJRFlqSHVpX2F0YVA4UGxNQ3kwejJSNm9UTGtOVENzdUg3OFEwSU41TVdXa3VaZlkwT2VEWlVldE1KYXNKcWRRd05vbGlDREU?oc=5"
   }
  ],
  "journal": [],
@@ -1265,6 +1265,7 @@
   "5e895e595e8a": 1798564231.963615,
   "5e8e9abc4d8c": 1798561067.929834,
   "5e90f1fba25c": 1798723530.863475,
+  "5f2e2091b3a2": 1798748099.028005,
   "5f6acbd230ee": 1798707621.033795,
   "5fe49b03d91a": 1798719468.526534,
   "60028e04514d": 1798731035.229153,
@@ -5526,6 +5527,19 @@
     "until",
     "wait",
     "why"
+   ]
+  },
+  "5f2e2091b3a2": {
+   "t": 1798748099.028005,
+   "tk": null,
+   "w": [
+    "144",
+    "anthropic",
+    "billion",
+    "claude",
+    "loses",
+    "privacy",
+    "scandal"
    ]
   },
   "5f6acbd230ee": {
