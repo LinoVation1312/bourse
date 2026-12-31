@@ -264,24 +264,6 @@
    "kind": "info",
    "score": 9,
    "src": "Seeking Alpha",
-   "t": 1798713811.782811,
-   "title": "Copper jumps nearly 10% as miners rally on tariff outlookCopper futures",
-   "ts": 1798713655.0,
-   "url": "https://seekingalpha.com/news/4687800-copper-jumps-nearly-10-as-miners-rally-on-tariff-outlookcopper-futures?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Investing.com India",
-   "t": 1798713811.782811,
-   "title": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm By Investing.com",
-   "ts": 1798710246.0,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVjA2RkdCVkxZYU9UUktjMHdGYkxBYUpMY29KSnlYODBVRGhqZUlTd085LWQtNnY4ZEthMmdmanpWbllUWGEyZUwwMU5vcmM3WW5XRXBEbVVNMDlVZ2RlUTZWZGUzMmZzcHp1bzY1VGl4aTJHbllVQXJaNkJpUG93eFR1enlTd0ptMlFSSjJKR3VGSkRxcEJ3OU1pLUhjWVFlT3RVTUZVMkZTYmlZOVVsbFdYWXVubmFiRWVEVUJKWUtqYVd1WHB0a3RPTQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 9,
-   "src": "Seeking Alpha",
    "t": 1798714212.352498,
    "title": "Copper futures jump nearly 10% as miners rally on tariff outlook (HG1:COM)",
    "ts": 1798713655.0,
@@ -979,6 +961,24 @@
    "title": "Midday Need to Know: Oil prices spike, copper surges & more",
    "ts": 1798734623.0,
    "url": "https://seekingalpha.com/news/4687853-midday-need-to-know-oil-prices-spike-copper-surges-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "CEO Economy",
+   "t": 1798735516.325391,
+   "title": "Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets",
+   "ts": 1798734343.0,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnd0Vm9Mc3FiQ2VyRTBzTGpXTkJsLUhRTFdXMUdfQXo1bTdRemQxRzMzZndEVFp5aEs3b3QybmZHbUNGY1lVakxvTktKTmxZcmJOV1k1YXczNUpVQmdybXVydFdyQi1INGdMbUhIQjhOa2R6Z2xJQmpEQVRSbXRzNXVGMlhhN0N5cENnZXVMSDBjSko4M1VDR1hiUkVOclhJb3BR?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 5,
+   "src": "CNBC",
+   "t": 1798735516.325391,
+   "title": "Dow tumbles 500 points during final session, S&P 500 2026 gain cut to less than 6%: Live updates",
+   "ts": 1798734300.0,
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5"
   }
  ],
  "journal": [],
@@ -1298,6 +1298,7 @@
   "7021b92dc632": 1798648631.667767,
   "70710b6afec9": 1798730649.860913,
   "717e73fd832e": 1798565077.619555,
+  "71ed709cf5ac": 1798735516.325391,
   "724830d905b0": 1798569496.340758,
   "7251656e4da1": 1798487781.513823,
   "72a2a662d42e": 1798444109.057824,
@@ -1484,6 +1485,7 @@
   "bb4c4ba38259": 1798733186.071124,
   "bb73537b3516": 1798549162.801552,
   "bc03160efdc3": 1798725502.077126,
+  "bc7a742b4c63": 1798735516.325391,
   "bd3596f3cdff": 1798640362.91291,
   "bd7ca9e250a4": 1798622752.49821,
   "bde29c2b2821": 1798715628.16765,
@@ -1582,6 +1584,7 @@
   "e704d1f2e90e": 1798664746.698205,
   "e71874579268": 1798697553.403441,
   "e7306014489c": 1798566199.22385,
+  "e8249698c8dc": 1798735516.325391,
   "e984f17e06a9": 1798641735.248305,
   "ea2997b0b7f8": 1798658283.72722,
   "eaa796573072": 1798639065.197023,
@@ -5979,6 +5982,26 @@
     "too"
    ]
   },
+  "71ed709cf5ac": {
+   "t": 1798735516.325391,
+   "tk": null,
+   "w": [
+    "2026",
+    "500",
+    "6",
+    "cut",
+    "dow",
+    "during",
+    "final",
+    "gain",
+    "less",
+    "live",
+    "points",
+    "session",
+    "tumbles",
+    "updates"
+   ]
+  },
   "724830d905b0": {
    "t": 1798569496.340758,
    "tk": null,
@@ -10077,6 +10100,22 @@
     "since",
     "twice",
     "year"
+   ]
+  },
+  "e8249698c8dc": {
+   "t": 1798735516.325391,
+   "tk": null,
+   "w": [
+    "15",
+    "copper",
+    "imports",
+    "imposes",
+    "jolting",
+    "markets",
+    "metals",
+    "refined",
+    "tariff",
+    "trump"
    ]
   },
   "e984f17e06a9": {
