@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "marketscreener.com",
-   "t": 1798660246.008687,
-   "title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
-   "ts": 1798659807.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcUhiVnhGVjhqT0RkenJ3M09Kb29HMVdHcG5NQTYyTHU3aDVkNk5CdHJLVGNXR1pwRFhVNVc1MmFVNjFXU0ZUMDZMS2FyS3EyZk0xM2NxMWFqZktIWThWSDRHY2h5YWdhTFdPaGNrWTg0dlo3dV9qalhrT0FMaXlVelJuOVA2YjZVT185RDRmWnNMNnV2UVJLei1zLW1rREhpbFN5WjhHeG8wazhTbl83MmREYVdfTkZ3SjRHU1ZpWTctX204?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 7,
    "src": "Yahoo Finance",
    "t": 1798661274.897993,
@@ -979,6 +970,15 @@
    "title": "SOLAI agrees to sell 95% stake in Ethiopia crypto mining data center for $800K",
    "ts": 1798714013.0,
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS2Q4M3dkaC1kdElCRUdFOUFFM3pnQ2JHVXE4U0NQWWt0ZnVzY3ZVT3NLNlFIeGEybHZUQ0V4d1o1NXlDOTRwWk1hQWQ1WmZQNnYzZUpfZjNTSkpPZFpuVjlmTnRncjZid3ZTc1Nzamtad0ZEQlE3OWN1bW5JWHZhZE9Jb2V3emFZSXBZX0RzeHQ0bmZ3aEFraFVwc3VLRHFpYXN0S0pKZTk1bk90ZmcxdkxTOTY?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "Yahoo Finance",
+   "t": 1798714590.550642,
+   "title": "Bitcoin Climbs Back Above $51,000 Hours After Fed Minutes Point to More Rate Hikes",
+   "ts": 1798713915.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdE5NNzNLSS1LdEpmN2RHOWg0WEtwdUVCM1VDWGI5UWxUTFZHeTFBLUk3Y2NybnhBbFowYWZLSlQ5S3hmZGxiVmJwYThubXhaVFRBVTNwVjB5eXJmRFlBUGRDUWxLRTZFLWt5MGZUd0VsQm16N2lwYTlvdXBJR0hmYWlTSC1sdDIwZGg0OXlaYmtlQkZMTDNSRA?oc=5"
   }
  ],
  "journal": [],
@@ -1362,6 +1362,7 @@
   "a153f3a1f240": 1798533039.670862,
   "a1877063bc54": 1798480180.271376,
   "a1a751877921": 1798660246.008687,
+  "a20931029dbc": 1798714590.550642,
   "a21f32aab0ab": 1798450924.683684,
   "a307a9759079": 1798657317.814391,
   "a321f114f0f9": 1798642531.539172,
@@ -1464,6 +1465,7 @@
   "d83ad7c8027b": 1798476994.775347,
   "d8c6a7388ed3": 1798664195.977759,
   "d9d779beaf24": 1798633003.939172,
+  "da0796a97eda": 1798714590.550642,
   "da38a3e4871a": 1798642120.553511,
   "da472f42ee9a": 1798565448.558822,
   "da587b509c94": 1798576543.340263,
@@ -6829,6 +6831,25 @@
     "rise",
     "stay",
     "world"
+   ]
+  },
+  "a20931029dbc": {
+   "t": 1798714590.550642,
+   "tk": null,
+   "w": [
+    "000",
+    "51",
+    "above",
+    "back",
+    "bitcoin",
+    "climbs",
+    "fed",
+    "hikes",
+    "hours",
+    "minutes",
+    "more",
+    "point",
+    "rate"
    ]
   },
   "a21f32aab0ab": {
