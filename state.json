@@ -263,15 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Boursorama",
-   "t": 1798650390.029714,
-   "title": "SpaceX aurait utilisé en secret l'IA d'Anthropic pour entraîner Grok, selon le New York Times",
-   "ts": 1798649536.0,
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMEZyWWpmZGRZbS1YQzJmVVI1Q0VqYUxoZTl4ejI1bmFCNndOYlh3U2VuNV9nM1hEdWh6c3k0czViNUlqRV8tSURUT1lBdzhmQjY0M3Y2ZG1LTTZMUE0tX1VsSDQ4SWxqTVFnTk9wMENRZllqTl9KZmhVRWFXb28zYUtyWXYySUhQME9TZFBrY1Bvc1FZczIzaFJsYkVHdWhCZnRORkR1UHU3UE1pN0p6NVVMa2tRYkhKOEEyeW13OXBNSkpWR3Q2Sy1reVJOM3pDaVJSaFlzX3phVWtrZ3BYMDdiM2ZuMmpQWW0yNlVHTENrNVNqYUxreEo5UEVJLTjSAYQCQVVfeXFMTU5iOW0yb3NpRmJvbnQzeEJnMUQtQzZzV2Nlc3puNVVGZk01OU5DVzNaWjE3cVFQc3Bfci05eGZPZjNTMlctRERnUkJuYkFncE9lX1htY3I3dU1fWGhpVFNqUlFLakFKNEFXQWt3em9PNHZVdVdibEdON0t4V09JRlg0R0RCdlpPdm1ZQUlzalBBWDlRMjJRQTBIWFZ6U2NaWGU0ZFk5SzU3eU5IUTV2WDFwMzVQenpXNEotNHRMZ0I2c19lUzhuZFpJTlQ0Yl9kQlk3cnJuYUFHWUtJSUp1aklySUQ0MTlqR01FQUdEYnJMcVlMZGpiXzRNM3pPU3dKOS1fRko?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Financial Times",
    "t": 1798650390.029714,
    "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
@@ -979,6 +970,15 @@
    "title": "US Treasury Yield Nears First Year-End Above 5% Since 2001 After Two Fed Hikes",
    "ts": 1798697692.0,
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeDI2WWZQOERyX2U1M1JnazlFdk5yV1hpMGdEQWFlQWc5cGgwaDRyQ3EydEpLS1hfWVhMTk5UNFlzUFZOSUw3YTVFaUtBTWQyUElYSXBLQVo4QTZsS3Q1TFJrLXBNVXNPd2NjcUh1c3c4bVZ2WTR0NlRUanI2UE5FX0pZOXZDN0kzVEptR2pMUXRGQTZSaG1MWkpzazl6UVdyQU1hRDVHeXUxX0x3ZTJJVVZ3MGFOM3c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798699504.023143,
+   "title": "Reaction to US imposing import tariffs on refined copper",
+   "ts": 1798697040.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU3RIVnZxRkRHTEtXazFKVndUZmNQemVKSDNoa2psRFowSGl2eWdrbHV0QnJHTVZFMnZNbER6cGs0RXNxQWFGRmRLWTJIcEpyQlNXUFlrTldfNU5tY0E5a2Nyd0lpMmRkUWlnNUZKT1B2RzRrSHNiOGlUTVhpT3Q4bXROaTY2Z2Y5TVhDU0ZfaGo2dDBibldVYS1TRWktbEZFWjg3bWZ4V24?oc=5"
   }
  ],
  "journal": [],
@@ -1447,6 +1447,7 @@
   "ea2997b0b7f8": 1798658283.72722,
   "eaa796573072": 1798639065.197023,
   "eae9c3e2bd2a": 1798637075.114074,
+  "ed715e8865b2": 1798699504.023143,
   "ede56c82399c": 1798541374.960256,
   "eebadf8adeb6": 1798632009.163301,
   "eec1a10caf09": 1798698575.774285,
@@ -8075,6 +8076,18 @@
     "ipo",
     "lists",
     "oversubscribed"
+   ]
+  },
+  "ed715e8865b2": {
+   "t": 1798699504.023143,
+   "tk": null,
+   "w": [
+    "copper",
+    "import",
+    "imposing",
+    "reaction",
+    "refined",
+    "tariffs"
    ]
   },
   "ede56c82399c": {
