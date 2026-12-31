@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "Livemint",
-   "t": 1798719468.526534,
-   "title": "RR Kabel shares rally 5% after Trump’s tariff order- Can copper rally revive the stock after 37% slump in 3 months?",
-   "ts": 1798716748.0,
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPbXFfbjM3akpIVzA0c1plWDZ2QTFNVEV4N2VGRFNoU19ILW16Q2dlbTdrUERnSVRmbVh4R1NLRVk5TXdhOXMxem9Jam1mUzIxejc1UlNoRExVdkJ4ZTN4dlBHZ0QtakJQRU9LekpkR3B6UlZYWlRoMEgyWmh0Nmc4RjFyaG1lbkl4MWhvR253aTFsVWtMWWFPdHBkVG92UlJhM2RSTGYxUkZuWDJlSmMyMTJuWmdsUkZrdVRDVmI4OE1zZDFwSW44a1M0OG8zaTdRMzZpSVZoQVBDa25yVUN5dVkwdl8wdVJKNDh0RXFPMm8xU2VUcnF2b2E4ak1oZ1V6aWdfS0hTTnF5MVZSN2c?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "TOKENPOST",
    "t": 1798719468.526534,
@@ -979,6 +970,15 @@
    "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
    "ts": 1798741396.0,
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGladVIxdVhlTVNTWjFzdG1yRUsydXFPeGgzVlZNd0tjMVZadHdZLUhPMlBGN2NmM2U4VGdHVG56Q3ZqanpKVjdLaS1BRVdJZ0hCdnBfT1kwd1U4UnBxY2lpWmotQUdmaE4xa2xmdlZ3RWMtaXM4Tm03V3JnYm55a25uXzI4ZXFjVGFvSmVHUmtIZ0ktdVMzcEpn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "financialjuice (Telegram)",
+   "t": 1798742395.58984,
+   "title": "Spot Gold is set to fall more than 16% in 2026, its worst year since 2013 |FJ",
+   "ts": 1798742098.0,
+   "url": "https://t.me/FinancialJuice/155200"
   }
  ],
  "journal": [],
@@ -1299,6 +1299,7 @@
   "6e80af834e3c": 1798481814.801495,
   "6f780035bd62": 1798531643.246588,
   "6f849b684ea3": 1798707250.025343,
+  "6f8a2f918b92": 1798742395.58984,
   "7021b92dc632": 1798648631.667767,
   "70710b6afec9": 1798730649.860913,
   "71504953fb7b": 1798738605.278997,
@@ -5977,6 +5978,23 @@
     "rally",
     "restore",
     "trillion"
+   ]
+  },
+  "6f8a2f918b92": {
+   "t": 1798742395.58984,
+   "tk": null,
+   "w": [
+    "16",
+    "2013",
+    "2026",
+    "fall",
+    "gold",
+    "more",
+    "set",
+    "since",
+    "spot",
+    "worst",
+    "year"
    ]
   },
   "70710b6afec9": {
