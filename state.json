@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1798656924.512596,
-   "title": "Qualys adds 6% amid cybersecurity stock rally after reported Google breach (QLYS)",
-   "ts": 1798656568.0,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOE81MEpod2NXb0tUTTVNNU1xV3VFbmg2a1BQV2dlcl92YVBScmN2UUtzdmJ0NkF3TmlmNTZYaWdzeVNncjR1amRYSmhtQ0RFODNUNUhlNjlkV1hfY29tYkVZTEttdWgyTVBOdHhVdzQ2a3ZTcktQdzh6Sjg1RmZLR1Y2YUFVd0tkdDVkTWp4dURFdlNkRlBmX0FQdTl0UGtiRkM5YnpueWgwd1F4V19WTUY0SVRBenFCME9B?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1798656924.512596,
@@ -979,6 +970,15 @@
    "title": "Why are Hindustan Copper, Polycab, and KEI shares rising today? Trump's tariff move explained",
    "ts": 1798700937.0,
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPajlvdlJHQzVob0FETGNRcGZKMzl4d1JTZExKVnM1N2pBM3E3c1FyVTVnNFpUX21WN19ON1RHLS1KZ2ZkTmpVVkJWS3lZci1WSGZoWEFUY3ZYa2RPNGUxbTVwSHQ4bVZETHJLSE9ZcnpFR2Iydk1nWkhYeFBZRzFWZnlJMUJ2NHNsQzZvLWlJX08yMlZ1SXlKWkV1dlJGMDNUeHNOV2NZMnd2SGYyOXNQTFQ3eDV2M0VUNFZ5SlpVUHNxY3d3Z21nRUJab2xHRFFESU1CUVFWMFUzWk9WVmgwYTFkOXRkaWhXcUpHMFg4VVJIcGppU2VLX1BRcVc1QWc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Invezz",
+   "t": 1798705020.372308,
+   "title": "Nvidia stock faces an uncomfortable reality buried in the Fed minutes",
+   "ts": 1798704989.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOFpRdmQtLV9nSW9GOHB4X00zSERzYmhZbjdjMTFfLXR4aUREYUpCTlFNZXA3eEZDMElzdF8tNG1qZkxYREVuNHZnSnI0Mzk4WENGMy1qNnc0OU5LTW1wLUZsYVlxSDlrSmNlcTVXQWNpRG9YQTVSQ3EydnJlVWNmU3hHaEtySFBoTHRxZ24yTTRjQmpjTGEyOXdYa09ETFBZRWFkM1EtY2c0dHNX?oc=5"
   }
  ],
  "journal": [],
@@ -1154,6 +1154,7 @@
   "44c9e0e1f328": 1798702924.590019,
   "46f19b771290": 1798653887.836765,
   "471385a55100": 1798627417.822671,
+  "48bf4636024e": 1798705020.372308,
   "48c486462d1c": 1798668269.082416,
   "48c536edbad3": 1798469593.11158,
   "49d5fb3308cb": 1798544926.501306,
@@ -1165,6 +1166,7 @@
   "4bd72c763f90": 1798492740.086297,
   "4c03a82f4805": 1798653887.836765,
   "4ca388b4ec03": 1798697553.403441,
+  "4cd8b86f2b52": 1798705020.372308,
   "4d71c535b561": 1798657857.739971,
   "4dd944c176cb": 1798491810.423637,
   "4f3394aa6e66": 1798630487.022108,
@@ -1396,6 +1398,7 @@
   "c77015645fba": 1798525219.547813,
   "c8439df548f9": 1798635109.477349,
   "c8ad424d8f38": 1798532420.90272,
+  "c8cfe4619a8c": 1798705020.372308,
   "c9211e18bbfc": 1798654632.986916,
   "ca0582f78b2a": 1798640897.755088,
   "ca1590b96d3f": 1798552694.947765,
@@ -3856,6 +3859,25 @@
     "through",
     "under",
     "white"
+   ]
+  },
+  "4cd8b86f2b52": {
+   "t": 1798705020.372308,
+   "tk": "SPCX",
+   "w": [
+    "analysts",
+    "ant",
+    "back",
+    "downgrades",
+    "draw",
+    "gev",
+    "panw",
+    "pep",
+    "shop",
+    "spcx",
+    "street",
+    "wall",
+    "wrap"
    ]
   },
   "4d71c535b561": {
@@ -7440,6 +7462,19 @@
     "see",
     "trump",
     "what"
+   ]
+  },
+  "c8cfe4619a8c": {
+   "t": 1798705020.372308,
+   "tk": null,
+   "w": [
+    "buried",
+    "faces",
+    "fed",
+    "minutes",
+    "nvidia",
+    "reality",
+    "uncomfortable"
    ]
   },
   "c9211e18bbfc": {
