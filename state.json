@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "pos",
-   "score": 8,
-   "src": "Seeking Alpha",
-   "t": 1798720170.207861,
-   "title": "Three copper stocks earn bullish Quant ratings as metal futures surge on tariff outlook (CPER)",
-   "ts": 1798719638.0,
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeHRyUlh5Qk5ta1B6dUt6Yy1hOFJwVnp6U3ZlYU5kaVFFVEJZaTRGdEVDZlNadDBsVFM3WEV3YXhXaXBWbWdjRlFrSDFtUC1YWmtFOW5NOEF3R0N2amhUbGZVQ3F6dG5yV2gxM1E0aFhuQ2ZSbzRtLVVyWURkSlpZbHFBTHJEWkpHZkU3Z1I5aDY0LXJzMDJXYkRnTzJ0aGp4OTQwcmVxVW9NUXFOM3p2YXg0QnYzeUVETUlrOVJNVnBsYkk?oc=5"
-  },
-  {
-   "kind": "pos",
    "score": 6,
    "src": "Investing.com India",
    "t": 1798720170.207861,
@@ -979,6 +970,15 @@
    "title": "Why More Fed Rate Hikes Don't Derail My Bullish 2027 Outlook (SP500)",
    "ts": 1798742407.0,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcDhYT29fWUdIMWRLYVBPMEpOMDBDZ2pPSG1sS2hINU96MWZhbGx1Slk5UXlVeHZpb1EtOXllSlpNa3M1UG5xaU1iMUZGVzcwOUVxaUZzYzZfQWtGQW9PWDFRWkRWOFZrQlowU19nS3BfMWJPSnZyWHVRbDY2dmJIZEZ0WkZBSnZuS0VpUUxPWTMyTkdCV0oxejQ1XzRqaU5WU2c?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Globe and Mail",
+   "t": 1798743519.355809,
+   "title": "Intuitive Machines Is Down 4% Today and 20% in a Month as SpaceX Moves Onto Its Turf. What Will It Take to Get LUNR Stock Back to $10?",
+   "ts": 1798740576.0,
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQYXhNUFdLS0thbE5yWUJvdmQzZVRBdTRUcDN5Wmo2NnQtQUI4YjNDeXlZank4R05aMkhfMmppWVJxX2xUcGliYTR1QTg4al96cXV5SzNHcWxXUTAtSF9kYmtBV29IMENQVXVWMDdlZVE2S2tEYzV4Y3lPcXNDV091a3dyYk85R1pqajNMUDFPazNMWlh3YjlMdll4OTNDMU5iaHVhWmw0YlBEcWR6cmx3bFREZkxIR0ljcnUxZHZRdldueU9fVzFJRVZhR05nNkZKelViWDN3SVhhX3NldlMzclRORDhjNnlXc1BHQUp1aGNtY25tZWkxc1pfNkViNzdMWlNtNklyeU4xOWctVHVQOWItNC00TlJIbDJLaHlkU0xrRm9LOHdadEFOZy1XNVhxQ1lwbjZMamJaZw?oc=5"
   }
  ],
  "journal": [],
@@ -1119,6 +1119,7 @@
   "2a5b398dab7e": 1798646643.19407,
   "2a7da6643eec": 1798728655.041102,
   "2acd3bc5984f": 1798730145.097951,
+  "2b0e1879db2b": 1798743519.355809,
   "2b24ee374a9c": 1798621694.364495,
   "2bd881c7af8e": 1798472011.73675,
   "2bdac9c3b4bc": 1798697553.403441,
@@ -3292,6 +3293,29 @@
     "kering",
     "lvmh",
     "recul"
+   ]
+  },
+  "2b0e1879db2b": {
+   "t": 1798743519.355809,
+   "tk": null,
+   "w": [
+    "10",
+    "20",
+    "4",
+    "back",
+    "get",
+    "intuitive",
+    "lunr",
+    "machines",
+    "month",
+    "moves",
+    "onto",
+    "spacex",
+    "take",
+    "today",
+    "turf",
+    "what",
+    "will"
    ]
   },
   "2bd881c7af8e": {
