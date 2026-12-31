@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "www.tokenpost.com",
-   "t": 1798731814.631834,
-   "title": "JetBlue Shares Fall 9% as Rising Oil Prices Pressure Airlines",
-   "ts": 1798731183.0,
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MVXRVYWt4bzA0ZVhFS3hVTEVVdGlCTGxJWXV1Q0JvVmZ5OVZoSDRWRjV6T2Z6TEQ1azZGdzhzLUtKR3M1MXF5RWFKWlZyczZ5UTQ2MGtoVDFsUQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798733186.071124,
-   "title": "Anthropic slides as SpaceX controversy lingers, Amodei's comments weigh on sentiment (ANT)",
-   "ts": 1798732966.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd2xCR1hsQzZvLWo0VUc5bzJ5M1pfMExuRGxTMnAwU3AtS0pkVW5OUTk2N19nb2lDQXh3SHhOdUcySkVLV1pjd2VuN2UtdzNEZlVieE1zY2MxZ2NsT3BkR2puYXprZlI0d2wyWks2Ti1SR0RQNkt2eTRxZ1NYaURfV2E1NTVJaW91azgzWV9kbWNTNnkyZVZPeHd3Wm5oU0lMdHY2NlBYT0RBcDJ1RkNHQUpfR1pBaDFSa0xUdg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "Invezz",
    "t": 1798733186.071124,
    "title": "United, Delta Airline stocks fall as oil prices rise on renewed Iran war fears",
@@ -979,6 +961,24 @@
    "title": "Stocks end tumultuous year on a low note, oil surges on Iran war fears",
    "ts": 1798755530.0,
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHhuVFRPdF9WNGJvalZXeXYzTWhLYUEycDc4Y25LbV9tVlNBb0hQUlJqaFhEYlRvWk5XWmRDQUo4OURDYzM4eGxzWHVoZEtoYjdsQmk2eVVOX2dROXJ4Z1RmOGdmRlBDRkJSY3VyS1gzenFtZEFSNlM5OFF0ekE4SGlSTFFQMDRoUXBPeA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "The New York Times",
+   "t": 1798756204.467232,
+   "title": "Trump Raises Tariffs on Canadian Cars, Reigniting Trade War",
+   "ts": 1798753611.0,
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "CNBC",
+   "t": 1798756204.467232,
+   "title": "Trump hikes Canada auto tariffs to 35%",
+   "ts": 1798754762.0,
+   "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
   }
  ],
  "journal": [],
@@ -1339,6 +1339,7 @@
   "745779c1dcbe": 1798574105.428567,
   "747390d8c845": 1798475332.72276,
   "74b69d99e2e5": 1798472011.73675,
+  "754a7b91e84c": 1798756204.467232,
   "756d7379d149": 1798745010.754433,
   "75f109d0551c": 1798531643.246588,
   "76138886f8bf": 1798733186.071124,
@@ -1479,6 +1480,7 @@
   "a0e93e044a6f": 1798478058.257048,
   "a153f3a1f240": 1798533039.670862,
   "a1877063bc54": 1798480180.271376,
+  "a1a43b3fa63f": 1798756204.467232,
   "a1a751877921": 1798660246.008687,
   "a20931029dbc": 1798714590.550642,
   "a21f32aab0ab": 1798450924.683684,
@@ -6692,6 +6694,18 @@
     "momentum"
    ]
   },
+  "754a7b91e84c": {
+   "t": 1798756204.467232,
+   "tk": null,
+   "w": [
+    "35",
+    "auto",
+    "canada",
+    "hikes",
+    "tariffs",
+    "trump"
+   ]
+  },
   "756d7379d149": {
    "t": 1798745010.754433,
    "tk": null,
@@ -8687,6 +8701,20 @@
     "revenue",
     "shortfall",
     "spending"
+   ]
+  },
+  "a1a43b3fa63f": {
+   "t": 1798756204.467232,
+   "tk": null,
+   "w": [
+    "canadian",
+    "cars",
+    "raises",
+    "reigniting",
+    "tariffs",
+    "trade",
+    "trump",
+    "war"
    ]
   },
   "a1a751877921": {
