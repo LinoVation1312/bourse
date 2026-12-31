@@ -263,24 +263,6 @@
   {
    "kind": "info",
    "score": 4,
-   "src": "Equitypandit",
-   "t": 1798712567.494536,
-   "title": "PG Electroplast Shares Fall 4% as US Copper Tariffs Trigger Selling",
-   "ts": 1798710087.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMmZ3ZHZ6QTlIcmF3TU0xV0plQVRFYmJySmpuOVQ5SWRTX0NQb2xZbW1oNmJ6YmVjd2JydmJZX1Q5d3dKLXlYUUFRLTZyYzBJWVIwZ1V6Sml4YUVCX214am8wcjF5TTZBWU1EeEdRVmFZTjdsRnB5VzlGQUZWcHlPb3RyaVZhdWZZZ0dneDlOQ2lmdG4xUExIcXJMbGQ?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Reuters",
-   "t": 1798713424.099763,
-   "title": "Trump hits refined copper imports with 15% import tariff",
-   "ts": 1798712026.0,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
    "src": "CNBC",
    "t": 1798713424.099763,
    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
@@ -979,6 +961,24 @@
    "title": "Freeport Stock and More Winners and Losers From Trump’s Copper Tariffs Bombshell",
    "ts": 1798730580.0,
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOF9uZ3pORFV1X2FpZDhDS292M0xCakxDS0RnSE92UW8xLWxWOUg5dWpuT2M1bjZma20tbGdWa0dVWUhiSE9kc0dRNl9YZGhJWFItak0yWkhra0xkQ0MxTTdGZWtTM1NSRGl0UlNWNDdlYmJOTUExRDkwQlo2ZHJ2azFTZw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "Yahoo Finance",
+   "t": 1798734342.39443,
+   "title": "SpaceX Lost Anthropic’s AI for Grok “After Getting Caught.” TeraWulf, Anthropic’s $19 Billion Landlord, Could Win",
+   "ts": 1798728681.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMXhIMjA0ZkFQeHJ4cFhWLUVvT2VzTjlSZURlZXhRSnJ5NkgzV3lnYmVRSVJBMnZsTFJVN0ljV28wZ1pGVnJaaktrRXhPZ2Y2QUxDNkRZTXA2RnJWSjc3Z1NNbms3T2FKX1Y3eWpfMjB6RHJJYlJZV2lpaU1jSHUzZ1NrZ2x0aEYxeXZPY2NCSlBWTVRwdFVNWQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Investor's Business Daily",
+   "t": 1798734342.39443,
+   "title": "Stock Market Falls To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Price Leap: Weekly Review",
+   "ts": 1798734060.0,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVkJ5Mmg1ODg5QVphTzF4aEoxczZBWTVzYkgwOWhMeXp4TnZIakkxREJjRVdsZGNEUkxiUUNybHRmWkpDa2RxbEVzLXZvajBBQm9BWnhQSjFfS19YVlEyLTNRNEdjbUw3anh1UVNvYUFFWS01eWZJeVJDM2xsakVya09PRkVqM05wbTlCTnl6T3hpLTdCTk05d3owd2ctX0RlOE9QbA?oc=5"
   }
  ],
  "journal": [],
@@ -1037,6 +1037,7 @@
   "08da7c092fe9": 1798720170.207861,
   "0933532a599b": 1798657857.739971,
   "0934e73c8946": 1798621694.364495,
+  "099c77150b72": 1798734342.39443,
   "0a0807eac90a": 1798654632.986916,
   "0a7e450a4c4c": 1798445952.912823,
   "0b242fd70b0b": 1798657857.739971,
@@ -1376,6 +1377,7 @@
   "917398d19125": 1798639065.197023,
   "91c75e50d080": 1798624681.891045,
   "922caf417382": 1798564231.963615,
+  "92abfda70e86": 1798734342.39443,
   "9330fc7bd029": 1798723530.863475,
   "93f0d66e983c": 1798631643.668976,
   "93fe270c95ff": 1798643582.770539,
@@ -2021,6 +2023,26 @@
     "record",
     "should",
     "what"
+   ]
+  },
+  "099c77150b72": {
+   "t": 1798734342.39443,
+   "tk": null,
+   "w": [
+    "2026",
+    "cybersecurity",
+    "end",
+    "falls",
+    "gemini",
+    "google",
+    "hack",
+    "leap",
+    "market",
+    "oil",
+    "price",
+    "review",
+    "surges",
+    "weekly"
    ]
   },
   "0a0807eac90a": {
@@ -7179,6 +7201,24 @@
     "production",
     "sources",
     "volumes"
+   ]
+  },
+  "92abfda70e86": {
+   "t": 1798734342.39443,
+   "tk": null,
+   "w": [
+    "19",
+    "anthropic",
+    "billion",
+    "caught",
+    "could",
+    "getting",
+    "grok",
+    "landlord",
+    "lost",
+    "spacex",
+    "terawulf",
+    "win"
    ]
   },
   "9330fc7bd029": {
