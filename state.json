@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "pos",
-   "score": 9,
-   "src": "AD HOC NEWS",
-   "t": 1798707621.033795,
-   "title": "Zijin Mining Gains 3.8% as Washington's Copper Tariffs Meet a 51.9% Profit Surge",
-   "ts": 1798705333.0,
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVXVaSE15UlRJTlYwcTRzWV91di1JdFc0S0NRaGdDZ0huM1FBcENWUzJtLTlVYXc2Rm5mNzN5Q2RjazBQaEdUcklqZ1VrWmxiUDc2UGRQX0NybmF1NlEtbUI4VnlPLXF0NjFFZlZweDJRcG5RRVNFOVB5RUNEeXZZbGg1Y1Z6dG1WZ3VQUmNzUVJfMGNtSWtJTy1EbEFnMGZUT1lnQUtVUzVWVk1jRktFQnQ0b3Z2MThMNGYyX1pzX19tWnZMZGRuUkhCa2lOdXJxNlk4RWxMZE9PVjlHVWZfUld5QWt5UlJ6cnRCX25rQmtkUGJEMzNWUnpB?oc=5"
-  },
-  {
-   "kind": "pos",
    "score": 6,
    "src": "Bloomberg.com",
    "t": 1798707621.033795,
@@ -979,6 +970,15 @@
    "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026",
    "ts": 1798728000.0,
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "financialjuice (Telegram)",
+   "t": 1798730649.860913,
+   "title": "🇺🇸 US 4-Week Bill Bid-to-Cover · 10:01 ET Actual: 2.99 Forecast: - Previous: 2.89 🇺🇸 US 4-Week Bill High Yield · 10:01 ET Actual: 4.18% Forecast: - Previous: 4.165% US 4-Week Bill Auction: High rate 4.180%; Bid-to-cover 2.99 (prev. 2.89); Awarded at high 99.23%; Primary dealers 30.9%; Direct 2.8% · 10:02 ET US Bonds Hassett: Trump has faith that Warsh can herd cats at the Fed · 10:10 ET US Bonds ·",
+   "ts": 1798730137.0,
+   "url": "https://t.me/FinancialJuice/155186"
   }
  ],
  "journal": [],
@@ -1284,6 +1284,7 @@
   "6f780035bd62": 1798531643.246588,
   "6f849b684ea3": 1798707250.025343,
   "7021b92dc632": 1798648631.667767,
+  "70710b6afec9": 1798730649.860913,
   "717e73fd832e": 1798565077.619555,
   "724830d905b0": 1798569496.340758,
   "7251656e4da1": 1798487781.513823,
@@ -5745,6 +5746,52 @@
     "rally",
     "restore",
     "trillion"
+   ]
+  },
+  "70710b6afec9": {
+   "t": 1798730649.860913,
+   "tk": null,
+   "w": [
+    "01",
+    "02",
+    "10",
+    "165",
+    "18",
+    "180",
+    "2",
+    "23",
+    "30",
+    "4",
+    "8",
+    "89",
+    "9",
+    "99",
+    "actual",
+    "auction",
+    "awarded",
+    "bid",
+    "bill",
+    "bonds",
+    "can",
+    "cats",
+    "cover",
+    "dealers",
+    "direct",
+    "faith",
+    "fed",
+    "forecast",
+    "has",
+    "hassett",
+    "herd",
+    "high",
+    "prev",
+    "previous",
+    "primary",
+    "rate",
+    "trump",
+    "warsh",
+    "week",
+    "yield"
    ]
   },
   "717e73fd832e": {
