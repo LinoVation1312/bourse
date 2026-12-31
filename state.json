@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "investingLive",
-   "t": 1798659461.107114,
-   "title": "Fed minutes: Almost all participants see further rate hikes as appropriate",
-   "ts": 1798657530.0,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ2txeDZHZVRJSy1ON25DSHFfaHFxanJtMDljSVZkd1A2MGo0N0d4N0RJRy1wcE5nb0Y0c0RENDFQZG81YTE2XzhxMnBpdUZRNlhVaHN3V2tSN05DZmhFbU5TV2x1aVFYZXg3b2tYRjd6UWRnWGgxaFhYTmwxTWJ3NkZfOF85cHdaV0R4VkJrT3ROeVVCdEtTV25uaTFxdU1mVmVGamNYT2FsQUY0TkxiVy03NWU?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "Invezz",
-   "t": 1798660246.008687,
-   "title": "Evening digest: Cybersecurity stocks rally, Fed Minutes signals rate hikes for 2027",
-   "ts": 1798660018.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM1FnZzlLOUtlLVdlM2dpRDByZWtfMEZ1dGhIYzZBRlZlN3VReDZuNFMtS2lfdVdBb3c2TGY3amt3OEo4YWNPM2VEdEM1OEdtOGFFZjJHNWFlZlVyRmRRUFNFNlpnX2pjRWhNMWxObXlrcWk5bk4ycGN4UG54M0lhYTA3V2JlVDJFckg2N2tMamx2SDJJUXpNdGdSR1dfMFYwa3hKSUo1alhxVGw0NUdKM2FfSGJ1cDRWeEdGRA?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "marketscreener.com",
    "t": 1798660246.008687,
@@ -979,6 +961,24 @@
    "title": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm By Investing.com",
    "ts": 1798710246.0,
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVjA2RkdCVkxZYU9UUktjMHdGYkxBYUpMY29KSnlYODBVRGhqZUlTd085LWQtNnY4ZEthMmdmanpWbllUWGEyZUwwMU5vcmM3WW5XRXBEbVVNMDlVZ2RlUTZWZGUzMmZzcHp1bzY1VGl4aTJHbllVQXJaNkJpUG93eFR1enlTd0ptMlFSSjJKR3VGSkRxcEJ3OU1pLUhjWVFlT3RVTUZVMkZTYmlZOVVsbFdYWXVubmFiRWVEVUJKWUtqYVd1WHB0a3RPTQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 9,
+   "src": "Seeking Alpha",
+   "t": 1798714212.352498,
+   "title": "Copper futures jump nearly 10% as miners rally on tariff outlook (HG1:COM)",
+   "ts": 1798713655.0,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT0ZJQWVRMElreHdxZWVWelgtVU9rdGZ1SGJES3JHRU9KeUVZdk1ZVWh2LXctaFlmajlSU0JJcl9RbHRVMmZ1OTZZTHVYZjVGNVVvU0JaTVpnQjZKbTlGaUpVSE5NWTE4clJQMDNNeDd2LTU5eFVvODRUUnAxekZGY2VzSmFkbzhBX1g2Zy1lekp0ekNFY3RrVUNqWHZsTkxqellUMVY3ZXN4UTZk?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Seeking Alpha",
+   "t": 1798714212.352498,
+   "title": "SOLAI agrees to sell 95% stake in Ethiopia crypto mining data center for $800K",
+   "ts": 1798714013.0,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS2Q4M3dkaC1kdElCRUdFOUFFM3pnQ2JHVXE4U0NQWWt0ZnVzY3ZVT3NLNlFIeGEybHZUQ0V4d1o1NXlDOTRwWk1hQWQ1WmZQNnYzZUpfZjNTSkpPZFpuVjlmTnRncjZid3ZTc1Nzamtad0ZEQlE3OWN1bW5JWHZhZE9Jb2V3emFZSXBZX0RzeHQ0bmZ3aEFraFVwc3VLRHFpYXN0S0pKZTk1bk90ZmcxdkxTOTY?oc=5"
   }
  ],
  "journal": [],
@@ -1183,6 +1183,7 @@
   "4f3394aa6e66": 1798630487.022108,
   "4f5152ef231f": 1798657857.739971,
   "4f58f5f8a87d": 1798544165.752392,
+  "4fa56723a896": 1798714212.352498,
   "5051d1313468": 1798657857.739971,
   "51067450720b": 1798610890.373272,
   "513dd2d3fa3f": 1798558665.830611,
@@ -1454,6 +1455,7 @@
   "d2a628b1606a": 1798618031.962797,
   "d33f3aceb22c": 1798617001.647197,
   "d3568f468b85": 1798540902.699856,
+  "d3daab022047": 1798714212.352498,
   "d3e40595e046": 1798621694.364495,
   "d48d087b9da5": 1798450924.683684,
   "d4bb7db734b2": 1798619845.891071,
@@ -4153,6 +4155,23 @@
     "pre",
     "session",
     "today"
+   ]
+  },
+  "4fa56723a896": {
+   "t": 1798714212.352498,
+   "tk": null,
+   "w": [
+    "800k",
+    "95",
+    "agrees",
+    "center",
+    "crypto",
+    "data",
+    "ethiopia",
+    "mining",
+    "sell",
+    "solai",
+    "stake"
    ]
   },
   "5051d1313468": {
@@ -8207,6 +8226,23 @@
     "oil",
     "prices",
     "sentiment"
+   ]
+  },
+  "d3daab022047": {
+   "t": 1798714212.352498,
+   "tk": null,
+   "w": [
+    "10",
+    "com",
+    "copper",
+    "futures",
+    "hg1",
+    "jump",
+    "miners",
+    "nearly",
+    "outlook",
+    "rally",
+    "tariff"
    ]
   },
   "d3e40595e046": {
