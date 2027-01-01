@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1798746211.788011,
-   "title": "US crude futures rise about 41% in 2026, the most since 2021 |FJ",
-   "ts": 1798745819.0,
-   "url": "https://t.me/FinancialJuice/155208"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1798746211.788011,
-   "title": "Brent crude futures settle at $90.33/bbl, up $6.01, 7.13% |FJ",
-   "ts": 1798745999.0,
-   "url": "https://t.me/FinancialJuice/155209"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
    "t": 1798746211.788011,
@@ -979,6 +961,24 @@
    "title": "BWX Technologies Adds $375 Million Buyback as Nuclear Expansion Raises Cash Demands",
    "ts": 1798797779.0,
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdjktNk5MNEpCS3Y3cGtwRXJQTkpQV2kyck80RnctanctM3VCZW94NkJDWGl6ZVFxX3I5ZjZFZ25FWFNKb2ZtZ3RfaFFuYnJVVkxYdm1WZFowNWRleWdTRzVxRXJKZlpydHBxMU9acllUZWdmVWY4dFlCOWkyX1BEemRhU0ZHMGE1SjRPaDMwUWlDa3lOVmVYclZGQTlYazNubzVwQ2dhY1UxZ1JndkxCVTVtT09SU2tkUU1WSzRR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "The Sentinel - of this Land, for its People",
+   "t": 1798799519.963828,
+   "title": "India Enters 2027 as World's Fourth-Largest Equity Market at $5.35 Trillion",
+   "ts": 1798798909.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPblRQOERmaGNyX0UxRWE2c3l0ZnpGdFNjMTJUNGZMQ2FzdFdfeTZsSmJtQ3lKOGtMZHVBMkhoV01hM1Y0d09mNTFUbVczNDRJQTMzZm96MmN1MWdBRGRKbHEwX0NMY3E3SVd0X1lJZklhSDdHQnJiT2lNSHV2ZG52a294dTVKZUNmUG02eDVRMEJDZlFJVUJWZjZFSXRBU2FxdEpHWWNWc3cybXU1VXZXWXdzaDhFd9IBwwFBVV95cUxOMFZyNkRvSllNOFNheUJHbGxveTlPYVJCMlZnNTgtTXZ3WEhCR2hDeEE3UjdvZTRTSDY1ZEM2NWpVMzNodU5RbzRsR19CN1cwQVpmMmQzbGZJQ2lLclZJb0lCZUstQWUxaXZTY2hPVl9rQjhzNmFOalFuWVI5TWxHVGpzaU1XWXBRbXR1dmw4SGdBMnhxbEpSV2ppbTMxWkRHbkJwdDViakZJYTNlNTJ1bG5kb3BkOTBJZjNrMF9WMXdzUzA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Coinpaper",
+   "t": 1798799519.963828,
+   "title": "Anthropic Stock Drops 5% as SpaceX-Grok Controversy Raises New AI Risks",
+   "ts": 1798798047.0,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMHJlN3VRY0RtZUx2N21IcmNMOTVsdUx1ZDNVTEZoYl9sUUdxQ3RBTTlCZll0c1NWby0zb0dvNkdmWHp2b0w0REwyX1FjS2YyZk9DODBuQV9EVFdZeVJrWl9nNEhpc3J5RUlQX1Ewc3d4VERaa1pJTmJ6NUNFWndOZk1Qcmh5aUxFdEV5eEQ5TGF1Nll3djdwTmZ2ZVFDWlIw?oc=5"
   }
  ],
  "journal": [],
@@ -1081,7 +1081,6 @@
   "186959783670": 1798567544.385513,
   "189cb3756dc0": 1798559813.688893,
   "18f0be04aa08": 1798475332.72276,
-  "19cd2aed82f7": 1798453617.652037,
   "1a319aa12b16": 1798794573.372671,
   "1a682dbf871c": 1798648113.062205,
   "1a90dc5c1586": 1798719468.526534,
@@ -1241,6 +1240,7 @@
   "4ce44aa54f48": 1798721915.520624,
   "4d2908a9a128": 1798726263.088146,
   "4d41c63e1fc7": 1798720170.207861,
+  "4d5057a2ee11": 1798799519.963828,
   "4d71c535b561": 1798657857.739971,
   "4dd944c176cb": 1798491810.423637,
   "4df98e7eda81": 1798729022.522324,
@@ -1361,7 +1361,6 @@
   "77c27fb370ea": 1798473198.606916,
   "780047f9acc6": 1798733814.045459,
   "7808146ec9bf": 1798633003.939172,
-  "789382d577e1": 1798453617.652037,
   "789c09d67546": 1798745010.754433,
   "790719f90713": 1798559458.316106,
   "792792fd486c": 1798702540.564644,
@@ -1509,6 +1508,7 @@
   "a69e023b9e61": 1798742772.850135,
   "a756ff63e6a3": 1798722625.845576,
   "a77116df583b": 1798463597.55267,
+  "a7b213d9541c": 1798799519.963828,
   "a7de68e35d7e": 1798619427.667342,
   "a8f8b53be8fe": 1798467958.38416,
   "a9bfa57090c8": 1798525219.547813,
@@ -1655,7 +1655,6 @@
   "dba920cac17c": 1798726263.088146,
   "dbb6ff7cba63": 1798745398.083554,
   "dbecec42f4b8": 1798668269.082416,
-  "dc13826bf623": 1798453617.652037,
   "dd55b84fb603": 1798655215.225007,
   "dd83487f5a89": 1798667379.428619,
   "de08d002489c": 1798540466.522659,
@@ -2836,23 +2835,6 @@
     "margins",
     "top",
     "walmart"
-   ]
-  },
-  "19cd2aed82f7": {
-   "t": 1798453617.652037,
-   "tk": null,
-   "w": [
-    "130",
-    "about",
-    "billion",
-    "economy",
-    "got",
-    "investors",
-    "just",
-    "market",
-    "president",
-    "trump",
-    "warning"
    ]
   },
   "1a319aa12b16": {
@@ -5175,6 +5157,20 @@
     "steel",
     "tariffs",
     "what"
+   ]
+  },
+  "4d5057a2ee11": {
+   "t": 1798799519.963828,
+   "tk": null,
+   "w": [
+    "5",
+    "anthropic",
+    "controversy",
+    "drops",
+    "grok",
+    "raises",
+    "risks",
+    "spacex"
    ]
   },
   "4d71c535b561": {
@@ -9150,6 +9146,23 @@
     "today"
    ]
   },
+  "a7b213d9541c": {
+   "t": 1798799519.963828,
+   "tk": null,
+   "w": [
+    "2027",
+    "35",
+    "5",
+    "enters",
+    "equity",
+    "fourth",
+    "india",
+    "largest",
+    "market",
+    "trillion",
+    "world"
+   ]
+  },
   "a7de68e35d7e": {
    "t": 1798619427.667342,
    "tk": null,
@@ -11206,22 +11219,6 @@
     "slide",
     "straight",
     "third"
-   ]
-  },
-  "dc13826bf623": {
-   "t": 1798453617.652037,
-   "tk": null,
-   "w": [
-    "advance",
-    "allows",
-    "bill",
-    "chip",
-    "control",
-    "export",
-    "pressure",
-    "sox",
-    "trump",
-    "under"
    ]
   },
   "dd55b84fb603": {
