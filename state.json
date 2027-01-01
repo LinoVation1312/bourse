@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 13,
-   "src": "moneywise.com",
-   "t": 1798744196.390723,
-   "title": "S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice",
-   "ts": 1798742934.0,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDFCQXMwdEhBOTZlU2lOQTdkZGFzX1VKLWhObDV0RVdxNTJ1YmEtai1IQ0s3MnJiTVJnMVJTOExJVUJlUzk0LW9yZDhVZ1NrX20xVG1oSkttT3d2MmRVSEstbmR4YzNraWtTbXBmT1RVaWtWOWUtWU93bmhDcUVqdWRXT29KY085SV9OWFJneTV1Vmc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "FXEmpire",
    "t": 1798744196.390723,
@@ -979,6 +970,15 @@
    "title": "Swiggy Stock Price Drops 8% as Rival Zepto Raises Over ₹444 Crore From Existing Investors Ahead of Its Proposed IPO",
    "ts": 1798793043.0,
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPamZFMjNfaUUtdjlZXzBoX19HVy1aRlBReE5yVUxHcjN0eW5WX2ZGc3VCMmt1MlBCclpWN1dwNmRuenYxQnZFOGNCeFNWWk9YVUk5VC0ydlVDaXoxVzlYSmJZNnU1WFZQYm02Y2RoUG93bDZQaHdKd2hENkZoUlVFZGF6Z2xNMEQtb3pZZjRIZmRVS0ZmYUJlWDhzNEt2Zzl2UVdyV0lhZkc4Umh3S1FwY3dJVC1ITkc0SndjUTEwdUNaLXU4QlFJLWhuUkxrMmVUTklFNmpXNDhpeXQtREd4alEwUzluVkFhX0NhN2REZUcwdE0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1798795076.256791,
+   "title": "Pakistan December CPI rises 10.0% y/y: Statistics bureau |FJ",
+   "ts": 1798794746.0,
+   "url": "https://t.me/FinancialJuice/155261"
   }
  ],
  "journal": [],
@@ -1029,6 +1029,7 @@
   "05ff51ff250d": 1798637075.114074,
   "0611d640450b": 1798752772.961699,
   "0638fbcf33f4": 1798494716.512231,
+  "0654a5592a3b": 1798795076.256791,
   "071eff8a0510": 1798540902.699856,
   "07940ea230a4": 1798614892.783816,
   "07c08c91c90c": 1798661274.897993,
@@ -1279,7 +1280,6 @@
   "5bc7d3cf4924": 1798716451.493507,
   "5c346f062f4f": 1798789881.342144,
   "5c6d81adde4a": 1798460071.802103,
-  "5c91c90e8b21": 1798449315.476303,
   "5cb69f875f71": 1798711512.978879,
   "5d6e187fc59b": 1798542852.741815,
   "5e895e595e8a": 1798564231.963615,
@@ -2027,6 +2027,20 @@
     "shoppers",
     "these",
     "won"
+   ]
+  },
+  "0654a5592a3b": {
+   "t": 1798795076.256791,
+   "tk": null,
+   "w": [
+    "0",
+    "10",
+    "bureau",
+    "cpi",
+    "december",
+    "pakistan",
+    "rises",
+    "statistics"
    ]
   },
   "071eff8a0510": {
@@ -5811,26 +5825,6 @@
     "remain",
     "tencent",
     "ubisoft"
-   ]
-  },
-  "5c91c90e8b21": {
-   "t": 1798449315.476303,
-   "tk": null,
-   "w": [
-    "2027",
-    "70",
-    "axis",
-    "bets",
-    "broader",
-    "crude",
-    "market",
-    "oil",
-    "outlook",
-    "rally",
-    "sectors",
-    "these",
-    "trigger",
-    "will"
    ]
   },
   "5cb69f875f71": {
