@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Boursorama",
-   "t": 1798755395.800033,
-   "title": "La semaine à venir à Wall Street-Les chiffres de l'emploi pourraient donner un coup de fouet aux actions améri",
-   "ts": 1798753986.0,
-   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOSVlvX193cHNvZVpZNWdtUFBZTE9fUEVvblNieTFYd0tzS2ZxUXNQVTNraVdVMjhQaUQ0SU9kQnpWZEowdTN3bXpXakwwMEZOcmxuWk1PclRqTUxXRTh1Tl9JX0lIejFWNjhDaUJWMWNDZDJJejRFTURRMzFpMV92eVBmZG9jcmlWakhtdmNkX0JLQ0o3TDBYX2lkNzFreWdhOHNwVEZzZzNmcE5ZdDFWQ2tza1dDYTg3U0pUdGR2UDZxSXZ0X1FCZGhDa3dDWURDeV9Ga2JkNTM4RmpUdHg2U0lWaHJ6ekVmeFRWSm9ueVNOYlNZMWY1Rlh6dUY5dFdjcndOVlB1SXRRODhRR2tuaHNwMk1qUEgwMS1tYUtfaHBYbUJYQzRiWmxoem4xd9IBswJBVV95cUxNeWRPYk15M0QxOTFpMDEydW1HaVhYLXFFMGs4a2wtUmVXVzBlMkNMZERIVWlMQU9IelJRYnFDZ3pNY0NVR2R4eF9iVEMwWkRNUElfT3hDR2stQW9BSUh5RW1PZVY4WXJqc192SzFIS0VLM01PbTZuN09ocUk2ZkZIUk9pMEV4LW9pNTZENkpaNDlpMXdsYVh4dVoxUm95cklxVUVYbHNvRDllNWkwajlPY3ZXQlVhVEt3M0xCd05zYkJXWkw1ZkhxQ1F1cmF5a0Q0STFiRllrMFpwMmdfYXNqWGxpT3hkUzRCc0NJRThyV09Ld3dCc3ZOdG81S1JDcXBBVFRLQ25MenB6Z3B2cGV4SFdjbTB1LUI2Skh2T05MY1FPVnN1V1FoQy1CXzNuUjZyc3kw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 9,
    "src": "NBC News",
    "t": 1798755838.247781,
@@ -979,6 +970,15 @@
    "title": "AutoNation Stock and 2 Auto Retailers in Focus After Canada Tariffs",
    "ts": 1798826854.0,
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNEN1UmdaRkh4M1F1eTBuMUhkYnMxaDV5WUdxOFBGQ19wZEV6VVB3dGFsOEJqMl9JTkk1MXV5MTNQMnpScl9YUnB0ZlNSazVFQUpHSTVqSE1EdE1DY3FmcHo2akwtTldhcDhlbFFsM05RaXE0QnVWXzBKSTBUQV8xOGJ6bUlmdTVfNm90N1RtdGNnb2VGdzA4M1VxeDZDZUE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "JournalArta",
+   "t": 1798829189.341499,
+   "title": "Hudbay Minerals (HBM) Stock Jumps 13.05% as Copper Tariffs Add Context",
+   "ts": 1798825808.0,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZVhBcW5TV0tPR203TnFYUGZzZjJTQnpGeGRqYTBNQkFYSm9yQmkwUVJ1QlVpclI3Wm11M3ktZEprSTdNbWYyOWhVeVJUTnVVYU03OXd2ZVpualdkX1k5dmZrZjVrUjJsZTJXcnQybl84LWlZdlJESno4aUFxN1FFX3FsSGFIUzJPLTRCYXZzb054Ml9tRHpKTlBudWdGOXZJMjl2dmRiSDdBUQ?oc=5"
   }
  ],
  "journal": [],
@@ -1548,6 +1548,7 @@
   "c4e4f7e7a224": 1798564623.404779,
   "c5c8b48e23d8": 1798740338.88006,
   "c5d14067b9dc": 1798662245.019189,
+  "c601506664a8": 1798829189.341499,
   "c60acae26a0d": 1798707621.033795,
   "c65105051905": 1798645778.09055,
   "c6f35db228b6": 1798745819.113685,
@@ -9737,6 +9738,22 @@
     "rate",
     "reinforce",
     "us10y"
+   ]
+  },
+  "c601506664a8": {
+   "t": 1798829189.341499,
+   "tk": null,
+   "w": [
+    "05",
+    "13",
+    "add",
+    "context",
+    "copper",
+    "hbm",
+    "hudbay",
+    "jumps",
+    "minerals",
+    "tariffs"
    ]
   },
   "c60acae26a0d": {
