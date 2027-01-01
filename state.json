@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798753162.069547,
-   "title": "Billionaire Chase Coleman’s Fund Cut Its Stake in One Amazon Rival by 43% and Increased Another by Nearly 60%",
-   "ts": 1798752269.0,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZk9qTzhuRTdHOWptSDJrVWlVVWNHVWUzT1NJTTNqZ1JBVVl0Z3BqRFBTWW1PVFlJUlFSM3NfRTZ3MUFlczZSd0xPU1lIemIyLTV5QnNibXJPaEZnTkdCRjBxSFNON2pTWDJkdEcxcGZsV0xsRl95c2x0S0JLWHZLZUttdUJMcFE1dFlWSVFXN0NLa091S054bWJXYk9WbTNp?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 9,
    "src": "StockTitan",
    "t": 1798753548.677927,
@@ -979,6 +970,15 @@
    "title": "Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover—The “Safe” Giant Might Crack First",
    "ts": 1798811134.0,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ090ZkdlRTFQN3RXaEpheEE0bTNOdUtXUlRITFNWNVpZY2R5ekdaU0lHMVNNQWdMelUyZlVkbklhak1GNjNaVzBNeUg2WEpXLWU5Y1dqQV9JeHl3SjVLYkFqdnFKWmlWN2tTT256X3QxZEUyeVVxNVBfY1ZxU0kxdlFUNmVSSU5ZOUVYUnFwcnZrT3A0ZkhyV3llNA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "FinanceFeeds",
+   "t": 1798812967.312283,
+   "title": "SpaceX Stock $152: Ends 2026 13% Above Its $135 IPO Price",
+   "ts": 1798810371.0,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN1ItNDZ4WUZvR08yTzVJOE5CYU1OenVrdDZXQW1WTmcxQmRYZjJjTDl1bTU2aVZXS3k2bEN2QWFGSE1DT1luckZYX051bk9VcFdLM3RyTm5yWDl4bjVEZHMwek9odW9mN2lyWFY5QWxXeURFYmxmT01fZWJnVU43aFg2WlpnN0loRUxKNnZ1Q0hadllSZ2JoOQ?oc=5"
   }
  ],
  "journal": [],
@@ -1424,7 +1424,6 @@
   "9085cd7f9383": 1798575195.811693,
   "908e8f0715c7": 1798638310.142333,
   "90d9be9c3829": 1798648631.667767,
-  "91221dd94b8d": 1798466913.086058,
   "917398d19125": 1798639065.197023,
   "919e99bbbe7a": 1798734722.145357,
   "91b4b77d2206": 1798807211.46965,
@@ -1437,7 +1436,6 @@
   "93f0d66e983c": 1798631643.668976,
   "93fe270c95ff": 1798643582.770539,
   "9404b87246b7": 1798751555.800573,
-  "94ec77d9bec6": 1798466913.086058,
   "954f1ab08c39": 1798619845.891071,
   "95513d1d1787": 1798470737.996515,
   "95f9d07b7abd": 1798745010.754433,
@@ -1522,6 +1520,7 @@
   "abea2ca1a3dc": 1798469208.110612,
   "ac6cfb75f0b4": 1798635109.477349,
   "ad29f7a50c41": 1798661780.427541,
+  "ae29ec1872a3": 1798812967.312283,
   "ae4f3d32a156": 1798525219.547813,
   "af6f219e167d": 1798807211.46965,
   "afaaa4c8bee0": 1798470737.996515,
@@ -7960,22 +7959,6 @@
     "spcx"
    ]
   },
-  "91221dd94b8d": {
-   "t": 1798466913.086058,
-   "tk": null,
-   "w": [
-    "carnival",
-    "coinbase",
-    "critical",
-    "explain",
-    "market",
-    "metals",
-    "more",
-    "mstr",
-    "nvidia",
-    "today"
-   ]
-  },
   "917398d19125": {
    "t": 1798639065.197023,
    "tk": null,
@@ -8141,20 +8124,6 @@
     "threat",
     "very",
     "yardeni"
-   ]
-  },
-  "94ec77d9bec6": {
-   "t": 1798466913.086058,
-   "tk": "NVDA",
-   "w": [
-    "chip",
-    "export",
-    "law",
-    "not",
-    "nvidia",
-    "own",
-    "probes",
-    "watch"
    ]
   },
   "954f1ab08c39": {
@@ -9343,6 +9312,21 @@
     "rally",
     "these",
     "wait"
+   ]
+  },
+  "ae29ec1872a3": {
+   "t": 1798812967.312283,
+   "tk": null,
+   "w": [
+    "13",
+    "135",
+    "152",
+    "2026",
+    "above",
+    "ends",
+    "ipo",
+    "price",
+    "spacex"
    ]
   },
   "ae4f3d32a156": {
