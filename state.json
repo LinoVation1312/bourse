@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1798739762.446845,
-   "title": "US Equity Indexes Fall as Oil Prices Surge on Geopolitical Concerns",
-   "ts": 1798739424.0,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY1NBeUlWQnpRM080Q2liVXppWXZJT0puWUVhY2dPUEI2RDg2VlYzcVlnX0poaWZHOUlfRHlES1k4SGtpZDdFWlIzcFNoYkwwMmdtVXloV0UxQVdaNkd4czVBVk9XM3MxZVNoLW9kYmxCNTluVDVONWZhSm1WWFVMSWRiMUVja0tEekxqSlRTZ1FYQnlYZjN0VFE0N2VhNFdLWEQ0MlF0YlV1cXQ1NkJFeDNSZXA0VWc4STE0UA?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "thenewsmanofindia.com",
@@ -979,6 +970,15 @@
    "title": "Sai Silks (Kalamandir) Ltd Surges 12.55% to Day's High of Rs 94.88 — Outperforms Sector by 8.01 Percentage Points",
    "ts": 1798788876.0,
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd2xFMzJYaFppMFJjT1JvVkZCbXBkS3FHdE9mZmVWSkh1ZzlpaGxlcVVyNnEwRF9kaGxfV0lmSFVGc2w5RjM0b0JtbGVMQ3RETTVWOG8yZjNPamtFdDEyRFhpMGFxbUhuXzl5cU5IMkhLNTdXTGhNQ19JVTZHczRMeHNsc3c1SktuNE5Td3ZnYzZTVkhJcm9LMlBmYzcwZTRJM0VoT0pqcl9NcmVkbDBURlVOSnluTHltb04wNTg4SV9CTlcyamdaUzNERQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "StockMarket.et",
+   "t": 1798791120.533453,
+   "title": "Foreign Bitcoin Miner SOLAI to Exit Ethiopia, Selling 95% of Its 55 MW Site for $800,000",
+   "ts": 1798790225.0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY2lQczhtb1pOVXVWNkdxaF85ZDVxMHk1YUQyWnhzQzZQbGRtX255SFhEV1BVLUVwZ0NycFpIVFVReXhuRlQ0RmVZZHhtZUY1M1cxRXV3Yi1QYnBlMTFnNHhxMHItVmp1YVMyQ0lETlJvTWJsRTMtZWtuVkIxeFV3TTFHQncxUHl1LUVXZmlrWHJXM0N2bU5UdFBXNUhXU3ZfRFNyRkJ1SlFoTFpMSW5XdkNB?oc=5"
   }
  ],
  "journal": [],
@@ -1188,7 +1188,6 @@
   "3accd709886f": 1798719468.526534,
   "3ae746a11e51": 1798731035.229153,
   "3b14c3ac14fd": 1798752772.961699,
-  "3b8c119df365": 1798444928.847371,
   "3be895568eb9": 1798753548.677927,
   "3cce1a446c84": 1798741016.599079,
   "3e267ac84851": 1798745010.754433,
@@ -1272,6 +1271,7 @@
   "588e6dea490d": 1798634368.142394,
   "58a836a75ac7": 1798449991.342079,
   "58d841403218": 1798729640.317954,
+  "59091d9aefe2": 1798791120.533453,
   "5a3f575323fb": 1798707621.033795,
   "5a5705b2a71c": 1798657857.739971,
   "5bc7d3cf4924": 1798716451.493507,
@@ -4330,24 +4330,6 @@
     "white"
    ]
   },
-  "3b8c119df365": {
-   "t": 1798444928.847371,
-   "tk": null,
-   "w": [
-    "19",
-    "500",
-    "750",
-    "amd",
-    "covid",
-    "darling",
-    "hottest",
-    "micron",
-    "not",
-    "now",
-    "roughly",
-    "year"
-   ]
-  },
   "3be895568eb9": {
    "t": 1798753548.677927,
    "tk": null,
@@ -5698,6 +5680,24 @@
     "eyes",
     "since",
     "tariffs"
+   ]
+  },
+  "59091d9aefe2": {
+   "t": 1798791120.533453,
+   "tk": null,
+   "w": [
+    "000",
+    "55",
+    "800",
+    "95",
+    "bitcoin",
+    "ethiopia",
+    "exit",
+    "foreign",
+    "miner",
+    "selling",
+    "site",
+    "solai"
    ]
   },
   "5a3f575323fb": {
