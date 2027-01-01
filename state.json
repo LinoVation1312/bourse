@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 4,
-   "src": "Invezz",
-   "t": 1798733186.071124,
-   "title": "United, Delta Airline stocks fall as oil prices rise on renewed Iran war fears",
-   "ts": 1798732445.0,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdjc1cnJUWWdWYy1IZWNGck5iMlZDT3dUQlptMWtUNXUzOHYybm9IT25CQnFPUkI5RVU0dFQ4VjFSdzJPVVh6T1N5U0o4bS1GdkQ3RURtTGd6OVdsejRJUWF3TU1Qd2NsVUJ2UThkWHJrcC1ROTd1NG40dnc2ekswQnlYelhmM014SEFTYU1kYmZmVVpIVnZCUFkzQTVsc29QU3ZiUGJSM29JWV9hYlhLSnRzam9zMEU?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Stocks Down Under",
-   "t": 1798733186.071124,
-   "title": "Micron (NASDAQ:MU) Stock Falls 42% From Its Peak, but Wall Street Sees 91% Potential Upside in 2027",
-   "ts": 1798732303.0,
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ndXRSamdEd2NCbzc1NlNWdHQzNEl3MlBaaUhIeGowR3Q0R0NqM3BtY3FYMGZRSFpLaXcwQ3dHa1lGSTMyMENPUkY1OVo0aFVqbVNJMnRhTV9KdkYyX2NVbjdUSDh4Y0d5ZlU5ZjBoRjNhQVQwNDYwck5RLTZobEE?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 7,
    "src": "Benzinga",
@@ -979,12 +961,28 @@
    "title": "Trump hikes Canada auto tariffs to 35%",
    "ts": 1798754762.0,
    "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "BBC",
+   "t": 1798783866.490442,
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "ts": 1798776627.0,
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Bloomberg",
+   "t": 1798783866.490442,
+   "title": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike",
+   "ts": 1798773119.0,
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike"
   }
  ],
  "journal": [],
- "levels": {
-  "day|2026-12-31|CSIQ|-": 1
- },
+ "levels": {},
  "modes": {
   "date": "2026-12-30",
   "scores": {
@@ -1156,6 +1154,7 @@
   "3195457c793f": 1798720170.207861,
   "32014d4634f6": 1798713424.099763,
   "32dde0be14d8": 1798701182.010846,
+  "32fd77148c84": 1798783866.490442,
   "330e1e92d115": 1798466227.987169,
   "335013349979": 1798561560.4527,
   "33ae27f5cb96": 1798476212.597588,
@@ -1530,6 +1529,7 @@
   "b5e3ef1a6344": 1798653887.836765,
   "b5edc5b38f81": 1798728655.041102,
   "b5f17cf2158b": 1798753162.069547,
+  "b657b0cf4cdf": 1798783866.490442,
   "b6876b67af55": 1798715628.16765,
   "b68c06d6605b": 1798487410.161198,
   "b7105227d985": 1798716912.929997,
@@ -3826,6 +3826,20 @@
     "jpmorgan",
     "managed",
     "monthly"
+   ]
+  },
+  "32fd77148c84": {
+   "t": 1798783866.490442,
+   "tk": null,
+   "w": [
+    "auto",
+    "canada",
+    "escalation",
+    "raises",
+    "tariffs",
+    "trade",
+    "trump",
+    "war"
    ]
   },
   "330e1e92d115": {
@@ -9473,6 +9487,21 @@
     "one",
     "rival",
     "stake"
+   ]
+  },
+  "b657b0cf4cdf": {
+   "t": 1798783866.490442,
+   "tk": null,
+   "w": [
+    "chief",
+    "growth",
+    "hike",
+    "hit",
+    "india",
+    "limited",
+    "rate",
+    "rbi",
+    "sees"
    ]
   },
   "b6876b67af55": {
