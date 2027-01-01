@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "NonStop Local Billings",
-   "t": 1798746984.13667,
-   "title": "Stock Market declines amidst oil price surge and Iran tensions",
-   "ts": 1798745949.0,
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcmt0YWN0dlJTQlExTVR3RWJDcWxqWVdGUHh3Q0FYczRPUVhmM1hKTDRFTUNFajYtaW9NODQ5N2tRZGhyLXh0U2x6emVlVXJwV3R4ZS1nT0RjWGthc2prTkN4OFJCSkR3UlR1MVV6bUdxMDI5M281RElJVmlvOGxBREQtZThXX2p1ZVpwUWVUNkF6UkNXUXp2aXVsNDhSalA0Wl9wekdIemNESTZNWnBEdDVMZGExekQ5TFhNVVFRUFoyY3JhaFZUdWtLNno?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "Yahoo Finance",
-   "t": 1798747567.544159,
-   "title": "Equities stumble towards their weakest year since 2022 as AI worries, rate hikes weigh",
-   "ts": 1798746817.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDJlWWFFX19ta2tYOUZJM1pwbzJwVGtfWGE3aXMybi13ejFsYlA1S1JoeTJGY0d6RkFodWpNM05nRThmZUs3cVkwMzRrRWFhNUVzTEw0cG9VUE15cUtWcUN3dHAxUUNYLUMzUjVhZEl2cnpMck55VVBxanYzcnNaU3h2d3Z4dXk4Tk81UDk0R2pma2JwZDJFXw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
@@ -979,6 +961,24 @@
    "title": "China’s stocks lag global markets despite $150 billion rescue",
    "ts": 1798801504.0,
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanZpUnUxdWF5YmJicTVFSi1yLUF6REtOcjV2RE15VUdTcFFBeGFhSWNTNXZJRjBfemVqUzJoNHMyYXVUaDBGRVgxMzlnNVkwZWFsWUJhSWZaa21TV2RfUnpmQk1ZMUg1NzNKOS1rWjI3ejRpY0s0anhTNFRVOFZJRmlkTEpYUU1RWVRxUDdlamkyaTc4cjZNeWtlVG5oQU4xTmtVcnJmaWpJQW82YWc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "JournalArta",
+   "t": 1798802956.3007,
+   "title": "Trekor Metals’ 49.5x Earnings Multiple Raises the Stakes After Copper Tariffs",
+   "ts": 1798799939.0,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV0YwUG00Sm0xMTNPOERGcDNnN1AtemF5dVFic3RxcTNEaVdrZ1RoNHU4NVQ0RkJGbDctOUgxTm15U0tlMVg0a0xac0dIOW16QzgzVzBfUHFzc3piZnJCTkJUU2RxWDh5RnpjNzJMd1hvaHpPdmw3OThTT0xCLS10TzBmWW9aVmhmUExwTVh4ekRBTl9xTVZlME1LMEl0V0RzZmlCZm92UEVHMlYzaVdQb05XYU9rQQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Business Today",
+   "t": 1798802956.3007,
+   "title": "Sai Silks shares surge 15% in biggest single-day rally in 21 months",
+   "ts": 1798800335.0,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaHVqU3dCSVQxMlRIZGhJYVlZZTNydFljOUhPZlRManpVZ0hKX3NFaTFhc0FWUHBmZmltWFlsVUVFbWgyWkdmMkVzNm90d3FNTS14dUpnYWJmVVhwdXZibEJoVl95RnItY2ZGUEN5X3U2TWFJWUVUVWFZcnF5MS1OZmhuRHNyUXY3enJtdjVRd2thaGp5VkFGN0JKaXVkWXR3SGxKZ1lHR256R0JIajJXTjZ3aUtubWlZQ2NrSlotZjVDNnpSbHJyNWVycndHb3M?oc=5"
   }
  ],
  "journal": [],
@@ -1393,6 +1393,7 @@
   "82e0f9dd3a27": 1798712567.494536,
   "8300a401c667": 1798559059.96488,
   "830d1bd330a5": 1798558282.870026,
+  "830ed29a9e36": 1798802956.3007,
   "83634d7abe5b": 1798796417.993311,
   "837b9f2f9df8": 1798787813.54679,
   "84000a7fd670": 1798657317.814391,
@@ -1595,6 +1596,7 @@
   "c724bdad7f38": 1798525219.547813,
   "c727f7581349": 1798723530.863475,
   "c77015645fba": 1798525219.547813,
+  "c821696018c1": 1798802956.3007,
   "c8439df548f9": 1798635109.477349,
   "c85514c6d0ea": 1798713424.099763,
   "c8ad424d8f38": 1798532420.90272,
@@ -7509,6 +7511,21 @@
     "weakness"
    ]
   },
+  "830ed29a9e36": {
+   "t": 1798802956.3007,
+   "tk": null,
+   "w": [
+    "49",
+    "copper",
+    "earnings",
+    "metals",
+    "multiple",
+    "raises",
+    "stakes",
+    "tariffs",
+    "trekor"
+   ]
+  },
   "83634d7abe5b": {
    "t": 1798796417.993311,
    "tk": null,
@@ -10451,6 +10468,22 @@
     "outperform",
     "pharma",
     "rally"
+   ]
+  },
+  "c821696018c1": {
+   "t": 1798802956.3007,
+   "tk": null,
+   "w": [
+    "15",
+    "21",
+    "biggest",
+    "day",
+    "months",
+    "rally",
+    "sai",
+    "silks",
+    "single",
+    "surge"
    ]
   },
   "c8439df548f9": {
