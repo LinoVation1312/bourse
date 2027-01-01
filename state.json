@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "Barron's",
-   "t": 1798753162.069547,
-   "title": "Coinbase, Kalshi Stock Perps Face Trading Halt After Judge Suspends CFTC Approval",
-   "ts": 1798749900.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGE0WjEtejY5WHoyelJfMWQtQWtGRmNtMkh3LV9vRDJRSHBsZmpXZDkwSl80NXZYSWtSZlhXaFotcUFBNUlZMEdGeVY4elRJdm1ZX2xpMlFSeUF0TU1CWUExVTY3VzMtWWZMay1fX2MtUVBGWUwzbmRTdzBtZWxmczFaLVFZVVZVSDlXTnlFeGpjcTFCWC1OeTZ3?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
@@ -979,6 +970,15 @@
    "title": "Ares Capital Yields 10.7% And This Sell-Off Reminds Me Of 2022 (NASDAQ:ARCC)",
    "ts": 1798810200.0,
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTDR4Y2NheGlZUGxRR3JEU2V1UnMyQlhhcEZvTWlwdDNIakI3d3VHVzhpV0M1eFJPdnVjclRZYlZCVXN2dnROemRjTURvN0dkQW1pVUM3NmVmeWcxcERPLVNUek5tLWVNU2wtblpRbXpWbVA2UHRHcm42eHF6NldfUGFMVGNuRzNtZFpxTXJ0ODBRQS0xMG96cm10SHB6VXZlNzJOSTFXcjQ2QQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798812421.92742,
+   "title": "Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover—The “Safe” Giant Might Crack First",
+   "ts": 1798811134.0,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ090ZkdlRTFQN3RXaEpheEE0bTNOdUtXUlRITFNWNVpZY2R5ekdaU0lHMVNNQWdMelUyZlVkbklhak1GNjNaVzBNeUg2WEpXLWU5Y1dqQV9JeHl3SjVLYkFqdnFKWmlWN2tTT256X3QxZEUyeVVxNVBfY1ZxU0kxdlFUNmVSSU5ZOUVYUnFwcnZrT3A0ZkhyV3llNA?oc=5"
   }
  ],
  "journal": [],
@@ -1163,7 +1163,6 @@
   "32014d4634f6": 1798713424.099763,
   "32dde0be14d8": 1798701182.010846,
   "32fd77148c84": 1798783866.490442,
-  "330e1e92d115": 1798466227.987169,
   "335013349979": 1798561560.4527,
   "33ae27f5cb96": 1798476212.597588,
   "33b5cafe6476": 1798727131.492115,
@@ -1383,7 +1382,6 @@
   "7ffa3c9d285e": 1798571668.893774,
   "8087246154d3": 1798578679.94325,
   "80b31738333e": 1798657857.739971,
-  "80f8bc7ba4cf": 1798466227.987169,
   "81e9b808d1da": 1798630487.022108,
   "82435d1560bb": 1798493943.008602,
   "82534192cc4f": 1798561067.929834,
@@ -1666,6 +1664,7 @@
   "e00be9924e9d": 1798666567.695894,
   "e25e7ce6a9a8": 1798495778.730685,
   "e27070236877": 1798563560.102032,
+  "e2bfd58fdbeb": 1798812421.92742,
   "e3ee59551fc3": 1798615763.021135,
   "e3f6283b3eb9": 1798663822.257001,
   "e4d7893f4425": 1798751555.800573,
@@ -3962,17 +3961,6 @@
     "trade",
     "trump",
     "war"
-   ]
-  },
-  "330e1e92d115": {
-   "t": 1798466227.987169,
-   "tk": null,
-   "w": [
-    "against",
-    "airstrikes",
-    "cuba",
-    "futures",
-    "sink"
    ]
   },
   "335013349979": {
@@ -7323,25 +7311,6 @@
     "rate",
     "show",
     "strong"
-   ]
-  },
-  "80f8bc7ba4cf": {
-   "t": 1798466227.987169,
-   "tk": null,
-   "w": [
-    "8",
-    "chip",
-    "control",
-    "cuba",
-    "export",
-    "items",
-    "key",
-    "market",
-    "monday",
-    "move",
-    "shaping",
-    "strikes",
-    "trump"
    ]
   },
   "81e9b808d1da": {
@@ -11379,6 +11348,25 @@
     "seeks",
     "spacex",
     "spcx"
+   ]
+  },
+  "e2bfd58fdbeb": {
+   "t": 1798812421.92742,
+   "tk": null,
+   "w": [
+    "45",
+    "457b",
+    "capex",
+    "crack",
+    "data",
+    "first",
+    "giant",
+    "growth",
+    "hangover",
+    "microsoft",
+    "might",
+    "safe",
+    "snowflake"
    ]
   },
   "e3ee59551fc3": {
