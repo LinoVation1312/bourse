@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "Benzinga",
-   "t": 1798734722.145357,
-   "title": "Ero Copper Stock Soars After Trump’s 15% Copper Tariff Announcement",
-   "ts": 1798734134.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZGdfYUEzaW1NbmwyRGhadTFLbDJuRTZyZl9KaGN6TjJ1NXVXV0FNaENlZ2RqeXcydWx5QWJvSkRRTjJVY25YdS1hVTJDblFZLTJDSm5zYTc1ZG9OZGNablYtZXM3SDU4N2MzY1hId1BZSEdFekxJX1U1WkhGOHdzbXFDLXpjSm8wMk5ESlBqOEVTZ216SVR1c3RGaGZXN0h6MHE2SzlONG5hT1NVLURFRUQwWk9Ed0dzZkxnUzBlZXhScHg1?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Seeking Alpha",
-   "t": 1798735118.914285,
-   "title": "Midday Need to Know: Oil prices spike, copper surges & more",
-   "ts": 1798734623.0,
-   "url": "https://seekingalpha.com/news/4687853-midday-need-to-know-oil-prices-spike-copper-surges-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-  },
-  {
    "kind": "info",
    "score": 9,
    "src": "CEO Economy",
@@ -979,6 +961,24 @@
    "title": "Stock Markets Today: Sensex, Nifty drop in early trade on oil price surge",
    "ts": 1798781485.0,
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRThIbkFLLUVvTWVNenpLYU8ybFVoZGNuM3ZDTjFWWHJlZWNhQVdhSVB6ZmZUU2FGTzFfQmRRbmI3VGxaZlU3TVg1ZmJuWWpnYm15Sm9HS2Rld0QzTDJqVE9OVEdQVllwNDY5cE9YWW9UNHZwTUpzLUNWRXVqWktvZFZ2WDIzS2JJWkFDSGFkNTd5VVBRT2trcXR6eHp0SUk3M3dRS1RfbC1DXzNqLTY3UFpR0gG0AUFVX3lxTE44cDZoRVRxYUxJbUV3blJhMmtLbmRUWVVjQ3VjSTc4X0xxVWJFSFRCdDBZNWFIX0xYazFScVQ4bl9Pd3ZsMHBjaXEtZUFKVUNLWThObmE2Mm83WGtCSzVtaktBaXhXeHpGZ003azlrQU1mX2loNi1vT3VsSFE3YjN1cjZqaWNsSDRIQ2dkd3lQT1BMbGtBZTFTdUpmN29KaUVLRmtkVDR4MWJJeVlJcGVqVXNWMA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 11,
+   "src": "Crypto Briefing",
+   "t": 1798785695.760058,
+   "title": "Nvidia stock drops 42% from all-time high, leads US selloff",
+   "ts": 1798783155.0,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmppRDJQYTB0ZkZiMVVRaUtiUFU1bEtjbEdkSmFVRHJ1NWRBYkxjZm5iU2VralJ1QkxQcnRCVHRsaUxMV0JZMXlmWnJhTmU4VmRwMi1CMnp0NXh4UlNpSjFPM2VheUpTV1JjbXltZ2FZclkxcTJVTjR4Um5oclFRbkxPWF92c1dvSmVhSmZR?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "DD News",
+   "t": 1798785695.760058,
+   "title": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices",
+   "ts": 1798782201.0,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVFVGZWVuWFppX0FEbXlNR29QeFhJcFhTZk9CTGZLZDJPVVI4OXduWnhNdjVxUlc2VDRqWVRkR0hJMzlCMldrc2ItYTNJZ0tXdWZ2NEh2MkdscEpGTkFORC02WGlibUlvN0FwVDBpVmFPYXNDTlNES3AwSGZwVUpSNVpvemtneXFvaUJ2SDN0UzFNdkJFMzhwSWRxSzBhUVNTZzVRckF5cUh0Zmw0N0ZNOU9iTXo5ZjNIRnc1SzN1aw?oc=5"
   }
  ],
  "journal": [],
@@ -1270,7 +1270,6 @@
   "58d841403218": 1798729640.317954,
   "5a3f575323fb": 1798707621.033795,
   "5a5705b2a71c": 1798657857.739971,
-  "5b774a539e21": 1798439314.066546,
   "5bc7d3cf4924": 1798716451.493507,
   "5c6d81adde4a": 1798460071.802103,
   "5c91c90e8b21": 1798449315.476303,
@@ -1344,6 +1343,7 @@
   "754a7b91e84c": 1798756204.467232,
   "756d7379d149": 1798745010.754433,
   "75f109d0551c": 1798531643.246588,
+  "75f586a479b5": 1798785695.760058,
   "76138886f8bf": 1798733186.071124,
   "765d3e7f74d6": 1798525219.547813,
   "76b1851cc46f": 1798525219.547813,
@@ -1569,6 +1569,7 @@
   "c251eda4a16b": 1798443704.698053,
   "c25f121f6d02": 1798644972.438266,
   "c2a0f6243c02": 1798663423.251828,
+  "c35095beefd3": 1798785695.760058,
   "c3833914653f": 1798755005.521481,
   "c39fad39e674": 1798736928.290976,
   "c43f52bc7e93": 1798661274.897993,
@@ -1662,7 +1663,6 @@
   "e4d7893f4425": 1798751555.800573,
   "e5298f089c21": 1798741016.599079,
   "e57b1565dfd0": 1798736928.290976,
-  "e5f5d081f4cf": 1798439314.066546,
   "e64511f0264a": 1798645350.674647,
   "e65ddcac5db6": 1798697553.403441,
   "e69a0dbb70c6": 1798727131.492115,
@@ -1702,7 +1702,6 @@
   "f4a5c7cc7924": 1798697553.403441,
   "f4ad5be6a2de": 1798580629.722308,
   "f4c65fa2747b": 1798668269.082416,
-  "f6403bdec069": 1798439314.066546,
   "f6833b27c7cd": 1798623921.362992,
   "f6851c91d386": 1798558665.830611,
   "f687ebba1743": 1798724719.340089,
@@ -5688,26 +5687,6 @@
     "www"
    ]
   },
-  "5b774a539e21": {
-   "t": 1798439314.066546,
-   "tk": null,
-   "w": [
-    "1",
-    "5",
-    "above",
-    "backing",
-    "boj",
-    "caution",
-    "december",
-    "further",
-    "hikes",
-    "rate",
-    "signals",
-    "summary",
-    "urging",
-    "while"
-   ]
-  },
   "5bc7d3cf4924": {
    "t": 1798716451.493507,
    "tk": null,
@@ -6806,6 +6785,24 @@
     "rally",
     "volumes",
     "week"
+   ]
+  },
+  "75f586a479b5": {
+   "t": 1798785695.760058,
+   "tk": null,
+   "w": [
+    "2027",
+    "bearish",
+    "begin",
+    "first",
+    "markets",
+    "note",
+    "oil",
+    "prices",
+    "rally",
+    "session",
+    "sharp",
+    "trading"
    ]
   },
   "76138886f8bf": {
@@ -10074,6 +10071,20 @@
     "used"
    ]
   },
+  "c35095beefd3": {
+   "t": 1798785695.760058,
+   "tk": null,
+   "w": [
+    "42",
+    "all",
+    "drops",
+    "high",
+    "leads",
+    "nvidia",
+    "selloff",
+    "time"
+   ]
+  },
   "c3833914653f": {
    "t": 1798755005.521481,
    "tk": null,
@@ -11329,20 +11340,6 @@
     "trigger"
    ]
   },
-  "e5f5d081f4cf": {
-   "t": 1798439314.066546,
-   "tk": null,
-   "w": [
-    "2027",
-    "bonds",
-    "brokerage",
-    "foreign",
-    "interest",
-    "playbook",
-    "rates",
-    "trade"
-   ]
-  },
   "e65ddcac5db6": {
    "t": 1798697553.403441,
    "tk": null,
@@ -11927,21 +11924,6 @@
     "move",
     "spur",
     "yields"
-   ]
-  },
-  "f6403bdec069": {
-   "t": 1798439314.066546,
-   "tk": null,
-   "w": [
-    "20",
-    "crash",
-    "cyient",
-    "did",
-    "dlm",
-    "session",
-    "today",
-    "trading",
-    "why"
    ]
   },
   "f6833b27c7cd": {
