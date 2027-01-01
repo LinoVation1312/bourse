@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1798745819.113685,
-   "title": "NYMEX WTI crude futures settle at $80.87 a barrel, up $4.51, 5.91% |FJ",
-   "ts": 1798745489.0,
-   "url": "https://t.me/FinancialJuice/155202"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "financialjuice (Telegram)",
    "t": 1798745819.113685,
@@ -979,6 +970,15 @@
    "title": "Senores Pharmaceuticals Ltd Surges 7.95% to Day's High of Rs",
    "ts": 1798796110.0,
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZnhidjgxV29IWWs5UFJDZTViUW1GUV8ycm40cjd2a3ZpdnpYOEE3VlZ3dzVweWo4NUd0SVhyc19wR0lFNjdERUhtdnVzSmJQdzVZSldoN09nTm41b1V4ejNsZC0tODc2VzdpM3duY3pZUkNoRkJkTkNxNk9zcy04cHBWWjFjSDlfdVFEcTl3LUVIYXlkU1VRMGE0dlRjUjlGVXFiSTE5dzZmanE4VU9aWEM5eW9aanlWOFp4bkQtZExFRVFGeVZrZmdObnB2UQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "MarketsMojo",
+   "t": 1798798316.471002,
+   "title": "Markets Rally, But Oxygenta Pharmaceutical Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off",
+   "ts": 1798796474.0,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORFlTalNiOVViTnROallTSmhLTGp5dTZMNVJzNkVkNlladk5YN2NIajNKT05DZVA2cUNrVmdZdUVhR0hjMUFvQ1dLa28zYkRXcWdyaUFkdUZlbWNFTE1oc1VFZFp1bjhnOHBRWm1DOFRiNzJWcVdtSFhraDN3S1otY19uQkpBY2lkaklpdHJFaVdzVjl6Wm9YQXZQV041UmtMNkoxUkIxZGxKY3RXVVdsMFBuVDRlSmV0d3FYUVN2cmxKQ3hOTjkyMzk1N1RDcTY0?oc=5"
   }
  ],
  "journal": [],
@@ -1709,6 +1709,7 @@
   "f400fe773b0e": 1798659461.107114,
   "f4a5c7cc7924": 1798697553.403441,
   "f4ad5be6a2de": 1798580629.722308,
+  "f4bbe79d3671": 1798798316.471002,
   "f4c65fa2747b": 1798668269.082416,
   "f6833b27c7cd": 1798623921.362992,
   "f6851c91d386": 1798558665.830611,
@@ -12022,6 +12023,25 @@
     "market",
     "micron",
     "nvidia"
+   ]
+  },
+  "f4bbe79d3671": {
+   "t": 1798798316.471002,
+   "tk": null,
+   "w": [
+    "52",
+    "but",
+    "low",
+    "ltd",
+    "markets",
+    "off",
+    "oxygenta",
+    "pharmaceutical",
+    "rally",
+    "sell",
+    "sinks",
+    "specific",
+    "week"
    ]
   },
   "f4c65fa2747b": {
