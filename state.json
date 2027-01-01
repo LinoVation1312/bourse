@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "Seeking Alpha",
-   "t": 1798741016.599079,
-   "title": "Wall Street Fears The Memory Cycle, But Micron Just Locked In $172 Billion (NASDAQ:MU)",
-   "ts": 1798740615.0,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWlDVEkyb3d4OGRHeUtJblNzRFQxMTVwTW0ydmRhY1dzOG9kUFhKX0xHSDhNZm5UdkZYR1hwX0pEWnNRMmdobHR4c0g4bjlNNWJPYlNILUljOHAzM2FOXzY0ajJzYUt5X3AtOHZvSDdvS0xYRHdMcFc3OUZOZmRQOW05WWtFdmVYMWQzMUZvNHV6MkZoT01XNzh6aXpyNl9hSlZPSW51YUY4elBlYXRUNDRTdw?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "Big News Network.com",
-   "t": 1798741016.599079,
-   "title": "US stocks fall on final trading day of 2026 as oil prices surge amid Iran tensions",
-   "ts": 1798740060.0,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeXRSN29DemJ0Qlhab19hOS1IOWdPczVVWWtpYTlsbXVtR3lKYXRJb1UwVHRaWmtqcldnNkdLRnNiOUViSjVnSnNqQ2JaMTkzQlNDd2JtYjNESjhER0JnTUZPY0R2ZEEwd3phenEydmlJYUM4SGdONFBJdnpQUUI1MXp5a3phT0R4M2F3NlpEVkhQakV1SndpeWxnU25CVkRIalpBdmp2OGRvcFdZRFRIV2NiV1JkMGhlZ1BFeTdwOThmT0tYWFh3?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "Seeking Alpha",
    "t": 1798741581.665914,
@@ -979,6 +961,24 @@
    "title": "Wall Street Ends 2026 Lower as Oil Prices Surge",
    "ts": 1798788890.0,
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vM0xRSFMzTnhaNWhUMEFUcVNNc3dvd3dMQ1ZBY0dieFliRmV0cmJ4QlNTQVEwNVlfcWV1cXB0aEt0QW9LUGEwVllITnlBdDE2czZFT3VDbkNmNVk5Y254d1dYX3VKdw?oc=5"
+  },
+  {
+   "kind": "neg",
+   "score": 9,
+   "src": "BigGo Finance",
+   "t": 1798792701.194882,
+   "title": "Nvidia Shares Plunge 27% in 2026, Worst Year in Four Years; Analysts Still See $223.88 Average Target, Bullish on 2027 Turnaround via Three Moves",
+   "ts": 1798791900.0,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBROEY3SG52SkRORGUyeUJxVWlBNXVyUDhTbU0xOXZDN0Ztc0JnMnAyV0sySVh4MFZRZy0zbVBrMHQxTVJnNHNwdHFuN0lNU0MwNmFsVktoWF92WEVWOGNpWHNiT1hVRFZGbTJLU1JxbjRxNWQxRGc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Livemint",
+   "t": 1798792701.194882,
+   "title": "Newly listed small-cap pharma stock rebounds 18% after 10% crash in previous session | What's driving the rally today?",
+   "ts": 1798792147.0,
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQc2h4bHpibGhZUUVhSThwVVpxc0xzbThiYksxRlphVzhxWnNSWUU5bkk4b2E5cHhYUDA3dGtxTlY0ZTlrNDNIcUhLcHB0eS1iQTlWbmc4b1Q4akpMX0hyY1o2SFpCZ1BDbnpiZXNla3ZqMjJ1Tm1zeG9meDFMRVFKZU9GSzIwSkFGa202eFlsVTAyZ1VCcU5qSkxsZ2NhNlVDOHA1U2xDeXZBcFNpeFZBZlF4LTZMcE5FZFVHVU1Id01FWVVSdkFaNVd6Z05jLXJoblJEX3hpVVlmcmZpbGlKcjZTdXNzT1FWT28zMHVxdXB3bHJNWFZJ0gH8AUFVX3lxTE5JbFRjS0wzLTRkNi13TkRLbEtLTnQta1FfcDk4SXZVNFIyUXRZeUhMaU1vQzRKYjVFU2NsdkVMOGRzRzM4V0h2SjlKajFMODBtZ2x1d3JDS3ptVXZiVGh4cW84a3hYSmR6XzJUWF9YQnR3WHoyV0tMeE5Ld2s1czBWcF9JM29MaS1GMGdRSFpZcFBQVkFOSUdpcU5VdWd4Y2t3OGxzMTQ1VGJTMkhGdFh4dE5DNXBvb3lQU0xCT041ZndPYlpnS0JXQVNGQnFBTG9yY21kM0tyX3NyRTVWcFNoSUJQQWppcHZsbi1pMUtvX25RUi0tdjV3SnhKRA?oc=5"
   }
  ],
  "journal": [],
@@ -1521,6 +1521,7 @@
   "ad29f7a50c41": 1798661780.427541,
   "ae4f3d32a156": 1798525219.547813,
   "afaaa4c8bee0": 1798470737.996515,
+  "b023214a502c": 1798792701.194882,
   "b045d5bce6af": 1798633787.980407,
   "b08f06a0e66b": 1798459084.14048,
   "b122bbcf1848": 1798559813.688893,
@@ -1676,6 +1677,7 @@
   "e7306014489c": 1798566199.22385,
   "e7b682cf696f": 1798742010.226531,
   "e8249698c8dc": 1798735516.325391,
+  "e9845bd83a6c": 1798792701.194882,
   "e984f17e06a9": 1798641735.248305,
   "ea2997b0b7f8": 1798658283.72722,
   "eaa796573072": 1798639065.197023,
@@ -9336,6 +9338,27 @@
     "wisdomtree"
    ]
   },
+  "b023214a502c": {
+   "t": 1798792701.194882,
+   "tk": null,
+   "w": [
+    "10",
+    "18",
+    "cap",
+    "crash",
+    "driving",
+    "listed",
+    "newly",
+    "pharma",
+    "previous",
+    "rally",
+    "rebounds",
+    "session",
+    "small",
+    "today",
+    "what"
+   ]
+  },
   "b045d5bce6af": {
    "t": 1798633787.980407,
    "tk": "META",
@@ -11490,6 +11513,33 @@
     "refined",
     "tariff",
     "trump"
+   ]
+  },
+  "e9845bd83a6c": {
+   "t": 1798792701.194882,
+   "tk": null,
+   "w": [
+    "2026",
+    "2027",
+    "223",
+    "27",
+    "88",
+    "analysts",
+    "average",
+    "bullish",
+    "four",
+    "moves",
+    "nvidia",
+    "plunge",
+    "see",
+    "still",
+    "target",
+    "three",
+    "turnaround",
+    "via",
+    "worst",
+    "year",
+    "years"
    ]
   },
   "e984f17e06a9": {
