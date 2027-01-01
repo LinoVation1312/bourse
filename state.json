@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 9,
-   "src": "NBC News",
-   "t": 1798755838.247781,
-   "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
-   "ts": 1798753680.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "AFP.com",
@@ -979,6 +970,15 @@
    "title": "Hudbay Minerals (HBM) Stock Jumps 13.05% as Copper Tariffs Add Context",
    "ts": 1798825808.0,
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZVhBcW5TV0tPR203TnFYUGZzZjJTQnpGeGRqYTBNQkFYSm9yQmkwUVJ1QlVpclI3Wm11M3ktZEprSTdNbWYyOWhVeVJUTnVVYU03OXd2ZVpualdkX1k5dmZrZjVrUjJsZTJXcnQybl84LWlZdlJESno4aUFxN1FFX3FsSGFIUzJPLTRCYXZzb054Ml9tRHpKTlBudWdGOXZJMjl2dmRiSDdBUQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "The Globe and Mail",
+   "t": 1798833312.42136,
+   "title": "Why Rubrik Stock Surged 17.6% This Week",
+   "ts": 1798832852.0,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdGZ6T2paTmhZNGN4TFFkRlp5TTlDd3JKZnRrT3cxd1hWeUMwaUQ3cDB6SWRNZHZvYXN1RjAtMVpET1RHMzVRVDZKMUJqakF6SU43M0hURjNnUWx4QnhOcklMNzZtWTZrZWdUUUhFck81YUgtejlOdjlxdE1jVEZUd25xVEktXzZFOEEwa2kwNDVnZlFRSzdWZUtZemdpVVhvZWl0RE9lUS1vM2lRM25DWlpvWmp3T1dpczBDMUJMZktBZU0?oc=5"
   }
  ],
  "journal": [],
@@ -1505,7 +1505,6 @@
   "b5f17cf2158b": 1798753162.069547,
   "b657b0cf4cdf": 1798783866.490442,
   "b6876b67af55": 1798715628.16765,
-  "b68c06d6605b": 1798487410.161198,
   "b7105227d985": 1798716912.929997,
   "b712bf0e366e": 1798697553.403441,
   "b7692d9a3970": 1798558665.830611,
@@ -1577,6 +1576,7 @@
   "cf165a3f5563": 1798697553.403441,
   "cf85b75375d2": 1798562801.54745,
   "cf932ccdea43": 1798747567.544159,
+  "cf9e99a617e8": 1798833312.42136,
   "cfd9c3f38332": 1798655215.225007,
   "d0150d2d5609": 1798549162.801552,
   "d0875ffd2801": 1798617382.626315,
@@ -9114,20 +9114,6 @@
     "tariffs"
    ]
   },
-  "b68c06d6605b": {
-   "t": 1798487410.161198,
-   "tk": "MSFT",
-   "w": [
-    "acceleration",
-    "azure",
-    "calms",
-    "fears",
-    "microsoft",
-    "msft",
-    "spending",
-    "surged"
-   ]
-  },
   "b7105227d985": {
    "t": 1798716912.929997,
    "tk": null,
@@ -10121,6 +10107,18 @@
     "key",
     "ruling",
     "soars"
+   ]
+  },
+  "cf9e99a617e8": {
+   "t": 1798833312.42136,
+   "tk": null,
+   "w": [
+    "17",
+    "6",
+    "rubrik",
+    "surged",
+    "week",
+    "why"
    ]
   },
   "d0150d2d5609": {
