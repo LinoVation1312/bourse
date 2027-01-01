@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798736928.290976,
-   "title": "Red Cat Slides 5% as a Shareholder Lawsuit Deadline Nears, Leaving the Drone Maker Down 73% in 2026",
-   "ts": 1798736072.0,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaHh0bTllVm4wdEY2c0hlQ09qbWZVWXlPLWkwVHBrVmkyaDY4MGxCUzZsNTdFSEZOcUlDUDZkY3dpWktyLVFQSkxKYkZjdUZpSXM2b3ZDUG85QlNhMFI1Rm1DVVJJeUpGdHJzdWtnZGVITmt3ZkVvZWY4bFV3SmtNRVcwclJsWmtuazZZcHU3WU9ucmFBZzAxTg?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1798736928.290976,
-   "title": "US 30-yr fixed rate mortgage averages 7.25% in Dec 31 week vs 7.21% prior week - Freddie Mac |FJ",
-   "ts": 1798736447.0,
-   "url": "https://t.me/FinancialJuice/155195"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Seeking Alpha",
@@ -979,6 +961,24 @@
    "title": "Affle 3i Ltd Surges 7.45% to Day's High of Rs 1647.4 — Outperforms Sector by 6.71 Percentage Points",
    "ts": 1798786173.0,
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNlZINFBJbWlrS1poMThsSEJxZFBWeUpXRFh4QTJ4SjloMmJzS0JGSzVIaUIwdnlFVmZlT0R1Z3dqSHcxU3BuTk4zWEkxNUJDN05MZ0hxaGVVWjJpLS0ybkwxbTJLcnBmZU9mTy1jakpBM0taWWVqclA0MkxKMHNKT29lbFpHZHJza3o4ZVY3TzlxMGwyelY0NUZhRk84RERvZjQ5Rm9PMmZCVERpTTktNGE4QXNyNHJiV0E?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Equitypandit",
+   "t": 1798789881.342144,
+   "title": "Vedanta Oil and Gas Shares Jump Nearly 9% as Crude Tops $90",
+   "ts": 1798789533.0,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY3VVcUdZTEpnNk9VWENGWDJTQUhvMHgtMWJLeHZUaTZwSG5CUzZ6ZksxX1V1b01LVmR2NGx6bGZGdXZsdmlYYmEzcVpCOWF0U1BNYTV5dktmNHVqYk5jUFYtX3FQQjdRVXVYSUF4RERzMmdpLTNZbDd3SHBIeGt5Q2dpaXJBczh1MTVFSk9KT2U?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Business Standard",
+   "t": 1798789881.342144,
+   "title": "Steel Strips Wheels shares rally over 9% as December sales hit record high",
+   "ts": 1798789425.0,
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbWpyWEZCRUk3WmxaU0FIb052b19HTlV2YlZUb2RseWVlTE9ERUQ5Y1g4NXBWVWliRUlXNDdZZm9YSHNNLWJRa21vVEFaSkoteUg1OVpCczB1VDFpU01qVzQ2NUFQd20yQjRaRnFIbU5kTHBOV2pSR3R2WUwtT0U1aUUzaHpIMjkzWmtieWx1aDdybVY5NkxXSklRQi1QaGtYUTY0dmkxUF9kbGZGZG1NVGtneUYtSTkxcjFPYzRHYTNaVS0wY0ttVi1xNGJoOE82dTFDMHVrd9IB3AFBVV95cUxPeFBvZldHekdYUWVrR1RXU21rVjViUVNRcndadXpHYzVrai1QMktZX3Q2M0I5OFdOdmJaOTN4WnFiY1pxM0hBVDJNVEZMeU1fQjVHZWxWc3gzcTd1SmtEQVRxVUlNbkpISDQwRG1IZkg3aHUzaGtKSmZiRjZweHdnN1NBdzZQWEJDYUNqZ1lOX05XeGg5UF9FQjNjLU1WZW94aXZxaDJEWnRLaFhaTURSTXdlb0VDLXRId3NHQldjbHJROFFpNlo0em5TLXpXVjVBVDhxXzFNcmE4Tldr?oc=5"
   }
  ],
  "journal": [],
@@ -1057,6 +1057,7 @@
   "0f0e36b5f396": 1798726263.088146,
   "0fb657173657": 1798649040.477533,
   "101900143e46": 1798650874.48603,
+  "10aa6706d42f": 1798789881.342144,
   "119d733c1f9a": 1798465065.056275,
   "11b6e428d514": 1798728655.041102,
   "11d8337dff31": 1798626619.959577,
@@ -1189,7 +1190,6 @@
   "3b8c119df365": 1798444928.847371,
   "3be895568eb9": 1798753548.677927,
   "3cce1a446c84": 1798741016.599079,
-  "3df919714d95": 1798444109.057824,
   "3e267ac84851": 1798745010.754433,
   "3ef93ae413fc": 1798476212.597588,
   "3f4d164a95a1": 1798451317.307967,
@@ -1259,6 +1259,7 @@
   "538ec154b6c1": 1798650874.48603,
   "539a2154aa75": 1798555485.640161,
   "53a22f47ac89": 1798551941.846029,
+  "54dba14a26fa": 1798789881.342144,
   "55f162a7050b": 1798650874.48603,
   "55f5116e3071": 1798575195.811693,
   "55fa14513d26": 1798711512.978879,
@@ -1272,6 +1273,7 @@
   "5a3f575323fb": 1798707621.033795,
   "5a5705b2a71c": 1798657857.739971,
   "5bc7d3cf4924": 1798716451.493507,
+  "5c346f062f4f": 1798789881.342144,
   "5c6d81adde4a": 1798460071.802103,
   "5c91c90e8b21": 1798449315.476303,
   "5cb69f875f71": 1798711512.978879,
@@ -1285,6 +1287,7 @@
   "60028e04514d": 1798731035.229153,
   "60524d382ea0": 1798697553.403441,
   "606d350b529a": 1798564623.404779,
+  "607741252cf7": 1798789881.342144,
   "609572778394": 1798458318.313893,
   "60b59a180eb6": 1798708417.064427,
   "619fadea6359": 1798784783.558994,
@@ -1335,7 +1338,6 @@
   "71ed709cf5ac": 1798735516.325391,
   "724830d905b0": 1798569496.340758,
   "7251656e4da1": 1798487781.513823,
-  "72a2a662d42e": 1798444109.057824,
   "72b4cc6f2ebe": 1798451317.307967,
   "745779c1dcbe": 1798574105.428567,
   "747390d8c845": 1798475332.72276,
@@ -2446,6 +2448,21 @@
     "shaped",
     "war",
     "year"
+   ]
+  },
+  "10aa6706d42f": {
+   "t": 1798789881.342144,
+   "tk": null,
+   "w": [
+    "9",
+    "90",
+    "crude",
+    "gas",
+    "jump",
+    "nearly",
+    "oil",
+    "tops",
+    "vedanta"
    ]
   },
   "119d733c1f9a": {
@@ -4347,21 +4364,6 @@
     "trading"
    ]
   },
-  "3df919714d95": {
-   "t": 1798444109.057824,
-   "tk": null,
-   "w": [
-    "3",
-    "5",
-    "imports",
-    "japan",
-    "november",
-    "oil",
-    "rise",
-    "shipments",
-    "surge"
-   ]
-  },
   "3e267ac84851": {
    "t": 1798745010.754433,
    "tk": null,
@@ -5482,6 +5484,22 @@
     "risks",
     "turnover",
     "uncertainty"
+   ]
+  },
+  "54dba14a26fa": {
+   "t": 1798789881.342144,
+   "tk": null,
+   "w": [
+    "9",
+    "december",
+    "high",
+    "hit",
+    "rally",
+    "record",
+    "sales",
+    "steel",
+    "strips",
+    "wheels"
    ]
   },
   "55f162a7050b": {
@@ -6653,21 +6671,6 @@
     "rocket",
     "winning",
     "year"
-   ]
-  },
-  "72a2a662d42e": {
-   "t": 1798444109.057824,
-   "tk": null,
-   "w": [
-    "11",
-    "31",
-    "375",
-    "acquire",
-    "allotted",
-    "ltd",
-    "metals",
-    "promoters",
-    "sharvaya"
    ]
   },
   "72b4cc6f2ebe": {
