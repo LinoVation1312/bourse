@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1798783866.490442,
-   "title": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike",
-   "ts": 1798773119.0,
-   "url": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "The Economic Times",
    "t": 1798784783.558994,
@@ -979,6 +970,15 @@
    "title": "Lazio shares surge 120% in 2026 while Juventus fall 35.8%",
    "ts": 1798835100.0,
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hZjYyS21yWFQ0NGpjdWhhVGZ5SHdMRGFyQTBOaGJ6aklmcjcxNFBPN1k0anMyQjZGc3dwS0tRdDd4cjlERUtUMUdPQzB4MDBRaWxNcFZKSQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "TradingNEWS",
+   "t": 1798838194.75362,
+   "title": "Meta Stock Price Forecast — META ($703.13) $745 Upside Target on 26% Revenue Growth and 2-for-1 Class C Split",
+   "ts": 1798838081.0,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSEhIOUhpMlNSNnJGR2RMZWRSQThTTHlGR1JibzJvanJPVVZsLUtJUmtWaGl3dkEyMTZOUU5leTRsdUhSYVZsTVlsQW1xOXNOeVJ4YXc5MGR5SGQwZW0tX3ZuaGVUeGVLSVpoaWdLVWV1VHNJUzJGVUV3Y0lTYTFWLXdSUFZKUlpPQW4yQUtrTUhBS2VhdE1iNS1nSmVacUREZUxYbFdlTkJXdTBNbWxidTNqNWZ0ajdBOEw2Sk1JOFE?oc=5"
   }
  ],
  "journal": [],
@@ -1202,6 +1202,7 @@
   "471385a55100": 1798627417.822671,
   "48bf4636024e": 1798705020.372308,
   "48c486462d1c": 1798668269.082416,
+  "49d471fd7d10": 1798838194.75362,
   "49d5fb3308cb": 1798544926.501306,
   "4a0ecd94c380": 1798710976.045665,
   "4a46556106c7": 1798646142.202547,
@@ -4543,6 +4544,27 @@
     "rally",
     "spacex",
     "stage"
+   ]
+  },
+  "49d471fd7d10": {
+   "t": 1798838194.75362,
+   "tk": null,
+   "w": [
+    "1",
+    "13",
+    "2",
+    "26",
+    "703",
+    "745",
+    "class",
+    "forecast",
+    "growth",
+    "meta",
+    "price",
+    "revenue",
+    "split",
+    "target",
+    "upside"
    ]
   },
   "49d5fb3308cb": {
