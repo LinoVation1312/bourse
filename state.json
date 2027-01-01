@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Yahoo Finance",
-   "t": 1798742010.226531,
-   "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
-   "ts": 1798741396.0,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGladVIxdVhlTVNTWjFzdG1yRUsydXFPeGgzVlZNd0tjMVZadHdZLUhPMlBGN2NmM2U4VGdHVG56Q3ZqanpKVjdLaS1BRVdJZ0hCdnBfT1kwd1U4UnBxY2lpWmotQUdmaE4xa2xmdlZ3RWMtaXM4Tm03V3JnYm55a25uXzI4ZXFjVGFvSmVHUmtIZ0ktdVMzcEpn?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "financialjuice (Telegram)",
    "t": 1798742395.58984,
@@ -979,6 +970,15 @@
    "title": "Microsoft Stock And Other Cash Rich Tech Names For Higher Rates",
    "ts": 1798791060.0,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRDFFNW11WXpWSE5rNTNtYWZSV05MQUNpZ2hmZ0p2U0NJNFFQenhnM0g5b0pXSDRzX2UydTNhZ0RkRVpRTEVsUDZVWXFzYmFvZDlVMXBrZlY1c19ma0R6bDl1RkYzTndwbGtiSmJZalhkX2ZMNTJBYzNTelZtS0xZdEM4M3pxcHJMX0o0eUxJWUxOS0YxWW8xMGQ3RVU?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Business Standard",
+   "t": 1798793859.21493,
+   "title": "Sai Silks shares soar over 15% as Q3 FY27 turnover jumps 42% to ₹586 crore",
+   "ts": 1798793455.0,
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMENXQllBczBCU0ZNeUttN0NoNnRMUXZSb1paWnZ2Znh0UFJBdnhvMEgwYVB2WC0tcXhIeXRwd0gtbVZsMDRxTFp2cnd2OFZoTndpSmE2WXdNMU1TZUlERXgxa1JlYU8wT201WlVTUlA5Nl9PWVdBZU9ncnJpdWRWWTFrZXBWWVc4UGtoc0Fqak1kUF96cktJakpjSnB4N1hNWllTTklFTWNORzc4dEVpOHpIV3VFbU45ZGVOWVJyNmY1d0RFRGY2OURiTVJaaE1oSFVIcdIB2gFBVV95cUxQUTFFRnYzZ29lSGxHQzdHTzczSmRLNmNBc2RwSjViLXFEa2Fpb1Y0MDNGaXZQWkFVdkJkUk41S0FpZ0JMQktiQk5hc250ZTM4UE5WU0lIeDFwamR6QlpZNlZVTmJpWEQweTRaUHh4VThWeWFXcDZ6ZjBSRHg2bzhSeHB1Tm5Pc0pWVDBMTlRHdWcwRF9VZW9XeldvczBha0gtT1RrU3g5U2xPQWMxZ25Ka2hrdVBpX1JiUEFRdHNNRkIwVE1NMFFObTdUT2xwZ0paV19JX3BHX3RaQQ?oc=5"
   }
  ],
  "journal": [],
@@ -1415,6 +1415,7 @@
   "8cc6362dfdc7": 1798579842.958075,
   "8d44885cf523": 1798532420.90272,
   "8d690f71a640": 1798646142.202547,
+  "8db9ab68be72": 1798793859.21493,
   "8e687fe80227": 1798657317.814391,
   "8e747a51a8cc": 1798741016.599079,
   "8f79d8118497": 1798630033.210099,
@@ -7826,6 +7827,22 @@
     "rally",
     "rise",
     "rubrik"
+   ]
+  },
+  "8db9ab68be72": {
+   "t": 1798793859.21493,
+   "tk": null,
+   "w": [
+    "15",
+    "42",
+    "586",
+    "crore",
+    "fy27",
+    "jumps",
+    "sai",
+    "silks",
+    "soar",
+    "turnover"
    ]
   },
   "8e687fe80227": {
