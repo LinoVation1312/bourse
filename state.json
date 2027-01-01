@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 6,
-   "src": "Briefs Finance",
-   "t": 1798755395.800033,
-   "title": "Freeport Soars as U.S. Imposes Refined Copper Tariffs",
-   "ts": 1798752120.0,
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTktNN1VnX1ZTSDhsV1pPTjAzQzZVNHlvVGVxaXFhcHh6ckoxR3BQc3dTVDg1TEFDZjdmTG54OVRPUXl6Tm9DTzJhMWRPa1B0emdMQTVuXzIwOE9TdzBQTGE5dmhBYVhDMGQtRGMyOWV3emJ3TGpMSWk0aEpCY2FpY1dMYXlaMXFTb2xlMnMxQm9ydw?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Boursorama",
@@ -979,6 +970,15 @@
    "title": "Why Arqit Quantum Stock Surged 21% This Week",
    "ts": 1798826700.0,
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HaVNMT2xBT203MENmeGNDd1E4RGVGdzlGejh1Y2d4SmVuX2VZQzlkUlFGTlBrSjZzWTYzYmlSYmlUdkNDWnNhOHY5eGdnWk9wVHREV0xIcFBlbDN0NVB0eDB6RDQwSlVUSTdidE52enhfVGc0RlhtODdn?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798828789.506257,
+   "title": "AutoNation Stock and 2 Auto Retailers in Focus After Canada Tariffs",
+   "ts": 1798826854.0,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNEN1UmdaRkh4M1F1eTBuMUhkYnMxaDV5WUdxOFBGQ19wZEV6VVB3dGFsOEJqMl9JTkk1MXV5MTNQMnpScl9YUnB0ZlNSazVFQUpHSTVqSE1EdE1DY3FmcHo2akwtTldhcDhlbFFsM05RaXE0QnVWXzBKSTBUQV8xOGJ6bUlmdTVfNm90N1RtdGNnb2VGdzA4M1VxeDZDZUE?oc=5"
   }
  ],
  "journal": [],
@@ -1515,6 +1515,7 @@
   "b81051e137bc": 1798746984.13667,
   "b8224bc16cd2": 1798619427.667342,
   "b8e87250d76a": 1798720170.207861,
+  "b9050621830c": 1798828789.506257,
   "b9e728fd5fc0": 1798741581.665914,
   "babcfb9b7a87": 1798666105.045546,
   "bb4c4ba38259": 1798733186.071124,
@@ -9254,6 +9255,19 @@
     "surge",
     "tariffs",
     "trump"
+   ]
+  },
+  "b9050621830c": {
+   "t": 1798828789.506257,
+   "tk": null,
+   "w": [
+    "2",
+    "auto",
+    "autonation",
+    "canada",
+    "focus",
+    "retailers",
+    "tariffs"
    ]
   },
   "b9e728fd5fc0": {
