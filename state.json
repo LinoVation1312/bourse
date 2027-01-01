@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 5,
-   "src": "The Times of India",
-   "t": 1798755005.521481,
-   "title": "Gujarat stocks diverge in 2026: One soars 134%, another sinks 35%",
-   "ts": 1798752480.0,
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUE10NUpRcXY1bEh4eEI5cVF4U2R1Q29jYVRqUlpYaTIyZ2JoM1A1QVBDanRjNUV0ek9FdEFLZVBRZW94SFBUS1NZNm9wTloxaGUwbUFocHNEOWdKRVE5c0txWk9xejJscXNQZXFyYWhCNmdvV1dVbm4yM3pfMnZUWGJuVWpEOEtMYmNUMkxoNmdjclJBUzNjVTVMdDMtTHVPWnBZNmMxUlNidzMzXzNjV3BrN01NZnk1b21iZG5nQUZNRnktZmw4OEF5X0pzbm8yR0xjVdIB2gFBVV95cUxPRUxyMWVmX2NoNzRhbFZBVzRhRDFfZXVyXzZscW00Zjg4VmdwQU54b3FxUnVwNWs5aUo0WC1pU29Kbm9yeVV0N3Y3WUF5Y1Mtb19oT0R0NnpyRFlhdmNoblZST1JfVEVnWWhxZ3dFbTlTWV9lcmhYeDhqWU5rVlBrWV9BcGVCQzJXLUUzQjFUdGlELVVBb0tBOHdLMlNXenJETUx6X01nV2FPUy1BZ0xqZFFoeGF2ZkM2RzRuMkJaWUdHYzVCdk5xWnEyWnFnak0tNG8ycDV6MlAxUQ?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 4,
    "src": "financialjuice (Telegram)",
@@ -979,6 +970,15 @@
    "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
    "ts": 1798823145.0,
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdW9SZG5VbjgxeGdhU3dXMUJkZWNwTGhzNEIzekR6SDJMNWtSdE53c3piNVFLcUdrTWJTal96bXRpSTlQMldmUmZKVkpmSVNUT0VUM09zMEJTWUVBZ1pLbF90d1lRUFBHZGdoMnZwOE9CbW9UUmVia0ZjT0k4WlVwYlJ6VnBlQ1A4TXRF?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "International Business Times UK",
+   "t": 1798825427.07984,
+   "title": "US Stocks Log Worst Final Trading Day in Over a Decade as $81 Oil and 15% Copper Tariff Hit Wall Street",
+   "ts": 1798824951.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNVZoaGJ3SlhiUjlpRnBMUHVJM0VfalFTUGJzbXVUNktrUUFDNWp6Zno2Rk1jOXJrSDg4MW5FRTM2dVFCekFtQ0VqaW5Vc0pUMEIzS0NCUFBxLVBBdDJiREloS01TOWJ5MFdmbUNDUXVfdWxNTTUtazBpMlJZT3V3ZDZRS0xQZjE0b3owMg?oc=5"
   }
  ],
  "journal": [],
@@ -1245,6 +1245,7 @@
   "539a2154aa75": 1798555485.640161,
   "53a22f47ac89": 1798551941.846029,
   "54dba14a26fa": 1798789881.342144,
+  "558913cca5e8": 1798825427.07984,
   "55f162a7050b": 1798650874.48603,
   "55f5116e3071": 1798575195.811693,
   "55fa14513d26": 1798711512.978879,
@@ -5276,6 +5277,26 @@
     "steel",
     "strips",
     "wheels"
+   ]
+  },
+  "558913cca5e8": {
+   "t": 1798825427.07984,
+   "tk": null,
+   "w": [
+    "15",
+    "81",
+    "copper",
+    "day",
+    "decade",
+    "final",
+    "hit",
+    "log",
+    "oil",
+    "street",
+    "tariff",
+    "trading",
+    "wall",
+    "worst"
    ]
   },
   "55f162a7050b": {
