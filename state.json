@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "AFP.com",
-   "t": 1798755838.247781,
-   "title": "Stocks end tumultuous year on a low note, oil surges on Iran war fears",
-   "ts": 1798755530.0,
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHhuVFRPdF9WNGJvalZXeXYzTWhLYUEycDc4Y25LbV9tVlNBb0hQUlJqaFhEYlRvWk5XWmRDQUo4OURDYzM4eGxzWHVoZEtoYjdsQmk2eVVOX2dROXJ4Z1RmOGdmRlBDRkJSY3VyS1gzenFtZEFSNlM5OFF0ekE4SGlSTFFQMDRoUXBPeA?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 8,
-   "src": "The New York Times",
-   "t": 1798756204.467232,
-   "title": "Trump Raises Tariffs on Canadian Cars, Reigniting Trade War",
-   "ts": 1798753611.0,
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5"
-  },
-  {
    "kind": "info",
    "score": 7,
    "src": "CNBC",
@@ -979,6 +961,24 @@
    "title": "Why Rubrik Stock Surged 17.6% This Week",
    "ts": 1798832852.0,
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdGZ6T2paTmhZNGN4TFFkRlp5TTlDd3JKZnRrT3cxd1hWeUMwaUQ3cDB6SWRNZHZvYXN1RjAtMVpET1RHMzVRVDZKMUJqakF6SU43M0hURjNnUWx4QnhOcklMNzZtWTZrZWdUUUhFck81YUgtejlOdjlxdE1jVEZUd25xVEktXzZFOEEwa2kwNDVnZlFRSzdWZUtZemdpVVhvZWl0RE9lUS1vM2lRM25DWlpvWmp3T1dpczBDMUJMZktBZU0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 10,
+   "src": "Investing.com India",
+   "t": 1798833797.544874,
+   "title": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
+   "ts": 1798830930.0,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY09MVWstQ3Y2Y0duVWtkN0NTM21PZ1VmajJrUWVLZ0RWRzZuQkoybUpqdTJQWWZzSlBxRllsQUJpQlJDRDAyaEVvS09xalZIU29oVHZ1WUVYRjFpdVRVZHRTWFVVSWptWFFpLXJ1N2ozRVgxODFLdHUzMklSalFmZjNkblQwTldzNnhmZkhVX0VHOVYyNmtYRGhoRVg5U1pSNHVLaU1fYU5XekdiME9IOGx5dGZrejNNTjVoaHN4THQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "AD HOC NEWS",
+   "t": 1798833797.544874,
+   "title": "Capstone Copper stock jumps 15% after U.S. copper tariff",
+   "ts": 1798831602.0,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYk5mSk5zSUVpeFNWS3NRZDBzM2lQRDhaOXlKOTJvaU8yb0hKQzNzM0Z5aVZ5N21vTHpveWprV25EZU5Vb040ZWpQbkhqNjRyeEUwejF2dFlsUkpINVRsT1VoWmg3cmxRWnBPU1BDc3hDRXA5bjBOQXBzTlVDVE9vcmJPRXlITks3ZHpiRnlSNzRfdEk4M3hDWDlLSXBJY2JNMkV0V21wakJtaDNTN21WTzJOSGo5ZGxFdGlncEJ0UFNWT3M?oc=5"
   }
  ],
  "journal": [],
@@ -1257,6 +1257,7 @@
   "5a5705b2a71c": 1798657857.739971,
   "5b39746b9c82": 1798801667.492509,
   "5bc7d3cf4924": 1798716451.493507,
+  "5bcc4f379bc2": 1798833797.544874,
   "5c346f062f4f": 1798789881.342144,
   "5cb69f875f71": 1798711512.978879,
   "5d6e187fc59b": 1798542852.741815,
@@ -1317,7 +1318,6 @@
   "71990f1d26b5": 1798784783.558994,
   "71ed709cf5ac": 1798735516.325391,
   "724830d905b0": 1798569496.340758,
-  "7251656e4da1": 1798487781.513823,
   "745779c1dcbe": 1798574105.428567,
   "754a7b91e84c": 1798756204.467232,
   "756d7379d149": 1798745010.754433,
@@ -1658,6 +1658,7 @@
   "efef1bfe7dd2": 1798663822.257001,
   "f104e8939973": 1798716070.26493,
   "f1b5c4e07859": 1798619427.667342,
+  "f1c59132f143": 1798833797.544874,
   "f1cee084b979": 1798736928.290976,
   "f258778b4334": 1798575195.811693,
   "f26c79c2098e": 1798663822.257001,
@@ -5469,6 +5470,20 @@
     "trump"
    ]
   },
+  "5bcc4f379bc2": {
+   "t": 1798833797.544874,
+   "tk": null,
+   "w": [
+    "15",
+    "announces",
+    "copper",
+    "goldman",
+    "names",
+    "sachs",
+    "tariff",
+    "top"
+   ]
+  },
   "5cb69f875f71": {
    "t": 1798711512.978879,
    "tk": null,
@@ -6358,29 +6373,6 @@
     "tsm",
     "tsmc",
     "upgrading"
-   ]
-  },
-  "7251656e4da1": {
-   "t": 1798487781.513823,
-   "tk": null,
-   "w": [
-    "100",
-    "2029",
-    "23",
-    "8",
-    "approval",
-    "billion",
-    "can",
-    "deal",
-    "even",
-    "fcc",
-    "hit",
-    "iridium",
-    "lab",
-    "rklb",
-    "rocket",
-    "winning",
-    "year"
    ]
   },
   "754a7b91e84c": {
@@ -11305,6 +11297,17 @@
     "return",
     "today",
     "what"
+   ]
+  },
+  "f1c59132f143": {
+   "t": 1798833797.544874,
+   "tk": null,
+   "w": [
+    "15",
+    "capstone",
+    "copper",
+    "jumps",
+    "tariff"
    ]
   },
   "f1cee084b979": {
