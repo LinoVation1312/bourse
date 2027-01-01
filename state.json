@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 8,
-   "src": "financialjuice (Telegram)",
-   "t": 1798753548.677927,
-   "title": "White House: For Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under USMCA, tariff will only apply to value of non-US content |FJ",
-   "ts": 1798753161.0,
-   "url": "https://t.me/FinancialJuice/155224"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "StockTitan",
-   "t": 1798753548.677927,
-   "title": "Carmakers That Expand US Factories Could Import Cars at a 10% Tariff Under a New Trump Plan",
-   "ts": 1798752987.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeU1idEhDbWFqdE9EdGpKSkRtd1d6NWdCSkJWakUzWU9jcnpwbENPLWlqdUpIZzMwRXVSNG9NcXZQanAzLXdyYmNZWWxmOG1zdF84MHk2ODY0V1lTQWRvOWRWdy1yQUhpbUxhV1FLbHlYTTNkb3NIbldWcE9jRDZnbXdZMlRkR3BIYjdBcllHaVByYUhQLVZNWFNoRzVXa1U?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "Bloomberg",
@@ -979,6 +961,24 @@
    "title": "One Stock Surged 464% on AI Memory While CoreWeave Bled 28%—Retail Bought the Wrong Side of the Data Center",
    "ts": 1798811992.0,
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2ZhSHoycy1GWGFUQ1BTdHJKR1ZiYnhrYnRaV1hNY3ZsTnJMa3JBSUxnZTRaUnlUeTA0RXhhb1hjREdHejBKV2hqellnRGRzQTlwbUd5Y0JJWTdrTGF0emNyTkt3YkxfZHhBVXU1dy1ua1pUSTh3TmJzS2QyN0k2S0JnS0xQUU93cTNoR2x3Y21Mdw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Simply Wall St",
+   "t": 1798824638.23425,
+   "title": "AutoZone Stock And Other Auto Parts Plays As 35% Tariffs Hit Canadian Vehicles",
+   "ts": 1798823420.0,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaVlqU2xDVEtSQXBFUFZSNzY3U3Rocm9XdXpRdzRtdGtfOTVvWndxRGo1Um1OaWxxR21UMXk2X2hUYWRQeHVwZVo4QzZJbFFrRlBDdW9DOFYxWmsyQlN3SmMzSkJNZ3UySzQtU2ZYdGJzbFRyYm95UEZlbGNwaFVZLV9BT2lCekFWT1VRSWlvVlU3TGFHaTkyZlFTUEhYaHJKTF9qMHh5ODU4WHhTZEhaczlocm1keFM0YVR3dWJfZFBsYzhrcTM0dEZYb9IB0AFBVV95cUxOc2x6TE9YZmlkSUtPdGIyTUpHVlg4SVVSRDJOZ1I5R2w5NkR3SFB6REg3UEt1bTZFSGpOTVo1Q3ZFcHo4Xy0ydktoS1M5SENMQ2ltQkZIRHBqSnpoWnBpdkozak1Vc3Z0SXBWM0xmOURqaUl2algzLWZBWEozR2IyREY3VFlGLVF3OFExb0pyT3NkZTJ0Sk85RFZnUC0wcHBEdW5zZV9mYjhJVnBkX0VwT0U2d2M5MFhFYW5BSnZCSi1Jb3NETFNLVUZ1THBDRFBf?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Bloomberg",
+   "t": 1798824638.23425,
+   "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+   "ts": 1798816607.0,
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026"
   }
  ],
  "journal": [],
@@ -1501,6 +1501,7 @@
   "b46791f14ad7": 1798709807.934376,
   "b495a2a008fa": 1798749775.692983,
   "b4aa0d54a74a": 1798574105.428567,
+  "b509fb10f53b": 1798824638.23425,
   "b52f96757e64": 1798645350.674647,
   "b5e3ef1a6344": 1798653887.836765,
   "b5edc5b38f81": 1798728655.041102,
@@ -1672,6 +1673,7 @@
   "f6833b27c7cd": 1798623921.362992,
   "f6851c91d386": 1798558665.830611,
   "f687ebba1743": 1798724719.340089,
+  "f70488441b63": 1798824638.23425,
   "f70a25ece809": 1798484029.243315,
   "f7225d536f5b": 1798669282.235734,
   "f772196494c0": 1798809907.73005,
@@ -9035,6 +9037,20 @@
     "wrld"
    ]
   },
+  "b509fb10f53b": {
+   "t": 1798824638.23425,
+   "tk": null,
+   "w": [
+    "2026",
+    "35",
+    "5",
+    "funds",
+    "hedge",
+    "multistrategy",
+    "shaw",
+    "soar"
+   ]
+  },
   "b52f96757e64": {
    "t": 1798645350.674647,
    "tk": null,
@@ -11452,6 +11468,22 @@
     "meta",
     "microsoft",
     "oracle"
+   ]
+  },
+  "f70488441b63": {
+   "t": 1798824638.23425,
+   "tk": null,
+   "w": [
+    "35",
+    "auto",
+    "autozone",
+    "canadian",
+    "hit",
+    "other",
+    "parts",
+    "plays",
+    "tariffs",
+    "vehicles"
    ]
   },
   "f7225d536f5b": {
