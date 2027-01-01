@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 11,
-   "src": "financialjuice (Telegram)",
-   "t": 1798753162.069547,
-   "title": "White House: Tariffs on Canadian passenger vehicles will increase from 25% to 35% ad valorem |FJ",
-   "ts": 1798753131.0,
-   "url": "https://t.me/FinancialJuice/155223"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "Barron's",
@@ -979,6 +970,15 @@
    "title": "Coinbase Fell By Nearly 60% in 12 Months: This Wainwright Analyst Predicts 190% Gains in The Next 12 Months",
    "ts": 1798808857.0,
    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNdVI0X2hsdDVMNkxYLXhLN1hCSEt4WTRaTVM5eXdWLXdFcTZhdkM2SlZ0WGZOa2tjcUhSWmxqQXdBcVlNMnNCWmNreG4zWnczZGFTTXVXZUF1OElRWDU4NG90dmNONE1pOUtZN2lad0lkV01pMGVkN1N6UzlHMVhka0hmdWxYdmFXQVZMTlcyS0oyTGRJczh1X2dzU21vZlc5bVVJMGZlM0VFZ1ozY0h6aUJCN2N0WDhJWUJzVG9YRG5LU2Q0emVfb2VlM24wbkpLMktITWNEMVJuTFBEWUxQSERaeVRMTzFsOE84VDhyeFBhOENramlNeHF5VDJHOVpJaF9MWndNY1djaXR1bnV1ay00Q3dqYWFr?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Seeking Alpha",
+   "t": 1798810677.502963,
+   "title": "Ares Capital Yields 10.7% And This Sell-Off Reminds Me Of 2022 (NASDAQ:ARCC)",
+   "ts": 1798810200.0,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTDR4Y2NheGlZUGxRR3JEU2V1UnMyQlhhcEZvTWlwdDNIakI3d3VHVzhpV0M1eFJPdnVjclRZYlZCVXN2dnROemRjTURvN0dkQW1pVUM3NmVmeWcxcERPLVNUek5tLWVNU2wtblpRbXpWbVA2UHRHcm42eHF6NldfUGFMVGNuRzNtZFpxTXJ0ODBRQS0xMG96cm10SHB6VXZlNzJOSTFXcjQ2QQ?oc=5"
   }
  ],
  "journal": [],
@@ -1060,7 +1060,6 @@
   "0fb657173657": 1798649040.477533,
   "101900143e46": 1798650874.48603,
   "10aa6706d42f": 1798789881.342144,
-  "119d733c1f9a": 1798465065.056275,
   "11b6e428d514": 1798728655.041102,
   "11d8337dff31": 1798626619.959577,
   "121065f5c115": 1798627020.627874,
@@ -1401,7 +1400,6 @@
   "848c8723105a": 1798658689.052705,
   "859b451c1304": 1798535272.583913,
   "85cb35648eb4": 1798469208.110612,
-  "85d632559694": 1798465065.056275,
   "85db61a06aeb": 1798635470.295451,
   "867ed3776487": 1798567544.385513,
   "86cbb7bbdc75": 1798802094.030995,
@@ -1486,7 +1484,6 @@
   "9f28609a26de": 1798702540.564644,
   "9f4070721338": 1798555873.227981,
   "9f89365966a5": 1798657317.814391,
-  "a00890d5f590": 1798465065.056275,
   "a0cd35d8bb3a": 1798652156.554874,
   "a0d16e09e74b": 1798701655.14876,
   "a0e93e044a6f": 1798478058.257048,
@@ -1586,6 +1583,7 @@
   "c3833914653f": 1798755005.521481,
   "c39fad39e674": 1798736928.290976,
   "c43f52bc7e93": 1798661274.897993,
+  "c460266e0436": 1798810677.502963,
   "c46c3e864acf": 1798784783.558994,
   "c4e4f7e7a224": 1798564623.404779,
   "c5c8b48e23d8": 1798740338.88006,
@@ -2512,21 +2510,6 @@
     "oil",
     "tops",
     "vedanta"
-   ]
-  },
-  "119d733c1f9a": {
-   "t": 1798465065.056275,
-   "tk": null,
-   "w": [
-    "36",
-    "back",
-    "bofa",
-    "buying",
-    "huang",
-    "jensen",
-    "nvidia",
-    "slashed",
-    "still"
    ]
   },
   "11d8337dff31": {
@@ -7617,20 +7600,6 @@
     "won"
    ]
   },
-  "85d632559694": {
-   "t": 1798465065.056275,
-   "tk": null,
-   "w": [
-    "3",
-    "benefit",
-    "could",
-    "dividend",
-    "falling",
-    "interest",
-    "rates",
-    "start"
-   ]
-  },
   "85db61a06aeb": {
    "t": 1798635470.295451,
    "tk": null,
@@ -8810,18 +8779,6 @@
     "rates",
     "stops",
     "well"
-   ]
-  },
-  "a00890d5f590": {
-   "t": 1798465065.056275,
-   "tk": null,
-   "w": [
-    "cuba",
-    "military",
-    "reacts",
-    "reuters",
-    "strikes",
-    "world"
    ]
   },
   "a0d16e09e74b": {
@@ -10330,6 +10287,23 @@
     "officials",
     "rate",
     "stalled"
+   ]
+  },
+  "c460266e0436": {
+   "t": 1798810677.502963,
+   "tk": null,
+   "w": [
+    "10",
+    "2022",
+    "7",
+    "arcc",
+    "ares",
+    "capital",
+    "nasdaq",
+    "off",
+    "reminds",
+    "sell",
+    "yields"
    ]
   },
   "c4e4f7e7a224": {
