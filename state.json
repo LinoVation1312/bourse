@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 9,
-   "src": "StockTitan",
-   "t": 1798753548.677927,
-   "title": "Trump Signs 35% Tariff on Canadian Cars, Start Date Still to Be Set",
-   "ts": 1798753419.0,
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd01GcFVTbl9sRFdBUjNGczQ2MGg3Q0pObUszZ2ZGSUttZVRWaEQwcFp5aUxwd2dXZXFMUWdLWnlTdnB2TGg4MExaYnZiQmxZVmE2V3JhWTVMSlkycU5qTWRaQ28tRnBLX1lFWXZfX2ZWeUdVa01icVpyZ2xLT1M3OW50elo?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 8,
    "src": "financialjuice (Telegram)",
    "t": 1798753548.677927,
@@ -979,6 +970,15 @@
    "title": "SpaceX Stock $152: Ends 2026 13% Above Its $135 IPO Price",
    "ts": 1798810371.0,
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN1ItNDZ4WUZvR08yTzVJOE5CYU1OenVrdDZXQW1WTmcxQmRYZjJjTDl1bTU2aVZXS3k2bEN2QWFGSE1DT1luckZYX051bk9VcFdLM3RyTm5yWDl4bjVEZHMwek9odW9mN2lyWFY5QWxXeURFYmxmT01fZWJnVU43aFg2WlpnN0loRUxKNnZ1Q0hadllSZ2JoOQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Yahoo Finance",
+   "t": 1798813415.107762,
+   "title": "One Stock Surged 464% on AI Memory While CoreWeave Bled 28%—Retail Bought the Wrong Side of the Data Center",
+   "ts": 1798811992.0,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2ZhSHoycy1GWGFUQ1BTdHJKR1ZiYnhrYnRaV1hNY3ZsTnJMa3JBSUxnZTRaUnlUeTA0RXhhb1hjREdHejBKV2hqellnRGRzQTlwbUd5Y0JJWTdrTGF0emNyTkt3YkxfZHhBVXU1dy1ua1pUSTh3TmJzS2QyN0k2S0JnS0xQUU93cTNoR2x3Y21Mdw?oc=5"
   }
  ],
  "journal": [],
@@ -1134,6 +1134,7 @@
   "282b9eca1a90": 1798794573.372671,
   "292283635d2e": 1798652156.554874,
   "296638165196": 1798701182.010846,
+  "297d464c3e2d": 1798813415.107762,
   "29fef99a3bcd": 1798663024.664993,
   "2a55a5b67eb8": 1798736928.290976,
   "2a5b398dab7e": 1798646643.19407,
@@ -3592,6 +3593,26 @@
     "nov",
     "november",
     "turkey"
+   ]
+  },
+  "297d464c3e2d": {
+   "t": 1798813415.107762,
+   "tk": null,
+   "w": [
+    "28",
+    "464",
+    "bled",
+    "bought",
+    "center",
+    "coreweave",
+    "data",
+    "memory",
+    "one",
+    "retail",
+    "side",
+    "surged",
+    "while",
+    "wrong"
    ]
   },
   "2a55a5b67eb8": {
