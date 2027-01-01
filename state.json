@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 7,
-   "src": "CNBC",
-   "t": 1798756204.467232,
-   "title": "Trump hikes Canada auto tariffs to 35%",
-   "ts": 1798754762.0,
-   "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "BBC",
    "t": 1798783866.490442,
@@ -979,6 +970,15 @@
    "title": "Capstone Copper stock jumps 15% after U.S. copper tariff",
    "ts": 1798831602.0,
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYk5mSk5zSUVpeFNWS3NRZDBzM2lQRDhaOXlKOTJvaU8yb0hKQzNzM0Z5aVZ5N21vTHpveWprV25EZU5Vb040ZWpQbkhqNjRyeEUwejF2dFlsUkpINVRsT1VoWmg3cmxRWnBPU1BDc3hDRXA5bjBOQXBzTlVDVE9vcmJPRXlITks3ZHpiRnlSNzRfdEk4M3hDWDlLSXBJY2JNMkV0V21wakJtaDNTN21WTzJOSGo5ZGxFdGlncEJ0UFNWT3M?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Howl.Link",
+   "t": 1798834380.936168,
+   "title": "Berkshire Hathaway 2025 results: net earnings down 24.8%, no buybacks | The Filing Desk",
+   "ts": 1798834142.0,
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1KbWcwZmlicHQ4bzAwV3dLRVlQZlVlRUF4MVg0YnAxX3dIQ1pWclJ6R0RLX3RjakZtV29F?oc=5"
   }
  ],
  "journal": [],
@@ -1344,6 +1344,7 @@
   "7b33ce494419": 1798630033.210099,
   "7b519087f223": 1798715628.16765,
   "7cd172ffc5ed": 1798697553.403441,
+  "7ce967da9234": 1798834380.936168,
   "7d0afeb81492": 1798553880.300768,
   "7d88468bd556": 1798706088.432906,
   "7e5c4f67b628": 1798657857.739971,
@@ -6718,6 +6719,23 @@
     "prices",
     "surge",
     "tariff"
+   ]
+  },
+  "7ce967da9234": {
+   "t": 1798834380.936168,
+   "tk": null,
+   "w": [
+    "2025",
+    "24",
+    "8",
+    "berkshire",
+    "buybacks",
+    "desk",
+    "earnings",
+    "filing",
+    "hathaway",
+    "net",
+    "results"
    ]
   },
   "7d0afeb81492": {
