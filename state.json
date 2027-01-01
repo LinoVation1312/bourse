@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 6,
-   "src": "CoinDesk",
-   "t": 1798755395.800033,
-   "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
-   "ts": 1798753232.0,
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZUJKTk9wczBDM2c2Q1hZWlF3VDBiOElaOVR0NEVwUGlkaGcyWVVpQzR2ZFVSUnVzeHJlMk5xNzFFUzdYTDcwTElFRENXNkVDa3RlT3M0aldZNGR6bGtkRHBnNjd0V05pWEt2YU9iMG1nYUFzV2RPR3VlRkIyNExEVHU5elVTZmR3cEZmdHY2NFZIcmdlQWFoWFV6YVlYazAwTUVIeE8tXzhGUGF2RTlTbWwwT2xjRzBrQWpJYWQzczJsNHAyUGo3RXFqLTZFeFNybDZsWUZlYXRzOXBLa0tWaVNZRWREZw?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 6,
    "src": "Briefs Finance",
@@ -979,6 +970,15 @@
    "title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
    "ts": 1798819687.0,
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 7,
+   "src": "Nasdaq",
+   "t": 1798827948.758614,
+   "title": "Why Arqit Quantum Stock Surged 21% This Week",
+   "ts": 1798826700.0,
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HaVNMT2xBT203MENmeGNDd1E4RGVGdzlGejh1Y2d4SmVuX2VZQzlkUlFGTlBrSjZzWTYzYmlSYmlUdkNDWnNhOHY5eGdnWk9wVHREV0xIcFBlbDN0NVB0eDB6RDQwSlVUSTdidE52enhfVGc0RlhtODdn?oc=5"
   }
  ],
  "journal": [],
@@ -1480,6 +1480,7 @@
   "aa84fb1b5605": 1798786605.300776,
   "aaaac540dd1a": 1798719468.526534,
   "aab283c8cb24": 1798798711.996812,
+  "ab37cf560303": 1798827948.758614,
   "ab554dc2366b": 1798787258.733928,
   "aba1c611d3a7": 1798745010.754433,
   "ac6cfb75f0b4": 1798635109.477349,
@@ -8727,6 +8728,18 @@
     "rate",
     "rbi",
     "steady"
+   ]
+  },
+  "ab37cf560303": {
+   "t": 1798827948.758614,
+   "tk": null,
+   "w": [
+    "21",
+    "arqit",
+    "quantum",
+    "surged",
+    "week",
+    "why"
    ]
   },
   "ab554dc2366b": {
