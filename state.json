@@ -263,15 +263,6 @@
   {
    "kind": "neg",
    "score": 5,
-   "src": "Schaeffer's Investment Research",
-   "t": 1798736928.290976,
-   "title": "Middle East Tensions, Surging Crude Trigger Stock Market Stumble",
-   "ts": 1798736653.0,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckFRTXg4M256bVVZZjF1aWN4eE9jN3BwY1ZTeXJzXy1MZ2lnQm0zWEsxTVIwUHNIVHJfNFJvMjMzWUhJWFlwamh0UG1nU29oNW9jQnpob2pFSlZwYmd0Y3VtbmxIbS15OE5hdUdBb3AtV0hkQ3YwME4tenoybzBYYkFnMXltZzFsTENOUkppOE04aDA1bkd6Zl8tUVpIRGo0MmFHcEJSNzRvS1pZc3otRDhwaEFobTQ2LXdHTDZDR0FhQQ?oc=5"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
    "src": "Yahoo Finance",
    "t": 1798736928.290976,
    "title": "Red Cat Slides 5% as a Shareholder Lawsuit Deadline Nears, Leaving the Drone Maker Down 73% in 2026",
@@ -979,6 +970,15 @@
    "title": "U.S. Chip Curbs to Outlast Cuba Airstrikes... China's Next Move? [Weekend Money]",
    "ts": 1798786020.0,
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrMHVZbjRDTGE2a0FUU0JtQVhkdjFTRDN3bzZtV0xMVmNWMGJzVDdTN1RIVEZ4ODhGVG5Pc0RBbUdJWURsVEVzbklxMnZNWTRYSzRZT1BGMDVNd280WEczZTh6alE?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "MarketsMojo",
+   "t": 1798787813.54679,
+   "title": "Affle 3i Ltd Surges 7.45% to Day's High of Rs 1647.4 — Outperforms Sector by 6.71 Percentage Points",
+   "ts": 1798786173.0,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNlZINFBJbWlrS1poMThsSEJxZFBWeUpXRFh4QTJ4SjloMmJzS0JGSzVIaUIwdnlFVmZlT0R1Z3dqSHcxU3BuTk4zWEkxNUJDN05MZ0hxaGVVWjJpLS0ybkwxbTJLcnBmZU9mTy1jakpBM0taWWVqclA0MkxKMHNKT29lbFpHZHJza3o4ZVY3TzlxMGwyelY0NUZhRk84RERvZjQ5Rm9PMmZCVERpTTktNGE4QXNyNHJiV0E?oc=5"
   }
  ],
  "journal": [],
@@ -1042,6 +1042,7 @@
   "099c77150b72": 1798734342.39443,
   "0a0807eac90a": 1798654632.986916,
   "0a7e450a4c4c": 1798445952.912823,
+  "0b03d75d92dc": 1798787813.54679,
   "0b242fd70b0b": 1798657857.739971,
   "0b2b5ce46948": 1798648631.667767,
   "0b4e60eddf39": 1798470737.996515,
@@ -1089,6 +1090,7 @@
   "1c80599aefcb": 1798665233.189544,
   "1c95ed94ce55": 1798614218.365729,
   "1cdeb5b7c9ef": 1798568924.082756,
+  "1ce5c1429a27": 1798787813.54679,
   "1e7aa9cbe146": 1798486999.544013,
   "1edc46e147ad": 1798634368.142394,
   "1f0aa96fd7ce": 1798625369.214513,
@@ -1387,6 +1389,7 @@
   "82e0f9dd3a27": 1798712567.494536,
   "8300a401c667": 1798559059.96488,
   "830d1bd330a5": 1798558282.870026,
+  "837b9f2f9df8": 1798787813.54679,
   "84000a7fd670": 1798657317.814391,
   "84461127ff49": 1798727914.655763,
   "848c8723105a": 1798658689.052705,
@@ -1594,6 +1597,7 @@
   "ca0582f78b2a": 1798640897.755088,
   "ca1590b96d3f": 1798552694.947765,
   "ca8ac998aab5": 1798735881.946999,
+  "cae69b423527": 1798787813.54679,
   "cb5a0e845ca4": 1798665233.189544,
   "cb5e683b44c2": 1798548792.185133,
   "cc125634b897": 1798637918.284432,
@@ -2207,6 +2211,27 @@
     "puts",
     "rate",
     "viral"
+   ]
+  },
+  "0b03d75d92dc": {
+   "t": 1798787813.54679,
+   "tk": null,
+   "w": [
+    "1647",
+    "4",
+    "45",
+    "6",
+    "7",
+    "71",
+    "affle",
+    "day",
+    "high",
+    "ltd",
+    "outperforms",
+    "percentage",
+    "points",
+    "sector",
+    "surges"
    ]
   },
   "0b242fd70b0b": {
