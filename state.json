@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "CNBC",
-   "t": 1798745010.754433,
-   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-   "ts": 1798744891.0,
-   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
-  },
-  {
-   "kind": "pos",
-   "score": 4,
-   "src": "StreetInsider",
-   "t": 1798745010.754433,
-   "title": "Carnival stock drops as oil prices surge on Iran fears",
-   "ts": 1798744901.0,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWHd5LUkzRFFBLWNUM3lJQ29jMEl4ckxYQW8zemJkN3ZMVVdjYTJ0enAxX0lrQUtZcFNtSEYxVHJoRUtYY0VtNGMtTDFNcVhtanNBcmRzdllCNUtKQVNhZk9nTEJ0aVkwU2tsOUF5RzhLanZTdzBsV08tX0U3MFVQWGNQY2E5OTVQdldBMGlGU1RCQ3R0ZlMtdGVMY1Utd05Rbi1zQlpVcjhPVGps?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "StreetInsider",
@@ -979,6 +961,24 @@
    "title": "Micron Technology Stock Slides 21% Over 9 Straight Down Days",
    "ts": 1798793634.0,
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSG5LaFFnbmNmZWI4R3N5SGtfNldhaDA5RFdYckVKMmNpOExsQ1FhbUh3STU4QzFuR1lKWVphci04WGFCemZ5aGdrbkp0RXZhdVhQckVsNWZFdkVxYWIta25jNTIwMkwxc1g1aXc2Rjh1QjltSlZjMHBuMkk1NUltcVRoakNrTnMxeXJFb3laMTJDWWNRcHp3M0FPN2YtOE0wTkZHY0VCaFJ0Q1V0OW9NOHBoRkN6TkJic1JMX2EtTW03eWZDbkVzY0VxV0VvM1VfYTE0bkJJRm0?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "The Globe and Mail",
+   "t": 1798796417.993311,
+   "title": "Drug-Testing Stock Jumps 20% on U.S. Acquisition Set to Boost Revenue by 50%",
+   "ts": 1798794293.0,
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTEVqQmFoRmd5eG9BSHZfQWR3cUMtUmlQNndyUWxNWXdLT3YyNHhtX0dxQjNqT01tLUhlSVY2Z1I2Z2JoMi14WFpEeTRqV2pfZHFCcVczYW1uTHpVYk5mRnEwT2pydFEwV2c5WmFKR0RTRFRicGFFeGNGYjZiakN1cGFSSVhXYTBQWHVBU0paTGJpSHNMU3pqRUJHVk1hMHFBSkJSSkU2VWg0OGo4UWJmYjA2aXN0Qk5oTjVJb29rRndINVlteHg2WWk4WVFlVV9qT0V1ZjhfSEVWVm9lbWY0ODFrTjVoT3dlVzNjUWZmZVg?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Business Standard",
+   "t": 1798796417.993311,
+   "title": "Eternal, Urban Company, Honasa shares rally up to 5%, scale fresh highs",
+   "ts": 1798795705.0,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPN3VVcHlFZUFiQlhQYmV0SHNERjNfZUdvbVpFUks3TTZBblR5Xy1YdDlMVDR2OF81N3BMbHdSNTFqeFBJN3E0U2U3Y1dTazFCZUdLYjhoYUNiTkI4UGtodGZVY0hhUFZTMjNyY2ZkVVRCMk14VGlsRENGUEN3N3pJQzRzaVFCcXJNQzNZaXRNU0JJNXdEZldTejlXNnVWZk9ldmd3RXBER3pjREVsb3RaTFhLWW5aZk9RaW5hRUliamJURFBpSjdScHJNNUbSAdIBQVVfeXFMTjJ5ZDJDQjMxVm51c1pkNG5HWHI5bTFDanhvWlhya0hubHBhYkxYY0NULWdSSjluMk5BbkFHQmJ6Y2VqbnRpYzNjb0VPWm5QTE9ud1lkT1BKR3I1TzdLdDd6dEtWY1dacnlNVkhsVlFZYWxSUWhkbm9naFFlbkJwOElBdDN1ejVvaFZsNmFSUEtwQWpUUW1RTzVmbWZUTXYzbHlobHk5VlI3U2RqaVdZdEhiTEdLQ2NpSk5ZemV3cVRacGR2bFA0MVpUQlk2aEh1TF93?oc=5"
   }
  ],
  "journal": [],
@@ -1166,7 +1166,6 @@
   "335013349979": 1798561560.4527,
   "33ae27f5cb96": 1798476212.597588,
   "33b5cafe6476": 1798727131.492115,
-  "34505271b1cd": 1798450527.817245,
   "34c04d2af0d1": 1798752772.961699,
   "34cd74b7924a": 1798656924.512596,
   "350c6c2b4bca": 1798473573.431765,
@@ -1305,6 +1304,7 @@
   "63c39b8c3a5f": 1798727541.638704,
   "646d3a5dbb79": 1798469968.05694,
   "64b6d19ca625": 1798473573.431765,
+  "657b3160f71a": 1798796417.993311,
   "661685763d49": 1798557901.193812,
   "6668a94935ad": 1798642120.553511,
   "667c88f76177": 1798460925.0286,
@@ -1395,6 +1395,7 @@
   "82e0f9dd3a27": 1798712567.494536,
   "8300a401c667": 1798559059.96488,
   "830d1bd330a5": 1798558282.870026,
+  "83634d7abe5b": 1798796417.993311,
   "837b9f2f9df8": 1798787813.54679,
   "84000a7fd670": 1798657317.814391,
   "84461127ff49": 1798727914.655763,
@@ -1661,7 +1662,6 @@
   "dd55b84fb603": 1798655215.225007,
   "dd83487f5a89": 1798667379.428619,
   "de08d002489c": 1798540466.522659,
-  "de59356cd96a": 1798450527.817245,
   "df0759fe318b": 1798626271.858423,
   "df6ec2e06196": 1798525219.547813,
   "df8eaa132ede": 1798728655.041102,
@@ -4009,24 +4009,6 @@
     "yield"
    ]
   },
-  "34505271b1cd": {
-   "t": 1798450527.817245,
-   "tk": null,
-   "w": [
-    "chair",
-    "fed",
-    "forget",
-    "front",
-    "have",
-    "inflation",
-    "kevin",
-    "street",
-    "trumpflation",
-    "wall",
-    "warsh",
-    "worry"
-   ]
-  },
   "34c04d2af0d1": {
    "t": 1798752772.961699,
    "tk": null,
@@ -6145,6 +6127,21 @@
     "without"
    ]
   },
+  "657b3160f71a": {
+   "t": 1798796417.993311,
+   "tk": null,
+   "w": [
+    "5",
+    "company",
+    "eternal",
+    "fresh",
+    "highs",
+    "honasa",
+    "rally",
+    "scale",
+    "urban"
+   ]
+  },
   "661685763d49": {
    "t": 1798557901.193812,
    "tk": null,
@@ -7529,6 +7526,21 @@
     "trading",
     "wall",
     "weakness"
+   ]
+  },
+  "83634d7abe5b": {
+   "t": 1798796417.993311,
+   "tk": null,
+   "w": [
+    "20",
+    "50",
+    "acquisition",
+    "boost",
+    "drug",
+    "jumps",
+    "revenue",
+    "set",
+    "testing"
    ]
   },
   "84000a7fd670": {
