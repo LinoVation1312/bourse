@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 9,
-   "src": "financialjuice (Telegram)",
-   "t": 1798752772.961699,
-   "title": "US Stocks and Treasuries Fall as Oil Surges on Final Trading Day of 2026 - US Market Wrap US stocks and Treasuries fell as crude oil rose on the last day of the year, with Middle East tensions, concerns about the technology sector, and potential Federal Reserve interest-rate hikes clouding the outlook for 2027. The S&P 500 Index fell 0.9%, ending a four-month losing streak, despite the benchmark's",
-   "ts": 1798752291.0,
-   "url": "https://t.me/FinancialJuice/155221"
-  },
-  {
-   "kind": "info",
-   "score": 9,
-   "src": "financialjuice (Telegram)",
-   "t": 1798752772.961699,
-   "title": "❗️ white house on canada: determine that it is necessary and appropriate to increase to 35% ad valorem tariffs imposed on passenger vehicles that are products of Canada |FJ",
-   "ts": 1798751961.0,
-   "url": "https://t.me/FinancialJuice/155219"
-  },
-  {
    "kind": "info",
    "score": 5,
    "src": "financialjuice (Telegram)",
@@ -979,6 +961,24 @@
    "title": "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15",
    "ts": 1798806801.0,
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84c2U5TUdEcTQ4SlBaMXY4SlRXYXdJZG55WldLVWFVN2FtT0hXbVlvNVFILUJBaF9BaXRNZC1BZ2luWVlEb3BoMHVxWVdwLXFQX3d5YkxwX1d1MEJhczdEMFBfaUlvSS00aExKSGRPNXBRTHB0QVlTMzhobVQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Globe and Mail",
+   "t": 1798809063.330307,
+   "title": "Eli Lilly Dropped by 5% Over a Month: This Analyst Says 33% Gains Are Coming Despite Broader Patient and Payer Access",
+   "ts": 1798806983.0,
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQRzNNS2hpcWcxUl9YRmwwZlZHQXhyc0dkQk51bVZiT0NkempGUWJYejJfMFg5Ny1lSEF5bkR6LWZycVpCRmZSTHd5LWdCMHY0UEpWYjhPNEhGOFdScl92QWVIYVZWR3hMZGdmTUFXTXo5czREVzJ3QW9LbjJGUVlPN1doZllfaksyM05qWlFIX0NjNnUwRFhhQlM1VmdJMGxjN2lkSlI5YXhqWW1Oc09rc19YbkdlLUxfUHdmRUJOVzlGYzZieGtONlhmRUhEZFRVTlJ5Q2daRUJ5QkVyWEZ6X0pBZkNacEZCejc5MW9ETjJpcncwYkE3NGctQmhsODlkUnNQMVhVR0JYRXlWLUZ2dk5PaktlZk9EcHBPT2g1Q1h2MFhm?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Vietnam.vn",
+   "t": 1798809063.330307,
+   "title": "VinaCapital: Profitability will drive stock valuations, interest rates will determine them in 2027.",
+   "ts": 1798806199.0,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX21PMFRiVDdIWVBCYVNOMk1XOF9ta0VGVmw1N29qM182UVFmenoxWkFPLWVfVmtRRzdFSDktMGdNcXRrR1YyMHVTYzMzU2dMV1FSdktQYjdGTlBMZnV3TzRRejY5czd5QVpDVkJpeGgwZXRXOEtvQVg4RnQxZGEyNm1Ra0w2U0tWT2V1RWhTRHJBOFIzMTB3Y2IyZjMzRXc3TUpuSWxta3U?oc=5"
   }
  ],
  "journal": [],
@@ -1069,6 +1069,7 @@
   "1372f4152616": 1798657857.739971,
   "13ce181ea572": 1798668820.968668,
   "141e41762970": 1798755005.521481,
+  "148a139bb6d0": 1798809063.330307,
   "14b70655e035": 1798790253.530861,
   "14b7745d2bd0": 1798669282.235734,
   "15644d27375e": 1798753548.677927,
@@ -1647,6 +1648,7 @@
   "d83ad7c8027b": 1798476994.775347,
   "d8c6a7388ed3": 1798664195.977759,
   "d9d779beaf24": 1798633003.939172,
+  "d9de7519aa27": 1798809063.330307,
   "da0796a97eda": 1798714590.550642,
   "da38a3e4871a": 1798642120.553511,
   "da472f42ee9a": 1798565448.558822,
@@ -2646,6 +2648,22 @@
     "spacex",
     "support",
     "tesla"
+   ]
+  },
+  "148a139bb6d0": {
+   "t": 1798809063.330307,
+   "tk": null,
+   "w": [
+    "2027",
+    "determine",
+    "drive",
+    "interest",
+    "profitability",
+    "rates",
+    "them",
+    "valuations",
+    "vinacapital",
+    "will"
    ]
   },
   "14b70655e035": {
@@ -11111,6 +11129,26 @@
     "spacex",
     "tesla",
     "turn"
+   ]
+  },
+  "d9de7519aa27": {
+   "t": 1798809063.330307,
+   "tk": null,
+   "w": [
+    "33",
+    "5",
+    "access",
+    "analyst",
+    "broader",
+    "coming",
+    "despite",
+    "dropped",
+    "eli",
+    "gains",
+    "lilly",
+    "month",
+    "patient",
+    "payer"
    ]
   },
   "da38a3e4871a": {
