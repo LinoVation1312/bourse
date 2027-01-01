@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Investing.com France",
-   "t": 1798751555.800573,
-   "title": "Nvidia clôture 2026 en baisse de 28%, effaçant 1.300 milliards $ de valeur",
-   "ts": 1798751280.0,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZkhJbUxqMV9WSzM3bk00YVYyLTRNdVNVVUZQTkpEbjg0MS04RmFFVDJPcjZxY0w3WXNDMTB2QUxrV0thVFJXV3VFblBJdl9pZTl3ME9tbjZDd09zUDVjSFlsTjBYV2dPV3dUX0FPRWFURF8yVTdrek5oQmp1NG0wVXl1THJYQ0FLZ2NxUnM5eFQ5eXdzTXB2dXR4SVgybW11QmhITzI2UVVVOWF5N1VQLUpJMWtoUC15UGVlN3Q5YXJMOW41?oc=5"
-  },
-  {
-   "kind": "pos",
-   "score": 5,
-   "src": "富途牛牛",
-   "t": 1798751555.800573,
-   "title": "Major reshuffle of winners and losers in the U.S. stock market in 2026: Energy stocks surge 40% to lead, AI trade fades, and value stocks make a comeback.",
-   "ts": 1798749960.0,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQanVIM0ZvR1VVTHcwc19mVV85NzVMUmd2WmstQkw5UV85UTlGTTBKcTVVOHFfYzNsQVZhd0VlWVVjS29ERkoycFpCaUZqRW5iSk1fcTFnUTY4UTUzODZZZHd1QThpYWtydTdXWGJhTDJhcW9hZlJqbEVCSGkwOC1DUTNUYjRlRHJBRDRrLUNXS2tDZ3NWVWR6a3Z6Ukc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 11,
    "src": "financialjuice (Telegram)",
    "t": 1798752772.961699,
@@ -979,6 +961,24 @@
    "title": "China Stock Market Logs Worst Year Since 2022 On Bruising 22% Drop: Can 2027 Bring Recovery? What Big Banks Are Watching",
    "ts": 1798805915.0,
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQN3FHcHNUTFhTTGtpamhwNnA0cUN1bXI3YU5hdEc3NXFsVjNrZ0VqVS1Qb0daUTBlaFU4YVFRTE5xQm1YdUZ1ZE9mVFEyU3pKS0xSZXVqRXAzNWRNMzNDam4ySERZbl9lcEhVUFV6OUYwZ3I0UjBQMUI4cFZjNUpXbDJnV1piS1BrT0tsR1UzMXJJQjhZSkhZYXdJdEUtZEFWRWZ3bUxTNUF3YjgwX3RiaXQzN1VlYmtwTE1ET2RVZm5MU1gyczhRY3NYSjFidXhsUGlpeXJxdXhoWGZKQjhqV25HempwR0pQWWJvY3VpQTFUaUhu0gH8AUFVX3lxTE5ObXl4V3VyUm1Cb2lSazNuUV9waFdUMzB2ZzB5TVBKbXl3X2U5b25PSFcyb2RfWHJ0TXhSNlYzYWhLUl9BcnEyc2VZNWJCeDhUYnhUQWNrZU5kZ2RkbmhLY2xyZ0JCNlotblVXTVlYbnF4S0c0WE1haUVyYW8wZkx4NHB2Tk1FM2ZWN1NpZTktMUZQRFpYeFlTTTN2OV96MnhSLUtHWF90QWxkLTdzYTduVnNuRS16WHZGYzB1ZE4yb1JSOVY1N3dxd19WWkNxaHJSRjB1UG9TdjlTbC1yWjJVSzk5bDBMWERXcTRwb0tIaWw4Ukt0dTFBbjB6WA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "Yahoo Finance",
+   "t": 1798807211.46965,
+   "title": "Freeport-McMoran Plummeted 20% in 3 Months: This J.P. Morgan Analyst Expects a 60% Rebound Soon",
+   "ts": 1798805730.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdDQ3Z2hWS1ozajlnUnBZa1RZUFZrOS0xTEhZUkJCekF1YnktcVZIaTIxU0tfWDlnZXdhWUR0b3pXcGlKOWo3V3FfeW9PVVd1bnhWV2ZiVEpSX2JwSVc2ZDNSeFVsOWVuQnRrWWZhNTlGY2xUOGxKejBUYmhBZTVzR0ZsWkkyaXdKaW9iNEZFNEdoSlRCLThmYkpKX08?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "CNBC",
+   "t": 1798807211.46965,
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "ts": 1798801201.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5"
   }
  ],
  "journal": [],
@@ -1430,6 +1430,7 @@
   "91221dd94b8d": 1798466913.086058,
   "917398d19125": 1798639065.197023,
   "919e99bbbe7a": 1798734722.145357,
+  "91b4b77d2206": 1798807211.46965,
   "91c5cb4b3d16": 1798787258.733928,
   "91c75e50d080": 1798624681.891045,
   "921e1a18d0c2": 1798753162.069547,
@@ -1527,6 +1528,7 @@
   "ac6cfb75f0b4": 1798635109.477349,
   "ad29f7a50c41": 1798661780.427541,
   "ae4f3d32a156": 1798525219.547813,
+  "af6f219e167d": 1798807211.46965,
   "afaaa4c8bee0": 1798470737.996515,
   "b023214a502c": 1798792701.194882,
   "b045d5bce6af": 1798633787.980407,
@@ -1626,7 +1628,6 @@
   "d08ad2d7b8c9": 1798643582.770539,
   "d0aa04f9cd25": 1798559059.96488,
   "d0f208cb883b": 1798659461.107114,
-  "d1618147da73": 1798461553.370907,
   "d1b200dc4a1e": 1798668269.082416,
   "d25a0cd62516": 1798722625.845576,
   "d2973236a0b4": 1798657857.739971,
@@ -8031,6 +8032,29 @@
     "sessions"
    ]
   },
+  "91b4b77d2206": {
+   "t": 1798807211.46965,
+   "tk": null,
+   "w": [
+    "1",
+    "act",
+    "anthropic",
+    "companies",
+    "effect",
+    "goes",
+    "google",
+    "jan",
+    "meta",
+    "openai",
+    "other",
+    "raise",
+    "regulated",
+    "under",
+    "which",
+    "will",
+    "york"
+   ]
+  },
   "91c5cb4b3d16": {
    "t": 1798787258.733928,
    "tk": null,
@@ -9401,6 +9425,24 @@
     "jan",
     "starting",
     "tariffs"
+   ]
+  },
+  "af6f219e167d": {
+   "t": 1798807211.46965,
+   "tk": null,
+   "w": [
+    "20",
+    "3",
+    "60",
+    "analyst",
+    "expects",
+    "freeport",
+    "mcmoran",
+    "months",
+    "morgan",
+    "plummeted",
+    "rebound",
+    "soon"
    ]
   },
   "afaaa4c8bee0": {
@@ -10811,20 +10853,6 @@
     "sees",
     "share",
     "who"
-   ]
-  },
-  "d1618147da73": {
-   "t": 1798461553.370907,
-   "tk": "NVDA",
-   "w": [
-    "162",
-    "chip",
-    "million",
-    "nvidia",
-    "probe",
-    "server",
-    "transfers",
-    "widens"
    ]
   },
   "d1b200dc4a1e": {
