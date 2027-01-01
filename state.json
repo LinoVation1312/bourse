@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "The Economic Times",
-   "t": 1798784783.558994,
-   "title": "Cupid effect! Halwasiya-backed TFCI, Bazaar Style, V2 Retail, other stocks crash up to 42% in just 3 days",
-   "ts": 1798781880.0,
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQaEp0RnlWV1VLbFBJaG8yZmRaWkxSU3NzMTYyZ3h6M0owY3IzTDJoRnYtdVYzUEJHMTNqRkZRay0wUjZ6SVREaXFQMEcwcnk5cVhYd3paenhNcW5feUNjbU5UMjhUQTltQjVTd01hdjZCMExQdExiTzlpSmlRSGxLQnEzU2RaZTNDZmhYWGVNQjYzV1Awd3JNc3FCRDNnUUlYdHZNeXZDSFM4OGJuaHF0aW4xWjFPbG45RXZNb1pyd2Q4RGkzdzdKejJIaW13TmlmMXp0aUNGbTFPRTc1WmwwN0d2YXVBeXFLQmNybmdZUUVERGlQQnU2Ym5tek1VZEFvdXRISjgxLV9CUdIBigJBVV95cUxQaEp0RnlWV1VLbFBJaG8yZmRaWkxSU3NzMTYyZ3h6M0owY3IzTDJoRnYtdVYzUEJHMTNqRkZRay0wUjZ6SVREaXFQMEcwcnk5cVhYd3paenhNcW5feUNjbU5UMjhUQTltQjVTd01hdjZCMExQdExiTzlpSmlRSGxLQnEzU2RaZTNDZmhYWGVNQjYzV1Awd3JNc3FCRDNnUUlYdHZNeXZDSFM4OGJuaHF0aW4xWjFPbG45RXZNb1pyd2Q4RGkzdzdKejJIaW13TmlmMXp0aUNGbTFPRTc1WmwwN0d2YXVBeXFLQmNybmdZUUVERGlQQnU2Ym5tek1VZEFvdXRISjgxLV9CUQ?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "MarketsMojo",
    "t": 1798784783.558994,
@@ -979,6 +970,15 @@
    "title": "Meta Stock Price Forecast — META ($703.13) $745 Upside Target on 26% Revenue Growth and 2-for-1 Class C Split",
    "ts": 1798838081.0,
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSEhIOUhpMlNSNnJGR2RMZWRSQThTTHlGR1JibzJvanJPVVZsLUtJUmtWaGl3dkEyMTZOUU5leTRsdUhSYVZsTVlsQW1xOXNOeVJ4YXc5MGR5SGQwZW0tX3ZuaGVUeGVLSVpoaWdLVWV1VHNJUzJGVUV3Y0lTYTFWLXdSUFZKUlpPQW4yQUtrTUhBS2VhdE1iNS1nSmVacUREZUxYbFdlTkJXdTBNbWxidTNqNWZ0ajdBOEw2Sk1JOFE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "AD HOC NEWS",
+   "t": 1798839016.460389,
+   "title": "Magna International stock faces higher Canadian auto-parts tariffs",
+   "ts": 1798837806.0,
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN0JEMTMxNXF6dDJkOFo2TkZabkd4M1J1VGNqX1FQdUoyd0Y3d3lpNEFjYmI2ZUc0NktKTVFxd0l1MlpVRlBMQmlJaGNxcFNibDMwWUw0MmE4Zy1VbE1XTm02cF83bjlIMTFWektBZ0NGRWpJQzFESzdhTlpPMUIzeE9YVS1SX3JjYVlwY1gtNGpNck9ZWklybEY4UGJvTDhkN1lRaXNVSXByd2g1WlF0U0stUlg0RzlobjRkWUhVN01aakY3eHdoNg?oc=5"
   }
  ],
  "journal": [],
@@ -1097,14 +1097,12 @@
   "20ac999ec968": 1798658283.72722,
   "20be818b976e": 1798629638.972568,
   "20f974edca79": 1798564623.404779,
-  "20fe52429f32": 1798493148.8263,
   "2137b9ae509f": 1798611875.666196,
   "21ab7f7c61dc": 1798723956.372394,
   "21acd4ed771f": 1798639065.197023,
   "21b8eb61563d": 1798798711.996812,
   "22f0f553b436": 1798640897.755088,
   "2328b94de5dd": 1798706865.775704,
-  "2335d00d2f26": 1798493148.8263,
   "23a7c886e55d": 1798727914.655763,
   "23d68de214b3": 1798748958.809535,
   "24291ffa0a41": 1798618031.962797,
@@ -1526,6 +1524,7 @@
   "bde29c2b2821": 1798715628.16765,
   "be9a437f7426": 1798731433.734493,
   "bf7e887b6ae8": 1798746211.788011,
+  "bfca8e644993": 1798839016.460389,
   "c03ce3ae71b6": 1798752772.961699,
   "c0625e9e159b": 1798657857.739971,
   "c0d83d878667": 1798527566.549687,
@@ -3030,24 +3029,6 @@
     "year"
    ]
   },
-  "20fe52429f32": {
-   "t": 1798493148.8263,
-   "tk": "NVDA",
-   "w": [
-    "576",
-    "about",
-    "capex",
-    "could",
-    "cycle",
-    "future",
-    "gpus",
-    "nvidia",
-    "rating",
-    "reveal",
-    "upgrade",
-    "what"
-   ]
-  },
   "2137b9ae509f": {
    "t": 1798611875.666196,
    "tk": null,
@@ -3135,21 +3116,6 @@
     "targets",
     "trump",
     "wall"
-   ]
-  },
-  "2335d00d2f26": {
-   "t": 1798493148.8263,
-   "tk": "NVDA",
-   "w": [
-    "become",
-    "biggest",
-    "competitors",
-    "customers",
-    "nvidia",
-    "rating",
-    "threat",
-    "upgrade",
-    "when"
    ]
   },
   "23d68de214b3": {
@@ -9387,6 +9353,20 @@
     "most",
     "rise",
     "since"
+   ]
+  },
+  "bfca8e644993": {
+   "t": 1798839016.460389,
+   "tk": null,
+   "w": [
+    "auto",
+    "canadian",
+    "faces",
+    "higher",
+    "international",
+    "magna",
+    "parts",
+    "tariffs"
    ]
   },
   "c03ce3ae71b6": {
