@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 9,
-   "src": "CEO Economy",
-   "t": 1798735516.325391,
-   "title": "Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets",
-   "ts": 1798734343.0,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnd0Vm9Mc3FiQ2VyRTBzTGpXTkJsLUhRTFdXMUdfQXo1bTdRemQxRzMzZndEVFp5aEs3b3QybmZHbUNGY1lVakxvTktKTmxZcmJOV1k1YXczNUpVQmdybXVydFdyQi1INGdMbUhIQjhOa2R6Z2xJQmpEQVRSbXRzNXVGMlhhN0N5cENnZXVMSDBjSko4M1VDR1hiUkVOclhJb3BR?oc=5"
-  },
-  {
    "kind": "neg",
    "score": 5,
    "src": "CNBC",
@@ -979,6 +970,15 @@
    "title": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices",
    "ts": 1798782201.0,
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVFVGZWVuWFppX0FEbXlNR29QeFhJcFhTZk9CTGZLZDJPVVI4OXduWnhNdjVxUlc2VDRqWVRkR0hJMzlCMldrc2ItYTNJZ0tXdWZ2NEh2MkdscEpGTkFORC02WGlibUlvN0FwVDBpVmFPYXNDTlNES3AwSGZwVUpSNVpvemtneXFvaUJ2SDN0UzFNdkJFMzhwSWRxSzBhUVNTZzVRckF5cUh0Zmw0N0ZNOU9iTXo5ZjNIRnc1SzN1aw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "The Economic Times",
+   "t": 1798786605.300776,
+   "title": "ITC - Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%",
+   "ts": 1798783723.0,
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTlk3MnlJV0h2VEpSMFcxVVBEV0tubzRGc2RWSC1WZGhsZEVVRkRyVDIwTm04cS1wWHlWRGlhdU1FTkQzSjZxcnRRZHF4bHBKYTFIVm9hT0VRejNVbVIwSTRyZWRTMWpXdVNMRzBFeFJERDN5QzltZ0xndlJOSUNOZnU1cWNhZElSenhKblNZUnFtVDJZc29pWlhaU2FRSVRqWXVoNEJaa25mM1pJeUp5MGZWWUdHZTJYakVDalNnRm1zcUhXWmJsUlRwdGRuME1ydFVkdXpzVFZSMHdCTHBQTWdXSDJCbUxTRnY2OFNZWnFiQm5sblp5bHlGUEN2YlN3aUE?oc=5"
   }
  ],
  "journal": [],
@@ -1508,6 +1508,7 @@
   "aa258d230e5f": 1798755838.247781,
   "aa4a26b9e56f": 1798629199.384228,
   "aa5f6d97de32": 1798470737.996515,
+  "aa84fb1b5605": 1798786605.300776,
   "aaaac540dd1a": 1798719468.526534,
   "aba1c611d3a7": 1798745010.754433,
   "abcf8fb61ddf": 1798474381.988384,
@@ -9152,6 +9153,26 @@
     "lose",
     "losers",
     "pivot"
+   ]
+  },
+  "aa84fb1b5605": {
+   "t": 1798786605.300776,
+   "tk": null,
+   "w": [
+    "2026",
+    "24",
+    "6",
+    "also",
+    "defensive",
+    "disappoint",
+    "fell",
+    "gold",
+    "haven",
+    "itc",
+    "only",
+    "safe",
+    "these",
+    "wasn"
    ]
   },
   "aaaac540dd1a": {
