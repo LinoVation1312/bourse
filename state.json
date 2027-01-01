@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "pos",
-   "score": 4,
-   "src": "Bloomberg",
-   "t": 1798753922.938983,
-   "title": "Stocks Slide as Oil Surges on Fresh War Worries",
-   "ts": 1798753373.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video"
-  },
-  {
-   "kind": "pos",
    "score": 5,
    "src": "The Times of India",
    "t": 1798755005.521481,
@@ -979,6 +970,15 @@
    "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
    "ts": 1798816607.0,
    "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "AOL.com",
+   "t": 1798825017.89757,
+   "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
+   "ts": 1798823145.0,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdW9SZG5VbjgxeGdhU3dXMUJkZWNwTGhzNEIzekR6SDJMNWtSdE53c3piNVFLcUdrTWJTal96bXRpSTlQMldmUmZKVkpmSVNUT0VUM09zMEJTWUVBZ1pLbF90d1lRUFBHZGdoMnZwOE9CbW9UUmVia0ZjT0k4WlVwYlJ6VnBlQ1A4TXRF?oc=5"
   }
  ],
  "journal": [],
@@ -1093,6 +1093,7 @@
   "1e7aa9cbe146": 1798486999.544013,
   "1edc46e147ad": 1798634368.142394,
   "1f0aa96fd7ce": 1798625369.214513,
+  "1f63ccc13a30": 1798825017.89757,
   "1f67c1895266": 1798658283.72722,
   "200759614195": 1798751984.30522,
   "202777c8ad11": 1798491810.423637,
@@ -2979,6 +2980,31 @@
     "retail",
     "singapore",
     "surge"
+   ]
+  },
+  "1f63ccc13a30": {
+   "t": 1798825017.89757,
+   "tk": null,
+   "w": [
+    "000",
+    "200",
+    "2026",
+    "27",
+    "64",
+    "about",
+    "consistent",
+    "elon",
+    "here",
+    "means",
+    "musk",
+    "nvda",
+    "nvidia",
+    "old",
+    "pricing",
+    "rigorous",
+    "sank",
+    "what",
+    "year"
    ]
   },
   "1f67c1895266": {
