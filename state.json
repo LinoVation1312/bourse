@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 7,
-   "src": "NewsCord",
-   "t": 1798746602.116887,
-   "title": "Trump Imposes 15% Tariff on Refined Copper Imports: 40 outlets compared",
-   "ts": 1798745854.0,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0h5S0Zzd1NLdnF4MklaYjFncnN5NUVkWXpLU0V5a0lHOUd5MFNPZVE0alZxby15Sk5tbU9YVVM4T202anp5VUFpaHh5Z1dUejFYNVlSaGtrUWRyNDVMS1J6TUYtQ0N2dkUzUTM0cGM2ZkFPeXk3a21KNjVqWTRZamFBT0stREd6anZzWUxKbERON0ZuYlNRVVp0YlQzaWoxZlVFRXlB?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "NonStop Local Billings",
@@ -979,6 +970,15 @@
    "title": "Indian Stocks Start 2027 Bearish Amid Oil Price Surge",
    "ts": 1798801071.0,
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVy1KYlkySm5kV0dvOEtPcVlYR1JuOUtYdG5uc1lkSlc0UmduU29YQ3pEcHhUSGxHMkRfYmtvOTk1SW5ReDFUR0dua2JOR19rYW9DdURBOVFBWWF4NWc2VjhFNF9QcGxoMlVNdlAtUmJLTmdQMEhRYnJhZHRocDVoeXh6dXZXeGNTUTY5dUd3c2VzaGRxc05OOTd5THRadmJYVnpnX2kzQzXSAa4BQVVfeXFMTXplRk9iM0NtTGNNVFY3bGF4ZXBLSmZTNmpHS0FmeV9heGdRQklCeEdOWFZ6X09NOTF4RUtZQ3Bnd0dhUFA2bnlNU3pzc0syQnV2YWd2MEtBOVFWRC1tV05FVXZKbW80cC1wb0RRRGJwM2RVcWduVUtFSGpDQjJtdVdSLV9wR1ZYSEw1WjNhNmJ3ZzRLRHhYVERxdU5ERWI1OERGZFROVTdJMEJDejhB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Korea JoongAng Daily",
+   "t": 1798802094.030995,
+   "title": "China’s stocks lag global markets despite $150 billion rescue",
+   "ts": 1798801504.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanZpUnUxdWF5YmJicTVFSi1yLUF6REtOcjV2RE15VUdTcFFBeGFhSWNTNXZJRjBfemVqUzJoNHMyYXVUaDBGRVgxMzlnNVkwZWFsWUJhSWZaa21TV2RfUnpmQk1ZMUg1NzNKOS1rWjI3ejRpY0s0anhTNFRVOFZJRmlkTEpYUU1RWVRxUDdlamkyaTc4cjZNeWtlVG5oQU4xTmtVcnJmaWpJQW82YWc?oc=5"
   }
  ],
  "journal": [],
@@ -1030,6 +1030,7 @@
   "0611d640450b": 1798752772.961699,
   "0638fbcf33f4": 1798494716.512231,
   "0654a5592a3b": 1798795076.256791,
+  "0700b3a27e9a": 1798802094.030995,
   "071eff8a0510": 1798540902.699856,
   "07940ea230a4": 1798614892.783816,
   "07c08c91c90c": 1798661274.897993,
@@ -1321,7 +1322,6 @@
   "6a3ea9ca2568": 1798707621.033795,
   "6a9724a383e3": 1798720734.597107,
   "6ae4cedf6978": 1798753548.677927,
-  "6bfae885e629": 1798456334.3048,
   "6c3c1fcdc2f8": 1798730145.097951,
   "6ca6c8374433": 1798721529.642623,
   "6caa71db0277": 1798739762.446845,
@@ -1403,6 +1403,7 @@
   "85d632559694": 1798465065.056275,
   "85db61a06aeb": 1798635470.295451,
   "867ed3776487": 1798567544.385513,
+  "86cbb7bbdc75": 1798802094.030995,
   "878c16f322cc": 1798739762.446845,
   "87907477fd12": 1798635109.477349,
   "880e7f7931b8": 1798482410.709667,
@@ -2040,6 +2041,20 @@
     "pakistan",
     "rises",
     "statistics"
+   ]
+  },
+  "0700b3a27e9a": {
+   "t": 1798802094.030995,
+   "tk": null,
+   "w": [
+    "150",
+    "billion",
+    "china",
+    "despite",
+    "global",
+    "lag",
+    "markets",
+    "rescue"
    ]
   },
   "071eff8a0510": {
@@ -6381,24 +6396,6 @@
     "tariff",
     "trump",
     "under"
-   ]
-  },
-  "6bfae885e629": {
-   "t": 1798456334.3048,
-   "tk": null,
-   "w": [
-    "14",
-    "25",
-    "approach",
-    "chase",
-    "earnings",
-    "forecast",
-    "growth",
-    "january",
-    "jpmorgan",
-    "points",
-    "profit",
-    "results"
    ]
   },
   "6c3c1fcdc2f8": {
