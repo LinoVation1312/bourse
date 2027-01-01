@@ -261,24 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 5,
-   "src": "Yahoo Finance",
-   "t": 1798748099.028005,
-   "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
-   "ts": 1798746151.0,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSlE4SXdrUWpZSkJtcWNRY25MbFhTdFlySGx3WWwyR0JRMHYtajZVa2FLUERsZFdJdVByMWxmOUQtNVN6aUYyNTR0NmRjZ05QRFpXUF9ocGFJRFlqSHVpX2F0YVA4UGxNQ3kwejJSNm9UTGtOVENzdUg3OFEwSU41TVdXa3VaZlkwT2VEWlVldE1KYXNKcWRRd05vbGlDREU?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Investing.com France",
-   "t": 1798748958.809535,
-   "title": "Au-delà de Nvidia et Anthropic : 6 actions à surveiller en 2027",
-   "ts": 1798746120.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOalFydWJkTFJ1a0VTYnR2WWJsdzBtTHgwbWV2a2N6SHkzV09EQ0RsUEJuZ0FpcE1yN0dId2szSEZmdDFOdTBEcEdLSVFpR05SQkIxOFpaTG1FUlhJUTdyNllhSmhDSXpFRGxESjQzOVppdG5McVdnS2xYclBxUnFlLWFSbDk0ekxRRERsT0d2MUhINEtoMmdkRTNIU3FmTVZXUllKYlFJemZZR1FWczhHSXFZa1ZLTEt6?oc=5"
-  },
-  {
    "kind": "pos",
    "score": 4,
    "src": "marketscreener.com",
@@ -979,6 +961,24 @@
    "title": "IndiGo Shares Fall Over 1% Amid Surge in Crude Oil Prices",
    "ts": 1798800610.0,
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tdFV0dnROY0RSa0ZtaGl4REY1OUlCRDM5Q0o0a1ZNdWJLeWNaSWJRMVVjNFB3d2Q2WWFINDJReWpGNXVjYjZGV01RZ3hfa3NSbUV4QV9IdHc1cDRXMk5kRF9R?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1798805259.626688,
+   "title": "Tesla leads Norway new vehicle registrations in 2026 for sixth straight year, with 15.9% market share vs 19.1% in 2025 |FJ",
+   "ts": 1798805082.0,
+   "url": "https://t.me/FinancialJuice/155272"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "Livemint",
+   "t": 1798805259.626688,
+   "title": "Adroit Industries shares surge over 12%, snap 2-day losing streak; how far is the stock from its IPO price?",
+   "ts": 1798804436.0,
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTjRCVFhOanpuU2dTU3hOcDM4Vkt1MldheEs1WTlGakhXSWNkT1JyVGRjUWc4QXpPUmlrb05UdVpmVXB6RnA2SVA0cFZIakVUMHd1ektHRlI3bnh5a1FjNHpFS1BHckJWcFVUTGhwY3RaUVZzbEp2dC1Ickt5d1Z3ZnMtdUtYM25hdWRKdUQ5NkE5SmNiRnh1cV9ncWpGV01oUUluakZ4MTZ2bHZ6V2F3SmtJU0JqN21zQmxjVC1VazgzcGNrTndrMksyVlZMZVNpM3lEZGRWbldHNi03dW5SX2JwZlpCWWlzYWM4enBxc3E5UkpQSGFGYndiTFpPUEtTUE530gGIAkFVX3lxTFB1Yi1MaEhFNUFfRmRBZ0VLTFBkVTZnMWtTZlk4QWkxcXJrUDVObTFpcFFHRlhLOVkyemNwNU1laVNHWmxuQ3RucVBGYmtqY2NIVDhkUlFSbFlzS3FJOWFtbHE0VVJKYjNYZnVRSXVIbHJIWmY3cjY4QVNtcXdnTWFrZXVmenFzTGpBSDM2cEtkNGRDdGZ0REE1Z0JTUHdjQlBBZE0yU1dmVUtzNlNkRkxYRXIyNDd0WWliU1R6ZElETHBsUU1PZUlOX25oZ0R2ZTJwRzJ5U01kUl9yUVhuOTFFeWFaYlZ4UkJYcEVidzhrSVowVjhDWmdsamppQ0g4T1FmaHplbXZiZQ?oc=5"
   }
  ],
  "journal": [],
@@ -1153,6 +1153,7 @@
   "2dd9bc4f42e7": 1798470737.996515,
   "2de885a63c36": 1798562388.140419,
   "2e3ae8883762": 1798464125.909236,
+  "2e915746e637": 1798805259.626688,
   "2f01c69c77e3": 1798755005.521481,
   "2f1330d4bf29": 1798716912.929997,
   "2f6256271a12": 1798643582.770539,
@@ -1530,9 +1531,9 @@
   "afaaa4c8bee0": 1798470737.996515,
   "b023214a502c": 1798792701.194882,
   "b045d5bce6af": 1798633787.980407,
-  "b08f06a0e66b": 1798459084.14048,
   "b122bbcf1848": 1798559813.688893,
   "b1e501481da1": 1798731814.631834,
+  "b1fca4b0dc12": 1798805259.626688,
   "b210e70bf50f": 1798795593.278719,
   "b275b807d9bd": 1798657857.739971,
   "b37081657a72": 1798702540.564644,
@@ -1693,7 +1694,6 @@
   "ede56c82399c": 1798541374.960256,
   "eebadf8adeb6": 1798632009.163301,
   "eec1a10caf09": 1798698575.774285,
-  "eee15c77b790": 1798459084.14048,
   "eeeab204f940": 1798633787.980407,
   "ef105e740a87": 1798715628.16765,
   "ef61529e06ea": 1798611875.666196,
@@ -1725,7 +1725,6 @@
   "f8ba12d01875": 1798747567.544159,
   "f90185f31c12": 1798481087.998774,
   "f91f2f69e9e6": 1798525219.547813,
-  "f938fc0edd80": 1798459084.14048,
   "fa2ea591f1ec": 1798610890.373272,
   "fa725b02bdcf": 1798784783.558994,
   "fc9e09778a9f": 1798493552.085094,
@@ -3854,6 +3853,25 @@
     "rates",
     "reserve",
     "trump"
+   ]
+  },
+  "2e915746e637": {
+   "t": 1798805259.626688,
+   "tk": null,
+   "w": [
+    "12",
+    "2",
+    "adroit",
+    "day",
+    "far",
+    "how",
+    "industries",
+    "ipo",
+    "losing",
+    "price",
+    "snap",
+    "streak",
+    "surge"
    ]
   },
   "2f01c69c77e3": {
@@ -9484,27 +9502,6 @@
     "should"
    ]
   },
-  "b08f06a0e66b": {
-   "t": 1798459084.14048,
-   "tk": null,
-   "w": [
-    "amazon",
-    "buy",
-    "cuba",
-    "dow",
-    "fall",
-    "futures",
-    "jones",
-    "launches",
-    "near",
-    "points",
-    "precision",
-    "spacex",
-    "strike",
-    "trump",
-    "visa"
-   ]
-  },
   "b122bbcf1848": {
    "t": 1798559813.688893,
    "tk": "QBTS",
@@ -9533,6 +9530,28 @@
     "pressure",
     "prices",
     "rising"
+   ]
+  },
+  "b1fca4b0dc12": {
+   "t": 1798805259.626688,
+   "tk": null,
+   "w": [
+    "1",
+    "15",
+    "19",
+    "2025",
+    "2026",
+    "9",
+    "leads",
+    "market",
+    "norway",
+    "registrations",
+    "share",
+    "sixth",
+    "straight",
+    "tesla",
+    "vehicle",
+    "year"
    ]
   },
   "b210e70bf50f": {
@@ -11805,29 +11824,6 @@
     "yield"
    ]
   },
-  "eee15c77b790": {
-   "t": 1798459084.14048,
-   "tk": null,
-   "w": [
-    "14",
-    "air",
-    "check",
-    "clean",
-    "driving",
-    "growth",
-    "india",
-    "jumps",
-    "key",
-    "levels",
-    "price",
-    "share",
-    "surge",
-    "tenneco",
-    "triggers",
-    "watch",
-    "what"
-   ]
-  },
   "eeeab204f940": {
    "t": 1798633787.980407,
    "tk": null,
@@ -12259,18 +12255,6 @@
     "return",
     "week",
     "what"
-   ]
-  },
-  "f938fc0edd80": {
-   "t": 1798459084.14048,
-   "tk": null,
-   "w": [
-    "100",
-    "below",
-    "coinbase",
-    "crashes",
-    "fears",
-    "hack"
    ]
   },
   "fa2ea591f1ec": {
