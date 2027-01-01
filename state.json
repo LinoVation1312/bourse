@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "info",
-   "score": 11,
-   "src": "financialjuice (Telegram)",
-   "t": 1798752772.961699,
-   "title": "White House posts revised proclamation removing reference to 35% tariffs on Canadian passenger vehicles and core auto parts |FJ",
-   "ts": 1798752381.0,
-   "url": "https://t.me/FinancialJuice/155222"
-  },
-  {
    "kind": "pos",
    "score": 9,
    "src": "financialjuice (Telegram)",
@@ -979,6 +970,15 @@
    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
    "ts": 1798801201.0,
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 6,
+   "src": "AOL.com",
+   "t": 1798807955.744215,
+   "title": "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15",
+   "ts": 1798806801.0,
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84c2U5TUdEcTQ4SlBaMXY4SlRXYXdJZG55WldLVWFVN2FtT0hXbVlvNVFILUJBaF9BaXRNZC1BZ2luWVlEb3BoMHVxWVdwLXFQX3d5YkxwX1d1MEJhczdEMFBfaUlvSS00aExKSGRPNXBRTHB0QVlTMzhobVQ?oc=5"
   }
  ],
  "journal": [],
@@ -1333,6 +1333,7 @@
   "6f780035bd62": 1798531643.246588,
   "6f849b684ea3": 1798707250.025343,
   "6f8a2f918b92": 1798742395.58984,
+  "6fe3536d8c94": 1798807955.744215,
   "7021b92dc632": 1798648631.667767,
   "70710b6afec9": 1798730649.860913,
   "71504953fb7b": 1798738605.278997,
@@ -6545,6 +6546,24 @@
     "since",
     "spot",
     "worst",
+    "year"
+   ]
+  },
+  "6fe3536d8c94": {
+   "t": 1798807955.744215,
+   "tk": null,
+   "w": [
+    "15",
+    "26",
+    "anyone",
+    "circle",
+    "has",
+    "investing",
+    "jan",
+    "lost",
+    "nearly",
+    "nvidia",
+    "should",
     "year"
    ]
   },
