@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "thenewsmanofindia.com",
-   "t": 1798739762.446845,
-   "title": "NSE 2026: Indian Capital Markets Cross $5 Trillion Mark; Investor Base Exceeds 14 Crore",
-   "ts": 1798736814.0,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMEo2RmxJV0JtckY0ejNrdVNZLW9WVDR1WVotV0NRaFVIZUJhZ0dtaE0yUXJHX3FqSWw5eU5hV3BSdHBHTnJIMXNhRVZlek9IODBmbVByUzdrWHR4OEdNSHVGa1VmWXlReDdaZVlnV3lNdG5oRFA4Nl8zSUdjTUFvLTQtSnRrME1Xa1c0NFduQ2NFdS1Sa3JrVm93aGFIZV91N3l3UmhyMTA0b0lRcTZpaGNNdnNqdw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 5,
-   "src": "AOL.com",
-   "t": 1798740338.88006,
-   "title": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
-   "ts": 1798738327.0,
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96ejByWEQwOGUwZWNOTWxNai1BTmVyTHZXZ1lPYTBNUzVjYllzY1hhNVMweldvSEJNUzNkWjBBbE1NQ0lhU0h6UlBRSm5VaGRUeXpRQml3SDZMMXVnQkFhYkUzUFJ5Mk5KZW9HRk1qOWtlb1l5ZWJibg?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 5,
    "src": "Seeking Alpha",
    "t": 1798741016.599079,
@@ -979,6 +961,24 @@
    "title": "Foreign Bitcoin Miner SOLAI to Exit Ethiopia, Selling 95% of Its 55 MW Site for $800,000",
    "ts": 1798790225.0,
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY2lQczhtb1pOVXVWNkdxaF85ZDVxMHk1YUQyWnhzQzZQbGRtX255SFhEV1BVLUVwZ0NycFpIVFVReXhuRlQ0RmVZZHhtZUY1M1cxRXV3Yi1QYnBlMTFnNHhxMHItVmp1YVMyQ0lETlJvTWJsRTMtZWtuVkIxeFV3TTFHQncxUHl1LUVXZmlrWHJXM0N2bU5UdFBXNUhXU3ZfRFNyRkJ1SlFoTFpMSW5XdkNB?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Kotak Neo",
+   "t": 1798792275.292211,
+   "title": "Ola Electric Mobility Share Falls 28% in 2026; Stock Trades Below IPO Price Ahead of January F&O Debut",
+   "ts": 1798790992.0,
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUVV5RWxSVFZpZTNRZEREbl93cV8wWWNpRjc2TjJKdXkwOTZfaHZBeTdaekF1elp0d3NMa3locTR2eTdsT1N1OTFyTGhqYWZrRVJjS1NUNno2d0t4ZTlsYVo2SFgxQlZLU1NVWmpDVXdySEZXQ2xKQjN0V214djRjTURQeFNXNy0yV1o1LVhLZHYxOTczdmdHZXVTYWRBNl80dmNqM3ZTUVVmU1JmRFN5ZFhPeVQ0QUdMYnNoWHpjS3otUTlaVlYzN3QtaVFKblRVczIwTnBXVENKRlpMTUlMc1FRRQ?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "Peradaban.id",
+   "t": 1798792275.292211,
+   "title": "Wall Street Ends 2026 Lower as Oil Prices Surge",
+   "ts": 1798788890.0,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vM0xRSFMzTnhaNWhUMEFUcVNNc3dvd3dMQ1ZBY0dieFliRmV0cmJ4QlNTQVEwNVlfcWV1cXB0aEt0QW9LUGEwVllITnlBdDE2czZFT3VDbkNmNVk5Y254d1dYX3VKdw?oc=5"
   }
  ],
  "journal": [],
@@ -1297,7 +1297,6 @@
   "62d3d729e82d": 1798472011.73675,
   "62fcf9921120": 1798729640.317954,
   "6323f764c21e": 1798656924.512596,
-  "633bb991c96b": 1798446640.884696,
   "633f0e7f8406": 1798731035.229153,
   "6370688168b5": 1798562801.54745,
   "63c39b8c3a5f": 1798727541.638704,
@@ -1388,6 +1387,7 @@
   "82435d1560bb": 1798493943.008602,
   "82534192cc4f": 1798561067.929834,
   "82cd31e8650e": 1798565448.558822,
+  "82e088895a31": 1798792275.292211,
   "82e0f9dd3a27": 1798712567.494536,
   "8300a401c667": 1798559059.96488,
   "830d1bd330a5": 1798558282.870026,
@@ -1725,6 +1725,7 @@
   "fd805bf379f3": 1798568275.076709,
   "fd9af5f8b96f": 1798716070.26493,
   "fda22318cccd": 1798717302.870911,
+  "fdfeffccbef3": 1798792275.292211,
   "fec9ba277e52": 1798738157.405905,
   "ff61e824ee09": 1798661274.897993
  },
@@ -6009,19 +6010,6 @@
     "while"
    ]
   },
-  "633bb991c96b": {
-   "t": 1798446640.884696,
-   "tk": null,
-   "w": [
-    "10",
-    "debut",
-    "extend",
-    "jump",
-    "market",
-    "oyo",
-    "rally"
-   ]
-  },
   "633f0e7f8406": {
    "t": 1798731035.229153,
    "tk": null,
@@ -7412,6 +7400,20 @@
     "ipo",
     "nasdaq",
     "rally"
+   ]
+  },
+  "82e088895a31": {
+   "t": 1798792275.292211,
+   "tk": null,
+   "w": [
+    "2026",
+    "ends",
+    "lower",
+    "oil",
+    "prices",
+    "street",
+    "surge",
+    "wall"
    ]
   },
   "82e0f9dd3a27": {
@@ -12190,6 +12192,26 @@
     "share",
     "strong",
     "yield"
+   ]
+  },
+  "fdfeffccbef3": {
+   "t": 1798792275.292211,
+   "tk": null,
+   "w": [
+    "2026",
+    "28",
+    "ahead",
+    "below",
+    "debut",
+    "electric",
+    "falls",
+    "ipo",
+    "january",
+    "mobility",
+    "ola",
+    "price",
+    "share",
+    "trades"
    ]
   },
   "fec9ba277e52": {
