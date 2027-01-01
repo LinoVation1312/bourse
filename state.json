@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "pos",
-   "score": 4,
-   "src": "marketscreener.com",
-   "t": 1798749391.513833,
-   "title": "US Equity Indexes Fall Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban",
-   "ts": 1798748834.0,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa09DRHVpblZ5bGNCY2JJX3lDMXhNN1d1VURVWGhfVEpBcTVUMGVHVE5WWXV4VXRKNGdHMGludkpqMjZOck1PS1ZMSW9KMDI0VkQxY1FocF9VekRRd2RwU1lodThLZWZLaWU1aXlXZHB5VmVHRDhiVVFQTHVtTUZwOFN3LWE1WVJtQ2RzSGY1Qkxsd2pWX2ozY2VxblNrTVhjZlFUTGxndTB3bFNEb1ZFaXVUSXNlUDU3QnM4S2pQMmZKUm95Sml2MFhIdFk5b1k?oc=5"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "CEO Economy",
@@ -979,6 +970,15 @@
    "title": "Adroit Industries shares surge over 12%, snap 2-day losing streak; how far is the stock from its IPO price?",
    "ts": 1798804436.0,
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTjRCVFhOanpuU2dTU3hOcDM4Vkt1MldheEs1WTlGakhXSWNkT1JyVGRjUWc4QXpPUmlrb05UdVpmVXB6RnA2SVA0cFZIakVUMHd1ektHRlI3bnh5a1FjNHpFS1BHckJWcFVUTGhwY3RaUVZzbEp2dC1Ickt5d1Z3ZnMtdUtYM25hdWRKdUQ5NkE5SmNiRnh1cV9ncWpGV01oUUluakZ4MTZ2bHZ6V2F3SmtJU0JqN21zQmxjVC1VazgzcGNrTndrMksyVlZMZVNpM3lEZGRWbldHNi03dW5SX2JwZlpCWWlzYWM4enBxc3E5UkpQSGFGYndiTFpPUEtTUE530gGIAkFVX3lxTFB1Yi1MaEhFNUFfRmRBZ0VLTFBkVTZnMWtTZlk4QWkxcXJrUDVObTFpcFFHRlhLOVkyemNwNU1laVNHWmxuQ3RucVBGYmtqY2NIVDhkUlFSbFlzS3FJOWFtbHE0VVJKYjNYZnVRSXVIbHJIWmY3cjY4QVNtcXdnTWFrZXVmenFzTGpBSDM2cEtkNGRDdGZ0REE1Z0JTUHdjQlBBZE0yU1dmVUtzNlNkRkxYRXIyNDd0WWliU1R6ZElETHBsUU1PZUlOX25oZ0R2ZTJwRzJ5U01kUl9yUVhuOTFFeWFaYlZ4UkJYcEVidzhrSVowVjhDWmdsamppQ0g4T1FmaHplbXZiZQ?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 8,
+   "src": "JournalArta",
+   "t": 1798806055.970571,
+   "title": "Amazon Stock Gains About 19% in 2026 as AWS Backlog Reaches $578 Billion",
+   "ts": 1798805340.0,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ3NhMWxXYVdfei00N1F6QTJDWWU5VU01dXN6cnNfQmc1VTg3aTBlejA4RmNSOVZFcG9ZdWNvRGhOMzJaTldNZGNuUGQ4UVJnQUVhdlhiRE9fOV9zZi12b2F4TXN3Uk5qdmZMSUpTYmpvc0l6eENDWFAtQjNkNTFVSnFJOVNrVGlCNFNHVkJ4M3R6YU9xX0JKb3dGWVVrZGdrLXpUSEg5bXh2NGtTaGc?oc=5"
   }
  ],
  "journal": [],
@@ -1118,7 +1118,6 @@
   "2357a6a4d9b8": 1798480542.923405,
   "23a7c886e55d": 1798727914.655763,
   "23d68de214b3": 1798748958.809535,
-  "24213a7a8388": 1798460071.802103,
   "24291ffa0a41": 1798618031.962797,
   "248a1ee11902": 1798645778.09055,
   "248ab1009901": 1798469968.05694,
@@ -1209,7 +1208,6 @@
   "41a53e9d7647": 1798618031.962797,
   "421f637f3e9b": 1798656119.426727,
   "42d4279063bd": 1798755005.521481,
-  "42fe936de653": 1798460071.802103,
   "4301627e88df": 1798725502.077126,
   "4306bff5d8b7": 1798724719.340089,
   "433eae6351ed": 1798614218.365729,
@@ -1282,7 +1280,6 @@
   "5b39746b9c82": 1798801667.492509,
   "5bc7d3cf4924": 1798716451.493507,
   "5c346f062f4f": 1798789881.342144,
-  "5c6d81adde4a": 1798460071.802103,
   "5cb69f875f71": 1798711512.978879,
   "5d6e187fc59b": 1798542852.741815,
   "5e895e595e8a": 1798564231.963615,
@@ -1310,6 +1307,7 @@
   "64b6d19ca625": 1798473573.431765,
   "657b3160f71a": 1798796417.993311,
   "661685763d49": 1798557901.193812,
+  "663d8862f1b4": 1798806055.970571,
   "6668a94935ad": 1798642120.553511,
   "667c88f76177": 1798460925.0286,
   "66d32ab1c02d": 1798642975.904703,
@@ -1320,6 +1318,7 @@
   "68406b2df51a": 1798555087.799174,
   "68f4230f1106": 1798704122.882183,
   "691dfa579f24": 1798550769.806785,
+  "69654ce9d298": 1798806055.970571,
   "6a3ea9ca2568": 1798707621.033795,
   "6a9724a383e3": 1798720734.597107,
   "6ae4cedf6978": 1798753548.677927,
@@ -3378,29 +3377,6 @@
     "surveiller"
    ]
   },
-  "24213a7a8388": {
-   "t": 1798460071.802103,
-   "tk": null,
-   "w": [
-    "10",
-    "2",
-    "5",
-    "9",
-    "berkshire",
-    "billion",
-    "bought",
-    "core",
-    "dividends",
-    "hathaway",
-    "holdings",
-    "last",
-    "paid",
-    "them",
-    "what",
-    "year",
-    "yield"
-   ]
-  },
   "24291ffa0a41": {
    "t": 1798618031.962797,
    "tk": null,
@@ -4698,24 +4674,6 @@
     "white"
    ]
   },
-  "42fe936de653": {
-   "t": 1798460071.802103,
-   "tk": null,
-   "w": [
-    "0",
-    "162",
-    "50",
-    "breakout",
-    "finance",
-    "magma",
-    "prediction",
-    "price",
-    "surges",
-    "target",
-    "traders",
-    "weekly"
-   ]
-  },
   "4301627e88df": {
    "t": 1798725502.077126,
    "tk": null,
@@ -5856,24 +5814,6 @@
     "trump"
    ]
   },
-  "5c6d81adde4a": {
-   "t": 1798460071.802103,
-   "tk": null,
-   "w": [
-    "2",
-    "46",
-    "5",
-    "but",
-    "entry",
-    "fall",
-    "following",
-    "month",
-    "one",
-    "remain",
-    "tencent",
-    "ubisoft"
-   ]
-  },
   "5cb69f875f71": {
    "t": 1798711512.978879,
    "tk": null,
@@ -6227,6 +6167,22 @@
     "open",
     "selloff",
     "today"
+   ]
+  },
+  "663d8862f1b4": {
+   "t": 1798806055.970571,
+   "tk": null,
+   "w": [
+    "19",
+    "2026",
+    "578",
+    "about",
+    "amazon",
+    "aws",
+    "backlog",
+    "billion",
+    "gains",
+    "reaches"
    ]
   },
   "6668a94935ad": {
