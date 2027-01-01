@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "Seeking Alpha",
-   "t": 1798741581.665914,
-   "title": "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices",
-   "ts": 1798741178.0,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXBRWUxwZ1JycFF5TW5KS3ZJWU9BQ2JqR3RuUVRWbGNuN0ZRSWc2U3l5Y21hcDgzbXk5M0lvTjE5YU5NQWZiaU0zMzZueUJQZkN4Wmt1YUs2NHNpaXlGYlZNN19sRHRpV1dTMS13ZDlYdkRtRHEwUWVZOUNidkhqcVh6MkV1OGlzN1N3TmhfY1NZS3ZlTDVVYlc5STVwWGFBWGZRaHVTeGxRa2xMMmYw?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Yahoo Finance",
    "t": 1798742010.226531,
@@ -979,6 +970,15 @@
    "title": "Newly listed small-cap pharma stock rebounds 18% after 10% crash in previous session | What's driving the rally today?",
    "ts": 1798792147.0,
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQc2h4bHpibGhZUUVhSThwVVpxc0xzbThiYksxRlphVzhxWnNSWUU5bkk4b2E5cHhYUDA3dGtxTlY0ZTlrNDNIcUhLcHB0eS1iQTlWbmc4b1Q4akpMX0hyY1o2SFpCZ1BDbnpiZXNla3ZqMjJ1Tm1zeG9meDFMRVFKZU9GSzIwSkFGa202eFlsVTAyZ1VCcU5qSkxsZ2NhNlVDOHA1U2xDeXZBcFNpeFZBZlF4LTZMcE5FZFVHVU1Id01FWVVSdkFaNVd6Z05jLXJoblJEX3hpVVlmcmZpbGlKcjZTdXNzT1FWT28zMHVxdXB3bHJNWFZJ0gH8AUFVX3lxTE5JbFRjS0wzLTRkNi13TkRLbEtLTnQta1FfcDk4SXZVNFIyUXRZeUhMaU1vQzRKYjVFU2NsdkVMOGRzRzM4V0h2SjlKajFMODBtZ2x1d3JDS3ptVXZiVGh4cW84a3hYSmR6XzJUWF9YQnR3WHoyV0tMeE5Ld2s1czBWcF9JM29MaS1GMGdRSFpZcFBQVkFOSUdpcU5VdWd4Y2t3OGxzMTQ1VGJTMkhGdFh4dE5DNXBvb3lQU0xCT041ZndPYlpnS0JXQVNGQnFBTG9yY21kM0tyX3NyRTVWcFNoSUJQQWppcHZsbi1pMUtvX25RUi0tdjV3SnhKRA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Yahoo Finance",
+   "t": 1798793473.096828,
+   "title": "Microsoft Stock And Other Cash Rich Tech Names For Higher Rates",
+   "ts": 1798791060.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRDFFNW11WXpWSE5rNTNtYWZSV05MQUNpZ2hmZ0p2U0NJNFFQenhnM0g5b0pXSDRzX2UydTNhZ0RkRVpRTEVsUDZVWXFzYmFvZDlVMXBrZlY1c19ma0R6bDl1RkYzTndwbGtiSmJZalhkX2ZMNTJBYzNTelZtS0xZdEM4M3pxcHJMX0o0eUxJWUxOS0YxWW8xMGQ3RVU?oc=5"
   }
  ],
  "journal": [],
@@ -1010,6 +1010,7 @@
  },
  "news_seen": {
   "00433d460217": 1798710976.045665,
+  "0055ff6ae70c": 1798793473.096828,
   "005d8fc0c929": 1798731814.631834,
   "0098ef0d778b": 1798706088.432906,
   "00c75bf38405": 1798650390.029714,
@@ -1613,7 +1614,6 @@
   "cf165a3f5563": 1798697553.403441,
   "cf85b75375d2": 1798562801.54745,
   "cf932ccdea43": 1798747567.544159,
-  "cfaa12c78d07": 1798447530.222882,
   "cfd9c3f38332": 1798655215.225007,
   "d0150d2d5609": 1798549162.801552,
   "d0875ffd2801": 1798617382.626315,
@@ -1746,6 +1746,20 @@
     "tariff",
     "thursday",
     "veea"
+   ]
+  },
+  "0055ff6ae70c": {
+   "t": 1798793473.096828,
+   "tk": null,
+   "w": [
+    "cash",
+    "higher",
+    "microsoft",
+    "names",
+    "other",
+    "rates",
+    "rich",
+    "tech"
    ]
   },
   "005d8fc0c929": {
@@ -10667,22 +10681,6 @@
     "key",
     "ruling",
     "soars"
-   ]
-  },
-  "cfaa12c78d07": {
-   "t": 1798447530.222882,
-   "tk": null,
-   "w": [
-    "7",
-    "96",
-    "day",
-    "federal",
-    "goetze",
-    "high",
-    "india",
-    "ltd",
-    "mogul",
-    "surges"
    ]
   },
   "d0150d2d5609": {
