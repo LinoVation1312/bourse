@@ -262,15 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 6,
-   "src": "BBC",
-   "t": 1798783866.490442,
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "ts": 1798776627.0,
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "kind": "info",
    "score": 4,
    "src": "Bloomberg",
    "t": 1798783866.490442,
@@ -979,6 +970,15 @@
    "title": "Berkshire Hathaway 2025 results: net earnings down 24.8%, no buybacks | The Filing Desk",
    "ts": 1798834142.0,
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1KbWcwZmlicHQ4bzAwV3dLRVlQZlVlRUF4MVg0YnAxX3dIQ1pWclJ6R0RLX3RjakZtV29F?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "懂球帝",
+   "t": 1798837799.123343,
+   "title": "Lazio shares surge 120% in 2026 while Juventus fall 35.8%",
+   "ts": 1798835100.0,
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hZjYyS21yWFQ0NGpjdWhhVGZ5SHdMRGFyQTBOaGJ6aklmcjcxNFBPN1k0anMyQjZGc3dwS0tRdDd4cjlERUtUMUdPQzB4MDBRaWxNcFZKSQ?oc=5"
   }
  ],
  "journal": [],
@@ -1094,7 +1094,6 @@
   "1f63ccc13a30": 1798825017.89757,
   "1f67c1895266": 1798658283.72722,
   "200759614195": 1798751984.30522,
-  "202777c8ad11": 1798491810.423637,
   "20ac999ec968": 1798658283.72722,
   "20be818b976e": 1798629638.972568,
   "20f974edca79": 1798564623.404779,
@@ -1221,7 +1220,6 @@
   "4d41c63e1fc7": 1798720170.207861,
   "4d5057a2ee11": 1798799519.963828,
   "4d71c535b561": 1798657857.739971,
-  "4dd944c176cb": 1798491810.423637,
   "4df98e7eda81": 1798729022.522324,
   "4e5ee8bdfee3": 1798727131.492115,
   "4f3394aa6e66": 1798630487.022108,
@@ -1319,6 +1317,7 @@
   "71990f1d26b5": 1798784783.558994,
   "71ed709cf5ac": 1798735516.325391,
   "724830d905b0": 1798569496.340758,
+  "7264406868e0": 1798837799.123343,
   "745779c1dcbe": 1798574105.428567,
   "754a7b91e84c": 1798756204.467232,
   "756d7379d149": 1798745010.754433,
@@ -2989,26 +2988,6 @@
     "see",
     "show",
     "some"
-   ]
-  },
-  "202777c8ad11": {
-   "t": 1798491810.423637,
-   "tk": null,
-   "w": [
-    "1",
-    "20",
-    "30",
-    "about",
-    "change",
-    "could",
-    "gained",
-    "has",
-    "here",
-    "meta",
-    "mind",
-    "nov",
-    "number",
-    "since"
    ]
   },
   "20ac999ec968": {
@@ -4845,24 +4824,6 @@
     "will"
    ]
   },
-  "4dd944c176cb": {
-   "t": 1798491810.423637,
-   "tk": null,
-   "w": [
-    "america",
-    "biggest",
-    "calls",
-    "can",
-    "enemy",
-    "fed",
-    "here",
-    "hikes",
-    "rate",
-    "stop",
-    "trump",
-    "why"
-   ]
-  },
   "4df98e7eda81": {
    "t": 1798729022.522324,
    "tk": null,
@@ -6389,6 +6350,21 @@
     "tsm",
     "tsmc",
     "upgrading"
+   ]
+  },
+  "7264406868e0": {
+   "t": 1798837799.123343,
+   "tk": null,
+   "w": [
+    "120",
+    "2026",
+    "35",
+    "8",
+    "fall",
+    "juventus",
+    "lazio",
+    "surge",
+    "while"
    ]
   },
   "754a7b91e84c": {
