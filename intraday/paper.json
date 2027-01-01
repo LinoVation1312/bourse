@@ -2548,16 +2548,16 @@
      "description": "Chaque lundi à l'ouverture, achat si la semaine précédente a monté et que le cours est au-dessus de sa moyenne 50 j ; revente le vendredi à la clôture. Stop 2 ATR.",
      "base": "sem_elan",
      "metriques": {
-      "rendement": -0.00380999999999998,
-      "rendement_annuel": -0.08345239050485598,
-      "drawdown_max": -0.00380999999999998,
-      "sharpe": -9.502605884053015,
+      "rendement": -0.0037999999999999146,
+      "rendement_annuel": -0.08324233664115777,
+      "drawdown_max": -0.0037999999999999146,
+      "sharpe": -9.508430238195594,
       "taux_reussite": null,
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
       "jours": 12,
-      "capital_final": 996.19
+      "capital_final": 996.2
      },
      "par_regime": {
       "oscillant": {
@@ -2582,12 +2582,12 @@
       },
       "baisse": {
        "jours": 2,
-       "pnl": -2.72,
+       "pnl": -2.71,
        "jours_positifs": 0,
        "trades": 0,
        "gagnants": 0,
-       "rendement": -0.00272,
-       "pnl_moyen_jour": -1.36,
+       "rendement": -0.00271,
+       "pnl_moyen_jour": -1.35,
        "taux_reussite": null
       }
      },
@@ -2638,7 +2638,7 @@
       ],
       [
        "2026-12-31",
-       996.19
+       996.2
       ]
      ],
      "trades": [],
@@ -2655,16 +2655,16 @@
      "description": "Élan de la semaine avec une position de 2 fois le capital ; la moitié empruntée coûte 6 % par an.",
      "base": "sem_elan",
      "metriques": {
-      "rendement": -0.037820000000000076,
-      "rendement_annuel": -0.5852625029970682,
-      "drawdown_max": -0.04159611132139385,
-      "sharpe": -6.996735714043297,
+      "rendement": -0.037739999999999996,
+      "rendement_annuel": -0.5844746025394146,
+      "drawdown_max": -0.0415164252843796,
+      "sharpe": -6.995950499968522,
       "taux_reussite": null,
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
       "jours": 12,
-      "capital_final": 962.18
+      "capital_final": 962.26
      },
      "par_regime": {
       "oscillant": {
@@ -2689,12 +2689,12 @@
       },
       "baisse": {
        "jours": 2,
-       "pnl": -35.33,
+       "pnl": -35.25,
        "jours_positifs": 0,
        "trades": 0,
        "gagnants": 0,
-       "rendement": -0.03533,
-       "pnl_moyen_jour": -17.66,
+       "rendement": -0.03525,
+       "pnl_moyen_jour": -17.62,
        "taux_reussite": null
       }
      },
@@ -2745,7 +2745,7 @@
       ],
       [
        "2026-12-31",
-       962.18
+       962.26
       ]
      ],
      "trades": [],
@@ -2762,16 +2762,16 @@
      "description": "Chaque lundi à l'ouverture, achat si la semaine précédente a monté et que le cours est au-dessus de sa moyenne 50 j ; revente le vendredi à la clôture. Stop 2 ATR.",
      "base": "sem_elan",
      "metriques": {
-      "rendement": -0.012240000000000029,
-      "rendement_annuel": -0.2450776333410729,
-      "drawdown_max": -0.012822434763489543,
-      "sharpe": -7.524441852037509,
+      "rendement": -0.012210000000000054,
+      "rendement_annuel": -0.24455404939689573,
+      "drawdown_max": -0.012792452453052716,
+      "sharpe": -7.5248347516948115,
       "taux_reussite": null,
       "nb_trades": 0,
       "gain_moyen": null,
       "profit_factor": null,
       "jours": 12,
-      "capital_final": 987.76
+      "capital_final": 987.79
      },
      "par_regime": {
       "oscillant": {
@@ -2796,12 +2796,12 @@
       },
       "baisse": {
        "jours": 2,
-       "pnl": -10.88,
+       "pnl": -10.85,
        "jours_positifs": 0,
        "trades": 0,
        "gagnants": 0,
-       "rendement": -0.01088,
-       "pnl_moyen_jour": -5.44,
+       "rendement": -0.01085,
+       "pnl_moyen_jour": -5.42,
        "taux_reussite": null
       }
      },
@@ -2852,7 +2852,7 @@
       ],
       [
        "2026-12-31",
-       987.76
+       987.79
       ]
      ],
      "trades": [],
