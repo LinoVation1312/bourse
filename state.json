@@ -261,15 +261,6 @@
  },
  "flash_log": [
   {
-   "kind": "neg",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1798755005.521481,
-   "title": "White House releases presidential memo on probe and enforcement of Communist Control Act against individuals and groups linked to Cuban regime |FJ",
-   "ts": 1798754541.0,
-   "url": "https://t.me/FinancialJuice/155225"
-  },
-  {
    "kind": "info",
    "score": 4,
    "src": "Investor's Business Daily",
@@ -979,6 +970,15 @@
    "title": "US Stocks Log Worst Final Trading Day in Over a Decade as $81 Oil and 15% Copper Tariff Hit Wall Street",
    "ts": 1798824951.0,
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNVZoaGJ3SlhiUjlpRnBMUHVJM0VfalFTUGJzbXVUNktrUUFDNWp6Zno2Rk1jOXJrSDg4MW5FRTM2dVFCekFtQ0VqaW5Vc0pUMEIzS0NCUFBxLVBBdDJiREloS01TOWJ5MFdmbUNDUXVfdWxNTTUtazBpMlJZT3V3ZDZRS0xQZjE0b3owMg?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 6,
+   "src": "The Globe and Mail",
+   "t": 1798826175.896897,
+   "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
+   "ts": 1798822711.0,
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPMl9IZXNmN2VNaXhlZzJYNVlNVEZ5VVR0UDhDNXAzbEpJdzd1dUJSSXFDYVlqWlJDQjA0dHQtanJQcHBreXN2dWNwN2FwNzRaYk5ST0JIa1Q2Zk9nV3FNLVFaMVdRa2c2UVRnZVBHdWdhZ0RId0FIem9JQWZwM1ZOU181SFdwV18zNWpKcFZfT0daM0IyTGRnbmRJN3BVeFNXRTF6a0RvaXNNeUNwb2VFRjhkTFpzYzdhVXpXbUtOQk5sU25pVDlBNk9kYS1BX3I1ejZhLUVWcGUwbFF5Mm9MaGhlcUNrRF9iamVJbVA3LW1jM2ZBbzdUYnRHd3ZXQV9aQ1NtelJPMk9SbnMxVlJCckdGTXNIc2dHTEhUVEdFV3Y?oc=5"
   }
  ],
  "journal": [],
@@ -1108,7 +1108,6 @@
   "22f0f553b436": 1798640897.755088,
   "2328b94de5dd": 1798706865.775704,
   "2335d00d2f26": 1798493148.8263,
-  "2357a6a4d9b8": 1798480542.923405,
   "23a7c886e55d": 1798727914.655763,
   "23d68de214b3": 1798748958.809535,
   "24291ffa0a41": 1798618031.962797,
@@ -1301,6 +1300,7 @@
   "6a9724a383e3": 1798720734.597107,
   "6ae4cedf6978": 1798753548.677927,
   "6c3c1fcdc2f8": 1798730145.097951,
+  "6c9ca1121e50": 1798826175.896897,
   "6ca6c8374433": 1798721529.642623,
   "6caa71db0277": 1798739762.446845,
   "6d2e81946f10": 1798727541.638704,
@@ -3206,28 +3206,6 @@
     "threat",
     "upgrade",
     "when"
-   ]
-  },
-  "2357a6a4d9b8": {
-   "t": 1798480542.923405,
-   "tk": null,
-   "w": [
-    "12",
-    "30",
-    "china",
-    "earth",
-    "earths",
-    "etf",
-    "export",
-    "five",
-    "gains",
-    "rare",
-    "restrictions",
-    "sessions",
-    "surges",
-    "trading",
-    "usa",
-    "weighs"
    ]
   },
   "23d68de214b3": {
@@ -6068,6 +6046,26 @@
     "take",
     "what",
     "will"
+   ]
+  },
+  "6c9ca1121e50": {
+   "t": 1798826175.896897,
+   "tk": null,
+   "w": [
+    "139",
+    "2026",
+    "2027",
+    "bandwidth",
+    "delivered",
+    "demand",
+    "high",
+    "memory",
+    "micron",
+    "out",
+    "record",
+    "revenue",
+    "sold",
+    "surged"
    ]
   },
   "6ca6c8374433": {
