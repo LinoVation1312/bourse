@@ -262,33 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "financialjuice (Telegram)",
-   "t": 1798745819.113685,
-   "title": "US natural gas futures fall around 27% in 2026, its worst year since 2023 |FJ",
-   "ts": 1798745639.0,
-   "url": "https://t.me/FinancialJuice/155206"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Reuters",
-   "t": 1798745819.113685,
-   "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
-   "ts": 1798738699.0,
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 6,
-   "src": "financialjuice (Telegram)",
-   "t": 1798746211.788011,
-   "title": "Brent crude futures rise about 48% in 2026, the largest gains since 2021 |FJ",
-   "ts": 1798746179.0,
-   "url": "https://t.me/FinancialJuice/155210"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "financialjuice (Telegram)",
    "t": 1798746211.788011,
@@ -979,6 +952,33 @@
    "title": "Markets Rally, But Oxygenta Pharmaceutical Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off",
    "ts": 1798796474.0,
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORFlTalNiOVViTnROallTSmhLTGp5dTZMNVJzNkVkNlladk5YN2NIajNKT05DZVA2cUNrVmdZdUVhR0hjMUFvQ1dLa28zYkRXcWdyaUFkdUZlbWNFTE1oc1VFZFp1bjhnOHBRWm1DOFRiNzJWcVdtSFhraDN3S1otY19uQkpBY2lkaklpdHJFaVdzVjl6Wm9YQXZQV041UmtMNkoxUkIxZGxKY3RXVVdsMFBuVDRlSmV0d3FYUVN2cmxKQ3hOTjkyMzk1N1RDcTY0?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 7,
+   "src": "financialjuice (Telegram)",
+   "t": 1798798711.996812,
+   "title": "RBI: FRSB 2020 (T) interest rate steady at 8.05% for January-June 2027, payable July 1, 2027 |FJ",
+   "ts": 1798798501.0,
+   "url": "https://t.me/FinancialJuice/155265"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "financialjuice (Telegram)",
+   "t": 1798798711.996812,
+   "title": "RBI: interest rate on floating rate savings bond 2020 (taxable) for january 1, 2027 – june 30, 2027 |FJ",
+   "ts": 1798798412.0,
+   "url": "https://t.me/FinancialJuice/155264"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "JournalArta",
+   "t": 1798798711.996812,
+   "title": "BWX Technologies Adds $375 Million Buyback as Nuclear Expansion Raises Cash Demands",
+   "ts": 1798797779.0,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdjktNk5MNEpCS3Y3cGtwRXJQTkpQV2kyck80RnctanctM3VCZW94NkJDWGl6ZVFxX3I5ZjZFZ25FWFNKb2ZtZ3RfaFFuYnJVVkxYdm1WZFowNWRleWdTRzVxRXJKZlpydHBxMU9acllUZWdmVWY4dFlCOWkyX1BEemRhU0ZHMGE1SjRPaDMwUWlDa3lOVmVYclZGQTlYazNubzVwQ2dhY1UxZ1JndkxCVTVtT09SU2tkUU1WSzRR?oc=5"
   }
  ],
  "journal": [],
@@ -1075,6 +1075,7 @@
   "1737b2d6f646": 1798715130.146299,
   "1762dd8b13e3": 1798633787.980407,
   "17743bbdebec": 1798616631.42201,
+  "17ba837a3df2": 1798798711.996812,
   "180f676ad864": 1798797608.210245,
   "182e235a65cc": 1798707621.033795,
   "186959783670": 1798567544.385513,
@@ -1108,6 +1109,7 @@
   "2137b9ae509f": 1798611875.666196,
   "21ab7f7c61dc": 1798723956.372394,
   "21acd4ed771f": 1798639065.197023,
+  "21b8eb61563d": 1798798711.996812,
   "22f0f553b436": 1798640897.755088,
   "2328b94de5dd": 1798706865.775704,
   "232918b7843b": 1798472418.013204,
@@ -1515,6 +1517,7 @@
   "aa5f6d97de32": 1798470737.996515,
   "aa84fb1b5605": 1798786605.300776,
   "aaaac540dd1a": 1798719468.526534,
+  "aab283c8cb24": 1798798711.996812,
   "ab554dc2366b": 1798787258.733928,
   "aba1c611d3a7": 1798745010.754433,
   "abcf8fb61ddf": 1798474381.988384,
@@ -2734,6 +2737,25 @@
     "still"
    ]
   },
+  "17ba837a3df2": {
+   "t": 1798798711.996812,
+   "tk": null,
+   "w": [
+    "1",
+    "2020",
+    "2027",
+    "30",
+    "bond",
+    "floating",
+    "interest",
+    "january",
+    "june",
+    "rate",
+    "rbi",
+    "savings",
+    "taxable"
+   ]
+  },
   "180f676ad864": {
    "t": 1798797608.210245,
    "tk": null,
@@ -3223,6 +3245,23 @@
     "today",
     "tsx",
     "yields"
+   ]
+  },
+  "21b8eb61563d": {
+   "t": 1798798711.996812,
+   "tk": null,
+   "w": [
+    "375",
+    "adds",
+    "buyback",
+    "bwx",
+    "cash",
+    "demands",
+    "expansion",
+    "million",
+    "nuclear",
+    "raises",
+    "technologies"
    ]
   },
   "22f0f553b436": {
@@ -9239,6 +9278,26 @@
     "target",
     "trillion",
     "why"
+   ]
+  },
+  "aab283c8cb24": {
+   "t": 1798798711.996812,
+   "tk": null,
+   "w": [
+    "05",
+    "1",
+    "2020",
+    "2027",
+    "8",
+    "frsb",
+    "interest",
+    "january",
+    "july",
+    "june",
+    "payable",
+    "rate",
+    "rbi",
+    "steady"
    ]
   },
   "ab554dc2366b": {
