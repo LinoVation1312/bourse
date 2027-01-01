@@ -263,33 +263,6 @@
   {
    "kind": "neg",
    "score": 5,
-   "src": "CNBC",
-   "t": 1798735516.325391,
-   "title": "Dow tumbles 500 points during final session, S&P 500 2026 gain cut to less than 6%: Live updates",
-   "ts": 1798734300.0,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 7,
-   "src": "Bloomberg",
-   "t": 1798735881.946999,
-   "title": "Trump Announces 15% Tariff on Refined Copper",
-   "ts": 1798735392.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-announces-15-tariff-on-refined-copper-video"
-  },
-  {
-   "kind": "neg",
-   "score": 7,
-   "src": "Bloomberg",
-   "t": 1798736928.290976,
-   "title": "Crude Rises, Yields Surge, and Stocks Stumble Ahead of Final Trading Day for 2026",
-   "ts": 1798734264.0,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-31/bloomberg-surveillance-12-31-2026-video"
-  },
-  {
-   "kind": "neg",
-   "score": 5,
    "src": "Schaeffer's Investment Research",
    "t": 1798736928.290976,
    "title": "Middle East Tensions, Surging Crude Trigger Stock Market Stumble",
@@ -979,6 +952,33 @@
    "title": "ITC - Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%",
    "ts": 1798783723.0,
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTlk3MnlJV0h2VEpSMFcxVVBEV0tubzRGc2RWSC1WZGhsZEVVRkRyVDIwTm04cS1wWHlWRGlhdU1FTkQzSjZxcnRRZHF4bHBKYTFIVm9hT0VRejNVbVIwSTRyZWRTMWpXdVNMRzBFeFJERDN5QzltZ0xndlJOSUNOZnU1cWNhZElSenhKblNZUnFtVDJZc29pWlhaU2FRSVRqWXVoNEJaa25mM1pJeUp5MGZWWUdHZTJYakVDalNnRm1zcUhXWmJsUlRwdGRuME1ydFVkdXpzVFZSMHdCTHBQTWdXSDJCbUxTRnY2OFNZWnFiQm5sblp5bHlGUEN2YlN3aUE?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 5,
+   "src": "Business Standard",
+   "t": 1798787258.733928,
+   "title": "MOFSL, Groww rally up to 49% in two months; trade at life-time highs",
+   "ts": 1798786312.0,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWFZRaU8zaGttdG5WQkNsdXJfSThXc0t1NW5tMFhhVm84aDRVU25nV0ZwSHl0N081enoyZHFlSGVlN0l0WFpvTFVCQVBpLThKZHdsbEdTNHY3eWU5Zk9rSmpVYy1Od0JWSTd1QU9iVUo0bjgzZEVyTEdXUWVmOFJvRTY1cENra0hDTkFOSnY3eWZlSkJqcDBUUHVYUjhDZkNYb2x4ZjVKQkNRRVBJcHpBQlJSVGptU1ZFNm1ORFRiM1A5NC1MelgtSnE1N1PSAdIBQVVfeXFMTXZjd1gtT2hmQTB6T09hNWg2RlA4QlR5eEhQUjBXaEUzNnk1MDVwMnNBUzZQWm5oZG5QYlQwdk1RaFZoNjBKZ3FuRUt3WUZUcHUyWlN1Vm1MX281enpPb3A0UXEwZkk1RUJ3clU1dzdHaW9xQ0ZMbFJpS3BZNk8yY1ZDTkxiYkpuTGdlaTBmZlF4RlZ2Zm9DVVpZc0NUanhMdmc5Q2kwRVhOYm1FM3JFYkRZY2R4UjlkSHYwS1ZZa2M3TjlNcnpDWjFfM3ppVmEtZGJB?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 4,
+   "src": "News Mobile",
+   "t": 1798787258.733928,
+   "title": "Indian Markets Open 2027 Lower As Crude Oil Prices Surge",
+   "ts": 1798787123.0,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTZ4NUIxdk5rOXNWZS1iTmRLcFpPVW1MelFFdmxwOE9fN3JOV09ieUw3NEVvMG1IaHhsbTJub19kM2Y2eWk3azJqb3JIYW83b0ttN0xTR1BnNk9IZkJwdHRTYTFSYUZGUWpYUWpGMllGWWctQzhWODNZQ084Xy1RR0U1b1NPc2p2NUlaR20ybkRodzN0WGxZQXF5N1A?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "아시아경제",
+   "t": 1798787258.733928,
+   "title": "U.S. Chip Curbs to Outlast Cuba Airstrikes... China's Next Move? [Weekend Money]",
+   "ts": 1798786020.0,
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrMHVZbjRDTGE2a0FUU0JtQVhkdjFTRDN3bzZtV0xMVmNWMGJzVDdTN1RIVEZ4ODhGVG5Pc0RBbUdJWURsVEVzbklxMnZNWTRYSzRZT1BGMDVNd280WEczZTh6alE?oc=5"
   }
  ],
  "journal": [],
@@ -1082,7 +1082,6 @@
   "1a9177322769": 1798713811.782811,
   "1b6b4e2bc207": 1798468811.386404,
   "1b9d4d28953e": 1798731433.734493,
-  "1be61b563091": 1798441277.567358,
   "1be85fd2b2ea": 1798648631.667767,
   "1c490decdc5d": 1798661274.897993,
   "1c4cdfa15697": 1798755838.247781,
@@ -1275,7 +1274,6 @@
   "5c91c90e8b21": 1798449315.476303,
   "5cb69f875f71": 1798711512.978879,
   "5d6e187fc59b": 1798542852.741815,
-  "5dd2d1c7e15b": 1798441277.567358,
   "5e895e595e8a": 1798564231.963615,
   "5e8e9abc4d8c": 1798561067.929834,
   "5e90f1fba25c": 1798723530.863475,
@@ -1423,6 +1421,7 @@
   "91221dd94b8d": 1798466913.086058,
   "917398d19125": 1798639065.197023,
   "919e99bbbe7a": 1798734722.145357,
+  "91c5cb4b3d16": 1798787258.733928,
   "91c75e50d080": 1798624681.891045,
   "921e1a18d0c2": 1798753162.069547,
   "922caf417382": 1798564231.963615,
@@ -1450,6 +1449,7 @@
   "998f24b098a6": 1798472418.013204,
   "99fb0567f18d": 1798629638.972568,
   "9a2ce16134ac": 1798564623.404779,
+  "9a45eb8f56f8": 1798787258.733928,
   "9a7014d6248a": 1798611875.666196,
   "9abb0c0c61f0": 1798706088.432906,
   "9ad7d409353a": 1798735118.914285,
@@ -1510,6 +1510,7 @@
   "aa5f6d97de32": 1798470737.996515,
   "aa84fb1b5605": 1798786605.300776,
   "aaaac540dd1a": 1798719468.526534,
+  "ab554dc2366b": 1798787258.733928,
   "aba1c611d3a7": 1798745010.754433,
   "abcf8fb61ddf": 1798474381.988384,
   "abea2ca1a3dc": 1798469208.110612,
@@ -2803,43 +2804,6 @@
     "wall",
     "weakest",
     "year"
-   ]
-  },
-  "1be61b563091": {
-   "t": 1798441277.567358,
-   "tk": null,
-   "w": [
-    "86",
-    "among",
-    "both",
-    "capital",
-    "china",
-    "cosco",
-    "dividends",
-    "duty",
-    "end",
-    "gainers",
-    "gains",
-    "group",
-    "haimeng",
-    "heavy",
-    "high",
-    "holdings",
-    "hong",
-    "international",
-    "kong",
-    "national",
-    "nearly",
-    "offer",
-    "revealed",
-    "review",
-    "shipping",
-    "soars",
-    "top",
-    "truck",
-    "while",
-    "year",
-    "yield"
    ]
   },
   "1be85fd2b2ea": {
@@ -5775,25 +5739,6 @@
     "was"
    ]
   },
-  "5dd2d1c7e15b": {
-   "t": 1798441277.567358,
-   "tk": null,
-   "w": [
-    "49",
-    "banks",
-    "eyes",
-    "fpi",
-    "govt",
-    "impact",
-    "jefferies",
-    "lenders",
-    "limit",
-    "maps",
-    "other",
-    "psu",
-    "sbi"
-   ]
-  },
   "5e895e595e8a": {
    "t": 1798564231.963615,
    "tk": null,
@@ -7992,6 +7937,22 @@
     "sessions"
    ]
   },
+  "91c5cb4b3d16": {
+   "t": 1798787258.733928,
+   "tk": null,
+   "w": [
+    "airstrikes",
+    "china",
+    "chip",
+    "cuba",
+    "curbs",
+    "money",
+    "move",
+    "next",
+    "outlast",
+    "weekend"
+   ]
+  },
   "91c75e50d080": {
    "t": 1798624681.891045,
    "tk": null,
@@ -8377,6 +8338,22 @@
     "rate",
     "sp500",
     "war"
+   ]
+  },
+  "9a45eb8f56f8": {
+   "t": 1798787258.733928,
+   "tk": null,
+   "w": [
+    "49",
+    "groww",
+    "highs",
+    "life",
+    "mofsl",
+    "months",
+    "rally",
+    "time",
+    "trade",
+    "two"
    ]
   },
   "9ad7d409353a": {
@@ -9191,6 +9168,21 @@
     "target",
     "trillion",
     "why"
+   ]
+  },
+  "ab554dc2366b": {
+   "t": 1798787258.733928,
+   "tk": null,
+   "w": [
+    "2027",
+    "crude",
+    "indian",
+    "lower",
+    "markets",
+    "oil",
+    "open",
+    "prices",
+    "surge"
    ]
   },
   "abcf8fb61ddf": {
