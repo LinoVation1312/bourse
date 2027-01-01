@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 5,
-   "src": "financialjuice (Telegram)",
-   "t": 1798752772.961699,
-   "title": "Trump does not specify effective date for higher Canada tariffs |FJ",
-   "ts": 1798752231.0,
-   "url": "https://t.me/FinancialJuice/155220"
-  },
-  {
-   "kind": "neg",
-   "score": 4,
-   "src": "The Motley Fool",
-   "t": 1798752772.961699,
-   "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
-   "ts": 1798752581.0,
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQWXFLVDBzNkRwS05ORThJMHZpVjBtRF9ZaWhQdmFiMXVvMEw5Q3JHSDJ0WXRCX3NvUGNkYjhzYnJoRjJ3NjRaV0tBMUhBMlVDYl8yZFQ1bVVuaVhRWjV2aTlJZGVFMm9OeTdtWFB1Nzg5SHZkanRQeTVjeWhpdS05NGNHZEI4ZWFsV05uRFNTbUd3dzlyaWpXVkswQ3hMT2ZOeUptV3dUTTZPNjZPVllKSnFoRmNnODhYcVpaVkpMSG5xd0ZjVFZMaC1lUlZUWGdsYjV6WF94Z0NJOXFELVRKRkRvaUlaUndHT1EwUnViaHVDYkxqV0F1S2x2aXp5MEZKSFpxeGNsSjFKbFJ2NE1wNTFiUFhaRUp0OGk1SzZ3Vm96VTJiSWc?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 11,
    "src": "financialjuice (Telegram)",
    "t": 1798753162.069547,
@@ -979,6 +961,24 @@
    "title": "VinaCapital: Profitability will drive stock valuations, interest rates will determine them in 2027.",
    "ts": 1798806199.0,
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX21PMFRiVDdIWVBCYVNOMk1XOF9ta0VGVmw1N29qM182UVFmenoxWkFPLWVfVmtRRzdFSDktMGdNcXRrR1YyMHVTYzMzU2dMV1FSdktQYjdGTlBMZnV3TzRRejY5czd5QVpDVkJpeGgwZXRXOEtvQVg4RnQxZGEyNm1Ra0w2U0tWT2V1RWhTRHJBOFIzMTB3Y2IyZjMzRXc3TUpuSWxta3U?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "FinanceFeeds",
+   "t": 1798809907.73005,
+   "title": "AMD Stock $466: Up 118% in 2026 but 28% Below Its Record",
+   "ts": 1798809601.0,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV3cyNXp4UUljc2NWWXV1ZXU5MHJwTzl0T2NHZHZadTk5WEZLYXF1bkNlS0xFUWRBSXNnQkYyNDBESFZ6U2sxSmJaeG45eHZPLW10SUtFMzB3enlqVmlTUHcyVnZacnVLRHNEOW42TjRWX3FZWXNsTkVCbWQwRnlwWUVfS2ExZFRXazJreA?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "The Globe and Mail",
+   "t": 1798809907.73005,
+   "title": "Coinbase Fell By Nearly 60% in 12 Months: This Wainwright Analyst Predicts 190% Gains in The Next 12 Months",
+   "ts": 1798808857.0,
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNdVI0X2hsdDVMNkxYLXhLN1hCSEt4WTRaTVM5eXdWLXdFcTZhdkM2SlZ0WGZOa2tjcUhSWmxqQXdBcVlNMnNCWmNreG4zWnczZGFTTXVXZUF1OElRWDU4NG90dmNONE1pOUtZN2lad0lkV01pMGVkN1N6UzlHMVhka0hmdWxYdmFXQVZMTlcyS0oyTGRJczh1X2dzU21vZlc5bVVJMGZlM0VFZ1ozY0h6aUJCN2N0WDhJWUJzVG9YRG5LU2Q0emVfb2VlM24wbkpLMktITWNEMVJuTFBEWUxQSERaeVRMTzFsOE84VDhyeFBhOENramlNeHF5VDJHOVpJaF9MWndNY1djaXR1bnV1ay00Q3dqYWFr?oc=5"
   }
  ],
  "journal": [],
@@ -1147,12 +1147,10 @@
   "2bd881c7af8e": 1798472011.73675,
   "2bdac9c3b4bc": 1798697553.403441,
   "2bfffeb00aab": 1798557901.193812,
-  "2c5fea8a1641": 1798464125.909236,
   "2c6db0156091": 1798610890.373272,
   "2daf24cd4c4b": 1798702924.590019,
   "2dd9bc4f42e7": 1798470737.996515,
   "2de885a63c36": 1798562388.140419,
-  "2e3ae8883762": 1798464125.909236,
   "2e915746e637": 1798805259.626688,
   "2f01c69c77e3": 1798755005.521481,
   "2f1330d4bf29": 1798716912.929997,
@@ -1185,6 +1183,7 @@
   "3723c41f6edf": 1798472011.73675,
   "37773557a272": 1798656924.512596,
   "37fb5cb0eb22": 1798660246.008687,
+  "381653add0b2": 1798809907.73005,
   "38bb40fa28ac": 1798720170.207861,
   "38dcece04316": 1798644972.438266,
   "398b49fa1902": 1798713811.782811,
@@ -1558,7 +1557,6 @@
   "b784fcd0b127": 1798656924.512596,
   "b81051e137bc": 1798746984.13667,
   "b8224bc16cd2": 1798619427.667342,
-  "b899562c174c": 1798464125.909236,
   "b8e87250d76a": 1798720170.207861,
   "b9e728fd5fc0": 1798741581.665914,
   "babcfb9b7a87": 1798666105.045546,
@@ -1721,6 +1719,7 @@
   "f687ebba1743": 1798724719.340089,
   "f70a25ece809": 1798484029.243315,
   "f7225d536f5b": 1798669282.235734,
+  "f772196494c0": 1798809907.73005,
   "f7eb3bf10bd9": 1798629638.972568,
   "f8b94b225c4e": 1798722625.845576,
   "f8ba12d01875": 1798747567.544159,
@@ -3769,23 +3768,6 @@
     "spacex"
    ]
   },
-  "2c5fea8a1641": {
-   "t": 1798464125.909236,
-   "tk": null,
-   "w": [
-    "1",
-    "50",
-    "auto",
-    "canadian",
-    "could",
-    "hike",
-    "jan",
-    "parts",
-    "tariffs",
-    "trump",
-    "vehicles"
-   ]
-  },
   "2c6db0156091": {
    "t": 1798610890.373272,
    "tk": null,
@@ -3832,21 +3814,6 @@
     "giveaway",
     "musk",
     "spacex"
-   ]
-  },
-  "2e3ae8883762": {
-   "t": 1798464125.909236,
-   "tk": null,
-   "w": [
-    "calling",
-    "dangerous",
-    "enemy",
-    "federal",
-    "lower",
-    "most",
-    "rates",
-    "reserve",
-    "trump"
    ]
   },
   "2e915746e637": {
@@ -4315,6 +4282,24 @@
     "spacex",
     "spcx",
     "tesla"
+   ]
+  },
+  "381653add0b2": {
+   "t": 1798809907.73005,
+   "tk": null,
+   "w": [
+    "12",
+    "190",
+    "60",
+    "analyst",
+    "coinbase",
+    "fell",
+    "gains",
+    "months",
+    "nearly",
+    "next",
+    "predicts",
+    "wainwright"
    ]
   },
   "38bb40fa28ac": {
@@ -9911,22 +9896,6 @@
     "rogers"
    ]
   },
-  "b899562c174c": {
-   "t": 1798464125.909236,
-   "tk": null,
-   "w": [
-    "2026",
-    "2027",
-    "24",
-    "bargain",
-    "doubled",
-    "fell",
-    "nearly",
-    "nvidia",
-    "revenue",
-    "while"
-   ]
-  },
   "b8e87250d76a": {
    "t": 1798720170.207861,
    "tk": null,
@@ -12199,6 +12168,20 @@
     "rankings",
     "top",
     "toyota"
+   ]
+  },
+  "f772196494c0": {
+   "t": 1798809907.73005,
+   "tk": null,
+   "w": [
+    "118",
+    "2026",
+    "28",
+    "466",
+    "amd",
+    "below",
+    "but",
+    "record"
    ]
   },
   "f7eb3bf10bd9": {
