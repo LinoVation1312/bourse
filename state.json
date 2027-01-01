@@ -262,24 +262,6 @@
  "flash_log": [
   {
    "kind": "info",
-   "score": 4,
-   "src": "Investor's Business Daily",
-   "t": 1798755005.521481,
-   "title": "Market Breaks Support; Meta, SpaceX, Amazon, Tesla Eye Buy Points",
-   "ts": 1798754460.0,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZHdnRHEta1lkU1J3NWZRcTRiT1lpSGphcGtxQ3VrNkFKYm12WGhGbHFzQWVoVkU2Q0lFeS01TThES1VrdXJlVlgyeTd0Y01CZTJia3lFaUI5ZzNYVTdZLTd5anBwTHBRaVNWNEtfaWF2RFlOTF9jSkVEMlM4b0QzZXhlY1pIOE5qaE5MY0tzeG1lVkFuc0xWeFMtQzhpd1lEVE0tczdVUWFmTl9ueHRmYU1DazFnc21P?oc=5"
-  },
-  {
-   "kind": "info",
-   "score": 4,
-   "src": "Los Angeles Times",
-   "t": 1798755005.521481,
-   "title": "Market slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
-   "ts": 1798753800.0,
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORjhLRmtRSEUzM1VnWW1kOVdWMFhPNWY3T0pBOFdmSXFhUzRVa1RidmtkVUVYblBNTmViMWZnT3lhLTAzN2dXeVBYOWRhNGR2T3hERTZqT1JuV0pYSTQ2QU95enV5QnAzaXNKc1FsSDZDemowQU80ZjhaZnVVR2dlX09fVW9WeWwzVEFGQVJHYzAyaWc2eGNuNlQzYS0yVHMtSEFFbDVWVmpjWHdxLXBKSnJDeWFhQTVIZEhLajVFNnJ2Q0l2Q082R1R2Y0tOWFIwS3c?oc=5"
-  },
-  {
-   "kind": "info",
    "score": 6,
    "src": "CoinDesk",
    "t": 1798755395.800033,
@@ -979,6 +961,24 @@
    "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
    "ts": 1798822711.0,
    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPMl9IZXNmN2VNaXhlZzJYNVlNVEZ5VVR0UDhDNXAzbEpJdzd1dUJSSXFDYVlqWlJDQjA0dHQtanJQcHBreXN2dWNwN2FwNzRaYk5ST0JIa1Q2Zk9nV3FNLVFaMVdRa2c2UVRnZVBHdWdhZ0RId0FIem9JQWZwM1ZOU181SFdwV18zNWpKcFZfT0daM0IyTGRnbmRJN3BVeFNXRTF6a0RvaXNNeUNwb2VFRjhkTFpzYzdhVXpXbUtOQk5sU25pVDlBNk9kYS1BX3I1ejZhLUVWcGUwbFF5Mm9MaGhlcUNrRF9iamVJbVA3LW1jM2ZBbzdUYnRHd3ZXQV9aQ1NtelJPMk9SbnMxVlJCckdGTXNIc2dHTEhUVEdFV3Y?oc=5"
+  },
+  {
+   "kind": "pos",
+   "score": 5,
+   "src": "JournalArta",
+   "t": 1798826783.60869,
+   "title": "Moderna Stock Soars 767.7% in 2026 on Cancer Therapy Results as Fair Isaac Leads Losses",
+   "ts": 1798825521.0,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRkNFRGRHYUlQOXphdTdnUDBDQng0bng1bXZMdWw5YnFCMGJuNlFMcE5sbWZRelhQSVV6NGg1eUFKSmhkYW9FVVY2RXpWRHA2WHJ3dGRBRTV4aEhHQzIwQ3NsQk16RFBJQ0FmMnlUV0NMQTViei1qWGI4OWpPSWptSUgyNHdZVkRDcDVxY1NJb3UtMEMxdmVXWWs1N19ELXJhelFrZkh2eXlYNEQwcHlBRDJOTzIwWG5sM1N4SDJ3dVRMRmc?oc=5"
+  },
+  {
+   "kind": "info",
+   "score": 4,
+   "src": "Reuters",
+   "t": 1798826783.60869,
+   "title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
+   "ts": 1798819687.0,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5"
   }
  ],
  "journal": [],
@@ -1032,7 +1032,6 @@
   "071eff8a0510": 1798540902.699856,
   "07940ea230a4": 1798614892.783816,
   "07c08c91c90c": 1798661274.897993,
-  "0811a59d5f0d": 1798481087.998774,
   "08977f5396b3": 1798537959.789659,
   "08da7c092fe9": 1798720170.207861,
   "0933532a599b": 1798657857.739971,
@@ -1293,6 +1292,7 @@
   "67a6660d0e3e": 1798648631.667767,
   "67c25457947a": 1798623172.468122,
   "68406b2df51a": 1798555087.799174,
+  "689b34a6c5f6": 1798826783.60869,
   "68f4230f1106": 1798704122.882183,
   "691dfa579f24": 1798550769.806785,
   "69654ce9d298": 1798806055.970571,
@@ -1635,6 +1635,7 @@
   "e64511f0264a": 1798645350.674647,
   "e65ddcac5db6": 1798697553.403441,
   "e69a0dbb70c6": 1798727131.492115,
+  "e6c9b6583e57": 1798826783.60869,
   "e704d1f2e90e": 1798664746.698205,
   "e71874579268": 1798697553.403441,
   "e7306014489c": 1798566199.22385,
@@ -1681,7 +1682,6 @@
   "f7eb3bf10bd9": 1798629638.972568,
   "f8b94b225c4e": 1798722625.845576,
   "f8ba12d01875": 1798747567.544159,
-  "f90185f31c12": 1798481087.998774,
   "f91f2f69e9e6": 1798525219.547813,
   "fa2ea591f1ec": 1798610890.373272,
   "fa725b02bdcf": 1798784783.558994,
@@ -2036,22 +2036,6 @@
     "raison",
     "spacex",
     "tesla"
-   ]
-  },
-  "0811a59d5f0d": {
-   "t": 1798481087.998774,
-   "tk": null,
-   "w": [
-    "4",
-    "5",
-    "70",
-    "880",
-    "auction",
-    "before",
-    "billion",
-    "treasury",
-    "year",
-    "yield"
    ]
   },
   "08977f5396b3": {
@@ -5943,6 +5927,25 @@
     "nyse",
     "rally",
     "still"
+   ]
+  },
+  "689b34a6c5f6": {
+   "t": 1798826783.60869,
+   "tk": null,
+   "w": [
+    "2027",
+    "67",
+    "approves",
+    "arabia",
+    "billion",
+    "borrowing",
+    "comes",
+    "economy",
+    "plan",
+    "pressure",
+    "reuters",
+    "saudi",
+    "under"
    ]
   },
   "68f4230f1106": {
@@ -10913,6 +10916,24 @@
     "years"
    ]
   },
+  "e6c9b6583e57": {
+   "t": 1798826783.60869,
+   "tk": null,
+   "w": [
+    "2026",
+    "7",
+    "767",
+    "cancer",
+    "fair",
+    "isaac",
+    "leads",
+    "losses",
+    "moderna",
+    "results",
+    "soars",
+    "therapy"
+   ]
+  },
   "e704d1f2e90e": {
    "t": 1798664746.698205,
    "tk": null,
@@ -11589,26 +11610,6 @@
     "south",
     "submarines",
     "talks",
-    "will"
-   ]
-  },
-  "f90185f31c12": {
-   "t": 1798481087.998774,
-   "tk": null,
-   "w": [
-    "22",
-    "breakthroughs",
-    "elon",
-    "enable",
-    "has",
-    "month",
-    "musk",
-    "radical",
-    "spacex",
-    "starship",
-    "surged",
-    "understanding",
-    "universe",
     "will"
    ]
   },
